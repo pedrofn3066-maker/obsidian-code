@@ -16,7 +16,7 @@ pontos: "[[Questoes/Pontos/2026-12-14 DIREITO ADMINISTRATIVO - Bloco II - FGV (F
 
 Texto do TEC, gravado por `PY/tec-caderno-nota.py` para a `/absorver-caderno` montar itens combinados. Não edite à mão: regerar sobrescreve. O ponto cobrado de cada questão fica na nota de [[Questoes/Pontos/2026-12-14 DIREITO ADMINISTRATIVO - Bloco II - FGV (Fiscal 4.0) VINTEUM|pontos]].
 
-Status: acertou 18, errou 12, sem resposta 10. Bancas: FGV 40.
+Status: acertou 26, errou 14. Bancas: FGV 40.
 
 ## Poder de Polícia (7)
 
@@ -36,7 +36,7 @@ Considerando que a lei local previa a aplicação de multa, bem como a adoção 
 
 Gabarito: **A**
 
-### Q31 · #3600285 · FGV Analista de Gestão (TCE-PE) 2025 · sem resposta
+### Q31 · #3600285 · FGV Analista de Gestão (TCE-PE) 2025 · acertou
 
 A Administração Pública exerce diferentes poderes para assegurar a ordem, a legalidade e o interesse público.
 
@@ -46,11 +46,11 @@ Com base no conceito moderno de poder de polícia adotado pelo ordenamento jurí
 - **B)** Restringir direitos individuais apenas em matéria tributária define o escopo do poder de polícia conforme o Código Tributário Nacional.
 - **C)** Limitar direitos fundamentais sem respaldo legal, desde que haja interesse público, é uma prerrogativa legítima do poder de polícia.
 - **D)** Regular relações internas entre órgãos e entidades administrativas é a principal função atribuída ao poder de polícia no âmbito público.
-- **E)** Impor limites à liberdade ou à propriedade, em razão da segurança, higiene ou tranquilidade pública, configura exercício legítimo do poder de polícia.
+- **E)** Impor limites à liberdade ou à propriedade, em razão da segurança, higiene ou tranquilidade pública, configura exercício legítimo do poder de polícia. ✅ ← marcou
 
-Gabarito: sem gabarito confiável
+Gabarito: **E**
 
-### Q32 · #3601080 · FGV Auditor de Controle Externo (TCE-PE) 2025 · sem resposta
+### Q32 · #3601080 · FGV Auditor de Controle Externo (TCE-PE) 2025 · errou
 
 José, Secretário do Município Alfa, no Estado de Pernambuco, tinha audiência marcada com auditores externos do Tribunal de Contas estadual. Ao conduzir o seu veículo automotor até o local da reunião, José, em excesso de velocidade, acabou por ser multado por um radar devidamente sinalizado e em funcionamento.
 
@@ -59,24 +59,59 @@ Nesse cenário, considerando o entendimento doutrinário dominante e a jurisprud
 - **A)** disciplinar, sendo certo que o seu exercício não pode ser delegado a pessoas jurídicas de direito privado integrantes da Administração Indireta.
 - **B)** hierárquico, sendo certo que o seu exercício pode ser delegado a pessoas jurídicas de direito privado integrantes da Administração Indireta.
 - **C)** disciplinar, sendo certo que o seu exercício pode ser delegado a pessoas jurídicas de direito privado integrantes da Administração Indireta.
-- **D)** polícia, sendo certo que o seu exercício não pode ser delegado a pessoas jurídicas de direito privado integrantes da Administração Indireta.
-- **E)** polícia, sendo certo que o seu exercício pode ser delegado a pessoas jurídicas de direito privado integrantes da Administração Indireta.
+- **D)** polícia, sendo certo que o seu exercício não pode ser delegado a pessoas jurídicas de direito privado integrantes da Administração Indireta. ← marcou
+- **E)** polícia, sendo certo que o seu exercício pode ser delegado a pessoas jurídicas de direito privado integrantes da Administração Indireta. ✅
 
-Gabarito: sem gabarito confiável
+Gabarito: **E**
 
-### Q33 · #2791842 · FGV Auditor de Contas Públicas (CGE PB) 2024 · sem resposta
+### Q33 · #2791842 · FGV Auditor de Contas Públicas (CGE PB) 2024 · acertou
 
 Caso os agentes competentes no regular exercício do poder de polícia administrativa verifiquem que em determinada farmácia estão sendo vendidos medicamentos vencidos, ou seja, fora do prazo de validade, que colocam em risco a saúde da população, cuja apreensão e inutilização tem fundamento legal, tais agentes devem promover a autuação do estabelecimento e, dentre outras medidas cabíveis:
 
 - **A)** comunicar a existência dos medicamentos vencidos à polícia militar para que seja possível a apreensão de tais mercadorias;
 - **B)** comunicar aos órgãos públicos pertinentes, para que seja formulado pleito judicial que possibilite a apreensão de tais mercadorias;
-- **C)** apreender prontamente os referidos medicamentos vencidos, viabilizando o exercício da ampla defesa e do contraditório de forma diferida;
+- **C)** apreender prontamente os referidos medicamentos vencidos, viabilizando o exercício da ampla defesa e do contraditório de forma diferida; ✅ ← marcou
 - **D)** notificar o particular para exercer a ampla defesa e o contraditório prévio, a fim de que, só depois, seja viável a apreensão dos aludidos medicamentos vencidos;
 - **E)** apreender os medicamentos vencidos em questão, sem que haja em qualquer momento a garantia da ampla defesa e do contraditório, diante da gravidade da conduta do particular.
 
-Gabarito: sem gabarito confiável
+Gabarito: **C**
 
-### Q34 · #2948580 · FGV Profissional Técnico de Nível Superior em Serviços de Saúde do SUS (SES MT) 2024 · sem resposta
+> [!quote]- Comentário do TEC
+> **Gabarito: letra C.**
+>
+> c) apreender prontamente os referidos medicamentos vencidos, viabilizando o exercício da ampla defesa e do contraditório de forma diferida; **- certa. **
+>
+> A situação trazida pelo enunciado aborda o atributo da autoexecutoriedade do poder de polícia.
+>
+> Vejamos:
+>
+> “Nas palavras de Hely Lopes Meirelles, o **atributo da autoexecutoriedade** consiste na “faculdade de a Administração decidir e executar diretamente sua decisão por seus próprios meios, sem intervenção do Judiciário”. Por exemplo, se um estabelecimento comercial estiver vendendo alimentos deteriorados, o Poder Público poderá apreendê-los e incinerá-los, não necessitando para tanto de qualquer ordem judicial.
+>
+> Entretanto, tal fato obviamente **não impede o particular, que se sentir prejudicado pelo excesso ou desvio de poder, de recorrer ao Poder Judiciário para fazer cessar o ato de polícia abusivo**. No entanto, nem todas as medidas de polícia são dotadas de autoexecutoriedade. É lição corrente na doutrina que a autoexecutoriedade só existe em duas situações:
+>
+> **1) quando estiver prevista expressamente em lei;** ou
+>
+> **2) mesmo não estando prevista expressamente em lei, se houver situação de urgência que demande a execução direta da medida.**” (ALEXANDRE, Ricardo; DEUS, João de. Direito Administrativo Esquematizado.1ª ed. São Paulo: Método, 2015. E-book. P. 241)
+>
+> Nessa linha, no caso em tela, nota-se os medicamentos vendidos estão vencidos, ou seja, fora do prazo de validade, e colocando em risco a saúde da população. Logo, a apreensão e inutilização tem fundamento legal.
+>
+> Sendo assim, dada a urgência da situação os agentes devem promover a autuação do estabelecimento e, dentre outras medidas cabíveis, apreender prontamente os referidos medicamentos vencidos, viabilizando o exercício da ampla defesa e do contraditório de forma diferida.
+>
+> Portanto, a alternativa correta a ser assinalada é a **letra C**.
+>
+> As demais alternativas encontram-se **incorretas**, pois não consideram a urgência da situação apenas comunicando ou notificando e por afirmarem que o particular não possui direito a garantia da ampla defesa e do contraditório.
+>
+> Vejamos:
+>
+> a) ~~comunicar~~ a existência dos medicamentos vencidos à polícia militar para que seja possível a apreensão de tais mercadorias; **- errada. **
+>
+> b) ~~comunicar~~ aos órgãos públicos pertinentes, para que seja formulado pleito judicial que possibilite a apreensão de tais mercadorias;** - ****errada.**
+>
+> d) ~~notificar~~ o particular para exercer a ampla defesa e o contraditório prévio, a fim de que, só depois, seja viável a apreensão dos aludidos medicamentos vencidos;** - errada.**
+>
+> e) apreender os medicamentos vencidos em questão, ~~sem que haja em qualquer momento a garantia da ampla defesa e do contraditório~~, diante da gravidade da conduta do particular.** - errada.**
+
+### Q34 · #2948580 · FGV Profissional Técnico de Nível Superior em Serviços de Saúde do SUS (SES MT) 2024 · acertou
 
 O Prefeito do Município Alfa, ao ler reportagem de um jornal de grande circulação, verificou que diversos cidadãos estariam reclamando da qualidade dos produtos comercializados por um supermercado da localidade, ao argumento de que haveria a venda de produtos com prazo de validade expirado.
 
@@ -84,14 +119,37 @@ Em assim sendo, o agente político determinou que a Procuradoria Municipal apres
 
 Nesse cenário, considerando o entendimento doutrinário e jurisprudencial dominante, está correto afirmar que a eventual fiscalização do Poder Público no supermercado poderá ensejar a apreensão de mercadorias fora do prazo de validade,
 
-- **A)** independentemente de manifestação do Poder Judiciário, em razão do atributo da autoexecutoriedade do ato administrativo.
+- **A)** independentemente de manifestação do Poder Judiciário, em razão do atributo da autoexecutoriedade do ato administrativo. ✅ ← marcou
 - **B)** desde que haja autorização prévia do Poder Judiciário, pela ausência do atributo da autoexecutoriedade do ato administrativo.
 - **C)** independentemente de manifestação do Poder Judiciário, em razão do atributo da coercibilidade do ato administrativo.
 - **D)** desde que haja autorização prévia do Poder Judiciário, pela ausência do atributo da coercibilidade do ato administrativo.
 
-Gabarito: sem gabarito confiável
+Gabarito: **A**
 
-### Q35 · #3112329 · FGV Analista Judiciário (TRF 1ª Região) 2024 · sem resposta
+> [!quote]- Comentário do TEC
+> **Gabarito: LETRA A.**
+>
+> A questão aborda o tema Poderes da Administração Pública, mais precisamente acerca do Poder de Polícia. Nesse contexto, note que a apreensão de mercadorias cujo prazo de validade já tivesse transcorrido integralmente configura o exercício do poder de polícia. Efetivamente, o poder de polícia representa uma atuação estatal **restritiva da esfera de interesses do particular**, uma vez que condiciona e restringe liberdades e propriedades particulares para a obtenção do interesse público, conforme ensina Alexandre Mazza (Manual de Direito Administrativo. 9. ed. São Paulo: Saraiva, 2019, p. 432):
+>
+> b) poder de polícia em sentido estrito: **mais usado pela doutrina, o conceito de poder de polícia em sentido estrito inclui somente as limitações administrativas à liberdade e propriedade privadas**, deixando d**e fora as restrições impostas por dispositivos legais**. Exemplos: vigilância sanitária e polícia de trânsito. Basicamente, a noção estrita de poder de polícia envolve** atividades administrativas de FISCALIZAÇÃO e CONDICIONAMENTO** da esfera privada de interesse, em favor da coletividade.
+>
+> Desse modo, a eventual fiscalização do Poder Público no supermercado poderá ensejar a apreensão de mercadorias fora do prazo de validade, independentemente de manifestação do Poder Judiciário** (LETRA B, incorreta)**, em razão do atributo da autoexecutoriedade do ato administrativo. De fato, não há necessidade de autorização do Poder Judiciário para atuação do representante da Administração na limitação de interesse ou liberdade de particulares, uma vez que os atos administrativos de polícia são dotados de autoexecutoriedade, o qual autoriza a atuação da Administração sem o controle prévio judicial. Vejamos nas lições de Vicente Paulo e Marcelo Alexandrino (Direito Administrativo Descomplicado. 23. ed. São Paulo: Método, 2015, p. 276):
+>
+> É atributo típico do poder de polícia, presente, sobretudo, **nos atos repressivos de polícia**. A administração pública precisa ter a prerrogativa de impor diretamente, sem necessidade de prévia autorização judicial, as medidas ou sanções **de polícia administrativa necessárias à repressão de atividades lesivas à coletividade**, ou que coloquem em risco a incolumidade pública.
+>
+> A obtenção de prévia autorização judicial para a prática de determinados atos de polícia **é uma faculdade da administração pública**. Ela costuma recorrer previamente ao Judiciário quando tenciona praticar atos em que seja previsível forte resistência dos particulares envolvidos, como na demolição de edificações irregulares, embora, como dito, seja facultativa a obtenção de tal autorização.
+>
+> **Detalhe 1**: pelo atributo da autoexecutoriedade dos atos de polícia, afasta-se o contraditório **PRÉVIO **(pode haver postergado ou diferido), uma vez que os atos administrativos de polícia são dotados de autoexecutoriedade, o qual autoriza a atuação da Administração sem o contraditório prévio, conforme nos explica Matheus Carvalho (Manual de Direito Administrativo. 4. ed. Salvador: Juspodivm, 2017, p. 138-139):
+>
+> Em tais situações emergenciais, - a doutrina admite, inclusive,** a figura do contraditório diferido**. Explique-se. Diante de uma situação extraordinária, **para garantia do interesse público, compete à administração a prática do ato de polícia, de forma a impedir o prejuízo à coletividade**, conferindo o direito de defesa após a prática do ato. É o caso de um prédio que está prestes a ruir, configurando perigo à sociedade.** O ente estatal pode determinar e executar a demolição do prédio, adiando o exercício do contraditório por parte do proprietário**.
+>
+> **Detalhe 2**: não há,** em tese**, que se falar em coercibilidade **(LETRAS C e D, incorretas)**, posto que a apreensão de mercadorias não envolve necessariamente o uso da força ou medidas coativas, que caracteriza este atributo. Vejamos com Vicente Paulo e Marcelo Alexandrino (Direito Administrativo Descomplicado. 23. ed. São Paulo: Método, 2015, p. 278):
+>
+> O último atributo do poder de polícia, a coercibilidade, **traduz-se na possibilidade de as medidas adotadas pela administração pública serem impostas coativamente ao administrado, inclusive mediante o emprego da força**. Caso o particular resista ao ato de policia, a administração poderá valer-se da força pública para garantir o seu cumprimento.
+>
+> Portanto, gabarito LETRA A.
+
+### Q35 · #3112329 · FGV Analista Judiciário (TRF 1ª Região) 2024 · acertou
 
 Fernando, técnico judiciário do Tribunal Regional Federal da 1ª Região, estava conversando com sua amiga Felícia, que é policial federal, acerca das peculiaridades da polícia administrativa em relação à polícia judiciária.
 
@@ -99,13 +157,48 @@ O técnico pontua corretamente que:
 
 - **A)** distinções entre polícia administrativa e polícia judiciária não existem, na medida em que o objeto e a finalidade de ambas são os mesmos;
 - **B)** as autoridades que exercem a atividade de polícia administrativa não podem adotar quaisquer medidas sem a determinação judicial pertinente;
-- **C)** ambas as polícias podem ter caráter preventivo ou repressivo, apesar de apresentarem peculiaridades;
+- **C)** ambas as polícias podem ter caráter preventivo ou repressivo, apesar de apresentarem peculiaridades; ✅ ← marcou
 - **D)** apenas a polícia judiciária pode incidir sobre bens, na medida em que a administrativa recai sobre pessoas;
 - **E)** a polícia federal não tem atribuição de polícia judiciária, pois apenas exerce a de polícia administrativa.
 
-Gabarito: sem gabarito confiável
+Gabarito: **C**
 
-### Q36 · #2570911 · FGV Fiscal de Rendas (Pref RJ) 2023 · sem resposta
+> [!quote]- Comentário do TEC
+> **Gabarito: LETRA C.**
+>
+> A questão aborda o tema Poderes da Administração Pública, mais precisamente acerca do Poder de Polícia. Nesse contexto, vamos analisar os itens para encontrar a resposta correta.
+>
+> **a) distinções entre polícia administrativa e polícia judiciária ~~não~~ existem, na medida em que o objeto e a finalidade de ~~ambas~~ são os mesmos;**
+>
+> **Incorreto**. Na verdade, o Poder de Polícia Administrativa, via de regra, incide sobre as condutas ou situações particulares que possam afetar os interesses da coletividade, uma vez que é **aquela em que a administração pública faz incidir sobre os bens, direitos e atividades,** diversamente** da polícia judiciária** e da polícia de manutenção da ordem pública, que atinge pessoas. Não obstante, a polícia **administrativa ser, sim, inerente e se difundir por toda a Administração Pública**, conforme leciona Hely Lopes Meirelles (Direito Administrativo Brasileiro. 42. ed. São Paulo: Malheiros, 2016, p. 153):
+>
+> Desde já convém distinguir a polícia administrativa, que nos interessa neste estudo, da polícia judiciária e da polícia de manutenção da ordem pública, estranhas às nossas cogitações. Advirta-se,** porém, que a polícia administrativa incide sobre os bens, direitos e atividades, ao passo que as outras atuam sobre as pessoas, individualmente ou indiscriminadamente. **A **polícia administrativa é inerente e se difunde por toda a Administração Pública**, enquanto as demais **são específicas e privativas de determinados órgãos (Polícias Civis) ou corporações (Polícias Militares e Guardas Municipais)**.
+>
+> **b) as autoridades que exercem a atividade de polícia administrativa ~~não~~ podem adotar quaisquer medidas sem a determinação judicial pertinente;**
+>
+> **Incorreto**. Pelo contrário, não há necessidade de autorização do Poder Judiciário para atuação do representante da Administração na limitação de interesse ou liberdade de particulares, uma vez que os atos administrativos de polícia são dotados de autoexecutoriedade, o qual autoriza a atuação da Administração sem o controle prévio judicial. Vejamos nas lições de Vicente Paulo e Marcelo Alexandrino (Direito Administrativo Descomplicado. 23. ed. São Paulo: Método, 2015, p. 276):
+>
+> É atributo típico do poder de polícia, presente, sobretudo, **nos atos repressivos de polícia**. A administração pública precisa ter a prerrogativa de impor diretamente, sem necessidade de prévia autorização judicial, as medidas ou sanções **de polícia administrativa necessárias à repressão de atividades lesivas à coletividade**, ou que coloquem em risco a incolumidade pública.
+>
+> A obtenção de prévia autorização judicial para a prática de determinados atos de polícia **é uma faculdade da administração pública**. Ela costuma recorrer previamente ao Judiciário quando tenciona praticar atos em que seja previsível forte resistência dos particulares envolvidos, como na demolição de edificações irregulares, embora, como dito, seja facultativa a obtenção de tal autorização.
+>
+> **c) ambas as polícias podem ter caráter preventivo ou repressivo, apesar de apresentarem peculiaridades;**
+>
+> **Correto**. De fato, a polícia administrativa pode atuar tanto preventivamente como repressivamente. Do mesmo modo, a polícia judiciária atua preponderantemente de forma repressiva, porém não se exime da sua natureza preventiva, conforme explica Maria Sylvia Zanella Di Pietro (p. 159):
+>
+> A diferença não é, no entanto, absoluta, pois a polícia administrativa tanto pode agir preventivamente (como, por exemplo, proibindo o porte de arma ou a direção de veículos automotores), como pode agir repressivamente (a exemplo do que ocorre quando apreende a arma usada indevidamente ou a licença do motorista infrator). No entanto, pode-se dizer que, nas duas hipóteses, ela está tentando impedir que o comportamento individual cause prejuízos maiores à coletividade; nesse sentido, é certo dizer que a polícia administrativa é preventiva. Mas, ainda assim, falta precisão ao critério, porque também se pode dizer que a** polícia judiciária, embora seja repressiva em relação ao indivíduo infrator da lei penal, é também preventiva em relação ao interesse geral, porque, punindo-o, tenta evitar que o indivíduo volte a incidir na mesma infração**.
+>
+> **d) apenas a polícia judiciária pode incidir sobre ~~bens~~, na medida em que a administrativa recai sobre ~~pessoas~~;**
+>
+> **Incorreto**. Conforme vimos, o Poder de Polícia Administrativa, via de regra, incide sobre as condutas ou situações particulares que possam afetar os interesses da coletividade, uma vez que é **aquela em que a administração pública faz incidir sobre os bens, direitos e atividades,** diversamente** da polícia judiciária** e da polícia de manutenção da ordem pública, que atinge pessoas
+>
+> **e) a polícia federal ~~não~~ tem atribuição de polícia judiciária, pois apenas exerce a de polícia administrativa.**
+>
+> **Incorreto**. A polícia federal é uma polícia judiciária de natureza civil, exercendo tanto polícia judiciária quanto administrativa.
+>
+> Portanto, gabarito **LETRA C**.
+
+### Q36 · #2570911 · FGV Fiscal de Rendas (Pref RJ) 2023 · acertou
 
 Lourival, servidor público municipal estável, no âmbito de suas atribuições, relacionadas ao exercício do poder de polícia, verificou a existência de uma obra irregular, que está colocando em risco a vida e a saúde dos respectivos operários e da população que transita no local, bem como a incolumidade das casas do entorno.
 
@@ -115,13 +208,70 @@ Considerando que a norma local também prevê a possibilidade de demolição de 
 
 Acerca dessa situação hipotética, considerando os atributos do poder de polícia e a orientação do Superior Tribunal de Justiça, é **correto** afirmar que é:
 
-- **A)** viável que a Administração leve a efeito a demolição sem a intervenção do Judiciário, em decorrência da autoexecutoriedade do poder de polícia, atributo de que não goza sanção de multa;
+- **A)** viável que a Administração leve a efeito a demolição sem a intervenção do Judiciário, em decorrência da autoexecutoriedade do poder de polícia, atributo de que não goza sanção de multa; ✅ ← marcou
 - **B)** inviável que a Administração leve a efeito a demolição sem a autorização do Judiciário, na medida em que a autoexecutoriedade do poder de polícia não admite meios diretos de coerção, ainda que de forma proporcional;
 - **C)** viável que a Administração leve a efeito a demolição sem a intervenção do Judiciário, considerando que todas as medidas e sanções de polícia mencionadas são dotadas do atributo da autoexecutoriedade do poder de polícia;
 - **D)** inviável que a Administração venha a ajuizar ação para fins de levar a efeito a demolição do imóvel em questão, em razão da falta de interesse de agir, fulminada pelo atributo da exigibilidade do poder de polícia;
 - **E)** inviável que a Administração leve a efeito as medidas e sanções de polícia descritas, pois não se lhes pode reconhecer o atributo da autoexecutoriedade, sendo dotadas apenas de exigibilidade, dependendo, portanto, de decisão judicial para a sua implementação.
 
-Gabarito: sem gabarito confiável
+Gabarito: **A**
+
+> [!quote]- Comentário do TEC
+> **Gabarito: letra A.**
+>
+> a) viável que a Administração leve a efeito a demolição sem a intervenção do Judiciário, em decorrência da autoexecutoriedade do poder de polícia, atributo de que não goza sanção de multa; **- certa. **
+>
+> Na lição de Maria Sylvia Zanella Di Pietro:
+>
+> O **privilège d’action d’office** consiste na faculdade que tem a Administração, quando já tomou decisão executória, de realizar diretamente a execução forçada, usando, se for o caso, da força pública para obrigar o administrado a cumprir a decisão.
+>
+> Pelo **atributo da exigibilidade**, a Administração se vale de **meios indiretos de coação**. Cite-se, como exemplo, **a multa**; ou a impossibilidade de licenciamento do veículo enquanto não pagas as multas de trânsito.
+>
+> Pelo **atributo da autoexecutoriedade**, a Administração **compele materialmente o administrado, usando meios diretos de coação**. Por exemplo, ela dissolve uma reunião, apreende mercadorias, interdita uma fábrica.
+>
+> A autoexecutoriedade não existe em todas as medidas de polícia. Para que a Administração possa se utilizar dessa faculdade, é necessário que a lei a autorize expressamente, ou que se trate de medida urgente, sem a qual poderá ser ocasionado prejuízo maior para o interesse público. No primeiro caso, a medida deve ser adotada em consonância com o procedimento legal, assegurando-se ao interessado o direito de defesa, previsto expressamente no artigo 5º, inciso LV, da Constituição.
+>
+> No segundo caso, a própria urgência da medida dispensa a observância de procedimento especial, o que não autoriza a Administração a agir arbitrariamente ou a exceder-se no emprego da força, sob pena de responder civilmente o Estado pelos danos causados (cf. art. 37, § 6o, da Constituição), sem prejuízo da responsabilidade criminal, civil e administrativa dos servidores envolvidos.
+>
+> Em resumo, **pode-se dizer que a exigibilidade está presente em todas as medidas de polícia, mas não a executoriedade (privilège d’action d’office).**
+>
+> FONTE: DI PIETRO, Maria Sylvia Zanella. Direito Administrativo. 31ª ed. São Paulo: Atlas, 2018. P. 198
+>
+> Nessa linha, nota-se que no caso trazido pelo enunciado é viável que a Administração leve a efeito a demolição sem a intervenção do Judiciário, em decorrência da autoexecutoriedade do poder de polícia.
+>
+> A sanção de multa, apesar de possui exigibilidade – meios indiretos de coação – não goza da autoexecutoriedade, visto que para que a multa seja cobrada é necessário o ajuizamento de ação de execução perante o Poder Judiciário.
+>
+> Logo, a alternativa correta a ser assinalada é a **letra A**.
+>
+> Vejamos os erros das demais alternativas:
+>
+> b) ~~inviável~~ que a Administração leve a efeito a demolição sem a autorização do Judiciário, na medida em que a autoexecutoriedade do poder de polícia ~~não admite meios diretos de coerção~~, ainda que de forma proporcional; **- errada.**
+>
+> Conforme visto acima, o atributo da autoexecutoriedade utiliza justamente os meios diretos de coação, tornando possível a demolição sem a intervenção do Judiciário.
+>
+> c) viável que a Administração leve a efeito a demolição sem a intervenção do Judiciário, ~~considerando que todas as medidas e sanções de polícia mencionadas são dotadas do atributo da autoexecutoriedade do poder de polícia~~;** - errada.**
+>
+> De acordo com o que fora explicitado acima, a autoexecutoriedade não existe em todas as medidas de polícia. Para que a Administração possa se utilizar dessa faculdade, **é necessário que a lei a autorize expressamente, ou que se trate de medida urgente**.
+>
+> d) ~~inviável~~ que a Administração venha a ajuizar ação para fins de levar a efeito a demolição do imóvel em questão, em razão da falta de interesse de agir, fulminada pelo atributo da exigibilidade do poder de polícia;** - errada.**
+>
+> Em verdade, o entendimento do Superior Tribunal de Justiça é em sentido contrário ao que nos trouxe a alternativa.
+>
+> Vejamos:
+>
+> “Um dos atributos do poder de polícia é a autoxecutoriedade. Isso significa que a Administração Pública pode, com os seus próprios meios, executar seus atos e decisões, sem precisar de prévia autorização judicial.
+>
+> A Administração, contudo, pode, em vez de executar o próprio ato, ingressar com ação judicial pedindo que o Poder Judiciário determine essa providência ao particular.
+>
+> Ex: diante de uma irregularidade grave, a Administração Pública poderia, em tese, interditar o estabelecimento. Se ela, em vez de executar esta ordem diretamente, **ajuíza ação pedindo que o Poder Judiciário determine essa providência, tal ação não pode ser julgada extinta por falta de interesse de agir**.
+>
+> **A autoexecutoriedade não retira da Administração Pública a possibilidade de valer-se de decisão judicial que lhe assegure a providência fática que almeja, pois nem sempre as medidas tomadas pelo Poder Público no exercício do poder de polícia são suficientes**.
+>
+> STJ. 2ª Turma. REsp 1651622/SP, Rel. Min. Herman Benjamin, julgado em 28/03/2017.” (CAVALCANTE, Márcio André Lopes. A administração pública possui interesse de agir para tutelar em juízo atos em que ela poderia atuar com base em seu poder de polícia. Buscador Dizer o Direito, Manaus. Disponível em: <https://www.buscadordizerodireito.com.br/jurisprudencia/detalhes/2e2079d63348233d91cad1fa9b1361e9>. Acesso em: 14/11/2023)
+>
+> e) inviável que a Administração leve a efeito as medidas e sanções de polícia descritas, ~~pois não se lhes pode reconhecer o atributo da autoexecutoriedade, sendo dotadas apenas de exigibilidade, dependendo, portanto, de decisão judicial para a sua implementação~~.** - errada.**
+>
+> De acordo com o que fora explicitado, a Administração Pública, possui, nesse caso, o atributo da autoexecutoriedade dos seus atos.
 
 ## Desfazimento do Ato Administrativo (Anulação, Revogação, Cassação, Caducidade, Contraposição) (6)
 
@@ -746,73 +896,6 @@ Ao aprofundar os seus estudos acerca do Poder Regulatório e do Poder Regulament
 
 Gabarito: **C**
 
-> [!quote]- Comentário do TEC
-> **Gabarito: LETRA C.**
->
-> A questão aborda o tema Poderes da Administração Pública. Nesse contexto, o poder regulamentar NÃO se confunde com o poder regulatório, conforme nos explica Rafael Carvalho Rezende Oliveira (Curso de Direito Administrativo. 12. ed. Rio de Janeiro: Método, 2024, p. 435):
->
-> O poder regulamentar **não se confunde com o poder regulatório**. De um lado, **o poder regulamentar possui as seguintes características**:
->
-> a) competência privativa do chefe do Executivo (art. 84, IV, da CRFB);
->
-> b) envolve a edição de normas gerais para fiel cumprimento da lei;
->
-> c) conteúdo político.
->
-> Por outro lado,** o poder regulatório apresenta as seguintes características**:
->
-> a) competência atribuída às entidades administrativas, com destaque para as agências reguladoras (art. 174 da CRFB);
->
-> b) engloba o exercício de atividades normativas, executivas e judicantes;
->
-> c) conteúdo técnico.
->
-> De posse dessas informações, vamos analisar os itens para encontrar a resposta correta.
->
-> **a) tais expressões ~~são sinônimas~~ no âmbito da função administrativa, abarcando ~~exclusivamente~~ a atividade normativa, cujos respectivos atos podem ser editados tanto pela Administração Direta, quanto pela Indireta.**
->
-> **Incorreto**. Na verdade, a regulação representa uma função administrativa, processualizada e complexa, que compreende o exercício de função normativa, executiva e judicante e a regulamentação é caracterizada como função política, conforme nos ensina Rafael Carvalho Rezende Oliveira (p. 821):
->
-> A regulação (art. 174 da CRFB) não se confunde com a regulamentação (art. 84, IV, da CRFB). Enquanto a regulação representa uma função **administrativa, processualizada e complexa**, que compreende o exercício de** função normativa, executiva e judicante**, a **regulamentação é caracterizada como função política**, inerente ao chefe do Executivo, que envolve a edição de atos administrativos normativos (atos regulamentares), complementares à lei.
->
-> **b) a atividade normativa, que é a nota diferencial de tais prerrogativas, apenas pode ser exercida por órgãos da Administração Direta, na medida em que ~~é vedada~~ a edição de atos normativos por entidades da Administração Indireta.**
->
-> **Incorreto**. Segundo Rafael Carvalho Rezende Oliveira (p. 822): "A regulação, em seu sentido amplo, compreende quatro possibilidades, a saber: a) regulação estatal: exercida pela Administração Direta ou por entidades da Administração Indireta (ex.: agências reguladoras);"
->
-> **c) são prerrogativas diferentes, considerando que no âmbito regulatório a Administração exerce atividade complexa que abarca as funções de fiscalização, incentivo e planejamento, sendo este determinante para o setor público e indicativo para o setor privado.**
->
-> **Correto**. Em outras palavras, a regulação no sentido intermediário (utilizada nacionalmente) é aquela em possui as prerrogativas de edição de normas, implementação concreta das normas e fiscalização do cumprimento das normas e punição das infrações, conforme nos ensina Rafael Carvalho Rezende Oliveira (p. 822):
->
-> a) **sentido amplo**: regulação é toda forma de intervenção estatal, correspondendo ao conceito genérico de intervenção estatal na economia, o que engloba tanto a atuação direta do Estado como o estabelecimento de condições para o exercício de atividades econômicas;
->
-> b) **sentido intermediário**: regulação estatal equivale ao **condicionamento, coordenação e disciplina da atividade privada**, excluindo-se, portanto, a atuação direta do Estado na economia;
->
-> c) **sentido restrito**: regulação seria somente o condicionamento da atividade econômica por lei ou ato normativo.
->
-> No presente capítulo, o vocábulo “regulação” será utilizado no sentido intermediário mencionado anteriormente, sendo possível apontar três prerrogativas inerentes à atividade regulatória:
->
-> a) a **edição de normas**;
->
-> b) a **implementação concreta das normas**; e
->
-> c) a **fiscalização do cumprimento das normas e punição das infrações**.
->
-> **d) em ambos os casos, é ~~amplamente admitida~~ a edição de regulamentos autônomos, considerando que a Constituição expressamente consagra, como regra, a viabilidade dos respectivos atos normativos inovarem no ordenamento jurídico.**
->
-> **Incorreto**. Na verdade, os regulamentos autônomos somente podem versar organização e funcionamento da administração federal e extinção de funções ou cargos públicos, quando vagos. É o que nos ensina Alexandre Mazza (Manual de Direito Administrativo. 9. ed. São Paulo: Saraiva, 2019, p. 324):
->
-> Alterando a redação do art. 84, VI, da Constituição Federal, a Emenda Constitucional n. 32/2001 definiu dois temas que só podem ser disciplinados por decreto do Presidente da República:
->
-> a) **organização e funcionamento da administração federal**, quando não implicar aumento de despesa nem criação ou extinção de órgãos públicos;
->
-> b) **extinção de funções ou cargos públicos, quando vago.**
->
-> **e) a principal distinção entre tais prerrogativas está no fato de que em relação à atividade regulatória a Administração ~~não~~ pode atuar como agente normativo, ~~exercendo exclusivamente~~ as funções de incentivo e planejamento que são determinantes para o setor privado.**
->
-> **Incorreto**. Conforme vimos, o Poder Regulatório engloba as prerrogativas de edição de normas, implementação concreta das normas e fiscalização do cumprimento das normas e punição das infrações.
->
-> Portanto, gabarito **LETRA C**.
-
 ### Q23 · #2772116 · FGV Procurador (Pref SJC) 2024 · acertou
 
 O prefeito do Município Imaginário questionou Emília, que é procuradora de tal ente federativo, se existe distinção entre poder regulamentar e a chamada deslegalização.
@@ -827,77 +910,6 @@ Diante de tal questionamento, Emília respondeu **corretamente **que
 
 Gabarito: **E**
 
-> [!quote]- Comentário do TEC
-> **Gabarito: letra E.**
->
-> e) na deslegalização, o poder legislativo autoriza que as entidades dotadas de capacidade institucional inovem no ordenamento jurídico em matéria de ordem técnica em seu âmbito de atuação delimitado na respectiva lei. **– certa. **
->
-> Inicialmente, vejamos a lição de Rafael de Oliveira sobre o tema:
->
-> “A legislação confere autonomia às agências reguladoras para editar atos administrativos normativos, dotados de conteúdo técnico e respeitados os parâmetros (standards) legais, no âmbito do setor regulado. A intenção é despolitizar o respectivo setor, retirando do âmbito político e transferindo ao corpo técnico da agência a atribuição para normatizar a atividade regulada.
->
-> Há forte controvérsia doutrinária em relação à constitucionalidade da amplitude e do fundamento do poder normativo conferido às agências reguladoras.
->
-> O fundamento do poder normativo das agências reguladoras seria a técnica da deslegalização (ou delegificação), que significa “a retirada, pelo próprio legislador, de certas matérias do domínio da lei (domaine de la loi), passando-as ao domínio do regulamento (domaine de l’ordonnance)”.
->
-> **Com a deslegalização, opera-se uma verdadeira degradação da hierarquia normativa (descongelamento da classe normativa) de determinada matéria que, por opção do próprio legislador, deixa de ser regulada por lei e passa para a seara do ato administrativo normativo**. A lei deslegalizadora não chega a determinar o conteúdo material da futura normatização administrativa, limitando-se a estabelecer standards e princípios que deverão ser respeitados na atividade administrativo-normativa. Entendemos que o exercício da competência normativa por parte das agências receba um reforço de legitimidade por meio da participação dos cidadãos na discussão e elaboração de normas regulatórias (consultas e audiências públicas).
->
-> Observe-se, nesse ponto, que inexiste “reserva de regulamento” na técnica da deslegalização, pois nada impede que o legislador, que é quem atribui liberdade normativa ampla por meio da lei deslegalizadora, volte a tratar diretamente da matéria deslegalizada.
->
-> Registre-se, por fim, a existência de limites constitucionais à deslegalização, tais como:
->
-> a) casos de “reserva legislativa específica”, previstos na Constituição Federal, que devem ser veiculados por lei formal (ex.: art. 5.º, VI, VII, VIII, XII, da CRFB); e
->
-> b) matérias que devem ser reguladas por lei complementar não admitem deslegalização, pois encerram verdadeiras reservas legislativas específicas, além das matérias que devem ser legisladas com caráter de normas gerais (ex.: art. 24, §§ 1.º e 2.º, da CRFB), tendo em vista que estas últimas possuem alcance federativo, abrangendo Estados-membros e Municípios.” (OLIVEIRA, Rafael Carvalho Rezende de. Curso de Direito Administrativo. 9ª ed. rev. e atual. Rio de Janeiro: Forense; São Paulo: Método, 2021. E-book. P. 215)
->
-> Nessa linha, nota-se que a **deslegalização **se dá quando a legislação confere autonomia às agências reguladoras para editar atos administrativos normativos, dotados de conteúdo técnico e respeitados os parâmetros (standards) legais, no âmbito do setor regulado.
->
-> Logo, a alternativa correta a ser assinalada é a **letra E**.
->
-> Vejamos os erros das demais alternativas:
->
-> a) a ~~deslegalização~~ corresponde à edição de regulamentos autônomos pelo Chefe do Poder Executivo nas hipóteses autorizadas pela Constituição. **– errada. **
->
-> Em verdade, esse é o conceito de poder regulamentar ou normativo.
->
-> b) apesar de distinções formais, as normas decorrentes da deslegalização ou do exercício do poder regulamentar têm a mesma essência, ~~fundamento constitucional~~ e ~~podem inovar no ordenamento jurídico~~, ~~ainda que não~~ se trate de regulamentos autônomos nesse último caso.** – errada.**
->
-> Realmente, apesar de distinções formais, as normas decorrentes da deslegalização ou do exercício do poder regulamentar têm a mesma essência, no entanto, **não possuem o mesmo fundamento constitucional**.
->
-> Os regulamentos autônomos possuem previsão constitucional específica.
->
-> Vejamos na lição de Ricardo Alexandre e João de Deus:
->
-> “A segunda espécie de regulamento, que também adota a forma de decreto, é o **regulamento independente ou autônomo**. Este, diferentemente do regulamento executivo, não se presta a detalhar uma lei, podendo inovar na ordem jurídica, da mesma forma que uma lei. O regulamento autônomo (decreto autônomo) é considerado ato normativo primário porque retira sua força diretamente da Constituição.” (ALEXANDRE, Ricardo; DEUS, João de. Direito Administrativo Esquematizado.1ª ed. São Paulo: Método, 2015. E-book. P. 230)
->
-> Nessa linha, **a deslegalização está explícita nos regulamentos autorizados (por lei) e não nos autônomos**. Logo, o primeiro tem autorização legal e o segundo constitucional.
->
-> Vejamos:
->
-> “Contudo, em face da complexidade das atividades técnicas da Administração, modernamente, embora haja controvérsias quanto ao aspecto da constitucionalidade, a doutrina majoritária tem aceitado que as competências para regular determinadas matérias sejam transferidas pelo próprio legislador para órgãos administrativos técnicos. **Trata-se do fenômeno da deslegalização, pelo qual a normatização sai da esfera da lei para a esfera do regulamento autorizado**.” (ALEXANDRE, Ricardo; DEUS, João de. Direito Administrativo Esquematizado.1ª ed. São Paulo: Método, 2015. E-book. P. 230)
->
-> Portanto, alternativa **incorreta**.
->
-> c) o poder regulamentar abarca a edição de decretos regulamentares e de decretos autônomos e não pode ser confundido com a ~~deslegalização, que corresponde à autorização do Poder Legislativo para a edição de leis delegadas~~.** – errada.**
->
-> Conforme visto acima, a deslegalização trata-se do fenômeno da deslegalização, **pelo qual a normatização sai da esfera da lei para a esfera do regulamento autorizado**.
->
-> Com efeito, o regulamento autorizado não se limita apenas a explicar, detalhar ou complementar a lei, ele na realidade inova o ordenamento jurídico ao criar normas técnicas não contidas na lei, **o que faz em razão de expressa determinação legal**.
->
-> **O regulamento autorizado não se confunde com o regulamento autônomo porque, enquanto este último retira sua força jurídica da Constituição, aquele é dependente de expressa autorização contida na lei**. Também se diferencia do decreto de execução porque, apesar de ser um ato normativo secundário (retira sua força jurídica da lei), pode inovar a ordem jurídica, ao contrário deste último que se destina apenas a detalhar a lei para a sua fiel execução.
->
-> Segundo a jurisprudência, não é admitida a edição de regulamento autorizado para matéria reservada à lei, a exemplo da criação de tributos ou da criação de tipos penais, visto que afrontaria o princípio da separação dos Poderes (por estar o Executivo substituindo a função do Poder Legislativo).
->
-> FONTE: ALEXANDRE, Ricardo; DEUS, João de. Direito Administrativo Esquematizado.1ª ed. São Paulo: Método, 2015. E-book. P. 231
->
-> Portanto, a deslegalização **não** corresponde à autorização do Poder Legislativo para a edição de leis delegadas.
->
-> Sendo assim, alternativa **incorreta**.
->
-> d) a edição de normas pelo Poder Executivo exaure-se no poder regulamentar destinado à fiel execução de lei, ~~não sendo admitidos no ordenamento pátrio nem os regulamentos autônomos, nem a deslegalização~~.** – errada.**
->
-> Conforme visto acima, é permitida no ordenamento jurídico pátrio os regulamentos autônomos (expressão do poder regulamentar) e a deslegalização (explicitada nos regulamentos autorizados).
-
 ### Q24 · #3080082 · FGV Temporário de Nível Superior (MinC) 2024 · acertou
 
 O Congresso Nacional, após a observância das formalidades legais, aprovou um determinado projeto de lei de interesse do setor cultural do país. Em assim sendo, o Presidente da República sancionou, promulgou e publicou a legislação. Em seguida, o Chefe do Poder Executivo em âmbito federal editou um decreto, com o objetivo de garantir a fiel execução da lei que foi aprovada pelo Poder Legislativo. Nesse cenário, considerando o entendimento doutrinário e jurisprudencial dominantes, é correto afirmar que o Chefe do Poder Executivo agiu de forma
@@ -909,45 +921,6 @@ O Congresso Nacional, após a observância das formalidades legais, aprovou um d
 - **E)** válida, sendo uma manifestação do poder de polícia.
 
 Gabarito: **C**
-
-> [!quote]- Comentário do TEC
-> **Gabarito: LETRA C.**
->
-> A questão aborda o tema Poderes da Administração Pública. Nesse contexto, o Chefe do Poder Executivo agiu de forma válida, pois a edição de decreto que regulamenta Lei, com maior detalhamento das previsões estabelecidas, visando à sua execução, representa o exercício do poder regulamentar. Assim, somente os Chefes do Poder Executivo (Governador do Estado, por exemplo) têm a função de** exercer o poder regulamentar**, que é uma faculdade destes de explicar a lei para a sua correta execução, **por meio de regulamentos, sendo o decreto uma de suas espécies.** Vejamos nas palavras de Hely Lopes Meirelles (Direito Administrativo Brasileiro. 42. ed. São Paulo: Malheiros, 2016, p. 149):
->
-> O poder regulamentar é a faculdade de que dispõem os Chefes de Executivo (Presidente da República, Governadores e Prefeitos) de explicar a lei para sua correta execução, ou de expedir decretos autônomos sobre matéria de sua competência ainda não disciplinada por lei.
->
-> Por via reflexa, o poder exercido pelo chefe do Executivo insere-se em uma categoria mais ampla: o poder normativo, que inclui todas as diversas categorias de atos abstratos, conforme nos ensina Alexandre Mazza (Curso de Direito Administrativo. 14. ed. São Paulo: Saraiva Educação, 2024, p. 322):
->
-> O p**oder regulamentar enquadra-se em uma categoria mais ampla denominada poder normativo**, que **inclui todas as diversas categorias de atos abstratos**, tais como: regimentos, instruções, deliberações, resoluções e portarias.
->
-> Portanto, gabarito **LETRA C**.
->
-> Analisando os demais itens, temos o seguinte:
->
-> **a) inválida, pois ele somente poderia ter editado o decreto, para garantir a fiel execução da legislação, caso o Poder Legislativo não o fizesse, permanecesse omisso por prazo juridicamente relevante.**
->
-> **Incorreto**. Pelo contrário, a edição de decreto regulamentar é de competência exclusiva do chefe do Poder Executivo. De fato, o Decreto, seja regulamentar ou de execução, é ato administrativo exclusivo do Chefe do Executivo, com vistas a prover situações gerais ou individuais e abstratas. Completemos o raciocínio com o que diz Hely Lopes Meirelles (Direito Administrativo Brasileiro. 42. ed. São Paulo: Malheiros, 2016, p. 205):
->
-> Decretos, em sentido próprio e restrito, **são atos administrativos da competência exclusiva dos Chefes do Executivo**, destinados a prover **situações gerais ou individuais, abstratamente previstas de modo expresso, explícito ou implícito, pela legislação**. Comumente, o decreto é normativo e geral, podendo ser especifico ou individual. Como ato administrativo, o decreto** está sempre em situação inferior à da lei e, por isso mesmo, não a pode contrariar**. O decreto geral tem, entretanto, a mesma normatividade da lei, desde que não ultrapasse a alçada regulamentar de que dispõe o Executivo.
->
-> **b) inválida, pois a edição de decretos, para garantir a fiel execução das leis, compete ao Poder Legislativo.**
->
-> **Incorreto**. Conforme já dissemos, esta é uma competência do chefe do Poder Executivo.
->
-> **d) válida, sendo uma manifestação do poder disciplinar.**
->
-> **Incorreto**. Na verdade, a Administração Pública, por meio do regular uso do poder disciplinar, apura infrações e aplica penalidades aos servidores públicos e **demais pessoas sujeitas à disciplina administrativa**. Esta disciplina administrativa, diversamente do poder de polícia,** decorre de uma supremacia especial e de um vínculo jurídico especial entre a administração e as demais pessoas**, conforme podemos aferir das lições de Hely Lopes Meirelles (Direito Administrativo Brasileiro. 42. ed. São Paulo: Malheiros, 2016, p. 145):
->
-> Poder disciplinar é a faculdade de punir internamente as infrações funcionais dos servidores e demais pessoas sujeitas à disciplina dos órgãos e serviços da Administração. **É uma supremacia especial que o Estado exerce sobre todos aqueles que se vinculam à Administração por relações de qualquer natureza,** subordinando-se às normas de funcionamento do serviço ou do estabelecimento que passam a integrar definitiva ou transitoriamente.
->
-> **e) válida, sendo uma manifestação do poder de polícia.**
->
-> **Incorreto**. Por sua vez, o poder de polícia representa uma atuação estatal **restritiva da esfera de interesses do particular**, uma vez que condiciona e restringe liberdades e propriedades particulares para a obtenção do interesse público, conforme ensina Alexandre Mazza (Manual de Direito Administrativo. 9. ed. São Paulo: Saraiva, 2019, p. 432):
->
-> b) poder de polícia em sentido estrito: **mais usado pela doutrina, o conceito de poder de polícia em sentido estrito inclui somente as limitações administrativas à liberdade e propriedade privadas**, deixando d**e fora as restrições impostas por dispositivos legais**. Exemplos: vigilância sanitária e polícia de trânsito. Basicamente, a noção estrita de poder de polícia envolve** atividades administrativas de FISCALIZAÇÃO e CONDICIONAMENTO** da esfera privada de interesse, em favor da coletividade.
->
-> Desse modo, confirma-se gabarito **LETRA C**.
 
 ## Atos Administrativos: Espécies, Classificação, Fases de Constituição (3)
 
@@ -1098,39 +1071,6 @@ Ao aprofundar os seus estudos acerca do direito administrativo, Carlota observou
 - **E)** o recurso administrativo dirigido para a autoridade competente da Administração Direta contra decisão de autarquia.
 
 Gabarito: **A**
-
-> [!quote]- Comentário do TEC
-> **Gabarito: LETRA A.**
->
-> A questão aborda o tema Poderes da Administração Pública. Nesse contexto, vamos analisar os itens para encontrar a resposta correta.
->
-> **a) a avocação temporária de competência. **
->
-> **Correto**. De fato, a avocação pressupõe uma relação de hierarquia entre os agentes. Efetivamente, avocar significa chamar para si a**s funções originárias de um subordinado**, podendo ser adotada somente pelo** superior hierárquico e quando houver motivos relevantes para tal substituição**. Vejamos com Hely Lopes Meirelles (Direito Administrativo Brasileiro. 42. ed. São Paulo: Malheiros, 2016, p. 144):
->
-> Avocar é** chamar a si funções originariamente atribuídas a um subordinado**. Nada impede tal prática, que, porém, só deve ser adotada pelo superior hierárquico** quando houver motivos relevantes para tal substituição**, isto porque a avocação de um ato sempre desprestigia o inferior e, não raro, desorganiza o normal funcionamento do serviço.
->
-> **b) o embargo de obra que esteja em desacordo com o ordenamento.**
->
-> **Incorreto**. Neste caso, teremos ato decorrente do poder de polícia. O poder de polícia em sentido estrito representa uma atuação estatal **restritiva da esfera de interesses do particular**, uma vez que condiciona e restringe liberdades e propriedades particulares para a obtenção do interesse público, conforme ensina Alexandre Mazza (Manual de Direito Administrativo. 9. ed. São Paulo: Saraiva, 2019, p. 432):
->
-> b) poder de polícia em sentido estrito: **mais usado pela doutrina, o conceito de poder de polícia em sentido estrito inclui somente as limitações administrativas à liberdade e propriedade privadas**, deixando d**e fora as restrições impostas por dispositivos legais**. Exemplos: vigilância sanitária e polícia de trânsito. Basicamente, a noção estrita de poder de polícia envolve** atividades administrativas de FISCALIZAÇÃO e CONDICIONAMENTO** da esfera privada de interesse, em favor da coletividade.
->
-> **c) o deferimento de uma licença profissional. **
->
-> **Incorreto**. Aqui também estamos diante do Poder de Polícia, posto que se trata de um condicionamento da atividade particular pelo Poder Público.
->
-> **d) a aplicação de multa à concessionária de serviço público.**
->
-> **Incorreto**. Esta sanção decorre do poder disciplinar. Efetivamente, a Administração Pública, por meio do regular uso do poder disciplinar, apura infrações e aplica penalidades aos servidores públicos e demais pessoas sujeitas à disciplina administrativa. Esta disciplina administrativa, diversamente do poder de polícia,** decorre de uma supremacia especial e de um vínculo jurídico especial entre a administração e as demais pessoas**, conforme podemos aferir das lições de Hely Lopes Meirelles (Direito Administrativo Brasileiro. 42. ed. São Paulo: Malheiros, 2016, p. 145):
->
-> Poder disciplinar é a faculdade de punir internamente as infrações funcionais dos servidores e demais pessoas sujeitas à disciplina dos órgãos e serviços da Administração. **É uma supremacia especial que o Estado exerce sobre todos aqueles que se vinculam à Administração por relações de qualquer natureza,** subordinando-se às normas de funcionamento do serviço ou do estabelecimento que passam a integrar definitiva ou transitoriamente.
->
-> **e) o recurso administrativo dirigido para a autoridade competente da Administração Direta contra decisão de autarquia.**
->
-> **Incorreto**. Como não há hierarquia entre administração Direta e Indireta, estamos diante do recurso hierárquico impróprio, que NÃO decorre de hierarquia. Conforme explica Rafael Carvalho Rezende de Oliveira (Curso de Direito Administrativo. 8. ed. Rio de Janeiro: Método, 2020, p. 281): "Em razão da **inexistência de hierarquia **e da possibilidade de intromissão de pessoa jurídica nos atos praticados por pessoa jurídica diversa, relativizando a sua autonomia administrativa,** afirma-se que o cabimento do recurso hierárquico impróprio depende de previsão legal expressa**."
->
-> Portanto, gabarito **LETRA A**.
 
 ### Q26 · #2849176 · FGV Analista Legislativo (CAM DEP) 2024 · acertou
 
@@ -1570,7 +1510,7 @@ Gabarito: **E**
 
 ## Abuso de Poder: Excesso de Poder e Desvio de Finalidade (Poderes da Administração) (2)
 
-### Q37 · #3093331 · FGV Auditor Fiscal do Tesouro Municipal (Pref Nova Iguaçu) 2024 · sem resposta
+### Q37 · #3093331 · FGV Auditor Fiscal do Tesouro Municipal (Pref Nova Iguaçu) 2024 · errou
 
 João, agente público, editou um ato administrativo, de natureza ilegal, com o objetivo precípuo de beneficiar os seus parentes, sem qualquer pretensão de satisfazer o interesse público primário.
 
@@ -1578,13 +1518,52 @@ Nesse cenário, considerando o entendimento doutrinário e jurisprudencial domin
 
 - **A)** excesso de poder, motivo pelo qual o ato administrativo deverá ser revogado.
 - **B)** desvio de finalidade, motivo pelo qual o ato administrativo deverá ser revogado.
-- **C)** excesso de poder, motivo pelo qual o ato administrativo deverá ser anulado.
+- **C)** excesso de poder, motivo pelo qual o ato administrativo deverá ser anulado. ← marcou
 - **D)** desvio de poder, motivo pelo qual o ato administrativo deverá ser revogado.
-- **E)** desvio de poder, motivo pelo qual o ato administrativo deverá ser anulado.
+- **E)** desvio de poder, motivo pelo qual o ato administrativo deverá ser anulado. ✅
 
-Gabarito: sem gabarito confiável
+Gabarito: **E**
 
-### Q38 · #3174633 · FGV Auditor Municipal de Controle Interno (CGM Niterói) 2024 · sem resposta
+> [!quote]- Comentário do TEC
+> **Gabarito: LETRA E.**
+>
+> A questão versa acerca dos elementos ou requisitos do Ato Administrativo. Nesse contexto, como João editou um ato administrativo, de natureza ilegal, com o objetivo precípuo de beneficiar os seus parentes, sem qualquer pretensão de satisfazer o interesse público primário, ou seja, para atingir uma finalidade diversa da do interesse público, cometeu desvio de finalidade. Perceba que o** qualquer que seja a finalidade do ato que não seja o interesse público ou a sua finalidade imediata é razão para nulidade por vício no elemento do ato finalidade**. É o que nos dizem Vicente Paulo e Marcelo Alexandrino (Direito Administrativo Descomplicado. 23. ed. São Paulo: Método, 2015,p. 512):
+>
+> O d**esatendimento a qualquer das finalidades de um ato administrativo - geral ou especifica** - configura vicio insanável, com a obrigatória anulação do ato. O** vício de finalidade é denominado pela doutrina desvio de poder **(ou desvio de finalidade) e constitui uma das modalidades do denominado abuso de poder (a outra é o excesso de poder, vício relacionado à competência).
+>
+> **Detalhe**: qualquer que seja a finalidade do ato, que não seja o interesse público ou a finalidade imediata disposta em lei, o ato é viciado quanto a sua finalidade, não importando se o fim era pessoal ou não. Note que a finalidade do ato pode até ser o interesse público, mas a lei pode não prevê aquela finalidade específica para o tipo de ato praticado, o que caracterizaria o desvio de finalidade, conforme ensinam Vicente Paulo e Marcelo Alexandrino (p. 540):
+>
+> a) **o agente busca uma finalidade alheia ou contrária ao interesse público** (exemplo, um ato praticado com o fim exclusivo de favorecer ou prejudicar alguém);
+>
+> b) **o agente pratica um ato condizente com o interesse público, mas a lei não prevê aquela finalidade específica para o tipo de ato praticado** (por exemplo, a remoção de ofício de um servidor, a fim de puni-lo por indisciplina; será desvio de finalidade, ainda que a localidade para a qual ele foi removido necessite realmente de pessoal; isso porque o ato de remoção, nos termos da lei, não pode ter o fim de punir um servidor, mas, unicamente, o de adequar o número de agentes de determinado cargo às necessidades de pessoal das diferentes unidades administrativas· em que esses agentes sejam lotados).
+>
+> Portanto, gabarito **LETRA E**.
+>
+> Analisando os demais itens, temos o seguinte:
+>
+> **a) ~~excesso de poder~~, motivo pelo qual o ato administrativo deverá ser ~~revogado~~.**
+>
+> **Incorreto**. De seu turno, para se configurar o excesso de poder, o agente excede os limites de sua competência, isto é, pratica ato administrativo que não é de sua competência ou vai além desta, conforme leciona Maria Sylvia Di Pietro (Direito Administrativo. 27. ed. São Paulo: Atlas, 2014, p. 251):
+>
+> O excesso de poder ocorre quando o** agente público excede os limites de sua competência**; por exemplo, quando a autoridade, **competente para aplicar a pena de suspensão, impõe penalidade mais grave,** que não é de sua atribuição; ou **quando a autoridade policial se excede no uso da força para praticar ato de sua competência**.
+>
+> **b) desvio de finalidade, motivo pelo qual o ato administrativo deverá ser ~~revogado~~.**
+>
+> **Incorreto**. De fato, trata-se de desvio de finalidade. Além disso, a revogação é ato discricionário pelo qual a própria administração que editou o** ato extingue um ato VÁLIDO**, por razões de **oportunidade e conveniência**. Se **o ato é válido, a revogação terá efeitos prospectivos**, isto é, o que já foi alcançado com o ato, permanece, seus efeitos são ex nunc (a partir da revogação). É o que nos ensina Maria Sylvia Zanella di Pietro (Direito Administrativo. 27. ed. São Paulo: Atlas, 2014, p. 261):
+>
+> Revogação é o ato administrativo discricionário pelo qual a Administração **extingue um ato válido, por razões de oportunidade e conveniência**. Como a revogação atinge um ato que foi editado em conformidade com a lei, **ela não retroage**; os seus efeitos se produzem a partir da própria revogação; são feitos ex nunc (a partir de agora)
+>
+> **c) ~~excesso de poder~~, motivo pelo qual o ato administrativo deverá ser anulado.**
+>
+> **Incorreto**. Conforme vimos, trata-se de desvio de finalidade.
+>
+> **d) desvio de poder, motivo pelo qual o ato administrativo deverá ser ~~revogado~~.**
+>
+> **Incorreto**. Conforme vimos, o desvio de finalidade e deve ser anulado.
+>
+> Desse modo, confirma-se gabarito** LETRA E**.
+
+### Q38 · #3174633 · FGV Auditor Municipal de Controle Interno (CGM Niterói) 2024 · acertou
 
 Observe as duas situações a seguir, em que servidores públicos praticam atos administrativos.
 
@@ -1597,26 +1576,98 @@ Sobre os casos em tela, de acordo com a doutrina de Direito Administrativo, assi
 - **A)** João não agiu com abuso de poder, mas Maria o fez, na modalidade excesso de poder.
 - **B)** Maria não agiu com abuso de poder, mas João o fez, na modalidade desvio de poder.
 - **C)** Nenhum deles praticou abuso de poder, pois não exercem cargos típicos de agentes políticos.
-- **D)** João e Maria agiram com abuso de poder: o analista mediante excesso de poder e, a auditora, mediante desvio de poder.
+- **D)** João e Maria agiram com abuso de poder: o analista mediante excesso de poder e, a auditora, mediante desvio de poder. ✅ ← marcou
 - **E)** João e Maria agiram com abuso de poder: o analista mediante desvio de finalidade e, a Auditora, mediante excesso de poder.
 
-Gabarito: sem gabarito confiável
+Gabarito: **D**
+
+> [!quote]- Comentário do TEC
+> **Gabarito: LETRA D.**
+>
+> A questão versa acerca do abuso de poder. Nesse contexto, vamos analisar os itens para encontrar a resposta correta.
+>
+> **I. O agente público João, analista de políticas públicas e gestão governamental da Secretaria de Planejamento, Orçamento e Modernização da Gestão (SEPLAG) do Município de Niterói, no exercício da função, atua fora dos limites de sua competência.**
+>
+> Neste caso, João praticou abuso de poder, na** modalidade excesso de poder**. Note que para se configurar o excesso de poder, o agente excede os limites de sua competência, isto é, pratica ato administrativo que não é de sua competência ou vai além desta, conforme leciona Maria Sylvia Di Pietro (Direito Administrativo. 27. ed. São Paulo: Atlas, 2014, p. 251):
+>
+> O excesso de poder ocorre quando o** agente público excede os limites de sua competência**; por exemplo, quando a autoridade, **competente para aplicar a pena de suspensão, impõe penalidade mais grave,** que não é de sua atribuição; ou **quando a autoridade policial se excede no uso da força para praticar ato de sua competência**.
+>
+> **II. A agente pública Maria, Auditora Municipal de Controle Interno (AMCI) da Controladoria Geral do Município de Niterói, no exercício da função, atua nos limites da competência legalmente definida, mas visando e alcançando uma finalidade diversa daquela que estava prevista inicialmente, afastando-se do interesse público.**
+>
+> Maria incorreu em abuso de poder, na modalidade **desvio de poder/finalidade**. Perceba que o** qualquer que seja a finalidade do ato que não seja o interesse público ou a sua finalidade imediata é razão para nulidade por vício no elemento do ato finalidade**. É o que nos dizem Vicente Paulo e Marcelo Alexandrino (Direito Administrativo Descomplicado. 23. ed. São Paulo: Método, 2015,p. 512):
+>
+> O d**esatendimento a qualquer das finalidades de um ato administrativo - geral ou especifica** - configura vicio insanável, com a obrigatória anulação do ato. O** vício de finalidade é denominado pela doutrina desvio de poder **(ou desvio de finalidade) e constitui uma das modalidades do denominado abuso de poder (a outra é o excesso de poder, vício relacionado à competência).
+>
+> Desse modo, qualquer que seja a finalidade do ato, que não seja o interesse público ou a finalidade imediata disposta em lei, o ato é viciado quanto a sua finalidade, não importando se o fim era pessoal ou não. Note que a finalidade do ato pode até ser o interesse público (remoção), mas a lei pode não prevê aquela finalidade específica para o tipo de ato praticado (remoção como forma de punição), o que caracterizaria o desvio de finalidade, conforme ensinam Vicente Paulo e Marcelo Alexandrino (p. 540):
+>
+> a) **o agente busca uma finalidade alheia ou contrária ao interesse público** (exemplo, um ato praticado com o fim exclusivo de favorecer ou prejudicar alguém);
+>
+> b) **o agente pratica um ato condizente com o interesse público, mas a lei não prevê aquela finalidade específica para o tipo de ato praticado** (por exemplo, a remoção de ofício de um servidor, a fim de puni-lo por indisciplina; será desvio de finalidade, ainda que a localidade para a qual ele foi removido necessite realmente de pessoal; isso porque o ato de remoção, nos termos da lei, não pode ter o fim de punir um servidor, mas, unicamente, o de adequar o número de agentes de determinado cargo às necessidades de pessoal das diferentes unidades administrativas· em que esses agentes sejam lotados).
+>
+> Portanto, como João e Maria agiram com abuso de poder: o analista mediante excesso de poder e, a auditora, mediante desvio de poder, gabarito **LETRA D**.
 
 ## Tópicos Mesclados de Poderes da Administração (2)
 
-### Q39 · #3747963 · FGV Procurador (ALEAM) 2025 · sem resposta
+### Q39 · #3747963 · FGV Procurador (ALEAM) 2025 · acertou
 
 Com vistas a responder a uma consulta, Gabriela teve que distinguir o Poder Disciplinar do Poder de Polícia, apresentar exemplos sobre cada um deles e explicitar aspectos atinentes aos atributos que lhes sejam pertinentes. Nesse cenário, assinale a alternativa que indica a **correta** resposta conferida por Gabriela.
 
 - **A)** O Poder Disciplinar decorre de uma relação de sujeição especial, tem como exemplo a demolição de imóvel particular não habitado, prevista em lei por violação das regras de edificação, medida que não é dotada do atributo da autoexecutoriedade.
-- **B)** O Poder de Polícia decorre da relação de sujeição geral, tem como exemplo a remoção de veículo em decorrência de uma infração de trânsito, medida que é dotada do atributo da autoexecutoriedade.
+- **B)** O Poder de Polícia decorre da relação de sujeição geral, tem como exemplo a remoção de veículo em decorrência de uma infração de trânsito, medida que é dotada do atributo da autoexecutoriedade. ✅ ← marcou
 - **C)** O Poder Disciplinar decorre da relação de sujeição geral, tem como exemplo a demissão de um servidor público em razão de uma infração funcional, penalidade que não é dotada de imperatividade.
 - **D)** O Poder de Polícia decorre de uma relação de sujeição especial, tem como exemplo a aplicação de penalidade a concessionária de serviço público prevista no respectivo contrato, sanção que é dotada do atributo da imperatividade.
 - **E)** O Poder de Polícia e o Poder Disciplinar decorrem da relação de sujeição geral, de modo que a aplicação de multas aos administrados é exemplo de ambos, penalidade que é dotada do atributo da autoexecutoriedade.
 
-Gabarito: sem gabarito confiável
+Gabarito: **B**
 
-### Q40 · #2849392 · FGV Analista Legislativo (CAM DEP) 2024 · sem resposta
+> [!quote]- Comentário do TEC
+> **Gabarito: LETRA B.**
+>
+> A questão aborda o tema Poderes da Administração Pública. Nesse contexto, primeiramente, a manifestação do poder de polícia da administração pública é aquela que decorre de uma supremacia geral que o Estado exerce sobre os indivíduos, uma vez que, valendo-se de sua supremacia geral sobre os administrados, limita ou disciplina os interesses individuais em prol do coletivo, conforme nos ensina Hely Lopes Meirelles (Direito Administrativo Brasileiro. 42. ed. São Paulo: Malheiros, 2016, p. 155):
+>
+> A razão do poder de polícia** é o interesse social e o seu fundamento está na supremacia geral que o Estado exerce em seu território sobre todas as pessoas, bens e atividades,** supremacia que se revela nos mandamentos constitucionais e nas normas de ordem pública, que a cada passo opõem condicionamentos e restrições aos direitos individuais em favor da coletividade, incumbindo ao Poder Público o seu policiamento administrativo.
+>
+> Por sua vez, embora funde-se primordialmente na hierarquia administrativa, o poder disciplinar alberga duas situações: 1) relações funcionais com os seus agente públicos; e 2) particulares com sujeições especiais, mas que não são agentes públicos. Assim, não se limita seu exercício aos servidores públicos. É o que nos ensina Rafael Carvalho Rezende Oliveira (Curso de Direito Administrativo. 12. ed. Rio de Janeiro: Método, 2024, p. 460):
+>
+> Fundado, normalmente, na hierarquia administrativa, o poder disciplinar relaciona-se com as relações jurídicas especiais administrativas, englobando duas situações:
+>
+> a)** relações funcionais travadas com agentes públicos**, independentemente da natureza do respectivo vínculo jurídico – legal ou negocial (ex.: demissão do servidor público); e
+>
+> b)** particulares inseridos em relações jurídicas especiais com a Administração**, mas que não são considerados agentes públicos (ex.: aplicação de multa contratual à empresa contratada pela Administração, sanções aplicadas aos alunos de escola pública e aos usuários de biblioteca pública etc.).
+>
+> Note, desse modo, que esta disciplina administrativa, diversamente do poder de polícia,** decorre de uma supremacia especial e de um vínculo jurídico especial entre a administração e as demais pessoas**,
+>
+> De posse dessas informações, vamos analisar os itens para encontrar a resposta correta.
+>
+> **a) O ~~Poder Disciplinar~~ decorre de uma relação de sujeição ~~especial~~, tem como exemplo a demolição de imóvel particular não habitado, prevista em lei por violação das regras de edificação, medida que ~~não~~ é dotada do atributo da autoexecutoriedade.**
+>
+> **Incorreto**. A demolição de imóvel particular não habitado, prevista em lei por violação das regras de edificação é baseada no poder de polícia e, como a própria administração pode executá-la, estamos diante de uma medida dotada do atributo da autoexecutoriedade.
+>
+> **b) O Poder de Polícia decorre da relação de sujeição geral, tem como exemplo a remoção de veículo em decorrência de uma infração de trânsito, medida que é dotada do atributo da autoexecutoriedade.**
+>
+> **Correto**. De fato, o Poder de Polícia decorre da relação de sujeição geral dos administrados à supremacia do Estado. Além disso, é exemplo do Poder de Polícia a remoção de veículo em decorrência de uma infração de trânsito. Trata-se, ainda, de medida dotada de autoexecutoriedade, que somente existe nos casos autorizados por Lei ou em caso de medida urgente, conforme ensina Maria Sylvia Zanella Di Pietro (Direito Administrativo. 32. ed. São Paulo: Atlas, 2019, p. 163):
+>
+> A** autoexecutoriedade não existe em todas as medidas de polícia**. Para que a Administração possa se utilizar dessa faculdade, **é necessário que a lei a autorize expressamente**, ou que **se trate de medida urgente**, sem a qual poderá ser ocasionado prejuízo maior para o interesse público
+>
+> [...]
+>
+> Em resumo, **pode-se dizer que a exigibilidade está presente em todas as medidas de polícia, mas não a executoriedade** (privilège d’action d’ofice).
+>
+> **c) O Poder Disciplinar decorre da relação de sujeição ~~geral~~, tem como exemplo a demissão de um servidor público em razão de uma infração funcional, penalidade que ~~não~~ é dotada de imperatividade.**
+>
+> **Incorreto**. Conforme vimos, o Poder Disciplinar decorre da relação de sujeição especial. Embora a demissão de um servidor público em razão de uma infração funcional seja exemplo deste poder, a penalidade que é dotada de imperatividade.
+>
+> **d) O Poder de ~~Polícia~~ decorre de uma relação de sujeição especial, tem como exemplo a aplicação de penalidade a concessionária de serviço público prevista no respectivo contrato, sanção que é dotada do atributo da imperatividade.**
+>
+> **Incorreto**. Conforme dissemos, o Poder de Polícia decorre da relação de sujeição geral. Por sua vez, a aplicação de penalidade a concessionária de serviço público prevista no respectivo contrato é exemplo do Poder Disciplinar. Esta sanção é dotada do atributo da imperatividade.
+>
+> **e) O Poder de Polícia ~~e o Poder Disciplinar~~ decorrem da relação de sujeição geral, de modo que a aplicação de multas aos administrados é exemplo de ~~ambos~~, penalidade que é dotada do atributo da autoexecutoriedade.**
+>
+> **Incorreto**. Conforme vimos, a disciplina administrativa, diversamente do poder de polícia,** decorre de uma supremacia especial e de um vínculo jurídico especial entre a administração e as demais pessoas**,
+>
+> Portanto, gabarito **LETRA B**.
+
+### Q40 · #2849392 · FGV Analista Legislativo (CAM DEP) 2024 · acertou
 
 João, agente público competente, aplicou uma sanção a Cléber, aluno da escola pública XYZ, sob o argumento de que Cléber teria adotado comportamento contrário às normas aplicáveis ao estabelecimento estudantil. Nada obstante, a família do aluno logrou comprovar a inocência de Cléber, demonstrando que, na verdade, a punição foi aplicada para João satisfazer um interesse pessoal, desvinculado da consecução do interesse público.
 
@@ -1624,11 +1675,52 @@ Nesse cenário, considerando o entendimento doutrinário e jurisprudencial domin
 
 - **A)** hierárquico, mas, no caso concreto, restou caracterizado o excesso de poder.
 - **B)** de polícia, mas, no caso concreto, restou caracterizado o desvio de finalidade.
-- **C)** disciplinar, mas, no caso concreto, restou caracterizado o desvio de poder.
+- **C)** disciplinar, mas, no caso concreto, restou caracterizado o desvio de poder. ✅ ← marcou
 - **D)** de polícia, mas, no caso concreto, restou caracterizado o excesso de poder.
 - **E)** disciplinar, mas, no caso concreto, restou caracterizado o excesso de poder.
 
-Gabarito: sem gabarito confiável
+Gabarito: **C**
+
+> [!quote]- Comentário do TEC
+> **Gabarito: LETRA C.**
+>
+> A questão aborda o tema Poderes da Administração Pública. Nesse contexto, a possibilidade de aplicação de sanções aos alunos de escolas públicas é uma manifestação do poder disciplinar. De fato, a Administração Pública, por meio do regular uso do poder disciplinar, apura infrações e aplica penalidades aos servidores públicos e **demais pessoas sujeitas à disciplina administrativa**. Esta disciplina administrativa, diversamente do poder de polícia,** decorre de uma supremacia especial e de um vínculo jurídico especial entre a administração e as demais pessoas**, conforme podemos aferir das lições de Hely Lopes Meirelles (Direito Administrativo Brasileiro. 42. ed. São Paulo: Malheiros, 2016, p. 145):
+>
+> Poder disciplinar é a faculdade de punir internamente as infrações funcionais dos servidores e demais pessoas sujeitas à disciplina dos órgãos e serviços da Administração. **É uma supremacia especial que o Estado exerce sobre todos aqueles que se vinculam à Administração por relações de qualquer natureza,** subordinando-se às normas de funcionamento do serviço ou do estabelecimento que passam a integrar definitiva ou transitoriamente.
+>
+> Todavia, no caso concreto, restou caracterizado o desvio de finalidade, pois o ato administrativo praticado para atingir interesse privado do gestor público é considerado nulo em razão do desvio de finalidade (ou de poder). De fato, perceba que o** qualquer que seja a finalidade do ato que não seja o interesse público ou a sua finalidade imediata é razão para nulidade por vício no elemento do ato finalidade**. É o que nos dizem Vicente Paulo e Marcelo Alexandrino (Direito Administrativo Descomplicado. 23. ed. São Paulo: Método, 2015,p. 512):
+>
+> O d**esatendimento a qualquer das finalidades de um ato administrativo - geral ou especifica** - configura vicio insanável, com a obrigatória anulação do ato. O** vício de finalidade é denominado pela doutrina desvio de poder **(ou desvio de finalidade) e constitui uma das modalidades do denominado abuso de poder (a outra é o excesso de poder, vício relacionado à competência).
+>
+> Portanto, gabarito **LETRA C**.
+>
+> Analisando os demais itens, temos o seguinte:
+>
+> **a) ~~hierárquico~~, mas, no caso concreto, restou caracterizado o ~~excesso~~ de poder.**
+>
+> **Incorreto**. Com efeito, Poder Hierárquico é eminentemente interno permite a administração distribuir e escalonar as funções de seus órgãos, ordenar e rever a atuação de seus agentes, estabelecendo a relação de subordinação entre os servidores do seu quadro de pessoal. Vejamos na dicção de Hely Lopes Meirelles (Direito Administrativo Brasileiro. 42. ed. São Paulo: Malheiros, 2016, p. 143):
+>
+> O poder hierárquico tem por** objetivo ordenar, coordenar, controlar e corrigir as atividades administrativas**, no âmbito interno da Administração Pública. **Ordena as atividades da Administração**, **repartindo e escalonando as funções entre os agentes do Poder**, de modo que cada um possa exercer eficientemente seu encargo; **coordena, entrosando as funções no sentido de obter o funcionamento harmônico** de todos os serviços a cargo do mesmo órgão;** controla, velando pelo cumprimento da lei e das instruções e acompanhando a conduta e o rendimento de cada servidor**; **corrige os erros administrativos, pela ação revisora dos superiores sobre os atos dos inferiores**. Desse modo, a hierarquia atua como instrumento de **organização e aperfeiçoamento do serviço** e age como meio de responsabilização dos agentes administrativos, impondo-lhes o dever de obediência.
+>
+> Além disso, não há que se falar em excesso de poder, pois, para se configurar o excesso de poder, o agente excede os limites de sua competência, isto é, pratica ato administrativo que não é de sua competência ou vai além desta, conforme leciona Maria Sylvia Di Pietro (Direito Administrativo. 27. ed. São Paulo: Atlas, 2014, p. 251):
+>
+> O excesso de poder ocorre quando o** agente público excede os limites de sua competência**; por exemplo, quando a autoridade, **competente para aplicar a pena de suspensão, impõe penalidade mais grave,** que não é de sua atribuição; ou **quando a autoridade policial se excede no uso da força para praticar ato de sua competência**
+>
+> **b) de ~~polícia~~, mas, no caso concreto, restou caracterizado o desvio de finalidade.**
+>
+> **Incorreto**. O poder de polícia em sentido estrito representa uma atuação estatal **restritiva da esfera de interesses do particular**, uma vez que condiciona e restringe liberdades e propriedades particulares para a obtenção do interesse público, conforme ensina Alexandre Mazza (Manual de Direito Administrativo. 9. ed. São Paulo: Saraiva, 2019, p. 432):
+>
+> b) poder de polícia em sentido estrito: **mais usado pela doutrina, o conceito de poder de polícia em sentido estrito inclui somente as limitações administrativas à liberdade e propriedade privadas**, deixando d**e fora as restrições impostas por dispositivos legais**. Exemplos: vigilância sanitária e polícia de trânsito. Basicamente, a noção estrita de poder de polícia envolve** atividades administrativas de FISCALIZAÇÃO e CONDICIONAMENTO** da esfera privada de interesse, em favor da coletividade.
+>
+> **d) de ~~polícia~~, mas, no caso concreto, restou caracterizado o ~~excesso~~ de poder.**
+>
+> **Incorreto**. Conforme vimos, a possibilidade de aplicação de sanções aos alunos de escolas públicas é uma manifestação do poder disciplinar e, no caso concreto, restou caracterizado o desvio de finalidade.
+>
+> **e) disciplinar, mas, no caso concreto, restou caracterizado o excesso de poder.**
+>
+> **Incorreto**. Conforme vimos, não há que se falar em excesso de poder, mas desvio de finalidade.
+>
+> Desse modo, confirma-se gabarito **LETRA C**.
 
 ## Conceito de Atos Administrativos (1)
 
