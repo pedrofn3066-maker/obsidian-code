@@ -19,7 +19,7 @@ causa: "chute"
 nivel: "intermediário"
 lote: "P2"
 situacao: dominado
-volta_em: 2026-12-24
+volta_em: 2026-12-23
 erros_heading: 6
 ---
 # imunidade só até o capital subscrito; excedente paga

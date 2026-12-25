@@ -20,7 +20,293 @@ tags:
 
 ### 24/12
 
-> [!calendar]- 📅 24/12/2026 (13 dúvidas · clique para expandir)
+> [!calendar]- 📅 24/12/2026 (22 dúvidas · clique para expandir)
+> > [!question]- 24/12 (mesma captura, sem hora registrada) · Legislação Tributária Federal · CEBRASPE (CESPE) (Analista Judiciário (TRE PE), 2017, #462279) — o IRPJ pode alcançar pessoa física
+> > Assinale a opção correta a respeito do IRPJ.
+> >
+> > (A) O período de incidência do IRPJ é sempre anual, ainda que a apuração obedeça a outro período.
+> > (B) O lucro presumido é o método de lançamento realizado pela autoridade fiscal.
+> > (C) <mark style="background:rgba(163, 67, 31, 0.2)">O lucro arbitrado consiste na aplicação de coeficientes definidos pelo legislador sobre a receita bruta anual.</mark>
+> > (D) <mark style="background:#affad1">O imposto em questão pode incidir sobre pessoas físicas.</mark>
+> > (E) A cobrança do IRPJ deve ser feita no local onde a renda foi auferida.
+> >
+> > **Marquei:** 🟥 C · **Gabarito:** 🟩 D
+> >
+> > > [!success] ✅ Resposta — D
+> > > A <mark style="background:#fff88f">empresa individual é equiparada à pessoa jurídica</mark>, e entre as empresas individuais está a **pessoa física** que explora, em nome próprio e com habitualidade, atividade econômica com fim de lucro (**RIR/2018, art. 162, § 1º, II**).
+> > >
+> > > **(C)** o lucro arbitrado é <span class="g-prazo">trimestral</span>, não anual, e tem parâmetros próprios quando a receita não é conhecida.
+> > >
+> > > **(A)** a regra é a apuração trimestral.
+> > >
+> > > **(B)** quem apura pelo presumido é o contribuinte.
+> > >
+> > > A prova é anterior ao RIR/2018; a regra é a mesma do RIR/1999.
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > “Incidir sobre pessoa física” parece erro, porque o nome do imposto fala em pessoa jurídica. A porta é a equiparação.
+> >
+> > > [!quote]- 📜 Texto literal — RIR/2018, art. 162, § 1º, II
+> > > as pessoas físicas que, em nome individual, explorem, habitual e profissionalmente, qualquer atividade econômica de natureza civil ou comercial, com o fim especulativo de lucro, por meio da venda a terceiros de bens ou serviços
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Legislação Tributária Federal#IRPJ: contribuintes, pessoas jurídicas e equiparadas (RIR/2018, arts. 158 a 167)]] — já está na nota
+> > > **Fonte:** cofre `MATERIAS/P2 - Legislação Tributária Federal.md:2234, 2262` · internet https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/decreto/D9580.htm (lido em 25/12/2026)
+>
+> > [!question]- 24/12 (mesma captura, sem hora registrada) · Legislação Tributária Federal · FGV (Analista Técnico-Administrativo (SUDENE), 2013, #217435) — imunidade da PJ não aproveita a quem recebe dela
+> > Com relação ao Imposto de Renda das Pessoas Jurídicas, o Regulamento do Imposto de Renda (RIR) estabelece que
+> >
+> > (A) as sociedades de profissionais liberais de profissão regulamentada serão tributadas de acordo com as regras vigentes para a tributação dos profissionais liberais pessoas físicas.
+> > (B) as empresas públicas, com capital majoritariamente estatal, estarão sujeitas à regime diferenciado de tributação.
+> > (C) as firmas individuais são equiparadas às pessoas físicas para efeito de tributação pelo imposto de renda.
+> > (D) <mark style="background:#affad1">a imunidade, isenção ou não incidência concedida às pessoas jurídicas não aproveita aos que delas percebam rendimentos sob qualquer título e forma.</mark>
+> > (E) <mark style="background:rgba(163, 67, 31, 0.2)">as imunidades que beneficiam determinadas pessoas jurídicas devem ser previamente reconhecidas, através de procedimento próprio, pela Fazenda Nacional.</mark>
+> >
+> > **Marquei:** 🟥 E · **Gabarito:** 🟩 D
+> >
+> > > [!success] ✅ Resposta — D
+> > > A imunidade, a isenção ou a não incidência é da pessoa jurídica: <mark style="background:#fff88f">não aproveita a quem recebe rendimentos dela</mark> (**RIR/2018, art. 178, parágrafo único**).
+> > >
+> > > **(E)** o art. 178 não condiciona a imunidade a reconhecimento prévio.
+> > >
+> > > **(A)** e **(B)** sociedade de profissionais e empresa pública são tributadas como as demais PJ.
+> > >
+> > > **(C)** a firma individual se equipara à pessoa jurídica.
+> > >
+> > > A prova é anterior ao RIR/2018; a regra é a mesma do RIR/1999.
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Trocar o alcance do benefício (só a PJ) por um procedimento que o artigo não exige.
+> >
+> > > [!quote]- 📜 Texto literal — RIR/2018, art. 178, parágrafo único
+> > > A imunidade, a isenção ou a não incidência que beneficia a pessoa jurídica não aproveita aos que dela percebam rendimentos sob qualquer título e forma
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Legislação Tributária Federal#IRPJ: imunidades (RIR/2018, arts. 178 a 182 e 505)]] — já está na nota
+> > > **Fonte:** cofre `MATERIAS/P2 - Legislação Tributária Federal.md:2436, 2451` · internet https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/decreto/D9580.htm (lido em 25/12/2026)
+>
+> > [!question]- 24/12 (mesma captura, sem hora registrada) · Legislação Tributária Federal · ESAF (Auditor-Fiscal da Receita Federal do Brasil, 2012, #81587) — cooperativa de consumo é tributada (pedia a incorreta)
+> > Tendo por base a legislação do Imposto de Renda obre Pessoa Jurídica (IRPJ), assinale a opção incorreta.
+> >
+> > (A) As filiais, sucursais, agências ou representações no País das pessoas jurídicas com sede no exterior sujeitam-se à incidência do Imposto de Renda sobre Pessoas Jurídicas (IRPJ).
+> > (B) A prestação de serviços intelectuais, inclusive os de natureza científica, artística ou cultural, em caráter personalíssimo ou não, com ou sem designação de quaisquer obrigações a sócios ou empregados da sociedade prestadora de serviços, quando por esta realizada, sujeita-se à incidência do Imposto de Renda das Pessoas Jurídicas (IRPJ).
+> > (C) <mark style="background:#affad1">As sociedades cooperativas de consumo, que tenham por objeto a compra e fornecimento de bens aos consumidores, não se sujeitam à incidência do Imposto de Renda das Pessoas Jurídicas (IRPJ).</mark>
+> > (D) O espólio não se sujeita à incidência do Imposto de Renda das Pessoas Jurídicas (IRPJ).
+> > (E) <mark style="background:rgba(163, 67, 31, 0.2)">As sociedades coligadas e controladas, com sede no exterior, que tenham as respectivas pessoas jurídicas controladoras residentes ou domiciliadas no Brasil, não são sujeitos passivos do Imposto de Renda sobre Pessoas Jurídicas (IRPJ).</mark>
+> >
+> > **Marquei:** 🟥 E · **Gabarito:** 🟩 C
+> >
+> > > [!success] ✅ Resposta — C
+> > > A cooperativa **de consumo** que compra e fornece bens aos consumidores é <mark style="background:#fff88f">tributada como as demais pessoas jurídicas</mark> (**RIR/2018, art. 158, § 4º**; Lei 9.532/1997, art. 69). A opção (C) diz o contrário, e por isso é a incorreta.
+> > >
+> > > **(E)** está de acordo com a lei: contribuinte aqui é a controladora domiciliada no Brasil, que computa os lucros do exterior.
+> > >
+> > > A prova é anterior ao RIR/2018; a regra é a mesma do RIR/1999.
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > O enunciado pede a **incorreta**; a marcada estava certa.
+> >
+> > > [!quote]- 📜 Texto literal — RIR/2018, art. 158, § 4º
+> > > As sociedades cooperativas de consumo que tenham por objeto a compra e o fornecimento de bens aos consumidores ficam sujeitas às mesmas normas de incidência do imposto sobre a renda aplicáveis às demais pessoas jurídicas
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Legislação Tributária Federal#IRPJ: contribuintes, pessoas jurídicas e equiparadas (RIR/2018, arts. 158 a 167)]] — já está na nota
+> > > **Fonte:** cofre `MATERIAS/P2 - Legislação Tributária Federal.md:2232, 2253` · internet https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/decreto/D9580.htm (lido em 25/12/2026)
+>
+> > [!question]- 24/12 (mesma captura, sem hora registrada) · Legislação Tributária Federal · ESAF (Analista-Tributário da Receita Federal do Brasil, 2012, #81346) — quem recebe patrimônio na cisão responde (pedia a exceção)
+> > Respondem pelo Imposto de Renda devido pelas pessoas jurídicas, exceto
+> >
+> > (A) a pessoa física sócia da pessoa jurídica extinta mediante liquidação que continuar a exploração da atividade social.
+> > (B) <mark style="background:rgba(163, 67, 31, 0.2)">as sociedades que receberem parcelas do patrimônio da pessoa jurídica extinta por cisão.</mark>
+> > (C) a pessoa jurídica que incorporar outra.
+> > (D) a pessoa jurídica resultante da transformação de outra.
+> > (E) <mark style="background:#affad1">a pessoa jurídica que adquirir unidade produtiva isolada.</mark>
+> >
+> > **Marquei:** 🟥 B · **Gabarito:** 🟩 E
+> >
+> > > [!success] ✅ Resposta — E
+> > > As sociedades que recebem parcelas do patrimônio da PJ extinta por **cisão** <mark style="background:#fff88f">respondem solidariamente</mark> (**RIR/2018, art. 196, parágrafo único, I**). Quem adquire unidade produtiva isolada não está nessa lista.
+> > >
+> > > **(A)**, **(C)** e **(D)** também estão no art. 196.
+> > >
+> > > **Ressalva:** a compra de unidade produtiva isolada só afasta a sucessão na <span class="g-cond">alienação judicial em recuperação judicial</span> (art. 197, § 1º, II), e a questão não diz isso.
+> > >
+> > > A prova é anterior ao RIR/2018; a regra é a mesma do RIR/1999.
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > O enunciado pede a **exceção**; a marcada é responsável.
+> >
+> > > [!quote]- 📜 Texto literal — RIR/2018, art. 196, parágrafo único, I
+> > > as sociedades que receberem parcelas do patrimônio da pessoa jurídica extinta por cisão
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Legislação Tributária Federal#IRPJ: responsabilidade dos sucessores (RIR/2018, arts. 196 a 199)]] — já está na nota
+> > > **Fonte:** cofre `MATERIAS/P2 - Legislação Tributária Federal.md:2308, 2313, 2328` · internet https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/decreto/D9580.htm (lido em 25/12/2026)
+>
+> > [!question]- 24/12 (mesma captura, sem hora registrada) · Legislação Tributária Federal · ESAF (Analista-Tributário da Receita Federal do Brasil, 2012, #81347) — domicílio fiscal da PJ no IRPJ
+> > Quanto ao domicílio fiscal da pessoa jurídica, relativo ao Imposto sobre a Renda, assinale a opção correta.
+> >
+> > (A) Quando houver pluralidade de estabelecimentos, a pessoa jurídica pode optar pelo lugar onde se achar a residência do sócio administrador ou a sede da empresa.
+> > (B) <mark style="background:#affad1">Quando existir um único estabelecimento, o domicílio será o lugar da situação deste.</mark>
+> > (C) <mark style="background:rgba(163, 67, 31, 0.2)">O domicílio fiscal de residentes ou domiciliados no exterior é o lugar onde se achar a residência do procurador ou representante no país.</mark>
+> > (D) Quando a empresa é fonte pagadora, o domicílio será no estabelecimento centralizador de suas operações, independentemente do lugar do estabelecimento que pagar, creditar, remeter ou empregar rendimento sujeito ao imposto no regime de tributação na fonte.
+> > (E) No caso de eleição de domicílio que dificulte a arrecadação ou a fiscalização do tributo, a autoridade pode considerar como tal o lugar da residência do administrador.
+> >
+> > **Marquei:** 🟥 C · **Gabarito:** 🟩 B
+> >
+> > > [!success] ✅ Resposta — B
+> > > Com um só estabelecimento, o domicílio é <mark style="background:#fff88f">o lugar onde ele está</mark> (**RIR/2018, art. 202, I, a**).
+> > >
+> > > **(C)** para a PJ representante de residente no exterior, vale o seu estabelecimento ou a sede da representação no País, não a residência do procurador (§ 1º).
+> > >
+> > > **(A)** com vários estabelecimentos, a escolha é entre o centralizador e a sede.
+> > >
+> > > **(D)** na fonte pagadora, vale o estabelecimento **matriz**.
+> > >
+> > > A prova é anterior ao RIR/2018; a regra é a mesma do RIR/1999.
+> >
+> > > [!example]- 🧩 Quadro
+> > > | Situação | Domicílio |
+> > > | --- | --- |
+> > > | um estabelecimento | o lugar dele |
+> > > | vários | o centralizador ou a sede, à opção da PJ |
+> > > | fonte pagadora | o estabelecimento matriz |
+> > > | PJ representante de residente no exterior | seu estabelecimento ou a sede da representação |
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > “Residência” de sócio, administrador ou procurador não aparece no artigo.
+> >
+> > > [!quote]- 📜 Texto literal — RIR/2018, art. 202, § 1º
+> > > O domicílio fiscal da pessoa jurídica procuradora ou representante de residentes ou domiciliados no exterior é o lugar onde se situar o seu estabelecimento ou a sede de sua representação no País
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Legislação Tributária Federal#IRPJ: domicílio fiscal e intimação (RIR/2018, arts. 202 e 203; LC 214/2025, art. 59, § 5º)]] — já está na nota
+> > > **Fonte:** cofre `MATERIAS/P2 - Legislação Tributária Federal.md:2411, 2416` · internet https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/decreto/D9580.htm (lido em 25/12/2026)
+>
+> > [!question]- 24/12 (mesma captura, sem hora registrada) · Legislação Tributária Federal · FGV (Analista-Tributário da Receita Federal do Brasil, 2023, #2346760) — período trimestral e estimativa mensal
+> > Acerca do regime de apuração do IRPJ, analise as afirmativas a seguir e assinale (V) para a verdadeira e (F) para a falsa.
+> >
+> > ( ) O IRPJ será determinado com base no lucro real, presumido ou arbitrado, por períodos de apuração quadrimestrais.
+> >
+> > ( ) A pessoa jurídica sujeita à tributação com base no lucro real poderá optar pelo pagamento do imposto sobre a renda e do adicional, em cada mês, determinados sobre a base de cálculo estimada.
+> >
+> > ( ) A base de cálculo estimada do IRPJ, em cada mês, será determinada por meio da aplicação de percentual sobre a receita bruta auferida mensalmente, deduzida das devoluções, das vendas canceladas e dos descontos incondicionais concedidos.
+> >
+> > As afirmativas são, respectivamente,
+> >
+> > (A) V, V e V.
+> > (B) V, V e F.
+> > (C) F, F e V.
+> > (D) <mark style="background:#affad1">F, V e V.</mark>
+> > (E) <mark style="background:rgba(163, 67, 31, 0.2)">F, F e F.</mark>
+> >
+> > **Marquei:** 🟥 E · **Gabarito:** 🟩 D
+> >
+> > > [!success] ✅ Resposta — D
+> > > O IRPJ é apurado por períodos <span class="g-prazo">trimestrais</span> (**RIR/2018, art. 217**). No lucro real, a PJ <mark style="background:#fff88f">pode optar por pagar por mês, sobre base estimada</mark> (art. 219), que parte da receita bruta menos devoluções, vendas canceladas e descontos incondicionais (art. 220).
+> > >
+> > > Por isso: F, V, V. Só a primeira é falsa, por dizer “quadrimestrais”.
+> > >
+> > > **(E)** nega também a opção pela estimativa e a base dela.
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Trocar trimestral por quadrimestral.
+> >
+> > > [!quote]- 📜 Texto literal — RIR/2018, art. 219
+> > > A pessoa jurídica sujeita à tributação com base no lucro real poderá optar pelo pagamento do imposto sobre a renda e do adicional, em cada mês, determinados sobre a base de cálculo estimada
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Legislação Tributária Federal#IRPJ: lucro real anual — estimativas mensais e balancetes de suspensão ou redução (RIR/2018, arts. 208, 218 a 222 e 227)]] — já está na nota
+> > > **Fonte:** cofre `MATERIAS/P2 - Legislação Tributária Federal.md:2624, 2641, 3496, 3497` · internet https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/decreto/D9580.htm (lido em 25/12/2026)
+>
+> > [!question]- 24/12 (mesma captura, sem hora registrada) · Legislação Tributária Federal · CEBRASPE (CESPE) (Delegado de Polícia Federal, 2021, #1624915) — lucro real pode ser trimestral ou anual
+> > Considerando os princípios e as normas do direito tributário, julgue o item que se seguem.
+> >
+> > No caso de o imposto de renda de pessoa jurídica ser tributado com base no lucro real, a apuração dos seus resultados deve ser trimestral.
+> >
+> > (A) <mark style="background:rgba(163, 67, 31, 0.2)">Certo</mark>
+> > (B) <mark style="background:#affad1">Errado</mark>
+> >
+> > **Marquei:** 🟥 A · **Gabarito:** 🟩 B
+> >
+> > > [!success] ✅ Resposta — B
+> > > No lucro real, a apuração trimestral é a regra, mas a PJ <mark style="background:#fff88f">pode optar pela apuração em 31 de dezembro</mark>, com pagamento mensal por estimativa (**RIR/2018, arts. 218 e 219**; Lei 9.430/1996, art. 2º).
+> > >
+> > > O item erra no “**deve** ser trimestral”: ignora a opção pela anual.
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > “Deve” no lugar de “pode”: a regra é apresentada como se não tivesse opção.
+> >
+> > > [!quote]- 📜 Texto literal — RIR/2018, art. 218
+> > > A pessoa jurídica que optar pelo pagamento do imposto sobre a renda na forma estabelecida nesta Seção deverá apurar o lucro real em 31 de dezembro de cada ano
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Legislação Tributária Federal#IRPJ: fato gerador, período de apuração e eventos especiais (RIR/2018, arts. 209, 210, 217 e 232)]] — já está na nota
+> > > **Fonte:** cofre `MATERIAS/P2 - Legislação Tributária Federal.md:2624, 3496` · internet https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/decreto/D9580.htm (lido em 25/12/2026)
+>
+> > [!question]- 24/12 (mesma captura, sem hora registrada) · Legislação Tributária Federal · ESAF (Analista-Tributário da Receita Federal do Brasil, 2012, #81350) — suspensão da estimativa de janeiro (pedia a incorreta)
+> > Assinale a opção incorreta quanto ao Imposto de Renda da Pessoa Jurídica.
+> >
+> > (A) O sujeito passivo, demonstrando por meio de balanços ou balancetes mensais, que o valor acumulado já pago excede o valor do imposto devido no período calculado com base no lucro real, pode suspender ou reduzir o pagamento do imposto devido em cada mês.
+> > (B) <mark style="background:rgba(163, 67, 31, 0.2)">Ficam dispensadas do pagamento mensal as pessoas jurídicas que demonstrarem, por meio de balanços ou balancetes mensais, a existência de prejuízos fiscais apurados a partir do mês de janeiro do ano-calendário.</mark>
+> > (C) <mark style="background:#affad1">O pagamento do imposto de renda no mês de janeiro do ano-calendário fica dispensado se for demonstrado, por meio de balancetes mensais relativos ao ano anterior, que o valor já pago excedeu o valor devido no mês de dezembro.</mark>
+> > (D) A inobservância do regime de competência quanto a apuração de escrituração de receita, rendimento, custo ou dedução, somente constitui fundamento para lançamento de imposto ou de diferença de imposto se dela resultar a postergação de seu pagamento para período de apuração posterior ao que seria devido.
+> > (E) A inobservância do regime de competência quanto a apuração de escrituração de receita, rendimento, custo ou dedução ou do reconhecimento de lucro, somente constitui fundamento para lançamento de imposto ou de diferença de imposto se dela resultar a redução indevida do lucro real em qualquer período de apuração.
+> >
+> > **Marquei:** 🟥 B · **Gabarito:** 🟩 C
+> >
+> > > [!success] ✅ Resposta — C
+> > > A estimativa de <span class="g-prazo">janeiro</span> pode ser ajustada com <mark style="background:#fff88f">balancete do próprio período</mark>, não com balancetes do ano anterior (**RIR/2018, art. 227, § 3º**; Lei 8.981/1995, art. 35). A opção (C) usa o ano anterior, e por isso é a incorreta.
+> > >
+> > > **(B)** está de acordo com a lei: prejuízo fiscal apurado desde janeiro do ano-calendário dispensa o pagamento mensal (§ 2º).
+> > >
+> > > A prova é anterior ao RIR/2018; a regra é a mesma do RIR/1999.
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > O enunciado pede a **incorreta**; a marcada repete o § 2º. A troca está no ano do balancete.
+> >
+> > > [!quote]- 📜 Texto literal — RIR/2018, art. 227, § 2º
+> > > Ficam dispensadas do pagamento mensal as pessoas jurídicas que, por meio de balanços ou balancetes mensais, demonstrem a existência de prejuízos fiscais apurados a partir do mês de janeiro do ano-calendário
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Legislação Tributária Federal#IRPJ: lucro real anual — estimativas mensais e balancetes de suspensão ou redução (RIR/2018, arts. 208, 218 a 222 e 227)]] — já está na nota
+> > > **Fonte:** cofre `MATERIAS/P2 - Legislação Tributária Federal.md:3504, 3565, 3566` · internet https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/decreto/D9580.htm (lido em 25/12/2026)
+>
+> > [!question]- 24/12 (mesma captura, sem hora registrada) · Legislação Tributária Federal · CEBRASPE (CESPE) (Auditor da Receita Estadual (SEFAZ AC), 2024, #2924735) — obrigação já paga no passivo é omissão de receita
+> > O fato de o auditor-fiscal verificar que o contribuinte pessoa jurídica mantém em sua contabilidade o registro de obrigações já pagas ou cuja exigibilidade não seja comprovada caracteriza
+> >
+> > (A) devedores duvidosos.
+> > (B) <mark style="background:#affad1">omissão no registro de receita.</mark>
+> > (C) ativo fictício.
+> > (D) <mark style="background:rgba(163, 67, 31, 0.2)">saldo credor de caixa.</mark>
+> > (E) receita fictícia.
+> >
+> > **Marquei:** 🟥 D · **Gabarito:** 🟩 B
+> >
+> > > [!success] ✅ Resposta — B
+> > > Manter no **passivo** obrigação já paga, ou sem exigibilidade comprovada, <mark style="background:#fff88f">caracteriza omissão no registro de receita</mark> (**RIR/2018, art. 293, III**), <span class="g-cond">ressalvada a prova em contrário</span> do contribuinte.
+> > >
+> > > **(D)** saldo credor de caixa é outra hipótese da mesma presunção (inciso I), não o nome desta.
+> > >
+> > > **(C)** o que existe aqui é passivo fictício, não ativo.
+> >
+> > > [!example]- 🧩 Quadro
+> > > | Inciso do art. 293 | Hipótese |
+> > > | --- | --- |
+> > > | I | saldo credor de caixa |
+> > > | II | falta de escrituração de pagamentos |
+> > > | III | obrigação já paga ou não comprovada no passivo |
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Oferecer uma hipótese irmã no lugar da consequência comum às três.
+> >
+> > > [!quote]- 📜 Texto literal — RIR/2018, art. 293, III
+> > > a manutenção no passivo de obrigações já pagas ou cuja exigibilidade não seja comprovada
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Legislação Tributária Federal#IRPJ: omissão de receitas — presunções e tratamento (RIR/2018, arts. 293 a 300)]] — já está na nota
+> > > **Fonte:** cofre `MATERIAS/P2 - Legislação Tributária Federal.md:3936, 3944, 3947` · internet https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/decreto/D9580.htm (lido em 25/12/2026)
+>
 > > [!question]- 24/12 15:52 · Legislação Tributária Federal · Treino de PIS sobre folha: condomínio pela /slot S2 (estilo FGV, item ilustrativo, sem lastro de prova) — condomínio paga só sobre a folha
 > > O Condomínio Residencial Solar tem oito empregados, arrecada cotas condominiais e aluga o salão de festas. Quanto ao PIS/PASEP, é correto afirmar que o condomínio
 > >

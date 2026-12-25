@@ -19,7 +19,7 @@ causa: ""
 nivel: "intermediário"
 lote: "P4"
 situacao: dominado
-volta_em: 2027-01-12
+volta_em: 2027-01-11
 erros_heading: 14
 ---
 # é faculdade do regime regular, não obrigação

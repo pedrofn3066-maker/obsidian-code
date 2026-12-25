@@ -1,33 +1,33 @@
 ---
 tipo: erro-banco
 data: 2026-12-24
-hora: "15:52"
+hora: ""
 materia: "LEGISLAÇÃO TRIBUTÁRIA FEDERAL"
 caderno: "[[ERRO LEGISLAÇÃO TRIBUTÁRIA FEDERAL]]"
-origem: slot
-banca: ""
-id_tec: ""
-tema: "mínimo de R$ 50 substitui, não soma"
-marquei: "D"
-gab: "B"
-heading: "[[P2 - Legislação Tributária Federal#ITR: DIAC, DIAT, CAFIR, dispensa da declaração e multa por atraso (Lei 9.393/1996, arts. 6º a 9º)]]"
+origem: tec
+banca: "FGV"
+id_tec: "217435"
+tema: "imunidade da PJ não aproveita a quem recebe dela"
+marquei: "E"
+gab: "D"
+heading: "[[P2 - Legislação Tributária Federal#IRPJ: imunidades (RIR/2018, arts. 178 a 182 e 505)]]"
 nota: "P2 - Legislação Tributária Federal"
-secao: "ITR: DIAC, DIAT, CAFIR, dispensa da declaração e multa por atraso (Lei 9.393/1996, arts. 6º a 9º)"
-conceito: "imóvel imune ou isento está dispensado do DIAT"
+secao: "IRPJ: imunidades (RIR/2018, arts. 178 a 182 e 505)"
+conceito: ""
 conf: ""
-causa: "não sabia"
-nivel: "intermediário"
-lote: "P4"
-situacao: ainda errando
-volta_em: 2026-12-25
-erros_heading: 10
+causa: ""
+nivel: ""
+lote: ""
+situacao: sem retreino
+volta_em: 
+erros_heading: 1
 ---
-# mínimo de R$ 50 substitui, não soma
+# imunidade da PJ não aproveita a quem recebe dela
 
-Errei em 24/12/2026 às 15:52 · marquei D, gabarito B.
+Errei em 24/12/2026 · marquei E, gabarito D.
 
-Fonte: Treino de ITR: multa por atraso no DIAT pela /slot S2 (estilo FGV, item ilustrativo, sem lastro de prova)
+Fonte: FGV (Analista Técnico-Administrativo (SUDENE), 2013, #217435)
 
-Na matéria: [[P2 - Legislação Tributária Federal#ITR: DIAC, DIAT, CAFIR, dispensa da declaração e multa por atraso (Lei 9.393/1996, arts. 6º a 9º)]]
+Na matéria: [[P2 - Legislação Tributária Federal#IRPJ: imunidades (RIR/2018, arts. 178 a 182 e 505)]]
 
 Entrada completa (enunciado e explicação): [[ERRO LEGISLAÇÃO TRIBUTÁRIA FEDERAL]], bloco de 24/12/2026.

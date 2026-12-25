@@ -1,33 +1,33 @@
 ---
 tipo: erro-banco
 data: 2026-12-24
-hora: "21:11"
+hora: ""
 materia: "DIREITO ADMINISTRATIVO"
 caderno: "[[ERRO DIREITO ADMINISTRATIVO]]"
-origem: slot
-banca: ""
-id_tec: ""
-tema: "competição viável é dispensa, não inexigibilidade"
-marquei: "C"
+origem: tec
+banca: "FGV"
+id_tec: "3601080"
+tema: "delegação do poder de polícia a estatal (Tema 532)"
+marquei: "D"
 gab: "E"
-heading: "[[P1 - Direito Administrativo#Contratação direta (arts. 72 a 75)]]"
+heading: "[[P1 - Direito Administrativo#Poder de polícia: originário, delegado e delegação]]"
 nota: "P1 - Direito Administrativo"
-secao: "Contratação direta (arts. 72 a 75)"
-conceito: "competição viável é dispensa: licitação deserta há menos de 1 ano, doenças raras, alta complexidade com defesa nacional"
-conf: "?"
-causa: "não sabia"
-nivel: "intermediário"
-lote: "P6"
-situacao: ainda errando
-volta_em: 2026-12-25
-erros_heading: 8
+secao: "Poder de polícia: originário, delegado e delegação"
+conceito: ""
+conf: ""
+causa: ""
+nivel: ""
+lote: ""
+situacao: sem retreino
+volta_em: 
+erros_heading: 1
 ---
-# competição viável é dispensa, não inexigibilidade
+# delegação do poder de polícia a estatal (Tema 532)
 
-Errei em 24/12/2026 às 21:11 · marquei C, gabarito E.
+Errei em 24/12/2026 · marquei D, gabarito E.
 
-Fonte: Treino de dispensa × inexigibilidade pela /slot S5 (estilo FGV, item ilustrativo, sem lastro de prova)
+Fonte: FGV (Auditor de Controle Externo (TCE-PE), 2025, #3601080)
 
-Na matéria: [[P1 - Direito Administrativo#Contratação direta (arts. 72 a 75)]]
+Na matéria: [[P1 - Direito Administrativo#Poder de polícia: originário, delegado e delegação]]
 
 Entrada completa (enunciado e explicação): [[ERRO DIREITO ADMINISTRATIVO]], bloco de 24/12/2026.

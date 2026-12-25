@@ -19,7 +19,7 @@ causa: "ilusão de saber"
 nivel: ""
 lote: "R4"
 situacao: dominado
-volta_em: 2026-12-24
+volta_em: 2026-12-23
 erros_heading: 5
 ---
 # impraticável a retroação: saldo mais antigo praticável, ajuste no PL

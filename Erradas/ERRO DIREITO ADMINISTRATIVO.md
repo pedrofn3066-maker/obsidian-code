@@ -39,7 +39,81 @@ tags:
 
 ### 24/12
 
-> [!calendar]- 📅 24/12/2026 (1 dúvida · clique para expandir)
+> [!calendar]- 📅 24/12/2026 (3 dúvidas · clique para expandir)
+> > [!question]- 24/12 (mesma captura, sem hora registrada) · Direito Administrativo · FGV (Auditor de Controle Externo (TCE-PE), 2025, #3601080) — delegação do poder de polícia a estatal (Tema 532)
+> > José, Secretário do Município Alfa, no Estado de Pernambuco, tinha audiência marcada com auditores externos do Tribunal de Contas estadual. Ao conduzir o seu veículo automotor até o local da reunião, José, em excesso de velocidade, acabou por ser multado por um radar devidamente sinalizado e em funcionamento.
+> >
+> > Nesse cenário, considerando o entendimento doutrinário dominante e a jurisprudência consolidada do Supremo Tribunal Federal, a multa de trânsito é uma manifestação do poder (de):
+> >
+> > (A) disciplinar, sendo certo que o seu exercício não pode ser delegado a pessoas jurídicas de direito privado integrantes da Administração Indireta.
+> > (B) hierárquico, sendo certo que o seu exercício pode ser delegado a pessoas jurídicas de direito privado integrantes da Administração Indireta.
+> > (C) disciplinar, sendo certo que o seu exercício pode ser delegado a pessoas jurídicas de direito privado integrantes da Administração Indireta.
+> > (D) <mark style="background:rgba(163, 67, 31, 0.2)">polícia, sendo certo que o seu exercício não pode ser delegado a pessoas jurídicas de direito privado integrantes da Administração Indireta.</mark>
+> > (E) <mark style="background:#affad1">polícia, sendo certo que o seu exercício pode ser delegado a pessoas jurídicas de direito privado integrantes da Administração Indireta.</mark>
+> >
+> > **Marquei:** 🟥 D · **Gabarito:** 🟩 E
+> >
+> > > [!success] ✅ Resposta — E
+> > > Multa de trânsito é poder de **polícia**, e ele <mark style="background:#fff88f">pode ser delegado por lei</mark> a pessoa jurídica de direito privado da Administração Indireta, <span class="g-cond">de capital majoritariamente público, que preste só serviço público e não concorra no mercado</span> (**STF, Tema 532**).
+> > >
+> > > **(D)** acerta o poder e erra a delegação.
+> > >
+> > > **(A)**, **(B)** e **(C)** disciplinar e hierárquico pedem vínculo específico com a Administração; o motorista tem só o vínculo geral.
+> >
+> > > [!example]- 🧩 Quadro
+> > > | Fase do ciclo | Delegável a essa estatal? |
+> > > | --- | --- |
+> > > | ordem | não |
+> > > | consentimento | sim |
+> > > | fiscalização | sim |
+> > > | sanção | sim |
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > A alternativa junta duas respostas: acertar o poder não basta.
+> >
+> > > [!quote]- 📜 Texto literal — STF, Tema 532 (RE 633.782)
+> > > É constitucional a delegação do poder de polícia, por meio de lei, a pessoas jurídicas de direito privado integrantes da Administração Pública indireta de capital social majoritariamente público que prestem exclusivamente serviço público de atuação própria do Estado e em regime não concorrencial
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P1 - Direito Administrativo#Poder de polícia: originário, delegado e delegação]] — já está na nota
+> > > **Fonte:** cofre `MATERIAS/P1 - Direito Administrativo.md:427, 443, 650, 654` · internet https://portal.stf.jus.br/jurisprudenciaRepercussao/tema.asp?num=532 (lido em 25/12/2026)
+>
+> > [!question]- 24/12 (mesma captura, sem hora registrada) · Direito Administrativo · FGV (Auditor Fiscal do Tesouro Municipal (Pref Nova Iguaçu), 2024, #3093331) — desvio de poder × excesso de poder
+> > João, agente público, editou um ato administrativo, de natureza ilegal, com o objetivo precípuo de beneficiar os seus parentes, sem qualquer pretensão de satisfazer o interesse público primário.
+> >
+> > Nesse cenário, considerando o entendimento doutrinário e jurisprudencial dominante, é correto afirmar que a conduta de João é caracterizadora de
+> >
+> > (A) excesso de poder, motivo pelo qual o ato administrativo deverá ser revogado.
+> > (B) desvio de finalidade, motivo pelo qual o ato administrativo deverá ser revogado.
+> > (C) <mark style="background:rgba(163, 67, 31, 0.2)">excesso de poder, motivo pelo qual o ato administrativo deverá ser anulado.</mark>
+> > (D) desvio de poder, motivo pelo qual o ato administrativo deverá ser revogado.
+> > (E) <mark style="background:#affad1">desvio de poder, motivo pelo qual o ato administrativo deverá ser anulado.</mark>
+> >
+> > **Marquei:** 🟥 C · **Gabarito:** 🟩 E
+> >
+> > > [!success] ✅ Resposta — E
+> > > Quem usa a competência para beneficiar parentes comete <mark style="background:#fff88f">desvio de poder</mark>: o vício está na **finalidade**. Ato ilegal se **anula** (**Lei 9.784/1999, art. 53**).
+> > >
+> > > **(C)** excesso é sair dos limites da **competência**; o enunciado narra o fim, não a falta de competência.
+> > >
+> > > **(B)** e **(D)** revogação é para ato válido, por conveniência e oportunidade.
+> >
+> > > [!example]- 🧩 Quadro
+> > > | | Excesso de poder | Desvio de poder |
+> > > | --- | --- | --- |
+> > > | O agente | sai da competência | mira outro fim |
+> > > | Vício | competência | finalidade |
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Mesma troca da #2778688, no turno 1. Motivo pessoal no enunciado é finalidade.
+> >
+> > > [!quote]- 📜 Texto literal — Lei 4.717/1965, art. 2º, parágrafo único, e
+> > > o desvio de finalidade se verifica quando o agente pratica o ato visando a fim diverso daquele previsto, explícita ou implicitamente, na regra de competência
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P1 - Direito Administrativo#Uso e abuso de poder]] — já está na nota
+> > > **Fonte:** cofre `MATERIAS/P1 - Direito Administrativo.md:693, 694, 2266, 2271` · internet https://www.planalto.gov.br/ccivil_03/leis/l4717.htm (lido em 25/12/2026)
+>
 > > [!question]- 24/12 21:11 · Direito Administrativo · Treino de dispensa × inexigibilidade pela /slot S5 (estilo FGV, item ilustrativo, sem lastro de prova) — competição viável é dispensa, não inexigibilidade
 > > Em todas as situações abaixo há vários fornecedores e competição viável:
 > > I. Contratação nas mesmas condições de licitação feita há menos de 1 ano, na qual não houve propostas válidas.

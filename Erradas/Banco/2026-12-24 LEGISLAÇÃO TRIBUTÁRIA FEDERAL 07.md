@@ -1,33 +1,33 @@
 ---
 tipo: erro-banco
 data: 2026-12-24
-hora: "17:12"
+hora: ""
 materia: "LEGISLAÇÃO TRIBUTÁRIA FEDERAL"
 caderno: "[[ERRO LEGISLAÇÃO TRIBUTÁRIA FEDERAL]]"
-origem: slot
-banca: ""
-id_tec: ""
-tema: "só quem vende bens de produção a indústria ou revendedor"
+origem: tec
+banca: "CEBRASPE"
+id_tec: "1624915"
+tema: "lucro real pode ser trimestral ou anual"
 marquei: "A"
 gab: "B"
-heading: "[[P2 - Legislação Tributária Federal#IPI: equiparação por opção e desistência (RIPI, arts. 11 a 13)]]"
+heading: "[[P2 - Legislação Tributária Federal#IRPJ: fato gerador, período de apuração e eventos especiais (RIR/2018, arts. 209, 210, 217 e 232)]]"
 nota: "P2 - Legislação Tributária Federal"
-secao: "IPI: equiparação por opção e desistência (RIPI, arts. 11 a 13)"
-conceito: "podem optar pela equiparação o comerciante de bens de produção e a cooperativa de venda em comum de bens de produção do…"
-conf: "?"
-causa: "não sabia"
-nivel: "iniciante"
-lote: "P4"
-situacao: ainda errando
-volta_em: 2026-12-25
-erros_heading: 5
+secao: "IRPJ: fato gerador, período de apuração e eventos especiais (RIR/2018, arts. 209, 210, 217 e 232)"
+conceito: ""
+conf: ""
+causa: ""
+nivel: ""
+lote: ""
+situacao: sem retreino
+volta_em: 
+erros_heading: 1
 ---
-# só quem vende bens de produção a indústria ou revendedor
+# lucro real pode ser trimestral ou anual
 
-Errei em 24/12/2026 às 17:12 · marquei A, gabarito B.
+Errei em 24/12/2026 · marquei A, gabarito B.
 
-Fonte: Treino de IPI: quem pode optar pela equiparação pela /slot S3 (estilo FGV, item ilustrativo, sem lastro de prova)
+Fonte: CEBRASPE (CESPE) (Delegado de Polícia Federal, 2021, #1624915)
 
-Na matéria: [[P2 - Legislação Tributária Federal#IPI: equiparação por opção e desistência (RIPI, arts. 11 a 13)]]
+Na matéria: [[P2 - Legislação Tributária Federal#IRPJ: fato gerador, período de apuração e eventos especiais (RIR/2018, arts. 209, 210, 217 e 232)]]
 
 Entrada completa (enunciado e explicação): [[ERRO LEGISLAÇÃO TRIBUTÁRIA FEDERAL]], bloco de 24/12/2026.

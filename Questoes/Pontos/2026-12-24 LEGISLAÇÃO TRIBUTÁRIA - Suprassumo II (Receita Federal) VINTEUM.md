@@ -38,4 +38,12 @@ Extraídos do caderno 112457155 pela `/absorver-caderno` em 25/12/2026, no turno
 
 ## Vigência
 
+Conferida em 25/12/2026: Q1 a Q15 (RIR/2018; Leis 9.249/1995, 9.316/1996, 9.430/1996 e 9.532/1997; STF, Tema 75, pelo resultado de busca) e, fora do turno, Q19, Q21, Q22 e Q23, que seguem válidas (RIR/2018, arts. 219, 257, 295, 315, 366, 368, 369 e 371).
+- 🔁 #462279 (CEBRASPE 2017): RIR/1999, art. 150 → RIR/2018, art. 162; gabarito mantido. Fonte: Decreto 9.580/2018, https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/decreto/D9580.htm
+- 🔁 #131116 (CEBRASPE 2013): RIR/1999, art. 146, § 1º → RIR/2018, art. 158, § 1º; gabarito mantido. Fonte: Decreto 9.580/2018, https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/decreto/D9580.htm
+- 🔁 #217435 (FGV 2013): RIR/1999, art. 167, parágrafo único → RIR/2018, art. 178, parágrafo único; gabarito mantido. Fonte: Decreto 9.580/2018, https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/decreto/D9580.htm
+- 🔁 #81587 (ESAF 2012): RIR/1999, art. 146, § 5º → RIR/2018, art. 158, § 4º; gabarito mantido. Fonte: Decreto 9.580/2018, https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/decreto/D9580.htm
+- 🔁 #81346 (ESAF 2012): RIR/1999, art. 207 → RIR/2018, art. 196; gabarito mantido. Fonte: Decreto 9.580/2018, https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/decreto/D9580.htm
+- 🔁 #81347 (ESAF 2012): RIR/1999, art. 212 → RIR/2018, art. 202; gabarito mantido. Fonte: Decreto 9.580/2018, https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/decreto/D9580.htm
+- 🔁 #81350 (ESAF 2012): RIR/1999, art. 230 → RIR/2018, art. 227; gabarito mantido. Fonte: Decreto 9.580/2018, https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/decreto/D9580.htm
 - ⛔ #179576 (ESAF 2014): itens III e IV usam os métodos e os testes de preços de transferência da Lei 9.430/1996, arts. 18 a 23 → desde 1º/1/2024 vale o princípio arm's length da Lei 14.596/2023, que revogou aqueles artigos. Fonte: Lei 14.596/2023, arts. 2º, 46 e 47, no texto literal de [[P2 - Legislação Tributária Federal#IRPJ: preços de transferência — arm's length, alcance e vigência (Lei 14.596/2023, arts. 1º, 2º, 45 a 47; Lei 9.430/1996, arts. 24 e 24-A)]]. O item I (distribuição disfarçada de lucros) não depende dessa mudança.

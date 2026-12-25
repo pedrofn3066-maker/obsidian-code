@@ -1,33 +1,33 @@
 ---
 tipo: erro-banco
 data: 2026-12-24
-hora: "15:52"
+hora: ""
 materia: "LEGISLAÇÃO TRIBUTÁRIA FEDERAL"
 caderno: "[[ERRO LEGISLAÇÃO TRIBUTÁRIA FEDERAL]]"
-origem: slot
-banca: ""
+origem: questao real
+banca: "ESAF"
 id_tec: ""
-tema: "denúncia a qualquer tempo, efeitos em 1º de janeiro"
-marquei: "E"
-gab: "A"
-heading: "[[P2 - Legislação Tributária Federal#ITR: convênio com Municípios e DF — capacidade ativa e totalidade da arrecadação (Lei 11.250/2005, art. 1º; Decreto 6.433/2008, arts. 10 a 13)]]"
+tema: "quem recebe patrimônio na cisão responde (pedia a exceção)"
+marquei: "B"
+gab: "E"
+heading: "[[P2 - Legislação Tributária Federal#IRPJ: responsabilidade dos sucessores (RIR/2018, arts. 196 a 199)]]"
 nota: "P2 - Legislação Tributária Federal"
-secao: "ITR: convênio com Municípios e DF — capacidade ativa e totalidade da arrecadação (Lei 11.250/2005, art. 1º; Decreto 6.433/2008, arts. 10 a 13)"
-conceito: "convênio do ITR: opção só eletrônica com certificado digital; denúncia a qualquer tempo"
-conf: "?"
-causa: "não sabia"
-nivel: "intermediário"
-lote: "P3"
-situacao: ainda errando
-volta_em: 2026-12-25
+secao: "IRPJ: responsabilidade dos sucessores (RIR/2018, arts. 196 a 199)"
+conceito: ""
+conf: ""
+causa: ""
+nivel: ""
+lote: ""
+situacao: sem retreino
+volta_em: 
 erros_heading: 1
 ---
-# denúncia a qualquer tempo, efeitos em 1º de janeiro
+# quem recebe patrimônio na cisão responde (pedia a exceção)
 
-Errei em 24/12/2026 às 15:52 · marquei E, gabarito A.
+Errei em 24/12/2026 · marquei B, gabarito E.
 
-Fonte: Treino de ITR: convênio com Município pela /slot S2 (estilo FGV, item ilustrativo, sem lastro de prova)
+Fonte: ESAF (Analista-Tributário da Receita Federal do Brasil, 2012, #81346)
 
-Na matéria: [[P2 - Legislação Tributária Federal#ITR: convênio com Municípios e DF — capacidade ativa e totalidade da arrecadação (Lei 11.250/2005, art. 1º; Decreto 6.433/2008, arts. 10 a 13)]]
+Na matéria: [[P2 - Legislação Tributária Federal#IRPJ: responsabilidade dos sucessores (RIR/2018, arts. 196 a 199)]]
 
 Entrada completa (enunciado e explicação): [[ERRO LEGISLAÇÃO TRIBUTÁRIA FEDERAL]], bloco de 24/12/2026.

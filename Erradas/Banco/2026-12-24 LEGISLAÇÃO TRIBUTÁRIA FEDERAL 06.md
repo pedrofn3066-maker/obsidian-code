@@ -1,19 +1,19 @@
 ---
 tipo: erro-banco
 data: 2026-12-24
-hora: "17:12"
+hora: ""
 materia: "LEGISLAÇÃO TRIBUTÁRIA FEDERAL"
 caderno: "[[ERRO LEGISLAÇÃO TRIBUTÁRIA FEDERAL]]"
-origem: slot
-banca: ""
-id_tec: ""
-tema: "a CIDE integra a receita bruta do vendedor"
-marquei: "C"
+origem: tec
+banca: "FGV"
+id_tec: "2346760"
+tema: "período trimestral e estimativa mensal"
+marquei: "E"
 gab: "D"
-heading: "[[P2 - Legislação Tributária Federal#CIDE-Combustíveis: não cumulatividade, dedução de PIS/Cofins, pagamento e administração (Lei 10.336, arts. 5º, § 7º, 6º a 8º e 13)]]"
+heading: "[[P2 - Legislação Tributária Federal#IRPJ: lucro real anual — estimativas mensais e balancetes de suspensão ou redução (RIR/2018, arts. 208, 218 a 222 e 227)]]"
 nota: "P2 - Legislação Tributária Federal"
-secao: "CIDE-Combustíveis: não cumulatividade, dedução de PIS/Cofins, pagamento e administração (Lei 10.336, arts. 5º, § 7º, 6º a 8º e 13)"
-conceito: "CIDE-Combustíveis integra a receita bruta do vendedor"
+secao: "IRPJ: lucro real anual — estimativas mensais e balancetes de suspensão ou redução (RIR/2018, arts. 208, 218 a 222 e 227)"
+conceito: "base estimada do IRPJ: percentual sobre a receita bruta mensal, deduzidas devoluções, vendas canceladas e descontos inc…"
 conf: "?"
 causa: "não sabia"
 nivel: "intermediário"
@@ -22,12 +22,12 @@ situacao: ainda errando
 volta_em: 2026-12-25
 erros_heading: 3
 ---
-# a CIDE integra a receita bruta do vendedor
+# período trimestral e estimativa mensal
 
-Errei em 24/12/2026 às 17:12 · marquei C, gabarito D.
+Errei em 24/12/2026 · marquei E, gabarito D.
 
-Fonte: Treino de CIDE-Combustíveis: receita bruta e unidade de medida pela /slot S3 (estilo FGV, item ilustrativo, sem lastro de prova)
+Fonte: FGV (Analista-Tributário da Receita Federal do Brasil, 2023, #2346760)
 
-Na matéria: [[P2 - Legislação Tributária Federal#CIDE-Combustíveis: não cumulatividade, dedução de PIS/Cofins, pagamento e administração (Lei 10.336, arts. 5º, § 7º, 6º a 8º e 13)]]
+Na matéria: [[P2 - Legislação Tributária Federal#IRPJ: lucro real anual — estimativas mensais e balancetes de suspensão ou redução (RIR/2018, arts. 208, 218 a 222 e 227)]]
 
 Entrada completa (enunciado e explicação): [[ERRO LEGISLAÇÃO TRIBUTÁRIA FEDERAL]], bloco de 24/12/2026.

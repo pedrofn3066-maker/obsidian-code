@@ -18,6 +18,7 @@ Dúvidas respondidas, por matéria:
 - [[ERRO P2 - Fluência de Dados CD#💭 Dúvidas respondidas|Fluência de Dados CD]]
 - [[ERRO Fluência de Dados BD#💭 Dúvidas respondidas|Fluência de Dados BD]]
 - [[ERRO LEGISLAÇÃO ADUANEIRA#💭 Dúvidas respondidas|Legislação Aduaneira]]
+- [[ERRO LEGISLAÇÃO TRIBUTÁRIA FEDERAL#💭 Dúvidas respondidas|Legislação Tributária Federal]]
 - [[ERRO AUDITORIA#💭 Dúvidas respondidas|Auditoria]]
 - [[ERRO CONTABILIDADE AVANÇADA#💭 Dúvidas respondidas|Contabilidade Avançada]]
 - [[ERRO DIREITO CONSTITUCIONAL#💭 Dúvidas respondidas|Direito Constitucional]]

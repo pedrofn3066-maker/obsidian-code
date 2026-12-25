@@ -19,7 +19,7 @@ causa: "chute"
 nivel: ""
 lote: "R5"
 situacao: dominado
-volta_em: 2027-01-20
+volta_em: 2027-01-19
 erros_heading: 5
 ---
 # política nova para transação inédita não é mudança de política

@@ -1,33 +1,33 @@
 ---
 tipo: erro-banco
 data: 2026-12-24
-hora: "15:52"
+hora: ""
 materia: "LEGISLAÇÃO TRIBUTÁRIA FEDERAL"
 caderno: "[[ERRO LEGISLAÇÃO TRIBUTÁRIA FEDERAL]]"
-origem: slot
-banca: ""
+origem: questao real
+banca: "ESAF"
 id_tec: ""
-tema: "5% só sobre o excedente"
-marquei: "B"
+tema: "cooperativa de consumo é tributada (pedia a incorreta)"
+marquei: "E"
 gab: "C"
-heading: "[[P2 - Legislação Tributária Federal#IOF-seguro: fato gerador, contribuinte, responsável, base e VGBL (RIOF, arts. 18 a 22 e 24)]]"
+heading: "[[P2 - Legislação Tributária Federal#IRPJ: contribuintes, pessoas jurídicas e equiparadas (RIR/2018, arts. 158 a 167)]]"
 nota: "P2 - Legislação Tributária Federal"
-secao: "IOF-seguro: fato gerador, contribuinte, responsável, base e VGBL (RIOF, arts. 18 a 22 e 24)"
-conceito: "VGBL em 2026: 5% só sobre o que exceder R$ 600 mil, somados todos os planos"
+secao: "IRPJ: contribuintes, pessoas jurídicas e equiparadas (RIR/2018, arts. 158 a 167)"
+conceito: ""
 conf: ""
-causa: "não sabia"
-nivel: "intermediário"
-lote: "P3"
-situacao: ainda errando
-volta_em: 2026-12-25
+causa: ""
+nivel: ""
+lote: ""
+situacao: sem retreino
+volta_em: 
 erros_heading: 2
 ---
-# 5% só sobre o excedente
+# cooperativa de consumo é tributada (pedia a incorreta)
 
-Errei em 24/12/2026 às 15:52 · marquei B, gabarito C.
+Errei em 24/12/2026 · marquei E, gabarito C.
 
-Fonte: Treino de IOF no VGBL pela /slot S2 (estilo FGV, item ilustrativo, sem lastro de prova)
+Fonte: ESAF (Auditor-Fiscal da Receita Federal do Brasil, 2012, #81587)
 
-Na matéria: [[P2 - Legislação Tributária Federal#IOF-seguro: fato gerador, contribuinte, responsável, base e VGBL (RIOF, arts. 18 a 22 e 24)]]
+Na matéria: [[P2 - Legislação Tributária Federal#IRPJ: contribuintes, pessoas jurídicas e equiparadas (RIR/2018, arts. 158 a 167)]]
 
 Entrada completa (enunciado e explicação): [[ERRO LEGISLAÇÃO TRIBUTÁRIA FEDERAL]], bloco de 24/12/2026.

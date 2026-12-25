@@ -30,3 +30,7 @@ Extraídos do caderno 111582297 pela `/absorver-caderno` em 14/12/2026, no turno
 | 14 | [[P1 - Direito Administrativo#Poder de polícia: originário, delegado e delegação]] | A lei pode delegar o poder de polícia, **inclusive a sanção**, a estatal não concorrencial, de capital majoritariamente público e só com serviço público (Tema 532); a ordem de polícia é indelegável | "não pode ser delegado" a pessoa jurídica de direito privado da Indireta | 1 | errou | #3601080 | nota, linhas 427, 443, 650 e 654 |
 
 **Padrão da FGV neste caderno:** nas modalidades de extinção, a definição seca no enunciado pedindo o nome; na classificação do ato, o distrator soma duas categorias ("ordinatório e negocial") ou troca unilateral por bilateral por causa do pedido do particular; no vício, troca o nome do abuso de poder (desvio × excesso). No turno 2, o distrator que mais pegou foi **poder de polícia** no lugar do disciplinar ou do regulamentar (Q21 e Q28): vínculo específico com a Administração é disciplinar; vínculo geral, de qualquer cidadão, é polícia. No turno 3, as alternativas combinam o poder e a consequência: nos dois erros ele acertou uma metade e caiu na outra (Q32, polícia certa e delegação errada; Q37, anulação certa e nome do abuso errado).
+
+## Vigência
+
+Conferida em 25/12/2026: Q31 a Q40, todas vigentes (Lei 9.784/1999, art. 53; Lei 4.717/1965, art. 2º; doutrina da nota; STF, Tema 532, pelo resultado de busca).
