@@ -36,6 +36,23 @@ tags:
 > * **Matéria:** [[Claude - P2 - Legislação Tributária Federal|P2 - Legislação Tributária Federal]]
 >   * **Assunto:** o IOF-câmbio é devido na liquidação, não na contratação (lote R4 da /revisao).
 >   * **Ação:** Salvo em Claude - P2 - Legislação Tributária Federal (análise enxuta, com quadro).
+> * **Matéria:** [[Claude - P2 - Direito Previdenciário|P2 - Direito Previdenciário]]
+>   * **Assunto:** Motorista de família, 5 dias por semana, subordinado e assalariado: empregado doméstico (lote P1 da /slot S2).
+>   * **Ação:** Salvo em Claude - P2 - Direito Previdenciário (análise enxuta).
+>   * **Assunto:** Faxineira em 2 dias por semana, por conta própria, é contribuinte individual (lote P1 da /slot S2).
+>   * **Ação:** Salvo em Claude - P2 - Direito Previdenciário (análise enxuta).
+>   * **Assunto:** CI contratado por outro CI equiparado a empresa recolhe a própria contribuição, sem desconto (lote P1 da /slot S2).
+>   * **Ação:** Salvo em Claude - P2 - Direito Previdenciário (análise enxuta).
+> * **Matéria:** [[Claude - P2 - Direito Tributário|P2 - Direito Tributário]]
+>   * **Assunto:** Documento fiscal traz valor aproximado de todos os tributos que influem no preço, dos três níveis (lote P1 da /slot S2).
+>   * **Ação:** Salvo em Claude - P2 - Direito Tributário (análise enxuta).
+>   * **Assunto:** Imposto residual exige LC, não cumulatividade e FG/BC novos; 20% vão aos Estados e ao DF (lote P1 da /slot S2).
+>   * **Ação:** Salvo em Claude - P2 - Direito Tributário (análise enxuta).
+>   * **Assunto:** O art. 150, § 5º, diz impostos; a Lei 12.741/2012 foi além e alcançou tributos (lote P1 da /slot S2).
+>   * **Ação:** Salvo em Claude - P2 - Direito Tributário (análise enxuta).
+> * **Matéria:** [[Claude - P1 - Raciocínio Lógico|P1 - Raciocínio Lógico]]
+>   * **Assunto:** A negação de 'todo... ou...' troca todo por há, nega as duas partes e troca ou por e (lote P1 da /slot S2).
+>   * **Ação:** Salvo em Claude - P1 - Raciocínio Lógico (análise enxuta).
 
 > [!calendar]- 📅 24/12/2026 (Clique para expandir)
 > * **Matéria:** [[Claude - P2 - Legislação Aduaneira|P2 - Legislação Aduaneira]]
