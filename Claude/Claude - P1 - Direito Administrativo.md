@@ -8,6 +8,22 @@ tags:
 
 ## 💭 Dúvidas respondidas
 
+### 24/12
+
+> [!question]- 24/12/2026 · P1 - Direito Administrativo · competição viável é dispensa, não inexigibilidade (análise enxuta do lote P6 da /slot S5)
+> **Explicação do Tutor:**
+> Pergunte primeiro: ==dá para competir?== Não dá: inexigibilidade. Dá, e a lei autoriza contratar direto: ==dispensa==. Doenças raras e alta complexidade com defesa nacional são dispensa.
+>
+> > [!example]- 📊 Quadro de Confronto
+> > | | Inexigibilidade | Dispensa |
+> > | --- | --- | --- |
+> > | Competição | inviável | viável |
+> > | Rol | exemplificativo | taxativo |
+> > | Exemplos | fornecedor exclusivo, artista consagrado, notória especialização, credenciamento | valor, licitação sem propostas válidas há menos de 1 ano, doenças raras, alta complexidade com defesa nacional |
+>
+> > [!info]- 🔗 Na matéria
+> > [[P1 - Direito Administrativo#Contratação direta (arts. 72 a 75)]] — P1 - Direito Administrativo:7931, 7937, 7955 e 7956 (Lei 14.133/2021, arts. 74 e 75, III e IV); FGV, CGM Cuiabá 2025
+
 ### 21/12
 
 > [!question]- 21/12/2026 · P1 - Direito Administrativo · entrega imediata e integral sem obrigação futura dispensa o termo de contrato, qualquer que seja o valor (análise enxuta do lote P5 da /slot S4)

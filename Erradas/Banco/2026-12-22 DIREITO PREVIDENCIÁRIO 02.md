@@ -20,7 +20,7 @@ nivel: "iniciante"
 lote: "P4"
 situacao: acertou depois
 volta_em: 2026-12-25
-erros_heading: 11
+erros_heading: 12
 ---
 # adicional dos bancos alcança contribuintes individuais
 

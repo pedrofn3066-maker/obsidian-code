@@ -210,15 +210,6 @@ O | (D) da reclamação constitucional. |
 O | (E) do recurso extraordinário. |
 I | Você marcou C; gabarito A. Causa: não sabia. Lei anterior à CF/88 não é inconstitucional: ela é não recepcionada. Por isso o instrumento é a **ADPF**, não a ADI. **(C)** serviria se a lei estadual fosse posterior a 05/10/1988. Fonte: `MATERIAS/P1 - Direito Constitucional.md:6202` e `:6366` · Lei 9.882/1999, art. 1º, p. u., I. [[P1 - Direito Constitucional#ADPF — Argüição de Descumprimento de Preceito Fundamental (Lei nº 9.882/1999)]] |
 
-T | 21/12 18:15 · ex tunc é a regra e pede 6 votos; 2/3 só para modular |
-MCQ | O Partido Zeta ajuizou ADI contra a Lei nº X e perguntou quais seriam os efeitos de eventual decisão de procedência do STF. Essa decisão: |
-A | (E) em regra, produz efeitos ex tunc, e a procedência deve contar com o voto de pelo menos seis Ministros. |
-O | (A) produzirá efeitos ex tunc, se houver maioria de dois terços dos membros do STF nesse sentido. |
-O | (B) em regra, produz efeitos ex nunc, ressalvada a modulação pela maioria absoluta. |
-O | (C) não tem efeitos pré-estabelecidos, e o STF deve se pronunciar expressamente. |
-O | (D) produzirá efeitos ex nunc se proferida pela totalidade dos presentes, não inferior a oito. |
-I | Você marcou A; gabarito E. Causa: não sabia. O *ex tunc* é a regra e não depende de quórum especial: basta a maioria absoluta, 6 Ministros (Lei 9.868/1999, art. 23). **(A)** usa os 2/3, que são o quórum para **modular**, ou seja, para sair do *ex tunc* (art. 27). Fonte: `MATERIAS/P1 - Direito Constitucional.md:6402` · Lei 9.868/1999, arts. 22, 23 e 27. [[P1 - Direito Constitucional#Efeitos das Decisões e Modulação Temporal]] |
-
 T | 21/12 18:15 · acórdão de ADI transitado em julgado é imutável; não cabe rescisória nem reclamação para rediscutir |
 MCQ | Depois do julgamento da ADI nº X e do fim do prazo para embargos de declaração, a Assembleia do Estado Alfa percebeu que o STF não considerou alterações feitas na Lei estadual Y. Nesse cenário: |
 A | (C) o acórdão tornou-se imutável, pelo trânsito em julgado. |
@@ -228,20 +219,11 @@ O | (D) podem ser opostos embargos de declaração com efeitos infringentes. |
 O | (E) o Estado Alfa não pode editar outra lei de teor idêntico. |
 I | Você marcou B; gabarito C. Causa: não sabia. Passado o prazo dos embargos, o acórdão transita em julgado e fica imutável (Lei 9.868/1999, art. 26). **(B)** a reclamação serve para fazer **cumprir** a decisão do STF, não para corrigi-la. Fonte: `MATERIAS/P1 - Direito Constitucional.md:6360` · Lei 9.868/1999, art. 26. [[P1 - Direito Constitucional#Controle Concentrado — ADI e ADC (art. 102, I, "a", e art. 103 da CF/1988)]] |
 
-T | 21/12 18:27 · 7 votos não modulam: 2/3 dos membros são 8, contados sobre 11 |
-MCQ | No julgamento de uma ADI, estavam presentes nove Ministros do STF. Seis votaram pela inconstitucionalidade da lei. Em seguida, sete Ministros votaram por limitar os efeitos da decisão ao período posterior ao trânsito em julgado. Diante desse cenário, a lei: |
-A | (A) foi declarada inconstitucional, com efeitos ex tunc. |
-O | (B) foi declarada inconstitucional, com efeitos a partir do trânsito em julgado. |
-O | (C) não foi declarada inconstitucional, porque seriam necessários oito votos nesse sentido. |
-O | (D) não foi declarada inconstitucional, porque a sessão exigia a presença dos onze Ministros. |
-O | (E) foi declarada inconstitucional, com efeitos só entre as partes do processo. |
-I | Você marcou B; gabarito A. Causa: não sabia. A modulação pede 2/3 dos membros do STF, ou seja, 8 de 11. Com 7 votos ela não passa, e fica a regra: *ex tunc*. **(B)** conta os 2/3 sobre os nove presentes (seriam 6), mas a lei fala em **membros**. Fonte: `MATERIAS/P1 - Direito Constitucional.md:6402` e `:6415` · Lei 9.868/1999, arts. 22, 23 e 27. [[P1 - Direito Constitucional#Efeitos das Decisões e Modulação Temporal]] |
-
-T | 21/12 18:33 · 5 a 4 não decide: faltam 6 votos num dos sentidos, e o julgamento é suspenso |
-MCQ | No julgamento de uma ADI, dois Ministros estão ausentes. Dos nove presentes, cinco votam pela inconstitucionalidade da lei e quatro pela constitucionalidade. Diante desse resultado, o STF deve: |
-A | (A) suspender o julgamento e aguardar os Ministros ausentes, até que se atinja o número necessário. |
-O | (B) declarar a lei inconstitucional, pela maioria dos presentes. |
-O | (C) declarar a lei constitucional, por falta de votos para derrubá-la. |
-O | (D) declarar a lei inconstitucional, com efeitos ex nunc. |
-O | (E) extinguir a ação sem julgar o mérito. |
-I | Você marcou B; gabarito A. Causa: não sabia. São precisos 6 votos num ou noutro sentido, e nenhum lado chegou lá. Como os dois ausentes podem mudar o resultado, o julgamento é suspenso. **(B)** usa a maioria dos **presentes** (5 de 9); a lei exige pelo menos seis Ministros. Fonte: `MATERIAS/P1 - Direito Constitucional.md:6402` e `:6407` · Lei 9.868/1999, art. 23 e parágrafo único. [[P1 - Direito Constitucional#Efeitos das Decisões e Modulação Temporal]] |
+T | 24/12 21:11 · ADC só alcança lei federal |
+MCQ | A ação declaratória de constitucionalidade é cabível para confirmar a validade de |
+A | (C) lei federal, se houver controvérsia judicial relevante. |
+O | (A) lei federal, haja ou não controvérsia judicial relevante. |
+O | (B) lei federal ou estadual, se houver controvérsia judicial relevante. |
+O | (D) lei estadual, se houver controvérsia judicial relevante. |
+O | (E) lei federal, estadual ou municipal, haja ou não controvérsia judicial relevante. |
+I | Você marcou B; gabarito C. Causa: não sabia. A ADC só confirma a validade de lei ou ato normativo federal, e exige controvérsia judicial relevante. A marcada acerta a controvérsia e acrescenta a lei estadual, que é objeto da ADI. Fonte: P1 - Direito Constitucional:6648-6649 e 6680 (CF, art. 102, I, a). [[P1 - Direito Constitucional#Controle Concentrado — ADI e ADC (art. 102, I, "a", e art. 103 da CF/1988)]] |

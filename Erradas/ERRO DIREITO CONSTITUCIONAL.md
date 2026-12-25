@@ -29,6 +29,40 @@ tags:
 
 *(Dúvidas tiradas com `/tirar-duvida`, com a questão e o apontamento. Uma por callout, agrupadas por dia: o dia mais novo fica no topo e cada dia é um bloco recolhível.)*
 
+### 24/12
+
+> [!calendar]- 📅 24/12/2026 (1 dúvida · clique para expandir)
+> > [!question]- 24/12 21:11 · Direito Constitucional · Treino de objeto da ADC pela /slot S5 (estilo FGV, item ilustrativo, sem lastro de prova) — ADC só alcança lei federal
+> > A ação declaratória de constitucionalidade é cabível para confirmar a validade de
+> >
+> > (A) lei federal, haja ou não controvérsia judicial relevante.
+> > (B) <mark style="background:rgba(163, 67, 31, 0.2)">lei federal ou estadual, se houver controvérsia judicial relevante.</mark>
+> > (C) <mark style="background:#affad1">lei federal, se houver controvérsia judicial relevante.</mark>
+> > (D) lei estadual, se houver controvérsia judicial relevante.
+> > (E) lei federal, estadual ou municipal, haja ou não controvérsia judicial relevante.
+> >
+> > **Marquei:** 🟥 B · **Gabarito:** 🟩 C
+> >
+> > > [!success] ✅ Resposta — C
+> > > A ADC só confirma a validade de <span class="g-comp">lei ou ato normativo federal</span>, e exige ==controvérsia judicial relevante==.
+> > > A marcada acerta a controvérsia e acrescenta a lei estadual, que é objeto da ADI.
+> >
+> > > [!example]- 🧩 Quadro
+> > > | | ADI | ADC |
+> > > | --- | --- | --- |
+> > > | Objeto | lei federal ou estadual | só lei federal |
+> > > | Controvérsia judicial relevante | não exige | exige |
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Segundo erro no mesmo ponto (14/12 e 24/12): a banca empresta à ADC o objeto da ADI.
+> >
+> > > [!quote]- 📜 Texto literal — CF, art. 102, I, a
+> > > a ação direta de inconstitucionalidade de lei ou ato normativo federal ou estadual e a ação declaratória de constitucionalidade de lei ou ato normativo federal
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P1 - Direito Constitucional#Controle Concentrado — ADI e ADC (art. 102, I, "a", e art. 103 da CF/1988)]]
+> > > **Fonte:** P1 - Direito Constitucional:6648-6649 e 6680 (CF, art. 102, I, a)
+
 ### 21/12
 
 > [!calendar]- 📅 21/12/2026 (7 dúvidas · clique para expandir)

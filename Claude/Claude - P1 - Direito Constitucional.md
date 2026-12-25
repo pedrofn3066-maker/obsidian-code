@@ -8,6 +8,21 @@ tags:
 
 ## 💭 Dúvidas respondidas
 
+### 24/12
+
+> [!question]- 24/12/2026 · P1 - Direito Constitucional · ADC só alcança lei federal (análise enxuta do lote P6 da /slot S5)
+> **Explicação do Tutor:**
+> ADI ataca lei ==federal ou estadual==. ADC confirma ==só lei federal== e exige controvérsia judicial relevante. Leu lei estadual na ADC, risque.
+>
+> > [!example]- 📊 Quadro de Confronto
+> > | | ADI | ADC |
+> > | --- | --- | --- |
+> > | Objeto | lei federal ou estadual | só lei federal |
+> > | Controvérsia judicial relevante | não exige | exige |
+>
+> > [!info]- 🔗 Na matéria
+> > [[P1 - Direito Constitucional#Controle Concentrado — ADI e ADC (art. 102, I, "a", e art. 103 da CF/1988)]] — P1 - Direito Constitucional:6648-6649 e 6680 (CF, art. 102, I, a)
+
 ### 21/12
 
 > [!question]- 21/12/2026 · P1 - Direito Constitucional · ex tunc é a regra e pede 6 votos; 2/3 só para modular (análise enxuta do lote P5 da /slot S4)

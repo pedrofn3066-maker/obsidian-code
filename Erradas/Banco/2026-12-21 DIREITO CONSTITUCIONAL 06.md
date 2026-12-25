@@ -18,8 +18,8 @@ conf: ""
 causa: "não sabia"
 nivel: "iniciante"
 lote: "3"
-situacao: ainda errando
-volta_em: 2026-12-22
+situacao: acertou depois
+volta_em: 2026-12-26
 erros_heading: 3
 ---
 # 7 votos não modulam: 2/3 dos membros são 8, contados sobre 11

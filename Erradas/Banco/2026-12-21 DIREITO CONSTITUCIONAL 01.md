@@ -18,8 +18,8 @@ conf: "?"
 causa: "não sabia"
 nivel: "intermediário"
 lote: "P5"
-situacao: ainda errando
-volta_em: 2026-12-22
+situacao: acertou depois
+volta_em: 2026-12-26
 erros_heading: 3
 ---
 # ex tunc é a regra e pede 6 votos; 2/3 só para modular

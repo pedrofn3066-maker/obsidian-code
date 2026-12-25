@@ -18,8 +18,8 @@ conf: ""
 causa: ""
 nivel: ""
 lote: "D4"
-situacao: ainda errando
-volta_em: 2026-10-13
+situacao: acertou depois
+volta_em: 2026-12-28
 erros_heading: 15
 ---
 # modo de disputa: fechado isolado × aberto (art. 56, §§ 1º e 2º)

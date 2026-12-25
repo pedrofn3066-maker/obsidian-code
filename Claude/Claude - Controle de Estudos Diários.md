@@ -95,6 +95,23 @@ tags:
 >   * **Ação:** Salvo em Claude - P2 - Legislação Tributária Federal (análise enxuta).
 >   * **Assunto:** a revenda é tributada, com dedução da CIDE da importação (lote 1 da /aula).
 >   * **Ação:** Salvo em Claude - P2 - Legislação Tributária Federal (análise enxuta).
+> * **Matéria:** [[Claude - P2 - Direito Previdenciário|P2 - Direito Previdenciário]]
+>   * **Assunto:** base do sócio-gerente é a remuneração, limitada ao teto (lote P5 da /slot S4).
+>   * **Ação:** Salvo em Claude - P2 - Direito Previdenciário (análise enxuta).
+>   * **Assunto:** tomadora paga sobre o valor bruto da nota fiscal (lote P5 da /slot S4).
+>   * **Ação:** Salvo em Claude - P2 - Direito Previdenciário (análise enxuta, com quadro).
+>   * **Assunto:** passou de um dos 120, exclusão no 1º dia do mês seguinte (lote P5 da /slot S4).
+>   * **Ação:** Salvo em Claude - P2 - Direito Previdenciário (análise enxuta, com quadro).
+>   * **Assunto:** piloto particular da família é doméstico (lote P5 da /slot S4).
+>   * **Ação:** Salvo em Claude - P2 - Direito Previdenciário (análise enxuta).
+>   * **Assunto:** CI equiparado não desconta; cooperativa de trabalho desconta (lote P5 da /slot S4).
+>   * **Ação:** Salvo em Claude - P2 - Direito Previdenciário (análise enxuta, com quadro).
+> * **Matéria:** [[Claude - P1 - Direito Administrativo|P1 - Direito Administrativo]]
+>   * **Assunto:** competição viável é dispensa, não inexigibilidade (lote P6 da /slot S5).
+>   * **Ação:** Salvo em Claude - P1 - Direito Administrativo (análise enxuta, com quadro).
+> * **Matéria:** [[Claude - P1 - Direito Constitucional|P1 - Direito Constitucional]]
+>   * **Assunto:** ADC só alcança lei federal (lote P6 da /slot S5).
+>   * **Ação:** Salvo em Claude - P1 - Direito Constitucional (análise enxuta, com quadro).
 
 > [!calendar]- 📅 23/12/2026 (Clique para expandir)
 > * **Matéria:** [[Claude - P2 - Comércio Internacional|P2 - Comércio Internacional]]

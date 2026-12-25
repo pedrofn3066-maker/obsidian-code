@@ -20,7 +20,7 @@ nivel: ""
 lote: "D5"
 situacao: ainda errando
 volta_em: 2026-10-13
-erros_heading: 7
+erros_heading: 8
 ---
 # inexigibilidade: subcontratação vedada no inciso III (art. 74, § 4º)
 

@@ -18,9 +18,9 @@ conf: "?"
 causa: "desatenção"
 nivel: "intermediário"
 lote: "P2"
-situacao: ainda errando
-volta_em: 2026-12-21
-erros_heading: 3
+situacao: acertou depois
+volta_em: 2026-12-26
+erros_heading: 4
 ---
 # outorga até 50% e turismo até 120 dias
 

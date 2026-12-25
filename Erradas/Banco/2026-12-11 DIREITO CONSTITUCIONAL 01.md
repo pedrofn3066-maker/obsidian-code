@@ -20,7 +20,7 @@ nivel: "intermediário"
 lote: "P1"
 situacao: dominado
 volta_em: 2026-12-28
-erros_heading: 11
+erros_heading: 12
 ---
 # Governador precisa de pertinência temática
 

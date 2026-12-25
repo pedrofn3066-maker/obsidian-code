@@ -1166,7 +1166,7 @@ cssclasses:
 - **Conceito (`LC 150/2015, art. 1º`; `RPS, art. 9º, II`):** quem presta serviço de forma **contínua, subordinada, onerosa e pessoal**, de **finalidade não lucrativa**, à **pessoa ou família**, no **âmbito residencial** destas, por <mark>mais de 2 dias por semana</mark>. É **vedada** a contratação de **menor de 18 anos** para trabalho doméstico (`LC 150, art. 1º, parágrafo único`).
 - **Requisitos que a banca troca:**
   - **Continuidade ≠ não eventualidade:** continuidade é **ausência de interrupção** (requisito do doméstico, medido pelos **mais de 2 dias**); não eventualidade é a ligação com a **atividade normal da empresa** (requisito do empregado).
-  - **Âmbito residencial em sentido amplo:** vale pelo **interesse pessoal ou familiar** atendido, não pelo local; inclui a **casa de campo ou de praia** e o **motorista, enfermeiro ou babá** que saem da casa no exercício da função (PDF, p. 44–45).
+  - **Âmbito residencial em sentido amplo:** vale pelo **<mark style="background:rgba(255,0,0,0.25)">interesse pessoal ou familiar</mark>** atendido, não pelo local; inclui a **casa de campo ou de praia** e o **motorista, enfermeiro ou babá** que saem da casa no exercício da função (PDF, p. 44–45).
   - **Sem fins lucrativos:** a restrição é sobre a **atividade** (não pode gerar lucro ao empregador), não sobre o salário. Se o doméstico passa a trabalhar em atividade lucrativa, vira **segurado empregado** (PDF, p. 45; ver o caseiro de fazenda comercial em [[P2 - Direito Previdenciário#Conceito previdenciário de Empresa, Equiparados a Empresa e Empregador Doméstico (Lei 8.212/1991, art. 15; RPS, art. 12)]]).
 - **Diarista (`RPS, art. 9º, § 15, VI`):** quem presta serviço de natureza **não contínua**, por conta própria, a pessoa ou família, no âmbito residencial, sem fins lucrativos, <mark>até 2 dias por semana</mark>, é **contribuinte individual**, não doméstico.
 - ⚠️ **Lei × LC 150 × RPS:** o art. 12, II da **Lei 8.212** ainda fala só em "natureza contínua" (sem os "mais de 2 dias"). O critério numérico veio da **LC 150/2015** e entrou no RPS pelo Decreto 10.410/2020. Antes da LC 150 não havia número exato de dias (PDF, p. 43).
@@ -1177,7 +1177,7 @@ cssclasses:
 > Parágrafo único. É <span class="g-cond">vedada</span> a contratação de menor de <span class="g-prazo">18 (dezoito) anos</span> para desempenho de trabalho doméstico, de acordo com a Convenção nº 182, de 1999, da Organização Internacional do Trabalho (OIT) e com o Decreto nº 6.481, de 12 de junho de 2008.
 >
 > **Lei 8.212/1991, art. 12**
-> II - como empregado doméstico: aquele que presta serviço de natureza contínua a pessoa ou família, no âmbito residencial desta, em atividades <mark>sem fins lucrativos</mark>;
+> II - como empregado doméstico: aquele que presta serviço de <mark style="background:rgba(255,0,0,0.25)">natureza contínua</mark> a pessoa ou família, no âmbito residencial desta, em atividades <mark>sem fins lucrativos</mark>;
 >
 > **Decreto 3.048/1999 (RPS), art. 9º**
 > II - como empregado doméstico - aquele que presta serviço de forma contínua, subordinada, onerosa e pessoal a pessoa ou família, no âmbito residencial desta, em atividade sem fins lucrativos, por mais de <span class="g-prazo">dois dias por semana</span>; (Redação dada pelo Decreto nº 10.410, de 2020).
@@ -1273,7 +1273,7 @@ cssclasses:
 
 - **Eixo da Q17 (AFRFB 2023 FGV, gab. D):** [[FGV 2023 - RFB - Auditor-Fiscal (Específicos)#Q17]] — Humberto, **empresário**, exerce **atividade remunerada**, logo é <mark>segurado obrigatório</mark> (contribuinte individual), e, **conforme a forma de atuação**, <mark style="background:rgba(255,0,0,0.25)">a contribuição pode ser de responsabilidade da</mark> **fonte pagadora**. Distratores: (A) recolher **<mark style="background:rgba(255,0,0,0.25)">necessariamente sobre o teto</mark>**; (B) ser **facultativo** por não ter vínculo; (C) recolhimento **opcional**; (E) ser **avulso**.
 - **Quem recolhe pelo CI (`Lei 10.666/2003, art. 4º`):** a **empresa** é obrigada a **arrecadar** a contribuição do CI a seu serviço, **descontando-a da remuneração**, e a recolhê-la com a sua até o <mark>dia 20 do mês seguinte</mark> (dia útil anterior se não houver expediente bancário). A **cooperativa de trabalho** faz o mesmo com os cooperados (§ 1º), e a cooperativa e a PJ inscrevem os contratados ainda não inscritos (§ 2º).
-  - **Não há desconto (§ 3º)** quando o CI é contratado por **outro CI equiparado a empresa**, por **produtor rural pessoa física** ou por **<mark style="background:rgba(255,0,0,0.25)">missão diplomática/repartição consular</mark>**, nem para o **brasileiro civil em organismo internacional**. Nesses casos, e quando trabalha para pessoa física, o próprio CI recolhe.
+  - **Não há desconto (§ 3º)** quando o CI é contratado por **<mark style="background:rgba(255,0,0,0.25)">outro CI equiparado a empresa</mark>**, por **produtor rural pessoa física** ou por **<mark style="background:rgba(255,0,0,0.25)">missão diplomática/repartição consular</mark>**, nem para o **brasileiro civil em organismo internacional**. Nesses casos, e quando trabalha para pessoa física, o próprio CI recolhe.
   - ⚠️ **Fora do PDF — transportador autônomo de cargas (`Lei 10.666, art. 4º-A`, incluído pela `Lei 15.485/2026`):** o **TAC** inscrito e regular no RNTRC pode **optar** pelo recolhimento direto da própria contribuição, inclusive quando presta serviço a PJ. Validada e comunicada a opção, fica afastada a responsabilidade da contratante pelo desconto (§§ 1º e 2º), mas não pelas contribuições próprias dela (§ 3º).
 - **MEI (`LC 123, art. 18-A, § 1º`; `RPS, art. 9º, V, "p"`):** empresário individual (CC, art. 966) ou empreendedor das atividades rurais da lei, **optante pelo Simples**, com receita bruta no ano anterior até o limite, que **recolhe em valores fixos mensais**. É **contribuinte individual**.
   - ⚠️ **Limite e empregados mudaram (`LC 238/2026`, DOU 21/10/2026; o PDF traz o regime anterior):**
@@ -1291,7 +1291,7 @@ cssclasses:
 > **Lei 10.666/2003**
 > Art. 4º Fica a empresa obrigada a <mark>arrecadar a contribuição do segurado contribuinte individual</mark> a seu serviço, descontando-a da respectiva remuneração, e a recolher o valor arrecadado juntamente com a contribuição a seu cargo até o <span class="g-prazo">dia 20 (vinte) do mês seguinte</span> ao da competência, ou até o dia útil imediatamente anterior se não houver expediente bancário naquele dia.
 > (...)
-> § 3º O disposto neste artigo <span class="g-cond">não se aplica</span> ao contribuinte individual, quando contratado por <mark>outro contribuinte individual equiparado a empresa</mark> ou por produtor rural pessoa física ou por <mark style="background:rgba(255,0,0,0.25)">missão diplomática e repartição consular de carreira estrangeiras</mark>, e nem ao brasileiro civil que trabalha no exterior para organismo oficial internacional do qual o Brasil é membro efetivo.
+> § 3º O disposto neste artigo <span class="g-cond">não se aplica</span> ao contribuinte individual, quando contratado por <mark><mark style="background:rgba(255,0,0,0.25)">outro contribuinte individual equiparado a empresa</mark></mark> ou por produtor rural pessoa física ou por <mark style="background:rgba(255,0,0,0.25)">missão diplomática e repartição consular de carreira estrangeiras</mark>, e nem ao brasileiro civil que trabalha no exterior para organismo oficial internacional do qual o Brasil é membro efetivo.
 > Art. 4º-A. O Transportador Autônomo de Cargas (TAC), inscrito e regular no Registro Nacional de Transportadores Rodoviários de Cargas (RNTRC), <span class="g-cond">poderá</span> optar pelo recolhimento direto da contribuição previdenciária por ele devida ao Regime Geral de Previdência Social (RGPS), na qualidade de segurado contribuinte individual, inclusive nas hipóteses em que prestar serviço a pessoa jurídica. (Incluído pela Lei nº 15.485, de 2026)
 >
 > **LC 238/2026**
@@ -1360,7 +1360,7 @@ cssclasses:
 | enquadrar-se em outra categoria de segurado obrigatório (ressalvados os §§ 10, III, V, VII e VIII, e 14) | **1º dia do mês** do fato |
 | tornar-se segurado obrigatório de **outro regime** | **1º dia do mês** do fato |
 | participar de sociedade ou empresa **fora** das condições do § 14 | **1º dia do mês** do fato |
-| exceder **120 pessoas/dia** (§ 8º), **120 dias** de atividade remunerada (§ 10, III) ou **120 dias** de hospedagem (§ 9º, II) | **1º dia do mês seguinte** |
+| exceder **120 pessoas/dia** (§ 8º), **120 dias** de atividade remunerada (§ 10, III) ou **120 dias** de hospedagem (§ 9º, II) | **<mark style="background:rgba(255,0,0,0.25)">1º dia do mês seguinte</mark>** |
 
 - **Comprovação da atividade (`Lei 8.213, arts. 38-A e 38-B`, redação da Lei 13.846/2019):**
   - Cadastro dos segurados especiais **no CNIS**, com **atualização anual até 30 de junho do ano seguinte** (art. 38-A, § 4º).
@@ -1390,7 +1390,7 @@ cssclasses:
 > b) enquadrar-se em qualquer outra categoria de segurado obrigatório do Regime Geral de Previdência Social, <span class="g-cond">ressalvado</span> o disposto nos incisos III, V, VII e VIII do § 10 e no § 14 deste artigo, sem prejuízo do disposto no art. 15 da Lei nº 8.213, de 24 de julho de 1991; (Redação dada pela Lei nº 12.873, de 2013)
 > c) tornar-se segurado obrigatório de outro regime previdenciário; e (Redação dada pela Lei nº 12.873, de 2013)
 > d) participar de sociedade empresária, de sociedade simples, como empresário individual ou como titular de empresa individual de responsabilidade limitada em desacordo com as limitações impostas pelo § 14 deste artigo; (Incluído pela Lei nº 12.873, de 2013)
-> II – a contar do <span class="g-prazo">primeiro dia do mês subseqüente</span> ao da ocorrência, quando o grupo familiar a que pertence exceder o limite de: (Incluído pela Lei nº 11.718, de 2008).
+> II – a contar do <span class="g-prazo"><mark style="background:rgba(255,0,0,0.25)">primeiro dia do mês subseqüente</mark></span> ao da ocorrência, quando o grupo familiar a que pertence exceder o limite de: (Incluído pela Lei nº 11.718, de 2008).
 > a) utilização de trabalhadores nos termos do § 8º deste artigo; (Incluído pela Lei nº 11.718, de 2008).
 > b) dias em atividade remunerada estabelecidos no inciso III do § 10 deste artigo; e (Incluído pela Lei nº 11.718, de 2008).
 > c) dias de hospedagem a que se refere o inciso II do § 9º deste artigo. (Incluído pela Lei nº 11.718, de 2008).
@@ -1851,7 +1851,7 @@ cssclasses:
 - **Adicional GILRAT para custeio da Aposentadoria Especial (`Lei 8.213/1991`, art. 57, §§ 6º e 7º; `Lei 10.666/2003`, art. 1º, §§ 1º e 2º; conferido no Planalto em 14/12/2026; o PDF citava o Anexo IV do RPS):**
   - Acréscimo de **+12%** (aposentadoria especial em **15 anos**), **+9%** (**20 anos**) ou **+6%** (**25 anos**) sobre o RAT ajustado — incide <mark>exclusivamente sobre a remuneração do segurado exposto às condições especiais</mark> (empregado ou avulso).
   - **Cooperativa de produção (Lei 10.666, art. 1º, § 2º):** o mesmo adicional de **12%, 9% ou 6%**, a cargo da cooperativa, sobre a remuneração do cooperado exposto.
-  - **Cooperativa de trabalho (Lei 10.666, art. 1º, § 1º):** adicional de <mark>9, 7 ou 5 pontos percentuais</mark>, a cargo da **empresa tomadora**, sobre o **valor bruto da nota fiscal ou fatura** (15, 20 ou 25 anos).
+  - **Cooperativa de trabalho (Lei 10.666, art. 1º, § 1º):** adicional de <mark>9, 7 ou 5 pontos percentuais</mark>, a cargo da **empresa tomadora**, sobre o **<mark style="background:rgba(255,0,0,0.25)">valor bruto da nota fiscal ou fatura</mark>** (15, 20 ou 25 anos).
 
 | Contribuição patronal (`Lei 8.212/91, art. 22`) | Alíquota | Empregados | Avulsos | Contribuintes Individuais |
 |---|---|---|---|---|
@@ -2062,7 +2062,7 @@ cssclasses:
 | --- | --- | --- |
 | Empregado e avulso | <mark>remuneração auferida em uma ou mais empresas</mark>: totalidade dos rendimentos **pagos, devidos ou creditados** no **mês**, destinados a **retribuir o trabalho**, inclusive gorjetas, **ganhos habituais** em utilidades e adiantamentos de reajuste, pelo serviço prestado **ou pelo tempo à disposição** | I |
 | Doméstico | remuneração **registrada na CTPS** | II |
-| Contribuinte individual | remuneração auferida em uma ou mais empresas **ou** por conta própria, no mês | III |
+| Contribuinte individual | <mark style="background:rgba(255,0,0,0.25)">remuneração auferida em uma ou mais empresas</mark> **ou** por conta própria, no mês | III |
 | Facultativo | o **valor por ele declarado** | IV |
 | Dirigente sindical (empregado ou avulso licenciado) | remuneração **efetivamente auferida** na entidade sindical **ou** na empresa de origem | § 10 |
 

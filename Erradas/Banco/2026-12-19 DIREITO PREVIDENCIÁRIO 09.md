@@ -20,7 +20,7 @@ nivel: "iniciante"
 lote: "2"
 situacao: acertou depois
 volta_em: 2026-12-22
-erros_heading: 11
+erros_heading: 12
 ---
 # FAP abaixo de 1 reduz o RAT (até 50%)
 

@@ -20,7 +20,7 @@ nivel: "iniciante"
 lote: "R8"
 situacao: acertou depois
 volta_em: 2026-12-15
-erros_heading: 7
+erros_heading: 8
 ---
 # emergência: vedadas a prorrogação e a recontratação da mesma empresa
 

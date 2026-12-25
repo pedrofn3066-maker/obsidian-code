@@ -18,8 +18,8 @@ conf: ""
 causa: "não sabia"
 nivel: "iniciante"
 lote: "P5"
-situacao: ainda errando
-volta_em: 2026-12-22
+situacao: acertou depois
+volta_em: 2026-12-26
 erros_heading: 10
 ---
 # entrega imediata e integral sem obrigação futura dispensa o termo de contrato, qualquer que seja o valor

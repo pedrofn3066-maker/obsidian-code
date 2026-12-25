@@ -19,8 +19,8 @@ causa: "não sabia"
 nivel: "intermediário"
 lote: "P4"
 situacao: ainda errando
-volta_em: 2026-12-24
-erros_heading: 3
+volta_em: 2026-12-25
+erros_heading: 5
 ---
 # empresário não recolhe necessariamente sobre o teto
 

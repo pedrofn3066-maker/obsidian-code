@@ -20,7 +20,7 @@ nivel: "iniciante"
 lote: "4"
 situacao: acertou depois
 volta_em: 2026-12-22
-erros_heading: 11
+erros_heading: 12
 ---
 # 22,5% também sobre o contribuinte individual (reincidente)
 

@@ -19,8 +19,8 @@ causa: "chute"
 nivel: "intermediário"
 lote: "R2"
 situacao: acertou depois
-volta_em: 2026-12-19
-erros_heading: 3
+volta_em: 2026-12-26
+erros_heading: 4
 ---
 # depois de 30/6 ainda há 5 anos para atualizar
 

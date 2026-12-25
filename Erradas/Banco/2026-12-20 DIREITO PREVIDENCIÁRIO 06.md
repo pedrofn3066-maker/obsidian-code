@@ -18,8 +18,8 @@ conf: "?"
 causa: "desatenção"
 nivel: "intermediário"
 lote: "P2"
-situacao: ainda errando
-volta_em: 2026-12-21
+situacao: acertou depois
+volta_em: 2026-12-26
 erros_heading: 3
 ---
 # patronal 3%; própria 5% do salário mínimo

@@ -18,8 +18,8 @@ conf: ""
 causa: "não sabia"
 nivel: "intermediário"
 lote: "2"
-situacao: ainda errando
-volta_em: 2026-12-22
+situacao: acertou depois
+volta_em: 2026-12-26
 erros_heading: 3
 ---
 # 5 a 4 não decide: faltam 6 votos num dos sentidos, e o julgamento é suspenso

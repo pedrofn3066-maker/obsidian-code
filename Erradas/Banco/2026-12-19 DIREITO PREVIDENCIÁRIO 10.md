@@ -19,8 +19,8 @@ causa: "chute"
 nivel: "iniciante"
 lote: "2"
 situacao: ainda errando
-volta_em: 2026-12-20
-erros_heading: 11
+volta_em: 2026-12-25
+erros_heading: 12
 ---
 # cooperativa de trabalho: tomadora paga 9/7/5 sobre a fatura
 

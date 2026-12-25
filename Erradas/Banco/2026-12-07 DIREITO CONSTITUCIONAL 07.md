@@ -20,7 +20,7 @@ nivel: "intermediário"
 lote: "P2"
 situacao: dominado
 volta_em: 2026-12-18
-erros_heading: 11
+erros_heading: 12
 ---
 # PGJ não está no art. 103; lei municipal não é objeto de ADI
 

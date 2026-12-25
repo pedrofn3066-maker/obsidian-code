@@ -20,7 +20,7 @@ nivel: ""
 lote: "D6"
 situacao: ainda errando
 volta_em: 2026-10-13
-erros_heading: 7
+erros_heading: 8
 ---
 # dispensa do art. 75, IV, "f": complexidade tecnológica E defesa nacional (cumulativos)
 

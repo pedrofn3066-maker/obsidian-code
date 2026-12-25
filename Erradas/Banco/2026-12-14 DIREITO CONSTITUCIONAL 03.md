@@ -20,7 +20,7 @@ nivel: "intermediário"
 lote: "P4"
 situacao: dominado
 volta_em: 2026-12-28
-erros_heading: 11
+erros_heading: 12
 ---
 # Mesa de Assembleia é legitimada especial e precisa de pertinência temática, mesmo contra lei federal
 

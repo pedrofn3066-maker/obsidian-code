@@ -20,7 +20,7 @@ nivel: "intermediário"
 lote: "1"
 situacao: acertou depois
 volta_em: 2026-12-24
-erros_heading: 11
+erros_heading: 12
 ---
 # controvérsia só entre juristas não abre a ADC; a ADI não depende de controvérsia
 

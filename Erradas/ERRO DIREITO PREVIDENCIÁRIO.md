@@ -20,6 +20,153 @@ tags:
 
 *(Dúvidas tiradas com `/tirar-duvida`, com a questão e o apontamento. Uma por callout, agrupadas por dia: o dia mais novo fica no topo e cada dia é um bloco recolhível.)*
 
+### 24/12
+
+> [!calendar]- 📅 24/12/2026 (5 dúvidas · clique para expandir)
+> > [!question]- 24/12 19:22 · Direito Previdenciário · Treino de base de contribuição do empresário pela /slot S4 (estilo FGV, item ilustrativo, sem lastro de prova) — base do sócio-gerente é a remuneração, limitada ao teto
+> > Sérgio é sócio-gerente de uma padaria e retira pró-labore todo mês. Perante o RGPS, ele é
+> >
+> > (A) <mark style="background:#affad1">contribuinte individual, e sua base é a remuneração auferida, limitada ao teto.</mark>
+> > (B) <mark style="background:rgba(163, 67, 31, 0.2)">contribuinte individual, e sua base é fixada no limite máximo do salário de contribuição.</mark>
+> > (C) segurado facultativo, e sua base é o valor que ele declarar.
+> > (D) segurado empregado da padaria, e sua base é o pró-labore recebido.
+> > (E) contribuinte individual, e seu recolhimento é opcional, por não haver vínculo.
+> >
+> > **Marquei:** 🟥 B · **Gabarito:** 🟩 A
+> >
+> > > [!success] ✅ Resposta — A
+> > > O contribuinte individual contribui sobre a ==remuneração auferida== no mês. O teto só <span class="g-cond">limita</span> essa base: quem ganha menos que ele contribui sobre o que ganhou.
+> > > A marcada acerta a categoria e transforma o limite em valor fixo.
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Terceira vez no mesmo ponto (13/12, 22/12 e 24/12): categoria certa, base trocada pelo teto.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Direito Previdenciário#MEI e quem recolhe pelo contribuinte individual: Q17 FGV 2023 (LC 123/2006, arts. 18-A e 18-C; LC 238/2026; Lei 10.666/2003, arts. 4º e 4º-A)]]
+> > > **Fonte:** P2 - Direito Previdenciário:1274 e 2065 (Lei 8.212/1991, art. 28, III)
+>
+> > [!question]- 24/12 19:22 · Direito Previdenciário · Treino de adicional na cooperativa de trabalho pela /slot S4 (estilo FGV, item ilustrativo, sem lastro de prova) — tomadora paga sobre o valor bruto da nota fiscal
+> > Uma empresa contrata cooperativa de trabalho cujos cooperados ficam expostos a condições que dão direito à aposentadoria especial. O adicional que custeia esse benefício
+> >
+> > (A) cabe à cooperativa, sobre a remuneração dos cooperados expostos.
+> > (B) <mark style="background:#affad1">cabe à empresa tomadora, sobre o valor bruto da nota fiscal ou fatura.</mark>
+> > (C) <mark style="background:rgba(163, 67, 31, 0.2)">cabe à empresa tomadora, sobre a remuneração recebida por cooperado.</mark>
+> > (D) cabe à cooperativa, sobre o valor bruto da nota fiscal ou fatura.
+> > (E) não é devido, pois os cooperados são contribuintes individuais.
+> >
+> > **Marquei:** 🟥 C · **Gabarito:** 🟩 B
+> >
+> > > [!success] ✅ Resposta — B
+> > > Na cooperativa de ==trabalho==, o adicional cabe à <span class="g-comp">empresa tomadora</span> e incide sobre o ==valor bruto da nota fiscal ou fatura==.
+> > > A marcada acerta quem paga e erra a base: a remuneração do cooperado é a base na cooperativa de produção, em que quem paga é a própria cooperativa.
+> >
+> > > [!example]- 🧩 Quadro
+> > > | Cooperativa | Quem paga | Base | Pontos (15/20/25 anos) |
+> > > | --- | --- | --- | --- |
+> > > | de trabalho | empresa tomadora | valor bruto da nota fiscal ou fatura | 9 / 7 / 5 |
+> > > | de produção | a cooperativa | remuneração do cooperado exposto | 12 / 9 / 6 |
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Mesmo ponto errado em 19/12: a banca cruza o pagador de uma cooperativa com a base da outra.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Direito Previdenciário#Contribuição patronal das empresas (20% / 22,5%), GILRAT/SAT (1%–3%), FAP (0,5000–2,0000) e adicional aposentadoria especial (12%/9%/6%) (Lei 8.212/1991, art. 22; RPS, art. 202-A)]]
+> > > **Fonte:** P2 - Direito Previdenciário:1853-1854 (Lei 10.666/2003, art. 1º, §§ 1º e 2º)
+>
+> > [!question]- 24/12 19:22 · Direito Previdenciário · Treino de exclusão do segurado especial pela /slot S4 (estilo FGV, item ilustrativo, sem lastro de prova) — passou de um dos 120, exclusão no 1º dia do mês seguinte
+> > Em 10 de agosto, o grupo familiar de Raimundo, segurado especial, ultrapassou o limite anual de 120 pessoas/dia na contratação de trabalhadores. A exclusão da categoria conta a partir de
+> >
+> > (A) 1º de agosto do mesmo ano.
+> > (B) 10 de agosto do mesmo ano.
+> > (C) <mark style="background:#affad1">1º de setembro do mesmo ano.</mark>
+> > (D) 31 de dezembro do mesmo ano.
+> > (E) <mark style="background:rgba(163, 67, 31, 0.2)">1º de janeiro do ano seguinte.</mark>
+> >
+> > **Marquei:** 🟥 E · **Gabarito:** 🟩 C
+> >
+> > > [!success] ✅ Resposta — C
+> > > Quem ultrapassa um dos limites de 120 sai da categoria no ==1º dia do mês seguinte== ao da ocorrência: passou em agosto, sai em <span class="g-prazo">1º de setembro</span>.
+> > > A marcada usa o ano civil, que serve para contar o limite, não para marcar a saída.
+> >
+> > > [!example]- 🧩 Quadro
+> > > | Fato | Exclusão a contar de |
+> > > | --- | --- |
+> > > | exceder um dos 120 (pessoas/dia, dias de atividade remunerada, dias de hospedagem) | 1º dia do mês seguinte |
+> > > | perder os requisitos, passar do limite da outorga ou mudar de categoria | 1º dia do próprio mês |
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > O limite é anual, mas a exclusão se conta por mês.
+> >
+> > > [!quote]- 📜 Texto literal — Lei 8.212/1991, art. 12, § 11, II, a
+> > > II – a contar do primeiro dia do mês subseqüente ao da ocorrência, quando o grupo familiar a que pertence exceder o limite de: a) utilização de trabalhadores nos termos do § 8º deste artigo;
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Direito Previdenciário#Segurado especial: o que não descaracteriza, rendas permitidas, exclusão e comprovação pelo CNIS (Lei 8.212/1991, art. 12, §§ 9º a 11, 13 e 14; Lei 8.213/1991, arts. 38-A e 38-B)]]
+> > > **Fonte:** P2 - Direito Previdenciário:1363 e 1393-1394 (Lei 8.212/1991, art. 12, § 11, II)
+>
+> > [!question]- 24/12 19:22 · Direito Previdenciário · Treino de enquadramento do empregado doméstico pela /slot S4 (estilo FGV, item ilustrativo, sem lastro de prova) — piloto particular da família é doméstico
+> > Antônio pilota o avião particular de uma família, de forma contínua e exclusiva, sem finalidade lucrativa para ela. Ele é segurado
+> >
+> > (A) empregado, com contribuição calculada pela tabela de salário-base.
+> > (B) <mark style="background:rgba(163, 67, 31, 0.2)">contribuinte individual, com contribuição sobre a retribuição mensal.</mark>
+> > (C) trabalhador avulso, com contribuição sobre a remuneração efetiva.
+> > (D) facultativo, com contribuição sobre o valor que declarar.
+> > (E) <mark style="background:#affad1">empregado doméstico, com contribuição sobre o salário de contribuição.</mark>
+> >
+> > **Marquei:** 🟥 B · **Gabarito:** 🟩 E
+> >
+> > > [!success] ✅ Resposta — E
+> > > Quem presta serviço ==contínuo== a uma família, em atividade <span class="g-cond">sem fins lucrativos</span>, é ==empregado doméstico==. A profissão não importa, e o âmbito residencial vale pelo interesse da família, não pelo local: o piloto entra como o motorista.
+> > > A marcada serviria ao serviço não contínuo, por conta própria, até 2 dias por semana.
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > A profissão qualificada (piloto) faz pensar em autônomo; olhe para quem ele trabalha e com que frequência.
+> >
+> > > [!quote]- 📜 Texto literal — Lei 8.212/1991, art. 12, II
+> > > como empregado doméstico: aquele que presta serviço de natureza contínua a pessoa ou família, no âmbito residencial desta, em atividades sem fins lucrativos;
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Direito Previdenciário#Empregado doméstico: requisitos, mais de 2 dias por semana e diarista (LC 150/2015, art. 1º; Lei 8.212/1991, art. 12, II; RPS, art. 9º, II e § 15, VI)]]
+> > > **Fonte:** P2 - Direito Previdenciário:1166-1171 e 1180 (LC 150/2015, art. 1º; Lei 8.212/1991, art. 12, II); FGV, PGM Niterói 2023
+>
+> > [!question]- 24/12 19:22 · Direito Previdenciário · Treino de quem desconta do contribuinte individual pela /slot S4 (estilo FGV, item ilustrativo, sem lastro de prova) — CI equiparado não desconta; cooperativa de trabalho desconta
+> > Lúcia, engenheira e contribuinte individual, prestou três serviços no mês. Quanto à contribuição devida por ela, analise:
+> > I. No serviço à Clínica Ômega Ltda., cabe à clínica descontá-la e recolhê-la.
+> > II. No serviço a um dentista, contribuinte individual equiparado a empresa, cabe ao dentista descontá-la e recolhê-la.
+> > III. No serviço prestado como cooperada, cabe à cooperativa de trabalho descontá-la e recolhê-la.
+> > Está correto apenas o que se afirma em
+> >
+> > (A) I.
+> > (B) <mark style="background:rgba(163, 67, 31, 0.2)">I e II.</mark>
+> > (C) <mark style="background:#affad1">I e III.</mark>
+> > (D) II e III.
+> > (E) I, II e III.
+> >
+> > **Marquei:** 🟥 B · **Gabarito:** 🟩 C
+> >
+> > > [!success] ✅ Resposta — C
+> > > Quem desconta e recolhe é a ==empresa== e, quanto aos cooperados, a ==cooperativa de trabalho==. O <span class="g-comp">contribuinte individual equiparado a empresa</span> está na exceção: não desconta, e a própria Lúcia recolhe.
+> > > A marcada põe o dentista na regra e deixa a cooperativa de fora.
+> >
+> > > [!example]- 🧩 Quadro
+> > > | Quem contratou | Quem recolhe a parte do CI |
+> > > | --- | --- |
+> > > | empresa | a empresa, com desconto |
+> > > | cooperativa de trabalho (cooperado) | a cooperativa, com desconto |
+> > > | outro CI equiparado a empresa | o próprio CI |
+> > > | produtor rural pessoa física | o próprio CI |
+> > > | missão diplomática ou repartição consular | o próprio CI |
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > "Equiparado a empresa" voltou a enganar, como em 23/12: aqui ele é justamente a exceção.
+> >
+> > > [!quote]- 📜 Texto literal — Lei 10.666/2003, art. 4º, § 3º
+> > > O disposto neste artigo não se aplica ao contribuinte individual, quando contratado por outro contribuinte individual equiparado a empresa ou por produtor rural pessoa física ou por missão diplomática e repartição consular de carreira estrangeiras, e nem ao brasileiro civil que trabalha no exterior para organismo oficial internacional do qual o Brasil é membro efetivo.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Direito Previdenciário#MEI e quem recolhe pelo contribuinte individual: Q17 FGV 2023 (LC 123/2006, arts. 18-A e 18-C; LC 238/2026; Lei 10.666/2003, arts. 4º e 4º-A)]]
+> > > **Fonte:** P2 - Direito Previdenciário:1275-1276 e 1294 (Lei 10.666/2003, art. 4º, §§ 1º e 3º)
+
 ### 23/12
 
 > [!calendar]- 📅 23/12/2026 (1 dúvida · clique para expandir)

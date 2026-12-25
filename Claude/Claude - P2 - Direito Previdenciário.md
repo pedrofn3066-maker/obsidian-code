@@ -8,6 +8,64 @@ tags:
 
 ## 💭 Dúvidas respondidas
 
+### 24/12
+
+> [!question]- 24/12/2026 · P2 - Direito Previdenciário · base do sócio-gerente é a remuneração, limitada ao teto (análise enxuta do lote P5 da /slot S4)
+> **Explicação do Tutor:**
+> O empresário que recebe pró-labore é ==contribuinte individual==. A base é o que ele ganhou no mês. O ==teto é limite==, não valor fixo: só quem ganha acima dele contribui sobre o teto.
+>
+> > [!info]- 🔗 Na matéria
+> > [[P2 - Direito Previdenciário#MEI e quem recolhe pelo contribuinte individual: Q17 FGV 2023 (LC 123/2006, arts. 18-A e 18-C; LC 238/2026; Lei 10.666/2003, arts. 4º e 4º-A)]] — P2 - Direito Previdenciário:1274 e 2065 (Lei 8.212/1991, art. 28, III)
+
+> [!question]- 24/12/2026 · P2 - Direito Previdenciário · tomadora paga sobre o valor bruto da nota fiscal (análise enxuta do lote P5 da /slot S4)
+> **Explicação do Tutor:**
+> Pagador e base andam juntos. Cooperativa de ==trabalho==: a tomadora paga sobre a ==nota fiscal==. Cooperativa de ==produção==: a cooperativa paga sobre a ==remuneração== do cooperado exposto.
+>
+> > [!example]- 📊 Quadro de Confronto
+> > | Cooperativa | Quem paga | Base | Pontos (15/20/25 anos) |
+> > | --- | --- | --- | --- |
+> > | de trabalho | empresa tomadora | valor bruto da nota fiscal ou fatura | 9 / 7 / 5 |
+> > | de produção | a cooperativa | remuneração do cooperado exposto | 12 / 9 / 6 |
+>
+> > [!info]- 🔗 Na matéria
+> > [[P2 - Direito Previdenciário#Contribuição patronal das empresas (20% / 22,5%), GILRAT/SAT (1%–3%), FAP (0,5000–2,0000) e adicional aposentadoria especial (12%/9%/6%) (Lei 8.212/1991, art. 22; RPS, art. 202-A)]] — P2 - Direito Previdenciário:1853-1854 (Lei 10.666/2003, art. 1º, §§ 1º e 2º)
+
+> [!question]- 24/12/2026 · P2 - Direito Previdenciário · passou de um dos 120, exclusão no 1º dia do mês seguinte (análise enxuta do lote P5 da /slot S4)
+> **Explicação do Tutor:**
+> Os ==120== se contam no ano civil, mas a saída se conta por mês. Passou de um dos 120: ==1º dia do mês seguinte==. Perdeu os requisitos ou mudou de categoria: ==1º dia do próprio mês==.
+>
+> > [!example]- 📊 Quadro de Confronto
+> > | Fato | Exclusão a contar de |
+> > | --- | --- |
+> > | exceder um dos 120 (pessoas/dia, dias de atividade remunerada, dias de hospedagem) | 1º dia do mês seguinte |
+> > | perder os requisitos, passar do limite da outorga ou mudar de categoria | 1º dia do próprio mês |
+>
+> > [!info]- 🔗 Na matéria
+> > [[P2 - Direito Previdenciário#Segurado especial: o que não descaracteriza, rendas permitidas, exclusão e comprovação pelo CNIS (Lei 8.212/1991, art. 12, §§ 9º a 11, 13 e 14; Lei 8.213/1991, arts. 38-A e 38-B)]] — P2 - Direito Previdenciário:1363 e 1393-1394 (Lei 8.212/1991, art. 12, § 11, II)
+
+> [!question]- 24/12/2026 · P2 - Direito Previdenciário · piloto particular da família é doméstico (análise enxuta do lote P5 da /slot S4)
+> **Explicação do Tutor:**
+> Pergunte ==para quem== e ==com que frequência==. Família, sem lucro, mais de 2 dias por semana: ==doméstico==, seja cozinheira, motorista ou piloto. Até 2 dias, por conta própria: contribuinte individual.
+>
+> > [!info]- 🔗 Na matéria
+> > [[P2 - Direito Previdenciário#Empregado doméstico: requisitos, mais de 2 dias por semana e diarista (LC 150/2015, art. 1º; Lei 8.212/1991, art. 12, II; RPS, art. 9º, II e § 15, VI)]] — P2 - Direito Previdenciário:1166-1171 e 1180 (LC 150/2015, art. 1º; Lei 8.212/1991, art. 12, II); FGV, PGM Niterói 2023
+
+> [!question]- 24/12/2026 · P2 - Direito Previdenciário · CI equiparado não desconta; cooperativa de trabalho desconta (análise enxuta do lote P5 da /slot S4)
+> **Explicação do Tutor:**
+> Descontam: ==empresa== e ==cooperativa de trabalho==. Não descontam: ==CI equiparado a empresa==, produtor rural pessoa física e missão ou consulado; nesses, o próprio CI recolhe.
+>
+> > [!example]- 📊 Quadro de Confronto
+> > | Quem contratou | Quem recolhe a parte do CI |
+> > | --- | --- |
+> > | empresa | a empresa, com desconto |
+> > | cooperativa de trabalho (cooperado) | a cooperativa, com desconto |
+> > | outro CI equiparado a empresa | o próprio CI |
+> > | produtor rural pessoa física | o próprio CI |
+> > | missão diplomática ou repartição consular | o próprio CI |
+>
+> > [!info]- 🔗 Na matéria
+> > [[P2 - Direito Previdenciário#MEI e quem recolhe pelo contribuinte individual: Q17 FGV 2023 (LC 123/2006, arts. 18-A e 18-C; LC 238/2026; Lei 10.666/2003, arts. 4º e 4º-A)]] — P2 - Direito Previdenciário:1275-1276 e 1294 (Lei 10.666/2003, art. 4º, §§ 1º e 3º)
+
 ### 23/12
 
 > [!question]- 23/12/2026 · P2 - Direito Previdenciário · CI equiparado a empresa e missão diplomática não descontam (análise enxuta do lote R2 da /revisao)

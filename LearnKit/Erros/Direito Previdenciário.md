@@ -45,6 +45,15 @@ O | (D) Larissa é trabalhadora autônoma na modalidade empresária, e sua contr
 O | (E) Larissa é trabalhadora avulsa, e o recolhimento mensal cabe a ela própria, variando conforme a remuneração obtida no mês. |
 I | Você marcou A; gabarito B. Causa: chute. Quem exerce atividade remunerada é segurado obrigatório; o empresário é contribuinte individual. Quando presta serviço a empresa, a empresa contratante desconta e recolhe a contribuição dele (Lei 10.666, art. 4º). **(A)** acerta a classificação, mas inventa a base: o CI contribui sobre a remuneração auferida, até o teto, e não necessariamente sobre o teto. Fonte: `MATERIAS/P2 - Direito Previdenciário.md:1215-1216` · Lei 8.212/91, art. 12, V, "f"; Lei 10.666/03, art. 4º. [[P2 - Direito Previdenciário#MEI e quem recolhe pelo contribuinte individual: Q17 FGV 2023 (LC 123/2006, arts. 18-A e 18-C; LC 238/2026; Lei 10.666/2003, arts. 4º e 4º-A)]] |
 
+T | 18/12 19:39 · advocacia paga a CPP fora do DAS; não há retenção de 11% |
+MCQ | Um escritório de advocacia optante pelo Simples Nacional tem empregados. A contribuição previdenciária patronal do escritório |
+A | (E) é recolhida fora do documento único, segundo as regras dos demais contribuintes. |
+O | (A) está incluída no documento único de arrecadação, como a de qualquer optante. |
+O | (B) é dispensada, por se tratar de serviço intelectual. |
+O | (C) é de 3% sobre o salário de contribuição de cada empregado. |
+O | (D) é substituída pela retenção de 11% sobre as notas emitidas. |
+I | Você marcou D; gabarito E. Causa: não sabia. No Simples, a regra é a contribuição patronal (CPP) ir dentro do documento único. A exceção são as atividades do Anexo IV, entre elas os serviços advocatícios: a CPP é recolhida fora do DAS, sobre a folha. A retenção de 11% é outro assunto: recai sobre cessão de mão de obra ou empreitada, o que a advocacia não é, e não substitui a CPP. Fonte: MATERIAS/P2 - Direito Previdenciário.md:1955 (LC 123/2006, art. 18, § 5º-C, VII). [[P2 - Direito Previdenciário#MEI, Simples Nacional (CPP e Anexo IV), Entidades Beneficentes (EBAS) e Empregador Doméstico (LC 123/2006; LC 150/2015; Lei 8.212/1991, art. 24)]] |
+
 ^learnkit-526504755
 T | 19/12 21:09 · facultativo não sumiu com a CF/88; segurado especial não é todo rural |
 MCQ | Sobre os segurados obrigatórios do RGPS, assinale a afirmativa correta. |
@@ -84,46 +93,6 @@ O | (C) é de 9 pontos percentuais, a cargo da empresa tomadora, sobre o valor b
 O | (D) é de 5%, descontado da remuneração do próprio cooperado. |
 O | (E) não existe, porque cooperado não tem direito a aposentadoria especial. |
 I | Você marcou B; gabarito A. Causa: chute. Na cooperativa de trabalho, quem paga é a empresa tomadora, sobre o valor bruto da nota fiscal ou fatura, com adicional de 9, 7 ou 5 pontos (15, 20 ou 25 anos): aos 25 anos, 5 pontos. A alternativa B descreve a cooperativa de produção: 12, 9 ou 6%, a cargo da própria cooperativa, sobre a remuneração do cooperado. Fonte: P2 - Direito Previdenciário.md:1859-1860 (Lei 10.666/2003, art. 1º, §§ 1º e 2º). [[P2 - Direito Previdenciário#Contribuição patronal das empresas (20% / 22,5%), GILRAT/SAT (1%–3%), FAP (0,5000–2,0000) e adicional aposentadoria especial (12%/9%/6%) (Lei 8.212/1991, art. 22; RPS, art. 202-A)]] |
-
-^learnkit-385539395
-T | 19/12 23:08 · empresa: 6% aos 25 anos (5 é da cooperativa de trabalho) |
-MCQ | Uma indústria tem folha mensal de R$ 50.000, com 10 empregados. Apenas um deles, com salário de R$ 5.000, trabalha exposto a agente nocivo que permite aposentadoria especial aos 25 anos. O adicional destinado ao custeio dessa aposentadoria, no mês, é de |
-A | (E) R$ 300. |
-O | (A) R$ 3.000. |
-O | (B) R$ 450. |
-O | (C) R$ 600. |
-O | (D) R$ 250. |
-I | Você marcou D; gabarito E. Causa: chute. Na empresa, o adicional é de 12, 9 ou 6 pontos (15, 20 ou 25 anos) e incide exclusivamente sobre a remuneração do segurado exposto: 6% × 5.000 = R$ 300. Os 5 pontos (R$ 250) são da cooperativa de trabalho, sobre a fatura; R$ 3.000 seria aplicar sobre a folha inteira. Fonte: P2 - Direito Previdenciário.md:1856-1860 (Lei 8.213, art. 57, §§ 6º e 7º; Lei 10.666, art. 1º, § 1º). [[P2 - Direito Previdenciário#Contribuição patronal das empresas (20% / 22,5%), GILRAT/SAT (1%–3%), FAP (0,5000–2,0000) e adicional aposentadoria especial (12%/9%/6%) (Lei 8.212/1991, art. 22; RPS, art. 202-A)]] |
-
-^learnkit-153869040
-T | 20/12 16:38 · 22,5% também sobre o contribuinte individual |
-MCQ | No mês, o Banco Kappa pagou R$ 200.000 a empregados e R$ 40.000 a contribuintes individuais. Desconsiderados o GILRAT e as contribuições de terceiros, a contribuição patronal básica, já com o adicional das instituições financeiras, é de |
-A | (D) R$ 54.000. |
-O | (A) R$ 48.000. |
-O | (B) R$ 45.000. |
-O | (C) R$ 53.000. |
-O | (E) R$ 40.000. |
-I | Você marcou C; gabarito D. Causa: desatenção. O adicional de 2,5% (art. 22, § 1º) incide sobre as bases dos incisos I e III: empregados/avulsos **e** contribuintes individuais. Conta: 22,5% × 240.000 = 54.000. Você aplicou 20% ao CI (53.000) porque misturou com o GILRAT, que é que não incide sobre CI (só inciso II, empregados e avulsos). Fonte: P2 - Direito Previdenciário.md:1837 (Lei 8.212/1991, art. 22, § 1º). [[P2 - Direito Previdenciário#Contribuição patronal das empresas (20% / 22,5%), GILRAT/SAT (1%–3%), FAP (0,5000–2,0000) e adicional aposentadoria especial (12%/9%/6%) (Lei 8.212/1991, art. 22; RPS, art. 202-A)]] |
-
-^learnkit-157230648
-T | 20/12 17:20 · patronal 3%; própria 5% do salário mínimo |
-MCQ | Paula é microempreendedora individual e tem um empregado. Quanto às contribuições previdenciárias, é correto afirmar que ela |
-A | (E) recolhe 3% sobre o salário de contribuição do empregado, como contribuição patronal, e retém e recolhe a contribuição dele. |
-O | (A) recolhe 20% sobre a remuneração do empregado, como qualquer empresa. |
-O | (B) recolhe 5% do salário mínimo como contribuição patronal pelo empregado. |
-O | (C) fica isenta de contribuição patronal, por ser MEI. |
-O | (D) contribui obrigatoriamente com 11% do salário mínimo sobre a própria remuneração. |
-I | Você marcou D; gabarito E. Causa: desatenção. O MEI tem três papéis: (1) como empresa, patronal única de 3% sobre o salário do empregado; (2) retém e recolhe a contribuição do empregado; (3) como contribuinte individual, a própria de 5% do salário mínimo (plano simplificado), podendo complementar até 20%. Os 11% são do plano simplificado do CI comum, não do MEI. Fonte: P2 - Direito Previdenciário.md:1948 (LC 123/2006, art. 18-C, § 1º; p. 129–130). [[P2 - Direito Previdenciário#MEI, Simples Nacional (CPP e Anexo IV), Entidades Beneficentes (EBAS) e Empregador Doméstico (LC 123/2006; LC 150/2015; Lei 8.212/1991, art. 24)]] |
-
-^learnkit-660010642
-T | 20/12 17:20 · outorga até 50% e turismo até 120 dias |
-MCQ | João é produtor rural em regime de economia familiar, num imóvel de 3 módulos fiscais. Não o faz perder a condição de segurado especial: |
-A | (A) ceder, por contrato escrito de parceria, 40% do imóvel, desde que ele e o parceiro continuem na atividade rural. |
-O | (B) ceder 70% do imóvel em comodato, mantendo-se na atividade. |
-O | (C) explorar turismo rural com hospedagem durante 180 dias no ano. |
-O | (D) associar-se a uma cooperativa de trabalho. |
-O | (E) exercer atividade remunerada urbana por 150 dias no ano civil. |
-I | Você marcou C; gabarito A. Causa: desatenção. O § 9º lista o que não descaracteriza: outorga por contrato escrito de parceria, meação ou comodato de até 50% do imóvel (40% cabe) e turismo rural por até 120 dias ao ano. Sua dúvida estava certa: o teto do turismo é 120 dias, então 180 descaracteriza. Atividade remunerada também tem teto de 120 dias; cooperativa de trabalho é a exceção expressa à associação. Fonte: P2 - Direito Previdenciário.md:1438 (Lei 8.212/1991, art. 12, §§ 9º e 10). [[P2 - Direito Previdenciário#Segurado especial: o que não descaracteriza, rendas permitidas, exclusão e comprovação pelo CNIS (Lei 8.212/1991, art. 12, §§ 9º a 11, 13 e 14; Lei 8.213/1991, arts. 38-A e 38-B)]] |
 
 ^learnkit-355931501
 T | 20/12 18:26 · União 15% da RCL; ACS pelo gestor local |
@@ -170,3 +139,52 @@ O | (B) Marta deve recolhê-la por conta própria nos três casos. |
 O | (D) A Alfa e Paulo devem descontá-la e recolhê-la; no caso da missão, cabe a Marta. |
 O | (E) O recolhimento é opcional, pois Marta não tem vínculo empregatício. |
 I | Você marcou A; gabarito C. Causa: não sabia. A regra é a empresa descontar e recolher a contribuição do contribuinte individual que lhe presta serviço. Ela não vale quando o contratante é outro contribuinte individual equiparado a empresa, produtor rural pessoa física ou missão diplomática e repartição consular. Nesses casos, Marta recolhe a própria contribuição. Fonte: P2 - Direito Previdenciário:1275-1276 e 1292-1294 (Lei 10.666/2003, art. 4º, caput e § 3º). [[P2 - Direito Previdenciário#MEI e quem recolhe pelo contribuinte individual: Q17 FGV 2023 (LC 123/2006, arts. 18-A e 18-C; LC 238/2026; Lei 10.666/2003, arts. 4º e 4º-A)]] |
+
+T | 24/12 19:22 · piloto particular da família é doméstico |
+MCQ | Antônio pilota o avião particular de uma família, de forma contínua e exclusiva, sem finalidade lucrativa para ela. Ele é segurado |
+A | (E) empregado doméstico, com contribuição sobre o salário de contribuição. |
+O | (A) empregado, com contribuição calculada pela tabela de salário-base. |
+O | (B) contribuinte individual, com contribuição sobre a retribuição mensal. |
+O | (C) trabalhador avulso, com contribuição sobre a remuneração efetiva. |
+O | (D) facultativo, com contribuição sobre o valor que declarar. |
+I | Você marcou B; gabarito E. Causa: não sabia. Quem presta serviço contínuo a uma família, em atividade sem fins lucrativos, é empregado doméstico. A profissão não importa, e o âmbito residencial vale pelo interesse da família, não pelo local: o piloto entra como o motorista. A marcada serviria ao serviço não contínuo, por conta própria, até 2 dias por semana. Fonte: P2 - Direito Previdenciário:1166-1171 e 1180 (LC 150/2015, art. 1º; Lei 8.212/1991, art. 12, II); FGV, PGM Niterói 2023. [[P2 - Direito Previdenciário#Empregado doméstico: requisitos, mais de 2 dias por semana e diarista (LC 150/2015, art. 1º; Lei 8.212/1991, art. 12, II; RPS, art. 9º, II e § 15, VI)]] |
+
+T | 24/12 19:22 · base do sócio-gerente é a remuneração, limitada ao teto |
+MCQ | Sérgio é sócio-gerente de uma padaria e retira pró-labore todo mês. Perante o RGPS, ele é |
+A | (A) contribuinte individual, e sua base é a remuneração auferida, limitada ao teto. |
+O | (B) contribuinte individual, e sua base é fixada no limite máximo do salário de contribuição. |
+O | (C) segurado facultativo, e sua base é o valor que ele declarar. |
+O | (D) segurado empregado da padaria, e sua base é o pró-labore recebido. |
+O | (E) contribuinte individual, e seu recolhimento é opcional, por não haver vínculo. |
+I | Você marcou B; gabarito A. Causa: não sabia. O contribuinte individual contribui sobre a remuneração auferida no mês. O teto só limita essa base: quem ganha menos que ele contribui sobre o que ganhou. A marcada acerta a categoria e transforma o limite em valor fixo. Fonte: P2 - Direito Previdenciário:1274 e 2065 (Lei 8.212/1991, art. 28, III). [[P2 - Direito Previdenciário#MEI e quem recolhe pelo contribuinte individual: Q17 FGV 2023 (LC 123/2006, arts. 18-A e 18-C; LC 238/2026; Lei 10.666/2003, arts. 4º e 4º-A)]] |
+
+T | 24/12 19:22 · CI equiparado não desconta; cooperativa de trabalho desconta |
+MCQ | Lúcia, engenheira e contribuinte individual, prestou três serviços no mês. Quanto à contribuição devida por ela, analise:
+I. No serviço à Clínica Ômega Ltda., cabe à clínica descontá-la e recolhê-la.
+II. No serviço a um dentista, contribuinte individual equiparado a empresa, cabe ao dentista descontá-la e recolhê-la.
+III. No serviço prestado como cooperada, cabe à cooperativa de trabalho descontá-la e recolhê-la.
+Está correto apenas o que se afirma em |
+A | (C) I e III. |
+O | (A) I. |
+O | (B) I e II. |
+O | (D) II e III. |
+O | (E) I, II e III. |
+I | Você marcou B; gabarito C. Causa: não sabia. Quem desconta e recolhe é a empresa e, quanto aos cooperados, a cooperativa de trabalho. O contribuinte individual equiparado a empresa está na exceção: não desconta, e a própria Lúcia recolhe. A marcada põe o dentista na regra e deixa a cooperativa de fora. Fonte: P2 - Direito Previdenciário:1275-1276 e 1294 (Lei 10.666/2003, art. 4º, §§ 1º e 3º). [[P2 - Direito Previdenciário#MEI e quem recolhe pelo contribuinte individual: Q17 FGV 2023 (LC 123/2006, arts. 18-A e 18-C; LC 238/2026; Lei 10.666/2003, arts. 4º e 4º-A)]] |
+
+T | 24/12 19:22 · tomadora paga sobre o valor bruto da nota fiscal |
+MCQ | Uma empresa contrata cooperativa de trabalho cujos cooperados ficam expostos a condições que dão direito à aposentadoria especial. O adicional que custeia esse benefício |
+A | (B) cabe à empresa tomadora, sobre o valor bruto da nota fiscal ou fatura. |
+O | (A) cabe à cooperativa, sobre a remuneração dos cooperados expostos. |
+O | (C) cabe à empresa tomadora, sobre a remuneração recebida por cooperado. |
+O | (D) cabe à cooperativa, sobre o valor bruto da nota fiscal ou fatura. |
+O | (E) não é devido, pois os cooperados são contribuintes individuais. |
+I | Você marcou C; gabarito B. Causa: não sabia. Na cooperativa de trabalho, o adicional cabe à empresa tomadora e incide sobre o valor bruto da nota fiscal ou fatura. A marcada acerta quem paga e erra a base: a remuneração do cooperado é a base na cooperativa de produção, em que quem paga é a própria cooperativa. Fonte: P2 - Direito Previdenciário:1853-1854 (Lei 10.666/2003, art. 1º, §§ 1º e 2º). [[P2 - Direito Previdenciário#Contribuição patronal das empresas (20% / 22,5%), GILRAT/SAT (1%–3%), FAP (0,5000–2,0000) e adicional aposentadoria especial (12%/9%/6%) (Lei 8.212/1991, art. 22; RPS, art. 202-A)]] |
+
+T | 24/12 19:22 · passou de um dos 120, exclusão no 1º dia do mês seguinte |
+MCQ | Em 10 de agosto, o grupo familiar de Raimundo, segurado especial, ultrapassou o limite anual de 120 pessoas/dia na contratação de trabalhadores. A exclusão da categoria conta a partir de |
+A | (C) 1º de setembro do mesmo ano. |
+O | (A) 1º de agosto do mesmo ano. |
+O | (B) 10 de agosto do mesmo ano. |
+O | (D) 31 de dezembro do mesmo ano. |
+O | (E) 1º de janeiro do ano seguinte. |
+I | Você marcou E; gabarito C. Causa: não sabia. Quem ultrapassa um dos limites de 120 sai da categoria no 1º dia do mês seguinte ao da ocorrência: passou em agosto, sai em 1º de setembro. A marcada usa o ano civil, que serve para contar o limite, não para marcar a saída. Fonte: P2 - Direito Previdenciário:1363 e 1393-1394 (Lei 8.212/1991, art. 12, § 11, II). [[P2 - Direito Previdenciário#Segurado especial: o que não descaracteriza, rendas permitidas, exclusão e comprovação pelo CNIS (Lei 8.212/1991, art. 12, §§ 9º a 11, 13 e 14; Lei 8.213/1991, arts. 38-A e 38-B)]] |

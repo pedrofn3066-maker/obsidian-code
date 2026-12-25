@@ -20,7 +20,7 @@ nivel: "intermediário"
 lote: "P5"
 situacao: ainda errando
 volta_em: 2026-12-22
-erros_heading: 11
+erros_heading: 12
 ---
 # acórdão de ADI transitado em julgado é imutável; não cabe rescisória nem reclamação para rediscutir
 

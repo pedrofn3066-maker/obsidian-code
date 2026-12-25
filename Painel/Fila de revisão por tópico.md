@@ -11,18 +11,15 @@ Gerado por `python3 PY/revisao-fila.py` em 24/12/2026 09:53. **Não edite à mã
 
 Dois olhares juntos: o **plano do dia** (`PY/plano-dia.py`: erro recente, agenda vencida, esquecimento pelo `dom`, com o remédio do `erro_tipo`) e a **fila da /aula** (`PY/aula-fila.py`: o que volta hoje, ilusão de saber, dominados que vencem). Só as notas de MATERIAS/; RS, Santos e Bahia ficam de fora.
 
-**Hoje (24/12/2026):** 9 tópico(s) travado(s) · 4 ilusão(ões) de saber · 27 tópico(s) para reler · 11 para refazer · 37 por esquecimento · 652 conceito(s) voltam hoje · 205 dominado(s) vencem.
+**Hoje (24/12/2026):** 6 tópico(s) travado(s) · 4 ilusão(ões) de saber · 27 tópico(s) para reler · 11 para refazer · 37 por esquecimento · 652 conceito(s) voltam hoje · 205 dominado(s) vencem.
 
 ## 🧱 Travados (3 erros nas últimas 6 respostas) — destravar antes de mais questão
 
 | Tópico | Por quê | Peso | Comece por |
 | --- | --- | --- | --- |
-| [[P2 - Direito Previdenciário#MEI e quem recolhe pelo contribuinte individual: Q17 FGV 2023 (LC 123/2006, arts. 18-A e 18-C; LC 238/2026; Lei 10.666/2003, arts. 4º e 4º-A)]] | o mesmo ponto caiu 3 vezes (empresário é segurado obrigatório (CI); empresa contratante pode reter e recolher) | 2 | o confronto |
 | [[P2 - Comércio Internacional#Logística integrada: conceito, atividades primárias × de apoio (Ballou) e três dimensões logísticas (Martins e Alt)]] | 3 pontos diferentes do mesmo tópico: falta a base que liga um ao outro | 2 | a lógica |
 | [[P2 - Legislação Aduaneira#Portos, aeroportos e pontos de fronteira alfandegados; alfandegamento (RA, arts. 8º, 13, 13-A e 14)]] | o mesmo ponto caiu 2 vezes (cidades fronteiriças: ponto de fronteira para tráfego local e exclusivo de veículos matriculados nelas) | 2 | o confronto |
 | [[P2 - Direito Tributário#Compensação de prejuízos fiscais (arts. 579 a 586)]] | 3 pontos diferentes do mesmo tópico: falta a base que liga um ao outro | 2 | a lógica |
-| [[P1 - Direito Constitucional#Efeitos das Decisões e Modulação Temporal]] | o mesmo ponto caiu 2 vezes (ADI: regra ex tunc com maioria absoluta (6 Ministros); 2/3 (8) só para modular) | 1 | o confronto |
-| [[P1 - Direito Administrativo#Formalização dos contratos (arts. 89 a 95)]] | os erros são de número, prazo ou limite | 1 | o bizu |
 | [[P2 - Finanças Públicas#Federalismo fiscal e repartição de competências]] | o mesmo ponto caiu 2 vezes (transferências condicionadas corrigem spillovers; livres corrigem desequilíbrios verticais e horizontais) | 1 | o confronto |
 | [[P1 - Micro e Finanças Públicas#Custos]] | 3 pontos diferentes do mesmo tópico: falta a base que liga um ao outro | 1 | a lógica |
 | [[P1 - Língua Portuguesa#Regência com Pronomes Relativos]] | o mesmo ponto caiu 2 vezes (preposição exigida pelo verbo da adjetiva vem antes do pronome relativo) | 1 | o confronto |

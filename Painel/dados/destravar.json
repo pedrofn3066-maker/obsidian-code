@@ -1258,5 +1258,218 @@
    ],
    "fonte": "P2 - Legislação Tributária Federal:8510, 8518, 8568, 8571, 8576 e 8579-8581 (Lei 10.336/2001, arts. 3º, 4º, 5º, § 7º, e 7º)"
   }
+ },
+ {
+  "nota": "P2 - Direito Previdenciário",
+  "heading": "MEI e quem recolhe pelo contribuinte individual: Q17 FGV 2023 (LC 123/2006, arts. 18-A e 18-C; LC 238/2026; Lei 10.666/2003, arts. 4º e 4º-A)",
+  "dia": "2026-12-24",
+  "n": 4,
+  "formato": "confronto",
+  "motivo": "o mesmo ponto caiu 3 vezes (empresário é segurado obrigatório (CI); empresa contratante pode reter e recolher)",
+  "endereco": "MEI e quem recolhe pelo contribuinte individual: Q17 FGV 2023 (LC 123/2006, arts. 18-A e 18-C; LC 238/2026; Lei 10.666/2003, arts. 4º e 4º-A)",
+  "min": 5,
+  "conteudo": {
+   "logica": "Nos três erros você acertou a categoria e escorregou no passo seguinte. A questão faz ==três perguntas separadas==, e a resposta de uma não responde as outras.\n\n1. **É segurado?** Exerce atividade remunerada, então é ==segurado obrigatório==. O empresário entra como contribuinte individual (CI). Falta de patrão não o torna facultativo.\n2. **Sobre quanto?** Sobre o que ganhou, ==até o teto==. O teto é o limite da base, não um valor obrigatório. Por isso o \"necessariamente sobre o teto\" cai.\n3. **Quem põe o dinheiro na guia?** Olhe para **quem contratou**. A lei usa a empresa porque é ela que paga: desconta na hora do pagamento e recolhe junto com a parte dela.\n4. **A exceção cabe na mesma pergunta.** A lei tirou essa tarefa de três contratantes: outro CI equiparado a empresa, produtor rural pessoa física e missão diplomática ou repartição consular. Aí, e quando o contratante é pessoa física, ==o próprio CI recolhe==.\n5. **Quem recolhe não muda quem é segurado.** Com ou sem desconto, ele continua contribuinte individual.\n\n*A ideia das três perguntas e o porquê de a lei usar a empresa são leitura didática; as regras são da nota.*",
+   "exemplo": "Renata, dona de uma agência de design, fez três trabalhos no mês. Para a Gráfica Sol Ltda., recebeu já com o desconto, e a gráfica recolheu. Para Otávio, que cria gado como pessoa física, e para o consulado de um país estrangeiro, recebeu sem desconto, e ela mesma recolheu. Nos três casos Renata é contribuinte individual, e a base é o que ela ganhou, até o teto.",
+   "bizu": [
+    "Três perguntas, nesta ordem: **é segurado? sobre quanto? quem recolhe?**",
+    "Trabalhou e recebeu: **obrigatório**. \"Facultativo\" e \"opcional\" caem.",
+    "**Teto é limite, não valor obrigatório.** Leu \"necessariamente sobre o teto\", risque.",
+    "Empresa contratou: **ela desconta e recolhe**, até o dia 20 do mês seguinte.",
+    "**CI equiparado, rural pessoa física e missão ou consulado** não descontam: o CI recolhe."
+   ],
+   "confronto": {
+    "colunas": [
+     "Par que você troca",
+     "Lado 1",
+     "Lado 2",
+     "Como a banca inverte"
+    ],
+    "linhas": [
+     [
+      "Quem contratou o CI?",
+      "**Empresa** (ou cooperativa de trabalho, quanto ao cooperado): desconta e recolhe",
+      "**CI equiparado a empresa, produtor rural pessoa física, missão ou consulado**: não desconta; o CI recolhe",
+      "põe todos os contratantes no mesmo saco (seu erro de 23/12)"
+     ],
+     [
+      "O que é o teto?",
+      "**Limite** da base: contribui sobre o que ganhou, até ele",
+      "**Valor obrigatório**: não existe essa regra",
+      "escreve \"necessariamente sobre o teto\" depois de acertar a categoria (13/12 e 22/12)"
+     ],
+     [
+      "O que falta ao empresário?",
+      "**Patrão**: por isso não é empregado",
+      "**Atividade remunerada**: essa ele tem, por isso é obrigatório",
+      "usa a falta de vínculo para chamá-lo de facultativo"
+     ]
+    ]
+   },
+   "perguntas": [
+    {
+     "p": "Quais contratantes não descontam a contribuição do contribuinte individual, e quem recolhe nesses casos?",
+     "r": "Outro CI equiparado a empresa, produtor rural pessoa física e missão diplomática ou repartição consular. Quem recolhe é o próprio CI."
+    },
+    {
+     "p": "Por que \"necessariamente sobre o teto\" está errado para o empresário?",
+     "r": "Porque a base é a remuneração que ele ganhou, e o teto só limita essa base."
+    },
+    {
+     "p": "Se a empresa desconta e recolhe, o empresário deixa de ser contribuinte individual?",
+     "r": "Não. Muda quem recolhe, não a categoria: ele continua segurado obrigatório."
+    }
+   ],
+   "fonte": "P2 - Direito Previdenciário:1274-1276 e 1292-1294 (Lei 10.666/2003, art. 4º, caput e § 3º); base do CI em Salário de contribuição: conceito (Lei 8.212/1991, art. 28, III); FGV 2023 RFB, Q17"
+  }
+ },
+ {
+  "nota": "P2 - Direito Previdenciário",
+  "heading": "MEI e quem recolhe pelo contribuinte individual: Q17 FGV 2023 (LC 123/2006, arts. 18-A e 18-C; LC 238/2026; Lei 10.666/2003, arts. 4º e 4º-A)",
+  "dia": "2026-12-24",
+  "n": 6,
+  "formato": "logica",
+  "motivo": "2 pontos diferentes do mesmo tópico: falta a base que liga um ao outro",
+  "endereco": "MEI e quem recolhe pelo contribuinte individual: Q17 FGV 2023 (LC 123/2006, arts. 18-A e 18-C; LC 238/2026; Lei 10.666/2003, arts. 4º e 4º-A)",
+  "min": 5,
+  "conteudo": {
+   "logica": "Quando alguém contrata um contribuinte individual (CI), nascem ==duas dívidas==, não uma.\n\n1. **A dívida do CI.** É dele, porque o trabalho é dele. Por isso a base é ==o que ele ganhou==; o teto só corta o excesso.\n2. **A dívida do contratante.** É a contribuição patronal, do bolso de quem contrata. O CI equiparado a empresa também tem essa dívida.\n3. **Descontar é outra coisa.** É só ==entregar a dívida do CI no lugar dele==: o dinheiro sai do pagamento do CI. Não muda a dívida, a base nem a categoria.\n4. **Essa entrega é tarefa que a lei dá a alguns.** Deu à empresa e à cooperativa de trabalho, quanto aos cooperados. Tirou do CI equiparado, do produtor rural pessoa física e da missão ou consulado.\n5. **Por isso o \"equiparado\" engana.** Ele é equiparado para a dívida **dele** (a 2), mas não recebe a tarefa de entregar a dívida **do outro** (a 1).\n\n*As \"duas dívidas\" e a \"entrega\" são leitura didática; as regras são da nota.*",
+   "exemplo": "Bruno, fotógrafo e CI, ganhou no mês R$ 3.000 da Loja Sol Ltda. e R$ 2.000 de Carla, arquiteta CI equiparada a empresa. A dívida de Bruno tem uma base só: R$ 5.000, o que ele ganhou, e não o teto. Sobre os R$ 3.000, a loja desconta e entrega. Sobre os R$ 2.000, Carla paga a patronal dela, mas não desconta nada de Bruno: ele mesmo recolhe.",
+   "bizu": [
+    "**Duas dívidas:** a do CI e a do contratante. Veja de qual a questão fala.",
+    "**Descontar é entregar**, não é dever.",
+    "**Equiparado** paga a patronal dele, mas não desconta a do CI."
+   ],
+   "perguntas": [
+    {
+     "p": "Um advogado CI contrata um contador CI. O advogado tem alguma contribuição a pagar? E quem recolhe a do contador?",
+     "r": "Tem: a patronal, por ser equiparado a empresa. A do contador, o próprio contador recolhe."
+    },
+    {
+     "p": "A empresa desconta a contribuição do CI. De quem é essa dívida, e qual é a base?",
+     "r": "É do CI; a empresa só a entrega. A base é o que ele ganhou, até o teto."
+    }
+   ],
+   "fonte": "P2 - Direito Previdenciário:1274-1276 e 1294 (Lei 10.666/2003, art. 4º, caput e §§ 1º e 3º); 1673-1674 (Lei 8.212/1991, art. 15, parágrafo único); 1837 (art. 22, III); 2065 (art. 28, III)"
+  }
+ },
+ {
+  "nota": "P1 - Direito Constitucional",
+  "heading": "Efeitos das Decisões e Modulação Temporal",
+  "dia": "2026-12-24",
+  "n": 12,
+  "formato": "confronto",
+  "motivo": "o mesmo ponto caiu 2 vezes (ADI: regra ex tunc com maioria absoluta (6 Ministros); 2/3 (8) só para modular)",
+  "endereco": "Efeitos das Decisões e Modulação Temporal",
+  "min": 4,
+  "conteudo": {
+   "logica": "Nos três erros a conta foi feita sobre a base errada ou com o quórum da etapa errada. Imagine sempre ==11 cadeiras==, mesmo com gente ausente.\n\n1. **O número não encolhe com as faltas.** A lei fala em ==membros== e em \"pelo menos seis Ministros\". Os ausentes não diminuem a exigência.\n2. **Primeira etapa, abrir a sessão:** 8 cadeiras ocupadas.\n3. **Segunda etapa, decidir:** 6 votos do mesmo lado, para declarar constitucional ou inconstitucional. Um 5 a 4 não decide nada.\n4. **Se ninguém chegou a 6** e os ausentes podem mudar o resultado, o julgamento ==é suspenso== e espera por eles.\n5. **Terceira etapa, modular:** decidida a inconstitucionalidade, a regra já é *ex tunc*, sem voto extra. Sair da regra é exceção, e a exceção pede mais gente: 2/3 dos membros, ==8 votos==.\n6. **Não chegou a 8?** Volta para a regra: a lei cai, com efeito *ex tunc*.\n\n*As \"cadeiras\" e as \"etapas\" são leitura didática; os números são da nota.*",
+   "exemplo": "Dez Ministros julgam uma ADI. Votam 7 pela inconstitucionalidade e 3 contra: a lei cai. Dos dez, 6 querem que a decisão só valha a partir do trânsito em julgado. Seis bastariam para decidir, mas não para modular. Resultado: a lei é inconstitucional desde a origem.",
+   "bizu": [
+    "**8 abrem, 6 decidem, 8 modulam.**",
+    "Conte sempre sobre **11**, nunca sobre os presentes.",
+    "***Ex tunc* é de graça**; sair dele custa 8.",
+    "**5 a 4 com ausentes: suspende.**"
+   ],
+   "confronto": {
+    "colunas": [
+     "Par que você troca",
+     "Lado 1",
+     "Lado 2",
+     "Como a banca inverte"
+    ],
+    "linhas": [
+     [
+      "Decidir ou modular?",
+      "**Decidir:** 6 votos (maioria absoluta)",
+      "**Modular:** 8 votos (2/3 dos membros)",
+      "exige 2/3 para o *ex tunc* (21/12)"
+     ],
+     [
+      "2/3 de quem?",
+      "**Dos 11 membros:** 8",
+      "**Dos presentes:** conta que não existe na lei",
+      "dá 7 votos de 9 presentes e faz parecer que modulou (21/12)"
+     ],
+     [
+      "5 a 4 com ausentes?",
+      "**Suspende** e aguarda os ausentes",
+      "**Declara** só com 6 do mesmo lado",
+      "faz o 5 a 4 parecer vitória (21/12)"
+     ]
+    ]
+   },
+   "perguntas": [
+    {
+     "p": "Com 9 presentes, 7 votam por modular. Modulou? O que acontece com os efeitos?",
+     "r": "Não: faltou 1 para os 8. A lei cai com efeito ex tunc, que é a regra."
+    },
+    {
+     "p": "Em que situação o julgamento é suspenso?",
+     "r": "Quando nenhum lado chega a 6 votos e os ausentes são em número que pode influir no resultado."
+    }
+   ],
+   "fonte": "P1 - Direito Constitucional:6781, 6784-6787 e 6794 (Lei 9.868/1999, arts. 22, 23 e 27); FGV 2023 RFB Analista, Q12"
+  }
+ },
+ {
+  "nota": "P1 - Direito Administrativo",
+  "heading": "Formalização dos contratos (arts. 89 a 95)",
+  "dia": "2026-12-24",
+  "n": 22,
+  "formato": "bizu",
+  "motivo": "os erros são de número, prazo ou limite",
+  "endereco": "Formalização dos contratos (arts. 89 a 95)",
+  "min": 26,
+  "conteudo": {
+   "logica": "A lei quer que o contrato deixe rastro. Quanto mais coisa fica para depois, mais papel ela exige. São três degraus:\n\n1. **Termo de contrato** é a regra: há obrigações a cumprir no tempo, e alguém precisa cobrar.\n2. **Papel simples** (carta-contrato, nota de empenho, autorização de compra, ordem de execução) basta em dois casos ==independentes==: a dispensa por valor, porque é pouco dinheiro; ou a entrega imediata e integral sem obrigação futura, porque nada fica pendente. No segundo, ==o valor não entra na conta==.\n3. **Sem papel** (verbal) é nulo. Escapa só a compra pequena ou o serviço de pronto pagamento, com um teto próprio, que ==não é o da dispensa==.\n\nDepois de assinado, o contrato já vale. A divulgação no PNCP só libera os ==efeitos==.\n\n*O motivo de cada degrau é leitura didática; as hipóteses, os valores e os prazos são da nota.*",
+   "exemplo": "A Prefeitura de Serra Clara compra 40 aparelhos de ar-condicionado por R$ 300 mil. O fornecedor entrega tudo de uma vez, sem assistência técnica a prestar: basta a nota de empenho. Se o fornecedor ficasse obrigado à manutenção, haveria obrigação futura, e o termo de contrato seria obrigatório.",
+   "bizu": [
+    "**Sem termo não é sem papel.** Nota de empenho é escrito; verbal é sem papel nenhum.",
+    "**Papel simples tem duas portas:** dispensa por valor, ou entrega imediata e integral sem obrigação futura.",
+    "**Na porta da entrega, o valor não importa.** R$ 900 mil passam.",
+    "**Verbal:** só compra pequena ou serviço de pronto pagamento, até R$ 10 mil na lei (R$ 13.098,41 atualizado).",
+    "**PNCP dá eficácia, não validade:** 20 dias úteis na licitação, 10 na contratação direta."
+   ],
+   "confronto": {
+    "colunas": [
+     "Pergunta",
+     "Substituir o termo",
+     "Contrato verbal"
+    ],
+    "linhas": [
+     [
+      "Há papel?",
+      "Sim, um mais simples",
+      "Não"
+     ],
+     [
+      "Quando pode?",
+      "Dispensa por valor; ou entrega imediata e integral, sem obrigação futura",
+      "Pequenas compras ou serviços de pronto pagamento"
+     ],
+     [
+      "O valor limita?",
+      "Só na dispensa por valor",
+      "Sempre: R$ 10 mil na lei (R$ 13.098,41 atualizado)"
+     ]
+    ]
+   },
+   "perguntas": [
+    {
+     "p": "Quais são as duas portas para trocar o termo de contrato por nota de empenho? Em qual delas o valor não importa?",
+     "r": "Dispensa por valor, e entrega imediata e integral sem obrigação futura. Na segunda o valor não importa."
+    },
+    {
+     "p": "O limite do contrato verbal é o mesmo da dispensa por valor?",
+     "r": "Não. O verbal tem teto próprio, menor: R$ 10 mil na lei, R$ 13.098,41 atualizado."
+    },
+    {
+     "p": "O contrato assinado e ainda não divulgado no PNCP é nulo?",
+     "r": "Não. Ele é válido, mas ainda não produz efeitos, salvo na urgência, em que a eficácia começa na assinatura."
+    }
+   ],
+   "fonte": "P1 - Direito Administrativo:8480-8481 e 8496-8497 (Lei 14.133/2021, arts. 94 e 95; Decreto 12.807/2025)"
+  }
  }
 ]

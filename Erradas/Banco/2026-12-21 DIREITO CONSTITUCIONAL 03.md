@@ -20,7 +20,7 @@ nivel: "iniciante"
 lote: "P5"
 situacao: acertou depois
 volta_em: 2026-12-24
-erros_heading: 11
+erros_heading: 12
 ---
 # a ADC julga a lei em tese, mas só é admitida se já houver controvérsia judicial relevante
 

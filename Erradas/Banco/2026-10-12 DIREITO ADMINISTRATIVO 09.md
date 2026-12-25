@@ -20,7 +20,7 @@ nivel: ""
 lote: "D6"
 situacao: ainda errando
 volta_em: 2026-12-25
-erros_heading: 7
+erros_heading: 8
 ---
 # responsabilidade solidária na contratação direta indevida (art. 73)
 

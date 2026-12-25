@@ -18,8 +18,8 @@ conf: "?"
 causa: "não sabia"
 nivel: "iniciante"
 lote: "P2"
-situacao: acertou depois
-volta_em: 2026-12-21
+situacao: ainda errando
+volta_em: 2026-12-25
 erros_heading: 3
 ---
 # advocacia paga a CPP fora do DAS; não há retenção de 11%

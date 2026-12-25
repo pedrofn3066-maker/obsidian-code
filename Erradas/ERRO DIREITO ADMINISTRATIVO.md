@@ -37,6 +37,42 @@ tags:
 
 *(Dúvidas tiradas com `/tirar-duvida`, com a questão e o apontamento. Uma por callout, agrupadas por dia: o dia mais novo fica no topo e cada dia é um bloco recolhível.)*
 
+### 24/12
+
+> [!calendar]- 📅 24/12/2026 (1 dúvida · clique para expandir)
+> > [!question]- 24/12 21:11 · Direito Administrativo · Treino de dispensa × inexigibilidade pela /slot S5 (estilo FGV, item ilustrativo, sem lastro de prova) — competição viável é dispensa, não inexigibilidade
+> > Em todas as situações abaixo há vários fornecedores e competição viável:
+> > I. Contratação nas mesmas condições de licitação feita há menos de 1 ano, na qual não houve propostas válidas.
+> > II. Compra de medicamentos destinados só ao tratamento de doenças raras.
+> > III. Contratação que envolve, cumulativamente, alta complexidade tecnológica e defesa nacional.
+> > São casos de inexigibilidade de licitação
+> >
+> > (A) todas as situações.
+> > (B) apenas a situação I.
+> > (C) <mark style="background:rgba(163, 67, 31, 0.2)">apenas a situação III.</mark>
+> > (D) apenas as situações II e III.
+> > (E) <mark style="background:#affad1">nenhuma das situações.</mark>
+> >
+> > **Marquei:** 🟥 C · **Gabarito:** 🟩 E
+> >
+> > > [!success] ✅ Resposta — E
+> > > A pergunta que decide é: ==dá para competir?== Se não dá, é inexigível; se dá, mas a lei autoriza contratar direto, é <span class="g-comp">dispensa</span>. O enunciado diz que a competição é viável nas três, e as três estão na lista de dispensa.
+> > > A marcada toma alta complexidade com defesa nacional por competição inviável, mas a lei a trata como dispensa.
+> >
+> > > [!example]- 🧩 Quadro
+> > > | | Inexigibilidade | Dispensa |
+> > > | --- | --- | --- |
+> > > | Competição | inviável | viável |
+> > > | Rol | exemplificativo | taxativo |
+> > > | Exemplos | fornecedor exclusivo, artista consagrado, notória especialização, credenciamento | valor, licitação sem propostas válidas há menos de 1 ano, doenças raras, alta complexidade com defesa nacional |
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Objeto raro ou sofisticado parece ter um só fornecedor, mas o enunciado avisou que há vários.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P1 - Direito Administrativo#Contratação direta (arts. 72 a 75)]]
+> > > **Fonte:** P1 - Direito Administrativo:7931, 7937, 7955 e 7956 (Lei 14.133/2021, arts. 74 e 75, III e IV); FGV, CGM Cuiabá 2025
+
 ### 21/12
 
 > [!calendar]- 📅 21/12/2026 (2 dúvidas · clique para expandir)
