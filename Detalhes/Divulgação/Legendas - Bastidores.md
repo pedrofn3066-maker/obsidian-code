@@ -273,3 +273,27 @@ Depois disso, duas questões novas, por ângulos diferentes. Se eu acertar as du
 **Story** (uma linha, se quiser escrever por cima)
 
 Errar de novo não pede mais uma questão. Pede outra explicação.
+
+---
+
+## A cor não enfeita. Aponta.
+
+Carrossel de 6 (`materias-carrossel.py Cores`): `Cores - 1 Capa` → `2 De longe` → `3 O fundo` → `4 O traço` → `5 Os callouts` → `6 Melhora contínua`.
+
+**Feed**
+
+Uma nota toda colorida é bonita, e não diz para onde olhar.
+
+Por isso, no meu cofre, cada cor tem um significado fixo. O fundo diz por que parar: amarelo é a regra, vermelho é onde eu erro ou onde a banca arma a troca, verde-água é o que já caiu em prova. O traço embaixo da palavra diz o que podem trocar: o prazo, a condição, quem decide ou o número.
+
+O exemplo é a nulidade do contrato na Lei 14.133. A nulidade opera retroativamente, em amarelo. Mas a autoridade pode decidir que ela só tenha eficácia em momento futuro, por até 6 meses, prorrogável uma única vez. É no prazo e no "uma única vez" que o olho precisa parar.
+
+Os callouts seguem a mesma ideia. A explicação, a ponte com outra matéria, o texto da lei e a questão de prova ficam recolhidos, cada um com a sua cor. O resumo continua limpo, e eu abro só o que preciso.
+
+Nada disso nasceu pronto. Os traços são de setembro, as cores dos callouts são de novembro, e nesta semana o Claude reviu os grifos de 25 notas sem mudar uma palavra do texto. Quando a leitura cansa, eu ajusto a página e sigo estudando.
+
+#obsidian #claudecode #receitafederal #direitoadministrativo #diariodeestudos
+
+**Story** (uma linha, se quiser escrever por cima)
+
+Se tudo estiver grifado, nada está.

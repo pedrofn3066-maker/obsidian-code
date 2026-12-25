@@ -3,11 +3,14 @@
   PDF      — a absorção: o PDF é lido em blocos, comparado com a nota e só entra depois de aprovado
   Janeiro  — a lei mudou de mês: a redação antiga fica guardada ao lado da nova
   Destravar — erro repetido: parar as questões, entender por outro caminho e só então provar
-Uso: python3 materias-carrossel.py [Subsolo|PDF|Janeiro|Destravar]  →  "<série> - <n> <slide> (claro|escuro).png"
+  Cores    — o que cada grifo e cada callout quer dizer, e como esse sistema vem mudando
+Uso: python3 materias-carrossel.py [Subsolo|PDF|Janeiro|Destravar|Cores]  →  "<série> - <n> <slide> (claro|escuro).png"
 Paleta, fontes, grão e janela vêm do questoes-carrossel.py (tudo menos os slides e o laço final).
 Fatos: .agents/skills/absorver-pdf/SKILL.md; MATERIAS/P2 - Direito Tributário (LC 123, art. 16; Res. CGSN 140, art. 15);
 cores dos grifos em .obsidian/snippets/grifos.css;
-Destravar: .agents/skills/_shared/destravar.md e MATERIAS/P2 - Legislação Aduaneira (IN RFB 1.984/2020, arts. 16, 17 e 19)."""
+Destravar: .agents/skills/_shared/destravar.md e MATERIAS/P2 - Legislação Aduaneira (IN RFB 1.984/2020, arts. 16, 17 e 19);
+Cores: P1 - Direito Administrativo (Lei 14.133/2021, arts. 147 a 150), grifos.css, foco-energia.css (cor por callout),
+_shared/grifos-literal.md (8% a 20%) e as datas dos commits 0cd95fe, 577ba40, 1f6c189 e 6ffe3ce."""
 import sys,pathlib
 _d=pathlib.Path(__file__).resolve().parent
 _b=(_d/'questoes-carrossel.py').read_text()
@@ -214,10 +217,65 @@ def des6():
     o+=mao(580,858,240,'destravou.',44)+fig('5 acertei',796,772,206)
     return o+cap(1062,'Só então as questões voltam, e são duas. <br><em>Acertei as duas com firmeza, sigo em frente.</em>',34)
 
+# ---------------------------------------------------------------- Cores
+NUL=('prints/obsidian-grifos-nulidade.webp',2000,951); TC='as cores da nota'
+AM,VM,TE='#FFF1B8','#FBC2C1','#BBE4E1'
+def cor1():
+    # a página em linhas mudas; só o que tem cor chama o olho
+    a='<g transform="rotate(-5 540 520)"><rect x="190" y="190" width="700" height="690" rx="14" fill="#FBFAF7" stroke="var(--linha)" stroke-width="2"/>'
+    L=((560,None),(590,(250,300,VM)),(540,None),(580,None),(600,(60,210,AM)),(520,None),(590,(330,230,TE)),(570,None),(600,(120,260,AM)),(540,None),(400,None))
+    for i,(w,m) in enumerate(L):
+        y=258+i*54; a+=f'<rect x="244" y="{y}" width="{w}" height="12" rx="6" fill="#5C6072" opacity=".2"/>'
+        if m: a+=f'<rect x="{244+m[0]}" y="{y-14}" width="{m[1]}" height="40" rx="5" fill="{m[2]}"/><rect x="{252+m[0]}" y="{y}" width="{m[1]-16}" height="12" rx="6" fill="#101629" opacity=".8"/>'
+    a+='</g>'
+    # marca-texto
+    a+='<g transform="translate(742 690) rotate(38)"><rect x="-34" y="-250" width="68" height="196" rx="12" fill="var(--acao)"/><rect x="-34" y="-84" width="68" height="16" fill="var(--ouro)"/><path d="M-34 -58 H34 L20 -20 H-20z" fill="#101629" stroke="var(--linha)" stroke-width="1.5"/><path d="M-15 -20 H15 V-2 L-15 10z" fill="#E9C94F"/></g>'
+    return svg(a)+capa(TC,'A cor não enfeita.','Aponta.',1010)
+def cor2():
+    X,Y,W=60,372,960; j,h=janela((0,0,2000,945),X,Y,W,'Direito Administrativo',NUL)
+    o=topo(TC,'Antes de ler,','eu já sei onde parar.',2,6)+j
+    y=int(Y+h+66)
+    o+=f'<p class="sr" style="position:absolute;left:96px;top:{y}px;width:888px;font-size:40px;line-height:1.28">Quatro artigos da Lei 14.133, sobre a nulidade do contrato. <em style="color:var(--acao)">De longe, sobram só os pontos que decidem uma questão.</em></p>'
+    return o+cap(y+206,'<span style="color:var(--mudo);font-size:28px">O resto do texto continua ali, inteiro. Só não disputa atenção.</span>')
+def tira(x0,y0,x1,y1,w): return crop(x0,y0,x1,y1,w,NUL)[0]
+def cor3():
+    o=topo(TC,'O fundo diz','por que parar.',3,6)
+    for i,(c,t,d,r) in enumerate((('#E3BE3C','a regra','o núcleo: se eu lembrar só disso, já ajuda',(75,528,416,577)),('#DE6F6C','o tropeço','onde eu erro, ou onde a banca arma a troca',(1148,60,1934,113)),('#35A39B','já caiu','a frase que uma prova antiga testou',(1300,630,1938,677)))):
+        y=372+i*222; s=1.0 if i else 1.12
+        o+=f'<div class="jan" style="left:96px;top:{y}px;width:888px;height:200px;border-left:10px solid {c};background:#FBF9F5;color:#101629;padding:26px 34px"><div style="display:flex">{tira(*r,(r[2]-r[0])*s)}{'<i style="width:15px;height:40px;margin:4px -3px 0 -4px;background:#BBE4E1"></i>'+tira(50,681,142,728,92) if i==2 else ""}</div><p class="sr" style="font-size:42px;margin-top:20px;line-height:1.1">{t}</p><p style="font-size:24px;color:#5C6072;margin-top:6px">{d}</p></div>'
+    return o+cap(1072,'Amarelo, vermelho e verde-água. <br><em>Três motivos, nenhum por gosto.</em>',38)
+def cor4():
+    o=topo(TC,'O traço diz','o que podem trocar.',4,6)
+    G=(('6 meses','#d8e9cf','#6f9a5e','2.5px solid','o prazo','traço contínuo'),('desde que','#d3deec','#5b7fa8','3px dashed','a condição','tracejado'),('autoridade competente','#f7e2a4','#c4961a','4px dotted','quem decide','pontilhado'),('25%','#e8d7ec','#9a6aa8','6px double','o número','traço duplo'))
+    for i,(t,bg,bd,st,n,d) in enumerate(G):
+        x=96+(i%2)*454; y=376+(i//2)*262
+        o+=f'<div class="cx" style="left:{x}px;top:{y}px;width:434px;height:240px;padding:36px 34px"><span class="gr sr" style="font-size:{31 if len(t)>12 else 36}px;white-space:nowrap;background:{bg};border-bottom:{st} {bd}">{t}</span><p class="sr" style="font-size:42px;margin-top:38px;line-height:1.1">{n}</p><p style="font-size:24px;color:var(--mudo);margin-top:6px">{d}</p></div>'
+    # medida: 8% a 20% do texto
+    a='<rect x="96" y="944" width="888" height="16" rx="8" fill="var(--mudo)" opacity=".2"/><rect x="167" y="944" width="107" height="16" fill="var(--ouro)"/>'
+    o+=svg(a)+'<p style="position:absolute;left:96px;top:976px;font-size:24px;color:var(--mudo)"><span style="color:var(--ourotx)">8% a 20%</span> do texto da lei com cor. É a medida que o Claude segue.</p>'
+    return o+cap(1072,'Se tudo estiver grifado, <br><em>nada está.</em>',42)
+def cor5():
+    o=topo(TC,'Fechado, o callout','já avisa o que guarda.',5,6)
+    C=(('#007A94','#6CC3D3','Lupa','a explicação, quando o ponto é difícil'),('#4A6580','#A9B6C2','Ponte','onde o mesmo assunto volta, em outra nota'),('#6E685C','#BEB6A8','Texto literal','o artigo, palavra por palavra'),('#B07A10','#D9B672','Cobrado em prova','como a banca já perguntou'),('#D4521A','#EE9466','Pendência','o que ainda falta conferir'))
+    for i,(c,_,t,d) in enumerate(C):
+        y=376+i*128
+        o+=f'<div class="jan" style="left:96px;top:{y}px;width:888px;height:110px;background:#FBF9F5;border-left:10px solid {c};border-radius:6px 16px 16px 6px"><svg style="position:absolute;left:30px;top:41px" width="28" height="28" viewBox="0 0 28 28" fill="none" stroke="{c}" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"><path d="M10 5l9 9-9 9"/></svg><p class="sr" style="position:absolute;left:80px;top:17px;font-size:36px;color:{c}">{t}</p><p style="position:absolute;left:80px;top:65px;font-size:24px;color:#5C6072">{d}</p></div>'
+    return o+cap(1066,'O resumo fica à vista. O resto espera, recolhido. <br><em>Abro só a cor de que preciso.</em>',36)
+def cor6():
+    o=topo(TC,'A nota fica.','O jeito de ler melhora.',6,6)
+    P=(('setembro','os quatro traços','prazo, condição, competência e número'),('novembro','uma cor por callout','cada tipo com a sua, sempre a mesma'),('17 de dezembro','menos moldura, mais respiro','o apoio recolhido virou uma linha discreta'),('24 de dezembro','25 notas revistas','só a cor mudou, nenhuma palavra'))
+    a='<path d="M118 400 V1010" stroke="var(--ouro)" stroke-width="2.5"/><path d="M118 1010 V1052" stroke="var(--ouro)" stroke-width="2.5" stroke-dasharray="3 9" stroke-linecap="round"/>'
+    for i,(m,t,d) in enumerate(P):
+        y=392+i*160; u=i==3
+        a+=f'<circle cx="118" cy="{y+22}" r="{14 if u else 10}" fill="{"var(--acao)" if u else "var(--fundo)"}" stroke="{"var(--acao)" if u else "var(--ouro)"}" stroke-width="3"/>'
+        o+=f'<div style="position:absolute;left:172px;top:{y}px;width:812px"><p class="mini">{m}</p><p class="sr" style="font-size:44px;line-height:1.1;margin-top:8px{";color:var(--acao)" if u else ""}">{t}</p><p style="font-size:25px;color:var(--mudo);margin-top:6px">{d}</p></div>'
+    return o+svg(a)+fig('Claude - 18 anotando',800,560,184)+cap(1076,'Quando a leitura cansa, eu mudo a página. <br><em>O cofre não fica pronto, e isso é bom.</em>',37)
+
 SERIES={'Subsolo':{'1 Capa':sub1,'2 Fechada':sub2,'3 Aberta':sub3,'4 As cores':sub4},
         'PDF':{'1 Capa':pdf1,'2 Eu aprovo':pdf2,'3 Três coisas':pdf3,'4 Quatro linhas':pdf4},
         'Janeiro':{'1 Capa':jan1,'2 Antes e agora':jan2,'3 A ponte':jan3,'4 Duas respostas':jan4},
-        'Destravar':{'1 Capa':des1,'2 O sinal':des2,'3 Quatro peças':des3,'4 Duas perguntas':des4,'5 A lógica':des5,'6 Sem olhar':des6}}
+        'Destravar':{'1 Capa':des1,'2 O sinal':des2,'3 Quatro peças':des3,'4 Duas perguntas':des4,'5 A lógica':des5,'6 Sem olhar':des6},
+        'Cores':{'1 Capa':cor1,'2 De longe':cor2,'3 O fundo':cor3,'4 O traço':cor4,'5 Os callouts':cor5,'6 Melhora contínua':cor6}}
 for serie in (sys.argv[1:] or SERIES):
     for nome,fn in SERIES[serie].items():
         corpo=fn()
