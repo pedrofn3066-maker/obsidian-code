@@ -8,8 +8,8 @@ tec-erradas-*.json, do 📥) em texto curto, agrupado por assunto, para a skill
     python3 PY/tec-pontos.py <json> [--status errou,sem_resposta] [--tudo] [--questoes 31-40] [--max 220]
 
 Padrão: só errou e sem_resposta (acertou limpo e anulada ficam de fora; --tudo traz
-todas). Marca [no ERRO] quando o idQuestao já está em Erradas/ERRO *.md, para não
-duplicar o que o /tec-erros gravou. Só lê: não escreve nada.
+todas). Marca [no ERRO] quando a questão já tem entrada própria em Erradas/ERRO *.md, para não
+duplicar o que o /tec-erros gravou, e [só citada no ERRO] quando outra entrada só a menciona. Só lê: não escreve nada.
 """
 import argparse
 import json
@@ -43,11 +43,14 @@ def carregar(caminho):
     return nome, dados[0].get("data") if dados else None, False, qs
 
 
-def ids_ja_no_erro():
-    achados = set()
+def ids_no_erro():
+    """(com entrada própria, só citados). Entrada própria = o ID está no título `[!question]`; citação em outra
+    entrada não conta como registro (até 25/12/2026 contava, e a #2778688 ficou sem entrada)."""
+    proprios, citados = set(), set()
     for f in Path("Erradas").glob("ERRO *.md"):
-        achados.update(re.findall(r"#(\d{5,})", f.read_text(encoding="utf-8")))
-    return achados
+        for l in f.read_text(encoding="utf-8").splitlines():
+            (proprios if "[!question]" in l else citados).update(re.findall(r"#(\d{5,})", l))
+    return proprios, citados - proprios
 
 
 def corta(t, n):
@@ -66,7 +69,7 @@ def main():
 
     caminho = a.json or achar_json()
     nome, data, parcial, questoes = carregar(caminho)
-    ja = ids_ja_no_erro()
+    ja, citados = ids_no_erro()
     turno = faixa(a.questoes)
     if turno:
         questoes = [q for q in questoes if int(q.get("numero") or 0) in turno]
@@ -92,6 +95,8 @@ def main():
             cab += f" · comentário {str((q.get('professor') or {}).get('data') or 'sem')[:7]}"
             if str(q.get("idQuestao")) in ja:
                 cab += " [no ERRO]"
+            elif str(q.get("idQuestao")) in citados:
+                cab += " [só citada no ERRO: confira se tem entrada própria]"
             print(cab)
             print(f"  enun: {corta(q.get('enunciado'), a.max)}")
             if certa:

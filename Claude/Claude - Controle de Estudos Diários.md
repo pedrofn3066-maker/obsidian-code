@@ -17,6 +17,14 @@ tags:
 ### Dezembro 2026
 
 
+> [!calendar]- 📅 25/12/2026 (Clique para expandir)
+> * **Matéria:** [[Claude - P2 - Legislação Aduaneira|P2 - Legislação Aduaneira]]
+>   * **Assunto:** perdimento não depende de prejuízo à arrecadação (lote S1 da /revisao S1).
+>   * **Ação:** Salvo em Claude - P2 - Legislação Aduaneira (análise enxuta).
+> * **Matéria:** [[Claude - P1 - Direito Constitucional|P1 - Direito Constitucional]]
+>   * **Assunto:** concessão e PPP fora do precatório, com sequestro ao fim do prazo judicial (lote S1 da /revisao S1).
+>   * **Ação:** Salvo em Claude - P1 - Direito Constitucional (análise enxuta).
+
 > [!calendar]- 📅 24/12/2026 (Clique para expandir)
 > * **Matéria:** [[Claude - P2 - Legislação Aduaneira|P2 - Legislação Aduaneira]]
 >   * **Assunto:** o RA consolida as leis esparsas, não as revoga (lote P1 da /slot S6).

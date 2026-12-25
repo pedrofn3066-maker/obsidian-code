@@ -492,6 +492,9 @@ Incide Imposto de Importação (I.I) sobre:
 
 Gabarito: **D**
 
+> [!warning] Vigência: fora do sorteio
+> ⛔ (SELECON 2021): reposição de defeituosa paga II se a original não pagou (gabarito D) → sem essa condição, C e D são não incidência e nenhuma alternativa serve. Fonte: Decreto 6.759/2009, art. 71, II; Portaria ME 7.058/2021 (cópia do IBET); https://www.gov.br/receitafederal/pt-br/assuntos/aduana-e-comercio-exterior/manuais/despacho-de-importacao/topicos-1/nao-incidencia-1/mercadoria-para-reposicao-de-outra-anteriormente-importada
+
 > [!quote]- Comentário do TEC
 > Gabarito: **Alternativa D**
 >

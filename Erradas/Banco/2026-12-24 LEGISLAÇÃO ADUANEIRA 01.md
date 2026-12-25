@@ -18,9 +18,9 @@ conf: "!"
 causa: "ilusão de saber"
 nivel: "intermediário"
 lote: "P1"
-situacao: ainda errando
-volta_em: 2026-12-25
-erros_heading: 2
+situacao: acertou depois
+volta_em: 2026-12-27
+erros_heading: 3
 ---
 # o RA consolida as leis esparsas, não as revoga
 

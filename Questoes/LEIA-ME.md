@@ -51,7 +51,7 @@ tem pelo menos um contador maior que zero (campo ausente = 0). A tabela das 20
 disciplinas do QuestFlow, com a equivalência para o `materia`, fica no fim do
 painel, em *Dados do QuestFlow*. As linhas
 `- Assunto — a/t` da seção continuam alimentando o Plano do dia; a tabela
-**Regras dos erros** logo abaixo (Regra cobrada | Dispositivo | Pegadinha FCC |
+**Regras dos erros** logo abaixo (Regra cobrada | Dispositivo | Pegadinha da banca |
 Questão TEC | Classe) é a que vai para o caderno de erros. Sem artigo
 conferido, escreva `dispositivo pendente`.
 
@@ -66,7 +66,7 @@ Anotação que começa com texto é ignorada na contagem (só aparece na nota do
 
 Quem grava é o script (nunca à mão):
 `python3 PY/qf-diario.py <tec-caderno-*.json> "Q3 ?, Q7 d, Q12 !" --slot S3`
-mostra a nota; repita com `--gravar`. Disciplina e bloco saem do nome do caderno
+mostra a nota; repita com `--gravar`. O TEC manda o tempo zerado: some `--tempo <minutos>`. Disciplina e bloco saem do nome do caderno
 (`<MATÉRIA> - Bloco <romano> - FCC (Fiscal 4.0) VINTEUM`); `--materia` só quando a
 disciplina cobre duas matérias (136 e 189, por exemplo). A nota leva `tec: <idCaderno>`:
 rodar de novo atualiza os números em vez de duplicar, e a nota do `/importar-tec` do

@@ -30,6 +30,6 @@ tec:
 
 ### Regras dos erros
 
-| Regra cobrada | Dispositivo | Pegadinha FCC | Questão TEC | Classe |
+| Regra cobrada | Dispositivo | Pegadinha da banca | Questão TEC | Classe |
 | --- | --- | --- | --- | --- |
 |  |  |  |  |  |

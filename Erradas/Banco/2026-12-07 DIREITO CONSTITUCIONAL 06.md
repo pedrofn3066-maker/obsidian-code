@@ -20,7 +20,7 @@ nivel: "iniciante"
 lote: "P2"
 situacao: acertou depois
 volta_em: 2026-12-12
-erros_heading: 5
+erros_heading: 6
 ---
 # sequestro: a requerimento do credor, pelo Presidente do Tribunal, só em 2 hipóteses
 

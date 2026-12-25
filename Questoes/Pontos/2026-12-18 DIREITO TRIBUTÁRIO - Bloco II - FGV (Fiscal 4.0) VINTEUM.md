@@ -6,7 +6,7 @@ caderno: "DIREITO TRIBUTÁRIO - Bloco II - FGV (Fiscal 4.0) VINTEUM (08/11/2026)
 materia: Direito Tributário
 banca: FGV
 questoes: 40
-nota_caderno: "[[Questoes/Cadernos/Direito Tributário/2026-11-08 DIREITO TRIBUTÁRIO - Bloco II - FGV (Fiscal 4.0) VINTEUM]]"
+nota_caderno: "[[Questoes/Cadernos/Direito Tributário/2026-12-18 DIREITO TRIBUTÁRIO - Bloco II - FGV (Fiscal 4.0) VINTEUM]]"
 ---
 # Pontos cobrados — DIREITO TRIBUTÁRIO - Bloco II - FGV (Fiscal 4.0) VINTEUM (08/11/2026)
 

@@ -8,6 +8,18 @@ tags:
 
 ## 💭 Dúvidas respondidas
 
+### 25/12
+
+> [!question]- 25/12/2026 · P1 - Direito Constitucional · concessão e PPP fora do precatório, com sequestro ao fim do prazo judicial (análise enxuta do lote S1 da /revisao S1)
+> **Explicação do Tutor:**
+> Concessão comum, patrocinada e administrativa: ==fora do precatório==.
+> Paga-se na forma e no prazo do contrato.
+> Falhou: o juiz fixa prazo para recompor.
+> Esgotou: cabe ==sequestro== (art. 175-A, § 3º).
+>
+> > [!info]- 🔗 Na matéria
+> > [[P1 - Direito Constitucional#Dos Precatórios (art. 100 da CF/1988)]] — `MATERIAS/P1 - Direito Constitucional.md:5928` (CF, art. 175-A, § 3º; EC 143/2026)
+
 ### 24/12
 
 > [!question]- 24/12/2026 · P1 - Direito Constitucional · ADC só alcança lei federal (análise enxuta do lote P6 da /slot S5)

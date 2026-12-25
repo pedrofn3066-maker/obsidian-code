@@ -18,8 +18,8 @@ conf: ""
 causa: "não sabia"
 nivel: ""
 lote: "TEC1"
-situacao: ainda errando
-volta_em: 2026-12-25
+situacao: acertou depois
+volta_em: 2026-12-27
 erros_heading: 3
 ---
 # suspensão da estimativa de janeiro (pedia a incorreta)

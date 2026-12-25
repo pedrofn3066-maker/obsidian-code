@@ -458,7 +458,7 @@ tags:
 
 ### 14/12
 
-> [!calendar]- 📅 14/12/2026 (7 dúvidas · clique para expandir)
+> [!calendar]- 📅 14/12/2026 (8 dúvidas · clique para expandir)
 > > [!question]- 14/12 19:44 · Direito Administrativo · Treino de Lei 14.133: formalização dos contratos (art. 95) pela /slot S4 (estilo FGV, item ilustrativo, sem lastro de prova) — instrumento de contrato substituível na entrega imediata sem obrigações futuras, independentemente do valor; verbal só no pronto pagamento até o teto
 > > Duas contratações: (i) compra de pronto pagamento de R$ 8 mil, em regime de adiantamento, feita verbalmente; (ii) compra de R$ 500 mil com entrega imediata e integral, sem obrigações futuras, formalizada por nota de empenho. É correto afirmar que
 > >
@@ -630,6 +630,42 @@ tags:
 > > > [!info] 🔗 Na matéria
 > > > [[P1 - Direito Administrativo#Extinção: modalidades, autotutela e anulação]] — já está na nota
 > > > **Fonte:** cofre `MATERIAS/P1 - Direito Administrativo.md:2250`
+>
+> > [!question]- 14/12 (mesma captura, sem hora registrada) · Direito Administrativo · FGV (Auditor de Controle Interno (Pref BH), 2024, #2778688) — desvio de finalidade × excesso de poder
+> > No exercício da autotutela, ao analisar a validade de certos atos administrativos no âmbito do Município de Belo Horizonte, foram verificadas as situações a seguir.
+> >
+> > I. Determinada autoridade competente praticou ato para implementar objetivo distinto daquele previsto em lei.
+> >
+> > II. Com vistas a auxiliar colegas que estavam assoberbados de trabalho, certo servidor público, de boa-fé, praticou atos vinculados que extrapolavam a sua órbita de competência e surtiram efeitos favoráveis a terceiros.
+> >
+> > Considerando as situações narradas, assinale a afirmativa correta.
+> >
+> > (A) Ambas as hipóteses apresentam vício no objeto que não é passível de convalidação.
+> > (B) Ambas as hipóteses podem ser enquadradas como abuso de poder, que é passível de convalidação em qualquer caso.
+> > (C) <mark style="background:#affad1">Na hipótese II é cabível considerar o servidor como agente de fato, devendo o ato ser convalidado pela Administração.</mark>
+> > (D) <mark style="background:rgba(163, 67, 31, 0.2)">Na hipótese I houve a caracterização de excesso de poder, que não é passível de convalidação.</mark>
+> >
+> > **Marquei:** 🟥 D · **Gabarito:** 🟩 C
+> >
+> > > [!success] ✅ Resposta — C
+> > > Na II o vício é de **competência**, sanável quando ela não é exclusiva. O ato era **vinculado**, então a Administração <mark style="background:#fff88f">deve convalidar</mark> (Di Pietro; condições na **Lei 9.784/1999, art. 55**).
+> > >
+> > > **(D)** acerta que o vício não se convalida, mas erra o nome: autoridade **competente** que mira outro fim comete <mark style="background:#fff88f">desvio de finalidade</mark>, não excesso de poder.
+> > >
+> > > **(A)** os vícios são de finalidade (I) e de competência (II), não de objeto. **(B)** o desvio de finalidade não se convalida.
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > O enunciado diz "autoridade competente": isso já afasta o excesso de poder.
+> >
+> > > [!quote]- 📜 Texto literal — Lei 4.717/1965, art. 2º, parágrafo único, e
+> > > o desvio de finalidade se verifica quando o agente pratica o ato visando a fim diverso daquele previsto, explícita ou implicitamente, na regra de competência
+> >
+> > > [!quote]- 📜 Texto literal — Lei 9.784/1999, art. 55
+> > > Em decisão na qual se evidencie não acarretarem lesão ao interesse público nem prejuízo a terceiros, os atos que apresentarem defeitos sanáveis poderão ser convalidados pela própria Administração.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P1 - Direito Administrativo#Vícios do ato administrativo]] · [[P1 - Direito Administrativo#Revogação e convalidação]] — já está na nota
+> > > **Fonte:** cofre `MATERIAS/P1 - Direito Administrativo.md:2043, 2047, 2320, 2323, 4127`
 
 ### 13/12
 

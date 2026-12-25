@@ -114,7 +114,7 @@ tags:
 > > > (c) Revisor da qualidade do trabalho – O sócio, outro indivíduo dentro da firma ou indivíduo externo, nomeado pela firma para realizar a revisão de qualidade do trabalho.
 > >
 > > > [!info] 🔗 Na matéria
-> > > [[P1 - Auditoria#Normas Profissionais do Auditor Independente;]] — regra ainda não está escrita nesse heading
+> > > [[P1 - Auditoria#Gestão de qualidade no trabalho de auditoria (NBC TA 220 R3)]] — já está na nota
 > > > **Fonte:** internet https://www.ibet.com.br/wp-content/uploads/2022/03/NBCTA220-R3.pdf (lido em 25/12/2026)
 
 ### 22/12
@@ -857,7 +857,7 @@ tags:
 > > > 20. O auditor não deve declarar conformidade com as normas de auditoria (brasileiras e internacionais) no seu relatório, a menos que ele tenha cumprido com as exigências desta Norma e de todas as demais NBCs TA relevantes para a auditoria.
 > >
 > > > [!info] 🔗 Na matéria
-> > > [[P1 - Auditoria#Normas Profissionais do Auditor Independente;]] — regra ainda não está escrita nesse heading
+> > > [[P1 - Auditoria#Definições, ceticismo e julgamento profissional (NBC TA 200, itens 13, 15 e 16)]] — já está na nota
 > > > **Fonte:** internet https://www1.cfc.org.br/sisweb/SRE/docs/NBCTA200(R1).pdf (lido em 25/12/2026)
 >
 > > [!question]- 16/12 (mesma captura, sem hora registrada) · Auditoria · FGV (Consultor Legislativo (CM Fortaleza), 2024, #2888313) — integridade × objetividade
@@ -884,7 +884,7 @@ tags:
 > > > R111.1 O profissional da contabilidade deve cumprir com o princípio da integridade que requer que ele seja direto e honesto em todos os relacionamentos profissionais e comerciais.
 > >
 > > > [!info] 🔗 Na matéria
-> > > [[P1 - Auditoria#Normas Profissionais do Auditor Independente;]] — regra ainda não está escrita nesse heading
+> > > [[P1 - Auditoria#Princípios fundamentais de ética (NBC PG 100 R1, itens 110 a 115)]] — já está na nota
 > > > **Fonte:** internet https://www1.cfc.org.br/sisweb/SRE/docs/NBCPG100(R1).pdf (lido em 25/12/2026)
 >
 > > [!question]- 16/12 (mesma captura, sem hora registrada) · Auditoria · FGV (Analista Legislativo (CAM DEP), 2023, #2709695) — relação amorosa com gestor da auditada
@@ -913,7 +913,7 @@ tags:
 > > > R112.1 O profissional da contabilidade deve cumprir com o princípio da objetividade que requer que ele exerça seu julgamento profissional ou comercial sem estar comprometido por: (a) comportamento tendencioso; (b) conflito de interesses; ou (c) influência indevida ou confiança indevida, em pessoas, organizações, tecnologia ou outros fatores.
 > >
 > > > [!info] 🔗 Na matéria
-> > > [[P1 - Auditoria#Normas Profissionais do Auditor Independente;]] — regra ainda não está escrita nesse heading
+> > > [[P1 - Auditoria#Princípios fundamentais de ética (NBC PG 100 R1, itens 110 a 115)]] — já está na nota
 > > > **Fonte:** internet https://www1.cfc.org.br/sisweb/SRE/docs/NBCPG100(R1).pdf (lido em 25/12/2026)
 
 ### 13/12

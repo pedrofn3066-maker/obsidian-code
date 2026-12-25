@@ -51,16 +51,6 @@ O | (D) apenas em portos secos. |
 O | (E) apenas em zonas de processamento de exportação. |
 I | Você marcou D; gabarito C. O recinto alfandegado comum pode ficar nas duas zonas, mas o das lojas francas tem regra própria: zona primária. **(D)** leva a loja franca para o porto seco, que é terminal de carga e bagagem. Fonte: `MATERIAS/P2 - Legislação Aduaneira.md:369` e `:384`. [[P2 - Legislação Aduaneira#Recintos alfandegados e portos secos (RA, arts. 9º a 12)]] |
 
-^learnkit-595029812
-T | 15/12 13:38 · o RA não introduz normas primárias |
-MCQ | O Regulamento Aduaneiro (Decreto 6.759/2009) |
-A | (A) é norma infralegal, que consolida e disciplina leis esparsas. |
-O | (B) introduz as normas primárias do sistema aduaneiro. |
-O | (C) esgota a legislação aduaneira brasileira. |
-O | (D) tem status de lei complementar. |
-O | (E) pode ser substituído por leis estaduais sobre comércio exterior. |
-I | Você marcou B; gabarito A. Causa: chute. O RA é **decreto**: organiza o que as leis já criaram. Norma primária, que inova no direito, vem de lei. **(B)** dá ao decreto a função da lei. Fonte: `MATERIAS/P2 - Legislação Aduaneira.md:199`. [[P2 - Legislação Aduaneira#Direito aduaneiro e fontes (CF, art. 22, VIII)]] |
-
 ^learnkit-723037264
 T | 15/12 13:38 · base do IE é o preço normal (FOB), não o CIF |
 MCQ | A base de cálculo do Imposto de Exportação é |
@@ -172,7 +162,7 @@ A | (D) mercadoria nova em substituição à mercadoria devolvida em razão de d
 O | (A) mercadoria estrangeira acidentalmente destruída em trânsito aduaneiro de passagem |
 O | (B) mercadoria estrangeira destruída sob o controle aduaneiro, sem ônus para a Fazenda Nacional, antes de desembaraçada |
 O | (C) mercadoria nova em substituição à mercadoria devolvida em razão de defeito que já se sujeitara ao pagamento do imposto na operação original |
-I | Você marcou A; gabarito D. Causa: desatenção. A reposição de mercadoria defeituosa fica fora do II porque a original já pagou o imposto. Se a original não pagou, a nova paga. **(A)** mercadoria em trânsito de passagem acidentalmente destruída não paga (**RA, art. 71, VII**). **(B)** a destruída sob controle aduaneiro, sem ônus para a Fazenda e antes do desembaraço, também não (inciso VI). **(C)** é a reposição regular (inciso II). Fonte: cofre `MATERIAS/P2 - Legislação Aduaneira.md:2161` · comentário do TEC. [[P2 - Legislação Aduaneira#II: não ocorrência e não incidência]] |
+I | Você marcou A; gabarito D. Causa: desatenção. ⛔ **Gabarito superado** (conferido em 25/12/2026): para a banca, a reposição de defeituosa pagaria II se a original não tivesse pago. O **RA, art. 71, II**, a **Portaria ME 7.058/2021** e o manual da Receita não trazem essa condição. Hoje (C) e (D) ficam fora do II, e nenhuma alternativa serve. O seu erro continua valendo: a (A) é não incidência. **(A)** mercadoria em trânsito de passagem acidentalmente destruída não paga (**RA, art. 71, VII**). **(B)** a destruída sob controle aduaneiro, sem ônus para a Fazenda e antes do desembaraço, também não (inciso VI). **(C)** é a reposição regular (inciso II). Fonte: cofre `MATERIAS/P2 - Legislação Aduaneira.md:2161` · comentário do TEC. [[P2 - Legislação Aduaneira#II: não ocorrência e não incidência]] |
 
 T | 23/12 · Isenção do II para a União (Forças Armadas) |
 MCQ | Considerando a utilização do imposto de importação como instrumento tributário no comércio exterior, assinale a opção correta. |
@@ -200,15 +190,6 @@ O | (B) A Petrosul comprova a exportação ao abastecer navio estrangeiro com o 
 O | (C) O IBS e a CBS da operação da Agrosul são exigidos do adquirente no exterior. |
 O | (E) A Agrosul mantém a imunidade e responde apenas por multa pela falta de comprovação. |
 I | Você marcou D (acerto com motivo errado); gabarito D. Causa: não sabia. A letra estava certa, mas o motivo dado sobre o REPEX não. O prazo do regime (90 dias, prorrogável uma vez) conta do desembaraço de admissão. A data do registro da declaração só aparece se o prazo for descumprido, para determinar os tributos exigidos. Fonte: P2 - Legislação Aduaneira:4939-4940 (RA, arts. 466 e 468, § 3º); P2 - Reforma Tributária:3491 (LC 214/2025, art. 81-A). [[P2 - Legislação Aduaneira#REPEX (RA, arts. 463 a 470)]] |
-
-T | 24/12 00:10 · o RA consolida as leis esparsas, não as revoga |
-MCQ | Ao defender um cliente autuado, um advogado discute a natureza do Regulamento Aduaneiro (Decreto 6.759/2009). Está **correta** a tese de que o Regulamento: |
-A | (E) é norma infralegal, que consolida e disciplina leis esparsas. |
-O | (A) introduz as normas primárias do sistema aduaneiro brasileiro. |
-O | (B) tem força de lei complementar, por tratar de tributos. |
-O | (C) esgota a legislação aduaneira, o que impede instruções normativas sobre o tema. |
-O | (D) revogou as leis esparsas ao reunir seu conteúdo em um só texto. |
-I | Você marcou D; gabarito E. Causa: ilusão de saber. O Regulamento Aduaneiro é um decreto: está abaixo da lei. Ele reúne e disciplina o que as leis esparsas já dizem, e elas continuam em vigor. **(D)** troca consolidar por revogar; um decreto não revoga lei. Fonte: `MATERIAS/P2 - Legislação Aduaneira.md:46` · PDF p. 30-31 e 33. [[P2 - Legislação Aduaneira#Direito aduaneiro e fontes (CF, art. 22, VIII)]] |
 
 T | 24/12 00:10 · o Reintegra é de quem vende à trading, e a venda se equipara à exportação |
 MCQ | A indústria Alfa vende manufaturados à comercial exportadora Beta e os remete **diretamente para embarque**, por conta e ordem de Beta. Considere atendidos os demais requisitos legais e analise as afirmativas.
@@ -250,19 +231,6 @@ O | (C) O registro da Duimp é irregular, pois teria de esperar o deferimento da
 O | (E) O registro da Duimp dispensa a licença, cuja análise passa a ser posterior ao desembaraço. |
 I | Você marcou C; gabarito D. Causa: não sabia. No novo processo, licença e despacho correm em paralelo: a DUIMP pode ser registrada antes do deferimento da licença. A trava está na saída: o desembaraço exige a anuência deferida. A C erra ao pôr a trava no registro. Fonte: MATERIAS/P2 - Legislação Aduaneira.md:152 · PDF, p. 6 e 10 · MATERIAS/P2 - Comércio Internacional.md:1945 e :1946. [[P2 - Legislação Aduaneira#Siscomex e Portal Único: conceito, gestão, anuentes e o Novo Processo de Importação (Decreto 660/1992, arts. 2º, 3º, 4º e 9º-A)]] |
 
-T | 24/12 15:52 · equivalente pode ser nacional; similaridade dispensada |
-MCQ | Sobre o drawback, analise as afirmativas a seguir.
-I. A restituição pode abranger apenas parte dos tributos pagos na importação.
-II. Na isenção, a mercadoria equivalente deve ser necessariamente estrangeira.
-III. A importação sob suspensão ou isenção dispensa o exame de similaridade.
-Está correto apenas o que se afirma em |
-A | (D) I e III. |
-O | (A) I. |
-O | (B) II. |
-O | (C) I e II. |
-O | (E) II e III. |
-I | Você marcou C; gabarito D. Causa: não sabia. A mercadoria equivalente da isenção pode ser nacional ou estrangeira, da mesma espécie, qualidade e quantidade: a II é falsa. A III é verdadeira: por ser incentivo à exportação, a importação no regime dispensa o exame de similaridade. A I é verdadeira, pois a restituição é total ou parcial. Fonte: P2 - Legislação Aduaneira:4191, 4195 e 4197 (RA, arts. 383, § 1º, e 397; Portaria Conjunta SECINT/RFB 76/2022, arts. 8º e 26). [[P2 - Legislação Aduaneira#Drawback: modalidades e competência (RA, arts. 383 e 397 a 399)]] |
-
 T | 24/12 15:52 · exigência considera o registro da declaração |
 MCQ | A Norte Petro admitiu petróleo no REPEX e vendeu todo o produto no mercado interno. O prazo, já prorrogado uma vez, venceu sem nenhuma exportação. Assinale a afirmativa correta. |
 A | (E) Os tributos suspensos são exigidos considerando-se a data do registro da declaração de admissão. |
@@ -298,3 +266,16 @@ O | (C) em 28/03, data da entrada no País. |
 O | (D) na data em que a Receita Federal habilitou a empresa. |
 O | (E) na data em que a ANP autorizou a importação. |
 I | Você marcou A; gabarito B. Causa: não sabia. O prazo mede a permanência no regime e começa no desembaraço de admissão, quando a mercadoria é liberada para ele: 15/04. A letra A usa o registro, que só importa se o prazo for descumprido. Fonte: P2 - Legislação Aduaneira:4939 (RA, art. 466). [[P2 - Legislação Aduaneira#REPEX (RA, arts. 463 a 470)]] |
+
+T | 25/12 13:54 · perdimento não depende de prejuízo à arrecadação |
+MCQ | Sobre as fontes e a autonomia do Direito Aduaneiro, avalie se as afirmativas são verdadeiras (V) ou falsas (F).
+( ) O Regulamento Aduaneiro é a fonte primária das infrações e penalidades aplicáveis ao comércio exterior.
+( ) Pode haver infração aduaneira punida com perdimento ainda que não ocorra prejuízo à arrecadação.
+( ) As instruções normativas da Receita Federal integram a legislação aduaneira.
+A sequência correta é: |
+A | (D) F – V – V |
+O | (A) V – V – F |
+O | (B) V – F – V |
+O | (C) F – F – V |
+O | (E) F – V – F |
+I | Você marcou C; gabarito D. O Direito Aduaneiro protege o controle do comércio exterior, não só o caixa: segurança nacional, saúde e concorrência leal. Por isso há infração com perdimento sem prejuízo à arrecadação, como a interposição fraudulenta de terceiros. A (C) acerta a primeira e a terceira, mas trata a segunda como falsa. Fonte: `MATERIAS/P2 - Legislação Aduaneira.md:44` e `:46` · PDF (Estratégia, p. 30-31). [[P2 - Legislação Aduaneira#Direito aduaneiro e fontes (CF, art. 22, VIII)]] |

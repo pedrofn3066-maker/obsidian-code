@@ -158,10 +158,18 @@ def main():
     pasta = PASTA / (materia or "Sem matéria")
     destino = pasta / f"{iso} {nome_arquivo(nome)}.md"
     # nota de pontos já gravada para o mesmo idCaderno manda no nome (as duas andam juntas)
-    for p in Path("Questoes/Pontos").glob("*.md"):
-        if id_cad and re.search(rf"^idCaderno:\s*{id_cad}\s*$", p.read_text(encoding="utf-8")[:600], re.M):
-            destino = pasta / p.name
-            break
+    tem_id = lambda p: id_cad and re.search(rf"^idCaderno:\s*{id_cad}\s*$", p.read_text(encoding="utf-8")[:600], re.M)
+    pts = [p for p in sorted(Path("Questoes/Pontos").glob("*.md")) if tem_id(p)]
+    # caderno já gravado (mesmo idCaderno): atualiza a nota dele, em vez de criar outra com a data nova
+    antigas = [p for p in sorted(PASTA.rglob("*.md")) if tem_id(p)]
+    if len(antigas) > 1 or len(pts) > 1:
+        print("⚠️ mais de uma nota com este idCaderno: " + "; ".join(p.as_posix() for p in antigas + pts), file=sys.stderr)
+    iguais = [p for p in antigas if any(p.name == q.name for q in pts)]
+    if antigas:
+        destino = (iguais or antigas)[-1]
+        pasta = destino.parent
+    elif pts:
+        destino = pasta / pts[0].name
     pontos = Path("Questoes/Pontos") / destino.name
     status = Counter(ROTULO.get(q.get("status"), q.get("status")) for q in questoes)
     bancas = Counter(banca_norm(q.get("banca")) for q in questoes)

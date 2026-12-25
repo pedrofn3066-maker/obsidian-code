@@ -23,7 +23,7 @@ Paths relativos à raiz do cofre (`nexus/`). Um caderno rende cinco registros:
 ## Passo 1 — fonte e turno
 
 - **JSON (Mac):** o arquivo que o Pedro apontar, ou o `tec-caderno-*.json` mais novo de `~/Downloads`. Leia pelos scripts, nunca o JSON inteiro. `parcial` ou com `avisos`: diga o que faltou.
-- **Só as notas já gravadas** (nuvem, sem Downloads): não há o que absorver; vá ao Passo 7.
+- **Só as notas já gravadas** (nuvem, sem Downloads): não há o que absorver; vá ao Passo 8.
 - **Matéria:** pelo **nome do caderno**, como no Passo 1 do `/tec-erros`. Sem casamento confiável, `AskUserQuestion`.
 - **Turno:** as questões que ele disser (`Q31 a 40`). Não disse: as respondidas que nenhuma nota do Diario com o mesmo `tec: <idCaderno>` cobre em `questoes:`. O turno vai em `--questoes` em todos os comandos.
 
@@ -36,7 +36,7 @@ python3 PY/vigencia.py <json> --questoes <turno>
 python3 PY/qf-diario.py <json> "<exceções>" --slot <slot> --questoes <turno>
 ```
 
-O último só para **bloco do QuestFlow** (`<MATÉRIA> - Bloco … VINTEUM`, `Suprassumo …`), sem `--gravar`: é a prévia. Exceções são as do chat (`Q3 ?, Q7 d, Q12 !`); sem nenhuma, passe `""`. Se o nome não disser o curso, ele pede `--disciplina <id>`.
+O último só para **bloco do QuestFlow** (`<MATÉRIA> - Bloco … VINTEUM`, `Suprassumo …`), sem `--gravar`: é a prévia. Exceções são as do chat (`Q3 ?, Q7 d, Q12 !`); sem nenhuma, passe `""`. O TEC manda o tempo zerado: se ele não disse os minutos, peça na proposta (Passo 5) e passe `--tempo <min>`; sem resposta, fica vazio, nunca estimado. Se o nome não disser o curso, ele pede `--disciplina <id>`.
 
 **Concluído** quando o caderno disse `gravado` com o `total` do JSON, e matéria e turno estão definidos.
 
@@ -82,7 +82,7 @@ Ponto que já está na nota de pontos do caderno: some as vezes e os IDs na linh
 
 ## Passo 4 — preparar os erros
 
-Uma entrada por **errada** do turno, menos as `[no ERRO]` do `tec-pontos.py`. Siga os Passos 2 a 5 e a conferência final do `.agents/skills/tec-erros/SKILL.md`, com duas trocas:
+Uma entrada por **errada** do turno, menos as `[no ERRO]` do `tec-pontos.py`. `[só citada no ERRO]` ainda **não** está registrada: ganha entrada. Siga os Passos 2 a 5 e a conferência final do `.agents/skills/tec-erros/SKILL.md`, com duas trocas:
 - a **Resposta** e o **Texto literal** saem do dispositivo lido no Passo 2, não do `comentario`;
 - questão 🔁 cita o dispositivo novo e diz, em uma linha, o que mudou desde a prova.
 
@@ -94,7 +94,7 @@ Uma entrada por **errada** do turno, menos as `[no ERRO]` do `tec-pontos.py`. Si
 
 Uma mensagem, um "sim" para tudo ou para as partes que ele escolher:
 
-1. **Turno:** placar e a prévia do Diario em uma linha.
+1. **Turno:** placar e a prévia do Diario em uma linha, com a pergunta do tempo, se faltar.
 2. **Vigência:** `N conferidas, N vigentes`, e uma linha para cada 🔁, ⛔ e ❔: o que valia na prova → o que vale hoje, com a fonte.
 3. **Pontos**, mais repetido primeiro:
 
@@ -103,7 +103,8 @@ Uma mensagem, um "sim" para tudo ou para as partes que ele escolher:
 
 4. **Erros:** questão, regra que faltou em uma linha e caderno de destino.
 5. **Correções na matéria**, só se houver: linha, antes, depois, fonte oficial.
-6. **Padrão da banca** neste turno, em até 2 linhas.
+6. **Lacunas da matéria:** cada ponto `não está no cofre`, com a norma ou o PDF que o cobre e se o edital o pede. Pergunte quais absorver: vão para o Passo 7, depois de gravar o turno.
+7. **Padrão da banca** neste turno, em até 2 linhas.
 
 **Concluído** quando ele respondeu sobre cada parte.
 
@@ -134,9 +135,26 @@ Uma mensagem, um "sim" para tudo ou para as partes que ele escolher:
 
 Jeito novo de a banca cobrar vai em `Detalhes/RFB/Inteligência FGV.md`.
 
-**Concluído** quando cada parte aprovada está no disco, o `tec-log.py` rodado de novo diz que o turno inteiro já está no log, e toda ⛔ e ❔ aparece no `vigencia.py --fora`.
+8. **Conferência:** `python3 PY/absorver-conferir.py <idCaderno>` cruza os cinco registros. Corrija todo `✗` deste turno; o `·` você explica no relato (certa sem heading na RFB, sem tempo, lacuna).
 
-## Passo 7 — treinar
+**Concluído** quando cada parte aprovada está no disco, a conferência não tem `✗` deste turno, e toda ⛔ e ❔ aparece no `vigencia.py --fora`.
+
+## Passo 7 — fechar as lacunas
+
+Só as que ele escolheu no Passo 5. Sem nenhuma, pule.
+
+1. Proponha o conteúdo como no Passo 4 da `/absorver-pdf`, com a fonte oficial lida agora. Nada entra em `MATERIAS/` antes do "sim".
+2. Gravado o conteúdo, **religue** o que apontava para o heading geral ou para `não está no cofre`:
+   - nota de pontos: `Heading` e `Lastro` da linha;
+   - `Erradas/ERRO <MATÉRIA>.md`: o link em *Na matéria*;
+   - log: `python3 PY/tec-log.py <json> --mover --mapa <{"8": "Nota#Heading"}> --gravar`.
+3. Rode de novo os derivados e a conferência do Passo 6.
+
+Sem religar, o heading novo aparece como nunca treinado e o erro não volta nele.
+
+**Concluído** quando a conferência só lista como lacuna os pontos que ele deixou para depois.
+
+## Passo 8 — treinar
 
 Ofereça em uma linha seguir com a `/caderno` neste caderno, ou parar.
 

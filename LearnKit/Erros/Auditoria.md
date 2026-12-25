@@ -141,7 +141,7 @@ O | (A) ajam de forma diligente e de acordo com os padrões técnicos e profissi
 O | (C) não realizem uma atividade profissional se uma circunstância ou relação influenciar, de forma indevida, o seu julgamento com relação a essa atividade. |
 O | (D) não comprometam seu julgamento profissional ou comercial devido a comportamento tendencioso, a conflito de interesses ou a influência indevida de outros. |
 O | (E) mantenham conhecimento profissional e habilidade no nível necessário para assegurar que o cliente receba serviço profissional competente, com base em padrões técnicos e profissionais atuais e legislação relevante. |
-I | Você marcou C; gabarito B. Causa: não sabia. Integridade é ser direto e honesto em todos os relacionamentos profissionais e comerciais. **(C)** descreve a **objetividade**: recusar atividade quando algo influencia o julgamento. **(D)** também é objetividade; **(A)** e **(E)** são competência e zelo. Fonte: internet https://www1.cfc.org.br/sisweb/SRE/docs/NBCPG100(R1).pdf (lido em 25/12/2026). [[P1 - Auditoria#Normas Profissionais do Auditor Independente;]] |
+I | Você marcou C; gabarito B. Causa: não sabia. Integridade é ser direto e honesto em todos os relacionamentos profissionais e comerciais. **(C)** descreve a **objetividade**: recusar atividade quando algo influencia o julgamento. **(D)** também é objetividade; **(A)** e **(E)** são competência e zelo. Fonte: internet https://www1.cfc.org.br/sisweb/SRE/docs/NBCPG100(R1).pdf (lido em 25/12/2026). [[P1 - Auditoria#Princípios fundamentais de ética (NBC PG 100 R1, itens 110 a 115)]] |
 
 T | 16/12 · relação amorosa com gestor da auditada |
 MCQ | Durante a realização dos trabalhos de auditoria, o auditor independente José se apaixonou por Maria, que ocupava cargo de gestão na empresa auditada, e com ela iniciou um relacionamento amoroso.
@@ -152,7 +152,7 @@ O | (B) integridade. |
 O | (C) zelo profissional. |
 O | (D) confidencialidade. |
 O | (E) eficiência. |
-I | Você marcou B; gabarito A. Causa: não sabia. O julgamento foi comprometido por influência de outra pessoa e conflito de interesses: objetividade. **(B)** parece caber, porque houve omissão; mas o que o enunciado destaca é a **influência** sobre o julgamento. 🔁 Desde a prova: a Revisão NBC 24 mudou a redação do R112.1. O gabarito se mantém. Fonte: internet https://www1.cfc.org.br/sisweb/SRE/docs/NBCPG100(R1).pdf (lido em 25/12/2026). [[P1 - Auditoria#Normas Profissionais do Auditor Independente;]] |
+I | Você marcou B; gabarito A. Causa: não sabia. O julgamento foi comprometido por influência de outra pessoa e conflito de interesses: objetividade. **(B)** parece caber, porque houve omissão; mas o que o enunciado destaca é a **influência** sobre o julgamento. 🔁 Desde a prova: a Revisão NBC 24 mudou a redação do R112.1. O gabarito se mantém. Fonte: internet https://www1.cfc.org.br/sisweb/SRE/docs/NBCPG100(R1).pdf (lido em 25/12/2026). [[P1 - Auditoria#Princípios fundamentais de ética (NBC PG 100 R1, itens 110 a 115)]] |
 
 T | 16/12 · o auditor lê a NBC TA inteira |
 MCQ | Com relação à condução da auditoria em conformidade com as normas Brasileiras de Contabilidade de Auditoria Independente de Informação Contábil (NBCs TA), analise as afirmativas a seguir e assinale (V) para a verdadeira e (F) para a falsa.
@@ -165,7 +165,7 @@ O | (B) V – V – F. |
 O | (C) V – F – V. |
 O | (D) F – V – V. |
 O | (E) V – F – F |
-I | Você marcou C; gabarito A. Causa: não sabia. As três são verdadeiras. A segunda é o item 19: entender o texto inteiro, inclusive o material explicativo. **(C)** achou exagero no “texto inteiro”, que é a letra da norma. Fonte: internet https://www1.cfc.org.br/sisweb/SRE/docs/NBCTA200(R1).pdf (lido em 25/12/2026). [[P1 - Auditoria#Normas Profissionais do Auditor Independente;]] |
+I | Você marcou C; gabarito A. Causa: não sabia. As três são verdadeiras. A segunda é o item 19: entender o texto inteiro, inclusive o material explicativo. **(C)** achou exagero no “texto inteiro”, que é a letra da norma. Fonte: internet https://www1.cfc.org.br/sisweb/SRE/docs/NBCTA200(R1).pdf (lido em 25/12/2026). [[P1 - Auditoria#Definições, ceticismo e julgamento profissional (NBC TA 200, itens 13, 15 e 16)]] |
 
 T | 21/12 16:22 · empréstimo fictício gera juros inexistentes: despesa financeira superavaliada; passivo contingente não se reconhece |
 MCQ | Assinale a opção que indica, respectivamente, um erro que a auditoria do passivo pode constatar e o efeito que esse erro pode gerar: |
@@ -277,7 +277,7 @@ O | (A) supervisão da auditoria. |
 O | (C) avaliação da qualidade da auditoria. |
 O | (D) controle de qualidade do trabalho de auditoria. |
 O | (E) requisitos de qualidade do trabalho de auditoria. |
-I | Você marcou C; gabarito B. Causa: não sabia. Avaliação objetiva dos julgamentos significativos da equipe e das conclusões: revisão de qualidade do trabalho. **(C)** é um nome parecido que a norma não define. **(D)** “controle de qualidade” é a linguagem da versão anterior; a R3 fala em **gestão** de qualidade. Fonte: internet https://www.ibet.com.br/wp-content/uploads/2022/03/NBCTA220-R3.pdf (lido em 25/12/2026). [[P1 - Auditoria#Normas Profissionais do Auditor Independente;]] |
+I | Você marcou C; gabarito B. Causa: não sabia. Avaliação objetiva dos julgamentos significativos da equipe e das conclusões: revisão de qualidade do trabalho. **(C)** é um nome parecido que a norma não define. **(D)** “controle de qualidade” é a linguagem da versão anterior; a R3 fala em **gestão** de qualidade. Fonte: internet https://www.ibet.com.br/wp-content/uploads/2022/03/NBCTA220-R3.pdf (lido em 25/12/2026). [[P1 - Auditoria#Gestão de qualidade no trabalho de auditoria (NBC TA 220 R3)]] |
 
 T | 23/12 23:24 · 0150 lista só os participantes com documento escriturado, não todos os clientes e fornecedores |
 MCQ | Sobre a EFD-ICMS/IPI, analise as afirmativas a seguir.

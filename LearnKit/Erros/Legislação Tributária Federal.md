@@ -324,15 +324,6 @@ O | (D) saldo credor de caixa. |
 O | (E) receita fictícia. |
 I | Você marcou D; gabarito B. Causa: não sabia. Manter no **passivo** obrigação já paga, ou sem exigibilidade comprovada, caracteriza omissão no registro de receita (**RIR/2018, art. 293, III**), ressalvada a prova em contrário do contribuinte. **(D)** saldo credor de caixa é outra hipótese da mesma presunção (inciso I), não o nome desta. **(C)** o que existe aqui é passivo fictício, não ativo. Fonte: cofre `MATERIAS/P2 - Legislação Tributária Federal.md:3936, 3944, 3947` · internet https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/decreto/D9580.htm (lido em 25/12/2026). [[P2 - Legislação Tributária Federal#IRPJ: omissão de receitas — presunções e tratamento (RIR/2018, arts. 293 a 300)]] |
 
-T | 24/12 · suspensão da estimativa de janeiro (pedia a incorreta) |
-MCQ | Assinale a opção incorreta quanto ao Imposto de Renda da Pessoa Jurídica. |
-A | (C) O pagamento do imposto de renda no mês de janeiro do ano-calendário fica dispensado se for demonstrado, por meio de balancetes mensais relativos ao ano anterior, que o valor já pago excedeu o valor devido no mês de dezembro. |
-O | (A) O sujeito passivo, demonstrando por meio de balanços ou balancetes mensais, que o valor acumulado já pago excede o valor do imposto devido no período calculado com base no lucro real, pode suspender ou reduzir o pagamento do imposto devido em cada mês. |
-O | (B) Ficam dispensadas do pagamento mensal as pessoas jurídicas que demonstrarem, por meio de balanços ou balancetes mensais, a existência de prejuízos fiscais apurados a partir do mês de janeiro do ano-calendário. |
-O | (D) A inobservância do regime de competência quanto a apuração de escrituração de receita, rendimento, custo ou dedução, somente constitui fundamento para lançamento de imposto ou de diferença de imposto se dela resultar a postergação de seu pagamento para período de apuração posterior ao que seria devido. |
-O | (E) A inobservância do regime de competência quanto a apuração de escrituração de receita, rendimento, custo ou dedução ou do reconhecimento de lucro, somente constitui fundamento para lançamento de imposto ou de diferença de imposto se dela resultar a redução indevida do lucro real em qualquer período de apuração. |
-I | Você marcou B; gabarito C. Causa: não sabia. A estimativa de janeiro pode ser ajustada com balancete do próprio período, não com balancetes do ano anterior (**RIR/2018, art. 227, § 3º**; Lei 8.981/1995, art. 35). A opção (C) usa o ano anterior, e por isso é a incorreta. **(B)** está de acordo com a lei: prejuízo fiscal apurado desde janeiro do ano-calendário dispensa o pagamento mensal (§ 2º). A prova é anterior ao RIR/2018; a regra é a mesma do RIR/1999. Fonte: cofre `MATERIAS/P2 - Legislação Tributária Federal.md:3504, 3565, 3566` · internet https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/decreto/D9580.htm (lido em 25/12/2026). [[P2 - Legislação Tributária Federal#IRPJ: lucro real anual — estimativas mensais e balancetes de suspensão ou redução (RIR/2018, arts. 208, 218 a 222 e 227)]] |
-
 T | 24/12 15:52 · mínimo de R$ 50 substitui, não soma |
 MCQ | Antônio pagou no prazo os R$ 800,00 de ITR devidos, mas entregou o DIAT, espontaneamente, com atraso de 3 meses e 10 dias. A multa pelo atraso na entrega é de |
 A | (B) R$ 50,00. |
@@ -426,19 +417,6 @@ O | (B) inválida, pois ofende a capacidade contributiva. |
 O | (D) inválida, pois a CSLL é despesa necessária, e não renda. |
 O | (E) válida, pois não há lei que trate do assunto. |
 I | Você marcou D; gabarito C. Causa: não sabia. A CSLL incide sobre o lucro: primeiro a empresa lucra, depois paga. O valor é parte do lucro destinada a um tributo, e não gasto para obtê-lo. Por isso, o STF validou a vedação. A letra D é a tese do contribuinte, que foi rejeitada. Fonte: P2 - Legislação Tributária Federal:5400-5401 e 5407 (Lei 9.316/1996, art. 1º; RE 582.525). [[P2 - Legislação Tributária Federal#CSLL: indedutibilidade e regras comuns ao IRPJ (Lei 9.316/1996, art. 1º; RE 582.525; Lei 8.981/1995, art. 57; Lei 9.430/1996, art. 28)]] |
-
-T | 24/12 17:12 · a base estimada parte da receita bruta deduzida |
-MCQ | Julgue as afirmativas (V ou F).
-( ) O lucro real, presumido ou arbitrado é apurado por períodos quadrimestrais.
-( ) A pessoa jurídica do lucro real pode optar por pagar o imposto mensalmente, sobre base estimada.
-( ) A base estimada resulta de percentual sobre a receita bruta mensal, deduzida de devoluções, vendas canceladas e descontos incondicionais.
-As afirmativas são, **respectivamente**, |
-A | (E) F, V e V. |
-O | (A) V, V e V. |
-O | (B) V, V e F. |
-O | (C) F, F e V. |
-O | (D) F, V e F. |
-I | Você marcou D; gabarito E. A terceira é verdadeira. Na estimativa, aplica-se um percentual sobre a receita bruta do mês, deduzida de devoluções, vendas canceladas e descontos incondicionais. Só a primeira é falsa: a apuração é trimestral. Fonte: P2 - Legislação Tributária Federal:2624, 3497 e 3524 (RIR/2018, arts. 217, 219 e 220). [[P2 - Legislação Tributária Federal#IRPJ: lucro real anual — estimativas mensais e balancetes de suspensão ou redução (RIR/2018, arts. 208, 218 a 222 e 227)]] |
 
 T | 24/12 17:17 · preço maior não muda a CIDE, só a quantidade muda |
 MCQ | Em abril, a refinaria Beta vendeu 500 m³ de gasolina. Em maio, vendeu os mesmos 500 m³, mas com preço 20% maior. Mantida a legislação, a CIDE incidente sobre as vendas de maio, antes de qualquer dedução, será |

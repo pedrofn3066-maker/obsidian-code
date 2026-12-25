@@ -20,7 +20,7 @@ nivel: "iniciante"
 lote: "P5"
 situacao: acertou depois
 volta_em: 2026-12-09
-erros_heading: 5
+erros_heading: 6
 ---
 # Regime comum: superpreferência vai até 3× a RPV; cessão dispensa anuência e afasta §§ 2º e 3º
 

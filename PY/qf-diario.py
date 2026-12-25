@@ -167,6 +167,7 @@ def main():
     ap.add_argument("--bloco")
     ap.add_argument("--materia")
     ap.add_argument("--questoes", help="turno: só estas questões do JSON (16-35 ou 16-20,25)")
+    ap.add_argument("--tempo", type=int, help="minutos do turno (o TEC costuma mandar 0 no JSON)")
     ap.add_argument("--gravar", action="store_true")
     a = ap.parse_args()
 
@@ -223,6 +224,10 @@ def main():
             definir(linhas, "banca", banca_do_caderno(nome), antes="origem")
         for k, v in contadores.items():
             definir(linhas, k, v)
+        if a.tempo:
+            definir(linhas, "tempo_min", a.tempo, antes="erro_tipo")
+        if not campo(linhas, "tempo_min"):
+            avisos.append("sem tempo: o JSON não traz; passe --tempo <minutos>")
         definir(linhas, "tec", id_cad, antes="￿")
         novo = ini + "\n".join(linhas) + resto
         diff = "".join(difflib.unified_diff(texto.splitlines(True), novo.splitlines(True), destino.name, destino.name))
@@ -242,6 +247,9 @@ def main():
                 s["erros"].append(f"Q{n} " + {"d": "desatenção", "!": "confiança", "?": "desconhecimento (chute)"}.get(marcas.get(n), "desconhecimento"))
         tempo = [x.get("tempo_segundos") for x in por_num.values() if x.get("status") in ("acertou", "errou")]
         tempo_min = (round(sum(tempo) / 60) or "") if tempo and all(isinstance(t, (int, float)) for t in tempo) else ""
+        tempo_min = a.tempo or tempo_min
+        if not tempo_min:
+            avisos.append("sem tempo: o JSON não traz; passe --tempo <minutos>")
         excecoes = ", ".join(f"Q{n} {NOME_MARCA[mk]}" for n, mk in sorted(marcas.items()))
         obs = (f"Bloco {rom} do QuestFlow ({tema or 'tema fora do painel'}, {pri or 's/ prioridade'})"
                + (f", turno Q{faixa_txt.replace('-', '–Q')}" if faixa_txt else "") + ": "
@@ -257,7 +265,7 @@ def main():
         corpo = ["## Erros a revisar", ""]
         corpo += [f"- {s} — {v['a']}/{v['t']}. {', '.join(v['erros'])}." for s, v in por_assunto.items() if v["erros"]]
         corpo += ["- nenhum"] if not any(v["erros"] for v in por_assunto.values()) else []
-        corpo += ["", "### Regras dos erros", "", "| Regra cobrada | Dispositivo | Pegadinha FCC | Questão TEC | Classe |",
+        corpo += ["", "### Regras dos erros", "", "| Regra cobrada | Dispositivo | Pegadinha da banca | Questão TEC | Classe |",
                   "| --- | --- | --- | --- | --- |", "|  |  |  |  |  |", ""]
         nome_nota = f"{data_iso} {a.slot + ' ' if a.slot else ''}{materia} - Bloco {rom}.md"
         destino = DIARIO / nome_nota

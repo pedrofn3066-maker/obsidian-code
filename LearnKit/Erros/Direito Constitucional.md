@@ -227,3 +227,12 @@ O | (B) lei federal ou estadual, se houver controvérsia judicial relevante. |
 O | (D) lei estadual, se houver controvérsia judicial relevante. |
 O | (E) lei federal, estadual ou municipal, haja ou não controvérsia judicial relevante. |
 I | Você marcou B; gabarito C. Causa: não sabia. A ADC só confirma a validade de lei ou ato normativo federal, e exige controvérsia judicial relevante. A marcada acerta a controvérsia e acrescenta a lei estadual, que é objeto da ADI. Fonte: P1 - Direito Constitucional:6648-6649 e 6680 (CF, art. 102, I, a). [[P1 - Direito Constitucional#Controle Concentrado — ADI e ADC (art. 102, I, "a", e art. 103 da CF/1988)]] |
+
+T | 25/12 13:54 · concessão e PPP fora do precatório, com sequestro ao fim do prazo judicial |
+MCQ | Um Município deixou de pagar a contraprestação devida em contrato de concessão administrativa. A concessionária obteve o reconhecimento judicial do crédito. À luz da EC 143/2026, assinale a afirmativa correta. |
+A | (C) O pagamento segue a forma e o prazo do contrato, e cabe sequestro se esgotado o prazo judicial para a recomposição. |
+O | (A) O crédito será pago por precatório, na ordem cronológica de apresentação. |
+O | (B) O pagamento na forma do contrato vale para a concessão comum, mas não para a administrativa. |
+O | (D) O pagamento segue a forma e o prazo do contrato, e cabe sequestro imediato, sem fixação de prazo pelo juízo. |
+O | (E) O pagamento segue a forma e o prazo do contrato, vedado o sequestro de recursos públicos. |
+I | Você marcou E; gabarito C. Causa: chute. Nas concessões comum, patrocinada e administrativa, o poder público paga na forma e no prazo do contrato, fora do art. 100. Sem dotação ou sem pagamento, o juízo fixa prazo para a recomposição; esgotado o prazo, cabe sequestro. A (E) acerta a saída do precatório, mas nega o sequestro, que o § 3º prevê. Fonte: `MATERIAS/P1 - Direito Constitucional.md:5928` (CF, art. 175-A, § 3º; EC 143/2026). [[P1 - Direito Constitucional#Dos Precatórios (art. 100 da CF/1988)]] |

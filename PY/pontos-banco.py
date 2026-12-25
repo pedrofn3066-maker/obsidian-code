@@ -108,7 +108,8 @@ def main():
         total_src += 1
         _, rows = tabela(texto)
         idc = fm.get("idCaderno", "")
-        banca = fm.get("banca") or ("CEBRASPE" if "CEBRASPE" in fm.get("caderno", "") else "FCC")
+        m = re.search(r"\b(FGV|FCC|CEBRASPE|VUNESP)\b", fm.get("caderno", ""))
+        banca = fm.get("banca") or (m.group(1) if m else "?")
         for n, r in enumerate(rows, 1):
             head = col(r, "Heading")
             m = re.search(r"\[\[([^#\]|]+)#?([^\]|]*)", head)

@@ -8,6 +8,18 @@ tags:
 
 ## 💭 Dúvidas respondidas
 
+### 25/12
+
+> [!question]- 25/12/2026 · P2 - Legislação Aduaneira · perdimento não depende de prejuízo à arrecadação (análise enxuta do lote S1 da /revisao S1)
+> **Explicação do Tutor:**
+> O bem protegido na aduana é o ==controle==, não só o tributo.
+> Por isso o perdimento cabe mesmo sem prejuízo à arrecadação.
+> Exemplo da nota: interposição fraudulenta de terceiros.
+> É um dos argumentos da autonomia do Direito Aduaneiro.
+>
+> > [!info]- 🔗 Na matéria
+> > [[P2 - Legislação Aduaneira#Direito aduaneiro e fontes (CF, art. 22, VIII)]] — `MATERIAS/P2 - Legislação Aduaneira.md:44` e `:46` · PDF (Estratégia, p. 30-31)
+
 ### 24/12
 
 > [!question]- 24/12/2026 · P2 - Legislação Aduaneira · o RA consolida as leis esparsas, não as revoga (análise enxuta do lote P1 da /slot S6)

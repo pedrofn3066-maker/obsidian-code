@@ -29,6 +29,30 @@ tags:
 
 *(Dúvidas tiradas com `/tirar-duvida`, com a questão e o apontamento. Uma por callout, agrupadas por dia: o dia mais novo fica no topo e cada dia é um bloco recolhível.)*
 
+### 25/12
+
+> [!calendar]- 📅 25/12/2026 (1 dúvida · clique para expandir)
+> > [!question]- 25/12 13:54 · Direito Constitucional · Treino de precatórios pela /revisao S1 (estilo FGV, item ilustrativo, sem lastro de prova) — concessão e PPP fora do precatório, com sequestro ao fim do prazo judicial
+> > Um Município deixou de pagar a contraprestação devida em contrato de concessão administrativa. A concessionária obteve o reconhecimento judicial do crédito. À luz da EC 143/2026, assinale a afirmativa correta.
+> >
+> > (A) O crédito será pago por precatório, na ordem cronológica de apresentação.
+> > (B) O pagamento na forma do contrato vale para a concessão comum, mas não para a administrativa.
+> > (C) <mark style="background:#affad1">O pagamento segue a forma e o prazo do contrato, e cabe sequestro se esgotado o prazo judicial para a recomposição.</mark>
+> > (D) O pagamento segue a forma e o prazo do contrato, e cabe sequestro imediato, sem fixação de prazo pelo juízo.
+> > (E) <mark style="background:rgba(163, 67, 31, 0.2)">O pagamento segue a forma e o prazo do contrato, vedado o sequestro de recursos públicos.</mark>
+> >
+> > **Marquei:** 🟥 E · **Gabarito:** 🟩 C
+> >
+> > > [!success] ✅ Resposta — C
+> > > Nas concessões comum, patrocinada e administrativa, o poder público paga ==na forma e no prazo do contrato==, fora do art. 100. Sem dotação ou sem pagamento, o juízo fixa prazo para a recomposição; <span class="g-cond">esgotado o prazo</span>, cabe ==sequestro==. A (E) acerta a saída do precatório, mas nega o sequestro, que o § 3º prevê.
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > A ordem é prazo judicial primeiro, sequestro depois: nem vedado, nem imediato.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P1 - Direito Constitucional#Dos Precatórios (art. 100 da CF/1988)]]
+> > > **Fonte:** `MATERIAS/P1 - Direito Constitucional.md:5928` (CF, art. 175-A, § 3º; EC 143/2026)
+
 ### 24/12
 
 > [!calendar]- 📅 24/12/2026 (1 dúvida · clique para expandir)

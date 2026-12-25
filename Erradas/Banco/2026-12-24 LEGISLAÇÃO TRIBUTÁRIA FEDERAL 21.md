@@ -19,7 +19,7 @@ causa: "não sabia"
 nivel: "intermediário"
 lote: "P4"
 situacao: ainda errando
-volta_em: 2026-12-25
+volta_em: 2026-12-26
 erros_heading: 1
 ---
 # preço maior não muda a CIDE, só a quantidade muda

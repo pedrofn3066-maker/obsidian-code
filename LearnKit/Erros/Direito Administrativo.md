@@ -363,6 +363,17 @@ O | (D) ato administrativo bilateral e vinculado. |
 O | (E) ato administrativo composto e discricionário. |
 I | Você marcou D; gabarito B. Causa: não sabia. Licença é unilateral e vinculada: cumpridos os requisitos, a Administração tem de dar. **(D)** confunde o **pedido** do particular com acordo de vontades. Bilateral é contrato. **(A)** discricionária é a autorização. Fonte: cofre `MATERIAS/P1 - Direito Administrativo.md:2200`. [[P1 - Direito Administrativo#Espécies: negociais e punitivos]] |
 
+T | 14/12 · desvio de finalidade × excesso de poder |
+MCQ | No exercício da autotutela, ao analisar a validade de certos atos administrativos no âmbito do Município de Belo Horizonte, foram verificadas as situações a seguir.
+I. Determinada autoridade competente praticou ato para implementar objetivo distinto daquele previsto em lei.
+II. Com vistas a auxiliar colegas que estavam assoberbados de trabalho, certo servidor público, de boa-fé, praticou atos vinculados que extrapolavam a sua órbita de competência e surtiram efeitos favoráveis a terceiros.
+Considerando as situações narradas, assinale a afirmativa correta. |
+A | (C) Na hipótese II é cabível considerar o servidor como agente de fato, devendo o ato ser convalidado pela Administração. |
+O | (A) Ambas as hipóteses apresentam vício no objeto que não é passível de convalidação. |
+O | (B) Ambas as hipóteses podem ser enquadradas como abuso de poder, que é passível de convalidação em qualquer caso. |
+O | (D) Na hipótese I houve a caracterização de excesso de poder, que não é passível de convalidação. |
+I | Você marcou D; gabarito C. Causa: não sabia. Na II o vício é de **competência**, sanável quando ela não é exclusiva. O ato era **vinculado**, então a Administração deve convalidar (Di Pietro; condições na **Lei 9.784/1999, art. 55**). **(D)** acerta que o vício não se convalida, mas erra o nome: autoridade **competente** que mira outro fim comete desvio de finalidade, não excesso de poder. **(A)** os vícios são de finalidade (I) e de competência (II), não de objeto. **(B)** o desvio de finalidade não se convalida. Fonte: cofre `MATERIAS/P1 - Direito Administrativo.md:2043, 2047, 2320, 2323, 4127`. [[P1 - Direito Administrativo#Vícios do ato administrativo]] |
+
 ^learnkit-764301057
 T | 14/12 19:44 · instrumento de contrato substituível na entrega imediata sem obrigações futuras, independentemente do valor; verbal só no pronto pagamento até o teto |
 MCQ | Duas contratações: (i) compra de pronto pagamento de R$ 8 mil, em regime de adiantamento, feita verbalmente; (ii) compra de R$ 500 mil com entrega imediata e integral, sem obrigações futuras, formalizada por nota de empenho. É correto afirmar que |

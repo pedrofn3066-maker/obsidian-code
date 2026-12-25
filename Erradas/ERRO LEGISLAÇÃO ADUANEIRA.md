@@ -19,6 +19,34 @@ tags:
 
 *(Dúvidas tiradas com `/tirar-duvida`, com a questão e o apontamento. Uma por callout, agrupadas por dia: o dia mais novo fica no topo e cada dia é um bloco recolhível.)*
 
+### 25/12
+
+> [!calendar]- 📅 25/12/2026 (1 dúvida · clique para expandir)
+> > [!question]- 25/12 13:54 · Legislação Aduaneira · Treino de direito aduaneiro e fontes pela /revisao S1 (estilo FGV, item ilustrativo, sem lastro de prova) — perdimento não depende de prejuízo à arrecadação
+> > Sobre as fontes e a autonomia do Direito Aduaneiro, avalie se as afirmativas são verdadeiras (V) ou falsas (F).
+> > ( ) O Regulamento Aduaneiro é a fonte primária das infrações e penalidades aplicáveis ao comércio exterior.
+> > ( ) Pode haver infração aduaneira punida com perdimento ainda que não ocorra prejuízo à arrecadação.
+> > ( ) As instruções normativas da Receita Federal integram a legislação aduaneira.
+> > A sequência correta é:
+> >
+> > (A) V – V – F
+> > (B) V – F – V
+> > (C) <mark style="background:rgba(163, 67, 31, 0.2)">F – F – V</mark>
+> > (D) <mark style="background:#affad1">F – V – V</mark>
+> > (E) F – V – F
+> >
+> > **Marquei:** 🟥 C · **Gabarito:** 🟩 D
+> >
+> > > [!success] ✅ Resposta — D
+> > > O Direito Aduaneiro protege o ==controle do comércio exterior==, não só o caixa: segurança nacional, saúde e concorrência leal. Por isso há infração com perdimento <span class="g-cond">sem prejuízo à arrecadação</span>, como a interposição fraudulenta de terceiros. A (C) acerta a primeira e a terceira, mas trata a segunda como falsa.
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Medir a infração aduaneira pela régua tributária: sem tributo perdido, não haveria perdimento.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Legislação Aduaneira#Direito aduaneiro e fontes (CF, art. 22, VIII)]]
+> > > **Fonte:** `MATERIAS/P2 - Legislação Aduaneira.md:44` e `:46` · PDF (Estratégia, p. 30-31)
+
 ### 24/12
 
 > [!calendar]- 📅 24/12/2026 (10 dúvidas · clique para expandir)
@@ -415,7 +443,9 @@ tags:
 > > **Obs.:** desatenção / falta de treino.
 > >
 > > > [!success] ✅ Resposta — D
-> > > A reposição de mercadoria defeituosa fica fora do II porque <mark style="background:#fff88f">a original já pagou o imposto</mark>. Se a original não pagou, a nova paga.
+> > > ⛔ **Gabarito superado** (conferido em 25/12/2026): para a banca, a reposição de defeituosa pagaria II se a original não tivesse pago. O **RA, art. 71, II**, a **Portaria ME 7.058/2021** e o manual da Receita <mark style="background:#fff88f">não trazem essa condição</mark>. Hoje (C) e (D) ficam fora do II, e nenhuma alternativa serve.
+> > >
+> > > O seu erro continua valendo: a (A) é não incidência.
 > > >
 > > > **(A)** mercadoria em trânsito de passagem <span class="g-cond">acidentalmente destruída</span> não paga (**RA, art. 71, VII**). **(B)** a destruída sob controle aduaneiro, sem ônus para a Fazenda e antes do desembaraço, também não (inciso VI). **(C)** é a reposição regular (inciso II).
 > >
@@ -435,10 +465,10 @@ tags:
 > > > Art. 71. O imposto não incide sobre: VII - mercadoria estrangeira em trânsito aduaneiro de passagem, <span class="g-cond">acidentalmente destruída</span>
 > >
 > > > [!info] 🔗 Na matéria
-> > > [[P2 - Legislação Aduaneira#II: não ocorrência e não incidência]] — grifado agora: art. 71, VII; a condição de a original ter pago vem do gabarito, não do texto do art. 71, II
+> > > [[P2 - Legislação Aduaneira#II: não ocorrência e não incidência]] — grifado agora: art. 71, VII; os requisitos da reposição (art. 71, II) entraram na nota em 25/12/2026
 > > > **Fonte:** cofre `MATERIAS/P2 - Legislação Aduaneira.md:2161` · comentário do TEC
 > >
-> > - Revisar não incidência do II (RA, art. 71): destruída em trânsito × extraviada; reposição de defeituosa #tec/erro [cad:: 3d] [prox:: 2026-12-26]
+> > - Revisar não incidência do II (RA, art. 71): destruída em trânsito × extraviada #tec/erro [cad:: 3d] [prox:: 2026-12-26]
 
 ### 22/12
 
