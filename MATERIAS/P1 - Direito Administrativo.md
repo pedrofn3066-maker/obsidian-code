@@ -3116,6 +3116,7 @@ resumo tec: (https://www.tecconcursos.com.br/aulas/materias/1/assuntos/504).
 > § 2o <span class="g-cond">É vedado</span> levar à conta de férias qualquer falta ao serviço.
 > § 3o As férias poderão ser parceladas em <span class="g-num">até três etapas</span>, <span class="g-cond">desde que assim requeridas pelo servidor</span>, e no interesse da administração pública.
 >
+> Art. 78. (...)
 > § 3o O servidor exonerado do cargo efetivo, ou em comissão, perceberá indenização relativa ao período das férias a que tiver direito e <mark>ao incompleto</mark>, na proporção de um doze avos por mês de efetivo exercício, ou fração superior a <span class="g-prazo">quatorze dias</span>.
 >
 > Art. 80. As férias <span class="g-cond">somente poderão ser interrompidas</span> por motivo de calamidade pública, comoção interna, convocação para júri, serviço militar ou eleitoral, ou por necessidade do serviço declarada pela autoridade máxima do órgão ou entidade.
@@ -4563,10 +4564,10 @@ O art. 25 foi vetado. Os arts. 20, 21, 23, 24 e 27 valem nas esferas **administr
 > **O erro clássico:** trocar "próprio" por "impróprio" (o próprio vai ao superior; o impróprio vai a órgão sem hierarquia e exige lei), trocar reclamação por representação (quem é afetado) e confundir revisão (fatos novos) com reconsideração (mesma autoridade).
 
 > [!quote]- Texto literal: Súmula Vinculante 21, STF (Guruja Bizu, p. 4)
-> <mark style="background:rgba(255,0,0,0.25)">É inconstitucional</mark> exigir depósito ou arrolamento prévio de bens para admissibilidade de recurso administrativo.
+> <mark style="background:rgba(255,0,0,0.25)">É inconstitucional</mark> a exigência de depósito ou arrolamento prévios de dinheiro ou bens para admissibilidade de recurso administrativo.
 
-> [!warning]- Pendência: redação da Súmula Vinculante 21
-> O PDF resume o enunciado (fala só em depósito ou arrolamento prévio "de bens"). Conferir a redação oficial no site do STF antes de decorar. Não completei por fora do PDF.
+> [!info]- Redação da Súmula Vinculante 21
+> O PDF resumia o enunciado (só “de bens”). Texto completado em 24/12/2026 com o export de súmulas do STF, já citado em [[P1 - Direito Constitucional]].
 
 > [!quote]- Texto literal: Súmula 430, STF (Guruja Bizu, p. 5)
 > Pedido de reconsideração na via administrativa <mark style="background:rgba(255,0,0,0.25)">não interrompe o prazo</mark> para o mandado de segurança.
@@ -5685,6 +5686,7 @@ O art. 25 foi vetado. Os arts. 20, 21, 23, 24 e 27 valem nas esferas **administr
 > II - suspensão ou interdição parcial de suas atividades;
 > III - <mark>dissolução</mark> compulsória da pessoa jurídica;
 > IV - proibição de receber incentivos, subsídios, subvenções, doações ou empréstimos de órgãos ou entidades públicas e de instituições financeiras públicas ou controladas pelo poder público, pelo prazo mínimo de <span class="g-prazo">1 (um) e máximo de 5 (cinco) anos</span>.
+> § 1º A dissolução compulsória da pessoa jurídica será determinada quando comprovado:
 > I - ter sido a personalidade jurídica <mark>utilizada de forma habitual</mark> para facilitar ou promover a prática de atos ilícitos; ou
 > II - ter sido constituída para <mark>ocultar ou dissimular interesses ilícitos</mark> ou a identidade dos beneficiários dos atos praticados.
 > § 3º As sanções poderão ser aplicadas de forma <mark>isolada ou cumulativa</mark>.
@@ -7138,10 +7140,10 @@ O art. 25 foi vetado. Os arts. 20, 21, 23, 24 e 27 valem nas esferas **administr
   - <mark style="background:rgba(240, 200, 0, 0.2)">Pregão vs. Concorrência</mark>:
     - Ambas seguem o rito procedimental comum do art. 17;
     - **Pregão**: obrigatório para aquisição de bens e serviços comuns; admite exclusivamente os critérios de menor preço e maior desconto;
-    - **Concorrência**: destinada a <mark style="background:#fff88f">bens e serviços especiais</mark> e obras e serviços de arquitetura e engenharia; admite menor preço, maior desconto, melhor técnica/artístico, técnica e preço, e <mark style="background:#fff88f">maior retorno econômico</mark>;
+    - **Concorrência**: destinada a <mark style="background:#fff88f">bens e serviços especiais</mark> e a obras e serviços **comuns e especiais** de engenharia; admite menor preço, maior desconto, melhor técnica/artístico, técnica e preço, e <mark style="background:#fff88f">maior retorno econômico</mark>;
     - *Serviços Comuns de Engenharia (art. 29, parágrafo único)*: a Administração pode escolher livremente entre licitar por <mark style="background:rgba(255,0,0,0.25)">**Pregão** ou por **Concorrência**</mark>.
   - <mark style="background:rgba(240, 200, 0, 0.2)">Leilão</mark>:
-    - Modalidade exclusiva para alienação de quaisquer bens móveis e imóveis da Administração; <mark style="background:#fff88f">critério exclusivo do maior lance</mark>; <mark style="background:rgba(255,0,0,0.25)">dispensa registro cadastral prévio e fase de habilitação</mark>; conduzido por leiloeiro oficial (selecionado por pregão com maior desconto ou credenciamento) ou servidor designado.
+    - Modalidade exclusiva para alienação de bens imóveis ou de bens móveis **inservíveis ou legalmente apreendidos**; <mark style="background:#fff88f">critério exclusivo do maior lance</mark>; <mark style="background:rgba(255,0,0,0.25)">dispensa registro cadastral prévio e fase de habilitação</mark>; conduzido por leiloeiro oficial (selecionado por pregão com maior desconto ou credenciamento) ou servidor designado.
   - <mark style="background:rgba(240, 167, 216, 0.55)">Diálogo Competitivo (art. 32 — Fluxograma pdf8_p97.png)</mark>:
     - Restrito a contratações que envolvam <mark style="background:#fff88f">inovação tecnológica/técnica</mark>, impossibilidade do órgão definir objetivamente a solução técnica ou impossibilidade de fixar especificações de mercado;
     - **Etapa 1**: Edital de pré-seleção com prazo mínimo de **25 dias úteis**;
@@ -8905,7 +8907,7 @@ O art. 25 foi vetado. Os arts. 20, 21, 23, 24 e 27 valem nas esferas **administr
 > [!quote]- Texto literal: Art. 122 (Lei 14.133/2021, PDF p.3)
 > Art. 122. Na execução do contrato e sem prejuízo das responsabilidades contratuais e legais, o contratado poderá subcontratar partes da obra, do serviço ou do fornecimento <mark>até o limite autorizado</mark>, em cada caso, pela Administração.
 > § 1º O contratado apresentará à Administração documentação que comprove a <mark>capacidade técnica do subcontratado</mark>, que será avaliada e juntada aos autos do processo correspondente.
-> § 2º ou edital de licitação poderão <mark>vedar, restringir</mark> ou estabelecer condições para a subcontratação.
+> § 2º Regulamento ou edital de licitação poderão <mark>vedar, restringir</mark> ou estabelecer condições para a subcontratação.
 > § 3º Será <span class="g-cond">vedada a subcontratação</span> de pessoa física ou jurídica, se aquela ou os dirigentes desta mantiverem vínculo de natureza técnica, comercial, econômica, financeira, trabalhista ou civil com dirigente do órgão ou entidade contratante ou com agente público que desempenhe função na licitação ou atue na fiscalização ou na gestão do contrato, ou se deles forem cônjuge, companheiro ou parente em linha reta, colateral, ou por afinidade, <mark>até o terceiro grau</mark>, devendo essa proibição constar expressamente do edital de licitação.
 
 > [!quote]- Texto literal: Art. 123 (Lei 14.133/2021, PDF p.3)
@@ -10013,7 +10015,7 @@ O art. 25 foi vetado. Os arts. 20, 21, 23, 24 e 27 valem nas esferas **administr
 - **Permissão de uso**: <mark style="background:#fff88f">ato unilateral, discricionário e precário, mas voltado a interesse **também coletivo/da Administração**</mark> (ex.: permissão de uso de box em mercado municipal), em regra precedida de licitação.
 - **Concessão de uso**: <mark style="background:#fff88f">**contrato administrativo**, bilateral</mark>, a título gratuito ou oneroso, por prazo certo ou indeterminado, com maior estabilidade que a permissão — <mark style="background:#fff88f">exige licitação e autorização legislativa</mark> em regra.
 - **Concessão de direito real de uso** (Decreto-Lei nº 271/1967): <mark style="background:#fff88f">direito real, resolúvel</mark>, para fins específicos (urbanização, edificação, industrialização, cultivo, outras utilizações de interesse social), transmissível por ato *inter vivos* ou *causa mortis*.
-- **Concessão de uso especial para fins de moradia** (MP nº 2.220/2001): <mark style="background:#fff88f">direito subjetivo do possuidor</mark> de imóvel público urbano de até <span class="g-num">250 m²</span>, usado para moradia, de forma mansa e pacífica, por 5 anos até 30/06/2001, sem ser proprietário de outro imóvel — análoga à usucapião especial urbana, mas incidente sobre bem **público** (por isso <mark style="background:rgba(255,0,0,0.25)">não é usucapião</mark>, que é vedada).
+- **Concessão de uso especial para fins de moradia** (MP nº 2.220/2001): <mark style="background:#fff88f">direito subjetivo do possuidor</mark> de imóvel público urbano de até <span class="g-num">250 m²</span>, usado para moradia, de forma mansa e pacífica, por 5 anos até **22/12/2016** (redação da Lei 13.465/2017; antes, 30/06/2001), sem ser proprietário de outro imóvel — análoga à usucapião especial urbana, mas incidente sobre bem **público** (por isso <mark style="background:rgba(255,0,0,0.25)">não é usucapião</mark>, que é vedada).
 
 > [!tip]- Lupa: qual instrumento de uso cabe
 > **A ideia em uma frase:** quanto mais o interesse for do particular e mais precário/informal o uso, mais simples o instrumento (autorização); quanto mais estável e formal, mais próximo do contrato (concessão de uso).
@@ -10022,7 +10024,7 @@ O art. 25 foi vetado. Os arts. 20, 21, 23, 24 e 27 valem nas esferas **administr
 > 1. Uso **eventual**, no interesse do particular → **autorização de uso** (ato, discricionário, precário, sem licitação).
 > 2. Uso com alguma **regularidade**, interesse compartilhado → **permissão de uso** (ato, discricionário, precário, licitação em regra).
 > 3. Uso **estável**, formalizado, prazo definido → **concessão de uso** (contrato).
-> 4. Uso ligado a **moradia** em imóvel público urbano ocupado antes de 30/06/2001 → **concessão de uso especial para fins de moradia** (MP 2.220/2001) — não é usucapião, é direito próprio contra bem público.
+> 4. Uso ligado a **moradia** em imóvel público urbano ocupado por 5 anos até 22/12/2016 → **concessão de uso especial para fins de moradia** (MP 2.220/2001) — não é usucapião, é direito próprio contra bem público.
 >
 > **O erro clássico:** chamar a concessão de uso especial para fins de moradia de "usucapião de bem público" (bem público é sempre imprescritível — o instituto é análogo, mas juridicamente distinto); ou achar que toda ocupação de bem público gera direito à permanência (em regra, é possível a retomada, respeitado o devido processo e eventual indenização por benfeitorias, conforme o instrumento usado).
 
@@ -10552,7 +10554,7 @@ Quadro: autoridades competentes para classificar sigilo na Administração Feder
 <mark style="background:#fff88f">Hipóteses de NÃO aplicação (art. 4º)</mark>:
 - pessoa natural, para fins exclusivamente particulares e não econômicos;
 - <mark style="background:#fff88f">fins exclusivamente jornalísticos e artísticos</mark>, ou acadêmicos (aplicam-se, neste último caso, os arts. 7º e 11);
-- fins exclusivos de segurança pública, defesa nacional, segurança do Estado, ou investigação e repressão de infrações penais — regidos por legislação específica (§1º); vedado o tratamento por pessoa de direito privado (§2º e §4º), salvo sob tutela de pessoa jurídica de direito público ou entidade com capital integralmente público;
+- fins exclusivos de segurança pública, defesa nacional, segurança do Estado, ou investigação e repressão de infrações penais — regidos por legislação específica (§1º); vedado o tratamento por pessoa de direito privado, salvo em procedimento sob tutela de pessoa jurídica de direito público, com informe à ANPD (§ 2º); e a **totalidade** do banco de dados só pode ser tratada por entidade privada de capital integralmente público (§ 4º);
 - dados provenientes de fora do território nacional, sem comunicação ou uso compartilhado com agentes de tratamento brasileiros, desde que o país de proveniência <span class="g-cond">assegure grau de proteção adequado</span>.
 
 **Aplicação extraterritorial (art. 3º)** — hipóteses alternativas (basta uma): a operação de tratamento ocorre no território nacional; ou a atividade tem por objetivo ofertar bens ou serviços a indivíduos no Brasil; ou os dados foram coletados no território nacional.

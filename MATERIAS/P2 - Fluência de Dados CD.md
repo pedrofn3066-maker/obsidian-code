@@ -848,7 +848,7 @@ Define que só aceitará 3 letras minúsculas do alfabeto entre a e z
 --A alternativa correta é a **C**.
 JSON é leve, com sintaxe simples (pares chave-valor), fácil de gerar e interpretar por linguagens de programação (parsing nativo em JavaScript, por exemplo), o que o tornou o formato dominante para APIs REST no transporte de dados entre cliente e servidor.
 
-- Em JSON, quando há múltiplos valores para uma mesma chave, eles devem ser <mark style="background:#fff88f">representados como um array</mark> >>>entre colchetes [ ] "telefones": [  "(71) 98765-8976","(71) 98756-4678"  ]}}
+- Em JSON, quando há múltiplos valores para uma mesma chave, eles devem ser <mark style="background:#fff88f">representados como um array</mark> entre colchetes `[ ]`: `"telefones": ["(71) 98765-8976", "(71) 98756-4678"]`
 
 -**b)**  o XML _Schema_ é adequado para validar tanto a estrulura quanto os valores dos elementos em um documento XML.
 **Correta**. O XML Schema é realmente adequado para validar tanto a estrutura quanto os valores dos elementos em um documento XML. Isso porque é possível definir regras de negócio específicas.

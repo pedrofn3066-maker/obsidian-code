@@ -991,7 +991,7 @@ Três isenções clássicas na alienação de bens/direitos e imóveis (p. 21–
 > Art. 22. Os bens e direitos do ativo da pessoa jurídica, que forem entregues ao titular ou a sócio ou acionista. a título de devolução de sua participação no capital social, <span class="g-cond">poderão</span> ser avaliados pelo <mark>valor contábil ou de mercado</mark>.
 > § 1º No caso de a devolução realizar-se pelo valor de mercado, a <mark>diferença entre este e o valor contábil</mark> dos bens ou direitos entregues será considerada ganho de capital, que será computado nos resultados da pessoa jurídica tributada com base no lucro real ou na base de cálculo do imposto de renda e da contribuição social sobre o lucro líquido devidos pela pessoa jurídica tributada com base no lucro presumido ou arbitrado.
 
-> [!quote]- Texto literal: IN RFB 1.500/2014, art. 11, X e § 4º — remessas educacionais e de saúde (normas RFB, 07/12/2026)
+> [!quote]- Texto literal: IN RFB 1.500/2014, art. 11, X e § 4º — remessas educacionais e de saúde (normas RFB, 07/12/2026) — isenção só para fatos geradores de 2011 a 2015 (§ 4º); regra atual: IN RFB 1.645/2016
 > Art. 11. São isentos ou não se sujeitam ao imposto sobre a renda, os seguintes rendimentos: (...)
 > X - as remessas destinadas ao exterior para fins educacionais, científicos ou culturais, inclusive para pagamento de taxas escolares, de taxas de inscrição em congressos, conclaves, seminários ou assemelhados e de taxas de exame de proficiência, bem como as remessas efetuadas por pessoas físicas residentes no País para cobertura de despesas médico-hospitalares com tratamento de saúde, no exterior, do remetente ou de seus dependentes;
 > (...)

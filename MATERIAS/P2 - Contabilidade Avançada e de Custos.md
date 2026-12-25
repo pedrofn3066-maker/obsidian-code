@@ -1024,7 +1024,7 @@ Os livros fiscais destinam-se ao controle, fiscalização e apuração de tribut
 
 ##### Guarda e Conservação de Livros e Documentos (Código Civil, art. 1.194)
 - A empresa é obrigada a conservar em boa guarda toda a escrituração contábil, livros, correspondências e documentos comprobatórios <mark style="background:rgba(255,0,0,0.25)">**enquanto não ocorrer a prescrição ou decadência**</mark> dos direitos e obrigações neles consubstanciados (Código Civil, art. 1.194 c/c CTN, art. 195, parágrafo único).
-- *Prazos de guarda de prova:* <span class="g-prazo">mínimo de **5 anos**</span> para a legislação tributária (prazo decadencial/presricional do crédito tributário); <span class="g-prazo">**10 anos**</span> para o direito empresarial geral e responsabilidade societária; e **30 anos** para o FGTS (prazo histórico do STF).
+- *Prazos de guarda de prova:* <span class="g-prazo">mínimo de **5 anos**</span> para a legislação tributária (prazo decadencial/prescricional do crédito tributário); <span class="g-prazo">**10 anos**</span> para o direito empresarial geral e responsabilidade societária; e **5 anos** para o FGTS (STF, Tema 608, ARE 709.212, de 13/11/2014, efeitos *ex nunc*; antes, 30 anos).
 - *Uso de códigos e abreviaturas (ITG 2000 R1, item 11):* admite-se o emprego de códigos e abreviaturas nos históricos dos lançamentos, <span class="g-cond">desde que constem em livro de codificação próprio</span> formalmente aprovado e arquivado no órgão de registro competente (Junta Comercial).
 
 ---
@@ -8929,7 +8929,7 @@ O CPC 26 concede à entidade a faculdade de classificar suas despesas operaciona
 ### Participações Estatutárias e o Prejuízo Acumulado (Lei 6.404/76, art. 187 c/c art. 189)
 
 - **Impacto do Prejuízo Acumulado:**
-  - O prejuízo acumulado **NÃO reduz** a base de cálculo contábil do IRPJ e da CSLL (tributos sobre o lucro são apurados na escrituração fiscal / LALUR).
+  - O prejuízo **contábil** acumulado **não reduz** a base do IRPJ e da CSLL, apurada na escrituração fiscal. O que se compensa é o **prejuízo fiscal** (Lalur), limitado a **30%** do lucro líquido ajustado.
   - Por imposição expressa do art. 189 da Lei 6.404/76, <mark>o prejuízo acumulado REDUZ compulsoriamente a base de cálculo das participações estatutárias</mark>:
   $$\text{Base das Participações} = \text{LADIR} - \text{Prejuízos Acumulados}$$
 - **Mnemônico da Ordem Legal: DEAPF**

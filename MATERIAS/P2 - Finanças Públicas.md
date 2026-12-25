@@ -569,7 +569,7 @@ A dívida externa traz <mark>risco cambial</mark>: com o real desvalorizado, a m
 > IV - os débitos de tesouraria.
 > Parágrafo único. O registro dos restos a pagar far-se-á <mark>por exercício e por credor</mark> distinguindo-se as despesas processadas das não processadas.
 >
-> O texto da CF, art. 167, III, está em - Vedações orçamentárias na CF 88 (art. 167, caput, I a IX).
+> O art. 167, III, da CF faz parte das vedações orçamentárias (art. 167, caput, I a IX).
 
 > [!info]- Ponte
 > - [[P1 - Macro Economia#- Dívida Pública, NFSP e Tipos de Déficit Público no Brasil]]: DLSP, ajustes patrimoniais (inclusive o cambial) e a equação Δb = b·(r − g) − s.

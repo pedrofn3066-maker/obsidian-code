@@ -2355,7 +2355,7 @@ resumo tec: (https://www.tecconcursos.com.br/aulas/materias/18/assuntos/593)
 - **Art. 125 — efeitos:** isenção **pessoal** (subjetiva) <mark style="background:#fff88f">exclui o crédito só quanto ao beneficiado</mark>; abate-se apenas a cota dele e os demais respondem pelo restante.
 - **Art. 123 na jurisprudência (REsp 1.387.990/PR, STJ):** a alienação fiduciária <mark style="background:rgba(255,0,0,0.25)">**não afasta a pena de perdimento**</mark> do veículo: perante o Fisco, o contrato não retira o bem do devedor fiduciante, e credor e devedor discutem a perda na esfera civil. *(PDF 7, p. 35; conferir no STJ)*
 - **Art. 124 na jurisprudência (REsp 834.044/RS, STJ):** pertencer ao **mesmo grupo econômico**, por si só, <mark style="background:rgba(255,0,0,0.25)">**não gera solidariedade**</mark>; a solidariedade não se presume. *(PDF 7, p. 45; conferir no STJ)*
-- **Art. 126 — capacidade tributária passiva:** é a <mark style="background:#fff88f">aptidão para figurar como sujeito passivo</mark> de uma obrigação tributária. ⚠️ O PDF traz o rol do que ela "independe" cortado na extração; confira o artigo (p. 49–50).
+- **Art. 126 — capacidade tributária passiva:** é a <mark style="background:#fff88f">aptidão para figurar como sujeito passivo</mark> de uma obrigação tributária. **Independe:** (I) da capacidade civil da pessoa natural; (II) de medidas que privem ou limitem suas atividades ou a administração de seus bens; (III) de a pessoa jurídica estar regularmente constituída, bastando configurar unidade econômica ou profissional.
 
 O rol do art. 126 está completo em [[P2 - Direito Tributário#Obrigação principal e acessória: multas, fato gerador e capacidade]].
 
@@ -11121,7 +11121,7 @@ Súmulas Vinculantes de Direito Tributário (as 15 do resumo): [[Sumulas Vincula
 ![](https://cdn.tecconcursos.com.br/img/teoria/sumula.png)
 - O Superior Tribunal de Justiça afirmou no acórdão do Recurso Especial nº 478.958, que o “Estado <mark style="background:#fff88f">não pode ser coagido</mark> à realização de serviços públicos, como contraprestação ao pagamento de impostos”.
 
-- **O pedágio cobrado pela efetiva utilização de rodovias conservadas pelo Poder Público**, cuja cobrança está autorizada pelo inciso V, parte final, do art. 150 da Constituição de 1988, **<mark style="background:rgba(255,0,0,0.25)">não tem natureza jurídica de taxa, mas sim de preço público</mark>,não estando a sua instituição, consequentemente, sujeita ao princípio da legalidade estrita.**
+- **O pedágio cobrado pela efetiva utilização de rodovias conservadas pelo Poder Público**, cuja cobrança está autorizada pelo inciso V, parte final, do art. 150 da Constituição de 1988, **<mark style="background:rgba(255,0,0,0.25)">não tem natureza jurídica de taxa, mas sim de preço público</mark>, não estando a sua instituição, consequentemente, sujeita ao princípio da legalidade estrita.**
 
 - Importante destacar que, de acordo com o STJ, a **OAB** <mark style="background:rgba(240, 107, 5, 0.2)">tem natureza jurídica de autarquia sui generis</mark>, de maneira que as contribuições por ela cobradas **não possuem natureza tributária.**
 As contribuições cobradas pela OAB não são consideradas tributos. Já as anuidades cobradas pelos demais conselhos de fiscalização profissionais <mark style="background:#fff88f">(CRM, CREA, CRECI etc) são consideradas tributos.</mark>

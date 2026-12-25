@@ -1469,7 +1469,7 @@ Quadro: conversão do Discurso Direto para o Discurso Indireto (PDF 15, p. 11–
 - **Valores de afixo que a FGV pede:** *des-* = negação (*desobedecer*) × <mark style="background:#fff88f">ação contrária ou separação</mark> (*desmontar, desfazer*); *in-* = negação (*infeliz*) × <mark style="background:#fff88f">movimento para dentro</mark> (*infiltrar*); *-vel* = <mark style="background:#fff88f">possibilidade de sofrer a ação</mark> (*auditável* = pode sofrer auditoria); *-logia* = estudo (*arqueologia, dermatologia*); *-íssimo* em substantivo é expressivo (*coisíssima*).
 
 > [!quote]- Texto literal (PDF 7, p. 12)
-> "A derivação imprópria, ou conversão, consiste na simples <mark>mudança na classificação morfológica da palavra</mark>, que não sobre nenhuma alteração, mas muda de classe."
+> "A derivação imprópria, ou conversão, consiste na simples <mark>mudança na classificação morfológica da palavra</mark>, que não sofre nenhuma alteração, mas muda de classe."
 
 > [!example]- Questões FGV — Formação de palavras (PDF 7, cap. 7.6, e PDF 2, cap. 2.11 — 12 questões FGV)
 > - **TCE-PI (2025 · Auditor de Controle Externo · ID 4001924797 · Gab B · p. 44):** mesma família e mesmas classes de *honesto – honestamente – honestidade*: *correto – corretamente – correção*.

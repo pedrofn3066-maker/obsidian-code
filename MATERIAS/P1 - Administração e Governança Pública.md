@@ -1317,7 +1317,7 @@ III - que exijam **trabalhos adicionais de análise, interpretação ou consoli
 - O prazo corre da **produção** da informação, não da classificação (p. 14).
 - Informação que ponha em risco a segurança do Presidente, do Vice e de cônjuges e filhos é <mark style="background:#fff88f">**reservada**</mark> <span class="g-prazo">até o fim do mandato</span> em exercício ou do último, em caso de reeleição (p. 14).
 - A negativa de acesso tem de ser fundamentada (p. 14); informação **parcialmente** sigilosa é fornecida em parte (p. 17).
-- **Revisão** (p. 17): ultrassecretas e secretas são revistas em até **2 anos**, sob pena de acesso público automático; no âmbito federal, a <span class="g-comp">**Comissão Mista de Reavaliação**</span> pode rever o grau a qualquer tempo.
+- **Revisão** (p. 17): a revisão de ofício de ultrassecretas e secretas ocorre no máximo a cada **4 anos**, sob pena de desclassificação automática (art. 35, §§ 3º e 4º); os **2 anos** do art. 39 foram regra de transição, contados da vigência da lei; no âmbito federal, a <span class="g-comp">**Comissão Mista de Reavaliação**</span> pode rever o grau a qualquer tempo.
 
 > [!tip]- Lupa: contar o prazo do sigilo
 > **A ideia:** o relógio começa quando a informação nasce, não quando recebe o carimbo.

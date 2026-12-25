@@ -909,7 +909,7 @@ Foram criadas para definir o que é necessário para que um SGBD seja considerad
 - #8: Independência de dados físicos
     - _"Atividades de programas e atividades de terminais permanecem logicamente intactos sempre que alguma alteração ocorrer na <mark style="background:#fff88f">representação de armazenamento ou métodos de acesso</mark>."_
 - #9: Independência lógica de dados
-    - "Programas de aplicações e as atividades de terminais permanecem logicamente intactos quando são feitas <mark style="background:#fff88f">alterações de qualquer tipo as tabelas básicas</mark> que preservam informações que teoricamente permitem a estabilização dos dados."
+    - "Programas de aplicações e as atividades de terminais permanecem logicamente intactos quando são feitas nas tabelas básicas <mark style="background:#fff88f">alterações de qualquer tipo</mark> que preservem a informação e que, em teoria, permitam que eles não sejam afetados."
 - #10: Independência de integridade
     - _"Restrições de integridade específicas para um banco de dados relacional em particular devem ser definidas na sublinguagem de dados relacionais passíveis de serem <mark style="background:rgba(255,0,0,0.25)">armazenadas no catálogo, não nos programas de aplicação</mark>."_
 - #11: Independência de distribuição
