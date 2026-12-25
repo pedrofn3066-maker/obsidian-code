@@ -1663,6 +1663,9 @@ Com base nos dados acima, a extinção do desconto:
 
 Gabarito: **D**
 
+> [!warning] Vigência: fora do sorteio
+> ❔ (FGV 2024): extinguir desconto por pagamento antecipado tem efeito imediato (ADI 4.016, liminar de 2008) → falta confirmar se o Tema 1.383 do STF (2025), que aplica a anterioridade à supressão de benefício fiscal, alcança o desconto
+
 > [!quote]- Comentário do TEC
 > **GABARITO: LETRA D. **
 >

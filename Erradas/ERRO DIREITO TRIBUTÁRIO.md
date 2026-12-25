@@ -295,13 +295,13 @@ tags:
 > > > [!success] ✅ Resposta — E
 > > > A <mark style="background:#fff88f">vinculação de receita de impostos é vedada</mark> (**CF, art. 167, IV**), ressalvadas a repartição (arts. 158 e 159), <span class="g-cond">saúde, ensino e administração tributária</span> e as garantias de ARO.
 > > >
-> > > **1ª (F):** saúde e ensino são justamente exceções expressas. **2ª (F):** o STF julgou **constitucionais** os fundos atípicos do RJ (FEEF e FOT), porque não vinculam receita a programa específico (ADI 5.635, pelo comentário do TEC). **3ª (F):** a cultura **não** é exceção do art. 167, IV; vincular parte do ICMS a programa de cultura foi julgado inconstitucional (pelo comentário do TEC). Você marcou V na 3ª.
+> > > **1ª (F):** saúde e ensino são justamente exceções expressas. **2ª (F):** o STF julgou **constitucionais** os fundos atípicos do RJ (FEEF e FOT), porque não vinculam receita a programa específico (ADI 5.635, pelo comentário do TEC). **3ª (F):** a cultura **não** é exceção do art. 167, IV; vincular parte do ICMS a programa de cultura foi julgado inconstitucional (pelo comentário do TEC). A CF só faculta o fundo estadual de cultura, até 0,5% da receita tributária líquida (**art. 216, § 6º**). Você marcou V na 3ª.
 > >
 > > > [!warning] ⚠️ Pegadinha da banca
 > > > Pôr a cultura ao lado de saúde e ensino, como se também fosse exceção à não afetação.
 > >
 > > > [!info] 🔗 Na matéria
-> > > [[P2 - Direito Tributário#Imposto, competências especiais e a não afetação]] — a regra e as exceções; os julgados dos fundos atípicos e da cultura não estão no cofre
+> > > [[P2 - Direito Tributário#Imposto, competências especiais e a não afetação]] — a regra, as exceções e a ressalva da cultura; o julgado dos fundos atípicos não está no cofre
 > > > **Fonte:** cofre `MATERIAS/P2 - Direito Tributário.md:386` · comentário do TEC (#2849047)
 >
 > > [!question]- 21/12 (caderno do slot, sem hora registrada) · Direito Tributário · FGV (Pref. São José dos Campos, Procurador, 2024, #2772272) — Instrumentos da capacidade contributiva
@@ -364,7 +364,7 @@ tags:
 > > **Marquei:** 🟥 E · **Gabarito:** 🟩 C
 > >
 > > > [!success] ✅ Resposta — C
-> > > A **EC 133/2024, art. 4º, § 1º**, estende a imunidade dos partidos a <mark style="background:#fff88f">todas as sanções tributárias, exceto as previdenciárias</mark>, e manda extinguir os processos em qualquer fase.
+> > > A **EC 133/2024, art. 4º, § 1º**, estende a imunidade dos partidos a <mark style="background:#fff88f">todas as sanções tributárias, exceto as previdenciárias</mark>, e manda extinguir os processos em qualquer fase. Falta à alternativa a trava do **§ 2º**: só os casos de <mark style="background:#fff88f">mais de 5 anos</mark>.
 > > >
 > > > **(E)** contraria o texto: o § 1º diz expressamente que alcança os valores **inclusive** dos processos de prestação de contas eleitorais e anuais. **(A)** esquece a ressalva previdenciária. **(B)** a imunidade é só de **impostos**. **(D)** partido é pessoa jurídica de direito privado.
 > >
