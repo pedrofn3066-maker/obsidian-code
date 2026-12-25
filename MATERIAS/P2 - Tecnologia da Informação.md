@@ -765,7 +765,7 @@ O plano de ações do PCN deve prever, entre outros: como o PCN é ativado; quem
 > **Passo a passo:** "quem faz o quê na crise": Administração de Crises. "Deu tudo errado, ação imediata": Contingência. "Voltar a operar os ativos principais o quanto antes" (o exemplo é a internet que caiu): Continuidade Operacional. "Passada a crise, voltar ao nível original de operação": Recuperação de Desastres.
 > **Erro clássico:** a FCC (DPE-AM 2017) descreveu os quatro planos e embaralhou os nomes nas alternativas; a única correta associava o "retome seus níveis originais de operação" à Recuperação de Desastres. Também é errado tratar o PCN como sinônimo do Plano de Recuperação de Desastres, que é subplano dele (FCC, DPE-RS 2017). *(p. 24-26)*
 
-**NBR 15999: Gestão de Continuidade de Negócio (GCN)** *(p. 6-16)*
+**NBR 15999 (norma antiga; o tema está hoje na ABNT NBR ISO 22301 e 22313): Gestão de Continuidade de Negócio (GCN)** *(p. 6-16)*
 
 As bancas cobram a norma de forma tangencial. O ciclo segue o **PDCA** e tem a **gestão do programa de GCN** no centro, quatro etapas ao redor e, na camada externa, a **inclusão da GCN na cultura da organização**:
 

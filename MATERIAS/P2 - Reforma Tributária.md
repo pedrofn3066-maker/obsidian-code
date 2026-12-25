@@ -1028,7 +1028,7 @@ O art. 3º da EC 132 traz um segundo conjunto de alterações na CF, com efeitos
 - **Art. 37, § 18:** para o teto do inciso XI, os servidores de carreira das administrações tributárias **estaduais, distrital e municipais** sujeitam-se ao <mark style="background:rgba(255,0,0,0.25)">**limite aplicável aos servidores da União**</mark>.
 - **Art. 195, § 9º:** as contribuições do inciso I podem ter <mark style="background:#fff88f">**alíquotas diferenciadas**</mark> por atividade econômica, uso intensivo de mão de obra, porte da empresa ou condição estrutural do mercado de trabalho; **bases de cálculo diferenciadas** <span class="g-cond">só no caso da alínea *c* do inciso I</span>.
 - **Art. 195, § 19:** a devolução do § 18 <mark style="background:#fff88f">**não** é computada</mark> na receita corrente líquida da União (arts. 100, § 15, 166, §§ 9º, 12 e 17, e 198, § 2º) e <mark style="background:#fff88f">**não** integra a base</mark> de cálculo do art. 239.
-- **Art. 239:** <mark style="background:#fff88f">18%</mark> da arrecadação da contribuição do art. 195, V (CBS) e a da contribuição ao PFPSP financiam o **seguro-desemprego**, outras ações da previdência social e o **abono**; o § 3º assegura **1 salário mínimo anual** aos empregados que ganhem até **2 salários mínimos** de empregadores que recolhem essas contribuições.
+- **Art. 239:** <mark style="background:#fff88f">18%</mark> da arrecadação da contribuição do art. 195, V (CBS) e a da contribuição ao PFPSP financiam o **seguro-desemprego**, outras ações da previdência social e o **abono**; o § 3º assegura **1 salário mínimo anual** aos empregados que ganhem até **2 salários mínimos** (redação da EC 132; ⚠️ a EC 135/2024 também mudou o ponto: 2 salários mínimos do ano-base para pagamento em 2025, corrigidos pelo INPC, com piso de 1,5, §§ 3º e 3º-A; como as duas redações se conciliam em 2027 não foi conferido) de empregadores que recolhem essas contribuições.
 
 O mesmo artigo repete, na redação de 2027, os arts. 146, III, *d*, 153, V, 156-A, § 1º, IX, e 225, § 1º, VIII (no literal abaixo).
 
@@ -1087,6 +1087,8 @@ O mesmo artigo repete, na redação de 2027, os arts. 146, III, *d*, 153, V, 156
 - [ ] status [dom:: 2] [peso:: 3]
 
 Os fundos do inciso I do art. 212-A serão constituídos por <mark style="background:#fff88f">20%</mark> (EC 132/2023, PDF pp. 36-37): (a) das **parcelas dos Estados** no IBS; (b) da **parcela do DF** no IBS relativa à sua competência estadual; e (c) dos recursos dos arts. 155, I a III, 157, II, 158, II a IV, e 159, I, *a* e *b*, e II.
+
+⚠️ **Tempo integral (CF, art. 212-A, XV; EC 143/2026, em vigor desde 13/12/2026):** a partir de **2027**, no mínimo **8%** dos recursos dos fundos vão para criar matrículas em tempo integral na educação básica, até atingir as metas do Plano Nacional de Educação.
 
 > [!quote]- Texto literal: art. 212-A, II (EC 132/2023, art. 1º, PDF pp. 36-37)
 > "Art. 212-A. […]

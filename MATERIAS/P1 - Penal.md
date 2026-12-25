@@ -278,7 +278,7 @@ Não constava do edital baiano de 2019. Cobertura preventiva com recorte fiscal 
 > - **Prazo-limite do pagamento:** o § 2º do art. 9º da Lei 10.684 não fixa limite. A versão anterior registrava duas leituras do STJ: pagamento até o trânsito em julgado (tese 10 da ed. 87 da Jurisprudência em Teses) e pagamento até mesmo depois (HC 362.478). Os dois itens não estão no cofre; conferir antes de usar em prova.
 > - **Lei 9.249/1995 (art. 34) e Lei 9.964/2000 (Refis):** a versão anterior dizia que a Lei 9.249 restabeleceu a extinção pelo pagamento antes do recebimento da denúncia e que, no Refis, a pretensão fica suspensa se a pessoa jurídica entrou antes do recebimento da denúncia. Os textos não estão no cofre; só a anotação "Vide" do Planalto na Lei 8.137.
 > - **Lei 8.383/1991:** o Planalto anota que ela revogou o art. 14 da Lei 8.137; o texto da lei não está no cofre.
-> - **Lei 9.430/1996 (art. 83):** a versão anterior dizia que a representação fiscal para fins penais vai ao MP quando há constituição definitiva do crédito. O caput e os §§ 1º a 4º do art. 83 não estão no cofre; só os §§ 5º e 7º, na LC 225.
+> - **Lei 9.430/1996 (art. 83):** a versão anterior dizia que a representação fiscal para fins penais vai ao MP quando há constituição definitiva do crédito. O caput e os §§ 1º, 3º e 4º do art. 83 não estão no cofre; estão a regra do § 2º (parcelamento pedido antes do recebimento da denúncia, neste mesmo tópico) e os §§ 5º e 7º, na LC 225.
 > - **Descaminho:** a versão anterior dizia que, sendo crime formal, pagar ou parcelar não extingue a punibilidade; os acórdãos estão na pendência da seção sobre o descaminho.
 > - **Lei 10.522/2002 (Cadin):** o caput do art. 2º não está no cofre.
 > Confirmar nos sites oficiais antes de citar qualquer item; aqui só ficam como pistas.
@@ -683,7 +683,7 @@ A disciplina dos prazos e frações no Código Penal possui regras próprias vol
 
 - **Contagem de prazos penais materiais (art. 10 do CP):**
   - **Inclusão do dia do começo:** O dia inicial inclui-se no cômputo do prazo penal substantivo, computando-se por inteiro ainda que fracionário.
-  - **Calendário comum (calendário gregoriano):** A contagem de dias, meses e anos observa as datas civis de calendário, <mark style="background:#fff88f">sem conversão fixa em períodos padronizados</mark> de 30 ou 365 dias corridos. O mês finda no dia equivalente do mês subsequente (ou no último dia útil caso inexista dia idêntico, v.g., 28 ou 29 de fevereiro).
+  - **Calendário comum (calendário gregoriano):** A contagem de dias, meses e anos observa as datas civis de calendário, <mark style="background:#fff88f">sem conversão fixa em períodos padronizados</mark> de 30 ou 365 dias corridos. O mês finda no dia equivalente do mês subsequente (ou no primeiro dia subsequente, caso inexista dia idêntico: Lei 810/1949, art. 3º; v.g., prazo que terminaria em 30 de fevereiro).
   - **Imutabilidade em dias não úteis:** Os prazos de direito penal material <mark style="background:rgba(255,0,0,0.25)">não se prorrogam para o primeiro dia útil subsequente</mark> se o termo final recair em sábado, domingo ou feriado (diversamente dos prazos processuais penais).
   - Aplica-se expressamente aos prazos de prescrição (arts. 109 a 119) e de decadência do direito de queixa ou representação (art. 103 do CP).
 - **Frações não computáveis (art. 11 do CP):**

@@ -1,6 +1,6 @@
 # Proposta de correções: auditoria das notas (24/12/2026)
 
-**Situação:** as 243 confirmadas foram aplicadas em `MATERIAS/` em 24/12/2026; as 15 não confirmadas, não. **Não confirmado** = falta fonte; só entra se você decidir. Fontes do STF e do STJ são secundárias (o site do STF bloqueou a leitura).
+**Situação:** as 243 confirmadas foram aplicadas em `MATERIAS/` em 24/12/2026; das 15 não confirmadas, 14 foram conferidas depois e aplicadas (3 com texto diferente do proposto aqui: Constitucional 3782, Penal 686, Reforma 1031; TI 768 e Macro 1728 com ajuste de redação); a de Macro 1870 não foi aplicada, porque a fonte achada desenha os juros como a nota. **Não confirmado** = falta fonte; só entra se você decidir. Fontes do STF e do STJ são secundárias (o site do STF bloqueou a leitura).
 
 ## Confirmados (243)
 

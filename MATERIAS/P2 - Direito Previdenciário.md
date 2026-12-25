@@ -1721,6 +1721,13 @@ cssclasses:
   - Somente conta como tempo de contribuição ao RGPS a competência cuja contribuição seja <mark style="background:#fff88f">**igual ou superior à mínima mensal**</mark> da categoria. Se ficar abaixo do mínimo no mês, o segurado pode: (1) **complementar**; (2) **utilizar excedente** de outra competência; ou (3) **agrupar** competências abaixo do mínimo — ⚠️ <mark style="background:rgba(255,0,0,0.25)">**todos esses ajustes só podem ser feitos dentro do mesmo ano civil**</mark> (não pode agrupar dezembro com janeiro do ano seguinte!).
 - **CBS — Contribuição sobre Bens e Serviços (`CF, art. 195, V e §§ 15–19` — EC 132/2023):**
   - Instituída por **lei complementar**, mas pode ter <mark style="background:#fff88f">**alíquota fixada em lei ordinária**</mark> (`§ 15`); segue o princípio da **neutralidade**, incide sobre bens materiais/imateriais/direitos/serviços e importações, com imunidade/crédito nas exportações (`§ 16`); <mark style="background:rgba(255,0,0,0.25)">**não integra sua própria base**</mark> nem a do IS, IBS, COFINS/PIS (`§ 17`); admite devolução (*cashback*) a pessoas físicas para reduzir desigualdades (`§ 18`), fora do cômputo da RCL (`§ 19`).
+- ⚠️ **Benefícios na via administrativa e na judicial (`CF, art. 195, §§ 20 a 25` — EC 143/2026, em vigor desde 13/12/2026):**
+  - **BPC (`§ 20`):** a dedução de rendas e despesas no cálculo da renda mínima só cabe **na forma da lei**.
+  - **Início do pagamento (`§ 21`):** conta a **data do requerimento administrativo**.
+  - **Perícia em juízo (`§ 22`):** segue os mesmos instrumentos, parâmetros técnicos e quesitos da via administrativa, na forma da lei.
+  - **Afastar laudo da administração (`§ 23`):** a decisão judicial precisa de fundamentação **expressa e específica**, com as razões técnicas ou científicas.
+  - **Documento ou fato novo em juízo (`§ 24`):** se é determinante e não passou pela via administrativa, o processo é **suspenso** para reanálise em até **60 dias**.
+  - **RPV e precatório (`§ 25`):** a expedição observa os §§ 20 a 24.
 
 > [!tip]- Lupa didática — Contribuições Residuais (§ 4º) × Diferenciadas (§ 9º) × Tempo Mínimo (§ 14)
 > **Ideia em uma frase:** **residuais** não podem copiar outra *contribuição social* (mas podem copiar *imposto*); **base de cálculo diferenciada** só vale em *receita/faturamento e lucro* (nunca folha); **agrupamento/complementação** só vale dentro do *mesmo ano civil*.

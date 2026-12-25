@@ -816,6 +816,8 @@ A assembleia geral <mark style="background:#fff88f">fixa</mark> a contribuição
 
 **CIDE:** a <mark>CIDE-Combustíveis</mark> (art. 177, §4º) é a única com fato gerador e destino da arrecadação previstos na própria CF; AFRMM, SEBRAE (RE 635.682) e INCRA (RE 630.898) são CIDE. ⚠️ **Tema 495:** é constitucional a CIDE-INCRA devida por empresas urbanas e rurais mesmo após a EC 33/2001 — o rol do art. 149, §2º, III, "a" é <mark>exemplificativo</mark> (pode incidir sobre folha de salários). *(Resumo Conceito de Tributo, p. 90–93)*
 
+⚠️ **CIDE sobre serviços digitais (CF, art. 149, § 5º; EC 143/2026, em vigor desde 13/12/2026):** a União instituirá CIDE sobre agentes econômicos **de grande porte** que prestem serviços digitais, para prevenir e reduzir riscos da exploração econômica da atenção, da intermediação ou dos dados de usuários. Aplicam-se o art. 149, § 2º, e o art. 177, § 4º, I. A lei que a instituiu (Lei 15.588/2026) está em [[P2 - Legislação Tributária Federal]].
+
 > [!quote]- Texto literal: Tema 495, tese (Resumo Conceito de Tributo, p. 92)
 > É constitucional a contribuição de intervenção no domínio econômico destinada ao INCRA devida pelas empresas <mark>urbanas e rurais</mark>, inclusive após o advento da EC nº 33/2001.
 

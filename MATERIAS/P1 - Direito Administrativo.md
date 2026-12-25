@@ -2624,6 +2624,8 @@ resumo tec: (https://www.tecconcursos.com.br/aulas/materias/1/assuntos/504).
 - **Isonomia e vinculação:** os vencimentos do Legislativo e do Judiciário <mark style="background:rgba(255,0,0,0.25)">não podem superar os do Executivo</mark> (art. 37, XII); <span class="g-cond">é vedada a vinculação ou equiparação</span> de espécies remuneratórias (XIII); acréscimos não se computam para acréscimos ulteriores (XIV); o Judiciário não aumenta vencimentos sob fundamento de isonomia (p. 138–142; questão p. 261).
 - **Irredutibilidade (art. 37, XV):** <mark style="background:#fff88f">protege o **total** da remuneração</mark>; <mark style="background:rgba(255,0,0,0.25)">não há direito adquirido a regime jurídico</mark>, e a composição pode mudar se o total for mantido (RE 596.542) (p. 143). É inconstitucional reduzir a remuneração de cargo em comissão ou função de confiança **ocupados** (p. 145).
 - **Precedência do fisco (art. 37, XVIII):** a administração fazendária e seus servidores fiscais têm, dentro de suas áreas de competência e jurisdição, <mark style="background:#fff88f">**precedência** sobre os demais setores</mark> administrativos (p. 145; questão p. 270).
+- ⚠️ **Transparência remuneratória (art. 37, X-A; EC 143/2026, em vigor desde 13/12/2026):** todo valor recebido por agente público de qualquer Poder em razão do cargo, emprego ou função, seja qual for a natureza da parcela, é divulgado de forma **individualizada e discriminada** no portal do ente e em **portal nacional de remunerações**, gerido pela União.
+- **Centros de serviços compartilhados (art. 37, § 19; EC 143/2026):** a administração direta e indireta de qualquer ente **pode** criá-los, na forma da lei, para gestão unificada de atividades administrativas e de apoio, com cooperação entre entes e entre Poderes.
 - **Auxílio-alimentação:** é devido durante **férias e licenças** (Passo Estratégico, PDF 26, p. 12); <mark>não se estende aos inativos</mark> (p. 40).
 - **Paridade de gratificações:** a quem tem direito à paridade estendem-se as <mark style="background:#fff88f">gratificações **gerais**</mark>, pagas a todos os ativos sem aferir desempenho; <mark style="background:rgba(255,0,0,0.25)">as ligadas ao **desempenho** não</mark> (Passo Estratégico, PDF 26, p. 14).
 - **Teto, casos especiais (Passo Estratégico, PDF 26):**
@@ -4517,7 +4519,7 @@ O art. 25 foi vetado. Os arts. 20, 21, 23, 24 e 27 valem nas esferas **administr
 **Prazos no controle administrativo** (Guruja Bizu, p. 4): o poder de anular atos não é ilimitado no tempo; a **segurança jurídica** impõe limites.
 
 - Atos com efeitos **favoráveis** aos administrados: prazo <mark style="background:#fff88f">decadencial de 5 anos</mark>, <span class="g-cond">salvo comprovada má-fé</span>.
-- Demais atos: aplica-se, por analogia, o prazo prescricional de <mark style="background:#fff88f">10 anos</mark> previsto no Código Civil.
+- Demais atos: a Lei 9.784 não fixa prazo; a sanção pode ser revista a qualquer tempo (art. 65). A analogia com os 10 anos do Código Civil é posição do Guruja, sem apoio no texto da lei.
 - **Estabilização de efeitos:** consumada a decadência, <mark style="background:#fff88f">o ato ilegal se consolida</mark>; a Administração não pode mais desfazê-lo, e todos os efeitos gerados se mantêm.
 - **Flagrante inconstitucionalidade:** <mark style="background:rgba(255,0,0,0.25)">a jurisprudência afasta a decadência</mark>, e a estabilização pelo decurso do tempo não se aplica. Exemplo do bizu: investidura em cargo público sem concurso.
 
@@ -4526,11 +4528,11 @@ O art. 25 foi vetado. Os arts. 20, 21, 23, 24 e 27 valem nas esferas **administr
 >
 > **O passo a passo:**
 > 1. O ato é **favorável** ao administrado? Prazo **decadencial de 5 anos**, e a má-fé comprovada afasta a proteção.
-> 2. É outro tipo de ato? O bizu manda aplicar, por analogia, o prazo prescricional de **10 anos** do Código Civil.
+> 2. É outro tipo de ato? A Lei 9.784 não fixa prazo; os **10 anos** do Código Civil, por analogia, são posição do bizu, sem apoio no texto da lei.
 > 3. Consumada a decadência, o ato se **estabiliza** e seus efeitos se mantêm.
 > 4. Mas se a ilegalidade é **flagrante inconstitucionalidade**, a decadência não opera. Exemplo do bizu: investidura sem concurso. *(exemplo ilustrativo, sem lastro: servidor nomeado sem concurso e mantido por muitos anos; o tempo não legitima a investidura.)*
 >
-> **O erro clássico:** estender o prazo de 5 anos a quem agiu de má-fé, ou dizer que o decurso do tempo convalida qualquer ato ilegal (a inconstitucionalidade flagrante é a exceção que a banca explora). Atenção ao par 5 anos (atos favoráveis) × 10 anos (demais atos, Código Civil).
+> **O erro clássico:** estender o prazo de 5 anos a quem agiu de má-fé, ou dizer que o decurso do tempo convalida qualquer ato ilegal (a inconstitucionalidade flagrante é a exceção que a banca explora). Atenção ao par 5 anos (atos favoráveis) × demais atos (sem prazo na Lei 9.784; os 10 anos do Código Civil são analogia do bizu).
 
 **Instrumentos de controle administrativo** (Guruja Bizu, p. 3-4):
 
@@ -5998,7 +6000,7 @@ O art. 25 foi vetado. Os arts. 20, 21, 23, 24 e 27 valem nas esferas **administr
 ### PPP: garantias, sociedade de propósito específico e FGP (arts. 5º, § 2º, 8º, 9º, 16 a 19 e 28)
 - [ ] status [dom:: 0] [peso:: 2]
 - **Garantias do poder público (art. 8º):** vinculação de receitas, <mark>respeitada a proibição de vincular receita de impostos</mark> (CF, art. 167, IV); fundos especiais; seguro-garantia com seguradora **não controlada** pelo Poder Público; organismos internacionais ou instituições financeiras; fundo garantidor ou estatal criada para isso; outros mecanismos legais (p. 44).
-- **Garantia de execução, dada pelo parceiro privado (art. 5º, VIII):** até <span class="g-num">30% do valor inicial</span> em contrato de grande vulto; na patrocinada com obra, <span class="g-cond">limitada ao valor da obra</span> (p. 43–44).
+- **Garantia de execução, dada pelo parceiro privado (art. 5º, VIII):** nos limites da lei de licitações (o art. 5º, VIII, não fixa percentual: remete aos §§ 3º e 5º do art. 56 da Lei 8.666); os 30% são do seguro-garantia com retomada do art. 99 da Lei 14.133; na patrocinada com obra, <span class="g-cond">limitada ao valor da obra</span> (p. 43–44).
 - **Financiadores (art. 5º, § 2º):** o contrato pode prever que assumam o controle ou a administração temporária da sociedade, que recebam empenho em seu nome e indenização por extinção antecipada. A administração temporária <mark>não os torna responsáveis</mark> por tributos, encargos e obrigações (art. 5º-A, § 1º) (p. 44–45).
 - **Sociedade de propósito específico, a SPE (art. 9º):** constituída <mark style="background:rgba(255,0,0,0.25)">**antes** da celebração do contrato</mark>, para implantar e gerir o objeto; pode ser companhia aberta; a transferência do controle exige autorização expressa da Administração (p. 45).
   - É <mark>vedado à Administração ter a maioria do capital votante</mark> (§ 4º). Exceção: instituição financeira controlada pelo Poder Público que a adquira por **inadimplemento de financiamento** (§ 5º) (p. 45).

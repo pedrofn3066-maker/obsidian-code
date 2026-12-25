@@ -3236,7 +3236,7 @@ Tudo neste `###` é só pelo PDF (p. 15–21).
 
 | Norma | Objeto | Status de vigência (PDF) |
 |---|---|---|
-| **Código Aduaneiro do Mercosul (CAM)** — Cúpula de San Juan, ago/2010 (181 artigos) | Legislação aduaneira comum para consolidar a união aduaneira (arts. 163–164 sobre valoração) | <mark>NÃO está em vigor</mark> (internalizado apenas por **Brasil e Argentina**) |
+| **Código Aduaneiro do Mercosul (CAM)** — Cúpula de San Juan, ago/2010 (181 artigos) | Legislação aduaneira comum para consolidar a união aduaneira (arts. 163–164 sobre valoração) | <mark>NÃO está em vigor</mark> (a Argentina incorporou por lei; no Brasil há o DL 149/2018, mas falta o decreto de promulgação) |
 | **`Decisão CMC 13/2007`** (*Norma de Aplicação sobre a Valoração Aduaneira de Mercadorias*) | Regras comuns de valoração aduaneira no bloco | <mark>EM VIGOR desde junho/2012</mark> (após internalização pelo Paraguai, último Estado Parte) |
 | **`Decisão CMC 16/2010`** (*Manual de Procedimentos Mercosul de Controle do Valor Aduaneiro*) | Princípios e procedimentos de controle do valor aduaneiro | <mark>NÃO está em vigor</mark> (Argentina, Paraguai e Uruguai internalizaram; **falta o Brasil**) |
 
