@@ -3594,7 +3594,7 @@ Exclusões da base da tributação mínima (Lei 9.250, art. 16-A, § 1º; p. 61�
 
 > [!warning]- Numeração e fontes só do PDF
 > - Na p. 94 o PDF diz que a lista de livros fiscais está no "art. 260 do RIR"; é o **art. 275** (como o próprio PDF diz na p. 88). O art. 260 trata das adições.
-> - **IN RFB 2.004/2021** (ECF) vem só pelo PDF.
+> - **IN RFB 2.004/2021** (ECF): conferida no [texto oficial](https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/114966) em 25/12/2026. Prazos no art. 3º, *caput* e § 2º; fim do Lalur em papel e da DIPJ no art. 5º.
 
 > [!quote]- Texto literal: RIR/2018, arts. 262, 264, 265, 271, 274, 275, 277, 278, 284, 286, 287 e 1.025 (Planalto, vigente)
 > Art. 262. A escrituração comercial será feita em língua portuguesa, em moeda corrente nacional e em forma contábil, <mark>por ordem cronológica de dia, mês e ano</mark>, sem intervalos em branco, nem entrelinhas, borrões, rasuras, emendas ou transportes para as margens (Lei nº 10.406, de 2002 - Código Civil, art. 1.183, caput).

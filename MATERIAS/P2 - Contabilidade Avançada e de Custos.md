@@ -1036,7 +1036,7 @@ Os livros fiscais destinam-se ao controle, fiscalização e apuração de tribut
 - ⚠️ A Receita Federal administra o sistema, mas <mark>não é o órgão de registro</mark> dos livros.
 
 > [!info] Fonte
-> Consultadas em 25/12/2026: [ECD no portal do SPED](https://www.gov.br/sped/pt-br/assuntos/escrituracoes-digitais/ecd), [serviço de entrega da ECD](https://www.gov.br/pt-br/servicos/entregar-escrituracao-contabil-digital) e [ECF no lugar da DIPJ](https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2015/julho/escrituracao-contabil-fiscal-ecf-substitui-a-dipj-a-partir-desse-ano). O texto das INs não foi lido.
+> Consultadas em 25/12/2026: [ECD no portal do SPED](https://www.gov.br/sped/pt-br/assuntos/escrituracoes-digitais/ecd), [serviço de entrega da ECD](https://www.gov.br/pt-br/servicos/entregar-escrituracao-contabil-digital) e [ECF no lugar da DIPJ](https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2015/julho/escrituracao-contabil-fiscal-ecf-substitui-a-dipj-a-partir-desse-ano). O texto oficial das INs também foi lido: [IN RFB 2.003/2021](https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/114965) (recibo como autenticação: arts. 6º e 7º) e [IN RFB 2.004/2021](https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/114966) (fim da DIPJ: art. 5º).
 
 > [!info]- Ponte
 > - [[P1 - Auditoria#1.1 Conceitos de SPED e seus Módulos]]: o SPED e os módulos.

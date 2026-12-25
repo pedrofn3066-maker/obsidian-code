@@ -3618,21 +3618,31 @@ As alíneas b a f do inciso I valem para os industriais de empresa com faturamen
 - **Obrigadas** (art. 3º): pessoas jurídicas, <mark style="background:rgba(255,0,0,0.25)">**inclusive as equiparadas** e as **entidades imunes e isentas**</mark>, obrigadas a manter escrituração contábil nos termos da legislação comercial.
 - **Dispensadas** (art. 3º, § 1º):
     - Optantes pelo **Simples Nacional**.
-    - <mark style="background:#fff88f">**Órgãos públicos.**</mark>
+    - <mark style="background:#fff88f">**Órgãos públicos, autarquias e fundações públicas.**</mark>
     - Pessoas jurídicas **inativas**.
     - Entidades **imunes/isentas** com receita total anual inferior a <mark style="background:#fff88f">**R$ 4.800.000,00**</mark>.
     - **Lucro presumido** com escrituração contábil simplificada (Livro Caixa), nas condições da lei.
     - <mark style="background:#fff88f">**Itaipu Binacional.**</mark>
 - **Prazo** (art. 5º, redação da IN RFB 2.142/2023): até o **último dia útil do mês de junho** do ano subsequente ao ano-calendário.
-- **Efeitos jurídicos** (arts. 6º e 9º): o **recibo de entrega da ECD** emitido pelo SPED **dispensa** <mark style="background:rgba(255,0,0,0.25)">a autenticação dos livros contábeis por outros órgãos</mark> (Junta Comercial, Registro Civil de Pessoas Jurídicas etc.); a escrituração digital **supre** a exigência de escrituração em papel.
+    - **Extinção, cisão, fusão ou incorporação** (§ 3º): evento de janeiro a maio, até o <span class="g-prazo">último dia útil de junho</span> do mesmo ano; de junho a dezembro, até o <span class="g-prazo">último dia útil do mês seguinte</span> ao do evento. <span class="g-cond">Não se aplica à incorporadora sob o mesmo controle societário da incorporada desde o ano-calendário anterior</span> (§ 4º).
+- **Efeitos jurídicos** (arts. 6º, 7º e 9º): o **recibo de entrega da ECD** emitido pelo SPED **dispensa** <mark style="background:rgba(255,0,0,0.25)">a autenticação dos livros contábeis por outros órgãos</mark> (Junta Comercial, Registro Civil de Pessoas Jurídicas etc.). A apresentação da ECD **supre** a escrituração do <mark>Razão</mark> ou das fichas que o substituem e a transcrição, no Diário, do <mark>balancete ou balanço de suspensão ou redução</mark> do imposto (art. 9º, II e III).
 
 > [!tip]- Lupa: a dispensa da ECD pode virar exigência em outro regime
 > **A ideia em uma frase:** o Simples Nacional dispensa a ECD, mas a **falta de ECD** (ou de Livro Caixa regular) é, ela mesma, hipótese de **exclusão de ofício** do Simples quando a ME/EPP recebeu aporte de capital — a dispensa de um regime vira exigência no outro.
 > **Ponte:** ver a tabela de hipóteses de exclusão de ofício em [[P2 - Direito Tributário#Simples Nacional;|Direito Tributário › Simples Nacional]] (condutas do inciso IV: "falta de ECD com aporte de capital, ou de Livro Caixa").
 
 - **ECF — Escrituração Contábil Fiscal:** Art. 1º A ECF será apresentada, a partir do ano-calendário de 2014, por todas as pessoas jurídicas, inclusive as equiparadas, de forma <mark style="background:#fff88f">centralizada pela matriz</mark>.
-    - § 1º A obrigatoriedade **não se aplica**: II - aos órgãos públicos, às autarquias e às **fundações públicas**.
+    - § 1º A obrigatoriedade **não se aplica**: I - aos optantes pelo **Simples Nacional**; II - aos órgãos públicos, às autarquias e às **fundações públicas**; III - às pessoas jurídicas **inativas**. (IN RFB nº 2.004/2021)
     - ⚠️ Diferente da EFD (ICMS/IPI, item 2 acima), a ECD/ECF são módulos do SPED **contábil/fiscal federal**, não estadual.
+
+> [!quote]- Texto literal: IN RFB 2.003/2021, arts. 3º, § 1º, II, 5º, § 3º, e 9º, II e III ([Receita](https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/114965)); IN RFB 2.004/2021, art. 1º, § 1º ([Receita](https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/114966)), 25/12/2026
+> **IN 2.003, art. 3º, § 1º** A obrigação a que se refere o caput não se aplica: (...) II - aos órgãos públicos, às autarquias e às fundações públicas;
+>
+> **Art. 5º, § 3º** Nos casos de extinção da pessoa jurídica, cisão parcial, cisão total, fusão ou incorporação, a ECD deve ser entregue pela pessoa jurídica extinta, cindida, fusionada, incorporada e incorporadora, observados os seguintes prazos: I - se o evento ocorrer no período compreendido entre janeiro e maio, a ECD deve ser entregue até o último útil do mês de junho do mesmo ano; ou II - se o evento ocorrer no período compreendido entre junho e dezembro, a ECD deve ser entregue até o último dia útil do mês subsequente ao do evento. (Redação da IN RFB 2.142/2023)
+>
+> **Art. 9º** A apresentação dos livros digitais de acordo com o disposto nesta Instrução Normativa supre: (...) II - a obrigação de escriturar o livro Razão ou as fichas utilizados para resumir e totalizar, por conta ou subconta, os lançamentos efetuados no livro Diário, prevista no art. 14 da Lei nº 8.218, de 29 de agosto de 1991; e III - a obrigação de transcrever, no livro Diário, o Balancete ou o Balanço de Suspensão ou a Redução do Imposto de que trata o art. 35 da Lei nº 8.981, de 1995.
+>
+> **IN 2.004, art. 1º, § 1º** A obrigatoriedade a que se refere o caput não se aplica: I - às pessoas jurídicas optantes pelo (...) Simples Nacional (...); II - aos órgãos públicos, às autarquias e às fundações públicas; e III - às pessoas jurídicas inativas (...).
 
 > [!info]- Ponte
 > - [[P1 - Auditoria#1.1 Conceitos de SPED e seus Módulos|Conceitos de SPED e seus Módulos]] — tabela com todos os módulos do SPED, incluindo ECD e ECF.

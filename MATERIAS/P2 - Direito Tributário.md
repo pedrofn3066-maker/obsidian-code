@@ -4268,11 +4268,11 @@ O rol completo, inciso por inciso, está em [[P2 - Direito Tributário#Decadênc
 
 **Honorários advocatícios (STF, Tema 1.220, RE 1.326.559):** inclusive os **contratuais**, têm <mark>preferência em relação ao crédito tributário</mark>. ⚠️ A banca nega a preferência ou a limita aos honorários de sucumbência. *(Sprint AFRFB, P2, p. 110)*
 
-> [!quote]- Texto literal: tese do Tema 1.220 do STF ([OAB, 01/07/2025](https://www.oab.org.br/noticia/63212/cfoab-celebra-decisao-unanime-do-stf-que-assegura-preferencia-dos-honorarios-advocaticios-sobre-tributos))
-> É formalmente constitucional o § 14 do artigo 85 do Código de Processo Civil (CPC) no que diz respeito à <mark>preferência dos honorários advocatícios, inclusive contratuais</mark>, em relação ao crédito tributário, considerando-se o teor do artigo 186 do Código Tributário Nacional (CTN).
+> [!quote]- Texto literal: tese do Tema 1.220 do STF ([andamento do RE 1.326.559 no STF](https://portal.stf.jus.br/processos/detalhe.asp?incidente=6174725), 25/12/2026)
+> É formalmente constitucional o § 14 do art. 85 do Código de Processo Civil no que diz respeito à <mark>preferência dos honorários advocatícios, inclusive contratuais</mark>, em relação ao crédito tributário, considerando-se o teor do art. 186 do CTN.
 
-> [!warning]- Pendência: limite de valor
-> O site do STF não abriu em 25/12/2026, e a tese foi lida na página da OAB. Fontes secundárias divergem sobre aplicar aos honorários um limite de valor, como o dos créditos trabalhistas na falência. Conferir no acórdão.
+> [!info]- A tese tem limite de valor? Não
+> O teto do art. 83, I, da Lei 11.101/2005 foi proposto no voto de Gilmar Mendes e <mark>ficou vencido</mark>. O Tribunal decidiu **por maioria**, nos termos do voto do Relator, Dias Toffoli; vencidos Gilmar Mendes, Flávio Dino e Cristiano Zanin, que davam parcial provimento (sessão virtual de 21 a 28/03/2025). Embargos rejeitados por unanimidade; trânsito em julgado em 19/08/2025.
 
 > [!info]- Ponte
 > - [[#Garantias e Privilégios do Crédito Tributário (arts. 183 a 193 do CTN)]]: o art. 186 e a ordem na falência, em que a legislação do trabalho vem antes do crédito tributário.
