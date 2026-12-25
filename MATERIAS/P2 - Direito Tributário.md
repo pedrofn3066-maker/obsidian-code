@@ -980,7 +980,7 @@ A **Contribuição para o Custeio do Serviço de Iluminação Pública e Sistema
 > [!warning]- Texto conferido no Planalto (07/12/2026)
 > O callout anterior (Resumo Competência Tributária, p. 19) atribuía à CF, art. 147, um "parágrafo único" sobre Territórios como circunscrição fiscal única. O art. 147 vigente **não tem parágrafo único**; a regra dos Territórios está no caput do art. 147 e no art. 18 do CTN, transcritos acima.
 
-**Residual (art. 154, I e art. 195, §4º):** novos impostos/contribuições de seguridade, por <mark>LC</mark>, <mark>não cumulativos</mark>, com <mark>FG/BC diversos</mark> dos já discriminados (nas contribuições, diversos das demais contribuições — RE 242.615/BA). ⚠️ a residual é para o <mark>legislador ordinário</mark>, não para o constituinte derivado (ADI 939/DF). *(Resumo Competência Tributária, p. 19–21)*
+**Residual (art. 154, I e art. 195, §4º):** novos impostos/contribuições de seguridade, por <mark>LC</mark>, <mark>não cumulativos</mark>, com <mark>FG/BC diversos</mark> <mark style="background:rgba(255,0,0,0.25)">dos já discriminados</mark> (nas contribuições, diversos das demais contribuições — RE 242.615/BA). ⚠️ a residual é para o <mark>legislador ordinário</mark>, não para o constituinte derivado (ADI 939/DF). *(Resumo Competência Tributária, p. 19–21)*
 
 **Extraordinária (art. 154, II — IEG):** imposto de guerra, na <mark>iminência ou caso de guerra externa</mark>; pode ser instituído por <mark>lei ordinária ou MP</mark> (sem reserva de LC); <mark>pode ser cumulativo</mark>; pode ter FG "compreendido ou não" na competência da União; ⚠️ o FG <mark>não é a guerra</mark>, mas um fato econômico do contribuinte; suprimido em até <mark>5 anos da paz</mark> (art. 76, CTN); <mark style="background:rgba(255,0,0,0.25)">só guerra externa (não guerra civil)</mark>. *(Resumo Competência Tributária, p. 21–22)*
 
@@ -1644,7 +1644,7 @@ O CTN previa anterioridade só para impostos sobre patrimônio e renda (art. 104
 
 **A ideia em uma frase:** quem compra tem o direito de saber <mark style="background:#fff88f">quanto de tributo há no preço</mark>, e a nota fiscal deve trazer o valor aproximado.
 
-O art. 150, §5º ("a lei determinará medidas para que os consumidores sejam esclarecidos acerca dos impostos que incidam sobre mercadorias e serviços") é concretizado pela <mark>Lei 12.741/2012</mark>: o documento fiscal deve informar o <mark>valor aproximado</mark> da totalidade dos tributos federais, estaduais e municipais que influem na formação do preço. ⚠️ a CF fala só em "impostos"; a lei foi além, alcançando "tributos". *(Resumo Princípios Tributários, p. 67)*
+O art. 150, §5º ("a lei determinará medidas para que os consumidores sejam esclarecidos acerca dos impostos que incidam sobre mercadorias e serviços") é concretizado pela <mark>Lei 12.741/2012</mark>: o documento fiscal deve informar o <mark>valor aproximado</mark> da totalidade dos tributos <mark style="background:rgba(255,0,0,0.25)">federais, estaduais e municipais</mark> que influem na formação do preço. ⚠️ <mark style="background:rgba(255,0,0,0.25)">a CF fala só em</mark> "impostos"; a lei foi além, alcançando "tributos". *(Resumo Princípios Tributários, p. 67)*
 
 > [!quote]- Texto literal: Lei 12.741/2012, art. 1º (Resumo Princípios Tributários, p. 67)
 > Art. 1º Emitidos por ocasião da venda ao consumidor de mercadorias e serviços, em todo território nacional, deverá constar, dos documentos fiscais ou equivalentes, a informação do <mark>valor aproximado correspondente à totalidade dos tributos</mark> federais, estaduais e municipais, cuja incidência influi na formação dos respectivos preços de venda.
@@ -4273,6 +4273,20 @@ O rol completo, inciso por inciso, está em [[P2 - Direito Tributário#Decadênc
 
 > [!info]- A tese tem limite de valor? Não
 > O teto do art. 83, I, da Lei 11.101/2005 foi proposto no voto de Gilmar Mendes e <mark>ficou vencido</mark>. O Tribunal decidiu **por maioria**, nos termos do voto do Relator, Dias Toffoli; vencidos Gilmar Mendes, Flávio Dino e Cristiano Zanin, que davam parcial provimento (sessão virtual de 21 a 28/03/2025). Embargos rejeitados por unanimidade; trânsito em julgado em 19/08/2025.
+
+**Honorários advocatícios na falência (STJ, Tema 637, REsp 1.152.218/RS):** equiparam-se aos créditos **trabalhistas**, mas <mark>com o teto do art. 83, I, da Lei 11.101/2005</mark>: <span class="g-num">150 salários-mínimos por credor</span>. ⚠️ Honorários por trabalho prestado **à massa falida**, <span class="g-cond">depois do decreto de falência</span>, são <mark>extraconcursais</mark>.
+
+| Tese | Do que trata | Teto de valor |
+| --- | --- | --- |
+| **STF, Tema 1.220** | preferência dos honorários sobre o crédito tributário | a tese não fixa |
+| **STJ, Tema 637** | habilitação dos honorários na falência | 150 salários-mínimos (art. 83, I) |
+
+> [!quote]- Texto literal: tese do Tema 637 do STJ ([Precedentes Qualificados, STJ](https://processo.stj.jus.br/repetitivos/temas_repetitivos/pesquisa.jsp?novaConsulta=true&tipo_pesquisa=T&cod_tema_inicial=637&cod_tema_final=637), 25/12/2026)
+> I - os créditos resultantes de honorários advocatícios têm natureza alimentar e <mark>equiparam-se aos trabalhistas para efeito de habilitação em falência</mark>, seja pela regência do Decreto-Lei n. 7.661/1945, seja pela forma prevista na Lei n. 11.101/2005, <span class="g-cond">observado o limite de valor previsto no artigo 83, inciso I</span>, do referido Diploma legal.
+>
+> II - são créditos <mark>extraconcursais</mark> os honorários de advogado resultantes de trabalhos prestados à massa falida, <span class="g-cond">depois do decreto de falência</span>, nos termos dos arts. 84 e 149 da Lei n. 11.101/2005.
+>
+> *Corte Especial, Rel. Min. Luis Felipe Salomão, julgado em 07/05/2014; trânsito em julgado em 28/10/2014.*
 
 > [!info]- Ponte
 > - [[#Garantias e Privilégios do Crédito Tributário (arts. 183 a 193 do CTN)]]: o art. 186 e a ordem na falência, em que a legislação do trabalho vem antes do crédito tributário.
