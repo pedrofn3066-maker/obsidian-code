@@ -1,8 +1,8 @@
 {
- "gerado": "2026-12-24",
+ "gerado": "2026-12-25",
  "cota": {
-  "falta": 191,
-  "cota": 40,
+  "falta": 186,
+  "cota": 41,
   "prazo": "2027-02-09",
   "ritmo": 46,
   "atrasadas": [
@@ -889,6 +889,11 @@
    5
   ],
   [
+   "P2 - Fluência de Dados CD",
+   "transformacao de dados: escala, faixas, codificacao e ausentes",
+   1
+  ],
+  [
    "P2 - Legislação Aduaneira",
    "abandono: bens declarados abandonados, comunicacao do depositario e armazenagem (ra, arts. 644 a 648)",
    1
@@ -1100,11 +1105,6 @@
   ],
   [
    "P2 - Legislação Tributária Federal",
-   "cide-combustiveis: base de calculo, aliquotas especificas, reducao e restabelecimento (lei 10.336, arts. 4o, 5o e 9o; decreto 5.060/2004)",
-   1
-  ],
-  [
-   "P2 - Legislação Tributária Federal",
    "cide-combustiveis: comercial exportadora (180 dias), desvio de finalidade e conta e ordem (lei 10.336, arts. 10 a 12)",
    3
   ],
@@ -1190,11 +1190,6 @@
   ],
   [
    "P2 - Legislação Tributária Federal",
-   "irpj: fato gerador, periodo de apuracao e eventos especiais (rir/2018, arts. 209, 210, 217 e 232)",
-   2
-  ],
-  [
-   "P2 - Legislação Tributária Federal",
    "irpj: investimentos avaliados pelo mep - desdobramento do custo, ajustes e baixa (rir/2018, arts. 420 a 426 e 507 a 509)",
    1
   ],
@@ -1217,11 +1212,6 @@
    "P2 - Legislação Tributária Federal",
    "irpj: lucro real - obrigados e opcao (rir/2018, art. 257)",
    1
-  ],
-  [
-   "P2 - Legislação Tributária Federal",
-   "irpj: lucros no exterior - regra geral, filiais e sucursais (rir/2018, art. 446; lei 9.532/1997, art. 1o)",
-   2
   ],
   [
    "P2 - Legislação Tributária Federal",
@@ -1786,6 +1776,30 @@
     "Direito Tributário": 16,
     "Direito Previdenciário": 23,
     "Legislação Tributária": 64,
+    "Comércio Internacional": 26,
+    "Legislação Aduaneira": 53
+   }
+  },
+  {
+   "data": "2026-12-25",
+   "estudado": 0.9994,
+   "testado": 0.6354,
+   "dominio": 0.1624,
+   "tempo": 0.1887,
+   "sem_teste": {
+    "Língua Portuguesa": 8,
+    "Língua Inglesa": 1,
+    "Raciocínio Lógico-Matemático e Estatística": 23,
+    "Direito Constitucional": 9,
+    "Direito Administrativo": 33,
+    "Economia e Finanças Públicas": 2,
+    "Administração Geral e Pública": 18,
+    "Fluência em Dados": 8,
+    "Contabilidade Geral e Avançada": 5,
+    "Auditoria": 4,
+    "Direito Tributário": 16,
+    "Direito Previdenciário": 23,
+    "Legislação Tributária": 59,
     "Comércio Internacional": 26,
     "Legislação Aduaneira": 53
    }
