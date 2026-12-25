@@ -94,8 +94,8 @@ Tipos de atributos *(Estratégia RFB · Fluência em Dados, p. 13–17)*:
 
 ⚠️ **Número que é só rótulo:** <mark>CPF é **qualitativo nominal**</mark>. Ser escrito com algarismos não torna a variável quantitativa; pergunte se faz sentido somar ou tirar média. FGV, CVM 2024 (gab. A, impresso no PDF): CPF e sexo = qualitativos nominais; quantidade de carros comprados = quantitativo discreto *(TI Descomplicada · Teoria da Informação, p. 12)*.
 
-- **Atributos de fluência de dados (conjunto enxuto)** *(p. 20)*: precisão, pontualidade, confiabilidade, relevância, escalabilidade, custo/benefício, qualidade, validade, segurança e robustez. (Os 8 atributos centrais de um *dataset* — relevância, cobertura, profundidade, custo, história, frequência, processamento e custo de aquisição — já constam no item 1.6; o PDF lista ainda amplitude, tempo de publicação, estruturação, qualidade, tendência/viés, disponibilidade, originalidade, tecnologia, *trial*, legalidade/ética, portfólio/ortogonalidade, tipo/frequência de investimento e custo de análise, p. 18–19.)
-- **Boas métricas organizacionais** *(p. 23–26)*: baseadas em dados confiáveis, transparentes (número/percentual + unidade de medida), interpretação comum e acionáveis. Princípios: escolher **poucas métricas-chave** (3 a 5), alinhar à missão/visão, conectar à contribuição individual, usar tendências/comparações/benchmarks, aplicar o **teste de responsabilidade** (permite responsabilizar objetivamente), evitar **silos** e **métricas de autopromoção**, analisar outliers sem comprometer a utilidade prática e praticar o **descarte consciente** de indicadores obsoletos.
+- **Atributos de fluência de dados (conjunto enxuto)** *(p. 20)*: <mark style="background:#fff88f">precisão, pontualidade, confiabilidade, relevância</mark>, escalabilidade, custo/benefício, qualidade, validade, segurança e robustez. (Os 8 atributos centrais de um *dataset* — relevância, cobertura, profundidade, custo, história, frequência, processamento e custo de aquisição — já constam no item 1.6; o PDF lista ainda amplitude, tempo de publicação, estruturação, qualidade, tendência/viés, disponibilidade, originalidade, tecnologia, *trial*, legalidade/ética, portfólio/ortogonalidade, tipo/frequência de investimento e custo de análise, p. 18–19.)
+- **Boas métricas organizacionais** *(p. 23–26)*: baseadas em dados confiáveis, transparentes (número/percentual + unidade de medida), interpretação comum e acionáveis. Princípios: escolher **poucas métricas-chave** (<span class="g-num">3 a 5</span>), alinhar à missão/visão, conectar à contribuição individual, usar tendências/comparações/benchmarks, aplicar o <mark style="background:#fff88f">**teste de responsabilidade**</mark> (permite responsabilizar objetivamente), evitar **silos** e **métricas de autopromoção**, analisar outliers sem comprometer a utilidade prática e praticar o <mark style="background:#fff88f">**descarte consciente** de indicadores obsoletos</mark>.
 
 > [!info]- Ponte
 > - [[P2 - Fluência de Dados CD#-  3 Ciclo de Vida dos Dados: coleta, armazenamento, processamento, compartilhamento, retenção e descarte.]]: item 1.6 traz a tabela de atributos de dados e item 1.4 traz transformação/codificação (*one-hot encoding*).
@@ -106,7 +106,7 @@ Tipos de atributos *(Estratégia RFB · Fluência em Dados, p. 13–17)*:
 
 **A ideia em uma frase:** dado aberto é o que <mark style="background:#fff88f">qualquer pessoa pode usar, reutilizar e redistribuir</mark>, no máximo com a exigência de citar a autoria e compartilhar pela mesma licença.
 
-- Segundo a Open Knowledge Foundation - OKFn, “**dados são abertos** quando qualquer pessoa pode livremente usá-los, reutilizá-los e redistribuí-los, estando sujeito a, no máximo, a exigência de creditar a sua autoria e compartilhar pela mesma licença”. Quando os dados são produzidos, coletados ou custodiados por autoridades públicas e disponibilizados em formato aberto, diz-se que são dados abertos governamentais. Ainda segundo a OKFn, dados abertos também são pautados por três leis e oito princípios:
+- Segundo a Open Knowledge Foundation - OKFn, “**dados são abertos** quando qualquer pessoa pode <mark style="background:#fff88f">livremente usá-los, reutilizá-los e redistribuí-los</mark>, estando sujeito a, <span class="g-cond">no máximo</span>, a exigência de creditar a sua autoria e compartilhar pela mesma licença”. Quando os dados são produzidos, coletados ou custodiados por autoridades públicas e disponibilizados em formato aberto, diz-se que são dados abertos governamentais. Ainda segundo a OKFn, dados abertos também são pautados por três leis e oito princípios:
 
 Em 2007, um grupo de trabalho de 30 pessoas reuniu-se na Califórnia, Estados Unidos da América, para definir os princípios dos Dados Abertos Governamentais. Chegaram num consenso sobre os seguintes 8 princípios:
 1. **Completos.** Todos os dados públicos são disponibilizados. Dados são informações eletronicamente gravadas, incluindo, mas não se limitando a, documentos, bancos de dados, transcrições e gravações audiovisuais. Dados públicos são dados que não estão sujeitos a limitações válidas de privacidade, segurança ou controle de acesso, reguladas por estatutos.
@@ -119,9 +119,9 @@ Em 2007, um grupo de trabalho de 30 pessoas reuniu-se na Califórnia, Estados 
 8. **Licenças livres.** Os dados não estão sujeitos a restrições por regulações de direitos autorais, marcas, patentes ou segredo industrial. Restrições razoáveis de privacidade, segurança e controle de acesso <span class="cloze-span">podem</span> ser permitidas na forma regulada por estatutos.
 
 	**Descreva as características de dados abertos:** 1)Reuso e redistribuição:; 2)isponibilidade e acesso; 3)articipação universal.
-- **Reuso e Redistribuição**: Dados abertos são disponibilizados de forma a permitir seu uso e redistribuição sem restrições, desde que respeitados os direitos autorais e outras leis aplicáveis. Isso significa que qualquer pessoa pode utilizar, modificar e compartilhar os dados abertos sem precisar de autorização prévia ou pagar taxas adicionais.
+- **Reuso e Redistribuição**: Dados abertos são disponibilizados de forma a permitir seu uso e redistribuição sem restrições, desde que respeitados os direitos autorais e outras leis aplicáveis. Isso significa que qualquer pessoa pode utilizar, modificar e compartilhar os dados abertos <mark style="background:#fff88f">sem precisar de autorização prévia ou pagar taxas</mark> adicionais.
 - **Disponibilidade e Acesso:** Dados abertos devem estar disponíveis de forma <span class="cloze-span">acessível</span> e <span class="cloze-span">fácil</span>, <mark style="background:#fff88f">sem barreiras técnicas ou comerciais </mark>que impeçam o acesso. Isso inclui a disponibilidade de metadados, documentação e formatos de arquivo apropriados para seu uso e reutilização.
-- **Participação Universal:** A ideia por trás dos dados abertos é fomentar a colaboração, a inovação e a participação universal na sociedade. Todos devem ter acesso e liberdade para utilizar, compartilhar e contribuir com os dados abertos, independentemente de sua localização, capacidade financeira ou outros fatores. Essa abertura e acessibilidade permitem que todos tenham a chance de aprender, colaborar e construir soluções juntos, independentemente das fronteiras.
+- **Participação Universal:** A ideia por trás dos dados abertos é fomentar a colaboração, a inovação e a participação universal na sociedade. Todos devem ter acesso e liberdade para utilizar, compartilhar e contribuir com os dados abertos, <mark style="background:#fff88f">independentemente de sua localização, capacidade financeira</mark> ou outros fatores. Essa abertura e acessibilidade permitem que todos tenham a chance de aprender, colaborar e construir soluções juntos, independentemente das fronteiras.
 
 >**accessURL → acesso direto ao dado**  
  **landingPage → página explicativa**  
@@ -194,7 +194,7 @@ A transformação de dados é um processo no qual os dados brutos são modificad
 
 **1.6 Atributos dos Dados**
 
-- **Relevância, Cobertura, Profundidade, Custo, História (duração), Frequência, Processamento, Custo de aquisição**: Estes atributos ajudam a avaliar a utilidade, aplicabilidade, custo e qualidade dos dados. São essenciais para entender o valor e as limitações dos dados em diferentes contextos.
+- **Relevância, Cobertura, Profundidade, Custo, História (duração), Frequência, Processamento, Custo de aquisição**: Estes atributos ajudam a <mark style="background:#fff88f">avaliar a utilidade, aplicabilidade, custo e qualidade</mark> dos dados. São essenciais para entender o valor e as limitações dos dados em diferentes contextos.
 
 | Atributo               | Definição                                                                                       |
 | ---------------------- | ----------------------------------------------------------------------------------------------- |
@@ -339,7 +339,7 @@ Caso da questão: representantes da Coordenadoria de Fiscalização, da Subsecre
 > **Lastro:** PDF p. 6 · [[FCC 2026 - ISS Manaus - AFTM (Específicos)#Q12]]
 
 - Gerenciam ativos de dados **em nome de outros** e no melhor interesse da organização (McGilvray, 2008).
-- Representam os interesses de **todas as partes interessadas** e adotam perspectiva empresarial, para que os dados sejam de alta qualidade e usados com eficácia.
+- Representam os interesses de <mark style="background:#fff88f">**todas as partes interessadas**</mark> e adotam perspectiva empresarial, para que os dados sejam de alta qualidade e usados com eficácia.
 - Os eficazes são responsáveis e prestam contas pelas atividades de governança de dados e dedicam parte do tempo a elas.
 
 Na maioria dos casos, as atividades se concentram em alguns, senão todos, destes aspectos:
@@ -370,7 +370,7 @@ Na maioria dos casos, as atividades se concentram em alguns, senão todos, deste
 
 ⚠️ **Reducionismo do enunciado (item ERRADO):** dizer que a governança de dados é apenas um método com "criptografia segura para o armazenamento de dados" subestima sua amplitude.
 
-- Governança de dados é um conjunto abrangente de práticas, processos, papéis, responsabilidades e métricas para garantir a **qualidade, a privacidade, a integridade e a proteção** dos dados, com atividades como gestão de dados mestres, qualidade de dados e gerenciamento do ciclo de vida.
+- Governança de dados é um conjunto abrangente de práticas, processos, papéis, responsabilidades e métricas para garantir a <mark style="background:#fff88f">**qualidade, a privacidade, a integridade e a proteção**</mark> dos dados, com atividades como gestão de dados mestres, qualidade de dados e gerenciamento do ciclo de vida.
 - Lida com a maneira como os dados são coletados, armazenados, gerenciados, compartilhados e usados na organização.
 - A criptografia é uma ferramenta vital contra o acesso não autorizado, mas é **apenas um componente** dessas práticas.
 
@@ -383,12 +383,12 @@ Erro que cometi: não percebi o reducionismo do enunciado.
 - **Governança de Dados × Gestão de Dados** *(Estratégia RFB · Governança de Dados, p. 5–8, 22)*:
   - <mark>**Governança de Dados**</mark> (DAMA-DMBOK2): exercício de **autoridade e controle** (planejamento, monitoramento e execução) sobre o gerenciamento de ativos de dados — **direciona, supervisiona e avalia** (define políticas, diretrizes, padrões e direitos de decisão). **Não é um projeto temporário**, mas um **programa contínuo** de gestão estratégica que exige **patrocínio constante** da alta administração e atua de forma análoga a um governo: função **legislativa** (políticas, padrões, arquitetura), **judiciária** (gestão e escalonamento de conflitos) e **executiva** (proteção e serviços administrativos) *(p. 12, 22)*.
   - <mark>**Gestão de Dados**</mark>: **executa** os processos e práticas definidos pela Governança ao longo do ciclo de vida.
-  - **Governança Corporativa** (interesses de acionistas/partes interessadas) × **Governança de TI** (investimentos tecnológicos e portfólio de aplicações) × **Governança de Dados** (foco exclusivo em ativos de dados) *(p. 6, 22)*.
-  - **Administração Pública Federal (Cartilha de GD)** *(p. 7)*: o **Agente de Governança de Dados** é a pessoa natural formalmente designada para atuar como ponto focal e articulador, gerenciar o inventário de ativos de dados e ligar TI às áreas de negócio.
+  - **Governança Corporativa** (interesses de acionistas/partes interessadas) × **Governança de TI** (investimentos tecnológicos e portfólio de aplicações) × **Governança de Dados** (<mark style="background:#fff88f">foco exclusivo em ativos de dados</mark>) *(p. 6, 22)*.
+  - **Administração Pública Federal (Cartilha de GD)** *(p. 7)*: o **Agente de Governança de Dados** é a <mark style="background:#fff88f">pessoa natural formalmente designada</mark> para atuar como ponto focal e articulador, gerenciar o inventário de ativos de dados e ligar TI às áreas de negócio.
 - **Visão regulatória × Visão executiva e instâncias** *(p. 22–23)*:
-  - **CDO (*Chief Data Officer*)** — visão **regulatória** ("fazer as coisas certas"): políticas, padrões, arquitetura e resolução de conflitos → **Comitê Diretor (*Steering Committee*)** (nível estratégico, autoridade máxima e financiamento) → **Conselho de Governança de Dados (DGC)** (nível tático/divisões, políticas, métricas e escalonamento) → **Escritório de Governança de Dados (EGD/DGO)** (motor operacional que mantém definições/padrões e coordena *Data Stewards*).
-  - **CIO (*Chief Information Officer*)** — visão **executiva** ("fazer as coisas do jeito certo"): implementação técnica e infraestrutura → **Serviços de Gerenciamento de Dados (DMS)** (arquitetos, analistas e gestores técnicos) e **PMO** (projetos de TI).
-- **Documentos da Governança de Dados** *(p. 13, 52, 146)*: **Princípios** (filosóficos) → **Políticas** (diretrizes normativas/regulatórias do "o quê" e "quem" — não são necessariamente conhecidas em detalhe por todos sem treinamento) → **Normas** (⚠️ **obrigatórias**, não meras recomendações) → **Procedimentos** (orientam o **"como fazer"** tarefas específicas) → **Instruções de Trabalho** → **Registros** (evidência auditável de conformidade).
+  - **CDO (*Chief Data Officer*)** — visão **regulatória** (<mark style="background:#fff88f">"fazer as coisas certas"</mark>): políticas, padrões, arquitetura e resolução de conflitos → **Comitê Diretor (*Steering Committee*)** (<mark style="background:#fff88f">nível estratégico, autoridade máxima e financiamento</mark>) → **Conselho de Governança de Dados (DGC)** (nível tático/divisões, políticas, métricas e escalonamento) → **Escritório de Governança de Dados (EGD/DGO)** (<mark style="background:#fff88f">motor operacional</mark> que mantém definições/padrões e coordena *Data Stewards*).
+  - **CIO (*Chief Information Officer*)** — visão **executiva** (<mark style="background:rgba(255,0,0,0.25)">"fazer as coisas do jeito certo"</mark>): implementação técnica e infraestrutura → **Serviços de Gerenciamento de Dados (DMS)** (arquitetos, analistas e gestores técnicos) e **PMO** (projetos de TI).
+- **Documentos da Governança de Dados** *(p. 13, 52, 146)*: **Princípios** (filosóficos) → **Políticas** (diretrizes normativas/regulatórias do "o quê" e "quem" — não são necessariamente conhecidas em detalhe por todos sem treinamento) → **Normas** (⚠️ <mark style="background:rgba(255,0,0,0.25)">**obrigatórias**, não meras recomendações</mark>) → **Procedimentos** (orientam o <mark style="background:#fff88f">**"como fazer"** tarefas específicas</mark>) → **Instruções de Trabalho** → **Registros** (<mark style="background:#fff88f">evidência auditável de conformidade</mark>).
 
 Papéis clássicos do DAMA-DMBOK *(Estratégia RFB · Governança de Dados, p. 18–21)*:
 
@@ -494,11 +494,11 @@ Onze dimensões de Qualidade de Dados no DAMA-DMBOK2 *(p. 66–67)*:
 | **Acessibilidade** | facilidade de obtenção segura pelos usuários autorizados |
 | **Privacidade** (*Privacy*) | adesão a controles legais/regulatórios de proteção de dados sensíveis |
 
-- **Perfilagem de Dados (*Data Profiling*)** *(p. 68, 139, 142, 150)*: usa estatística para **inspecionar e diagnosticar** estrutura, conteúdo, nulos, min/máx, outliers, formatos e restrições. ⚠️ **Não corrige** dados (isso é *data cleansing*), **não** identifica causas raiz sozinha e **não** adiciona atributos (isso é *enhancement*).
-- **Enriquecimento (*Data Enhancement*)** *(p. 68, 150–151)*: adiciona atributos (temporais, auditoria, geocodificação, demográficos, psicográficos) para elevar qualidade e usabilidade, usando fontes **internas e externas** (⚠️ falso dizer "exclusivamente internas").
-- **Ciclo de Melhoria (Shewhart/Deming — PDCA)** *(p. 68)*: *Plan* (escopo, prioridade, causa raiz) → *Do* (corrigir causas raiz e defeitos) → *Check* (monitorar contra padrões) → *Act* (tratar novos problemas, melhoria contínua).
-- **Análise de Causa Raiz** *(p. 69)*: previne o erro na origem (design/processo) em vez de apenas limpar sintomas; usa **Pareto**, **espinha de peixe (Ishikawa)** e **Cinco Porquês**.
-- **Regras de Negócio de DQ** *(p. 69)*: traduzem expectativas de negócio em restrições mensuráveis (formato, domínio, completude, consistência lógica) vinculadas a SLAs.
+- **Perfilagem de Dados (*Data Profiling*)** *(p. 68, 139, 142, 150)*: usa estatística para <mark style="background:#fff88f">**inspecionar e diagnosticar**</mark> estrutura, conteúdo, nulos, min/máx, outliers, formatos e restrições. ⚠️ <mark style="background:rgba(255,0,0,0.25)">**Não corrige** dados</mark> (isso é *data cleansing*), **não** identifica causas raiz sozinha e **não** adiciona atributos (isso é *enhancement*).
+- **Enriquecimento (*Data Enhancement*)** *(p. 68, 150–151)*: <mark style="background:#fff88f">adiciona atributos</mark> (temporais, auditoria, geocodificação, demográficos, psicográficos) para elevar qualidade e usabilidade, usando fontes <mark style="background:rgba(255,0,0,0.25)">**internas e externas**</mark> (⚠️ falso dizer "exclusivamente internas").
+- **Ciclo de Melhoria (Shewhart/Deming — PDCA)** *(p. 68)*: *Plan* (escopo, prioridade, causa raiz) → *Do* (<mark style="background:#fff88f">corrigir causas raiz e defeitos</mark>) → *Check* (<mark style="background:#fff88f">monitorar contra padrões</mark>) → *Act* (tratar novos problemas, melhoria contínua).
+- **Análise de Causa Raiz** *(p. 69)*: <mark style="background:#fff88f">previne o erro na origem</mark> (design/processo) em vez de apenas limpar sintomas; usa **Pareto**, **espinha de peixe (Ishikawa)** e **Cinco Porquês**.
+- **Regras de Negócio de DQ** *(p. 69)*: traduzem expectativas de negócio em <mark style="background:#fff88f">restrições mensuráveis</mark> (formato, domínio, completude, consistência lógica) vinculadas a SLAs.
 
 > [!tip]- Lupa: Validade × Acurácia × Consistência × Unicidade e Profiling × Cleansing × Enhancement
 > **A ideia em uma frase:** **Validade** checa a forma (domínio/formato), **Acurácia** checa a realidade, **Consistência** checa contradições entre fontes e **Unicidade** checa duplicatas; **Profiling** só diagnostica, nunca corrige.
@@ -560,9 +560,9 @@ Comparativo entre os três tipos de dados corporativos no DMBOK *(Estratégia RF
 
 - **Resolução de Entidades (MDM)** *(p. 56)*: identifica se registros de sistemas distintos representam a mesma entidade do mundo real via **matching** (**determinístico** = regras exatas; **probabilístico** = pesos/similaridade estatística), consolida por **merging** em um registro único — o <mark>**Golden Record** (*Trusted Source*)</mark> — e mantém histórico para **unmerge** em caso de falso positivo.
 - **System of Record (SOR) × System of Reference** *(p. 57)*:
-  - **System of Record (SOR):** sistema autoritativo onde o dado **nasce** (é criado, capturado e mantido operacionalmente — ex.: ERP para funcionários, CRM para clientes).
-  - **System of Reference:** sistema autoritativo onde os consumidores **consultam** dados consolidados e confiáveis, mesmo sem originá-los (ex.: plataformas MDM, Data Warehouses, hubs de dados).
-- **Gestão de Hierarquias (Afiliação) e Stewardship em MDM** *(p. 57–58)*: afiliações são mais flexíveis que pai-filho rígido; **Data Stewards** atuam manualmente em falsos positivos/negativos da resolução de entidades e reconciliam definições corporativas.
+  - **System of Record (SOR):** sistema autoritativo <mark style="background:#fff88f">onde o dado **nasce**</mark> (é criado, capturado e mantido operacionalmente — ex.: ERP para funcionários, CRM para clientes).
+  - **System of Reference:** sistema autoritativo onde os consumidores **consultam** dados consolidados e confiáveis, <mark style="background:rgba(255,0,0,0.25)">mesmo sem originá-los</mark> (ex.: plataformas MDM, Data Warehouses, hubs de dados).
+- **Gestão de Hierarquias (Afiliação) e Stewardship em MDM** *(p. 57–58)*: <mark style="background:#fff88f">afiliações são mais flexíveis que pai-filho rígido</mark>; **Data Stewards** atuam manualmente em falsos positivos/negativos da resolução de entidades e reconciliam definições corporativas.
 
 > [!tip]- Lupa: Dados Mestres × Dados de Referência × Metadados e SOR × System of Reference
 > **A ideia em uma frase:** **Mestres** são os cadastros centrais (*quem/o quê*), **Referência** são as tabelas de domínio/códigos que classificam os mestres, e **Metadados** descrevem a estrutura/contexto (nunca são o dado de cliente).
@@ -586,19 +586,19 @@ Comparativo entre os três tipos de dados corporativos no DMBOK *(Estratégia RF
 ### Metadados, Linhagem, Arquitetura e demais áreas do DMBOK
 - [ ] status [dom:: 0] [peso:: 2]
 
-- **DAMA Wheel** *(Estratégia RFB · Governança de Dados, p. 29–33)*: coloca a **Governança de Dados** no centro, orientando as **10 áreas** especializadas ao redor (total: 11 áreas de conhecimento do DMBOK2).
+- **DAMA Wheel** *(Estratégia RFB · Governança de Dados, p. 29–33)*: coloca a <mark style="background:#fff88f">**Governança de Dados** no centro</mark>, orientando as <span class="g-num">**10 áreas**</span> especializadas ao redor (total: 11 áreas de conhecimento do DMBOK2).
 - **Gestão de Metadados** *(p. 60–64, 146–147)*: "dados sobre dados".
-  - **Três tipos:** **Negócio** (definições, regras de negócio/qualidade, glossários, stewardship), **Técnicos** (nomes de tabelas/colunas, modelos físicos, permissões, mapeamentos ETL) e **Operacionais** (logs de execução, histórico de cargas, erros, backups, padrões de acesso). ⚠️ **Pegadinha:** um valor de evento (ex.: *duração de uma chamada telefônica*) é **dado transacional**, **não** metadado (TCE-PA 2024).
-  - **Repositórios:** **Centralizado** (alta disponibilidade, mas exige sincronização), **Distribuído** (sempre atualizado direto na fonte, mas depende da disponibilidade dela e não guarda anotações manuais) e **Híbrido** (críticos/manuais no central + operacionais dinâmicos direto da fonte).
+  - **Três tipos:** **Negócio** (definições, regras de negócio/qualidade, glossários, stewardship), **Técnicos** (nomes de tabelas/colunas, modelos físicos, permissões, mapeamentos ETL) e **Operacionais** (logs de execução, histórico de cargas, erros, backups, padrões de acesso). ⚠️ **Pegadinha:** um valor de evento (ex.: *duração de uma chamada telefônica*) <mark style="background:rgba(255,0,0,0.25)">é **dado transacional**, **não** metadado</mark> (TCE-PA 2024).
+  - **Repositórios:** **Centralizado** (<mark style="background:#fff88f">alta disponibilidade, mas exige sincronização</mark>), **Distribuído** (sempre atualizado direto na fonte, mas depende da disponibilidade dela e <mark style="background:#fff88f">não guarda anotações manuais</mark>) e **Híbrido** (críticos/manuais no central + operacionais dinâmicos direto da fonte).
   - <mark>**Linhagem de Dados (*Data Lineage*)**</mark>: rastreia o caminho do dado da origem (*SOR*), passando pelas transformações, até o destino (conexão entre ferramentas = *stitching*); útil na **elucidação de erros, mudanças de processos e migrações de sistemas** (CGE-PB 2024). Dois focos: **negócio** (do relatório de volta à fonte) e **técnico** (da fonte para frente → **análise de impacto**).
-  - **Glossário de Negócios × Dicionário de Dados:** glossário alinha terminologia/conceitos de negócio; dicionário é técnico. Padrão de registro de metadados: **ISO/IEC 11179**.
-- **Arquitetura de Dados** *(p. 33–36, 151)*: define e planeja a gestão de ativos de dados alinhada à estratégia organizacional (TJ-RR 2024). Componentes: **Framework de Zachman** (matriz 6×6: *O quê, Como, Onde, Quem, Quando, Porquê* × 6 perspectivas), **EDM** (*Enterprise Data Model* — *blueprint* conceitual/lógico corporativo), **Fluxos de Dados** (matrizes CRUD e diagramas), **Cadeia de Valor** (estabilizar mestres independentes antes de transacionais dependentes) e **Roadmap** (horizonte de **3 a 5 anos**, *As-Is* → *To-Be*).
+  - **Glossário de Negócios × Dicionário de Dados:** glossário alinha terminologia/conceitos de negócio; <mark style="background:#fff88f">dicionário é técnico</mark>. Padrão de registro de metadados: **ISO/IEC 11179**.
+- **Arquitetura de Dados** *(p. 33–36, 151)*: <mark style="background:#fff88f">define e planeja a gestão de ativos de dados</mark> alinhada à estratégia organizacional (TJ-RR 2024). Componentes: **Framework de Zachman** (matriz 6×6: *O quê, Como, Onde, Quem, Quando, Porquê* × 6 perspectivas), **EDM** (*Enterprise Data Model* — *blueprint* conceitual/lógico corporativo), **Fluxos de Dados** (matrizes CRUD e diagramas), **Cadeia de Valor** (estabilizar mestres independentes antes de transacionais dependentes) e **Roadmap** (horizonte de <span class="g-prazo">**3 a 5 anos**</span>, *As-Is* → *To-Be*).
 - **Complementos das demais áreas de conhecimento (baixa incidência)** *(p. 36–52)*:
-  - **Modelagem:** **Engenharia Reversa** parte do banco físico (`PDM → LDM → CDM`) para documentar legados; controle de qualidade exige **revisão por pares (*peer review*)** (p. 39).
-  - **Armazenamento e Operações:** **DBA** é o custodiante técnico das alterações; **Arquivamento** move dados inativos para mídia mais barata (restaurável) × **Expurgo (*Purging*)** é remoção completa e irrecuperável após o prazo legal (p. 40–42).
-  - **Segurança de Dados:** **4 A's** (*Acesso, Autenticação, Autorização, Auditoria*); **5 níveis de confidencialidade** (*Público, Uso Interno, Confidencial, Confidencial Restrito, Confidencial Registrado*) + categorias regulatórias (**PII**, **PHI**, PCI-DSS — cumulativas); **Mascaramento persistente** (altera permanentemente para teste) × **dinâmico** (ofusca em tempo real na tela); **Anonimização de identificadores** (remove/hash de nome/CPF) × **de atributos** (generaliza/perturba *quasi-identificadores* contra cruzamento indireto) (p. 43–45).
-  - **Integração e Interoperabilidade** *(nova no DMBOK2, 2017)*: latência **Batch** (alta), **Near-Real-Time/Eventos** (assíncrona via ESB) e **Tempo Real** (síncrona); interação **Ponto-a-Ponto** (interfaces crescem quadraticamente `n²`) × **Hub-and-Spoke / ESB**; **Orquestração**; **CDC (*Change Data Capture*)** move apenas *deltas* (baseado em dados/timestamps ou baseado em **logs**, menos invasivo e captura exclusões) (p. 46–48).
-  - **Gestão de Conteúdo e Documento:** registros provam ações e não podem ser alterados no prazo legal; **Taxonomias** e vocabulários controlados; **E-Discovery** (busca de ESI em litígios via modelo **EDRM**, *Legal Hold* e *Data Map*); metadados de conteúdo (**descritivos, estruturais e administrativos**); **Pirâmide Documental** (Leis/Regulamentos → Políticas/Padrões → Processos/Procedimentos → Instruções de Trabalho → Registros) (p. 48–52).
+  - **Modelagem:** **Engenharia Reversa** <mark style="background:#fff88f">parte do banco físico</mark> (`PDM → LDM → CDM`) para documentar legados; controle de qualidade exige **revisão por pares (*peer review*)** (p. 39).
+  - **Armazenamento e Operações:** **DBA** é o custodiante técnico das alterações; **Arquivamento** <mark style="background:#fff88f">move dados inativos para mídia mais barata</mark> (restaurável) × **Expurgo (*Purging*)** é <mark style="background:#fff88f">remoção completa e irrecuperável</mark> após o prazo legal (p. 40–42).
+  - **Segurança de Dados:** **4 A's** (*Acesso, Autenticação, Autorização, Auditoria*); **5 níveis de confidencialidade** (*Público, Uso Interno, Confidencial, Confidencial Restrito, Confidencial Registrado*) + categorias regulatórias (**PII**, **PHI**, PCI-DSS — cumulativas); **Mascaramento persistente** (<mark style="background:#fff88f">altera permanentemente para teste</mark>) × **dinâmico** (<mark style="background:#fff88f">ofusca em tempo real na tela</mark>); **Anonimização de identificadores** (remove/hash de nome/CPF) × **de atributos** (generaliza/perturba *quasi-identificadores* contra cruzamento indireto) (p. 43–45).
+  - **Integração e Interoperabilidade** *(nova no DMBOK2, 2017)*: latência **Batch** (alta), **Near-Real-Time/Eventos** (assíncrona via ESB) e **Tempo Real** (síncrona); interação **Ponto-a-Ponto** (<mark style="background:#fff88f">interfaces crescem quadraticamente</mark> `n²`) × **Hub-and-Spoke / ESB**; **Orquestração**; **CDC (*Change Data Capture*)** <mark style="background:#fff88f">move apenas *deltas*</mark> (baseado em dados/timestamps ou baseado em **logs**, menos invasivo e captura exclusões) (p. 46–48).
+  - **Gestão de Conteúdo e Documento:** registros provam ações e <mark style="background:#fff88f">não podem ser alterados no prazo legal</mark>; **Taxonomias** e vocabulários controlados; **E-Discovery** (busca de ESI em litígios via modelo **EDRM**, *Legal Hold* e *Data Map*); metadados de conteúdo (**descritivos, estruturais e administrativos**); **Pirâmide Documental** (Leis/Regulamentos → Políticas/Padrões → Processos/Procedimentos → Instruções de Trabalho → Registros) (p. 48–52).
 
 > [!example]- Cobrado em prova (FGV, questões do PDF Flu. 11)
 > - FGV, CGE-PB 2024 → aspecto da GD útil na elucidação de erros, mudanças nos processos e migrações de sistemas: **Linhagem de dados** (gab. B) (GD, p. 62–63, 140).
@@ -848,7 +848,7 @@ Define que só aceitará 3 letras minúsculas do alfabeto entre a e z
 --A alternativa correta é a **C**.
 JSON é leve, com sintaxe simples (pares chave-valor), fácil de gerar e interpretar por linguagens de programação (parsing nativo em JavaScript, por exemplo), o que o tornou o formato dominante para APIs REST no transporte de dados entre cliente e servidor.
 
-- Em JSON, quando há múltiplos valores para uma mesma chave, eles devem ser representados como um array >>>entre colchetes [ ] "telefones": [  "(71) 98765-8976","(71) 98756-4678"  ]}}
+- Em JSON, quando há múltiplos valores para uma mesma chave, eles devem ser <mark style="background:#fff88f">representados como um array</mark> >>>entre colchetes [ ] "telefones": [  "(71) 98765-8976","(71) 98756-4678"  ]}}
 
 -**b)**  o XML _Schema_ é adequado para validar tanto a estrulura quanto os valores dos elementos em um documento XML.
 **Correta**. O XML Schema é realmente adequado para validar tanto a estrutura quanto os valores dos elementos em um documento XML. Isso porque é possível definir regras de negócio específicas.
@@ -865,7 +865,7 @@ O item está correto e faz uma interpretação perfeita dos coeficientes da equa
 **Análise da Equação:** Y=30+0,8X
 1. **O Coeficiente Linear (Intercepto): 30**
     - Representa o valor de Y quando X=0.
-    - No contexto do problema: Se a quantidade de fertilizante (X) for zero, a produção esperada (Y) é de **30 sacas/ha**. A afirmação do item está correta quanto a este ponto.
+    - No contexto do problema: Se a quantidade de fertilizante (X) for zero, a produção esperada (Y) é de <span class="g-num">**30 sacas/ha**</span>. A afirmação do item está correta quanto a este ponto.
         
 2. **O Coeficiente Angular (Inclinação): 0,8**
     - Representa a taxa de variação de Y em relação a uma unidade de X. Ou seja, para cada 1 kg de fertilizante, a produção aumenta em 0,8 saca.
@@ -924,7 +924,7 @@ Mnemônico do bizu: <mark style="background:#fff88f">TEM RÓTULO → supervision
 | **Modelo (treinado)** | o algoritmo instanciado e treinado, que transforma uma observação em previsão | — |
 
 - <mark class="prova" style="background:rgba(0,170,170,0.28)">**Regressão linear** prevê valor contínuo ajustando uma reta (ou hiperplano) e minimizando o erro quadrático médio</mark>. A <mark>**regressão logística** é de classificação</mark>: aplica a sigmoide e devolve a probabilidade, entre 0 e 1, de a observação ser de uma classe (p. 155).
-- No **por reforço**, o agente aprende uma **política** que maximiza o retorno acumulado, por tentativa e erro, sem rótulo indicando a ação certa (p. 149).
+- No **por reforço**, o agente aprende uma **política** que maximiza o retorno acumulado, por tentativa e erro, <mark style="background:rgba(255,0,0,0.25)">sem rótulo indicando a ação certa</mark> (p. 149).
 
 > [!tip]- Lupa: o dado decide o tipo
 > **A ideia em uma frase:** o tipo de aprendizado depende de o dado trazer ou não a resposta certa (o rótulo), e o tipo de problema, de o que sai ser classe, número ou grupo.
@@ -1028,7 +1028,7 @@ Mnemônicos do bizu: <mark style="background:#fff88f">KNN = VIZINHOS · SVM = HI
 **Complementos do Estratégia: classificação × regressão** *(Estratégia, Mineração de Dados – Básico, p. 31-65, 89-93)*
 
 - **Classificação** (supervisionada): atribui **categorias predefinidas** a novos registros a partir de dados rotulados (ex.: adimplente × inadimplente). Além de KNN, SVM e Naive Bayes, o PDF lista as **árvores de decisão** (mapeiam observações a conclusões por decisões lógicas) e as **florestas aleatórias** (<mark style="background:rgba(255,0,0,0.25)">*ensemble* de várias árvores para melhorar a classificação</mark>).
-- **Regressão (estimação)**: prevê **valores numéricos contínuos** (preço, lucro, temperatura). Algoritmos: regressão linear (Y = aX + b), polinomial (potências dos atributos, relações não lineares), SVR (SVM para valores contínuos, com margem de tolerância) e redes neurais.
+- **Regressão (estimação)**: prevê <mark style="background:#fff88f">**valores numéricos contínuos**</mark> (preço, lucro, temperatura). Algoritmos: regressão linear (Y = aX + b), polinomial (potências dos atributos, relações não lineares), SVR (SVM para valores contínuos, com margem de tolerância) e redes neurais.
 
 | Aprendizado | Entrada | Saída | Exemplos |
 | --- | --- | --- | --- |
@@ -1078,7 +1078,7 @@ Mnemônicos do bizu: <mark style="background:#fff88f">KNN = VIZINHOS · SVM = HI
 **Árvore de decisão** *(TI Descomplicada · Machine Learning, p. 62–66)*: supervisionada, serve à **classificação e à regressão**. Raiz e nós internos fazem o teste, os ramos são os resultados e as folhas dão a predição. É simples e interpretável, mas tende ao <mark>**overfitting**</mark> e muda muito com pequenas mudanças no treino. Remédios: **poda** e *ensemble* (vários modelos juntos).
 
 - **Entropia** mede a **impureza** do nó: nó puro (uma classe só) = **0**; classes igualmente divididas = máxima.
-- **Ganho de informação** = entropia do pai − média das entropias dos filhos, ponderada pelo tamanho de cada um (o PDF diz só "média"). A árvore escolhe a divisão de **maior ganho**.
+- **Ganho de informação** = entropia do pai − média das entropias dos filhos, ponderada pelo tamanho de cada um (o PDF diz só "média"). A árvore <mark style="background:#fff88f">escolhe a divisão de **maior ganho**</mark>.
 
 | | ID3 | C4.5 | CART |
 | --- | --- | --- | --- |
@@ -1194,8 +1194,8 @@ Duas categorias de anomalias, por origem: <mark style="background:#fff88f">não 
 
 Três subtipos, por escopo (podem ser intencionais ou não intencionais):
 - **Pontuais** (outliers globais) — ponto individual muito fora do restante do conjunto. Ex.: saque bancário muito acima do padrão do usuário.
-- **Contextuais** — não são outliers isolados, mas destoam dentro de um contexto específico (hora do dia, local). Ex.: pico de consumo de energia ao meio-dia, quando a casa costuma estar vazia.
-- **Coletivas** — um conjunto de instâncias que, juntas, destoam da norma, mesmo com cada instância parecendo normal isoladamente. Ex.: aumento simultâneo de tráfego de rede vindo de vários IPs.
+- **Contextuais** — não são outliers isolados, mas <mark style="background:#fff88f">destoam dentro de um contexto específico</mark> (hora do dia, local). Ex.: pico de consumo de energia ao meio-dia, quando a casa costuma estar vazia.
+- **Coletivas** — um conjunto de instâncias que, juntas, destoam da norma, mesmo com <mark style="background:#fff88f">cada instância parecendo normal isoladamente</mark>. Ex.: aumento simultâneo de tráfego de rede vindo de vários IPs.
 
 > [!example]- Prova anterior: FGV 2022 · SEFAZ-AM (Prova II) · Q34 (gab. D · oficial)
 > **Trecho usado:** — (a nota não traz o ponto decisivo; ver a prova resolvida)
@@ -1324,7 +1324,7 @@ Mnemônico do bizu: **OVER = "decorou". UNDER = "nem aprendeu direito"** (pp. 6,
 **Trade-off viés-variância** (material 3.8, enviado pelo Pedro): todo modelo de ML enfrenta esse dilema.
 
 - **Viés (bias):** erro por **suposições simplistas**. Modelo com alto viés é muito simples e **não captura a complexidade** dos dados.
-- **Variância:** erro por **excesso de complexidade**. Modelo com alta variância é sensível demais aos dados de treino e **não generaliza** para dados novos.
+- **Variância:** erro por <mark style="background:#fff88f">**excesso de complexidade**</mark>. Modelo com alta variância é sensível demais aos dados de treino e <mark style="background:rgba(255,0,0,0.25)">**não generaliza**</mark> para dados novos.
 - **Os dois problemas:** viés alto leva a **underfitting**; variância alta leva a **overfitting**.
 
 | Problema | Descrição | Desempenho | Causa |
@@ -1344,8 +1344,8 @@ Gráfico do material (valores × tempo), três ajustes sobre os mesmos pontos:
 
 **Complementos do curso RFB** *(Estratégia RFB · ML, p. 164–169)*
 
-- **Fontes de erro** de um modelo preditivo: limitações intrínsecas (variável relevante indisponível ou impossível de medir; padrões verdadeiramente aleatórios) e imperfeições externas (ruído, erro de medida, arredondamento, falha de registro, inconsistência) (p. 164).
-- **Viés** = diferença entre a previsão média e o valor correto, por suposições imprecisas; **variância** = sensibilidade do modelo a conjuntos de dados diferentes (p. 165).
+- **Fontes de erro** de um modelo preditivo: <mark style="background:#fff88f">limitações intrínsecas</mark> (variável relevante indisponível ou impossível de medir; padrões verdadeiramente aleatórios) e <mark style="background:#fff88f">imperfeições externas</mark> (ruído, erro de medida, arredondamento, falha de registro, inconsistência) (p. 164).
+- **Viés** = <mark style="background:#fff88f">diferença entre a previsão média e o valor correto</mark>, por suposições imprecisas; **variância** = sensibilidade do modelo a conjuntos de dados diferentes (p. 165).
 
 | Combinação | Leitura do PDF |
 | --- | --- |
@@ -1355,7 +1355,7 @@ Gráfico do material (valores × tempo), três ajustes sobre os mesmos pontos:
 | Alto viés, alta variância | ruim e instável |
 
 *(p. 166)*
-- A **validação cruzada** é a resposta técnica ao overfitting: o resultado é a **média** das métricas de todas as rodadas, uma estimativa mais estável, útil com poucos dados. O **holdout** é rápido, mas instável em base pequena ou pouco representativa (p. 168–169).
+- A **validação cruzada** é a resposta técnica ao overfitting: o resultado é a <mark style="background:#fff88f">**média** das métricas de todas as rodadas</mark>, uma estimativa mais estável, útil com poucos dados. O **holdout** é rápido, mas instável em base pequena ou pouco representativa (p. 168–169).
 
 > [!tip]- Lupa: os dois eixos do overfitting
 > **A ideia em uma frase:** viés e variância descrevem o **erro do modelo**; treino e teste mostram **onde ele aparece**.
@@ -1428,9 +1428,9 @@ A avaliação deve usar dados **distintos** dos usados para ajustar o modelo, pa
 
 O resultado do K-Fold é a **média** das rodadas; K alto encarece. Treino e teste são partes **disjuntas** (FGV, SEFAZ-AM 2022, gab. E, p. 41).
 
-- **Matriz de confusão:** compara a **classe real** com a **classe prevista**. Em matriz multiclasse, as previsões corretas ficam na **diagonal principal**.
-- **Acurácia** = número de previsões corretas ÷ total de previsões. ⚠️ **Isolada, pode enganar** em conjuntos muito desbalanceados; dependendo do problema, observam-se também **precisão, recall e F1-score** (p. 7).
-- **MSE** (Mean Squared Error) = média[(valor real − valor previsto)²]; métrica de **regressão**. Quanto **menor**, melhor o ajuste. ⚠️ O MSE **não** fica obrigatoriamente entre 0 e 1: a escala depende da variável (pp. 7-8).
+- **Matriz de confusão:** compara a **classe real** com a **classe prevista**. Em matriz multiclasse, as previsões corretas ficam na <mark style="background:#fff88f">**diagonal principal**</mark>.
+- **Acurácia** = número de previsões corretas ÷ total de previsões. ⚠️ <mark style="background:rgba(255,0,0,0.25)">**Isolada, pode enganar**</mark> em conjuntos muito desbalanceados; dependendo do problema, observam-se também **precisão, recall e F1-score** (p. 7).
+- **MSE** (Mean Squared Error) = média[(valor real − valor previsto)²]; métrica de **regressão**. Quanto **menor**, melhor o ajuste. ⚠️ O MSE <mark style="background:rgba(255,0,0,0.25)">**não** fica obrigatoriamente entre 0 e 1</mark>: a escala depende da variável (pp. 7-8).
 
 Mnemônicos do bizu: <mark style="background:#fff88f">HOLDOUT = uma divisão · K-FOLD = várias rodadas · ACURÁCIA = acertos ÷ total · MSE menor = melhor</mark> (pp. 7, 11).
 
@@ -1444,7 +1444,7 @@ Mnemônicos do bizu: <mark style="background:#fff88f">HOLDOUT = uma divisão · 
 | <mark>**Precisão**</mark> | dos **previstos como positivos**, quantos eram? | VP ÷ (VP + FP) |
 | **F1-score** | média harmônica de precisão e sensibilidade | 2 × (precisão × recall) ÷ (precisão + recall) |
 
-- **Curva ROC**: relação entre a taxa de verdadeiros positivos e a de falsos positivos em diferentes limiares; quanto mais perto do canto superior esquerdo, melhor. A **AUC** (área sob a curva) resume o quanto o modelo separa as classes (p. 171).
+- **Curva ROC**: relação entre a taxa de <mark style="background:#fff88f">verdadeiros positivos e a de falsos positivos</mark> em diferentes limiares; quanto mais perto do canto superior esquerdo, melhor. A **AUC** (área sob a curva) resume o quanto o modelo separa as classes (p. 171).
 
 **Erros e taxas da matriz** *(TI Descomplicada · Avaliação de Modelos, p. 7 e 12–21)*
 
@@ -1544,10 +1544,10 @@ Mnemônico do bizu: <mark style="background:#fff88f">TRANSFER LEARNING → não 
 
 **Rede neural artificial**: neurônios artificiais ligados por **pesos ajustáveis**, que aprendem ajustando esses pesos a partir de exemplos *(Estratégia RFB · ML, p. 156)*.
 
-- **Perceptron** (Frank Rosenblatt): o neurônio mais simples. Multiplica cada entrada por um peso, soma, aplica a função de ativação e dá **saída binária**; separa duas classes **linearmente separáveis**. Partes: entradas, pesos, somatório, *bias*, função de ativação e saída (p. 156–157). O PDF marca incidência baixíssima.
+- **Perceptron** (Frank Rosenblatt): o neurônio mais simples. Multiplica cada entrada por um peso, soma, aplica a função de ativação e dá **saída binária**; separa duas classes <mark style="background:#fff88f">**linearmente separáveis**</mark>. Partes: entradas, pesos, somatório, *bias*, função de ativação e saída (p. 156–157). O PDF marca incidência baixíssima.
 - **Função de ativação**: introduz <mark>não linearidade</mark>; sem ela, uma rede de várias camadas se comportaria como um modelo linear. Exemplos: ReLU, sigmoide e tanh (p. 157).
-- **Deep learning**: redes com **muitas camadas**, que aprendem representações **hierárquicas** (as primeiras camadas pegam padrões simples; as profundas os combinam em conceitos complexos), direto de dados brutos (p. 158).
-- **Feed-forward (MLP)**: a informação vai só da entrada para a saída, **sem ciclos**; camada de entrada, uma ou mais ocultas e camada de saída (p. 159).
+- **Deep learning**: redes com **muitas camadas**, que aprendem <mark style="background:#fff88f">representações **hierárquicas**</mark> (as primeiras camadas pegam padrões simples; as profundas os combinam em conceitos complexos), direto de dados brutos (p. 158).
+- **Feed-forward (MLP)**: a informação vai só da entrada para a saída, <mark style="background:rgba(255,0,0,0.25)">**sem ciclos**</mark>; camada de entrada, uma ou mais ocultas e camada de saída (p. 159).
 - <mark>**Backpropagation**</mark>: calcula o gradiente do erro em relação aos pesos, propagando-o da **saída para as camadas anteriores**. O **gradiente descendente** ajusta os parâmetros na direção oposta ao gradiente, com uma taxa de aprendizado, "descendo a ladeira" do erro (p. 161).
 
 **Funções de ativação e camada de saída** *(TI Descomplicada · Redes Neurais, p. 8–17)*
@@ -1714,7 +1714,7 @@ Arquitetura de rede neural recorrente (RNN) que retém valores por intervalos ar
 
 ⚠️ **Pegadinha CEBRASPE (item ERRADO):** um auditor usa IA generativa (IAG) na análise de informações de diferentes fontes e na redação dos achados de uma auditoria operacional em programa social para comunidades quilombolas. O item afirma que a IAG contribui para a imparcialidade porque, **desde que treinadas com grandes volumes de dados**, as ferramentas **não reproduzem** tendências humanas discriminatórias, como o racismo.
 
-- A IA **pode** contribuir com a imparcialidade, mas reflete os dados com que foi treinada. Não está imune a reproduzir tendências discriminatórias, mesmo programada com essa diretriz.
+- A IA **pode** contribuir com a imparcialidade, mas reflete os dados com que foi treinada. <mark style="background:rgba(255,0,0,0.25)">Não está imune a reproduzir tendências discriminatórias</mark>, mesmo programada com essa diretriz.
 - A IAG **herda** os vieses dos dados de treinamento, não os elimina.
 - A imparcialidade em auditoria exige **julgamento humano crítico**, sobretudo em contextos sensíveis como políticas sociais.
 
@@ -1750,7 +1750,7 @@ Ferramentas: painéis de explicabilidade (XAI: SHAP, LIME), alertas de confiabil
 
 #### Agentes de IA
 
-- **Agente reativo simples (de reflexo simples):** realiza tarefas que **não exigem aprendizado**, previamente projetadas. Exemplos: redefinição de senhas; acionar o ar condicionado quando a temperatura ultrapassa a pré-programada.
+- **Agente reativo simples (de reflexo simples):** realiza tarefas que <mark style="background:#fff88f">**não exigem aprendizado**</mark>, previamente projetadas. Exemplos: redefinição de senhas; acionar o ar condicionado quando a temperatura ultrapassa a pré-programada.
 - **Agente baseado em aprendizado:** o agente de IA que utiliza dados anteriores.
 
 **Complementos do curso RFB** *(Estratégia RFB · IA, p. 141–142)*
@@ -1833,7 +1833,7 @@ Aplicações: responder perguntas, redigir textos, traduzir, resumir documentos,
 - **Conceitos de IA Clássica cobrados junto a PLN** *(p. 7)*:
   - **Motor de Inferência:** núcleo dos Sistemas Especialistas; aplica regras lógicas à base de conhecimento (fatos) para deduzir novas informações.
   - **Lógica Nebulosa (Fuzzy Logic):** admite <mark>graus de pertinência contínuos entre 0 e 1</mark> (não apenas 0 ou 1 como a booleana), lidando com incerteza e conceitos vagos.
-- **Recursos clássicos:** **Árvore de Análise Sintática (*Parse Tree*)** marca classes gramaticais e estrutura da frase para reduzir ambiguidade (p. 10); **Grafo do Conhecimento (*Knowledge Graph*)** armazena fatos e relacionamentos entre entidades para gerar respostas factuais (p. 12–13); **ELIZA** (1964, Joseph Weizenbaum) foi o primeiro chatbot, baseado em regras e palavras-chave (p. 14).
+- **Recursos clássicos:** **Árvore de Análise Sintática (*Parse Tree*)** marca classes gramaticais e estrutura da frase para reduzir ambiguidade (p. 10); **Grafo do Conhecimento (*Knowledge Graph*)** <mark style="background:#fff88f">armazena fatos e relacionamentos entre entidades</mark> para gerar respostas factuais (p. 12–13); **ELIZA** (1964, Joseph Weizenbaum) foi o primeiro chatbot, <mark style="background:#fff88f">baseado em regras e palavras-chave</mark> (p. 14).
 
 Cinco aspectos da linguagem natural e suas três camadas *(Estratégia RFB · PLN, p. 15)*:
 
@@ -1889,12 +1889,12 @@ Sumarização (geração de resumos) *(p. 17–18)*:
 
 O **pré-processamento** abstrai e normaliza texto bruto (estrutura e vocabulário) para remover ruídos e gerar uma representação estruturada e manipulável *(Estratégia RFB · PLN, p. 19–21)*.
 
-- **Técnicas de normalização e limpeza** *(p. 21)*: remoção de espaços/pontuação duplicados, acentuação, caracteres especiais/emojis, contrações e tags HTML/CSS/JS/URLs; transformação em minúsculas (⚠️ **exceto** quando se pretende extrair nomes e locais); numerais por extenso → números; substituição de valores pelo tipo (`R$50 → Dinheiro`); padronização de siglas, abreviações, datas e CPF; correção ortográfica; remoção de variações de gênero/tempo/grau/número; substituição de palavras raras por sinônimos comuns.
-- **Análise lexical (tokenização)** *(p. 22, 100–101, 107–108)*: separa o texto em unidades linguísticas mínimas (**tokens** — palavras, subpalavras ou sinais), eliminando pontuação/caracteres desnecessários; diferente de **sentenciação** (que separa frases). Idiomas sem espaço entre palavras (ex.: tailandês) exigem regras léxicas e morfológicas adicionais.
-- **Erros clássicos do Stemming** *(p. 23–24)*: como aplica corte heurístico de terminações sem analisar contexto ou morfologia completa, sofre dois erros opostos:
+- **Técnicas de normalização e limpeza** *(p. 21)*: remoção de espaços/pontuação duplicados, acentuação, caracteres especiais/emojis, contrações e tags HTML/CSS/JS/URLs; transformação em minúsculas (⚠️ <span class="g-cond">**exceto** quando se pretende extrair nomes e locais</span>); numerais por extenso → números; substituição de valores pelo tipo (`R$50 → Dinheiro`); padronização de siglas, abreviações, datas e CPF; correção ortográfica; remoção de variações de gênero/tempo/grau/número; substituição de palavras raras por sinônimos comuns.
+- **Análise lexical (tokenização)** *(p. 22, 100–101, 107–108)*: separa o texto em <mark style="background:#fff88f">unidades linguísticas mínimas</mark> (**tokens** — palavras, subpalavras ou sinais), eliminando pontuação/caracteres desnecessários; diferente de **sentenciação** (que separa frases). Idiomas sem espaço entre palavras (ex.: tailandês) exigem regras léxicas e morfológicas adicionais.
+- **Erros clássicos do Stemming** *(p. 23–24)*: como aplica <mark style="background:#fff88f">corte heurístico de terminações</mark> sem analisar contexto ou morfologia completa, sofre dois erros opostos:
   - <mark>**Over-stemming** (excesso de corte)</mark>: corta demais e reduz palavras de significados distintos ao mesmo radical (**Falso-Positivo**; ex.: *Universidade* e *Universo* → *Univers*).
   - <mark>**Under-stemming** (falta de corte)</mark>: corta de menos e mantém flexões da mesma palavra em radicais separados (**Falso-Negativo**; ex.: *aluno* e *alunos*).
-- **Lematização** *(p. 24, 103–104)*: **deflexiona** a palavra retirando inflexões até a forma canônica (**lema** — verbos no infinitivo, substantivos/adjetivos no masculino singular) e agrupa sinônimos/formas relacionadas (ex.: *bom*, *melhor*, *ótimo* → *bom*), preservando o significado original.
+- **Lematização** *(p. 24, 103–104)*: **deflexiona** a palavra retirando inflexões <mark style="background:#fff88f">até a forma canônica</mark> (**lema** — verbos no infinitivo, substantivos/adjetivos no masculino singular) e agrupa sinônimos/formas relacionadas (ex.: *bom*, *melhor*, *ótimo* → *bom*), preservando o significado original.
 
 Etapas de rotulação e extração pós-normalização *(Estratégia RFB · PLN, p. 24–26)*:
 
@@ -1936,17 +1936,17 @@ Etapas de rotulação e extração pós-normalização *(Estratégia RFB · PLN,
 
 - **Semântica Vetorial e Hipótese Distributiva** *(p. 27–37)*: <mark>palavras que ocorrem em contextos linguísticos semelhantes tendem a ter significados semelhantes</mark> (e documentos com palavras semelhantes têm vetores semelhantes).
   - **Matriz Termo-Documento:** linhas = termos do vocabulário, colunas = documentos (espaço `|V|`-dimensional).
-  - **Matriz Termo-Termo (Palavra-Contexto):** dimensão `|V| × |V|`; conta coocorrências em uma janela curta (ex.: `±4` palavras ao redor da palavra-alvo).
-  - **Similaridade de Cosseno:** mede quão semelhantes são dois vetores pelo **ângulo** entre eles, resultando em valor de `0` (díspares) a `1` (alinhados/semelhantes) quando os vetores não têm valores negativos, como em BoW e TF-IDF; no caso geral, como em *embeddings*, vai de `-1` (opostos) a `1` (corrigido em 24/12/2026).
-- **Bag of Words (BoW)** *(p. 38–41)*: modela o documento como conjunto **não ordenado** de palavras usando apenas a **frequência** de ocorrência. ⚠️ Ignora gramática, ordem das palavras, contexto e relações sinonímicas; gera vetores **esparsos** e sofre com termos muito frequentes (stopwords).
-- **TF-IDF (*Term Frequency – Inverse Document Frequency*)** *(p. 42–43)*: pondera a importância de um termo valorizando sua frequência no documento (`TF`) e **penalizando** termos que aparecem em muitos documentos do corpus (`IDF`):
+  - **Matriz Termo-Termo (Palavra-Contexto):** dimensão `|V| × |V|`; conta <mark style="background:#fff88f">coocorrências em uma janela curta</mark> (ex.: `±4` palavras ao redor da palavra-alvo).
+  - **Similaridade de Cosseno:** mede quão semelhantes são dois vetores <mark style="background:#fff88f">pelo **ângulo** entre eles</mark>, resultando em valor de `0` (díspares) a `1` (alinhados/semelhantes) <span class="g-cond">quando os vetores não têm valores negativos</span>, como em BoW e TF-IDF; no caso geral, como em *embeddings*, vai de `-1` (opostos) a `1` (corrigido em 24/12/2026).
+- **Bag of Words (BoW)** *(p. 38–41)*: modela o documento como conjunto **não ordenado** de palavras usando apenas a **frequência** de ocorrência. ⚠️ <mark style="background:rgba(255,0,0,0.25)">Ignora gramática, ordem das palavras, contexto</mark> e relações sinonímicas; gera vetores **esparsos** e sofre com termos muito frequentes (stopwords).
+- **TF-IDF (*Term Frequency – Inverse Document Frequency*)** *(p. 42–43)*: pondera a importância de um termo valorizando sua frequência no documento (`TF`) e <mark style="background:#fff88f">**penalizando** termos que aparecem em muitos documentos</mark> do corpus (`IDF`):
   - `TF(t, d) = qtd. de ocorrências do termo t no documento d ÷ total de termos no documento d`
   - `IDF(N, n) = log(N ÷ n)`, onde `N` = total de documentos e `n` = nº de documentos que contêm o termo `t`
-  - `TF-IDF = TF × IDF` (quanto maior / mais próximo de 1 no exemplo do texto, mais relevante; se o termo aparece em **todos** os documentos, `N/n = 1` → `log(1) = 0` → `TF-IDF = 0`).
+  - `TF-IDF = TF × IDF` (quanto maior / mais próximo de 1 no exemplo do texto, mais relevante; se o termo <mark style="background:#fff88f">aparece em **todos** os documentos</mark>, `N/n = 1` → `log(1) = 0` → `TF-IDF = 0`).
 - **N-Gramas** *(p. 45–52, 97–98, 118–119)*: sequências contíguas de `n` palavras ou caracteres (unigrama `n=1`, bigrama `n=2`, trigrama `n=3`). Diferente do BoW, captura **parcialmente a ordem e o contexto local** e permite representar <mark>termos compostos</mark> como unidade única (ex.: *"Ministério Público"*), porém torna a matriz ainda **mais esparsa** (maior dimensionalidade).
   - **Propriedade e Ordem de Markov** *(p. 50)*: aproxima a probabilidade da próxima palavra olhando apenas as `N−1` palavras anteriores. Regra geral: <mark>um N-grama é um modelo de Markov de ordem `N−1`</mark> (Bigrama `N=2` → 1ª ordem; Trigrama `N=3` → 2ª ordem).
   - **Underflow numérico** *(p. 50)*: multiplicar muitas probabilidades pequenas entre `0` e `1` pode arredondar para zero; evita-se usando a <mark>soma dos logaritmos</mark> das probabilidades.
-  - **Avaliação de modelos de linguagem** *(p. 50–51)*: **extrínseca** (roda na aplicação real; cara e demorada) × **intrínseca** (independente da aplicação, no conjunto de teste, usando a métrica **perplexidade** — probabilidade inversa normalizada pelo nº de palavras).
+  - **Avaliação de modelos de linguagem** *(p. 50–51)*: **extrínseca** (<mark style="background:#fff88f">roda na aplicação real</mark>; cara e demorada) × **intrínseca** (<mark style="background:#fff88f">independente da aplicação</mark>, no conjunto de teste, usando a métrica **perplexidade** — probabilidade inversa normalizada pelo nº de palavras).
 
 > [!tip]- Lupa: cálculo do TF-IDF e pegadinha da ordem de Markov
 > **A ideia em uma frase:** no TF-IDF, termo presente em todos os documentos zera (`log 1 = 0`); nos N-gramas, a ordem de Markov é sempre `N−1` (nunca `N`).
@@ -1981,14 +1981,14 @@ Comparativo dos principais modelos de representação vetorial *(Estratégia RFB
 | **BERT** | **denso e contextual/dinâmico** (muda conforme a frase) | **Transformer bidirecional** (olha antes e depois); pré-treino em **MLM** (linguagem mascarada) e **NSP** (próxima sentença) + *fine-tuning* | **não** (depende da sentença) |
 
 - **CBOW × Skip-Gram (Word2Vec)** *(p. 53–54)*:
-  - **CBOW** (*Continuous Bag-of-Words*): prevê a **palavra central** a partir do contexto; treino mais rápido, levemente melhor para palavras frequentes.
-  - **Skip-Gram**: prevê as **palavras de contexto** a partir da palavra central; funciona bem com poucos dados e palavras raras (janela típica ~10 palavras).
-  - ⚠️ **Pegadinha:** Word2Vec **não** ignora o contexto (ele usa o contexto local para aprender), mas gera vetor **estático** após o treino (ex.: *"banco"* fica com o mesmo vetor médio em qualquer frase).
+  - **CBOW** (*Continuous Bag-of-Words*): <mark style="background:#fff88f">prevê a **palavra central**</mark> a partir do contexto; treino mais rápido, levemente melhor para palavras frequentes.
+  - **Skip-Gram**: <mark style="background:#fff88f">prevê as **palavras de contexto**</mark> a partir da palavra central; funciona bem com poucos dados e palavras raras (janela típica ~10 palavras).
+  - ⚠️ **Pegadinha:** Word2Vec <mark style="background:rgba(255,0,0,0.25)">**não** ignora o contexto</mark> (ele usa o contexto local para aprender), mas gera vetor **estático** após o treino (ex.: *"banco"* fica com o mesmo vetor médio em qualquer frase).
 - **RNN × Transformer** *(p. 56)*:
-  - **RNN (Redes Neurais Recorrentes):** processa sequencialmente mantendo estado oculto (memória), capturando ordem e dependência contextual melhor que Word2Vec/BoW/TF-IDF sem usar Transformers; porém o processamento sequencial dificulta paralelização e perde contexto em textos longos.
-  - **Transformer:** usa **autoatenção (*self-attention*)** e processa a sequência **em paralelo**, capturando dependências de longo alcance (base dos *foundation models* e tarefas *Seq2Seq*). ⚠️ O custo computacional e de memória da atenção cresce **quadraticamente** com o tamanho da sequência (não tem menor custo em absoluto para sequências muito longas).
+  - **RNN (Redes Neurais Recorrentes):** processa sequencialmente mantendo estado oculto (memória), capturando ordem e dependência contextual melhor que Word2Vec/BoW/TF-IDF sem usar Transformers; porém o processamento sequencial <mark style="background:#fff88f">dificulta paralelização</mark> e perde contexto em textos longos.
+  - **Transformer:** usa **autoatenção (*self-attention*)** e <mark style="background:#fff88f">processa a sequência **em paralelo**</mark>, capturando dependências de longo alcance (base dos *foundation models* e tarefas *Seq2Seq*). ⚠️ O custo computacional e de memória da atenção <mark style="background:rgba(255,0,0,0.25)">cresce **quadraticamente** com o tamanho da sequência</mark> (não tem menor custo em absoluto para sequências muito longas).
 - **RAG (*Retrieval-Augmented Generation*)** *(p. 58–59, 102–103, 107)*: combina **recuperação de informação** em bases externas confiáveis (via embeddings em *vectorstores*) com **geração** em LLM na hora da consulta (*inferência*). <mark>Mitiga alucinações e desatualização</mark>, permite **atualizar conhecimento sem retreinar** a rede neural e dá **rastreabilidade** (citar a fonte).
-- **Matrizes esparsas e Redução de Dimensionalidade** *(p. 61–63)*: matrizes de coocorrência/BoW em vocabulários reais (~50.000 palavras) têm quase todas as células zeradas (**esparsas**), gerando a **Maldição da Dimensionalidade** (mais difícil achar similaridades e maior custo). Resolve-se com **embeddings densos de baixa dimensão** ou técnicas de redução como **PCA** e **t-SNE**.
+- **Matrizes esparsas e Redução de Dimensionalidade** *(p. 61–63)*: matrizes de coocorrência/BoW em vocabulários reais (~50.000 palavras) têm quase todas as células zeradas (**esparsas**), gerando a <mark style="background:#fff88f">**Maldição da Dimensionalidade**</mark> (mais difícil achar similaridades e maior custo). Resolve-se com <mark style="background:#fff88f">**embeddings densos de baixa dimensão**</mark> ou técnicas de redução como **PCA** e **t-SNE**.
 
 > [!tip]- Lupa: embeddings estáticos × contextuais × RNN/Transformer (erro 10/11)
 > **A ideia em uma frase:** Word2Vec e GloVe congelam um vetor por palavra (estáticos → vão para cache); RNN e BERT/GPT adaptam o vetor à frase (contextuais → não vão para cache fixo).
@@ -2026,14 +2026,14 @@ Comparativo dos principais modelos de representação vetorial *(Estratégia RFB
 ### Tarefas clássicas: Classificação, Análise de Sentimentos e Modelagem de Tópicos
 - [ ] status [dom:: 0] [peso:: 2]
 
-- **Classificação de Textos** *(Estratégia RFB · PLN, p. 64–67)*: tarefa de aprendizado **supervisionado** que atribui rótulos/categorias predefinidos a documentos (ex.: filtragem de **SPAM**, categorização de notícias, **análise de sentimentos**). Três abordagens: **baseada em regras** (manual, sofre com polissemia), **baseada em ML** (extração/treino + teste; gargalo na rotulagem manual; usa modelos simples com BoW/TF-IDF ou Deep Learning para ironia/nuances) e **híbrida**.
-- **Análise de Sentimentos (Mineração de Opinião)** *(p. 68–72, 98–99)*: caso particular de classificação de texto que identifica polaridade emocional (positivo, negativo, neutro; pontuação típica de `-1,0` a `+1,0`).
+- **Classificação de Textos** *(Estratégia RFB · PLN, p. 64–67)*: tarefa de <mark style="background:#fff88f">aprendizado **supervisionado**</mark> que atribui rótulos/categorias predefinidos a documentos (ex.: filtragem de **SPAM**, categorização de notícias, **análise de sentimentos**). Três abordagens: **baseada em regras** (manual, sofre com polissemia), **baseada em ML** (extração/treino + teste; gargalo na rotulagem manual; usa modelos simples com BoW/TF-IDF ou Deep Learning para ironia/nuances) e **híbrida**.
+- **Análise de Sentimentos (Mineração de Opinião)** *(p. 68–72, 98–99)*: caso particular de classificação de texto que identifica <mark style="background:#fff88f">polaridade emocional</mark> (positivo, negativo, neutro; pontuação típica de `-1,0` a `+1,0`).
   - **Sentenças objetivas** (fatos) × **subjetivas** (opiniões — foco principal).
-  - **Duas abordagens:** **baseada em léxico/regras** (não supervisionada/híbrida: dicionário de polaridades, extração de frases, indicador de orientação e média) × **supervisionada (ML)** (treino rotulado com Naive Bayes, SVM, Redes Neurais).
+  - **Duas abordagens:** **baseada em léxico/regras** (não supervisionada/híbrida: <mark style="background:#fff88f">dicionário de polaridades</mark>, extração de frases, indicador de orientação e média) × **supervisionada (ML)** (<mark style="background:#fff88f">treino rotulado</mark> com Naive Bayes, SVM, Redes Neurais).
   - **Granularidade** (quanto menor, mais específica): documento → sentença → palavra/dicionário → aspecto.
-  - **Desafios:** dupla negação, ironia, gírias/estrangeirismos, polissemia e **dificuldade de rotulagem manual** (ex.: avaliações falsas em e-commerce).
-- **Modelagem de Tópicos Latentes** *(p. 73–79)*: conjunto de técnicas **não supervisionadas** para descobrir temas ocultos (*latentes*, não *patentes*) por coocorrência de palavras. **Nuvem de Palavras (*Word Cloud*)** visualiza a frequência de termos de forma proporcional ao tamanho da fonte (p. 74).
-  - ⚠️ **Classificação de tópicos × Modelagem de tópicos** *(p. 75)*: classificação é **supervisionada** e normalmente **mutuamente exclusiva** (1 classe por documento); modelagem de tópicos é **não supervisionada** e **não mutuamente exclusiva** (um documento mistura vários tópicos).
+  - **Desafios:** <mark style="background:#fff88f">dupla negação, ironia</mark>, gírias/estrangeirismos, polissemia e **dificuldade de rotulagem manual** (ex.: avaliações falsas em e-commerce).
+- **Modelagem de Tópicos Latentes** *(p. 73–79)*: conjunto de técnicas <mark style="background:#fff88f">**não supervisionadas**</mark> para descobrir temas ocultos (*latentes*, não *patentes*) por coocorrência de palavras. **Nuvem de Palavras (*Word Cloud*)** visualiza a frequência de termos de forma proporcional ao tamanho da fonte (p. 74).
+  - ⚠️ **Classificação de tópicos × Modelagem de tópicos** *(p. 75)*: classificação é **supervisionada** e normalmente <mark style="background:#fff88f">**mutuamente exclusiva**</mark> (1 classe por documento); modelagem de tópicos é <mark style="background:rgba(255,0,0,0.25)">**não supervisionada** e **não mutuamente exclusiva**</mark> (um documento mistura vários tópicos).
 
 Comparativo dos modelos de tópicos latentes *(Estratégia RFB · PLN, p. 77–79, 112–113, 117–118)*:
 
@@ -2101,8 +2101,8 @@ IA generativa cria **conteúdo novo** (texto, imagem, som, código) a partir de 
 | <mark>**Ajuste fino** (*fine-tuning*)</mark> | **sim** | treino adicional com dados do domínio; caro em modelo grande |
 
 - **Treinamento** ajusta os pesos; **inferência** usa o modelo pronto (p. 33).
-- **Modelo fundacional** (de base): amplo, pré-treinado, reutilizável em várias tarefas. **IA generativa**: capacidade de criar conteúdo. São correlatos, **não sinônimos** (p. 35).
-- O pré-treinamento, chamado acima de não supervisionado, aparece nesta fonte como **autossupervisionado**: o alvo é o próximo token, tirado do próprio texto.
+- **Modelo fundacional** (de base): amplo, pré-treinado, reutilizável em várias tarefas. **IA generativa**: capacidade de criar conteúdo. São correlatos, <mark style="background:rgba(255,0,0,0.25)">**não sinônimos**</mark> (p. 35).
+- O pré-treinamento, chamado acima de não supervisionado, aparece nesta fonte como <mark style="background:#fff88f">**autossupervisionado**</mark>: o alvo é o próximo token, tirado do próprio texto.
 
 > [!tip]- Lupa: retreinou?
 > **A ideia em uma frase:** só o ajuste fino mexe no modelo; prompt e RAG mexem no que ele **lê**.
@@ -2194,13 +2194,13 @@ IA generativa cria **conteúdo novo** (texto, imagem, som, código) a partir de 
 - [ ] status [dom:: 0] [peso:: 2]
 
 - **Riscos ao inserir dados sensíveis em ferramentas de IA (`[externa]` — OWASP Top 10 for LLM Applications; item `19.1` do programa RFB):**
-  - **Vazamento de informações em prompts (*Sensitive Information Disclosure*):** colar dados pessoais (LGPD), informações sob **sigilo fiscal** (`CTN, art. 198`), credenciais ou segredos institucionais em LLMs públicos/não homologados pode expor os dados em **logs**, **treinamento futuro** do fornecedor ou respostas a terceiros.
-  - ***Prompt Injection* (direta e indireta):** entradas maliciosas que levam o modelo a ignorar instruções de sistema e vazar contexto, chaves ou documentos internos — **direta** (digitada pelo usuário) ou **indireta** (embutida em e-mail, PDF ou página lida pelo modelo).
-  - **Controle de acesso em RAG e *guardrails*:** em arquiteturas RAG (*Retrieval-Augmented Generation*), o modelo só pode recuperar documentos que o usuário solicitante tem permissão de ver (**menor privilégio**), com filtros (*guardrails*) na entrada e na saída.
+  - **Vazamento de informações em prompts (*Sensitive Information Disclosure*):** colar dados pessoais (LGPD), informações sob **sigilo fiscal** (`CTN, art. 198`), credenciais ou segredos institucionais em LLMs públicos/não homologados pode expor os dados em <mark style="background:#fff88f">**logs**, **treinamento futuro**</mark> do fornecedor ou respostas a terceiros.
+  - ***Prompt Injection* (direta e indireta):** entradas maliciosas que levam o modelo a ignorar instruções de sistema e vazar contexto, chaves ou documentos internos — **direta** (<mark style="background:#fff88f">digitada pelo usuário</mark>) ou **indireta** (<mark style="background:#fff88f">embutida em e-mail, PDF ou página lida</mark> pelo modelo).
+  - **Controle de acesso em RAG e *guardrails*:** em arquiteturas RAG (*Retrieval-Augmented Generation*), o modelo só pode recuperar documentos que o usuário solicitante tem permissão de ver <mark style="background:#fff88f">(**menor privilégio**)</mark>, com filtros (*guardrails*) na entrada e na saída.
 - **Cuidados com bases usadas para treinamento, teste e validação (`[externa]` — OWASP / governança de ML; item `19.2` do programa RFB):**
-  - **Envenenamento de dados (*Training Data Poisoning*):** adulteração maliciosa de dados de pré-treinamento ou *fine-tuning* para injetar **vieses**, *backdoors* ou respostas corrompidas no modelo.
-  - **Separação rigorosa e *data leakage*:** manter separação estrita entre bases de **treinamento, validação e teste** para evitar vazamento de dados (*data leakage*) que mascare a acurácia real; testar resiliência com *adversarial testing* antes de ir à produção.
-  - **Privacidade na origem:** aplicar **anonimização/pseudonimização**, minimização de dados, controle de linhagem (*data lineage*) e revisão de licenças/sigilo antes de incorporar qualquer base ao pipeline de IA.
+  - **Envenenamento de dados (*Training Data Poisoning*):** <mark style="background:#fff88f">adulteração maliciosa de dados</mark> de pré-treinamento ou *fine-tuning* para injetar **vieses**, *backdoors* ou respostas corrompidas no modelo.
+  - **Separação rigorosa e *data leakage*:** manter <mark style="background:#fff88f">separação estrita entre bases</mark> de **treinamento, validação e teste** para evitar vazamento de dados (*data leakage*) que mascare a acurácia real; testar resiliência com *adversarial testing* antes de ir à produção.
+  - **Privacidade na origem:** aplicar **anonimização/pseudonimização**, minimização de dados, controle de linhagem (*data lineage*) e revisão de licenças/sigilo <mark style="background:#fff88f">antes de incorporar qualquer base</mark> ao pipeline de IA.
 
 **Outras ameaças** *(TI Descomplicada · Inteligência Artificial, p. 69 e 77–78)*
 
@@ -2319,49 +2319,49 @@ Também são conceituados ambiente informatizado (I), área de negócio (II), da
 > [!quote]- Texto literal: Art. 2º da Portaria RFB 647/2026 (sistema de normas da Receita; DOU de 12/02/2026)
 > Art. 2º Para fins do disposto nesta Portaria, consideram-se:
 >
-> I - ambiente informatizado da Secretaria Especial da Receita Federal do Brasil: conjunto de ativos e recursos de tecnologia da informação e comunicação que compõem o ecossistema digital do órgão, compreendendo infraestruturas, redes, hardwares, softwares, bancos de dados e serviços de processamento e armazenamento, independentemente de sua localização física, natureza da hospedagem ou modalidade de acesso;
+> I - ambiente informatizado da Secretaria Especial da Receita Federal do Brasil: conjunto de ativos e recursos de tecnologia da informação e comunicação que compõem o ecossistema digital do órgão, compreendendo infraestruturas, redes, hardwares, softwares, bancos de dados e serviços de processamento e armazenamento, <mark>independentemente de sua localização física</mark>, natureza da hospedagem ou modalidade de acesso;
 >
-> II - área de negócio: unidade administrativa da Secretaria Especial da Receita Federal do Brasil competente para dispor sobre determinado assunto ou processo de trabalho;
+> II - área de negócio: unidade administrativa da Secretaria Especial da Receita Federal do Brasil <mark>competente para dispor sobre determinado assunto</mark> ou processo de trabalho;
 >
-> III - dado pessoal: informação relacionada a pessoa natural identificada ou identificável;
+> III - dado pessoal: informação relacionada a pessoa natural <mark>identificada ou identificável</mark>;
 >
-> IV - dado sigiloso: dado submetido temporariamente à restrição de acesso público em razão de sua imprescindibilidade para a segurança da sociedade e do Estado e aquele abrangido pelas demais hipóteses de sigilo estabelecidas pela legislação;
+> IV - dado sigiloso: dado <span class="g-cond">submetido temporariamente à restrição</span> de acesso público em razão de sua imprescindibilidade para a segurança da sociedade e do Estado e aquele abrangido pelas demais hipóteses de sigilo estabelecidas pela legislação;
 >
-> V - inteligência artificial - IA: sistema baseado em máquina que, para objetivos explícitos ou implícitos, permite, a partir das informações recebidas e mediante inferências, a geração de saídas, tais como previsões, conteúdos, recomendações ou decisões, que podem influenciar ambientes físicos ou virtuais, com variados níveis de autonomia e adaptabilidade;
+> V - inteligência artificial - IA: sistema baseado em máquina que, para objetivos explícitos ou implícitos, permite, a partir das informações recebidas e <mark>mediante inferências, a geração de saídas</mark>, tais como previsões, conteúdos, recomendações ou decisões, que podem influenciar ambientes físicos ou virtuais, com variados níveis de autonomia e adaptabilidade;
 >
-> VI - IA generativa: categoria específica de IA capaz de produzir conteúdo novo e original, incluindo textos, imagens, sons ou códigos, a partir de padrões aprendidos;
+> VI - IA generativa: categoria específica de IA capaz de produzir <mark>conteúdo novo e original</mark>, incluindo textos, imagens, sons ou códigos, a partir de padrões aprendidos;
 >
-> VII - caso de uso de IA: problema, demanda ou oportunidade mapeada pela área de negócio da Secretaria Especial da Receita Federal do Brasil que potencialmente pode ser atendida, total ou parcialmente, por solução de IA, compreendendo finalidade, escopo, requisitos, riscos e resultados esperados;
+> VII - caso de uso de IA: problema, demanda ou oportunidade mapeada pela área de negócio da Secretaria Especial da Receita Federal do Brasil que potencialmente pode ser atendida, <span class="g-cond">total ou parcialmente</span>, por solução de IA, compreendendo finalidade, escopo, requisitos, riscos e resultados esperados;
 >
-> VIII - solução de IA: sistema que implementa técnicas de IA para viabilizar um ou mais casos de uso, sejam próprios ou de terceiros;
+> VIII - solução de IA: sistema que implementa técnicas de IA para viabilizar um ou mais casos de uso, sejam <mark>próprios ou de terceiros</mark>;
 >
-> IX - solução de IA em estágio experimental: solução de IA de caráter temporário, que tem por objetivo produzir protótipos ou provas de conceito para testes e apurações de viabilidade e eficácia, sendo vedado seu uso como piloto ou em ambiente produtivo;
+> IX - solução de IA em estágio experimental: solução de IA de caráter temporário, que tem por objetivo produzir <mark>protótipos ou provas de conceito</mark> para testes e apurações de viabilidade e eficácia, sendo <span class="g-cond">vedado seu uso como piloto ou em ambiente produtivo</span>;
 >
-> X - nível de acurácia da IA: grau de exatidão com que a solução de IA produz resultados corretos em relação ao objetivo para o qual foi desenvolvida, aferido por indicadores quantitativos definidos no processo de avaliação e monitoramento do modelo;
+> X - nível de acurácia da IA: <mark>grau de exatidão</mark> com que a solução de IA produz resultados corretos em relação ao objetivo para o qual foi desenvolvida, aferido por indicadores quantitativos definidos no processo de avaliação e monitoramento do modelo;
 >
-> XI - modelo de IA: estrutura computacional composta por algoritmos e parâmetros treinados a partir de grandes volumes de dados, capaz de identificar padrões, inferir relações ou gerar resultados para apoiar ou automatizar análises, decisões ou interações;
+> XI - modelo de IA: estrutura computacional composta por algoritmos e parâmetros <mark>treinados a partir de grandes volumes de dados</mark>, capaz de identificar padrões, inferir relações ou gerar resultados para apoiar ou automatizar análises, decisões ou interações;
 >
-> XII - explicabilidade: no contexto da IA, refere-se à capacidade de um sistema ou modelo de IA de apresentar, de forma compreensível ao ser humano, as razões, os fatores ou o processo que levaram ao resultado ou à decisão produzida;
+> XII - explicabilidade: no contexto da IA, refere-se à capacidade de um sistema ou modelo de IA de apresentar, <mark>de forma compreensível ao ser humano</mark>, as razões, os fatores ou o processo que levaram ao resultado ou à decisão produzida;
 >
-> XIII - soberania do modelo de IA: grau de controle institucional da Secretaria Especial da Receita Federal do Brasil sobre o armazenamento, a execução e a evolução de um modelo de IA, visando evitar dependências indevidas e preservar a segurança e a autonomia da Instituição;
+> XIII - soberania do modelo de IA: <mark>grau de controle institucional</mark> da Secretaria Especial da Receita Federal do Brasil sobre o armazenamento, a execução e a evolução de um modelo de IA, visando evitar dependências indevidas e preservar a segurança e a autonomia da Instituição;
 >
-> XIV - alucinação: situação em que um modelo de IA gera informações inexatas, irrelevantes ou totalmente fabricadas, mesmo que pareçam confiáveis e coerentes;
+> XIV - alucinação: situação em que um modelo de IA gera informações inexatas, irrelevantes ou totalmente fabricadas, <mark style="background:rgba(255,0,0,0.25)">mesmo que pareçam confiáveis e coerentes</mark>;
 >
-> XV - viés: valoração ou desvalorização indevida de informações em favor ou em detrimento de pessoas, coisas ou ideias;
+> XV - viés: <mark>valoração ou desvalorização indevida</mark> de informações em favor ou em detrimento de pessoas, coisas ou ideias;
 >
 > XVI - alfabetização em IA (AI literacy): desenvolvimento de conhecimentos, habilidades e competências críticas relativas à IA, que permite ao usuário:
 >
 > a) compreender o funcionamento, as limitações e a natureza probabilística das soluções;
 >
-> b) exercer supervisão humana informada e interpretar criticamente os resultados das soluções; e
+> b) exercer <mark>supervisão humana informada</mark> e interpretar criticamente os resultados das soluções; e
 >
-> c) reconhecer, mitigar e reportar riscos técnicos, éticos e sociotécnicos associados ao seu uso; e
+> c) <mark>reconhecer, mitigar e reportar riscos</mark> técnicos, éticos e sociotécnicos associados ao seu uso; e
 >
-> XVII - curador de solução de IA generativa: servidor da área de negócio, formalmente designado para:
+> XVII - curador de solução de IA generativa: servidor da área de negócio, <span class="g-cond">formalmente designado</span> para:
 >
 > a) acompanhar o funcionamento da solução de IA generativa;
 >
-> b) zelar pela qualidade e acurácia dos resultados obtidos no uso da solução de IA generativa; e
+> b) zelar pela <mark>qualidade e acurácia</mark> dos resultados obtidos no uso da solução de IA generativa; e
 >
 > c) identificar, comunicar e mitigar riscos, desvios de finalidade ou comportamentos inadequados.
 
@@ -2380,27 +2380,27 @@ Também são conceituados ambiente informatizado (I), área de negócio (II), da
 10. melhoria contínua das práticas de uso, desenvolvimento e governança.
 
 > [!quote]- Texto literal: Art. 4º da Portaria RFB 647/2026 (sistema de normas da Receita; DOU de 12/02/2026)
-> Art. 4º No uso de tecnologia de IA, deverão ser observados, cumulativamente, os seguintes princípios:
+> Art. 4º No uso de tecnologia de IA, deverão ser observados, <span class="g-cond">cumulativamente</span>, os seguintes princípios:
 >
-> I - preservação da autonomia e da supervisão humana, de forma a assegurar que a IA apoie, e não substitua, a decisão humana;
+> I - preservação da autonomia e da supervisão humana, de forma a assegurar que a IA <mark style="background:rgba(255,0,0,0.25)">apoie, e não substitua, a decisão humana</mark>;
 >
 > II - adoção de abordagem centrada no ser humano, para assegurar que o uso da IA:
 >
 > a) contribua para a produtividade e o bem-estar de servidores e cidadãos; e
 >
-> b) não se destine à manipulação, coação ou influência indevida para promover comportamentos ou decisões específicos;
+> b) <span class="g-cond">não se destine à manipulação</span>, coação ou influência indevida para promover comportamentos ou decisões específicos;
 >
 > III - garantia de direitos humanos, dignidade e equidade, mediante prevenção contínua de vieses e discriminações, de forma a garantir decisões justas e imparciais;
 >
 > IV - privacidade e proteção de dados, com respeito ao sigilo legal e à proteção de dados pessoais;
 >
-> V - transparência, com informação clara aos usuários quando houver uso de IA e assegurar explicabilidade e auditabilidade proporcionais ao risco, priorizando soluções que viabilizem tais atributos;
+> V - transparência, com informação clara aos usuários quando houver uso de IA e assegurar explicabilidade e auditabilidade <span class="g-cond">proporcionais ao risco</span>, priorizando soluções que viabilizem tais atributos;
 >
 > VI - segurança, resiliência e não maleficência, com adoção de salvaguardas que assegurem operação segura e resiliente, prevenindo falhas, vulnerabilidades e impactos adversos aos cidadãos, aos dados protegidos e às atividades institucionais;
 >
 > VII - inovação responsável e eficiência institucional, com estímulo à aplicação da IA para ganhos de eficiência e melhoria da qualidade do serviço ao cidadão, observadas as salvaguardas de segurança e ética;
 >
-> VIII - responsabilização e prestação de contas, com definição clara de papéis e responsabilidades ao longo do ciclo de vida das soluções de IA;
+> VIII - <mark>responsabilização e prestação de contas</mark>, com definição clara de papéis e responsabilidades ao longo do ciclo de vida das soluções de IA;
 >
 > IX - promoção de capacitação contínua sobre o uso responsável da IA, com atenção às suas capacidades, limitações, riscos e à mitigação de vieses; e
 >
@@ -2411,11 +2411,11 @@ Também são conceituados ambiente informatizado (I), área de negócio (II), da
 **Vedação (art. 6º):** é vedado desenvolver ou usar IA incompatível com direitos fundamentais, valores democráticos ou garantias constitucionais, por causar prejuízos graves ou irreversíveis, incluindo, entre outros, sistemas de <mark>manipulação subliminar de comportamento, pontuação social ou vigilância massiva e indiscriminada</mark>.
 
 > [!quote]- Texto literal: Arts. 5º e 6º da Portaria RFB 647/2026 (sistema de normas da Receita; DOU de 12/02/2026)
-> Art. 5º As soluções de IA utilizadas no âmbito da Secretaria Especial da Receita Federal do Brasil não substituem, não condicionam e nem vinculam o exercício das competências legais atribuídas aos agentes públicos nos termos da legislação vigente.
+> Art. 5º As soluções de IA utilizadas no âmbito da Secretaria Especial da Receita Federal do Brasil <mark style="background:rgba(255,0,0,0.25)">não substituem, não condicionam e nem vinculam</mark> o exercício das competências legais atribuídas aos agentes públicos nos termos da legislação vigente.
 >
-> Parágrafo único. A decisão final e a prática de ato administrativo decorrente do uso de solução de IA competem exclusivamente ao agente público responsável, que deverá exercer juízo crítico e independente sobre os resultados de análises, recomendações, classificações ou resultados automatizados gerados pela solução, sendo responsável pela respectiva decisão.
+> Parágrafo único. A decisão final e a prática de ato administrativo decorrente do uso de solução de IA competem <span class="g-cond">exclusivamente</span> <mark>ao agente público responsável</mark>, que deverá exercer juízo crítico e independente sobre os resultados de análises, recomendações, classificações ou resultados automatizados gerados pela solução, sendo responsável pela respectiva decisão.
 >
-> Art. 6º É vedado o desenvolvimento ou utilização de sistemas de IA cujo uso seja incompatível com direitos fundamentais, valores democráticos ou garantias constitucionais, por envolver práticas que causam prejuízos graves ou irreversíveis às pessoas ou à sociedade, incluindo, entre outros, sistemas voltados à manipulação subliminar de comportamento, à pontuação social ou à vigilância massiva e indiscriminada.
+> Art. 6º <span class="g-cond">É vedado</span> o desenvolvimento ou utilização de sistemas de IA cujo uso seja incompatível com direitos fundamentais, valores democráticos ou garantias constitucionais, por envolver práticas que causam prejuízos graves ou irreversíveis às pessoas ou à sociedade, incluindo, entre outros, sistemas voltados à manipulação subliminar de comportamento, à <mark>pontuação social ou à vigilância massiva</mark> e indiscriminada.
 
 > [!tip]- Lupa: o que é da Portaria 647 e o que é conceito geral de IA responsável
 > **A ideia:** a portaria reaproveita os princípios gerais de IA responsável (transparência, explicabilidade, viés, privacidade), mas acrescenta regras próprias da RFB, e são elas que distinguem uma alternativa certa de uma "quase certa".
@@ -2443,22 +2443,22 @@ Também são conceituados ambiente informatizado (I), área de negócio (II), da
 > [!quote]- Texto literal: Art. 7º da Portaria RFB 647/2026 (sistema de normas da Receita; DOU de 12/02/2026)
 > Art. 7º A governança de IA na Secretaria Especial da Receita Federal do Brasil observará a seguinte matriz de direitos de decisão:
 >
-> I - decisões de negócio: a área de negócio é a unidade responsável por decisões relativas ao valor público, à viabilidade para o negócio e à aceitação dos riscos operacionais associados aos casos de uso de IA;
+> I - decisões de negócio: <span class="g-comp">a área de negócio</span> é a unidade responsável por decisões relativas ao valor público, à viabilidade para o negócio e à <mark>aceitação dos riscos operacionais</mark> associados aos casos de uso de IA;
 >
-> II - decisões tecnológicas: a Coordenação-Geral de Tecnologia e Segurança da Informação - Cotec é a unidade responsável por decisões relativas à arquitetura, à viabilidade técnica, à segurança da informação, à integridade dos modelos e à infraestrutura tecnológica das soluções de IA; e
+> II - decisões tecnológicas: a Coordenação-Geral de Tecnologia e Segurança da Informação - <span class="g-comp">Cotec</span> é a unidade responsável por decisões relativas à arquitetura, à <mark>viabilidade técnica</mark>, à segurança da informação, à integridade dos modelos e à infraestrutura tecnológica das soluções de IA; e
 >
-> III - decisões éticas e estratégicas: o Comitê de Tecnologia e Segurança da Informação - CTSI é o responsável por decisões relacionadas à aderência dos casos de uso de IA à estratégia institucional, à avaliação dos riscos éticos relevantes, bem como à deliberação, em nível institucional, sobre dilemas éticos, vieses e conformidade com os princípios de direitos humanos.
+> III - decisões éticas e estratégicas: o Comitê de Tecnologia e Segurança da Informação - <span class="g-comp">CTSI</span> é o responsável por decisões relacionadas à aderência dos casos de uso de IA à estratégia institucional, à <mark>avaliação dos riscos éticos relevantes</mark>, bem como à deliberação, em nível institucional, sobre dilemas éticos, vieses e conformidade com os princípios de direitos humanos.
 
 **CTSI (art. 8º):** aprova e prioriza os casos de uso; analisa e delibera sobre soluções de <mark>risco moderado</mark> e sobre os **tratamentos** das de <mark>risco alto ou extremo</mark>, nos termos da Declaração de Apetite de Riscos da RFB; acompanha desempenho, segurança e explicabilidade; determina medidas corretivas, mitigatórias ou preventivas; delibera sobre revisão, suspensão ou descontinuação; propõe atualizações da Política.
 - A solução **em estágio experimental** pode ser desenvolvida <mark>sem a aprovação do CTSI</mark>, para estimular a inovação (§ 1º).
-- O CTSI pode criar **tipologias de casos de uso automaticamente aprovadas**, sem análise individual, por nível de risco, similaridade com soluções já aprovadas ou critérios técnicos prévios (§ 2º).
+- O CTSI pode criar <mark style="background:#fff88f">**tipologias de casos de uso automaticamente aprovadas**</mark>, sem análise individual, por nível de risco, similaridade com soluções já aprovadas ou critérios técnicos prévios (§ 2º).
 
 > [!quote]- Texto literal: Art. 8º da Portaria RFB 647/2026 (sistema de normas da Receita; DOU de 12/02/2026)
-> Art. 8º Compete ao CTSI, no que se refere à governança de IA:
+> Art. 8º Compete ao <span class="g-comp">CTSI</span>, no que se refere à governança de IA:
 >
-> I - aprovar e priorizar os casos de uso de IA, em alinhamento aos objetivos estratégicos institucionais e aos níveis de risco aceitáveis;
+> I - <mark>aprovar e priorizar os casos de uso</mark> de IA, em alinhamento aos objetivos estratégicos institucionais e aos níveis de risco aceitáveis;
 >
-> II - analisar e deliberar sobre soluções de IA que apresentem risco moderado, bem como sobre os tratamentos de soluções de IA que apresentem risco alto ou extremo, nos termos da Declaração de Apetite de Riscos da Secretaria Especial da Receita Federal do Brasil;
+> II - analisar e <mark style="background:rgba(255,0,0,0.25)">deliberar sobre soluções de IA que apresentem risco moderado</mark>, bem como sobre os tratamentos de soluções de IA que apresentem risco alto ou extremo, nos termos da Declaração de Apetite de Riscos da Secretaria Especial da Receita Federal do Brasil;
 >
 > III - acompanhar o desempenho, a segurança, a explicabilidade das soluções de IA e sua aderência ao interesse público;
 >
@@ -2468,9 +2468,9 @@ Também são conceituados ambiente informatizado (I), área de negócio (II), da
 >
 > VI - propor atualizações e aprimoramentos da Política de que trata esta Portaria.
 >
-> § 1º O disposto no inciso I do caput não se aplica às soluções de IA em estágio experimental, as quais poderão ser desenvolvidas sem a aprovação do CTSI, com o objetivo de estimular a inovação institucional.
+> § 1º O disposto no inciso I do caput <span class="g-cond">não se aplica às soluções de IA em estágio experimental</span>, as quais poderão ser desenvolvidas <span class="g-cond">sem a aprovação do CTSI</span>, com o objetivo de estimular a inovação institucional.
 >
-> § 2º O CTSI poderá, mediante deliberação, estabelecer tipologias de casos de uso de IA que, em razão do seu nível de risco, da similaridade com soluções já aprovadas ou de critérios técnicos previamente definidos, sejam consideradas automaticamente aprovadas, dispensando análise individual.
+> § 2º O CTSI poderá, mediante deliberação, estabelecer tipologias de casos de uso de IA que, em razão do seu nível de risco, da similaridade com soluções já aprovadas ou de critérios técnicos previamente definidos, sejam consideradas automaticamente aprovadas, <mark>dispensando análise individual</mark>.
 
 **Cotec (arts. 9º e 10):** faz a governança **tecnológica**: gere o **catálogo institucional** de soluções (finalidade, responsáveis, riscos, modelos, curadores, nível de acurácia e tipos de dados permitidos); propõe padrões e requisitos de segurança; faz a **análise técnica** dos casos de uso; gere ambientes e infraestrutura; define critérios técnicos de classificação de risco; mantém o **canal** de comunicação de incidentes, alucinações e vieses; apoia as áreas de negócio quanto aos curadores; e dá apoio técnico ao CTSI. Os casos de uso vão <mark>primeiro à Cotec</mark>, que consolida os subsídios para a deliberação do CTSI; a análise de impacto e dos riscos **de negócio** é da área de negócio (art. 10).
 
@@ -2479,13 +2479,13 @@ Também são conceituados ambiente informatizado (I), área de negócio (II), da
 **Curador (art. 12, 8 atribuições):** monitorar continuamente as respostas; assegurar o nível de acurácia aceitável e comunicar desvios; verificar alucinações, vieses, comportamentos anômalos e desvios de finalidade; supervisionar a qualidade dos dados e as alterações no grau de sigilo; acompanhar a evolução dos modelos; registrar evidências para rastreabilidade e auditoria; atuar com a área de negócio e a Cotec nos ajustes; comunicar **imediatamente** à Cotec e à área de negócio o resultado inesperado ou de risco. Tem acesso a registros, logs e, quando disponíveis, <mark>prompts, saídas e metadados</mark>, exclusivamente para supervisão, rastreabilidade, auditoria e melhoria contínua (parágrafo único).
 
 > [!quote]- Texto literal: Arts. 11 e 12 da Portaria RFB 647/2026 (sistema de normas da Receita; DOU de 12/02/2026)
-> Art. 11. As soluções de IA generativa no âmbito da Secretaria Especial da Receita Federal do Brasil deverão contar com controles adicionais proporcionais ao risco, de responsabilidade da área de negócio, incluindo a designação de curador, a definição do nível de acurácia aceitável e o monitoramento contínuo dos resultados produzidos.
+> Art. 11. As soluções de IA generativa no âmbito da Secretaria Especial da Receita Federal do Brasil deverão contar com controles adicionais proporcionais ao risco, <mark>de responsabilidade da área de negócio</mark>, incluindo a designação de curador, a definição do nível de acurácia aceitável e o monitoramento contínuo dos resultados produzidos.
 >
 > Art. 12. Compete ao curador de solução de IA generativa:
 >
 > I - monitorar, de forma contínua, as respostas e os resultados produzidos pela solução, avaliando sua qualidade, precisão e aderência ao caso de uso;
 >
-> II - assegurar o atendimento ao nível de acurácia aceitável definido para o caso de uso, comunicando tempestivamente quaisquer desvios;
+> II - assegurar o atendimento ao <mark>nível de acurácia aceitável</mark> definido para o caso de uso, comunicando tempestivamente quaisquer desvios;
 >
 > III - verificar a existência de alucinações, vieses, comportamentos anômalos ou desvios de finalidade, adotando as medidas corretivas cabíveis;
 >
@@ -2497,9 +2497,9 @@ Também são conceituados ambiente informatizado (I), área de negócio (II), da
 >
 > VII - atuar em coordenação com a área de negócio e com a Cotec para o aprimoramento da solução e para a implementação de ajustes, reavaliações ou restrições de uso; e
 >
-> VIII - comunicar imediatamente à Cotec e à área de negócio qualquer desempenho, comportamento ou resultado inesperado, inadequado ou que represente risco à Instituição, aos dados protegidos ou ao cidadão.
+> VIII - comunicar <span class="g-cond">imediatamente</span> <span class="g-comp">à Cotec e à área de negócio</span> qualquer desempenho, comportamento ou resultado inesperado, inadequado ou que represente risco à Instituição, aos dados protegidos ou ao cidadão.
 >
-> Parágrafo único. Para o cumprimento de suas atribuições, o curador de solução de IA generativa deverá dispor de acesso aos registros, logs e demais informações técnicas relevantes sobre o funcionamento da solução, inclusive, quando disponíveis e observadas as restrições legais, técnicas e contratuais, os prompts, as saídas geradas e os metadados associados, exclusivamente para fins de supervisão, rastreabilidade, auditoria e melhoria contínua.
+> Parágrafo único. Para o cumprimento de suas atribuições, o curador de solução de IA generativa deverá dispor de acesso aos registros, logs e demais informações técnicas relevantes sobre o funcionamento da solução, inclusive, quando disponíveis e observadas as restrições legais, técnicas e contratuais, os prompts, as saídas geradas e os metadados associados, <span class="g-cond">exclusivamente para fins de supervisão</span>, rastreabilidade, auditoria e melhoria contínua.
 
 **Desenvolvimento e treinamento (art. 13, 10 incisos):** amostras de dados **representativas**, para evitar vieses; dados pessoais e sigilosos conforme os normativos; **rastreabilidade e versionamento** dos conjuntos de dados, associados às versões dos modelos; privacidade, segurança e ética **desde a concepção**; prioridade a modelos com explicabilidade e auditabilidade proporcionais ao risco; <mark>preferência por código aberto, quando compatível com a segurança</mark>; governança de dados; interfaces de programação (APIs) para interoperabilidade; armazenamento e execução em ambientes compatíveis com os padrões de segurança e soberania da RFB; robustez e resiliência.
 
@@ -2508,17 +2508,17 @@ Também são conceituados ambiente informatizado (I), área de negócio (II), da
 > [!quote]- Texto literal: Arts. 13 e 14 da Portaria RFB 647/2026 (sistema de normas da Receita; DOU de 12/02/2026)
 > Art. 13. No desenvolvimento de soluções de IA e no treinamento de modelos de IA no âmbito da Secretaria Especial da Receita Federal do Brasil, deverão ser observados:
 >
-> I - a utilização de amostras de dados representativas, de modo a evitar vieses e assegurar equidade nas conclusões;
+> I - a utilização de <mark>amostras de dados representativas</mark>, de modo a evitar vieses e assegurar equidade nas conclusões;
 >
 > II - o emprego de dados pessoais e de dados sigilosos em conformidade com os normativos vigentes;
 >
-> III - a confiabilidade dos dados de treinamento, com mecanismos de rastreabilidade e versionamento dos conjuntos de dados utilizados, associados às versões dos modelos, sempre que tecnicamente possível;
+> III - a confiabilidade dos dados de treinamento, com mecanismos de rastreabilidade e versionamento dos conjuntos de dados utilizados, associados às versões dos modelos, <span class="g-cond">sempre que tecnicamente possível</span>;
 >
 > IV - a adoção de práticas de desenvolvimento responsáveis, incorporando, desde a concepção, princípios de privacidade, segurança, direitos humanos e ética com mecanismos de monitoramento contínuo da conformidade ao longo de todo o ciclo de vida;
 >
 > V - a priorização de modelos de IA que viabilizem explicabilidade e auditabilidade proporcionais ao risco e ao impacto do caso de uso;
 >
-> VI - a preferência, quando compatível com os requisitos de segurança, por soluções e modelos de código aberto que favoreçam transparência, interoperabilidade e colaboração;
+> VI - a preferência, <span class="g-cond">quando compatível com os requisitos de segurança</span>, por soluções e modelos de <mark>código aberto</mark> que favoreçam transparência, interoperabilidade e colaboração;
 >
 > VII - a aderência às regras de governança de dados;
 >
@@ -2528,9 +2528,9 @@ Também são conceituados ambiente informatizado (I), área de negócio (II), da
 >
 > X - a robustez e a resiliência, de forma a garantir o funcionamento adequado diante de falhas, incidentes ou tentativas de comprometimento da segurança.
 >
-> Art. 14. Deverá ser privilegiado, sempre que possível, o maior grau de soberania e de controle institucional sobre os modelos de IA, com priorização de ambientes sob governança técnica da Secretaria Especial da Receita Federal do Brasil e avaliação técnica de riscos nos casos de uso de modelos externos ou não soberanos.
+> Art. 14. Deverá ser privilegiado, <span class="g-cond">sempre que possível</span>, <mark>o maior grau de soberania</mark> e de controle institucional sobre os modelos de IA, com priorização de ambientes sob governança técnica da Secretaria Especial da Receita Federal do Brasil e avaliação técnica de riscos nos casos de uso de modelos externos ou não soberanos.
 >
-> Parágrafo único. A utilização de modelos de IA em ambientes externos ou não soberanos dependerá de avaliação técnica quanto aos controles de segurança, proteção de dados, integridade do modelo e prevenção de acessos indevidos, a ser realizada pela Cotec, observadas as instâncias de governança aplicáveis quando envolver aceitação de riscos.
+> Parágrafo único. A utilização de modelos de IA em ambientes externos ou não soberanos <mark>dependerá de avaliação técnica</mark> quanto aos controles de segurança, proteção de dados, integridade do modelo e prevenção de acessos indevidos, a ser realizada pela <span class="g-comp">Cotec</span>, observadas as instâncias de governança aplicáveis quando envolver aceitação de riscos.
 
 > [!tip]- Lupa: quem decide o quê
 > **A ideia:** três atores, três tipos de decisão. A área de negócio responde pelo **porquê** (valor, risco de negócio, curador); a Cotec, pelo **como** (técnica, segurança, catálogo, canal de incidentes); o CTSI, pelo **se pode** (ética, estratégia, aprovação dos casos de uso).
@@ -2550,13 +2550,13 @@ Também são conceituados ambiente informatizado (I), área de negócio (II), da
 **Uso (arts. 15 e 16):** o uso de IA no ambiente informatizado da RFB é <mark>restrito às soluções desenvolvidas, contratadas ou homologadas</mark> pela instituição, em ambiente seguro e sob sua governança. A inserção de **dados pessoais e sigilosos** em soluções de IA é <mark>vedada, salvo se expressamente autorizada</mark>; a Cotec mantém um repositório com as soluções autorizadas a usar esses dados e as condições de uso (§ 1º). A vedação **não se aplica** à solução em estágio experimental realizada em <mark>estação de trabalho institucional ou ambiente experimental institucional</mark>, observadas as medidas de segurança e proteção de dados (§ 2º).
 
 > [!quote]- Texto literal: Arts. 15 e 16 da Portaria RFB 647/2026 (sistema de normas da Receita; DOU de 12/02/2026)
-> Art. 15. O uso de IA no ambiente informatizado da Secretaria Especial da Receita Federal do Brasil é restrito às soluções desenvolvidas, contratadas ou homologadas pela Instituição, em ambiente seguro e sob sua governança.
+> Art. 15. O uso de IA no ambiente informatizado da Secretaria Especial da Receita Federal do Brasil <span class="g-cond">é restrito às soluções</span> <mark>desenvolvidas, contratadas ou homologadas</mark> pela Instituição, em ambiente seguro e sob sua governança.
 >
-> Art. 16. A inserção de dados pessoais e de dados sigilosos em soluções de IA é vedada, salvo se expressamente autorizada.
+> Art. 16. A inserção de dados pessoais e de dados sigilosos em soluções de IA <mark style="background:rgba(255,0,0,0.25)">é vedada, salvo se expressamente autorizada</mark>.
 >
 > § 1º A Cotec deverá manter repositório atualizado e acessível aos usuários do ambiente informatizado da Secretaria Especial da Receita Federal do Brasil, que contenha a relação das soluções de IA autorizadas a utilizar dados pessoais ou sigilosos, bem como as respectivas condições de uso.
 >
-> § 2º O disposto no caput não se aplica às soluções de IA em estágio experimental, desde que realizadas em estação de trabalho institucional ou em ambiente experimental institucional, observadas as medidas de segurança da informação e de proteção de dados aplicáveis.
+> § 2º O disposto no caput <span class="g-cond">não se aplica às soluções de IA em estágio experimental</span>, <span class="g-cond">desde que</span> realizadas em estação de trabalho institucional ou em ambiente experimental institucional, observadas as medidas de segurança da informação e de proteção de dados aplicáveis.
 
 **Responsabilidade do usuário (arts. 17 e 18):** o usuário responde pelas informações que fornece à IA; por **revisar, validar e checar fatos** e avaliar vieses do que a IA produz; e por **justificar e responder** pelo uso das informações geradas em processos de trabalho ou decisões. Deve **comunicar** alucinação, viés, desvio de finalidade, comportamento anômalo ou resultado incompatível ou de risco; a Cotec divulga internamente o canal oficial.
 
@@ -2565,16 +2565,16 @@ Também são conceituados ambiente informatizado (I), área de negócio (II), da
 >
 > I - pelas informações fornecidas às soluções de IA;
 >
-> II - por revisar, validar e checar fatos e avaliar eventuais vieses dos conteúdos produzidos por IA; e
+> II - por <mark>revisar, validar e checar fatos</mark> e avaliar eventuais vieses dos conteúdos produzidos por IA; e
 >
 > III - por justificar e responder pelo uso, em processos de trabalho ou decisões, das informações geradas por IA.
 >
-> Art. 18. Os usuários de soluções de IA da Secretaria Especial da Receita Federal do Brasil deverão comunicar quaisquer ocorrências de alucinação, viés, desvio de finalidade, comportamento anômalo ou resultado incompatível com os parâmetros estabelecidos para a solução, ou que representem risco aos dados, ao cidadão ou à instituição.
+> Art. 18. Os usuários de soluções de IA da Secretaria Especial da Receita Federal do Brasil <mark>deverão comunicar quaisquer ocorrências</mark> de alucinação, viés, desvio de finalidade, comportamento anômalo ou resultado incompatível com os parâmetros estabelecidos para a solução, ou que representem risco aos dados, ao cidadão ou à instituição.
 >
-> Parágrafo único. A Cotec deverá divulgar, no âmbito interno da Secretaria Especial da Receita Federal do Brasil, o canal oficial destinado ao recebimento dessas comunicações.
+> Parágrafo único. <span class="g-comp">A Cotec</span> deverá divulgar, no âmbito interno da Secretaria Especial da Receita Federal do Brasil, o canal oficial destinado ao recebimento dessas comunicações.
 
 **Rastreabilidade, monitoramento e auditoria (arts. 19 a 21):**
-- **Registros mínimos** (art. 19, 7 itens): autorização para início, evolução ou contratação; descrição do problema; objetivos esperados; avaliação de impacto sobre a instituição e a sociedade; principais decisões e parâmetros técnicos de cada etapa; dados de treinamento e operação, com as autorizações; incidentes significativos e medidas de correção. A **Cotec mantém o ambiente** de registros; a **área de negócio registra** e responde pelas informações (parágrafo único).
+- **Registros mínimos** (art. 19, 7 itens): autorização para início, evolução ou contratação; descrição do problema; objetivos esperados; avaliação de impacto sobre a instituição e a sociedade; principais decisões e parâmetros técnicos de cada etapa; dados de treinamento e operação, com as autorizações; incidentes significativos e medidas de correção. A <span class="g-comp">**Cotec mantém o ambiente**</span> de registros; a <span class="g-comp">**área de negócio registra**</span> e responde pelas informações (parágrafo único).
 - Toda solução desenvolvida, contratada ou homologada é <mark>monitorada continuamente</mark> (desempenho, acurácia, segurança, vieses, aderência ao caso de uso, conforme o risco) e está sujeita a **auditorias técnicas e de conformidade**; a periodicidade sai de normas técnicas da Cotec (art. 20).
 - Irregularidade, incidente ou desvio relevante leva a <mark>medidas imediatas</mark> (corretivas, mitigatórias ou de suspensão), determinadas pela **Cotec com a área de negócio**, com **posterior** submissão ao CTSI, que delibera sobre continuidade, restrição ou retomada (art. 21).
 
@@ -2595,17 +2595,17 @@ Também são conceituados ambiente informatizado (I), área de negócio (II), da
 >
 > VII - incidentes significativos e as medidas de correção adotadas.
 >
-> Parágrafo único. Compete à Cotec manter o ambiente institucional de registros de que trata este artigo, cabendo à área de negócio o registro, a atualização e a responsabilidade pelas informações.
+> Parágrafo único. Compete <span class="g-comp">à Cotec</span> manter o ambiente institucional de registros de que trata este artigo, <mark>cabendo à área de negócio o registro</mark>, a atualização e a responsabilidade pelas informações.
 >
 > Art. 20. Toda solução de IA desenvolvida, contratada ou homologada pela Secretaria Especial da Receita Federal do Brasil deverá:
 >
-> I - ser monitorada de forma contínua, com avaliação periódica de desempenho, acurácia, segurança, vieses e aderência ao caso de uso, observado o nível de risco da solução; e
+> I - ser <mark>monitorada de forma contínua</mark>, com avaliação periódica de desempenho, acurácia, segurança, vieses e aderência ao caso de uso, observado o nível de risco da solução; e
 >
 > II - estar sujeita a auditorias técnicas e de conformidade à Política de que trata esta Portaria.
 >
-> Parágrafo único. A periodicidade e os procedimentos de monitoramento, avaliação e auditoria deverão ser definidos em normas técnicas complementares a serem editadas pela Cotec.
+> Parágrafo único. A periodicidade e os procedimentos de monitoramento, avaliação e auditoria deverão ser definidos em normas técnicas complementares a serem editadas pela <span class="g-comp">Cotec</span>.
 >
-> Art. 21. A identificação de irregularidades, incidentes ou desvios relevantes de desempenho de solução de IA implicará a adoção imediata de medidas corretivas, mitigatórias ou de suspensão, a serem determinadas pela Cotec em conjunto com a área de negócio, com posterior submissão das motivações e das medidas adotadas ao CTSI, para fins de avaliação e deliberação quanto à continuidade, restrição ou retomada da solução.
+> Art. 21. A identificação de irregularidades, incidentes ou desvios relevantes de desempenho de solução de IA implicará a <mark>adoção imediata de medidas corretivas, mitigatórias ou de suspensão</mark>, a serem determinadas pela Cotec em conjunto com a área de negócio, com posterior submissão das motivações e das medidas adotadas ao <span class="g-comp">CTSI</span>, para fins de avaliação e deliberação quanto à continuidade, restrição ou retomada da solução.
 
 **Capacitação (arts. 22 e 23):** a Cotec promove **plano permanente** de capacitação e alfabetização em IA (funcionamento e limitações; riscos de alucinação, vieses e decisões automatizadas; boas práticas; princípios éticos e legais). É <mark>vedada a capacitação sobre soluções não homologadas</mark>, salvo autorização prévia da Cotec, só para avaliar soluções existentes com vistas a eventual homologação ou contratação.
 
@@ -2618,13 +2618,13 @@ Também são conceituados ambiente informatizado (I), área de negócio (II), da
 > [!quote]- Texto literal: Arts. 24 a 27 da Portaria RFB 647/2026 (sistema de normas da Receita; DOU de 12/02/2026)
 > Art. 24. Os contratos de prestação de serviços e convênios celebrados pela Secretaria Especial da Receita Federal do Brasil devem contemplar, quando aplicáveis, as normas de IA instituídas por esta Portaria e demais normas relativas à IA.
 >
-> Parágrafo único. Nos contratos de prestação de serviços de que trata o caput, a contratada atuará exclusivamente como fornecedora de infraestrutura ou licenciamento, sendo vedada a adoção de soluções cujos termos de uso permitam o aproveitamento de dados para treinamento, aperfeiçoamento ou calibração de modelos de IA próprios ou de terceiros.
+> Parágrafo único. Nos contratos de prestação de serviços de que trata o caput, a contratada atuará exclusivamente como fornecedora de infraestrutura ou licenciamento, <span class="g-cond">sendo vedada</span> a adoção de soluções cujos termos de uso permitam o <mark>aproveitamento de dados para treinamento</mark>, aperfeiçoamento ou calibração de modelos de IA próprios ou de terceiros.
 >
 > Art. 25. A Cotec editará normas complementares, padrões técnicos e boas práticas para o uso, o desenvolvimento, a contratação, a implantação e o monitoramento de soluções de IA no âmbito da Secretaria Especial da Receita Federal do Brasil.
 >
-> Art. 26. O descumprimento do disposto nesta Portaria e nas demais normas relativas à IA caracteriza infração funcional, a ser apurada em processo administrativo disciplinar, sem prejuízo da aplicação das responsabilidades penal e civil.
+> Art. 26. O descumprimento do disposto nesta Portaria e nas demais normas relativas à IA <mark>caracteriza infração funcional</mark>, a ser apurada em processo administrativo disciplinar, <span class="g-cond">sem prejuízo</span> da aplicação das responsabilidades penal e civil.
 >
-> Art. 27. Esta Portaria entra em vigor na data de sua publicação no Diário Oficial da União.
+> Art. 27. Esta Portaria entra em vigor <span class="g-prazo">na data de sua publicação</span> no Diário Oficial da União.
 
 > [!tip]- Lupa: o que a solução experimental dispensa, e o que não
 > **A ideia:** a portaria dá à solução experimental duas folgas para estimular a inovação, mas a amarra a protótipos e ao ambiente institucional.
@@ -2761,7 +2761,7 @@ DECISÃO / AÇÃO
 **SSD** é o sistema de informação que auxilia gestores e analistas a decidir, sobretudo em situações complexas, **semiestruturadas ou não estruturadas**. Integra dados de várias fontes, modelos analíticos e ferramentas de interação (simulações, análises comparativas, consultas, visualizações). Tem foco analítico, diferente dos sistemas operacionais que registram transações. <mark>Apoia a decisão sem tirar do gestor o protagonismo</mark>. *(Estratégia, SSD, p. 4-8)*
 
 - **DW × BI × SSD**: o DW fornece os dados, o BI os transforma em conhecimento analítico e o SSD usa esse conhecimento para apoiar decisões. <mark>Um DW sozinho não é SSD</mark>: são precisos modelos analíticos ou de simulação e uma interface com o usuário. *(p. 7)*
-- **Tempo real × consolidado**: o tempo real privilegia velocidade e atualidade, mas os dados podem estar incompletos ou inconsistentes; os consolidados (integrados e validados, como no DW) dão mais consistência para decisões de longo prazo. *(p. 8-9)*
+- **Tempo real × consolidado**: o tempo real privilegia <mark style="background:#fff88f">velocidade e atualidade</mark>, mas os dados podem estar incompletos ou inconsistentes; os consolidados (integrados e validados, como no DW) dão mais consistência para decisões de longo prazo. *(p. 8-9)*
 
 | Decisão | Característica | Sistema de apoio | Exemplo |
 | --- | --- | --- | --- |
@@ -2959,7 +2959,7 @@ Plataforma de dados **unificada e 100% SaaS** da Microsoft que converge engenhar
 
 - **DW × Data Lake × Lakehouse × Fabric:** o Data Warehouse armazena dados estruturados e limpos (ETL pesado, pouca flexibilidade para não estruturados); o Data Lake armazena dados brutos de todos os formatos em baixo custo (risco de virar *data swamp* sem governança); o Lakehouse combina flexibilidade do lake com estrutura/desempenho do DW; o **Microsoft Fabric** leva o conceito além ao fazer <mark>Data Warehouse, Data Lake e Lakehouse conviverem nativamente</mark> sobre um único repositório central (p. 4–5, 11).
 - **OneLake ("OneDrive dos dados"):** repositório único e centralizado no coração do Fabric (p. 3, 5–6). Armazena dados **estruturados, semiestruturados e não estruturados** (planilhas, JSON, Parquet, logs, imagens, vídeos) usando o formato **<mark>Delta Lake</mark>** como padrão (p. 5, 11, 16). Permite acesso direto por todas as experiências e perfis <mark>sem cópias redundantes</mark>, com isolamento lógico, controle de versões e colaboração multiusuário (p. 5–6).
-- **Convivência Lakehouse × Data Warehouse:** o Lakehouse guarda dados brutos/semiestruturados acessíveis por notebooks Spark e pipelines; o Data Warehouse atende consultas SQL de alto desempenho com tabelas estruturadas. Ambos compartilham o mesmo **OneLake** sem duplicar ou mover dados (p. 11, 17, 20).
+- **Convivência Lakehouse × Data Warehouse:** o Lakehouse guarda dados brutos/semiestruturados acessíveis por notebooks Spark e pipelines; o Data Warehouse atende consultas SQL de alto desempenho com tabelas estruturadas. Ambos compartilham o mesmo **OneLake** <mark style="background:#fff88f">sem duplicar ou mover dados</mark> (p. 11, 17, 20).
 
 Experiências integradas no Microsoft Fabric *(Estratégia RFB · PDF 27, p. 6–7, 14)*:
 
@@ -2973,14 +2973,14 @@ Experiências integradas no Microsoft Fabric *(Estratégia RFB · PDF 27, p. 6�
 
 ### Governança, pipelines ETL/ELT e camada semântica
 
-- **Governança e segurança nativas:** integradas desde o início (não são opcionais nem dependem de ferramenta externa como Defender ou Security Center) (p. 7–8, 16–17):
-  - **Microsoft Purview:** catalogação, classificação de dados sensíveis e políticas automáticas de conformidade (LGPD, GDPR), evitando *data swamp* (p. 6–7, 13).
-  - **RBAC (*Role-Based Access Control*):** controle de acesso baseado em papéis (engenheiro, cientista, analista), evitando permissões manuais por usuário e propagado automaticamente ao Power BI (p. 7, 12).
-  - **Data Lineage (linhagem de dados):** rastreia o caminho ponta a ponta — da fonte transacional, passando pelos pipelines, até os dashboards do Power BI (análise de impacto e auditoria) (p. 7, 17).
-- **ETL × ELT no Fabric:** a plataforma é flexível e suporta ambos (p. 8, 18–19). Usa-se **ETL** (pipelines visuais/scripts herdados do Azure Data Factory) quando a prioridade é rigor, limpeza e padronização antes de gravar no OneLake; usa-se **ELT** (carga bruta no OneLake + transformação posterior com SQL, Spark ou Synapse) quando o foco é agilidade, experimentação e grandes volumes em Lakehouse (p. 8).
-- **Fontes de dados e integrações:** conecta-se a fontes **internas** (SQL Server, Oracle, PostgreSQL, ERP, CRM, SharePoint, OneDrive, recursos Azure) e **externas** (Salesforce, SAP, Google Analytics, Amazon S3, APIs REST, fluxos IoT), com autenticação forte e criptografia em trânsito (p. 8–9). O **Apache Spark** vem pré-configurado, e os pipelines podem acionar diretamente notebooks (Python, R, SQL) e tarefas Spark (p. 9–10, 18).
-- **Modelos analíticos e camada semântica:** organiza dados brutos em **tabelas de fato** (métricas quantitativas) e **tabelas de dimensão** (contexto), construídas com SQL no DW ou notebooks Spark no Lakehouse; centraliza regras de negócio e métricas (fonte única da verdade), com suporte a particionamento e views otimizadas (p. 10, 19–20).
-- **Cenários práticos e benefícios:** BI corporativo, análise em tempo real (fraudes em e-commerce/bancos, monitoramento industrial) e ML integrado (ex.: modelo de churn treinado no OneLake e exibido no Power BI); reduz licenças fragmentadas, armazenamento duplicado e esforço operacional (p. 12–14).
+- **Governança e segurança nativas:** integradas desde o início (<mark style="background:rgba(255,0,0,0.25)">não são opcionais nem dependem de ferramenta externa</mark> como Defender ou Security Center) (p. 7–8, 16–17):
+  - **Microsoft Purview:** catalogação, <mark style="background:#fff88f">classificação de dados sensíveis</mark> e políticas automáticas de conformidade (LGPD, GDPR), evitando *data swamp* (p. 6–7, 13).
+  - **RBAC (*Role-Based Access Control*):** <mark style="background:#fff88f">controle de acesso baseado em papéis</mark> (engenheiro, cientista, analista), evitando permissões manuais por usuário e propagado automaticamente ao Power BI (p. 7, 12).
+  - **Data Lineage (linhagem de dados):** rastreia o <mark style="background:#fff88f">caminho ponta a ponta</mark> — da fonte transacional, passando pelos pipelines, até os dashboards do Power BI (análise de impacto e auditoria) (p. 7, 17).
+- **ETL × ELT no Fabric:** a plataforma é flexível e suporta ambos (p. 8, 18–19). Usa-se **ETL** (pipelines visuais/scripts herdados do Azure Data Factory) quando a prioridade é rigor, limpeza e padronização <mark style="background:#fff88f">antes de gravar no OneLake</mark>; usa-se **ELT** (<mark style="background:#fff88f">carga bruta no OneLake + transformação posterior</mark> com SQL, Spark ou Synapse) quando o foco é agilidade, experimentação e grandes volumes em Lakehouse (p. 8).
+- **Fontes de dados e integrações:** conecta-se a fontes **internas** (SQL Server, Oracle, PostgreSQL, ERP, CRM, SharePoint, OneDrive, recursos Azure) e **externas** (Salesforce, SAP, Google Analytics, Amazon S3, APIs REST, fluxos IoT), com <mark style="background:#fff88f">autenticação forte e criptografia em trânsito</mark> (p. 8–9). O **Apache Spark** vem pré-configurado, e os pipelines podem acionar diretamente notebooks (Python, R, SQL) e tarefas Spark (p. 9–10, 18).
+- **Modelos analíticos e camada semântica:** organiza dados brutos em **tabelas de fato** (métricas quantitativas) e **tabelas de dimensão** (contexto), construídas com SQL no DW ou notebooks Spark no Lakehouse; centraliza regras de negócio e métricas (<mark style="background:#fff88f">fonte única da verdade</mark>), com suporte a particionamento e views otimizadas (p. 10, 19–20).
+- **Cenários práticos e benefícios:** BI corporativo, análise em tempo real (fraudes em e-commerce/bancos, monitoramento industrial) e ML integrado (ex.: modelo de churn treinado no OneLake e exibido no Power BI); <mark style="background:#fff88f">reduz licenças fragmentadas</mark>, armazenamento duplicado e esforço operacional (p. 12–14).
 
 > [!tip]- Lupa: OneLake e a convivência Lakehouse × Data Warehouse sem duplicação
 > **A ideia em uma frase:** no Microsoft Fabric, todas as ferramentas olham para a mesma pasta central (OneLake em formato Delta Lake), mudando apenas o motor de leitura (Spark, SQL ou Power BI) em vez de copiar dados de um sistema para outro.

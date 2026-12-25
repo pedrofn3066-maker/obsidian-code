@@ -43,13 +43,13 @@ Os três sentidos da palavra (p. 8):
 | **Ordem** | "um lugar para cada coisa e cada coisa em seu lugar": a ordem material e humana |
 
 **Ambientes organizacionais** (p. 8–9):
-- **geral** (macroambiente): influencia a organização **indiretamente** e não sofre interferência dela; por exemplo, economia, política, tecnologia, demografia e aspectos legais;
-- **operacional** (competitivo, setorial ou imediato): influencia **diretamente**; por exemplo, clientes, fornecedores, concorrentes e agências reguladoras;
+- **geral** (macroambiente): influencia a organização <mark style="background:#fff88f">**indiretamente**</mark> e não sofre interferência dela; por exemplo, economia, política, tecnologia, demografia e aspectos legais;
+- **operacional** (competitivo, setorial ou imediato): influencia <mark style="background:#fff88f">**diretamente**</mark>; por exemplo, clientes, fornecedores, concorrentes e agências reguladoras;
 - **interno**: elementos de dentro; por exemplo, funcionários, administradores, equipamentos, estrutura física e cultura.
 
 **Organização formal × informal** (p. 9):
 - **formal**: racional e lógica; criada de propósito para alcançar os objetivos; definida em regulamentos e **organogramas**;
-- **informal**: espontânea; relações pessoais, afinidade e status (as "panelinhas"); surge naturalmente, não tem objetivos claros e **transcende** a formal (não se prende a horário, local ou regras).
+- **informal**: espontânea; relações pessoais, afinidade e status (as "panelinhas"); surge naturalmente, não tem objetivos claros e <mark style="background:rgba(255,0,0,0.25)">**transcende** a formal</mark> (não se prende a horário, local ou regras).
 
 ⚠️ <mark style="background:rgba(255,0,0,0.25)">O organograma mostra **só a organização formal**.</mark> A informal não aparece nele. É a pegadinha mais repetida nas questões do PDF.
 
@@ -68,8 +68,8 @@ O conteúdo de Organização (função, estrutura, departamentalização, tipos 
 **Conceito de administração** (PDF p. 5–6):
 - **Chiavenato**: a forma de usar os recursos (humanos, materiais, financeiros, de informação e de tecnologia) para alcançar objetivos com elevado desempenho. O administrador <mark style="background:#fff88f">não é quem faz, é quem **faz fazer**</mark>: a administração faz as coisas acontecerem **por meio das pessoas**.
 - **Maximiano**: processo **dinâmico** de tomar decisões sobre o uso de recursos para realizar objetivos.
-- **Daft**: alcançar objetivos organizacionais de modo **eficaz e eficiente** por meio de planejamento, organização, liderança e controle dos recursos.
-- Todas as definições convergem: usar os recursos de forma planejada, organizada, dirigida e controlada para alcançar **objetivos da organização**, que uma pessoa sozinha não alcançaria.
+- **Daft**: alcançar objetivos organizacionais de modo <mark style="background:#fff88f">**eficaz e eficiente**</mark> por meio de planejamento, organização, liderança e controle dos recursos.
+- Todas as definições convergem: usar os recursos de forma planejada, organizada, dirigida e controlada para alcançar <mark style="background:#fff88f">**objetivos da organização**</mark>, que uma pessoa sozinha não alcançaria.
 
 ⚠️ Nas questões do PDF, o erro está em trocar os objetivos **organizacionais** por objetivos aleatórios, pelos gostos dos donos ou por "independentemente dos objetivos".
 
@@ -193,7 +193,7 @@ As funções formam um **ciclo**. Para Chiavenato (p. 20), o processo é mais do
 
 **Polêmicas de banca: organização × direção** (p. 17–18 e 28–30):
 - <mark style="background:rgba(255,0,0,0.25)">**FGV**: distribuir as tarefas, as autoridades e os recursos entre os membros é **organização**.</mark>
-- **CESPE**, em uma questão isolada: distribuir tarefas e recursos **entre os membros** é **direção**. O autor do PDF lê isso como entendimento próprio da banca, porque o item fala de pessoas.
+- **CESPE**, em uma questão isolada: distribuir tarefas e recursos <mark style="background:rgba(255,0,0,0.25)">**entre os membros** é **direção**</mark>. O autor do PDF lê isso como entendimento próprio da banca, porque o item fala de pessoas.
 - **Coordenar atividades** é organização, porque se distribui trabalho. **Coordenar pessoas** é direção.
 - **Designar pessoas** para atividades é **direção**. A organização designa **atividades**, tarefas e trabalhos, que é algo mais abstrato.
 - Alocar recursos **em estruturas** é organização. Para o CESPE, designar recursos **diretamente a indivíduos** é direção.
@@ -595,7 +595,7 @@ Surgiu de quatro atividades das organizações (p. 44):
 - **Quatro variáveis básicas**: ambiente, organização, grupo e indivíduo.
 - **Objetivo principal**: mudar as pessoas e a qualidade das relações de trabalho, com <mark style="background:#fff88f">ênfase na mudança da **cultura** organizacional</mark>.
 - Critica o **sistema fechado** (mecânico) e defende o **aberto** (orgânico).
-- **Objetivos**: espírito de equipe, melhor percepção do ambiente externo (para a organização se adaptar) e identidade entre as pessoas e a organização, pela motivação e pelo comprometimento.
+- **Objetivos**: espírito de equipe, melhor percepção do ambiente externo (para a organização se adaptar) e <mark style="background:#fff88f">identidade entre as pessoas e a organização</mark>, pela motivação e pelo comprometimento.
 
 **Expoentes** (p. 44–45):
 - **Kurt Lewin**: teoria de campo, pesquisa-ação; fundador da dinâmica de grupo;
@@ -686,8 +686,8 @@ Outras ideias do PDF:
 **Contingência** (PDF p. 50–54): contingência é um fato possível, mas incerto. Para a teoria, <mark style="background:#fff88f">não há um jeito único e melhor de organizar: **tudo depende** do ambiente</mark>. As contingências externas podem ser oportunidades ou ameaças.
 
 **Autores**:
-- **Joan Woodward** fez o primeiro estudo das contingências. Para ela, a **tecnologia** determina a estrutura e o comportamento. O PDF diz que o tema se estruturou em 1972.
-- **Burns e Stalker** (p. 52): organizações **mecanicistas** se adaptam a ambientes **estáveis e previsíveis**; **orgânicas**, a ambientes **dinâmicos e imprevisíveis**. A tabela de características é imagem no PDF.
+- **Joan Woodward** fez o primeiro estudo das contingências. Para ela, a <mark style="background:#fff88f">**tecnologia** determina a estrutura</mark> e o comportamento. O PDF diz que o tema se estruturou em 1972.
+- **Burns e Stalker** (p. 52): organizações **mecanicistas** se adaptam a ambientes <mark style="background:#fff88f">**estáveis e previsíveis**</mark>; **orgânicas**, a ambientes <mark style="background:#fff88f">**dinâmicos e imprevisíveis**</mark>. A tabela de características é imagem no PDF.
 - **Lawrence e Lorsch** (p. 52–53) dão origem à teoria. O PDF grafa "Loesch".
   - Toda organização tem **diferenciação**: divisão em subsistemas, cada um atento à sua parte do ambiente.
   - E tem **integração**: o esforço conjunto e coordenado para responder ao ambiente.
@@ -781,7 +781,7 @@ O quadro de vantagens e desvantagens de Sobral e Peci (p. 65) é imagem no PDF e
 | **Adaptativo** | antecipar contingências do ambiente; proativo | **aderente** (ajusta-se ao ambiente) |
 
 **Princípios de Djalma Oliveira** (p. 6–10):
-- **gerais**: contribuição aos objetivos; precedência do planejamento sobre as outras funções; maior penetração e abrangência; maiores eficiência, eficácia e efetividade;
+- **gerais**: contribuição aos objetivos; <mark style="background:#fff88f">precedência do planejamento</mark> sobre as outras funções; maior penetração e abrangência; maiores eficiência, eficácia e efetividade;
 - **específicos**: planejamento participativo (o maior ganho é o **processo**, não o plano), coordenado, integrado e permanente;
 - **outros autores**: inerência, universalidade, unidade, previsão e flexibilidade.
 
@@ -805,7 +805,7 @@ O quadro de vantagens e desvantagens de Sobral e Peci (p. 65) é imagem no PDF e
 
 **Vantagens** (PDF p. 12–13):
 - **Chiavenato**: mais foco, mais flexibilidade, melhor coordenação, melhor controle e administração do tempo;
-- **Sobral e Peci**: dá rumo, maximiza a eficiência, define parâmetros de controle, motiva e compromete, aumenta o autoconhecimento e reduz o impacto das mudanças ambientais.
+- **Sobral e Peci**: dá rumo, maximiza a eficiência, define parâmetros de controle, motiva e compromete, aumenta o autoconhecimento e <mark style="background:#fff88f">reduz o impacto das mudanças ambientais</mark>.
 
 **As 6 etapas de Chiavenato** (p. 13–15):
 1. definir os objetivos;
@@ -908,10 +908,10 @@ Não decide sobre dados concretos, porque lida com o ambiente externo incerto. D
 **Outros conceitos** (p. 37–42):
 - **Objetivo estratégico**: o estado futuro desejado, de longo prazo. Os **objetivos funcionais** são parciais, por área.
 - **Desafio**: esforço extra, com prazo e quantificável.
-- **Meta**: etapa do objetivo, de **curto prazo**, quantificada; é um "objetivo quantificado". Objetivos e metas devem ser **SMART**: específicos, mensuráveis, atingíveis, relevantes e temporais.
-- **Política**: define níveis de delegação, faixas e limites; orienta as decisões. As **diretrizes** são o conjunto de objetivos, estratégias e políticas.
-- **Projeto**: trabalho com responsável e prazo. **Programa**: conjunto de projetos com o mesmo objetivo. **Plano de ação**: junta as partes comuns de vários projetos.
-- **Fatores críticos de sucesso**, **benchmarking** (comparar-se com as melhores práticas) e **stakeholders**: primários (clientes, empregados, fornecedores) e secundários (reguladores, mídia). ⚠️ Stakeholder ≠ **shareholder**, que é o acionista.
+- **Meta**: etapa do objetivo, de <mark style="background:rgba(255,0,0,0.25)">**curto prazo**</mark>, quantificada; é um "<mark style="background:#fff88f">objetivo quantificado</mark>". Objetivos e metas devem ser **SMART**: específicos, mensuráveis, atingíveis, relevantes e temporais.
+- **Política**: define <mark style="background:#fff88f">níveis de delegação, faixas e limites</mark>; orienta as decisões. As **diretrizes** são o conjunto de objetivos, estratégias e políticas.
+- **Projeto**: trabalho com <mark style="background:#fff88f">responsável e prazo</mark>. **Programa**: <mark style="background:#fff88f">conjunto de projetos com o mesmo objetivo</mark>. **Plano de ação**: junta as partes comuns de vários projetos.
+- **Fatores críticos de sucesso**, **benchmarking** (comparar-se com as melhores práticas) e **stakeholders**: primários (clientes, empregados, fornecedores) e secundários (reguladores, mídia). ⚠️ <mark style="background:rgba(255,0,0,0.25)">Stakeholder ≠ **shareholder**, que é o acionista</mark>.
 
 > [!tip]- Lupa: missão × visão
 > Pense no **tempo**, como sugere o PDF (p. 36).
@@ -949,7 +949,7 @@ Não decide sobre dados concretos, porque lida com o ambiente externo incerto. D
 - **IV. Controle e avaliação**: indicadores, avaliação, desvios, ações corretivas e feedback.
 
 ⚠️ Os dois pontos que a banca explora (p. 46–50):
-- Para Djalma Oliveira, o controle **faz parte** do planejamento estratégico. O mais comum, porém, é a banca ligar controle, avaliação e implementação à **gestão** estratégica.
+- Para Djalma Oliveira, o <mark style="background:rgba(255,0,0,0.25)">controle **faz parte** do planejamento estratégico</mark>. O mais comum, porém, é a banca ligar controle, avaliação e implementação à **gestão** estratégica.
 - A maior parte das bancas segue Djalma Oliveira, em que o planejamento estratégico **começa pelo diagnóstico**.
 
 Pela leitura do PDF sobre o CESPE (p. 48–50): "deve obrigatoriamente seguir" uma das metodologias está errado; "pode seguir" provavelmente está certo.
@@ -965,7 +965,7 @@ Pela leitura do PDF sobre o CESPE (p. 48–50): "deve obrigatoriamente seguir" u
 
 **Abordagens** (p. 52):
 - **projetiva**: parte do passado real e gera **um** cenário certo, com variáveis quantitativas, objetivas e conhecidas;
-- **prospectiva**: parte das ações atuais e gera **vários** cenários incertos, com variáveis qualitativas ou não, objetivas ou subjetivas, conhecidas ou não.
+- **prospectiva**: parte das ações atuais e <mark style="background:rgba(255,0,0,0.25)">gera **vários** cenários incertos</mark>, com variáveis qualitativas ou não, objetivas ou subjetivas, conhecidas ou não.
 
 **Gerações** (p. 52):
 - **1ª, ambientais**: exploratórios, servem para entender o ambiente externo;
@@ -994,7 +994,7 @@ O quadro de Lida com as diferenças entre os dois (p. 55) é imagem e não foi t
 **O triângulo de governo** (p. 55–56):
 - **projeto de governo**: os problemas escolhidos e as propostas para enfrentá-los;
 - **capacidade de governo**: a perícia pessoal e institucional para formular e executar;
-- **governabilidade**: o grau de controle sobre as variáveis externas, ou seja, quanto pesam as variáveis que o governo controla frente às que não controla, mais a capacidade de articular alianças.
+- **governabilidade**: o <mark style="background:#fff88f">grau de controle sobre as variáveis externas</mark>, ou seja, quanto pesam as variáveis que o governo controla frente às que não controla, mais a capacidade de articular alianças.
 
 **Os 4 momentos** (p. 56–57):
 1. **explicativo**: selecionar e explicar os problemas;
@@ -1040,8 +1040,8 @@ O quadro de Lida com as diferenças entre os dois (p. 55) é imagem e não foi t
 - [ ] status [dom:: 2] [peso:: 2]
 
 **SWOT** ou **FOFA** (PDF p. 4–6): ferramenta do **diagnóstico** organizacional, que mostra a "posição atual" da organização.
-- **Ambiente interno** (forças e fraquezas): fatores **controláveis**. São exemplos de força: ativos, pessoal qualificado, localização, patentes. São exemplos de fraqueza: tecnologia inadequada, mão de obra pouco qualificada, má imagem.
-- **Ambiente externo** (oportunidades e ameaças): fatores **não controláveis**. São exemplos de oportunidade: carga tributária favorável, falência de um concorrente. São exemplos de ameaça: entrada de um grande concorrente, escassez de insumo, lei restritiva.
+- **Ambiente interno** (forças e fraquezas): fatores <mark style="background:#fff88f">**controláveis**</mark>. São exemplos de força: ativos, pessoal qualificado, localização, patentes. São exemplos de fraqueza: tecnologia inadequada, mão de obra pouco qualificada, má imagem.
+- **Ambiente externo** (oportunidades e ameaças): fatores <mark style="background:rgba(255,0,0,0.25)">**não controláveis**</mark>. São exemplos de oportunidade: carga tributária favorável, falência de um concorrente. São exemplos de ameaça: entrada de um grande concorrente, escassez de insumo, lei restritiva.
 
 ⚠️ A organização **não elimina** a ameaça, porque ela é externa. O que pode fazer é mitigar o **impacto** dela (p. 8). O mesmo vale para a oportunidade.
 
@@ -1158,7 +1158,7 @@ As tabelas da BCG, da GE e da Ansoff são imagens no PDF. Os quadros acima foram
 
 **Cadeia de valor** (p. 29–33): as atividades da empresa, da matéria-prima ao pós-venda.
 - **Primárias**: logística interna, operações, logística externa, marketing e vendas, e serviços (pós-venda).
-- **De apoio**: aquisição, desenvolvimento de tecnologia, gerência de RH e **infraestrutura** (administração geral, planejamento, contabilidade, jurídico, qualidade). A infraestrutura dá base a todas as primárias.
+- **De apoio**: aquisição, desenvolvimento de tecnologia, gerência de RH e **infraestrutura** (administração geral, planejamento, contabilidade, jurídico, qualidade). A infraestrutura dá <mark style="background:#fff88f">base a todas as primárias</mark>.
 - **Margem**: a diferença entre o custo e o **valor percebido** pelo cliente. Todas as atividades podem gerar margem.
 
 > [!info]- Ponte
@@ -1190,7 +1190,7 @@ As tabelas da BCG, da GE e da Ansoff são imagens no PDF. Os quadros acima foram
 - **Financeira** ("como atendemos aos acionistas?"): lucratividade, fluxo de caixa, retorno sobre o capital. É a "perspectiva do acionista".
 - **Clientes** ("como os clientes nos veem?"): segmentos-alvo; captação, retenção e satisfação.
 - <mark class="prova" style="background:rgba(0,170,170,0.28)">**Processos internos** ("em que processos precisamos ser excelentes?"): os processos críticos; melhorar os existentes e criar novos</mark>.
-- **Aprendizado e crescimento** ("como continuar melhorando?"): os ativos intangíveis, em três capitais: **humano** (pessoas), **de informação** (sistemas) e **organizacional** (cultura, liderança, alinhamento).
+- **Aprendizado e crescimento** ("como continuar melhorando?"): os <mark style="background:#fff88f">ativos intangíveis</mark>, em três capitais: **humano** (pessoas), **de informação** (sistemas) e **organizacional** (cultura, liderança, alinhamento).
 
 **Causa e efeito** (p. 41): pessoas capacitadas → processos melhores → clientes satisfeitos → resultado financeiro. As perspectivas podem ser **adaptadas**. No setor público, a financeira pode virar "recursos para as políticas públicas", e a de clientes, "do cidadão".
 
@@ -1399,7 +1399,7 @@ O Guia Referencial (p. 42–43) mede o desempenho em **6 dimensões**:
 - **Estratégicos**: quanto a organização avança rumo à visão e aos objetivos estratégicos.
 - **De projetos**: desempenho de projetos (início, meio e fim definidos).
 - **De processo**, divididos em:
-  - **de qualidade**: como o cliente percebe o produto e se o processo atende aos requisitos; associados à **eficácia**. Subdividem-se em **da qualidade** (o feito dentro do padrão) e **da não qualidade** (o que deixou de ser feito ou foi mal feito);
+  - **de qualidade**: como o cliente percebe o produto e se o processo atende aos requisitos; <mark style="background:rgba(255,0,0,0.25)">associados à **eficácia**</mark>. Subdividem-se em **da qualidade** (o feito dentro do padrão) e **da não qualidade** (<mark style="background:#fff88f">o que deixou de ser feito ou foi mal feito</mark>);
   - **de produtividade**: uso dos recursos para gerar produtos; associados à **eficiência**; devem andar ao lado dos de qualidade.
 - **De efetividade**: impacto dos produtos nos clientes ou na sociedade.
 - **De capacidade**: saídas por unidade de tempo (quantas canetas em 8 horas).
@@ -1670,10 +1670,10 @@ O quadro da p. 56 é imagem; os traços acima saem do texto da p. 56 e das quest
 **Linha × staff** (p. 65): **linha** faz a atividade-fim e tem **autoridade hierárquica**; **staff** faz a atividade-meio, é **consultivo** e tem só autoridade de **conhecimento**. Staff pode existir em qualquer nível.
 
 **Burocracia: características × disfunções** (p. 74–77).
-- **Características** (o tipo ideal de Weber): legalidade das normas; comunicação formal; divisão racional do trabalho; impessoalidade; hierarquia (o poder está no **cargo**); rotinas padronizadas e previsíveis; mérito e competência técnica; separação entre propriedade e administração; profissionalização.
-- **Disfunções** (os problemas que surgiram na prática): excesso de formalismo e de papel; resistência a mudanças; apego às regras, que viram fim em vez de meio; rigidez; decisão pela **categoria** (quem está mais alto decide, saiba ou não); despersonalização; perda da visão do todo; controle de processo e não de resultado; exibição de sinais de autoridade; conflito com o cliente.
+- **Características** (o tipo ideal de Weber): legalidade das normas; comunicação formal; divisão racional do trabalho; impessoalidade; hierarquia (<mark style="background:#fff88f">o poder está no **cargo**</mark>); rotinas padronizadas e previsíveis; mérito e competência técnica; separação entre propriedade e administração; profissionalização.
+- **Disfunções** (os problemas que surgiram na prática): excesso de formalismo e de papel; resistência a mudanças; <mark style="background:#fff88f">apego às regras, que viram fim em vez de meio</mark>; rigidez; decisão pela **categoria** (quem está mais alto decide, saiba ou não); despersonalização; perda da visão do todo; controle de processo e não de resultado; exibição de sinais de autoridade; conflito com o cliente.
 - ⚠️ <mark style="background:rgba(255,0,0,0.25)">Disfunção apresentada como "característica" está errada.</mark> Só pense em disfunção quando a banca falar em "disfunções", "críticas", "problemas" ou "dilemas".
-- Para Maximiano, Weber resume a burocracia em **3 características**: formalidade, impessoalidade e profissionalismo (p. 80). Ele e algumas bancas tratam "organização formal moderna" como sinônimo de burocracia (p. 78–79), com os princípios: divisão do trabalho, especialização, hierarquia, distribuição de autoridade e responsabilidade, amplitude administrativa e racionalismo (p. 81).
+- Para Maximiano, Weber resume a burocracia em <span class="g-num">**3 características**</span>: <mark style="background:#fff88f">formalidade, impessoalidade e profissionalismo</mark> (p. 80). Ele e algumas bancas tratam "organização formal moderna" como sinônimo de burocracia (p. 78–79), com os princípios: divisão do trabalho, especialização, hierarquia, distribuição de autoridade e responsabilidade, amplitude administrativa e racionalismo (p. 81).
 
 > [!tip]- Lupa: linear × funcional × linha-staff
 > - Linear = **um chefe** só, de cima para baixo.
@@ -1992,14 +1992,14 @@ Como o planejamento ocorre nos 3 níveis, o controle também (Chiavenato, PDF p.
 **Sobre o comportamento das pessoas** (Maximiano, p. 22–23):
 - **formal**: o chefe usa o cargo (poder racional-legal), com recompensas e punições; a mera existência do chefe já controla;
 - **social**: o grupo ajusta o membro às suas normas (**conformidade social**), com censura, exclusão ou recompensa;
-- **técnico**: sistemas determinam direção, intensidade e frequência do comportamento, sem chefe nem colegas (relógio, faixa de rodagem, linha de montagem, orçamento). ⚠️ **Não premia** o desempenho.
+- **técnico**: sistemas determinam direção, intensidade e frequência do comportamento, sem chefe nem colegas (relógio, faixa de rodagem, linha de montagem, orçamento). ⚠️ <mark style="background:rgba(255,0,0,0.25)">**Não premia** o desempenho</mark>.
 
 **Quanto à natureza do controlador** (p. 23): **judicial** (só o Judiciário; jurisdição una, decisão com força de coisa julgada); **legislativo** ou parlamentar (político e financeiro, espécie de controle externo); **administrativo** (autocontrole pela autotutela, espécie de controle interno).
 
 **Quanto à origem** (p. 23): **interno** (fiscalizador e fiscalizado na mesma estrutura, como a CGU no Executivo); **externo** (um Poder sobre outro, como o Congresso julgando as contas do Presidente); **popular** (o povo, diretamente ou por entidades).
 
 > [!quote]- Texto literal: CF/88, art. 74, § 2º (citado no PDF, p. 23)
-> "qualquer cidadão, partido político, associação ou sindicato é parte legítima para, na forma da lei, denunciar irregularidades ou ilegalidades perante o Tribunal de Contas da União".
+> "qualquer cidadão, partido político, associação ou sindicato é <mark>parte legítima</mark> para, <span class="g-cond">na forma da lei</span>, denunciar irregularidades ou ilegalidades perante o <span class="g-comp">Tribunal de Contas da União</span>".
 
 **Quanto à iniciativa** (p. 23): **de ofício** (espontâneo, pela autotutela) × **provocado** (por terceiro: recurso administrativo, ação judicial).
 
@@ -2011,8 +2011,8 @@ Como o planejamento ocorre nos 3 níveis, o controle também (Chiavenato, PDF p.
 - [ ] status [dom:: 0] [peso:: 2]
 
 **Efeitos comportamentais indesejados** (Sobral e Peci, PDF p. 54–55):
-- **Comportamento burocrático**: o esforço vai só para o que o sistema mede; bom desempenho nos parâmetros, mas rigidez e nenhum envolvimento com os problemas.
-- **Comportamento tático**: "táticas" para burlar o controle, como manipular informações diante de parâmetros irrealistas ou fixar metas fáceis demais.
+- **Comportamento burocrático**: o esforço vai <mark style="background:#fff88f">só para o que o sistema mede</mark>; bom desempenho nos parâmetros, mas rigidez e nenhum envolvimento com os problemas.
+- **Comportamento tático**: "táticas" <mark style="background:#fff88f">para burlar o controle</mark>, como manipular informações diante de parâmetros irrealistas ou fixar metas fáceis demais.
 - **Resistência ao controle**: perda de autonomia ("liberdade"), medo diante da exposição dos erros e competição que reduz a integração social.
 
 **Estratégias de controle comportamental** (p. 55):
@@ -2160,10 +2160,10 @@ Como o planejamento ocorre nos 3 níveis, o controle também (Chiavenato, PDF p.
 
 **QFD (*Quality Function Deployment* — Desdobramento da Função Qualidade) / Casa da Qualidade:** metodologia estruturada que traduz a **"voz do cliente"** (requisitos qualitativos dos clientes) em especificações técnicas de projeto/processo (a "voz dos engenheiros", Akao).
 - **Requisitos dos clientes (parede esquerda):** traduzem qualitativamente os desejos e necessidades reais dos clientes.
-- **Matriz de correlações (telhado / teto):** cruza as características técnicas de qualidade entre si para identificar sinergias ou *trade-offs* (correlações positivas/negativas). A correlação é feita entre os requisitos técnicos, dois a dois, e mostra contradições (melhorar um piora outro) ou reforços (Costa, Fandiño e Motta, XL ENEGEP, 2020, item 8).
+- **Matriz de correlações (telhado / teto):** cruza as características técnicas de qualidade entre si para identificar sinergias ou *trade-offs* (correlações positivas/negativas). A correlação é feita entre os requisitos técnicos, dois a dois, e mostra <mark style="background:#fff88f">contradições (melhorar um piora outro)</mark> ou reforços (Costa, Fandiño e Motta, XL ENEGEP, 2020, item 8).
 - **Avaliação competitiva do cliente (parede direita):** <mark class="prova" style="background:rgba(0,170,170,0.28)">compara a percepção do produto **atual** da empresa frente aos concorrentes</mark> *antes* da inserção técnica final (⚠️ pegadinha FGV ATRFB 2023 Q48: não é feita após inserir os requisitos dos clientes no produto final).
 - **Ordem na matriz da qualidade** (Oliveira e outros, XXX ENEGEP, 2010, item 4.1, p. 5–7): ouvir os clientes (o quê) → qualidade demandada e sua importância → <mark style="background:rgba(255,0,0,0.25)">avaliação competitiva dos itens demandados</mark> → **depois** características de qualidade (como) → relação o quê × como → avaliação competitiva das características (*benchmarking*) → correlação entre características.
-- ⚠️ São **duas** avaliações competitivas: a **do cliente** (sobre o que ele demanda, comparando o desempenho atual com o dos concorrentes) e a **técnica** (sobre as características, por *benchmarking*).
+- ⚠️ São <span class="g-num">**duas** avaliações competitivas</span>: a **do cliente** (sobre o que ele demanda, comparando o desempenho atual com o dos concorrentes) e a **técnica** (sobre as características, por *benchmarking*).
 
 > [!example]- Prova anterior: FGV 2023 · RFB Analista (Gerais) · Q48 (gab. A · oficial)
 > **Trecho usado:** "compara a percepção do produto atual da empresa frente aos concorrentes"
@@ -2291,7 +2291,7 @@ Dois sistemas conduzidos **ao mesmo tempo** (Toledo, p. 80):
 
 Finalidades do estatuto (p. 82), entre outras:
 - disseminar os fundamentos da gestão para a excelência e a competitividade;
-- instituir o **PNQ** (Prêmio Nacional da Qualidade), concedido **anualmente** às organizações estabelecidas no Brasil, e organizar todo o processo de premiação;
+- instituir o **PNQ** (Prêmio Nacional da Qualidade), concedido <span class="g-prazo">**anualmente**</span> às organizações estabelecidas no Brasil, e organizar todo o processo de premiação;
 - articular a rede nacional de prêmios da qualidade para disseminar o **MEG**;
 - ações educativas para estimular a adoção do MEG;
 - estudos, pesquisas, voluntariado e promoção da ética, da cidadania e dos direitos humanos.
@@ -2450,10 +2450,10 @@ O Decreto 9.094/2017, que extinguiu o Gespública, trata também do atendimento 
 
 **Complemento** (`inbox/RFB/Administracao-Publica/11. Atendimento.pdf`, p. 62–64):
 - Da Carta devem constar, para cada serviço (art. 11, § 2º): o serviço oferecido; requisitos e documentos; etapas; **prazo**; forma de prestação; forma de comunicação com o solicitante; locais e formas de acesso.
-- **Simplifique!**: formulário de **Solicitação de Simplificação**, que o usuário apresenta quando vê chance de simplificar ou melhorar um serviço; de preferência por meio **eletrônico**, no canal único da **Ouvidoria-Geral da União** (CGU); se chegar em papel, o órgão digitaliza. Traz a identificação do solicitante, o serviço, o órgão e a proposta de melhoria.
+- **Simplifique!**: formulário de **Solicitação de Simplificação**, que o usuário apresenta quando vê chance de simplificar ou melhorar um serviço; de preferência por meio **eletrônico**, no <mark style="background:#fff88f">canal único da **Ouvidoria-Geral da União**</mark> (CGU); se chegar em papel, o órgão digitaliza. Traz a identificação do solicitante, o serviço, o órgão e a proposta de melhoria.
 - A Carta, as orientações e o Simplifique! ficam permanentemente divulgados no portal **gov.br** e, impressos, nos locais de atendimento.
-- O órgão **não pode exigir** requisito, documento ou procedimento que não esteja informado no gov.br; criar ou alterar a lista exige publicação **prévia** no portal.
-- Quem descumprir responde pela Lei 8.112/1990 (servidor) ou pela Lei 6.880/1980 (militar); o usuário lesado pode representar à **CGU**, que, com o controle interno, zela pelo cumprimento e responsabiliza os infratores e seus superiores.
+- O órgão <mark style="background:rgba(255,0,0,0.25)">**não pode exigir**</mark> requisito, documento ou procedimento que não esteja informado no gov.br; criar ou alterar a lista exige <span class="g-cond">publicação **prévia** no portal</span>.
+- Quem descumprir responde pela Lei 8.112/1990 (servidor) ou pela Lei 6.880/1980 (militar); o usuário lesado pode <span class="g-comp">representar à **CGU**</span>, que, com o controle interno, zela pelo cumprimento e responsabiliza os infratores e seus superiores.
 
 > [!info]- Ponte
 > - [[#Gespública: criação, extinção, objetivos e princípios]]: o mesmo decreto extinguiu o programa.
@@ -2678,7 +2678,7 @@ A **Lei 13.460/2017** (participação, proteção e defesa dos direitos do usuá
 
 **Art. 14** (p. 71): a ouvidoria deve
 - receber, analisar e responder as manifestações, por mecanismos **proativos e reativos**;
-- elaborar **anualmente** o **relatório de gestão**, com, no mínimo: número de manifestações do ano anterior, motivos, análise dos pontos recorrentes e providências adotadas. O relatório vai à **autoridade máxima** do órgão e fica **integralmente na internet**.
+- elaborar <span class="g-prazo">**anualmente**</span> o **relatório de gestão**, com, no mínimo: número de manifestações do ano anterior, motivos, análise dos pontos recorrentes e providências adotadas. O relatório vai à <mark style="background:#fff88f">**autoridade máxima** do órgão</mark> e fica <mark style="background:#fff88f">**integralmente na internet**</mark>.
 
 **Prazos** (p. 71):
 - decisão administrativa final ao usuário: <mark style="background:#fff88f">30 dias, prorrogáveis uma vez por igual período</mark>, de forma justificada;
@@ -2741,7 +2741,7 @@ A organização e o funcionamento das ouvidorias de cada Poder e esfera vêm em 
 | **Compartilhar** | intercâmbio sistemático; depende de **confiança** e benefício mútuo. Pelo método de **armazenamento** (repositórios) ou de **fluxo** (direto entre pessoas), <mark style="background:rgba(255,0,0,0.25)">o fluxo é o mais eficaz</mark> (p. 63) | revisão pós-ação; comunidades de prática; narrativas; ambientes colaborativos |
 | **Aplicar** | <mark style="background:rgba(255,0,0,0.25)">transformar o conhecimento em ação ou em decisão</mark>; só agrega valor quando aplicado nos processos | café do conhecimento; repositórios; ambientes colaborativos |
 
-- As atividades devem estar **integradas aos processos de apoio e finalísticos** e ser planejadas conforme cada processo; o conhecimento é insumo e resultado dos processos (p. 62 e 64).
+- As atividades devem estar <mark style="background:#fff88f">**integradas aos processos de apoio e finalísticos**</mark> e ser planejadas conforme cada processo; o conhecimento é insumo e resultado dos processos (p. 62 e 64).
 - **Ciclo KDCA** (p. 64–65): baseado no PDCA, com o <mark style="background:rgba(255,0,0,0.25)">P (plan) trocado pelo K (knowledge)</mark>. Na fase K, a organização identifica o conhecimento relevante para melhorar o processo, produto ou serviço, define indicador e meta, o método para captar ou criar o conhecimento e o plano para captá-lo, criá-lo e compartilhá-lo. Usa-se na gestão de processos e de projetos, programas e políticas públicas.
 
 > [!tip]- Lupa: KDCA × PDCA
@@ -2762,7 +2762,7 @@ A organização e o funcionamento das ouvidorias de cada Poder e esfera vêm em 
 
 - **Dado:** matéria-prima da informação; quantificável, sem significado próprio, não dá julgamento nem base para decidir (IF-SC, p. 21).
 - **Informação:** resulta da compilação dos dados; "fluxo de mensagens" (Nonaka e Takeuchi, apud p. 22).
-- **Conhecimento:** informação assimilada que vira capacidade de agir; é subjetivo e ligado às crenças de quem o detém (p. 22). Sequência: coleta de dados → informação → análise/síntese → conhecimento.
+- **Conhecimento:** informação assimilada que vira <mark style="background:#fff88f">capacidade de agir</mark>; é subjetivo e ligado às crenças de quem o detém (p. 22). Sequência: coleta de dados → informação → análise/síntese → conhecimento.
 
 **Espiral do conhecimento (SECI), Nonaka e Takeuchi** (IF-SC, p. 38–39):
 
@@ -2861,9 +2861,9 @@ Contribuições do instrumental: análise de cargos, técnicas de recrutamento, 
 ⚠️ Na versão de 5, **não há "recompensar"**: remuneração e benefícios estão na **manutenção** (p. 25).
 
 **Outros autores** (p. 27–32):
-- **Dutra** (pela natureza): **movimentação** (captação, internalização, transferências, promoções, expatriação, recolocação), **desenvolvimento** (treinamento, carreira e sucessão, avaliação de desempenho, líderes) e **valorização** (remuneração, recompensas, premiações, massa salarial).
-- **Robbins e DeCenzo** (4 funções): preenchimento de cargos, treinamento e desenvolvimento, **motivação** (inclui desenho de cargos, avaliação, benefícios e remuneração) e manutenção (segurança, saúde, comunicação).
-- **Borges e Mourão** (3 sistemas): **ingresso** (recrutamento, seleção, **socialização**), **desenvolvimento** (*coaching*, competências, desenvolvimento **político**) e **valorização**.
+- **Dutra** (pela natureza): <mark style="background:#fff88f">**movimentação**</mark> (captação, internalização, transferências, promoções, expatriação, recolocação), **desenvolvimento** (treinamento, carreira e sucessão, avaliação de desempenho, líderes) e **valorização** (remuneração, recompensas, premiações, massa salarial).
+- **Robbins e DeCenzo** (4 funções): preenchimento de cargos, treinamento e desenvolvimento, <mark style="background:rgba(255,0,0,0.25)">**motivação** (inclui desenho de cargos, avaliação, benefícios e remuneração)</mark> e manutenção (segurança, saúde, comunicação).
+- **Borges e Mourão** (3 sistemas): **ingresso** (recrutamento, seleção, **socialização**), **desenvolvimento** (*coaching*, competências, <mark style="background:rgba(255,0,0,0.25)">desenvolvimento **político**</mark>) e **valorização**.
 - **Sobral e Peci** (3 etapas sequenciais): identificação e atração → desenvolvimento (orientação, treinamento, avaliação) → manutenção.
 - **Marras**: subsistemas mínimos de recrutamento e seleção, T&D, cargos e salários, higiene e segurança, DP, relações trabalhistas, serviços gerais e consultoria interna.
 
@@ -2987,9 +2987,9 @@ A tendência é o comprometimento (resultados, gestão participativa, flexibilid
 
 **5 modelos de planejamento** (Chiavenato, p. 57–59):
 - **Procura estimada** do produto: quantitativo; a necessidade de pessoal depende da demanda; nível operacional; ignora imprevistos.
-- **Segmentos de cargos**: escolher um fator estratégico, levantar seus níveis históricos e futuros, os da força de trabalho, e projetar. Exemplo do PDF: 1.000 vendas com 10 vendedores e 1.200 com 12 levam a 14 vendedores para 1.400 vendas.
-- **Substituição de postos-chave**: "mapas de substituição" com a promovabilidade de cada um (pronto para promoção, requer experiência, já tem substituto).
-- **Fluxo de pessoal**: entradas, saídas, promoções e transferências; previsão de **curto prazo**; vegetativo e conservador, para organizações estáveis.
+- **Segmentos de cargos**: escolher um <mark style="background:#fff88f">fator estratégico</mark>, levantar seus níveis históricos e futuros, os da força de trabalho, e projetar. Exemplo do PDF: 1.000 vendas com 10 vendedores e 1.200 com 12 levam a 14 vendedores para 1.400 vendas.
+- **Substituição de postos-chave**: "<mark style="background:#fff88f">mapas de substituição</mark>" com a promovabilidade de cada um (pronto para promoção, requer experiência, já tem substituto).
+- **Fluxo de pessoal**: entradas, saídas, promoções e transferências; previsão de <mark style="background:#fff88f">**curto prazo**</mark>; vegetativo e conservador, para organizações estáveis.
 - **Planejamento operacional integrado**: o mais amplo (produção, tecnologia, mercado e carreiras), mas ainda **quantitativo**.
 
 > [!tip]- Lupa: adaptativo × autônomo × integrado
@@ -3044,7 +3044,7 @@ A tendência é o comprometimento (resultados, gestão participativa, flexibilid
 **Terceirização** (PDF p. 67–69): transferir **atividades-meio** a fornecedores especializados para a organização se concentrar na atividade-fim. Busca competitividade, qualidade e redução de custo. O terceirizado é vinculado à **empresa prestadora**, não à tomadora. A discriminação desmotiva e anula a redução de custo pretendida. A gestão do terceirizado cabe às **duas** empresas, contratante e contratada. Práticas da contratante: participação nas ideias, avaliação periódica, reconhecimento, treinamento e não discriminação.
 
 **Auditoria de RH** (p. 70–72): revisão sistemática e formal que mede custos e benefícios do programa de GP e compara com o passado, com outras organizações e com os objetivos (Chiavenato).
-- **Objetivos**: justificar a existência e o orçamento da GP; melhorá-la continuamente; dar *feedback* a executivos e funcionários; contribuir para os *stakeholders*.
+- **Objetivos**: <mark style="background:#fff88f">justificar a existência e o orçamento da GP</mark>; melhorá-la continuamente; dar *feedback* a executivos e funcionários; contribuir para os *stakeholders*.
 - **Padrões**: quantidade, qualidade, tempo e custo. **Indicadores**: proporção do staff de GP, lucro por funcionário, custo de GP e de benefícios por funcionário, % treinado, resultados e custo de T&D, tempo para preencher vagas.
 - **Fontes**: os próprios 6 processos; o ideal é auditar **todos**, com apoio da alta cúpula.
 - **Benefícios**: examinar o sistema, reforçar que todo gerente é gestor de pessoas, posicionar a GP como consultora e parceira, estimular a mudança e apoiar a qualidade total.
@@ -3065,7 +3065,7 @@ A tendência é o comprometimento (resultados, gestão participativa, flexibilid
   - **Conhecimento** é o saber o quê e por quê; liga-se à informação.
   - **Habilidade** é o saber como fazer; liga-se à técnica e à prática.
   - **Atitude** é o querer fazer, o saber agir e ser; liga-se ao interesse, à motivação e à identidade.
-- **Francesa** (Le Boterf, Zarifian): a competência está na **entrega**. É mobilizar o estoque numa situação concreta, assumir responsabilidade e agregar valor; é uma visão **extrínseca**. Le Boterf a define como um saber agir responsável e **reconhecido pelos outros**.
+- **Francesa** (Le Boterf, Zarifian): a <mark style="background:#fff88f">competência está na **entrega**</mark>. É mobilizar o estoque numa situação concreta, assumir responsabilidade e agregar valor; é uma visão **extrínseca**. Le Boterf a define como um saber agir responsável e <mark style="background:#fff88f">**reconhecido pelos outros**</mark>.
 - **Integradora** (Fleury): o CHA usado em contexto para agregar **valor econômico à organização e valor social ao indivíduo**.
 
 ⚠️ Faltando qualquer letra do CHA, não há competência. No exemplo do PDF, o piloto que sabe tudo e tem prática, mas não quer pilotar, não é competente.
@@ -3092,7 +3092,7 @@ Organizações com foco em competências (p. 12) têm abordagens flexíveis, foc
 **Humanas × organizacionais** (PDF p. 13–14):
 - **Humanas** (individuais, profissionais): o CHA de cada pessoa.
 - **Organizacionais**: as competências coletivas, o "modus vivendi" da organização (Ruas).
-- As duas **dependem uma da outra**. Dutra fala em **troca**: a organização transfere seu patrimônio às pessoas, e as pessoas devolvem o que aprenderam.
+- As duas <mark style="background:#fff88f">**dependem uma da outra**</mark>. Dutra fala em **troca**: a organização transfere seu patrimônio às pessoas, e as pessoas devolvem o que aprenderam.
 - As duas podem ser **gerais** (transversais, comuns a todos os cargos) ou **específicas** (de uma área ou cargo).
 
 **Organizacionais básicas × essenciais** (p. 14–15):
@@ -3127,7 +3127,7 @@ Organizações com foco em competências (p. 12) têm abordagens flexíveis, foc
 
 **Chiavenato, duas obras** (p. 23–28):
 - A **cascata**: essenciais → funcionais (de cada área) → gerenciais (ligadas a pessoas e ao trabalho) → individuais (o CHA, que transforma pessoas em talentos).
-- As **4 categorias**: essenciais, de gestão, organizacionais e pessoais. As pessoais conduzem às organizacionais, estas às de gestão e estas às essenciais. ⚠️ A **definição** corre ao contrário: parte das essenciais e desce até as individuais.
+- As **4 categorias**: essenciais, de gestão, organizacionais e pessoais. As pessoais conduzem às organizacionais, estas às de gestão e estas às essenciais. ⚠️ <mark style="background:rgba(255,0,0,0.25)">A **definição** corre ao contrário</mark>: parte das essenciais e desce até as individuais.
 - As essenciais em Chiavenato: dão forte vantagem competitiva, são indispensáveis, são singulares e são **difíceis de imitar**.
 
 **Hard × soft skills** (p. 43–44):
@@ -3182,7 +3182,7 @@ A descrição de cada competência deve ser clara, objetiva e com **verbos de a�
 - **Avaliação**: mede o gap entre o que a pessoa faz e o esperado.
 - **Treinamento**: fecha o gap e prepara para a carreira, não só para o cargo atual.
 - **Remuneração**: faixas por nível de complexidade e responsabilidade, com regras claras e divulgadas.
-- **Espaço ocupacional**: cargos de complexidade parecida se juntam num cargo mais amplo. Numa segunda leitura, a pessoa amplia o espaço ao assumir mais complexidade sem mudar de cargo, uma progressão horizontal.
+- **Espaço ocupacional**: cargos de complexidade parecida se juntam num cargo mais amplo. Numa segunda leitura, a pessoa amplia o espaço ao assumir mais complexidade <mark style="background:rgba(255,0,0,0.25)">sem mudar de cargo</mark>, uma progressão horizontal.
 
 Os quadros de Chiavenato sobre recrutamento e seleção tradicional × por competências (p. 38–39) são imagem no PDF e não foram transcritos.
 
@@ -3199,21 +3199,21 @@ Os quadros de Chiavenato sobre recrutamento e seleção tradicional × por compe
 **Base legal** (PDF p. 41): na administração pública federal, a gestão por competências aparece na **Política Nacional de Desenvolvimento de Pessoas (PNDP)**, do Decreto 9.991/2019.
 
 O decreto, conferido no Planalto em 07/12/2026:
-- objetivo da PNDP: desenvolver os servidores nas competências necessárias à excelência dos órgãos da administração **direta, autárquica e fundacional** (art. 1º);
-- cada órgão do **SIPEC** faz o **PDP** (Plano de Desenvolvimento de Pessoas) **anualmente**, para vigorar no **exercício seguinte** (art. 3º, *caput*, na redação do Decreto 10.506/2020);
+- objetivo da PNDP: desenvolver os servidores nas competências necessárias à excelência dos órgãos da administração <mark style="background:#fff88f">**direta, autárquica e fundacional**</mark> (art. 1º);
+- cada órgão do **SIPEC** faz o **PDP** (Plano de Desenvolvimento de Pessoas) <span class="g-prazo">**anualmente**</span>, para vigorar no <mark style="background:#fff88f">**exercício seguinte**</mark> (art. 3º, *caput*, na redação do Decreto 10.506/2020);
 - o PDP é precedido, **preferencialmente**, por **diagnóstico de competências** (art. 3º, § 2º);
 - o diagnóstico identifica os conhecimentos, habilidades e **condutas** necessários ao cargo ou função (art. 3º, § 3º).
 
 ⚠️ <mark style="background:rgba(255,0,0,0.25)">O decreto diz "condutas", não "atitudes"</mark>, e diz "preferencialmente", não "obrigatoriamente".
 
 > [!quote]- Texto literal: Decreto 9.991/2019, arts. 1º e 3º, caput e §§ 2º e 3º (Planalto, conferido em 07/12/2026; cópia em `inbox/RFB/fontes-oficiais/`)
-> Art. 1º Este Decreto dispõe sobre a Política Nacional de Desenvolvimento de Pessoas - PNDP, com o objetivo de promover o desenvolvimento dos servidores públicos nas competências necessárias à consecução da excelência na atuação dos órgãos e das entidades da administração pública federal direta, autárquica e fundacional.
+> Art. 1º Este Decreto dispõe sobre a Política Nacional de Desenvolvimento de Pessoas - PNDP, com o objetivo de promover o <mark>desenvolvimento dos servidores públicos nas competências necessárias</mark> à consecução da excelência na atuação dos órgãos e das entidades da administração pública federal direta, autárquica e fundacional.
 >
-> Art. 3º Cada órgão e entidade integrante do SIPEC elaborará anualmente o respectivo PDP, que vigorará no exercício seguinte, a partir do levantamento das necessidades de desenvolvimento relacionadas à consecução dos objetivos institucionais. (Redação dada pelo Decreto nº 10.506, de 2020)
+> Art. 3º Cada órgão e entidade integrante do SIPEC elaborará <span class="g-prazo">anualmente</span> o respectivo PDP, que <mark>vigorará no exercício seguinte</mark>, a partir do levantamento das necessidades de desenvolvimento relacionadas à consecução dos objetivos institucionais. (Redação dada pelo Decreto nº 10.506, de 2020)
 >
-> § 2º A elaboração do PDP será precedida, preferencialmente, por diagnóstico de competências.
+> § 2º A elaboração do PDP será precedida, <span class="g-cond">preferencialmente</span>, por diagnóstico de competências.
 >
-> § 3º Para fins do disposto neste Decreto, considera-se diagnóstico de competências a identificação do conjunto de conhecimentos, habilidades e condutas necessários ao exercício do cargo ou da função.
+> § 3º Para fins do disposto neste Decreto, considera-se diagnóstico de competências a identificação do conjunto de <mark>conhecimentos, habilidades e condutas</mark> necessários ao exercício do cargo ou da função.
 
 **Dificuldades no setor público** (PDF p. 41–42):
 - o **concurso** mede conteúdo, mas mal o comportamento;
@@ -3291,8 +3291,8 @@ A gestão do desempenho mantém e melhora o desempenho e estimula o desenvolvime
 **Para que serve** (p. 15–20): é **fonte integradora** dos subsistemas de gestão de pessoas (recrutamento e seleção, remuneração, carreira, treinamento). Também ajuda a decidir promoções, aumentos e transferências. ⚠️ O objetivo **não** é demitir, mas o resultado **pode** subsidiar a demissão. Para Chiavenato, a avaliação de desempenho fica nos processos de **aplicar** pessoas.
 
 **Campos que influenciam** (p. 20–22). São dois conjuntos diferentes, e o PDF chama atenção para isso:
-- **3 campos**, ligados ao **avaliador e ao processo**: volitivo (querer avaliar com imparcialidade e saber as técnicas), teleológico (os objetivos da avaliação, o ponto-chave) e de infraestrutura (formulários, sistemas, apoio da cúpula).
-- **5 variáveis de Marras**, ligadas ao **avaliado**: volitiva (quer fazer), teleológica (sabe o que e como), cognitiva (tem o conhecimento), tecnológica (tem os meios) e compensatória (espera recompensa).
+- **3 campos**, <mark style="background:rgba(255,0,0,0.25)">ligados ao **avaliador e ao processo**</mark>: volitivo (querer avaliar com imparcialidade e saber as técnicas), teleológico (os objetivos da avaliação, o ponto-chave) e de infraestrutura (formulários, sistemas, apoio da cúpula).
+- **5 variáveis de Marras**, <mark style="background:rgba(255,0,0,0.25)">ligadas ao **avaliado**</mark>: volitiva (quer fazer), teleológica (sabe o que e como), cognitiva (tem o conhecimento), tecnológica (tem os meios) e compensatória (espera recompensa).
 
 **Padrões de desempenho, 4 aspectos de Bohlander** (p. 22–24):
 - **relevância estratégica**: o padrão se liga aos objetivos estratégicos;
@@ -3331,13 +3331,13 @@ A gestão do desempenho mantém e melhora o desempenho e estimula o desenvolvime
 - menos burocracia.
 
 **Tradicionais** (p. 34–56):
-- **Escalas gráficas**: tabela de dupla entrada, com fatores nas linhas e graus nas colunas. Há 3 tipos: **contínua** (só os extremos marcados), **semicontínua** (com pontos intermediários de referência) e **descontínua** (só pontos fixos). É simples, barata e fácil de comparar. Por outro lado, é subjetiva, olha o passado, o avaliado não participa e favorece o **efeito halo**.
+- **Escalas gráficas**: tabela de dupla entrada, com fatores nas linhas e graus nas colunas. Há 3 tipos: **contínua** (só os extremos marcados), **semicontínua** (com pontos intermediários de referência) e **descontínua** (só pontos fixos). É simples, barata e fácil de comparar. Por outro lado, é subjetiva, olha o passado, o avaliado não participa e <mark style="background:#fff88f">favorece o **efeito halo**</mark>.
 - **Listas de verificação**: simplificação das escalas gráficas, um checklist que serve de lembrete; tem as mesmas vantagens e desvantagens.
-- **Escolha forçada**: blocos de frases (no mínimo 2 por bloco), e o avaliador escolhe a que melhor descreve, ou a que mais e a que menos se parece. **Nasceu para reduzir** a subjetividade, a parcialidade e o halo. ⚠️ É **difícil de construir** e gera resultados difíceis de comparar.
+- **Escolha forçada**: blocos de frases (no mínimo 2 por bloco), e o avaliador escolhe a que melhor descreve, ou a que mais e a que menos se parece. <mark style="background:rgba(255,0,0,0.25)">**Nasceu para reduzir** a subjetividade, a parcialidade e o halo</mark>. ⚠️ É **difícil de construir** e gera resultados difíceis de comparar.
 - **Frases descritivas**: parecido, mas **sem blocos e sem obrigação** de escolher; marca-se "sim" no que se aplica. É inflexível e impreciso.
-- **Pesquisa de campo**: o especialista do RH (**staff**) entrevista o gestor (**linha**) no local de trabalho. Tem 4 etapas: entrevista inicial, entrevista de análise complementar, planejamento das providências e acompanhamento. É um dos tradicionais mais completos e planeja o futuro; é caro e lento, e o avaliado participa pouco.
+- **Pesquisa de campo**: o <mark style="background:rgba(255,0,0,0.25)">especialista do RH (**staff**) entrevista o gestor (**linha**)</mark> no local de trabalho. Tem 4 etapas: entrevista inicial, entrevista de análise complementar, planejamento das providências e acompanhamento. É um dos tradicionais mais completos e planeja o futuro; é caro e lento, e o avaliado participa pouco.
 - **Incidentes críticos**: só os **extremos**, positivos e negativos, sem o desempenho mediano; exige registro contínuo. Por isso tende a ser parcial.
-- **Comparativos**: **distribuição forçada** (faixas com percentual máximo, o que pode distorcer quem é bom e ficou sem vaga); **comparação aos pares** (dois a dois; não diz o que melhorar); **ordenação simples** (ranking do melhor ao pior).
+- **Comparativos**: **distribuição forçada** (faixas com percentual máximo, o que pode distorcer quem é bom e ficou sem vaga); **comparação aos pares** (dois a dois; <mark style="background:#fff88f">não diz o que melhorar</mark>); **ordenação simples** (ranking do melhor ao pior).
 - **Mistos**: combinação de métodos sob medida para a organização.
 
 **Modernos** (p. 57–64):
@@ -3382,9 +3382,9 @@ A gestão do desempenho mantém e melhora o desempenho e estimula o desenvolvime
 - [ ] status [dom:: 2] [peso:: 2]
 
 **Os principais erros** (PDF p. 69–73):
-- **Halo / generalização**: um traço marcante contamina todo o resto. Há autores que separam o **halo** (traço positivo, nivela por cima) do **horn** (traço negativo, nivela por baixo).
+- **Halo / generalização**: um traço marcante contamina todo o resto. Há autores que separam o **halo** (traço positivo, nivela por cima) do <mark style="background:rgba(255,0,0,0.25)">**horn** (traço negativo, nivela por baixo)</mark>.
 - **Tendência central**: só notas medianas, para não se comprometer.
-- **Leniência** (complacência, indulgência positiva): notas altas para todos. O oposto é a **severidade** (rigor, indulgência negativa): notas baixas para todos. Nos dois casos o avaliador não diferencia as pessoas.
+- **Leniência** (complacência, indulgência positiva): notas altas para todos. O oposto é a **severidade** (rigor, indulgência negativa): notas baixas para todos. Nos dois casos o avaliador <mark style="background:#fff88f">não diferencia as pessoas</mark>.
 - **Recência**: só o que é recente.
 - **Avaliação congelada**: repete a avaliação anterior por força do hábito.
 - **Obstáculos políticos**: distorce para proteger a própria imagem ou a do setor.
@@ -3443,8 +3443,8 @@ A gestão do desempenho mantém e melhora o desempenho e estimula o desenvolvime
 **Outras classificações** (p. 9–11):
 - **Temporários × permanentes**: com ou sem prazo de término.
 - **Verticais × horizontais**: com ou sem níveis hierárquicos diferentes dentro do grupo; o horizontal reúne o mesmo nível de áreas diferentes.
-- **Bion**: todo grupo é ao mesmo tempo **de trabalho** (refinado: aberto ao aprendizado e à mudança, foco na tarefa) e **primitivo** (rejeita o aprendizado, é **impermeável** à experiência, resiste à mudança).
-- **Grupos de referência**: atraem quem quer entrar e retêm quem está. Kotler os cruza por influência e associação: **afinidade** (positiva e associado; primários e secundários), **negação** (negativa e associado), **aspiração** (positiva e não associado: celebridades) e **prevenção** (negativa e não associado).
+- **Bion**: todo grupo é ao mesmo tempo **de trabalho** (refinado: aberto ao aprendizado e à mudança, foco na tarefa) e **primitivo** (rejeita o aprendizado, é <mark style="background:#fff88f">**impermeável** à experiência</mark>, resiste à mudança).
+- **Grupos de referência**: atraem quem quer entrar e retêm quem está. Kotler os cruza por influência e associação: **afinidade** (positiva e associado; primários e secundários), **negação** (negativa e associado), **aspiração** (<mark style="background:#fff88f">positiva e não associado</mark>: celebridades) e **prevenção** (<mark style="background:#fff88f">negativa e não associado</mark>).
 
 > [!info]- Ponte
 > - [[#Formalização, organograma e organização formal × informal]]: os grupos informais compõem a organização informal.
@@ -3479,12 +3479,12 @@ Ressalvas (p. 16): os estágios podem se sobrepor, regredir ou ser pulados, e o 
 **Variáveis de Chiavenato** (PDF p. 21–25): liderança formal, papéis, desempenho de papel, normas, status, tamanho, composição e coesão.
 
 - **Papel** (Robbins): conjunto de comportamentos esperados de quem ocupa uma posição; a organização é um "sistema de papéis".
-- **Desempenho de papel**: **identidade** (atitudes coerentes com o papel), **percepção** (como **eu** acho que devo agir), **expectativa** (como **os outros** esperam que eu aja; o **contrato psicológico** é o acordo tácito dessas expectativas) e **conflito de papéis** (um papel atrapalha outro da mesma pessoa).
-- **Normas**: padrões aceitáveis compartilhados; dão previsibilidade e coesão. Tipos: de **aparência**, de **desempenho**, de **organização social** e de **alocação de recursos**.
+- **Desempenho de papel**: **identidade** (atitudes coerentes com o papel), **percepção** (como **eu** acho que devo agir), **expectativa** (<mark style="background:rgba(255,0,0,0.25)">como **os outros** esperam que eu aja</mark>; o **contrato psicológico** é o acordo tácito dessas expectativas) e **conflito de papéis** (um papel atrapalha outro da mesma pessoa).
+- **Normas**: padrões aceitáveis compartilhados; dão <mark style="background:#fff88f">previsibilidade e coesão</mark>. Tipos: de **aparência**, de **desempenho**, de **organização social** e de **alocação de recursos**.
 - **Status**: posição social; quanto mais difícil entrar, maior o status.
-- **Tamanho**: grupos pequenos executam melhor as tarefas; grupos grandes (cerca de 12 ou mais) resolvem melhor problemas e levantam fatos. **Folga social**: o indivíduo se esforça menos no grupo do que sozinho (sinergia negativa). Previne-se com metas de grupo, competição entre grupos, avaliação pelos pares, membros motivados e recompensa grupal baseada em parte na contribuição individual.
+- **Tamanho**: grupos pequenos executam melhor as tarefas; grupos grandes (<span class="g-num">cerca de 12 ou mais</span>) resolvem melhor problemas e levantam fatos. **Folga social**: o indivíduo se <mark style="background:#fff88f">esforça menos no grupo do que sozinho</mark> (sinergia negativa). Previne-se com metas de grupo, competição entre grupos, avaliação pelos pares, membros motivados e recompensa grupal baseada em parte na contribuição individual.
 - **Composição**: grupos **heterogêneos** são mais eficazes; o conflito bem administrado estimula a criatividade.
-- **Coesão**: grau de atração e vontade de continuar juntos; mais coesão, mais produtividade. Aumenta com grupo menor, mais tempo junto, acordo nos objetivos, status maior, entrada difícil, isolamento físico, recompensa grupal e disputa com outros grupos.
+- **Coesão**: grau de atração e vontade de continuar juntos; <mark style="background:#fff88f">mais coesão, mais produtividade</mark>. Aumenta com grupo menor, mais tempo junto, acordo nos objetivos, status maior, entrada difícil, isolamento físico, recompensa grupal e disputa com outros grupos.
 
 **Robbins, 5 variáveis** (p. 26–27): papéis (já incluindo o desempenho de papel), normas (com **conformidade** às normas dos **grupos de referência** e **desvios** de comportamento: produção, propriedade, política, agressão pessoal), status (vem do poder, da contribuição às metas e das características individuais), tamanho e coesão.
 
@@ -3533,7 +3533,7 @@ Em **precisão, criatividade e aceitação**, o grupo é mais eficaz; em **rapid
 - **Brainstorming**: gera o máximo de ideias sem crítica (estruturado, por vez, ou não estruturado) e depois as seleciona.
 - **Brainwriting**: a versão **escrita** e **anônima**, para quem tem medo de crítica.
 - **Grupo nominal**: especialistas **reunidos**; cada um escreve, apresenta, discute e vota anonimamente; vence a maior nota.
-- **Delphi**: especialistas **não se reúnem**; questionários em rodadas, respostas compiladas anonimamente, até o consenso; evita a influência dos "referências", mas é **lento**.
+- **Delphi**: especialistas <mark style="background:rgba(255,0,0,0.25)">**não se reúnem**</mark>; questionários em rodadas, respostas compiladas anonimamente, até o consenso; evita a influência dos "referências", mas é **lento**.
 
 > [!tip]- Lupa: grupo nominal × Delphi
 > **A ideia:** os dois protegem a opinião individual; a diferença é a sala.
@@ -3590,10 +3590,10 @@ Robbins acrescenta o **conselheiro/relator**, que não impõe opinião e estimul
 
 **Estágios** (p. 50–51):
 - **Chiavenato**: experimentação inicial ("ninguém escuta ninguém") → experimentação e aprendizado → consolidação → maturidade e flexibilização (liderança compartilhada).
-- **Katzenbach e Smith**: **pseudoequipe** (sem preocupação com o todo) → **grupo de trabalho** (troca informação, objetivos individuais) → **equipe potencial** (quer o coletivo, ainda sem compromisso com o resultado) → **equipe real** (habilidades complementares, responsabilidade pelo resultado) → **alto desempenho** (supera as metas).
+- **Katzenbach e Smith**: **pseudoequipe** (sem preocupação com o todo) → **grupo de trabalho** (troca informação, objetivos individuais) → **equipe potencial** (quer o coletivo, <mark style="background:#fff88f">ainda sem compromisso com o resultado</mark>) → **equipe real** (habilidades complementares, responsabilidade pelo resultado) → **alto desempenho** (supera as metas).
 
 **Tipos** (p. 53–54):
-- **Robbins**: **resolução de problemas** (5 a 12 do mesmo departamento; só **sugerem**), **autogerenciadas** (10 a 15; assumem funções do antigo chefe), **multifuncionais** (mesmo nível, departamentos diferentes) e **virtuais**.
+- **Robbins**: **resolução de problemas** (5 a 12 do mesmo departamento; <mark style="background:rgba(255,0,0,0.25)">só **sugerem**</mark>), **autogerenciadas** (10 a 15; assumem funções do antigo chefe), **multifuncionais** (mesmo nível, departamentos diferentes) e **virtuais**.
 - **Chiavenato**: troca a resolução de problemas pela **força-tarefa** (temporária, desfaz-se ao concluir; diversidade indicada).
 - **Outros**: funcionais, de risco, verdadeiras, por fluxo (células), temporárias, de projetos e de processos.
 
@@ -3682,7 +3682,7 @@ Em suma (p. 7): a tradicional é limitada, a interacionista é incompleta e a de
 
 **Outras classificações** (p. 11–13):
 - **Chiavenato**: **interno** (dentro do indivíduo) × **externo** (entre pessoas ou grupos).
-- **Maximiano**: **substantivo** (recursos, objetivos, autoridade: dois colegas disputando o único computador novo) × **emocional** (ódio, ressentimento de conflito antigo).
+- **Maximiano**: <mark style="background:#fff88f">**substantivo**</mark> (recursos, objetivos, autoridade: dois colegas disputando o único computador novo) × <mark style="background:#fff88f">**emocional**</mark> (ódio, ressentimento de conflito antigo).
 - **Intrapessoal**: aproximação-aproximação (duas opções boas), evitação-evitação (duas ruins), aproximação-evitação (uma opção com prós e contras).
 - **Interpessoal**: entre pessoas.
 - **Intraorganizacional**: **vertical** (chefe × subordinado) ou **horizontal** (mesmo nível); **intragrupal** ou **intergrupal** (o intergrupal dificulta a coordenação).
@@ -3725,7 +3725,7 @@ Em suma (p. 7): a tradicional é limitada, a interacionista é incompleta e a de
 Robbins também descreve um **continuum** de intensidade, da ausência de conflito ao conflito **aniquilador** (p. 19).
 
 **Processo** (p. 20–21):
-- **Robbins**: I oposição potencial (as causas) → II **cognição e personalização** (o conflito é percebido) → III estratégia → IV **comportamento** (o conflito fica visível) → V consequências.
+- **Robbins**: I oposição potencial (as causas) → II **cognição e personalização** (<mark style="background:#fff88f">o conflito é percebido</mark>) → III estratégia → IV **comportamento** (o conflito fica visível) → V consequências.
 - **Chiavenato**: condições antecedentes → percepção → comportamento de conflito → resolução → resultados.
 
 > [!warning]- Pendência
@@ -3763,7 +3763,7 @@ Robbins também descreve um **continuum** de intensidade, da ausência de confli
 | **Compromisso** (concessão, transigência) | meio | meio | cada um cede algo; poder igual ou solução temporária. O PDF o classifica como ganha-perde: ninguém fica totalmente satisfeito |
 
 **Técnicas de Robbins** (p. 29–30):
-- **De resolução**: resolução de problemas (encontro e discussão aberta), **metas superordenadas** (só alcançáveis em cooperação), expansão de recursos, não enfrentamento, suavização, concessão, comando autoritário, alteração de variáveis humanas e estruturais.
+- **De resolução**: resolução de problemas (encontro e discussão aberta), **metas superordenadas** (<mark style="background:#fff88f">só alcançáveis em cooperação</mark>), expansão de recursos, não enfrentamento, suavização, concessão, comando autoritário, alteração de variáveis humanas e estruturais.
 - **De estímulo**: comunicação ambígua ou ameaçadora, inclusão de **estranhos**, reestruturação e o **advogado do diabo**.
 
 **Blake e Mouton** (p. 31): **retirada** (deixar o tempo resolver), **facilitação** (apaziguar, "panos quentes"), **repressão** (força, ganha-perde), **conciliação** (regras prévias; cada um cede e ganha algo) e **confrontação** (colaboração direta e aberta).
@@ -3958,13 +3958,13 @@ Diferenças: as necessidades podem ser buscadas **ao mesmo tempo** (sem pré-req
 ⚠️ <mark style="background:rgba(255,0,0,0.25)">Para Herzberg o oposto de satisfação é não-satisfação, e o de insatisfação é não-insatisfação.</mark> Salário e bom relacionamento são **higiênicos**: sozinhos não motivam.
 
 **McClelland, necessidades adquiridas** (p. 30–33): 3 necessidades **aprendidas** ao longo da vida:
-- **Realização** (n-Ach): excelência, responsabilidade, risco **moderado**, gosta de trabalhar só e de ver o resultado como seu; em geral **não** é bom gestor.
-- **Poder** (nPow): influenciar e controlar, risco alto, prestígio, competição. Tende a ser o **gestor de sucesso**, se tiver baixa afiliação, buscar poder para a organização e ter autocontrole.
+- **Realização** (n-Ach): excelência, responsabilidade, risco **moderado**, gosta de trabalhar só e de ver o resultado como seu; em geral <mark style="background:rgba(255,0,0,0.25)">**não** é bom gestor</mark>.
+- **Poder** (nPow): influenciar e controlar, risco alto, prestígio, competição. Tende a ser o <mark style="background:#fff88f">**gestor de sucesso**</mark>, se tiver baixa afiliação, buscar poder para a organização e ter autocontrole.
 - **Afiliação** (nAff): ser aceito, cooperação, evita decisões impopulares.
 
 **McGregor, X e Y** (p. 34–35):
-- **X** (visão negativa e antiga): o homem médio **não gosta de trabalhar**, evita responsabilidade e precisa ser controlado; gestor autocrático e centralizador. Combina com burocracia e ambiente estável.
-- **Y** (visão positiva e moderna): as pessoas gostam de trabalhar, aceitam responsabilidade e se autocontrolam; gestor participativo, que delega e descentraliza. Combina com ambiente dinâmico.
+- **X** (visão negativa e antiga): o homem médio <mark style="background:#fff88f">**não gosta de trabalhar**</mark>, evita responsabilidade e precisa ser controlado; gestor autocrático e centralizador. Combina com burocracia e ambiente estável.
+- **Y** (visão positiva e moderna): as pessoas gostam de trabalhar, aceitam responsabilidade e se autocontrolam; gestor participativo, que <mark style="background:#fff88f">delega e descentraliza</mark>. Combina com ambiente dinâmico.
 - ⚠️ "O homem médio não gosta do trabalho e o evita" é pressuposto da **Teoria X**.
 
 **Lawrence e Nohria, teoria dos quatro impulsos** (*Driven: How Human Nature Shapes Our Choices*, 2002; fora do PDF do curso, fonte externa abaixo):
@@ -3973,7 +3973,7 @@ Diferenças: as necessidades podem ser buscadas **ao mesmo tempo** (sem pré-req
 - O comportamento é <mark style="background:rgba(255,0,0,0.25)">a tentativa do cérebro de manter o equilíbrio</mark> entre os quatro; a pessoa busca esse equilíbrio na vida, muitas vezes com ajuda das instituições. *(Harvard Magazine, ago. 2011; Lawrence e Nohria, trecho de *Driven* no HBS Working Knowledge, 09/10/2001)*
 - No trabalho: <mark style="background:rgba(255,0,0,0.25)">todo cargo deve permitir atender os quatro</mark>, em grau razoável; organizações tendem a exagerar um só, e isso frustra os outros. *(Lawrence e Nohria, trecho de *Driven* no HBS Working Knowledge, 09/10/2001)*
 - Pesquisa de Nohria e colegas (2008): o melhor resultado veio com os <mark style="background:rgba(255,0,0,0.25)">quatro atendidos ao mesmo tempo</mark>; quando um falha, a satisfação cai nos outros. Alavancas: sistema de recompensa, cultura, sistemas de gestão e desenho de cargos. *(Harvard Magazine, ago. 2011)*
-- ⚠️ As fontes acima **não** chamam impulso algum de "proativo" ou "reativo", e "teoria de conteúdo" é classificação didática (os impulsos dizem *o que* move a pessoa): **sem lastro** nas fontes, cuidado se a banca usar esses rótulos.
+- ⚠️ As fontes acima **não** chamam impulso algum de "proativo" ou "reativo", e "teoria de conteúdo" é classificação didática (os impulsos dizem *o que* move a pessoa): <mark style="background:rgba(255,0,0,0.25)">**sem lastro** nas fontes</mark>, cuidado se a banca usar esses rótulos.
 
 > [!tip]- Lupa: o 1º item da Q44 (RFB 2023)
 > **A ideia em uma frase:** os impulsos são emocionais, mas a teoria diz que o cérebro **equilibra** os quatro; nada nela diz que as emoções ficam fora do alcance da razão.
@@ -4091,7 +4091,7 @@ A aplicação prática clássica é a **APO**.
 **Cultura organizacional** (PDF p. 3–4): conjunto de valores, crenças, costumes, hábitos, normas e símbolos **compartilhados** pelos membros, que gera "padrões de comportamento coletivos". É a "personalidade / identidade" da organização: toda organização tem a sua, e ela a diferencia das demais.
 
 - **Schein**: padrão de <mark style="background:#fff88f">suposições básicas compartilhadas</mark>, **aprendido** pelo grupo ao resolver problemas de **adaptação externa e integração interna**, que funcionou bem o bastante para ser considerado válido e **ensinado aos novos membros** como a maneira correta de perceber, pensar e sentir.
-- Outros conceitos (p. 3–4): normas **informais e não escritas** que orientam o comportamento; a mentalidade que predomina; a maneira costumeira de pensar e fazer que o novato precisa aprender para ser aceito; sistema de valores que diferencia uma organização das demais (Robbins).
+- Outros conceitos (p. 3–4): normas <mark style="background:#fff88f">**informais e não escritas**</mark> que orientam o comportamento; a mentalidade que predomina; a maneira costumeira de pensar e fazer que o novato precisa aprender para ser aceito; sistema de valores que diferencia uma organização das demais (Robbins).
 
 **Dimensões** (Kanaane, p. 6): **material** (sistema produtivo: ambiente, recursos, tecnologia); **psicossocial** (comunicação e interação, formais e informais); **ideológica** (missão, visão e valores).
 
@@ -4263,7 +4263,7 @@ Quanto mais para dentro, menos visível, menos acessível, mais inconsciente e m
 **Clima organizacional** (PDF p. 48–51): a **percepção compartilhada** que os membros têm do ambiente de trabalho **em determinado momento**; processo de natureza **cognitiva**. Outros conceitos: indicador do grau de **satisfação** com aspectos da cultura (política de RH, gestão, comunicação, valorização); elo entre o nível individual e o organizacional; produto dos **sentimentos** (positivos, negativos ou de indiferença); parte da cultura, mais superficial e experimentada de modo mais imediato.
 
 - <mark style="background:#fff88f">**A cultura cria o clima**</mark>: o clima é consequência e reflexo da cultura (p. 49–50). Chiavenato chega a tratá-lo como elemento da cultura; para ele, clima é a qualidade do ambiente percebida pelos membros, que influencia o comportamento e a motivação.
-- **Borelli** (p. 50–51): o clima mostra o alinhamento das atitudes com a cultura e a qualidade do ambiente; indica como o colaborador percebe e reage à cultura; afeta as relações; mostra se as expectativas são atendidas; impacta o desempenho. ⚠️ É vivo e **não pode ser criado, só influenciado** pela liderança.
+- **Borelli** (p. 50–51): o clima mostra o alinhamento das atitudes com a cultura e a qualidade do ambiente; indica como o colaborador percebe e reage à cultura; afeta as relações; mostra se as expectativas são atendidas; impacta o desempenho. ⚠️ É vivo e <mark style="background:rgba(255,0,0,0.25)">**não pode ser criado, só influenciado**</mark> pela liderança.
 
 **Clima organizacional × clima psicológico × satisfação no trabalho** (p. 52):
 
@@ -4507,7 +4507,7 @@ A comunicação vertical é típica de organizações com mais **formalização*
 - [ ] status [dom:: 0] [peso:: 2]
 
 **Comunicação organizacional integrada** (Kunsch, PDF p. 43–44), a integração de 4 tipos:
-- **institucional**: melhora a **imagem** da organização perante a sociedade, consumidores e investidores, pela gestão estratégica das relações públicas;
+- **institucional**: melhora a <mark style="background:#fff88f">**imagem** da organização</mark> perante a sociedade, consumidores e investidores, pela gestão estratégica das relações públicas;
 - **administrativa**: faz os dados administrativos chegarem aos setores pertinentes; vincula as funções do PODC;
 - **interna**: viabiliza a interação entre a organização e os colaboradores, pelo diálogo; difunde visão, missão e valores;
 - **mercadológica**: vende ou melhora a imagem dos **produtos e serviços** (marketing e vendas).
@@ -4517,7 +4517,7 @@ A comunicação vertical é típica de organizações com mais **formalização*
 **Comunicação pública** (Matos, p. 47–48): invocada como sinônimo de comunicação governamental, mas deve ser pensada como processo **político** de interação, com expressão, interpretação e diálogo. Abrange: comunicação estatal; da sociedade civil organizada em defesa da coletividade; institucional dos órgãos públicos (imagem, serviços, realizações); e política (partidos, eleições). A comunicação institucional dos órgãos públicos deve respeitar o art. 37, § 1º, da CF, uma das acepções da **impessoalidade**, que veda a promoção pessoal.
 
 > [!quote]- Texto literal: CF/88, art. 37, § 1º (como citado no PDF, p. 47)
-> "a publicidade dos atos, programas, obras, serviços e campanhas dos órgãos públicos deverá ter caráter educativo, informativo ou de orientação social, dela não podendo constar nomes, símbolos ou imagens que caracterizem promoção pessoal de autoridades ou servidores públicos."
+> "a publicidade dos atos, programas, obras, serviços e campanhas dos órgãos públicos deverá ter <mark>caráter educativo, informativo ou de orientação social</mark>, dela <span class="g-cond">não podendo constar nomes, símbolos ou imagens</span> que caracterizem promoção pessoal de autoridades ou servidores públicos."
 
 > [!info]- Ponte
 > - [[P1 - Direito Constitucional#Disposições Gerais (Administração Pública - arts. 37 e 38 da CF/1988)]]: o art. 37 e a impessoalidade.
@@ -4546,7 +4546,7 @@ A comunicação vertical é típica de organizações com mais **formalização*
 *(p. 48–49)*
 
 **Etapas** (variam por autor; "não há concordância geral", p. 57, citando Young):
-- **Stoner e Freeman** (4): investigar a situação (definir o problema, identificar metas, diagnosticar) → levantar alternativas → avaliar e escolher a satisfatória → implementar e controlar (p. 57).
+- **Stoner e Freeman** (4): investigar a situação (definir o problema, identificar metas, diagnosticar) → levantar alternativas → <mark style="background:#fff88f">avaliar e escolher a satisfatória</mark> → implementar e controlar (p. 57).
 - **Uris** (6): analisar e identificar a situação → desenvolver alternativas → comparar → classificar os riscos de cada uma → avaliar e selecionar a melhor → executar e avaliar (p. 58).
 
 ⚠️ Decisões não programadas são mais comuns nos níveis altos ("principalmente", p. 80), o que não as torna exclusivas deles.
@@ -4637,7 +4637,7 @@ Na v3, as áreas 7 e 8 formam a **perspectiva organizacional**; as demais, a **p
 **Outras classificações** (p. 29–31):
 - **Gonçalves**: de **negócio** (≈ primários), **organizacionais** (≈ suporte) e **gerenciais**.
 - Só **primários × suporte** (o suporte engloba os organizacionais e os gerenciais).
-- **Verticais** (dentro de uma unidade; planejamento e orçamento, alocação de recursos escassos) × **horizontais** (cortam departamentos; os primários são exemplo).
+- **Verticais** (dentro de uma unidade; planejamento e orçamento, alocação de recursos escassos) × **horizontais** (<mark style="background:#fff88f">cortam departamentos</mark>; os primários são exemplo).
 - **Internos** × **externos** (interorganizacionais, também chamados transversais).
 - **Críticos** (processos-chave): os de maior impacto no resultado e no cliente.
 
@@ -4689,7 +4689,7 @@ O processo é gerido em **ciclo contínuo** (feedback "sem fim") para manter a i
 | 5 Monitoramento e controle (gerenciamento de desempenho) | 5 Medir o sucesso (benefícios alcançados × planejados) | |
 | 6 Refinamento (transformação) | | |
 
-- No CBOK 4.0, concluída a iniciativa, o **dono do processo** assume o controle, e a melhoria contínua reinicia o ciclo se o resultado ficar abaixo do esperado (p. 45).
+- No CBOK 4.0, concluída a iniciativa, o <mark style="background:#fff88f">**dono do processo** assume o controle</mark>, e a melhoria contínua reinicia o ciclo se o resultado ficar abaixo do esperado (p. 45).
 - No SDPS, a **encenação** é a única etapa que nunca falta: ocorre com ou sem modelagem, simulação e emulação (p. 47).
 
 > [!tip]- Lupa: o ciclo do SDPS
@@ -4747,11 +4747,11 @@ As técnicas servem ao setor privado e ao público e são **complementares**, n�
 | **Conectores** | ligam os elementos | linhas e setas |
 
 **Outras técnicas** (p. 72–79):
-- **Blueprinting** (Shostack): fluxograma do **serviço** sob o ponto de vista do **cliente**, com foco nos pontos de contato. Tem 5 faixas (Fitzsimmons): evidências físicas, ações do cliente, linha de frente (*onstage*), retaguarda (*backstage*) e processos de apoio, separadas pelas linhas de **interação** (cliente × linha de frente), de **visibilidade** (linha de frente × retaguarda) e de interação **interna** (acima do apoio).
-- **SIPOC** (FIPSC): fornecedor, entrada, processo, saída, cliente; confere se as entradas batem com as saídas dos processos anteriores e se as saídas batem com o que os seguintes esperam.
+- **Blueprinting** (Shostack): fluxograma do **serviço** sob o <mark style="background:rgba(255,0,0,0.25)">ponto de vista do **cliente**</mark>, com foco nos pontos de contato. Tem 5 faixas (Fitzsimmons): evidências físicas, ações do cliente, linha de frente (*onstage*), retaguarda (*backstage*) e processos de apoio, separadas pelas linhas de **interação** (cliente × linha de frente), de **visibilidade** (linha de frente × retaguarda) e de interação **interna** (acima do apoio).
+- **SIPOC** (FIPSC): fornecedor, entrada, processo, saída, cliente; confere se as <mark style="background:#fff88f">entradas batem com as saídas dos processos anteriores</mark> e se as saídas batem com o que os seguintes esperam.
 - **Mapofluxograma**: fluxograma desenhado **sobre a planta** (layout); mostra a movimentação física dos materiais.
 - **Mapeamento *lean***: foco no **tempo** entre atividades; elimina o que não agrega valor.
-- **Ishikawa** (causa-efeito, espinha de peixe): causas em **6M** (mão de obra, método, materiais, máquinas, mensuração, meio ambiente) ou **4M** (os quatro primeiros); as duas versões valem na prova.
+- **Ishikawa** (causa-efeito, espinha de peixe): causas em **6M** (mão de obra, método, materiais, máquinas, mensuração, meio ambiente) ou **4M** (os quatro primeiros); <mark style="background:rgba(255,0,0,0.25)">as duas versões valem na prova</mark>.
 - **Diagrama homem-máquina**: etapas entre operador e máquina, para reduzir o tempo improdutivo.
 - **IDEF**: família de métodos (IDEF0 funções, IDEF1 dados, IDEF8 interface).
 
@@ -4892,7 +4892,7 @@ Desvio-padrão alto indica processo **impreciso**, com resultados longe da médi
 
 - **Projeto** (PMBOK): <mark style="background:rgba(255,0,0,0.25)">esforço temporário empreendido para criar um produto, serviço ou resultado exclusivo</mark>. ⚠️ Temporário **não** quer dizer curto, e as entregas costumam ser **duradouras**; elementos repetitivos não tiram a singularidade (p. 16). Características: tem início, meio e fim; resultado único; conduzido por pessoas; objetivos claros (p. 17).
 - **Gerenciamento de projetos:** aplicação de <mark style="background:rgba(255,0,0,0.25)">conhecimento, habilidades, ferramentas e técnicas</mark> às atividades do projeto para atender aos seus requisitos (p. 19).
-- **Escritório de projetos** (EGP, PMO): estrutura que centraliza e coordena o gerenciamento dos projetos sob seu domínio; pode ir de apoio a responsável por gerenciar os projetos; olha todos os projetos com perspectiva **estratégica** (p. 19–20).
+- **Escritório de projetos** (EGP, PMO): estrutura que centraliza e coordena o gerenciamento dos projetos sob seu domínio; pode ir de apoio a responsável por gerenciar os projetos; olha todos os projetos com <mark style="background:rgba(255,0,0,0.25)">perspectiva **estratégica**</mark> (p. 19–20).
 
 | | **Operações** | **Projetos** |
 | --- | --- | --- |
@@ -4921,7 +4921,7 @@ Desvio-padrão alto indica processo **impreciso**, com resultados longe da médi
 
 **A ideia em uma frase:** gerenciar um projeto é saber <mark style="background:#fff88f">quem participa, o que precisa ser cuidado e em que grupo de processos</mark> cada tarefa se encaixa.
 
-- **Partes interessadas:** pessoas ou organizações envolvidas no projeto ou cujos interesses podem ser afetados, positiva ou negativamente, pela execução ou pelo término; podem influenciar objetivos e resultados (p. 21).
+- **Partes interessadas:** pessoas ou organizações envolvidas no projeto ou cujos interesses podem ser afetados, <mark style="background:#fff88f">positiva ou negativamente</mark>, pela execução ou pelo término; podem influenciar objetivos e resultados (p. 21).
 
 | Papel | O que faz (p. 23–24) |
 | --- | --- |

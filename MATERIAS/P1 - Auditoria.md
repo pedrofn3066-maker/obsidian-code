@@ -87,7 +87,7 @@ cssclasses:
 ### Objetivo da auditoria e responsabilidade pelas demonstrações (NBC TA 200, itens 3 e 4)
 - [ ] status [dom:: 0] [peso:: 2]
 
-- **Onde fica a norma:** as Normas Brasileiras de Contabilidade dividem-se em **técnicas** e **profissionais**. Na auditoria importam as **NBC TA** (técnicas de auditoria independente de informação contábil histórica), as **NBC PA** (profissionais do auditor independente) e a **NBC TI** (técnica de auditoria interna). Desde 2010 elas convergem para as normas da **IFAC**; a tradução e adequação cabem ao **CFC** e ao **IBRACON** (Estratégia RFB, Auditoria aula 1, p. 4). A NBC TA 200 (R1) é a "norma-base" da auditoria independente; o "R1" marca a consolidação de 2016 (aula 1, p. 18).
+- **Onde fica a norma:** as Normas Brasileiras de Contabilidade dividem-se em **técnicas** e **profissionais**. Na auditoria importam as **NBC TA** (técnicas de auditoria independente de informação contábil histórica), as **NBC PA** (profissionais do auditor independente) e a **NBC TI** (técnica de auditoria interna). Desde 2010 elas <mark style="background:#fff88f">convergem para as normas da **IFAC**</mark>; a tradução e adequação cabem ao <span class="g-comp">**CFC** e ao **IBRACON**</span> (Estratégia RFB, Auditoria aula 1, p. 4). A NBC TA 200 (R1) é a "norma-base" da auditoria independente; o "R1" marca a consolidação de 2016 (aula 1, p. 18).
 - <mark>**Objetivo da auditoria** (item 3): aumentar o grau de confiança dos **usuários** nas demonstrações</mark>, por meio da **opinião** do auditor sobre se foram elaboradas, em todos os aspectos relevantes, conforme a estrutura de relatório financeiro aplicável (aula 1, p. 18–19).
   ⚠️ Não confundir com os **objetivos gerais do auditor** (item 11, acima): segurança razoável e relatório.
 - <mark>As demonstrações são **da entidade**, elaboradas pela **administração**, com supervisão geral dos **responsáveis pela governança**</mark> (item 4). As NBC TA **não impõem** responsabilidades a elas, e a auditoria **não as exime** das que têm (aula 1, p. 19). Exame de Suficiência CFC 2024 cobrou os itens 3 e 4 em V/F (p. 20–21).
@@ -111,7 +111,7 @@ cssclasses:
 > [!quote]- Texto literal: NBC TA 200 (R1), item 5 (aula 1, p. 22)
 > 5. Como base para a opinião do auditor, as NBC TAs exigem que ele obtenha segurança razoável de que as demonstrações contábeis como um todo estão livres de distorção relevante, <span class="g-cond">independentemente</span> se causadas por fraude ou erro. Asseguração razoável é um nível elevado de segurança. Esse nível é conseguido quando o auditor obtém evidência de auditoria apropriada e suficiente para reduzir a um nível aceitavelmente baixo o risco de auditoria (isto é, o risco de que o auditor expresse uma opinião inadequada quando as demonstrações contábeis contiverem distorção relevante). Contudo, asseguração razoável <mark>não é um nível absoluto de segurança</mark> porque há limitações inerentes em uma auditoria, as quais resultam do fato de que a maioria das evidências de auditoria em que o auditor baseia suas conclusões e sua opinião, é persuasiva e não conclusiva.
 
-- **Limitações inerentes** vêm de três fontes (aula 1, p. 23): (1) natureza das informações contábeis; (2) natureza dos procedimentos de auditoria; (3) necessidade de conduzir a auditoria em **tempo e custo razoáveis**.
+- **Limitações inerentes** vêm de três fontes (aula 1, p. 23): (1) natureza das informações contábeis; (2) natureza dos procedimentos de auditoria; (3) necessidade de conduzir a auditoria em <mark style="background:#fff88f">**tempo e custo razoáveis**</mark>.
 - Limites práticos e legais dos procedimentos (aula 1, p. 23–24): a administração pode não fornecer informação completa, por intenção ou não; a fraude com **conluio** e documentos falsificados pode escapar (o auditor <mark>não é treinado nem obrigado a ser especialista em autenticidade de documentos</mark>); a auditoria **não é investigação oficial de delito**, e o auditor não tem poderes legais como o de busca.
   ⚠️ Dificuldade, falta de tempo ou custo **não são, por si sós, base válida** para omitir procedimento sem alternativa ou para se contentar com evidência menos que persuasiva; o planejamento adequado é que torna tempo e recursos suficientes (aula 1, p. 24).
 
@@ -154,9 +154,9 @@ cssclasses:
 >
 > Risco de auditoria é o risco de que o auditor expresse uma opinião de auditoria inadequada quando as demonstrações contábeis contiverem distorção relevante. O risco de auditoria é uma função dos <mark>riscos de distorção relevante e do risco de detecção</mark>.
 
-- **Ceticismo (item 15)**: planejar e executar a auditoria **reconhecendo que podem existir** circunstâncias que causem distorção relevante. Fica alerta a evidências contraditórias, a informação que ponha em dúvida documentos e respostas, a sinais de fraude e à necessidade de procedimentos além dos exigidos (A20). Serve para reduzir o risco de **ignorar circunstâncias não usuais**, **generalizar demais** e **usar premissas inadequadas** (A21) (aula 1, p. 39–40).
+- **Ceticismo (item 15)**: planejar e executar a auditoria <mark style="background:#fff88f">**reconhecendo que podem existir**</mark> circunstâncias que causem distorção relevante. Fica alerta a evidências contraditórias, a informação que ponha em dúvida documentos e respostas, a sinais de fraude e à necessidade de procedimentos além dos exigidos (A20). Serve para reduzir o risco de **ignorar circunstâncias não usuais**, **generalizar demais** e **usar premissas inadequadas** (A21) (aula 1, p. 39–40).
   - O auditor <mark>pode aceitar registros e documentos como genuínos, salvo razão para crer no contrário</mark>; havendo dúvida ou indício de fraude, investiga mais e ajusta os procedimentos (A23).
-  - ⚠️ A experiência de honestidade da administração **não livra** o auditor do ceticismo nem permite evidência menos que persuasiva (A24) (aula 1, p. 40).
+  - ⚠️ A experiência de honestidade da administração <mark style="background:rgba(255,0,0,0.25)">**não livra** o auditor do ceticismo</mark> nem permite evidência menos que persuasiva (A24) (aula 1, p. 40).
 - **Julgamento (item 16)**: exigido em especial nas decisões sobre materialidade e risco; natureza, época e extensão dos procedimentos; suficiência da evidência; opiniões da administração sobre a estrutura de relatório; e conclusões, como a razoabilidade das estimativas (A25). Exercido ao longo de toda a auditoria e **documentado**; <mark>não justifica decisão que os fatos e a evidência não sustentem</mark> (A29) (aula 1, p. 41–42).
 
 > [!quote]- Texto literal: NBC TA 200 (R1), itens 15 e 16; A20 a A25 e A29 (aula 1, p. 39–42)
@@ -239,9 +239,9 @@ cssclasses:
 | 3. **Relatório** | comunica achados, conclusões e recomendações |
 | 4. **Monitoramento** (follow-up) | verifica o que o auditado fez com as recomendações |
 
-- **Três fases:** a visão do TCU vai até o relatório (TEC, Planejamento, p. 1). **Quatro etapas:** GAO/Intosai e NAG 4000 somam o monitoramento (TEC, p. 2–5); a NBASP 100 também trata dele depois do relatório ("Relatando e monitorando", p. 29–31).
+- **Três fases:** a visão do TCU vai até o relatório (TEC, Planejamento, p. 1). **Quatro etapas:** GAO/Intosai e NAG 4000 <mark style="background:#fff88f">somam o monitoramento</mark> (TEC, p. 2–5); a NBASP 100 também trata dele depois do relatório ("Relatando e monitorando", p. 29–31).
 - <mark>A ordem é sempre planejamento → execução → relatório → monitoramento</mark>. A banca embaralha as quatro e pede a sequência (questão de Auditor Fiscal estadual, TEC, p. 4–7).
-- ⚠️ O planejamento vem primeiro, mas **não é fase estanque**: é atualizado até o fim ([[#Documentação do planejamento e planejamento contínuo (NBC TA 300, item 12; A1, A2, A18 a A20)]]).
+- ⚠️ O planejamento vem primeiro, mas <mark style="background:rgba(255,0,0,0.25)">**não é fase estanque**</mark>: é atualizado até o fim ([[#Documentação do planejamento e planejamento contínuo (NBC TA 300, item 12; A1, A2, A18 a A20)]]).
 
 > [!quote]- Texto literal: NBASP 100, Monitoramento (IRB, p. 31)
 > As ISC têm um papel no <mark>monitoramento das ações tomadas pela parte responsável</mark> em resposta às questões levantadas em um relatório de auditoria. O foco do monitoramento está em verificar se a entidade auditada deu tratamento adequado às questões levantas, incluindo quaisquer implicações mais amplas.
@@ -252,9 +252,9 @@ cssclasses:
 ### Benefícios do planejamento e atividades preliminares (NBC TA 300, itens 2, 5 e 6)
 - [ ] status [dom:: 0] [peso:: 2] [prova:: 1]
 
-- O objetivo do auditor é **planejar para realizar a auditoria de forma eficaz**. O planejamento traz **seis benefícios**: atenção às áreas importantes; identificar e resolver **tempestivamente** problemas potenciais; organizar o trabalho para ser eficaz e eficiente; **selecionar a equipe** com capacidade e competência adequadas aos riscos e alocar tarefas; facilitar **direção, supervisão e revisão**; coordenar, se for o caso, o trabalho de outros auditores e especialistas (Estratégia RFB, Auditoria aula 3, p. 6 e 8; FGV Senado 2022 cobrou o 2º, o 4º e o 5º).
+- O objetivo do auditor é <mark style="background:#fff88f">**planejar para realizar a auditoria de forma eficaz**</mark>. O planejamento traz <span class="g-num">**seis benefícios**</span>: atenção às áreas importantes; identificar e resolver **tempestivamente** problemas potenciais; organizar o trabalho para ser eficaz e eficiente; **selecionar a equipe** com capacidade e competência adequadas aos riscos e alocar tarefas; facilitar **direção, supervisão e revisão**; coordenar, se for o caso, o trabalho de outros auditores e especialistas (Estratégia RFB, Auditoria aula 3, p. 6 e 8; FGV Senado 2022 cobrou o 2º, o 4º e o 5º).
 - O **sócio do trabalho e outros membros-chave** participam do planejamento e da discussão da equipe (item 5) (aula 3, p. 8).
-- **Atividades preliminares**, no início da auditoria corrente: procedimentos de **aceitação e continuidade** (NBC TA 220); conformidade com os **requisitos éticos, inclusive independência**; **entendimento dos termos** do trabalho (NBC TA 210). Servem para detectar o que possa afetar a capacidade de planejar e executar (aula 3, p. 14).
+- **Atividades preliminares**, no início da auditoria corrente: procedimentos de <mark style="background:#fff88f">**aceitação e continuidade**</mark> (NBC TA 220); conformidade com os **requisitos éticos, inclusive independência**; <mark style="background:#fff88f">**entendimento dos termos**</mark> do trabalho (NBC TA 210). Servem para detectar o que possa afetar a capacidade de planejar e executar (aula 3, p. 14).
   ⚠️ Afirmativa que diz que essas atividades vêm **antes** do planejamento também está correta (comentário da FGV ALE-SC 2024, aula 3, p. 14).
 
 > [!quote]- Texto literal: NBC TA 300 (R1), itens 2, 5 e 6 (aula 3, p. 8 e 14)
@@ -296,7 +296,7 @@ cssclasses:
 
 - <mark>Os dois são atualizados e alterados **sempre que necessário** no curso da auditoria</mark> (item 10); não são necessariamente **isolados nem sequenciais**: mudar um pode mudar o outro (A10).
 - Ambos continuam de **responsabilidade exclusiva do auditor**, mesmo discutidos com a administração (A3, já transcrito acima).
-- Entidade de **pequeno porte**: a estratégia não precisa ser complexa; um **memorando breve** da auditoria anterior, atualizado, pode servir de documentação, se cobrir o item 8 (A11) (aula 3, p. 21).
+- Entidade de **pequeno porte**: a estratégia não precisa ser complexa; um <mark style="background:#fff88f">**memorando breve**</mark> da auditoria anterior, atualizado, pode servir de documentação, se cobrir o item 8 (A11) (aula 3, p. 21).
   ⚠️ Estimativa de custo, horas e número de auditores **não** estão no rol do item 8 (comentário da FUNDATEC Porto Alegre 2024, aula 3, p. 16).
 
 > [!quote]- Texto literal: NBC TA 300 (R1), itens 7 a 10 (aula 3, p. 9–10)
@@ -343,7 +343,7 @@ cssclasses:
 
 - O auditor planeja a natureza, a época e a extensão do **direcionamento e supervisão** da equipe e da **revisão** do trabalho (item 11). <mark>Variam com quatro fatores: porte e complexidade da entidade; área da auditoria; riscos de distorção relevante; capacidade e competência de cada membro da equipe</mark> (A16) (aula 3, p. 16–17 e 22–23).
   - Risco **maior** → supervisão **maior** e revisão mais detalhada (relação **direta**).
-  - Auditoria feita **inteiramente pelo sócio** → não há questões de direção e supervisão; em assunto complexo ou incomum, pode ser recomendável **consultar** outros auditores ou a entidade profissional (A17).
+  - Auditoria feita **inteiramente pelo sócio** → <mark style="background:rgba(255,0,0,0.25)">não há questões de direção e supervisão</mark>; em assunto complexo ou incomum, pode ser recomendável **consultar** outros auditores ou a entidade profissional (A17).
 
 > [!quote]- Texto literal: NBC TA 300 (R1), item 11; A16 e A17 (aula 3, p. 17 e 22–23)
 > 11. O auditor deve planejar a natureza, a época e a extensão do <mark>direcionamento e supervisão da equipe de trabalho e a revisão</mark> do seu trabalho.
@@ -367,9 +367,9 @@ cssclasses:
 ### Documentação do planejamento e planejamento contínuo (NBC TA 300, item 12; A1, A2, A18 a A20)
 - [ ] status [dom:: 0] [peso:: 2]
 
-- O auditor **documenta**: (a) a estratégia global; (b) o plano de auditoria; (c) as **alterações significativas** de um e de outro durante o trabalho, **e as razões** delas (item 12) (aula 3, p. 17).
-  - Estratégia documentada = registro das **decisões-chave**, por exemplo em **memorando** (A18). Plano documentado = registro dos procedimentos de avaliação de risco e adicionais, que podem ser revisados e aprovados antes da aplicação; aceita **programas padrão** ou **listas de verificação** adaptados (A19). Alterações = explicam o motivo e mostram a resposta às mudanças (A20) (aula 3, p. 23).
-- As atividades de planejamento variam com o **porte e complexidade** da entidade, a **experiência anterior** dos membros-chave com ela e as **mudanças** durante o trabalho (A1) (aula 3, p. 18).
+- O auditor **documenta**: (a) a estratégia global; (b) o plano de auditoria; (c) as **alterações significativas** de um e de outro durante o trabalho, <mark style="background:rgba(255,0,0,0.25)">**e as razões** delas</mark> (item 12) (aula 3, p. 17).
+  - Estratégia documentada = registro das <mark style="background:#fff88f">**decisões-chave**</mark>, por exemplo em **memorando** (A18). Plano documentado = registro dos procedimentos de avaliação de risco e adicionais, que podem ser revisados e aprovados antes da aplicação; aceita **programas padrão** ou **listas de verificação** adaptados (A19). Alterações = explicam o motivo e mostram a resposta às mudanças (A20) (aula 3, p. 23).
+- As atividades de planejamento variam com o <mark style="background:#fff88f">**porte e complexidade**</mark> da entidade, a **experiência anterior** dos membros-chave com ela e as **mudanças** durante o trabalho (A1) (aula 3, p. 18).
 - <mark>Planejamento **não é fase isolada**: é processo **contínuo e iterativo**</mark>, que muitas vezes começa logo após a auditoria anterior e vai até o fim da atual. Mesmo assim, há o que se conclui **antes** dos procedimentos adicionais e da avaliação de riscos: procedimentos analíticos de avaliação de risco, entendimento da estrutura jurídica e regulatória, **materialidade**, envolvimento de **especialistas** e outros procedimentos de avaliação de risco (A2) (aula 3, p. 18–19).
   ⚠️ FGV ALE-SC 2024: a incorreta era a que chamava o planejamento de "fase isolada" (aula 3, p. 14).
 
@@ -398,8 +398,8 @@ cssclasses:
 ### Auditoria inicial (NBC TA 300, item 13 e A22)
 - [ ] status [dom:: 0] [peso:: 2] [prova:: 1]
 
-- Antes de começar uma auditoria inicial, o auditor: (a) aplica os procedimentos de controle de qualidade (NBC TA 220) de **aceitação do cliente** e do trabalho; (b) **contata o auditor antecessor**, se houve troca, conforme os requisitos éticos (aula 3, p. 17, em paráfrase do PDF).
-- A finalidade do planejamento **não muda** entre auditoria inicial e recorrente; na inicial, o auditor pode **estender** o planejamento por falta de experiência anterior e considerar: contato com o antecessor para revisar seus papéis de trabalho (salvo proibição legal); assuntos discutidos com a administração na escolha do auditor; procedimentos sobre os **saldos iniciais**; e procedimentos extras do controle de qualidade da firma (A22) (aula 3, p. 23–24).
+- Antes de começar uma auditoria inicial, o auditor: (a) aplica os procedimentos de controle de qualidade (NBC TA 220) de **aceitação do cliente** e do trabalho; (b) <mark style="background:#fff88f">**contata o auditor antecessor**</mark>, se houve troca, conforme os requisitos éticos (aula 3, p. 17, em paráfrase do PDF).
+- A finalidade do planejamento <mark style="background:rgba(255,0,0,0.25)">**não muda**</mark> entre auditoria inicial e recorrente; na inicial, o auditor pode **estender** o planejamento por falta de experiência anterior e considerar: contato com o antecessor para revisar seus papéis de trabalho (<span class="g-cond">salvo proibição legal</span>); assuntos discutidos com a administração na escolha do auditor; procedimentos sobre os **saldos iniciais**; e procedimentos extras do controle de qualidade da firma (A22) (aula 3, p. 23–24).
 
 > [!quote]- Texto literal: NBC TA 300 (R1), A22 (aula 3, p. 23–24)
 > A22. A finalidade e o objetivo do planejamento da auditoria <mark>não mudam caso a auditoria seja inicial</mark> ou em trabalho recorrente. Entretanto, no caso de auditoria inicial, o auditor <span class="g-cond">pode</span> ter a necessidade de estender as atividades de planejamento por falta da experiência anterior que é normalmente utilizada durante o planejamento dos trabalhos. Para a auditoria inicial, o auditor pode considerar os seguintes temas adicionais na definição da estratégia global e do plano de auditoria:
@@ -413,7 +413,7 @@ cssclasses:
 
 **Saldos iniciais (NBC TA 510 R1)** (TEC, Planejamento, p. 16–20)
 
-- **Saldos iniciais** são os que existem no começo do período: vêm dos saldos finais do período anterior e incluem o que precisa ser divulgado, como contingências e compromissos (item 4).
+- **Saldos iniciais** são os que existem no começo do período: vêm dos <mark style="background:#fff88f">saldos finais do período anterior</mark> e incluem o que precisa ser divulgado, como contingências e compromissos (item 4).
 
 | Situação | Opinião | Item |
 | --- | --- | --- |
@@ -498,8 +498,8 @@ cssclasses:
 ### Finalidades e definições (NBC TA 230, itens 2, 3 e 6)
 - [ ] status [dom:: 0] [peso:: 2]
 
-- **Finalidades principais** (item 2): evidência da base para concluir que o **objetivo global** do auditor foi cumprido; evidência de que a auditoria foi **planejada e executada conforme as normas** e as exigências legais (Estratégia RFB, Auditoria aula 4, p. 4–5).
-- **Finalidades adicionais** (item 3): assistir a equipe no planejamento e na execução; assistir quem dirige, supervisiona e revisa; permitir que a equipe seja **responsabilizada**; registrar assuntos de importância recorrente para **auditorias futuras**; permitir revisões e inspeções de **controle de qualidade**; permitir **inspeções externas** (aula 4, p. 5–6).
+- **Finalidades principais** (item 2): evidência da base para concluir que o **objetivo global** do auditor foi cumprido; evidência de que a auditoria foi <mark style="background:#fff88f">**planejada e executada conforme as normas**</mark> e as exigências legais (Estratégia RFB, Auditoria aula 4, p. 4–5).
+- **Finalidades adicionais** (item 3): assistir a equipe no planejamento e na execução; assistir quem dirige, supervisiona e revisa; permitir que a equipe seja <mark style="background:#fff88f">**responsabilizada**</mark>; registrar assuntos de importância recorrente para **auditorias futuras**; permitir revisões e inspeções de **controle de qualidade**; permitir **inspeções externas** (aula 4, p. 5–6).
 
 | Termo (item 6) | Definição curta |
 | --- | --- |
@@ -537,20 +537,20 @@ cssclasses:
 - [ ] status [dom:: 0] [peso:: 2]
 
 - <mark><mark style="background:rgba(255,0,0,0.25)">Preparar a documentação</mark> **tempestivamente**</mark>: a feita depois do trabalho tende a ser **menos precisa** (aula 4, p. 7–8).
-- Nível de detalhe: **suficiente** para um **auditor experiente** sem envolvimento anterior entender o trabalho (item 8, já transcrito acima), não para qualquer usuário (aula 4, p. 8).
-- Ao documentar os procedimentos, registrar também: (a) as **características que identificam** os itens testados; (b) **quem executou** e quando concluiu; (c) **quem revisou**, quando e com que extensão (aula 4, p. 8).
+- Nível de detalhe: **suficiente** para um <mark style="background:rgba(255,0,0,0.25)">**auditor experiente**</mark> sem envolvimento anterior entender o trabalho (item 8, já transcrito acima), <mark style="background:#fff88f">não para qualquer usuário</mark> (aula 4, p. 8).
+- Ao documentar os procedimentos, registrar também: (a) as **características que identificam** os itens testados; (b) **quem executou** e quando concluiu; (c) <mark style="background:#fff88f">**quem revisou**, quando e com que extensão</mark> (aula 4, p. 8).
 - Documentar ainda (aula 4, p. 8–9):
   - as **discussões** de assuntos significativos com a administração e a governança (o quê, quando e com quem);
   - informação **inconsistente** com a conclusão final: como foi tratada;
   - requisito relevante **não atendido**, em circunstância excepcional: como o procedimento alternativo cumpre a finalidade, e por quê;
-  - procedimento novo ou conclusão nova **após a data do relatório**, em circunstância excepcional: as circunstâncias; os procedimentos, a evidência, as conclusões e o efeito no relatório; quem fez e revisou as modificações, e quando.
+  - procedimento novo ou conclusão nova **após a data do relatório**, <span class="g-cond">em circunstância excepcional</span>: as circunstâncias; os procedimentos, a evidência, as conclusões e o efeito no relatório; quem fez e revisou as modificações, e quando.
 
 **Limites e extensão (A2, A3, A5 e A7)** (TEC, Documentação de Auditoria, p. 4–6)
 
 - <mark>Explicação **verbal**, sozinha, **não** é documentação adequada</mark>; serve só para esclarecer o que já está documentado (A5).
 - A documentação <mark>**não substitui os registros contábeis**</mark> da entidade, embora possa trazer cópias ou resumos deles, como contratos. Aceita papel, meio eletrônico ou outro, inclusive e-mail sobre assunto significativo (A3).
-- **Não** é necessário nem praticável documentar **todos** os assuntos e julgamentos, nem repetir em lista à parte o que o arquivo já demonstra: o plano documentado prova o planejamento; a carta de contratação assinada, o acordo sobre os termos (A7).
-- A forma, o conteúdo e a extensão variam com sete fatores: porte e complexidade da entidade; natureza dos procedimentos; riscos de distorção relevante; importância da evidência; exceções encontradas; necessidade de documentar conclusão que não se percebe do trabalho feito; metodologia e ferramentas (A2).
+- <mark style="background:rgba(255,0,0,0.25)">**Não** é necessário nem praticável documentar **todos**</mark> os assuntos e julgamentos, nem repetir em lista à parte o que o arquivo já demonstra: o plano documentado prova o planejamento; a carta de contratação assinada, o acordo sobre os termos (A7).
+- A forma, o conteúdo e a extensão variam com <span class="g-num">sete fatores</span>: porte e complexidade da entidade; natureza dos procedimentos; riscos de distorção relevante; importância da evidência; exceções encontradas; necessidade de documentar conclusão que não se percebe do trabalho feito; metodologia e ferramentas (A2).
 
 > [!quote]- Texto literal: NBC TA 230 (R1), A2, A3, A5 e A7 (transcrição do TEC, p. 4–6)
 > A2. A forma, o conteúdo e a extensão da documentação de auditoria <mark>dependem de fatores como</mark>: (a) tamanho e complexidade da entidade; (b) natureza dos procedimentos de auditoria a serem executados; (c) riscos identificados de distorção relevante; (d) importância da evidência de auditoria obtida; (e) natureza e extensão das exceções identificadas; (f) necessidade de documentar a conclusão ou a base da conclusão não prontamente determinável a partir da documentação do trabalho executado ou da evidência de auditoria obtida; (g) metodologia e as ferramentas de auditoria usadas.
@@ -583,7 +583,7 @@ cssclasses:
 
 - <mark>Montagem do arquivo final: processo **administrativo**, concluído em prazo que **geralmente não ultrapassa 60 dias após a data do relatório**</mark> (aula 4, p. 9).
 - <mark>Guarda: **não inferior a 5 anos**, contados da **data do relatório**</mark>. Os dois prazos contam da data do relatório (aula 4, p. 9–12).
-- **Durante** a montagem: só alterações **administrativas**, como descartar documentação superada e acrescentar referências cruzadas (A22) (aula 4, p. 9).
+- **Durante** a montagem: <mark style="background:rgba(255,0,0,0.25)">só alterações **administrativas**</mark>, como descartar documentação superada e acrescentar referências cruzadas (A22) (aula 4, p. 9).
 - **Depois** de montado o arquivo: <mark>nada se **apaga nem descarta** antes do fim da guarda</mark>. **Modificar ou acrescentar** pode, por exemplo em resposta a inspeções; aí documentam-se as razões e quem fez e revisou, e quando (aula 4, p. 9).
   ⚠️ Pegadinhas do PDF: "3 anos" (Telebrás 2022, errado); montar o arquivo "antes da data do relatório" (TCE-RJ 2021, errado); "é vedado modificar ou acrescentar após a montagem" (CM São Paulo 2024, errado) (aula 4, p. 10–11).
 
@@ -631,7 +631,7 @@ cssclasses:
 ### 1. MATERIALIDADE E RELEVÂNCIA DE AUDITORIA
 - [ ] status [dom:: 2] [peso:: 2]
 
-- **Materialidade** para execução da auditoria significa o valor ou valores fixados **pelo** **AUDITOR**, **INFERIORES** **ao considerado relevante** para as DCs como um **todo,** para **adequadamente reduzir a um nível baixo a probabilidade de que as distorções não corrigidas e não detectadas em conjunto, excedam a materialidade para as DCs como um todo**.  
+- **Materialidade** para execução da auditoria significa o valor ou valores fixados **pelo** **AUDITOR**, <mark style="background:rgba(255,0,0,0.25)">**INFERIORES** **ao considerado relevante**</mark> para as DCs como um **todo,** para **adequadamente <mark style="background:#fff88f">reduzir a um nível baixo a probabilidade</mark> de que as distorções não corrigidas e não detectadas em conjunto, excedam a materialidade para as DCs como um todo**.  
     💡É o montante **MÁXIMO** pelo qual o auditor considera que as DCs possam estar distorcidas, **sem que isso seja materialmente relevante** para os seus utilizadores.
 
 ![[P1 - Auditoria - 0b5ba0d5.png|575]]
@@ -639,22 +639,22 @@ cssclasses:
 ⚠️ A **MATERIALIDADE** **determinada no planejamento da auditoria** **NÃO ESTABELECE NECESSARIAMENTE** um valor abaixo do qual as distorções não corrigidas, **INDIVIDUALMENTE OU EM CONJUNTO**, serão sempre avaliadas como **NÃO RELEVANTES**.
 
 - Julgamentos sobre materialidade são feitos à luz das **circunstâncias envolvidas**, e são <mark class="prova" style="background:rgba(0,170,170,0.28)">afetados pela **magnitude e natureza das distorções**</mark>, ou a combinação de ambos.
-- Julgamentos sobre quais assuntos são relevantes para usuários das DCs são baseados em considerações sobre as necessidades de informações financeiras comuns a usuários **COMO UM GRUPO**.  
+- Julgamentos sobre quais assuntos são relevantes para usuários das DCs são baseados em considerações sobre as necessidades de informações financeiras comuns a usuários <mark style="background:rgba(255,0,0,0.25)">**COMO UM GRUPO**</mark>.  
     ❌ **NÃO é considerado** o possível efeito de distorções sobre **usuários INDIVIDUAIS ESPECÍFICOS**, cujas necessidades podem variar significativamente.  
     ⚠️ Para entidade **com** fins lucrativos, considerando que são os **investidores** que fornecem o capital de risco para o empreendimento, **o fornecimento de DCs que atendam suas necessidades atendem, também, a maioria das necessidades** dos outros usuários das DCs.
-- A determinação de materialidade pelo auditor é uma **questão de JULGAMENTO PROFISSIONAL** e **é AFETADA PELA PERCEPÇÃO DO AUDITOR** das necessidades de informações financeiras dos usuários das DC.
+- A determinação de materialidade pelo auditor é uma <mark style="background:#fff88f">**questão de JULGAMENTO PROFISSIONAL**</mark> e **é AFETADA PELA PERCEPÇÃO DO AUDITOR** das necessidades de informações financeiras dos usuários das DC.
     
     - **É razoável que o auditor assuma que os usuários das DCs:**
         
-        - Possuem **conhecimento razoável** de **negócios**, **atividades econômicas**, de **contabilidade** e a **disposição de estudar as informações das DCs** com razoável diligência.
+        - Possuem **conhecimento razoável** de **negócios**, **atividades econômicas**, de **contabilidade** e a <mark style="background:#fff88f">**disposição de estudar as informações das DCs**</mark> com razoável diligência.
             
         - **Entendem** que as DCs são elaboradas, apresentadas e auditadas **considerando níveis de materialidade**.
             
-        - **Reconhecem incertezas inerentes** à mensuração de valores baseados no uso de **estimativas**, **julgamento** e a consideração sobre **eventos futuros**.
+        - <mark style="background:#fff88f">**Reconhecem incertezas inerentes**</mark> à mensuração de valores baseados no uso de **estimativas**, **julgamento** e a consideração sobre **eventos futuros**.
             
         - Tomam decisões econômicas razoáveis **com base nas informações das DCs**.
             
-- Se aplicável, materialidade para execução da auditoria refere-se, também, aos valores fixados pelo auditor **inferiores** aos níveis de materialidade para classes específicas de transações, saldos contábeis e divulgações.
+- Se aplicável, materialidade para execução da auditoria refere-se, também, aos valores fixados pelo auditor <mark style="background:rgba(255,0,0,0.25)">**inferiores** aos níveis de materialidade</mark> para classes específicas de transações, saldos contábeis e divulgações.
 - **É APLICADA PELO AUDITOR**:
     
     - no **PLANEJAMENTO**;
@@ -672,9 +672,9 @@ Na auditoria de demonstrações contábeis, o gabarito está correto porque **a
 
 
 **Revisão, materialidade de desempenho, risco de agregação e referencial (*benchmark*) (NBC TA 320, itens 9–11, A3–A4, A13–A14; PDF Aud. 9, p. 11–13):**
-- **Materialidade global × específica × de desempenho:** ao estabelecer a estratégia global, o auditor fixa a materialidade para as DCs como um todo e, quando aplicável, níveis menores para classes específicas de transações, saldos ou divulgações (item 10). A **materialidade de desempenho** (ou para execução) é fixada em valor **inferior** à global (e às específicas) para reduzir a um nível adequadamente baixo o **risco de agregação** (probabilidade de que o agregado de distorções não corrigidas e não detectadas exceda a materialidade global).
-- **Escolha do referencial (*benchmark*, item A4):** aplica-se frequentemente um percentual a um referencial (lucro antes dos impostos, receita total, ativo total, PL etc.), sem percentual fixo *a priori* — é **julgamento profissional**, considerando elementos das DCs, foco dos usuários, natureza/ciclo de vida/setor, estrutura de financiamento (dívida × capital próprio) e volatilidade do referencial. No **setor público (item A3)**, legisladores e reguladores são os principais usuários e a materialidade é influenciada por lei, regulamentação e necessidades do público.
-- **Revisão obrigatória durante a auditoria (item A14):** a materialidade do planejamento **não é imutável** — deve ser revisada se ocorrer mudança nas circunstâncias, novas informações ou mudança no entendimento do auditor que o levariam a fixar valor diferente inicialmente.
+- **Materialidade global × específica × de desempenho:** ao estabelecer a estratégia global, o auditor fixa a materialidade para as DCs como um todo e, quando aplicável, níveis menores para classes específicas de transações, saldos ou divulgações (item 10). A **materialidade de desempenho** (ou para execução) é fixada em <mark style="background:rgba(255,0,0,0.25)">valor **inferior** à global</mark> (e às específicas) para reduzir a um nível adequadamente baixo o <mark style="background:#fff88f">**risco de agregação**</mark> (probabilidade de que o agregado de distorções não corrigidas e não detectadas exceda a materialidade global).
+- **Escolha do referencial (*benchmark*, item A4):** aplica-se frequentemente um percentual a um referencial (lucro antes dos impostos, receita total, ativo total, PL etc.), <mark style="background:rgba(255,0,0,0.25)">sem percentual fixo *a priori*</mark> — é <mark style="background:#fff88f">**julgamento profissional**</mark>, considerando elementos das DCs, foco dos usuários, natureza/ciclo de vida/setor, estrutura de financiamento (dívida × capital próprio) e volatilidade do referencial. No **setor público (item A3)**, legisladores e reguladores são os principais usuários e a materialidade é influenciada por lei, regulamentação e necessidades do público.
+- **Revisão obrigatória durante a auditoria (item A14):** a materialidade do planejamento <mark style="background:rgba(255,0,0,0.25)">**não é imutável**</mark> — deve ser revisada se ocorrer mudança nas circunstâncias, novas informações ou mudança no entendimento do auditor que o levariam a fixar valor diferente inicialmente.
 
 > [!quote]- Texto literal: NBC TA 320, itens 9, 10, 11 e A14 (PDF Aud. 9, p. 11 e 13)
 > 9. Para fins das normas de auditoria, os seguintes termos têm os significados atribuídos a seguir:
@@ -706,11 +706,11 @@ Na auditoria de demonstrações contábeis, o gabarito está correto porque **a
 **![[P1 - Auditoria - 1a4c4727.png|810]]
 
 - 🔎 **Definições Importantes:** _(As bancas costumam tentar fazer confusão com os conceitos abaixo, fique atento!)_
-    - **Risco de Auditoria:** Risco de que o auditor expresse uma **opinião de auditoria inadequada** **quando as DCs contiverem distorção relevante**.
+    - **Risco de Auditoria:** Risco de que o auditor expresse uma **opinião de auditoria inadequada** <span class="g-cond">**quando as DCs contiverem distorção relevante**</span>.
         - **<mark style="background:rgba(255,0,0,0.25)">NÃO inclui</mark>** o risco de que o auditor possa expressar uma opinião de que as DCs **<mark style="background:rgba(255,0,0,0.25)">contêm distorção relevante quando esse não é o caso</mark>**! _(Este risco geralmente é **insignificante**!)_
-        - O risco de auditoria é um termo **técnico** relacionado ao **processo de auditoria**, ele **NÃO** se refere aos riscos de negócio do auditor.  
+        - O risco de auditoria é um termo **técnico** relacionado ao **processo de auditoria**, <mark style="background:rgba(255,0,0,0.25)">ele **NÃO** se refere aos riscos de negócio do auditor</mark>.  
             **Risco de Negócio:** Risco que resulta de condições, eventos, circunstâncias, ações ou falta de ações significativas que possam **afetar adversamente a capacidade da entidade de alcançar seus objetivos e executar suas estratégias**, ou do **estabelecimento de objetivos ou estratégias inadequadas**. _(ex: perda decorrente de litígio, publicidade adversa ou outros eventos surgidos em conexão com a auditoria das DCs)_
-    - **Risco de Detecção:** Risco de que os procedimentos executados **pelo auditor** para reduzir os riscos de auditoria a um nível aceitável não detectem uma distorção.
+    - **Risco de Detecção:** Risco de que os procedimentos executados **pelo auditor** para reduzir os riscos de auditoria a um nível aceitável <mark style="background:#fff88f">não detectem uma distorção</mark>.
 
         - Pode ser reduzido, mas <mark style="background:rgba(255,0,0,0.25)">nunca eliminado</mark>.
         - É uma função da <mark style="background:rgba(255,0,0,0.25)">**EFICÁCIA do procedimento de auditoria**</mark> e de sua aplicação pelo auditor.
@@ -734,7 +734,7 @@ Na auditoria de demonstrações contábeis, o gabarito está correto porque **a
 
 **2.1 Procedimentos de Avaliação de Riscos**
 
-- - São os procedimentos de auditoria aplicados para **obtenção do entendimento da entidade e do seu ambiente**, incluindo o controle interno da entidade, para a identificação e avaliação dos riscos de distorção relevante, independentemente se causados por fraude ou erro, nos níveis das DCs e das afirmações.
+- - São os procedimentos de auditoria aplicados para <mark style="background:#fff88f">**obtenção do entendimento da entidade e do seu ambiente**</mark>, incluindo o controle interno da entidade, para a identificação e avaliação dos riscos de distorção relevante, independentemente se causados por fraude ou erro, nos níveis das DCs e das afirmações.
 
 ![[P1 - Auditoria - 3f21bae8.png|780]]
 
@@ -743,10 +743,10 @@ Na auditoria de demonstrações contábeis, o gabarito está correto porque **a
 ![[Pasted image 20260817083040.png|999]]
 
 **Risco de distorção relevante (erro e fraude), risco significativo e limitações inerentes (NBC TA 315 R2, itens 4, 13–14, 28; NBC TA 200, A39–A47; PDF Aud. 8, p. 7–11):**
-- **Risco de distorção relevante (RDR) abrange erro e fraude:** os procedimentos de avaliação de riscos visam identificar e avaliar os riscos de distorção relevante **independentemente se causados por fraude ou erro**, nos dois níveis (geral das DCs e da afirmação) — ponto decisivo da **FGV 2023 · RFB (Gerais) · Q62**.
-- **Risco inerente e risco de controle são riscos da entidade** (existem independentemente da auditoria); o auditor **só controla o risco de detecção (RD)**, que tem relação **inversa** com o RDR. **Nenhum risco é eliminado a zero** (nem RC, nem RD, nem RA), por força das limitações inerentes da auditoria e do controle interno — **sempre existe risco de controle e sempre existe risco de detecção** (A41 e A46).
-- **Procedimentos de avaliação de riscos (item 14):** (a) indagações à administração e a outros (inclusive auditoria interna); (b) procedimentos analíticos; (c) observação e inspeção.
-- **Risco significativo (NBC TA 315 R2, item 4(l)):** risco identificado de distorção relevante (i) cuja avaliação do risco inerente está próxima ao limite superior do **spectrum de risco inerente** (combinação de probabilidade e magnitude pelos fatores de risco inerente), ou (ii) que deve ser tratado como significativo por outras normas (ex.: risco de burla de controles na NBC TA 240). Na NBC TA 315 (R1) — ainda cobrada em provas —, os fatores para julgar risco significativo incluíam: risco de fraude, eventos econômicos/contábeis recentes significativos, complexidade das transações, partes relacionadas significativas, alto grau de subjetividade/incerteza de mensuração e transações significativas fora do curso normal dos negócios.
+- **Risco de distorção relevante (RDR) abrange erro e fraude:** os procedimentos de avaliação de riscos visam identificar e avaliar os riscos de distorção relevante <mark style="background:#fff88f">**independentemente se causados por fraude ou erro**</mark>, nos dois níveis (geral das DCs e da afirmação) — ponto decisivo da **FGV 2023 · RFB (Gerais) · Q62**.
+- **Risco inerente e risco de controle são riscos da entidade** (existem independentemente da auditoria); o auditor <mark style="background:rgba(255,0,0,0.25)">**só controla o risco de detecção (RD)**</mark>, que tem <mark style="background:#fff88f">relação **inversa** com o RDR</mark>. <mark style="background:#fff88f">**Nenhum risco é eliminado a zero**</mark> (nem RC, nem RD, nem RA), por força das limitações inerentes da auditoria e do controle interno — **sempre existe risco de controle e sempre existe risco de detecção** (A41 e A46).
+- **Procedimentos de avaliação de riscos (item 14):** (a) indagações à administração e a outros (inclusive auditoria interna); (b) <mark style="background:#fff88f">procedimentos analíticos</mark>; (c) <mark style="background:#fff88f">observação e inspeção</mark>.
+- **Risco significativo (NBC TA 315 R2, item 4(l)):** risco identificado de distorção relevante (i) cuja avaliação do risco inerente está próxima ao <mark style="background:#fff88f">limite superior do **spectrum de risco inerente**</mark> (combinação de probabilidade e magnitude pelos fatores de risco inerente), ou (ii) que <mark style="background:#fff88f">deve ser tratado como significativo por outras normas</mark> (ex.: risco de burla de controles na NBC TA 240). Na NBC TA 315 (R1) — ainda cobrada em provas —, os fatores para julgar risco significativo incluíam: risco de fraude, eventos econômicos/contábeis recentes significativos, complexidade das transações, partes relacionadas significativas, alto grau de subjetividade/incerteza de mensuração e transações significativas fora do curso normal dos negócios.
 
 > [!tip]- Lupa: quem controla qual risco e a pegadinha do "sempre"
 > **A ideia:** $RA = RI \times RC \times RD$. Os dois primeiros ($RI$ e $RC$) compõem o **RDR** e pertencem à **entidade**; o auditor só mexe no **$RD$** (mais testes, mais persuasivos → menor $RD$).
@@ -784,19 +784,19 @@ Na auditoria de demonstrações contábeis, o gabarito está correto porque **a
 ### Avaliação das distorções identificadas (NBC TA 450 R1)
 - [ ] status [dom:: 0] [peso:: 2]
 
-- **Objeto:** a NBC TA 450 (R1) trata da responsabilidade do auditor em avaliar o efeito das distorções identificadas e das **não corrigidas** nas demonstrações contábeis (PDF Aud. 16, p. 3).
+- **Objeto:** a NBC TA 450 (R1) trata da responsabilidade do auditor em avaliar o efeito das distorções identificadas e das <mark style="background:#fff88f">**não corrigidas**</mark> nas demonstrações contábeis (PDF Aud. 16, p. 3).
 - **Distorção:** diferença entre o valor, a classificação, a apresentação ou a divulgação de um item nas demonstrações e o que a estrutura de relatório financeiro aplicável exige; <mark>pode decorrer de fraude ou erro</mark>. Na opinião sobre a apresentação adequada, inclui também os ajustes que o auditor julga necessários. Origem: da **imprecisão dos dados** usados na elaboração até **estimativas** que o auditor não considera razoáveis (p. 4).
 - **Distorções não corrigidas:** as que o auditor detectou durante a auditoria e **não foram corrigidas** (p. 4).
 - **Caminho da distorção (itens 7 a 14):**
   - o auditor <mark>comunica tempestivamente **todas** as distorções</mark> ao nível apropriado da administração, salvo proibição legal, e **requer a correção** (item 8);
   - a administração **corrigiu** a pedido dele → o auditor executa **procedimentos adicionais** para ver se ainda há distorção (item 7);
-  - a administração **recusou** → o auditor obtém o entendimento das **razões** e o considera ao avaliar se as demonstrações, **como um todo**, estão livres de distorção relevante (item 9);
+  - a administração **recusou** → o auditor obtém o <mark style="background:#fff88f">entendimento das **razões**</mark> e o considera ao avaliar se as demonstrações, **como um todo**, estão livres de distorção relevante (item 9);
   - o auditor determina se as não corrigidas são relevantes, <mark>**individualmente ou em conjunto**</mark>, pela **magnitude e natureza** e pelas circunstâncias, e pelo efeito das não corrigidas de **períodos anteriores** (item 11);
-  - comunica aos **responsáveis pela governança** as não corrigidas, o efeito delas na opinião (identificando as individualmente relevantes, e requerendo a correção) e o efeito das de períodos anteriores (itens 12 e 13);
-  - solicita **representação formal** de que os efeitos das não corrigidas são **não relevantes**, individualmente e em conjunto; o **resumo** (demonstrativo de ajustes não registrados) vai **na representação ou anexo a ela** (item 14) (p. 5–6, 20–24).
+  - comunica aos <span class="g-comp">**responsáveis pela governança**</span> as não corrigidas, o efeito delas na opinião (identificando as individualmente relevantes, e requerendo a correção) e o efeito das de períodos anteriores (itens 12 e 13);
+  - solicita <mark style="background:#fff88f">**representação formal**</mark> de que os efeitos das não corrigidas são <mark style="background:#fff88f">**não relevantes**, individualmente e em conjunto</mark>; o **resumo** (demonstrativo de ajustes não registrados) vai **na representação ou anexo a ela** (item 14) (p. 5–6, 20–24).
 - **Três tipos de distorção** (úteis para avaliar e comunicar; a distinção <mark>não é irrelevante</mark>) (p. 6–8):
   - **factual**: a que **não deixa dúvida**;
-  - **de julgamento**: decorre de julgamento **da administração** (reconhecimento, mensuração, apresentação, divulgação, políticas contábeis que o auditor considera não razoáveis);
+  - **de julgamento**: decorre de <mark style="background:#fff88f">julgamento **da administração**</mark> (reconhecimento, mensuração, apresentação, divulgação, políticas contábeis que o auditor considera não razoáveis);
   - **projetada**: a <mark>melhor estimativa do auditor</mark> das distorções na população, projetando as encontradas na **amostra**.
 
 > [!quote]- Texto literal: NBC TA 450 (R1), itens 7, 8, 9, 11, 12, 13 e 14 (como transcritos no PDF Aud. 16, p. 20–24)
@@ -870,10 +870,10 @@ Na auditoria de demonstrações contábeis, o gabarito está correto porque **a
 - [ ] status [dom:: 0] [peso:: 2]
 
 **Conceito, categorias e limitações inerentes (COSO I; NBC TA 315 R2, item 12; NBC T 16.8; PDF Aud. 11, p. 3–4, 14–16, 31–38):**
-- **Sistema de controle interno (NBC TA 315 R2, item 12(m)):** planejado, implementado e mantido pelos **responsáveis pela governança, administração e outros empregados** para fornecer **segurança razoável** (nunca absoluta) quanto ao alcance de 3 categorias de objetivos: (1) **confiabilidade dos relatórios financeiros** (divulgação); (2) **efetividade e eficiência das operações** (operacional); e (3) **conformidade com leis e regulamentos** (*compliance*).
+- **Sistema de controle interno (NBC TA 315 R2, item 12(m)):** planejado, implementado e mantido pelos **responsáveis pela governança, administração e outros empregados** para fornecer <mark style="background:rgba(255,0,0,0.25)">**segurança razoável** (nunca absoluta)</mark> quanto ao alcance de 3 categorias de objetivos: (1) **confiabilidade dos relatórios financeiros** (divulgação); (2) **efetividade e eficiência das operações** (operacional); e (3) **conformidade com leis e regulamentos** (*compliance*).
 - **Categorias na revogada NBC T 16.8 (ainda cobrada pela FGV):** **operacional** (ações que propiciam o alcance dos objetivos), **contábil** (veracidade e fidedignidade dos registros e DCs) e **normativo** (observância da regulamentação pertinente).
-- **Limitações inerentes:** julgamento humano falho, erro humano, **conluio** entre duas ou mais pessoas, **burla pela administração** e **relação custo-benefício** (o custo do controle não deve superar o benefício esperado). Por isso, mesmo com controle interno excelente, **o auditor sempre executa um volume mínimo de procedimentos** (relação **inversa** entre qualidade/eficiência do controle interno e amplitude dos testes substantivos, nunca zero).
-- **Princípios norteadores cobrados pela FGV:** **segregação de funções / oposição de interesses** (separar autorização/aprovação, execução/custódia, controle e contabilização/registro — quem opera não registra; quem compra não autoriza pagamento), **relação custo-benefício**, atribuição de responsabilidades, definição de rotinas, limitação de acesso aos ativos, confronto de ativos com registros. *(Doutrina Crepaldi, cobrada na FGV: **desfalque temporário** = apossa-se do bem sem alterar o registro contábil; **desfalque permanente** = desvia o bem e **modifica os registros contábeis** para conciliar com o inventário.)*
+- **Limitações inerentes:** julgamento humano falho, erro humano, **conluio** entre duas ou mais pessoas, <mark style="background:#fff88f">**burla pela administração**</mark> e **relação custo-benefício** (o custo do controle não deve superar o benefício esperado). Por isso, mesmo com controle interno excelente, <mark style="background:rgba(255,0,0,0.25)">**o auditor sempre executa um volume mínimo de procedimentos**</mark> (<mark style="background:#fff88f">relação **inversa**</mark> entre qualidade/eficiência do controle interno e amplitude dos testes substantivos, nunca zero).
+- **Princípios norteadores cobrados pela FGV:** **segregação de funções / oposição de interesses** (separar autorização/aprovação, execução/custódia, controle e contabilização/registro — <mark style="background:rgba(255,0,0,0.25)">quem opera não registra</mark>; quem compra não autoriza pagamento), **relação custo-benefício**, atribuição de responsabilidades, definição de rotinas, limitação de acesso aos ativos, confronto de ativos com registros. *(Doutrina Crepaldi, cobrada na FGV: **desfalque temporário** = apossa-se do bem sem alterar o registro contábil; **desfalque permanente** = desvia o bem e <mark style="background:#fff88f">**modifica os registros contábeis**</mark> para conciliar com o inventário.)*
 
 **Os 5 componentes inter-relacionados do sistema de controle interno (NBC TA 315 R2, itens 12(m) e 21–27; PDF Aud. 11, p. 15–20):**
 1. **Ambiente de controle (item 21):** dá o **tom** da organização e serve de base para os demais componentes (cultura de integridade e ética, supervisão e independência da governança, atribuição de autoridade/responsabilidade, atração/retenção de competência, responsabilização). *Elementos clássicos do A78 (R1, ainda cobrados):* integridade e ética; compromisso com competência; participação da governança; filosofia e estilo operacional da administração; estrutura organizacional; atribuição de autoridade e responsabilidade; políticas e práticas de RH. *(Atividades de controle sobre TI **não** são elemento do ambiente de controle — são do componente Atividades de Controle!)*
@@ -911,13 +911,13 @@ Na auditoria de demonstrações contábeis, o gabarito está correto porque **a
 - [ ] status [dom:: 0] [peso:: 2]
 
 **Deficiência × deficiência significativa e quem recebe o quê (NBC TA 265, itens 5–11, A6–A7; PDF Aud. 11, p. 20–23):**
-- **Deficiência de controle interno (item 6):** ocorre quando (i) um controle é planejado, implementado ou operado de forma que não consegue prevenir, ou detectar e corrigir tempestivamente, distorções nas DCs; ou (ii) falta um controle necessário para isso.
-- **Comunicação à governança (item 9):** o auditor deve comunicar **tempestivamente e por escrito** as **deficiências significativas** identificadas durante a auditoria.
-- **Comunicação à administração (item 10):** tempestivamente, no nível apropriado: (a) **por escrito**, as **deficiências significativas** comunicadas (ou a comunicar) à governança, salvo se inapropriado comunicar diretamente à administração; e (b) **outras deficiências** (não significativas, mas que mereçam atenção da administração — não precisam ser por escrito).
-- **Conteúdo obrigatório da comunicação escrita (item 11):** (a) descrição das deficiências e explicação dos possíveis efeitos; (b) contexto da comunicação, explicando expressamente que: (i) o objetivo da auditoria era expressar opinião sobre as DCs; (ii) o controle interno foi considerado para planejar procedimentos, **não para expressar opinião sobre a eficácia do controle interno**; e (iii) os assuntos comunicados limitam-se às deficiências identificadas durante a auditoria consideradas importantes o suficiente para comunicar à governança.
+- **Deficiência de controle interno (item 6):** ocorre quando (i) um controle é planejado, implementado ou operado de forma que não consegue <mark style="background:#fff88f">prevenir, ou detectar e corrigir tempestivamente</mark>, distorções nas DCs; ou (ii) falta um controle necessário para isso.
+- **Comunicação à governança (item 9):** o auditor deve comunicar <mark style="background:#fff88f">**tempestivamente e por escrito**</mark> as <mark style="background:#fff88f">**deficiências significativas**</mark> identificadas durante a auditoria.
+- **Comunicação à administração (item 10):** tempestivamente, no nível apropriado: (a) <mark style="background:#fff88f">**por escrito**</mark>, as **deficiências significativas** comunicadas (ou a comunicar) à governança, <span class="g-cond">salvo se inapropriado</span> comunicar diretamente à administração; e (b) **outras deficiências** (não significativas, mas que mereçam atenção da administração — <mark style="background:rgba(255,0,0,0.25)">não precisam ser por escrito</mark>).
+- **Conteúdo obrigatório da comunicação escrita (item 11):** (a) descrição das deficiências e explicação dos possíveis efeitos; (b) contexto da comunicação, explicando expressamente que: (i) o objetivo da auditoria era expressar opinião sobre as DCs; (ii) o controle interno foi considerado para planejar procedimentos, <mark style="background:rgba(255,0,0,0.25)">**não para expressar opinião sobre a eficácia do controle interno**</mark>; e (iii) os assuntos comunicados limitam-se às deficiências identificadas durante a auditoria consideradas importantes o suficiente para comunicar à governança.
 - **Lista completa dos indicadores de deficiência significativa (item A7 — fecha a pendência acima) × fatores de avaliação (item A6):**
-  - **Indicadores (A7):** (1) aspectos ineficazes do ambiente de controle (transações de interesse financeiro da administração não analisadas pela governança; **fraude da administração, relevante ou não**, não prevenida pelo controle; falha em corrigir deficiências significativas comunicadas antes); (2) ausência de processo de avaliação de risco quando normalmente esperado; (3) processo de avaliação de risco ineficaz; (4) resposta ineficaz a riscos significativos; (5) distorção detectada pelo auditor que o controle não preveniu/detectou e corrigiu; (6) reapresentação de DCs anteriores para corrigir distorção relevante por erro ou fraude; (7) incapacidade da administração de supervisionar a elaboração das DCs.
-  - **Assuntos de ponderação (A6 — NÃO são indicadores do A7):** probabilidade de distorção futura; suscetibilidade a perda/fraude; **subjetividade e complexidade na determinação de valores estimados** (ex.: valor de mercado); valores expostos; volume de atividade; importância dos controles; causa/frequência das exceções; interação com outras deficiências.
+  - **Indicadores (A7):** (1) aspectos ineficazes do ambiente de controle (transações de interesse financeiro da administração não analisadas pela governança; **fraude da administração, <mark style="background:rgba(255,0,0,0.25)">relevante ou não</mark>**, não prevenida pelo controle; falha em corrigir deficiências significativas comunicadas antes); (2) <mark style="background:#fff88f">ausência de processo de avaliação de risco</mark> quando normalmente esperado; (3) processo de avaliação de risco ineficaz; (4) resposta ineficaz a riscos significativos; (5) distorção detectada pelo auditor que o controle não preveniu/detectou e corrigiu; (6) reapresentação de DCs anteriores para corrigir distorção relevante por erro ou fraude; (7) incapacidade da administração de supervisionar a elaboração das DCs.
+  - **Assuntos de ponderação (A6 — <mark style="background:rgba(255,0,0,0.25)">NÃO são indicadores do A7</mark>):** probabilidade de distorção futura; suscetibilidade a perda/fraude; **subjetividade e complexidade na determinação de valores estimados** (ex.: valor de mercado); valores expostos; volume de atividade; importância dos controles; causa/frequência das exceções; interação com outras deficiências.
 
 > [!quote]- Texto literal: NBC TA 265, itens 6, 9, 10, 11 e A7 (PDF Aud. 11, p. 21–23)
 > Deficiência de controle interno existe quando: (i) o controle é planejado, implementado ou operado de tal forma que não consegue <mark>prevenir, ou detectar e corrigir tempestivamente</mark>, distorções nas demonstrações contábeis; ou (ii) <span class="g-cond">falta um controle necessário</span> para prevenir, ou detectar e corrigir tempestivamente, distorções nas demonstrações contábeis.
@@ -962,19 +962,19 @@ Na auditoria de demonstrações contábeis, o gabarito está correto porque **a
 
 **Duas abordagens gerais de resposta ao risco** (NBC TA 330, item 8 c/c item 18):
 - <mark class="prova" style="background:rgba(0,170,170,0.28)">**Abordagem combinada:**</mark> o auditor executa **testes de controle**, conjugados com **procedimentos substantivos** — cabível quando espera que os controles sejam efetivos, ou quando só procedimentos substantivos não bastam.
-- **Abordagem substantiva:** o auditor **não** testa a efetividade operacional dos controles, e responde ao risco **apenas** com procedimentos substantivos. Mesmo nessa abordagem, o item 18 **obriga** procedimentos substantivos para **toda** classe de transações, saldo de contas e divulgação significativos — já registrado acima.
+- **Abordagem substantiva:** o auditor <mark style="background:rgba(255,0,0,0.25)">**não** testa a efetividade operacional dos controles</mark>, e responde ao risco **apenas** com procedimentos substantivos. Mesmo nessa abordagem, o item 18 <mark style="background:#fff88f">**obriga** procedimentos substantivos</mark> para **toda** classe de transações, saldo de contas e divulgação significativos — já registrado acima.
 
 > ⚠️ **Risco significativo** (NBC TA 330, item 21) — se o auditor optar por **não** testar a efetividade operacional dos controles relativos a um risco avaliado como **significativo**, os procedimentos substantivos executados em resposta a esse risco **<mark style="background:#fff88f">devem incluir testes de detalhes</mark>**. Um procedimento analítico substantivo, isoladamente, **não é suficiente** diante de risco significativo.
 
 **Procedimentos analíticos substantivos × testes de detalhes:**
-- **Procedimentos analíticos substantivos** costumam ser mais aplicáveis a **grandes volumes de transações que tendem a ser previsíveis** ao longo do tempo.
-- **Testes de detalhes** costumam ser mais apropriados para obter evidência sobre **afirmações relacionadas a saldos contábeis**, como existência e avaliação.
+- **Procedimentos analíticos substantivos** costumam ser mais aplicáveis a <mark style="background:#fff88f">**grandes volumes de transações que tendem a ser previsíveis**</mark> ao longo do tempo.
+- **Testes de detalhes** costumam ser mais apropriados para obter evidência sobre <mark style="background:#fff88f">**afirmações relacionadas a saldos contábeis**</mark>, como existência e avaliação.
 
 > NBC T 11, alínea e — **revisão analítica**: verificação do comportamento de valores significativos, mediante índices, quocientes, quantidades absolutas ou outros meios, com vistas à identificação de situação ou tendências atípicas.
 
 **Timing — data intermediária × final do período** (NBC TA 330, item 22):
 - Quanto **maior o risco avaliado** de distorção relevante, **maior a probabilidade** de o auditor executar procedimentos substantivos <mark style="background:rgba(255,0,0,0.25)">**próximo ou no final do período**</mark>, em vez de em data intermediária.
-- Se testes de controle ou procedimentos substantivos forem executados em **data intermediária**, o auditor deve cobrir o **período remanescente** mediante: (a) procedimentos substantivos combinados com testes de controle; ou (b), se suficiente, apenas **procedimentos substantivos adicionais** — que forneçam base razoável para estender as conclusões da data intermediária até o final do período.
+- Se testes de controle ou procedimentos substantivos forem executados em **data intermediária**, o auditor deve cobrir o <mark style="background:#fff88f">**período remanescente**</mark> mediante: (a) procedimentos substantivos combinados com testes de controle; ou (b), se suficiente, apenas **procedimentos substantivos adicionais** — que forneçam base razoável para estender as conclusões da data intermediária até o final do período.
 
 **Procedimentos substantivos no encerramento das demonstrações** (NBC TA 330; captura 06/10, comentário do TEC na #3952163) — os procedimentos substantivos <span class="g-cond">devem incluir</span> os relacionados ao processo de encerramento: (a) <mark style="background:#fff88f">confrontar ou conciliar as informações nas demonstrações contábeis com os registros contábeis que as suportam</mark>; (b) examinar lançamentos relevantes de diário e outros ajustes feitos na elaboração das demonstrações. Vale <span class="g-cond">independentemente</span> do nível de risco avaliado (ver item 18, acima).
 
@@ -1028,7 +1028,7 @@ Na auditoria de demonstrações contábeis, o gabarito está correto porque **a
   - no **nível das demonstrações como um todo** (<mark style="background:rgba(255,0,0,0.25)">risco disseminado, que afeta muitas afirmações</mark>) → <mark>**respostas gerais**</mark> (item 5);
   - no **nível das afirmações** (classes de transações, saldos e divulgações) → <mark>**procedimentos adicionais**</mark> (testes de controle e procedimentos substantivos), com natureza, época e extensão baseadas no risco avaliado (item 6).
 - **Ao planejar os procedimentos adicionais**, o auditor considera as razões da avaliação: a probabilidade de distorção pelas características da conta (**risco inerente**) e se a avaliação conta com os controles (**risco de controle**, o que exige testá-los); e obtém evidência <mark>**mais persuasiva quanto maior o risco**</mark> (p. 12).
-- **Ambiente de controle:** eficaz → mais confiança no controle interno e na evidência interna, e alguns procedimentos podem ir para **data intermediária**; **ineficaz** → mais procedimentos **no fim do período**, evidência substantiva **mais extensa** e **mais locais** no alcance (p. 16–17).
+- **Ambiente de controle:** eficaz → mais confiança no controle interno e na evidência interna, e alguns procedimentos podem ir para <mark style="background:#fff88f">**data intermediária**</mark>; **ineficaz** → mais procedimentos <mark style="background:#fff88f">**no fim do período**</mark>, evidência substantiva **mais extensa** e **mais locais** no alcance (p. 16–17).
 
 > [!quote]- Texto literal: NBC TA 330 (R1), itens 5 e 6 (como transcritos no PDF Aud. 16, p. 24–25)
 > Respostas gerais
@@ -1051,8 +1051,8 @@ Na auditoria de demonstrações contábeis, o gabarito está correto porque **a
 
 - **Quando testar o controle:** (a) a avaliação de risco **espera** que os controles funcionem (o auditor pretende **confiar** neles para dimensionar os substantivos); ou (b) os **substantivos sozinhos não bastam** no nível das afirmações. Evidência <mark>mais persuasiva quanto maior a confiança</mark> no controle (p. 12).
 - **Como testar:** <mark>**indagação junto com outros procedimentos**</mark>, sobre o **modo** como o controle foi aplicado no período, a **consistência** e **por quem** ou por que meios; e verificar se o controle depende de outros (**controles indiretos**) (p. 12).
-- **Período intermediário:** obter evidência das alterações significativas depois dele e decidir a evidência adicional do período remanescente (p. 13).
-- **Evidência de auditoria anterior:** pesa-se a efetividade dos outros elementos do controle interno, se o controle é **manual ou automatizado**, os controles gerais de TI, desvios e troca de pessoal, mudança de circunstâncias e o risco. Confirma-se por **indagação com observação ou inspeção** se houve alteração (p. 13):
+- **Período intermediário:** obter evidência das alterações significativas depois dele e decidir a <mark style="background:#fff88f">evidência adicional do período remanescente</mark> (p. 13).
+- **Evidência de auditoria anterior:** pesa-se a efetividade dos outros elementos do controle interno, se o controle é <mark style="background:#fff88f">**manual ou automatizado**</mark>, os controles gerais de TI, desvios e troca de pessoal, mudança de circunstâncias e o risco. Confirma-se por <mark style="background:#fff88f">**indagação com observação ou inspeção**</mark> se houve alteração (p. 13):
   - **houve alteração** → testar **na auditoria corrente**;
   - **não houve** → testar <mark>**<mark style="background:rgba(255,0,0,0.25)">pelo menos uma vez a cada três auditorias</mark>**</mark>, e **alguns controles em todas**, para não testar tudo num ano e nada nos dois seguintes.
 - **Risco significativo:** se o auditor vai confiar em controles sobre ele, testa-os <mark>**no período corrente**</mark> (p. 13–14).
@@ -1077,13 +1077,13 @@ Na auditoria de demonstrações contábeis, o gabarito está correto porque **a
 - [ ] status [dom:: 0] [peso:: 2]
 
 - **Confirmação externa:** o auditor deve **considerar** se a executa como procedimento substantivo (p. 14).
-- **Encerramento** (o PDF não dá o número do item): confrontar ou conciliar as informações das demonstrações, **inclusive das divulgações**, com os registros que as suportam, obtidas **dentro ou fora do razão geral e dos auxiliares**, e examinar os lançamentos relevantes de diário e outros ajustes (p. 14).
-  - ⚠️ O PDF (p. 14) repete a alínea (a): primeiro a redação antiga ("confrontar ou conciliar as demonstrações contábeis com os registros"), depois a vigente, que inclui as divulgações. Vale a segunda.
+- **Encerramento** (o PDF não dá o número do item): confrontar ou conciliar as informações das demonstrações, <mark style="background:#fff88f">**inclusive das divulgações**</mark>, com os registros que as suportam, obtidas <mark style="background:rgba(255,0,0,0.25)">**dentro ou fora do razão geral e dos auxiliares**</mark>, e examinar os lançamentos relevantes de diário e outros ajustes (p. 14).
+  - ⚠️ O PDF (p. 14) repete a alínea (a): primeiro a redação antiga ("confrontar ou conciliar as demonstrações contábeis com os registros"), depois a vigente, que inclui as divulgações. <mark style="background:rgba(255,0,0,0.25)">Vale a segunda</mark>.
 - **Risco significativo só com substantivos:** os procedimentos <mark>devem incluir **testes de detalhes**</mark> (p. 14–15).
 - **Distorção inesperada em data intermediária:** reavaliar o risco e a natureza, época e extensão dos substantivos do período remanescente (p. 15).
-- **Adequação da apresentação** (item 24): procedimentos para avaliar se a apresentação das demonstrações **como um todo**, com as divulgações, segue a estrutura de relatório financeiro (p. 28).
+- **Adequação da apresentação** (item 24): procedimentos para avaliar se a apresentação das demonstrações <mark style="background:#fff88f">**como um todo**</mark>, com as divulgações, segue a estrutura de relatório financeiro (p. 28).
 - **Suficiência da evidência:** antes de concluir, reavaliar se a avaliação de risco nas afirmações continua apropriada; considerar **toda** evidência relevante, <mark>**corrobore ou contradiga**</mark> as afirmações; <mark style="background:rgba(255,0,0,0.25)">sem evidência suficiente sobre afirmação relevante</mark>, tentar obter mais e, não conseguindo, <mark>opinião **com ressalva** ou **abstenção**</mark> (p. 15).
-- **Documentação:** (a) as respostas gerais e a natureza, época e extensão dos procedimentos adicionais; (b) a ligação desses procedimentos com os riscos nas afirmações; (c) os resultados e as conclusões não evidentes; mais as conclusões sobre controles testados em auditoria anterior que serão reaproveitados, e a demonstração de que as demonstrações batem com os registros (p. 15–16).
+- **Documentação:** (a) as respostas gerais e a natureza, época e extensão dos procedimentos adicionais; (b) a <mark style="background:#fff88f">ligação desses procedimentos com os riscos</mark> nas afirmações; (c) os resultados e as conclusões não evidentes; mais as conclusões sobre controles testados em auditoria anterior que serão reaproveitados, e a demonstração de que as demonstrações batem com os registros (p. 15–16).
 
 > [!quote]- Texto literal: NBC TA 330 (R1), item 24 (como transcrito no PDF Aud. 16, p. 28)
 > Adequação da apresentação das demonstrações contábeis
@@ -1111,7 +1111,7 @@ Na auditoria de demonstrações contábeis, o gabarito está correto porque **a
 ### Confiabilidade da Evidência e os 7 Procedimentos (NBC TA 500)
 - [ ] status [dom:: 0] [peso:: 2]
 
-- **Natureza e alcance da evidência (NBC TA 500, A1–A2):** tem natureza **cumulativa**; abrange informações que corroboram **e que contradizem** as afirmações da administração; inclusive a **ausência de informações** (ex.: recusa da administração em fornecer representação solicitada) constitui evidência de auditoria *(PDF 5, pp. 6–8)*.
+- **Natureza e alcance da evidência (NBC TA 500, A1–A2):** tem natureza **cumulativa**; abrange informações <mark style="background:rgba(255,0,0,0.25)">que corroboram **e que contradizem**</mark> as afirmações da administração; inclusive a <mark style="background:#fff88f">**ausência de informações**</mark> (ex.: recusa da administração em fornecer representação solicitada) constitui evidência de auditoria *(PDF 5, pp. 6–8)*.
 - **Hierarquia de confiabilidade da evidência (NBC TA 500, A31 — regra de ouro da FGV):**
   1. Evidência obtida de **fontes independentes externas** à entidade é mais confiável que a interna;
   2. Evidência gerada **internamente** é mais confiável quando os **controles relacionados são efetivos** *(cobrado na RFB 2023 Q70)*;
@@ -1126,8 +1126,8 @@ Na auditoria de demonstrações contábeis, o gabarito está correto porque **a
   5. **Reexecução:** execução **independente pelo auditor** de procedimentos ou controles originalmente realizados como parte do controle interno da entidade;
   6. **Procedimentos analíticos (revisão analítica — NBC TA 520):** avaliações de informações contábeis por análise de relações plausíveis entre dados financeiros e não financeiros (aplicável no planejamento, na execução como substantivo e na revisão final; se identificar flutuações inconsistentes → **indagação à administração** + <mark style="background:rgba(255,0,0,0.25)">evidência apropriada para as respostas</mark>);
   7. **Indagação:** busca de informações junto a pessoas com conhecimento **financeiro ou não financeiro**, dentro ou fora da entidade (formal escrita ou informal oral); **sozinha, não fornece evidência suficiente** de ausência de distorção relevante nem da efetividade operacional dos controles; a avaliação das respostas é parte integral da indagação *(SEFAZ-AM 2022 Q39)*.
-- **Testes de observância (controles) × testes substantivos:** testes de observância avaliam com razoável segurança se os controles internos estão em efetivo funcionamento; testes substantivos (de detalhes e analíticos substantivos) buscam evidência quanto à **suficiência, exatidão e validade** dos saldos e transações *(PDF 5, pp. 38–43)*.
-- **Especialista da administração × fonte de informações externa (NBC TA 500, item 8):** quando a informação é preparada com o trabalho de especialista da administração, o auditor deve avaliar **competência, habilidades e objetividade** desse especialista, obter entendimento do trabalho e avaliar sua adequação como evidência *(CGU 2022)*.
+- **Testes de observância (controles) × testes substantivos:** testes de observância avaliam com razoável segurança se os controles internos estão em efetivo funcionamento; testes substantivos (de detalhes e analíticos substantivos) buscam evidência quanto à <mark style="background:#fff88f">**suficiência, exatidão e validade**</mark> dos saldos e transações *(PDF 5, pp. 38–43)*.
+- **Especialista da administração × fonte de informações externa (NBC TA 500, item 8):** quando a informação é preparada com o trabalho de especialista da administração, o auditor deve avaliar <mark style="background:#fff88f">**competência, habilidades e objetividade**</mark> desse especialista, obter entendimento do trabalho e avaliar sua adequação como evidência *(CGU 2022)*.
 
 > [!quote]- Texto literal: NBC TA 500 — ausência de informações e objetivo *(PDF 5, pp. 6–8 e 85)*
 > "O auditor deve definir e executar procedimentos de auditoria que sejam apropriados às circunstâncias com o objetivo de obter evidência de auditoria <mark>apropriada e suficiente</mark>." (NBC TA 500, item 6)
@@ -1172,11 +1172,11 @@ Na auditoria de demonstrações contábeis, o gabarito está correto porque **a
 ### Confirmações Externas / Circularização (NBC TA 505)
 - [ ] status [dom:: 0] [peso:: 2]
 
-- **Conceito e espécies (NBC TA 505, item 6):** evidência de auditoria obtida como resposta por escrito direta para o auditor de terceiro (parte que confirma), em papel, formato eletrônico ou outro meio *(PDF 5, pp. 43–49)*:
-  - **Solicitação de confirmação positiva:** a parte que confirma deve responder **diretamente ao auditor** indicando se **concorda ou discorda** das informações, ou fornecendo as informações solicitadas (**em preto / fechada** = informa o saldo para confirmar; **em branco / aberta** = pede que o terceiro informe o saldo, dando maior segurança contra subavaliação).
-  - **Solicitação de confirmação negativa:** a parte que confirma deve responder **somente se discordar** das informações fornecidas — fornece evidência **menos persuasiva** e **não** deve ser usada como único procedimento substantivo, salvo quando presentes **4 condições cumulativas** (risco de distorção relevante avaliado como **baixo** + população com **grande número de saldos pequenos e homogêneos** + **taxa de exceção esperada muito baixa** + o auditor desconhece circunstâncias que levem os destinatários a desconsiderar a solicitação).
-- **Resposta não recebida e exceção:** **resposta não recebida** = ausência de resposta ou resposta incompleta a confirmação positiva, ou devolução sem entrega → exige **procedimentos alternativos** de auditoria. **Exceção** = resposta que indica diferença entre a informação solicitada/constante nos registros da entidade e a informada pela parte que confirma.
-- **Recusa da administração (NBC TA 505, item 8):** o auditor deve **(a)** indagar sobre os motivos e buscar evidência de sua validade/razoabilidade; **(b)** avaliar implicações na avaliação dos riscos (inclusive risco de fraude); e **(c)** executar procedimentos alternativos. Se a recusa for **não razoável** ou não obtiver evidência alternativa suficiente → comunicar aos responsáveis pela governança e avaliar efeito na opinião (NBC TA 705).
+- **Conceito e espécies (NBC TA 505, item 6):** evidência de auditoria obtida como <mark style="background:#fff88f">resposta por escrito direta para o auditor</mark> de terceiro (parte que confirma), em papel, formato eletrônico ou outro meio *(PDF 5, pp. 43–49)*:
+  - **Solicitação de confirmação positiva:** a parte que confirma deve responder <mark style="background:#fff88f">**diretamente ao auditor**</mark> indicando se **concorda ou discorda** das informações, ou fornecendo as informações solicitadas (**em preto / fechada** = informa o saldo para confirmar; <mark style="background:rgba(255,0,0,0.25)">**em branco / aberta**</mark> = pede que o terceiro informe o saldo, dando maior segurança contra subavaliação).
+  - **Solicitação de confirmação negativa:** a parte que confirma deve responder <span class="g-cond">**somente se discordar**</span> das informações fornecidas — fornece evidência <mark style="background:#fff88f">**menos persuasiva**</mark> e **não** deve ser usada como único procedimento substantivo, salvo quando presentes <span class="g-num">**4 condições cumulativas**</span> (risco de distorção relevante avaliado como **baixo** + população com **grande número de saldos pequenos e homogêneos** + **taxa de exceção esperada muito baixa** + o auditor desconhece circunstâncias que levem os destinatários a desconsiderar a solicitação).
+- **Resposta não recebida e exceção:** **resposta não recebida** = ausência de resposta ou resposta incompleta a confirmação positiva, ou devolução sem entrega → exige <mark style="background:#fff88f">**procedimentos alternativos**</mark> de auditoria. **Exceção** = resposta que <mark style="background:#fff88f">indica diferença</mark> entre a informação solicitada/constante nos registros da entidade e a informada pela parte que confirma.
+- **Recusa da administração (NBC TA 505, item 8):** o auditor deve **(a)** indagar sobre os motivos e buscar evidência de sua validade/razoabilidade; **(b)** avaliar implicações na avaliação dos riscos (inclusive risco de fraude); e **(c)** executar procedimentos alternativos. Se a recusa for <span class="g-cond">**não razoável**</span> ou não obtiver evidência alternativa suficiente → <mark style="background:#fff88f">comunicar aos responsáveis pela governança</mark> e avaliar efeito na opinião (NBC TA 705).
 - **Classificação dos resultados (NBC TA 505, A24):** respostas apropriadas; respostas consideradas não confiáveis; respostas não recebidas; e exceções *(SUDENE-PE 2013)*.
 
 > [!quote]- Texto literal: NBC TA 505 — resposta não recebida *(PDF 5, p. 13)*
@@ -1280,14 +1280,14 @@ _Representação_:
 ![471](https://cdn.tecconcursos.com.br/discussoes/00172306/01bbfbd8-1b59-4bb2-8c47-ea9e00f3a4bf.png)
 
 **Fraude × erro e o risco de não detectar (NBC TA 240, como resumida no PDF Aud. 20, p. 3–4):**
-- **Fraude**: ato **intencional** de administração, governança, empregados ou terceiros, com dolo para vantagem injusta ou ilegal; **erro**: ato **não intencional** (omissão, desatenção, má interpretação).
+- **Fraude**: ato <mark style="background:#fff88f">**intencional**</mark> de administração, governança, empregados ou terceiros, com dolo para vantagem injusta ou ilegal; **erro**: ato <mark style="background:#fff88f">**não intencional**</mark> (omissão, desatenção, má interpretação).
 - O risco de não detectar distorção relevante por **fraude** é <mark>maior</mark> que por erro: esquemas para ocultar (falsificação, omissão deliberada, falsas representações) e **conluio**, que faz a evidência falsa parecer persuasiva.
-- O risco é ainda maior na fraude **da administração** do que na dos empregados, porque ela pode manipular registros e **burlar controles**; por isso o **ceticismo** e a lembrança de que procedimentos eficazes contra erro podem não servir contra fraude.
+- O risco é ainda maior na fraude **da administração** do que na dos empregados, porque ela pode manipular registros e <mark style="background:#fff88f">**burlar controles**</mark>; por isso o **ceticismo** e a lembrança de que procedimentos eficazes contra erro podem não servir contra fraude.
 
 **Fatores de risco de apropriação indevida de ativos (NBC TA 240, Apêndice 1, como transcrito no PDF Aud. 20, p. 8–10)**, nas 3 condições do triângulo:
 - **incentivo/pressão**: obrigações financeiras pessoais; relações adversas com empregados (demissões, mudança de remuneração ou benefícios, recompensas abaixo da expectativa);
-- **oportunidade**: muito dinheiro em mão; estoque pequeno, valioso ou procurado; ativos facilmente conversíveis; e controle inadequado: segregação de funções falha, supervisão fraca, registros e conciliações falhos, **falta de férias obrigatórias** em funções-chave, acesso mal controlado a sistemas;
-- **atitude/racionalização**: descaso com o monitoramento e com o controle, insatisfação com a entidade, mudança de estilo de vida, **tolerância a pequenos roubos**.
+- **oportunidade**: muito dinheiro em mão; estoque pequeno, valioso ou procurado; ativos facilmente conversíveis; e controle inadequado: segregação de funções falha, supervisão fraca, registros e conciliações falhos, <mark style="background:#fff88f">**falta de férias obrigatórias**</mark> em funções-chave, acesso mal controlado a sistemas;
+- **atitude/racionalização**: descaso com o monitoramento e com o controle, insatisfação com a entidade, mudança de estilo de vida, <mark style="background:#fff88f">**tolerância a pequenos roubos**</mark>.
 
 > [!example]- Cobrado em prova (outras bancas, questão do PDF Aud. 20)
 > - CESPE, TCE-RO 2019 → os fatores do triângulo da fraude são **pressão, oportunidade e racionalização** (gab. B) (p. 7–8).
@@ -1302,19 +1302,19 @@ _Representação_:
 - [ ] status [dom:: 0] [peso:: 2] [prova:: 1]
 
 **Responsabilidades (NBC TA 240 R1, itens 4–7 e 10; PDF Aud. 7, p. 7–8 e 74–80):**
-- **Prevenção e detecção da fraude:** a **principal responsabilidade** é dos **responsáveis pela governança da entidade e da sua administração** (criar cultura de honestidade/ética, prevenção e dissuasão). O auditor **não** tem essa responsabilidade principal e **não** estabelece juridicamente se houve fraude.
-- **Responsabilidade e objetivos do auditor (itens 5 e 10):** obter **segurança razoável** (nunca garantia/absoluta, devido às limitações inerentes) de que as DCs como um todo não contêm distorções relevantes causadas por fraude ou erro. Seus 3 objetivos (item 10): (a) identificar e avaliar os riscos de distorção relevante decorrente de fraude; (b) obter evidência suficiente e apropriada sobre esses riscos por meio de respostas apropriadas; (c) responder adequadamente face à fraude ou suspeita de fraude identificada.
+- **Prevenção e detecção da fraude:** a **principal responsabilidade** é dos <span class="g-comp">**responsáveis pela governança da entidade e da sua administração**</span> (criar cultura de honestidade/ética, prevenção e dissuasão). O auditor **não** tem essa responsabilidade principal e <mark style="background:rgba(255,0,0,0.25)">**não** estabelece juridicamente se houve fraude</mark>.
+- **Responsabilidade e objetivos do auditor (itens 5 e 10):** obter <mark style="background:#fff88f">**segurança razoável**</mark> (nunca garantia/absoluta, devido às limitações inerentes) de que as DCs como um todo não contêm distorções relevantes causadas por fraude ou erro. Seus 3 objetivos (item 10): (a) identificar e avaliar os riscos de distorção relevante decorrente de fraude; (b) obter evidência suficiente e apropriada sobre esses riscos por meio de respostas apropriadas; (c) responder adequadamente face à fraude ou suspeita de fraude identificada.
 - **Hierarquia do risco de não detecção (itens 6 e 7):**
-  - Risco de não detectar distorção relevante por **fraude** > por **erro** (esquemas sofisticados de ocultação: falsificação, omissão deliberada, falsas representações, **conluio**).
-  - Risco de não detectar fraude da **administração** > fraude de **empregados** (posição privilegiada para manipular registros direta ou indiretamente e **burlar controles**).
+  - Risco de não detectar distorção relevante por **fraude** > por **erro** (<mark style="background:#fff88f">esquemas sofisticados de ocultação</mark>: falsificação, omissão deliberada, falsas representações, **conluio**).
+  - Risco de não detectar fraude da **administração** > fraude de **empregados** (<mark style="background:#fff88f">posição privilegiada para manipular registros</mark> direta ou indiretamente e **burlar controles**).
 
 **Dois tipos de distorções intencionais pertinentes ao auditor (NBC TA 240 R1, itens 3 e A4; PDF Aud. 7, p. 7 e 77–78):**
 1. **Informações contábeis fraudulentas:** manipulação/falsificação/alteração de registros ou documentos; omissão, antecipação ou atraso intencional no reconhecimento de eventos/operações do período; aplicação intencionalmente incorreta de princípios contábeis; ajustes indevidos em premissas de estimativas; lançamentos fictícios no diário (especialmente no fim do período).
 2. **Apropriação indevida de ativos:** furto de ativos físicos ou propriedade intelectual; desvio de recebimentos (contas já baixadas); pagamentos a fornecedores fictícios por bens/serviços não recebidos; uso de ativos da entidade para uso pessoal ou garantia pessoal.
 
 **Ceticismo, respostas globais e burla de controles (itens 12–14, 30, 32–33; PDF Aud. 7, p. 8–10):**
-- **Ceticismo profissional:** manter durante toda a auditoria, **não obstante a experiência passada** sobre honestidade da administração; se houver indício de documento inautêntico ou resposta inconsistente, **investigar**.
-- **Respostas globais (item 30):** (a) alocar e supervisionar pessoal conforme conhecimento, aptidão, capacidade e risco; (b) avaliar políticas contábeis subjetivas/complexas; (c) incorporar **elemento de imprevisibilidade** na natureza, época e extensão dos procedimentos (nunca com anúncio prévio rotineiro).
+- **Ceticismo profissional:** manter durante toda a auditoria, <mark style="background:rgba(255,0,0,0.25)">**não obstante a experiência passada**</mark> sobre honestidade da administração; se houver indício de documento inautêntico ou resposta inconsistente, **investigar**.
+- **Respostas globais (item 30):** (a) alocar e supervisionar pessoal conforme conhecimento, aptidão, capacidade e risco; (b) avaliar políticas contábeis subjetivas/complexas; (c) incorporar <mark style="background:#fff88f">**elemento de imprevisibilidade**</mark> na natureza, época e extensão dos procedimentos (nunca com anúncio prévio rotineiro).
 - **Risco de burla de controles pela administração (itens 32–33):** está **presente em todas as entidades** e é sempre tratado como **risco significativo**. Independentemente da avaliação, o auditor **deve**: (a) testar lançamentos no livro diário/razão e ajustes (especialmente de fim de período); (b) revisar estimativas contábeis em busca de vícios/tendenciosidade; (c) avaliar a justificativa de negócio de **<mark class="prova" style="background:rgba(0,170,170,0.28)">operações significativas fora do curso normal</mark>** (indicadores de alerta: forma excessivamente complexa, falta de discussão com governança e documentação inadequada, mais ênfase no tratamento contábil que na razão econômica, partes relacionadas não consolidadas sem revisão/aprovação).
 
 > [!quote]- Texto literal: NBC TA 240 (R1), itens 4, 5, 6, 7, 10, 30 e 32 (PDF Aud. 7, p. 8–10 e 75–79)
@@ -1355,13 +1355,13 @@ _Representação_:
 - [ ] status [dom:: 0] [peso:: 2]
 
 **Comunicação de fraude ou suspeita de fraude (NBC TA 240 R1, itens 41, 42 e 44; PDF Aud. 7, p. 12–13):**
-- **À administração (item 41):** tempestivamente, à pessoa de **nível apropriado** (um nível acima dos suspeitos), **mesmo que o assunto pareça inconsequente/não relevante** (ex.: pequeno furto de funcionário de baixo escalão), salvo proibição legal.
-- **Aos responsáveis pela governança (item 42):** tempestivamente (**verbalmente ou por escrito**), salvo se todos os responsáveis pela governança estiverem envolvidos na administração ou houver proibição legal, quando envolver: (a) a **administração**; (b) **empregados com funções significativas no controle interno**; ou (c) **outros** cuja fraude gere distorção relevante nas DCs. Se suspeitar da administração, discutir com a governança a natureza, época e extensão dos procedimentos necessários para concluir a auditoria.
-- **Às autoridades reguladoras e de controle (item 44):** o dever de confidencialidade **não é absoluto** — quando lei, regulamento ou norma ética exigir (no Brasil: apenas quando a legislação previr expressamente, como BCB, CVM e Lei 9.613/98 — lavagem de dinheiro / Res. CFC 1.530/2017), o auditor deve comunicar à autoridade externa competente.
-- **Representação formal específica sobre fraude (item 40):** administração (e governança, quando apropriado) declara que: (a) reconhece responsabilidade pelo controle interno antifraude; (b) revelou os resultados da sua avaliação de risco de fraude; (c) revelou conhecimento de fraude/suspeita envolvendo administração, empregados-chave ou outros com efeito relevante; (d) revelou suspeitas/indícios comunicados por empregados, ex-empregados, analistas, reguladores ou outros.
+- **À administração (item 41):** tempestivamente, à pessoa de **nível apropriado** (um nível acima dos suspeitos), <mark style="background:rgba(255,0,0,0.25)">**mesmo que o assunto pareça inconsequente/não relevante**</mark> (ex.: pequeno furto de funcionário de baixo escalão), <span class="g-cond">salvo proibição legal</span>.
+- **Aos responsáveis pela governança (item 42):** tempestivamente (<mark style="background:rgba(255,0,0,0.25)">**verbalmente ou por escrito**</mark>), <span class="g-cond">salvo se todos os responsáveis pela governança estiverem envolvidos na administração</span> ou houver proibição legal, quando envolver: (a) a **administração**; (b) **empregados com funções significativas no controle interno**; ou (c) **outros** cuja fraude gere distorção relevante nas DCs. Se suspeitar da administração, discutir com a governança a natureza, época e extensão dos procedimentos necessários para concluir a auditoria.
+- **Às autoridades reguladoras e de controle (item 44):** o dever de confidencialidade <mark style="background:rgba(255,0,0,0.25)">**não é absoluto**</mark> — quando lei, regulamento ou norma ética exigir (no Brasil: <span class="g-cond">apenas quando a legislação previr expressamente</span>, como BCB, CVM e Lei 9.613/98 — lavagem de dinheiro / Res. CFC 1.530/2017), o auditor deve comunicar à autoridade externa competente.
+- **Representação formal específica sobre fraude (item 40):** administração (e governança, quando apropriado) declara que: (a) reconhece <mark style="background:#fff88f">responsabilidade pelo controle interno antifraude</mark>; (b) revelou os resultados da sua avaliação de risco de fraude; (c) revelou conhecimento de fraude/suspeita envolvendo administração, empregados-chave ou outros com efeito relevante; (d) revelou suspeitas/indícios comunicados por empregados, ex-empregados, analistas, reguladores ou outros.
 
 **Impossibilidade de continuar e retirada do trabalho (itens 39 e A55; PDF Aud. 7, p. 11):**
-- Em **circunstâncias excepcionais** que coloquem em dúvida a capacidade de continuar (exemplos A55: entidade não toma ação apropriada mesmo em fraude não relevante; risco significativo de fraude relevante e generalizada; preocupação significativa com competência ou integridade da administração/governança), o auditor deve: (a) determinar responsabilidades profissionais e legais (inclusive reporte a quem aprovou a contratação ou reguladores); (b) considerar **retirar-se do trabalho**, quando permitido por lei/regulamento; (c) se retirar-se, discutir a saída e as razões com o nível apropriado da administração e governança e verificar exigência legal/profissional de comunicar a terceiros.
+- Em <span class="g-cond">**circunstâncias excepcionais**</span> que coloquem em dúvida a capacidade de continuar (exemplos A55: entidade não toma ação apropriada mesmo em fraude não relevante; risco significativo de fraude relevante e generalizada; preocupação significativa com competência ou integridade da administração/governança), o auditor deve: (a) determinar responsabilidades profissionais e legais (inclusive reporte a quem aprovou a contratação ou reguladores); (b) considerar <mark style="background:#fff88f">**retirar-se do trabalho**</mark>, quando permitido por lei/regulamento; (c) se retirar-se, discutir a saída e as razões com o nível apropriado da administração e governança e verificar exigência legal/profissional de comunicar a terceiros.
 
 > [!quote]- Texto literal: NBC TA 240 (R1), itens 39, 41, 42 e 44 (PDF Aud. 7, p. 11–13)
 > 39. Se, como resultado de uma distorção decorrente de fraude ou suspeita de fraude, o auditor encontrar <span class="g-cond">circunstâncias excepcionais</span> que coloquem em dúvida sua capacidade de continuar a realizar a auditoria, este deve: (a) determinar as responsabilidades profissionais e legais aplicáveis à situação (...); (b) considerar se seria apropriado o auditor <mark>retirar-se do trabalho</mark>, <span class="g-cond">quando essa saída for possível</span> conforme a lei ou regulamentação aplicável; e (c) caso o auditor se retire: (i) discutir com pessoa no nível apropriado da administração e com os responsáveis pela governança a saída do auditor do trabalho e as razões para a interrupção; e (ii) determinar se existe exigência profissional ou legal de comunicar a retirada do auditor do trabalho e as razões da saída à pessoa ou pessoas que contrataram a auditoria ou, em alguns casos, às autoridades reguladoras.
@@ -1388,12 +1388,12 @@ _Representação_:
 - [ ] status [dom:: 0] [peso:: 2]
 
 - **Definição (item 7):** <mark>declaração **escrita** pela administração, fornecida ao auditor, para confirmar certos assuntos ou suportar outra evidência</mark>; **não inclui** as demonstrações contábeis, as afirmações nelas contidas nem os livros e registros comprobatórios (PDF Aud. 15, p. 3, 5). "Carta de responsabilidade da administração" é o nome antigo; os dois termos são sinônimos (p. 4).
-- **Por que escrita:** a forma escrita leva a administração a tratar os assuntos com mais rigor; modificar ou não fornecer a representação pedida é sinal de alerta (p. 3).
+- **Por que escrita:** a forma escrita leva a administração a tratar os assuntos com mais rigor; modificar ou não fornecer a representação pedida <mark style="background:#fff88f">é sinal de alerta</mark> (p. 3).
 - **É evidência, mas não basta (item 4):** a representação formal é evidência de auditoria necessária, mas <mark>**sozinha não fornece evidência apropriada e suficiente**</mark> sobre nenhum dos assuntos; e uma representação confiável **não muda** a natureza nem a extensão das demais evidências (p. 5).
-- **Objetivos:** obter da administração (e, quando apropriado, da governança) a representação de que cumpriu suas responsabilidades; dar suporte a outras evidências quando necessário ou exigido por outra norma; reagir à representação fornecida ou à recusa (p. 4–5).
-- **As 2 espécies exigidas (itens 10 e 11):** sobre a **elaboração** das demonstrações de acordo com a estrutura aplicável (incluindo a apresentação adequada); e sobre as **informações fornecidas e a integridade das transações** (todas as informações e acessos fornecidos; todas as transações registradas e refletidas) (p. 4, 7). Outras normas pedem representações próprias, como a de eventos subsequentes e a do item 14 da NBC TA 450.
+- **Objetivos:** obter da administração (e, quando apropriado, da governança) a representação de que <mark style="background:#fff88f">cumpriu suas responsabilidades</mark>; dar suporte a outras evidências quando necessário ou exigido por outra norma; reagir à representação fornecida ou à recusa (p. 4–5).
+- **As 2 espécies exigidas (itens 10 e 11):** sobre a <mark style="background:#fff88f">**elaboração**</mark> das demonstrações de acordo com a estrutura aplicável (incluindo a apresentação adequada); e sobre as <mark style="background:#fff88f">**informações fornecidas e a integridade das transações**</mark> (todas as informações e acessos fornecidos; todas as transações registradas e refletidas) (p. 4, 7). Outras normas pedem representações próprias, como a de eventos subsequentes e a do item 14 da NBC TA 450.
   - ⚠️ O PDF (p. 4) chama a norma de eventos subsequentes de "NBC TA 580"; o certo é **NBC TA 560**.
-- **De quem (A2):** dos responsáveis pela elaboração das demonstrações; em regra a **administração** (diretor executivo e diretor financeiro, ou equivalentes), às vezes também a governança (p. 7). A administração pode consultar terceiros (atuário, engenheiro, jurídico) e usar a ressalva "com base no seu melhor conhecimento e crença", que o auditor pode aceitar (p. 3–4).
+- **De quem (A2):** dos responsáveis pela elaboração das demonstrações; em regra a <mark style="background:#fff88f">**administração**</mark> (diretor executivo e diretor financeiro, ou equivalentes), às vezes também a governança (p. 7). A administração pode consultar terceiros (atuário, engenheiro, jurídico) e usar a ressalva "com base no seu melhor conhecimento e crença", que o auditor pode aceitar (p. 3–4).
 - **Forma (item 15):** carta de representação **dirigida ao auditor** (p. 6).
 
 > [!quote]- Texto literal: NBC TA 580 (R1), itens 4, 7, 15 e A2 (como transcritos no PDF Aud. 15, p. 5–7)
@@ -1409,7 +1409,7 @@ _Representação_:
 - [ ] status [dom:: 0] [peso:: 2]
 
 - **Data (item 14 e A15):** <mark>tão próxima quanto praticável, mas **não posterior** à data do relatório do auditor</mark>; abrange **todas** as demonstrações e períodos do relatório. Como é evidência necessária, a opinião não pode ser expressa nem o relatório datado **antes** da data da representação (p. 5, 7). A norma revogada mandava emitir a carta na **mesma data do parecer**; também não se obtém a carta **antes do início** dos trabalhos (p. 5–6, 15).
-- **Dúvida sobre a confiabilidade (itens 16 a 18):** preocupação com competência, integridade, valores éticos ou diligência da administração → determinar o efeito sobre a confiabilidade das representações (verbais ou escritas) e da evidência em geral; representação **incompatível** com outra evidência → procedimentos para resolver; não resolvido → reconsiderar a avaliação da administração; não confiável → ações apropriadas, inclusive o efeito na opinião (NBC TA 705) (p. 6).
+- **Dúvida sobre a confiabilidade (itens 16 a 18):** preocupação com competência, integridade, valores éticos ou diligência da administração → determinar o efeito sobre a confiabilidade das representações (verbais ou escritas) e da evidência em geral; representação **incompatível** com outra evidência → procedimentos para resolver; não resolvido → <mark style="background:#fff88f">reconsiderar a avaliação da administração</mark>; não confiável → ações apropriadas, inclusive o efeito na opinião (NBC TA 705) (p. 6).
 - **Representação não fornecida (item 19):** <mark>discutir com a administração; reavaliar a **integridade** da administração e o efeito na confiabilidade; tomar ações apropriadas</mark>, inclusive o efeito na opinião (p. 6).
 - **Abstenção (item 20):** o auditor <mark>deve **abster-se** de emitir opinião</mark> se houver dúvida suficiente sobre a integridade da administração a ponto de as representações dos itens 10 e 11 não serem confiáveis, ou se a administração **não fornecer** essas representações (p. 6–7).
 
@@ -1501,10 +1501,10 @@ Resumo tec:
 ### Conceitos, Risco de Amostragem e Tamanho da Amostra (NBC TA 530)
 - [ ] status [dom:: 0] [peso:: 2] [prova:: 1]
 
-- **Objetivo e definição (NBC TA 530, itens 4 e 5):** aplicar procedimentos de auditoria em **menos de 100%** dos itens de população relevante, de maneira que **todas as unidades de amostragem tenham a mesma chance de serem selecionadas**, para proporcionar **base razoável** para o auditor concluir quanto à população *(PDF 6, pp. 3–18)*.
-- **Amostragem estatística × não estatística:** a **estatística** reúne cumulativamente (i) seleção **aleatória** dos itens da amostra e (ii) uso da **teoria das probabilidades** para avaliar os resultados, incluindo a **mensuração do risco de amostragem**. A escolha entre estatística e não estatística é questão de **julgamento do auditor** — ⚠️ **o tamanho da amostra NÃO é critério válido** para distinguir uma da outra *(ALE-RO 2018)*. Na não probabilística/não estatística, **não** é possível estimar matematicamente o erro amostral *(TRF-1 2024)*.
+- **Objetivo e definição (NBC TA 530, itens 4 e 5):** aplicar procedimentos de auditoria em <mark style="background:#fff88f">**menos de 100%**</mark> dos itens de população relevante, de maneira que <mark style="background:#fff88f">**todas as unidades de amostragem tenham a mesma chance de serem selecionadas**</mark>, para proporcionar **base razoável** para o auditor concluir quanto à população *(PDF 6, pp. 3–18)*.
+- **Amostragem estatística × não estatística:** a **estatística** reúne cumulativamente (i) seleção **aleatória** dos itens da amostra e (ii) uso da <mark style="background:#fff88f">**teoria das probabilidades**</mark> para avaliar os resultados, incluindo a **mensuração do risco de amostragem**. A escolha entre estatística e não estatística é questão de **julgamento do auditor** — ⚠️ <mark style="background:rgba(255,0,0,0.25)">**o tamanho da amostra NÃO é critério válido**</mark> para distinguir uma da outra *(ALE-RO 2018)*. Na não probabilística/não estatística, **não** é possível estimar matematicamente o erro amostral *(TRF-1 2024)*.
 - **Risco de amostragem × risco não resultante de amostragem:**
-  - **Risco de amostragem:** risco de a conclusão baseada na amostra diferir da conclusão se toda a população fosse testada. **Nunca pode ser eliminado** (só reduzido a nível aceitavelmente baixo aumentando a amostra). Leva a dois tipos de erro: **(1) Efetividade** (mais grave — leva a opinião inadequada: controles parecem mais efetivos do que são, ou distorção relevante não parece existir); **(2) Eficiência** (leva a **trabalho adicional** para provar que as conclusões iniciais estavam incorretas — *SEFAZ-MG 2023*).
+  - **Risco de amostragem:** risco de a conclusão baseada na amostra diferir da conclusão se toda a população fosse testada. <mark style="background:#fff88f">**Nunca pode ser eliminado**</mark> (só reduzido a nível aceitavelmente baixo aumentando a amostra). Leva a dois tipos de erro: **(1) Efetividade** (mais grave — <mark style="background:#fff88f">leva a opinião inadequada</mark>: controles parecem mais efetivos do que são, ou distorção relevante não parece existir); **(2) Eficiência** (leva a <mark style="background:#fff88f">**trabalho adicional**</mark> para provar que as conclusões iniciais estavam incorretas — *SEFAZ-MG 2023*).
   - **Risco não resultante de amostragem:** conclusão errônea por qualquer outra razão (uso de procedimentos inapropriados, interpretação errônea da evidência, <mark style="background:rgba(255,0,0,0.25)">não reconhecimento de distorção ou desvio</mark> — *Pref. São José dos Campos 2024*).
 - **Fatores que afetam o tamanho da amostra (NBC TA 530, Apêndices 2 e 3 — campeão da FGV e cobrado na RFB 2023 Q55):**
 
@@ -1524,7 +1524,7 @@ Resumo tec:
 > **Como cobrou:** troca de termo — Tamanho da amostra em teste de controle; a certa é "(E) Aumento na taxa esperada de desvio da população a ser testada: aumento."
 > **Lastro:** PDF p. 15 · [[FGV 2021 - SEFAZ-ES - AFRE (Específicos)#Q53]]
 
-- **Item selecionado sem possibilidade de aplicar o procedimento (item 11):** se não puder aplicar o procedimento nem procedimento alternativo adequado, o auditor deve tratar o item como **desvio do controle** (testes de controles) ou **distorção** (testes de detalhes) *(SMF Cuiabá 2024)*.
+- **Item selecionado sem possibilidade de aplicar o procedimento (item 11):** se não puder aplicar o procedimento nem procedimento alternativo adequado, o auditor deve tratar o item como <mark style="background:#fff88f">**desvio do controle**</mark> (testes de controles) ou <mark style="background:#fff88f">**distorção**</mark> (testes de detalhes) *(SMF Cuiabá 2024)*.
 
 > [!quote]- Texto literal: NBC TA 530 — definição de amostragem e distorção tolerável *(PDF 6, pp. 3 e 11)*
 > "Amostragem em auditoria é a aplicação de procedimentos de auditoria em <span class="g-num">menos de 100%</span> dos itens de população relevante para fins de auditoria, de maneira que todas as unidades de amostragem tenham a <mark>mesma chance de serem selecionadas</mark> para proporcionar uma base razoável que possibilite o auditor concluir sobre toda a população." (NBC TA 530, item 5, *a*)
@@ -1573,10 +1573,10 @@ Resumo tec:
   3. **Amostragem de unidade monetária (AUM):** seleção ponderada por valor na qual tamanho, seleção e avaliação geram conclusão em valores monetários;
   4. **Seleção ao acaso:** auditor seleciona a amostra sem seguir técnica estruturada (evitando viés ou previsibilidade; **<mark style="background:rgba(255,0,0,0.25)">não é apropriada</mark>** na amostragem estatística);
   5. **Seleção de bloco:** <mark style="background:rgba(255,0,0,0.25)">seleção de um ou mais blocos de itens contíguos</mark> na população (em geral **não pode ser usada** em amostragem de auditoria porque a maioria das populações tem itens sequenciais com características semelhantes entre si).
-- **Estratificação (NBC TA 530, item 5, *h* e Apêndice 1):** processo de dividir uma população em subpopulações (**estratos**), cada qual sendo um grupo de unidades de amostragem com **características semelhantes/homogêneas** (frequentemente valor monetário). Reduz a variabilidade dentro de cada estrato e permite **reduzir o tamanho da amostra** sem aumentar o risco; os resultados de um estrato **só podem ser projetados para os itens daquele mesmo estrato**, combinando-se as estimativas dos estratos para a população total *(TJ-AP 2024, CVM 2024, IMBEL 2021)*.
+- **Estratificação (NBC TA 530, item 5, *h* e Apêndice 1):** processo de dividir uma população em subpopulações (**estratos**), cada qual sendo um grupo de unidades de amostragem com <mark style="background:#fff88f">**características semelhantes/homogêneas**</mark> (frequentemente valor monetário). Reduz a variabilidade dentro de cada estrato e permite **reduzir o tamanho da amostra** sem aumentar o risco; os resultados de um estrato <mark style="background:rgba(255,0,0,0.25)">**só podem ser projetados para os itens daquele mesmo estrato**</mark>, combinando-se as estimativas dos estratos para a população total *(TJ-AP 2024, CVM 2024, IMBEL 2021)*.
 - **Anomalia e projeção de distorções (NBC TA 530, itens 5, *e*, 13 e 14):**
-  - **Anomalia:** distorção ou desvio que é **comprovadamente não representativo** da população (evento extremamente raro — exige elevado grau de certeza mediante procedimentos adicionais).
-  - **Projeção:** para **testes de detalhes**, o auditor **deve projetar** as distorções encontradas na amostra para a população (excluindo anomalias comprovadas); para **testes de controles**, **não é necessária projeção explícita** dos desvios porque a taxa de desvio da amostra já é a taxa projetada de desvio para a população.
+  - **Anomalia:** distorção ou desvio que é <mark style="background:#fff88f">**comprovadamente não representativo**</mark> da população (evento extremamente raro — exige elevado grau de certeza mediante procedimentos adicionais).
+  - **Projeção:** para **testes de detalhes**, o auditor <mark style="background:#fff88f">**deve projetar**</mark> as distorções encontradas na amostra para a população (excluindo anomalias comprovadas); para **testes de controles**, <mark style="background:rgba(255,0,0,0.25)">**não é necessária projeção explícita**</mark> dos desvios porque a taxa de desvio da amostra já é a taxa projetada de desvio para a população.
 - **Meios de seleção de itens para teste (NBC TA 500, A52):** (a) seleção de todos os itens (exame de 100%); (b) seleção de itens específicos; (c) amostragem de auditoria *(DPE-RJ 2014)*.
 
 > [!quote]- Texto literal: NBC TA 530 — estratificação e seleção sistemática *(PDF 6, pp. 11, 57 e 113)*
@@ -1622,9 +1622,9 @@ Resumo tec:
 - **Objetivos do auditor** *(Resumo TEC, p. 1)*: <mark style="background:#fff88f">formar uma opinião sobre as demonstrações</mark> com base na avaliação das conclusões da evidência de auditoria obtida e <mark style="background:#fff88f">expressar claramente essa opinião por relatório de auditoria por escrito</mark>, que também descreve a base da opinião.
 - **Relatório × parecer** *(p. 1, Longo 2011)*: relatório de auditoria, <span class="g-cond">anteriormente denominado parecer de auditoria</span>, é a expressão que as normas internacionais dão ao meio pelo qual o auditor apresenta a conclusão da auditoria, na forma de opinião.
 - **Dois grupos de opinião** *(pp. 1–2, Longo 2011)*: a <mark style="background:#fff88f">opinião não modificada</mark> (também "sem modificações" ou "opinião limpa") vale quando o auditor conclui que as demonstrações foram elaboradas, em todos os aspectos relevantes, de acordo com a estrutura de relatório financeiro aplicável; a <mark style="background:#fff88f">opinião modificada</mark> compreende <span class="g-comp">ressalva</span>, <span class="g-comp">adversa</span> e <span class="g-comp">abstenção de opinião</span>.
-- **Segurança razoável** *(p. 2)*: para formar a opinião, o auditor conclui se obteve segurança razoável de que as demonstrações, em conjunto, não têm distorções relevantes, por fraude ou erro, considerando os itens (a) a (i) do texto literal abaixo.
+- **Segurança razoável** *(p. 2)*: para formar a opinião, o auditor conclui se obteve <mark style="background:#fff88f">segurança razoável</mark> de que as demonstrações, em conjunto, não têm distorções relevantes, por fraude ou erro, considerando os itens (a) a (i) do texto literal abaixo.
 - **Quando cada uma vale** *(p. 3)*: opinião <span class="g-cond">não modificada</span> quando não houve limitação no alcance e o auditor pode concluir que as demonstrações foram elaboradas, em todos os aspectos relevantes, conforme a estrutura aplicável. Opinião <span class="g-cond">modificada</span> quando (a) não consegue obter evidência suficiente e apropriada para concluir se há distorções relevantes, ou (b) conclui, com base na evidência obtida, que há distorções relevantes. A modificada pode ser com ressalva (ou qualificada), adversa ou abstenção.
-- ⚠️ **Esquemas das pp. 3 e 49:** o mapa mental escreve a limitação de escopo como "não apresentam distorções relevantes, em razão de não se ter conseguido obter evidência", o que soa como ausência de distorção. Vale a redação da norma (p. 21): o auditor "não consegue obter evidência de auditoria apropriada e suficiente para concluir que as demonstrações contábeis como um todo não apresentam distorções relevantes".
+- ⚠️ **Esquemas das pp. 3 e 49:** o mapa mental escreve a limitação de escopo como "não apresentam distorções relevantes, em razão de não se ter conseguido obter evidência", o que soa como ausência de distorção. Vale a redação da norma (p. 21): o auditor "<mark style="background:#fff88f">não consegue obter evidência de auditoria apropriada e suficiente</mark> para concluir que as demonstrações contábeis como um todo não apresentam distorções relevantes".
 
 > [!quote]- Texto literal: conclusão para formar a opinião e quando modificar (Resumo TEC) (pp. 2–3)
 > Para formar a opinião de auditoria, o auditor deve concluir se obteve segurança razoável de que as demonstrações financeiras, tomadas em conjunto, não apresentam distorções relevantes, sejam elas decorrentes de fraude ou erro. Essa conclusão deve levar em consideração se:
@@ -1683,7 +1683,7 @@ Quadro: onde a NBC TA 700 trata de cada elemento do relatório
 - **Seção "Opinião"** *(itens 23 a 27, pp. 7–8)*: é a <mark style="background:#fff88f">primeira seção</mark> e tem "Opinião" como título. Deve identificar a entidade, afirmar que as demonstrações foram auditadas, identificar o título de cada demonstração, referir-se às notas explicativas (com o resumo das principais políticas contábeis) e especificar a data ou o período de cada demonstração. Na apresentação adequada, usa uma de duas frases equivalentes: "apresentam adequadamente, em todos os aspectos relevantes…" ou "visão verdadeira e justa…" (25); na conformidade, diz que foram "elaboradas, em todos os aspectos relevantes, de acordo com" a estrutura (26). Se a estrutura não é IFRS nem a internacional do setor público, identifica-se a <span class="g-comp">jurisdição de origem</span> (27).
 - **"Base para opinião"** *(item 28, pp. 8–9)*: seção <mark style="background:#fff88f">logo após</mark> "Opinião", que (a) declara auditoria conduzida conforme as normas, (b) referencia a seção das responsabilidades do auditor, (c) declara independência e cumprimento das exigências éticas (jurisdição de origem ou Código de Ética do Iesba/Ifac) e (d) declara se a evidência é suficiente e apropriada.
 - **Outras seções** *(itens 29 a 32, p. 9)*: continuidade operacional, quando aplicável (NBC TA 570, itens 21 a 23); <mark style="background:#fff88f">principais assuntos de auditoria</mark> (PAA) obrigatórios nas auditorias de conjuntos completos de demonstrações para fins gerais de <span class="g-comp">entidades listadas</span> (NBC TA 701), ou quando lei ou regulamento exigem ou o auditor decide; outras informações, quando aplicável (NBC TA 720).
-- **Responsabilidades da administração** *(itens 33 a 36, pp. 9–11)*: seção com o título "Responsabilidades da administração pelas demonstrações contábeis"; o relatório pode usar o termo apropriado ao contexto legal (por exemplo, responsáveis pela governança). Explica a responsabilidade pela elaboração conforme a estrutura e pelos controles internos necessários, e pela avaliação da capacidade de continuidade. Se os responsáveis pela supervisão forem outros, o título também se refere a "Responsáveis pela governança".
+- **Responsabilidades da administração** *(itens 33 a 36, pp. 9–11)*: seção com o título "Responsabilidades da administração pelas demonstrações contábeis"; o relatório pode usar o termo apropriado ao contexto legal (por exemplo, responsáveis pela governança). Explica a responsabilidade pela elaboração conforme a estrutura e pelos controles internos necessários, e pela avaliação da <mark style="background:#fff88f">capacidade de continuidade</mark>. Se os responsáveis pela supervisão forem outros, o título também se refere a "Responsáveis pela governança".
 - **Responsabilidades do auditor** *(itens 37 a 42, pp. 11–15)*: seção com o título "Responsabilidades do auditor pela auditoria das demonstrações contábeis", que declara os objetivos (segurança razoável e emitir relatório com a opinião), que <mark style="background:#fff88f">segurança razoável é um alto nível de segurança, mas não uma garantia</mark>, o julgamento e o ceticismo profissionais, os riscos de distorção (o risco de não detectar distorção por <span class="g-cond">fraude é maior</span> que por erro, pois pode haver conluio, falsificação, omissões intencionais ou transgressão de controles), o entendimento dos controles internos (sem opinar sobre sua eficácia), a avaliação de políticas e estimativas, a conclusão sobre a continuidade e a apresentação geral. Também declara a comunicação com a governança (alcance, época, descobertas e deficiências significativas) e, para entidades listadas, a declaração de independência e os PAA. Onde descrever: no corpo, em apêndice ou, quando a lei permitir, por referência a sítio da autoridade, o que <span class="g-cond">não é permitido no Brasil</span> (41).
 - **Outros requisitos, assinatura e data** *(itens 43 a 49, pp. 15–17)*: as outras responsabilidades legais vão em seção separada, "Relatório sobre outros requisitos legais e regulatórios", <mark style="background:#fff88f">depois</mark> da seção "Relatório do auditor sobre as demonstrações contábeis" (43 a 45). O relatório traz o nome do <span class="g-comp">sócio do trabalho ou responsável técnico</span>, é <mark style="background:#fff88f">assinado</mark>, indica a localidade e <span class="g-prazo">não pode ter data anterior</span> à em que o auditor obteve evidência apropriada e suficiente, incluindo evidência de que as demonstrações foram elaboradas e de que as pessoas com autoridade assumem a responsabilidade por elas (46 a 49).
 - **Relatório previsto em lei** *(item 50, pp. 17–19)*: se lei ou regulamento exige forma ou texto específico, o auditor só pode citar as normas de auditoria se incluir no mínimo os elementos (a) a (o): título, destinatário, parágrafo da opinião, identificação das demonstrações auditadas, independência, continuidade, base para opinião com ressalva ou adversa, PAA, outras informações, responsabilidades da administração, responsabilidade do auditor, <span class="g-comp">nome do sócio ou técnico e número de registro no CRC</span>, assinatura, localidade e data.
@@ -1907,17 +1907,17 @@ Quadro: parágrafo de ênfase × parágrafo de outros assuntos (NBC TA 706)
 | efeito na opinião | **nenhum**; não substitui opinião modificada, divulgação nem relatório pela NBC TA 570 | (o resumo não diz) |
 | comunicação com a governança | sim (item 12) | sim (item 12) |
 
-- **Alcance e objetivo** *(pp. 36–37)*: trata de comunicações adicionais no relatório para chamar a atenção dos usuários para (a) um assunto apresentado ou divulgado nas demonstrações, de tal relevância que é fundamental para o entendimento delas, ou (b) assuntos que não os apresentados ou divulgados e que sejam relevantes para entender a auditoria, a responsabilidade do auditor ou o relatório. O objetivo é fazê-lo, depois de formada a opinião, por comunicação adicional clara.
+- **Alcance e objetivo** *(pp. 36–37)*: trata de comunicações adicionais no relatório para chamar a atenção dos usuários para (a) um assunto apresentado ou divulgado nas demonstrações, de tal relevância que é <mark style="background:#fff88f">fundamental para o entendimento delas</mark>, ou (b) assuntos que não os apresentados ou divulgados e que sejam relevantes para entender a auditoria, a responsabilidade do auditor ou o relatório. O objetivo é fazê-lo, depois de formada a opinião, por comunicação adicional clara.
 - **Definições** *(item 7, p. 37)*: <mark style="background:#fff88f">parágrafo de ênfase</mark> refere-se a assunto <span class="g-cond">apropriadamente apresentado ou divulgado</span> nas demonstrações, fundamental ao entendimento pelos usuários; <mark style="background:#fff88f">parágrafo de outros assuntos</mark> refere-se a assunto <span class="g-cond">não apresentado nem divulgado</span> nas demonstrações, relevante para entender a auditoria, as responsabilidades do auditor ou o relatório.
 - **Ênfase: quando e como** *(itens 8 e 9, pp. 38–39)*: inclui-se desde que (a) o assunto não exija modificação da opinião (NBC TA 705) e (b) não tenha sido determinado como PAA. O parágrafo vai em <mark style="background:#fff88f">seção separada</mark>, com título apropriado que inclua o termo "<span class="g-cond">Ênfase</span>", com referência clara ao assunto e à nota explicativa que o descreve (só informações das demonstrações), e indica que a opinião <span class="g-cond">não se modifica</span> quanto ao assunto enfatizado.
 - **Outros assuntos: quando e como** *(itens 10 e 11, p. 39)*: inclui-se desde que (a) não seja proibido por lei ou regulamento e (b) o assunto não tenha sido determinado como PAA. Fica em seção separada, com o título "<span class="g-cond">Outros assuntos</span>" ou outro apropriado.
-- **Comunicação com a governança** *(item 12, p. 40)*: se espera incluir ênfase ou outros assuntos, o auditor comunica à governança essa expectativa e a redação proposta (A18: dá ciência e oportunidade de esclarecimento; quando o parágrafo de outros assuntos for recorrente a cada trabalho, o auditor pode julgar desnecessário repetir a comunicação, salvo lei ou regulamento).
+- **Comunicação com a governança** *(item 12, p. 40)*: se espera incluir ênfase ou outros assuntos, o auditor comunica à governança <mark style="background:#fff88f">essa expectativa e a redação proposta</mark> (A18: dá ciência e oportunidade de esclarecimento; quando o parágrafo de outros assuntos for recorrente a cada trabalho, o auditor pode julgar desnecessário repetir a comunicação, salvo lei ou regulamento).
 - **Exemplos de ênfase** *(A5, p. 40; mapa das pp. 44–45)*: incerteza sobre o desfecho futuro de litígio excepcional ou ação regulatória; <mark style="background:#fff88f">evento subsequente significativo</mark> entre a data das demonstrações e a do relatório (NBC TA 560, item 6); aplicação antecipada, quando permitida, de nova norma contábil com efeito relevante; grande catástrofe com efeito significativo na posição patrimonial e financeira.
 - **Cuidados** *(A6 e A7, pp. 40–41)*: o uso generalizado de ênfases diminui a eficácia da comunicação. A ênfase <span class="g-cond">não afeta a opinião</span> e <span class="g-cond">não substitui</span> (a) a opinião modificada exigida pelas circunstâncias, (b) as divulgações exigidas da administração e (c) o relatório conforme a NBC TA 570, itens 22 e 23, quando há incerteza relevante sobre a continuidade.
-- **Localização** *(A16, pp. 41–43)*: depende da natureza da informação e do julgamento do auditor. A ênfase sobre a estrutura de relatório financeiro aplicável pode vir logo após "Base para opinião"; com a seção PAA, a ênfase pode vir antes ou depois dela (título como "Ênfase – Evento subsequente"); o de outros assuntos pode ficar na seção de outros requisitos legais, ou como seção separada depois das seções do relatório sobre as demonstrações e sobre outros requisitos legais.
+- **Localização** *(A16, pp. 41–43)*: depende da natureza da informação e do julgamento do auditor. A ênfase sobre a estrutura de relatório financeiro aplicável pode vir logo após "Base para opinião"; com a seção PAA, a ênfase pode vir <mark style="background:#fff88f">antes ou depois dela</mark> (título como "Ênfase – Evento subsequente"); o de outros assuntos pode ficar na seção de outros requisitos legais, ou como seção separada depois das seções do relatório sobre as demonstrações e sobre outros requisitos legais.
 
 **DVA no Parágrafo de Outros Assuntos (CTA 02, item 17; fecha a lacuna da FGV 2022 · SEFAZ-AM Q43; PDF Aud. 10, p. 65):**
-- A **Demonstração do Valor Adicionado (DVA)** é obrigatória no Brasil pela legislação societária para companhias abertas, mas **não é obrigatória de acordo com as normas internacionais (IFRS)** (onde é tratada como informação suplementar). Por isso, o CTA 02 determina que a DVA seja tratada em **parágrafo de Outros Assuntos** (após o parágrafo da opinião), e não na seção de Opinião.
+- A **Demonstração do Valor Adicionado (DVA)** é obrigatória no Brasil pela legislação societária para companhias abertas, mas <mark style="background:rgba(255,0,0,0.25)">**não é obrigatória de acordo com as normas internacionais (IFRS)**</mark> (onde é tratada como informação suplementar). Por isso, o CTA 02 determina que a DVA seja tratada em <mark style="background:#fff88f">**parágrafo de Outros Assuntos**</mark> (após o parágrafo da opinião), e não na seção de Opinião.
 
 > [!tip]- Lupa: ênfase × outros assuntos: quem está nas demonstrações
 > **A ideia em uma frase:** o que separa os dois parágrafos é onde o assunto está: na ênfase, ele **já está** apresentado ou divulgado nas demonstrações; em outros assuntos, **não está**.
@@ -1972,14 +1972,14 @@ Quadro: parágrafo de ênfase × parágrafo de outros assuntos (NBC TA 706)
 ### Mudanças do novo relatório do auditor (Madeira, Grant Thornton, pp. 45–48)
 - [ ] status [dom:: 1] [peso:: 2]
 
-- ⚠️ **Números das normas trocados no artigo (p. 46):** o texto diz que a NBC TA 705 trata do parágrafo de ênfase e a 706 de modificação no parecer. É o contrário: a **705** trata das modificações na opinião (p. 20) e a **706**, dos parágrafos de ênfase e de outros assuntos (p. 36).
+- ⚠️ **Números das normas trocados no artigo (p. 46):** o texto diz que a NBC TA 705 trata do parágrafo de ênfase e a 706 de modificação no parecer. É o contrário: a **705** trata das <mark style="background:#fff88f">modificações na opinião</mark> (p. 20) e a **706**, dos <mark style="background:#fff88f">parágrafos de ênfase e de outros assuntos</mark> (p. 36).
 - **Opinião vem no início** *(Madeira, p. 46)*: a opinião, que antes ficava no final, passa a abrir o relatório, descrevendo as demonstrações examinadas e em seguida a opinião. O parágrafo de <mark style="background:#fff88f">ressalva, adversa ou abstenção</mark> é o <span class="g-cond">2º parágrafo</span>, logo após a opinião.
 - **PAA** *(p. 46)*: exigidos só para empresas <span class="g-comp">listadas em Bolsa</span>, podendo ser adotados voluntariamente por outras; a NBC TA 701 manda descrever cada PAA com subtítulo próprio, em seção separada, e a introdução afirma que são os mais significativos, segundo o julgamento do auditor, na auditoria do período corrente.
 - **Outras informações** *(p. 47)*: o auditor lê o relatório da administração e verifica inconsistências, mas <span class="g-cond">não emite opinião</span> sobre ele; declara que é responsabilidade da administração e informa se há distorção relevante a comunicar.
-- **Responsabilidades** *(p. 47)*: a administração declara também que é responsável pela avaliação da continuidade operacional e pelo uso dessa base; o auditor declara que "segurança razoável é um alto nível de segurança".
+- **Responsabilidades** *(p. 47)*: a administração declara também que é responsável pela avaliação da continuidade operacional e pelo uso dessa base; o auditor declara que "segurança razoável é um <mark style="background:#fff88f">alto nível de segurança</mark>".
 - **Continuidade** *(pp. 47–48)*: o auditor conclui sobre a adequação do uso da base de continuidade pela administração; <span class="g-cond">não opina</span> sobre a continuidade, que segue sendo da administração.
-- ⚠️ **Divergência com a norma:** o artigo diz que, em empresas não listadas, o texto detalhado da responsabilidade do auditor pode ser suprimido do relatório e apresentado no site da companhia (p. 48). A NBC TA 700, item 41(c), diz que a referência a sítio da autoridade "não é permitida no Brasil" (p. 15). Vale a norma.
-- **Governança nos PAA** *(p. 48)*: o auditor discute os PAA com a governança e a administração; há pequenas exceções para assuntos com restrição legal de divulgação ou que possam ser estratégicos para a administração, que o artigo diz não poderem virar regra. As mudanças não criam procedimentos adicionais: dão mais transparência às áreas de risco e de importância do trabalho.
+- ⚠️ **Divergência com a norma:** o artigo diz que, em empresas não listadas, o texto detalhado da responsabilidade do auditor pode ser suprimido do relatório e apresentado no site da companhia (p. 48). A NBC TA 700, item 41(c), diz que a referência a sítio da autoridade "<mark style="background:rgba(255,0,0,0.25)">não é permitida no Brasil</mark>" (p. 15). Vale a norma.
+- **Governança nos PAA** *(p. 48)*: o auditor discute os PAA com a governança e a administração; há pequenas exceções para assuntos com restrição legal de divulgação ou que possam ser estratégicos para a administração, que o artigo diz não poderem virar regra. As mudanças <mark style="background:#fff88f">não criam procedimentos adicionais</mark>: dão mais transparência às áreas de risco e de importância do trabalho.
 
 > [!info]- Ponte
 > - [[P1 - Auditoria#Normas Profissionais do Auditor Independente;]]: o "segurança razoável é um alto nível de segurança" que o artigo destaca é o conceito da NBC TA 200 (R1) desse heading.
@@ -2080,8 +2080,8 @@ Em regra, <mark style="background:rgba(240, 200, 0, 0.2)">todas as contas são t
 - superavaliar Despesa e subavaliar Receita **reduz o lucro**, e com ele o tributo a pagar.
 
 **Exemplos do PDF** *(Fernandes, 2000, citado pelo TEC, pp. 4–5)*: a experiência mostra ser mais prático dirigir o teste principal de **super** às contas devedoras e o de **sub** às credoras. Como a escrituração é por partidas dobradas, o outro lado é testado por tabela:
-- salários de janeiro/19X1 provisionados indevidamente em 19X0: a despesa de pessoal fica **super** e, junto, Salários a pagar (Passivo Circulante) também fica **super**;
-- fatura de compra de matéria-prima não registrada, descoberta ao testar Fornecedores para sub: Fornecedores a pagar e Matéria-prima (Estoques, Ativo Circulante) ficam **sub**.
+- salários de janeiro/19X1 provisionados indevidamente em 19X0: a despesa de pessoal <mark style="background:#fff88f">fica **super**</mark> e, junto, Salários a pagar (Passivo Circulante) também fica **super**;
+- fatura de compra de matéria-prima não registrada, descoberta ao testar Fornecedores para sub: Fornecedores a pagar e Matéria-prima (Estoques, Ativo Circulante) <mark style="background:#fff88f">ficam **sub**</mark>.
 
 > [!tip]- Lupa: super × sub — de onde o teste parte
 > **A ideia em uma frase:** a palavra dá a direção do caminho. SUPER parte do maior (o saldo no razão) e desce até o documento; SUB parte do menor (o documento) e sobe até o razão.
@@ -2232,7 +2232,7 @@ O corte serve principalmente para verificar a observância do **princípio da co
 
 - 💣 **Saldo credor de caixa:** em condições normais a conta Caixa não pode ter saldo credor. Caso clássico: <mark style="background:rgba(255,0,0,0.25)">receita de vendas não escriturada para não pagar imposto</mark>.
 - 💣 **Ativos ocultos ou fictícios:**
-  - **oculto:** não registrado, mas existe. Pode ser consequência do saldo credor de caixa: sem saldo, a empresa não consegue escriturar a compra de novas mercadorias;
+  - **oculto:** <mark style="background:#fff88f">não registrado, mas existe</mark>. Pode ser consequência do saldo credor de caixa: sem saldo, a empresa não consegue escriturar a compra de novas mercadorias;
   - **fictício:** registrado, mas não existe. Ex.: máquina mantida no Imobilizado para aproveitar créditos, mas o bem não existe ou já foi alienado.
 - 💣 **<mark class="prova" style="background:rgba(0,170,170,0.28)">Passivos ocultos ou fictícios</mark>:**
   - **oculto:** não registrado, mas existe. Ex.: dívidas não registradas ou registradas a menor;
@@ -2242,18 +2242,18 @@ O corte serve principalmente para verificar a observância do **princípio da co
 - **Desfalques de caixa:**
   - **encobertos:** feitos por lançamento de compensação nos registros contábeis;
   - **não encobertos:** sem lançamento contábil na contrapartida;
-  - **lapping:** em geral na cobrança de contas a receber; atribui-se o pagamento de um cliente a outro, e os recebimentos mais novos quitam as dívidas mais antigas;
+  - **lapping:** em geral na cobrança de contas a receber; atribui-se o pagamento de um cliente a outro, e os <mark style="background:#fff88f">recebimentos mais novos quitam as dívidas mais antigas</mark>;
   - **kiting:** aproveita o tempo de compensação dos cheques para encobrir faltas decorrentes de apropriação indébita.
 
 **Casos do PDF para ativo fictício e passivo oculto** *(TEC, pp. 3–4)*:
-- **fictício** (registrado, mas sem existência): empresário paga compromissos pessoais com recursos da empresa e manda o contador registrar como "Despesas Diversas" de determinado cliente, `D – Despesas Diversas / C – Caixa`. O gasto não tem respaldo e foi lançado só para "fechar" a contabilidade (o lançamento do exemplo é uma despesa sem lastro, usada pelo PDF para ilustrar o registro de algo que não existe);
+- **fictício** (<mark style="background:#fff88f">registrado, mas sem existência</mark>): empresário paga compromissos pessoais com recursos da empresa e manda o contador registrar como "Despesas Diversas" de determinado cliente, `D – Despesas Diversas / C – Caixa`. O gasto não tem respaldo e foi lançado só para "fechar" a contabilidade (o lançamento do exemplo é uma despesa sem lastro, usada pelo PDF para ilustrar o registro de algo que não existe);
 - **oculto** (existe, mas não está contabilizado): funcionário dispensado move reclamação trabalhista que a entidade não registra.
 
 O PDF resume: um é contabilizado, mas não existe; o outro existe, mas não é contabilizado.
 
 **Lógica do estouro de caixa → ativo oculto e passivo fictício (PDF Aud. 18, p. 26–28):**
-- Quando a empresa omite receitas recebidas à vista mas contabiliza pagamentos, o caixa fica com **saldo credor ("estouro de caixa")**. Para não agravar o saldo credor, ela deixa de creditar o caixa ao comprar bens (**ativo oculto** — falta de escrituração de pagamentos) ou ao quitar dívidas (**passivo fictício** — manutenção no passivo de obrigações já pagas ou de exigibilidade não comprovada, ou registro de compra à vista a crédito de Fornecedores).
-- Na legislação do IR (presunção **relativa**, admite prova em contrário), caracterizam omissão de receita: (I) saldo credor de caixa; (II) falta de escrituração de pagamentos efetuados; (III) manutenção no passivo de obrigações já pagas ou sem exigibilidade comprovada.
+- Quando a empresa omite receitas recebidas à vista mas contabiliza pagamentos, o caixa fica com <mark style="background:#fff88f">**saldo credor ("estouro de caixa")**</mark>. Para não agravar o saldo credor, ela deixa de creditar o caixa ao comprar bens (<mark style="background:#fff88f">**ativo oculto**</mark> — falta de escrituração de pagamentos) ou ao quitar dívidas (<mark style="background:#fff88f">**passivo fictício**</mark> — manutenção no passivo de obrigações já pagas ou de exigibilidade não comprovada, ou registro de compra à vista a crédito de Fornecedores).
+- Na legislação do IR (<mark style="background:rgba(255,0,0,0.25)">presunção **relativa**</mark>, admite prova em contrário), caracterizam omissão de receita: (I) saldo credor de caixa; (II) falta de escrituração de pagamentos efetuados; (III) manutenção no passivo de obrigações já pagas ou sem exigibilidade comprovada.
 
 **Presunções legais: o detalhe do TEC** *(pp. 5–7; o PDF cita acórdãos do Conselho de Contribuintes e não indica o artigo da lei)*
 
@@ -2274,7 +2274,7 @@ O PDF resume: um é contabilizado, mas não existe; o outro existe, mas não é 
 - **lado B:** produtos vendidos escriturados no Diário + estoque final (Registro de Inventário);
 - <mark style="background:rgba(240, 200, 0, 0.2)">A maior que B</mark> (diferença positiva): presume-se venda de produtos sem emissão ou sem registro de notas fiscais;
 - <mark style="background:rgba(240, 200, 0, 0.2)">A menor que B</mark> (diferença negativa): presume-se compra de matérias-primas ou produtos intermediários com recursos de ingressos não escriturados;
-- receita omitida = diferença de quantidades × **preços médios de venda ou de compra, conforme o caso**, em cada período de apuração. Aplica-se também às empresas comerciais, quanto às mercadorias adquiridas para revenda.
+- receita omitida = diferença de quantidades × <mark style="background:#fff88f">**preços médios de venda ou de compra, conforme o caso**</mark>, em cada período de apuração. Aplica-se também às empresas comerciais, quanto às mercadorias adquiridas para revenda.
 
 > [!quote]- Texto literal: levantamento quantitativo por espécie (conforme o PDF, p. 6; a lei não é citada)
 > A legislação vigente estabelece outra hipótese de presunção legal de omissão de receitas, que consiste na identificação de receitas omitidas através de <mark>levantamento, por espécie, das quantidades</mark> de matérias primas e produtos intermediários utilizados no processo produtivo da pessoa jurídica. Para efeito de determinação da receita omitida será apurada a diferença, <span class="g-cond">positiva ou negativa</span>, entre as somas das seguintes quantidades: A = Estoques de produtos, no início do período, constantes no Registro de Inventário + produtos fabricados + matérias primas e produtos intermediários utilizados no período. B = Produtos vendidos escriturados no Diário + estoques, no final do período, constantes no Registro de Inventário.
@@ -2352,16 +2352,16 @@ O PDF resume: um é contabilizado, mas não existe; o outro existe, mas não é 
 
 *Fonte:* PDF Aud. 19 (Estratégia RFB), que resume e transcreve trechos da NBC TA 501. O texto oficial do CFC não está no cofre; os literais vêm como transcritos no PDF.
 
-- **Alcance:** considerações específicas para obter evidência apropriada e suficiente (em conformidade com as NBC TA 330 e 500) sobre **estoques**, **litígios e reclamações** e **informações por segmento**. Objetivos: evidência sobre (a) **existência e condições** do estoque; (b) **totalidade** dos litígios e reclamações; (c) apresentação e divulgação das informações por segmento (PDF Aud. 19, p. 4).
-- **O que o auditor quer saber do estoque** (Crepaldi, citado no PDF): se há bom controle, se o cliente é o **proprietário**, a quantidade, se o preço atribuído é adequado, se há **ônus**, se é vendável (danificado, obsoleto) e se está bem apresentado (p. 4).
+- **Alcance:** considerações específicas para obter evidência apropriada e suficiente (em conformidade com as NBC TA 330 e 500) sobre **estoques**, **litígios e reclamações** e **informações por segmento**. Objetivos: evidência sobre (a) <mark style="background:#fff88f">**existência e condições**</mark> do estoque; (b) <mark style="background:#fff88f">**totalidade**</mark> dos litígios e reclamações; (c) apresentação e divulgação das informações por segmento (PDF Aud. 19, p. 4).
+- **O que o auditor quer saber do estoque** (Crepaldi, citado no PDF): se há bom controle, se o cliente é o <mark style="background:#fff88f">**proprietário**</mark>, a quantidade, se o preço atribuído é adequado, se há **ônus**, se é vendável (danificado, obsoleto) e se está bem apresentado (p. 4).
 - **Estoque relevante (item 4):** acompanhar a contagem física, <mark>a não ser que seja impraticável</mark> (avaliar instruções e procedimentos da administração, observar a contagem, **inspecionar** o estoque, executar **testes de contagem**), e testar os **registros finais** contra o resultado real da contagem. Os procedimentos podem ser teste de controle ou substantivo, conforme a avaliação de riscos (p. 6, 13).
-- **Contagem em outra data:** além do item 4, obter evidência de que as **variações** entre a data da contagem e a das demonstrações estão bem registradas; a eficácia dos controles das variações decide se a outra data serve. Controle **permanente** não dispensa a contagem: diferenças entre o registro e o físico indicam controle das variações falho (p. 6, 14).
+- **Contagem em outra data:** além do item 4, obter evidência de que as **variações** entre a data da contagem e a das demonstrações estão bem registradas; a eficácia dos controles das variações decide se a outra data serve. Controle <mark style="background:rgba(255,0,0,0.25)">**permanente** não dispensa a contagem</mark>: diferenças entre o registro e o físico indicam controle das variações falho (p. 6, 14).
 - **Ausência por imprevisto (item 6):** efetuar ou observar algumas contagens em **data alternativa** e testar as transações entre as duas datas; <mark>não é caso de ressalva</mark> (p. 6, 8).
 - **Contagem impraticável (A12 e A13):** natureza ou localização do estoque (ex.: ameaça à segurança do auditor). <mark>**Inconveniência geral** não basta</mark>, nem dificuldade, tempo ou custo (NBC TA 200, A48). Primeiro, **procedimentos alternativos** (ex.: documentação da **venda subsequente** de itens comprados antes da contagem); se não derem evidência, **opinião modificada** por limitação de alcance (NBC TA 705) (p. 7, 14–15).
-- **Estoque com terceiros (item 8):** se **relevante**, confirmação do terceiro (quantidades e condições) e/ou inspeção ou outro procedimento; se há dúvida sobre o terceiro: acompanhar a contagem dele (ou pedir a outro auditor), relatório do auditor do custodiante sobre o controle interno, recibos de almoxarifado, confirmação com quem recebeu o estoque em **penhor** (p. 7, 15).
+- **Estoque com terceiros (item 8):** <span class="g-cond">se **relevante**</span>, <mark style="background:#fff88f">confirmação do terceiro</mark> (quantidades e condições) e/ou inspeção ou outro procedimento; se há dúvida sobre o terceiro: acompanhar a contagem dele (ou pedir a outro auditor), relatório do auditor do custodiante sobre o controle interno, recibos de almoxarifado, confirmação com quem recebeu o estoque em **penhor** (p. 7, 15).
 - **Inspeção (A6):** prova a **existência**, <mark>**não necessariamente a propriedade**</mark>, e revela estoques obsoletos, danificados ou parados. **Testes de contagem (A7):** rastrear dos registros para o físico e do físico para os registros dá evidência de **integridade e precisão**; obter cópias completas dos registros de contagem da administração (a contagem do auditor não a substitui) (p. 13–14).
-- **Planejamento:** riscos, controle interno, instruções de contagem, época, controle permanente, **locais** (outro auditor, NBC TA 600), necessidade de **especialista** (NBC TA 620); a observação do movimento antes, durante e depois da contagem dá informação de **corte** (p. 13).
-- **Informações por segmento:** a responsabilidade é pelas demonstrações **como um todo**; não se exigem os procedimentos que seriam necessários para opinar sobre o segmento isoladamente (p. 17).
+- **Planejamento:** riscos, controle interno, instruções de contagem, época, controle permanente, **locais** (outro auditor, NBC TA 600), necessidade de **especialista** (NBC TA 620); a observação do movimento antes, durante e depois da contagem dá <mark style="background:#fff88f">informação de **corte**</mark> (p. 13).
+- **Informações por segmento:** a responsabilidade é pelas demonstrações **como um todo**; <mark style="background:rgba(255,0,0,0.25)">não se exigem os procedimentos que seriam necessários</mark> para opinar sobre o segmento isoladamente (p. 17).
 
 > [!quote]- Texto literal: NBC TA 501, itens 4, 6 e 8, A6, A7, A12 e A13 (como transcritos no PDF Aud. 19, p. 14, 30–31, 33, 35, 41 e 43)
 > 4. <span class="g-cond">Se o estoque for relevante</span> para as demonstrações contábeis, o auditor deve obter evidência de auditoria apropriada e suficiente com relação <mark>a existência e as condições do estoque</mark> mediante:
@@ -2496,7 +2496,7 @@ Além disso, a companhia deve analisar **periodicamente** a recuperação dos va
 - determinar avaliação adequada dos investimentos e apresentação correta nas demonstrações financeiras;
 - descobrir e divulgar eventuais ônus sobre os investimentos;
 - determinar o registro adequado de resultados e de receitas com investimentos.
-- determinar a existência dos investimentos em poder da companhia ou em custódia com terceiros, e a aplicação dos princípios de contabilidade em bases uniformes *(TEC, p. 10)*.
+- determinar a <mark style="background:#fff88f">existência dos investimentos</mark> em poder da companhia ou em custódia com terceiros, e a aplicação dos princípios de contabilidade em bases uniformes *(TEC, p. 10)*.
 
 **Exemplos de procedimentos** *(TEC, p. 10)*: exame e contagem física dos investimentos; confirmação com terceiros; exame documental de vendas e compras; cálculo da participação acionária; exame dos registros; correlação entre contas do ativo e do passivo; análise da equivalência patrimonial; observação da classificação adequada.
 
@@ -2600,20 +2600,20 @@ Em todas as contas o PDF repete dois objetivos: **princípios de contabilidade a
 - [ ] status [dom:: 0] [peso:: 2]
 
 **Recomposição contábil do fluxo de caixa e presunções legais de omissão de receita (PDF Aud. 22, p. 3–11):**
-- **Efeito da presunção legal:** **inverte o ônus da prova** — é **presunção relativa** (*juris tantum*), cabendo ao contribuinte provar a improcedência.
+- **Efeito da presunção legal:** <mark style="background:#fff88f">**inverte o ônus da prova**</mark> — é <mark style="background:rgba(255,0,0,0.25)">**presunção relativa**</mark> (*juris tantum*), cabendo ao contribuinte provar a improcedência.
 - **Recomposição do fluxo de caixa:** recalcula o saldo diário/periódico da conta Caixa (saldo inicial + entradas comprovadas − saídas comprovadas). A receita omitida será, **<mark style="background:rgba(255,0,0,0.25)">no mínimo, igual ao maior saldo credor apurado no período</mark>** (ex.: se o caixa bateu `−3.000` em 03/01 e `−7.000` em 05/01, a omissão mínima é `7.000`).
-- **Suprimento de caixa sem comprovação (simulado):** tentativa de "injetar" numerário no caixa para evitar o estouro (empréstimo simulado, aumento fictício de capital social, alienação fictícia de imobilizado/investimentos, recebimentos sem origem). A autoridade tributária pode arbitrar a receita omitida se **não forem comprovadas cumulativamente (i) a efetividade da entrega E (ii) a origem dos recursos** fornecidos por administradores, sócios, titular de empresa individual ou acionista controlador.
-- **Demais artifícios ligados ao caixa dois:** falta de escrituração de pagamentos efetuados (**ativo oculto**, ex.: estoque físico > estoque contábil), manutenção no passivo de obrigações já pagas ou sem exigibilidade comprovada (**passivo fictício**), déficit financeiro e diferenças entre registros contábeis e fiscais.
+- **Suprimento de caixa sem comprovação (simulado):** tentativa de "injetar" numerário no caixa para evitar o estouro (empréstimo simulado, aumento fictício de capital social, alienação fictícia de imobilizado/investimentos, recebimentos sem origem). A autoridade tributária pode arbitrar a receita omitida se **não forem comprovadas cumulativamente <mark style="background:#fff88f">(i) a efetividade da entrega E (ii) a origem dos recursos</mark>** fornecidos por administradores, sócios, titular de empresa individual ou acionista controlador.
+- **Demais artifícios ligados ao caixa dois:** falta de escrituração de pagamentos efetuados (**ativo oculto**, ex.: estoque físico > estoque contábil), manutenção no passivo de obrigações já pagas ou sem exigibilidade comprovada (**passivo fictício**), <mark style="background:#fff88f">déficit financeiro</mark> e diferenças entre registros contábeis e fiscais.
 
 **Cotejamento de recebíveis com os registros de receita (PDF Aud. 22, p. 9):** entre os procedimentos do Auditor Fiscal, o PDF destaca a **correlação das informações obtidas**, que consiste no <mark>cotejamento de informações obtidas de fontes independentes, autônomas e distintas</mark>, e a **análise documental** (exame de processos, atos formalizados e documentos avulsos). Aplicado aos recebíveis: o que entrou de fato (bancos, administradoras, clientes) é confrontado com a receita escriturada; a diferença sem explicação aponta para receita omitida.
-- Ponte: [[P2 - Legislação Tributária Federal#IRPJ: omissão de receitas — presunções e tratamento (RIR/2018, arts. 293 a 300)|IRPJ: omissão de receitas — presunções e tratamento (RIR/2018, arts. 293 a 300)]] — o art. 299 presume omissão nos **depósitos bancários de origem não comprovada**; e o art. 5º da LC 105, logo abaixo, é a fonte dos informes periódicos das instituições financeiras à RFB.
+- Ponte: [[P2 - Legislação Tributária Federal#IRPJ: omissão de receitas — presunções e tratamento (RIR/2018, arts. 293 a 300)|IRPJ: omissão de receitas — presunções e tratamento (RIR/2018, arts. 293 a 300)]] — o art. 299 presume omissão nos <mark style="background:#fff88f">**depósitos bancários de origem não comprovada**</mark>; e o art. 5º da LC 105, logo abaixo, é a fonte dos informes periódicos das instituições financeiras à RFB.
 
 **Sigilo bancário na fiscalização tributária (LC 105/2001; PDF Aud. 22, p. 11–18):**
-- **Abrangência (art. 1º, §§ 1º–2º):** bancos, distribuidoras/corretoras, administradoras de cartões de crédito, cooperativas de crédito, bolsas, entidades de liquidação e **empresas de *factoring*** (obedecem às mesmas normas).
-- **Não constitui violação de sigilo (art. 1º, § 3º):** troca cadastral entre instituições financeiras, cadastro de cheques sem fundo/inadimplentes (SERASA/SPC), comunicação de ilícitos penais/administrativos às autoridades competentes, consentimento expresso do interessado, cadastro positivo e prestação de informações nos termos dos arts. 2º a 7º e 9º da LC 105.
-- **Informes periódicos à RFB (art. 5º):** instituições financeiras informam à administração tributária da União apenas **identificação dos titulares e montantes globais mensalmente movimentados**, **vedada** a inserção de elemento que identifique a **origem ou natureza dos gastos** (excluídas as operações da Administração direta e indireta da União, Estados, DF e Municípios).
-- **Exame direto pelo Fisco — RMF (art. 6º):** autoridades e agentes fiscais tributários da **União, Estados, DF e Municípios** somente podem examinar documentos, livros e registros de instituições financeiras (inclusive contas de depósito e aplicações) quando houver **dois requisitos cumulativos**: (1) **processo administrativo instaurado ou procedimento fiscal em curso**; E (2) **exames considerados indispensáveis pela autoridade administrativa competente**, mantido o sigilo fiscal.
-- **Outros órgãos e penalidades (arts. 3º, 4º, 9º, 10 e 11):** comissão de inquérito administrativo contra servidor público depende de **prévia autorização judicial** (independe de processo judicial em curso); **CPIs** obtêm diretamente mediante aprovação do Plenário da Casa ou da própria CPI; BACEN/CVM comunicam crime de ação pública ao MP em **até 15 dias** (art. 9º); quebra ilegal de sigilo (ou omissão/retardo/falsidade nas informações) = **crime de reclusão de 1 a 4 anos e multa** (art. 10); servidor que usar indevidamente responde **pessoal e diretamente** pelos danos, sem prejuízo da responsabilidade objetiva da entidade pública se agiu sob orientação oficial (art. 11).
+- **Abrangência (art. 1º, §§ 1º–2º):** bancos, distribuidoras/corretoras, administradoras de cartões de crédito, cooperativas de crédito, bolsas, entidades de liquidação e <mark style="background:rgba(255,0,0,0.25)">**empresas de *factoring***</mark> (obedecem às mesmas normas).
+- **Não constitui violação de sigilo (art. 1º, § 3º):** troca cadastral entre instituições financeiras, cadastro de cheques sem fundo/inadimplentes (SERASA/SPC), comunicação de ilícitos penais/administrativos às autoridades competentes, <mark style="background:#fff88f">consentimento expresso do interessado</mark>, cadastro positivo e prestação de informações nos termos dos arts. 2º a 7º e 9º da LC 105.
+- **Informes periódicos à RFB (art. 5º):** instituições financeiras informam à administração tributária da União apenas <mark style="background:#fff88f">**identificação dos titulares e montantes globais mensalmente movimentados**</mark>, <span class="g-cond">**vedada**</span> a inserção de elemento que identifique a **origem ou natureza dos gastos** (excluídas as operações da Administração direta e indireta da União, Estados, DF e Municípios).
+- **Exame direto pelo Fisco — RMF (art. 6º):** autoridades e agentes fiscais tributários da **União, Estados, DF e Municípios** somente podem examinar documentos, livros e registros de instituições financeiras (inclusive contas de depósito e aplicações) quando houver <span class="g-num">**dois requisitos cumulativos**</span>: (1) <mark style="background:#fff88f">**processo administrativo instaurado ou procedimento fiscal em curso**</mark>; E (2) **exames considerados indispensáveis pela autoridade administrativa competente**, mantido o sigilo fiscal.
+- **Outros órgãos e penalidades (arts. 3º, 4º, 9º, 10 e 11):** comissão de inquérito administrativo contra servidor público depende de <span class="g-cond">**prévia autorização judicial**</span> (independe de processo judicial em curso); **CPIs** obtêm diretamente mediante aprovação do Plenário da Casa ou da própria CPI; BACEN/CVM comunicam crime de ação pública ao MP em <span class="g-prazo">**até 15 dias**</span> (art. 9º); quebra ilegal de sigilo (ou omissão/retardo/falsidade nas informações) = **crime de reclusão de <span class="g-prazo">1 a 4 anos</span> e multa** (art. 10); servidor que usar indevidamente responde **pessoal e diretamente** pelos danos, sem prejuízo da responsabilidade objetiva da entidade pública se agiu sob orientação oficial (art. 11).
 
 > [!quote]- Texto literal: LC 105/2001, arts. 6º, 10 e 11 (PDF Aud. 22, p. 16–18)
 > Art. 6º As autoridades e os agentes fiscais tributários da União, dos Estados, do Distrito Federal e dos Municípios <span class="g-cond">somente</span> poderão examinar documentos, livros e registros de instituições financeiras, inclusive os referentes a contas de depósitos e aplicações financeiras, quando houver <span class="g-cond">processo administrativo instaurado ou procedimento fiscal em curso</span> e tais exames sejam considerados indispensáveis pela autoridade administrativa competente.
@@ -2626,11 +2626,11 @@ Em todas as contas o PDF repete dois objetivos: **princípios de contabilidade a
 > **Na recomposição do caixa:** nunca some os saldos credores de dias diferentes — o valor mínimo da receita omitida é o **maior saldo credor isolado** apurado no período. Nos suprimentos de caixa, o contribuinte precisa provar **duas coisas juntas**: **efetividade da entrega** + **origem dos recursos**.
 > **Na LC 105/2001:** diferencie **art. 5º** (informes globais mensais periódicos à RFB, **sem** origem nem natureza dos gastos) do **art. 6º** (exame de extratos/documentos pelo Fisco dos 4 entes, exigindo **processo administrativo instaurado ou procedimento fiscal em curso** + **indispensabilidade**).
 
-- **Baixa fictícia de títulos não recebidos (`[externa]` — auditoria fiscal / `NBC TA 505`; item `2.2.5` do programa RFB):** ocorre quando a entidade registra a baixa de duplicatas/contas a receber (`D: Caixa/Bancos · C: Clientes`) **sem ingresso efetivo de numerário**, ou baixa como perda sem respaldo documental. A fraude serve para **mascarar inadimplência** ou **injetar origem falsa no disponível** para evitar saldo credor ("estouro de caixa") e encobrir vendas omitidas.
+- **Baixa fictícia de títulos não recebidos (`[externa]` — auditoria fiscal / `NBC TA 505`; item `2.2.5` do programa RFB):** ocorre quando a entidade registra a baixa de duplicatas/contas a receber (`D: Caixa/Bancos · C: Clientes`) <mark style="background:#fff88f">**sem ingresso efetivo de numerário**</mark>, ou baixa como perda sem respaldo documental. A fraude serve para **mascarar inadimplência** ou **injetar origem falsa no disponível** para evitar saldo credor ("estouro de caixa") e encobrir vendas omitidas.
   - **Procedimentos de detecção:** <mark>confirmação externa (circularização — `NBC TA 505`)</mark> junto aos clientes para checar se o título foi efetivamente quitado; **cotejamento** do Razão de Clientes com extratos bancários, NF-e/SPED e avisos de cobrança; verificação de trânsito de cheques próprios para simular liquidação. Constatada a fraude, aplica-se lançamento de ofício por **omissão de receitas**.
-- **Distribuição Disfarçada de Lucros — DDL na auditoria fiscal (`[externa]` — `RIR/2018, art. 528` / auditoria fiscal; itens `2.7.1` e `2.7.2`):** além da base legal em [[P2 - Legislação Tributária Federal#IRPJ: distribuição disfarçada de lucros (RIR/2018, arts. 528 a 532)]], o auditor fiscal foca dois esquemas recorrentes com **pessoas ligadas**:
-  - **Distribuição *in natura* por valor superior ao de mercado (`2.7.1`):** entrega ou aquisição de bens/direitos (imóveis, veículos, ativos) em lugar de dinheiro por valor **notoriamente superior ao de mercado** (`RIR/2018, art. 528, II`), transferindo riqueza sem tributação regular → o auditor confronta o valor contabilizado com laudos/cotações de mercado (princípio *arm's length*, `art. 528, § 3º`).
-  - **Em contrapartida à liquidação de obrigações (`2.7.2`):** a PJ quita dívidas particulares do sócio ou realiza compensações mútuas favorecidas registrando a saída como despesa operacional ou baixa de obrigação fictícia → o auditor rastreia a titularidade real do passivo liquidado e exige comprovação de interesse da empresa e condições comutativas.
+- **Distribuição Disfarçada de Lucros — DDL na auditoria fiscal (`[externa]` — `RIR/2018, art. 528` / auditoria fiscal; itens `2.7.1` e `2.7.2`):** além da base legal em [[P2 - Legislação Tributária Federal#IRPJ: distribuição disfarçada de lucros (RIR/2018, arts. 528 a 532)]], o auditor fiscal foca dois esquemas recorrentes com <mark style="background:#fff88f">**pessoas ligadas**</mark>:
+  - **Distribuição *in natura* por valor superior ao de mercado (`2.7.1`):** entrega ou aquisição de bens/direitos (imóveis, veículos, ativos) em lugar de dinheiro por valor <mark style="background:#fff88f">**notoriamente superior ao de mercado**</mark> (`RIR/2018, art. 528, II`), transferindo riqueza sem tributação regular → o auditor confronta o valor contabilizado com laudos/cotações de mercado (princípio *arm's length*, `art. 528, § 3º`).
+  - **Em contrapartida à liquidação de obrigações (`2.7.2`):** a PJ <mark style="background:#fff88f">quita dívidas particulares do sócio</mark> ou realiza compensações mútuas favorecidas registrando a saída como despesa operacional ou baixa de obrigação fictícia → o auditor rastreia a titularidade real do passivo liquidado e exige comprovação de interesse da empresa e condições comutativas.
 
 > [!tip]- Lupa: Baixa fictícia × Passivo fictício × Estouro de caixa
 > - **A ideia:** quando a empresa vende sem nota ("caixa dois") e usa o dinheiro para pagar despesas contabilizadas, o caixa contábil fica **credor (estouro de caixa)**. Para esconder o estouro, o fraudador cria entradas falsas de caixa: ou inventa um **passivo fictício** (empréstimo de sócio/fornecedor inexistente), ou faz uma **baixa fictícia de título** (finge que um cliente pagou duplicata ainda em aberto).
@@ -2653,11 +2653,11 @@ Em todas as contas o PDF repete dois objetivos: **princípios de contabilidade a
 - [ ] status [dom:: 0] [peso:: 2]
 
 - **Alcance (item 1):** a norma trata da responsabilidade do auditor sobre relacionamentos e transações com partes relacionadas e <mark>amplia a aplicação das NBC TA 315, 330 e 240</mark> aos **riscos de distorção relevante** ligados a essas transações (PDF Aud. 13, p. 3 e 9).
-- **Risco (item 2):** muitas transações ocorrem no **curso normal dos negócios** e podem **não** ter risco maior que as feitas com partes não relacionadas; em algumas circunstâncias o risco é maior: estruturas extensas e complexas, sistemas de informação que não identificam as transações e saldos, transações **fora das condições de mercado** (até sem contraprestação) (p. 3–4, 10).
-- **Com ou sem exigência da estrutura:** se a estrutura de relatório financeiro exige contabilização e divulgação, o auditor identifica, avalia e responde aos riscos de não contabilizar ou não divulgar (item 3); se não exige (ou exige o mínimo), ele **ainda assim** precisa entender as transações para concluir se as demonstrações atingem a **apresentação adequada** ou **não são enganosas** (p. 4, 11).
-- **Fraude:** a fraude é cometida **mais facilmente** por meio de partes relacionadas; as **limitações inerentes** pesam mais aqui, porque a administração pode não conhecer todas as partes relacionadas e porque esses relacionamentos dão maior oportunidade de **conluio, ocultação ou manipulação**; daí o **ceticismo profissional** (p. 4–5).
+- **Risco (item 2):** muitas transações ocorrem no **curso normal dos negócios** e <mark style="background:rgba(255,0,0,0.25)">podem **não** ter risco maior</mark> que as feitas com partes não relacionadas; em algumas circunstâncias o risco é maior: estruturas extensas e complexas, sistemas de informação que não identificam as transações e saldos, transações **fora das condições de mercado** (até sem contraprestação) (p. 3–4, 10).
+- **Com ou sem exigência da estrutura:** se a estrutura de relatório financeiro exige contabilização e divulgação, o auditor identifica, avalia e responde aos riscos de não contabilizar ou não divulgar (item 3); se não exige (ou exige o mínimo), ele <mark style="background:rgba(255,0,0,0.25)">**ainda assim** precisa entender as transações</mark> para concluir se as demonstrações atingem a **apresentação adequada** ou **não são enganosas** (p. 4, 11).
+- **Fraude:** a fraude é cometida <mark style="background:#fff88f">**mais facilmente**</mark> por meio de partes relacionadas; as **limitações inerentes** pesam mais aqui, porque a administração pode não conhecer todas as partes relacionadas e porque esses relacionamentos dão maior oportunidade de **conluio, ocultação ou manipulação**; daí o **ceticismo profissional** (p. 4–5).
 - **Definição (item 10):** parte relacionada é a definida pela estrutura de relatório financeiro; sem exigência (ou com exigência mínima), é quem tem **controle ou influência significativa** sobre a entidade, quem é controlado ou influenciado por ela, ou quem está sob **controle comum** (controlador comum, proprietários parentes próximos, administração-chave comum). <mark>Entidades sob controle comum de um **Estado** só são partes relacionadas se houver **transações significativas** ou **compartilhamento significativo de recursos**</mark> (p. 5–6).
-- **Controle × influência significativa (A4):** controle é o poder de **governar** as políticas financeiras e operacionais para obter benefícios; influência significativa é o poder de **participar** dessas decisões **sem controlá-las**. Indícios (A5): participação no capital, ser da governança ou da administração-chave, ser parente próximo de quem é, ter relação de negócios significativa com quem é (p. 7).
+- **Controle × influência significativa (A4):** controle é o poder de <mark style="background:#fff88f">**governar**</mark> as políticas financeiras e operacionais para obter benefícios; influência significativa é o poder de **participar** dessas decisões <mark style="background:#fff88f">**sem controlá-las**</mark>. Indícios (A5): participação no capital, ser da governança ou da administração-chave, ser parente próximo de quem é, ter relação de negócios significativa com quem é (p. 7).
 
 > [!quote]- Texto literal: NBC TA 550, itens 9, 10, A4 e A5 (como transcritos no PDF Aud. 13, p. 5–7)
 > 9. Os objetivos do auditor são:
@@ -2698,10 +2698,10 @@ Em todas as contas o PDF repete dois objetivos: **princípios de contabilidade a
 ### Procedimentos e conclusão do auditor (NBC TA 550)
 - [ ] status [dom:: 0] [peso:: 2]
 
-- **Indagações (item 13):** quem são as partes relacionadas (e as mudanças em relação ao período anterior), a natureza do relacionamento e se houve transações no período, com tipo e finalidade (p. 6). A administração **tem** a responsabilidade de informar (p. 10).
+- **Indagações (item 13):** quem são as partes relacionadas (e as mudanças em relação ao período anterior), a natureza do relacionamento e se houve transações no período, com tipo e finalidade (p. 6). <mark style="background:#fff88f">A administração **tem** a responsabilidade</mark> de informar (p. 10).
 - **Parte relacionada não divulgada (itens 21 e 22):** confirmar se as circunstâncias indicam o relacionamento; se confirmado, comunicar **prontamente** à equipe, pedir à administração todas as transações com a parte nova e indagar por que os controles falharam, aplicar procedimentos **substantivos**, reconsiderar o risco de haver outras e, <mark>se a omissão parecer **intencional**, avaliar as implicações (risco de fraude)</mark> (p. 6–7).
 - **Afirmação de "condições de mercado" (item 24):** se a administração afirma nas demonstrações que a transação foi feita em termos equivalentes aos de partes independentes, o auditor <mark>deve obter **evidência apropriada e suficiente**</mark> sobre a afirmação; não basta a nota explicativa (p. 11).
-- **Na formação da opinião (item 25):** avaliar se as transações foram adequadamente contabilizadas e divulgadas e se seus efeitos impedem a apresentação adequada ou tornam as demonstrações enganosas. Contabilizadas e divulgadas corretamente, **não há motivo para modificar** a opinião; transações com partes relacionadas **não são proibidas** (p. 7, 10).
+- **Na formação da opinião (item 25):** avaliar se as transações foram adequadamente contabilizadas e divulgadas e se seus efeitos impedem a apresentação adequada ou tornam as demonstrações enganosas. Contabilizadas e divulgadas corretamente, **não há motivo para modificar** a opinião; transações com partes relacionadas <mark style="background:rgba(255,0,0,0.25)">**não são proibidas**</mark> (p. 7, 10).
 - **Quando:** a análise ocorre **durante** a execução da auditoria, não só depois de terminada (p. 13–14).
 
 > [!quote]- Texto literal: NBC TA 550, itens 13, 22, 24 e 25 (como transcritos no PDF Aud. 13, p. 6–7 e 11)
@@ -2764,7 +2764,7 @@ A NBC TA 560(R1) trata da responsabilidade do auditor independente em relação 
 
 **Quatro datas da norma (item 5; A2 e A3)** *(Resumo TEC, NBC TA 560(R1), p. 1)*
 - **Data das demonstrações contábeis:** encerramento do último período coberto.
-- **Data de aprovação:** aquela em que todos os quadros que compõem as demonstrações foram elaborados e as pessoas com autoridade reconhecida **assumem a responsabilidade** por elas.
+- **Data de aprovação:** aquela em que todos os quadros que compõem as demonstrações foram elaborados e as pessoas com autoridade reconhecida <mark style="background:#fff88f">**assumem a responsabilidade**</mark> por elas.
 - **Data do relatório do auditor:** a do relatório sobre as demonstrações, nos termos da NBC TA 700. <mark style="background:#fff88f">Não pode ser anterior à data de aprovação</mark> (A3).
 - **Data de divulgação:** aquela em que o relatório e as demonstrações auditadas ficam <mark style="background:#fff88f">disponíveis para terceiros</mark>.
 
@@ -2790,8 +2790,8 @@ A NBC TA 560(R1) trata da responsabilidade do auditor independente em relação 
 
 **Até a data do relatório (itens 6 a 9)** *(Resumo TEC, p. 1)*
 - **Objetivo (item 6):** obter evidência apropriada e suficiente de que **todos os eventos** entre a data das demonstrações e a data do relatório que exigem ajuste ou divulgação foram identificados. <span class="g-cond">Não se espera</span> procedimento adicional onde os anteriores já deram conclusão satisfatória.
-- **Cobertura e mínimos (item 7):** até a data do relatório ou o mais próximo possível, conforme a avaliação de risco. Incluem: (a) entender os procedimentos da administração para identificar eventos subsequentes; (b) indagar a administração e, se apropriado, a governança; (c) ler as atas das reuniões de proprietários, administração e governança posteriores à data das demonstrações e indagar sobre o que foi discutido onde a ata ainda não existe; (d) ler as últimas demonstrações intermediárias, se houver.
-- **Identificado o evento (item 8):** determinar se ele está refletido de maneira apropriada nas demonstrações, conforme a estrutura conceitual aplicável.
+- **Cobertura e mínimos (item 7):** <mark style="background:#fff88f">até a data do relatório ou o mais próximo possível</mark>, conforme a avaliação de risco. Incluem: (a) entender os procedimentos da administração para identificar eventos subsequentes; (b) indagar a administração e, se apropriado, a governança; (c) ler as atas das reuniões de proprietários, administração e governança posteriores à data das demonstrações e indagar sobre o que foi discutido onde a ata ainda não existe; (d) ler as últimas demonstrações intermediárias, se houver.
+- **Identificado o evento (item 8):** determinar se ele está <mark style="background:#fff88f">refletido de maneira apropriada</mark> nas demonstrações, conforme a estrutura conceitual aplicável.
 - **Representação formal (item 9):** solicitar à administração <mark style="background:#fff88f">(NBC TA 580)</mark> a representação de que todos os eventos subsequentes que exigem ajuste ou divulgação foram ajustados ou divulgados.
 
 > [!quote]- Texto literal: itens 6 a 8 (Resumo TEC, p. 1)
@@ -2850,7 +2850,7 @@ A NBC TA 560(R1) trata da responsabilidade do auditor independente em relação 
 - **Sem obrigação (item 14):** depois da divulgação o auditor <span class="g-cond">não tem obrigação</span> de executar procedimento nas demonstrações. Se tomar conhecimento de fato que poderia ter levado a alterar o relatório, faz o mesmo que antes da divulgação: discute com a administração (e governança), determina se as demonstrações precisam ser alteradas e indaga como serão tratadas.
 - **Administração altera (item 15):** (a) aplica os procedimentos necessários; (b) **revisa as providências** da administração para informar todos os que receberam as demonstrações com o relatório; (c) estende os procedimentos dos itens 6 e 7 até a data do novo relatório e <mark style="background:#fff88f">data o novo relatório depois da aprovação das demonstrações reapresentadas</mark>, fornecendo novo relatório; (d) no caso do item 12, apenas altera o relatório.
 - **Parágrafo de Ênfase (item 16):** o relatório novo ou reemitido inclui <mark style="background:#fff88f">Parágrafo de Ênfase</mark> com referência à nota explicativa que esclarece a razão da alteração das demonstrações e do relatório anteriores.
-- **Administração não age (item 17):** o auditor **notifica** a administração (e a governança, salvo se todos fazem parte da administração) de que procurará **evitar o uso** do relatório por terceiros no futuro; se mesmo assim nada for feito, toma as medidas apropriadas para tentar evitar o uso (A20: avalia as medidas conforme seus direitos e obrigações legais e pode buscar assessoria legal).
+- **Administração não age (item 17):** o auditor **notifica** a administração (e a governança, salvo se todos fazem parte da administração) de que procurará <mark style="background:#fff88f">**evitar o uso**</mark> do relatório por terceiros no futuro; se mesmo assim nada for feito, toma as medidas apropriadas para tentar evitar o uso (A20: avalia as medidas conforme seus direitos e obrigações legais e pode buscar assessoria legal).
 - **Outras informações (A11, A18):** nas duas janelas posteriores ao relatório, <span class="g-cond">embora não haja</span> obrigação de procedimentos sobre as demonstrações, a **NBC TA 720** traz requisitos sobre outras informações obtidas após a data do relatório.
 
 > [!quote]- Texto literal: itens 14 a 17 (Resumo TEC, p. 1)
@@ -2923,11 +2923,11 @@ A NBC TA 560(R1) trata da responsabilidade do auditor independente em relação 
     ⚠️ Este sistema **não dispensa** o empresário e as pessoas jurídicas, inclusive imunes ou isentas, de **manter sob sua guarda e responsabilidade os livros e documentos** na forma e prazos previstos na legislação aplicável.
 - **<mark style="background:rgba(255,0,0,0.25)">Usuários do SPED</mark>:** _(deverão estabelecer, no âmbito de suas competências, a **obrigatoriedade**, **periodicidade** e **prazos** de apresentação dos livros e documentos)_
     - **Secretaria da Receita Federal** do Ministério da Fazenda.
-    - **Administrações tributárias** dos **Estados**, do **Distrito Federal** e dos **Municípios**, mediante **convênio** celebrado com a Secretaria da Receita Federal.
+    - **Administrações tributárias** dos **Estados**, do **Distrito Federal** e dos **Municípios**, <span class="g-cond">mediante **convênio**</span> celebrado com a Secretaria da Receita Federal.
     - **Órgãos e entidades da <mark style="background:rgba(255,0,0,0.25)">administração pública federal direta e indireta</mark>** que tenham atribuição legal de **regulação**, **normatização**, **controle** e **fiscalização** dos empresários e das pessoas jurídicas, **inclusive imunes ou isentas.**
 - O SPED é administrado pela **Secretária da Receita Federal** com a participação dos seus usuários acima.
-- A Secretaria da Receita Federal do Brasil do Ministério da Fazenda **poderá solicitar** a participação de **representantes dos empresários**, **das pessoas jurídicas**, inclusive imunes ou isentas, e de **entidades de âmbito nacional representativas dos profissionais da área contábil**, nas atividades relacionadas ao SPED.
-- O acesso às informações armazenadas no SPED deverá ser **compartilhado com seus usuários**, no limite de suas respectivas competências e **sem prejuízo da observância à legislação referente aos sigilos comercial, fiscal e bancário**.
+- A Secretaria da Receita Federal do Brasil do Ministério da Fazenda <mark style="background:rgba(255,0,0,0.25)">**poderá solicitar**</mark> a participação de **representantes dos empresários**, **das pessoas jurídicas**, inclusive imunes ou isentas, e de **entidades de âmbito nacional representativas dos profissionais da área contábil**, nas atividades relacionadas ao SPED.
+- O acesso às informações armazenadas no SPED deverá ser **compartilhado com seus usuários**, no limite de suas respectivas competências e **<span class="g-cond">sem prejuízo da observância</span> à legislação referente aos sigilos comercial, fiscal e bancário**.
 - **Compete à Secretaria da Receita Federal:**
     - Adotar as medidas necessárias para **viabilizar a implantação e o funcionamento do SPED**.
     - **Coordenar** as atividades relacionadas ao SPED.
@@ -2942,7 +2942,7 @@ A NBC TA 560(R1) trata da responsabilidade do auditor independente em relação 
 #### 1.1 Conceitos de SPED e seus Módulos
 - [x] status [dom:: 1] [peso:: 2] ✅ 2026-10-13
 
-- O SPED **não é uma obrigação única**: é um **ecossistema** de escriturações e documentos fiscais eletrônicos que compartilham a mesma infraestrutura de recepção, validação, armazenamento e autenticação criada pelo Decreto 6.022/2007 acima.
+- O SPED <mark style="background:rgba(255,0,0,0.25)">**não é uma obrigação única**</mark>: é um **ecossistema** de escriturações e documentos fiscais eletrônicos que compartilham a mesma infraestrutura de recepção, validação, armazenamento e autenticação criada pelo Decreto 6.022/2007 acima.
 
 **Principais módulos** (fonte: Portal SPED — Receita Federal). Dois grupos: **escriturações** (a empresa **conta**: livros) e **documentos fiscais eletrônicos** (a empresa **emite**: notas).
 
@@ -3016,13 +3016,13 @@ A NBC TA 560(R1) trata da responsabilidade do auditor independente em relação 
     7. Livro Registro de **Controle da Produção e do Estoque**.
     8. **Livro de Movimentação de Combustíveis - LMC** _(inciso acrescido pelo Ajuste SINIEF 14/25, efeitos a partir de **01.09.25**)_. (Ajuste SINIEF 02/2009, cl. 1ª, § 3º, p. 1)
 
-- **Assinatura digital:** as informações da EFD são prestadas em arquivo digital com **assinatura digital do contribuinte ou de seu representante legal**, certificada por entidade credenciada pela **ICP-Brasil**. Isso garante **autenticidade, integridade e validade jurídica**. (Ajuste SINIEF 02/2009, cl. 1ª, § 2º, p. 1)
+- **Assinatura digital:** as informações da EFD são prestadas em arquivo digital com <mark style="background:#fff88f">**assinatura digital do contribuinte ou de seu representante legal**</mark>, certificada por entidade credenciada pela **ICP-Brasil**. Isso garante **autenticidade, integridade e validade jurídica**. (Ajuste SINIEF 02/2009, cl. 1ª, § 2º, p. 1)
 - **Vedação:** o contribuinte obrigado à EFD **não pode** escriturar os livros e o documento do § 3º **em discordância** com o Ajuste. (cl. 2ª, p. 1)
 
     > § 2º Para garantir a autenticidade, a integridade e a validade jurídica da EFD, as informações a que se refere o § 1º serão prestadas em arquivo digital com assinatura digital do contribuinte ou seu representante legal, certificada por entidade credenciada pela Infra-Estrutura de Chaves Públicas Brasileira - ICPBrasil. (Ajuste SINIEF 02/2009, cl. 1ª, § 2º, p. 1)
 - A EFD será **obrigatória**, a partir de 1º de janeiro de 2009, para **todos os contribuintes do ICMS e/ou do IPI**.
 
-    - A obrigatoriedade **se aplica a TODOS os estabelecimentos** do contribuinte situados no âmbito da UF e **se estende à empresa incorporadora, cindida ou resultante da cisão ou fusão**, no caso de fusão, incorporação ou cisão.
+    - A obrigatoriedade <mark style="background:rgba(255,0,0,0.25)">**se aplica a TODOS os estabelecimentos**</mark> do contribuinte situados no âmbito da UF e **se estende à empresa incorporadora, cindida ou resultante da cisão ou fusão**, no caso de fusão, incorporação ou cisão.
     - **Mediante celebração de Protocolo ICMS, as administrações tributárias das unidades federadas e da RFB poderão:**
         - Dispensar a obrigatoriedade para **alguns contribuintes**, **conjunto de contribuintes** ou **setores econômicos**.
 
@@ -3030,9 +3030,9 @@ A NBC TA 560(R1) trata da responsabilidade do auditor independente em relação 
 
         - **Indicar os contribuintes obrigados** à EFD, _tornando a utilização **facultativa aos demais**_.
 
-    - O contribuinte que **não esteja obrigado** à EFD **poderá optar por utilizá-la**, de forma **IRRETRATÁVEL**, mediante requerimento dirigido às administrações tributárias das unidades federadas.
-- **Estabelecimento industrial:** Aquele que possui qualquer dos processos que caracterizam uma industrialização, segundo a legislação de ICMS e de IPI, e cujos produtos resultantes sejam tributados pelo ICMS ou IPI, mesmo que de alíquota zero ou isento.
-- **Faturamento:** Receita **bruta** de venda de mercadorias de **todos** os estabelecimentos da empresa no território **nacional**, industriais ou não, **excluídas** as **vendas canceladas**, as **devoluções de vendas** e os **descontos INcondicionais concedidos**.
+    - O contribuinte que **não esteja obrigado** à EFD **poderá optar por utilizá-la**, <mark style="background:rgba(255,0,0,0.25)">de forma **IRRETRATÁVEL**</mark>, mediante requerimento dirigido às administrações tributárias das unidades federadas.
+- **Estabelecimento industrial:** Aquele que possui qualquer dos processos que caracterizam uma industrialização, segundo a legislação de ICMS e de IPI, e cujos produtos resultantes sejam tributados pelo ICMS ou IPI, <mark style="background:rgba(255,0,0,0.25)">mesmo que de alíquota zero ou isento</mark>.
+- **Faturamento:** <mark style="background:#fff88f">Receita **bruta**</mark> de venda de mercadorias de **todos** os estabelecimentos da empresa no território **nacional**, industriais ou não, <span class="g-cond">**excluídas** as **vendas canceladas**</span>, as **devoluções de vendas** e os **descontos INcondicionais concedidos**.
     - _**⚠️** O_ _exercício de **referência** do faturamento deverá ser o **2º exercício anterior** ao início de vigência da obrigação._
 
 **Escalonamento do Livro de Controle da Produção e do Estoque (Bloco K)** — cl. 3ª, § 7º, p. 2-3:
@@ -3051,12 +3051,12 @@ A NBC TA 560(R1) trata da responsabilidade do auditor independente em relação 
 As alíneas b a f do inciso I valem para os industriais de empresa com faturamento **≥ R$ 300 milhões** (caput do inciso I).
 
 - **Só a escrituração completa** do Bloco K na EFD **desobriga** a escrituração do **Livro modelo 3** (Convênio S/Nº de 15/12/1970). (§ 10, p. 4)
-- **Atacadistas:** no lugar do inciso III, a UF **pode** exigir os saldos de estoque **ao final de cada mês**, escriturados no **Bloco H** (§ 12). A UF **pode dispensar** dos saldos K200 e K280, **a partir de 1º/1/2023**, os atacadistas dos grupos 462 a 469 de empresa com faturamento anual **inferior a R$ 10.000.000,00** (§ 14). (p. 4)
-- **Escrituração simplificada** (art. 16, parágrafo único, Lei 13.874/2019): a partir de **1º/1/2023** pode atender às alíneas **b, c, d, e e f** do inciso I, e **implica a guarda** da informação da escrituração completa do Bloco K, que pode ser exigida em **fiscalização** e por **regimes especiais** (§ 13, p. 4).
+- **Atacadistas:** no lugar do inciso III, a UF **pode** exigir os saldos de estoque **ao final de cada mês**, escriturados no **Bloco H** (§ 12). A UF **pode dispensar** dos saldos K200 e K280, <span class="g-prazo">**a partir de 1º/1/2023**</span>, os atacadistas dos grupos 462 a 469 de empresa com faturamento anual <span class="g-num">**inferior a R$ 10.000.000,00**</span> (§ 14). (p. 4)
+- **Escrituração simplificada** (art. 16, parágrafo único, Lei 13.874/2019): a partir de <span class="g-prazo">**1º/1/2023**</span> pode atender às alíneas **b, c, d, e e f** do inciso I, e <mark style="background:#fff88f">**implica a guarda**</mark> da informação da escrituração completa do Bloco K, que pode ser exigida em **fiscalização** e por **regimes especiais** (§ 13, p. 4).
 
     > § 14 A critério de cada unidade federada, a partir de 1° de janeiro de 2023, poderão ser dispensados de informar os saldos de estoques escriturados nos Registros K200 e K280 os estabelecimentos atacadistas classificados nos grupos 462 a 469 da CNAE pertencentes a empresa com faturamento anual inferior a R$ 10.000.000,00 (dez milhões de reais). (Ajuste SINIEF 02/2009, p. 4)
 
-- **CIAP:** a escrituração do documento CIAP é obrigatória a partir de **1º/1/2011** (cl. 3ª, § 5º, p. 2). **Distrito Federal:** obrigatoriedade a partir de **1º/7/2019**, facultada a adesão voluntária antes dessa data (cl. 3ª, § 11, p. 4). Para os contribuintes do **DF e de Pernambuco**, o ingresso fica condicionado à implementação, no sistema, dos documentos e livros fiscais, guias de informação e declarações em meio digital (cl. 18ª, § 2º, p. 7).
+- **CIAP:** a escrituração do documento CIAP é obrigatória a partir de <span class="g-prazo">**1º/1/2011**</span> (cl. 3ª, § 5º, p. 2). **Distrito Federal:** obrigatoriedade a partir de <span class="g-prazo">**1º/7/2019**</span>, facultada a adesão voluntária antes dessa data (cl. 3ª, § 11, p. 4). Para os contribuintes do **DF e de Pernambuco**, o ingresso fica condicionado à implementação, no sistema, dos documentos e livros fiscais, guias de informação e declarações em meio digital (cl. 18ª, § 2º, p. 7).
 
 > [!tip]- Lupa: escalonamento do Bloco K
 > **A ideia em uma frase:** o Bloco K (produção e estoque) foi imposto por etapas, do maior faturamento para o menor e de um setor da CNAE para outro, e cada etapa diz se o contribuinte informa **só os saldos** ou o Bloco **completo**.
@@ -3074,18 +3074,18 @@ As alíneas b a f do inciso I valem para os industriais de empresa com faturamen
 > [!info]- Ponte
 > - Os conceitos de **estabelecimento industrial** e **faturamento** estão logo acima, nesta nota, e o Bloco K os usa como régua.
 > - [[2026-09-04 S4 Auditoria]] e [[2026-09-06 Legislação Tributária Estadual]] têm erro em "Registros da EFD-ICMS/IPI". Este Ajuste só cita os **Registros K200 e K280** (e o **Bloco H**) no escalonamento; o layout completo dos blocos e registros está logo abaixo, em [[P1 - Auditoria#2.1 Guia Prático da EFD-ICMS/IPI — Estrutura de Blocos e Registros|Guia Prático da EFD-ICMS/IPI]].
-- O **arquivo digital da EFD** será gerado pelo **contribuinte** de acordo com as especificações do leiaute definido em **Ato COTEPE** e conterá a **totalidade** das **informações econômico-fiscais e contábeis** correspondentes ao período compreendido entre o **1º e o último dia do mês**.
+- O **arquivo digital da EFD** será gerado pelo **contribuinte** de acordo com as especificações do leiaute definido em **Ato COTEPE** e conterá a <mark style="background:#fff88f">**totalidade**</mark> das **informações econômico-fiscais e contábeis** correspondentes ao período compreendido entre o <span class="g-prazo">**1º e o último dia do mês**</span>.
 
     💡 **Totalidade das informações:**
 
-    - As relativas às **entradas e saídas de mercadorias** bem como aos **serviços prestados e tomados**, **incluindo a descrição** dos itens de mercadorias, produtos e serviços.
+    - As relativas às <mark style="background:#fff88f">**entradas e saídas de mercadorias**</mark> bem como aos **serviços prestados e tomados**, **incluindo a descrição** dos itens de mercadorias, produtos e serviços.
     - As relativas a **quantidade**, **descrição** e **valores** de mercadorias, matérias-primas, produtos intermediários, materiais de embalagem, produtos manufaturados e produtos em fabricação, em posse ou pertencentes ao estabelecimento do contribuinte declarante, ou fora do estabelecimento e em poder de terceiros.
-    - **Qualquer informação que repercuta no inventário físico e contábil**, na apuração, no pagamento ou na cobrança de tributos de competência dos entes conveniados **ou outras de interesse das administrações tributárias**.
-- Qualquer **situação de exceção** na tributação do ICMS ou IPI, tais como isenção, imunidade, não-incidência, diferimento ou suspensão do recolhimento, também **deverá ser informada** no arquivo digital, indicando-se o respectivo dispositivo legal.
+    - **Qualquer informação que <mark style="background:#fff88f">repercuta no inventário físico e contábil</mark>**, na apuração, no pagamento ou na cobrança de tributos de competência dos entes conveniados **ou outras de interesse das administrações tributárias**.
+- Qualquer **situação de exceção** na tributação do ICMS ou IPI, tais como isenção, imunidade, não-incidência, diferimento ou suspensão do recolhimento, <mark style="background:rgba(255,0,0,0.25)">também **deverá ser informada**</mark> no arquivo digital, indicando-se o respectivo dispositivo legal.
 
 - As informações deverão ser prestadas sob o **enfoque do** **DECLARANTE**.
 
-- A critério da UF, informações de **operações ou prestações internas** já transmitidas ao Fisco por **documentos fiscais eletrônicos** poderão ser **dispensadas** do arquivo digital. (Ajuste SINIEF 02/2009, cl. 4ª, § 4º, Ajuste SINIEF 25/19, p. 4)
+- A critério da UF, informações de **operações ou prestações internas** já transmitidas ao Fisco por **documentos fiscais eletrônicos** <mark style="background:#fff88f">poderão ser **dispensadas**</mark> do arquivo digital. (Ajuste SINIEF 02/2009, cl. 4ª, § 4º, Ajuste SINIEF 25/19, p. 4)
 
 - **Perfil do estabelecimento:**
 
@@ -3097,18 +3097,18 @@ As alíneas b a f do inciso I valem para os industriais de empresa com faturamen
     ⚠️ _**Convênio, Protocolo, Ajuste ou até mesmo a Administração Tributária das UFs podem criar exceções!**_
 
 - **Perfil:** compete à **administração tributária da UF** atribuir o perfil ao estabelecimento; **se a UF não atribuir**, <mark style="background:rgba(255,0,0,0.25)">o contribuinte segue o leiaute do</mark> **perfil "A"**. (Ajuste SINIEF 02/2009, cl. 5ª, caput e parágrafo único, p. 4)
-- **Exceção ao arquivo por estabelecimento:** não se aplica aos estabelecimentos **na mesma UF** quando houver disposição em Convênio, Protocolo ou Ajuste prevendo **inscrição centralizada**; a UF pode criar outras exceções por **Ato COTEPE** ou **regime especial**. (cl. 6ª, §§ 1º e 2º, p. 4)
-- **Guarda:** o arquivo digital da EFD é armazenado, com segurança, autenticidade, integridade e validade jurídica, **pelo mesmo prazo** que a legislação fixa para a guarda dos documentos fiscais. Gerar, armazenar e enviar o arquivo **não dispensa** a guarda dos **documentos que deram origem** às informações. (Ajuste SINIEF 02/2009, cl. 7ª e parágrafo único, p. 4)
-- **Estrutura do leiaute:** definido em **Ato COTEPE**, organizado em **blocos** e detalhado por **registros**. Os registros gravam as informações dos documentos emitidos ou recebidos (em meio físico ou digital), mais classificações e ajustes do próprio contribuinte. (cl. 8ª e parágrafo único, p. 4-5)
-- **Tabelas e códigos** (cl. 9ª, p. 5): NCM/SH · Tabela de Municípios do IBGE · CFOP · CST (os dois últimos, do anexo ao Convênio SINIEF S/Nº de 1970) · outras tabelas que as UFs e a RFB estabelecerem. As UFs divulgam por legislação própria as **tabelas de ajustes do lançamento e apuração**; se não divulgarem, valem as tabelas do **Ato COTEPE**. (§§ 1º e 2º)
+- **Exceção ao arquivo por estabelecimento:** não se aplica aos estabelecimentos **na mesma UF** quando houver disposição em Convênio, Protocolo ou Ajuste <span class="g-cond">prevendo **inscrição centralizada**</span>; a UF pode criar outras exceções por **Ato COTEPE** ou **regime especial**. (cl. 6ª, §§ 1º e 2º, p. 4)
+- **Guarda:** o arquivo digital da EFD é armazenado, com segurança, autenticidade, integridade e validade jurídica, <span class="g-prazo">**pelo mesmo prazo**</span> que a legislação fixa para a guarda dos documentos fiscais. Gerar, armazenar e enviar o arquivo <mark style="background:rgba(255,0,0,0.25)">**não dispensa** a guarda</mark> dos **documentos que deram origem** às informações. (Ajuste SINIEF 02/2009, cl. 7ª e parágrafo único, p. 4)
+- **Estrutura do leiaute:** definido em <span class="g-comp">**Ato COTEPE**</span>, organizado em **blocos** e detalhado por **registros**. Os registros gravam as informações dos documentos emitidos ou recebidos (em meio físico ou digital), mais classificações e ajustes do próprio contribuinte. (cl. 8ª e parágrafo único, p. 4-5)
+- **Tabelas e códigos** (cl. 9ª, p. 5): NCM/SH · Tabela de Municípios do IBGE · CFOP · CST (os dois últimos, do anexo ao Convênio SINIEF S/Nº de 1970) · outras tabelas que as UFs e a RFB estabelecerem. As UFs divulgam por legislação própria as **tabelas de ajustes do lançamento e apuração**; se não divulgarem, <mark style="background:#fff88f">valem as tabelas do **Ato COTEPE**</mark>. (§§ 1º e 2º)
 
 - **Validação de consistência:** _(Efetuada pelo PVA-EFD)_
 
-    - Consonância da **estrutura lógica** do **ARQUIVO** gerado pelo contribuinte com as orientações e especificações técnicas do leiaute do arquivo digital da EFD definidas em Ato COTEPE.
+    - Consonância da <mark style="background:#fff88f">**estrutura lógica**</mark> do **ARQUIVO** gerado pelo contribuinte com as orientações e especificações técnicas do leiaute do arquivo digital da EFD definidas em Ato COTEPE.
     - **Consistência aritmética e lógica** das **INFORMAÇÕES** prestadas.
 - O procedimento de **validação e assinatura** deverá ser efetuado **ANTES** do envio do arquivo ao ambiente nacional do SPED.
 
-    - O **PVA-EFD** (programa disponibilizado nos sítios das UFs e da RFB) faz a **validação de consistência de leiaute**, e **também** a **assinatura digital** e o **envio** do arquivo pela internet. É **vedada** a geração e entrega da EFD em meio ou forma diversa da prevista. (Ajuste SINIEF 02/2009, cl. 10ª, caput e §§ 1º, 3º e 4º, p. 5)
+    - O **PVA-EFD** (programa disponibilizado nos sítios das UFs e da RFB) faz a **validação de consistência de leiaute**, e <mark style="background:rgba(255,0,0,0.25)">**também** a **assinatura digital** e o **envio**</mark> do arquivo pela internet. É <span class="g-cond">**vedada**</span> a geração e entrega da EFD em meio ou forma diversa da prevista. (Ajuste SINIEF 02/2009, cl. 10ª, caput e §§ 1º, 3º e 4º, p. 5)
 
     > § 4º Fica vedada a geração e entrega do arquivo digital da EFD em meio ou forma diversa da prevista nesta cláusula. (Ajuste SINIEF 02/2009, cl. 10ª, § 4º, p. 5)
 
@@ -3122,18 +3122,18 @@ As alíneas b a f do inciso I valem para os industriais de empresa com faturamen
 
     - **Eventos consequentes:**
         - **Falha ou recusa** na recepção, hipótese em que a **causa será informada**.
-        - **Regular recepção** do arquivo, hipótese em que será emitido **recibo de entrega**. _(a **emissão** do recibo define o **momento** da escrituração)_
+        - **Regular recepção** do arquivo, hipótese em que será emitido <mark style="background:#fff88f">**recibo de entrega**</mark>. _(a **emissão** do recibo define o **momento** da escrituração)_
 - <mark style="background:rgba(163, 67, 31, 0.2)">A recepção do arquivo digital da EFD</mark> **não implicará no reconhecimento da veracidade e legitimidade** das informações prestadas, **nem na homologação da apuração** do imposto efetuada pelo contribuinte.
 
-- **Em regra**, o arquivo digital da EFD deverá ser enviado **até o 5º dia do mês subsequente** ao **encerramento** do mês da apuração. Contudo, **a administração tributária da unidade federada poderá alterar este prazo**.
+- **Em regra**, o arquivo digital da EFD deverá ser enviado <span class="g-prazo">**até o 5º dia do mês subsequente**</span> ao **encerramento** do mês da apuração. Contudo, **a administração tributária da unidade federada poderá alterar este prazo**.
 
 - **Retificação da EFD:** É realizada mediante **envio de outro arquivo** para **<mark style="background:rgba(255,0,0,0.25)">substituição INTEGRAL</mark>** do arquivo digital da EFD regularmente recebido pela administração tributária.
 
     - Não é permitido arquivo **complementar**.
     - **Prazo limite:**
-        - **Até o** **5º dia do mês subsequente** ao encerramento do mês da apuração, **independentemente** de autorização da administração tributária.
+        - **Até o** <span class="g-prazo">**5º dia do mês subsequente**</span> ao encerramento do mês da apuração, <mark style="background:rgba(255,0,0,0.25)">**independentemente**</mark> de autorização da administração tributária.
 
-        - **Até o último dia do 3º mês subsequente** ao encerramento do mês da apuração, **independentemente** de autorização da administração tributária.
+        - <span class="g-prazo">**Até o último dia do 3º mês subsequente**</span> ao encerramento do mês da apuração, **independentemente** de autorização da administração tributária.
 
             ⚠️ _Não caracteriza dilação do prazo!_
 
@@ -3141,7 +3141,7 @@ As alíneas b a f do inciso I valem para os industriais de empresa com faturamen
 
             ⚠️ _**Não se aplica** quando a apresentação do arquivo de retificação for **decorrente de notificação do FISCO**._
 
-        - **APÓS o último dia do 3º mês subsequente**, mediante **autorização** da Secretaria de Fazenda, Receita, Finanças ou Tributação do seu domicílio fiscal quando se tratar de ICMS, ou pela RFB quando se tratar de IPI, nos casos em que houver **prova inequívoca da ocorrência de erro de fato** no preenchimento da escrituração, quando **evidenciada a impossibilidade ou a inconveniência de saneá-la por meio de lançamentos corretivos**.
+        - <span class="g-prazo">**APÓS o último dia do 3º mês subsequente**</span>, <span class="g-cond">mediante **autorização**</span> da Secretaria de Fazenda, Receita, Finanças ou Tributação do seu domicílio fiscal quando se tratar de ICMS, ou pela RFB quando se tratar de IPI, nos casos em que houver <mark style="background:#fff88f">**prova inequívoca da ocorrência de erro de fato**</mark> no preenchimento da escrituração, quando **evidenciada a impossibilidade ou a inconveniência de saneá-la por meio de lançamentos corretivos**.
 
             ⚠️ _**Não se aplica** quando a apresentação do arquivo de retificação for **decorrente de notificação do FISCO**._
 
@@ -3151,10 +3151,10 @@ As alíneas b a f do inciso I valem para os industriais de empresa com faturamen
     2. Cujo débito constante da EFD objeto da retificação tenha sido enviado para **inscrição em Dívida Ativa**, nos casos em que **importe alteração desse débito**.
     3. Transmitida em **desacordo** com as disposições desta cláusula.
 
-    - A autorização para retificar **não implica** o reconhecimento da veracidade e legitimidade das informações, **nem** a homologação da apuração do imposto. (Ajuste SINIEF 02/2009, cl. 13ª, § 5º, p. 5)
+    - A autorização para retificar <mark style="background:rgba(255,0,0,0.25)">**não implica** o reconhecimento da veracidade</mark> e legitimidade das informações, **nem** a homologação da apuração do imposto. (Ajuste SINIEF 02/2009, cl. 13ª, § 5º, p. 5)
     - A retificação até o **último dia do 3º mês** **não** caracteriza dilação do prazo de entrega da cl. 12ª. (cl. 13ª, § 6º, p. 5)
-    - **Exceção à exceção:** no interesse da administração tributária e conforme a legislação da UF, a retificação das situações dos **incisos I e II do § 7º** (ação fiscal; débito em Dívida Ativa) **poderá produzir efeitos**. (cl. 13ª, § 8º, Ajuste SINIEF 6/16, p. 6)
-    - A autorização do **inciso III** (retificação após o 3º mês) **poderá ser dispensada** a critério da Secretaria de Fazenda, Receita, Finanças, Economia ou Tributação do domicílio fiscal, quando se tratar de **ICMS**. (cl. 13ª, § 9º, Ajuste SINIEF 27/20, p. 6)
+    - **Exceção à exceção:** no interesse da administração tributária e conforme a legislação da UF, a retificação das situações dos **incisos I e II do § 7º** (ação fiscal; débito em Dívida Ativa) <mark style="background:#fff88f">**poderá produzir efeitos**</mark>. (cl. 13ª, § 8º, Ajuste SINIEF 6/16, p. 6)
+    - A autorização do **inciso III** (retificação após o 3º mês) <mark style="background:rgba(255,0,0,0.25)">**poderá ser dispensada**</mark> a critério da Secretaria de Fazenda, Receita, Finanças, Economia ou Tributação do domicílio fiscal, quando se tratar de **ICMS**. (cl. 13ª, § 9º, Ajuste SINIEF 27/20, p. 6)
     - O arquivo de retificação deve observar as cláusulas 8ª a 11ª, **com indicação da finalidade do arquivo**. (cl. 13ª, § 2º, p. 5)
 - Cada período é entregue **uma única vez**, salvo a entrega com finalidade de **retificação**. (Ajuste SINIEF 02/2009, cl. 14ª, p. 6)
 
@@ -3170,9 +3170,9 @@ As alíneas b a f do inciso I valem para os industriais de empresa com faturamen
 >
 > **O erro clássico:** (a) tratar a janela do 3º mês como prorrogação do prazo de entrega, e o § 6º diz que **não é**; (b) achar que se manda arquivo **complementar** com só o que mudou, e o § 3º **proíbe**: a retificação **substitui integralmente** o arquivo; (c) esquecer que a notificação do Fisco afasta os incisos II e III (§ 4º).
 
-- **Recepção centralizada (Cap. V):** a recepção do arquivo é **centralizada no ambiente nacional do SPED**, administrado pela **RFB**. O **recibo de entrega com número** só é gerado **após o aceite** do arquivo. Os arquivos recebidos são **imediatamente retransmitidos** à UF em que o estabelecimento está inscrito. As UFs podem receber direto em suas bases, com **imediata retransmissão** ao SPED, sem prejudicar a geração do recibo. (Ajuste SINIEF 02/2009, cl. 15ª, caput e §§ 1º a 4º, p. 6)
-- **Compartilhamento:** fica assegurado entre os usuários do SPED o compartilhamento das informações das **operações e prestações interestaduais** e da apuração de **ST interestadual**, qualquer que seja o local de recepção. Os novos arquivos gerados pelo SPED para as UFs são **assinados digitalmente pelo remetente**. (cl. 16ª, caput e §§ 1º e 2º, p. 6)
-- **Acesso a EFD de contribuinte de outra UF:** as UFs têm **acesso irrestrito** à EFD, independentemente do local da operação (Convênio ICMS 190/17, cl. 14ª). A UF que pedir informações de contribuinte domiciliado em outra UF apresenta **requerimento instruído com ordem de fiscalização**, limitada a **um contribuinte e suas filiais** por requerimento, com especificação completa e período fiscalizado. O responsável atende em **10 dias úteis**. (cl. 16ª, §§ 3º a 7º, Ajuste SINIEF 8/19, p. 6)
+- **Recepção centralizada (Cap. V):** a recepção do arquivo é <mark style="background:#fff88f">**centralizada no ambiente nacional do SPED**</mark>, administrado pela **RFB**. O **recibo de entrega com número** só é gerado <span class="g-cond">**após o aceite**</span> do arquivo. Os arquivos recebidos são **imediatamente retransmitidos** à UF em que o estabelecimento está inscrito. As UFs podem receber direto em suas bases, com **imediata retransmissão** ao SPED, sem prejudicar a geração do recibo. (Ajuste SINIEF 02/2009, cl. 15ª, caput e §§ 1º a 4º, p. 6)
+- **Compartilhamento:** fica assegurado entre os usuários do SPED o compartilhamento das informações das **operações e prestações interestaduais** e da apuração de **ST interestadual**, qualquer que seja o local de recepção. Os novos arquivos gerados pelo SPED para as UFs são <mark style="background:#fff88f">**assinados digitalmente pelo remetente**</mark>. (cl. 16ª, caput e §§ 1º e 2º, p. 6)
+- **Acesso a EFD de contribuinte de outra UF:** as UFs têm **acesso irrestrito** à EFD, independentemente do local da operação (Convênio ICMS 190/17, cl. 14ª). A UF que pedir informações de contribuinte domiciliado em outra UF apresenta <mark style="background:#fff88f">**requerimento instruído com ordem de fiscalização**</mark>, limitada a <span class="g-num">**um contribuinte e suas filiais**</span> por requerimento, com especificação completa e período fiscalizado. O responsável atende em <span class="g-prazo">**10 dias úteis**</span>. (cl. 16ª, §§ 3º a 7º, Ajuste SINIEF 8/19, p. 6)
 
 > § 7º O responsável pelas informações deverá atender à solicitação no prazo de 10 (dez) dias úteis. (Ajuste SINIEF 02/2009, cl. 16ª, § 7º, p. 6)
 
@@ -3197,7 +3197,7 @@ As alíneas b a f do inciso I valem para os industriais de empresa com faturamen
 #### 2.1 Guia Prático da EFD-ICMS/IPI — Estrutura de Blocos e Registros
 - [ ] status [dom:: 2] [peso:: 2] [prova:: 3]
 
-- O **Guia Prático da EFD-ICMS/IPI** é o ato infralegal (aprovado por **Ato COTEPE**, na forma da cl. 8ª do Ajuste SINIEF 02/2009 acima) que detalha o **leiaute** do arquivo digital: a divisão em **blocos**, cada um com registro de **abertura**, registros de **dados** e registro de **encerramento**.
+- O **Guia Prático da EFD-ICMS/IPI** é o ato infralegal (aprovado por **Ato COTEPE**, na forma da cl. 8ª do Ajuste SINIEF 02/2009 acima) que detalha o **leiaute** do arquivo digital: a divisão em **blocos**, cada um com registro de <mark style="background:#fff88f">**abertura**, registros de **dados** e registro de **encerramento**</mark>.
 
 **Os 10 blocos do arquivo** (entre o registro **0000** de abertura e o **9999** de encerramento):
 
@@ -3243,12 +3243,12 @@ As alíneas b a f do inciso I valem para os industriais de empresa com faturamen
 
 **A ideia em uma frase:** a NF-e só existe em meio digital e <mark style="background:#fff88f">só vale como documento fiscal depois da Autorização de Uso</mark>; o DANFE é apenas o documento auxiliar que acompanha a mercadoria.
 
-- ⭐ **NF-e:** Documento emitido e armazenado **eletronicamente**, de existência **apenas digital**, com o intuito de **documentar operações e prestações**, cuja **validade jurídica** é garantida por uma assinatura eletrônica qualificada e pela autorização de uso por parte da administração tributária da UF do contribuinte, **ANTES da ocorrência do fato gerador**.
+- ⭐ **NF-e:** Documento emitido e armazenado **eletronicamente**, de <mark style="background:#fff88f">existência **apenas digital**</mark>, com o intuito de **documentar operações e prestações**, cuja **validade jurídica** é garantida por uma assinatura eletrônica qualificada e pela autorização de uso por parte da administração tributária da UF do contribuinte, <mark style="background:rgba(255,0,0,0.25)">**ANTES da ocorrência do fato gerador**</mark>.
 - - A **NF-e**, **modelo 55**, poderá ser utilizada pelos contribuintes do **IPI ou ICMS** em substituição à:
 
         1. Nota Fiscal, modelo **1 ou 1-A**.
         2. Nota Fiscal de **Produtor**, modelo **4**. _(apenas por contribuintes que possuem Inscrição Estadual)_
-    - Para fixação da **obrigatoriedade da utilização da NF-e**, as unidades federadas **poderão** utilizar critérios relacionados à **receita de vendas e serviços** dos contribuintes, **atividade econômica** ou **natureza da operação** por eles exercida.
+    - Para fixação da **obrigatoriedade da utilização da NF-e**, as unidades federadas <mark style="background:rgba(255,0,0,0.25)">**poderão** utilizar critérios</mark> relacionados à **receita de vendas e serviços** dos contribuintes, **atividade econômica** ou **natureza da operação** por eles exercida.
 
     - **Modalidades de credenciamento:**
 
@@ -3295,19 +3295,19 @@ As alíneas b a f do inciso I valem para os industriais de empresa com faturamen
         - Outras falhas no **preenchimento ou no leiaute** do arquivo da NF-e;
         - **Irregularidade** fiscal do emitente.
         - **Irregularidade** fiscal do destinatário, a critério de cada UF.
-- ⭐ **DANFE:** **Documento Auxiliar da NF-e**, conforme leiaute estabelecido no MOC, utilizado para **acompanhar o trânsito das mercadorias** acobertado por NF-e ou para **facilitar a consulta** relativa à NF-e.
-    - O DANFE **somente** poderá ser utilizado para transitar com as mercadorias **APÓS a concessão da Autorização de Uso da NF-e** ou na hipótese de **emissão em contingência**.
+- ⭐ **DANFE:** **Documento Auxiliar da NF-e**, conforme leiaute estabelecido no MOC, utilizado para <mark style="background:#fff88f">**acompanhar o trânsito das mercadorias**</mark> acobertado por NF-e ou para **facilitar a consulta** relativa à NF-e.
+    - O DANFE **somente** poderá ser utilizado para transitar com as mercadorias <span class="g-cond">**APÓS a concessão da Autorização de Uso da NF-e**</span> ou na hipótese de **emissão em contingência**.
     - O DANFE utilizado para **acompanhar o trânsito de mercadorias** acobertado por NF-e será impresso em uma **única via**.
-    - Na hipótese de venda ocorrida **fora do estabelecimento** em que o contribuinte opte pela emissão de NF-e no momento da entrega da mercadoria, **poderá ser dispensada a impressão do DANFE**, **exceto** nos casos de **contingência** ou quando **solicitado pelo adquirente**.
+    - Na hipótese de venda ocorrida **fora do estabelecimento** em que o contribuinte opte pela emissão de NF-e no momento da entrega da mercadoria, **poderá ser dispensada a impressão do DANFE**, <span class="g-cond">**exceto** nos casos de **contingência**</span> ou quando **solicitado pelo adquirente**.
 - 🚨 **Emissão em contingência:**
-    - Quando em decorrência de **problemas técnicos** **não for possível transmitir a NF-e para a UF do emitente, ou obter resposta à solicitação de Autorização de Uso da NF-e**, o contribuinte poderá **operar em contingência**.
+    - Quando em decorrência de **problemas técnicos** **não for possível transmitir a NF-e para a UF do emitente, ou obter resposta à solicitação de Autorização de Uso da NF-e**, o contribuinte poderá <mark style="background:#fff88f">**operar em contingência**</mark>.
 ![[Captura de Tela 2026-08-25 às 09.27.10.png]]
 
-- ✏️ **Cancelamento de NF-e:** em prazo não superior a **24 horas**, contado da Autorização de Uso, o emitente pode solicitar o cancelamento — desde que **não tenha havido circulação da mercadoria** ou prestação do serviço. A critério da UF, em casos excepcionais, pode ser aceito de forma extemporânea.
+- ✏️ **Cancelamento de NF-e:** em prazo não superior a <span class="g-prazo">**24 horas**</span>, contado da Autorização de Uso, o emitente pode solicitar o cancelamento — <span class="g-cond">desde que **não tenha havido circulação da mercadoria**</span> ou prestação do serviço. A critério da UF, em casos excepcionais, pode ser aceito de forma extemporânea.
 
 - ✏️ **Inutilização de número da NF-e:** até o **10º dia do mês subsequente**, na eventualidade de quebra de sequência da numeração.
 
-- ✏️ **Carta de Correção Eletrônica (CC-e):** depois da Autorização de Uso, corrige erros em campos específicos — mas **NÃO pode alterar**: (I) variáveis que determinam o valor do imposto (base de cálculo, alíquota, quantidade, valor da operação); (II) dados cadastrais que impliquem mudança do remetente/destinatário; (III) data de emissão ou de saída. Havendo mais de uma CC-e pra mesma NF-e, a última consolida todas as retificações anteriores.
+- ✏️ **Carta de Correção Eletrônica (CC-e):** depois da Autorização de Uso, corrige erros em campos específicos — mas <mark style="background:rgba(255,0,0,0.25)">**NÃO pode alterar**</mark>: (I) variáveis que determinam o valor do imposto (base de cálculo, alíquota, quantidade, valor da operação); (II) dados cadastrais que impliquem mudança do remetente/destinatário; (III) data de emissão ou de saída. Havendo mais de uma CC-e pra mesma NF-e, <mark style="background:#fff88f">a última consolida todas as retificações anteriores</mark>.
 
 > [!example]- Cobrado pela FGV — NF-e e DANFE (3 questões novas — PDF Aud. 21)
 > - **FGV · SEFAZ-RJ 2011** → Ajuste SINIEF 07/05: corretas I (venda fora do estabelecimento admite **DANFE Simplificado** em qualquer papel exceto jornal, tamanho inferior ao A4) e II (identificação de mercadorias com código **NCM** por industrial ou equiparado); errada III quanto à data de dispensa do Protocolo ICMS (1º/12/2010, não 1º/07/2011) (gab. A) (p. 64–65).
@@ -3332,11 +3332,11 @@ As alíneas b a f do inciso I valem para os industriais de empresa com faturamen
 ### 4. ECD e ECF (outros módulos do SPED)
 - [x] status [dom:: 1] [peso:: 2] ✅ 2026-10-13
 
-- **ECD — Escrituração Contábil Digital:** parte integrante do projeto SPED, tem por objetivo a substituição da escrituração em papel pela escrituração transmitida via arquivo — corresponde à obrigação de transmitir, em versão digital: I - Livro Diário e seus auxiliares, se houver; II - Livro Razão e seus auxiliares, se houver; III - Livro Balancetes Diários, Balanços e fichas de lançamento comprobatórias dos assentamentos neles transcritos. (Fonte: [SPED — Perguntas Frequentes](http://sped.rfb.gov.br/pagina/show/499))
+- **ECD — Escrituração Contábil Digital:** parte integrante do projeto SPED, tem por objetivo a <mark style="background:#fff88f">substituição da escrituração em papel</mark> pela escrituração transmitida via arquivo — corresponde à obrigação de transmitir, em versão digital: I - Livro Diário e seus auxiliares, se houver; II - Livro Razão e seus auxiliares, se houver; III - Livro Balancetes Diários, Balanços e fichas de lançamento comprobatórias dos assentamentos neles transcritos. (Fonte: [SPED — Perguntas Frequentes](http://sped.rfb.gov.br/pagina/show/499))
 
 **Base legal atual: IN RFB nº 2.003/2021** (revogou as instruções normativas anteriores sobre a ECD):
 
-- **Obrigadas** (art. 3º): pessoas jurídicas, **inclusive as equiparadas** e as **entidades imunes e isentas**, obrigadas a manter escrituração contábil nos termos da legislação comercial.
+- **Obrigadas** (art. 3º): pessoas jurídicas, <mark style="background:rgba(255,0,0,0.25)">**inclusive as equiparadas** e as **entidades imunes e isentas**</mark>, obrigadas a manter escrituração contábil nos termos da legislação comercial.
 - **Dispensadas** (art. 3º, § 1º):
     - Optantes pelo **Simples Nacional**.
     - <mark style="background:#fff88f">**Órgãos públicos.**</mark>
@@ -3351,7 +3351,7 @@ As alíneas b a f do inciso I valem para os industriais de empresa com faturamen
 > **A ideia em uma frase:** o Simples Nacional dispensa a ECD, mas a **falta de ECD** (ou de Livro Caixa regular) é, ela mesma, hipótese de **exclusão de ofício** do Simples quando a ME/EPP recebeu aporte de capital — a dispensa de um regime vira exigência no outro.
 > **Ponte:** ver a tabela de hipóteses de exclusão de ofício em [[P2 - Direito Tributário#Simples Nacional;|Direito Tributário › Simples Nacional]] (condutas do inciso IV: "falta de ECD com aporte de capital, ou de Livro Caixa").
 
-- **ECF — Escrituração Contábil Fiscal:** Art. 1º A ECF será apresentada, a partir do ano-calendário de 2014, por todas as pessoas jurídicas, inclusive as equiparadas, de forma centralizada pela matriz.
+- **ECF — Escrituração Contábil Fiscal:** Art. 1º A ECF será apresentada, a partir do ano-calendário de 2014, por todas as pessoas jurídicas, inclusive as equiparadas, de forma <mark style="background:#fff88f">centralizada pela matriz</mark>.
     - § 1º A obrigatoriedade **não se aplica**: II - aos órgãos públicos, às autarquias e às **fundações públicas**.
     - ⚠️ Diferente da EFD (ICMS/IPI, item 2 acima), a ECD/ECF são módulos do SPED **contábil/fiscal federal**, não estadual.
 
@@ -3361,7 +3361,7 @@ As alíneas b a f do inciso I valem para os industriais de empresa com faturamen
 
 ## - Perícia Contábil;
 - [ ] status [dom:: 2] [peso:: 2]
-- **Perícia ≠ auditoria.** As duas são técnicas da contabilidade, mas a perícia contábil é o conjunto de procedimentos técnicos e científicos que leva à **instância decisória** elementos de **prova** para a justa solução do **litígio**, por meio de **laudo pericial** e/ou **parecer pericial** contábil (Estratégia RFB, Auditoria aula 1, p. 14).
+- **Perícia ≠ auditoria.** As duas são técnicas da contabilidade, mas a perícia contábil é o conjunto de procedimentos técnicos e científicos que leva à <mark style="background:#fff88f">**instância decisória** elementos de **prova**</mark> para a justa solução do **litígio**, por meio de **laudo pericial** e/ou **parecer pericial** contábil (Estratégia RFB, Auditoria aula 1, p. 14).
 
 > [!info]- Ponte
 > - [[#Auditoria Interna;]]: o callout FCC Manaus Q43 cobrou quatro situações (auditoria interna, independente, fiscal e perícia).
@@ -3374,20 +3374,20 @@ As alíneas b a f do inciso I valem para os industriais de empresa com faturamen
 ### Gestão de risco de fraude e corrupção (Referencial TCU)
 - [ ] status [dom:: 0] [peso:: 2]
 
-- **Toda organização** com recursos públicos está sob risco de fraude e corrupção; nenhuma medida isolada resolve: o combate é diário, em várias frentes e por todos (PDF Aud. 20, p. 5).
-- **Fraude** (ISA 240, do IAASB): ato **intencional** de gestores, governança, empregados ou terceiros, com uso de falsidade, para obter vantagem injusta ou ilegal. A **intenção** a separa do erro. Pode ocorrer por **omissão**; pode haver **lesão sem benefício** do agente, ou **benefício sem lesão**; o ganho pode ser direto ou indireto, até sem valor financeiro (p. 5).
+- **Toda organização** com recursos públicos está sob risco de fraude e corrupção; <mark style="background:#fff88f">nenhuma medida isolada resolve</mark>: o combate é diário, em várias frentes e por todos (PDF Aud. 20, p. 5).
+- **Fraude** (ISA 240, do IAASB): ato **intencional** de gestores, governança, empregados ou terceiros, com uso de falsidade, para obter vantagem injusta ou ilegal. <mark style="background:#fff88f">A **intenção** a separa do erro</mark>. Pode ocorrer por **omissão**; pode haver <mark style="background:rgba(255,0,0,0.25)">**lesão sem benefício** do agente, ou **benefício sem lesão**</mark>; o ganho pode ser direto ou indireto, até sem valor financeiro (p. 5).
 - **Diamante da fraude:** ao triângulo de Cressey (pressão, oportunidade, racionalização) soma-se a <mark>**capacidade**</mark>, as habilidades pessoais e técnicas do transgressor. A **pressão** é a causa-raiz (p. 6–7).
 - **Integração:** a gestão de risco de fraude e corrupção <mark>deve estar **integrada** à gestão de riscos da organização</mark>, que é mais ampla e sistêmica; os riscos se cruzam, e um controle pensado para um risco pode mitigar outro (p. 11).
-- **Naturezas de risco** (p. 12): **operacional** (atividades rotineiras), **legal** (mudança de leis e normas), **de TI** (vulnerabilidade dos ativos informacionais), **patrimonial** (perdas em ativos tangíveis e intangíveis) e **de fraude e corrupção** (condutas contra o patrimônio ou os interesses da organização). A **reputação** é ativo intangível valioso e costuma ser negligenciado.
-- **Gestão de riscos:** identificação, avaliação e priorização de riscos, seguidas de aplicação coordenada e econômica de recursos para minimizar, monitorar e controlar a **probabilidade e o impacto** dos eventos negativos ou **maximizar oportunidades**; objetivo: que as incertezas não desviem a organização dos seus objetivos (p. 12).
-- **Padrões:** COSO II e **NBR ISO 31000**; no Executivo federal, a **IN Conjunta MP/CGU 1/2016** (controles internos, gestão de riscos e governança), cuja parte de riscos se baseia no COSO II. A ISO 31000 é **norma geral**, para qualquer risco e organização, e não concorre com normas setoriais (p. 13).
-- **ISO 31000 aplicada à fraude** (p. 14–15): comunicação e consulta em todas as fases; **estabelecer o contexto**; identificar riscos internos e externos (cultura, fraude internacional, riscos futuros, como mudança de sistema de TI); considerar o risco já na **concepção** de sistemas e programas; atitude **cética** ("como um fraudador burlaria nossos controles?"); documentar e **atribuir responsabilidade** e prazo; monitorar; a **auditoria interna avalia periodicamente** se a estrutura de controle funciona de forma econômica e eficaz.
+- **Naturezas de risco** (p. 12): <mark style="background:#fff88f">**operacional**</mark> (atividades rotineiras), **legal** (mudança de leis e normas), **de TI** (vulnerabilidade dos ativos informacionais), **patrimonial** (<mark style="background:#fff88f">perdas em ativos tangíveis e intangíveis</mark>) e **de fraude e corrupção** (condutas contra o patrimônio ou os interesses da organização). A **reputação** é ativo intangível valioso e costuma ser negligenciado.
+- **Gestão de riscos:** identificação, avaliação e priorização de riscos, seguidas de aplicação coordenada e econômica de recursos para minimizar, monitorar e controlar a <mark style="background:#fff88f">**probabilidade e o impacto**</mark> dos eventos negativos ou <mark style="background:rgba(255,0,0,0.25)">**maximizar oportunidades**</mark>; objetivo: que as incertezas não desviem a organização dos seus objetivos (p. 12).
+- **Padrões:** COSO II e **NBR ISO 31000**; no Executivo federal, a **IN Conjunta MP/CGU 1/2016** (controles internos, gestão de riscos e governança), cuja parte de riscos se baseia no COSO II. A ISO 31000 é <mark style="background:#fff88f">**norma geral**</mark>, para qualquer risco e organização, e não concorre com normas setoriais (p. 13).
+- **ISO 31000 aplicada à fraude** (p. 14–15): comunicação e consulta em todas as fases; **estabelecer o contexto**; identificar riscos internos e externos (cultura, fraude internacional, riscos futuros, como mudança de sistema de TI); considerar o risco já na **concepção** de sistemas e programas; atitude **cética** ("como um fraudador burlaria nossos controles?"); documentar e **atribuir responsabilidade** e prazo; monitorar; a <mark style="background:#fff88f">**auditoria interna avalia periodicamente**</mark> se a estrutura de controle funciona de forma econômica e eficaz.
 - **Custo-benefício dos controles** (p. 15–17):
   - o benefício dos controles <mark>deve **superar** o custo</mark>; burocracia com controles desnecessários deve ser evitada; sempre é possível ter controles, mas eles devem permitir entregar resultados aos cidadãos honestos no menor tempo e custo (GAO, 2015);
-  - **preventivos** têm, em geral, melhor custo-benefício e são a **primeira opção**; quando o preventivo é claramente desfavorável, usa-se o **detectivo**, sem tolerância: descoberta a fraude, **tolerância zero**; o ideal é ter os dois;
-  - **automáticos** tendem a ser mais confiáveis e eficientes que manuais; controles **específicos** custam mais que os **gerais**, mas encontram mais rápido onde a fraude ocorreu;
+  - **preventivos** têm, em geral, melhor custo-benefício e são a <mark style="background:#fff88f">**primeira opção**</mark>; quando o preventivo é claramente desfavorável, usa-se o **detectivo**, sem tolerância: descoberta a fraude, <mark style="background:#fff88f">**tolerância zero**</mark>; o ideal é ter os dois;
+  - **automáticos** tendem a ser mais confiáveis e eficientes que manuais; <mark style="background:rgba(255,0,0,0.25)">controles **específicos** custam mais</mark> que os **gerais**, mas encontram mais rápido onde a fraude ocorreu;
   - **estimar as perdas** (financeiras e não financeiras) é a **primeira medida** para definir os controles; alguma estimativa é melhor que nenhuma;
-  - as medidas **não** são uniformes: dependem do tamanho, da natureza e da complexidade; organização **pequena** foca preventivo e detectivo nas áreas de **alto risco inerente** e usa **medidas compensatórias** (autorizações relevantes submetidas à alta administração) quando não consegue segregar funções.
+  - as medidas <mark style="background:rgba(255,0,0,0.25)">**não** são uniformes</mark>: dependem do tamanho, da natureza e da complexidade; organização **pequena** foca preventivo e detectivo nas áreas de **alto risco inerente** e usa <mark style="background:#fff88f">**medidas compensatórias**</mark> (autorizações relevantes submetidas à alta administração) quando não consegue segregar funções.
 
 > [!tip]- Lupa: custo-benefício dos controles antifraude
 > **A ideia:** controle antifraude é meio, não fim; ele não pode custar mais do que evita nem travar a entrega ao cidadão.
@@ -3401,17 +3401,17 @@ As alíneas b a f do inciso I valem para os industriais de empresa com faturamen
 - [ ] status [dom:: 0] [peso:: 2]
 
 - **Estrutura:** <mark>5 mecanismos (prevenção, detecção, investigação, correção e monitoramento)</mark>, cada um com componentes e práticas; a divisão é conceitual, e as práticas se comunicam (p. 19).
-- **Prevenção** (p. 19–21): a atitude **mais eficiente e proativa**; componentes: **gestão da ética e integridade**, **controles preventivos**, **transparência e accountability**.
+- **Prevenção** (p. 19–21): a atitude <mark style="background:#fff88f">**mais eficiente e proativa**</mark>; componentes: **gestão da ética e integridade**, **controles preventivos**, **transparência e accountability**.
   - recuperar o desviado é lento, caro e incerto; a maior perda é a **perda de oportunidade**, o benefício social que não volta;
   - o risco deve ser pensado **desde a concepção** das políticas e programas;
-  - a gestão da ética é o componente **imprescindível**; a alta administração demonstra o compromisso e a não tolerância; comissão de ética em funcionamento;
+  - a gestão da ética é o <mark style="background:#fff88f">componente **imprescindível**</mark>; a alta administração demonstra o compromisso e a não tolerância; comissão de ética em funcionamento;
   - os controles alcançam **todos**, do servidor à alta administração; a **adesão da alta administração** é fator-chave; a capacitação cria a cultura;
   - ambientes **transparentes** dificultam os desvios.
 - **Detecção** (p. 21–23): identificar **tempestivamente** a fraude que ocorreu ou ocorre; produz informação suficiente para **investigar**.
   - na prevenção as medidas são **aparentes**; na detecção, <mark>**ocultas**</mark>; saber que há detecção tem efeito **dissuasório**;
   - as **denúncias** estão entre as medidas mais efetivas de detecção;
   - a **auditoria interna** é a **terceira linha**, reportando-se à alta administração e à governança.
-  - **Componentes da detecção** (TCU, *Referencial de combate a fraude e corrupção*, 2ª ed., 2018, p. 64–76): **D1 controles detectivos** (D1.1 reativos, D1.2 proativos, D1.3 documentar as técnicas); **D2 canal de denúncias** (estabelecer, gerenciar, analisar a admissibilidade); **D3 auditoria interna**.
+  - **Componentes da detecção** (TCU, *Referencial de combate a fraude e corrupção*, 2ª ed., 2018, p. 64–76): **D1 controles detectivos** (D1.1 reativos, D1.2 proativos, D1.3 documentar as técnicas); <mark style="background:#fff88f">**D2 canal de denúncias**</mark> (estabelecer, gerenciar, analisar a admissibilidade); **D3 auditoria interna**.
   - **D3, auditoria interna:** a responsabilidade **primária** por identificar fraude é da **gestão**; a auditoria avalia se os controles do gestor mitigam os riscos de fraude. Práticas: D3.1 avaliar política, plano, gestão de risco e controles; D3.2 avaliar a cultura e a gestão da ética; D3.3 planejar e realizar auditorias e investigações (o propósito da auditoria **não** é achar fraude, e é preferível que a função antifraude faça as investigações); <mark style="background:rgba(255,0,0,0.25)">D3.4 sistemática formal de divulgação de relatórios</mark> sobre fraude e corrupção (p. 72–76).
 
 > [!quote]- Prática D3.4 (literal)
@@ -3431,11 +3431,11 @@ As alíneas b a f do inciso I valem para os industriais de empresa com faturamen
 
 - **Investigação** (p. 23–24): atividade **administrativa** da própria organização (não é a da polícia nem do MP); procedimento preliminar sumário, <mark>**sigiloso, investigativo, não punitivo e sem contraditório e ampla defesa**</mark>.
   - **sindicância investigativa** (preparatória ou inquisitorial): base do PAD, sem rito rígido, instaurada por qualquer autoridade;
-  - **sindicância patrimonial**: evolução patrimonial do agente (enriquecimento ilícito); consulta a cartórios, Detran, juntas comerciais; afastamento de sigilo fiscal e bancário **pedido ao Judiciário** pela AGU;
+  - **sindicância patrimonial**: evolução patrimonial do agente (enriquecimento ilícito); consulta a cartórios, Detran, juntas comerciais; afastamento de sigilo fiscal e bancário <span class="g-cond">**pedido ao Judiciário**</span> pela AGU;
   - **sindicância celetista**: empregados de estatais; obrigatória só se prevista em normativo da empresa ou acordo coletivo;
   - componentes: pré-investigação, execução e pós-investigação.
-- **Correção** (p. 25–26): 4 componentes, um por esfera, em ordem de **gravidade** do ilícito e da sanção; "correção" é corrigir o problema, não necessariamente punir. **Divulgar** os resultados dissuade, mostra que há sanção e reforça a cultura de integridade.
-- **Monitoramento** (p. 26–29): **contínuo** (cada gestor ajusta práticas e controles na hora, com painel de indicadores) × **geral** (reavaliação **periódica** de todo o arcabouço, que pode reforçar, abrandar ou eliminar práticas; quem avalia precisa ter competência para mudar).
+- **Correção** (p. 25–26): 4 componentes, um por esfera, em ordem de **gravidade** do ilícito e da sanção; "correção" é corrigir o problema, <mark style="background:rgba(255,0,0,0.25)">não necessariamente punir</mark>. **Divulgar** os resultados dissuade, mostra que há sanção e reforça a cultura de integridade.
+- **Monitoramento** (p. 26–29): <mark style="background:#fff88f">**contínuo**</mark> (cada gestor ajusta práticas e controles na hora, com painel de indicadores) × **geral** (<mark style="background:#fff88f">reavaliação **periódica** de todo o arcabouço</mark>, que pode reforçar, abrandar ou eliminar práticas; quem avalia precisa ter competência para mudar).
 
 > [!tip]- Lupa: os 5 mecanismos numa linha
 > **A ideia:** antes, durante e depois da fraude.
@@ -3445,14 +3445,14 @@ As alíneas b a f do inciso I valem para os industriais de empresa com faturamen
 ### Compliance e auditoria de compliance
 - [ ] status [dom:: 0] [peso:: 2]
 
-- **Na NBC TA 200 (R1):** "estrutura de conformidade" e "compliance" são sinônimas, para a estrutura de relatório financeiro que exige conformidade com exigências previstas (p. 29).
+- **Na NBC TA 200 (R1):** "estrutura de conformidade" e "compliance" <mark style="background:#fff88f">são sinônimas</mark>, para a estrutura de relatório financeiro que exige conformidade com exigências previstas (p. 29).
 - **Conceito (doutrina):** compliance busca assegurar, com as demais áreas, a adequação e o funcionamento do **sistema de controles internos**, mitigando riscos e disseminando a cultura de controles para cumprir **leis e regulamentos**; atua de forma <mark>**rotineira e permanente**</mark> (p. 29).
 - **No COSO:** compliance (conformidade) é uma das 3 categorias de objetivos, ao lado de **operações** e **informação (divulgação)** (p. 29).
-- **Auditoria de compliance** (Crepaldi): verificar o cumprimento das normas e procedimentos da companhia ou dos órgãos reguladores; exemplo do PDF: conferir se o Município aplica os mínimos constitucionais em educação e saúde (p. 29–30).
-  - ⚠️ O PDF (p. 29) diz "12% e 15%" para educação e saúde nos Municípios. Na educação, o art. 212 da CF exige **25%** dos Municípios; o número do PDF está errado (ver a ponte).
+- **Auditoria de compliance** (Crepaldi): verificar o <mark style="background:#fff88f">cumprimento das normas e procedimentos</mark> da companhia ou dos órgãos reguladores; exemplo do PDF: conferir se o Município aplica os mínimos constitucionais em educação e saúde (p. 29–30).
+  - ⚠️ O PDF (p. 29) diz "12% e 15%" para educação e saúde nos Municípios. Na educação, o art. 212 da CF exige <span class="g-num">**25%**</span> dos Municípios; o número do PDF está errado (ver a ponte).
 - **Compliance × auditoria interna** (p. 30 e 33): auditoria interna trabalha de forma <mark>**aleatória e temporal, por amostragem**</mark>; compliance, de forma **rotineira e permanente**, monitorando todas as unidades. São **complementares**, e o compliance **não substitui** a auditoria interna.
 - **Na Administração Pública:** prevenir e combater ilícitos contra a administração, num ambiente em que a reputação vale e propina e suborno são infrações punidas. <mark>Não é sinônimo de **accountability**</mark> (prestação de contas aos órgãos de controle) (p. 30–31).
-- **Lei Sarbanes-Oxley (2002):** 4 valores da governança: **compliance** (conformidade legal, com código de ética dos executivos sobre conflito de interesses, divulgação e cumprimento de leis), **accountability**, **disclosure** e **fairness** (p. 33–34).
+- **Lei Sarbanes-Oxley (2002):** 4 valores da governança: <mark style="background:#fff88f">**compliance**</mark> (conformidade legal, com código de ética dos executivos sobre conflito de interesses, divulgação e cumprimento de leis), **accountability**, **disclosure** e **fairness** (p. 33–34).
 
 > [!example]- Cobrado em prova (outras bancas, questões do PDF Aud. 20)
 > - CESPE, SEFAZ-DF 2019 → "compliance garante que os servidores prestem contas aos órgãos de controle" (errado: isso é accountability) (p. 31–32).
@@ -3484,11 +3484,11 @@ As alíneas b a f do inciso I valem para os industriais de empresa com faturamen
 
 **CPC 25 (R2): Provisões, Passivos Contingentes e Ativos Contingentes** *(TEC, pp. 13–18, 28)*. O capítulo o trata como dispositivo que aparece com frequência em Auditoria.
 
-- **Provisão** é passivo de prazo ou de valor incertos; **passivo** é obrigação presente, derivada de evento passado, cuja liquidação deve resultar em saída de recursos *(p. 14)*.
+- **Provisão** é <mark style="background:#fff88f">passivo de prazo ou de valor incertos</mark>; **passivo** é obrigação presente, derivada de evento passado, cuja liquidação deve resultar em saída de recursos *(p. 14)*.
 - <mark style="background:rgba(240, 200, 0, 0.2)">Provisão se reconhece quando</mark> há obrigação presente (legal ou não formalizada) de evento passado, saída de recursos provável e estimativa confiável. Faltando uma das três, nenhuma provisão *(p. 16)*.
-- **Passivo contingente** não se reconhece; divulga-se, a menos que seja remota a saída de recursos *(p. 16)*. Tem duas origens: obrigação possível, cuja existência depende de evento futuro incerto fora do controle da entidade, ou obrigação presente não reconhecida porque a saída não é provável ou o valor não pode ser mensurado com confiabilidade *(pp. 14–15)*.
-- **Ativo contingente** não se reconhece; divulga-se quando for provável a entrada de benefícios. Se o ganho é praticamente certo, o ativo deixa de ser contingente e é reconhecido no período da mudança de estimativa *(pp. 16–17)*.
-- Em casos extremamente raros, há passivo que não pode ser reconhecido por não ser mensurável com confiabilidade: continua sendo contingente e a divulgação é requerida *(p. 17)*. É o ramo "não (raro)" do fluxograma da p. 18.
+- **Passivo contingente** <mark style="background:rgba(255,0,0,0.25)">não se reconhece; divulga-se</mark>, <span class="g-cond">a menos que seja remota</span> a saída de recursos *(p. 16)*. Tem duas origens: obrigação possível, cuja existência depende de evento futuro incerto fora do controle da entidade, ou obrigação presente não reconhecida porque a saída não é provável ou o valor não pode ser mensurado com confiabilidade *(pp. 14–15)*.
+- **Ativo contingente** não se reconhece; divulga-se <mark style="background:#fff88f">quando for provável a entrada de benefícios</mark>. Se o ganho é <mark style="background:rgba(255,0,0,0.25)">praticamente certo</mark>, o ativo deixa de ser contingente e é reconhecido no período da mudança de estimativa *(pp. 16–17)*.
+- Em casos extremamente raros, há passivo que não pode ser reconhecido por não ser mensurável com confiabilidade: <mark style="background:#fff88f">continua sendo contingente</mark> e a divulgação é requerida *(p. 17)*. É o ramo "não (raro)" do fluxograma da p. 18.
 
 > [!quote]- Texto literal: reconhecimento da provisão (CPC 25, conforme o PDF, p. 16)
 > Uma provisão deve ser reconhecida quando: (a) a entidade tem uma <mark>obrigação presente</mark> (legal ou não formalizada) como resultado de evento passado; (b) seja <span class="g-cond">provável</span> que será necessária uma saída de recursos que incorporam benefícios econômicos para liquidar a obrigação; e (c) possa ser feita uma estimativa confiável do valor da obrigação. Se essas condições não forem satisfeitas, <span class="g-cond">nenhuma provisão deve ser reconhecida</span>.
@@ -3512,12 +3512,12 @@ As alíneas b a f do inciso I valem para os industriais de empresa com faturamen
 
 *Fonte:* PDF Aud. 19, p. 15–17 e 31–32, 37–38 (NBC TA 501, como resumida e transcrita no PDF).
 
-- **Procedimentos para identificar litígios e reclamações** que gerem risco de distorção relevante: (a) **indagação** à administração e a outros na entidade, inclusive o jurídico interno; (b) revisão das **atas** da governança e da **correspondência** com os advogados externos; (c) revisão das contas de **despesas legais** (e, se for o caso, das faturas) (p. 15–16).
+- **Procedimentos para identificar litígios e reclamações** que gerem risco de distorção relevante: (a) **indagação** à administração e a outros na entidade, inclusive o jurídico interno; (b) revisão das **atas** da governança e da **correspondência** com os advogados externos; (c) revisão das <mark style="background:#fff88f">contas de **despesas legais**</mark> (e, se for o caso, das faturas) (p. 15–16).
 - **Comunicação direta** (item 10, já transcrito acima): risco identificado ou indício de outros litígios → comunicar-se diretamente com os advogados externos por **circularização** (carta de indagação), <mark>**elaborada pela administração e enviada pelo auditor**</mark>, pedindo que respondam **diretamente ao auditor**; se lei, regulamento ou órgão profissional proibir, **procedimentos alternativos** (p. 16).
-- **Carta genérica × específica:** a **genérica** pede ao advogado que informe todos os litígios que conhece, com avaliação do resultado e estimativa das implicações financeiras; se for improvável que ele responda à genérica (ex.: proibição do órgão profissional), usa-se a **específica**: lista de litígios, avaliação da administração sobre cada um e pedido para o advogado **confirmar** se é razoável e completar a lista (p. 16–17).
-- **Reunião com o advogado:** quando o assunto é **risco significativo**, é **complexo** ou há **desacordo** entre a administração e o advogado; em regra com **permissão e presença** da administração (p. 17).
-- **Data do relatório:** o relatório não é datado antes de haver evidência suficiente (NBC TA 700); a situação dos litígios até essa data se obtém por indagação à administração e, se preciso, atualização com o advogado externo (p. 17).
-- **A19:** a evidência obtida para identificar litígios também serve para outras considerações, como a **avaliação ou mensuração** deles (NBC TA 540) (p. 16, 38).
+- **Carta genérica × específica:** a **genérica** pede ao advogado que informe <mark style="background:#fff88f">todos os litígios que conhece</mark>, com avaliação do resultado e estimativa das implicações financeiras; <span class="g-cond">se for improvável que ele responda à genérica</span> (ex.: proibição do órgão profissional), usa-se a **específica**: lista de litígios, avaliação da administração sobre cada um e pedido para o advogado **confirmar** se é razoável e completar a lista (p. 16–17).
+- **Reunião com o advogado:** quando o assunto é <mark style="background:#fff88f">**risco significativo**</mark>, é **complexo** ou há **desacordo** entre a administração e o advogado; em regra com **permissão e presença** da administração (p. 17).
+- **Data do relatório:** o relatório <mark style="background:#fff88f">não é datado antes de haver evidência suficiente</mark> (NBC TA 700); a situação dos litígios até essa data se obtém por indagação à administração e, se preciso, atualização com o advogado externo (p. 17).
+- **A19:** a evidência obtida para identificar litígios também serve para outras considerações, como a <mark style="background:#fff88f">**avaliação ou mensuração**</mark> deles (NBC TA 540) (p. 16, 38).
 
 > [!example]- Cobrado em prova (questões do PDF Aud. 19)
 > - FGV, ALE-RO 2018 (Consultor Legislativo) → o contato com os consultores jurídicos externos é por **circularização elaborada pela administração e enviada pelo auditor** (gab. D); erradas: telefone, entrevista pessoal, circularização elaborada e enviada pelo auditor, visita técnica (p. 31–32).
@@ -3572,13 +3572,13 @@ As alíneas b a f do inciso I valem para os industriais de empresa com faturamen
 - [ ] status [dom:: 0] [peso:: 2]
 
 **Responsabilidades e período mínimo de avaliação (NBC TA 570; PDF Aud. 12, p. 3–8):**
-- **Base contábil de continuidade operacional:** DCs para fins gerais são elaboradas sob o pressuposto de que a entidade continuará operando em futuro previsível, salvo se a administração pretender liquidá-la/cessar operações ou não tiver alternativa realista.
-- **Responsabilidade do auditor:** obter evidência apropriada e suficiente e concluir sobre (a) a adequação do uso da base contábil de continuidade pela administração e (b) se existe **incerteza relevante** — mesmo que a estrutura de relatório financeiro não exija explicitamente avaliação pela administração. **Atenção:** o auditor **não pode prever eventos futuros**, logo a ausência de referência à incerteza no relatório **não é garantia** de continuidade.
-- **Período mínimo de 12 meses:** ao revisar a avaliação da administração, o auditor cobre o mesmo período usado por ela; se cobrir **menos de 12 meses a partir da data das DCs**, deve solicitar que a administração **estenda o período para pelo menos 12 meses** a partir daquela data, além de indagar sobre eventos posteriores a esse período.
-- **Procedimentos adicionais quando há eventos/condições de dúvida (p. 7):** (a) se ainda não avaliou, solicitar avaliação à administração; (b) **avaliar os planos da administração** para ações futuras (probabilidade de melhora e viabilidade); (c) se houver previsão de fluxo de caixa significativa, avaliar confiabilidade dos dados e suporte das premissas (quem elabora a projeção é a administração, não o auditor); (d) verificar fatos/informações adicionais desde a avaliação; (e) solicitar **representações formais** sobre os planos futuros e sua viabilidade.
+- **Base contábil de continuidade operacional:** DCs para fins gerais são elaboradas sob o pressuposto de que a entidade continuará operando em futuro previsível, <span class="g-cond">salvo se a administração pretender liquidá-la</span>/cessar operações ou não tiver alternativa realista.
+- **Responsabilidade do auditor:** obter evidência apropriada e suficiente e concluir sobre (a) a adequação do uso da base contábil de continuidade pela administração e (b) se existe <mark style="background:#fff88f">**incerteza relevante**</mark> — mesmo que a estrutura de relatório financeiro não exija explicitamente avaliação pela administração. **Atenção:** o auditor **não pode prever eventos futuros**, logo a ausência de referência à incerteza no relatório <mark style="background:rgba(255,0,0,0.25)">**não é garantia** de continuidade</mark>.
+- **Período mínimo de 12 meses:** ao revisar a avaliação da administração, o auditor cobre o mesmo período usado por ela; se cobrir **menos de 12 meses <mark style="background:rgba(255,0,0,0.25)">a partir da data das DCs</mark>**, deve solicitar que a administração **estenda o período para <span class="g-prazo">pelo menos 12 meses</span>** a partir daquela data, além de indagar sobre eventos posteriores a esse período.
+- **Procedimentos adicionais quando há eventos/condições de dúvida (p. 7):** (a) se ainda não avaliou, solicitar avaliação à administração; (b) **avaliar os planos da administração** para ações futuras (probabilidade de melhora e viabilidade); (c) se houver previsão de fluxo de caixa significativa, avaliar confiabilidade dos dados e suporte das premissas (<mark style="background:rgba(255,0,0,0.25)">quem elabora a projeção é a administração, não o auditor</mark>); (d) verificar fatos/informações adicionais desde a avaliação; (e) solicitar **representações formais** sobre os planos futuros e sua viabilidade.
 
 **3ª categoria de eventos ou condições — *Outros* (NBC TA 570, item A3; fecha a pendência da captura acima; PDF Aud. 12, p. 10–11):**
-- O item exato é o **A3** (lista exemplificativa; a existência de um ou mais itens nem sempre significa incerteza relevante, pois pode ser atenuada por planos da administração). Além de *Financeiro* e *Operacional*, traz a categoria **Outros**:
+- O item exato é o **A3** (lista exemplificativa; a existência de um ou mais itens <mark style="background:rgba(255,0,0,0.25)">nem sempre significa incerteza relevante</mark>, pois pode ser atenuada por planos da administração). Além de *Financeiro* e *Operacional*, traz a categoria **Outros**:
   - descumprimento de exigências de capital ou outros requisitos legais ou regulatórios (ex.: solvência/liquidez de instituições financeiras);
   - processos legais ou regulatórios pendentes contra a entidade que, em caso de perda, resultem em indenização que provavelmente não poderá saldar;
   - mudanças em leis, regulamentos ou política governamental com efeito adverso;
@@ -3621,12 +3621,12 @@ As alíneas b a f do inciso I valem para os industriais de empresa com faturamen
 ### Utilização do trabalho da auditoria interna (NBC TA 610)
 - [ ] status [dom:: 0] [peso:: 2]
 
-- **Duas formas de uso** (PDF Aud. 17, p. 3–4): (a) usar o **trabalho da função de auditoria interna** para obter evidência; (b) usar os auditores internos em **assistência direta**, na equipe e sob direção, supervisão e revisão do auditor independente.
-- **Definições:** auditoria interna é a função (ou as pessoas) que executa atividades de **asseguração e consultoria** para avaliar e melhorar a governança, o controle interno e a gestão de risco; **assistência direta** é usar auditores internos para executar procedimentos sob direção, supervisão e revisão do auditor independente (p. 4).
+- **Duas formas de uso** (PDF Aud. 17, p. 3–4): (a) usar o **trabalho da função de auditoria interna** para obter evidência; (b) usar os auditores internos em <mark style="background:#fff88f">**assistência direta**</mark>, na equipe e sob direção, supervisão e revisão do auditor independente.
+- **Definições:** auditoria interna é a função (ou as pessoas) que executa atividades de <mark style="background:#fff88f">**asseguração e consultoria**</mark> para avaliar e melhorar a governança, o controle interno e a gestão de risco; **assistência direta** é usar auditores internos para executar procedimentos sob direção, supervisão e revisão do auditor independente (p. 4).
 - ⚠️ O auditor independente tem <mark>**total responsabilidade** pela opinião</mark>, que **não se reduz** pelo uso do trabalho da auditoria interna nem pela assistência direta (p. 4).
-- **Objetivos (item 13):** (a) decidir **se** o trabalho ou a assistência direta podem ser usados e **em que áreas e extensão**; (b) usando o trabalho, determinar que ele é **adequado**; (c) usando assistência direta, **dirigir, supervisionar e revisar** (p. 5).
+- **Objetivos (item 13):** (a) decidir **se** o trabalho ou a assistência direta podem ser usados e **em que áreas e extensão**; (b) usando o trabalho, determinar que ele é **adequado**; (c) usando assistência direta, <mark style="background:#fff88f">**dirigir, supervisionar e revisar**</mark> (p. 5).
 - **Os 3 critérios (item 15)**, que o próprio PDF diz que "despencam" em prova: <mark>(a) **objetividade** (posição hierárquica, políticas e procedimentos); (b) **competência**; (c) **abordagem sistemática e disciplinada, incluindo controle de qualidade**</mark>. Falhou qualquer um, **não usa** (item 16) (p. 5–6).
-- **Onde usar (item 17 e A16):** pela natureza e alcance do trabalho e pela relevância para a estratégia global e o plano. Exemplos: testes da eficácia operacional dos controles; **substantivos com menor grau de julgamento**; observação das contagens de estoque; rastreamento de transações no sistema; testes de observância de regulamentação; em algumas circunstâncias, auditoria de controladas que **não** são componentes significativos (p. 6).
+- **Onde usar (item 17 e A16):** pela natureza e alcance do trabalho e pela relevância para a estratégia global e o plano. Exemplos: testes da eficácia operacional dos controles; <mark style="background:#fff88f">**substantivos com menor grau de julgamento**</mark>; observação das contagens de estoque; rastreamento de transações no sistema; testes de observância de regulamentação; em algumas circunstâncias, auditoria de controladas que <mark style="background:rgba(255,0,0,0.25)">**não** são componentes significativos</mark> (p. 6).
 - **Ao usar (itens 21 a 24):** **discutir** o uso planejado com a auditoria interna para coordenar; **ler os relatórios** dela; executar procedimentos suficientes sobre o conjunto do trabalho (planejamento, execução, supervisão, revisão e documentação; evidência suficiente; conclusões e relatórios coerentes); a natureza e a extensão desses procedimentos seguem o julgamento envolvido, o risco, a objetividade e a competência, e <mark>incluem a **reexecução** de parte do trabalho</mark> (p. 7).
 
 > [!quote]- Texto literal: NBC TA 610, itens 13, 15, 16, 23 e A16 (como transcritos no PDF Aud. 17, p. 5–7)
@@ -3685,12 +3685,12 @@ As alíneas b a f do inciso I valem para os industriais de empresa com faturamen
 - [ ] status [dom:: 0] [peso:: 2]
 
 - **Quando não usar (item 28):** <mark>ameaças **significativas** à objetividade</mark> do auditor interno, ou **falta de competência** para o trabalho proposto (p. 7).
-- **O que pesar (item 29):** o **julgamento** envolvido em planejar e executar procedimentos e em avaliar a evidência; o **risco** avaliado de distorção relevante; as ameaças à objetividade e a competência dos auditores internos (p. 8).
+- **O que pesar (item 29):** o <mark style="background:#fff88f">**julgamento**</mark> envolvido em planejar e executar procedimentos e em avaliar a evidência; o **risco** avaliado de distorção relevante; as ameaças à objetividade e a competência dos auditores internos (p. 8).
 - **Procedimentos vedados à assistência direta (item 30):** <mark>(a) **julgamentos significativos**; (b) **riscos significativos** em que o julgamento é mais do que limitado; (c) trabalhos em que os auditores internos **já se envolveram** e que reportaram ou vão reportar à administração ou à governança; (d) **decisões** que o auditor independente toma sobre a própria função de auditoria interna</mark>. O que é sensível fica com o auditor externo (p. 8).
-- **Uso excessivo (A39):** mesmo com direção, supervisão e revisão, o uso excessivo pode afetar a **percepção de independência** da auditoria (p. 8–9).
-- **Antes de usar (item 33):** concordância **formal** do representante autorizado da entidade (os auditores internos seguirão as instruções do externo, e a administração **não vai interferir**) e concordância **formal** dos auditores internos (confidencialidade e aviso imediato de ameaça à objetividade) (p. 9).
+- **Uso excessivo (A39):** mesmo com direção, supervisão e revisão, o uso excessivo pode afetar a <mark style="background:#fff88f">**percepção de independência**</mark> da auditoria (p. 8–9).
+- **Antes de usar (item 33):** concordância **formal** do representante autorizado da entidade (os auditores internos seguirão as instruções do externo, e a administração <mark style="background:rgba(255,0,0,0.25)">**não vai interferir**</mark>) e concordância **formal** dos auditores internos (confidencialidade e aviso imediato de ameaça à objetividade) (p. 9).
 - **Direção, supervisão e revisão (itens 34 e 35):** pela NBC TA 220, reconhecendo que <mark>os auditores internos **não são independentes** da entidade</mark>; a revisão inclui **verificar a evidência** de alguns trabalhos; o externo fica alerta a sinais de que suas avaliações deixaram de valer (p. 9).
-- **Documentação:** do **uso do trabalho** (item 36): a avaliação dos 3 critérios, a natureza e a extensão do trabalho usado e os procedimentos do externo sobre ele; da **assistência direta** (item 37): ameaças e competência, base da decisão, **quem revisou**, data e extensão, os **acordos formais** do item 33 e os **papéis de trabalho** dos auditores internos (p. 9–10).
+- **Documentação:** do **uso do trabalho** (item 36): a avaliação dos 3 critérios, a natureza e a extensão do trabalho usado e os procedimentos do externo sobre ele; da **assistência direta** (item 37): ameaças e competência, base da decisão, **quem revisou**, data e extensão, os **acordos formais** do item 33 e os <mark style="background:#fff88f">**papéis de trabalho** dos auditores internos</mark> (p. 9–10).
 
 > [!quote]- Texto literal: NBC TA 610, itens 28, 30 e 33 (como transcritos no PDF Aud. 17, p. 7–9)
 > 28. O auditor independente <span class="g-cond">não deve</span> utilizar auditor interno para prestar assistência direta se:
@@ -3724,18 +3724,18 @@ As alíneas b a f do inciso I valem para os industriais de empresa com faturamen
 - **Objetivos:** (a) decidir **se precisa** de especialista; (b) usando especialista do auditor, determinar se o trabalho é **adequado** (p. 12).
 - **Especialista do auditor × da administração** (p. 12):
   - **do auditor**: contratado **pelo auditor** para ajudá-lo a obter evidência; pode ser <mark>**interno** (sócio ou membro da equipe, inclusive temporária, da firma ou da rede) ou **externo**</mark>;
-  - **da administração**: contratado **pela administração** para ajudá-la a **elaborar as demonstrações** (exemplo do PDF: o atuário de seguradora ou fundo de pensão que estima provisões).
-- **Em que o especialista do auditor pode ajudar** (p. 13): entendimento da entidade e do controle interno; identificação e avaliação dos riscos; **respostas gerais** aos riscos **no nível das demonstrações contábeis**; procedimentos adicionais no nível de afirmação; avaliação da suficiência e adequação da evidência.
-- **Acordo por escrito, quando apropriado** (p. 13): (a) natureza, alcance e objetivos do trabalho; (b) atribuições e responsabilidades de cada um; (c) natureza, época e extensão da comunicação, inclusive o formato do relatório do especialista; (d) **confidencialidade**.
+  - **da administração**: <mark style="background:#fff88f">contratado **pela administração**</mark> para ajudá-la a **elaborar as demonstrações** (exemplo do PDF: o atuário de seguradora ou fundo de pensão que estima provisões).
+- **Em que o especialista do auditor pode ajudar** (p. 13): entendimento da entidade e do controle interno; identificação e avaliação dos riscos; **respostas gerais** aos riscos <mark style="background:#fff88f">**no nível das demonstrações contábeis**</mark>; procedimentos adicionais no nível de afirmação; avaliação da suficiência e adequação da evidência.
+- **Acordo por escrito, <span class="g-cond">quando apropriado</span>** (p. 13): (a) natureza, alcance e objetivos do trabalho; (b) atribuições e responsabilidades de cada um; (c) natureza, época e extensão da comunicação, inclusive o formato do relatório do especialista; (d) **confidencialidade**.
 - **Referência no relatório (itens 14 e 15):** <mark>**nenhuma** referência ao especialista do auditor em relatório com **opinião não modificada**</mark>; se a referência for relevante para entender uma **ressalva ou outra modificação**, o relatório diz que ela **não reduz** a responsabilidade do auditor (p. 13 e 35).
-- **Exemplos de áreas** (p. 14): avaliação de instrumentos financeiros complexos, imóveis, máquinas, joias, arte, intangíveis, combinação de negócios e ativos com possível perda por recuperabilidade; cálculo atuarial; reservas de petróleo e gás; passivo ambiental; interpretação de contratos, leis e regulamentos; assuntos fiscais complexos ou não usuais.
+- **Exemplos de áreas** (p. 14): avaliação de instrumentos financeiros complexos, imóveis, máquinas, joias, arte, intangíveis, combinação de negócios e ativos com possível perda por recuperabilidade; <mark style="background:#fff88f">cálculo atuarial</mark>; reservas de petróleo e gás; passivo ambiental; interpretação de contratos, leis e regulamentos; assuntos fiscais complexos ou não usuais.
 - **Competência × habilidades × objetividade** (p. 14–16):
   - **competência**: natureza e nível da especialização;
-  - **habilidades**: capacidade de exercer essa competência nas circunstâncias, influenciada pela **localização geográfica** e pela **disponibilidade de tempo e recursos**;
+  - **habilidades**: capacidade de exercer essa competência nas circunstâncias, influenciada pela **localização geográfica** e pela <mark style="background:#fff88f">**disponibilidade de tempo e recursos**</mark>;
   - **objetividade**: efeitos de **tendenciosidade, conflito de interesse** ou influência de outros sobre o julgamento;
   - fontes de informação: experiência anterior, discussões com o especialista e com outros auditores, qualificações e registro profissional, publicações, políticas de qualidade da firma;
-  - no especialista **externo**, indagar a administração sobre interesses e relações com ele, discutir salvaguardas (interesses financeiros, relações comerciais e pessoais, outros serviços) e, em alguns casos, obter **representação formal** dele.
-- **Trabalho inadequado:** se não resolver com procedimentos adicionais (trabalho adicional dos dois ou outro especialista), pode ser preciso **opinião modificada**, por falta de evidência suficiente e apropriada (p. 16).
+  - no especialista **externo**, indagar a administração sobre interesses e relações com ele, discutir salvaguardas (interesses financeiros, relações comerciais e pessoais, outros serviços) e, em alguns casos, obter <mark style="background:#fff88f">**representação formal**</mark> dele.
+- **Trabalho inadequado:** se não resolver com procedimentos adicionais (trabalho adicional dos dois ou outro especialista), pode ser preciso <mark style="background:#fff88f">**opinião modificada**</mark>, por falta de evidência suficiente e apropriada (p. 16).
 
 > [!quote]- Texto literal: NBC TA 620, definições e referência ao especialista (como transcritos no PDF Aud. 17, p. 12–13)
 > Especialista do auditor é uma pessoa ou organização com especialização em <mark>área que não contabilidade ou auditoria</mark>, contratado <span class="g-comp">pelo auditor, cujo</span> trabalho nessa área é utilizado pelo auditor para ajudá-lo a obter evidência de auditoria suficiente e apropriada. O especialista do auditor pode ser interno (um sócio, ou equivalente no setor público quando relevante, ou uma pessoa que faz parte da equipe, incluindo equipe temporária, da firma do auditor ou de firma da rede), ou externo.
@@ -3774,7 +3774,7 @@ As alíneas b a f do inciso I valem para os industriais de empresa com faturamen
 > **Como cobrou:** conceito — quatro situações; a certa é "(C) auditoria interna; auditoria independente; auditoria fiscal; perícia contábil"
 > **Lastro:** PDF p. 14 · [[FCC 2026 - ISS Manaus - AFTM (Específicos)#Q43]]
 
-- **12.3.4 – A Auditoria Interna deve avaliar a necessidade de emissão de relatório parcial, na hipótese de constatar impropriedades/irregularidades/ ilegalidades que necessitem providências imediatas da administração da entidade, e que não possam aguardar o final dos exames, considerando o disposto no item 12.1.3.1.**
+- **12.3.4 – A Auditoria Interna deve avaliar a necessidade de emissão de relatório parcial, na hipótese de constatar impropriedades/irregularidades/ ilegalidades que necessitem providências imediatas da administração da entidade, e que <span class="g-cond">não possam aguardar o final dos exames</span>, considerando o disposto no item 12.1.3.1.**
 **(...)**
 - **12.1.3.1 – A Auditoria Interna deve assessorar a administração da entidade no trabalho de prevenção de fraudes e erros, obrigando-se a informá-la, <span style="color:rgb(192, 0, 0)"><i>sempre por escrito, de maneira reservada</i></span>, sobre quaisquer indícios ou confirmações de irregularidades detectadas no decorrer de seu trabalho.**
 
@@ -3828,7 +3828,7 @@ i) o conhecimento da missão e objetivos estratégicos da entidade.
 - [ ] status [dom:: 0] [peso:: 2]
 
 - <mark>Exercida em pessoas jurídicas de **direito público, interno ou externo, e de direito privado**</mark> (12.1.1.2). ⚠️ A banca restringe a "empresas privadas" (VUNESP TJ-SP 2018, letra B) (Estratégia RFB, Auditoria aula 2, p. 4 e 6).
-- Avalia **integridade, adequação, eficácia, eficiência e economicidade** dos processos, dos sistemas de informação, dos controles internos e do gerenciamento de riscos (12.1.1.3).
+- Avalia <mark style="background:#fff88f">**integridade, adequação, eficácia, eficiência e economicidade**</mark> dos processos, dos sistemas de informação, dos controles internos e do gerenciamento de riscos (12.1.1.3).
 - **Objetivo:** assistir a administração no cumprimento dos objetivos dela (12.1.1.3). **Finalidade:** <mark>agregar valor ao resultado da organização</mark>, com subsídios para aperfeiçoar **processos, gestão e controles internos**, recomendando soluções para as não conformidades (12.1.1.4). Enfoque **técnico, objetivo, sistemático e disciplinado** (mnemônico do PDF: T.O.D.S.) (aula 2, p. 12).
 - ⚠️ "Obter achados que fundamentem as evidências" **não** é o objetivo principal (DPU 2016, aula 2, p. 5).
 
@@ -3849,7 +3849,7 @@ i) o conhecimento da missão e objetivos estratégicos da entidade.
 ### Papéis de trabalho (NBC TI 01, 12.1.2)
 - [ ] status [dom:: 0] [peso:: 2]
 
-- Em meio **físico ou eletrônico**, organizados e arquivados de forma **sistemática e racional** (12.1.2.1). Registram fatos, informações e provas para evidenciar os exames e sustentar opinião, críticas, sugestões e recomendações (12.1.2.2).
+- Em meio **físico ou eletrônico**, organizados e arquivados de forma <mark style="background:#fff88f">**sistemática e racional**</mark> (12.1.2.1). Registram fatos, informações e provas para evidenciar os exames e sustentar opinião, críticas, sugestões e recomendações (12.1.2.2).
 - <mark>Abrangência e grau de detalhe **suficientes**</mark> para compreender o planejamento, a natureza, a oportunidade e a extensão dos procedimentos, o julgamento e as conclusões (12.1.2.3) (FCC CLDF 2018 pediu a palavra "suficientes").
 - <mark>Integridade verificada **sempre** que um documento for anexado</mark>, inclusive os de terceiros (12.1.2.4; Porto Alegre 2024, item I falso) (aula 2, p. 15–17).
 
@@ -3887,9 +3887,9 @@ i) o conhecimento da missão e objetivos estratégicos da entidade.
 ### Planejamento da auditoria interna (NBC TI 01, 12.2.1)
 - [ ] status [dom:: 0] [peso:: 2] [prova:: 1]
 
-- Compreende os **exames preliminares** de áreas, atividades, produtos e processos para definir a **amplitude e a época**, conforme as **diretrizes da administração** (12.2.1.1).
-- Os fatores do 12.2.1.2 estão transcritos acima neste `##`. ⚠️ A FGV (ALBA 2014) pôs "**a localização geográfica da entidade**" como o que **não** é fator (aula 2, p. 56).
-- Planejamento **documentado**; programas de trabalho **formalmente preparados** (natureza, oportunidade, extensão, equipe técnica e especialistas) (12.2.1.3), estruturados como **guia e meio de controle** e **revisados sempre que as circunstâncias exigirem** (12.2.1.4) (aula 2, p. 22–23).
+- Compreende os **exames preliminares** de áreas, atividades, produtos e processos para definir a <mark style="background:#fff88f">**amplitude e a época**</mark>, conforme as **diretrizes da administração** (12.2.1.1).
+- Os fatores do 12.2.1.2 estão transcritos acima neste `##`. ⚠️ A FGV (ALBA 2014) pôs "**a localização geográfica da entidade**" <mark style="background:rgba(255,0,0,0.25)">como o que **não** é fator</mark> (aula 2, p. 56).
+- Planejamento **documentado**; programas de trabalho **formalmente preparados** (natureza, oportunidade, extensão, equipe técnica e especialistas) (12.2.1.3), estruturados como <mark style="background:#fff88f">**guia e meio de controle**</mark> e **revisados sempre que as circunstâncias exigirem** (12.2.1.4) (aula 2, p. 22–23).
 
 > [!quote]- Texto literal: NBC TI 01, 12.2.1.1, 12.2.1.3 e 12.2.1.4 (aula 2, p. 22–23)
 > 12.2.1.1 – O planejamento do trabalho da Auditoria Interna compreende os <mark>exames preliminares</mark> das áreas, atividades, produtos e processos, para definir a amplitude e a época do trabalho a ser realizado, de acordo com as diretrizes estabelecidas <span class="g-comp">pela administração da entidade</span>.
@@ -3909,7 +3909,7 @@ i) o conhecimento da missão e objetivos estratégicos da entidade.
 - [ ] status [dom:: 0] [peso:: 2]
 
 - <mark>Analisados **na fase de planejamento**</mark>; risco = possibilidade de **<mark style="background:rgba(255,0,0,0.25)">não atingir, de forma satisfatória, o objetivo dos trabalhos</mark>** (12.2.2.1) (aula 2, p. 25).
-- Aspectos principais: (a) verificar e **comunicar limitações ao alcance** dos procedimentos, pelo volume ou complexidade das operações; (b) a **extensão da responsabilidade** do auditor interno no uso de **especialistas**.
+- Aspectos principais: (a) verificar e <mark style="background:#fff88f">**comunicar limitações ao alcance**</mark> dos procedimentos, pelo volume ou complexidade das operações; (b) a **extensão da responsabilidade** do auditor interno no uso de **especialistas**.
   ⚠️ "Análise de riscos na fase de execução" (aula 2, p. 32 e 56) e "limitações não atreladas aos riscos" (CESPE CGM-João Pessoa, p. 26): errados.
 
 > [!quote]- Texto literal: NBC TI 01, 12.2.2.1 (aula 2, p. 25)
@@ -3923,7 +3923,7 @@ i) o conhecimento da missão e objetivos estratégicos da entidade.
 ### Procedimentos, evidências e informação (NBC TI 01, 12.2.3)
 - [ ] status [dom:: 0] [peso:: 2]
 
-- Procedimentos = **exames e investigações**, com **testes de observância** e **testes substantivos**, para fundamentar conclusões e recomendações (12.2.3.1).
+- Procedimentos = **exames e investigações**, com <mark style="background:#fff88f">**testes de observância**</mark> e **testes substantivos**, para fundamentar conclusões e recomendações (12.2.3.1).
 
 | | Testes de observância (12.2.3.2, acima) | Testes substantivos (12.2.3.3) |
 | --- | --- | --- |
@@ -3932,7 +3932,7 @@ i) o conhecimento da missão e objetivos estratégicos da entidade.
 | Como | inspeção; observação; investigação e confirmação | — |
 
 - **Evidências** = as informações que fundamentam os resultados; devem ser **suficientes, fidedignas, relevantes e úteis** (12.2.3.4).
-- Os 4 atributos da **informação** (12.2.3.5, I) e a avaliação da efetividade das informações, com testes substantivos se preciso (12.2.3.5, II). O processo é **supervisionado** para razoável segurança, e "segurança razoável" não é "segurança máxima" (12.2.3.6) (aula 2, p. 26–31).
+- Os 4 atributos da **informação** (12.2.3.5, I) e a avaliação da efetividade das informações, com testes substantivos se preciso (12.2.3.5, II). O processo é **supervisionado** para razoável segurança, e "segurança razoável" <mark style="background:rgba(255,0,0,0.25)">não é "segurança máxima"</mark> (12.2.3.6) (aula 2, p. 26–31).
 
 | Informação | É a que… | Mnemônico do PDF |
 | --- | --- | --- |
@@ -3961,8 +3961,8 @@ i) o conhecimento da missão e objetivos estratégicos da entidade.
 
 **Contingências e observância de normas (12.2.3.7 e 12.2.3.8)**
 
-- Procedimentos para assegurar que as **contingências ativas e passivas** relevantes (processos judiciais e extrajudiciais, reivindicações, reclamações, tributos e contribuições em disputa) foram **identificadas e são do conhecimento da administração** (12.2.3.7).
-- Quando aplicável, examinar a observância dos **Princípios de Contabilidade**, das **NBC** e da legislação **tributária, trabalhista e societária**, e das normas reguladoras da entidade (12.2.3.8) (aula 2, p. 29).
+- Procedimentos para assegurar que as **contingências ativas e passivas** relevantes (processos judiciais e extrajudiciais, reivindicações, reclamações, tributos e contribuições em disputa) foram <mark style="background:#fff88f">**identificadas e são do conhecimento da administração**</mark> (12.2.3.7).
+- <span class="g-cond">Quando aplicável</span>, examinar a observância dos **Princípios de Contabilidade**, das **NBC** e da legislação **tributária, trabalhista e societária**, e das normas reguladoras da entidade (12.2.3.8) (aula 2, p. 29).
 
 > [!quote]- Texto literal: NBC TI 01, 12.2.3.7 e 12.2.3.8 (aula 2, p. 29)
 > 12.2.3.7 – Devem ser adotados procedimentos adequados para assegurar que as <mark>contingências ativas e passivas relevantes</mark> - decorrentes de processos judiciais e extrajudiciais, reivindicações e reclamações, bem como de lançamentos de tributos e de contribuições em disputa, - foram identificadas e são do conhecimento da administração da entidade.
@@ -3975,7 +3975,7 @@ i) o conhecimento da missão e objetivos estratégicos da entidade.
 - [ ] status [dom:: 0] [peso:: 2]
 
 - <mark>**Podem** ser empregadas técnicas de amostragem</mark> para definir a extensão do teste ou selecionar itens (12.2.4.1). A amostra, **estatística ou não**, deve proporcionar evidência **suficiente e apropriada** (12.2.4.2) (aula 2, p. 32–33).
-- Se a entidade usa processamento eletrônico de dados, a equipe precisa de **profissional com conhecimento suficiente de TI** e dos sistemas (12.2.5.1), para executar os próprios procedimentos ou **orientar, supervisionar e revisar** especialistas (12.2.5.2) (aula 2, p. 34–35).
+- Se a entidade usa processamento eletrônico de dados, a equipe precisa de **profissional com conhecimento suficiente de TI** e dos sistemas (12.2.5.1), para executar os próprios procedimentos ou <mark style="background:#fff88f">**orientar, supervisionar e revisar**</mark> especialistas (12.2.5.2) (aula 2, p. 34–35).
 
 > [!quote]- Texto literal: NBC TI 01, 12.2.4.1, 12.2.4.2, 12.2.5.1 e 12.2.5.2 (aula 2, p. 32 e 34–35)
 > 12.2.4.1 – Ao determinar a extensão de um teste de auditoria ou um método de seleção de itens a serem testados, <span class="g-cond">podem</span> ser empregadas técnicas de amostragem.
@@ -3990,9 +3990,9 @@ i) o conhecimento da missão e objetivos estratégicos da entidade.
 - [ ] status [dom:: 0] [peso:: 2]
 
 - Redigido com <mark>**objetividade e imparcialidade**</mark>, expressando conclusões, recomendações e providências para a administração (12.3.1).
-- Conteúdo **mínimo** (12.3.2): objetivo e extensão; metodologia; principais procedimentos e extensão; **limitações ao alcance**; fatos constatados e evidências; **riscos** associados; conclusões e recomendações.
+- Conteúdo **mínimo** (12.3.2): objetivo e extensão; metodologia; principais procedimentos e extensão; <mark style="background:#fff88f">**limitações ao alcance**</mark>; fatos constatados e evidências; **riscos** associados; conclusões e recomendações.
   ⚠️ "Julgamento sobre a adequação das demonstrações contábeis" **não** está no rol; é papel da auditoria independente (Porto Alegre 2024) (aula 2, p. 37).
-- Apresentado a **quem solicitou ou a quem este autorizar**, preservando a **confidencialidade** (12.3.3). O **parcial** (12.3.4) está transcrito acima neste `##`.
+- Apresentado a <mark style="background:#fff88f">**quem solicitou ou a quem este autorizar**</mark>, preservando a **confidencialidade** (12.3.3). O **parcial** (12.3.4) está transcrito acima neste `##`.
   ⚠️ **Imparcial** (isento) é dever; **parcial** (incompleto) é exceção para providência imediata. A banca usa "parcial" no sentido de tendencioso (aula 2, p. 36 e 38).
 
 > [!quote]- Texto literal: NBC TI 01, 12.3.1 a 12.3.3 (aula 2, p. 36)
@@ -4038,7 +4038,7 @@ i) o conhecimento da missão e objetivos estratégicos da entidade.
 **Obrigatoriedade** (aula 1, p. 5 e 7)
 
 - <mark>**Companhias abertas**: auditoria obrigatória, por auditores independentes **registrados na CVM**</mark> (Lei 6.404/1976, art. 177, § 3º).
-- Também se submetem: **sociedades de grande porte** (no exercício anterior, ativo total > **R$ 240 milhões** ou receita bruta anual > **R$ 300 milhões**), instituições financeiras, seguradoras, fundos de previdência complementar, fundações públicas ou privadas de interesse público e empresas subordinadas a agências reguladoras.
+- Também se submetem: **sociedades de grande porte** (no exercício anterior, ativo total > <span class="g-num">**R$ 240 milhões**</span> ou receita bruta anual > <span class="g-num">**R$ 300 milhões**</span>), instituições financeiras, seguradoras, fundos de previdência complementar, fundações públicas ou privadas de interesse público e empresas subordinadas a agências reguladoras.
 - ⚠️ **Não há previsão legal** de auditoria **interna** obrigatória (comentário de questão AOCP 2024, p. 7).
 
 > [!quote]- Texto literal: Lei 6.404/1976, art. 177, § 3º (aula 1, p. 5)
@@ -4062,12 +4062,12 @@ i) o conhecimento da missão e objetivos estratégicos da entidade.
 | Tipo | contábil e operacional | contábil |
 
 - <mark>O auditor interno é subordinado à **alta administração**</mark> (presidência, conselho de administração), não à controladoria: "pegadinha clássica" (aula 1, p. 6).
-- Interno **via de regra** é funcionário, mas nenhuma norma obriga ("necessariamente" torna a afirmativa errada); o externo **não pode** ser funcionário da entidade (p. 9).
-- Escopo da interna: em geral **definido pela gerência**; extensão do exame da externa: **pelas normas** do país ou por lei específica, não pelo conselho de administração. Os métodos de trabalho são, em geral, idênticos (Crepaldi, p. 13).
+- Interno **via de regra** é funcionário, mas <mark style="background:rgba(255,0,0,0.25)">nenhuma norma obriga</mark> ("necessariamente" torna a afirmativa errada); o externo <span class="g-cond">**não pode** ser funcionário</span> da entidade (p. 9).
+- Escopo da interna: em geral <mark style="background:#fff88f">**definido pela gerência**</mark>; extensão do exame da externa: <mark style="background:#fff88f">**pelas normas**</mark> do país ou por lei específica, não pelo conselho de administração. Os métodos de trabalho são, em geral, idênticos (Crepaldi, p. 13).
 
 **Formação do auditor interno** (aula 1, p. 12)
 
-- A NBC T 12 (**revogada**) dava a auditoria interna como competência exclusiva de **contador** com registro no CRC. A NBC TI 01, que a substituiu, **não diz** a formação.
+- A NBC T 12 (**revogada**) dava a auditoria interna como competência exclusiva de **contador** com registro no CRC. A NBC TI 01, que a substituiu, <mark style="background:rgba(255,0,0,0.25)">**não diz** a formação</mark>.
 - A **Res. CFC 1.640/2021** põe auditoria interna e operacional e auditoria externa independente entre as atribuições **privativas de contador**.
 - Conclusão do PDF: <mark>leve "contador" para a prova</mark>, salvo se a questão citar expressamente a NBC TI 01.
 

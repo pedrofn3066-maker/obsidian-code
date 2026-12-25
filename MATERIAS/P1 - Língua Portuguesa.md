@@ -141,13 +141,13 @@ Manutenção por questões; a teoria entra só onde você erra.
 ### Linguagem verbal/não verbal, literária/não literária e Intertextualidade
 - [ ] status [dom:: 0] [peso:: 2] [prova:: 2]
 
-- **Linguagem verbal × não verbal × híbrida:** **verbal** = fala ou escrita; **não verbal** = imagens, gestos, sons, placas, pinturas; **mista/híbrida** = combina palavras e imagens (charges, tirinhas, infográficos) (PDF 15, p. 51–52).
-- **Texto literário × não literário:** o **literário** tem função **estética**, foco no plano da **expressão** (ritmo, figuras, conotação) e **não pode ser resumido/alterado sem perda**; o **não literário** tem finalidade **utilitária** (informar, convencer, documentar), foco no plano do **conteúdo** e pode ser resumido ou reescrito preservando a mensagem (embora textos utilitários, como propagandas, também usem efeitos estilísticos) (PDF 15, p. 53).
+- **Linguagem verbal × não verbal × híbrida:** **verbal** = fala ou escrita; **não verbal** = imagens, gestos, sons, placas, pinturas; **mista/híbrida** = <mark style="background:#fff88f">combina palavras e imagens</mark> (charges, tirinhas, infográficos) (PDF 15, p. 51–52).
+- **Texto literário × não literário:** o **literário** tem <mark style="background:#fff88f">função **estética**</mark>, foco no plano da **expressão** (ritmo, figuras, conotação) e <mark style="background:#fff88f">**não pode ser resumido/alterado sem perda**</mark>; o **não literário** tem <mark style="background:#fff88f">finalidade **utilitária**</mark> (informar, convencer, documentar), foco no plano do **conteúdo** e pode ser resumido ou reescrito preservando a mensagem (embora textos utilitários, como propagandas, também usem efeitos estilísticos) (PDF 15, p. 53).
 - **Intertextualidade** (diálogo explícito ou implícito entre textos — PDF 15, p. 54–57):
   - **Citação:** reprodução literal de discurso alheio com indicação de autoria; **Epígrafe:** citação curta que abre obra ou capítulo;
-  - **Paródia:** recriação com finalidade **humorística, irônica ou crítica**; **Pastiche:** colagem/imitação de estilo **sem** intenção de criticar ou ridicularizar;
+  - **Paródia:** recriação com finalidade <mark style="background:#fff88f">**humorística, irônica ou crítica**</mark>; **Pastiche:** colagem/imitação de estilo <mark style="background:rgba(255,0,0,0.25)">**sem** intenção</mark> de criticar ou ridicularizar;
   - **Paráfrase:** reescritura com outras palavras **preservando e confirmando** o sentido/ideologia do original;
-  - **Alusão/referência:** menção indireta/vaga que depende do conhecimento de mundo (ex.: *"presente de grego"*); **Tradução:** passagem para outra língua.
+  - **Alusão/referência:** <mark style="background:#fff88f">menção indireta/vaga</mark> que depende do conhecimento de mundo (ex.: *"presente de grego"*); **Tradução:** passagem para outra língua.
 
 > [!info]- Ponte
 > - [[P1 - Língua Portuguesa#Semântica; sentido próprio e figurado]]: denotação × conotação e figuras de linguagem.
@@ -178,8 +178,8 @@ Manutenção por questões; a teoria entra só onde você erra.
 
 - **Compreensão (recorrência) × Interpretação (inferência):** **compreender** é localizar informação **explícita** no texto (geralmente em paráfrase); **interpretar** é **depreender/deduzir** informação implícita apoiada em pistas reais do texto (*"depreende-se do texto"*). <mark class="prova" style="background:rgba(0,170,170,0.28)">Deduzir além das pistas é **extrapolar**</mark> (PDF 15, p. 62).
 - **Pressuposto × Subentendido (PDF 15, p. 62–64):**
-  - **Pressuposto:** implícito **marcado linguisticamente** nas palavras (decorrência lógica necessária) — ex.: *parou* de fumar (antes fumava), *ainda* não lançaram (expectativa de que já deveria), *primeira* esposa (casou mais de uma vez), *continuou* (havia começado), *nova* democracia (havia uma velha), *se tornarão* (hoje não são), *supõe* (crença não necessariamente verdadeira);
-  - **Subentendido:** insinuação **extralinguística** nas entrelinhas, não marcada literalmente (ex.: *"Você tem relógio?"* → quero saber as horas; leitura literal ignora o subentendido).
+  - **Pressuposto:** <mark style="background:#fff88f">implícito **marcado linguisticamente**</mark> nas palavras (decorrência lógica necessária) — ex.: *parou* de fumar (antes fumava), *ainda* não lançaram (expectativa de que já deveria), *primeira* esposa (casou mais de uma vez), *continuou* (havia começado), *nova* democracia (havia uma velha), *se tornarão* (hoje não são), *supõe* (crença não necessariamente verdadeira);
+  - **Subentendido:** <mark style="background:#fff88f">insinuação **extralinguística**</mark> nas entrelinhas, não marcada literalmente (ex.: *"Você tem relógio?"* → quero saber as horas; leitura literal ignora o subentendido).
 
 Quadro: os 5 erros clássicos de julgamento de assertivas (PDF 15, p. 58–61).
 
@@ -358,7 +358,7 @@ Na frase desta alternativa, o pronome "**cujo**" indica uma relação de posse e
 
 ### O Pronome "o" como Demonstrativo Anafórico e Pronomes Substantivos
 - **Pronome demonstrativo neutro "o":** o pronome oblíquo átono *o* (invariável) funciona como <mark>pronome demonstrativo com valor anafórico</mark> quando equivale a *isso* ou quando retoma um adjetivo/predicativo antecedente (*"Ela o é por definição" = "Ela é seletiva por definição"*) (LDI Pronomes, p. 20).
-- **Pronome adjetivo vs Pronome substantivo:** o pronome adjetivo acompanha e determina um substantivo expresso (*"Estes livros são meus"*); o pronome substantivo substitui o substantivo, ocupando a posição do núcleo sintático e operando substituição/anáfora (*"aqueles são de Pedro"*) (LDI Pronomes, p. 3–4).
+- **Pronome adjetivo vs Pronome substantivo:** o pronome adjetivo <mark style="background:#fff88f">acompanha e determina um substantivo expresso</mark> (*"Estes livros são meus"*); o pronome substantivo <mark style="background:#fff88f">substitui o substantivo</mark>, ocupando a posição do núcleo sintático e operando substituição/anáfora (*"aqueles são de Pedro"*) (LDI Pronomes, p. 3–4).
 
 > [!quote]- Resumo da aula: Pronome "o" demonstrativo (LDI Pronomes, p. 20)
 > No trecho "O que faz com que a memória se torne seletiva não é o mundo atual, informatizado... Ela o é por definição", o termo "o" remete ao elemento seletiva. Aqui, temos o "o" como pronome demonstrativo, retomando o adjetivo "seletiva": Ela o é por definição => Ela é seletiva por definição.
@@ -375,14 +375,14 @@ Na frase desta alternativa, o pronome "**cujo**" indica uma relação de posse e
 - [ ] status [dom:: 0] [peso:: 2] [prova:: 4]
 
 - **Eixos da coesão (PDF 13, cap. 13.2):**
-  - **Coesão referencial:** evita repetições por **retomada (anáfora)** ou **antecipação (catáfora)**; quando aponta para elemento fora do texto (tempo, espaço, interlocutores como *aqui, amanhã, nós*), é **exofórica / dêitica** (⚠️ *cá* e *lá* na *Canção do Exílio* = exofórica/dêitica, não anafórica).
+  - **Coesão referencial:** evita repetições por <mark style="background:#fff88f">**retomada (anáfora)**</mark> ou <mark style="background:#fff88f">**antecipação (catáfora)**</mark>; quando aponta para elemento fora do texto (tempo, espaço, interlocutores como *aqui, amanhã, nós*), é **exofórica / dêitica** (⚠️ *cá* e *lá* na *Canção do Exílio* <mark style="background:rgba(255,0,0,0.25)">= exofórica/dêitica, não anafórica</mark>).
   - <mark class="prova" style="background:rgba(0,170,170,0.28)">**Coesão sequencial:** promove **progressão textual**</mark> (nexo lógico entre frases/parágrafos via conectivos, ordenadores como *em primeiro lugar* — CM-SP 2024, ou **justaposição** com sinais de pontuação `: ; .` substituíveis por conjunções).
 - **Recursos de coesão referencial além dos pronomes (PDF 13, cap. 13.2):**
   - **Artigo definido:** retoma termo já introduzido como conhecido (*havia vários policiais... não viram **os** policiais*).
   - **Numerais coesivos:** *o primeiro / o segundo*, *ambos* (retoma dois referentes — PGM Niterói 2023), *os dois, o dobro, um terço* (TJ-RN 2023).
   - **Advérbios referenciais:** *aqui* (anafórico de lugar já citado) / *lá* (catafórico de lugar a citar).
-  - **Termos resumitivos/sintéticos:** *tudo isso*, *a rotina*, *esses artigos* — condensam enumerações ou orações inteiras (*isso* em COMPESA 2016 retoma toda a oração *"as pessoas pensam de você"*).
-  - **Substituição lexical:** sinônimo, hiperônimo/hipônimo (*ônibus → veículo* — TJ-RN 2023), **antonomásia** (nome próprio por característica notória), **simbolização** (*Rei → Coroa*), **nominalização** (verbo/adjetivo → substantivo: *recolheram → esse recolhimento*), **redução/ampliação** (*O compositor Paul McCartney → McCartney → Paul*) e **sigla** (sempre após o nome por extenso).
+  - **Termos resumitivos/sintéticos:** *tudo isso*, *a rotina*, *esses artigos* — <mark style="background:#fff88f">condensam enumerações ou orações inteiras</mark> (*isso* em COMPESA 2016 retoma toda a oração *"as pessoas pensam de você"*).
+  - **Substituição lexical:** sinônimo, hiperônimo/hipônimo (*ônibus → veículo* — TJ-RN 2023), **antonomásia** (<mark style="background:#fff88f">nome próprio por característica notória</mark>), **simbolização** (*Rei → Coroa*), **nominalização** (verbo/adjetivo → substantivo: *recolheram → esse recolhimento*), **redução/ampliação** (*O compositor Paul McCartney → McCartney → Paul*) e **sigla** (<span class="g-cond">sempre após o nome por extenso</span>).
 - **Quadro completo dos demonstrativos (tempo × espaço × texto):**
 
 | Pronome | Tempo | Espaço (dêixis) | Texto (endófora) |
@@ -393,7 +393,7 @@ Na frase desta alternativa, o pronome "**cujo**" indica uma relação de posse e
 
 - **Coerência (PDF 13, cap. 13.3):**
   - <mark class="prova" style="background:rgba(0,170,170,0.28)">**Coerência interna:** ausência de contradição lógica</mark> entre as partes do próprio texto (*"urgente... sem pressa"* = incoerente; *"nossas semelhanças são diferentes"* = incoerente — CAGE-RS 2025).
-  - **Coerência externa:** compatibilidade com a realidade e com o **conhecimento partilhado** entre emissor e receptor (*Itália ↔ Coliseu* — TJ-RN 2023).
+  - **Coerência externa:** <mark style="background:#fff88f">compatibilidade com a realidade</mark> e com o **conhecimento partilhado** entre emissor e receptor (*Itália ↔ Coliseu* — TJ-RN 2023).
 
 > [!example]- Prova anterior: FGV 2021 · SEFAZ-ES (Gerais) · Q4 (gab. B · oficial)
 > **Trecho usado:** "Coerência interna: ausência de contradição lógica entre as partes do próprio texto (*"urgente... sem pressa"* = incoerente; *"nossas semelhanças são diferentes"* = incoerente — CAGE-RS…"
@@ -493,10 +493,10 @@ Na frase desta alternativa, o pronome "**cujo**" indica uma relação de posse e
 > Ressalva: o bizu lista "expositivo" e "dissertativo-informativo" com descrições quase iguais (explicar sem opinar); deixo como ele traz.
 > **Lastro:** bizu Guruja, atividade PORT.3827.108160 · `inbox/guruja-meta-20261020-1648.md`
 
-- O **texto descritivo** retrata um objeto, um lugar, uma pessoa, etc. É um texto normalmente marcado pelo uso de muitos adjetivos, pois consiste numa descrição detalhada que faz o leitor imaginar o que é descrito, como se estivesse vendo uma fotografia. Os textos puramente descritivos são mais raros em provas de concurso. O mais comum é que a descrição esteja inserida em outros tipos textuais, como numa narração, por exemplo.  
+- O **texto descritivo** retrata um objeto, um lugar, uma pessoa, etc. É um texto normalmente marcado pelo <mark style="background:#fff88f">uso de muitos adjetivos</mark>, pois consiste numa descrição detalhada que faz o leitor imaginar o que é descrito, como se estivesse vendo uma fotografia. Os textos puramente descritivos são mais raros em provas de concurso. O mais comum é que a descrição esteja <mark style="background:#fff88f">inserida em outros tipos textuais</mark>, como numa narração, por exemplo.  
 --No texto descritivo, é comum o uso de verbos de ligação (que indicam estado ou qualidade) e de formas verbais flexionadas no presente do indicativo e no pretérito imperfeito do indicativo.
 
-- Vamos agora explorar o **tipo injuntivo**, que tem como principal finalidade **orientar, instruir ou comandar o leitor sobre como realizar algo.** O texto injuntivo é caracterizado por **trazer comandos, direcionamentos e até ordenamentos de forma coercitiva**, como ocorre em leis e regulamentos. Ele é essencialmente um texto que **ensina ou indica como proceder em determinadas situações.**
+- Vamos agora explorar o **tipo injuntivo**, que tem como principal finalidade **<mark style="background:#fff88f">orientar, instruir ou comandar</mark> o leitor sobre como realizar algo.** O texto injuntivo é caracterizado por **trazer comandos, direcionamentos e até ordenamentos de forma coercitiva**, como ocorre em leis e regulamentos. Ele é essencialmente um texto que **<mark style="background:#fff88f">ensina ou indica como proceder</mark> em determinadas situações.**
 
 > [!tip]- Bizu do Guruja: tipo × gênero textual
 > - **Tipo** é a estrutura interna do texto. **Gênero** é um conceito mais amplo e prático, ligado à função social e ao uso no dia a dia, levando em conta contexto, público e objetivo. Saber diferenciá-los facilita a interpretação.
@@ -514,8 +514,8 @@ resumo tec: (https://www.tecconcursos.com.br/aulas/materias/3/assuntos/3818)
 ### Tipo × Gênero e Funções da Linguagem
 - [ ] status [dom:: 0] [peso:: 2] [prova:: 2]
 
-- **Tipo textual** é a forma de organização interna definida pela **finalidade** predominante (poucos tipos: narração, descrição, injunção, dissertação). **Gênero textual** é o conjunto de características de uso social (inúmeros e dinâmicos: conto, crônica, fábula, notícia, e-mail, receita, edital). As tipologias servem de ferramenta aos gêneros, e um texto quase sempre mescla tipos — classifica-se pelo **predominante** (PDF 15, p. 3–6).
-- **Fábula × Crônica:** fábula é narrativa alegórica curta, com animais personificados e lição de moral no desfecho; **crônica** parte de fatos cotidianos/banais, geralmente em 1ª pessoa e linguagem direta/informal (pode ter lirismo, ironia ou registro formal em clássicos) e transita entre o jornalístico e o literário (PDF 15, p. 4–5).
+- **Tipo textual** é a forma de organização interna <mark style="background:#fff88f">definida pela **finalidade** predominante</mark> (poucos tipos: narração, descrição, injunção, dissertação). **Gênero textual** é o conjunto de <mark style="background:#fff88f">características de uso social</mark> (inúmeros e dinâmicos: conto, crônica, fábula, notícia, e-mail, receita, edital). As tipologias servem de ferramenta aos gêneros, e um texto quase sempre mescla tipos — <mark style="background:rgba(255,0,0,0.25)">classifica-se pelo **predominante**</mark> (PDF 15, p. 3–6).
+- **Fábula × Crônica:** fábula é narrativa alegórica curta, com <mark style="background:#fff88f">animais personificados e lição de moral</mark> no desfecho; **crônica** parte de <mark style="background:#fff88f">fatos cotidianos/banais</mark>, geralmente em 1ª pessoa e linguagem direta/informal (pode ter lirismo, ironia ou registro formal em clássicos) e transita entre o jornalístico e o literário (PDF 15, p. 4–5).
 
 Quadro: as 6 Funções da Linguagem (PDF 15, p. 40–49).
 
@@ -545,10 +545,10 @@ Quadro: as 6 Funções da Linguagem (PDF 15, p. 40–49).
 ### Narração, foco narrativo e conversão de discurso
 - [ ] status [dom:: 0] [peso:: 2]
 
-- **Essência da narração:** sequência temporal de fatos reais ou imaginários com **relação de antes e depois** e causalidade ("filme" × "foto" da descrição). Tempo verbal predominante: **pretérito perfeito** (ou presente histórico/narrativo para aproximar a cena). Elementos: narrador, enredo (situação inicial → conflito → clímax → desfecho), tempo, espaço e personagens (protagonista × antagonista) (PDF 15, p. 6–8).
-- **Tempo e ritmo:** cronologia pode ser linear, psicológica ou em **flashback** (analepse); **prolepse** = antecipação de fatos futuros; **pausa** = interrupção da ação narrativa (ex.: descrição ou digressão); **elipse** = salto temporal. Ritmo **direto** (piadas, tirinhas) × **indireto** (digressões, rodeios) (PDF 15, p. 8 e 73–74).
-- **Tipos de narrador:** **personagem** (1ª pessoa, participa da história, visão subjetiva), **observador** (3ª pessoa, mera testemunha externa, não conhece pensamentos) e **onisciente** (3ª pessoa, sabe pensamentos, sentimentos, passado e futuro dos personagens) (PDF 15, p. 8–9).
-- **Tipos de discurso:** **direto** (fala literal em 1ª pessoa, verbos *dicendi*, dois-pontos/travessão/aspas — dá veracidade), **indireto** (3ª pessoa, paráfrase com verbo *dicendi* + conjunção integrante *que/se*) e **indireto livre** (híbrido: voz do personagem surge espontaneamente na 3ª pessoa do narrador onisciente, **sem** verbo *dicendi*, pontuação separadora ou conjunção) (PDF 15, p. 9–11).
+- **Essência da narração:** sequência temporal de fatos reais ou imaginários com <mark style="background:#fff88f">**relação de antes e depois**</mark> e causalidade ("filme" × "foto" da descrição). Tempo verbal predominante: <mark style="background:#fff88f">**pretérito perfeito**</mark> (ou presente histórico/narrativo para aproximar a cena). Elementos: narrador, enredo (situação inicial → conflito → clímax → desfecho), tempo, espaço e personagens (protagonista × antagonista) (PDF 15, p. 6–8).
+- **Tempo e ritmo:** cronologia pode ser linear, psicológica ou em **flashback** (analepse); **prolepse** = <mark style="background:#fff88f">antecipação de fatos futuros</mark>; **pausa** = interrupção da ação narrativa (ex.: descrição ou digressão); **elipse** = <mark style="background:#fff88f">salto temporal</mark>. Ritmo **direto** (piadas, tirinhas) × **indireto** (digressões, rodeios) (PDF 15, p. 8 e 73–74).
+- **Tipos de narrador:** **personagem** (1ª pessoa, participa da história, visão subjetiva), **observador** (3ª pessoa, <mark style="background:#fff88f">mera testemunha externa, não conhece pensamentos</mark>) e **onisciente** (3ª pessoa, <mark style="background:#fff88f">sabe pensamentos, sentimentos, passado e futuro</mark> dos personagens) (PDF 15, p. 8–9).
+- **Tipos de discurso:** **direto** (<mark style="background:#fff88f">fala literal em 1ª pessoa</mark>, verbos *dicendi*, dois-pontos/travessão/aspas — dá veracidade), **indireto** (3ª pessoa, <mark style="background:#fff88f">paráfrase com verbo *dicendi*</mark> + conjunção integrante *que/se*) e **indireto livre** (híbrido: voz do personagem surge espontaneamente na 3ª pessoa do narrador onisciente, <mark style="background:rgba(255,0,0,0.25)">**sem** verbo *dicendi*, pontuação separadora ou conjunção</mark>) (PDF 15, p. 9–11).
 
 Quadro: conversão do Discurso Direto para o Discurso Indireto (PDF 15, p. 11–14).
 
@@ -597,10 +597,10 @@ Quadro: conversão do Discurso Direto para o Discurso Indireto (PDF 15, p. 11–
 ### Descrição e Injunção
 - [ ] status [dom:: 0] [peso:: 2] [prova:: 2]
 
-- **Descrição:** caracterização estática ("foto"), sem progressão temporal, com ações simultâneas ou habituais. Marcas: **pretérito imperfeito** (*era, estava, parecia*), verbos de ligação, adjetivos e locuções adjetivas. **Adjetivos relacionais/objetivos** (não aceitam gradação: *carro preto, homem japonês*) = descrição objetiva; **adjetivos qualificativos/subjetivos** (graduáveis, opinativos: *bonito, extravagante*) = descrição subjetiva (PDF 15, p. 19–20).
+- **Descrição:** caracterização estática ("foto"), <mark style="background:#fff88f">sem progressão temporal</mark>, com ações simultâneas ou habituais. Marcas: <mark style="background:#fff88f">**pretérito imperfeito**</mark> (*era, estava, parecia*), verbos de ligação, adjetivos e locuções adjetivas. **Adjetivos relacionais/objetivos** (<mark style="background:rgba(255,0,0,0.25)">não aceitam gradação</mark>: *carro preto, homem japonês*) = descrição objetiva; **adjetivos qualificativos/subjetivos** (graduáveis, opinativos: *bonito, extravagante*) = descrição subjetiva (PDF 15, p. 19–20).
 - <mark style="background:#fff88f">Jurisprudência própria da FGV:</mark> para a FGV, **definições** (*"A felicidade é..."*, *"Fazer bons negócios é..."*, definição de *radar*) são classificadas como texto **descritivo** — diferentemente de outras bancas que as chamam de expositivo/explicativo (PDF 15, p. 89, 91–92).
-- **Estratégias espaciais da descrição cobradas pela FGV:** do geral para o particular / do todo para as partes (CGU 2021, CAGE-RS 2025, MP-RJ 2019), de longe para perto ("zoom", CM Taubaté 2022), de fora para dentro (TJ-RN 2023) e limitação da posição do observador (MP-RJ 2019).
-- **Injunção (instrucional/prescritivo):** orienta, aconselha, instrui ou obriga o leitor a agir. Marcas: verbos no **imperativo** e **infinitivo impessoal** (neutralidade). Gêneros: receitas, manuais, tutoriais, leis, regulamentos, placas de trânsito (PDF 15, p. 22 e 86–87).
+- **Estratégias espaciais da descrição cobradas pela FGV:** <mark style="background:#fff88f">do geral para o particular</mark> / do todo para as partes (CGU 2021, CAGE-RS 2025, MP-RJ 2019), de longe para perto ("zoom", CM Taubaté 2022), de fora para dentro (TJ-RN 2023) e limitação da posição do observador (MP-RJ 2019).
+- **Injunção (instrucional/prescritivo):** orienta, aconselha, instrui ou obriga o leitor a agir. Marcas: verbos no <mark style="background:#fff88f">**imperativo** e **infinitivo impessoal**</mark> (neutralidade). Gêneros: receitas, manuais, tutoriais, leis, regulamentos, placas de trânsito (PDF 15, p. 22 e 86–87).
 
 > [!example]- Cobrado em prova (FGV, questões do PDF Estratégia, Descrição e Injunção)
 > - FGV, CAGE-RS 2025 (Auditor) → descrição de Tiradentes: parte **do geral para o particular** (cidade como um todo → casas/praça) (gab. D, p. 88).
@@ -637,12 +637,12 @@ Quadro: conversão do Discurso Direto para o Discurso Indireto (PDF 15, p. 11–
 
 - **Subtipos da dissertação** (presente do indicativo atemporal, relações lógicas, sem necessária progressão temporal) (PDF 15, p. 23–25 e 40):
   - <mark class="prova" style="background:rgba(0,170,170,0.28)">**Expositiva pura (explicativa):** apresenta conceitos/ideias de forma neutra</mark> e impessoal, sem defesa de tese;
-  - **Expositivo-informativa:** subtipo que visa trazer **informação nova** ao leitor (pode conter relatos ou estatísticas, mas a finalidade é informar — ex.: Q7 da AFRFB 2023);
+  - **Expositivo-informativa:** subtipo que visa trazer **informação nova** ao leitor (pode conter relatos ou estatísticas, mas <mark style="background:#fff88f">a finalidade é informar</mark> — ex.: Q7 da AFRFB 2023);
   - <mark class="prova" style="background:rgba(0,170,170,0.28)">**Argumentativa (opinativa):** defende uma **tese**</mark> com modalizadores e operadores argumentativos para convencer o leitor;
   - **Polêmica:** traz pelo menos **dois pontos de vista** e os contrabalanceia.
-- **Macroestrutura e parágrafo:** **Introdução** (tese branda; 7 fórmulas: *divisão*, *definição*, *citação*, *indagação*, *frases nominais*, *alusão histórica/literária*, *narração* e *declaração*) → **Desenvolvimento** (1 argumento por parágrafo: *tópico frasal* → *ampliação* → *conclusão/transição*) → **Conclusão** (retoma e reforça a tese) (PDF 15, p. 26–31).
+- **Macroestrutura e parágrafo:** **Introdução** (tese branda; 7 fórmulas: *divisão*, *definição*, *citação*, *indagação*, *frases nominais*, *alusão histórica/literária*, *narração* e *declaração*) → **Desenvolvimento** (<mark style="background:#fff88f">1 argumento por parágrafo</mark>: *tópico frasal* → *ampliação* → *conclusão/transição*) → **Conclusão** (<mark style="background:#fff88f">retoma e reforça a tese</mark>) (PDF 15, p. 26–31).
 - <mark class="prova" style="background:rgba(0,170,170,0.28)">**Estratégias argumentativas de desenvolvimento (PDF 15, p. 34–39):** exemplificação (comprova afirmação anterior — MP-GO 2022)</mark>, fato histórico, enumeração/detalhamento, contraste/paralelo, dados estatísticos, explicação/esclarecimento, testemunho de autoridade e causa-efeito.
-- **Raciocínios e modalizadores:** **dedutivo** (silogismo: geral → particular), **indutivo** (particular → generalização, conclusão não necessária) e **dialético** (tese → antítese → síntese). **Modalizadores** (advérbios como *infelizmente, ainda, já*, verbos como *devia/poderia*, adjetivos valorativos) revelam a opinião do autor — mesmo quando ele tenta disfarçá-la como fato geral (PDF 15, p. 15–16 e 37–38). **Operadores argumentativos** são conjunções, advérbios e palavras denotativas que somam, opõem ou hierarquizam argumentos (p. 33–34).
+- **Raciocínios e modalizadores:** **dedutivo** (silogismo: <mark style="background:#fff88f">geral → particular</mark>), **indutivo** (particular → generalização, <mark style="background:#fff88f">conclusão não necessária</mark>) e **dialético** (tese → antítese → síntese). **Modalizadores** (advérbios como *infelizmente, ainda, já*, verbos como *devia/poderia*, adjetivos valorativos) <mark style="background:#fff88f">revelam a opinião do autor</mark> — mesmo quando ele tenta disfarçá-la como fato geral (PDF 15, p. 15–16 e 37–38). **Operadores argumentativos** são conjunções, advérbios e palavras denotativas que somam, opõem ou hierarquizam argumentos (p. 33–34).
 
 > [!tip]- Lupa: como a FGV testa a Dissertação (AFRFB 2023 Q2, Q4 e Q7)
 > **A ideia em uma frase:** na FGV, não basta saber se o texto é dissertativo — a banca pergunta **qual estratégia** o autor usou em cada parágrafo e **onde** a opinião se esconde atrás de aparência neutra.
@@ -805,9 +805,9 @@ Quadro: conversão do Discurso Direto para o Discurso Indireto (PDF 15, p. 11–
 > Porque: Conjunção explicativa ou causal. Por que: É usado em frases interrogativas, diretas ou indiretas, ou pode ser Por (preposição) + Que (pronome relativo), equivalente a "pelo qual", "pela qual". Por quê: É o mesmo caso acima, quando ocorre em final de período ou antes de pausa. Porquê: É substantivo, equivale a "motivo", "razão"; vem com artigo. Onde: Usado para verbos que pedem a preposição "em". Aonde: Usado para verbos que pedem a preposição "a". Mal: oposto de bem. Advérbio ou conjunção temporal ("logo que"). Mau: oposto de bom. Adjetivo. Há: Verbo impessoal haver, tempo passado, distância transcorrida. A: preposição, sentido de limite, distância ou tempo futuro. A fim de: sentido de propósito, para. Afim: semelhante, correlato. A par: informado. Ao par: equivalente em valor.
 
 - **Classificação normativa (PDF 14, cap. 14.6):**
-  - **Homônimos perfeitos:** mesma grafia e mesma pronúncia, sentidos distintos (*são* [verbo/sadio/santo], *cedo* [advérbio/verbo], *livre* [adjetivo/verbo]).
-  - **Homônimos homógrafos (heterófonos):** mesma grafia, pronúncia diferente (*colher* [verbo] × *colher* [substantivo]; *sede* [vontade de beber] × *sede* [matriz]; *gosto* [substantivo] × *gosto* [verbo]).
-  - **Homônimos homófonos (heterógrafos):** mesma pronúncia, grafia diferente (*cessão* / *seção* / *sessão*; *acento* / *assento*; *concertar* / *consertar*; *coser* / *cozer*; *tacha* / *taxa*).
+  - **Homônimos perfeitos:** <mark style="background:#fff88f">mesma grafia e mesma pronúncia</mark>, sentidos distintos (*são* [verbo/sadio/santo], *cedo* [advérbio/verbo], *livre* [adjetivo/verbo]).
+  - **Homônimos homógrafos (heterófonos):** <mark style="background:#fff88f">mesma grafia, pronúncia diferente</mark> (*colher* [verbo] × *colher* [substantivo]; *sede* [vontade de beber] × *sede* [matriz]; *gosto* [substantivo] × *gosto* [verbo]).
+  - **Homônimos homófonos (heterógrafos):** <mark style="background:#fff88f">mesma pronúncia, grafia diferente</mark> (*cessão* / *seção* / *sessão*; *acento* / *assento*; *concertar* / *consertar*; *coser* / *cozer*; *tacha* / *taxa*).
   - **Parônimos:** grafia e pronúncia semelhantes, mas não idênticas, com sentidos distintos (*ratificar* × *retificar*; *infringir* × *infligir*).
 
 | Parônimo / Homófono | Sentido 1 | Sentido 2 (e 3) |
@@ -878,14 +878,14 @@ Quadro: conversão do Discurso Direto para o Discurso Indireto (PDF 15, p. 11–
 ### Campo semântico, hiperonímia, polissemia e ambiguidade
 - [ ] status [dom:: 0] [peso:: 2] [prova:: 2]
 
-- **Campo semântico (PDF 14, cap. 14.2):** conjunto de palavras que compartilham um mesmo núcleo de significado / área temática (*computador, programas, aplicativo, janelas* — TJ-RS 2020; *esculpe-se* e *talhado* no campo da escultura/carpintaria — Canaã dos Carajás 2025).
+- **Campo semântico (PDF 14, cap. 14.2):** conjunto de palavras que compartilham um <mark style="background:#fff88f">mesmo núcleo de significado / área temática</mark> (*computador, programas, aplicativo, janelas* — TJ-RS 2020; *esculpe-se* e *talhado* no campo da escultura/carpintaria — Canaã dos Carajás 2025).
 - **Denotação × Conotação (PDF 14, cap. 14.3):**
   - <mark class="prova" style="background:rgba(0,170,170,0.28)">**Denotação (linguagem lógica / sentido próprio):** sentido literal</mark>, dicionarizado, objetivo (FGV chama de **"linguagem lógica"** em TCE-PI 2025 e TCE-RR 2025).
-  - **Conotação (linguagem figurada):** sentido simbólico, contextual, ampliado; inclui reformulação de expressões cristalizadas (*"em flagrante delícia"* — PC-AM 2022).
+  - **Conotação (linguagem figurada):** <mark style="background:#fff88f">sentido simbólico, contextual, ampliado</mark>; inclui reformulação de expressões cristalizadas (*"em flagrante delícia"* — PC-AM 2022).
 - **Sinonímia × Antonímia (PDF 14, cap. 14.4):**
-  - **Sinônimos:** equivalência de sentido dependente do contexto (raramente perfeita); a FGV cobra substituição de verbos "universais" (*ter, fazer, dar, pôr*) por verbos precisos (SJC 2024, TJ-RS 2020), substituição de locuções adjetivas/adverbiais por um único vocábulo (*dia após dia* = *paulatinamente*, SEJUSP-MG 2022; *sem limites* = *ilimitada*, TCE-TO 2022), e **progressão ascendente / gradação** (*talentoso → genial*, MPU 2025; *ruim → péssimo* :: *amado → adorado*, Paulínia 2016).
-  - **Antônimos:** oposição semântica direta/binária (*comum × extraordinário*, TCE-PI 2025; *todos × ninguém*, DNIT 2024; *certeza × dúvida*, IBGE 2019).
-- **Hiperônimo × Hipônimo (PDF 14, cap. 14.5):** relação **gênero (geral) > espécie (específico)**, usada na coesão para evitar repetições (*tambor → instrumento*, MPU 2025; *coragem e determinação → qualidades*, MP-RJ 2025; *frutas → produtos*, TJ-RJ 2024; *quarto → cômodo*, TJ-RS 2020) e em definições dicionarizadas (PC-AM 2022). ⚠️ Diferencie **hiperônimo** (classe mais abrangente) de **sinônimo** (mesmo nível semântico).
+  - **Sinônimos:** <mark style="background:#fff88f">equivalência de sentido dependente do contexto</mark> (raramente perfeita); a FGV cobra substituição de verbos "universais" (*ter, fazer, dar, pôr*) por verbos precisos (SJC 2024, TJ-RS 2020), substituição de locuções adjetivas/adverbiais por um único vocábulo (*dia após dia* = *paulatinamente*, SEJUSP-MG 2022; *sem limites* = *ilimitada*, TCE-TO 2022), e <mark style="background:#fff88f">**progressão ascendente / gradação**</mark> (*talentoso → genial*, MPU 2025; *ruim → péssimo* :: *amado → adorado*, Paulínia 2016).
+  - **Antônimos:** <mark style="background:#fff88f">oposição semântica direta/binária</mark> (*comum × extraordinário*, TCE-PI 2025; *todos × ninguém*, DNIT 2024; *certeza × dúvida*, IBGE 2019).
+- **Hiperônimo × Hipônimo (PDF 14, cap. 14.5):** relação **gênero (geral) > <mark style="background:#fff88f">espécie (específico)</mark>**, usada na coesão para evitar repetições (*tambor → instrumento*, MPU 2025; *coragem e determinação → qualidades*, MP-RJ 2025; *frutas → produtos*, TJ-RJ 2024; *quarto → cômodo*, TJ-RS 2020) e em definições dicionarizadas (PC-AM 2022). ⚠️ Diferencie **hiperônimo** (classe mais abrangente) de **sinônimo** (mesmo nível semântico).
 - **Polissemia × Homonímia × Ambiguidade (PDF 14, caps. 14.7–14.9):**
 
 | Fenômeno | Natureza | Critério decisivo | Exemplo clássico |
@@ -1039,11 +1039,11 @@ Quadro: conversão do Discurso Direto para o Discurso Indireto (PDF 15, p. 11–
 ### Redundância, pleonasmo vicioso e Tautologias de Identidade (FGV)
 - [ ] status [dom:: 0] [peso:: 2] [prova:: 1]
 
-- **Pleonasmo vicioso (redundância desnecessária — PDF 14, cap. 14.22):** repetição de ideia já contida no núcleo do vocábulo, sem ganho expressivo. Alvos recorrentes da FGV (inclusive bateria 2025):
+- **Pleonasmo vicioso (redundância desnecessária — PDF 14, cap. 14.22):** repetição de ideia já contida no núcleo do vocábulo, <mark style="background:#fff88f">sem ganho expressivo</mark>. Alvos recorrentes da FGV (inclusive bateria 2025):
   - *obra póstuma após a morte* (PGM-RJ 2025); *empréstimo temporário* (MPE-RJ 2025); *cada candidato, individualmente* (MPE-RJ 2025); *eliminar completamente* / *exterminadores de insetos* (MPU 2025); *sair para fora, entrar para dentro, subir para cima, monopólio exclusivo, principal protagonista, encarar de frente, voltar para trás, avançar para frente, prever antecipadamente, criar novos, acabamento final, consenso geral*.
-  - ⚠️ **Armadilha FGV de concisão (AL-PR 2025):** nem toda retirada de termo preserva o sentido — retirar *"determinada"* em *"uma determinada história"* apaga o valor indefinido/especificador; e em *"eliminar completamente as pulgas"* (MPU 2025), tirar apenas *"de insetos"* de *"exterminadores de insetos"* não resolve o pleonasmo de *"eliminar completamente"*.
+  - ⚠️ **Armadilha FGV de concisão (AL-PR 2025):** <mark style="background:rgba(255,0,0,0.25)">nem toda retirada de termo preserva o sentido</mark> — retirar *"determinada"* em *"uma determinada história"* apaga o valor indefinido/especificador; e em *"eliminar completamente as pulgas"* (MPU 2025), tirar apenas *"de insetos"* de *"exterminadores de insetos"* não resolve o pleonasmo de *"eliminar completamente"*.
 - **Tautologias de Identidade na FGV (`X é X` — modelo de Wierzbicka, PDF 14, cap. 14.22):**
-  - **Regra-mestra da FGV (SEAD-AP 2022):** numa tautologia nominal (*"Afinal, a democracia é a democracia"*), o **1º termo** designa a coisa em si (conceito literal) e o **2º termo** é tomado **adjetivamente**, acrescentando qualidades, propriedades típicas, estereótipos compartilhados e **força ilocucionária** (ato de fala). **NUNCA** marque que "o segundo termo nada acrescenta ao primeiro".
+  - **Regra-mestra da FGV (SEAD-AP 2022):** numa tautologia nominal (*"Afinal, a democracia é a democracia"*), o **1º termo** designa a coisa em si (conceito literal) e o **2º termo** <mark style="background:#fff88f">é tomado **adjetivamente**</mark>, acrescentando qualidades, propriedades típicas, estereótipos compartilhados e **força ilocucionária** (ato de fala). **NUNCA** marque que <mark style="background:rgba(255,0,0,0.25)">"o segundo termo nada acrescenta ao primeiro"</mark>.
 
 | Subconstrução (Wierzbicka) | Exemplo clássico | Estrutura / Pressuposto | Força ilocucionária (efeito argumentativo) |
 | --- | --- | --- | --- |
@@ -1109,8 +1109,8 @@ Quadro: conversão do Discurso Direto para o Discurso Indireto (PDF 15, p. 11–
 > [!info]- Ponte
 > [[ERRO PORTUGUÊS#08/10]] (Q1 IBAM Mauá #2575731: troca de proparoxítona por "polissílabo tônico") e [[ERRO PORTUGUÊS#03/10]] (Q1 IBAM Guarujá #2833003: paroxítona com ditongo aberto "ei").
 
-- **Palavra que só existe com acento (FGV):** sem o acento ela vira outra palavra (*conferência* × *conferencia*, do verbo *conferenciar*); com acento obrigatório e sem par sem acento: *única, físico, econômico, humanitárias*. A pergunta testa o vocabulário, não a regra.
-- **Separação silábica:** paroxítona terminada em ditongo crescente (*im-por-tân-cia*) admite também a separação em hiato (*im-por-tân-ci-a*); *gratuito* não tem acento (tônica em *tui*, ditongo).
+- **Palavra que só existe com acento (FGV):** <mark style="background:#fff88f">sem o acento ela vira outra palavra</mark> (*conferência* × *conferencia*, do verbo *conferenciar*); com acento obrigatório e sem par sem acento: *única, físico, econômico, humanitárias*. A pergunta testa o vocabulário, não a regra.
+- **Separação silábica:** paroxítona terminada em ditongo crescente (*im-por-tân-cia*) <mark style="background:#fff88f">admite também a separação em hiato</mark> (*im-por-tân-ci-a*); <mark style="background:rgba(255,0,0,0.25)">*gratuito* não tem acento</mark> (tônica em *tui*, ditongo).
 
 > [!example]- Questões FGV — Sons, letras e regras gerais de acentuação (PDF 1, cap. 1.2.1 e 1.4.1 — 21 questões FGV)
 > - **MP-GO (2022 · ID 4001033154 · Gab D · p. 7):** a falta de correspondência entre som e letra **não** aparece na dupla grafia *alevantar/levantar*.
@@ -1181,11 +1181,11 @@ Quadro: conversão do Discurso Direto para o Discurso Indireto (PDF 15, p. 11–
 > [!info]- Ponte
 > [[P1 - Língua Portuguesa#Coesão, coerência]] (L78).
 
-- **Compostos (PDF 1, p. 63 e 70):** o hífen une radicais em palavra composta (*segunda-feira, guarda-roupa*) e adjetivos compostos (*político-econômico*, *agrícola-ambiental*); *bem* com hífen forma composto com sentido próprio (*bem-feito* = benfeito, bem executado), e solto é advérbio comum (*o texto foi bem feito*). Compostos com elemento de ligação perdem o hífen (*pé de moleque*), salvo nomes de espécies (*bem-te-vi, pimenta-do-reino*).
-- **Depois do Acordo:** *microrganismo* (o *o* final do prefixo cai diante de *o*: forma registrada pelo VOLP; *micro-organismo* também é aceita), *corréu* (*co-* aglutina e o *r* dobra).
+- **Compostos (PDF 1, p. 63 e 70):** o hífen une radicais em palavra composta (*segunda-feira, guarda-roupa*) e adjetivos compostos (*político-econômico*, *agrícola-ambiental*); *bem* com hífen forma composto com sentido próprio (*bem-feito* = benfeito, bem executado), e solto é advérbio comum (*o texto foi bem feito*). Compostos com elemento de ligação <mark style="background:#fff88f">perdem o hífen</mark> (*pé de moleque*), <span class="g-cond">salvo nomes de espécies</span> (*bem-te-vi, pimenta-do-reino*).
+- **Depois do Acordo:** *microrganismo* (o *o* final do prefixo cai diante de *o*: forma registrada pelo VOLP; *micro-organismo* também é aceita), <mark style="background:#fff88f">*corréu*</mark> (*co-* aglutina e o *r* dobra).
 
 > [!quote]- Texto literal (PDF 1, p. 63)
-> "O hífen é usado para formar palavras compostas (união de radicais: homem-bomba)"
+> "O hífen é usado para formar palavras compostas (<mark>união de radicais</mark>: homem-bomba)"
 
 > [!example]- Questões FGV — Hífen (PDF 1, cap. 1.7.1 — 4 questões FGV)
 > - **TCE-TO (2022 · ID 4001215431 · Gab E · p. 80):** só pode ser escrito sem hífen: *"Todos consideraram o texto bem feito"* (advérbio + particípio).
@@ -1197,8 +1197,8 @@ Quadro: conversão do Discurso Direto para o Discurso Indireto (PDF 15, p. 11–
 ### Emprego de letras: G/J, S/Z, -esa/-eza, -isar/-izar
 - [ ] status [dom:: 0] [peso:: 2]
 
-- **-eza × -esa:** *-eza* forma substantivo abstrato a partir de adjetivo (*frio → frieza, avaro → avareza*); *-esa* forma feminino e gentílico (*barão → baronesa, francês → francesa*).
-- **-izar × -isar:** *-izar* é sufixo verbal (*batizar, democratizar, catequizar, concretizar*); *-isar* aparece quando o radical já tem *s* (*análise → analisar, pesquisa → pesquisar*).
+- **-eza × -esa:** *-eza* forma <mark style="background:#fff88f">substantivo abstrato a partir de adjetivo</mark> (*frio → frieza, avaro → avareza*); *-esa* forma <mark style="background:#fff88f">feminino e gentílico</mark> (*barão → baronesa, francês → francesa*).
+- **-izar × -isar:** *-izar* é sufixo verbal (*batizar, democratizar, catequizar, concretizar*); *-isar* aparece <span class="g-cond">quando o radical já tem *s*</span> (*análise → analisar, pesquisa → pesquisar*).
 - **S × Z no radical:** mantém a letra da palavra primitiva (*deslizar → deslizamento*).
 - **G × J:** *-agem, -igem, -ugem* com G (*página, garagem, vertigem*); derivados de palavra com J mantêm J (*laranja → laranjeira*).
 
@@ -1217,7 +1217,7 @@ Quadro: conversão do Discurso Direto para o Discurso Indireto (PDF 15, p. 11–
 - **Derivados de Ter e Vir (*manter, conter, intervir, provir*):**
   - Singular leva acento agudo: <mark>ele mantém, ela provém, o governo intervém</mark> (oxítona terminada em -EM).
   - Plural leva acento circunflexo: <mark>eles mantêm, elas provêm, os governos intervêm</mark> (diferencial de número).
-- ⚠️ **Diferenciais extintos pelo Acordo:** perderam totalmente o acento diferencial as formas *para* (verbo), *pela* (verbo), *polo* (substantivo) e *pera* (substantivo).
+- ⚠️ **Diferenciais extintos pelo Acordo:** <mark style="background:#fff88f">perderam totalmente o acento diferencial</mark> as formas *para* (verbo), *pela* (verbo), *polo* (substantivo) e *pera* (substantivo).
 
 > [!quote]- Resumo da aula: Acentos Diferenciais (LDI Ortografia e Acentuação, p. 52–53)
 > Utilizaremos o acento diferencial para diferenciar Pôde (pretérito perfeito do indicativo) de Pode (presente do indicativo). Além disso, a forma verbal pôr mantém o acento circunflexo para se diferenciar da preposição por. Por fim, aspecto muitíssimo cobrado em concordância verbal, temos o acento diferencial de número nos verbos ter e vir e seus derivados: Ele tem / Eles têm; Ela vem / Elas vêm; O governo intervém / Os governos intervêm. Três principais acentos diferenciais que permanecem: Pôde vs Pode; Pôr vs Por; Têm e vêm vs Tem e Vem. Palavras que NÃO trazem mais acentos diferenciais: pela (verbo), polo, pelo (substantivo), pera.
@@ -1241,17 +1241,17 @@ Quadro: conversão do Discurso Direto para o Discurso Indireto (PDF 15, p. 11–
 ### Substantivo: classificação, flexão, grau e nominalização
 - [ ] status [dom:: 0] [peso:: 2] [prova:: 1]
 
-- **Classes variáveis × invariáveis (PDF 2, p. 4):** variam substantivo, adjetivo, pronome, numeral, verbo e artigo; não variam advérbio, preposição, conjunção e interjeição.
-- **Classificação depende do contexto:** *Judas foi um apóstolo* (próprio) × *revelou-se um judas* (comum); *a saída é o estudo* (abstrato) × *a saída de incêndio* (concreto). Gênero: **epiceno** (*a cobra macho*), **sobrecomum** (*a criança, o cônjuge, a vítima*), **comum de dois** (*o/a chefe*).
+- **Classes variáveis × invariáveis (PDF 2, p. 4):** variam substantivo, adjetivo, pronome, numeral, verbo e artigo; <mark style="background:#fff88f">não variam advérbio, preposição, conjunção e interjeição</mark>.
+- <mark style="background:#fff88f">**Classificação depende do contexto:**</mark> *Judas foi um apóstolo* (próprio) × *revelou-se um judas* (comum); *a saída é o estudo* (abstrato) × *a saída de incêndio* (concreto). Gênero: **epiceno** (*a cobra macho*), **sobrecomum** (*a criança, o cônjuge, a vítima*), **comum de dois** (*o/a chefe*).
 - **Plural em -ão:** -ãos (*mãos, cidadãos*), -ões (*leões, opiniões*), -ães (*capitães, tabeliães*); vários admitem duas ou três formas: *ancião: anciãos, anciões, anciães*; *vilão, aldeão, vulcão* (três); *anão, corrimão, refrão, charlatão, sacristão* (duas). *Casarão* só faz *casarões*.
-- **Plural dos compostos:** "quem varia varia" (substantivo, adjetivo, numeral, pronome); verbo, advérbio e prefixo não variam (*beija-flores, alto-falantes, guarda-chuvas*, mas *guardas-civis*); com preposição, só o primeiro (*pés de moleque*); segundo termo que especifica tipo pode ficar no singular (*pombos-correio(s), salários-família(s)*). Substantivo **usado como adjetivo** não varia (*saias-creme, festas surpresa*); expressão sem hífen não é composto (*gravidez de risco*).
-- **Grau que perde o valor de tamanho:** aumentativo e diminutivo podem designar outra realidade (*portão, cartão, papelão, palavrão, folhinha* = calendário) ou ter valor afetivo, irônico ou pejorativo (*nosso avozinho, tão bonzinho*).
+- **Plural dos compostos:** "quem varia varia" (substantivo, adjetivo, numeral, pronome); <mark style="background:#fff88f">verbo, advérbio e prefixo não variam</mark> (*beija-flores, alto-falantes, guarda-chuvas*, mas *guardas-civis*); <span class="g-cond">com preposição, só o primeiro</span> (*pés de moleque*); segundo termo que especifica tipo pode ficar no singular (*pombos-correio(s), salários-família(s)*). Substantivo <mark style="background:#fff88f">**usado como adjetivo** não varia</mark> (*saias-creme, festas surpresa*); expressão sem hífen não é composto (*gravidez de risco*).
+- **Grau que perde o valor de tamanho:** aumentativo e diminutivo <mark style="background:#fff88f">podem designar outra realidade</mark> (*portão, cartão, papelão, palavrão, folhinha* = calendário) ou ter valor afetivo, irônico ou pejorativo (*nosso avozinho, tão bonzinho*).
 - <mark class="prova" style="background:rgba(0,170,170,0.28)">**Nominalização:** trocar verbo pelo substantivo cognato</mark> sem mudar a regência nem o sentido (*corrigir a natureza → a correção da natureza*; *por ocupar o corpo → pela ocupação do corpo*). Erro típico: cognato de outro verbo (*prover → proveniência, provir*; *consumir → consumição*).
 - **Derivação imprópria:** o artigo substantiva qualquer classe (*o fazer, o porém, o oh dos passageiros*).
 
 > [!quote]- Texto literal (PDF 2, p. 7 e 8)
-> "Esse processo se chama “derivação imprópria”, pois utiliza uma palavra de uma classe em outra classe, da qual não é “própria”, à qual não pertence."
-> "A regra geral é “quem varia varia; quem não varia não varia”."
+> "Esse processo se chama “<mark>derivação imprópria</mark>”, pois utiliza uma palavra de uma classe em outra classe, da qual não é “própria”, à qual não pertence."
+> "A regra geral é “<mark>quem varia varia</mark>; quem não varia não varia”."
 
 > [!info]- Ponte
 > Nominalização como operação de reescrita: [[P1 - Língua Portuguesa#Reescrita de frases e equivalência de sentido]] (Q6 da AFRFB 2023).
@@ -1289,16 +1289,16 @@ Quadro: conversão do Discurso Direto para o Discurso Indireto (PDF 15, p. 11–
 ### Adjetivo: estado, qualidade, característica e relação
 - [ ] status [dom:: 0] [peso:: 2] [prova:: 1]
 
-- **Os quatro valores que a FGV pede:** **estado** = condição física ou psicológica, em geral passageira (*mesa arranhada, pão velho*); **qualidade ou defeito** = avaliação do observador (*valioso, corajosa, desprezível*); **característica** = traço objetivo, predominante em descrições (*casaco preto*); **relação** = vínculo com outro ser, quase sempre de locução (*frutas brasileiras, pagamento mensal*).
-- **Objetivo × subjetivo (PDF 2, p. 34):** o objetivo informa; o subjetivo avalia e é **modalizador** (marca do enunciador): *perigoso delinquente* contamina o texto informativo; *pena que custasse tão caro* marca opinião.
-- **Locução adjetiva:** preposição + substantivo com valor de adjetivo (*coragem de herói = heroica*; *do próximo = alheios*; *sem efeito = ineficiente*). Não vira adjetivo quando o substantivo é agente ou paciente da ação (*criação do homem, poluição do rio, construção do muro*) nem quando a troca muda o sentido (*tamanhos das letras ≠ literais*).
-- **Grau:** comparativo (*menos agradáveis* = inferioridade); superlativo absoluto sintético (*-íssimo*, prefixo *ultra-*), analítico (*bem preciosa*), relativo (*a coisa mais preciosa*); *extrema pobreza* não é grau.
-- **Plural dos adjetivos compostos (PDF 2, p. 35):** só o último varia (*político-sociais, econômico-sociais*), salvo *surdos-mudos*; com substantivo na composição, nada varia (*camisas amarelo-ouro*); sempre invariáveis *azul-marinho, cor-de-rosa*.
+- **Os quatro valores que a FGV pede:** **estado** = condição física ou psicológica, <mark style="background:#fff88f">em geral passageira</mark> (*mesa arranhada, pão velho*); **qualidade ou defeito** = <mark style="background:#fff88f">avaliação do observador</mark> (*valioso, corajosa, desprezível*); **característica** = <mark style="background:#fff88f">traço objetivo</mark>, predominante em descrições (*casaco preto*); **relação** = <mark style="background:#fff88f">vínculo com outro ser</mark>, quase sempre de locução (*frutas brasileiras, pagamento mensal*).
+- **Objetivo × subjetivo (PDF 2, p. 34):** o objetivo informa; o subjetivo avalia e é <mark style="background:#fff88f">**modalizador** (marca do enunciador)</mark>: *perigoso delinquente* contamina o texto informativo; *pena que custasse tão caro* marca opinião.
+- **Locução adjetiva:** preposição + substantivo com valor de adjetivo (*coragem de herói = heroica*; *do próximo = alheios*; *sem efeito = ineficiente*). Não vira adjetivo <mark style="background:rgba(255,0,0,0.25)">quando o substantivo é agente ou paciente da ação</mark> (*criação do homem, poluição do rio, construção do muro*) nem quando a troca muda o sentido (*tamanhos das letras ≠ literais*).
+- **Grau:** comparativo (*menos agradáveis* = inferioridade); superlativo absoluto sintético (*-íssimo*, prefixo *ultra-*), analítico (*bem preciosa*), relativo (*a coisa mais preciosa*); <mark style="background:rgba(255,0,0,0.25)">*extrema pobreza* não é grau</mark>.
+- **Plural dos adjetivos compostos (PDF 2, p. 35):** <mark style="background:#fff88f">só o último varia</mark> (*político-sociais, econômico-sociais*), <span class="g-cond">salvo *surdos-mudos*</span>; com substantivo na composição, <mark style="background:#fff88f">nada varia</mark> (*camisas amarelo-ouro*); sempre invariáveis *azul-marinho, cor-de-rosa*.
 - **Ordem de dois adjetivos:** o mais específico vem primeiro (*perigo nuclear iraniano*).
 
 > [!quote]- Texto literal (PDF 2, p. 34)
-> "Objetivo: É neutro, isento, imparcial. Seu uso é basicamente informativo e vai trazer caracterização não opinativa."
-> "Subjetivo: É carregado de visão pessoal, indica avaliação subjetiva do falante, insere uma opinião, um julgamento."
+> "Objetivo: É neutro, isento, imparcial. Seu uso é basicamente informativo e vai trazer <mark>caracterização não opinativa</mark>."
+> "Subjetivo: É carregado de visão pessoal, indica <mark>avaliação subjetiva do falante</mark>, insere uma opinião, um julgamento."
 
 > [!tip]- Lupa: estado × qualidade × característica × relação
 > **A ideia em uma frase:** pergunte se o adjetivo muda com o tempo (estado), se é opinião (qualidade), se é traço visível e objetivo (característica) ou se liga o ser a outro (relação).
@@ -1350,15 +1350,15 @@ Quadro: conversão do Discurso Direto para o Discurso Indireto (PDF 15, p. 11–
 ### Posição do adjetivo e troca de classe no grupo nominal
 - [ ] status [dom:: 0] [peso:: 2]
 
-- **Três resultados da inversão substantivo + adjetivo (PDF 2, p. 65–66):** (1) nada muda (*cão bom × bom cão*); (2) muda o sentido, não a classe (*candidato pobre* = sem dinheiro × *pobre candidato* = coitado); (3) muda a classe e, por isso, o sentido (*alemão comunista × comunista alemão*).
+- **Três resultados da inversão substantivo + adjetivo (PDF 2, p. 65–66):** (1) nada muda (*cão bom × bom cão*); (2) <mark style="background:#fff88f">muda o sentido, não a classe</mark> (*candidato pobre* = sem dinheiro × *pobre candidato* = coitado); (3) <mark style="background:#fff88f">muda a classe e, por isso, o sentido</mark> (*alemão comunista × comunista alemão*).
 - **Pares clássicos:** *simples questão × questão simples*; *grande homem × homem grande*; *novas roupas × roupas novas*; *velho amigo × amigo velho*; *único sabor × sabor único*; *alto funcionário × funcionário alto*; *falso médico × médico falso*; *certa idade × idade certa*; *próprias asas × asas próprias*.
 - **Na dúvida sobre quem é o substantivo**, o primeiro termo é o substantivo e o segundo o adjetivo (*sábio religioso*).
 - **"Melhor":** adjetivo (comparativo de *bom*, varia: *os moradores... são melhores*) ou advérbio (de *bem*, invariável).
 - **Composto em que os dois variam:** substantivo + substantivo ou substantivo + adjetivo (*funcionários-responsáveis*).
 
 > [!quote]- Texto literal (PDF 2, p. 66)
-> "Sempre que houver essa alteração morfológica, ou seja, troca de classes, haverá mudança de sentido, porque muda o foco, ainda que pareça coincidir bastante o sentido."
-> "“não sou propriamente um autor defunto, mas um defunto autor”."
+> "Sempre que houver essa alteração morfológica, ou seja, <mark>troca de classes, haverá mudança de sentido</mark>, porque muda o foco, ainda que pareça coincidir bastante o sentido."
+> "“não sou propriamente um autor defunto, mas <mark>um defunto autor</mark>”."
 
 > [!tip]- Lupa: quando a inversão muda o sentido
 > **A ideia em uma frase:** antes do substantivo, o adjetivo tende a ser subjetivo ou figurado; depois, objetivo e literal.
@@ -1384,15 +1384,15 @@ Quadro: conversão do Discurso Direto para o Discurso Indireto (PDF 15, p. 11–
 ### Advérbio, locução adverbial e palavras especiais
 - [ ] status [dom:: 0] [peso:: 2]
 
-- **Definição (PDF 2, p. 86):** invariável; junto ao verbo dá a circunstância; junto a adjetivo ou advérbio intensifica; junto à oração inteira opina (*infelizmente*). Exceção de variação: *todo* (*chegou todo sujo, toda paciente*).
-- **Advérbio, locução e oração adverbial** expressam a mesma circunstância: *estudo sempre / a todo momento / sempre que posso*. A FGV troca locução por advérbio (*de antemão = antecipadamente*; *antes da hora = prematuramente*) e pede a troca errada (*tão curto ≠ abreviadamente*).
+- **Definição (PDF 2, p. 86):** invariável; junto ao verbo dá a circunstância; junto a adjetivo ou advérbio intensifica; <mark style="background:#fff88f">junto à oração inteira opina</mark> (*infelizmente*). <span class="g-cond">Exceção de variação: *todo*</span> (*chegou todo sujo, toda paciente*).
+- **Advérbio, locução e oração adverbial** <mark style="background:#fff88f">expressam a mesma circunstância</mark>: *estudo sempre / a todo momento / sempre que posso*. A FGV troca locução por advérbio (*de antemão = antecipadamente*; *antes da hora = prematuramente*) e pede a troca errada (*tão curto ≠ abreviadamente*).
 - **-mente não é sempre de modo:** *realmente* (afirmação), *eternamente* (tempo), *extremamente* (intensidade).
 - **Adjetivo com valor de advérbio** (invariável): *fazer mais rápido, falar claro, prosperar forte*.
-- **Palavras de valor variável:** *mais* = intensidade, pronome indefinido (*há mais do que se supõe*) ou **tempo/cessação** em *não... mais* (*não é mais a moda*); *ainda* = tempo, intensificação, adição ou concessão; *já* = tempo ou **contraste** entre segmentos; *só* = somente (advérbio) × sozinho (adjetivo); *é que* expletivo, de realce, retirável (*Quando é que é...?*); *sob* (embaixo) × *sobre* (em cima).
+- **Palavras de valor variável:** *mais* = intensidade, pronome indefinido (*há mais do que se supõe*) ou <mark style="background:#fff88f">**tempo/cessação** em *não... mais*</mark> (*não é mais a moda*); *ainda* = tempo, intensificação, adição ou concessão; *já* = <mark style="background:#fff88f">tempo ou **contraste** entre segmentos</mark>; *só* = somente (advérbio) × sozinho (adjetivo); *é que* expletivo, de realce, retirável (*Quando é que é...?*); *sob* (embaixo) × *sobre* (em cima).
 - **Pronome adverbial:** advérbio que retoma lugar ou tempo antes citados (*De 2010 para cá*; *lá*, *onde*).
 
 > [!quote]- Texto literal (PDF 2, p. 86)
-> "O advérbio é classe invariável que se refere essencialmente ao verbo, indicando a circunstância em que uma ação foi praticada, como “tempo, lugar, modo...”"
+> "O advérbio é classe invariável que <mark>se refere essencialmente ao verbo</mark>, indicando a circunstância em que uma ação foi praticada, como “tempo, lugar, modo...”"
 
 > [!tip]- Lupa: o valor de "mais", "ainda" e "já"
 > **A ideia em uma frase:** o valor sai da troca: se cabe "não... a partir de agora", é tempo; se cabe "muito", intensidade; se cabe "também", adição; se cabe "por outro lado", contraste.
@@ -1429,13 +1429,13 @@ Quadro: conversão do Discurso Direto para o Discurso Indireto (PDF 15, p. 11–
 ### Artigo, substantivação e "todo × todo o"
 - [ ] status [dom:: 0] [peso:: 2] [prova:: 1]
 
-- **Definido:** ser conhecido, já mencionado ou de conhecimento comum (*havia um policial... o policial sacou a arma*); também o que se infere do contexto (*um carro... os faróis, os pneus*). **Indefinido:** ser novo no texto, vago; ou intensidade (*ela tem uma força!*) e aproximação (*uns 57 anos*).
-- **Sem artigo, sentido genérico:** *não dou ouvidos a político* (qualquer) × *ao político* (específico). Com artigo e substantivo no singular, universaliza (*o homem é criativo*).
+- **Definido:** <mark style="background:#fff88f">ser conhecido, já mencionado</mark> ou de conhecimento comum (*havia um policial... o policial sacou a arma*); também o que se infere do contexto (*um carro... os faróis, os pneus*). **Indefinido:** <mark style="background:#fff88f">ser novo no texto, vago</mark>; ou intensidade (*ela tem uma força!*) e aproximação (*uns 57 anos*).
+- **Sem artigo, <mark style="background:#fff88f">sentido genérico</mark>:** *não dou ouvidos a político* (qualquer) × *ao político* (específico). Com artigo e substantivo no singular, <mark style="background:#fff88f">universaliza</mark> (*o homem é criativo*).
 - **Todo × todo o (PDF 2, p. 111):** *toda casa* = qualquer casa; *toda a casa* = a casa inteira; no plural, sempre *todos os*.
 - **Substantivação:** o artigo transforma qualquer classe em substantivo (*o óbvio, o porém, o olhar*): derivação imprópria.
 
 > [!quote]- Texto literal (PDF 2, p. 111)
-> "Após o pronome indefinido “todo”, o artigo definido indica “completude”, “inteireza”:"
+> "Após o pronome indefinido “todo”, o artigo definido indica <mark>“completude”, “inteireza”</mark>:"
 
 > [!example]- Questões FGV — Artigo (PDF 2, cap. 2.7 e 2.11 — 6 questões FGV)
 > - **MP-RJ (2025 · ID 4002130667 · Gab B · p. 113):** a omissão do artigo muda o sentido em *"Apanhou os livros que caíram de sua estante"*.
@@ -1453,7 +1453,7 @@ Quadro: conversão do Discurso Direto para o Discurso Indireto (PDF 15, p. 11–
 ### Formação de palavras: derivação, composição, radicais e afixos
 - [ ] status [dom:: 0] [peso:: 2]
 
-- **Estrutura (PDF 7, p. 4–7):** radical (sentido: *pedr-*), afixos (prefixo e sufixo, morfemas derivacionais), desinências (gênero, número, modo-tempo, número-pessoa; morfemas flexionais) e vogal temática (*cant-a-r*). Palavras do mesmo radical são **cognatas**.
+- **Estrutura (PDF 7, p. 4–7):** radical (sentido: *pedr-*), afixos (prefixo e sufixo, morfemas derivacionais), desinências (gênero, número, modo-tempo, número-pessoa; morfemas flexionais) e vogal temática (*cant-a-r*). Palavras do mesmo radical <mark style="background:#fff88f">são **cognatas**</mark>.
 
 | Processo | Como reconhecer | Exemplos |
 | --- | --- | --- |
@@ -1466,10 +1466,10 @@ Quadro: conversão do Discurso Direto para o Discurso Indireto (PDF 15, p. 11–
 | **Composição** | justaposição (sem perda: *guarda-chuva*) × aglutinação (com perda: *planalto, aguardente*) | |
 | **Outros** | abreviação (*foto, pneu*), sigla (*ONGs*, sem apóstrofo), hibridismo (*automóvel*), estrangeirismo (*site → sítio*), onomatopeia | |
 
-- **Valores de afixo que a FGV pede:** *des-* = negação (*desobedecer*) × ação contrária ou separação (*desmontar, desfazer*); *in-* = negação (*infeliz*) × movimento para dentro (*infiltrar*); *-vel* = possibilidade de sofrer a ação (*auditável* = pode sofrer auditoria); *-logia* = estudo (*arqueologia, dermatologia*); *-íssimo* em substantivo é expressivo (*coisíssima*).
+- **Valores de afixo que a FGV pede:** *des-* = negação (*desobedecer*) × <mark style="background:#fff88f">ação contrária ou separação</mark> (*desmontar, desfazer*); *in-* = negação (*infeliz*) × <mark style="background:#fff88f">movimento para dentro</mark> (*infiltrar*); *-vel* = <mark style="background:#fff88f">possibilidade de sofrer a ação</mark> (*auditável* = pode sofrer auditoria); *-logia* = estudo (*arqueologia, dermatologia*); *-íssimo* em substantivo é expressivo (*coisíssima*).
 
 > [!quote]- Texto literal (PDF 7, p. 12)
-> "A derivação imprópria, ou conversão, consiste na simples mudança na classificação morfológica da palavra, que não sobre nenhuma alteração, mas muda de classe."
+> "A derivação imprópria, ou conversão, consiste na simples <mark>mudança na classificação morfológica da palavra</mark>, que não sobre nenhuma alteração, mas muda de classe."
 
 > [!example]- Questões FGV — Formação de palavras (PDF 7, cap. 7.6, e PDF 2, cap. 2.11 — 12 questões FGV)
 > - **TCE-PI (2025 · Auditor de Controle Externo · ID 4001924797 · Gab B · p. 44):** mesma família e mesmas classes de *honesto – honestamente – honestidade*: *correto – corretamente – correção*.
@@ -1490,7 +1490,7 @@ Quadro: conversão do Discurso Direto para o Discurso Indireto (PDF 15, p. 11–
 ### Conjunções coordenativas, subordinativas e polissemia de conectivos
 - [ ] status [dom:: 0] [peso:: 2] [prova:: 1]
 
-- **Conjunções coordenativas (PDF 3, caps. 3.2 e 3.4):** ligam termos ou orações sintaticamente independentes. ⚠️ **`mas` não pode ser deslocado** — inicia obrigatoriamente a oração adversativa (ao contrário de *porém, contudo, todavia, entretanto*).
+- **Conjunções coordenativas (PDF 3, caps. 3.2 e 3.4):** ligam termos ou orações <mark style="background:#fff88f">sintaticamente independentes</mark>. ⚠️ **`mas` não pode ser deslocado** — <mark style="background:rgba(255,0,0,0.25)">inicia obrigatoriamente a oração adversativa</mark> (ao contrário de *porém, contudo, todavia, entretanto*).
 
 | Tipo coordenativo | Conectivos principais | Relação lógico-semântica |
 | --- | --- | --- |
@@ -1581,8 +1581,8 @@ Quadro: conversão do Discurso Direto para o Discurso Indireto (PDF 15, p. 11–
 - [ ] status [dom:: 0] [peso:: 2]
 
 - **Essenciais × Acidentais (PDF 3, cap. 3.3):**
-  - **Essenciais (puras):** *a, ante, após, até, com, contra, de, desde, em, entre, para, per, perante, por, sem, sob, sobre, trás*. Exigem pronomes **oblíquos** (*para ti, até mim*).
-  - **Acidentais:** palavras de outras classes atuando como preposição (*consoante, conforme, segundo, como, que [= de], durante, mediante, salvo, exceto, menos, fora, senão*). Exigem pronomes **retos (`eu, tu`)**: *"Fora tu, todos erraram"*; *"Até tu, Brutus!"* (palavra denotativa).
+  - **Essenciais (puras):** *a, ante, após, até, com, contra, de, desde, em, entre, para, per, perante, por, sem, sob, sobre, trás*. Exigem <mark style="background:#fff88f">pronomes **oblíquos**</mark> (*para ti, até mim*).
+  - **Acidentais:** palavras de <mark style="background:#fff88f">outras classes atuando como preposição</mark> (*consoante, conforme, segundo, como, que [= de], durante, mediante, salvo, exceto, menos, fora, senão*). Exigem pronomes **retos (`eu, tu`)**: *"Fora tu, todos erraram"*; *"Até tu, Brutus!"* (palavra denotativa).
 - **Preposição Relacional (gramatical) × Preposição Nocional (semântica) — assinatura da FGV (PDF 3, caps. 3.3 e 3.6):**
 
 | Tipo | Natureza | Função sintática que introduz | Exemplo clássico |
@@ -1591,14 +1591,14 @@ Quadro: conversão do Discurso Direto para o Discurso Indireto (PDF 15, p. 11–
 | **Nocional (semântica)** | **Não exigida** por regência; traz uma noção/circunstância própria | **Termo acessório** (adjunto adverbial ou adjunto adnominal) | *"argumentos **de** direita"* (AA); *"governou **a** ferro e fogo"* (modo — SJC 2024); *"bananas **a** \$10"* (preço — CM-SP 2024); *"passear **com** as árvores"* (companhia — CM-SP 2024) |
 
 - **Principais valores nocionais e locuções prepositivas (PDF 3, cap. 3.3):**
-  - **Valores nocionais:** instrumento (*a lápis, com a faca*), matéria (*de mogno*), companhia (*com ela*), causa (*chocado com, morrer de frio*), assunto (*falar de/sobre*), direção (*para* = definitivo × *a* = provisório), finalidade (*para passar, roupão de manhã* — SJC 2024), conformidade (*para Freud*), posse (*livro do aluno*), meio (*viver de aluguéis*), modo (*com gana*), origem (*de Campinas*).
-  - **Locuções prepositivas (terminam em preposição, exceto *não obstante*):** *embaixo de* (= sob), *a fim de* (= para), *de encontro a* (= contra, oposição; ≠ *ao encontro de* = a favor), *acerca de / a respeito de* (= sobre), *devido a / em virtude de* (= causa), *por meio de* (= meio).
+  - **Valores nocionais:** instrumento (*a lápis, com a faca*), matéria (*de mogno*), companhia (*com ela*), causa (*chocado com, morrer de frio*), assunto (*falar de/sobre*), direção (<mark style="background:#fff88f">*para* = definitivo × *a* = provisório</mark>), finalidade (*para passar, roupão de manhã* — SJC 2024), conformidade (*para Freud*), posse (*livro do aluno*), meio (*viver de aluguéis*), modo (*com gana*), origem (*de Campinas*).
+  - **Locuções prepositivas (terminam em preposição, <span class="g-cond">exceto *não obstante*</span>):** *embaixo de* (= sob), *a fim de* (= para), *de encontro a* (<mark style="background:#fff88f">= contra, oposição</mark>; ≠ *ao encontro de* = a favor), *acerca de / a respeito de* (= sobre), *devido a / em virtude de* (= causa), *por meio de* (= meio).
   - **Alertas normativos de prova:**
     - **Nunca** usar preposição *a* após **`ante`** ou **`perante`** (*ante uma mudança*, jamais *ante a uma mudança*).
-    - **`através de`** = ideia de atravessar (norma culta prefere **`por meio de`** para "meio"; mas atenção ao comando: na PM-SP 2022 a FGV admitiu *através de* com ideia de meio no contexto do texto).
+    - **`através de`** = <mark style="background:#fff88f">ideia de atravessar</mark> (norma culta prefere **`por meio de`** para "meio"; mas atenção ao comando: na PM-SP 2022 <mark style="background:rgba(255,0,0,0.25)">a FGV admitiu *através de* com ideia de meio</mark> no contexto do texto).
     - **`ao invés de` × `em vez de` (SJC 2024):** para a FGV, *ao invés de* exige **oposição/antônimos**; *em vez de* = substituição (*no lugar de*).
-    - **`ao pé` × `a pé` × `de pé` × `em pé` (PC-MG 2025):** *ao pé de* = próximo/base (*ao pé da imagem*, jamais *a pé da imagem*); *a pé* = caminhando; *de pé / em pé* = ereto.
-    - **`de` expletivo (de realce, dispensável):** (1) comparativas (*mais [do] que*); (2) apostos especificativos (*bairro [das] Laranjeiras*); (3) predicativas (*a sensação foi [de] que*); (4) predicativo de *chamar/denominar* (*chamou-me [de] estúpido*); (5) *o maldito [do] gato*.
+    - **`ao pé` × `a pé` × `de pé` × `em pé` (PC-MG 2025):** *ao pé de* = <mark style="background:#fff88f">próximo/base</mark> (*ao pé da imagem*, jamais *a pé da imagem*); *a pé* = caminhando; *de pé / em pé* = ereto.
+    - **`de` expletivo (<mark style="background:#fff88f">de realce, dispensável</mark>):** (1) comparativas (*mais [do] que*); (2) apostos especificativos (*bairro [das] Laranjeiras*); (3) predicativas (*a sensação foi [de] que*); (4) predicativo de *chamar/denominar* (*chamou-me [de] estúpido*); (5) *o maldito [do] gato*.
 
 > [!example]- Questões FGV — Preposições (PDF 3, cap. 3.6 — 19 questões FGV distintas)
 > - **MP-RJ (2025 · ID 4002130664 · Gab D):** preposição *de* com valor de **assunto** em *"falar dos mortos"* = *"falar do cemitério"* (na A, *rir de* é relacional/OI).
@@ -1711,14 +1711,14 @@ Quadro: conversão do Discurso Direto para o Discurso Indireto (PDF 15, p. 11–
 | **Futuro do pretérito (`-ria`)** | Futuro em relação a marco passado | Ação passada vista como futura (*"o conflito que abalaria..."* — DPE-RJ 2018); **hipótese/possibilidade/incerteza** (IBGE 2026, AMAZUL 2026); **polidez** (*Poderia me ajudar?*); jamais equivale a futuro do presente (*dariam* ≠ *aliviarão* — Salvador 2019) |
 
 - **Modo Subjuntivo (dúvida, hipótese, desejo — PDF 5, caps. 5.4 e 5.9):**
-  - **Presente:** *que eu faça / estude* (possibilidade presente/futura; contrasta com certeza do indicativo: *alunos que estudam* × *alunos que estudem*).
+  - **Presente:** *que eu faça / estude* (<mark style="background:#fff88f">possibilidade presente/futura</mark>; contrasta com certeza do indicativo: *alunos que estudam* × *alunos que estudem*).
   - **Pretérito imperfeito (`-sse`):** *se eu pudesse / fizesse* (condição/desejo correlacionado ao futuro do pretérito `-ria`).
-  - **Futuro (`-r`):** *quando eu fizer / vir / vier / puser / tiver* (ação eventual futura, correlacionada ao futuro do presente `-rá` — IBGE 2026). ⚠️ **Teste Futuro do Subjuntivo × Infinitivo (Cuiabá 2015, DPE-MT 2014):** troque pelo verbo **fazer** — se couber **fizer**, é **futuro do subjuntivo** (*quando chegar = quando fizer*); se couber **fazer**, é **infinitivo** (*para chegar = para fazer*).
+  - **Futuro (`-r`):** *quando eu fizer / vir / vier / puser / tiver* (ação eventual futura, correlacionada ao futuro do presente `-rá` — IBGE 2026). ⚠️ **Teste Futuro do Subjuntivo × Infinitivo (Cuiabá 2015, DPE-MT 2014):** troque pelo verbo **fazer** — <mark style="background:#fff88f">se couber **fizer**, é **futuro do subjuntivo**</mark> (*quando chegar = quando fizer*); <mark style="background:#fff88f">se couber **fazer**, é **infinitivo**</mark> (*para chegar = para fazer*).
 - **Modo Imperativo e Uniformidade de Tratamento (PDF 5, caps. 5.5 e 5.9):**
-  - **Imperativo negativo:** 100% copiado do **presente do subjuntivo** (*não fales tu, não fale você, não falemos nós, não faleis vós, não falem vocês*).
-  - **Imperativo afirmativo:** `tu` e `vós` vêm do **presente do indicativo SEM `-s`** (*bebes → bebe tu*; *bebeis → bebei vós*; exceções: **`sê tu / sede vós`** — jamais *sejai*!, TJ-PI 2015; *faze/faz tu*, *conduze/conduz tu*); demais pessoas (`você, nós, vocês`) vêm do **presente do subjuntivo**.
-  - **Uniformidade de tratamento:** não misturar 2ª pessoa (*tu / te / teu / -s*) com 3ª pessoa (*você / se / seu / lhe*): *"Participe e traga teus amigos"* ❌ (CM Caruaru 2015); *"Não pretendas... do que lhe convém"* ❌ (MP-RJ 2019); *"Sê feliz com os teus"* → *"Seja feliz com os seus"* ✅ (SEFAZ-MT 2023).
-- **Verbos de ligação (verbos de estado / relacionais — IBGE 2026):** 5 matizes de estado — permanente (*ser*), continuado (*continuar, permanecer*), transitório (*estar, andar*), mudança (*ficar, tornar-se, virar*), aparente (*parecer*). ⚠️ *Ser* no passado não vira estado temporário.
+  - **Imperativo negativo:** <mark style="background:#fff88f">100% copiado do **presente do subjuntivo**</mark> (*não fales tu, não fale você, não falemos nós, não faleis vós, não falem vocês*).
+  - **Imperativo afirmativo:** `tu` e `vós` vêm do **presente do indicativo SEM `-s`** (*bebes → bebe tu*; *bebeis → bebei vós*; exceções: **`sê tu / sede vós`** — <mark style="background:rgba(255,0,0,0.25)">jamais *sejai*</mark>!, TJ-PI 2015; *faze/faz tu*, *conduze/conduz tu*); demais pessoas (`você, nós, vocês`) <mark style="background:#fff88f">vêm do **presente do subjuntivo**</mark>.
+  - **Uniformidade de tratamento:** <mark style="background:#fff88f">não misturar 2ª pessoa</mark> (*tu / te / teu / -s*) com 3ª pessoa (*você / se / seu / lhe*): *"Participe e traga teus amigos"* ❌ (CM Caruaru 2015); *"Não pretendas... do que lhe convém"* ❌ (MP-RJ 2019); *"Sê feliz com os teus"* → *"Seja feliz com os seus"* ✅ (SEFAZ-MT 2023).
+- **Verbos de ligação (verbos de estado / relacionais — IBGE 2026):** 5 matizes de estado — permanente (*ser*), continuado (*continuar, permanecer*), transitório (*estar, andar*), mudança (*ficar, tornar-se, virar*), aparente (*parecer*). ⚠️ <mark style="background:rgba(255,0,0,0.25)">*Ser* no passado não vira estado temporário</mark>.
 
 > [!example]- Questões FGV — Emprego de Tempos, Modos e Imperativo (PDF 5, cap. 5.10 — 23 questões)
 > - **MPU (2025 · ID 4002106157 · Gab E):** erro de futuro do subjuntivo em *"Se você dizer"* (correto: **disser**; distrator trazia *requerer*, jamais *requiser*).
@@ -1752,9 +1752,9 @@ Quadro: conversão do Discurso Direto para o Discurso Indireto (PDF 15, p. 11–
 - [ ] status [dom:: 0] [peso:: 2]
 
 - **Formas nominais (PDF 5, caps. 5.6 e 5.9):**
-  - **Infinitivo pessoal × impessoal:** pessoal tem sujeito (⚠️ **estar no singular não torna o infinitivo impessoal**: *"É importante **ele** estudar"* é **pessoal**!); impessoal não tem sujeito determinado e deixa a ação vaga/não personalizada (DPE-MT 2014). Em locuções verbais, só o auxiliar flexiona.
-  - **Gerúndio:** expressa ação contínua/simultânea (IBGE 2019) e 4 circunstâncias adverbiais — **tempo** (*Chegando ao banco...*), **condição** (*Lavando a louça, deixo...*), **modo/meio** (*utilizando os recursos* — IBGE 2016) e **causa** (*Estudando por anos, passou*). ⚠️ **Evitar na FGV:** gerúndio de **posterioridade** (MP-RJ 2025, AL-GO 2026) e **gerundismo** (*"vamos estar fazendo"* — CAGE-RS 2025).
-  - **Particípio abundante (`TER/HAVER` = regular `-do` × `SER/ESTAR` = irregular — PDF 5, cap. 5.9):** ⚠️ **`vindo`** é simultaneamente gerúndio e particípio de *vir* (*"tinham vindo"* = particípio, SEDUC-PE 2015).
+  - **Infinitivo pessoal × impessoal:** pessoal tem sujeito (⚠️ <mark style="background:rgba(255,0,0,0.25)">**estar no singular não torna o infinitivo impessoal**</mark>: *"É importante **ele** estudar"* é **pessoal**!); impessoal não tem sujeito determinado e deixa a ação vaga/não personalizada (DPE-MT 2014). Em locuções verbais, <span class="g-cond">só o auxiliar flexiona</span>.
+  - **Gerúndio:** expressa <mark style="background:#fff88f">ação contínua/simultânea</mark> (IBGE 2019) e 4 circunstâncias adverbiais — **tempo** (*Chegando ao banco...*), **condição** (*Lavando a louça, deixo...*), **modo/meio** (*utilizando os recursos* — IBGE 2016) e **causa** (*Estudando por anos, passou*). ⚠️ **Evitar na FGV:** <mark style="background:rgba(255,0,0,0.25)">gerúndio de **posterioridade**</mark> (MP-RJ 2025, AL-GO 2026) e **gerundismo** (*"vamos estar fazendo"* — CAGE-RS 2025).
+  - **Particípio abundante (`TER/HAVER` = regular `-do` × `SER/ESTAR` = irregular — PDF 5, cap. 5.9):** ⚠️ **`vindo`** é <mark style="background:rgba(255,0,0,0.25)">simultaneamente gerúndio e particípio de *vir*</mark> (*"tinham vindo"* = particípio, SEDUC-PE 2015).
 
 | Infinitivo | Regular (`ter / haver`) | Irregular (`ser / estar`) | Infinitivo | Regular (`ter / haver`) | Irregular (`ser / estar`) |
 | --- | --- | --- | --- | --- | --- |
@@ -1770,7 +1770,7 @@ Quadro: conversão do Discurso Direto para o Discurso Indireto (PDF 15, p. 11–
 | **Fixar** | fixado | fixo | **Vagar** | vagado | vago |
 
 - **Verbos irregulares, derivados e defectivos campeões (PDF 5, caps. 5.8 e 5.9):**
-  - **`-IAR` × `-EAR`:** `-IAR` são regulares (*criar → crio*), **exceto MARIO** (*Mediar, Ansiar, Remediar, Incendiar, Odiar* → *medeio, anseio, odeio*); `-EAR` são irregulares (*passear → passeio, passeie*).
+  - **`-IAR` × `-EAR`:** `-IAR` são regulares (*criar → crio*), <span class="g-cond">**exceto MARIO**</span> (*Mediar, Ansiar, Remediar, Incendiar, Odiar* → *medeio, anseio, odeio*); `-EAR` são irregulares (*passear → passeio, passeie*).
   - **As 7 bases do subjuntivo/perfeito que mais derrubam:**
     1. **Ter e derivados** (*manter, reter, deter, conter, entreter* — ⚠️ *abater* NÃO é derivado de *ter*!): `tive-` → *se entretivessem, quando tiver* (CGE-PB 2024).
     2. **Pôr e derivados** (*compor, impor, supor, propor*): `puse-` → *se puser, quando supuséssemos*.
@@ -1779,7 +1779,7 @@ Quadro: conversão do Discurso Direto para o Discurso Indireto (PDF 15, p. 11–
     5. **Prover × Provir:** **prover** (providenciar) segue *ver* só no presente (*provejo, provê*) e é **regular** nos demais (*proveu, se provesse*); **provir** (originar-se) segue *vir* em tudo (*proveio, se proviesse*).
     6. **Requerer:** *requeiro* (pres.), *requereu* (perf.), *se requeresse / quando requerer* (subj. — jamais *requiser*!).
     7. **Precaver / Reaver (defectivos):** *precaver* só tem `nós/vós` no pres. ind. e **não tem pres. subj.** (*precaveu, se precavesse*); *reaver* segue *haver* só nas formas com **`v`** (*reavemos, reouve, se reouvesse* — jamais *reavejo*!).
-  - **Verbos pronominais** (*queixar-se, arrepender-se, suicidar-se*): o `se` é parte integrante (PIV), **não** voz passiva (*"O sol nunca se põe"* ≠ voz passiva pronominal — TJ-RJ 2024).
+  - **Verbos pronominais** (*queixar-se, arrepender-se, suicidar-se*): o `se` é parte integrante (PIV), <mark style="background:rgba(255,0,0,0.25)">**não** voz passiva</mark> (*"O sol nunca se põe"* ≠ voz passiva pronominal — TJ-RJ 2024).
 
 > [!example]- Questões FGV — Formas Nominais, Verbos Irregulares e Vozes (PDF 5, caps. 5.8, 5.12 e 5.13 — 30 questões, incl. 10 de 2026)
 > - **Bateria 2026 (10 questões inline em `5.13`):**
@@ -1832,17 +1832,17 @@ Quadro: conversão do Discurso Direto para o Discurso Indireto (PDF 15, p. 11–
 ### Termos da oração: sujeito, complementos, predicativo, aposto, ordem direta e elipse
 - [ ] status [dom:: 0] [peso:: 2]
 
-- **Três grupos (PDF 8, p. 4–5):** essenciais (sujeito e predicado); integrantes (objeto direto, objeto indireto, complemento nominal, agente da passiva); acessórios (adjunto adnominal, adjunto adverbial, aposto). O vocativo fica fora dos três.
-- **Ordem direta:** sujeito + verbo + complemento + adjunto (*"A família teria comprado um novo apartamento no mesmo bairro"*). A FGV pede a frase "em ordem direta" e põe nas outras adjunto ou complemento antecipado.
-- **Sujeito:** oculto ou desinencial = **determinado** pela desinência (*encontramos* → nós); **indeterminado** = verbo na 3ª do plural sem referente (*Pagaram o imposto*) ou VTI/VI/VL + *se*; **inexistente** com verbo impessoal (*haver* = existir, fenômeno da natureza, tempo). VTD + *se* = sujeito paciente, claro (*Pagou-se o imposto*).
-- **Objeto direto preposicionado:** com nome de Deus ou pessoa (*amar a Deus*), pronome oblíquo tônico (*a mim*), *quem* (*a quem reclamar*), partitivo (*ler de tudo*) ou para evitar ambiguidade.
-- **Predicativo do sujeito:** qualidade ou estado atribuído ao sujeito pelo verbo de ligação ou por verbo significativo (*voltou cansado*); o adjetivo que funciona como predicativo é diferente do adjetivo adjunto (*é impossível ser ridículo*).
-- **Aposto explicativo** (entre vírgulas: *O Vasco, time do Rio,*) × **especificativo** (sem pausa, nomeia: *a praia da Pipa*, *o artilheiro Messi*); o adjunto adnominal tem valor de posse ou adjetivo (*o clima do Rio*).
-- **Elipse:** omissão de termo fácil de recuperar (*e as [páginas] dos jornais [trazem] fotos*); **pleonasmo** sintático: termo deslocado retomado por pronome (*Meu conselho, aceite-o*).
+- **Três grupos (PDF 8, p. 4–5):** essenciais (sujeito e predicado); integrantes (objeto direto, objeto indireto, complemento nominal, agente da passiva); acessórios (adjunto adnominal, adjunto adverbial, aposto). <mark style="background:rgba(255,0,0,0.25)">O vocativo fica fora dos três</mark>.
+- **Ordem direta:** <mark style="background:#fff88f">sujeito + verbo + complemento + adjunto</mark> (*"A família teria comprado um novo apartamento no mesmo bairro"*). A FGV pede a frase "em ordem direta" e põe nas outras adjunto ou complemento antecipado.
+- **Sujeito:** oculto ou desinencial = <mark style="background:#fff88f">**determinado** pela desinência</mark> (*encontramos* → nós); **indeterminado** = <mark style="background:#fff88f">verbo na 3ª do plural sem referente</mark> (*Pagaram o imposto*) ou VTI/VI/VL + *se*; **inexistente** <mark style="background:#fff88f">com verbo impessoal</mark> (*haver* = existir, fenômeno da natureza, tempo). VTD + *se* = sujeito paciente, claro (*Pagou-se o imposto*).
+- **Objeto direto preposicionado:** com nome de Deus ou pessoa (*amar a Deus*), pronome oblíquo tônico (*a mim*), *quem* (*a quem reclamar*), partitivo (*ler de tudo*) ou <mark style="background:#fff88f">para evitar ambiguidade</mark>.
+- **Predicativo do sujeito:** qualidade ou estado <mark style="background:#fff88f">atribuído ao sujeito</mark> pelo verbo de ligação ou por verbo significativo (*voltou cansado*); o adjetivo que funciona como predicativo é diferente do adjetivo adjunto (*é impossível ser ridículo*).
+- **Aposto explicativo** (entre vírgulas: *O Vasco, time do Rio,*) × **especificativo** (<mark style="background:#fff88f">sem pausa, nomeia</mark>: *a praia da Pipa*, *o artilheiro Messi*); o adjunto adnominal tem valor de posse ou adjetivo (*o clima do Rio*).
+- **Elipse:** <mark style="background:#fff88f">omissão de termo fácil de recuperar</mark> (*e as [páginas] dos jornais [trazem] fotos*); **pleonasmo** sintático: <mark style="background:#fff88f">termo deslocado retomado por pronome</mark> (*Meu conselho, aceite-o*).
 
 > [!quote]- Texto literal (PDF 8, p. 36–37)
-> "O aposto “especificativo” não vem separado por pontuação e individualiza o seu referente."
-> "Porque não há valor adjetivo nem de posse."
+> "O aposto “especificativo” <mark>não vem separado por pontuação</mark> e individualiza o seu referente."
+> "Porque não há valor adjetivo <mark>nem de posse</mark>."
 
 > [!example]- Questões FGV — Termos da oração (PDF 8, cap. 8.2.1 — 17 questões FGV)
 > - **TCE-PI (2025 · Certo/Errado · Gab Errado · p. 45):** o complemento de *pensar* não é só a primeira oração: são as duas coordenadas (*que... são naturais e [que] a improbidade é uma regra*).
@@ -1867,15 +1867,15 @@ Quadro: conversão do Discurso Direto para o Discurso Indireto (PDF 15, p. 11–
 ### Complemento nominal × adjunto adnominal: agente × paciente
 - [ ] status [dom:: 0] [peso:: 2] [prova:: 1]
 
-- **Quando não há dúvida (PDF 8, p. 26):** ligado a adjetivo ou advérbio, é complemento nominal; sem preposição, é adjunto; ligado a substantivo concreto, é adjunto; substantivo abstrato com preposição diferente de *de*, em geral complemento.
-- **O caso difícil:** substantivo abstrato + *de*. Valor **paciente** (alvo da ação: *redução da maioridade, inclusão de jovens, utilização de bebidas*) = complemento nominal. Valor **agente** ou de posse (*impactos das denúncias, criação de Deus*) ou troca por adjetivo (*transporte de mercadorias* × *centro de detenção*) = adjunto adnominal.
-- **Teste:** transforme o nome em verbo; se o termo vira objeto, é complemento (*reduzir a maioridade*); se vira sujeito, é adjunto (*as denúncias impactam*).
+- **Quando não há dúvida (PDF 8, p. 26):** <mark style="background:#fff88f">ligado a adjetivo ou advérbio, é complemento nominal</mark>; sem preposição, é adjunto; ligado a <mark style="background:#fff88f">substantivo concreto, é adjunto</mark>; substantivo abstrato com preposição diferente de *de*, em geral complemento.
+- **O caso difícil:** substantivo abstrato + *de*. <mark style="background:#fff88f">Valor **paciente**</mark> (alvo da ação: *redução da maioridade, inclusão de jovens, utilização de bebidas*) = complemento nominal. <mark style="background:#fff88f">Valor **agente** ou de posse</mark> (*impactos das denúncias, criação de Deus*) ou troca por adjetivo (*transporte de mercadorias* × *centro de detenção*) = adjunto adnominal.
+- **Teste:** transforme o nome em verbo; <mark style="background:#fff88f">se o termo vira objeto, é complemento</mark> (*reduzir a maioridade*); <mark style="background:#fff88f">se vira sujeito, é adjunto</mark> (*as denúncias impactam*).
 - **Núcleo × termo:** a FGV pede o vocábulo que é núcleo de uma função, e não termo acessório dentro dela.
 
 > [!quote]- Texto literal (PDF 8, p. 26 e 29)
-> "O termo preposicionado tem sentido agente: adjunto adnominal."
-> "O termo preposicionado tem sentido paciente, de alvo: complemento nominal."
-> "Lembre-se: o complemento nominal completa substantivo, adjetivo ou advérbio e tem valor paciente; o adjunto adnominal tem valor agente ou de posse e apenas caracteriza o nome."
+> "O termo preposicionado tem <mark>sentido agente</mark>: adjunto adnominal."
+> "O termo preposicionado tem <mark>sentido paciente, de alvo</mark>: complemento nominal."
+> "Lembre-se: o complemento nominal completa substantivo, adjetivo ou advérbio e tem valor paciente; <mark style="background:rgba(255,0,0,0.25)">o adjunto adnominal tem valor agente ou de posse</mark> e apenas caracteriza o nome."
 
 > [!tip]- Lupa: agente ou paciente em 10 segundos
 > **A ideia em uma frase:** em *X de Y*, pergunte se Y faz a ação de X ou sofre a ação de X.
@@ -1905,15 +1905,15 @@ Quadro: conversão do Discurso Direto para o Discurso Indireto (PDF 15, p. 11–
 ### Período composto: orações reduzidas × desenvolvidas e valores adverbiais
 - [ ] status [dom:: 0] [peso:: 2] [prova:: 1]
 
-- **Desenvolvida × reduzida (PDF 9, p. 28):** a desenvolvida tem conectivo (conjunção ou pronome relativo) e verbo conjugado; a reduzida não tem conectivo e traz o verbo em forma nominal (infinitivo, gerúndio, particípio), às vezes com preposição.
-- **Desenvolver:** inserir o conectivo e conjugar o verbo, mantendo o sujeito e a voz: *É preciso fazer uma reflexão* → *que se faça uma reflexão*; *Ao analisar o progresso* → *Quando se analisa* (temporal); *Terminado o serviço* → *Assim que terminou o serviço*. Com sujeito indeterminado ou genérico, a desenvolvida usa *se* ou a 1ª do plural (*que desenvolvamos*, *que relembremos*).
+- **Desenvolvida × reduzida (PDF 9, p. 28):** a desenvolvida tem conectivo (conjunção ou pronome relativo) e verbo conjugado; a reduzida <mark style="background:#fff88f">não tem conectivo e traz o verbo em forma nominal</mark> (infinitivo, gerúndio, particípio), às vezes com preposição.
+- **Desenvolver:** inserir o conectivo e conjugar o verbo, <mark style="background:#fff88f">mantendo o sujeito e a voz</mark>: *É preciso fazer uma reflexão* → *que se faça uma reflexão*; *Ao analisar o progresso* → *Quando se analisa* (temporal); *Terminado o serviço* → *Assim que terminou o serviço*. Com sujeito indeterminado ou genérico, a desenvolvida usa *se* ou a 1ª do plural (*que desenvolvamos*, *que relembremos*).
 - **Erros que a FGV planta:** trocar o sujeito ou o tempo ao desenvolver; manter infinitivo depois do conectivo; nominalização com regência diferente.
-- **Valor adverbial:** temporal, causal, condicional (*se, caso, desde que*), concessiva, final (*para*), consecutiva. Adjunto adverbial de lugar e finalidade (*nas redes sociais*, *para aproveitar as férias*).
+- **Valor adverbial:** temporal, causal, <mark style="background:#fff88f">condicional</mark> (*se, caso, desde que*), concessiva, final (*para*), consecutiva. Adjunto adverbial de lugar e finalidade (*nas redes sociais*, *para aproveitar as férias*).
 - **Oração adjetiva trocada por adjetivo** e **classe do *que*** (pronome relativo × conjunção integrante): ponte para [[P1 - Língua Portuguesa#Regência com Pronomes Relativos]].
 
 > [!quote]- Texto literal (PDF 9, p. 28)
-> "As desenvolvidas terão conjunção integrante, pronome relativo ou conjunções adverbiais. Além disso, o verbo estará conjugado."
-> "Basicamente, desenvolver uma oração reduzida é (1) inserir nela uma conjunção (ou pronome relativo); e (2) conjugar seu verbo."
+> "As desenvolvidas terão conjunção integrante, pronome relativo ou conjunções adverbiais. Além disso, <mark>o verbo estará conjugado</mark>."
+> "Basicamente, desenvolver uma oração reduzida é (1) inserir nela uma conjunção (ou pronome relativo); e (2) <mark>conjugar seu verbo</mark>."
 
 > [!tip]- Lupa: desenvolver sem mudar o sentido
 > **A ideia em uma frase:** a desenvolvida tem de dizer exatamente o mesmo: mesmo sujeito, mesma voz, mesmo tempo, mesma circunstância.
@@ -1947,11 +1947,11 @@ Quadro: conversão do Discurso Direto para o Discurso Indireto (PDF 15, p. 11–
 ### Paralelismo sintático
 - [ ] status [dom:: 0] [peso:: 2] [prova:: 1]
 
-- **Regra (PDF 9, p. 43):** só se coordenam termos de mesma forma: adjetivo com adjetivo, termo preposicionado com termo preposicionado, reduzida com reduzida, desenvolvida com desenvolvida. *Primo inteligente e que tem dinheiro* → *inteligente e rico*; *por estar desempregado e porque aspiro* → *por estar desempregado e por aspirar*.
+- **Regra (PDF 9, p. 43):** <mark style="background:#fff88f">só se coordenam termos de mesma forma</mark>: adjetivo com adjetivo, termo preposicionado com termo preposicionado, reduzida com reduzida, desenvolvida com desenvolvida. *Primo inteligente e que tem dinheiro* → *inteligente e rico*; *por estar desempregado e porque aspiro* → *por estar desempregado e por aspirar*.
 - **Na enumeração:** <mark class="prova" style="background:rgba(0,170,170,0.28)">mesma estrutura em cada item</mark> (*Brastemp economiza mais. Brastemp demora menos. Brastemp assa melhor*); repetir ou não a preposição e o artigo de forma uniforme (ponte para o paralelismo da crase em [[P1 - Língua Portuguesa#Crase: obrigatória, proibida e facultativa]]).
 
 > [!quote]- Texto literal (PDF 9, p. 43)
-> "Como o nome sugere, paralelismo é o uso de estruturas paralelas, simétricas, com estrutura gramatical idêntica ou semelhante."
+> "Como o nome sugere, paralelismo é o uso de <mark>estruturas paralelas, simétricas</mark>, com estrutura gramatical idêntica ou semelhante."
 
 > [!example]- Prova anterior: FGV 2021 · SEFAZ-ES (Gerais) · Q7 (gab. C · oficial)
 > **Trecho usado:** "Na enumeração: mesma estrutura em cada item (*Brastemp economiza mais. Brastemp demora menos. Brastemp assa melhor*); repetir ou não a preposição e o artigo de…"
@@ -1984,7 +1984,7 @@ Quadro: conversão do Discurso Direto para o Discurso Indireto (PDF 15, p. 11–
 | Conjunção | Oração subordinada | — | — | Integrante (= *isso*) ou Condicional (= *caso*) |
 
 > [!quote]- Texto literal: As funções do SE (LDI Correlação Verbal e Vozes Verbais, p. 20)
-> Como a banca gosta de perguntar "qual a função do SE", segue o resumo: pronome apassivador (VTD + SE; o sujeito é paciente e o verbo concorda com ele: Vendem-se casas); índice de indeterminação do sujeito (VTI, VI ou VL + SE; verbo sempre no singular: Precisa-se de médicos; Vive-se bem); pronome reflexivo (= a si mesmo: Ela se feriu); pronome recíproco (= um ao outro: Eles se abraçaram); parte integrante do verbo (verbos pronominais, sem função sintática: Ele se queixou); conjunção (Não sei se ele vem; Se chover, não vou).
+> Como a banca gosta de perguntar "qual a função do SE", segue o resumo: pronome apassivador (VTD + SE; <mark>o sujeito é paciente e o verbo concorda com ele</mark>: Vendem-se casas); índice de indeterminação do sujeito (VTI, VI ou VL + SE; <mark style="background:rgba(255,0,0,0.25)">verbo sempre no singular</mark>: Precisa-se de médicos; Vive-se bem); pronome reflexivo (= a si mesmo: Ela se feriu); pronome recíproco (= um ao outro: Eles se abraçaram); parte integrante do verbo (verbos pronominais, <mark>sem função sintática</mark>: Ele se queixou); conjunção (Não sei se ele vem; Se chover, não vou).
 
 > [!tip]- Lupa: O teste do filtro para diferenciar Partícula Apassivadora de Índice de Indeterminação
 > **A ideia em uma frase:** Se o verbo pede objeto direto (sem preposição), o SE apassiva e o verbo vai para o plural; se há preposição (VTI), o SE indetermina e o verbo fica travado no singular.
@@ -2028,7 +2028,7 @@ Quadro: conversão do Discurso Direto para o Discurso Indireto (PDF 15, p. 11–
 
 ### Concordância em Locuções Verbais na Voz Passiva Sintética
 - **Concordância do verbo auxiliar com o sujeito paciente:** em locuções passivas sintéticas formadas por pronome apassivador SE, o pronome pode ligar-se ao verbo auxiliar ou ao infinitivo, e é o <mark>verbo auxiliar que deve concordar obrigatoriamente em número com o sujeito paciente</mark> (*"Deverão exibir-se advertências"* ou *"Devem-se exibir advertências"* = *advertências devem ser exibidas*) (LDI Correlação Verbal e Vozes Verbais, p. 22–24).
-- ⚠️ **Pegadinha da mesóclise no singular:** a construção *"dever-se-á exibir advertências"* é erro grave de concordância verbal com sujeito paciente plural; a forma culta exige a flexão plural do auxiliar: *"dever-se-ão exibir advertências"* (LDI Correlação Verbal e Vozes Verbais, p. 22–23).
+- ⚠️ **Pegadinha da mesóclise no singular:** a construção *"dever-se-á exibir advertências"* é erro grave de concordância verbal com sujeito paciente plural; a forma culta exige a flexão plural do auxiliar: <mark style="background:rgba(255,0,0,0.25)">*"dever-se-ão exibir advertências"*</mark> (LDI Correlação Verbal e Vozes Verbais, p. 22–23).
 
 > [!quote]- Resumo da aula: Concordância em Locução Passiva Sintética (LDI Correlação Verbal e Vozes Verbais, p. 22–24)
 > A passiva sintética também aparece com locução verbal: o SE se liga ao auxiliar ou ao infinitivo, e é o auxiliar que concorda com o sujeito paciente: Devem-se exibir advertências / Deverão exibir-se advertências (= advertências devem ser exibidas). A mesóclise "dever-se-á exibir advertências" erra a concordância: o sujeito é plural (dever-se-ão). Duas falhas de concordância comuns: o verbo deve concordar com o sujeito paciente, e o particípio, com o substantivo determinado: Agora se deverão exibir advertências / Também fica proibida a peça publicitária.
@@ -2052,16 +2052,16 @@ Quadro: conversão do Discurso Direto para o Discurso Indireto (PDF 15, p. 11–
 ### Concordância verbal com sujeito simples: partitivos, porcentagens, relativo e infinitivo
 - [ ] status [dom:: 0] [peso:: 2] [prova:: 1]
 
-- **Partitivo + determinante** (*a maioria de, grande parte de, o grupo de* + plural): o verbo fica no singular (com o núcleo) ou vai ao plural (com o determinante): *a maioria das transações é/são realizada(s)*. Sem determinante plural (*a maioria do funcionalismo*), só o singular.
-- **Porcentagem (PDF 11, p. 15):** com determinante, o verbo concorda com o número ou com o determinante (*30% da imprensa mostrou/mostraram*); sem determinante, só com o número; abaixo de 2 é singular (*1% tem*, *1,5 milhão foi gasto*); artigo antes do número manda (*os 80% mais velhos viverão*).
-- **Relativo *que*:** o verbo concorda com o antecedente (*descargas... que costumam*; *médicos... que receitem*). **Quem:** verbo na 3ª do singular (*quem deseja*).
-- **Passiva sintética:** VTD + *se* concorda com o sujeito paciente (*críticas que se ouvem*); ver [[P1 - Língua Portuguesa#As Funções Sintáticas da Partícula "SE"]].
-- **Infinitivo:** com sujeito próprio expresso, a FGV tende a exigir a flexão (*leva as pessoas a pensarem*; *é possível existirem redes*), mas o ponto é controverso entre os gramáticos.
+- **Partitivo + determinante** (*a maioria de, grande parte de, o grupo de* + plural): o verbo <mark style="background:#fff88f">fica no singular (com o núcleo) ou vai ao plural</mark> (com o determinante): *a maioria das transações é/são realizada(s)*. <span class="g-cond">Sem determinante plural</span> (*a maioria do funcionalismo*), só o singular.
+- **Porcentagem (PDF 11, p. 15):** com determinante, o verbo concorda com o número ou com o determinante (*30% da imprensa mostrou/mostraram*); <span class="g-cond">sem determinante, só com o número</span>; <span class="g-num">abaixo de 2</span> é singular (*1% tem*, *1,5 milhão foi gasto*); <mark style="background:rgba(255,0,0,0.25)">artigo antes do número manda</mark> (*os 80% mais velhos viverão*).
+- **Relativo *que*:** o verbo <mark style="background:#fff88f">concorda com o antecedente</mark> (*descargas... que costumam*; *médicos... que receitem*). **Quem:** <mark style="background:#fff88f">verbo na 3ª do singular</mark> (*quem deseja*).
+- **Passiva sintética:** VTD + *se* <mark style="background:#fff88f">concorda com o sujeito paciente</mark> (*críticas que se ouvem*); ver [[P1 - Língua Portuguesa#As Funções Sintáticas da Partícula "SE"]].
+- **Infinitivo:** com sujeito próprio expresso, a FGV <mark style="background:#fff88f">tende a exigir a flexão</mark> (*leva as pessoas a pensarem*; *é possível existirem redes*), mas o ponto é controverso entre os gramáticos.
 - **Sujeito posposto e distante:** o verbo continua concordando com o núcleo (*Dores na coluna têm*; *passam insetos*; *a frequência... vem*).
 
 > [!quote]- Texto literal (PDF 11, p. 15)
-> "Se o termo numérico vier precedido por um determinante, o verbo concordará em número e pessoa com esse determinante (geralmente o artigo ou pronome)."
-> "Se o numeral for decimal não determinado, teremos a concordância obrigatória no plural somente a partir do número dois."
+> "Se o termo numérico vier precedido por um determinante, o verbo concordará em número e pessoa <mark>com esse determinante</mark> (geralmente o artigo ou pronome)."
+> "Se o numeral for decimal não determinado, teremos a concordância obrigatória no plural <mark style="background:rgba(255,0,0,0.25)">somente a partir do número dois</mark>."
 
 > [!example]- Prova anterior: FGV 2021 · SEFAZ-ES (Gerais) · Q10 (gab. D · oficial)
 > **Trecho usado:** "Porcentagem (PDF 11, p. 15): com determinante, o verbo concorda com o número ou com o determinante (*30% da imprensa mostrou/mostraram*); sem determinante, só com…"
@@ -2100,14 +2100,14 @@ Quadro: conversão do Discurso Direto para o Discurso Indireto (PDF 15, p. 11–
 ### Sujeito composto e verbos impessoais (haver, fazer)
 - [ ] status [dom:: 0] [peso:: 2]
 
-- **Regra geral:** sujeito composto anteposto → plural (*A aviação e o rádio nos aproximaram*); posposto → plural ou concordância com o núcleo mais próximo (PDF 11, p. 50).
-- **Pessoas diferentes:** a 1ª prevalece sobre a 2ª e a 3ª (*Eu e o computador seríamos*); 2ª + 3ª → 3ª do plural na norma corrente (*Vocês e ele seriam*, não *sereis*).
+- **Regra geral:** sujeito composto anteposto → plural (*A aviação e o rádio nos aproximaram*); posposto → plural ou <mark style="background:#fff88f">concordância com o núcleo mais próximo</mark> (PDF 11, p. 50).
+- **Pessoas diferentes:** <mark style="background:#fff88f">a 1ª prevalece sobre a 2ª e a 3ª</mark> (*Eu e o computador seríamos*); 2ª + 3ª → 3ª do plural na norma corrente (*Vocês e ele seriam*, não *sereis*).
 - **Ou / nem:** *ou* de exclusão → singular; de inclusão → plural; *nem... nem* → em regra plural (*nem os registros nem as pesquisas medem*).
-- **Haver = existir e fazer/haver de tempo** são impessoais e contaminam o auxiliar: *deve haver relatos*, *pode fazer dez anos*; *existir* é pessoal (*existem relatos*).
+- **Haver = existir e fazer/haver de tempo** <mark style="background:#fff88f">são impessoais e contaminam o auxiliar</mark>: *deve haver relatos*, *pode fazer dez anos*; <mark style="background:rgba(255,0,0,0.25)">*existir* é pessoal</mark> (*existem relatos*).
 
 > [!quote]- Texto literal (PDF 11, p. 26 e 50)
-> "Porém, se o verbo "haver" impessoal aparecer numa locução, como verbo principal, a locução inteira fica invariável."
-> "Caso tenhamos o sujeito posposto ao verbo, em geral, é facultativa a concordância com o núcleo mais próximo (atrativa) ou com o total (plural)."
+> "Porém, se o verbo "haver" impessoal aparecer numa locução, como verbo principal, <mark>a locução inteira fica invariável</mark>."
+> "Caso tenhamos o <span class="g-cond">sujeito posposto ao verbo</span>, em geral, é <mark>facultativa a concordância</mark> com o núcleo mais próximo (atrativa) ou com o total (plural)."
 
 > [!example]- Questões FGV — Sujeito composto e impessoais (PDF 11, cap. 11.8 e 11.9 — 6 questões FGV)
 > - **COMPESA (2014 · adaptada · Gab D · p. 113):** fora da norma culta: *"Vocês e ele jamais sereis íntimos"*.
@@ -2121,13 +2121,13 @@ Quadro: conversão do Discurso Direto para o Discurso Indireto (PDF 15, p. 11–
 ### Concordância nominal: adjetivo com vários substantivos, meio, mesmo, anexo e particípio
 - [ ] status [dom:: 0] [peso:: 2]
 
-- **Adjetivo e vários substantivos:** anteposto concorda com o mais próximo (*contaminadas mães e pais*, nunca *contaminados mães*); posposto concorda com o mais próximo ou vai ao plural (*clima e terras diferentes* refere-se aos dois).
-- **Palavras variáveis × invariáveis:** *meio* advérbio (= um pouco) não varia (*meio caras*), numeral/adjetivo varia (*meio-dia e meia*); *mesmo* e *próprio* concordam (*elas mesmas, de si mesmas*); *anexo* concorda (*anexos os documentos*), *em anexo* não varia; particípio concorda com o sujeito (*fica confirmada a autoria*); *é proibido/é necessário* sem artigo não varia, com artigo concorda (*é proibida a entrada*).
+- **Adjetivo e vários substantivos:** <mark style="background:#fff88f">anteposto concorda com o mais próximo</mark> (*contaminadas mães e pais*, nunca *contaminados mães*); posposto concorda com o mais próximo <mark style="background:#fff88f">ou vai ao plural</mark> (*clima e terras diferentes* refere-se aos dois).
+- **Palavras variáveis × invariáveis:** *meio* advérbio <mark style="background:#fff88f">(= um pouco) não varia</mark> (*meio caras*), numeral/adjetivo varia (*meio-dia e meia*); *mesmo* e *próprio* concordam (*elas mesmas, de si mesmas*); *anexo* concorda (*anexos os documentos*), <mark style="background:rgba(255,0,0,0.25)">*em anexo* não varia</mark>; particípio concorda com o sujeito (*fica confirmada a autoria*); *é proibido/é necessário* sem artigo não varia, com artigo concorda (*é proibida a entrada*).
 - **Adjetivo composto:** só o último elemento varia (*políticas social-democratas*).
-- **Haver relação de concordância:** só há concordância entre termos que se flexionam juntos (substantivo e adjetivo, sujeito e verbo); advérbio (*mais cedo*), verbo e objeto (*agregar aliados*) e termo preposicionado (*milhares de anos*) não concordam.
+- **Haver relação de concordância:** só há concordância entre <mark style="background:#fff88f">termos que se flexionam juntos</mark> (substantivo e adjetivo, sujeito e verbo); advérbio (*mais cedo*), verbo e objeto (*agregar aliados*) e termo preposicionado (*milhares de anos*) não concordam.
 
 > [!quote]- Texto literal (PDF 11, p. 85)
-> "“Anexo” é adjetivo e concorda com o substantivo a que se refere (a forma “em anexo” é que é invariável)"
+> "“Anexo” é adjetivo e concorda com o substantivo a que se refere (a forma “em anexo” <mark>é que é invariável</mark>)"
 
 > [!example]- Questões FGV — Concordância nominal (PDF 11, cap. 11.8 e 11.10 — 14 questões FGV)
 > - **SEDUC-AM (2014 · ID 4001351946 · Gab D · p. 111):** a única concordância correta é *"políticas públicas social-democratas"*.
@@ -2180,7 +2180,7 @@ Quadro: conversão do Discurso Direto para o Discurso Indireto (PDF 15, p. 11–
 ### Regência verbal: verbos de regência variável e complemento comum
 - [ ] status [dom:: 0] [peso:: 2]
 
-- **Transitividade (PDF 12, p. 5):** VTI pede preposição (*gostar de, obedecer a, acreditar em*); VTD não pede (*comprar, ter, fazer*); VI não pede complemento (*morrer, nascer, viver, sair*).
+- **Transitividade (PDF 12, p. 5):** <mark style="background:#fff88f">VTI pede preposição</mark> (*gostar de, obedecer a, acreditar em*); VTD não pede (*comprar, ter, fazer*); VI não pede complemento (*morrer, nascer, viver, sair*).
 - **Verbos que mudam de sentido conforme a regência (PDF 12, p. 9–22):**
 
 | Verbo | Sem preposição (VTD) | Com preposição (VTI) |
@@ -2194,16 +2194,16 @@ Quadro: conversão do Discurso Direto para o Discurso Indireto (PDF 15, p. 11–
 | **Proceder** | — | **a** = executar (*procedam à citação*); VI = ter fundamento, agir, ter origem |
 | **Querer** | desejar (*quero tudo*) | **a** = estimar (*quer bem aos filhos*) |
 
-- **Regência fixa que a banca troca:** *preferir* uma coisa **a** outra (nunca *mais... do que*, nem *antes*); *chegar* e *ir* **a** um lugar (não *em*); *obedecer/desobedecer* **a** (VTI que aceita passiva); *referir-se, aludir, concernir* **a**; *simpatizar/antipatizar* **com** (não pronominal); *prescindir* **de**; *responder* **a** (dar resposta).
+- **Regência fixa que a banca troca:** *preferir* uma coisa **a** outra (<mark style="background:rgba(255,0,0,0.25)">nunca *mais... do que*</mark>, nem *antes*); *chegar* e *ir* **a** um lugar (não *em*); *obedecer/desobedecer* **a** <mark style="background:#fff88f">(VTI que aceita passiva)</mark>; *referir-se, aludir, concernir* **a**; *simpatizar/antipatizar* **com** <mark style="background:#fff88f">(não pronominal)</mark>; *prescindir* **de**; *responder* **a** (dar resposta).
 - **Lembrar e esquecer:** <mark>opera-se em par</mark>: *lembrei a fórmula* (VTD) ou *lembrei-me da fórmula* (pronome + *de*); nunca só um dos dois.
-- **Bitransitivos (informar, avisar, notificar, certificar, cientificar, prevenir, perguntar):** um objeto direto e um indireto, coisa ou pessoa em qualquer dos dois; nunca dois preposicionados (*informar ao Tribunal sobre os atos* está errado).
-- **"Lhe" é só objeto indireto:** não substitui objeto direto (*quero lhe ver* ❌) nem complemento de *assistir* (ver), *aspirar* (almejar), *proceder, presidir, recorrer, aludir, anuir*, que pedem *a ele*.
+- **Bitransitivos (informar, avisar, notificar, certificar, cientificar, prevenir, perguntar):** um objeto direto e um indireto, coisa ou pessoa em qualquer dos dois; <span class="g-cond">nunca dois preposicionados</span> (*informar ao Tribunal sobre os atos* está errado).
+- **"Lhe" é só objeto indireto:** <mark style="background:rgba(255,0,0,0.25)">não substitui objeto direto</mark> (*quero lhe ver* ❌) nem complemento de *assistir* (ver), *aspirar* (almejar), *proceder, presidir, recorrer, aludir, anuir*, que pedem *a ele*.
 
 > [!quote]- Texto literal (PDF 12, p. 4, 18 e 21)
-> "Verbos com regências diferentes não devem dividir o mesmo complemento."
-> "Entrei e saí de casa (Entrei em casa e dela saí)"
-> "Nesse caso, opera-se em par: OU é VTI pronominal e traz as duas partes –SE + DE ou é só VTD."
-> "Esses verbos admitem as preposições a/de/sobre. Os complementos devem ser diferentes, um OD e um OI, não pode haver dois do mesmo tipo."
+> "Verbos com regências diferentes <mark style="background:rgba(255,0,0,0.25)">não devem dividir</mark> o mesmo complemento."
+> "Entrei e saí de casa (Entrei em casa e <mark>dela saí</mark>)"
+> "Nesse caso, opera-se em par: OU é VTI pronominal e traz as duas partes –SE + DE <mark>ou é só VTD</mark>."
+> "Esses verbos admitem as preposições a/de/sobre. Os complementos devem ser diferentes, um OD e um OI, <span class="g-cond">não pode haver dois do mesmo tipo</span>."
 
 > [!tip]- Lupa: regência em 3 perguntas
 > **A ideia em uma frase:** a preposição vem do verbo, não do complemento; descubra o sentido do verbo na frase antes de julgar a preposição.
@@ -2229,12 +2229,12 @@ Quadro: conversão do Discurso Direto para o Discurso Indireto (PDF 15, p. 11–
 ### Regência nominal e preposição exigida × preposição de adjunto
 - [ ] status [dom:: 0] [peso:: 2]
 
-- **Regência nominal (PDF 12, p. 24):** substantivos, adjetivos e advérbios também pedem complemento, o **complemento nominal**, sempre preposicionado (salvo pronome oblíquo átono): *medo **de** morrer*, *repleta **de** cerveja*, *obediente **a***, *contrariamente **a***. Com *a* + artigo feminino, há crase (*semelhante à casa*).
-- **A preposição exigida não cai por iniciar oração:** *"estão convencidos **de** que as desigualdades..."*, *"o princípio **de** que os direitos..."* (oração completiva nominal); sem ela, erro.
-- **Exigida × de adjunto:** regência é exigência de complemento (verbal ou nominal). Preposição que introduz **adjunto** (adverbial ou adnominal) não é regencial: tem valor semântico próprio (assunto, lugar, matéria, posse).
+- **Regência nominal (PDF 12, p. 24):** substantivos, adjetivos e advérbios também pedem complemento, o **complemento nominal**, <mark style="background:#fff88f">sempre preposicionado</mark> (<span class="g-cond">salvo pronome oblíquo átono</span>): *medo **de** morrer*, *repleta **de** cerveja*, *obediente **a***, *contrariamente **a***. Com *a* + artigo feminino, há crase (*semelhante à casa*).
+- **A preposição exigida <mark style="background:rgba(255,0,0,0.25)">não cai por iniciar oração</mark>:** *"estão convencidos **de** que as desigualdades..."*, *"o princípio **de** que os direitos..."* (oração completiva nominal); sem ela, erro.
+- **Exigida × de adjunto:** regência é exigência de complemento (verbal ou nominal). Preposição que introduz **adjunto** (adverbial ou adnominal) <mark style="background:#fff88f">não é regencial</mark>: tem valor semântico próprio (assunto, lugar, matéria, posse).
 
 > [!quote]- Texto literal (PDF 12, p. 24)
-> "Os nomes (substantivos, adjetivos e advérbios) também podem ter transitividade e demandar um complemento preposicionado."
+> "Os nomes (substantivos, adjetivos e advérbios) também podem ter transitividade e <mark>demandar um complemento preposicionado</mark>."
 
 > [!info]- Ponte
 > O teste de apagar o termo anterior está na lupa "Preposição exigida × preposição com sentido", em [[P1 - Língua Portuguesa#Regência e crase]].
@@ -2293,8 +2293,8 @@ Em "de afastar usuários das complexidades", há oração subordinada reduzida d
 ### Crase: obrigatória, proibida e facultativa
 - [ ] status [dom:: 0] [peso:: 2]
 
-- **Condição única:** crase = preposição *a* (exigida por verbo ou nome) + artigo feminino *a(s)* ou o *a* inicial de *aquele(a/s), aquilo, a qual, a que*. Faltou uma das duas, não há crase.
-- **Teste do artigo:** ponha o termo como sujeito (*as crianças morreram* → aceita artigo). Para lugar: *quem vai **a** e volta **da**, crase há; quem vai **a** e volta **de**, crase para quê?* (*à Bahia*; *a Brasília*; *à Recife que amei*, especificada).
+- **Condição única:** crase = preposição *a* (exigida por verbo ou nome) <mark style="background:#fff88f">+ artigo feminino</mark> *a(s)* ou o *a* inicial de *aquele(a/s), aquilo, a qual, a que*. <span class="g-cond">Faltou uma das duas</span>, não há crase.
+- **Teste do artigo:** <mark style="background:#fff88f">ponha o termo como sujeito</mark> (*as crianças morreram* → aceita artigo). Para lugar: *quem vai **a** e volta **da**, crase há; quem vai **a** e <mark style="background:#fff88f">volta **de**, crase para quê?</mark>* (*à Bahia*; *a Brasília*; *à Recife que amei*, especificada).
 
 | Regime | Casos (PDF 12, p. 31–47) |
 | --- | --- |
@@ -2302,13 +2302,13 @@ Em "de afastar usuários das complexidades", há oração subordinada reduzida d
 | **Proibida** | palavra masculina ou verbo (*a prazo, a nosso dispor, a respeito, chegou a duvidar*); formas de tratamento e pronomes pessoais (*a Vossa Excelência, a vocês, a ela*); substantivo genérico (*nunca doei a entidade filantrópica*); *casa* e *terra* não especificadas (*vou a casa*); entre palavras repetidas (*dia a dia, face a face*); depois de preposição (*mediante a, contra a*), salvo *até*; antes de artigo indefinido (*a uma paleta*) |
 | **Facultativa** | antes de possessivo adjetivo feminino (*levei flores a/à sua mãe*); antes de nome próprio feminino de pessoa (*a/à Cecília*); depois de *até* (*até a/à porta*); locuções de meio ou instrumento (*a/à mão, a/à caneta, a/à vista*) |
 
-- **Paralelismo na enumeração:** se o primeiro item tem crase, os seguintes repetem a estrutura (*dão lugar à flexibilidade, à análise... e à inclusão*); ou a preposição só no primeiro e artigo nos demais.
-- **Pronome indefinido ou demonstrativo** que aceita artigo pode ter crase: *outra(s), demais, várias, mesma(s), própria(s), aquele*. Possessivo **substantivo** torna a crase obrigatória (*referi-me à minha mãe, não à sua*).
+- **Paralelismo na enumeração:** se o primeiro item tem crase, <mark style="background:#fff88f">os seguintes repetem a estrutura</mark> (*dão lugar à flexibilidade, à análise... e à inclusão*); ou a preposição só no primeiro e artigo nos demais.
+- **Pronome indefinido ou demonstrativo** que aceita artigo pode ter crase: *outra(s), demais, várias, mesma(s), própria(s), aquele*. Possessivo **substantivo** <mark style="background:#fff88f">torna a crase obrigatória</mark> (*referi-me à minha mãe, não à sua*).
 
 > [!quote]- Texto literal (PDF 12, p. 34, 40 e 46)
-> "Não posso deixar de reproduzir aqui o lendário macete: quem vai “a” e volta “da”, crase haverá. Mas quem vai “a” e volta “de”, crase para quê?"
-> "Para haver crase, temos duas condições simultâneas. Se não houver preposição “a” ou não houver artigo “a” ou um “a” inicial dos pronomes vistos acima, não há como haver crase."
-> "Em essência, a crase é facultativa quando o artigo for facultativo."
+> "Não posso deixar de reproduzir aqui o lendário macete: <mark>quem vai “a” e volta “da”, crase haverá</mark>. Mas quem vai “a” e volta “de”, crase para quê?"
+> "Para haver crase, temos <mark>duas condições simultâneas</mark>. Se não houver preposição “a” ou não houver artigo “a” ou um “a” inicial dos pronomes vistos acima, não há como haver crase."
+> "Em essência, a crase é facultativa quando o <mark>artigo for facultativo</mark>."
 
 > [!tip]- Lupa: crase em dois testes
 > **A ideia em uma frase:** a crase é soma; procure as duas parcelas separadamente.
@@ -2334,7 +2334,7 @@ Em "de afastar usuários das complexidades", há oração subordinada reduzida d
 - [ ] status [dom:: 2] [peso:: 2]
 
 ### Regras de Posição dos Pronomes Oblíquos Átonos
-- **Próclise obrigatória (fatores de atração):** o pronome oblíquo átono (*me, te, se, o, a, lhe, nos, vos, os, as, lhes*) posiciona-se antes do verbo sempre que houver palavra atrativa (LDI Pronomes, p. 5, 37–66):
+- **Próclise obrigatória (fatores de atração):** o pronome oblíquo átono (*me, te, se, o, a, lhe, nos, vos, os, as, lhes*) posiciona-se antes do verbo sempre que houver <mark style="background:#fff88f">palavra atrativa</mark> (LDI Pronomes, p. 5, 37–66):
   1. <mark>Palavras negativas:</mark> *não, jamais, nunca, nada, ninguém* (*"Jamais se imaginaria", "Não os tenho"*).
   2. <mark>Advérbios e palavras denotativas sem pausa:</mark> *também, sempre, já, aqui, talvez, ainda* (*"Também se referiam"*). ⚠️ Se houver pausa pontuada (vírgula) após o advérbio, a atração é anulada (*"Ontem, referiram-se"*).
   3. <mark>Pronomes relativos, indefinidos e demonstrativos:</mark> *que, quem, cujo, alguém, todos, isso* (*"o homem que me ajudou", "isso me aborrece"*).
@@ -2350,8 +2350,8 @@ Em "de afastar usuários das complexidades", há oração subordinada reduzida d
 ### Alterações Fonéticas na Ênclise
 - Verbos terminados em */r, s, z/* + *o, a, os, as* → as consoantes finais são eliminadas e os pronomes assumem a forma <mark>-lo, -la, -los, -las</mark> (*fazer + o = fazê-lo; quis + o = qui-lo; pôr + o = pô-lo; dissuadir + a = dissuadi-la*) (LDI Pronomes, p. 35).
 - Verbos terminados em som nasal (*/m, ão, õe/*) + *o, a, os, as* → recebem acréscimo de /n/, assumindo a forma <mark>-no, -na, -nos, -nas</mark> (*viram + a = viram-na; compram + o = compram-no*) (LDI Pronomes, p. 35).
-- Verbos na 1ª pessoa do plural (*nós*) seguidos do pronome *nos* → perdem a consoante /s/ final (*alistamos + nos = alistamo-nos; animamos + nos = animamo-nos*) (LDI Pronomes, p. 35).
-- **Acentuação na ênclise:** para efeito de acento tônico, o pronome em ênclise é desconsiderado; analisa-se exclusivamente a forma verbal isolada (*visitá-la* = *visitá*, oxítona em -A; *comê-la* = *comê*, oxítona em -E) (LDI Ortografia e Acentuação, p. 18).
+- Verbos na 1ª pessoa do plural (*nós*) seguidos do pronome *nos* → <mark style="background:#fff88f">perdem a consoante /s/ final</mark> (*alistamos + nos = alistamo-nos; animamos + nos = animamo-nos*) (LDI Pronomes, p. 35).
+- **Acentuação na ênclise:** para efeito de acento tônico, <mark style="background:#fff88f">o pronome em ênclise é desconsiderado</mark>; analisa-se exclusivamente a forma verbal isolada (*visitá-la* = *visitá*, oxítona em -A; *comê-la* = *comê*, oxítona em -E) (LDI Ortografia e Acentuação, p. 18).
 
 > [!quote]- Resumo da aula: Alterações fonéticas e posições pronominais (LDI Pronomes, p. 18, 35–36)
 > As posições do pronome oblíquo átono têm nomes específicos: próclise antes do verbo, ênclise após o verbo, mesóclise no meio do verbo. Quando os verbos são terminados em /r/, /s/, /z/ + o, os, a, as, teremos: lo, los, la, las. Não pude dissuadir a menina => dissuadi-la. Felicitamos as aprovadas => Felicitamo-las. Fiz isso porque quis fazer isso => Fi-lo porque o quis. Vamos pôr o menino de castigo => pô-lo de castigo. Quando os verbos são terminados em som nasal, como /m/, /ão/, /õe/ + o, os, a, as, teremos simples acréscimo de /n/: no, nos, na, nas. Viram a barata e mataram-na. Lembre-se: após verbos na primeira pessoa do plural seguidos do pronome -nos, corta-se o /s/ final: Alistamo-nos no quartel. Com verbos seguidos de pronomes, analisamos somente o verbo, ignorando o pronome oblíquo átono em ênclise: assassiná-la, prepará-la, comê-la.
@@ -2385,10 +2385,10 @@ Em resumo: a inserção da vírgula após "modificados" é absolutamente correta
 | **Obrigatória** | **Vocativo** (DETRAN-RN 2010); **aposto explicativo**; **oração adjetiva explicativa**; **adjunto adverbial longo deslocado** (≥ 3 palavras) e **orações adverbiais antepostas/intercaladas** (CM-SP 2024, Salvador 2017); **conjunção coordenativa deslocada**; expressões explicativas (*isto é, ou seja, aliás*); **enumeração**; coordenadas assindéticas e sindéticas (adversativas, explicativas, conclusivas, alternativas); **objeto pleonástico**; **orações interferentes**; **vírgula vicária (elipse/zeugma)** | *"Deus fez o campo, e o homem, a cidade"* (CM-SP 2024); *"Eu prefiro médicos, mas ela, videntes"* (ALESC 2024 — omitir a vírgula da elipse é erro!) |
 | **Facultativa** | **Adjunto adverbial curto deslocado** (≤ 2 palavras — MP-AL 2018, Niterói 2015); **oração adverbial posposta** na ordem direta (Salvador 2017); conjunção conclusiva no início do período (*Logo (,) evito...*); **antes de `e` com sujeitos diferentes** (Salvador 2019); oração consecutiva (ver nota acima) e correlação *não só... mas também*; antes de *etc.* | *"Os alunos iam à frente, e os professores seguiam atrás"* ✅ (sujeitos distintos — Salvador 2019) |
 
-- **Vírgula vicária (elipse/zeugma — PDF 10, cap. 10.3):** marca a omissão de verbo já expresso (zeugma) ou subentendido (elipse): *"A pintura transforma o espaço em tempo; a música, o tempo em espaço"* (AL-RO 2018).
+- **Vírgula vicária (elipse/zeugma — PDF 10, cap. 10.3):** marca a <mark style="background:#fff88f">omissão de verbo já expresso</mark> (zeugma) ou subentendido (elipse): *"A pintura transforma o espaço em tempo; a música, o tempo em espaço"* (AL-RO 2018).
 - **Efeitos de sentido:**
   - **Adjetiva restritiva (sem vírgula) × explicativa (com vírgula):** restringe um subconjunto × generaliza para todo o conjunto.
-  - **Vocativo × aposto especificativo:** *"A jornalista, Patrícia, perdeu 22 kg"* (vocativo: falando com Patrícia) × *"A jornalista Patrícia perdeu 22 kg"* (aposto especificativo).
+  - **Vocativo × aposto especificativo:** *"A jornalista, Patrícia, perdeu 22 kg"* (vocativo: <mark style="background:#fff88f">falando com Patrícia</mark>) × *"A jornalista Patrícia perdeu 22 kg"* <mark style="background:#fff88f">(aposto especificativo)</mark>.
 
 > [!tip]- Lupa: macete de 2 testes da FGV para questões de vírgula
 > 1. **A banca pediu para RETIRAR uma vírgula?** Verifique se ela abre/fecha um **par** (nunca pode sair sozinha!) e se a retirada apenas reaproxima termos da ordem direta (mantém sentido) ou transforma explicativa em restritiva (altera sentido).
@@ -2456,7 +2456,7 @@ Em resumo: a inserção da vírgula após "modificados" é absolutamente correta
 ### Tipos e níveis de variação, adequação e fala × escrita
 - [ ] status [dom:: 0] [peso:: 2] [prova:: 1]
 
-- **Variação é inerente a toda língua** (PDF 16, p. 4–5): nenhuma língua é imutável; mesmo num só lugar há variantes geográficas, sociais e individuais; a variação não quebra a unidade da língua. Não decorre só de desconhecimento: as sociedades se dividem em grupos (idade, região, profissão, classe) e as situações pedem graus diferentes de formalidade.
+- **Variação é inerente a toda língua** (PDF 16, p. 4–5): nenhuma língua é imutável; mesmo num só lugar há variantes geográficas, sociais e individuais; a variação não quebra a unidade da língua. <mark style="background:rgba(255,0,0,0.25)">Não decorre só de desconhecimento</mark>: as sociedades se dividem em grupos (idade, região, profissão, classe) e as situações pedem graus diferentes de formalidade.
 - **Preconceito linguístico:** julgamento social das variantes; as que se desviam da gramática normativa são desprestigiadas e geram estigma.
 - **Tipos de variação (PDF 16, p. 14):**
 
@@ -2467,17 +2467,17 @@ Em resumo: a inserção da vírgula após "modificados" é absolutamente correta
 | **Social** | diastrática | jargão profissional, gíria, fala de grupo escolarizado × pouco escolarizado |
 | **Situacional** | diafásica | ajuste de formalidade (autoridade × amigos) |
 
-- **Níveis em que a variação aparece:** fonético (pronúncia, troca de letras), léxico (nomes diferentes), morfológico (conjugação: *se ele vir* × *vier*) e sintático (gerundismo *vou estar fazendo*, *ele* como objeto, falta de concordância *os amigo*).
-- **Adequação:** o texto é adequado quando se ajusta à situação comunicativa (interlocutores, canal, intenção); registro formal em documento oficial, peça, prova; opinião pessoal em notícia é inadequação.
+- **Níveis em que a variação aparece:** <mark style="background:#fff88f">fonético (pronúncia, troca de letras)</mark>, léxico (nomes diferentes), morfológico (conjugação: *se ele vir* × *vier*) e sintático (gerundismo *vou estar fazendo*, *ele* como objeto, falta de concordância *os amigo*).
+- **Adequação:** o texto é adequado quando <mark style="background:#fff88f">se ajusta à situação comunicativa</mark> (interlocutores, canal, intenção); registro formal em documento oficial, peça, prova; opinião pessoal em notícia é inadequação.
 - **Culto × inculto, formal × informal:** o culto segue a norma; o informal pode ser culto (carta pessoal com *te*, sem desvio, é **culto informal**).
-- **Fala × escrita (PDF 16, p. 33):** a fala é espontânea, fragmentada, com interlocutor presente que interrompe e permite refinar, com marcadores (*entendeu?, né*), redundância, mistura de tratamento, contrações (*pra, tá, cê*) e dependência do contexto (*aqui, lá fora*); a escrita recria o contexto só com palavras, daí a exigência de pontuação, concordância e período completo.
+- **Fala × escrita (PDF 16, p. 33):** a fala é espontânea, fragmentada, com interlocutor presente que interrompe e permite refinar, com marcadores (*entendeu?, né*), redundância, mistura de tratamento, contrações (*pra, tá, cê*) e dependência do contexto (*aqui, lá fora*); <mark style="background:#fff88f">a escrita recria o contexto só com palavras</mark>, daí a exigência de pontuação, concordância e período completo.
 
 > [!quote]- Texto literal (PDF 16, p. 14 e 33)
-> "A variação histórica, também chamada de diacrônica, reflete a evolução da língua ao longo do tempo."
-> "A variação regional, também chamada de diatópica, é aquela decorrente da diversidade geográfica."
-> "A variação social, também chamada de diastrática, deriva do uso particular da língua por grupos específicos de pessoas."
-> "A variação situacional, ou diafásica, ocorre pela dinamicidade das relações humanas, pois a língua se adapta para se adequar à situação comunicativa em que os usuários se encontram."
-> "O texto oral é não planejado, é espontâneo, vai sendo construído e decodificado enquanto se fala."
+> "A variação histórica, também chamada de <mark>diacrônica</mark>, reflete a evolução da língua ao longo do tempo."
+> "A variação regional, também chamada de <mark>diatópica</mark>, é aquela decorrente da diversidade geográfica."
+> "A variação social, também chamada de <mark>diastrática</mark>, deriva do uso particular da língua por grupos específicos de pessoas."
+> "A variação situacional, ou <mark>diafásica</mark>, ocorre pela dinamicidade das relações humanas, pois a língua se adapta para se adequar à situação comunicativa em que os usuários se encontram."
+> "O texto oral é <mark>não planejado</mark>, é espontâneo, vai sendo construído e decodificado enquanto se fala."
 
 > [!example]- Questões FGV — Variação e adequação (PDF 16 — 8 questões FGV)
 > - **SEFAZ-PR (2025 · Auditor Fiscal · ID 4002131344 · Gab B · p. 52):** carta de Mário de Andrade: *apesar de escrito, mostra marcas da língua falada* (*pro caso, a gente escreve, pra atrair*).
@@ -2489,7 +2489,7 @@ Em resumo: a inserção da vírgula após "modificados" é absolutamente correta
 > - **TJ-PI (2015 · Contador · ID 1498777910 · Gab C · p. 71):** *"Vou estar anotando... para estar agendando"*: marca típica, **o mau uso do gerúndio**.
 > - **SEDUC-AM (2014 · ID 4001367170 · Gab A · p. 77):** característica da escrita: **o receptor está ausente**, o que impede o refinamento do enunciado diante de dificuldades.
 
-- **Funções da língua escrita (classificação usada pela FGV):** a banca nomeia cada função e pede a que predomina num uso concreto. As definições abaixo são as das alternativas das duas provas (ALETO 2024, Analista Legislativo – Revisão, Q41 do caderno tipo 1, gab. A, [prova](https://conhecimento.fgv.br/sites/default/files/concursos/analista-legislativo-revisaocns119-tipo-1.pdf) e [gabarito definitivo](https://conhecimento.fgv.br/sites/default/files/concursos/gabarito-definitivo-policial-legislativo-ii-tecnico-legislativo-e-analista-legislativo_dsa1c.pdf); ATRFB 2023, Q3, gab. B). Não achei a origem acadêmica da lista: vale como classificação da FGV.
+- **Funções da língua escrita (classificação usada pela FGV):** a banca nomeia cada função e pede <mark style="background:#fff88f">a que predomina num uso concreto</mark>. As definições abaixo são as das alternativas das duas provas (ALETO 2024, Analista Legislativo – Revisão, Q41 do caderno tipo 1, gab. A, [prova](https://conhecimento.fgv.br/sites/default/files/concursos/analista-legislativo-revisaocns119-tipo-1.pdf) e [gabarito definitivo](https://conhecimento.fgv.br/sites/default/files/concursos/gabarito-definitivo-policial-legislativo-ii-tecnico-legislativo-e-analista-legislativo_dsa1c.pdf); ATRFB 2023, Q3, gab. B). Não achei a origem acadêmica da lista: vale como classificação da FGV.
 
 | Função | Definição (texto da FGV) | Uso cobrado |
 | --- | --- | --- |
@@ -2512,13 +2512,13 @@ Em resumo: a inserção da vírgula após "modificados" é absolutamente correta
 ### Registro formal × informal: marcas de oralidade (FGV)
 - [ ] status [dom:: 0] [peso:: 2] [prova:: 1]
 
-- **Formal (PDF 16, p. 17):** norma culta rigorosa, vocabulário rico, períodos completos, pouca linguagem figurada e ditos populares; usado sem familiaridade entre os interlocutores ou em situação séria (trabalho, superiores, documentos, prova).
-- **Informal ou coloquial:** familiaridade, despreocupação com a norma, gíria, expressão popular, onomatopeia, palavras abreviadas ou contraídas (*cê, pra, tá*).
+- **Formal (PDF 16, p. 17):** norma culta rigorosa, vocabulário rico, períodos completos, pouca linguagem figurada e ditos populares; usado <mark style="background:#fff88f">sem familiaridade entre os interlocutores</mark> ou em situação séria (trabalho, superiores, documentos, prova).
+- **Informal ou coloquial:** familiaridade, <mark style="background:#fff88f">despreocupação com a norma</mark>, gíria, expressão popular, onomatopeia, palavras abreviadas ou contraídas (*cê, pra, tá*).
 - <mark class="prova" style="background:rgba(0,170,170,0.28)">**Marcas que a FGV pede para achar:** *a gente* = nós</mark> (mas *a gente que passa* = as pessoas, e *gente* = pessoas, não é marca); próclise em início de frase (*me dá*, *me irritou*); *ele/ela* como objeto (*encontrou elas*); *ter* = existir; *mim* como sujeito (*para mim fazer*); *aí* como marcador ou conjunção; gíria e expressão figurada popular (*de olho, dar aquela chamada, barra pesada, agarrou-nos pela perna, dor de cabeça*); reduções (*dica* = indicação); *conhece tudo* × *conhece de tudo* não é marca de variedade popular.
 
 > [!quote]- Texto literal (PDF 16, p. 17)
-> "Também chamada de registro formal, é pautada pela “forma”, ou seja, por “regras formais prescritas”, sem desvios ou “erros” gramaticais."
-> "Também chamada de registro informal ou coloquial. Ocorre comumente quando há familiaridade entre os interlocutores da comunicação ou em situações mais descontraídas, cotidianas, em que não se demanda rigor no uso da língua, pois não se pressupõe julgamento desse uso."
+> "Também chamada de registro formal, é pautada pela “forma”, ou seja, por <mark>“regras formais prescritas”</mark>, sem desvios ou “erros” gramaticais."
+> "Também chamada de registro informal ou coloquial. Ocorre comumente quando há familiaridade entre os interlocutores da comunicação ou em situações mais descontraídas, cotidianas, em que não se demanda rigor no uso da língua, pois <mark>não se pressupõe julgamento desse uso</mark>."
 
 > [!tip]- Lupa: "integralmente formal" é eliminação
 > **A ideia em uma frase:** a FGV dá quatro frases com uma marca de fala escondida e uma limpa; quem acha a marca nas quatro acha o gabarito.
@@ -2629,7 +2629,7 @@ Em resumo: a inserção da vírgula após "modificados" é absolutamente correta
   3. <mark>CASO / EMBORA / CONTANTO QUE + Presente do Subjuntivo → Futuro do Presente ou Presente:</mark> *"Caso você estude, passará"*; *"Contanto que haja foco, vencerá"*. ⚠️ *Caso* exige subjuntivo: *"caso você estudar"* é erro crasso cobrado em prova.
   4. <mark>Verbo de vontade/ordem no Presente → Subordinada no Presente do Subjuntivo:</mark> *"Peço que venha"*; se no pretérito, exige <mark>Imperfeito do Subjuntivo</mark>: *"Pedi que viesse"* (⚠️ Erro de banca: *"pediu que sejam revistos"* ❌ → *"pediu que fossem revistos"* ✅).
   5. <mark>Hipótese no Passado com Tempos Compostos:</mark> *Mais-que-perfeito do subjuntivo (-tivesse) → Futuro do pretérito composto (-teria):* *"Se tivesse estudado, teria passado"*.
-- ⚠️ **Coloquialismo vedado em prova:** a substituição do futuro do pretérito pelo pretérito imperfeito do indicativo (*"Se eu pudesse, eu fazia/ia"*) é marca de oralidade; a norma culta de reescrita exige *-ria* (*"Se eu pudesse, faria/iria"*).
+- ⚠️ **Coloquialismo vedado em prova:** a substituição do futuro do pretérito pelo pretérito imperfeito do indicativo (*"Se eu pudesse, eu fazia/ia"*) é marca de oralidade; <mark style="background:rgba(255,0,0,0.25)">a norma culta de reescrita exige *-ria*</mark> (*"Se eu pudesse, faria/iria"*).
 
 ### Transposição de Vozes Verbais na Reescrita
 - **Mecânica de conversão Ativa → Passiva Analítica (LDI Correlação Verbal e Vozes Verbais, p. 17, 21):**
@@ -2657,9 +2657,9 @@ Em resumo: a inserção da vírgula após "modificados" é absolutamente correta
   2. <mark>Impedimento semântico:</mark> verbos que indicam posse (*ter*), existência (*haver* impessoal), medida de massa (*pesar*) ou semântica passiva (*levar um soco, tomar um susto, sofrer*) rejeitam transposição passiva (*"Tive um cão"* ❌ não vira *"um cão foi tido por mim"*).
 
 - **Locução Verbal × Tempo Composto (PDF 6, cap. 6.3):**
-  - **Tempo composto = `TER / HAVER` + particípio:** na **voz ativa**, o particípio **não flexiona** (*"Elas têm estudado"*); na **voz passiva analítica**, o particípio **concorda em gênero e número** com o sujeito paciente (*"A missão havia sido realizada"* — o tempo composto se mantém na transposição).
-  - **Quadro dos tempos compostos:** **Indicativo** — *tenho feito* (pret. perf. composto: ação que se repete até o presente), *tinha/havia feito* (mais-que-perfeito composto = *fizera* — TJ-BA 2014), *terei feito* (fut. pres. composto), *teria feito* (fut. pret. composto — Cuiabá 2015); **Subjuntivo** — *que eu tenha feito*, *se eu tivesse feito*, *quando eu tiver feito*.
-  - **Contagem de orações e pegadinhas:** locução verbal e tempo composto valem por **1 só verbo / 1 oração** (mesmo sujeito!). ⚠️ **Exceções que formam 2 orações ou não são tempo composto:** (1) verbos causativos/sensitivos com **sujeitos distintos** (*"Deixe entrar a vida"* — *você* deixa / *a vida* entra = **2 orações**, SEDUC-PE 2015); (2) `ter` (= possuir) + particípio-adjetivo/predicativo (*"tem pendurado na parede diversos diplomas"*).
+  - **Tempo composto = `TER / HAVER` + particípio:** na **voz ativa**, <mark style="background:rgba(255,0,0,0.25)">o particípio **não flexiona**</mark> (*"Elas têm estudado"*); na **voz passiva analítica**, o particípio <mark style="background:#fff88f">**concorda em gênero e número**</mark> com o sujeito paciente (*"A missão havia sido realizada"* — o tempo composto se mantém na transposição).
+  - **Quadro dos tempos compostos:** **Indicativo** — *tenho feito* (pret. perf. composto: <mark style="background:#fff88f">ação que se repete até o presente</mark>), *tinha/havia feito* (mais-que-perfeito composto = *fizera* — TJ-BA 2014), *terei feito* (fut. pres. composto), *teria feito* (fut. pret. composto — Cuiabá 2015); **Subjuntivo** — *que eu tenha feito*, *se eu tivesse feito*, *quando eu tiver feito*.
+  - **Contagem de orações e pegadinhas:** locução verbal e tempo composto valem por <mark style="background:#fff88f">**1 só verbo / 1 oração**</mark> (mesmo sujeito!). ⚠️ **Exceções que formam 2 orações ou não são tempo composto:** (1) verbos causativos/sensitivos com <span class="g-cond">**sujeitos distintos**</span> (*"Deixe entrar a vida"* — *você* deixa / *a vida* entra = **2 orações**, SEDUC-PE 2015); (2) `ter` (= possuir) + particípio-adjetivo/predicativo (*"tem pendurado na parede diversos diplomas"*).
 
 > [!example]- Questões FGV — Locução Verbal, Tempo Composto e Correlação (PDF 6, caps. 6.5–6.6 — 6 questões)
 > - **PC-AM (2021 · ID 4001011943 · Gab E):** **simultaneidade** de ações expressa pelo gerúndio em *"Sorrindo, João guardou as fotos na gaveta"* (demais indicavam sucessividade).
@@ -2685,11 +2685,11 @@ Em resumo: a inserção da vírgula após "modificados" é absolutamente correta
 - [ ] status [dom:: 0] [peso:: 2]
 
 - **Regra operacional (PDF 13, cap. 13.4):** **Sentido ≠ Coerência ≠ Correção gramatical.**
-  - Mudança de sentido **não** gera necessariamente incoerência nem erro gramatical: trocar *"estudaram **e** não jogaram"* por *"estudaram, **mas** não jogaram"*, ou trocar oração adjetiva **restritiva** por **explicativa**, altera o sentido mantendo coerência e gramática.
+  - Mudança de sentido <mark style="background:rgba(255,0,0,0.25)">**não** gera necessariamente incoerência nem erro gramatical</mark>: trocar *"estudaram **e** não jogaram"* por *"estudaram, **mas** não jogaram"*, ou trocar oração adjetiva **restritiva** por **explicativa**, altera o sentido mantendo coerência e gramática.
   - Quebra de **coerência** exige contradição lógica interna ou contra a realidade (*"Comprei um carro caro porque estava com pouco dinheiro"*).
 - **Checklist FGV de 2 eixos:**
-  - **Para avaliar manutenção de SENTIDO (4 alvos):** (1) sinonímia/precisão lexical (substituição de *ter + substantivo*, locução por advérbio/adjetivo/particípio, negativa por positiva equivalente); (2) valor lógico dos conectivos (preposições e conjunções); (3) tempo e modo verbais; (4) orações adjetivas (restritiva × explicativa) e ordem de termos com mudança de escopo.
-  - **Para avaliar CORREÇÃO GRAMATICAL (6 alvos):** (1) ortografia/acentuação; (2) correlação verbal; (3) concordância verbal e nominal; (4) regência verbal e nominal (atenção à preposição antes de pronome relativo — CGM-RJ 2023); (5) crase; (6) pontuação.
+  - **Para avaliar manutenção de SENTIDO (4 alvos):** (1) sinonímia/precisão lexical (substituição de *ter + substantivo*, locução por advérbio/adjetivo/particípio, negativa por positiva equivalente); (2) <mark style="background:#fff88f">valor lógico dos conectivos</mark> (preposições e conjunções); (3) tempo e modo verbais; (4) orações adjetivas (restritiva × explicativa) e ordem de termos com mudança de escopo.
+  - **Para avaliar CORREÇÃO GRAMATICAL (6 alvos):** (1) ortografia/acentuação; (2) correlação verbal; (3) concordância verbal e nominal; (4) regência verbal e nominal (atenção à <mark style="background:#fff88f">preposição antes de pronome relativo</mark> — CGM-RJ 2023); (5) crase; (6) pontuação.
 
 > [!tip]- Lupa: operações de reescritura favoritas da FGV (inclusive AFRFB 2023 Q6)
 > 1. **Nominalização de oração reduzida:** *"para enriquecer os objetos"* → *"para o enriquecimento dos objetos"* (AFRFB 2023 Q6).

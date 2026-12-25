@@ -223,12 +223,12 @@ As quatro "limitadas" são a classificação de <mark>Joseph Stiglitz</mark>; ca
 Analisa como as funções fiscais (alocativa, distributiva e estabilizadora), as receitas tributárias e as despesas devem ser divididas entre União, Estados e Municípios.
 
 - **Divisão clássica das funções (Musgrave / Oates):**
-  - **Estabilizadora e Distributiva:** devem ficar concentradas no **governo central (União)** — governos locais têm economias abertas (vazamento fiscal) e mobilidade de contribuintes (ricos migram se o imposto local subir; pobres migram para onde há mais benefícios).
-  - **Alocativa (bens públicos locais):** ganha eficiência quando **descentralizada** para Estados e Municípios, mais próximos das preferências locais.
+  - **Estabilizadora e Distributiva:** devem ficar concentradas no <mark style="background:#fff88f">**governo central (União)**</mark> — governos locais têm economias abertas (vazamento fiscal) e mobilidade de contribuintes (ricos migram se o imposto local subir; pobres migram para onde há mais benefícios).
+  - **Alocativa (bens públicos locais):** ganha eficiência quando <mark style="background:rgba(255,0,0,0.25)">**descentralizada**</mark> para Estados e Municípios, mais próximos das preferências locais.
 - **Teorema da Descentralização (Oates):** <mark style="background:rgba(255,0,0,0.25)">na ausência de economias de escala e de transbordamentos</mark> (*spillovers*) interjurisdicionais, a provisão descentralizada de bens públicos locais gera bem-estar **igual ou superior** à provisão centralizada uniforme.
-- **Modelo de Tiebout ("votar com os pés"):** cada jurisdição oferta um pacote de bens públicos e tributos; o cidadão revela sua preferência migrando para a localidade desejada (ver [[#Bens públicos, externalidades e monopólio natural]]).
+- **Modelo de Tiebout ("votar com os pés"):** cada jurisdição oferta um pacote de bens públicos e tributos; o cidadão <mark style="background:#fff88f">revela sua preferência migrando</mark> para a localidade desejada (ver [[#Bens públicos, externalidades e monopólio natural]]).
 - **Guerra fiscal e transferências intergovernamentais:**
-  - **Guerra fiscal:** competição tributária predatória entre entes subnacionais (ex.: benefícios de ICMS sem convênio CONFAZ) que erode a base arrecadatória e distorce a alocação produtiva.
+  - **Guerra fiscal:** <mark style="background:#fff88f">competição tributária predatória</mark> entre entes subnacionais (ex.: benefícios de ICMS sem convênio CONFAZ) que erode a base arrecadatória e distorce a alocação produtiva.
   - **Transferências livres (incondicionais):** corrigem <mark style="background:rgba(255,0,0,0.25)">desequilíbrios verticais e horizontais</mark> (ex.: FPE, FPM), mantendo autonomia do ente recebedor.
   - **Transferências condicionadas / de contrapartida (*matching grants*):** corrigem **<mark style="background:rgba(255,0,0,0.25)">externalidades interjurisdicionais</mark>** (*spillovers*, ex.: saneamento ou rodovia que beneficia municípios vizinhos).
 
@@ -287,20 +287,20 @@ Analisa como as funções fiscais (alocativa, distributiva e estabilizadora), as
 Estuda como desenhar um sistema tributário que arrecade minimizando distorções (**eficiência**) e distribuindo a carga de forma justa (**equidade**).
 
 - **Critérios de justiça fiscal (Equidade):**
-  - **Princípio do Benefício:** cada contribuinte paga na proporção do benefício que recebe do serviço público (ex.: taxas, pedágios, contribuição de melhoria). Limitação: inviável para bens públicos puros (carona) e para a função distributiva.
+  - **Princípio do Benefício:** cada contribuinte paga na <mark style="background:#fff88f">proporção do benefício que recebe</mark> do serviço público (ex.: taxas, pedágios, contribuição de melhoria). Limitação: <mark style="background:rgba(255,0,0,0.25)">inviável para bens públicos puros</mark> (carona) e para a função distributiva.
   - **Princípio da Capacidade Contributiva (capacidade de pagamento):** cada um paga conforme sua aptidão econômica, desdobrado em:
     - **Equidade horizontal:** contribuintes em situação econômica igual pagam o mesmo imposto.
     - **Equidade vertical:** contribuintes com maior capacidade econômica pagam mais.
 - **Progressividade, Proporcionalidade e Regressividade (pela alíquota efetiva = imposto ÷ renda):**
   - **Progressivo:** alíquota efetiva **aumenta** com a renda (ex.: IRPF). Promove redistribuição.
   - **Proporcional (neutro em relação à renda):** alíquota efetiva é **constante** para todas as faixas.
-  - **Regressivo:** alíquota efetiva **diminui** conforme a renda sobe (ex.: tributos indiretos sobre o consumo essencial, pois famílias de menor renda consomem fração maior da sua renda).
+  - **Regressivo:** alíquota efetiva <mark style="background:rgba(255,0,0,0.25)">**diminui** conforme a renda sobe</mark> (ex.: tributos indiretos sobre o consumo essencial, pois famílias de menor renda consomem fração maior da sua renda).
 - **Neutralidade e Eficiência (Tributação Ótima):**
   - **Neutralidade:** o tributo não deve distorcer as decisões alocativas de preços relativos. O único tributo estritamente neutro (sem efeito substituição e **peso morto zero**) é o **imposto de montante fixo (*lump-sum* / capitação)** — <mark style="background:rgba(255,0,0,0.25)">eficiente, mas altamente</mark> **regressivo**.
-  - **Regra de Ramsey (Regra da Elasticidade Inversa):** para minimizar o peso morto na tributação sobre mercadorias, as alíquotas devem ser **inversamente proporcionais à elasticidade-preço da demanda**:
+  - **Regra de Ramsey (Regra da Elasticidade Inversa):** para minimizar o peso morto na tributação sobre mercadorias, as alíquotas devem ser <mark style="background:#fff88f">**inversamente proporcionais à elasticidade-preço da demanda**</mark>:
     $$\frac{t_1}{t_2} = \frac{|EPD_2|}{|EPD_1|}$$
     *(Bens mais inelásticos sofrem alíquota maior → menor distorção na quantidade, mas gera trade-off com a equidade, pois bens inelásticos costumam ser essenciais).*
-  - **Curva de Laffer:** relaciona alíquota ($t$) e receita tributária ($R$). Em $t = 0\%$ e $t = 100\%$, a arrecadação tende a zero; existe uma alíquota ótima $t^*$ que maximiza a receita. Na **zona proibitiva** ($t > t^*$), elevar a alíquota **reduz** a arrecadação por desestímulo econômico, informalidade e evasão.
+  - **Curva de Laffer:** relaciona alíquota ($t$) e receita tributária ($R$). Em $t = 0\%$ e $t = 100\%$, a arrecadação tende a zero; existe uma alíquota ótima $t^*$ que <mark style="background:#fff88f">maximiza a receita</mark>. Na **zona proibitiva** ($t > t^*$), elevar a alíquota <mark style="background:rgba(255,0,0,0.25)">**reduz** a arrecadação</mark> por desestímulo econômico, informalidade e evasão.
 
 > [!example] 📊 Figura: Curva de Laffer, Regra de Ramsey e trade-off eficiência × equidade
 > Figura ilustrativa (sem lastro). Visualize a zona normal vs. proibitiva de Laffer e por que a Regra de Ramsey (eficiente) conflita com a equidade vertical.
@@ -399,7 +399,7 @@ Estuda como desenhar um sistema tributário que arrecade minimizando distorçõe
 | Fiscalização | — | <mark>trilha de auditoria</mark> pelos créditos; desincentiva a sonegação ("autofiscalizado") |
 
 - Alíquota efetiva da cascata: <mark>k ≤ (1 + t)ⁿ − 1</mark> (t = taxa nominal, n = número de etapas); é "≤" porque o bem pode chegar ao consumidor antes da última etapa (p. 25–26).
-- Em teoria, o IVA na venda de bens de consumo equivale a um imposto só sobre a venda ao consumidor final, pela igualdade entre a soma dos valores adicionados e o valor do produto final (p. 26).
+- Em teoria, o IVA na venda de bens de consumo equivale a <mark style="background:#fff88f">um imposto só sobre a venda ao consumidor final</mark>, pela igualdade entre a soma dos valores adicionados e o valor do produto final (p. 26).
 - <mark>IVA dual</mark> da EC 132/2023: CBS (União) e IBS (estados e municípios), não cumulativos, crédito amplo, cobrança no destino e "por fora". Pela LC 214/2025, a CBS começa em 2027 (fim de PIS e Cofins) e o IBS substitui o ICMS e o ISS de 2029 a 2032, com extinção dos dois em 2033 (p. 29).
 
 > [!tip]- Lupa: por dentro, IVA multiestágio e cascata
@@ -423,11 +423,11 @@ Estuda como desenhar um sistema tributário que arrecade minimizando distorçõe
 
 - **Incidência legal (de direito) × Incidência econômica (de fato):**
   - **Legal:** quem a lei obriga a recolher a guia (sujeito passivo).
-  - **Econômica:** quem efetivamente perde poder de compra com a alteração dos preços após o imposto. **Independe** de a lei cobrar do comprador ou do vendedor — a **cunha fiscal** ($t = P_c - P_v$) produz exatamente a mesma divisão econômica.
-- **Regra das Elasticidades (o ponto mais cobrado pela FCC):** quem tem menor flexibilidade para fugir do mercado (**lado mais inelástico**) arca com a **maior parcela** do tributo:
+  - **Econômica:** quem efetivamente perde poder de compra com a alteração dos preços após o imposto. <mark style="background:rgba(255,0,0,0.25)">**Independe** de a lei cobrar do comprador ou do vendedor</mark> — a **cunha fiscal** ($t = P_c - P_v$) produz exatamente a mesma divisão econômica.
+- **Regra das Elasticidades (o ponto mais cobrado pela FCC):** quem tem menor flexibilidade para fugir do mercado <mark style="background:rgba(255,0,0,0.25)">(**lado mais inelástico**) arca com a **maior parcela**</mark> do tributo:
   $$\text{Parcela do Consumidor} = \frac{EPO}{EPO + |EPD|}, \qquad \text{Parcela do Produtor} = \frac{|EPD|}{EPO + |EPD|}$$
-  - **Casos extremos:** demanda perfeitamente inelástica ($|EPD| = 0$) $\implies$ **100% no consumidor** e peso morto zero; demanda perfeitamente elástica ($|EPD| = \infty$) $\implies$ **100% no produtor**.
-- **Ônus Excedente (Peso Morto / Perda de Eficiência / Triângulo de Harberger):** perda de excedente total (consumidor + produtor) causada pelas trocas economicamente vantajosas que deixam de acontecer por causa do tributo:
+  - **Casos extremos:** demanda perfeitamente inelástica ($|EPD| = 0$) $\implies$ <mark style="background:#fff88f">**100% no consumidor**</mark> e peso morto zero; demanda perfeitamente elástica ($|EPD| = \infty$) $\implies$ <mark style="background:#fff88f">**100% no produtor**</mark>.
+- **Ônus Excedente (Peso Morto / Perda de Eficiência / Triângulo de Harberger):** perda de excedente total (consumidor + produtor) causada pelas <mark style="background:#fff88f">trocas economicamente vantajosas que deixam de acontecer</mark> por causa do tributo:
   $$PM = \frac{1}{2} \cdot t \cdot \Delta Q \quad \Longrightarrow \quad PM \propto t^2$$
   - **Propriedade quadrática (pegadinha clássica FCC):** <mark style="background:rgba(255,0,0,0.25)">o peso morto cresce com o</mark> **quadrado da alíquota** — **dobrar** a alíquota **quadruplica ($4\times$)** o peso morto (daí a preferência por **bases amplas com alíquotas baixas**).
   - Quanto mais **elásticas** a oferta e a demanda, maior a redução da quantidade ($\Delta Q$) e **maior o peso morto**.
@@ -453,9 +453,9 @@ Estuda como desenhar um sistema tributário que arrecade minimizando distorçõe
 
 - <mark>Subsídio</mark> é imposto negativo: efeito oposto (aumenta a quantidade e reduz o preço), repartido pelas elasticidades (o lado menos elástico desfruta mais), ⚠️ **mas também gera peso morto** (p. 52–53).
 - **Imposto sobre vendas na curva de oferta (p. 53):** específico → <mark>P − T</mark>; ad valorem por dentro → <mark>P·(1 − T)</mark>; ad valorem por fora → <mark>P/(1 + T)</mark>. A demanda não muda, salvo se a questão disser que o imposto é cobrado do consumidor. O por dentro é <mark>mais oneroso</mark> que o por fora para qualquer alíquota (p. 56).
-- **Cobrar do consumidor ou do produtor dá no mesmo (p. 59–60):** D = 1000 − 25P, O = 200 + 25P (P = 16, Q = 600); imposto de R$ 4 no produtor ou no consumidor leva ao mesmo resultado (consumidor paga 18, produtor recebe 14, Q = 550). Vale para o mercado de trabalho: na folha recolhida pelo empregador, se as firmas substituem trabalho com facilidade, o **trabalhador** (lado mais inelástico) arca com mais.
+- **Cobrar do consumidor ou do produtor dá no mesmo (p. 59–60):** D = 1000 − 25P, O = 200 + 25P (P = 16, Q = 600); imposto de R$ 4 no produtor ou no consumidor <mark style="background:#fff88f">leva ao mesmo resultado</mark> (consumidor paga 18, produtor recebe 14, Q = 550). Vale para o mercado de trabalho: na folha recolhida pelo empregador, se as firmas substituem trabalho com facilidade, o **trabalhador** (lado mais inelástico) arca com mais.
 - <mark>Transferência para frente</mark>: o produtor repassa o tributo ao comprador. <mark>Para trás</mark>: sem conseguir repassar (comprador elástico), joga o ônus sobre fornecedores e salários (p. 58–59).
-- **Monopólio (p. 60–61):** não tem curva de oferta; também há peso morto; a repartição segue as elasticidades; o monopolista **pode repassar mais que o valor do imposto**; imposto só sobre o lucro não altera a produção.
+- **Monopólio (p. 60–61):** <mark style="background:#fff88f">não tem curva de oferta</mark>; também há peso morto; a repartição segue as elasticidades; o monopolista <mark style="background:rgba(255,0,0,0.25)">**pode repassar mais que o valor do imposto**</mark>; imposto só sobre o lucro não altera a produção.
 - **Peso morto = gravame excessivo (excesso de gravame) (p. 61–63):** perda de excedentes A + B + C + D menos a receita A + D que volta à sociedade = B + C. A ineficiência é proporcional à variação de quantidade induzida: <mark>quanto maiores as elasticidades, maior o peso morto</mark>.
 - **Ramsey (p. 63–65):** duas regras. <mark>Elasticidade invertida</mark> (τ = λ/|Epd|: alíquota maior nos bens de demanda inelástica) e <mark>base ampla</mark>: melhor tributar muitos bens a alíquota moderada que poucos a alíquota alta, porque o acréscimo de peso morto cresce com a alíquota (de 10% para 20% gera mais peso morto que de 0% para 10%). A base ampla compensa a elasticidade invertida. Equidade: o exemplo do leite (inelástico, alíquota alta) × uísque 12 anos (elástico, alíquota baixa) mostra que Ramsey fere a equidade vertical; corrigir pela renda dos consumidores custa eficiência (*trade-off*).
 
@@ -553,21 +553,21 @@ A dívida externa traz <mark>risco cambial</mark>: com o real desvalorizado, a m
 
 > [!quote]- Texto literal: LRF (LC 101/2000), arts. 29, I, II e § 3º, 34 e 38, § 1º; Lei 4.320/1964, art. 92 (Planalto, 13/12/2026)
 > **LRF**, Art. 29. Para os efeitos desta Lei Complementar, são adotadas as seguintes definições:
-> I - dívida pública consolidada ou fundada: montante total, apurado sem duplicidade, das obrigações financeiras do ente da Federação, assumidas em virtude de leis, contratos, convênios ou tratados e da realização de operações de crédito, para amortização em prazo superior a doze meses;
-> II - dívida pública mobiliária: dívida pública representada por títulos emitidos pela União, inclusive os do Banco Central do Brasil, Estados e Municípios;
+> I - dívida pública consolidada ou fundada: <mark>montante total, apurado sem duplicidade</mark>, das obrigações financeiras do ente da Federação, assumidas em virtude de leis, contratos, convênios ou tratados e da realização de operações de crédito, para amortização em prazo <span class="g-prazo">superior a doze meses</span>;
+> II - dívida pública mobiliária: dívida pública representada por títulos emitidos pela União, <mark style="background:rgba(255,0,0,0.25)">inclusive os do Banco Central do Brasil</mark>, Estados e Municípios;
 > (...)
-> § 3º Também integram a dívida pública consolidada as operações de crédito de prazo inferior a doze meses cujas receitas tenham constado do orçamento.
+> § 3º Também integram a dívida pública consolidada as operações de crédito de prazo <span class="g-prazo">inferior a doze meses</span> cujas <mark>receitas tenham constado do orçamento</mark>.
 >
-> Art. 34. O Banco Central do Brasil não emitirá títulos da dívida pública a partir de dois anos após a publicação desta Lei Complementar.
+> Art. 34. O Banco Central do Brasil <mark style="background:rgba(255,0,0,0.25)">não emitirá títulos da dívida pública</mark> a partir de <span class="g-prazo">dois anos</span> após a publicação desta Lei Complementar.
 >
-> Art. 38. (...) § 1º As operações de que trata este artigo não serão computadas para efeito do que dispõe o inciso III do art. 167 da Constituição, desde que liquidadas no prazo definido no inciso II do caput.
+> Art. 38. (...) § 1º As operações de que trata este artigo não serão computadas para efeito do que dispõe o inciso III do art. 167 da Constituição, <span class="g-cond">desde que liquidadas no prazo</span> definido no inciso II do caput.
 >
 > **Lei 4.320/1964**, Art. 92. A dívida flutuante compreende:
-> I - os restos a pagar, excluídos os serviços da dívida;
+> I - os restos a pagar, <span class="g-cond">excluídos</span> os serviços da dívida;
 > II - os serviços da dívida a pagar;
 > III - os depósitos;
 > IV - os débitos de tesouraria.
-> Parágrafo único. O registro dos restos a pagar far-se-á por exercício e por credor distinguindo-se as despesas processadas das não processadas.
+> Parágrafo único. O registro dos restos a pagar far-se-á <mark>por exercício e por credor</mark> distinguindo-se as despesas processadas das não processadas.
 >
 > O texto da CF, art. 167, III, está em - Vedações orçamentárias na CF 88 (art. 167, caput, I a IX).
 
@@ -608,31 +608,31 @@ A dívida externa traz <mark>risco cambial</mark>: com o real desvalorizado, a m
 > **O erro clássico.** Trocar o 2 (Estados e DF) pelo 1,2 (Municípios); atribuir ao Congresso os limites globais da dívida consolidada (são do Senado; o Congresso trata do montante da dívida mobiliária federal); e achar que a Regra de Ouro limita o tamanho da dívida (ela só limita o destino).
 
 > [!quote]- Texto literal: CF, arts. 48, XIV, e 52, VI a IX; LRF, art. 31 (Planalto, 13/12/2026); Res. SF 40/2001, art. 3º, e 43/2001, arts. 7º, 9º e 10 (texto atualizado, Câmara dos Deputados, 13/12/2026)
-> **CF**, Art. 48. Cabe ao Congresso Nacional, com a sanção do Presidente da República, (...) dispor sobre todas as matérias de competência da União, especialmente sobre: (...) XIV - moeda, seus limites de emissão, e montante da dívida mobiliária federal.
-> Art. 52. Compete privativamente ao Senado Federal: (...)
-> VI - fixar, por proposta do Presidente da República, limites globais para o montante da dívida consolidada da União, dos Estados, do Distrito Federal e dos Municípios;
-> VII - dispor sobre limites globais e condições para as operações de crédito externo e interno da União, dos Estados, do Distrito Federal e dos Municípios, de suas autarquias e demais entidades controladas pelo Poder Público federal;
-> VIII - dispor sobre limites e condições para a concessão de garantia da União em operações de crédito externo e interno;
-> IX - estabelecer limites globais e condições para o montante da dívida mobiliária dos Estados, do Distrito Federal e dos Municípios;
+> **CF**, Art. 48. Cabe ao <span class="g-comp">Congresso Nacional</span>, <span class="g-cond">com a sanção do Presidente da República</span>, (...) dispor sobre todas as matérias de competência da União, especialmente sobre: (...) XIV - moeda, seus limites de emissão, e <mark>montante da dívida mobiliária federal</mark>.
+> Art. 52. Compete privativamente ao <span class="g-comp">Senado Federal</span>: (...)
+> VI - fixar, <span class="g-cond">por proposta do Presidente da República</span>, <mark>limites globais</mark> para o montante da dívida consolidada da União, dos Estados, do Distrito Federal e dos Municípios;
+> VII - dispor sobre limites globais e condições para as <mark>operações de crédito externo e interno</mark> da União, dos Estados, do Distrito Federal e dos Municípios, de suas autarquias e demais entidades controladas pelo Poder Público federal;
+> VIII - dispor sobre limites e condições para a <mark>concessão de garantia da União</mark> em operações de crédito externo e interno;
+> IX - estabelecer limites globais e condições para o montante da <mark>dívida mobiliária</mark> dos Estados, do Distrito Federal e dos Municípios;
 >
-> **LRF**, Art. 31. Se a dívida consolidada de um ente da Federação ultrapassar o respectivo limite ao final de um quadrimestre, deverá ser a ele reconduzida até o término dos três subseqüentes, reduzindo o excedente em pelo menos 25% (vinte e cinco por cento) no primeiro.
+> **LRF**, Art. 31. Se a dívida consolidada de um ente da Federação ultrapassar o respectivo limite ao final de um quadrimestre, deverá ser a ele reconduzida até o término dos <span class="g-prazo">três subseqüentes</span>, reduzindo o excedente em <span class="g-num">pelo menos 25% (vinte e cinco por cento)</span> no primeiro.
 > § 1º Enquanto perdurar o excesso, o ente que nele houver incorrido:
-> I - estará proibido de realizar operação de crédito interna ou externa, inclusive por antecipação de receita, ressalvadas as para pagamento de dívidas mobiliárias; (Redação dada pela Lei Complementar nº 178, de 2021)
-> II - obterá resultado primário necessário à recondução da dívida ao limite, promovendo, entre outras medidas, limitação de empenho, na forma do art. 9º.
-> § 2º Vencido o prazo para retorno da dívida ao limite, e enquanto perdurar o excesso, o ente ficará também impedido de receber transferências voluntárias da União ou do Estado.
-> § 3º As restrições do § 1º aplicam-se imediatamente se o montante da dívida exceder o limite no primeiro quadrimestre do último ano do mandato do Chefe do Poder Executivo.
+> I - estará <mark>proibido</mark> de realizar operação de crédito interna ou externa, inclusive por antecipação de receita, <span class="g-cond">ressalvadas as para pagamento de dívidas mobiliárias</span>; (Redação dada pela Lei Complementar nº 178, de 2021)
+> II - obterá resultado primário necessário à recondução da dívida ao limite, promovendo, entre outras medidas, <mark>limitação de empenho</mark>, na forma do art. 9º.
+> § 2º Vencido o prazo para retorno da dívida ao limite, e enquanto perdurar o excesso, o ente ficará também <mark>impedido de receber transferências voluntárias</mark> da União ou do Estado.
+> § 3º As restrições do § 1º aplicam-se imediatamente se o montante da dívida exceder o limite no <span class="g-cond">primeiro quadrimestre do último ano do mandato</span> do Chefe do Poder Executivo.
 >
-> **Res. SF 40/2001**, Art. 3º A dívida consolidada líquida dos Estados, do Distrito Federal e dos Municípios, ao final do décimo quinto exercício financeiro contado a partir do encerramento do ano de publicação desta Resolução, não poderá exceder, respectivamente, a:
-> I - no caso dos Estados e do Distrito Federal: 2 (duas) vezes a receita corrente líquida, definida na forma do art. 2; e
-> II - no caso dos Municípios: a 1,2 (um inteiro e dois décimos) vezes a receita corrente líquida, definida na forma do art. 2.
+> **Res. SF 40/2001**, Art. 3º A dívida consolidada líquida dos Estados, do Distrito Federal e dos Municípios, ao final do <span class="g-prazo">décimo quinto exercício financeiro</span> contado a partir do encerramento do ano de publicação desta Resolução, não poderá exceder, respectivamente, a:
+> I - no caso dos Estados e do Distrito Federal: <span class="g-num">2 (duas) vezes</span> a receita corrente líquida, definida na forma do art. 2; e
+> II - no caso dos Municípios: a <span class="g-num">1,2 (um inteiro e dois décimos) vezes</span> a receita corrente líquida, definida na forma do art. 2.
 >
 > **Res. SF 43/2001**, Art. 7º As operações de crédito interno e externo dos Estados, do Distrito Federal, dos Municípios observarão, ainda, os seguintes limites:
-> I - o montante global das operações realizadas em um exercício financeiro não poderá ser superior a 16% (dezesseis por cento) da receita corrente líquida, definida no art. 4º;
-> II - o comprometimento anual com amortizações, juros e demais encargos da dívida consolidada, inclusive relativos a valores a desembolsar de operações de crédito já contratadas e a contratar, não poderá exceder a 11,5% (onze inteiros e cinco décimos por cento) da receita corrente líquida;
+> I - o montante global das operações realizadas em um exercício financeiro não poderá ser superior a <span class="g-num">16% (dezesseis por cento)</span> da receita corrente líquida, definida no art. 4º;
+> II - o comprometimento anual com amortizações, juros e demais encargos da dívida consolidada, inclusive relativos a valores a desembolsar de operações de crédito já contratadas e a contratar, não poderá exceder a <span class="g-num">11,5% (onze inteiros e cinco décimos por cento)</span> da receita corrente líquida;
 > (...)
-> Art. 9º O saldo global das garantias concedidas pelos Estados, pelo Distrito Federal e pelos Municípios não poderá exceder a 22% (vinte e dois por cento) da receita corrente líquida, calculada na forma do art. 4º.
-> Parágrafo único. O limite de que trata o caput poderá ser elevado para 32% (trinta e dois por cento) da receita corrente líquida, desde que, cumulativamente, quando aplicável, o garantidor: (...)
-> Art. 10 O saldo devedor das operações de crédito por antecipação de receita orçamentária não poderá exceder, no exercício em que estiver sendo apurado, a 7% (sete por cento) da receita corrente líquida, definida no art. 4º, observado o disposto nos arts. 14 e 15.
+> Art. 9º O saldo global das garantias concedidas pelos Estados, pelo Distrito Federal e pelos Municípios não poderá exceder a <span class="g-num">22% (vinte e dois por cento)</span> da receita corrente líquida, calculada na forma do art. 4º.
+> Parágrafo único. O limite de que trata o caput poderá ser elevado para <span class="g-num">32% (trinta e dois por cento)</span> da receita corrente líquida, <span class="g-cond">desde que, cumulativamente</span>, quando aplicável, o garantidor: (...)
+> Art. 10 O saldo devedor das operações de crédito por antecipação de receita orçamentária não poderá exceder, no exercício em que estiver sendo apurado, a <span class="g-num">7% (sete por cento)</span> da receita corrente líquida, definida no art. 4º, observado o disposto nos arts. 14 e 15.
 
 > [!example]- Cobrado em prova — FGV
 > - **FGV 2024 · Câmara dos Deputados · Consultor Legislativo (gab. B):** a aferição do endividamento dos governos subnacionais aparece no <mark>indicador de solvência da CAPAG-STN</mark>. Distratores: limite de pessoal (mede gasto, não dívida), Regra de Ouro (composição, não nível), arcabouço (regra de despesa da União), meta de primário (fluxo) (PDF, p. 119–120).
@@ -706,11 +706,11 @@ O piso e o teto dão caráter <mark>anticíclico</mark> à regra, e a proporçã
 | **Anticíclica (contracíclica)** | Atua **contra** o ciclo | Expansionista na crise; contracionista no auge | **Suaviza** as oscilações do PIB |
 | **Pró-cíclica** | Atua **a favor** do ciclo | Gasta mais no auge e corta na crise | **Amplifica** a volatilidade econômica |
 
-- **Estabilizadores automáticos:** mecanismos que agem **sem necessidade de nova lei ou decisão discricionária** do governo — exemplos clássicos de prova: **Imposto de Renda progressivo** (arrecadação cai mais rápido que a renda na recessão) e **seguro-desemprego** (gasto sobe automaticamente quando o desemprego aumenta).
+- **Estabilizadores automáticos:** mecanismos que agem <mark style="background:rgba(255,0,0,0.25)">**sem necessidade de nova lei ou decisão discricionária**</mark> do governo — exemplos clássicos de prova: **Imposto de Renda progressivo** (arrecadação cai mais rápido que a renda na recessão) e **seguro-desemprego** (gasto sobe automaticamente quando o desemprego aumenta).
 - **Limites da política fiscal expansionista (muito cobrados pela FCC):**
-  - **Efeito deslocamento (*crowding-out*):** aumento do gasto financiado por emissão de dívida eleva a demanda por fundos emprestáveis $\implies$ sobe a taxa de juros ($r$) $\implies$ **reduz o investimento privado ($I$)**, amortecendo (ou anulando, no caso clássico extremo) o efeito sobre o PIB.
-  - **Equivalência Ricardiana (Barro-Ricardo):** famílias racionais percebem que um corte de impostos hoje financiado por dívida exigirá impostos maiores no futuro; logo, **poupam** o valor economizado em vez de consumir, tornando a política fiscal expansionista via dívida ineficaz sobre a demanda agregada.
-  - **Defasagens (*lags*):** atrasos de reconhecimento, decisão legislativa e implementação podem fazer o estímulo chegar tarde demais (quando a economia já se recuperou, tornando-se pró-cíclico).
+  - **Efeito deslocamento (*crowding-out*):** aumento do gasto financiado por emissão de dívida eleva a demanda por fundos emprestáveis $\implies$ <mark style="background:#fff88f">sobe a taxa de juros</mark> ($r$) $\implies$ **reduz o investimento privado ($I$)**, amortecendo (ou anulando, no caso clássico extremo) o efeito sobre o PIB.
+  - **Equivalência Ricardiana (Barro-Ricardo):** famílias racionais percebem que um corte de impostos hoje financiado por dívida exigirá impostos maiores no futuro; logo, <mark style="background:#fff88f">**poupam** o valor economizado</mark> em vez de consumir, tornando a política fiscal expansionista via dívida ineficaz sobre a demanda agregada.
+  - **Defasagens (*lags*):** atrasos de reconhecimento, decisão legislativa e implementação podem fazer o estímulo <mark style="background:#fff88f">chegar tarde demais</mark> (quando a economia já se recuperou, tornando-se pró-cíclico).
 
 > [!example] 📊 Figura: política fiscal anticíclica, estabilizadores automáticos, crowding-out e equivalência ricardiana
 > Figura ilustrativa (sem lastro). Mostra como a política anticíclica suaviza o ciclo econômico em torno do PIB potencial e resume os dois limites teóricos clássicos cobrados pela FCC.

@@ -108,7 +108,7 @@ A Contabilidade é uma **Ciência Social** que possui objeto, finalidade, funç�
 #### 2. Objeto de Estudo e Campo de Aplicação (Aziendas)
 
 - **Objeto da Contabilidade:** é o <mark style="background:#fff88f">Patrimônio das entidades</mark>, definido contabilmente como o conjunto harmônico e dinâmico de **bens, direitos e obrigações** vinculados a uma pessoa física ou jurídica.
-  - ⚠️ *Distratores de banca:* a contabilidade **não** tem por objeto as entidades em si (campo de aplicação), nem as contas (instrumento de escrituração), nem o lucro (resultado econômico), nem as demonstrações contábeis (produtos/relatórios).
+  - ⚠️ *Distratores de banca:* a contabilidade <mark style="background:rgba(255,0,0,0.25)">**não** tem por objeto as entidades em si</mark> (campo de aplicação), nem as contas (instrumento de escrituração), nem o lucro (resultado econômico), nem as demonstrações contábeis (produtos/relatórios).
 - **Campo de Aplicação — As Aziendas:**
   Azienda é a conjugação do patrimônio econômico com a gestão humana voltada a um objetivo determinado (**Patrimônio + Gestão**).
   Classificam-se conforme os objetivos de gestão:
@@ -120,7 +120,7 @@ A Contabilidade é uma **Ciência Social** que possui objeto, finalidade, funç�
 
 #### 3. Finalidade e Funções da Contabilidade
 
-- **Finalidade precípua:** gerar informações úteis de ordem patrimonial, econômica e financeira para subsidiar os usuários (internos e externos) no processo racional de tomada de decisões.
+- **Finalidade precípua:** gerar informações úteis de ordem patrimonial, econômica e financeira para <mark style="background:#fff88f">subsidiar os usuários (internos e externos)</mark> no processo racional de tomada de decisões.
 - **Funções da Contabilidade (Dualidade Funcional):**
 
 | Função Contábil | Objeto Central de Atuação | Como se concretiza | Demonstrativo Principal |
@@ -134,14 +134,14 @@ A Contabilidade é uma **Ciência Social** que possui objeto, finalidade, funç�
 
 O patrimônio decompõe-se estruturalmente em elementos positivos (ativo) e negativos (passivo exigível):
 - **Bens:** coisas materiais (tangíveis, como estoques, móveis, veículos) ou imateriais (intangíveis, como <mark style="background:rgba(255,0,0,0.25)">marcas, patentes, softwares</mark>) úteis e avaliáveis em dinheiro.
-  - *Classificação operacional dos bens:* de uso (imobilizado), de troca/venda (mercadorias/produtos), de renda (propriedades para investimento) e numerários (dinheiro em caixa e bancos).
+  - *Classificação operacional dos bens:* de uso (imobilizado), de troca/venda (mercadorias/produtos), de renda (<mark style="background:#fff88f">propriedades para investimento</mark>) e numerários (dinheiro em caixa e bancos).
 - **Direitos:** valores e créditos que a entidade tem a receber ou recuperar de terceiros (clientes a prazo, tributos a recuperar, adiantamentos).
 - **Obrigações:** dívidas e compromissos exigíveis assumidos perante terceiros (fornecedores, empréstimos bancários, salários e impostos a pagar).
 
 **Conceitos Estruturais de Patrimônio e Capital:**
-- **Patrimônio Bruto (Ativo Total):** conjunto total de bens e direitos administrados pela entidade ($\text{Ativo} = \text{Bens} + \text{Direitos}$). Representa o total das aplicações de recursos.
-- **Capital de Terceiros (Passivo Exigível):** volume total de recursos obtidos junto a credores externos ($\text{Passivo Circulante} + \text{Passivo Não Circulante}$).
-- **Patrimônio Líquido (Situação Líquida / Capital Próprio):** valor residual que pertence efetivamente aos proprietários após a dedução de todas as obrigações exigíveis:
+- **Patrimônio Bruto (Ativo Total):** conjunto total de bens e direitos administrados pela entidade ($\text{Ativo} = \text{Bens} + \text{Direitos}$). Representa o <mark style="background:#fff88f">total das aplicações de recursos</mark>.
+- **Capital de Terceiros (Passivo Exigível):** volume total de recursos obtidos junto a <mark style="background:#fff88f">credores externos</mark> ($\text{Passivo Circulante} + \text{Passivo Não Circulante}$).
+- **Patrimônio Líquido (Situação Líquida / Capital Próprio):** <mark style="background:#fff88f">valor residual</mark> que pertence efetivamente aos proprietários após a dedução de todas as obrigações exigíveis:
   $$\text{Patrimônio Líquido (PL)} = \text{Ativo Total} - \text{Passivo Exigível}$$
 - **Equação Fundamental do Patrimônio:**
   $$\text{Ativo} = \text{Passivo Exigível} + \text{Patrimônio Líquido}$$
@@ -169,11 +169,11 @@ As modificações na riqueza própria (PL) da entidade originam-se de duas fonte
    - *Aportes de capital:* subscrição e integralização de capital social, ágio na emissão de ações. Aumentam o PL, mas <mark style="background:#fff88f">NUNCA constituem receita</mark> da entidade.
    - *Distribuições aos sócios:* <mark style="background:rgba(255,0,0,0.25)">pagamento de dividendos</mark>, devolução de capital, recompra de ações em tesouraria. Reduzem o PL, mas <mark style="background:#fff88f">NUNCA constituem despesa</mark> da entidade.
 2. **Resultado das operações no período (Rédito):**
-   - É o confronto sistemático entre as **Receitas** (aumentos de ativos ou reduções de passivos que geram acréscimos no PL, que não sejam aportes dos proprietários) e as **Despesas** (reduções de ativos ou aumentos de passivos que geram decréscimos no PL, que não sejam distribuições aos proprietários) apuradas na DRE sob o regime de competência:
+   - É o confronto sistemático entre as **Receitas** (aumentos de ativos ou reduções de passivos que geram acréscimos no PL, <mark style="background:rgba(255,0,0,0.25)">que não sejam aportes dos proprietários</mark>) e as **Despesas** (reduções de ativos ou aumentos de passivos que geram decréscimos no PL, que não sejam distribuições aos proprietários) apuradas na DRE <mark style="background:#fff88f">sob o regime de competência</mark>:
      $$\text{Rédito (Resultado Líquido)} = \text{Receitas do Período} - \text{Despesas do Período}$$
    - Se $\text{Receitas} > \text{Despesas} \implies \text{Lucro Líquido}$ (acréscimo ao PL).
    - Se $\text{Receitas} < \text{Despesas} \implies \text{Prejuízo Líquido}$ (decréscimo ao PL).
-- **Período Contábil e Exercício Social:** o resultado exato e definitivo de uma empresa só existiria na sua liquidação final; todavia, pela premissa da continuidade e conveniência dos usuários, o tempo é fatiado em **exercícios sociais** (regra legal: duração ordinária de 1 ano, Lei 6.404/76, art. 175) para apuração periódica da performance.
+- **Período Contábil e Exercício Social:** o resultado exato e definitivo de uma empresa só existiria na sua liquidação final; todavia, pela premissa da continuidade e conveniência dos usuários, o tempo é fatiado em **exercícios sociais** (regra legal: <span class="g-prazo">duração ordinária de 1 ano</span>, Lei 6.404/76, art. 175) para apuração periódica da performance.
 
 > [!example]- Cobrado em prova (FGV, questões do PDF Estratégia, patrimônio e equação fundamental)
 > - FGV, CFC 2024 (Bacharel) → passivo é a obrigação **presente** de transferir recurso econômico como resultado de eventos **passados** (gab. D, PDF 2 p. 19; a mesma questão está no PDF 16 p. 67).
@@ -292,16 +292,16 @@ resumo tec: (https://www.tecconcursos.com.br/aulas/materias/21/assuntos/3855)
 
 #### Capítulo 1: Objetivo do Relatório Financeiro para Fins Gerais
 
-- **Objetivo Central (item 1.2):** fornecer informações financeiras sobre a entidade que reporta que sejam **úteis a investidores, credores por empréstimos e outros credores, existentes e potenciais**, na tomada de decisões referente à oferta de recursos à entidade (comprar, vender ou manter instrumentos de patrimônio ou dívida; conceder ou liquidar crédito; ou exercer direitos de voto para influenciar a administração).
+- **Objetivo Central (item 1.2):** fornecer informações financeiras sobre a entidade que reporta que sejam <mark style="background:#fff88f">**úteis a investidores, credores por empréstimos e outros credores, existentes e potenciais**</mark>, na tomada de decisões referente à oferta de recursos à entidade (comprar, vender ou manter instrumentos de patrimônio ou dívida; conceder ou liquidar crédito; ou exercer direitos de voto para influenciar a administração).
 - **Usuários Primários / Principais:** investidores, credores por empréstimos e outros credores (existentes e potenciais).
-- **Usuários Internos (Administração):** têm interesse nas informações, mas **não dependem primariamente dos relatórios para fins gerais**, pois têm acesso interno direto aos dados contábeis e operacionais via contabilidade gerencial `(item 1.9, p. 14)`.
-- **Órgãos Reguladores e Autoridades Tributárias (Fisco):** utilizam relatórios para fins gerais, mas eles **não são direcionados prioritariamente a esses órgãos**, uma vez que reguladores têm poder legal de exigir as informações de que necessitam diretamente da entidade `(item 1.10, p. 14)`.
+- **Usuários Internos (Administração):** têm interesse nas informações, mas <mark style="background:rgba(255,0,0,0.25)">**não dependem primariamente dos relatórios para fins gerais**</mark>, pois têm acesso interno direto aos dados contábeis e operacionais via contabilidade gerencial `(item 1.9, p. 14)`.
+- **Órgãos Reguladores e Autoridades Tributárias (Fisco):** utilizam relatórios para fins gerais, mas eles <mark style="background:rgba(255,0,0,0.25)">**não são direcionados prioritariamente a esses órgãos**</mark>, uma vez que reguladores têm poder legal de exigir as informações de que necessitam diretamente da entidade `(item 1.10, p. 14)`.
 - ⚠️ **Relatórios para fins gerais <mark style="background:rgba(255,0,0,0.25)">NÃO apresentam o valor da entidade</mark> (item 1.7):** relatórios financeiros não têm o objetivo de mensurar o valor de mercado (*valuation*) da entidade, mas fornecem dados e métricas para **auxiliar os usuários a estimar** esse valor com base em suas próprias expectativas `(CPC 00, p. 13)`.
-- **Relatórios não suprem todas as necessidades:** investidores e credores precisam buscar dados complementares em outras fontes (conjuntura macroeconômica, política, ambiente concorrencial e regulatório) `(item 1.6)`.
+- **Relatórios não suprem todas as necessidades:** investidores e credores precisam buscar <mark style="background:#fff88f">dados complementares em outras fontes</mark> (conjuntura macroeconômica, política, ambiente concorrencial e regulatório) `(item 1.6)`.
 - **Natureza das informações:** baseiam-se em estimativas, julgamentos e modelos contábeis, e **não em representações exatas** `(item 1.11, p. 14)`.
 - **Desempenho refletido pela Competência vs. Fluxo de Caixa (itens 1.17 a 1.20):**
-  - O **regime de competência** reflete os efeitos de transações nos períodos em que ocorrem, mesmo que recebimentos/pagamentos ocorram em períodos distintos; fornece **melhor base para avaliar a performance passada e futura** da entidade do que dados puramente de caixa `(p. 15–16)`.
-  - As informações de **fluxo de caixa** (DFC) complementam a avaliação ao evidenciar a capacidade da entidade de gerar caixa líquido futuro, pagar passivos, amortizar empréstimos e distribuir dividendos.
+  - O **regime de competência** reflete os efeitos de transações nos períodos em que ocorrem, mesmo que recebimentos/pagamentos ocorram em períodos distintos; fornece <mark style="background:#fff88f">**melhor base para avaliar a performance passada e futura**</mark> da entidade do que dados puramente de caixa `(p. 15–16)`.
+  - As informações de **fluxo de caixa** (DFC) complementam a avaliação ao evidenciar a capacidade da entidade de <mark style="background:#fff88f">gerar caixa líquido futuro</mark>, pagar passivos, amortizar empréstimos e distribuir dividendos.
 
 **Regime de Caixa × Regime de Competência — exemplo numérico:**
 
@@ -365,12 +365,12 @@ As características qualitativas dividem-se em dois grupos hierárquicos:
    - **Materialidade (item 2.11):** é um **<mark style="background:rgba(255,0,0,0.25)">aspecto da relevância específico da entidade</mark>**, baseado na natureza ou magnitude (ou ambas) dos itens. Uma informação é material se sua omissão, distorção ou obscuridade puder influenciar razoavelmente as decisões dos usuários primários. ⚠️ Não existe limite percentual ou quantitativo uniforme fixado em norma.
 
 2. **Representação Fidedigna (itens 2.12 a 2.22):**
-   - Representa a **essência econômica** dos fenômenos econômicos em palavras e números. Quando houver conflito, a **essência econômica prevalece sobre a forma legal** `(item 2.12, p. 23)`.
+   - Representa a **essência econômica** dos fenômenos econômicos em palavras e números. Quando houver conflito, a <mark style="background:rgba(255,0,0,0.25)">**essência econômica prevalece sobre a forma legal**</mark> `(item 2.12, p. 23)`.
    - Uma representação perfeitamente fidedigna possui três atributos cumulativos `(item 2.13)`:
      - **Completa:** contém todas as descrições e explicações necessárias para que o usuário compreenda o fenômeno `(p. 24)`.
      - **Neutra:** sem viés na seleção ou apresentação; não é manipulada para favorecer nem desfavorecer impressões `(p. 24)`.
-     - **Isenta de Erros:** não exige exatidão matemática absoluta; significa que o processo de estimativa foi selecionado e aplicado sem falhas, e que a natureza e limitações foram divulgadas `(item 2.18, p. 24)`.
-   - ⚠️ **Prudência no R2 (item 2.16):** A neutralidade é apoiada pelo **exercício da prudência** (cautela ao fazer julgamentos sob incerteza). Prudência significa que ativos e receitas não estão superavaliados e passivos e despesas não estão subavaliados. Contudo, **a prudência não permite a subavaliação deliberada de ativos/receitas nem a superavaliação de passivos/despesas** (criação de reservas ocultas ou provisões excessivas), pois isso fere a neutralidade `(p. 27–29)`.
+     - **Isenta de Erros:** <mark style="background:rgba(255,0,0,0.25)">não exige exatidão matemática absoluta</mark>; significa que o processo de estimativa foi selecionado e aplicado sem falhas, e que a natureza e limitações foram divulgadas `(item 2.18, p. 24)`.
+   - ⚠️ **Prudência no R2 (item 2.16):** A neutralidade é apoiada pelo **exercício da prudência** (cautela ao fazer julgamentos sob incerteza). Prudência significa que ativos e receitas não estão superavaliados e passivos e despesas não estão subavaliados. Contudo, **<mark style="background:rgba(255,0,0,0.25)">a prudência não permite a subavaliação deliberada</mark> de ativos/receitas nem a superavaliação de passivos/despesas** (criação de reservas ocultas ou provisões excessivas), pois isso fere a neutralidade `(p. 27–29)`.
 
 ##### 2. Características de Melhoria
 
@@ -379,11 +379,11 @@ As características qualitativas dividem-se em dois grupos hierárquicos:
 - **Comparabilidade (itens 2.24 a 2.29):** <mark class="prova" style="background:rgba(0,170,170,0.28)">permite aos usuários identificar similaridades e diferenças entre itens</mark>; **exige no mínimo dois itens** (entre entidades diferentes ou entre períodos da mesma entidade).
   - <mark>Comparabilidade é o objetivo; <mark style="background:rgba(255,0,0,0.25)">consistência é o meio para atingi-lo</mark>.</mark> Consistência é o uso dos mesmos métodos para os mesmos itens, seja de período a período na entidade ou entre entidades no mesmo período `(item 2.26)`.
   - Comparabilidade **não é uniformidade:** coisas similares devem parecer similares e coisas diferentes devem parecer diferentes `(item 2.27)`.
-- **Capacidade de Verificação / Verificabilidade (itens 2.30 a 2.32):** observadores bem informados e independentes chegam a um **consenso** (não necessariamente acordo total) de que a representação é fidedigna.
-  - Pode ser *direta* (contagem física de caixa/estoque) ou *indireta* (conferir dados de entrada de fórmulas/modelos e recalcular a saída, como no PEPS) `(p. 33)`.
-- **Tempestividade (itens 2.33):** ter a informação disponível a tempo de influenciar as decisões dos usuários. Mantém resquício do antigo princípio da oportunidade.
-- **Compreensibilidade (itens 2.34 a 2.36):** classificar, caracterizar e apresentar informações com clareza e concisão. Presume-se que o usuário tenha conhecimento razoável de negócios e atue com diligência. ⚠️ Fenômenos complexos **não devem ser omitidos** apenas para simplificar a leitura, pois tornaria o relatório incompleto e distorcido `(p. 35)`.
-- **Restrição de Custo (itens 2.39 a 2.43):** restrição generalizada sobre as informações a divulgar: os custos incorridos devem ser justificados pelos benefícios gerados aos usuários `(p. 38–41)`.
+- **Capacidade de Verificação / Verificabilidade (itens 2.30 a 2.32):** observadores bem informados e independentes chegam a um <mark style="background:rgba(255,0,0,0.25)">**consenso** (não necessariamente acordo total)</mark> de que a representação é fidedigna.
+  - Pode ser *direta* (<mark style="background:#fff88f">contagem física</mark> de caixa/estoque) ou *indireta* (conferir dados de entrada de fórmulas/modelos e <mark style="background:#fff88f">recalcular a saída</mark>, como no PEPS) `(p. 33)`.
+- **Tempestividade (itens 2.33):** ter a informação disponível <mark style="background:#fff88f">a tempo de influenciar as decisões</mark> dos usuários. Mantém resquício do antigo princípio da oportunidade.
+- **Compreensibilidade (itens 2.34 a 2.36):** classificar, caracterizar e apresentar informações com clareza e concisão. Presume-se que o usuário tenha conhecimento razoável de negócios e atue com diligência. ⚠️ Fenômenos complexos <mark style="background:rgba(255,0,0,0.25)">**não devem ser omitidos**</mark> apenas para simplificar a leitura, pois tornaria o relatório incompleto e distorcido `(p. 35)`.
+- **Restrição de Custo (itens 2.39 a 2.43):** restrição generalizada sobre as informações a divulgar: os custos incorridos devem ser <mark style="background:#fff88f">justificados pelos benefícios</mark> gerados aos usuários `(p. 38–41)`.
 
 > [!tip]- Lupa: comparabilidade × consistência × uniformidade
 > **A ideia em uma frase:** comparabilidade é o **objetivo** (poder comparar itens); consistência é um **meio** (usar os mesmos métodos para os mesmos itens); uniformidade **não** é o objetivo.
@@ -436,19 +436,19 @@ As características qualitativas dividem-se em dois grupos hierárquicos:
 
 #### Capítulo 3: Demonstrações Contábeis e a Entidade que Reporta
 
-- **Objetivo das Demonstrações Contábeis (itens 3.1 a 3.3):** fornecer informações sobre ativos, passivos, PL, receitas e despesas úteis para avaliar as perspectivas de fluxos de caixa futuros líquidos e a gestão de recursos (*stewardship*) da administração.
-- **Período de Relatório e Informações Comparativas (itens 3.4 e 3.5):** elaboradas para um período específico (em regra, um ano) e acompanhadas de informações comparativas de pelo menos um período anterior `(CPC 00 R2, p. 41 c/c Lei 6.404/76, art. 176, § 1º)`.
-- **Informações Prospectivas (item 3.6):** eventos futuros possíveis são incluídos nas demonstrações contábeis se referirem-se a ativos, passivos ou PL existentes no período (ou a receitas/despesas dele) e forem úteis aos usuários. *Exemplo clássico:* fluxo de caixa futuro estimado utilizado para calcular o Valor em Uso no teste de recuperabilidade (CPC 01) `(CPC 00, p. 42)`.
-- **Eventos Subsequentes (item 3.7):** eventos ocorridos após a data de encerramento do balanço que afetam as condições existentes ou demandam divulgação em notas explicativas (c/c CPC 24).
-- **Perspectiva de Observação (item 3.8):** as transações são vistas do **ponto de vista da entidade que reporta como um todo**, e não da ótica de qualquer grupo isolado de credores ou investidores.
+- **Objetivo das Demonstrações Contábeis (itens 3.1 a 3.3):** fornecer informações sobre ativos, passivos, PL, receitas e despesas úteis para avaliar as perspectivas de fluxos de caixa futuros líquidos e <mark style="background:#fff88f">a gestão de recursos (*stewardship*)</mark> da administração.
+- **Período de Relatório e Informações Comparativas (itens 3.4 e 3.5):** elaboradas para um período específico (em regra, um ano) e acompanhadas de informações comparativas de <span class="g-prazo">pelo menos um período anterior</span> `(CPC 00 R2, p. 41 c/c Lei 6.404/76, art. 176, § 1º)`.
+- **Informações Prospectivas (item 3.6):** eventos futuros possíveis são incluídos nas demonstrações contábeis <span class="g-cond">se referirem-se a ativos, passivos ou PL existentes no período</span> (ou a receitas/despesas dele) e forem úteis aos usuários. *Exemplo clássico:* fluxo de caixa futuro estimado utilizado para calcular o Valor em Uso no teste de recuperabilidade (CPC 01) `(CPC 00, p. 42)`.
+- **Eventos Subsequentes (item 3.7):** eventos ocorridos <mark style="background:#fff88f">após a data de encerramento do balanço</mark> que afetam as condições existentes ou demandam divulgação em notas explicativas (c/c CPC 24).
+- **Perspectiva de Observação (item 3.8):** as transações são vistas do <mark style="background:#fff88f">**ponto de vista da entidade que reporta como um todo**</mark>, e não da ótica de qualquer grupo isolado de credores ou investidores.
 - **Premissa Subjacente: Continuidade Operacional (*Going Concern*, item 3.9):**
-  - Presume-se que a entidade está em atividade e continuará operando no futuro previsível (mínimo de 12 meses); não tem intenção nem necessidade de entrar em liquidação ou de paralisar as atividades `(p. 43)`.
+  - Presume-se que a entidade está em atividade e continuará operando no futuro previsível (<span class="g-prazo">mínimo de 12 meses</span>); não tem intenção nem necessidade de entrar em liquidação ou de paralisar as atividades `(p. 43)`.
   - Se houver essa intenção ou necessidade, as demonstrações contábeis devem ser preparadas em <mark style="background:rgba(255,0,0,0.25)">**base diferente**</mark> (preços de saída, valores de liquidação forçada), e a base adotada deve ser descrita expressamente.
 - **Entidade que Reporta (itens 3.10 a 3.18):**
-  - É a entidade que elabora demonstrações contábeis. **Não é necessariamente uma entidade legal (pessoa jurídica única)**: pode ser uma única entidade jurídica, parte de uma entidade jurídica (uma filial ou divisão), ou compreender duas ou mais entidades jurídicas (grupo econômico) `(CPC 00 R2, p. 45–46)`.
-  - **Demonstrações Consolidadas:** abrangem controladora e controladas tratadas como uma única entidade contábil. Não fornecem detalhes isolados de cada controlada `(item 3.15)`.
-  - **Demonstrações Não Consolidadas (Individuais da controladora):** fornecem dados sobre a controladora isoladamente. **Não substituem as demonstrações consolidadas**, mas servem de informação adicional sobre recursos distribuíveis e reivindicações diretas contra a controladora `(item 3.17, p. 47)`.
-  - **Demonstrações Combinadas:** compreendem duas ou mais entidades que reportam que não estão todas vinculadas por relação de controladora-controlada `(item 3.12)`.
+  - É a entidade que elabora demonstrações contábeis. <mark style="background:rgba(255,0,0,0.25)">**Não é necessariamente uma entidade legal (pessoa jurídica única)**</mark>: pode ser uma única entidade jurídica, parte de uma entidade jurídica (uma filial ou divisão), ou compreender duas ou mais entidades jurídicas (grupo econômico) `(CPC 00 R2, p. 45–46)`.
+  - **Demonstrações Consolidadas:** abrangem controladora e controladas tratadas como uma única entidade contábil. <mark style="background:rgba(255,0,0,0.25)">Não fornecem detalhes isolados</mark> de cada controlada `(item 3.15)`.
+  - **Demonstrações Não Consolidadas (Individuais da controladora):** fornecem dados sobre a controladora isoladamente. <mark style="background:rgba(255,0,0,0.25)">**Não substituem as demonstrações consolidadas**</mark>, mas servem de informação adicional sobre recursos distribuíveis e reivindicações diretas contra a controladora `(item 3.17, p. 47)`.
+  - **Demonstrações Combinadas:** compreendem duas ou mais entidades que reportam que <mark style="background:rgba(255,0,0,0.25)">não estão todas vinculadas</mark> por relação de controladora-controlada `(item 3.12)`.
 
 > [!example]- Cobrado em prova (FGV, questões do PDF Estratégia, CPC 00, demonstrações e entidade que reporta)
 > - FGV, ALE-RO 2026 (Analista) → objetivo das demonstrações: fornecer informação sobre ativos, passivos, PL, receitas e despesas; o gabarito marca **reconhecer ativos, passivos e PL** como o que **não** faz parte do enunciado (gab. E, PDF 16 p. 61).
@@ -470,9 +470,9 @@ Os elementos dividem-se em patrimoniais (Balanço Patrimonial) e de desempenho (
 1. **Ativo (item 4.3):**
    > *Recurso econômico presente controlado pela entidade como resultado de eventos passados.*
    - **Recurso Econômico (item 4.4):** *um direito que tem o potencial de produzir benefícios econômicos.*
-   - **Formas dos direitos (item 4.6):** (a) os que **correspondem** à obrigação de outra parte (receber caixa, receber produtos ou serviços, trocar recursos em condições favoráveis, beneficiar-se de obrigação condicionada a evento futuro incerto); (b) os que **não correspondem** (direitos sobre bens corpóreos, como usar o imobilizado ou o valor residual de objeto arrendado, e direito de usar propriedade intelectual). Literal no callout do fim do capítulo.
+   - **Formas dos direitos (item 4.6):** (a) os que <mark style="background:#fff88f">**correspondem** à obrigação de outra parte</mark> (receber caixa, receber produtos ou serviços, trocar recursos em condições favoráveis, beneficiar-se de obrigação condicionada a evento futuro incerto); (b) os que <mark style="background:#fff88f">**não correspondem**</mark> (direitos sobre bens corpóreos, como usar o imobilizado ou o valor residual de objeto arrendado, e direito de usar propriedade intelectual). Literal no callout do fim do capítulo.
    - **Potencial de gerar benefícios (item 4.14):** **<mark style="background:rgba(255,0,0,0.25)">não precisa ser certo nem provável</mark>** que o direito produzirá benefícios econômicos futuros; basta que o direito exista e que, em ao menos uma circunstância, tenha o potencial de gerar retornos além dos disponíveis para terceiros `(p. 55)`.
-   - **Controle (item 4.19):** capacidade presente de direcionar o uso do recurso e obter seus benefícios, além da capacidade de **impedir outras partes** de fazê-lo.
+   - **Controle (item 4.19):** capacidade presente de direcionar o uso do recurso e obter seus benefícios, além da capacidade de <mark style="background:#fff88f">**impedir outras partes**</mark> de fazê-lo.
    - **Independência de Forma e Propriedade:**
      - A substância física não é essencial (intangíveis são ativos).
      - A titularidade legal formal não é essencial (arrendamento mercantil financeiro gera ativo de direito de uso).
@@ -486,18 +486,18 @@ Os elementos dividem-se em patrimoniais (Balanço Patrimonial) e de desempenho (
      1. *A entidade tem uma obrigação:* dever ou responsabilidade que a entidade **não tem a capacidade prática de evitar**.
      2. *A obrigação é de transferir um recurso econômico:* potencial de exigir transferência de ativos (dinheiro, estoques, prestação de serviços). Não precisa ser certo nem provável para existir a obrigação; a transferência pode ser condicional a eventos futuros.
      3. *A obrigação é presente e resulta de eventos passados:* a entidade já recebeu os benefícios econômicos ou realizou a ação que gerou a vinculação.
-   - **Obrigações Presumidas / Não Formalizadas (*Constructive Obligations*, item 4.31):** decorrem de práticas usuais do negócio, políticas divulgadas ou declarações específicas, quando a entidade cria uma expectativa válida em terceiros de que honrará tais compromissos (ex.: garantia de devolução de produtos sem previsão contratual formal).
-   - **Incerteza de existência:** se há litígio judicial sobre se o fato danoso ocorreu, há incerteza quanto à existência do passivo até que a decisão judicial esclareça a situação `(item 4.35, p. 57)`.
+   - **Obrigações Presumidas / Não Formalizadas (*Constructive Obligations*, item 4.31):** decorrem de práticas usuais do negócio, políticas divulgadas ou declarações específicas, quando a entidade cria uma <mark style="background:#fff88f">expectativa válida em terceiros</mark> de que honrará tais compromissos (ex.: garantia de devolução de produtos sem previsão contratual formal).
+   - **Incerteza de existência:** se há litígio judicial sobre se o fato danoso ocorreu, há <mark style="background:#fff88f">incerteza quanto à existência do passivo</mark> até que a decisão judicial esclareça a situação `(item 4.35, p. 57)`.
    - Promulgação de lei não cria passivo por si só: exige a ocorrência da atividade operacional sobre a qual a lei incide.
 
 3. **Patrimônio Líquido (item 4.63):**
    > *A participação residual nos ativos da entidade após a dedução de todos os seus passivos.*
-   - Composto por: Capital Social, Reservas de Capital, Ajustes de Avaliação Patrimonial (AAP), Reservas de Lucros, Ações em Tesouraria (redutora) e Prejuízos Acumulados.
-   - ⚠️ O total do PL contábil **não equivale ao valor de mercado da entidade**, pois não contempla ativos gerados internamente que não atendem aos critérios de reconhecimento (goodwill gerado internamente) nem o valor presente das oportunidades de lucros futuros `(item 6.88, p. 71)`.
+   - Composto por: Capital Social, Reservas de Capital, Ajustes de Avaliação Patrimonial (AAP), Reservas de Lucros, <mark style="background:#fff88f">Ações em Tesouraria (redutora)</mark> e Prejuízos Acumulados.
+   - ⚠️ O total do PL contábil <mark style="background:rgba(255,0,0,0.25)">**não equivale ao valor de mercado da entidade**</mark>, pois não contempla ativos gerados internamente que não atendem aos critérios de reconhecimento (goodwill gerado internamente) nem o valor presente das oportunidades de lucros futuros `(item 6.88, p. 71)`.
 
 4. **Receitas e Despesas (Desempenho, itens 4.68 e 4.69):**
-   - **Receitas:** aumentos nos ativos ou reduções nos passivos que resultam em aumentos no patrimônio líquido, exceto aqueles referentes a contribuições de detentores de direitos sobre o patrimônio (aportes de capital).
-   - **Despesas:** reduções nos ativos ou aumentos nos passivos que resultam em reduções no patrimônio líquido, exceto aqueles referentes a distribuições aos detentores de direitos sobre o patrimônio (dividendos e JCP).
+   - **Receitas:** aumentos nos ativos ou reduções nos passivos que resultam em aumentos no patrimônio líquido, <span class="g-cond">exceto aqueles referentes a contribuições</span> de detentores de direitos sobre o patrimônio (aportes de capital).
+   - **Despesas:** reduções nos ativos ou aumentos nos passivos que resultam em reduções no patrimônio líquido, <span class="g-cond">exceto aqueles referentes a distribuições</span> aos detentores de direitos sobre o patrimônio (dividendos e JCP).
 
 5. **Contrato Executório (itens 4.56 a 4.58):**
    - Contrato (ou parte de contrato) igualmente não cumprido: nenhuma das partes cumpriu qualquer obrigação, ou ambas cumpriram em igual extensão.
@@ -539,17 +539,17 @@ Os elementos dividem-se em patrimoniais (Balanço Patrimonial) e de desempenho (
 
 #### Capítulo 5: Reconhecimento e Desreconhecimento
 
-- **Processo de Reconhecimento (itens 5.1 a 5.5):** processo de capturar para inclusão no BP ou DRE/DRA item que atenda à definição de um dos elementos. O valor pelo qual é reconhecido é o seu **valor contábil** (*carrying amount*).
+- **Processo de Reconhecimento (itens 5.1 a 5.5):** processo de capturar para inclusão no BP ou DRE/DRA item que atenda à definição de um dos elementos. O valor pelo qual é reconhecido é o seu <mark style="background:#fff88f">**valor contábil**</mark> (*carrying amount*).
 - **Critérios de Reconhecimento no R2 (itens 5.6 a 5.11):**
   - Um item que atende à definição de ativo ou passivo deve ser reconhecido somente se resultar em:
     1. **Informações Relevantes:** avalia-se a incerteza de existência e a baixa probabilidade de fluxos de entrada ou saída. Mesmo com baixa probabilidade, se a informação for relevante (ex.: derivativos de proteção ou garantias), o reconhecimento pode ser exigido.
     2. **Representação Fidedigna:** considera-se o nível de **incerteza na mensuração**. O uso de estimativas razoáveis é comum e não prejudica a utilidade das informações, desde que a estimativa seja descrita e justificada com transparência `(item 5.19, p. 63)`.
     3. **Restrição de Custo:** os benefícios da informação devem superar o custo de levantá-la.
-  - ⚠️ **Superação da regra antiga do R1:** No CPC 00 (R1), exigia-se cumulativamente que o fluxo fosse provável (> 50%) e que o custo fosse confiavelmente mensurável. No CPC 00 (R2), os critérios foram flexibilizados para o binômio *relevância + representação fidedigna*.
+  - ⚠️ **Superação da regra antiga do R1:** No CPC 00 (R1), exigia-se cumulativamente que o fluxo fosse provável (> 50%) e que o custo fosse confiavelmente mensurável. No CPC 00 (R2), os critérios foram flexibilizados para o binômio <mark style="background:#fff88f">*relevância + representação fidedigna*</mark>.
 - **Confrontação entre Custos e Receitas (*Matching*, item 5.5):** o reconhecimento de despesas simultaneamente com a respectiva receita (ex.: CMV reconhecido no momento da venda da mercadoria) decorre do reconhecimento de mudanças em ativos e passivos. **Contudo, a confrontação <mark style="background:rgba(255,0,0,0.25)">NÃO é um objetivo autônomo</mark> da Estrutura Conceitual e NÃO autoriza o reconhecimento de ativos ou passivos artificiais no balanço** (ex.: diferimento indevido de gastos que não atendam à definição de ativo) `(CPC 00, p. 63 e FCC TJ-ES)`.
 - **Desreconhecimento / Baixa (itens 5.26 a 5.33):**
-  - **Ativo:** retirado do balanço quando a entidade **perde o controle** da totalidade ou de parte do ativo (venda, perda, sinistro, doação) `(item 5.26, p. 64)`.
-  - **Passivo:** retirado do balanço quando a entidade **não tem mais uma obrigação presente** pela totalidade ou parte do passivo (liquidação, perdão da dívida ou substituição de obrigações).
+  - **Ativo:** retirado do balanço quando a entidade <mark style="background:#fff88f">**perde o controle**</mark> da totalidade ou de parte do ativo (venda, perda, sinistro, doação) `(item 5.26, p. 64)`.
+  - **Passivo:** retirado do balanço quando a entidade <mark style="background:#fff88f">**não tem mais uma obrigação presente**</mark> pela totalidade ou parte do passivo (liquidação, perdão da dívida ou substituição de obrigações).
 
 ---
 
@@ -598,14 +598,14 @@ Os elementos patrimoniais são quantificados em unidades monetárias. O CPC 00 (
 #### Capítulo 7: Apresentação e Divulgação
 
 - **Comunicação Efetiva (itens 7.1 a 7.6):** a informação deve ser estruturada balanceando detalhes e síntese.
-  - *Agregação:* combinação de itens com características compartilhadas. Torna a informação resumida e inteligível, mas não deve obscurecer detalhes materiais nem agregar itens heterogêneos.
+  - *Agregação:* combinação de itens com características compartilhadas. Torna a informação resumida e inteligível, mas <mark style="background:rgba(255,0,0,0.25)">não deve obscurecer detalhes materiais</mark> nem agregar itens heterogêneos.
 - ⚠️ **Proibição da Compensação (*Non-offsetting*, item 7.7):**
   - **Regra geral:** ativo e passivo, ou receita e despesa, **NÃO devem ser compensados**, <mark style="background:rgba(255,0,0,0.25)">a menos que exigido ou expressamente permitido</mark> por pronunciamento técnico específico `(CPC 00 R2, p. 72 c/c CPC 26)`.
-  - Compensar agrupa itens não correlatos e oculta a real posição financeira e solvência da entidade. *Exemplo de permissão expressa:* compensação de saldo de ICMS a Recuperar e ICMS a Recolher para apresentação líquida no balanço.
+  - Compensar agrupa itens não correlatos e <mark style="background:#fff88f">oculta a real posição financeira</mark> e solvência da entidade. *Exemplo de permissão expressa:* compensação de saldo de ICMS a Recuperar e ICMS a Recolher para apresentação líquida no balanço.
 - **DRE vs. DRA / Outros Resultados Abrangentes (itens 7.14 a 7.19):**
   - **DRE:** fonte primária da informação de desempenho financeiro. Regra geral: todas as receitas e despesas do período são registradas na DRE.
-  - **Outros Resultados Abrangentes (DRA/ORA):** somente itens autorizados excepcionalmente por CPCs específicos transitam direto pelo PL em ORA (ex.: Ajuste de Avaliação Patrimonial em ativos a valor justo no CPC 48 ou reavaliação permitida no exterior).
-  - **Princípio da Reciclagem:** os valores acumulados em ORA devem ser reclassificados para a DRE em períodos subsequentes quando essa transferência resultar em informação mais relevante e fidedigna (ressalvadas exceções normativas em que a reciclagem é vedada, como no caso de instrumentos patrimoniais designados ao VJORA).
+  - **Outros Resultados Abrangentes (DRA/ORA):** <span class="g-cond">somente itens autorizados excepcionalmente por CPCs específicos</span> transitam direto pelo PL em ORA (ex.: Ajuste de Avaliação Patrimonial em ativos a valor justo no CPC 48 ou reavaliação permitida no exterior).
+  - **Princípio da Reciclagem:** os valores acumulados em ORA devem ser <mark style="background:#fff88f">reclassificados para a DRE</mark> em períodos subsequentes quando essa transferência resultar em informação mais relevante e fidedigna (ressalvadas exceções normativas em que a <span class="g-cond">reciclagem é vedada</span>, como no caso de instrumentos patrimoniais designados ao VJORA).
 
 > [!example]- Cobrado em prova (FGV, questões do PDF Estratégia, CPC 00 e CPC 26, apresentação)
 > - FGV, TJ-RN 2023 → a entidade **não precisa** fazer a divulgação exigida por um pronunciamento **se a informação não for material**; não existe limite de 10% (gab. C, PDF 16 p. 89).
@@ -625,7 +625,7 @@ A entidade deve selecionar o conceito de capital com base nas necessidades infor
      - *Unidade monetária nominal:* compara reais nominais de fim de período com reais nominais do início.
      - *Unidade de poder aquisitivo constante (moeda constante):* corrige os ativos líquidos iniciais pela inflação antes de apurar o lucro.
 2. **Capital Físico:**
-   - Capital é a **capacidade produtiva física ou operacional** da entidade (ex.: unidades produzidas por dia, capacidade de carga, volume operacional).
+   - Capital é a <mark style="background:#fff88f">**capacidade produtiva física ou operacional**</mark> da entidade (ex.: unidades produzidas por dia, capacidade de carga, volume operacional).
    - Adotado quando a preocupação central é manter o volume operacional e repor integralmente a capacidade instalada.
 
 ##### 2. Apuração do Lucro e Ajustes de Manutenção
@@ -635,7 +635,7 @@ A entidade deve selecionar o conceito de capital com base nas necessidades infor
   Todo o excedente monetário apurado sobre o custo histórico constitui lucro contábil.
 - **Sob a Manutenção do Capital Físico:**
   - O lucro só é auferido se a capacidade física de produção no fim do exercício superar a capacidade física no início.
-  - ⚠️ **Ganhos de Estocagem e Reposição (*Holding Gains*):** Os aumentos nos custos de reposição dos ativos necessários para manter a capacidade operacional **são ajustes de manutenção de capital no PL** e **NÃO integram o resultado como lucro!** `(p. 75, 80–82)`.
+  - ⚠️ **Ganhos de Estocagem e Reposição (*Holding Gains*):** Os aumentos nos custos de reposição dos ativos necessários para manter a capacidade operacional **são ajustes de manutenção de capital no PL** e <mark style="background:rgba(255,0,0,0.25)">**NÃO integram o resultado como lucro!**</mark> `(p. 75, 80–82)`.
 
 > [!tip]- Lupa: Manutenção de Capital Financeiro × Físico
 > **A ideia em uma frase:** no capital financeiro, o lucro é medido em dinheiro; no capital físico, o aumento do custo para repor o estoque come o lucro e vira ajuste no PL.
@@ -730,8 +730,8 @@ A evolução dos princípios fundamentais no Brasil divide-se em três marcos cr
    - Retirou o termo "Fundamentais", passando a denominá-los estritamente de "Princípios de Contabilidade".
 3. **Resolução CFC nº 1.530/2017 e a convergência ao CPC 00 (R2):**
    - O CFC revogou formalmente a Resolução 750/93 para harmonizar o arcabouço brasileiro com as IFRS emitidas pelo IASB;
-   - Os preceitos materiais dos antigos princípios foram absorvidos e integrados no **CPC 00 (R2)**: a Continuidade como premissa subjacente; a Oportunidade dividida entre a Representação Fidedigna (integridade) e a Tempestividade; a Prudência como componente da Neutralidade; a Competência como regime de elaboração; e o Valor Original dentro do capítulo de Bases de Mensuração;
-   - 🚨 **Por que as bancas (CEBRASPE, FCC, FGV, FUNDATEC, IDECAN) continuam cobrando a Resolução 750/93?** As bancas consideram os 6 princípios como patrimônio doutrinário e teórico permanente da Contabilidade, cobrando frequentemente a sua literalidade e suas distinções com base na redação da Resolução 1.282/10.
+   - Os preceitos materiais dos antigos princípios foram absorvidos e integrados no **CPC 00 (R2)**: a Continuidade como premissa subjacente; a Oportunidade dividida entre a Representação Fidedigna (integridade) e a Tempestividade; a <mark style="background:#fff88f">Prudência como componente da Neutralidade</mark>; a Competência como regime de elaboração; e o Valor Original dentro do capítulo de Bases de Mensuração;
+   - 🚨 **Por que as bancas (CEBRASPE, FCC, FGV, FUNDATEC, IDECAN) continuam cobrando a Resolução 750/93?** As bancas consideram os 6 princípios como <mark style="background:#fff88f">patrimônio doutrinário e teórico permanente</mark> da Contabilidade, cobrando frequentemente a sua literalidade e suas distinções com base na redação da Resolução 1.282/10.
 
 ---
 
@@ -992,7 +992,7 @@ Sobre o Razão, o PDF diz que a regra geral é facultativo, com exceção na leg
 | **Extrínsecas** | o livro como documento | **autenticação** pela Junta Comercial (hoje eletrônica, com o SPED); **termo de abertura** e **termo de encerramento**, assinados por representante legal e por contabilista habilitado |
 
 - Erro de lançamento se corrige por **novo lançamento**, e não por rasura, corretivo ou alteração manual (p. 18).
-- Nenhum registro pode existir antes do termo de abertura; o que vier antes é desconsiderado. O termo de encerramento ocorre ao fim do livro ou do exercício social (p. 20).
+- Nenhum registro pode existir <span class="g-cond">antes do termo de abertura</span>; o que vier antes é desconsiderado. O termo de encerramento ocorre ao fim do livro ou do exercício social (p. 20).
 - ⚠️ Sem todas as formalidades, o Diário **perde a validade como prova em favor da empresa** (p. 20).
 
 > [!tip]- Lupa: formalidades intrínsecas × extrínsecas
@@ -1019,13 +1019,13 @@ Além dos livros contábeis comuns a qualquer empresário (Livro Diário), a Lei
 Os livros fiscais destinam-se ao controle, fiscalização e apuração de tributos perante a Fazenda Pública (federal, estadual e municipal):
 - **Livro Registro de Inventário:** obrigatório pela legislação do IRPJ (RIR/18), ICMS e IPI. <mark style="background:#fff88f">Registra a totalidade das mercadorias, matérias-primas, produtos em elaboração e bens em estoque</mark> existentes na data do encerramento do exercício social, com seus respectivos custos unitários e totais.
 - **Livros Registro de Entradas e Registro de Saídas:** escrituram cronologicamente todos os documentos fiscais (notas fiscais) de compras e vendas de mercadorias e insumos.
-- **Livros de Apuração do ICMS e IPI:** apuram o confronto mensal entre o imposto a recuperar (crédito) e o imposto devido (débito) em virtude do princípio constitucional da não cumulatividade.
-- **LALUR (Livro de Apuração do Lucro Real) e LACS:** livro fiscal-societário obrigatório para empresas tributadas pelo Lucro Real (Parte A: adições, exclusões e compensações ao lucro contábil; Parte B: controle de valores que afetarão o lucro real futuro, como prejuízos fiscais acumulados a compensar).
+- **Livros de Apuração do ICMS e IPI:** apuram o <mark style="background:#fff88f">confronto mensal</mark> entre o imposto a recuperar (crédito) e o imposto devido (débito) em virtude do princípio constitucional da não cumulatividade.
+- **LALUR (Livro de Apuração do Lucro Real) e LACS:** livro fiscal-societário obrigatório para <mark style="background:#fff88f">empresas tributadas pelo Lucro Real</mark> (Parte A: adições, exclusões e compensações ao lucro contábil; Parte B: controle de valores <mark style="background:#fff88f">que afetarão o lucro real futuro</mark>, como prejuízos fiscais acumulados a compensar).
 
 ##### Guarda e Conservação de Livros e Documentos (Código Civil, art. 1.194)
-- A empresa é obrigada a conservar em boa guarda toda a escrituração contábil, livros, correspondências e documentos comprobatórios **enquanto não ocorrer a prescrição ou decadência** dos direitos e obrigações neles consubstanciados (Código Civil, art. 1.194 c/c CTN, art. 195, parágrafo único).
-- *Prazos de guarda de prova:* mínimo de **5 anos** para a legislação tributária (prazo decadencial/presricional do crédito tributário); **10 anos** para o direito empresarial geral e responsabilidade societária; e **30 anos** para o FGTS (prazo histórico do STF).
-- *Uso de códigos e abreviaturas (ITG 2000 R1, item 11):* admite-se o emprego de códigos e abreviaturas nos históricos dos lançamentos, desde que constem em livro de codificação próprio formalmente aprovado e arquivado no órgão de registro competente (Junta Comercial).
+- A empresa é obrigada a conservar em boa guarda toda a escrituração contábil, livros, correspondências e documentos comprobatórios <mark style="background:rgba(255,0,0,0.25)">**enquanto não ocorrer a prescrição ou decadência**</mark> dos direitos e obrigações neles consubstanciados (Código Civil, art. 1.194 c/c CTN, art. 195, parágrafo único).
+- *Prazos de guarda de prova:* <span class="g-prazo">mínimo de **5 anos**</span> para a legislação tributária (prazo decadencial/presricional do crédito tributário); <span class="g-prazo">**10 anos**</span> para o direito empresarial geral e responsabilidade societária; e **30 anos** para o FGTS (prazo histórico do STF).
+- *Uso de códigos e abreviaturas (ITG 2000 R1, item 11):* admite-se o emprego de códigos e abreviaturas nos históricos dos lançamentos, <span class="g-cond">desde que constem em livro de codificação próprio</span> formalmente aprovado e arquivado no órgão de registro competente (Junta Comercial).
 
 ---
 
@@ -1111,16 +1111,16 @@ Conta contábil é o instrumento técnico de identificação, agrupamento e mens
 
 ##### 2. Classificação pela Movimentação: Unilaterais vs Bilaterais
 - **Contas Unilaterais:** movimentam-se ordinariamente em apenas um dos sentidos ao longo do exercício (ou só a débito, ou só a crédito):
-  - *Contas de Despesas:* recebem débitos ao longo do ano para registrar os custos e despesas incorridas; só são creditadas excepcionalmente no encerramento do exercício para apuração do resultado (ARE) ou por estorno de lançamento indevido.
-  - *Contas de Receitas:* recebem créditos ao longo do ano para registrar as receitas auferidas; só são debitadas no encerramento para transferência ao ARE ou por estorno.
-- **Contas Bilaterais:** movimentam-se rotineiramente nos dois sentidos (recebem débitos e créditos constantes durante o curso normal dos negócios). Ex.: Caixa, Bancos Conta Movimento, Clientes (debita na venda a prazo, credita no recebimento), Fornecedores (credita na compra a prazo, debita no pagamento).
+  - *Contas de Despesas:* recebem débitos ao longo do ano para registrar os custos e despesas incorridas; <mark style="background:#fff88f">só são creditadas excepcionalmente no encerramento</mark> do exercício para apuração do resultado (ARE) ou por estorno de lançamento indevido.
+  - *Contas de Receitas:* recebem créditos ao longo do ano para registrar as receitas auferidas; <mark style="background:#fff88f">só são debitadas no encerramento</mark> para transferência ao ARE ou por estorno.
+- **Contas Bilaterais:** movimentam-se rotineiramente <mark style="background:#fff88f">nos dois sentidos</mark> (recebem débitos e créditos constantes durante o curso normal dos negócios). Ex.: Caixa, Bancos Conta Movimento, Clientes (debita na venda a prazo, credita no recebimento), Fornecedores (credita na compra a prazo, debita no pagamento).
 
 ##### 3. Classificação pela Estabilidade do Saldo: Estáveis vs Instáveis (Mistas)
-- **Contas Estáveis (de Saldo Constante):** mantêm invariavelmente a mesma natureza de saldo (ou sempre devedor, ou sempre credor). Ex.: Terrenos (sempre devedor), Capital Social (sempre credor), Salários a Pagar (sempre credor).
+- **Contas Estáveis (de Saldo Constante):** mantêm invariavelmente a <mark style="background:#fff88f">mesma natureza de saldo</mark> (ou sempre devedor, ou sempre credor). Ex.: Terrenos (sempre devedor), Capital Social (sempre credor), Salários a Pagar (sempre credor).
 - **Contas Instáveis ou de Saldo Misto:** podem apresentar ora saldo devedor, ora saldo credor, dependendo da situação factual da entidade:
-  - *Ajuste de Avaliação Patrimonial (AAP):* apresenta saldo credor se os ganhos a valor justo superarem as perdas; apresenta saldo devedor se as perdas superarem os ganhos.
-  - *Apuração do Resultado do Exercício (ARE):* conta transitória de encerramento; apresenta saldo credor se houver lucro no exercício e saldo devedor se houver prejuízo.
-  - *Bancos c/ Movimento (em caso de Cheque Especial):* saldo devedor quando há recursos disponíveis (Ativo Circulante); converte-se em saldo credor quando a conta fica descoberta utilizando limite de crédito bancário (deve ser reclassificada para Passivo Circulante — Empréstimos Bancários no balanço).
+  - *Ajuste de Avaliação Patrimonial (AAP):* apresenta <mark style="background:#fff88f">saldo credor se os ganhos a valor justo superarem as perdas</mark>; apresenta saldo devedor se as perdas superarem os ganhos.
+  - *Apuração do Resultado do Exercício (ARE):* <mark style="background:#fff88f">conta transitória de encerramento</mark>; apresenta saldo credor se houver lucro no exercício e saldo devedor se houver prejuízo.
+  - *Bancos c/ Movimento (em caso de Cheque Especial):* saldo devedor quando há recursos disponíveis (Ativo Circulante); converte-se em saldo credor quando a conta fica descoberta utilizando limite de crédito bancário (deve ser <mark style="background:#fff88f">reclassificada para Passivo Circulante</mark> — Empréstimos Bancários no balanço).
 
 ##### 4. Estrutura de um Plano de Contas Padronizado
 O Plano de Contas é o conjunto ordenado de normas, diretrizes e codificação que orienta a escrituração de todos os fatos contábeis da entidade. É composto formalmente por três partes:
@@ -1161,7 +1161,7 @@ O **Razonete (gráfico em T)** é a representação gráfica simplificada do Liv
 As **contas retificadoras (ou redutoras)** figuram no mesmo grupo contábil do elemento patrimonial que corrigem, mas apresentam <mark style="background:#fff88f">natureza e saldo opostos</mark> ao grupo a que pertencem:
 - **Contas Retificadoras do Ativo (Saldo CREDOR):**
   - *Exemplos:* (-) Perdas Estimadas com Créditos de Liquidação Duvidosa (PECLD); (-) Depreciação, Amortização e Exaustão Acumulada; (-) Ajuste a Valor Presente de Clientes; (-) Perdas por Redução ao Valor Recuperável (Impairment).
-  - *Mecânica:* Como o Ativo tem saldo devedor, a conta que o retifica tem **saldo credor**. Um aumento na provisão/PECLD é registrado a **crédito**, reduzindo o ativo total.
+  - *Mecânica:* Como o Ativo tem saldo devedor, a conta que o retifica tem <mark style="background:#fff88f">**saldo credor**</mark>. Um aumento na provisão/PECLD é registrado a **crédito**, reduzindo o ativo total.
 - **Contas Retificadoras do Passivo (Saldo DEVEDOR):**
   - *Exemplos:* (-) Encargos Financeiros a Transcorrer (em duplicatas descontadas e empréstimos); (-) Custos de Transação a Amortizar; (-) Deságio na Emissão de Debêntures.
   - *Mecânica:* Como o Passivo tem saldo credor, a retificadora nasce e aumenta por **débito**.
@@ -1171,7 +1171,7 @@ As **contas retificadoras (ou redutoras)** figuram no mesmo grupo contábil do e
 
 **Operações com financiamento, juros e desconto** *(p. 48–56)*
 
-- **Aquisição de bem financiado:** o bem entra no ativo e a dívida no passivo; o veículo é registrado pelo valor da transação (**Registro pelo Valor Original**). Veículo de R$ 120.000, 20% à vista: D Veículos 120.000 / C Caixa 24.000 / C Financiamentos 96.000 (p. 48–50).
+- **Aquisição de bem financiado:** o bem entra no ativo e a dívida no passivo; o veículo é registrado pelo valor da transação (<mark style="background:#fff88f">**Registro pelo Valor Original**</mark>). Veículo de R$ 120.000, 20% à vista: D Veículos 120.000 / C Caixa 24.000 / C Financiamentos 96.000 (p. 48–50).
 - **Subscrição e integralização de capital** (p. 43–48): o PDF traz exemplos com Capital a Integralizar; o cofre já tem o assunto em `Capital Social (Subscrito, a Realizar, Realizado)`.
 
 | Operação (exemplo do PDF) | Lançamento | Fórmula |
@@ -1258,7 +1258,7 @@ A conta **ARE (Apuração do Resultado do Exercício)** é uma conta transitóri
      D — Apuração do Resultado do Exercício (ARE)       (Zera o saldo credor)
      C — Lucros ou Prejuízos Acumulados / Destinações   (Passa ao PL)
      ```
-   - **Saldo Devedor (Despesas > Receitas):** indica **PREJUÍZO LÍQUIDO DO EXERCÍCIO**. O ARE é creditado para zerar e debita-se a conta redutora do PL:
+   - **Saldo Devedor (Despesas > Receitas):** indica <mark style="background:#fff88f">**PREJUÍZO LÍQUIDO DO EXERCÍCIO**</mark>. O ARE é creditado para zerar e debita-se a conta redutora do PL:
      ```
      D — Prejuízos Acumulados (Patrimônio Líquido)      (Conta devedora no PL)
      C — Apuração do Resultado do Exercício (ARE)       (Zera o saldo devedor)
@@ -1270,13 +1270,13 @@ A conta **ARE (Apuração do Resultado do Exercício)** é uma conta transitóri
 
 🚨 **Mudança Estrutural da Lei 11.638/07 (art. 176, § 6º da Lei 6.404/76):**
 Para as **Sociedades por Ações (S/A abertas e fechadas)**, a conta Lucros Acumulados é uma conta estritamente de trânsito e <mark style="background:#fff88f">NÃO PODE apresentar saldo positivo no Balanço Patrimonial</mark> ao fim do exercício social:
-- A totalidade do lucro líquido apurado deve ser **obrigatoriamente destinada** pela Assembleia Geral Ordinária (AGO), mediante proposta da administração, para:
+- A totalidade do lucro líquido apurado deve ser <mark style="background:#fff88f">**obrigatoriamente destinada**</mark> pela Assembleia Geral Ordinária (AGO), mediante proposta da administração, para:
   1. **Absorção de Prejuízos Acumulados** de exercícios anteriores (prioridade legal absoluta, art. 189);
   2. **Constituição de Reservas de Lucros** (Reserva Legal, Estatutária, para Contingências, de Retenção de Lucros, de Incentivos Fiscais);
   3. **Distribuição de Dividendos Obrigatórios** aos acionistas (art. 202);
   4. **Aumento do Capital Social**.
 - *No Balanço Patrimonial das S/A:* a conta só pode figurar se apresentar **saldo devedor (Prejuízos Acumulados)**.
-- ⚠️ *Atenção para outras entidades (LTDA):* para as sociedades limitadas, a retenção de lucros acumulados sem destinação específica para reservas continua admitida pela legislação civil e fiscal, não se aplicando a proibição estrita das S/A.
+- ⚠️ *Atenção para outras entidades (LTDA):* para as sociedades limitadas, a retenção de lucros acumulados sem destinação específica para reservas continua admitida pela legislação civil e fiscal, <mark style="background:rgba(255,0,0,0.25)">não se aplicando a proibição estrita das S/A</mark>.
 
 ---
 
@@ -1443,8 +1443,8 @@ Os acontecimentos que ocorrem no cotidiano de uma entidade dividem-se em duas ca
 ##### 1. Atos Administrativos (Atos Contábeis)
 Acontecimentos da gestão que <mark style="background:#fff88f">NÃO provocam alterações imediatas no patrimônio</mark> da entidade (nem em sua composição qualitativa, nem no valor do Patrimônio Líquido).
 - **Controle contábil:**
-  - Podem ser registrados em **contas de compensação** (sistema de compensação onde um débito e um crédito de igual valor não interferem no Ativo, Passivo ou PL real).
-  - Devem ser evidenciados em **Notas Explicativas** quando forem relevantes ou puderem afetar o patrimônio no futuro (art. 176, § 4º da Lei 6.404/76).
+  - Podem ser registrados em <mark style="background:#fff88f">**contas de compensação**</mark> (sistema de compensação onde um débito e um crédito de igual valor não interferem no Ativo, Passivo ou PL real).
+  - Devem ser evidenciados em **Notas Explicativas** <span class="g-cond">quando forem relevantes</span> ou puderem afetar o patrimônio no futuro (art. 176, § 4º da Lei 6.404/76).
 - **Exemplos clássicos de Atos Administrativos:**
   1. *Assinatura de contratos:* contrato de compra de matéria-prima para entrega e pagamento futuros (o fato contábil só ocorre quando a mercadoria for recebida ou houver pagamento adiantado).
   2. *Avais e fianças concedidos ou recebidos:* garantias prestadas a terceiros (compromisso contingente sem desembolso financeiro imediato).
@@ -1460,12 +1460,12 @@ Classificam-se em três grupos fundamentais:
 
 ###### A) Fatos Permutativos (Qualitativos ou Compensativos)
 Alteram a **composição específica** dos elementos patrimoniais (Ativo e/ou Passivo) **sem modificar o montante monetário do Patrimônio Líquido** ($\Delta \text{PL} = 0$).
-- **Permuta exclusiva no Ativo:** troca de um bem/direito por outro (ex.: compra à vista de mercadorias `D Estoque / C Caixa`; recebimento de duplicata sem juros `D Bancos / C Clientes`; aplicação financeira à vista).
-- **Permuta exclusiva no Passivo:** troca de uma obrigação por outra (ex.: novação de dívida com fornecedor mediante emissão de debêntures ou notas promissórias `D Fornecedores / C Títulos a Pagar`).
+- **Permuta exclusiva no Ativo:** <mark style="background:#fff88f">troca de um bem/direito por outro</mark> (ex.: compra à vista de mercadorias `D Estoque / C Caixa`; recebimento de duplicata sem juros `D Bancos / C Clientes`; aplicação financeira à vista).
+- **Permuta exclusiva no Passivo:** <mark style="background:#fff88f">troca de uma obrigação por outra</mark> (ex.: novação de dívida com fornecedor mediante emissão de debêntures ou notas promissórias `D Fornecedores / C Títulos a Pagar`).
 - **Permuta entre Ativo e Passivo:**
-  - *Com aumento simultâneo:* aquisição de mercadorias ou imobilizado a prazo (`D Estoques / C Fornecedores`). O Ativo e o Passivo aumentam no mesmo valor, mantendo o PL inalterado.
-  - *Com redução simultânea:* quitação de empréstimo ou fornecedor à vista (`D Fornecedores / C Caixa`). O Ativo e o Passivo diminuem no mesmo valor, mantendo o PL inalterado.
-- **Permuta interna no Patrimônio Líquido:** incorporação de reservas ao capital social (`D Reserva de Lucros / C Capital Social`). Modifica a composição interna do PL sem alterar seu total.
+  - *Com aumento simultâneo:* aquisição de mercadorias ou imobilizado a prazo (`D Estoques / C Fornecedores`). O Ativo e o Passivo aumentam no mesmo valor, <mark style="background:#fff88f">mantendo o PL inalterado</mark>.
+  - *Com redução simultânea:* quitação de empréstimo ou fornecedor à vista (`D Fornecedores / C Caixa`). <mark style="background:#fff88f">O Ativo e o Passivo diminuem no mesmo valor</mark>, mantendo o PL inalterado.
+- **Permuta interna no Patrimônio Líquido:** incorporação de reservas ao capital social (`D Reserva de Lucros / C Capital Social`). Modifica a composição interna do PL <mark style="background:#fff88f">sem alterar seu total</mark>.
 
 ###### B) Fatos Modificativos (Quantitativos)
 Provocam **variação no montante total do Patrimônio Líquido** ($\Delta \text{PL} \neq 0$), decorrente do reconhecimento de receitas ou despesas.
@@ -1493,8 +1493,8 @@ Combinam, em um mesmo evento, **uma permuta entre elementos patrimoniais e uma v
 
 As variações patrimoniais ativas e passivas decorrentes de eventos extraordinários, fortuitos ou imprevistos dividem-se doutrinariamente em **Superveniências** e **Insubsistências** (LDI Contabilidade Geral Aula 04, p. 51-53):
 
-- **Superveniências:** fatos extraordinários que geram o **surgimento superveniente** (nascimento) de novos elementos no patrimônio que antes não existiam.
-- **Insubsistências:** fatos extraordinários que geram a **cessação de subsistência** (desaparecimento, perecimento ou cancelamento) de elementos patrimoniais que já integravam o balanço.
+- **Superveniências:** fatos extraordinários que geram o <mark style="background:#fff88f">**surgimento superveniente**</mark> (nascimento) de novos elementos no patrimônio que antes não existiam.
+- **Insubsistências:** fatos extraordinários que geram a <mark style="background:#fff88f">**cessação de subsistência**</mark> (desaparecimento, perecimento ou cancelamento) de elementos patrimoniais que já integravam o balanço.
 
 **O Quadrante Fundamental das Variações Extraordinárias:**
 
@@ -1667,8 +1667,8 @@ As vendas e compras a prazo trazem embutidos em seu valor nominal juros e encarg
 2. **Segregar o resultado com precisão:** isolar a **receita bruta de vendas / custo dos produtos** (atividade operacional fim) do **resultado financeiro** (juros da transação a prazo apropriados por competência *pro rata tempore*).
 
 **Critérios de Obrigatoriedade segundo a Lei das S/A:**
-- **Ativos (art. 183, VIII):** os elementos decorrentes de operações de **longo prazo** são ajustados a valor presente **obrigatoriamente**; os de **curto prazo**, somente quando houver **efeito relevante**.
-- **Passivos (art. 184, III):** as obrigações, encargos e riscos classificados no **passivo não circulante** são ajustados a valor presente **obrigatoriamente**; os de **curto prazo**, somente quando houver **efeito relevante**.
+- **Ativos (art. 183, VIII):** os elementos decorrentes de operações de **longo prazo** são ajustados a valor presente <mark style="background:#fff88f">**obrigatoriamente**</mark>; os de **curto prazo**, <span class="g-cond">somente quando houver **efeito relevante**</span>.
+- **Passivos (art. 184, III):** as obrigações, encargos e riscos classificados no <mark style="background:#fff88f">**passivo não circulante**</mark> são ajustados a valor presente **obrigatoriamente**; os de **curto prazo**, <span class="g-cond">somente quando houver **efeito relevante**</span>.
 
 > [!quote]- Texto literal: Lei 6.404/76, art. 183, VIII e art. 184, III (LDI CPC 12, p. 4)
 > "Art. 183. No balanço, os elementos do ativo serão avaliados segundo os seguintes critérios: (...)
@@ -1686,10 +1686,10 @@ As vendas e compras a prazo trazem embutidos em seu valor nominal juros e encarg
 #### 2. Diretrizes de Mensuração e a Taxa de Desconto (itens 7 a 26)
 
 - **Momento do cálculo:** o AVP deve ser apurado, como regra geral, no <mark style="background:#fff88f">reconhecimento inicial</mark> da transação (CPC 12, item 21).
-- **Regime de capitalização:** quantificação obrigatória a **juros compostos**, utilizando o **método da taxa efetiva de juros**. É vedada a adoção de juros simples na quantificação de ativos e passivos sob o CPC 12.
+- **Regime de capitalização:** quantificação obrigatória a <mark style="background:#fff88f">**juros compostos**</mark>, utilizando o **método da taxa efetiva de juros**. <mark style="background:rgba(255,0,0,0.25)">É vedada a adoção de juros simples</mark> na quantificação de ativos e passivos sob o CPC 12.
 - 🚨 **A Taxa de Desconto deve ser Bruta de Tributos (item 26):** a taxa aplicada para desconto dos fluxos de caixa <mark style="background:#fff88f">DEVE SER expressa <mark style="background:rgba(255,0,0,0.25)">ANTES dos impostos</mark> (não líquida de efeitos fiscais)</mark>! A assertiva de que a taxa deve ser líquida de tributos é uma das pegadinhas mais recorrentes da FCC e do CEBRASPE.
 - 🚨 **Prevalência da Taxa de Mercado sobre Taxas Subsidiadas:** a taxa de desconto <mark style="background:rgba(255,0,0,0.25)">deve refletir as melhores avaliações do mercado</mark> quanto ao valor do dinheiro no tempo e aos riscos específicos da contraparte e do ativo/passivo. Se a empresa realizar uma venda a prazo com juros favorecidos ou subsidiados a clientes especiais ou partes relacionadas (ex.: taxa contratual de 0,5% a.m. quando a taxa de mercado para crédito equivalente é de 1,0% a.m.), <mark style="background:#fff88f">deve-se utilizar a taxa de mercado de 1,0% a.m.</mark> para ajustar a transação ao seu real valor justo (item 8 e 26).
-- **Estabilidade temporal da taxa de desconto:** a taxa estabelecida no reconhecimento inicial é mantida inalterada até a liquidação da operação. Oscilações posteriores nas taxas de juros de mercado **não geram ajuste retrospectivo**, a menos que ocorra novação ou renegociação contratual substantiva que caracterize uma nova transação.
+- **Estabilidade temporal da taxa de desconto:** a taxa estabelecida no reconhecimento inicial é mantida inalterada até a liquidação da operação. Oscilações posteriores nas taxas de juros de mercado <mark style="background:rgba(255,0,0,0.25)">**não geram ajuste retrospectivo**</mark>, <span class="g-cond">a menos que ocorra novação ou renegociação contratual substantiva</span> que caracterize uma nova transação.
 - ⚠️ **Itens Vedados de Ajuste a Valor Presente:**
   1. <mark style="background:#fff88f">**Tributos Diferidos (CPC 32, item 53):**</mark> é expressamente proibido descontar a valor presente ativos e passivos fiscais diferidos (IRPJ e CSLL diferidos).
   2. **Adiantamentos sem Devolução Monetária:** adiantamentos a fornecedores ou adiantamentos de clientes a serem liquidados mediante a futura entrega física de bens ou prestação de serviços (sem devolução em dinheiro sujeita à variação temporal).
@@ -1733,7 +1733,7 @@ O valor nominal total contratado é lançado no ativo e retificado pelo AVP, ing
   - Apropriação dos juros pela taxa efetiva:
   - `D — (-) Ajuste a Valor Presente de Clientes (Redutora do Ativo)` .. Juros Incorridos (ex.: R$ 500)
   - `C — Receita Financeira (DRE / Resultado)` ....................... Juros Incorridos (ex.: R$ 500)
-- **Resultado no Balanço:** O valor contábil líquido de Clientes aumenta mês a mês pelo transcurso do tempo até alcançar o valor de resgate de R$ 100.000 no vencimento.
+- **Resultado no Balanço:** O valor contábil líquido de Clientes <mark style="background:#fff88f">aumenta mês a mês pelo transcurso do tempo</mark> até alcançar o valor de resgate de R$ 100.000 no vencimento.
 
 #### B) Compra a Prazo (Passivo e Custo do Estoque / Imobilizado)
 O valor nominal da dívida é lançado no passivo e o <mark class="prova" style="background:rgba(0,170,170,0.28)">ativo adquirido ingressa pelo seu valor presente à vista</mark>:
@@ -1744,7 +1744,7 @@ O valor nominal da dívida é lançado no passivo e o <mark class="prova" style=
 - **Ao final de cada período:**
   - `D — Despesas Financeiras (DRE / Resultado)` .................... Juros Incorridos (ex.: R$ 500)
   - `C — (-) Encargos Financeiros a Transcorrer (Redutora do Passivo)` Juros Incorridos (ex.: R$ 500)
-- ⚠️ **Formação do Estoque (CPC 16):** primeiro calcula-se o AVP da compra; o custo do estoque é formado sobre esse **valor presente**, somando fretes e seguros pagos e deduzindo tributos recuperáveis. Juros futuros **nunca** compõem o custo do estoque!
+- ⚠️ **Formação do Estoque (CPC 16):** primeiro calcula-se o AVP da compra; o custo do estoque é formado sobre esse **valor presente**, somando fretes e seguros pagos e deduzindo tributos recuperáveis. <mark style="background:rgba(255,0,0,0.25)">Juros futuros **nunca** compõem o custo do estoque</mark>!
 
 > [!example]- Prova anterior: FGV 2023 · RFB Analista (Gerais) · Q38 (gab. C · oficial)
 > **Trecho usado:** "ativo adquirido ingressa pelo seu valor presente à vista"
@@ -1795,14 +1795,14 @@ Contratação de apólice de seguro com vigência de 24 meses que custaria R$ 24
 - `D — Prêmios de Seguros a Apropriar (Ativo Circulante)` ........ R$ 24.000 (valor presente à vista)
 - `D — (-) Juros a Transcorrer (Redutora do Passivo)` ........... R$ 6.000 (encargos a apropriar)
 - `C — Seguros a Pagar (Passivo Não Circulante)` ................. R$ 30.000 (valor nominal da obrigação)
-- A despesa de seguro mensal continua sendo de R$ 1.000/mês no Resultado Operacional, enquanto os R$ 6.000 de juros são apropriados mensalmente como Despesa Financeira.
+- A despesa de seguro mensal continua sendo de R$ 1.000/mês no Resultado Operacional, enquanto os R$ 6.000 de juros são <mark style="background:#fff88f">apropriados mensalmente como Despesa Financeira</mark>.
 
 #### Materialidade e Parcelamento de Curto Prazo
 Venda de mercadorias por R$ 100.000 em duas parcelas: 5% a receber em 60 dias (curto prazo, efeito não material $\to$ sem AVP) e 95% em 24 meses (taxa acumulada de desconto de 10% no período):
 - Parcela de curto prazo = R$ 5.000 (valor nominal mantido).
 - Parcela de longo prazo = R$ 95.000 / 1,10 = R$ 86.364 (valor presente).
 - Receita Bruta de Vendas reconhecida = 5.000 + 86.364 = **R$ 91.364**.
-- Se o CMV for de R$ 80.000, o Lucro Bruto apurado é de **R$ 11.364**, e a diferença de R$ 8.636 será apropriada como Receita Financeira ao longo dos 24 meses.
+- Se o CMV for de R$ 80.000, o Lucro Bruto apurado é de **R$ 11.364**, e a diferença de R$ 8.636 será <mark style="background:#fff88f">apropriada como Receita Financeira</mark> ao longo dos 24 meses.
 
 ---
 
@@ -1876,9 +1876,9 @@ O **CPC 46 (NBC TG 46 / IFRS 13)** estabelece uma estrutura única e abrangente 
 
 **A ideia em uma frase:** valor justo é o <mark style="background:#fff88f">preço de saída</mark>: quanto o mercado pagaria pelo ativo, ou cobraria para assumir o passivo, na data da mensuração.
 
-- **Preço de Saída (*Exit Price*):** o valor justo é o preço recebido para **vender um ativo** ou pago para **transferir um passivo**, e não o preço pago para adquiri-lo (preço de entrada).
-- **Mensuração Baseada em Mercado:** reflete as premissas e percepções de risco que os **participantes do mercado** utilizariam para precificar o item. A intenção da administração (se planeja vender, manter ou liquidar o ativo/passivo) é **totalmente irrelevante** para a apuração do valor justo `(item 3, p. 4)`.
-- **Transação Não Forçada (*Orderly Transaction*):** pressupõe que o ativo ou passivo foi exposto ao mercado por período razoável antes da data de mensuração para possibilitar práticas habituais de negociação; exclui liquidações forçadas, penhoras ou vendas sob coação financeira `(Apêndice A, p. 30)`.
+- **Preço de Saída (*Exit Price*):** o valor justo é o preço recebido para **vender um ativo** ou pago para **transferir um passivo**, <mark style="background:rgba(255,0,0,0.25)">e não o preço pago para adquiri-lo</mark> (preço de entrada).
+- **Mensuração Baseada em Mercado:** reflete as premissas e percepções de risco que os <mark style="background:#fff88f">**participantes do mercado**</mark> utilizariam para precificar o item. A intenção da administração (se planeja vender, manter ou liquidar o ativo/passivo) é <mark style="background:rgba(255,0,0,0.25)">**totalmente irrelevante**</mark> para a apuração do valor justo `(item 3, p. 4)`.
+- **Transação Não Forçada (*Orderly Transaction*):** pressupõe que o ativo ou passivo foi exposto ao mercado por período razoável antes da data de mensuração para possibilitar práticas habituais de negociação; <mark style="background:#fff88f">exclui liquidações forçadas</mark>, penhoras ou vendas sob coação financeira `(Apêndice A, p. 30)`.
 - **Participantes do Mercado (itens 22 e 23, p. 8):** compradores e vendedores que atendem simultaneamente a 4 características:
   1. *Independentes entre si:* não são partes relacionadas (CPC 05), salvo se comprovado que a transação ocorreu em estritas condições de mercado;
   2. *Conhecedores:* possuem entendimento razoável do bem e da transação com base em todas as informações disponíveis;
@@ -1912,7 +1912,7 @@ A mensuração do valor justo presume que a transação de venda do ativo ou tra
 1. **Custos de Transação (item 25):**
    - São custos incrementais diretamente atribuíveis à transação (comissões de corretores, taxas de liquidação, impostos de transferência).
    - **NÃO são uma característica do ativo ou passivo** (são específicos da transação e variam conforme a entidade).
-   - **REGRA:** Os custos de transação são considerados para **identificar** qual é o mercado mais vantajoso, mas **NÃO SÃO DEDUZIDOS DO VALOR JUSTO!** São contabilizados como despesa do período conforme as normas aplicáveis `(p. 9–11)`.
+   - **REGRA:** Os custos de transação são considerados para **identificar** qual é o mercado mais vantajoso, mas <mark style="background:rgba(255,0,0,0.25)">**NÃO SÃO DEDUZIDOS DO VALOR JUSTO!**</mark> São contabilizados como despesa do período conforme as normas aplicáveis `(p. 9–11)`.
 2. **Custos de Transporte (item 26):**
    - Se a **localização for uma característica do ativo** (muito comum em commodities agrícolas e minerais, como soja, café ou minério de ferro), o preço de mercado **<mark style="background:rgba(255,0,0,0.25)">DEVE SER AJUSTADO (DEDUZIDO) DOS CUSTOS DE TRANSPORTE</mark>** para levar o bem do local atual até o mercado principal/mais vantajoso.
 
@@ -1947,13 +1947,13 @@ $$\text{Valor Justo} = \text{Preço de Mercado} - \text{Custo de Transporte}$$
 
 #### 4. Premissa do Melhor Uso Possível (*Highest and Best Use*) para Ativos Não Financeiros
 
-- **Aplicação Exclusiva (itens 27 a 30, p. 16–17):** aplica-se exclusivamente a **ativos não financeiros** (imóveis, terrenos, instalações, patentes e marcas).
-- **Conceito:** a mensuração a valor justo avalia a capacidade do ativo de gerar benefícios econômicos em seu **melhor uso possível** por participantes do mercado, ou vendendo-o a outro participante que o faça.
+- **Aplicação Exclusiva (itens 27 a 30, p. 16–17):** aplica-se <span class="g-cond">exclusivamente a **ativos não financeiros**</span> (imóveis, terrenos, instalações, patentes e marcas).
+- **Conceito:** a mensuração a valor justo avalia a capacidade do ativo de gerar benefícios econômicos em seu <mark style="background:#fff88f">**melhor uso possível**</mark> por participantes do mercado, ou vendendo-o a outro participante que o faça.
 - Três critérios cumulativos obrigatórios `(item 28)`:
   1. *Fisicamente possível:* considera características físicas que o mercado levaria em conta (dimensão, relevo, localização do imóvel).
   2. *Legalmente permitido:* considera restrições regulatórias vigentes (zoneamento urbano, tombamento histórico, normas ambientais). Usos vedados por lei não podem ser adotados.
   3. *Financeiramente viável:* gera receita suficiente para cobrir custos operacionais e de conversão do ativo, proporcionando retorno adequado ao investimento.
-- **Uso Defensivo de Ativos:** Se a empresa decide utilizar um ativo de forma subótima para proteger sua posição concorrencial (ex.: adquiriu uma patente ou terreno e decide mantê-lo paralisado para impedir a entrada de um concorrente), a mensuração a valor justo **deve presumir o melhor uso de mercado**, e não o uso defensivo adotado pela administração `(p. 16)`.
+- **Uso Defensivo de Ativos:** Se a empresa decide utilizar um ativo de forma subótima para proteger sua posição concorrencial (ex.: adquiriu uma patente ou terreno e decide mantê-lo paralisado para impedir a entrada de um concorrente), a mensuração a valor justo <mark style="background:rgba(255,0,0,0.25)">**deve presumir o melhor uso de mercado**</mark>, e não o uso defensivo adotado pela administração `(p. 16)`.
 
 ---
 
@@ -1983,7 +1983,7 @@ A entidade deve utilizar técnicas apropriadas para as quais haja dados suficien
    - Aplica múltiplos de mercado derivados de métricas de mercado (ex.: múltiplo de EBITDA, P/L, receita líquida) em faixas de comparabilidade.
    - É uma abordagem de **preço de saída** sob a perspectiva do vendedor.
 2. **Abordagem de Custo (*Cost Approach*):**
-   - Reflete o montante que seria exigido atualmente para substituir a capacidade de serviço do ativo (**Custo de Reposição/Substituição Corrente Depreciado**).
+   - Reflete o montante que seria exigido atualmente para <mark style="background:#fff88f">substituir a capacidade de serviço do ativo</mark> (**Custo de Reposição/Substituição Corrente Depreciado**).
    - Ajusta o custo de um ativo novo equivalente para refletir a **obsolescência** (física, funcional/tecnológica e econômica/externa).
    - É uma abordagem de **preço de entrada** sob a ótica do adquirente.
 3. **Abordagem de Receita (*Income Approach*):**
@@ -2120,7 +2120,7 @@ Quando for impraticável determinar o efeito em períodos anteriores, aplica-se 
 
 - Mudança de política retrospectiva: ajusta-se o <mark style="background:#fff88f">saldo de abertura de cada componente do patrimônio líquido</mark> do período mais antigo apresentado e os comparativos, como se a política sempre tivesse sido aplicada (item 22, p. 6). Por isso o efeito aparece na **DMPL** (ajuste de exercícios anteriores), não na DRE do ano.
 - Mudança de estimativa: reconhecida prospectivamente <mark style="background:#fff88f">no resultado</mark> do período da mudança, ou do período da mudança e dos seguintes, se afetar todos (item 36, p. 9–10).
-- Erro material de período anterior: corrigido no primeiro conjunto de demonstrações publicado após a descoberta, reapresentando os comparativos do período em que ocorreu ou, se anterior a eles, os saldos de abertura do período mais antigo apresentado (item 42, p. 11).
+- Erro material de período anterior: corrigido no primeiro conjunto de demonstrações publicado após a descoberta, <mark style="background:#fff88f">reapresentando os comparativos</mark> do período em que ocorreu ou, se anterior a eles, os saldos de abertura do período mais antigo apresentado (item 42, p. 11).
 
 > [!quote]- Texto literal: CPC 23, definições, itens 14, 16, 22, 32, 34, 34A, 35, 36, 41 e 42 (CPC 23, Revisão 20)
 >
@@ -2228,7 +2228,7 @@ Quando for impraticável determinar o efeito em períodos anteriores, aplica-se 
 - O CPC 47 unificou e revogou quatro normas anteriores: **CPC 17** (Contratos de Construção), **CPC 30** (Receitas), **ICPC 02** (Construção Imobiliária) e **ICPC 11** (Transferência de Ativos de Clientes).
 - <mark class="prova" style="background:rgba(0,170,170,0.28)">**A Mudança de Terminologia Crucial em Provas:**</mark>
   - *No revogado CPC 30:* a receita era reconhecida pela "transferência dos riscos e benefícios mais significativos inerentes à propriedade".
-  - *No CPC 47 (Atual):* a receita é reconhecida **quando (ou à medida que) a entidade satisfizer à obrigação de desempenho ao transferir o bem ou o serviço prometido ao cliente, isto é, quando o cliente obtiver o controle do ativo**.
+  - *No CPC 47 (Atual):* a receita é reconhecida **quando (ou à medida que) a entidade satisfizer à obrigação de desempenho ao transferir o bem ou o serviço prometido ao cliente, isto é, <mark style="background:#fff88f">quando o cliente obtiver o controle</mark> do ativo**.
 - *Receita de Dividendos:* não é tratada pelo CPC 47; foi transferida para o **CPC 48 (Instrumentos Financeiros)**.
 
 **Alcance e Exceções Expressas (Item 5):**
@@ -2338,13 +2338,13 @@ O preço da transação é influenciado por quatro fatores essenciais:
 
 **Passivo de restituição** (⚠️ Devolvido na auditoria de 27/11 (estava na nota até 10/11).)
 - Passivo de restituição ⇒ valores referentes a produtos ou serviços vendidos para os quais a entidade **espera** devolução ou pedido de reembolso.
-    - **Reconhecimento** → se a entidade **receber contraprestação** do cliente **e esperar restituir** a totalidade ou parte dessa contraprestação ao cliente.
-    - **Mensuração** → **valor da contraprestação** recebida (ou a receber) à qual a **entidade não espera ter direito** (valores **não incluídos no preço da transação**).
+    - **Reconhecimento** → se a entidade **receber contraprestação** do cliente <mark style="background:#fff88f">**e esperar restituir**</mark> a totalidade ou parte dessa contraprestação ao cliente.
+    - **Mensuração** → **valor da contraprestação** recebida (ou a receber) à qual a <mark style="background:#fff88f">**entidade não espera ter direito**</mark> (valores **não incluídos no preço da transação**).
         - **Atualizado ao final de cada período** de relatório para refletir alterações nas circunstâncias.
 
 **Passo 4: Alocação do Preço da Transação às Obrigações de Desempenho (CPC 47, itens 73 a 90):**
-- A entidade deve alocar o preço da transação a cada obrigação de desempenho com base nos seus **Preços de Venda Individuais Relativos (*Standalone Selling Prices*)** no início do contrato.
-- Se o preço do pacote tiver desconto promocional, esse desconto é **rateado proporcionalmente entre todas as obrigações**, salvo evidência clara de que pertence a uma obrigação específica.
+- A entidade deve alocar o preço da transação a cada obrigação de desempenho com base nos seus <mark style="background:#fff88f">**Preços de Venda Individuais Relativos (*Standalone Selling Prices*)**</mark> no início do contrato.
+- Se o preço do pacote tiver desconto promocional, esse desconto é <mark style="background:#fff88f">**rateado proporcionalmente entre todas as obrigações**</mark>, salvo evidência clara de que pertence a uma obrigação específica.
 
 > [!quote]- Texto literal: CPC 47, itens 73 a 77, 79 e 81 (p. 18–20)
 > 73. O objetivo, ao alocar o preço da transação, consiste em que a entidade aloque o preço da transação a cada obrigação de performance(bem ou serviço distinto) pelo valor que reflita o valor da <mark>contraprestação à qual a entidade espera ter direito</mark> em troca da transferência dos bens ou serviços prometidos ao cliente. 74. Para atingir o objetivo de alocação, a entidade deve alocar o preço da transação a cada obrigação de performance identificada no contrato <mark>com base no preço de venda individual</mark>, de acordo com os itens 76 a 80, <span class="g-cond">exceto</span> conforme especificado nos itens 81 a 83 (para a alocação de descontos) e nos itens 84 a 86 (para a alocação de contraprestação que inclua valores variáveis). 75. Os itens 76 a 86 <span class="g-cond">não serão aplicáveis</span>, se o contrato tiver <mark>apenas uma obrigação de performance</mark>. Contudo, os itens 84 a 86 podem ser aplicados se a entidade prometer transferir uma série de bens ou serviços distintos identificados como uma única obrigação de performance de acordo com o item 22(b) e a contraprestação prometida incluir valores variáveis. Alocação com base em preço de venda individual 76. Para alocar o preço da transação a cada obrigação de performance com base no preço de venda individual, a entidade deve determinar o preço de venda individual <mark>no início do contrato</mark> do bem ou serviço distinto subjacente a cada obrigação de performance no contrato e deve alocar o preço da transação proporcionalmente a esses preços de venda individuais. 77. O preço de venda individual é o preço pelo qual a entidade venderia o bem ou o serviço prometido separadamente ao cliente. A melhor evidência do preço de venda individual é o preço observável do bem ou serviço quando a entidade vende esse bem ou serviço separadamente em circunstâncias similares e a clientes similares. O preço contratualmente declarado ou o preço de tabela do bem ou serviço pode ser (mas <span class="g-cond">não se deve presumir</span> que seja) o preço de venda individual desse bem ou serviço.
@@ -2486,7 +2486,7 @@ A apresentação no balanço patrimonial obedece à cronologia entre a execuçã
 **Direitos não exercidos (breakage) no CPC 47 (comentário do PDF 34, p. 23–25).** Quando o cliente paga antes e a entidade espera que parte do direito não seja usada, essa parte vira receita **na proporção do padrão de uso** dos clientes. Nas **milhas** (programa contínuo, uso esperado ao longo do período), parte já é receita no mês da venda. No **cartão-presente** vendido em 30/04 com validade de 30 dias, nada foi usado na data: tudo fica em passivo (receita diferida) e vira receita em maio, pelo uso ou pelo vencimento.
 
 > [!warning]- Sem literal no cofre
-> O PDF 34 explica o breakage no comentário das questões e não transcreve o item da norma (CPC 47, apêndice B, direitos não exercidos). Conferir o texto oficial antes de citar.
+> O PDF 34 explica o breakage no comentário das questões e não transcreve o item da norma (CPC 47, apêndice B, direitos não exercidos). <mark>Conferir o texto oficial antes de citar</mark>.
 
 > [!example]- Cobrado em prova (FGV, questões do PDF Estratégia, CPC 47)
 > - FGV, SEFAZ-BA 2022 → exceção entre os critérios do contrato: entregar o bem **independentemente da capacidade de receber** (a probabilidade de recebimento é critério) (gab. D, PDF 34 p. 35).
@@ -2520,9 +2520,9 @@ A apresentação no balanço patrimonial obedece à cronologia entre a execuçã
 
 **Contas a receber** são os valores dos quais a entidade é credora e que têm data estimada de recebimento: <mark>direitos contra terceiros, registrados no Ativo</mark>. Cada direito tem **valor definido** e **data prevista de recebimento**; essa data decide a classificação: **Ativo Circulante** (curto prazo) ou **Ativo Realizável a Longo Prazo** (depois) *(TEC · PCLD, p. 1)*.
 
-- O antigo **Livro de Haveres e Deveres**, também chamado **Livro de Contas Correntes**, controlava valores a receber e a pagar; hoje o controle é por sistemas, mas o nome ainda pode aparecer em prova (p. 2).
-- A conta principal é **Clientes**: direitos de vendas a prazo de mercadorias ou de produtos fabricados e de prestação de serviços a prazo. ⚠️ **Nem todo valor a receber vai em Clientes**: a venda de um terreno a prazo, por exemplo, não decorre da atividade operacional e pode ir para outra conta (p. 2–3).
-- **Clientes × Duplicatas a Receber:** tecnicamente, Duplicatas a Receber é uma subdivisão de Clientes (o cliente pode assumir a obrigação por duplicatas, cheques ou outros instrumentos); **para fins de prova, trate como sinônimas** (p. 4).
+- O antigo **Livro de Haveres e Deveres**, também chamado **Livro de Contas Correntes**, <mark style="background:#fff88f">controlava valores a receber e a pagar</mark>; hoje o controle é por sistemas, mas o nome ainda pode aparecer em prova (p. 2).
+- A conta principal é **Clientes**: direitos de vendas a prazo de mercadorias ou de produtos fabricados e de prestação de serviços a prazo. ⚠️ <mark style="background:rgba(255,0,0,0.25)">**Nem todo valor a receber vai em Clientes**</mark>: a venda de um terreno a prazo, por exemplo, não decorre da atividade operacional e pode ir para outra conta (p. 2–3).
+- **Clientes × Duplicatas a Receber:** tecnicamente, Duplicatas a Receber é uma subdivisão de Clientes (o cliente pode assumir a obrigação por duplicatas, cheques ou outros instrumentos); <mark style="background:#fff88f">**para fins de prova, trate como sinônimas**</mark> (p. 4).
 
 | Operação | Débito | Crédito |
 | --- | --- | --- |
@@ -2530,8 +2530,8 @@ A apresentação no balanço patrimonial obedece à cronologia entre a execuçã
 | Recebimento do cliente | Caixa ou Bancos | Clientes |
 
 - Clientes é conta do **Ativo**, de natureza **devedora**: aumenta na venda a prazo e diminui no recebimento (p. 5, 8).
-- A **receita é reconhecida na venda**, pelo regime de competência, mesmo sem entrada de dinheiro; o **recebimento não gera nova receita**, só troca o direito por outro ativo (p. 5–7).
-- Na venda de mercadorias há ainda a baixa do estoque (D CMV / C Estoque) e os tributos incidentes, mas o foco aqui é o lançamento em Clientes (p. 5–6).
+- A <mark style="background:#fff88f">**receita é reconhecida na venda**</mark>, pelo regime de competência, mesmo sem entrada de dinheiro; o <mark style="background:rgba(255,0,0,0.25)">**recebimento não gera nova receita**</mark>, só troca o direito por outro ativo (p. 5–7).
+- Na venda de mercadorias há ainda a <mark style="background:#fff88f">baixa do estoque</mark> (D CMV / C Estoque) e os tributos incidentes, mas o foco aqui é o lançamento em Clientes (p. 5–6).
 
 > [!info]- Ponte
 > - [[P2 - Contabilidade Avançada e de Custos#- Ativo Realizável a Longo Prazo - ARLP;|Ativo Realizável a Longo Prazo]]: a classificação por data prevista de recebimento.
@@ -2601,8 +2601,8 @@ A empresa tem R$ 400.000 em Clientes e espera recuperar R$ 390.000. As regras le
 | <mark>Reforço</mark> (saldo R$ 3.000, nova estimativa R$ 5.000) | D Despesa com PECLD / C PECLD, R$ 2.000 (estimativa − saldo) | nova despesa |
 | <mark>Reversão</mark> (saldo R$ 3.000, nova estimativa R$ 2.000) | D PECLD / C Receita com Reversão de Perdas, R$ 1.000 (saldo − estimativa) | gera **receita**, e não estorno da despesa |
 
-- A baixa não ocorre logo depois do vencimento: antes vêm as cobranças (administrativa, negociação, empresa de cobrança, ação judicial quando o valor justifica); só depois de esgotadas as possibilidades razoáveis, ou quando o crédito é irrecuperável, ocorre a baixa contábil com a PECLD já constituída (p. 17).
-- **Constituição ≠ Realização:** a constituição reconhece a perda **antes**; a realização usa a PECLD para baixar um crédito específico (p. 17). Ao fim de cada exercício a PECLD é reavaliada: reforço se a estimativa supera o saldo; reversão se o saldo supera a estimativa (p. 19–20).
+- A baixa não ocorre logo depois do vencimento: antes vêm as cobranças (administrativa, negociação, empresa de cobrança, ação judicial quando o valor justifica); <span class="g-cond">só depois de esgotadas as possibilidades razoáveis</span>, ou quando o crédito é irrecuperável, ocorre a baixa contábil com a PECLD já constituída (p. 17).
+- **Constituição ≠ Realização:** a constituição <mark style="background:#fff88f">reconhece a perda **antes**</mark>; a realização usa a PECLD para <mark style="background:#fff88f">baixar um crédito específico</mark> (p. 17). Ao fim de cada exercício a PECLD é reavaliada: reforço se a estimativa supera o saldo; reversão se o saldo supera a estimativa (p. 19–20).
 - ⚠️ Pegadinha: dizer que a reversão **estorna a despesa** originalmente registrada está **errado**; a reversão gera **receita** (p. 20, 25).
 
 > [!warning]- Tensão com o bloco acima: conta de crédito na reversão
@@ -2636,7 +2636,7 @@ O **Ativo Realizável a Longo Prazo (ARLP)** compreende duas ordens de direitos 
 1. **Regra temporal ordinária:** os direitos realizáveis após o término do exercício social subsequente (prazo superior ao do Ativo Circulante).
 2. ⚠️ **Regra imperativa de partes relacionadas (fora do negócio usual):** os direitos derivados de vendas, adiantamentos ou empréstimos a **sociedades coligadas ou controladas, diretores, acionistas ou participantes no lucro da companhia**, que **NÃO constituírem negócios usuais** na exploração do objeto da companhia.
    - <mark>Esses direitos são SEMPRE classificados no ARLP, independentemente do prazo de vencimento</mark> (mesmo que vençam em 15 ou 60 dias).
-   - Se decorrerem dos negócios habituais da empresa (ex.: venda usual de mercadorias no curso normal das operações nas mesmas condições dos clientes terceiros), segue-se o prazo ordinário (Ativo Circulante se vencer até o término do exercício seguinte).
+   - Se decorrerem dos negócios habituais da empresa (ex.: venda usual de mercadorias no curso normal das operações nas mesmas condições dos clientes terceiros), <mark style="background:#fff88f">segue-se o prazo ordinário</mark> (Ativo Circulante se vencer até o término do exercício seguinte).
 
 > [!example]- Prova anterior: FGV 2021 · SEFAZ-ES (Gerais) · Q46 (gab. C · oficial)
 > **Trecho usado:** "Esses direitos são SEMPRE classificados no ARLP, independentemente do prazo de vencimento (mesmo que vençam em 15 ou 60 dias)."
@@ -2644,8 +2644,8 @@ O **Ativo Realizável a Longo Prazo (ARLP)** compreende duas ordens de direitos 
 > **Lastro:** PDF p. 13 · [[FGV 2021 - SEFAZ-ES - AFRE (Gerais)#Q46]]
 
 **Crédito tributário diferido (IR/CSLL sobre prejuízo fiscal e diferenças temporárias):**
-- **Resolução definitiva da classificação:** o CPC 26 (R1), item 56, e o CPC 32 (Tributos sobre o Lucro), item 70, estabelecem expressamente que a entidade **não deve classificar ativos (passivos) fiscais diferidos como ativos (passivos) circulantes**.
-- Portanto, o crédito tributário diferido é **obrigatoriamente classificado no Não Circulante (ARLP no ativo, Passivo Não Circulante no passivo)**, qualquer que seja o prazo estimado de realização ou compensação. Fica superada qualquer classificação em Ativo Circulante.
+- **Resolução definitiva da classificação:** o CPC 26 (R1), item 56, e o CPC 32 (Tributos sobre o Lucro), item 70, estabelecem expressamente que a entidade <mark style="background:rgba(255,0,0,0.25)">**não deve classificar ativos (passivos) fiscais diferidos como ativos (passivos) circulantes**</mark>.
+- Portanto, o crédito tributário diferido é **<mark style="background:#fff88f">obrigatoriamente classificado</mark> no Não Circulante (ARLP no ativo, Passivo Não Circulante no passivo)**, qualquer que seja o prazo estimado de realização ou compensação. Fica superada qualquer classificação em Ativo Circulante.
 
 > [!quote]- Texto literal: Art. 179, II da Lei 6.404/76 (LDI Contabilidade Aula 07, p. 51-53)
 > "Art. 179. As contas serão classificadas do seguinte modo:
@@ -2696,20 +2696,20 @@ O **CPC 48 (NBC TG 48 / IFRS 9)** estabelece os princípios para a classificaç�
 
 #### 1. Alcance, Exceções e Reconhecimento Inicial
 
-- **Alcance Geral (item 1.1):** aplica-se a todos os instrumentos financeiros (ativos financeiros, passivos financeiros e contratos para comprar ou vender itens não financeiros sujeitos à liquidação pelo valor líquido).
+- **Alcance Geral (item 1.1):** aplica-se a todos os instrumentos financeiros (ativos financeiros, passivos financeiros e contratos para comprar ou vender itens não financeiros <mark style="background:#fff88f">sujeitos à liquidação pelo valor líquido</mark>).
 - **Exceções Expressas do Alcance (itens 2.1 e 2.2, CPC 48, p. 3–5):**
   - Participações em controladas, coligadas e empreendimentos controlados em conjunto ([[#CPC 36 - Demonstrações Consolidadas;|CPC 36]], [[#- Investimentos MEP (CPC 18);|CPC 18]] e CPC 35);
   - Direitos e obrigações previstos em contratos de arrendamento mercantil ([[#- Arrendamento (CPC 06);|CPC 06]]);
   - Planos de benefícios a empregados (CPC 33);
-  - Instrumentos financeiros emitidos pela própria entidade que atendam à definição de **instrumento patrimonial** (ações próprias / ações em tesouraria, opções e bônus de subscrição — CPC 39);
+  - Instrumentos financeiros emitidos pela própria entidade que atendam à definição de <mark style="background:#fff88f">**instrumento patrimonial**</mark> (ações próprias / ações em tesouraria, opções e bônus de subscrição — CPC 39);
   - Contratos de seguro (CPC 11 / CPC 50);
   - Contratos a termo vinculados a combinação de negócios futura (CPC 15);
   - Pagamentos baseados em ações (CPC 10);
   - Direitos e obrigações contratuais com clientes dentro do alcance do [[#- Receita com Contrato com Cliente (CPC 47)|CPC 47]].
-- **Momento do Reconhecimento (item 3.1.1):** a entidade reconhece um ativo ou passivo financeiro em seu balanço quando se torna **parte das disposições contratuais** do instrumento.
+- **Momento do Reconhecimento (item 3.1.1):** a entidade reconhece um ativo ou passivo financeiro em seu balanço quando se torna <mark style="background:#fff88f">**parte das disposições contratuais**</mark> do instrumento.
 - **Mensuração Inicial (item 5.1.1):**
-  - Regra geral: pelo **Valor Justo** acrescido (para ativos) ou deduzido (para passivos) dos **custos de transação** diretamente atribuíveis à aquisição ou emissão.
-  - Exceção para ativos/passivos a Valor Justo por Meio do Resultado (VJR): mensurados apenas pelo valor justo; os custos de transação são lançados imediatamente como **despesa na DRE**.
+  - Regra geral: pelo <mark style="background:#fff88f">**Valor Justo**</mark> acrescido (para ativos) ou deduzido (para passivos) dos **custos de transação** diretamente atribuíveis à aquisição ou emissão.
+  - Exceção para ativos/passivos a Valor Justo por Meio do Resultado (VJR): mensurados apenas pelo valor justo; os custos de transação são lançados imediatamente como <mark style="background:rgba(255,0,0,0.25)">**despesa na DRE**</mark>.
 
 ---
 
@@ -2718,12 +2718,12 @@ O **CPC 48 (NBC TG 48 / IFRS 9)** estabelece os princípios para a classificaç�
 A classificação subsequente de ativos financeiros depende cumulativamente de dois testes `(itens 4.1.1 e 4.1.2, p. 6–8)`:
 
 1. **Teste do Modelo de Negócios da Entidade:**
-   - Reflete a forma pela qual a entidade **efetivamente gerencia seus ativos em conjunto para gerar fluxos de caixa**, e não meras intenções subjetivas ou suposições isoladas `(p. 7)`.
+   - Reflete a forma pela qual a entidade **<mark style="background:#fff88f">efetivamente gerencia seus ativos</mark> em conjunto para gerar fluxos de caixa**, e não meras intenções subjetivas ou suposições isoladas `(p. 7)`.
    - Pode ser orientado a: (a) *manter ativos para receber fluxos contratuais*; (b) *manter ativos tanto para receber fluxos contratuais quanto para venda*; ou (c) *outros modelos* (realização rápida de lucros, negociação ativa, etc.).
 2. **Teste das Características dos Fluxos de Caixa Contratuais (Teste SPPI — *Solely Payments of Principal and Interest*):**
-   - Verifica se os termos contratuais do ativo dão origem, em datas pré-fixadas, a fluxos de caixa que constituam **exclusivamente pagamentos de principal e juros** sobre o saldo devedor em aberto `(p. 8)`.
+   - Verifica se os termos contratuais do ativo dão origem, em datas pré-fixadas, a fluxos de caixa que constituam <mark style="background:#fff88f">**exclusivamente pagamentos de principal e juros**</mark> sobre o saldo devedor em aberto `(p. 8)`.
    - *Principal:* é o valor justo do ativo financeiro no reconhecimento inicial.
-   - *Juros:* contraprestação pelo valor do dinheiro no tempo, risco de crédito associado ao saldo devedor e margem de lucro compatível com um empréstimo básico.
+   - *Juros:* <mark style="background:#fff88f">contraprestação pelo valor do dinheiro no tempo</mark>, risco de crédito associado ao saldo devedor e margem de lucro compatível com um empréstimo básico.
 
 ---
 
@@ -2794,12 +2794,12 @@ Suponha uma aplicação de R$ 10.000 em títulos, com juros contratuais de R$ 60
 O CPC 48 permite duas faculdades excepcionais na data de aquisição inicial:
 
 1. **Designação ao Valor Justo por Meio do Resultado (item 4.1.5, p. 30–31):**
-   - A entidade pode, no reconhecimento inicial, designar de modo **IRREVOGÁVEL** um ativo ou passivo financeiro ao VJR se, e somente se, tal medida **eliminar ou reduzir significativamente uma inconsistência de mensuração ou de reconhecimento (*descasamento contábil* ou *accounting mismatch*)**.
+   - A entidade pode, no reconhecimento inicial, designar de modo <mark style="background:#fff88f">**IRREVOGÁVEL**</mark> um ativo ou passivo financeiro ao VJR <span class="g-cond">se, e somente se</span>, tal medida **eliminar ou reduzir significativamente uma inconsistência de mensuração ou de reconhecimento (*descasamento contábil* ou *accounting mismatch*)**.
    - ⚠️ **Irrevogabilidade absoluta:** a eliminação posterior do descasamento contábil **não permite revogar** a designação `(CESPE TJ-AM)`.
 2. **Designação de Instrumentos Patrimoniais ao VJORA (item 5.7.5):**
-   - Investimentos em instrumentos patrimoniais (ações de terceiros que não sejam coligadas/controladas e nem mantidas para negociação imediata) podem ser designados irrevogavelmente ao VJORA.
+   - Investimentos em instrumentos patrimoniais (ações de terceiros que não sejam coligadas/controladas e nem mantidas para negociação imediata) podem ser <mark style="background:#fff88f">designados irrevogavelmente ao VJORA</mark>.
    - **Regra dos Dividendos:** reconhecidos na **DRE** como receita quando o direito de receber for estabelecido.
-   - ⚠️ **VEDAÇÃO DE RECICLAGEM (Sem Trânsito pela DRE):** Os ganhos e perdas de valor justo acumulados em AAP no PL **NUNCA são transferidos para a DRE**, mesmo quando as ações forem vendidas ou desreconhecidas! Na alienação, o saldo é transferido diretamente dentro do PL para a conta de **Lucros ou Prejuízos Acumulados** `(CPC 48 c/c CPC 26)`.
+   - ⚠️ **VEDAÇÃO DE RECICLAGEM (Sem Trânsito pela DRE):** Os ganhos e perdas de valor justo acumulados em AAP no PL <mark style="background:rgba(255,0,0,0.25)">**NUNCA são transferidos para a DRE**</mark>, mesmo quando as ações forem vendidas ou desreconhecidas! Na alienação, o saldo é transferido diretamente dentro do PL para a conta de **Lucros ou Prejuízos Acumulados** `(CPC 48 c/c CPC 26)`.
 
 ---
 
@@ -2807,17 +2807,17 @@ O CPC 48 permite duas faculdades excepcionais na data de aquisição inicial:
 
 - **Classificação de Passivos Financeiros (itens 4.2.1 e 4.2.2):**
   - **Regra geral:** mensurados ao **Custo Amortizado** (fornecedores a pagar, debêntures emitidas, empréstimos bancários e financiamentos).
-  - **Exceções mensuradas ao VJR:** passivos detidos para negociação (posições vendidas em derivativos) ou passivos designados ao VJR para mitigar descasamento contábil.
+  - **Exceções mensuradas ao VJR:** passivos <mark style="background:#fff88f">detidos para negociação</mark> (posições vendidas em derivativos) ou passivos designados ao VJR para mitigar descasamento contábil.
 - **Desreconhecimento de Passivos (item 3.3.1):** baixado do balanço quando a obrigação especificada no contrato for liquidada, cancelada ou expirar.
 - ⚠️ **Duplicatas Descontadas (CPC 48 c/c CPC 03):**
-  - O desconto bancário de duplicatas **com direito de regresso** (responsabilidade subsidiária ou solidária pelo pagamento) não transfere substancialmente os riscos e benefícios de crédito do ativo.
-  - Consequentemente, o contas a receber permanece integralmente no ativo e a entrada financeira é reconhecida como um **Passivo Financeiro ("Duplicatas Descontadas - Passivo")** `(CPC 48, item 3.2.6 c/c CPC 03, p. 35)`.
+  - O desconto bancário de duplicatas **com direito de regresso** (responsabilidade subsidiária ou solidária pelo pagamento) <mark style="background:rgba(255,0,0,0.25)">não transfere substancialmente os riscos e benefícios</mark> de crédito do ativo.
+  - Consequentemente, o contas a receber permanece integralmente no ativo e a entrada financeira é reconhecida como um <mark style="background:#fff88f">**Passivo Financeiro ("Duplicatas Descontadas - Passivo")**</mark> `(CPC 48, item 3.2.6 c/c CPC 03, p. 35)`.
 
 ---
 
 #### 7. Reclassificação de Ativos Financeiros
 
-- **Regra Estrita (item 4.4.1, p. 41–43):** a entidade **DEVE reclassificar ativos financeiros se, e somente se, alterar seu modelo de negócios** para a gestão desses ativos. Mudanças de modelo de negócio são eventos raríssimos, definidos pela alta administração em função de alterações externas/internas substanciais e demonstráveis a partes externas.
+- **Regra Estrita (item 4.4.1, p. 41–43):** a entidade **DEVE reclassificar ativos financeiros <span class="g-cond">se, e somente se, alterar seu modelo de negócios</span>** para a gestão desses ativos. Mudanças de modelo de negócio são eventos raríssimos, definidos pela alta administração em função de alterações externas/internas substanciais e demonstráveis a partes externas.
 - ⚠️ **Passivos financeiros NUNCA podem ser reclassificados (item 4.4.2)!**
 
 | De $\to$ Para | Critério na Data da Reclassificação | Tratamento da Diferença (Ganho ou Perda) |
@@ -2835,7 +2835,7 @@ O CPC 48 permite duas faculdades excepcionais na data de aquisição inicial:
 
 - **Instrumento patrimonial** é contrato que evidencia <mark style="background:#fff88f">participação nos ativos da entidade depois de deduzidos todos os passivos</mark> (definições, p. 8).
 - O emissor classifica o instrumento (ou seus componentes) no reconhecimento inicial como passivo financeiro, ativo financeiro ou instrumento patrimonial pela <mark style="background:#fff88f">essência do contrato</mark>, não pela forma jurídica (itens 15 e 18, p. 10 e 14).
-- É instrumento patrimonial **só se** não houver obrigação contratual de entregar caixa ou outro ativo financeiro, nem de trocar ativos ou passivos financeiros em condições potencialmente desfavoráveis (item 16(a), p. 10). ⚠️ Ação preferencial com **resgate obrigatório** por valor fixo ou determinável (ou que dê ao titular o direito de exigir o resgate) é **passivo financeiro**, ainda que tenha forma de ação (item 18(a), p. 14).
+- É instrumento patrimonial <span class="g-cond">**só se**</span> não houver obrigação contratual de entregar caixa ou outro ativo financeiro, nem de trocar ativos ou passivos financeiros em condições potencialmente desfavoráveis (item 16(a), p. 10). ⚠️ Ação preferencial com **resgate obrigatório** por valor fixo ou determinável (ou que dê ao titular o direito de exigir o resgate) é <mark style="background:rgba(255,0,0,0.25)">**passivo financeiro**, ainda que tenha forma de ação</mark> (item 18(a), p. 14).
 - **Instrumento composto** (ex.: debênture conversível em ações): separa-se o componente de passivo do componente de PL (itens 28 e 29, p. 19). Mede-se <mark style="background:#fff88f">primeiro o passivo</mark>, pelo valor justo de uma dívida similar sem a opção de conversão; o PL é o **resíduo** (item 32, p. 20).
 - **Compensação** de ativo e passivo financeiro só quando a entidade tem <mark style="background:#fff88f">direito legalmente executável</mark> de liquidar pelo líquido **e** intenção de liquidar em base líquida ou simultaneamente (item 42, p. 22–23).
 
@@ -2944,7 +2944,7 @@ O CPC 48 permite duas faculdades excepcionais na data de aquisição inicial:
 - manutenção das atividades da companhia;
 - operações que transfiram à companhia os **benefícios, riscos e controle** (arrendamento mercantil financeiro);
 - **uso** na produção ou fornecimento de mercadorias e serviços;
-- **aluguel a outros** vinculados à empresa — empregados, administradores, filiais — como meio de viabilizar a atividade principal (**sem objetivo autônomo de renda imobiliária**, conforme ICPC 10 itens 46-47; se for renda imobiliária pura é [[#Confronto Direto: Propriedade para Investimento × Imobilizado × Estoques|Propriedade para Investimento - CPC 28]]);
+- **aluguel a outros** vinculados à empresa — empregados, administradores, filiais — como meio de viabilizar a atividade principal (<mark style="background:#fff88f">**sem objetivo autônomo de renda imobiliária**</mark>, conforme ICPC 10 itens 46-47; se for renda imobiliária pura é [[#Confronto Direto: Propriedade para Investimento × Imobilizado × Estoques|Propriedade para Investimento - CPC 28]]);
 - fins **administrativos**.
 
 Em todos os casos, espera-se utilizar por **mais de um período**.
@@ -3071,8 +3071,8 @@ Juros e encargos financeiros, em regra, **não** entram no custo — são despes
 Quando a própria empresa constrói seu imobilizado (ex.: galpão, linha de produção sob medida):
 - O custo é apurado aplicando-se os **mesmos princípios de um ativo adquirido externamente**.
 - <mark style="background:#fff88f">**Eliminação de lucros internos:**</mark> se a entidade produz bens similares para venda a clientes no curso normal dos negócios, qualquer lucro interno incluído no custo de produção do bem próprio **deve ser integralmente eliminado** do imobilizado.
-- **Desperdícios e ineficiências:** custos anormais de refugo, mão de obra ociosa, desperdício extraordinário de materiais ou outros recursos consumidos durante a construção **são despesas da DRE imediata**, não podendo ser ativados (CPC 27, item 22).
-- **Custos de Empréstimos (CPC 20):** juros e encargos financeiros sobre dívidas diretamente atribuíveis à construção de um **ativo qualificável** (que demanda tempo substancial para ficar pronto) **devem ser ativados** durante o período de construção. Suspendem-se durante paralisações prolongadas e cessam quando a construção está substancialmente concluída.
+- **Desperdícios e ineficiências:** custos anormais de refugo, mão de obra ociosa, desperdício extraordinário de materiais ou outros recursos consumidos durante a construção <mark style="background:#fff88f">**são despesas da DRE imediata**</mark>, não podendo ser ativados (CPC 27, item 22).
+- **Custos de Empréstimos (CPC 20):** juros e encargos financeiros sobre dívidas diretamente atribuíveis à construção de um **ativo qualificável** (que demanda tempo substancial para ficar pronto) <mark style="background:#fff88f">**devem ser ativados**</mark> durante o período de construção. Suspendem-se durante paralisações prolongadas e cessam quando a construção está substancialmente concluída.
 
 > [!quote]- Resumo (sem conferência literal): CPC 27, item 22
 > O custo de um ativo construído pela própria entidade é determinado utilizando os <mark>mesmos princípios de um ativo adquirido</mark>. Se a entidade fabrica ativos semelhantes para venda no curso normal dos negócios, o custo do ativo é geralmente o mesmo que o custo de produção de ativos para venda (ver CPC 16). Por conseguinte, quaisquer <mark>lucros internos são eliminados</mark> para se chegar a tais custos. Da mesma forma, <mark>custos anormais de desperdício</mark> de materiais, mão de obra ou outros recursos incorridos na fabricação de um ativo por conta própria <span class="g-cond">não são incluídos</span> no custo desse ativo. O CPC 20 estabelece critérios para o reconhecimento de juros como parte do valor contábil de um ativo construído pela própria entidade.
@@ -3125,16 +3125,16 @@ A contabilidade distingue com rigor **manutenção de rotina** versus **substitu
 Na Lei 6.404/1976 com as alterações da Lei 11.638/2007, a **reavaliação espontânea de ativos próprios foi expressamente proibida** no Brasil ([[#- Reserva de Reavaliação (Extinta)|Reserva de Reavaliação Extinta]]). Todavia, duas situações excepcionais caem em provas fiscais:
 
 1. **Custo Atribuído (*Deemed Cost* - ICPC 10):**
-   - Na adoção inicial das IFRS (Lei 11.638/2007), facultou-se avaliar o imobilizado a valor justo inicial para espelhar a realidade patrimonial de bens defasados pela inflação histórica.
+   - Na adoção inicial das IFRS (Lei 11.638/2007), facultou-se avaliar o imobilizado a <mark style="background:#fff88f">valor justo inicial</mark> para espelhar a realidade patrimonial de bens defasados pela inflação histórica.
    - O ganho inicial foi lançado em: `D – Imobilizado / C – Ajuste de Avaliação Patrimonial (AAP - PL)`.
    - <mark style="background:#fff88f">**Mecânica de Realização do Deemed Cost:**</mark> a parcela do AAP decorrente de custo atribuído é transferida **diretamente para Lucros ou Prejuízos Acumulados** à medida que o bem é depreciado ou baixado, **sem jamais transitar pela DRE**.
      - Lançamento anual: `D – AAP (PL) / C – Lucros ou Prejuízos Acumulados (PL)`.
 
 2. **Modelo de Reavaliação no CPC 27 (Teoria IFRS pura):**
-   - O CPC 27 traz o método da reavaliação (aplicável onde a legislação permitir). No Brasil não é permitido para ativos próprios, mas cai a mecânica conceitual:
+   - O CPC 27 traz o método da reavaliação (aplicável onde a legislação permitir). <mark style="background:rgba(255,0,0,0.25)">No Brasil não é permitido</mark> para ativos próprios, mas cai a mecânica conceitual:
    - Reavaliado um bem, **toda a classe de ativos** à qual ele pertence deve ser reavaliada simultaneamente para evitar avaliações seletivas.
    - Assimetria fundamental:
-     - **Aumento por reavaliação:** creditado diretamente no PL em [[#- Ajuste de Avaliação Patrimonial|AAP]] (Outros Resultados Abrangentes - [[#- Demonstração do Resultado Abrangente (DRA); e|DRA]]). Não afeta o lucro líquido da DRE.
+     - **Aumento por reavaliação:** creditado diretamente no PL em [[#- Ajuste de Avaliação Patrimonial|AAP]] (Outros Resultados Abrangentes - [[#- Demonstração do Resultado Abrangente (DRA); e|DRA]]). <mark style="background:rgba(255,0,0,0.25)">Não afeta o lucro líquido da DRE</mark>.
      - **Redução por reavaliação:** debitada primeiro na reserva/AAP existente até zerar; o excesso é reconhecido como **despesa do período na DRE**.
 
 | Situação no CPC 27 | Lançamento Contábil |
@@ -3184,7 +3184,7 @@ Valor Depreciável = Custo de Aquisição/Produção − Valor Residual Estimado
 **Início e Término da Depreciação (CPC 27, item 55):**
 - <mark style="background:#fff88f">**Início:**</mark> quando o ativo está **disponível para uso**, ou seja, quando está no local e nas condições necessárias para funcionar da maneira pretendida pela administração — **não quando o uso efetivamente se inicia**!
 - <mark style="background:#fff88f">**Término:**</mark> na data em que o ativo for classificado como mantido para venda (CPC 31) ou na data em que for baixado, o que ocorrer primeiro.
-- ⚠️ **Ociosidade e paralisação:** a depreciação **NÃO CESSA** quando o ativo se torna ocioso ou é retirado do uso temporariamente, a menos que o ativo já esteja totalmente depreciado. Todavia, sob o método de unidades produzidas, a despesa de depreciação pode ser zero se não houver nenhuma produção.
+- ⚠️ **Ociosidade e paralisação:** <mark style="background:rgba(255,0,0,0.25)">a depreciação **NÃO CESSA**</mark> quando o ativo se torna ocioso ou é retirado do uso temporariamente, a menos que o ativo já esteja totalmente depreciado. Todavia, sob o método de unidades produzidas, a despesa de depreciação pode ser zero se não houver nenhuma produção.
 
 **Componentes separados (CPC 27, itens 43 e 44):** cada componente de um item do imobilizado com custo significativo em relação ao custo total do item **deve ser depreciado separadamente** — ex.: a turbina e a fuselagem de um avião; o motor e a estrutura de um navio.
 
@@ -3199,28 +3199,28 @@ Valor Depreciável = Custo de Aquisição/Produção − Valor Residual Estimado
 | **Acelerada Fiscal (RIR)** | $\text{Quota} = \frac{\text{Custo} − \text{Residual}}{\text{Vida Útil}} \times K$ | $K=1,0$ (1 turno de 8h); $K=1,5$ (2 turnos / 16h); $K=2,0$ (3 turnos / 24h contínuos). Só se aplica na esfera fiscal! |
 
 **Regra de Ouro do Valor Residual (CPC 27, item 54):**
-- Se o **valor residual** de um ativo aumentar a ponto de se igualar ou superar o seu valor contábil, a **despesa de depreciação é ZERO**, até que o valor residual volte a ficar inferior ao valor contábil.
-- ⚠️ **Atenção à pegadinha de prova:** se o **valor justo de mercado** do bem subir acima do seu valor contábil, a depreciação **CONTINUA NORMALMENTE**! Somente o aumento do *valor residual estimado* suspende a despesa de depreciação.
+- Se o **valor residual** de um ativo aumentar a ponto de se igualar ou superar o seu valor contábil, a <mark style="background:#fff88f">**despesa de depreciação é ZERO**</mark>, até que o valor residual volte a ficar inferior ao valor contábil.
+- ⚠️ **Atenção à pegadinha de prova:** se o **valor justo de mercado** do bem subir acima do seu valor contábil, a depreciação <mark style="background:rgba(255,0,0,0.25)">**CONTINUA NORMALMENTE**</mark>! Somente o aumento do *valor residual estimado* suspende a despesa de depreciação.
 
 > [!quote]- Resumo (sem conferência literal): CPC 27, item 54
 > O valor residual de um ativo pode aumentar até um montante igual ou superior ao seu valor contábil. Se isso ocorrer, a <mark>despesa de depreciação do ativo é zero</mark>, a menos e até que o seu valor residual subsequentemente diminua para um montante abaixo do seu valor contábil.
 
 **Revisão anual de estimativas (CPC 27, item 51 c/c CPC 23):**
 - O valor residual e a vida útil de um ativo devem ser revisados **pelo menos ao final de cada exercício financeiro**.
-- Se as expectativas diferirem das estimativas anteriores, a alteração é contabilizada prospectivamente como **mudança de estimativa contábil** (CPC 23) — recalcula-se a quota nos anos futuros sobre o novo valor contábil líquido remanescente, sem ajuste retrospectivo em lucros acumulados.
+- Se as expectativas diferirem das estimativas anteriores, a alteração é contabilizada prospectivamente como <mark style="background:#fff88f">**mudança de estimativa contábil**</mark> (CPC 23) — recalcula-se a quota nos anos futuros sobre o novo valor contábil líquido remanescente, <mark style="background:rgba(255,0,0,0.25)">sem ajuste retrospectivo</mark> em lucros acumulados.
 
 > [!quote]- Texto literal — CPC 27, item 51
 > O valor residual e a vida útil de um ativo devem ser revisados <span class="g-prazo">pelo menos ao final de cada exercício</span> e, se as expectativas diferirem das estimativas anteriores, a mudança deve ser contabilizada como <mark>mudança de estimativa contábil</mark>, segundo o CPC 23 – Políticas Contábeis, Mudança de Estimativa e Retificação de Erro.
 
 **Onde entra no resultado:**
-- Depreciação de bens usados **diretamente na produção** (máquinas de fábrica): entra como **custo indireto de fabricação** no estoque de produtos em elaboração (ativação via CPC 16). Só impacta a DRE via CPV quando os produtos forem vendidos.
+- Depreciação de bens usados **diretamente na produção** (máquinas de fábrica): entra como <mark style="background:#fff88f">**custo indireto de fabricação**</mark> no estoque de produtos em elaboração (ativação via CPC 16). Só impacta a DRE via CPV quando os produtos forem vendidos.
 - Depreciação de bens da administração, vendas ou diretoria: **despesa operacional imediata na DRE**.
 
 **Bens usados adquiridos:** vida útil contábil é a **maior** entre a vida útil restante estimada e metade da vida útil admissível para o bem novo.
 
 **Benfeitorias em imóvel de terceiros (CPC 06 / CPC 27):**
-- Se a vida útil da benfeitoria for **menor** que o prazo do contrato de locação, ou se a locação for por tempo **indeterminado**: **deprecia** pela vida útil da benfeitoria.
-- Se a vida útil da benfeitoria for **maior** que o prazo do contrato de locação com prazo determinado (e sem indenização prevista): **amortiza** pelo prazo do contrato de locação.
+- Se a vida útil da benfeitoria for <span class="g-cond">**menor** que o prazo</span> do contrato de locação, ou se a locação for por tempo **indeterminado**: <mark style="background:#fff88f">**deprecia** pela vida útil da benfeitoria</mark>.
+- Se a vida útil da benfeitoria for <span class="g-cond">**maior** que o prazo</span> do contrato de locação com prazo determinado (e sem indenização prevista): <mark style="background:#fff88f">**amortiza** pelo prazo do contrato de locação</mark>.
 
 Prazos fiscais tabelados pela Receita Federal (**aplicáveis unicamente quando a prova omitir a estimativa econômica contábil**):
 - Veículos: 5 anos (20% a.a.)
@@ -3341,7 +3341,7 @@ Para ser reconhecido no Balanço Patrimonial como ativo intangível, o elemento 
    - *Nota de distinção:* a identificabilidade é o traço distintivo fundamental que separa o ativo intangível do goodwill.
 2. **Controle (CPC 04, item 13):**
    - <mark style="background:rgba(255,0,0,0.25)">Poder de obter os benefícios econômicos futuros</mark> gerados pelo recurso e de restringir o acesso de terceiros a esses benefícios.
-   - A capacidade de impor direitos em tribunal comprova o controle, mas a **imposição legal não é condição imprescindível** (o controle pode ser demonstrado por outros meios).
+   - A capacidade de impor direitos em tribunal comprova o controle, mas a <mark style="background:rgba(255,0,0,0.25)">**imposição legal não é condição imprescindível**</mark> (o controle pode ser demonstrado por outros meios).
    - ⚠️ *Listas de clientes e fidelidade de mercado:* em regra, a entidade **<mark style="background:rgba(255,0,0,0.25)">não tem controle</mark>** sobre carteiras de clientes e participação de mercado, salvo se houver direitos legais ou comprovação prática de transações separáveis (caso contrário, são despesas imediatas).
 3. **Benefícios Econômicos Futuros (CPC 04, item 17):**
    - Podem decorrer de aumento de receitas de vendas **ou** de **redução de custos de produção** (ex.: patente que barateia o processo fabril).
@@ -3352,8 +3352,8 @@ Para ser reconhecido no Balanço Patrimonial como ativo intangível, o elemento 
 #### Software: Ativo Imobilizado vs Ativo Intangível (CPC 04, item 4)
 
 A classificação contábil de um software depende de sua dependência em relação ao hardware:
-- **Ativo Imobilizado (CPC 27):** software que é **parte integrante e essencial** para o funcionamento do hardware (ex.: sistema operacional de um computador, firmware embutido em máquina-ferramenta CNC). Sem esse software, o hardware não opera.
-- **Ativo Intangível (CPC 04):** software aplicativo **autônomo e separável** (ex.: sistemas integrados de gestão ERP/SAP, programas de contabilidade, aplicativos de edição de vídeo ou texto).
+- **Ativo Imobilizado (CPC 27):** software que é <mark style="background:#fff88f">**parte integrante e essencial**</mark> para o funcionamento do hardware (ex.: sistema operacional de um computador, firmware embutido em máquina-ferramenta CNC). Sem esse software, o hardware não opera.
+- **Ativo Intangível (CPC 04):** software aplicativo <mark style="background:#fff88f">**autônomo e separável**</mark> (ex.: sistemas integrados de gestão ERP/SAP, programas de contabilidade, aplicativos de edição de vídeo ou texto).
 
 #### Custos no Reconhecimento Inicial (Adquirido Separadamente)
 
@@ -3361,12 +3361,12 @@ A classificação contábil de um software depende de sua dependência em relaç
   - Preço de compra à vista (com ajuste a valor presente se a prazo longo);
   - Impostos de importação e tributos sobre a compra **não recuperáveis**;
   - (−) Descontos comerciais e abatimentos;
-  - Custos diretamente atribuíveis à preparação do ativo para a finalidade proposta (custos com testes de funcionamento, honorários profissionais, benefícios a empregados envolvidos na instalação).
+  - <mark style="background:#fff88f">Custos diretamente atribuíveis à preparação do ativo</mark> para a finalidade proposta (custos com testes de funcionamento, honorários profissionais, benefícios a empregados envolvidos na instalação).
 - ⚠️ **O que NÃO ENTRA no custo (vai direto para Despesa na DRE):**
   - Gastos com publicidade, propaganda e promoção de novos produtos;
   - Gastos com **treinamento de pessoal** para operar o intangível (treinamento é sempre despesa!);
   - Custos administrativos e outros custos indiretos;
-  - Custos incorridos após o ativo estar disponível nas condições pretendidas pela administração (gastos de realocação, reinstalação ou reorganização).
+  - Custos incorridos <mark style="background:#fff88f">após o ativo estar disponível</mark> nas condições pretendidas pela administração (gastos de realocação, reinstalação ou reorganização).
 
 #### Fundo de Comércio (Goodwill) Adquirido vs Gerado Internamente
 
@@ -3391,16 +3391,16 @@ PROJETO INTERNO
  └── 2. FASE DE DESENVOLVIMENTO ─► ATIVO INTANGÍVEL (se cumprir 6 requisitos cumulativos)
 ```
 
-- **Fase de Pesquisa (CPC 04, item 54):** atividades voltadas à obtenção de novos conhecimentos, busca de alternativas de materiais, produtos ou processos. Tais gastos são **reconhecidos como despesa do período quando incorridos**.
-- **Fase de Desenvolvimento (CPC 04, item 57):** aplicação dos resultados da pesquisa. Os gastos **podem ser ativados no Intangível** se, e somente se, a entidade comprovar cumulativamente os **6 requisitos legais**:
+- **Fase de Pesquisa (CPC 04, item 54):** atividades voltadas à obtenção de novos conhecimentos, busca de alternativas de materiais, produtos ou processos. Tais gastos são <mark style="background:#fff88f">**reconhecidos como despesa do período quando incorridos**</mark>.
+- **Fase de Desenvolvimento (CPC 04, item 57):** aplicação dos resultados da pesquisa. Os gastos **podem ser ativados no Intangível** <span class="g-cond">se, e somente se</span>, a entidade comprovar cumulativamente os <span class="g-num">**6 requisitos legais**</span>:
   1. **Viabilidade técnica** para concluir o ativo para uso ou venda;
   2. **Intenção** formal da administração de concluir o ativo;
   3. **Capacidade** para usar ou vender o ativo intangível;
   4. Forma como o ativo gerará **benefícios econômicos futuros** (existência de mercado ou utilidade interna);
   5. **Disponibilidade de recursos** técnicos, financeiros e outros para concluir o desenvolvimento;
   6. Capacidade de **mensurar com segurança** os gastos atribuíveis.
-- ⚠️ **Regra da Indistinção (Item 53):** se a entidade não conseguir distinguir a fase de pesquisa da fase de desenvolvimento de um projeto interno, todo o projeto deve ser tratado como **fase de pesquisa (despesa)**.
-- ⚠️ **Vedação à Reclassificação Subsequente (Item 71):** gastos com um item intangível reconhecidos inicialmente como despesa **jamais poderão ser reativados no futuro** como parte do custo do intangível.
+- ⚠️ **Regra da Indistinção (Item 53):** se a entidade não conseguir distinguir a fase de pesquisa da fase de desenvolvimento de um projeto interno, todo o projeto deve ser tratado como <mark style="background:#fff88f">**fase de pesquisa (despesa)**</mark>.
+- ⚠️ **Vedação à Reclassificação Subsequente (Item 71):** gastos com um item intangível reconhecidos inicialmente como despesa <mark style="background:rgba(255,0,0,0.25)">**jamais poderão ser reativados no futuro**</mark> como parte do custo do intangível.
 
 #### Mensuração Subsequente e Vida Útil (Definida vs Indefinida)
 
@@ -3507,7 +3507,7 @@ A entidade avalia se a vida útil do ativo intangível é definida ou indefinida
 
 📌 **Valor Recuperável** **(VRECUPERÁVEL)** ⇒ É o <mark style="background:#40a9ff"><font color="#000000">Maior</font></mark> montante entre o seu **Valor Justo Líquido de Despesa de Venda (VJLIQUIDO_VENDA)** e o seu **Valor em Uso.**
 
-- **Despesas de Venda ou de Baixa** → São Despesas Incrementais **Diretamente** Atribuíveis à Venda ou à Baixa de um Ativo ou de uma UGCX, **Excluindo** as Despesas Financeiras e de Impostos sobre o Resultado Gerado.
+- **Despesas de Venda ou de Baixa** → São Despesas Incrementais **Diretamente** Atribuíveis à Venda ou à Baixa de um Ativo ou de uma UGCX, <mark style="background:rgba(255,0,0,0.25)">**Excluindo** as Despesas Financeiras e de Impostos</mark> sobre o Resultado Gerado.
 
 📌 **Perda por Desvalorização** ⇒ ? É o Montante pelo qual o **Valor Contábil** de um ativo ou de unidade geradora de caixa **Excede** seu **Valor Recuperável.** #flashcard 
 
@@ -3520,9 +3520,9 @@ A entidade avalia se a vida útil do ativo intangível é definida ou indefinida
 - [ ] status [dom:: 2] [peso:: 3] [prova:: 1]
 
 - **Fontes Externas de Informação:**
-    - Indicações observáveis de que o **valor do ativo diminuiu significativamente** durante o período, mais do que seria de se esperar como resultado da passagem do tempo ou do uso normal (ex.: cotação de um veículo caindo muito além da desvalorização comum).
-    - **Mudanças significativas (efeito adverso)** ocorreram/ocorrerão no ambiente tecnológico, de mercado, econômico ou legal (ex.: máquinas de datilografar perderam valor com a difusão dos computadores).
-    - **Taxas Aumentaram** durante o período, e esses aumentos **afetarão a taxa de desconto** utilizada no cálculo **do valor em uso** de um ativo **e diminuirão materialmente o valor recuperável** do ativo.
+    - Indicações observáveis de que o **valor do ativo diminuiu significativamente** durante o período, <mark style="background:#fff88f">mais do que seria de se esperar</mark> como resultado da passagem do tempo ou do uso normal (ex.: cotação de um veículo caindo muito além da desvalorização comum).
+    - **Mudanças significativas (efeito adverso)** ocorreram/ocorrerão no <mark style="background:#fff88f">ambiente tecnológico, de mercado, econômico ou legal</mark> (ex.: máquinas de datilografar perderam valor com a difusão dos computadores).
+    - **Taxas Aumentaram** durante o período, e esses aumentos <mark style="background:#fff88f">**afetarão a taxa de desconto**</mark> utilizada no cálculo **do valor em uso** de um ativo **e diminuirão materialmente o valor recuperável** do ativo.
     - O **Valor Contábil do PL** da entidade é **Maior** do que o **Valor de Suas Ações** no mercado.
 
 > [!example]- Prova anterior: FGV 2021 · SEFAZ-ES (Gerais) · Q42 (gab. C · oficial)
@@ -3532,13 +3532,13 @@ A entidade avalia se a vida útil do ativo intangível é definida ou indefinida
 
 - **Fontes Internas de Informação:**
     - Evidência disponível de **obsolescência ou de dano físico de um ativo**.
-    - **Mudanças significativas (efeito adverso)** ocorreram/ocorrerão na maneira na qual um ativo é ou será utilizado (Ex.: reavaliação da vida útil de ativo como finita em vez de indefinida; ativo se torna ocioso; planos para descontinuidade).
+    - **Mudanças significativas (efeito adverso)** ocorreram/ocorrerão <mark style="background:#fff88f">na maneira na qual um ativo é ou será utilizado</mark> (Ex.: reavaliação da vida útil de ativo como finita em vez de indefinida; ativo se torna ocioso; planos para descontinuidade).
     - Evidência disponível, de relatório interno, que **desempenho econômico de um ativo é ou será pior que o esperado**.
 
 - **Dividendo de Controlada, Empreendimento Controlado em Conjunto ou Coligada:**
-    - Para um investimento em controlada, empreendimento controlado em conjunto ou coligada, a investidora reconhece dividendo advindo desse investimento e **existe evidência disponível de que:**
-        - **O Valor Contábil do Investimento** nas demonstrações contábeis separadas **Excede** **os Valores Contábeis dos Ativos Líquidos da Investida** reconhecidos nas demonstrações consolidadas, incluindo eventual Goodwill. ou
-        - **O Dividendo Excede o total de Lucro Abrangente** da controlada, empreendimento controlado em conjunto ou coligada no período em que o dividendo é declarado.
+    - Para um investimento em controlada, empreendimento controlado em conjunto ou coligada, a investidora reconhece dividendo advindo desse investimento e <span class="g-cond">**existe evidência disponível de que:**</span>
+        - **O Valor Contábil do Investimento** nas demonstrações contábeis separadas <mark style="background:#fff88f">**Excede**</mark> **os Valores Contábeis dos Ativos Líquidos da Investida** reconhecidos nas demonstrações consolidadas, incluindo eventual Goodwill. ou
+        - <mark style="background:#fff88f">**O Dividendo Excede o total de Lucro Abrangente**</mark> da controlada, empreendimento controlado em conjunto ou coligada no período em que o dividendo é declarado.
 
 🚨 **Se Há Indicação** de Desvalorização → **Pode Indicar Revisão / Ajuste (mesmo que** **nenhuma perda** por desvalorização seja **reconhecida**):
 - da Vida Útil Remanescente
@@ -3551,7 +3551,7 @@ A entidade avalia se a vida útil do ativo intangível é definida ou indefinida
 <mark style="background:#fff88f">Três casos exigem o teste ao menos anualmente, mesmo sem qualquer indicação de desvalorização:</mark>
 - ativo intangível com vida útil **indefinida**;
 - ativo intangível **ainda não disponível para uso**;
-- **goodwill** (ágio por expectativa de rentabilidade futura) adquirido em combinação de negócios — não sofre amortização, mas segue sujeito ao teste anual.
+- **goodwill** (ágio por expectativa de rentabilidade futura) adquirido em combinação de negócios — <mark style="background:rgba(255,0,0,0.25)">não sofre amortização</mark>, mas segue sujeito ao teste anual.
 
 **Quando fazer o teste, na prática:** pode ser realizado **a qualquer momento** do período anual, desde que seja **sempre no mesmo período**, ano após ano; intangíveis **diferentes** podem ser testados em momentos diferentes entre si. No **ano em que o intangível é reconhecido**, o teste deve ser feito **antes do fim** daquele ano corrente — não pode ser empurrado pro ano seguinte.
 
@@ -3626,7 +3626,7 @@ Sequência que evita comparar grandezas incompatíveis:
 O **Valor em Uso** é o valor presente dos fluxos de caixa futuros estimados que se espera obter de um ativo ou Unidade Geradora de Caixa (UGCX).
 
 - **Horizonte de Projeção (item 35):**
-  - As projeções de fluxo de caixa devem se basear nos mais recentes orçamentos/previsões financeiras aprovados pela administração para um **período máximo de 5 anos** (salvo se a administração puder demonstrar que projeções para prazo maior são confiáveis).
+  - As projeções de fluxo de caixa devem se basear nos mais recentes orçamentos/previsões financeiras aprovados pela administração para um <span class="g-prazo">**período máximo de 5 anos**</span> (<span class="g-cond">salvo se</span> a administração puder demonstrar que projeções para prazo maior são confiáveis).
 - **Composição dos Fluxos de Caixa Futuros (item 39):**
   - **O que ENTRA nas estimativas:**
     1. Projeções de **entradas de caixa** decorrentes do uso contínuo do ativo;
@@ -3638,7 +3638,7 @@ O **Valor em Uso** é o valor presente dos fluxos de caixa futuros estimados que
     3. **Desembolsos futuros para melhorar ou aprimorar o desempenho do ativo** (só entram gastos para manter o nível atual de desempenho; melhorias ainda não realizadas são desconsideradas até que ocorram);
     4. **Fluxos de caixa decorrentes de reestruturações futuras** com as quais a entidade ainda não esteja formalmente comprometida.
 - **Taxa de Desconto (item 55):**
-  - Deve ser uma taxa **antes dos tributos** que reflita as avaliações atuais de mercado do valor do dinheiro no tempo e dos riscos específicos do ativo (não se utiliza taxa líquida de impostos).
+  - Deve ser uma taxa <mark style="background:rgba(255,0,0,0.25)">**antes dos tributos**</mark> que reflita as avaliações atuais de mercado do valor do dinheiro no tempo e dos riscos específicos do ativo (não se utiliza taxa líquida de impostos).
 
 > [!tip]- Lupa: Fluxos de Caixa no Valor em Uso — O que Entra e as Pegadinhas de Financiamento/Tributos
 > **A ideia em uma frase:** O fluxo de caixa do Valor em Uso é estritamente operacional e antes dos impostos: juros de empréstimos, IRPJ/CSLL futuros e investimentos em melhorias futuras são terminantemente excluídos da conta.
@@ -3662,7 +3662,7 @@ O **Valor em Uso** é o valor presente dos fluxos de caixa futuros estimados que
 Quando não for possível estimar o valor recuperável para um ativo individualmente (porque ele não gera entradas de caixa em grande parte independentes), a entidade determina o valor recuperável da **Unidade Geradora de Caixa (UGCX)** à qual ele pertence.
 
 - **Ordem de Alocação da Perda por Desvalorização da UGCX (item 104):**
-  - A perda por desvalorização apurada para a UGCX como um todo deve ser alocada para reduzir o valor contábil dos ativos da unidade na seguinte ordem estrita:
+  - A perda por desvalorização apurada para a UGCX como um todo deve ser alocada para reduzir o valor contábil dos ativos da unidade <mark style="background:#fff88f">na seguinte ordem estrita</mark>:
     1. **1º: Reduzir o valor contábil de qualquer Goodwill (ágio por expectativa de rentabilidade futura)** alocado à UGCX;
     2. **2º: Distribuir o saldo remanescente da perda *pro rata*** entre os demais ativos da unidade, com base no valor contábil relativo de cada um.
 - ⚠️ **Piso Individual de Redução de Cada Ativo (item 105):**
@@ -3670,7 +3670,7 @@ Quando não for possível estimar o valor recuperável para um ativo individualm
     (a) seu **valor justo líquido de despesas de venda** (se mensurável);
     (b) seu **valor em uso** (se determinável); e
     (c) **zero**.
-  - Se a aplicação desse piso impedir a alocação total da perda a determinado ativo, o montante excedente deve ser **redistribuído pro rata aos outros ativos da UGCX**.
+  - Se a aplicação desse piso impedir a alocação total da perda a determinado ativo, o montante excedente deve ser <mark style="background:#fff88f">**redistribuído pro rata aos outros ativos da UGCX**</mark>.
 
 ---
 
@@ -3678,8 +3678,8 @@ Quando não for possível estimar o valor recuperável para um ativo individualm
 
 - **Regra de Ouro do Goodwill:**
   - <mark class="prova" style="background:rgba(0,170,170,0.28)">A perda por desvalorização reconhecida para o Goodwill (ágio por rentabilidade futura) NÃO PODE SER REVERTIDA em período subsequente</mark> (CPC 01, item 124).
-  - *Fundamento:* qualquer aumento posterior no valor recuperável do Goodwill não decorre da recuperação do ágio original adquirido, mas sim de **goodwill gerado internamente** ao longo do tempo — e o CPC 04 (Intangível) proíbe expressamente o reconhecimento de goodwill gerado internamente.
-- **Demais ativos:** para qualquer outro ativo (imobilizado, outros intangíveis ou ativos da UGCX), a perda por desvalorização pode ser revertida se houver alteração favorável nas estimativas, respeitado o teto normativo do valor contábil depreciado histórico.
+  - *Fundamento:* qualquer aumento posterior no valor recuperável do Goodwill não decorre da recuperação do ágio original adquirido, mas sim de **goodwill gerado internamente** ao longo do tempo — e o CPC 04 (Intangível) <mark style="background:rgba(255,0,0,0.25)">proíbe expressamente o reconhecimento de goodwill gerado internamente</mark>.
+- **Demais ativos:** para qualquer outro ativo (imobilizado, outros intangíveis ou ativos da UGCX), a perda por desvalorização <mark style="background:#fff88f">pode ser revertida</mark> se houver alteração favorável nas estimativas, <span class="g-cond">respeitado o teto</span> normativo do valor contábil depreciado histórico.
 
 > [!tip]- Lupa: Alocação de Perda em UGCX e a Vedação Absoluta de Reversão de Goodwill
 > **A ideia em uma frase:** Numa UGCX, a perda por impairment queima primeiro todo o Goodwill e só depois atinge os outros ativos pro rata; e se a situação melhorar no futuro, os outros ativos podem ter sua perda revertida, mas o Goodwill **nunca** pode ser revertido.
@@ -3803,8 +3803,8 @@ A correta mensuração do estoque depende da distinção entre **tributos por de
 A Reforma Tributária institui o modelo de IVA dual neutro e não cumulativo:
 - **CBS (federal):** substitui PIS, COFINS e IPI residual.
 - **IBS (estados e municípios):** substitui ICMS e ISS.
-- Ambos são calculados **"por fora"** com **não cumulatividade plena**. Nas compras, o CBS e o IBS destacados geram créditos tributários imediatos (`D – CBS a Recuperar` e `D – IBS a Recuperar`), não integrando em nenhuma hipótese o custo do estoque.
-- Nas vendas, as receitas são registradas e a CBS/IBS incidentes são contabilizadas como obrigações tributárias (`C – CBS a Recolher / C – IBS a Recolher`) deduzidas da receita bruta na apuração da receita líquida. A empresa recolhe ao fisco apenas o saldo líquido apurado entre os débitos de saída e os créditos de entrada.
+- Ambos são calculados <mark style="background:#fff88f">**"por fora"**</mark> com **não cumulatividade plena**. Nas compras, o CBS e o IBS destacados geram créditos tributários imediatos (`D – CBS a Recuperar` e `D – IBS a Recuperar`), <mark style="background:rgba(255,0,0,0.25)">não integrando em nenhuma hipótese o custo do estoque</mark>.
+- Nas vendas, as receitas são registradas e a CBS/IBS incidentes são contabilizadas como obrigações tributárias (`C – CBS a Recolher / C – IBS a Recolher`) <mark style="background:#fff88f">deduzidas da receita bruta</mark> na apuração da receita líquida. A empresa recolhe ao fisco apenas o saldo líquido apurado entre os débitos de saída e os créditos de entrada.
 
 #### Devoluções, Abatimentos, Descontos e Fretes
 
@@ -3826,12 +3826,12 @@ A correta contabilização desses eventos exige confronto sistemático:
 #### Tratamento do Frete e Seguro de Transporte
 
 1. **Frete sobre Compras:**
-   - **Cláusula FOB (Free on Board):** responsabilidade e custo por conta do **comprador**. O frete e seguro **integram o custo de aquisição dos estoques** (CPC 16, item 10).
-   - **Cláusula CIF (Cost, Insurance and Freight):** custo por conta do **vendedor**. Para o comprador, o frete já está embutido no preço da compra; para o vendedor, é **despesa de comercialização / distribuição (DRE)**.
+   - **Cláusula FOB (Free on Board):** responsabilidade e custo por conta do **comprador**. O frete e seguro <mark style="background:#fff88f">**integram o custo de aquisição dos estoques**</mark> (CPC 16, item 10).
+   - **Cláusula CIF (Cost, Insurance and Freight):** custo por conta do **vendedor**. Para o comprador, o frete já está embutido no preço da compra; para o vendedor, é <mark style="background:#fff88f">**despesa de comercialização / distribuição (DRE)**</mark>.
 2. **Frete sobre Vendas:**
-   - Se pago pelo vendedor (CIF), é reconhecido como **despesa operacional de comercialização/venda na DRE**, não deduzindo a receita bruta nem integrando o CMV.
+   - Se pago pelo vendedor (CIF), é reconhecido como **despesa operacional de comercialização/venda na DRE**, <mark style="background:rgba(255,0,0,0.25)">não deduzindo a receita bruta nem integrando o CMV</mark>.
 3. **Frete na Devolução de Mercadorias:**
-   - Havendo devolução de parcela das compras efetuadas com frete CIF pago pelo adquirente, a parcela proporcional do frete ativada no estoque que se refere aos bens devolvidos deve ser desreconhecida do estoque e reconhecida como **despesa operacional na DRE**.
+   - Havendo devolução de parcela das compras efetuadas com frete CIF pago pelo adquirente, a parcela proporcional do frete ativada no estoque que se refere aos bens devolvidos deve ser desreconhecida do estoque e reconhecida como <mark style="background:#fff88f">**despesa operacional na DRE**</mark>.
 
 > [!tip]- Lupa Didática: Operações Comerciais — Descontos Comerciais vs Financeiros e Devoluções com Tributos
 > **1. A ideia central:**
@@ -3874,7 +3874,7 @@ A correta contabilização desses eventos exige confronto sistemático:
 **Conceito (CPC 16, item 6).** Os estoques são ativos:
 - (a) Mantidos para **venda no curso normal dos negócios** (mercadorias de revenda e produtos acabados);
 - (b) Em **processo de produção para venda** (produtos em elaboração / fabricação); ou
-- (c) Na forma de **materiais ou suprimentos a serem consumidos ou transformados** no processo de produção ou na prestação de serviços (matérias-primas, embalagens e materiais de consumo).
+- (c) Na forma de **materiais ou suprimentos a serem <mark style="background:#fff88f">consumidos ou transformados</mark>** no processo de produção ou na prestação de serviços (matérias-primas, embalagens e materiais de consumo).
 
 Os estoques integram o **Ativo Circulante**, pois destinam-se à realização dentro do ciclo operacional da entidade. 
 
@@ -3968,14 +3968,14 @@ Os estoques integram o **Ativo Circulante**, pois destinam-se à realização de
 #### Custos de Transformação e a Capacidade Normal de Produção (CPC 16, itens 12 a 14)
 
 Na fabricação própria, os custos de transformação englobam insumos diretos (matéria-prima, embalagem, MOD) e a alocação sistemática dos Custos Indiretos de Fabricação (CIF) fixos e variáveis:
-- **Custos fixos indiretos:** aluguel da fábrica, depreciação de máquinas e salários da supervisão fabril. São alocados com base na **capacidade normal de produção**.
-- **Capacidade normal:** produção média que se espera atingir ao longo de vários períodos sob condições normais, levando em conta paradas programadas de manutenção.
+- **Custos fixos indiretos:** aluguel da fábrica, depreciação de máquinas e salários da supervisão fabril. São alocados com base na <mark style="background:#fff88f">**capacidade normal de produção**</mark>.
+- **Capacidade normal:** <mark style="background:#fff88f">produção média que se espera atingir</mark> ao longo de vários períodos sob condições normais, levando em conta paradas programadas de manutenção.
 - <mark style="background:#fff88f">**Ociosidade (Baixa Produção):**</mark> o montante de custo fixo alocado a cada unidade produzida **não pode aumentar** como consequência de baixa produção ou planta ociosa. Os custos fixos não alocados devem ser reconhecidos **diretamente como despesa do período na DRE**.
 - <mark style="background:#fff88f">**Superprodução (Volume Anormalmente Elevado):**</mark> quando a produção real supera amplamente a normal, o montante de custo fixo alocado a cada unidade **deve diminuir**, para que os estoques não sejam mensurados acima do custo real.
 - **Perdas Normais vs Anormais:**
   - Perdas normais e inerentes ao processo produtivo (aparas, sobras técnicas) são incorporadas ao custo dos produtos acabados.
   - Perdas anormais/excepcionais (incêndio, quebra acidental de lote) vão direto para a DRE.
-  - ⚠️ **Perdas em produtos acabados:** qualquer perda de produto acabado (inclusive normal, como evaporação de combustível no posto) é **baixada do estoque diretamente para a DRE**, jamais ativada!
+  - ⚠️ **Perdas em produtos acabados:** qualquer perda de produto acabado (inclusive normal, como evaporação de combustível no posto) é <mark style="background:rgba(255,0,0,0.25)">**baixada do estoque diretamente para a DRE**</mark>, jamais ativada!
 
 > [!quote]- Resumo (sem conferência literal): CPC 16 (R1), item 13
 > A alocação de custos indiretos fixos de fabricação às unidades produzidas deve ser baseada na <mark>capacidade normal de produção</mark>. A capacidade normal é a <mark>produção média</mark> que se espera atingir ao longo de vários períodos ou temporadas em circunstâncias normais, levando em consideração a perda de capacidade resultante de manutenção planejada (...) O valor de custo fixo alocado a cada unidade produzida <span class="g-cond">não é aumentado</span> por causa de uma baixa produção ou ociosidade da fábrica. Os custos fixos não alocados são reconhecidos como <mark>despesa no período em que são incorridos</mark>. Em períodos de produção anormalmente alta, o montante de custo fixo alocado a cada unidade produzida <mark>é diminuído</mark>, de tal forma que os estoques não são mensurados acima do custo.
@@ -4005,10 +4005,10 @@ Na fabricação própria, os custos de transformação englobam insumos diretos 
 
 1. **Matérias-Primas para Produção (CPC 16, item 32):**
    - Os estoques de insumos e matérias-primas mantidos para uso produtivo <mark style="background:#fff88f">**NÃO SÃO REDUZIDOS ABAIXO DO CUSTO** se for previsível que os produtos acabados nos quais serão incorporados sejam vendidos pelo custo ou acima do custo!</mark>
-   - Somente se a queda no preço da matéria-prima for acompanhada por uma queda no preço do produto acabado que torne a venda do produto final deficitária é que a matéria-prima é ajustada ao seu VRL (com o custo de reposição sendo a melhor métrica prática).
+   - <span class="g-cond">Somente se</span> a queda no preço da matéria-prima for acompanhada por uma queda no preço do produto acabado que torne a venda do produto final deficitária é que a matéria-prima é ajustada ao seu VRL (com o custo de reposição sendo a melhor métrica prática).
 
 2. **Commodities e Mercadorias Fungíveis (Lei 6.404/1976, art. 183, § 4º):**
-   - Os estoques de mercadorias fungíveis destinadas à venda imediata (commodities agrícolas e minerais: café, soja, milho, minério) podem ser avaliados pelo **valor de mercado (cotação de bolsa)**, quando esse for o costume mercantil aceito pela técnica contábil.
+   - Os estoques de mercadorias fungíveis destinadas à venda imediata (commodities agrícolas e minerais: café, soja, milho, minério) podem ser avaliados pelo <mark style="background:#fff88f">**valor de mercado (cotação de bolsa)**</mark>, quando esse for o costume mercantil aceito pela técnica contábil.
    - Dispensa-se a regra do "menor entre custo e VRL" porque a liquidez é imediata na bolsa de mercadorias.
 
 > [!quote]- Texto literal — CPC 16 (R1), item 32 c/c Lei 6.404/1976, art. 183, § 4º
@@ -4132,7 +4132,7 @@ A contabilização de empréstimos e financiamentos obtidos segue o **CPC 08 (R1
 - **Momento do reconhecimento:** a entidade só reconhece o passivo de empréstimo <mark style="background:#fff88f">quando do recebimento efetivo dos recursos</mark>. No caso de contratos com liberações parciais em datas distintas, o registro é feito estritamente à medida da liberação de cada parcela.
 - **Valor de Captação Líquido (VCL):** o empréstimo ingressa no passivo pelo seu montante líquido de custos de transação:
   $$\text{Valor de Captação Líquido (VCL)} = \text{Valor Nominal Captado} - \text{Custos de Transação}$$
-  - *Custos de transação (item 5 do CPC 08):* gastos incrementais diretamente atribuíveis à captação (comissões bancárias, assessoria jurídica, tarifas de estruturação e registro). São registrados em conta redutora do passivo ("(-) Custos de Transação a Apropriar").
+  - *Custos de transação (item 5 do CPC 08):* gastos incrementais diretamente atribuíveis à captação (comissões bancárias, assessoria jurídica, tarifas de estruturação e registro). São registrados em <mark style="background:#fff88f">conta redutora do passivo</mark> ("(-) Custos de Transação a Apropriar").
 - **Apropriação dos Encargos Financeiros pela Taxa Efetiva:**
   $$\text{Despesa Financeira do Período} = \text{Saldo Contábil Líquido do Início do Período} \times \text{Taxa Efetiva de Juros}$$
   $$\text{Saldo Contábil Final no BP} = \text{Saldo Inicial} + \text{Encargos Incorridos (DRE)} - \text{Amortizações Pagas}$$
@@ -4159,7 +4159,7 @@ C – Empréstimos e Financiamentos    (Passivo Circulante ou PNC)  Valor Nomina
 
 - **Encargos = valores pagos (ou a pagar) − valores recebidos.** É o conceito **mais amplo** dos três.
 - **Juros passivos** nascem da captação de recursos ou do atraso no pagamento de obrigações; vão ao resultado por **competência**.
-- **Variação monetária:** atualização de ativos e passivos pela **taxa de câmbio** (variação cambial) ou por **índice ou coeficiente** legal ou contratual (p. 53).
+- **Variação monetária:** atualização de ativos e passivos pela <mark style="background:#fff88f">**taxa de câmbio**</mark> (variação cambial) ou por **índice ou coeficiente** legal ou contratual (p. 53).
 
 ```
 Variação monetária passiva   D Variação Monetária Passiva (despesa financeira) / C Obrigação a Pagar
@@ -4189,7 +4189,7 @@ Variação monetária passiva   D Variação Monetária Passiva (despesa finance
 ### Risco Sacado ou *Forfait* (Confirming / Operação Fornecedor-Banco)
 Operação estruturada em que o comprador de mercadorias convence uma instituição financeira a antecipar o pagamento de faturas ao seu fornecedor (p. 6-8):
 - **Natureza jurídica e econômica:** a empresa compradora <mark style="background:rgba(255,0,0,0.25)">deixa de ter uma dívida comercial com seu fornecedor</mark> (passivo de funcionamento sem juros explícitos) e <mark style="background:#fff88f"><mark style="background:rgba(255,0,0,0.25)">passa a figurar como devedora de um empréstimo financeiro oneroso perante o banco</mark></mark>, <mark style="background:rgba(255,0,0,0.25)">assumindo despesas financeiras</mark>.
-- **Caso Americanas S.A.:** a ocultação dessa dívida sob a rubrica comum de "Fornecedores" em vez de "Financiamentos / Risco Sacado" mascarou o endividamento bancário real da companhia.
+- **Caso Americanas S.A.:** a ocultação dessa dívida sob a rubrica comum de "Fornecedores" em vez de "Financiamentos / Risco Sacado" <mark style="background:#fff88f">mascarou o endividamento bancário real</mark> da companhia.
 - **Lançamento contábil no comprador:**
   ```
   D — Fornecedores (Passivo Circulante — baixa da dívida operacional)
@@ -4311,7 +4311,7 @@ Como a empresa mantém substancialmente todos os riscos de inadimplência dos re
 Debêntures são títulos de dívida de médio e longo prazo emitidos privativamente por **sociedades por ações (S/A abertas ou fechadas)** para captar recursos diretamente junto a investidores no mercado de capitais (Lei 6.404/76, arts. 52 a 74 c/c CPC 08 R1) (CPC 14 LDI SEFAZ-RS, p. 21-27, 39, 41-46, 65-66).
 
 ### 1. Características e Debêntures Perpétuas
-- **Remuneração:** conferem ao debenturista remuneração pré ou pós-fixada (juros), atualização monetária e, eventualmente, participação nos lucros da companhia ou direito de conversão em ações (debêntures conversíveis).
+- **Remuneração:** conferem ao debenturista remuneração pré ou pós-fixada (juros), atualização monetária e, eventualmente, <mark style="background:#fff88f">participação nos lucros</mark> da companhia ou direito de conversão em ações (debêntures conversíveis).
 - **Debêntures Perpétuas (Lei 6.404/76, art. 55, § 4º):** títulos emitidos sem vencimento prefixado. O resgate antecipado só ocorre nas hipóteses estritas de: (1) <mark style="background:rgba(255,0,0,0.25)">inadimplência da companhia no pagamento de juros periódicos</mark>; (2) dissolução/liquidação da companhia; ou (3) condições resolutivas expressamente pactuadas na escritura de emissão.
 
 ---
@@ -4398,8 +4398,8 @@ Se o efeito do valor do dinheiro no tempo for material, a provisão é o **valor
 
 **Responsabilidade conjunta e solidária (CPC 25, item 29):**
 - Quando a entidade for responsável conjunta e solidariamente por uma obrigação com terceiros (ex.: coobrigada em dívida ou ré conjunta em processo):
-  - A parte da obrigação que se **espera seja liquidada por terceiros** é tratada como **passivo contingente** (não se registra no balanço; apenas se divulga em Notas Explicativas).
-  - A entidade reconhece a **provisão apenas para a parcela da obrigação que lhe cabe**, salvo se houver evidência consistente de que os outros coobrigados não honrarão sua quota-parte (hipótese em que a entidade provisiona o total).
+  - A parte da obrigação que se **espera seja liquidada por terceiros** é tratada como <mark style="background:#fff88f">**passivo contingente**</mark> (não se registra no balanço; apenas se divulga em Notas Explicativas).
+  - A entidade reconhece a <mark style="background:#fff88f">**provisão apenas para a parcela da obrigação que lhe cabe**</mark>, salvo se houver evidência consistente de que os outros coobrigados não honrarão sua quota-parte (hipótese em que a entidade provisiona o total).
 
 > [!quote]- Texto literal: CPC 25, itens 7, 11 e 18 (PDF 23, p. 50–51 e 77)
 > 7. Este pronunciamento define provisão como <mark>passivo de prazo ou valor incertos</mark>. Em alguns países o termo "provisão" é também usado no contexto de itens tais como depreciação, redução ao valor recuperável de ativos e créditos de liquidação duvidosa: estes são ajustes dos valores contábeis de ativos e <span class="g-cond">não são tratados</span> neste Pronunciamento Técnico.
@@ -4534,13 +4534,13 @@ As provisões **devem ser reavaliadas em toda data de balanço**.
 O valor reconhecido como provisão deve ser a **melhor estimativa** do desembolso exigido para liquidar a obrigação presente na data do balanço:
 
 1. **População grande de itens (Método do Valor Esperado):**
-   - Quando a provisão envolver uma população extensa de itens (ex.: garantias de produtos vendidos ou carteiras de pequenos litígios padronizados), a obrigação é estimada ponderando-se todos os possíveis desfechos pelas suas respectivas probabilidades:
+   - Quando a provisão envolver uma população extensa de itens (ex.: garantias de produtos vendidos ou carteiras de pequenos litígios padronizados), a obrigação é estimada <mark style="background:#fff88f">ponderando-se todos os possíveis desfechos</mark> pelas suas respectivas probabilidades:
    $$\text{Valor Esperado} = \sum (\text{Desembolso}_i \times \text{Probabilidade}_i)$$
    - *Exemplo clássico da garantia (Apêndice CPC 25):* se 75% dos produtos não têm defeito (custo 0), 20% têm defeito menor (custo R$ 1M) e 5% têm defeito maior (custo R$ 4M), a provisão será:
    $$(75\% \times 0) + (20\% \times 1.000.000) + (5\% \times 4.000.000) = 200.000 + 200.000 = \text{R\$ } 400.000$$
 2. **Obrigação individual única (Método do Desfecho Mais Provável):**
-   - Quando uma única obrigação estiver sendo mensurada (ex.: um grande processo judicial tributário ou ambiental isolado), o desfecho individual **mais provável** é a melhor estimativa do passivo.
-   - *Ajuste:* se outros desfechos possíveis forem predominantemente mais altos ou predominantemente mais baixos que o mais provável, a melhor estimativa pode ser um valor superior ou inferior a ele.
+   - Quando uma única obrigação estiver sendo mensurada (ex.: um grande processo judicial tributário ou ambiental isolado), o desfecho individual <mark style="background:#fff88f">**mais provável**</mark> é a melhor estimativa do passivo.
+   - *Ajuste:* se outros desfechos possíveis forem predominantemente mais altos ou predominantemente mais baixos que o mais provável, a melhor estimativa pode ser um <mark style="background:#fff88f">valor superior ou inferior</mark> a ele.
 
 **Desconto a valor presente e despesa financeira (CPC 25, itens 46 e 60).** Quando o efeito é material, a provisão é descontada. A cada período o saldo aumenta pela passagem do tempo, e esse aumento é **despesa financeira**, não despesa com provisão nem custo (PDF 23, p. 42). Na prova: provisão de 620 milhões a valor presente, taxa de 10% a.a.; no primeiro ano, `D Despesa financeira / C Provisão para contingências 62.000.000` (PDF 23, p. 42–45).
 
@@ -4596,34 +4596,34 @@ O Apêndice C do CPC 25 elenca situações práticas que são cobradas de forma 
 2. **Grandes Manutenções Periódicas / Vistorias Obrigatórias (Exemplos 11 e 12):**
    - Casos: revisão trienal obrigatória de aeronaves, reformas quinquenais de revestimento de fornos industriais ou docagem a seco de navios, **<mark style="background:rgba(255,0,0,0.25)">mesmo quando exigidas por lei</mark>**.
    - ⚠️ **NÃO se constitui provisão!**
-   - *Fundamento:* não há obrigação presente resultante de evento passado, pois a entidade pode evitar o desembolso futuro por suas ações futuras (ex.: vendendo a aeronave ou desativando o forno).
-   - *Tratamento contábil:* o custo estimado dessas revisões é segregado e **depreciado separadamente por componentes** ao longo do intervalo entre revisões (CPC 27). Quando a reforma é realizada, o custo novo é capitalizado no Imobilizado.
+   - *Fundamento:* <mark style="background:#fff88f">não há obrigação presente</mark> resultante de evento passado, pois a entidade pode evitar o desembolso futuro por suas ações futuras (ex.: vendendo a aeronave ou desativando o forno).
+   - *Tratamento contábil:* o custo estimado dessas revisões é segregado e <mark style="background:#fff88f">**depreciado separadamente por componentes**</mark> ao longo do intervalo entre revisões (CPC 27). Quando a reforma é realizada, o custo novo é capitalizado no Imobilizado.
 3. **Reestruturação e Fechamento de Unidade (Exemplos 5 e 6 c/c itens 70 a 83):**
-   - *Decisão interna de diretoria (Exemplo 5):* a diretoria decide em reunião fechar uma fábrica, mas antes da data do balanço a decisão **não foi comunicada** aos afetados $\rightarrow$ **NÃO reconhece provisão** (a empresa pode mudar de ideia; não gerou expectativa válida).
-   - *Comunicação formal prévia (Exemplo 6):* plano detalhado aprovado E formalmente comunicado aos empregados/clientes **antes da data do balanço** $\rightarrow$ **Reconhece Provisão para Reestruturação** (gerou obrigação não formalizada).
-   - *Gastos que NÃO entram na provisão de reestruturação (item 81):* custos com treinamento ou remanejamento de pessoal remanescente, investimentos em novos sistemas e despesas de marketing/comercialização (beneficiam o negócio futuro).
+   - *Decisão interna de diretoria (Exemplo 5):* a diretoria decide em reunião fechar uma fábrica, mas antes da data do balanço a decisão **não foi comunicada** aos afetados $\rightarrow$ <mark style="background:rgba(255,0,0,0.25)">**NÃO reconhece provisão**</mark> (a empresa pode mudar de ideia; não gerou expectativa válida).
+   - *Comunicação formal prévia (Exemplo 6):* plano detalhado aprovado E <mark style="background:#fff88f">formalmente comunicado</mark> aos empregados/clientes <span class="g-cond">**antes da data do balanço**</span> $\rightarrow$ **Reconhece Provisão para Reestruturação** (gerou obrigação não formalizada).
+   - *Gastos que NÃO entram na provisão de reestruturação (item 81):* custos com treinamento ou remanejamento de pessoal remanescente, investimentos em novos sistemas e despesas de marketing/comercialização (<mark style="background:#fff88f">beneficiam o negócio futuro</mark>).
 4. **Contratos Onerosos (itens 66 a 69):**
    - Contrato em que os custos inevitáveis para satisfazer as obrigações excedem os benefícios econômicos esperados.
    - Tratamento: a obrigação presente **deve ser reconhecida como provisão**.
-   - Mensuração: pelo **menor valor** entre o custo de cumprimento do contrato e qualquer compensação ou penalidade decorrente de seu descumprimento (rescisão).
-   - ⚠️ **Regra de precedência:** antes de constituir a provisão para contrato oneroso, a entidade deve reconhecer qualquer perda por desvalorização (impairment) nos ativos dedicados à execução do contrato.
+   - Mensuração: <mark style="background:rgba(255,0,0,0.25)">pelo **menor valor**</mark> entre o custo de cumprimento do contrato e qualquer compensação ou penalidade decorrente de seu descumprimento (rescisão).
+   - ⚠️ **Regra de precedência:** <mark style="background:#fff88f">antes de constituir a provisão</mark> para contrato oneroso, a entidade deve reconhecer qualquer perda por desvalorização (impairment) nos ativos dedicados à execução do contrato.
 5. **Treinamento de Pessoal decorrente de Lei Nova (Exemplo 8):**
    - Nova legislação exige que os funcionários bancários passem por curso de reciclagem obrigatório.
-   - ⚠️ **NÃO se constitui provisão** na data do balanço se o treinamento ainda não foi realizado. A lei cria a exigência para operações futuras, não decorrendo de evento passado consumado.
+   - ⚠️ <mark style="background:rgba(255,0,0,0.25)">**NÃO se constitui provisão**</mark> na data do balanço se o treinamento ainda não foi realizado. A lei cria a exigência para operações futuras, não decorrendo de evento passado consumado.
 6. **Legislação Ambiental Posterior (Exemplo 2):**
    - Empresa polui terreno em país sem lei ambiental. Surge projeto de lei que obrigará a descontaminação.
    - Se a aprovação da lei for **praticamente certa**: reconhece **Provisão**.
    - Se for apenas **possível**: divulga como **Passivo Contingente**.
 7. **Perdas Operacionais Futuras (item 63):**
-   - ⚠️ **NÃO se reconhecem provisões para perdas operacionais futuras**, pois não satisfazem a definição de passivo nem os critérios de reconhecimento. A expectativa de perdas futuras indica necessidade de teste de recuperabilidade dos ativos (impairment - CPC 01).
+   - ⚠️ <mark style="background:rgba(255,0,0,0.25)">**NÃO se reconhecem provisões para perdas operacionais futuras**</mark>, pois não satisfazem a definição de passivo nem os critérios de reconhecimento. A expectativa de perdas futuras indica necessidade de teste de recuperabilidade dos ativos (impairment - CPC 01).
 
 8. **Garantia coberta pelo fabricante:** a provisão é do fabricante; o **varejista** que só revende não reconhece provisão para garantia (PDF 23, p. 41).
 9. **Exigência legal ainda não cumprida (Exemplo 6, filtros de fumaça):** a lei exige instalar filtros até certa data; antes disso, não há provisão nem para os filtros nem para multas, porque não houve o evento que gera a obrigação (PDF 23, p. 17–18). Descumprido o prazo e com autuação provável, provisiona-se **a multa**, não o custo do equipamento (questão da SEFIN-RO 2017, PDF 23, p. 72).
 10. **Custo de desmontagem e restauração:** a estimativa (no exemplo, 980) é provisionada e somada ao custo do ativo (10.000 + 980 = 10.980), que se deprecia pela vida útil (10.980 ÷ 25 = 439,20); o dano que ainda vai ocorrer com a operação futura não é provisionado agora (PDF 23, p. 61–62).
 11. **Reestruturação: o que é, o que entra e o ganho esperado.**
-   - Exemplos de reestruturação (item 70): venda ou extinção de linha de negócios; fechamento de locais de negócio num país ou região, ou realocação de atividades entre eles; mudança na estrutura da administração (ex.: eliminar um nível de gerência); reorganização fundamental com efeito material na natureza e no foco das operações (PDF 23, p. 69).
-   - Entra na provisão só o desembolso **direto** que seja, ao mesmo tempo, necessariamente causado pela reestruturação e não associado às atividades em andamento: ex.: indenização dos empregados desligados (PDF 23, p. 24 e 75–76). Ficam fora treinamento ou remanejamento da equipe que fica, marketing e investimento em novos sistemas e redes de distribuição (item 81).
-   - ⚠️ Ganho esperado na venda de ativos **não reduz** a provisão, mesmo que a venda faça parte da reestruturação (itens 51, 52 e 83) (PDF 23, p. 47).
+   - Exemplos de reestruturação (item 70): venda ou extinção de linha de negócios; fechamento de locais de negócio num país ou região, ou realocação de atividades entre eles; mudança na estrutura da administração (ex.: eliminar um nível de gerência); reorganização fundamental com <mark style="background:#fff88f">efeito material na natureza e no foco das operações</mark> (PDF 23, p. 69).
+   - Entra na provisão só o <mark style="background:#fff88f">desembolso **direto**</mark> que seja, ao mesmo tempo, necessariamente causado pela reestruturação e <span class="g-cond">não associado às atividades em andamento</span>: ex.: indenização dos empregados desligados (PDF 23, p. 24 e 75–76). Ficam fora treinamento ou remanejamento da equipe que fica, marketing e investimento em novos sistemas e redes de distribuição (item 81).
+   - ⚠️ Ganho esperado na venda de ativos <mark style="background:rgba(255,0,0,0.25)">**não reduz** a provisão</mark>, mesmo que a venda faça parte da reestruturação (itens 51, 52 e 83) (PDF 23, p. 47).
 
 > [!quote]- Texto literal: CPC 25, itens 51, 52, 70, 81 e 83 (PDF 23, p. 47, 63 e 69)
 > 51. Os ganhos da alienação esperada de ativos <span class="g-cond">não devem ser levados em consideração</span> ao mensurar a provisão.
@@ -4730,8 +4730,8 @@ O Apêndice C do CPC 25 elenca situações práticas que são cobradas de forma 
 **Conceitos do CPC 32 (Revisão 12)**
 
 - **Tributo corrente**: tributo devido (recuperável) sobre o lucro tributável (prejuízo fiscal) do período. **Passivo fiscal diferido**: tributo devido em período futuro sobre <mark>diferenças temporárias tributáveis</mark>. **Ativo fiscal diferido**: tributo recuperável no futuro por (a) <mark>diferenças temporárias dedutíveis</mark>, (b) prejuízos fiscais não utilizados e (c) créditos fiscais não utilizados. *(CPC 32, item 5, p. 3)*
-- **Diferença temporária** = valor contábil do ativo ou passivo − sua **base fiscal**. Tributável: gera valores tributáveis no futuro, quando o valor contábil é recuperado ou liquidado; dedutível: gera valores dedutíveis no futuro. *(item 5, p. 4)*
-- **Base fiscal de um ativo**: o valor que será dedutível para fins fiscais quando a entidade recuperar o valor contábil; se os benefícios não forem tributáveis, a base fiscal é igual ao valor contábil. *(item 7, p. 4)*
+- **Diferença temporária** = valor contábil do ativo ou passivo − <mark style="background:#fff88f">sua **base fiscal**</mark>. Tributável: gera valores tributáveis no futuro, quando o valor contábil é recuperado ou liquidado; dedutível: gera valores dedutíveis no futuro. *(item 5, p. 4)*
+- **Base fiscal de um ativo**: o valor que será <mark style="background:#fff88f">dedutível para fins fiscais</mark> quando a entidade recuperar o valor contábil; se os benefícios não forem tributáveis, a base fiscal é igual ao valor contábil. *(item 7, p. 4)*
 
 **Exemplo numérico, do lucro contábil ao lançamento** *(alíquota de 34%)*
 
@@ -4789,7 +4789,7 @@ C - Receita IR Diferido  3.400
 
 - <mark>Passivo fiscal diferido: reconhecido para todas as diferenças temporárias tributáveis</mark>, salvo o que advém do reconhecimento inicial do goodwill ou de ativo/passivo em transação que não é combinação de negócios e não afeta nem o lucro contábil nem o tributável. *(item 15, p. 6)*
 - <mark>Ativo fiscal diferido: reconhecido na medida em que seja provável lucro tributável</mark> contra o qual a diferença dedutível possa ser usada, com a mesma exceção do reconhecimento inicial. *(item 24, p. 11)*
-- Ativo com valor contábil acima da base fiscal → diferença **tributável** → passivo (item 16, p. 6–7). Passivo cuja liquidação será dedutível no futuro, ou ativo com valor contábil abaixo da base fiscal → diferença **dedutível** → ativo (item 25, p. 11–12).
+- Ativo com valor contábil acima da base fiscal → <mark style="background:#fff88f">diferença **tributável** → passivo</mark> (item 16, p. 6–7). Passivo cuja liquidação será dedutível no futuro, ou ativo com valor contábil abaixo da base fiscal → <mark style="background:#fff88f">diferença **dedutível** → ativo</mark> (item 25, p. 11–12).
 
 Casos do PDF:
 
@@ -4822,11 +4822,11 @@ Casos do PDF:
 
 - Só reconhece quando for <mark>provável</mark> que haja lucros tributáveis contra os quais as diferenças dedutíveis possam ser usadas. *(item 27, p. 13)*
 - Prejuízos fiscais e créditos não utilizados seguem o mesmo critério, mas ⚠️ <mark>a existência de prejuízos fiscais não utilizados é forte evidência de que lucros tributáveis futuros podem não estar disponíveis</mark>. Com histórico de perdas recentes, só reconhece com diferenças tributáveis suficientes ou <mark>outras evidências convincentes</mark>. *(itens 34 e 35, p. 16)*
-- Critérios de probabilidade (item 36, p. 16): (a) diferenças tributáveis suficientes na mesma autoridade e entidade; (b) lucro tributável provável antes que os prejuízos expirem; (c) prejuízos de causas identificáveis improváveis de se repetir; (d) oportunidades de planejamento tributário.
+- Critérios de probabilidade (item 36, p. 16): (a) diferenças tributáveis suficientes na mesma autoridade e entidade; (b) <mark style="background:#fff88f">lucro tributável provável antes que os prejuízos expirem</mark>; (c) prejuízos de causas identificáveis improváveis de se repetir; (d) oportunidades de planejamento tributário.
 - Ativo **não reconhecido** é reavaliado ao fim de cada período e passa a ser reconhecido quando o lucro futuro se torna provável. *(item 37, p. 17)*
 - Ativo **reconhecido** é revisado ao fim de cada período e <mark>reduzido</mark> quando o lucro suficiente deixa de ser provável; a redução é revertida se voltar a ser provável. *(item 56, p. 25)*
-- O valor do diferido muda mesmo sem mudar a diferença temporária quando muda a alíquota ou a lei, a avaliação de recuperabilidade ou a forma esperada de recuperação; o efeito vai ao **resultado**, salvo item reconhecido fora dele. *(item 60, p. 26)*
-- Divulgação: valor do ativo diferido e natureza da evidência quando o uso depende de lucros futuros além das reversões existentes e houve prejuízo no período corrente ou no anterior. *(item 82, p. 33)*
+- O valor do diferido muda mesmo sem mudar a diferença temporária quando muda a alíquota ou a lei, a avaliação de recuperabilidade ou a forma esperada de recuperação; o efeito vai ao **resultado**, <span class="g-cond">salvo item reconhecido fora dele</span>. *(item 60, p. 26)*
+- Divulgação: valor do ativo diferido e natureza da evidência quando o uso depende de lucros futuros além das reversões existentes e <span class="g-cond">houve prejuízo no período corrente ou no anterior</span>. *(item 82, p. 33)*
 
 **Mensuração**
 
@@ -5062,7 +5062,7 @@ Percentuais do quadro da perg. 015 (p. 15–16, conferido na imagem da página):
     - **IR**: deduz <mark>só do imposto apurado no próprio mês da retenção</mark> (I); o excesso compensa com o <mark>imposto mensal dos meses seguintes</mark> (II).
     - **CSLL, PIS/Pasep e Cofins**: deduzem só da <mark>mesma espécie</mark> de contribuição, no mês de apuração da retenção (III); o excesso pode ser <mark>restituído ou compensado com débitos de outros tributos da RFB</mark> (IV), e a restituição pode ser pedida a partir do mês seguinte ao de apuração (V).
 - O valor a deduzir é <mark>determinado pelo próprio contribuinte</mark>, aplicando sobre o documento fiscal as alíquotas das retenções (parágrafo único).
-- ⚠️ A redação original do caput falava em fatos geradores "a partir do mês da retenção"; o PDF traz as duas versões, e a vigente é a da IN 1.540/2015.
+- ⚠️ A redação original do caput falava em fatos geradores "a partir do mês da retenção"; o PDF traz as duas versões, e <mark style="background:#fff88f">a vigente é a da IN 1.540/2015</mark>.
 
 **Seguros e telefone**
 
@@ -5189,7 +5189,7 @@ CESPE, MP-TO 2006 (gab. Errado): no adiantamento **não** se debita despesa, por
 
 ### Benefícios a Empregados (CPC 33 R1): categorias, contribuição definida e benefício definido
 
-- Quatro categorias (item 5, p. 3–4): (a) **curto prazo** — salários, encargos, férias e licenças remuneradas, participação nos lucros e bônus, benefícios não monetários, desde que liquidados em até 12 meses após o período; (b) **pós-emprego** — aposentadoria, seguro de vida e assistência médica pós-emprego; (c) **outros de longo prazo** — licença sabática, jubileu, invalidez de longo prazo; (d) **rescisórios**.
+- Quatro categorias (item 5, p. 3–4): (a) **curto prazo** — salários, encargos, férias e licenças remuneradas, participação nos lucros e bônus, benefícios não monetários, desde que liquidados em <span class="g-prazo">até 12 meses</span> após o período; (b) **pós-emprego** — aposentadoria, seguro de vida e assistência médica pós-emprego; (c) **outros de longo prazo** — licença sabática, jubileu, invalidez de longo prazo; (d) **rescisórios**.
 - **Curto prazo:** reconhece o valor <mark style="background:#fff88f">não descontado</mark> como passivo (menos o já pago; excesso pago vira ativo) e como despesa, salvo se outro CPC mandar para o custo de um ativo (estoque, imobilizado) (item 11, p. 8).
 - **Contribuição definida (CD):** a patrocinadora paga contribuições fixas a um fundo e <mark style="background:#fff88f">não tem obrigação de aportar mais</mark> se o fundo não bastar (definições, p. 5). O **risco atuarial e o de investimento recaem sobre o empregado** (item 28, p. 11). Contabiliza-se a contribuição devida no período como despesa e passivo, sem cálculo atuarial (item 51, p. 16).
 - **Benefício definido (BD):** todo plano pós-emprego que não seja CD; a entidade deve entregar o benefício pactuado e <mark style="background:#fff88f">os riscos recaem substancialmente sobre a entidade</mark> (definições, p. 5; item 30, p. 12). Exige cálculo atuarial pelo **método de crédito unitário projetado**: valor presente da obrigação − valor justo dos ativos do plano = déficit ou superávit, limitado pelo teto de ativo (*asset ceiling*) (item 57, p. 17).
@@ -5279,7 +5279,7 @@ Nível P2: o que a conta guarda, como ela é apresentada no PL e o que a movimen
 - **Constituição (art. 80, p. 2):** (I) subscrição de todas as ações, <span class="g-num">pelo menos por 2 pessoas</span>; (II) entrada de <span class="g-num">10% no mínimo</span> do preço de emissão das ações subscritas em dinheiro; (III) depósito bancário da parte realizada em dinheiro.
 - **Aumento (p. 3):** art. 166 traz quatro hipóteses; por subscrição, só <span class="g-num">depois de realizados 3/4</span>, no mínimo, do capital (art. 170); por capitalização de lucros ou de reservas, altera o valor nominal ou distribui ações novas na proporção das que cada acionista possui (art. 169).
 - **Redução (art. 173, p. 3):** se houver perda, até o montante dos prejuízos acumulados, ou se a assembleia julgar o capital excessivo.
-- **Ágio:** é vedada a emissão por preço inferior ao nominal (art. 13); a contribuição que ultrapassar o valor nominal é reserva de capital (art. 13, § 2º, e art. 182, § 1º, "a") (p. 1 e 3).
+- **Ágio:** <span class="g-cond">é vedada a emissão por preço inferior ao nominal</span> (art. 13); a contribuição que ultrapassar o valor nominal é <mark style="background:#fff88f">reserva de capital</mark> (art. 13, § 2º, e art. 182, § 1º, "a") (p. 1 e 3).
 - **Ações em tesouraria** são destacadas no balanço como <mark style="background:#fff88f">dedução da conta do PL que registrar a origem</mark> dos recursos aplicados (art. 182, § 5º, p. 3).
 
 Apresentação no PL (exemplo ilustrativo (sem lastro): subscrito 100.000, pagos 60.000):
@@ -5301,8 +5301,8 @@ Aumento com recursos novos  D Caixa / C Capital Social              (aumenta o t
 ```
 
 **O que fica fora do Capital Social**
-- O **ágio** na emissão (excedente sobre o valor nominal) não é capital: vai para a reserva de capital **RAEA**. Ex.: `D Debêntures a Resgatar 100 / C Capital Social 80 (valor nominal) / C RAEA 20 (ágio)` (ver [[#- Ações (Ágio na Emissão, Reembolso, Resgate, Amortização, Gastos na Emissão)|Ações]] e [[#- Reservas de Capital|Reservas de Capital]]).
-- **Lucro** não é crédito direto no Capital Social: o resultado passa por Lucros Acumulados e reservas, e só vira capital por **capitalização de lucros ou de reservas** (art. 169).
+- O **ágio** na emissão (excedente sobre o valor nominal) <mark style="background:rgba(255,0,0,0.25)">não é capital</mark>: vai para a reserva de capital **RAEA**. Ex.: `D Debêntures a Resgatar 100 / C Capital Social 80 (valor nominal) / C RAEA 20 (ágio)` (ver [[#- Ações (Ágio na Emissão, Reembolso, Resgate, Amortização, Gastos na Emissão)|Ações]] e [[#- Reservas de Capital|Reservas de Capital]]).
+- **Lucro** não é crédito direto no Capital Social: o resultado passa por Lucros Acumulados e reservas, e só vira capital por <mark style="background:#fff88f">**capitalização de lucros ou de reservas**</mark> (art. 169).
 - **Custo de transação** na emissão maior que o ágio: o excedente retifica o Capital Social.
 
 ⚠️ **Subscrito ≠ realizado.** Quem soma "Capital Social" sem olhar o "a realizar" erra o total do PL. O teto da reserva legal, porém, é percentual do **capital social** (art. 193), sem a palavra "realizado" (ver a correção em [[#Reserva Legal]]).
@@ -5311,7 +5311,7 @@ Aumento com recursos novos  D Caixa / C Capital Social              (aumenta o t
 - Reserva Legal: teto de <span class="g-num">20% do capital social (art. 193)</span>; e L·E·C·O não podem ultrapassar o Capital Social (ver [[#- Reservas de Lucros]]).
 - DFC: integralização de capital **em dinheiro** é atividade de **financiamento** (ver [[#- Demonstração de Fluxo de Caixa (CPC 03)|DFC]]).
 - Conversão de demonstrações: o capital social usa a taxa **histórica**, a do dia da integralização.
-- Tributário: transmissão de bem para integralizar capital social é **não incidência** do ITBI ([[P2 - Direito Tributário#7. Imposto sobre a Transmissão de Bens Imóveis — ITBI (arts. 35 a 42)]]).
+- Tributário: transmissão de bem para integralizar capital social é <mark style="background:#fff88f">**não incidência**</mark> do ITBI ([[P2 - Direito Tributário#7. Imposto sobre a Transmissão de Bens Imóveis — ITBI (arts. 35 a 42)]]).
 
 > [!example]- Como cobrou (caderno): FCC 2016 · SEFAZ-MA · balancete (TEC #400604)
 > **Como cobrou:** cálculo — total dos saldos credores do balancete; o Capital Social entra com R$ 230.000 no lado credor, junto de Reserva Legal e Reserva de Lucros a Realizar, enquanto Ações em Tesouraria (devedora) fica no lado dos débitos.
@@ -5561,7 +5561,7 @@ Assembleia retém parcela do LL prevista em **orçamento de capital** previament
 
 - **Orçamento (art. 196, § 1º):** deve compreender todas as fontes de recursos e aplicações de capital, fixo ou circulante; <span class="g-prazo">até 5 exercícios</span>, salvo execução de projeto de investimento por prazo maior.
 - **Aprovação (§ 2º):** pela assembleia ordinária que deliberar sobre o balanço; revisado **anualmente** quando durar mais de um exercício.
-- **Limite (art. 198):** vale também para as reservas estatutárias (art. 194): nem elas nem a retenção podem ser aprovadas em prejuízo do dividendo obrigatório.
+- **Limite (art. 198):** vale também para as reservas estatutárias (art. 194): nem elas nem a retenção podem ser aprovadas <mark style="background:rgba(255,0,0,0.25)">em prejuízo do dividendo obrigatório</mark>.
 
 > [!warning]- Correção pelo PDF: o limite é o dividendo obrigatório (art. 198)
 > A nota dizia que a retenção "não pode prejudicar a destinação a outras reservas" e dava o exemplo de reter R$ 100 para um investimento de R$ 100. O art. 198 fala em **dividendo obrigatório**. Troquei a frase e tirei o exemplo, que explicava a versão antiga.
@@ -5785,10 +5785,10 @@ Conta **híbrida** do Patrimônio Líquido (pode ter saldo **devedor** ou **cred
 5. **Combinação de Negócios / Reavaliação reflexa em coligadas/controladas (MEP):** reflexo proporcional de AAP registrado na investida.
 
 **A Regra da Reciclagem (Reclassificação para a DRE):**
-- **Regra geral:** o saldo acumulado no AAP é transferido (**reciclado**) para a DRE no momento em que o ativo ou passivo subjacente for realizado (alienado, liquidado, baixado ou consumido via depreciação/amortização).
+- **Regra geral:** o saldo acumulado no AAP é <mark style="background:#fff88f">transferido (**reciclado**) para a DRE</mark> no momento em que o ativo ou passivo subjacente for realizado (alienado, liquidado, baixado ou consumido via depreciação/amortização).
 - ⚠️ **Exceções (Itens que NUNCA são reciclados para a DRE):**
   - **Ganhos e perdas atuariais (CPC 33):** nunca transitam para a DRE; são reclassificados diretamente dentro do PL para Lucros/Prejuízos Acumulados.
-  - **Instrumentos patrimoniais eleitos irrevogavelmente para o VJORA (CPC 48):** dividendos vão para a DRE, mas a variação de valor justo acumulada no AAP **nunca** é transferida para a DRE; na baixa, transfere-se diretamente para Lucros/Prejuízos Acumulados.
+  - **Instrumentos patrimoniais eleitos irrevogavelmente para o VJORA (CPC 48):** dividendos vão para a DRE, mas a variação de valor justo acumulada no AAP <mark style="background:rgba(255,0,0,0.25)">**nunca** é transferida para a DRE</mark>; na baixa, transfere-se diretamente para Lucros/Prejuízos Acumulados.
 
 > [!tip]- Lupa: Ajuste de Avaliação Patrimonial e a Realização para a DRE
 > **A ideia:** se um ativo subiu de valor justo mas a empresa ainda não vendeu, registrar lucro na DRE inflaria o resultado e forçaria distribuição de dividendos sobre ganho meramente potencial. Por isso, a contrapartida vai para o PL (AAP). Quando o ativo é vendido ou depreciado, o ganho se concretiza e é "reciclado" para a DRE.
@@ -5836,7 +5836,7 @@ Conta **retificadora** do Patrimônio Líquido (apresenta saldo **devedor**), qu
 1. **Regra geral:** é vedado à companhia negociar com as próprias ações.
 2. **Exceções autorizadas:**
    - Operações de resgate, reembolso ou amortização previstos em lei;
-   - Aquisição para permanência em tesouraria ou cancelamento, **desde que até o limite do saldo de lucros ou reservas disponíveis**, exceto a Reserva Legal;
+   - Aquisição para permanência em tesouraria ou cancelamento, **desde que <span class="g-cond">até o limite do saldo de lucros ou reservas</span> disponíveis**, exceto a Reserva Legal;
    - Aquisição por **doação** (alínea "b", parte final);
    - **Venda** das ações que estavam em tesouraria (alínea "c");
    - **Compra na redução do capital** com restituição em dinheiro, se o preço em bolsa for inferior ou igual ao valor a restituir (alínea "d").
@@ -5855,7 +5855,7 @@ Conta **retificadora** do Patrimônio Líquido (apresenta saldo **devedor**), qu
   - Lançamento: `D Caixa / D Reserva de Capital LVAT (até o saldo) / D Reservas de Lucros (excedente) / C (−) Ações em Tesouraria (pelo custo)`.
 - **Cancelamento de Ações em Tesouraria:**
   - O Capital Social é reduzido pelo valor nominal (ou contábil médio) das ações canceladas: `D Capital Social`.
-  - A contrapartida credita `(−) Ações em Tesouraria` (pelo custo). Se o custo de aquisição for superior ao valor nominal cancelado, a diferença é debitada em Reservas de Capital ou de Lucros; se for inferior, a diferença é creditada em Reserva de Capital.
+  - A contrapartida credita `(−) Ações em Tesouraria` (pelo custo). Se o custo de aquisição for superior ao valor nominal cancelado, a diferença é <mark style="background:#fff88f">debitada em Reservas de Capital ou de Lucros</mark>; se for inferior, a diferença é creditada em Reserva de Capital.
 
 > [!tip]- Lupa: Alienação de Ações em Tesouraria com Lucro e com Prejuízo
 > **A ideia:** as operações com ações próprias são transações de capital com os próprios proprietários da entidade. Pelo princípio da entidade e pelo CPC 39/CPC 26, uma empresa não pode gerar lucro ou prejuízo transacionando consigo mesma. Logo, **nenhum centavo transita pelo resultado**.
@@ -5993,7 +5993,7 @@ Nível P2: em que ordem o resultado é reduzido até o lucro líquido e quem abs
 - [ ] status [dom:: 2] [peso:: 3] [prova:: 3]
 
 **Conceito (CPC 28, item 5).** Propriedade para Investimento (PPI) é a propriedade (terreno ou edifício — ou parte de edifício — ou ambos) mantida (pelo proprietário ou pelo arrendatário como ativo de direito de uso) para **auferir aluguel ou para valorização do capital (ou para ambas as finalidades)**, e não para:
-- (a) Uso na produção ou fornecimento de bens ou serviços, ou para finalidades administrativas (**Propriedade Ocupada pelo Proprietário — [[#- Imobilizado (CPC 27);|CPC 27]]**); ou
+- (a) Uso na produção ou fornecimento de bens ou serviços, ou para <mark style="background:#fff88f">finalidades administrativas</mark> (**Propriedade Ocupada pelo Proprietário — [[#- Imobilizado (CPC 27);|CPC 27]]**); ou
 - (b) Venda no curso ordinário do negócio (**Estoque — [[#- Estoques (CPC 16)|CPC 16]]**).
 
 **Classificação no Balanço:** **Ativo Não Circulante — Investimentos** (Lei 6.404/1976, art. 179, III).
@@ -6031,16 +6031,16 @@ A banca cobra a linha limítrofe entre Investimento, Imobilizado e Estoque:
 > **Lastro:** PDF p. 11 · [[FGV 2023 - RFB - Analista-Tributário (Gerais)#Q42]]
 
 ⚠️ **A Chave dos Arrendamentos:**
-- Se a entidade é **arrendadora em arrendamento operacional** (aluguel puro): o imóvel permanece no balanço da entidade como **Propriedade para Investimento**.
-- Se a entidade é **arrendadora em arrendamento financeiro**: o imóvel é desreconhecido do balanço, pois os riscos e benefícios substanciais foram transferidos ao arrendatário (registra-se um recebível financeiro).
-- Se a entidade é **arrendatária** (ativo de direito de uso - CPC 06) e subloca a terceiros para auferir renda: pode classificar o direito de uso como **Propriedade para Investimento**.
+- Se a entidade é **arrendadora em arrendamento operacional** (aluguel puro): o imóvel permanece no balanço da entidade como <mark style="background:#fff88f">**Propriedade para Investimento**</mark>.
+- Se a entidade é **arrendadora em arrendamento financeiro**: o imóvel <mark style="background:#fff88f">é desreconhecido do balanço</mark>, pois os riscos e benefícios substanciais foram transferidos ao arrendatário (registra-se um recebível financeiro).
+- Se a entidade é **arrendatária** (ativo de direito de uso - CPC 06) e <mark style="background:#fff88f">subloca a terceiros para auferir renda</mark>: pode classificar o direito de uso como **Propriedade para Investimento**.
 
 #### 2. Classificação de Imóveis Alugados (ICPC 10, itens 46 e 47)
 
 <mark style="background:#fff88f">Nem todo imóvel alugado é Propriedade para Investimento!</mark> O divisor de águas normativo entre CPC 28 e CPC 27 reside na **independência do fluxo de caixa e na relação com a atividade-fim**:
 
-- **Propriedade para Investimento (CPC 28):** o aluguel é o **fim em si mesmo**. O imóvel gera fluxos de caixa independentes da atividade operacional principal da empresa (ex.: indústria automobilística que compra lajes corporativas no centro financeiro para alugar a escritórios de advocacia).
-- **Ativo Imobilizado (CPC 27 c/c ICPC 10):** o aluguel é um **meio acessório para viabilizar a atividade principal**. O imóvel é complementar à produção ou prestação de serviços (ex.: casas em fazendas alugadas para trabalhadores rurais; alojamento construído no meio da selva alugado para mineradores; apartamentos ao lado da fábrica alugados a funcionários transferidos).
+- **Propriedade para Investimento (CPC 28):** o aluguel é o <mark style="background:#fff88f">**fim em si mesmo**</mark>. O imóvel gera fluxos de caixa independentes da atividade operacional principal da empresa (ex.: indústria automobilística que compra lajes corporativas no centro financeiro para alugar a escritórios de advocacia).
+- **Ativo Imobilizado (CPC 27 c/c ICPC 10):** o aluguel é um <mark style="background:#fff88f">**meio acessório para viabilizar a atividade principal**</mark>. O imóvel é complementar à produção ou prestação de serviços (ex.: casas em fazendas alugadas para trabalhadores rurais; alojamento construído no meio da selva alugado para mineradores; apartamentos ao lado da fábrica alugados a funcionários transferidos).
 
 > [!quote]- Texto literal — ICPC 10, itens 46 e 47 (transcrição da aula 24)
 > 46. No ativo imobilizado, a figura do aluguel <span class="g-cond">só pode existir quando</span> estiver vinculado a <mark>ativo complementar na produção</mark> ou no fornecimento de bens ou serviços. Por exemplo, uma fazenda pode ter residências alugadas a seus funcionários, uma extratora de minerais pode construir residências no meio da floresta também para alugar a seus funcionários, etc. Nesse caso, os ativos alugados são, na verdade, parte do imobilizado necessário ao atingimento da atividade-fim da entidade.
@@ -6067,8 +6067,8 @@ A banca cobra a linha limítrofe entre Investimento, Imobilizado e Estoque:
   - Honorários profissionais e serviços legais de assessoria jurídica e despachantes;
   - Tributos de transmissão imobiliária (ITBI) e emolumentos cartorários de registro;
   - Outros custos diretamente incorridos para colocar a propriedade na condição pretendida.
-- **Gastos Excluídos (DRE Imediata):** despesas com o início de operação (custos de inauguração), perdas operacionais incorridas antes de o imóvel atingir o nível planejado de ocupação e desperdícios anormais de material na construção.
-- **Aquisição com Pagamento a Prazo (Item 24):** se o pagamento for diferido no tempo, o custo do imóvel é o equivalente ao seu **preço à vista**. A diferença entre o preço à vista e o total dos pagamentos a prazo é tratada como **Ajuste a Valor Presente (AVP)** e reconhecida como **despesa financeira ao longo do período de crédito** pelo método dos juros efetivos.
+- **Gastos Excluídos (DRE Imediata):** despesas com o início de operação (custos de inauguração), perdas operacionais incorridas <mark style="background:#fff88f">antes de o imóvel atingir o nível planejado de ocupação</mark> e desperdícios anormais de material na construção.
+- **Aquisição com Pagamento a Prazo (Item 24):** se o pagamento for diferido no tempo, o custo do imóvel é o equivalente ao seu <mark style="background:#fff88f">**preço à vista**</mark>. A diferença entre o preço à vista e o total dos pagamentos a prazo é tratada como **Ajuste a Valor Presente (AVP)** e reconhecida como <mark style="background:#fff88f">**despesa financeira ao longo do período de crédito**</mark> pelo método dos juros efetivos.
 
 ```
 Lançamento Inicial da Compra a Prazo:
@@ -6206,8 +6206,8 @@ A transferência de ou para a categoria de Propriedade para Investimento só dev
 
 **CPC 31, visão geral** (Cap. TEC CPC 31, p. 1-2): o pronunciamento trata de dois temas, os **ativos não circulantes mantidos para venda (ANCMV)** e a apresentação das **operações descontinuadas**. Um ativo não circulante é classificado como mantido para venda quando a entidade espera recuperar seu valor contábil <mark style="background:#fff88f">principalmente por transação de venda, e não pelo uso contínuo</mark>. Não basta a intenção de vender: o ativo precisa estar pronto para venda imediata, a venda deve ser altamente provável e os demais requisitos devem ser atendidos.
 
-- **Três efeitos da classificação** (p. 1, 23): (1) mensuração pelo **menor** entre o valor contábil e o valor justo menos despesas de venda; (2) **cessação** da depreciação ou amortização; (3) **apresentação separada** dos demais ativos no balanço. O PDF avisa que os três são muito cobrados.
-- **ANCMV não é estoque** (p. 2): estoque é adquirido ou produzido para venda no curso normal dos negócios. ANCMV é ativo que antes pertencia a uma classe normalmente não circulante (ou integrava grupo colocado à venda). Exemplo do PDF: numa loja de calçados, os pares destinados aos clientes são estoque; as máquinas, estantes e imóveis usados na operação não são, e podem virar ANCMV se a entidade decidir vendê-los e cumprir os requisitos.
+- **Três efeitos da classificação** (p. 1, 23): (1) mensuração pelo <mark style="background:rgba(255,0,0,0.25)">**menor** entre o valor contábil e o valor justo menos despesas de venda</mark>; (2) <mark style="background:#fff88f">**cessação** da depreciação</mark> ou amortização; (3) **apresentação separada** dos demais ativos no balanço. O PDF avisa que os três são muito cobrados.
+- <mark style="background:rgba(255,0,0,0.25)">**ANCMV não é estoque**</mark> (p. 2): estoque é adquirido ou produzido para venda no curso normal dos negócios. ANCMV é ativo que antes pertencia a uma classe normalmente não circulante (ou integrava grupo colocado à venda). Exemplo do PDF: numa loja de calçados, os pares destinados aos clientes são estoque; as máquinas, estantes e imóveis usados na operação não são, e podem virar ANCMV se a entidade decidir vendê-los e cumprir os requisitos.
 
 **Alcance** (Cap. TEC CPC 31, p. 2-5): as regras de classificação e apresentação valem para todos os ativos não circulantes reconhecidos e para os **grupos de ativos mantidos para venda**; as de **mensuração** têm exceções (item 5). A venda pode envolver um ativo isolado ou um **grupo** de ativos e passivos diretamente associados, transferidos em uma única transação: o grupo pode ter ativos circulantes, não circulantes e passivos, e é considerado como um todo na comparação entre valor contábil e valor justo menos despesas de venda. As mesmas exigências valem, em regra, para o ativo **mantido para distribuição aos proprietários** (itens 5A e 12A), com as **despesas de distribuição** no lugar das despesas de venda.
 
@@ -6234,8 +6234,8 @@ A transferência de ou para a categoria de Propriedade para Investimento só dev
 6. a conclusão deve ser esperada em <mark style="background:#fff88f">até um ano</mark>, ressalvadas as exceções do item 9;
 7. as ações adotadas devem indicar ser improvável uma mudança significativa ou o abandono do plano.
 
-- **Disponibilidade imediata** (p. 7): o ativo precisa poder ser vendido nas condições em que está, sujeito só aos termos habituais. Exemplos do PDF: a máquina com defeito que será consertada antes de ser oferecida, ou o imóvel em construção que só será colocado à venda depois de pronto, ainda não estão disponíveis. Condições normais da transação (prazo ordinário de registro, procedimentos usuais de transferência) não afastam a disponibilidade.
-- **Altamente provável** (p. 8): grau de certeza maior que a mera probabilidade, sustentado por fatos observáveis (aprovação do nível de gestão competente, contratação de intermediário, colocação efetiva no mercado). Exemplo do PDF: ativo de valor justo R$ 1,5 milhão anunciado por R$ 5 milhões, sem justificativa de mercado, dificilmente tem venda altamente provável. Se a mudança de estratégia já for provável na data da avaliação, o ativo não atende aos critérios.
+- **Disponibilidade imediata** (p. 7): o ativo precisa poder ser <mark style="background:#fff88f">vendido nas condições em que está</mark>, sujeito só aos termos habituais. Exemplos do PDF: a máquina com defeito que será consertada antes de ser oferecida, ou o imóvel em construção que só será colocado à venda depois de pronto, ainda não estão disponíveis. Condições normais da transação (prazo ordinário de registro, procedimentos usuais de transferência) não afastam a disponibilidade.
+- **Altamente provável** (p. 8): grau de certeza <mark style="background:#fff88f">maior que a mera probabilidade</mark>, sustentado por fatos observáveis (aprovação do nível de gestão competente, contratação de intermediário, colocação efetiva no mercado). Exemplo do PDF: ativo de valor justo R$ 1,5 milhão anunciado por R$ 5 milhões, sem justificativa de mercado, dificilmente tem venda altamente provável. Se a mudança de estratégia já for provável na data da avaliação, o ativo não atende aos critérios.
 
 **Prazo de um ano e sua exceção (item 9)** (Cap. TEC CPC 31, p. 8-9): como regra, a venda deve se concluir em até um ano da classificação. O prazo pode ser ultrapassado **somente** quando o atraso decorre de acontecimentos ou circunstâncias **fora do controle da entidade** e há evidência suficiente de que ela continua comprometida com o plano. Exemplo do PDF: operação que depende de autorização de órgão regulador, com a entidade tendo tomado tempestivamente todas as providências sob seu controle. A exceção não autoriza prorrogação automática por inércia, preço inadequado ou falta de esforço para localizar comprador.
 
@@ -6252,7 +6252,7 @@ ANCMV                  = menor (Valor Contábil ; Valor Justo − Despesas de Ve
 Ativo p/ distribuição  = menor (Valor Contábil ; Valor Justo − Despesas de Distribuição)
 ```
 
-- **Exemplo do PDF (p. 13):** valor contábil R$ 100.000, valor justo R$ 94.000 e despesas de venda R$ 4.000 → valor justo líquido R$ 90.000, inferior ao contábil: mensura-se por **R$ 90.000**, com reconhecimento da redução. Com valor contábil de R$ 80.000 e valor justo líquido de R$ 90.000, o ativo **permanece em R$ 80.000**: a classificação não autoriza elevá-lo de imediato ao valor justo líquido.
+- **Exemplo do PDF (p. 13):** valor contábil R$ 100.000, valor justo R$ 94.000 e despesas de venda R$ 4.000 → valor justo líquido R$ 90.000, inferior ao contábil: mensura-se por **R$ 90.000**, com reconhecimento da redução. Com valor contábil de R$ 80.000 e valor justo líquido de R$ 90.000, o ativo <mark style="background:rgba(255,0,0,0.25)">**permanece em R$ 80.000**</mark>: a classificação não autoriza elevá-lo de imediato ao valor justo líquido.
 - **Perda e reversão limitada** (p. 13-14): a redução ao valor justo menos despesas de venda é perda por redução ao valor recuperável, reconhecida no resultado (CPC 01). Se o valor justo líquido aumentar depois, o **ganho** é reconhecido, mas <mark style="background:#fff88f">limitado à perda acumulada</mark> anteriormente reconhecida, pelo CPC 31 ou antes pelo CPC 01. Exemplo do PDF: ativo reduzido de R$ 100.000 para R$ 90.000 (perda de R$ 10.000); o valor justo líquido sobe para R$ 96.000 → ganho de R$ 6.000; se subisse para R$ 105.000, o ganho não passaria da perda acumulada.
 
 > [!tip]- Lupa: mensuração do ANCMV e a reversão limitada
@@ -6286,8 +6286,8 @@ Novo valor = menor (Valor Contábil Ajustado ; Montante Recuperável)
 **Operação descontinuada: relevância e separabilidade** (Cap. TEC CPC 31, p. 18-20): componente da entidade corresponde a operações e fluxos de caixa que podem ser claramente distinguidos, operacionalmente e para fins de divulgação, do restante da entidade. Nem todo encerramento de atividade ou venda de ativo gera operação descontinuada: o componente precisa ser **distinguível** e **relevante**. Exemplos do PDF: encerrar uma linha importante de produtos, ou vender toda a operação de uma área geográfica importante, pode caracterizar operação descontinuada; vender uma máquina isolada ou retirar um produto pouco relevante do catálogo não o faz automaticamente.
 
 - **Controlada adquirida para revenda** (p. 19): é uma das hipóteses expressas do item 32. A intenção de revenda existe desde a aquisição. <mark style="background:#fff88f">Não se deve generalizar</mark> a hipótese para qualquer investimento vendido: a norma menciona especificamente a controlada adquirida **exclusivamente** para revenda.
-- **Apresentação do resultado** (p. 19-20): os efeitos são apresentados separadamente dos resultados das operações em continuidade. Na DRE, a entidade evidencia um montante único que compreende o resultado após tributos das operações descontinuadas e os ganhos ou perdas após tributos ligados à mensuração ou baixa dos ativos que compõem a operação; a análise exigida pode aparecer na DRE, em seção própria, ou nas notas. O motivo econômico do encerramento (prejuízo, mudança estratégica, perda de autorização) não altera a necessidade de separação.
-- **Ganho ou perda que não é de operação descontinuada** (p. 20): qualquer ganho ou perda de remensuração de ativo mantido para venda que não satisfaça a definição de operação descontinuada integra o resultado das **operações em continuidade**. Exemplo do PDF: máquina isolada colocada à venda aparece separada no balanço, e o ganho ou a perda da remensuração fica entre as operações em continuidade.
+- **Apresentação do resultado** (p. 19-20): os efeitos são <mark style="background:#fff88f">apresentados separadamente</mark> dos resultados das operações em continuidade. Na DRE, a entidade evidencia um montante único que compreende o resultado após tributos das operações descontinuadas e os ganhos ou perdas após tributos ligados à mensuração ou baixa dos ativos que compõem a operação; a análise exigida pode aparecer na DRE, em seção própria, ou nas notas. O motivo econômico do encerramento (prejuízo, mudança estratégica, perda de autorização) não altera a necessidade de separação.
+- **Ganho ou perda que não é de operação descontinuada** (p. 20): qualquer ganho ou perda de remensuração de ativo mantido para venda que não satisfaça a definição de operação descontinuada integra o resultado das <mark style="background:#fff88f">**operações em continuidade**</mark>. Exemplo do PDF: máquina isolada colocada à venda aparece separada no balanço, e o ganho ou a perda da remensuração fica entre as operações em continuidade.
 
 | Situação | Balanço patrimonial | Demonstração do resultado |
 | --- | --- | --- |
@@ -6464,7 +6464,7 @@ O pronunciamento delimita rigorosamente o que fica sob sua égide e o que perten
 - **Terras agrícolas (solo / terra nua):** <mark style="background:#fff88f">não são regidas pelo CPC 29</mark>. Seguem o **CPC 27 (Imobilizado)** quando usadas na operação da fazenda ou o **CPC 28 (Propriedades para Investimento)** se mantidas para valorização ou arrendamento a terceiros.
 - **Plantas portadoras (*bearer plants*):** <mark style="background:#fff88f">são tratadas pelo CPC 27 (Imobilizado)</mark> e avaliadas pelo custo histórico menos depreciação acumulada e perdas por impairment. Contudo, o fruto gerado por elas é regido pelo CPC 29.
 - **Ativos intangíveis relacionados:** quotas de produção de leite, patentes genéticas e concessões de plantio seguem o **CPC 04 (Intangíveis)**.
-- **Processamento posterior à colheita:** o CPC 29 cessa no exato instante da colheita ou abate. Qualquer processamento agroindustrial subsequente (uva em vinho, cana em açúcar/etanol, leite em queijo, pequi em biodiesel, madeira em celulose) é regido pelo **CPC 16 (Estoques)**, avaliado pelo custo histórico ou valor realizável líquido (menor dos dois), ou pelo valor de mercado para commodities fungíveis (Lei 6.404/76, art. 183, § 4º).
+- **Processamento posterior à colheita:** o CPC 29 <mark style="background:#fff88f">cessa no exato instante da colheita ou abate</mark>. Qualquer processamento agroindustrial subsequente (uva em vinho, cana em açúcar/etanol, leite em queijo, pequi em biodiesel, madeira em celulose) é regido pelo **CPC 16 (Estoques)**, avaliado pelo custo histórico ou valor realizável líquido (menor dos dois), ou pelo valor de mercado para commodities fungíveis (Lei 6.404/76, art. 183, § 4º).
 
 > [!quote]- Texto literal: CPC 29, itens 1, 2 e 3 (alcance e exclusões) (CPC 29 LDI SEFAZ-RS, p. 3-4)
 > 1. O objetivo deste Pronunciamento é estabelecer o tratamento contábil, e as respectivas divulgações, relacionados aos ativos biológicos e aos produtos agrícolas. Este Pronunciamento deve ser aplicado para contabilizar os seguintes itens relacionados com as atividades agrícolas: (a) ativos biológicos, <span class="g-cond">exceto plantas portadoras</span>; (b) produção agrícola <mark>no ponto de colheita</mark>; (c) subvenções governamentais relacionadas a um ativo biológico mensurado ao seu valor justo, exceto plantas portadoras.
@@ -6476,11 +6476,11 @@ O pronunciamento delimita rigorosamente o que fica sob sua égide e o que perten
 ### Definições Essenciais e Classificação em 4 Categorias (itens 5 a 7)
 
 Para fins de prova, as definições do item 5 e a separação em quatro categorias são as áreas de maior cobrança (p. 6-8, 13-15):
-- **Atividade agrícola:** gerenciamento pela entidade da transformação biológica e da colheita de ativos biológicos para venda ou para conversão em produtos agrícolas ou em ativos biológicos adicionais. Possui três pilares: (1) capacidade de mudança orgânica; (2) **gerenciamento da mudança** (condição *sine qua non* que diferencia a atividade agrícola da exploração extrativa pura, como pesca oceânica em alto-mar ou desmatamento florestal não manejado); e (3) mensuração rotineira da mudança.
+- **Atividade agrícola:** gerenciamento pela entidade da transformação biológica e da colheita de ativos biológicos para venda ou para conversão em produtos agrícolas ou em ativos biológicos adicionais. Possui três pilares: (1) capacidade de mudança orgânica; (2) <mark style="background:rgba(255,0,0,0.25)">**gerenciamento da mudança**</mark> (condição *sine qua non* que diferencia a atividade agrícola da exploração extrativa pura, como pesca oceânica em alto-mar ou desmatamento florestal não manejado); e (3) mensuração rotineira da mudança.
 - **Ativo biológico:** animal e/ou planta vivos (exceto plantas portadoras).
 - **Planta portadora (*bearer plant* / "ativo hospedeiro"):** planta viva que: (a) é utilizada na produção ou no fornecimento de produtos agrícolas; (b) é cultivada para produzir frutos por mais de um período (cultura permanente); e (c) tem <mark style="background:#fff88f">probabilidade remota de ser vendida como produto agrícola, exceto para eventual venda como sucata</mark> (CPC 29, item 5). Fica no **Ativo Imobilizado (CPC 27)** e sofre depreciação sistemática ao longo de sua vida útil produtiva.
-- **Produção agrícola (produto agrícola):** produto colhido de ativo biológico da entidade (ex.: laranja apanhada, uva colhida, leite ordenhado, madeira em tora derrubada).
-- **Transformação biológica:** processos de crescimento, degeneração, produção e procriação que causam mudanças quantitativas ou qualitativas no ativo biológico.
+- **Produção agrícola (produto agrícola):** <mark style="background:#fff88f">produto colhido</mark> de ativo biológico da entidade (ex.: laranja apanhada, uva colhida, leite ordenhado, madeira em tora derrubada).
+- **Transformação biológica:** processos de crescimento, degeneração, produção e procriação que causam <mark style="background:#fff88f">mudanças quantitativas ou qualitativas</mark> no ativo biológico.
 - **Despesas de venda:** despesas incrementais diretamente atribuíveis à alienação do ativo, **exceto** despesas financeiras e tributos sobre o lucro.
 - **Colheita:** extração do produto de ativo biológico ou cessação da vida desse ativo.
 
@@ -6541,17 +6541,17 @@ A entidade reconhece um ativo biológico ou produto agrícola quando satisfaz tr
 #### Regra Geral de Mensuração do Ativo Biológico (item 12)
 O ativo biológico deve ser mensurado ao <mark style="background:#fff88f">Valor Justo menos as Despesas de Venda (VJ - DV)</mark> no reconhecimento inicial e no encerramento de cada exercício contábil:
 - **Destinação dos ganhos e perdas:** apurados tanto pelo crescimento biológico (nascimento, engorda, envelhecimento) quanto por oscilação de mercado $\to$ <mark style="background:#fff88f">são incluídos integralmente no Resultado do Exercício (DRE)</mark> em que tiverem origem. **Nunca** transitam por Ajustes de Avaliação Patrimonial (PL).
-- **Classificação:** Ativo Circulante (se destinado à venda no curto prazo, como bezerros de engorda ou safras anuais) ou Ativo Não Circulante (se reprodutores de longo prazo ou rebanho matriz).
+- **Classificação:** Ativo Circulante (se <mark style="background:#fff88f">destinado à venda no curto prazo</mark>, como bezerros de engorda ou safras anuais) ou Ativo Não Circulante (se reprodutores de longo prazo ou rebanho matriz).
 
 #### Exceção do Custo para Ativo Biológico (item 30)
 Há presunção absoluta de que o valor justo é mensurável, a qual <mark style="background:#fff88f">só pode ser refutada no momento do reconhecimento inicial</mark> caso não existam cotações de mercado e estimativas alternativas de valor justo sejam manifestamente não confiáveis:
-- **Tratamento transitório:** mensura-se ao **Custo histórico deduzido de Depreciação Acumulada e Perdas por Irrecuperabilidade (Impairment) acumuladas**.
-- **Caráter definitivo do valor justo:** assim que o valor justo se tornar mensurável com confiabilidade, a entidade **passa obrigatoriamente a mensurá-lo a VJ - DV**, reconhecendo a diferença na DRE. A entidade que já mensurou o ativo biológico a VJ - DV **nunca mais** pode regredir para o custo.
+- **Tratamento transitório:** mensura-se ao **<mark style="background:#fff88f">Custo histórico deduzido de Depreciação Acumulada</mark> e Perdas por Irrecuperabilidade (Impairment) acumuladas**.
+- **Caráter definitivo do valor justo:** assim que o valor justo se tornar mensurável com confiabilidade, a entidade **passa obrigatoriamente a mensurá-lo a VJ - DV**, reconhecendo a diferença na DRE. A entidade que já mensurou o ativo biológico a VJ - DV <mark style="background:rgba(255,0,0,0.25)">**nunca mais** pode regredir para o custo</mark>.
 
 #### Mensuração do Produto Agrícola na Colheita (item 13)
 O produto agrícola obtido no momento e ponto de colheita/abate é mensurado <mark style="background:#fff88f">obrigatoriamente pelo Valor Justo menos Despesas de Venda (VJ - DV)</mark>:
-- A norma adota a presunção absoluta de que o produto agrícola colhido **sempre** tem seu valor justo confiavelmente determinável (não existe exceção de custo para o produto colhido).
-- Esse montante de VJ - DV apurado na colheita torna-se o **custo atribuído inicial** para o ingresso no **CPC 16 (Estoques)**. A partir de então, o item segue a regra geral de estoques (menor entre custo e VRL, ressalvadas commodities fungíveis).
+- A norma adota a presunção absoluta de que o produto agrícola colhido <mark style="background:rgba(255,0,0,0.25)">**sempre** tem seu valor justo confiavelmente determinável</mark> (não existe exceção de custo para o produto colhido).
+- Esse montante de VJ - DV apurado na colheita torna-se o <mark style="background:#fff88f">**custo atribuído inicial**</mark> para o ingresso no **CPC 16 (Estoques)**. A partir de então, o item segue a regra geral de estoques (menor entre custo e VRL, ressalvadas commodities fungíveis).
 
 #### Ativos Biológicos Combinados com Terrenos (item 25)
 Quando os ativos biológicos estiverem fisicamente agregados ao solo (ex.: floresta plantada em terra agrícola) e não houver mercado ativo autônomo para as árvores em pé, a entidade afere o valor justo do complexo combinado (terra + ativos) e <mark style="background:#fff88f">deduz o valor justo da terra nua e de benfeitorias</mark>, obtendo de forma residual o valor justo do ativo biológico.
@@ -6626,10 +6626,10 @@ Quando os ativos biológicos estiverem fisicamente agregados ao solo (ex.: flore
 
 ### Alcance e isenções de reconhecimento (itens 3 a 8, B3 a B8)
 
-- Vale para **todos os arrendamentos**, inclusive subarrendamento, menos cinco exceções: exploração de minerais, petróleo e gás; ativo biológico do CPC 29 mantido por arrendatário; concessão da ICPC 01; licença de propriedade intelectual dada pelo arrendador (CPC 47); e direitos de licenciamento do CPC 04 (filmes, patentes, direitos autorais). Para outros intangíveis, o arrendatário **pode, mas não é obrigado** a aplicar o CPC 06 (CPC 06 R2, itens 3 e 4, p. 2).
+- Vale para **todos os arrendamentos**, inclusive subarrendamento, menos cinco exceções: exploração de minerais, petróleo e gás; ativo biológico do CPC 29 mantido por arrendatário; concessão da ICPC 01; licença de propriedade intelectual dada pelo arrendador (CPC 47); e direitos de licenciamento do CPC 04 (filmes, patentes, direitos autorais). Para outros intangíveis, o arrendatário <mark style="background:#fff88f">**pode, mas não é obrigado**</mark> a aplicar o CPC 06 (CPC 06 R2, itens 3 e 4, p. 2).
 - <mark style="background:#fff88f">Isenção opcional do arrendatário</mark>: **arrendamento de curto prazo** e **ativo subjacente de baixo valor** podem ficar fora do BP. Os pagamentos vão para <mark style="background:#fff88f">despesa em base linear</mark> ao longo do prazo (ou outra base sistemática que represente melhor o benefício) (itens 5 e 6, p. 3).
 - **Curto prazo** = prazo de <mark style="background:#fff88f">12 meses ou menos</mark> na data de início. ⚠️ Contrato com **opção de compra nunca é de curto prazo** (Apêndice A, p. 18).
-- A escolha do curto prazo é feita **por classe de ativo subjacente**; a de baixo valor, **arrendamento por arrendamento** (item 8, p. 3). Modificação ou mudança de prazo num contrato de curto prazo faz dele um **novo arrendamento** (item 7, p. 3).
+- A escolha do curto prazo é feita <mark style="background:#fff88f">**por classe de ativo subjacente**</mark>; a de baixo valor, <mark style="background:rgba(255,0,0,0.25)">**arrendamento por arrendamento**</mark> (item 8, p. 3). Modificação ou mudança de prazo num contrato de curto prazo faz dele um **novo arrendamento** (item 7, p. 3).
 - **Baixo valor**: mede-se pelo valor do ativo <mark style="background:#fff88f">quando novo</mark>, independentemente da idade do bem arrendado, em **base absoluta** (não importa o porte do arrendatário nem a materialidade). ⚠️ Veículo não se qualifica (o carro novo não é de baixo valor); ativo que será subarrendado também não. Exemplos do pronunciamento: computadores pessoais, tablets, pequenos móveis de escritório e telefones (itens B3 a B8, p. 21).
 
 > [!quote]- Texto literal: CPC 06 (R2), itens 3 a 8, Apêndice A (curto prazo) e B3 a B8 (CPC 06 R2)
@@ -6663,7 +6663,7 @@ Quando os ativos biológicos estiverem fisicamente agregados ao solo (ex.: flore
 ### Identificação, componentes e prazo do arrendamento (itens 9 a 21)
 
 - O contrato é (ou contém) arrendamento se <mark style="background:#fff88f">transmite o direito de controlar o uso de ativo identificado por um período, em troca de contraprestação</mark>. O período pode ser medido em quantidade de uso (ex.: unidades produzidas). Só se reavalia se os termos do contrato mudarem (itens 9 a 11, p. 3).
-- Componentes de arrendamento e de não arrendamento (ex.: manutenção) são separados; a contraprestação é alocada pelo preço individual relativo. **Expediente prático do arrendatário:** por classe de ativo, pode não separar e tratar tudo como um único componente de arrendamento (itens 12 a 16, p. 3–4).
+- Componentes de arrendamento e de não arrendamento (ex.: manutenção) são separados; a contraprestação é <mark style="background:#fff88f">alocada pelo preço individual relativo</mark>. **Expediente prático do arrendatário:** por classe de ativo, pode não separar e tratar tudo como um único componente de arrendamento (itens 12 a 16, p. 3–4).
 - **Prazo do arrendamento** = período não cancelável + períodos de <mark style="background:#fff88f">opção de prorrogar</mark> que o arrendatário esteja **razoavelmente certo de exercer** + períodos de <mark style="background:#fff88f">opção de rescindir</mark> que esteja **razoavelmente certo de não exercer** (item 18, p. 4).
 
 > [!quote]- Texto literal: CPC 06 (R2), itens 9, 12, 15 e 18 (CPC 06 R2)
@@ -6680,7 +6680,7 @@ Quando os ativos biológicos estiverem fisicamente agregados ao solo (ex.: flore
 
 - Na data de início, o arrendatário reconhece <mark style="background:#fff88f">ativo de direito de uso</mark> e <mark style="background:#fff88f">passivo de arrendamento</mark> (item 22, p. 5). É o **modelo único**: para o arrendatário não existe mais a divisão financeiro × operacional.
 - **Passivo de arrendamento** = <mark style="background:#fff88f">valor presente dos pagamentos ainda não efetuados</mark>, descontados pela **taxa implícita** no arrendamento; se ela não puder ser determinada imediatamente, pela **taxa incremental sobre empréstimo** do arrendatário (item 26, p. 5).
-- Pagamentos que entram no passivo: (a) fixos (menos incentivos a receber); (b) variáveis que dependem de **índice ou taxa** (pelo índice da data de início); (c) valores esperados por **garantia de valor residual**; (d) preço da **opção de compra** razoavelmente certa; (e) **multa de rescisão**, se o prazo considerar a rescisão (item 27, p. 5–6). ⚠️ Variável que **não** depende de índice ou taxa (ex.: % das vendas) fica fora do passivo e vai ao resultado quando ocorre (item 38(b), p. 7).
+- Pagamentos que entram no passivo: (a) fixos (menos incentivos a receber); (b) variáveis que <span class="g-cond">dependem de **índice ou taxa**</span> (pelo índice da data de início); (c) valores esperados por **garantia de valor residual**; (d) preço da **opção de compra** razoavelmente certa; (e) **multa de rescisão**, se o prazo considerar a rescisão (item 27, p. 5–6). ⚠️ Variável que <mark style="background:rgba(255,0,0,0.25)">**não** depende de índice ou taxa</mark> (ex.: % das vendas) fica <mark style="background:#fff88f">fora do passivo e vai ao resultado</mark> quando ocorre (item 38(b), p. 7).
 - **Ativo de direito de uso** = <mark style="background:#fff88f">custo</mark> (item 23), formado por: (a) passivo inicial; (b) pagamentos feitos até a data de início, menos incentivos recebidos; (c) custos diretos iniciais do arrendatário; (d) estimativa de custos de desmontagem, remoção e restauração (item 24, p. 5). A obrigação de desmontagem é mensurada pelo CPC 25 (item 25, p. 5).
 
 > [!quote]- Texto literal: CPC 06 (R2), itens 22 a 27 (CPC 06 R2)
@@ -6759,7 +6759,7 @@ Quando os ativos biológicos estiverem fisicamente agregados ao solo (ex.: flore
 | Mudança na **garantia de valor residual** ou em **índice/taxa** dos pagamentos | **inalterada** (salvo juros flutuantes) | 42 e 43 (p. 7–8) |
 | **Modificação** que não é arrendamento separado | **revisada** | 45 (p. 8) |
 
-- Modificação vira **arrendamento separado** quando acrescenta o direito de usar mais ativos **e** a contraprestação aumenta de forma compatível com o preço individual (item 44, p. 8). Modificação que **reduz o alcance** reduz o ativo, e o ganho ou perda da rescisão parcial vai ao resultado (item 46, p. 8).
+- Modificação vira <mark style="background:#fff88f">**arrendamento separado**</mark> quando acrescenta o direito de usar mais ativos <span class="g-cond">**e** a contraprestação aumenta de forma compatível</span> com o preço individual (item 44, p. 8). Modificação que **reduz o alcance** reduz o ativo, e o ganho ou perda da rescisão parcial vai ao resultado (item 46, p. 8).
 
 > [!quote]- Texto literal: CPC 06 (R2), itens 39, 40, 43, 44 e 46 (CPC 06 R2)
 >
@@ -6775,7 +6775,7 @@ Quando os ativos biológicos estiverem fisicamente agregados ao solo (ex.: flore
 
 ### Arrendatário: apresentação (itens 47 a 50)
 
-- **BP:** direito de uso e passivo de arrendamento separados dos demais, no balanço ou nas notas. Se não separar, o direito de uso fica na mesma rubrica em que estaria o bem se fosse próprio, com divulgação das rubricas; direito de uso que é propriedade para investimento aparece como propriedade para investimento (itens 47 e 48, p. 9).
+- **BP:** direito de uso e passivo de arrendamento <mark style="background:#fff88f">separados dos demais</mark>, no balanço ou nas notas. Se não separar, o direito de uso fica na mesma rubrica em que estaria o bem se fosse próprio, com divulgação das rubricas; direito de uso que é propriedade para investimento <mark style="background:#fff88f">aparece como propriedade para investimento</mark> (itens 47 e 48, p. 9).
 - **DRE:** <mark style="background:#fff88f">juros do passivo separados da depreciação</mark> do direito de uso; os juros são despesa financeira (item 49, p. 9).
 
 **DFC do arrendatário (item 50, p. 9)**
@@ -6802,10 +6802,10 @@ Quando os ativos biológicos estiverem fisicamente agregados ao solo (ex.: flore
 ### Arrendador: financeiro × operacional (itens 61 a 97)
 
 - O arrendador <mark style="background:#fff88f">continua classificando</mark> cada arrendamento: **financeiro** se transfere substancialmente todos os riscos e benefícios da propriedade; **operacional** se não transfere (itens 61 e 62, p. 11). Decide a **essência**, não a forma do contrato (item 63).
-- Situações que normalmente levam ao financeiro (item 63, p. 11–12): (a) transferência da propriedade ao final; (b) opção de compra por preço bem abaixo do valor justo, razoavelmente certa; (c) prazo equivalente à **maior parte da vida econômica**; (d) valor presente dos recebimentos ≈ **totalidade do valor justo**; (e) bem tão especializado que só o arrendatário usa sem grandes modificações. Indicadores adicionais no item 64 (perdas do cancelamento arcadas pelo arrendatário; ganho ou perda no residual com o arrendatário; período secundário com aluguel bem abaixo do mercado).
-- A classificação é feita na **celebração** e só se reavalia se houver **modificação**; mudança de estimativa (vida econômica, residual) ou de circunstância (inadimplência) não reclassifica (item 66, p. 12).
+- Situações que normalmente levam ao financeiro (item 63, p. 11–12): (a) transferência da propriedade ao final; (b) opção de compra por preço bem abaixo do valor justo, razoavelmente certa; (c) prazo equivalente à <mark style="background:#fff88f">**maior parte da vida econômica**</mark>; (d) valor presente dos recebimentos ≈ <mark style="background:#fff88f">**totalidade do valor justo**</mark>; (e) bem tão especializado que só o arrendatário usa sem grandes modificações. Indicadores adicionais no item 64 (perdas do cancelamento arcadas pelo arrendatário; ganho ou perda no residual com o arrendatário; período secundário com aluguel bem abaixo do mercado).
+- A classificação é feita <mark style="background:#fff88f">na **celebração**</mark> e só se reavalia se houver **modificação**; mudança de estimativa (vida econômica, residual) ou de circunstância (inadimplência) <mark style="background:rgba(255,0,0,0.25)">não reclassifica</mark> (item 66, p. 12).
 - **Financeiro:** o arrendador reconhece um <mark style="background:#fff88f">recebível pelo investimento líquido</mark> no arrendamento, pela taxa implícita, com os custos diretos iniciais já incluídos (itens 67 a 69, p. 12). Receita financeira à taxa de retorno periódica constante (item 75, p. 14).
-- **Fabricante ou revendedor** (financeiro): reconhece na data de início a receita (valor justo do bem ou, se menor, o valor presente dos recebimentos à taxa de mercado), o custo de venda e o resultado, como numa venda direta; com taxa artificialmente baixa, limita o ganho ao da taxa de mercado; os custos de obter o contrato vão para despesa (itens 71 a 74, p. 13).
+- **Fabricante ou revendedor** (financeiro): reconhece na data de início a receita (valor justo do bem ou, se menor, o valor presente dos recebimentos à taxa de mercado), o custo de venda e o resultado, <mark style="background:#fff88f">como numa venda direta</mark>; com taxa artificialmente baixa, limita o ganho ao da taxa de mercado; os custos de obter o contrato vão para despesa (itens 71 a 74, p. 13).
 - **Operacional:** o bem <mark style="background:#fff88f">fica no BP do arrendador</mark>, conforme sua natureza, e é depreciado normalmente; os recebimentos são **receita linear** (ou outra base sistemática); custos diretos iniciais somam-se ao bem e viram despesa ao longo do prazo; fabricante ou revendedor **não** reconhece ganho de venda (itens 81 a 88, p. 14–15).
 
 > [!quote]- Texto literal: CPC 06 (R2), itens 61 a 63, 66, 67, 75, 81 e 86 (CPC 06 R2)
@@ -6901,12 +6901,12 @@ A forma de recebimento (dinheiro ou redução de passivo) **não** influencia o 
 ![[Captura de Tela 2026-08-30 às 11.29.49.png|472]]
 
 **Complementos do CPC 07 (R1), como transcritos no PDF Aud. 19 (Estratégia RFB, Auditoria), p. 21–28 e 44–45:**
-- **Assistência governamental:** ação do governo que dá benefício econômico **específico** a uma entidade ou grupo que atenda a critérios. **Não** inclui benefícios indiretos de ações sobre as condições comerciais gerais (infraestrutura, restrição a concorrentes, irrigação ou rede de águas para a comunidade). **Não é subvenção** a assistência que não pode ter valor razoavelmente atribuído (assistência técnica gratuita, concessão de garantias) nem a que não se distingue das operações normais (política de compras do governo); se for material, divulga-se a natureza, extensão e duração (p. 22, 27–28).
-- **Subsídio em empréstimo:** reconhecido como subvenção quando há segurança de cumprir os compromissos, o que em geral só se demonstra quando eles dependem de **providências internas** da entidade; se dependem de fatores externos (volume de vendas, nível de emprego), só quando cumpridos (p. 22, 24).
-- **Sem despesa futura:** subvenção para compensar gastos ou perdas **já incorridos** ou dar suporte financeiro imediato é receita **no período em que se torna recebível**, com divulgação (p. 25–26).
-- **Devolução:** contabilizada como **revisão de estimativa** (CPC 23); o reembolso abate primeiro o crédito diferido não amortizado e o excesso vai a despesa; em subvenção de ativo, aumenta o ativo ou reduz a receita diferida, e a depreciação adicional acumulada vai a despesa de imediato; pode exigir teste de recuperabilidade (CPC 01) (p. 27).
-- **Isenção ou redução de IR em área incentivada (38D e 38E):** atende ao conceito de subvenção; registra-se o imposto total como se devido fosse, em contrapartida à receita de subvenção, um deduzido do outro (p. 28, 45).
-- **Retenção:** quando a subvenção não pode ser distribuída, após transitar pelo resultado vai à **reserva de incentivos fiscais**, a partir de lucros ou prejuízos acumulados (p. 25).
+- **Assistência governamental:** ação do governo que dá benefício econômico **específico** a uma entidade ou grupo que atenda a critérios. <mark style="background:rgba(255,0,0,0.25)">**Não** inclui benefícios indiretos</mark> de ações sobre as condições comerciais gerais (infraestrutura, restrição a concorrentes, irrigação ou rede de águas para a comunidade). <mark style="background:rgba(255,0,0,0.25)">**Não é subvenção**</mark> a assistência que não pode ter valor razoavelmente atribuído (assistência técnica gratuita, concessão de garantias) nem a que não se distingue das operações normais (política de compras do governo); se for material, divulga-se a natureza, extensão e duração (p. 22, 27–28).
+- **Subsídio em empréstimo:** reconhecido como subvenção quando há segurança de cumprir os compromissos, o que em geral só se demonstra quando eles dependem de <mark style="background:#fff88f">**providências internas**</mark> da entidade; se dependem de fatores externos (volume de vendas, nível de emprego), só quando cumpridos (p. 22, 24).
+- **Sem despesa futura:** subvenção para compensar gastos ou perdas **já incorridos** ou dar suporte financeiro imediato é receita <mark style="background:#fff88f">**no período em que se torna recebível**</mark>, com divulgação (p. 25–26).
+- **Devolução:** contabilizada como <mark style="background:#fff88f">**revisão de estimativa**</mark> (CPC 23); o reembolso abate primeiro o crédito diferido não amortizado e o excesso vai a despesa; em subvenção de ativo, aumenta o ativo ou reduz a receita diferida, e a depreciação adicional acumulada vai a despesa de imediato; pode exigir teste de recuperabilidade (CPC 01) (p. 27).
+- **Isenção ou redução de IR em área incentivada (38D e 38E):** atende ao conceito de subvenção; <mark style="background:#fff88f">registra-se o imposto total como se devido fosse</mark>, em contrapartida à receita de subvenção, um deduzido do outro (p. 28, 45).
+- **Retenção:** quando a subvenção não pode ser distribuída, após transitar pelo resultado vai à <mark style="background:#fff88f">**reserva de incentivos fiscais**</mark>, a partir de lucros ou prejuízos acumulados (p. 25).
 
 > [!example]- Prova anterior: FGV 2021 · SEFAZ-ES (Específicos) · Q38 (gab. A · oficial)
 > **Trecho usado:** "Deve ser reconhecida como receita ao longo do período necessário, confrontada com as despesas correspondentes pelo regime de competência — em "Outras Receitas Operacionais"."
@@ -6961,7 +6961,7 @@ A forma de recebimento (dinheiro ou redução de passivo) **não** influencia o 
 
 **Classificação (Art. 179, III, Lei 6.404/76)** — participações permanentes em outras sociedades, não classificáveis no ativo circulante e não destinadas à manutenção da atividade da companhia, entram no Ativo Não Circulante – Investimentos, avaliadas por MEP.
 
-- **O que entra em Investimentos e o que não entra:** participação permanente em outras sociedades e imóvel para renda ficam no grupo Investimentos; aplicação financeira de longo prazo é ativo financeiro do **Realizável a Longo Prazo**. Na prova: 20.000 em aplicação de longo prazo, 30.000 em participação permanente e 50.000 em imóvel para aluguel dão Investimentos de **80.000** (PDF 26, p. 32).
+- **O que entra em Investimentos e o que não entra:** participação permanente em outras sociedades e imóvel para renda ficam no grupo Investimentos; aplicação financeira de longo prazo é ativo financeiro do <mark style="background:#fff88f">**Realizável a Longo Prazo**</mark>. Na prova: 20.000 em aplicação de longo prazo, 30.000 em participação permanente e 50.000 em imóvel para aluguel dão Investimentos de **80.000** (PDF 26, p. 32).
 
 > [!quote]- Texto literal: Lei 6.404/1976, art. 179, III (PDF 26, p. 32)
 > III – em investimentos: as <mark>participações permanentes</mark> em outras sociedades e os direitos de qualquer natureza, não classificáveis no ativo circulante, e que <span class="g-cond">não se destinem</span> à manutenção da atividade da companhia ou empresa;
@@ -6976,12 +6976,12 @@ Valor justo da participação remanescente (25%): R$ 1.500.000
 R$ 6.500.000 - R$ 4.600.000 = **R$ 1.900.000**
 
 **Método de Custo (Lei 6.404/76 × Normas Internacionais / CPC 48)**:
-- **Lei 6.404/76 (art. 183, III e IV c/c art. 248):** o custo de aquisição é o critério residual para participações societárias permanentes fora do alcance do MEP. Deduz-se provisão para perdas prováveis se a perda for comprovada como permanente `(CPC 18, p. 6–7)`.
+- **Lei 6.404/76 (art. 183, III e IV c/c art. 248):** o custo de aquisição é o <mark style="background:#fff88f">critério residual</mark> para participações societárias permanentes fora do alcance do MEP. Deduz-se provisão para perdas prováveis <span class="g-cond">se a perda for comprovada como permanente</span> `(CPC 18, p. 6–7)`.
 - **Bonificações em ações/quotas sem custo adicional:** <mark style="background:#fff88f">não alteram o valor contábil do investimento</mark> (art. 183, III); alteram unicamente a quantidade de ações detidas e diminuem o custo médio unitário `(CPC 18, p. 6)`.
 - ⚠️ **Tratamento dos dividendos no método de custo (art. 416 do RIR/Decreto 9.580/2018):**
   - *<mark style="background:rgba(255,0,0,0.25)">Recebidos até 6 meses após a aquisição</mark> (ou se a distribuição já estava deliberada/acordada na compra):* são registrados como **<mark style="background:rgba(255,0,0,0.25)">redução do custo do investimento</mark>** (`D Dividendos a Receber / C Investimento`), pois o preço pago já embutia esse resultado `(CPC 18, p. 8–9)`.
-  - *Recebidos após 6 meses (regra geral):* são reconhecidos como **receita de dividendos na DRE** (`D Dividendos a Receber / C Receita de Dividendos - Resultado`) na data da distribuição formal `(CPC 18, p. 9–10)`.
-- **Normas Internacionais / CPC 48:** investimentos permanentes em instrumentos patrimoniais devem ser mensurados a **Valor Justo** (CPC 48); o método de custo é estritamente excepcional, admitido apenas quando não houver mensuração confiável a valor justo `(CPC 18, p. 35–37)`.
+  - *Recebidos após 6 meses (regra geral):* são reconhecidos como <mark style="background:#fff88f">**receita de dividendos na DRE**</mark> (`D Dividendos a Receber / C Receita de Dividendos - Resultado`) na data da distribuição formal `(CPC 18, p. 9–10)`.
+- **Normas Internacionais / CPC 48:** investimentos permanentes em instrumentos patrimoniais devem ser <mark style="background:#fff88f">mensurados a **Valor Justo**</mark> (CPC 48); o método de custo é estritamente excepcional, admitido <span class="g-cond">apenas quando não houver mensuração confiável</span> a valor justo `(CPC 18, p. 35–37)`.
 
 > [!quote]- Texto literal: Art. 183, III e IV da Lei 6.404/76 (CPC 18, p. 6)
 > Art. 183. No balanço, os elementos do ativo serão avaliados segundo os seguintes critérios:
@@ -7050,7 +7050,7 @@ Considere que a empresa A controle a empresa B e que a empresa B controle a empr
 ![[Pasted image 20260820102949.png|582]]
 
 **Definição Societária de Controle (Art. 243, § 2º Lei 6.404/76)**:
-- Considera-se controlada a sociedade na qual a controladora, diretamente ou por meio de outras controladas, é titular de direitos de sócio que lhe assegurem, de modo permanente:
+- Considera-se controlada a sociedade na qual a controladora, <mark style="background:#fff88f">diretamente ou por meio de outras controladas</mark>, é titular de direitos de sócio que lhe assegurem, de modo permanente:
   1. <mark style="background:#fff88f">Preponderância nas deliberações sociais</mark> (Assembleia Geral); e
   2. <mark style="background:#fff88f">Poder de eleger a maioria dos administradores</mark> `(CPC 18, p. 23–24)`.
 - ⚠️ **Limite societário de ações e capital votante mínimo para controle (art. 15, § 2º Lei 6.404/76):**
@@ -7070,7 +7070,7 @@ Considere que a empresa A controle a empresa B e que a empresa B controle a empr
 
 Se a **participação societária** de entidade em coligada ou em ECC **for reduzida** → O Investimento **continuar a ser classificado como em coligada ou ECC:**
 
-- Investidora deve **reclassificar para DRE** a proporção da **receita ou despesa previamente reconhecida em Outros Resultados Abrangentes** que esteja relacionada com a redução na participação societária, caso referido ganho ou perda tivesse que ser reclassificado para a demonstração do resultado, como receita ou despesa, na eventual baixa e liquidação dos ativos e passivos relacionados.
+- Investidora deve <mark style="background:#fff88f">**reclassificar para DRE**</mark> a proporção da **receita ou despesa previamente reconhecida em Outros Resultados Abrangentes** que esteja relacionada com a redução na participação societária, caso referido ganho ou perda tivesse que ser reclassificado para a demonstração do resultado, como receita ou despesa, na eventual baixa e liquidação dos ativos e passivos relacionados.
 
 - **Diluição sem perda de controle vai para o PL, não para o resultado.** Quando a controlada aumenta o capital sem a participação da controladora e o percentual dela cai, mas o controle continua, a variação do investimento é transação de capital (transação entre sócios) e vai **<mark style="background:rgba(255,0,0,0.25)">direto ao patrimônio líquido</mark>**. Se houvesse perda de controle, o investimento seria baixado, a parte que sobrou remensurada a valor justo e o ganho ou a perda iriam para o resultado (CPC 36, itens 23 e 25) (PDF 26, p. 26).
 
@@ -7134,7 +7134,7 @@ O investimento é reconhecido inicialmente pelo custo e ajustado periodicamente 
 
 **Descontinuidade do MEP (Itens 20 e 22 do CPC 18 R3)**:
 A entidade deve descontinuar o uso do MEP <mark style="background:rgba(255,0,0,0.25)">a partir da data em que o investimento deixar de ser coligada</mark> ou joint venture `(CPC 18, p. 58–59)`:
-- **Classificação como mantido para venda (CPC 31):** o investimento deixa de ser avaliado pelo MEP na data em que atender aos critérios do CPC 31 `(CPC 18, p. 58–59)`.
+- **Classificação como mantido para venda (CPC 31):** o investimento <mark style="background:#fff88f">deixa de ser avaliado pelo MEP</mark> na data em que atender aos critérios do CPC 31 `(CPC 18, p. 58–59)`.
 - **Evolução para Controlada:** aplicam-se os procedimentos de combinação de negócios (CPC 15) e demonstrações consolidadas (CPC 36).
 - **Redução para Ativo Financeiro (CPC 48):** a participação remanescente é mensurada ao <mark style="background:#fff88f">valor justo</mark> na data da descontinuidade; a diferença entre o valor justo e o valor contábil anterior é reconhecida diretamente na DRE do período `(CPC 18, p. 59)`.
 - <mark style="background:#fff88f">Reclassificação compulsória de ORA para DRE:</mark> todo saldo previamente acumulado em Outros Resultados Abrangentes referente àquele investimento <mark style="background:rgba(255,0,0,0.25)">deve ser transferido para o resultado do exercício</mark> (reciclagem de ORA), na mesma proporção em que seria exigido se a investida tivesse alienado diretamente os ativos e passivos que originaram o ajuste `(CPC 18, p. 59)`.
@@ -7150,7 +7150,7 @@ A entidade deve descontinuar o uso do MEP <mark style="background:rgba(255,0,0,0
 
 **Requisitos das Demonstrações Contábeis para Aplicação do MEP (Itens 33 a 36 CPC 18 R3)**:
 - **Data das demonstrações e defasagem máxima:** utiliza-se a demonstração mais recente da coligada/controlada. Se o término do exercício for divergente, a investida elabora demonstrações na mesma data da investidora, salvo impraticabilidade, hipótese em que a defasagem máxima permitida é de <mark style="background:#fff88f">até 2 meses (60 dias)</mark>. Havendo defasagem, ajustam-se obrigatoriamente eventos relevantes ocorridos no intervalo `(CPC 18, p. 83–84, 92)`.
-- **Duração dos períodos:** os períodos contábeis cobertos nos relatórios da investidora e da investida devem possuir rigorosamente a **mesma duração** (ex.: 12 meses) `(CPC 18, p. 84, 92)`.
+- **Duração dos períodos:** os períodos contábeis cobertos nos relatórios da investidora e da investida devem possuir rigorosamente a <mark style="background:#fff88f">**mesma duração**</mark> (ex.: 12 meses) `(CPC 18, p. 84, 92)`.
 - **Políticas e critérios contábeis uniformes:** as demonstrações contábeis devem ser preparadas sob políticas contábeis uniformes para eventos e transações similares. Se a investida adotar políticas divergentes das da investidora, <mark style="background:#fff88f">seus demonstrativos devem ser compulsoriamente ajustados antes de calcular o MEP</mark> `(CPC 18, p. 84, 92)`.
 
 > [!quote]- Texto literal: Itens 33, 34, 35 e 36 do CPC 18 (R3) - Demonstrações Contábeis para MEP (transcrição da aula 26, CPC 18, p. 83, 84)
@@ -7165,12 +7165,12 @@ A entidade deve descontinuar o uso do MEP <mark style="background:rgba(255,0,0,0
 **Prejuízos Apurados pela Investida que Superam o Investimento (Itens 38, 39 e 39A CPC 18 R3)**:
 - **Coligadas (itens 38 e 39):**
   - Quando a parcela da investidora nos prejuízos igualar ou superar o valor contábil da sua participação, o investidor <mark style="background:#fff88f"><mark style="background:rgba(255,0,0,0.25)">descontinua o reconhecimento de perdas adicionais</mark></mark> (o saldo do investimento zera no balanço) `(CPC 18, p. 85, 87)`.
-  - Componentes de longo prazo que configurem extensão do investimento líquido (ex.: empréstimos subordinados sem intenção de liquidação, ações preferenciais): o prejuízo excedente é alocado a esses componentes na **ordem inversa de preferência na liquidação (*seniority*)** `(CPC 18, p. 85–86, 89)`.
-  - Perdas além de zero (e passivo): **somente** são reconhecidas na extensão em que o investidor tiver incorrido em obrigações legais ou construtivas (avales, garantias, compromissos formais) ou efetuado desembolsos em nome da investida `(CPC 18, p. 86, 89)`.
-  - Retomada do MEP: se a coligada voltar a apurar lucros, a investidora só retoma o reconhecimento de receitas de equivalência após a sua fatia nos lucros superar integralmente o saldo de perdas não reconhecidas `(CPC 18, p. 86)`.
+  - Componentes de longo prazo que configurem extensão do investimento líquido (ex.: empréstimos subordinados sem intenção de liquidação, ações preferenciais): o prejuízo excedente é alocado a esses componentes na **<mark style="background:#fff88f">ordem inversa de preferência</mark> na liquidação (*seniority*)** `(CPC 18, p. 85–86, 89)`.
+  - Perdas além de zero (e passivo): <span class="g-cond">**somente** são reconhecidas na extensão</span> em que o investidor tiver incorrido em obrigações legais ou construtivas (avales, garantias, compromissos formais) ou efetuado desembolsos em nome da investida `(CPC 18, p. 86, 89)`.
+  - Retomada do MEP: se a coligada voltar a apurar lucros, a investidora só retoma o reconhecimento de receitas de equivalência após a sua fatia nos lucros <mark style="background:rgba(255,0,0,0.25)">superar integralmente o saldo de perdas não reconhecidas</mark> `(CPC 18, p. 86)`.
 - **Controladas:**
   - O prejuízo da controlada <mark style="background:#fff88f"><mark style="background:rgba(255,0,0,0.25)">continua sendo reconhecido integralmente</mark></mark> pela investidora no balanço individual, mesmo após o investimento ter sido reduzido a zero `(CPC 18, p. 89–91)`.
-  - A controladora reconhece uma **provisão para perdas (passivo a descoberto)** no passivo não circulante, garantindo que o patrimônio líquido e o resultado líquido do balanço individual sejam rigorosamente iguais aos obtidos no balanço consolidado `(CPC 18, p. 89–90)`.
+  - A controladora reconhece uma <mark style="background:#fff88f">**provisão para perdas (passivo a descoberto)**</mark> no passivo não circulante, garantindo que o patrimônio líquido e o resultado líquido do balanço individual sejam rigorosamente iguais aos obtidos no balanço consolidado `(CPC 18, p. 89–90)`.
 
 > [!quote]- Texto literal: Itens 38 e 39 do CPC 18 (R3) - Prejuízos da Investida Além do Investimento (CPC 18, p. 85, 86)
 > 38. Quando a participação do investidor nos prejuízos da coligada ou do empreendimento controlado em conjunto se igualar ou exceder o saldo contábil de sua participação na investida, o investidor deve <mark>descontinuar o reconhecimento de sua participação</mark> em perdas adicionais. A participação na investida deve ser o valor contábil do investimento nessa investida, avaliado pelo método da equivalência patrimonial, juntamente com alguma participação de longo prazo que, em essência, constitui parte do investimento líquido total do investidor na investida (...) O prejuízo reconhecido pelo método da equivalência patrimonial que exceda o investimento em ações ordinárias do investidor deve ser aplicado aos demais componentes que constituem a participação do investidor na investida <span class="g-cond">em ordem inversa</span> de interesse residual - seniority (isto é, prioridade na liquidação).
@@ -7226,7 +7226,7 @@ A entidade deve descontinuar o uso do MEP <mark style="background:rgba(255,0,0,0
 
 - **Coligada**
     - O **Resultado Negativo** de Equivalência Patrimonial será reconhecido **até o limite do saldo do investimento** (até "zerar").
-    - **Perdas Adicionais** somente na **extensão** em que o investidor tiver incorrido em **obrigações legais ou construtivas** (não formalizadas) ou tiver feito pagamentos em nome da investida.
+    - **Perdas Adicionais** <span class="g-cond">somente na **extensão**</span> em que o investidor tiver incorrido em **obrigações legais ou construtivas** (não formalizadas) ou tiver feito pagamentos em nome da investida.
 
 - **Controlada**
     - O **Resultado Negativo** de Equivalência Patrimonial será reconhecido pelo **Valor Integral.**
@@ -7260,15 +7260,15 @@ LÑR = (Lucro da Operação Intragrupo) × (% de Mercadorias em Estoque)
 - **Transação ascendente (*upstream*):** a investida vende para a investidora. O lucro fica no PL da investida.
 - **Transação descendente (*downstream*):** a investidora vende para a investida. O lucro fica no resultado da investidora.
 - **Tratamento por tipo de sociedade `(CPC 18, p. 60–63, 78–80)`:**
-  - *Coligadas:* elimina-se o lucro não realizado **proporcionalmente à participação** da investidora (a parcela de terceiros independentes é considerada realizada).
+  - *Coligadas:* elimina-se o lucro não realizado <mark style="background:#fff88f">**proporcionalmente à participação**</mark> da investidora (a parcela de terceiros independentes é considerada realizada).
   - *Controladas:* elimina-se **100% (integralmente)** o lucro não realizado nas operações entre controladora e controlada.
 - ⚠️ <mark style="background:#fff88f">Impacto dos Tributos sobre o Lucro Não Realizado (IRPJ e CSLL):</mark> o lucro não realizado a ser eliminado do cálculo do MEP é **sempre o valor líquido dos tributos incidentes** sobre a operação intragrupo!
   $$\text{LÑR Líquido} = \text{LÑR Bruto} \times (1 - \text{Alíquota de Tributos})$$
   Exemplo: lucro bruto de R$ 100.000 sob alíquota de 34% de IR/CSLL gera LÑR líquido de R$ 66.000 `(CPC 18, p. 74–76)`.
-- **Venda de ativo imobilizado entre companhias:** o LÑR é realizado gradualmente conforme o ativo adquirente for depreciado, amortizado ou alienado a terceiros:
+- **Venda de ativo imobilizado entre companhias:** o LÑR é <mark style="background:#fff88f">realizado gradualmente</mark> conforme o ativo adquirente for depreciado, amortizado ou alienado a terceiros:
   $$\text{Ganho Não Realizado Líquido} = \text{Ganho na Venda} - \text{Depreciação Acumulada do Período}$$
-- **Prejuízos Não Realizados (item 29 CPC 18 R3):** prejuízos em transações intragrupo **não são eliminados** se a transação fornecer evidência de perda por redução ao valor recuperável (impairment) no ativo transferido `(CPC 18, p. 82–83)`.
-- **Ações Preferenciais com Dividendos Cumulativos (item 37 CPC 18 R3):** se terceiros detiverem ações preferenciais com dividendos cumulativos, o investidor deduz essa parcela do resultado da investida **antes** de aplicar o MEP, tenham os dividendos sido declarados ou não `(CPC 18, p. 85–86)`.
+- **Prejuízos Não Realizados (item 29 CPC 18 R3):** prejuízos em transações intragrupo <mark style="background:rgba(255,0,0,0.25)">**não são eliminados**</mark> se a transação fornecer evidência de perda por redução ao valor recuperável (impairment) no ativo transferido `(CPC 18, p. 82–83)`.
+- **Ações Preferenciais com Dividendos Cumulativos (item 37 CPC 18 R3):** se terceiros detiverem ações preferenciais com dividendos cumulativos, o investidor deduz essa parcela do resultado da investida <mark style="background:rgba(255,0,0,0.25)">**antes** de aplicar o MEP</mark>, <span class="g-cond">tenham os dividendos sido declarados ou não</span> `(CPC 18, p. 85–86)`.
 
 > [!quote]- Resumo (sem conferência literal): Art. 248, I da Lei 6.404/76 e Itens 28, 29 e 37 do CPC 18 (R3) - Lucros Não Realizados (CPC 18, p. 60, 78, 82, 85)
 > Lei 6.404/76, art. 248, I: do valor do patrimônio líquido <mark>não serão computados os resultados não realizados</mark> decorrentes de negócios com a companhia, ou com outras sociedades coligadas à companhia, ou por ela controladas.
@@ -7315,10 +7315,10 @@ LÑR = (Lucro da Operação Intragrupo) × (% de Mercadorias em Estoque)
 - [ ] status [dom:: 3] [peso:: 3]
 
 <mark style="background:#fff88f">Goodwill × fundo de comércio × capital humano — a banca mistura as três definições numa questão de alternativas:</mark>
-- Localização estratégica do estabelecimento + carteira de clientes → **fundo de comércio** (valor do estabelecimento, capacidade de atrair freguesia), não goodwill.
+- Localização estratégica do estabelecimento + carteira de clientes → <mark style="background:rgba(255,0,0,0.25)">**fundo de comércio**</mark> (valor do estabelecimento, capacidade de atrair freguesia), não goodwill.
 - Conjunto de capacidades técnicas e intelectuais dos empregados → **capital humano** (subconjunto do capital intelectual).
 - Soma dos bens incorpóreos ligados ao funcionamento da empresa (segurança, freguesia) → também **fundo de comércio**.
-- Elementos incorpóreos + boa reputação + capacidade de gerar lucros futuros + expectativa de rentabilidade **acima** do que os ativos identificáveis explicam sozinhos → **goodwill**.
+- Elementos incorpóreos + boa reputação + capacidade de gerar lucros futuros + expectativa de rentabilidade <mark style="background:#fff88f">**acima** do que os ativos identificáveis explicam</mark> sozinhos → **goodwill**.
 
 ⚠️ O traço distintivo do goodwill não é "ter reputação" — é a expectativa de rentabilidade **superior** à explicada pelos ativos identificáveis.
 
@@ -7329,10 +7329,10 @@ Ao adquirir participação avaliada por MEP com valor desembolsado superior ao p
 3. **Goodwill (ágio por expectativa de rentabilidade futura):** $\text{Valor Pago} - [\% \text{ participação} \times \text{Valor Justo dos Ativos Líquidos}]$.
 - <mark style="background:#fff88f">Compra Vantajosa (antigo deságio):</mark> ocorre quando o valor pago é inferior à participação no valor justo líquido dos ativos identificáveis. É reconhecida **imediatamente como receita no resultado do período (DRE)** na data da aquisição `(CPC 18, p. 31–32)`.
 - **Tratamento contábil no Balanço Individual vs Consolidado `(CPC 18, p. 30, 32–33)`:**
-  - *No Balanço Individual da investidora:* todo o valor pago permanece classificado em **Ativo Não Circulante – Investimentos** (controlado internamente em subcontas: Investimento em Coligadas/Controladas – Valor Patrimonial, Mais-Valia e Goodwill).
-  - *No Balanço Consolidado:* a Mais-valia é incorporada diretamente aos ativos e passivos correspondentes (ex.: Imobilizado), e o Goodwill é reclassificado para o **Ativo Intangível Consolidado**.
+  - *No Balanço Individual da investidora:* todo o valor pago permanece classificado em <mark style="background:#fff88f">**Ativo Não Circulante – Investimentos**</mark> (controlado internamente em subcontas: Investimento em Coligadas/Controladas – Valor Patrimonial, Mais-Valia e Goodwill).
+  - *No Balanço Consolidado:* a Mais-valia é incorporada diretamente aos ativos e passivos correspondentes (ex.: Imobilizado), e o Goodwill é reclassificado para o <mark style="background:#fff88f">**Ativo Intangível Consolidado**</mark>.
 - **Realização e Baixa:**
-  - A Mais-valia é realizada (reduzida contra o resultado da equivalência) na medida em que os ativos que a originaram forem depreciados, amortizados ou baixados/vendidos `(CPC 18, p. 31)`.
+  - A Mais-valia é realizada (reduzida contra o resultado da equivalência) na medida em que os ativos que a originaram <mark style="background:#fff88f">forem depreciados, amortizados ou baixados/vendidos</mark> `(CPC 18, p. 31)`.
   - O Goodwill <mark style="background:#fff88f">não é amortizável</mark>; submete-se exclusivamente ao teste anual de redução ao valor recuperável (*impairment test*, CPC 01) `(CPC 18, p. 31)`.
 
 > [!quote]- Resumo (sem conferência literal): Itens 10, 23 e 24 do CPC 18 (R3) c/c CPC 15 (R1) - Mais-Valia e Goodwill (CPC 18, p. 28, 30, 31)
@@ -7359,7 +7359,7 @@ Ao adquirir participação avaliada por MEP com valor desembolsado superior ao p
 
 - **Adquirente:** a entidade que obtém o controle da adquirida.
 - **Adquirida:** o negócio ou negócios cujo controle é obtido pelo adquirente.
-- **Negócio (CPC 15, item B7):** conjunto integrado de atividades e ativos capaz de ser conduzido e gerenciado com o objetivo de fornecer bens ou serviços a clientes, gerar receitas de investimento (dividendos ou juros) ou outras receitas ordinárias.
+- **Negócio (CPC 15, item B7):** <mark style="background:#fff88f">conjunto integrado de atividades e ativos</mark> capaz de ser conduzido e gerenciado com o objetivo de fornecer bens ou serviços a clientes, gerar receitas de investimento (dividendos ou juros) ou outras receitas ordinárias.
   - Um negócio é composto necessariamente por: **Insumos** (*inputs*) + **Processos** (*processes*) com capacidade de gerar **Produtos** (*outputs*).
   - ⚠️ **Aquisição de ativos isolados (Item 2(b)):** se a entidade adquire um grupo de ativos que **não constitui um negócio** (ex.: compra de um galpão vazio ou lote isolado de máquinas sem funcionários ou processos produtivos), o custo da compra é alocado individualmente aos ativos com base no seu valor justo relativo, <mark style="background:#fff88f">**NÃO HAVENDO RECONHECIMENTO DE GOODWILL**</mark>.
 
@@ -7404,9 +7404,9 @@ Todas as combinações de negócios devem ser contabilizadas aplicando-se obriga
 Regra geral: os ativos identificáveis adquiridos e os passivos assumidos são mensurados pelo **Valor Justo na data da aquisição**.
 
 <mark class="prova" style="background:rgba(0,170,170,0.28)">**A Regra de Ouro do Passivo Contingente (CPC 15, item 23 × CPC 25):**</mark>
-- Pelo **CPC 25 geral**, passivos contingentes com risco de saída classificado como "possível" **não são reconhecidos no Balanço**, apenas divulgados em notas explicativas.
+- Pelo **CPC 25 geral**, passivos contingentes com risco de saída classificado como "possível" <mark style="background:#fff88f">**não são reconhecidos no Balanço**</mark>, apenas divulgados em notas explicativas.
 - <mark style="background:#fff88f">**No CPC 15 (Combinação de Negócios):**</mark> o adquirente **DEVE RECONHECER COMO PASSIVO NA DATA DA AQUISIÇÃO um passivo contingente assumido**, desde que ele seja uma obrigação presente derivada de eventos passados e seu valor justo possa ser mensurado com confiabilidade, <mark style="background:#fff88f">**MESMO QUE NÃO SEJA PROVÁVEL A SAÍDA DE RECURSOS**</mark>!
-- *Lógica econômica:* o adquirente pagou menos pela empresa em função desse risco processual/trabalhista. Se esse passivo não fosse registrado, o valor do Goodwill ficaria superestimado.
+- *Lógica econômica:* o adquirente pagou menos pela empresa em função desse risco processual/trabalhista. Se esse passivo não fosse registrado, o valor do Goodwill <mark style="background:#fff88f">ficaria superestimado</mark>.
 
 > [!quote]- Resumo (sem conferência literal): CPC 15 (R1), item 23
 > O adquirente deve <mark>reconhecer, na data da aquisição, um passivo contingente</mark> assumido em combinação de negócios se ele for uma obrigação presente que surge de eventos passados e se o seu valor justo puder ser mensurado com confiabilidade. Portanto, de forma contrária ao Pronunciamento Técnico CPC 25 – Provisões, Passivos Contingentes e Ativos Contingentes, o adquirente deve reconhecer, na data da aquisição, um passivo contingente assumido em combinação de negócios, <span class="g-cond">mesmo se não for provável</span> que sejam requeridas saídas de recursos (incorporando benefícios econômicos) para liquidar a obrigação.
@@ -7496,8 +7496,8 @@ Ocorre quando o adquirente realiza uma "pechincha", pagando menos do que o valor
 
 $$\text{Contraprestação Transferida} + \text{PNC} < \text{Valor Justo dos Ativos Líquidos Identificáveis}$$
 
-- **Procedimento Obrigatório de Revisão (Item 36):** antes de reconhecer qualquer ganho, o adquirente deve revisar exaustivamente se identificou todos os ativos adquiridos e passivos assumidos, e recalcular os valores atribuídos para certificar-se da precisão da mensuração.
-- **Contabilização:** confirmado o ganho, o excedente é reconhecido **integralmente no resultado do período como RECEITA IMEDIATA NA DRE** na data da aquisição.
+- **Procedimento Obrigatório de Revisão (Item 36):** <mark style="background:#fff88f">antes de reconhecer qualquer ganho</mark>, o adquirente deve revisar exaustivamente se identificou todos os ativos adquiridos e passivos assumidos, e recalcular os valores atribuídos para certificar-se da precisão da mensuração.
+- **Contabilização:** confirmado o ganho, o excedente é reconhecido **integralmente no resultado do período como <mark style="background:#fff88f">RECEITA IMEDIATA NA DRE</mark>** na data da aquisição.
 - ⚠️ O antigo "deságio", que na Lei 6.404 original ficava no passivo em "Resultados de Exercícios Futuros", **não existe mais**.
 
 > [!quote]- Resumo (sem conferência literal): CPC 15 (R1), item 34
@@ -7546,8 +7546,8 @@ Ocorre quando o investidor já possuía uma participação societária pré-exis
 
 Ocorre em operações estruturadas (frequentemente envolvendo companhias de fachada ou abertura de capital inversa) onde:
 - A entidade que emite os títulos patrimoniais (adquirente legal) é identificada, para fins contábeis, como a **adquirida contábil**;
-- A entidade cujas ações foram compradas (adquirida legal) é a **adquirente contábil**, porque seus antigos acionistas passam a deter o controle do grupo combinado.
-- As demonstrações consolidadas são emitidas com o nome da adquirente legal, mas representam a continuidade das demonstrações contábeis da adquirente contábil.
+- A entidade cujas ações foram compradas (adquirida legal) é a <mark style="background:rgba(255,0,0,0.25)">**adquirente contábil**</mark>, porque seus antigos acionistas passam a deter o controle do grupo combinado.
+- As demonstrações consolidadas são emitidas com o nome da adquirente legal, mas representam a <mark style="background:#fff88f">continuidade das demonstrações contábeis da adquirente contábil</mark>.
 
 ---
 
@@ -7564,11 +7564,11 @@ As operações de reorganização societária são instrumentos jurídicos que f
 | **Cisão Parcial** (Arts. 229–234) | A companhia transfere parcelas do seu patrimônio para uma ou mais sociedades, absorventes ou novas. | **A cindida NÃO é extinta**; continua existindo com o patrimônio remanescente. | As sociedades receptoras sucedem nas obrigações transferidas no protocolo. | Em regra, há solidariedade legal entre cindida e receptora, mas o protocolo de cisão pode **afastar a solidariedade** expressamente (art. 233, p. único). Credores anteriores têm **90 dias** para notificar a oposição. |
 
 ⚠️ Devolvido na auditoria de 27/11 (estava na nota até 10/11).
-- **Falência da sociedade transformada** (art. 222, parágrafo único): "A falência da sociedade transformada somente produzirá efeitos em relação aos sócios que, no tipo anterior, a eles estariam sujeitos, se o pedirem os titulares de créditos anteriores à transformação, e somente a estes beneficiará."
-- **Fusão: laudo** (art. 228, § 2º): na assembleia que aprova a constituição definitiva da nova sociedade, é **vedado aos sócios ou acionistas votar o laudo de avaliação do patrimônio líquido da sociedade de que fazem parte**.
+- **Falência da sociedade transformada** (art. 222, parágrafo único): "A falência da sociedade transformada somente produzirá efeitos em relação aos sócios que, no tipo anterior, a eles estariam sujeitos, <span class="g-cond">se o pedirem os titulares de créditos anteriores à transformação</span>, e somente a estes beneficiará."
+- **Fusão: laudo** (art. 228, § 2º): na assembleia que aprova a constituição definitiva da nova sociedade, é **vedado aos sócios ou acionistas <mark style="background:rgba(255,0,0,0.25)">votar o laudo de avaliação</mark> do patrimônio líquido da sociedade de que fazem parte**.
 - **Fusão direta × indireta** (classificação doutrinária do material antigo, sem lastro na lei):
-    - Fusão **direta** → união de duas ou mais sociedades (surge nova sociedade); há **extinção** das fusionadas, e os benefícios fiscais, em regra, se extinguem com elas.
-    - Fusão **indireta** → "A" e "B" **conservam** a personalidade jurídica e ficam ligadas a uma "C" (holding) com poder de controle sobre elas; os **benefícios fiscais são mantidos** por "A" e "B".
+    - Fusão **direta** → união de duas ou mais sociedades (surge nova sociedade); há <mark style="background:#fff88f">**extinção**</mark> das fusionadas, e os benefícios fiscais, em regra, se extinguem com elas.
+    - Fusão **indireta** → "A" e "B" <mark style="background:#fff88f">**conservam** a personalidade jurídica</mark> e ficam ligadas a uma "C" (holding) com poder de controle sobre elas; os <mark style="background:rgba(255,0,0,0.25)">**benefícios fiscais são mantidos**</mark> por "A" e "B".
 
 > [!info]- Ponte
 > - [[#CPC 36 - Demonstrações Consolidadas;|CPC 36 - Demonstrações Consolidadas]]: procedimentos de consolidação linha a linha, alocação de mais-valia e destaque do Goodwill no ativo intangível.
@@ -7585,8 +7585,8 @@ As operações de reorganização societária são instrumentos jurídicos que f
 **Conceito (CPC 36, item 4 c/c Apêndice A).** Demonstrações Consolidadas são as demonstrações contábeis de um grupo econômico em que os ativos, passivos, patrimônio líquido, receitas, despesas e fluxos de caixa da **controladora e de suas controladas são apresentados como se fossem os de uma única entidade econômica**.
 
 - **Grupo Econômico:** a entidade controladora e todas as suas controladas.
-- **Participação de Não Controladores (PNC):** a parte do patrimônio líquido e do resultado da controlada não atribuível, direta ou indiretamente, à controladora.
-- **Natureza da Consolidação:** processo puramente **extracontábil**, efetuado em papéis de trabalho (*planilha de consolidação*), sem originar lançamentos nos livros contábeis (Diário/Razão) individuais das companhias participantes.
+- **Participação de Não Controladores (PNC):** a parte do patrimônio líquido e do resultado da controlada <mark style="background:#fff88f">não atribuível, direta ou indiretamente, à controladora</mark>.
+- **Natureza da Consolidação:** processo puramente <mark style="background:rgba(255,0,0,0.25)">**extracontábil**</mark>, efetuado em papéis de trabalho (*planilha de consolidação*), sem originar lançamentos nos livros contábeis (Diário/Razão) individuais das companhias participantes.
 
 #### 1. Obrigatoriedade e Alcance da Consolidação
 
@@ -7624,10 +7624,10 @@ Uma controladora **não precisa** apresentar demonstrações consolidadas se, e 
 3. **Capacidade de utilizar o poder:** capacidade de usar o poder para afetar o valor dos seus retornos (atuação como principal, e não mero agente/procurador).
 
 **Exceção da Entidade de Investimento (CPC 36, itens 27 e 31):**
-- A entidade de investimento (fundos de private equity, venture capital) que obtém recursos de investidores com o propósito exclusivo de auferir retornos de valorização do capital e mensura seus investimentos a valor justo:
+- A entidade de investimento (fundos de private equity, venture capital) que obtém recursos de investidores com o <mark style="background:#fff88f">propósito exclusivo de auferir retornos</mark> de valorização do capital e mensura seus investimentos a valor justo:
 - <mark style="background:#fff88f">**NÃO DEVE CONSOLIDAR SUAS CONTROLADAS**</mark>.
-- Em vez de consolidar linha a linha, mensura o investimento em cada controlada a **Valor Justo por Meio do Resultado (VJMR)**, aplicando o CPC 48 (Instrumentos Financeiros).
-- *Exceção da exceção:* se a controlada prestar serviços de assessoria e apoio à atividade de investimento da própria controladora, essa controlada específica deve ser consolidada.
+- <mark style="background:rgba(255,0,0,0.25)">Em vez de consolidar linha a linha</mark>, mensura o investimento em cada controlada a **Valor Justo por Meio do Resultado (VJMR)**, aplicando o CPC 48 (Instrumentos Financeiros).
+- *Exceção da exceção:* se a controlada prestar serviços de assessoria e apoio à atividade de investimento da própria controladora, essa controlada específica <mark style="background:#fff88f">deve ser consolidada</mark>.
 
 > [!example]- Prova anterior: IBAM 2026 · Guarulhos · Q136 (gab. E · preliminar)
 > **Trecho usado:** "O Investidor Controla a investida se possuir todos os atributos: Poder sobre a investida"
@@ -7652,7 +7652,7 @@ Consolidado = Saldo Controladora + Saldo Controladas + Débitos de Ajuste − Cr
    - O saldo da conta `Investimentos em Controladas` no ativo da controladora é eliminado contra as contas do `Patrimônio Líquido` da controlada.
    - A **Mais-Valia de Ativos Líquidos** apurada na aquisição ([[#- Combinação de Negócios (CPC 15);|CPC 15]]) é alocada às respectivas contas de ativo/passivo no balanço consolidado.
    - O **Goodwill (Ágio por Rentabilidade Futura)** é destacado no Ativo Não Circulante Intangível Consolidado.
-   - A parcela do PL pertencente aos demais sócios é reclassificada para a linha destacada de **Participação de Não Controladores (PNC)** no PL consolidado.
+   - A parcela do PL pertencente aos demais sócios é reclassificada para a linha destacada de <mark style="background:#fff88f">**Participação de Não Controladores (PNC)**</mark> no PL consolidado.
 2. **Eliminação de Saldos Recíprocos Intercompanhias:**
    - Mútuos / Empréstimos entre empresas do grupo (`C – Empréstimos a Receber / D – Empréstimos a Pagar`).
    - Duplicatas a Receber e Fornecedores intercompanhias (`C – Clientes / D – Fornecedores`).
@@ -7691,8 +7691,8 @@ Consolidado = Saldo Controladora + Saldo Controladas + Débitos de Ajuste − Cr
 **A ideia em uma frase:** para o grupo, o lucro <mark style="background:#fff88f">só existe quando a mercadoria sai</mark> para alguém de fora; o que ficou no estoque interno se elimina.
 
 Quando uma empresa do grupo vende mercadorias ou imobilizado para outra empresa do grupo com lucro:
-- Se o comprador revender **100% dos bens a terceiros externos** até o final do período: o lucro está **totalmente realizado**, não exigindo ajuste patrimonial.
-- Se parte ou a totalidade dos bens permanecer no estoque da compradora: o lucro contido no estoque é um **Lucro Não Realizado (LNR)** para o grupo econômico, devendo ser **integralmente eliminado do estoque e do resultado consolidado**.
+- Se o comprador revender **100% dos bens a terceiros externos** até o final do período: o lucro está <mark style="background:#fff88f">**totalmente realizado**</mark>, não exigindo ajuste patrimonial.
+- Se parte ou a totalidade dos bens permanecer no estoque da compradora: o lucro contido no estoque é um **Lucro Não Realizado (LNR)** para o grupo econômico, devendo ser <mark style="background:#fff88f">**integralmente eliminado do estoque e do resultado consolidado**</mark>.
 
 $$\text{Lucro Não Realizado (LNR)} = \text{Lucro Bruto da Operação Intercompanhia} \times (\% \text{ das Mercadorias Retidas no Estoque})$$
 
@@ -7761,23 +7761,23 @@ $$\text{Lucro Não Realizado (LNR)} = \text{Lucro Bruto da Operação Intercompa
 
 1. **Defasagem Temporal Máxima (CPC 36, item B92 c/c Lei 6.404 art. 250 § 4º):**
    - As demonstrações contábeis da controladora e de suas controladas utilizadas na consolidação devem ter a **mesma data-base**.
-   - Se for impraticável, a controlada pode elaborar demonstrações em data diferente, desde que a diferença entre as datas **NÃO ULTRAPASSE 2 MESES (60 DIAS)**.
+   - Se for impraticável, a controlada pode elaborar demonstrações em data diferente, desde que a diferença entre as datas <span class="g-prazo">**NÃO ULTRAPASSE 2 MESES (60 DIAS)**</span>.
    - Devem ser efetuados ajustes para registrar os efeitos de transações significativas ou outros eventos ocorridos entre essas datas.
 
 2. **Políticas Contábeis Uniformes (CPC 36, item B87):**
-   - As demonstrações devem ser elaboradas com políticas contábeis uniformes para transações e eventos similares. Se uma controlada usar política diferente (ex.: método linear para imobilizado enquanto o grupo usa unidades produzidas), suas demonstrações **devem ser ajustadas extracontabilmente antes da consolidação**.
+   - As demonstrações devem ser elaboradas com políticas contábeis uniformes para transações e eventos similares. Se uma controlada usar política diferente (ex.: método linear para imobilizado enquanto o grupo usa unidades produzidas), suas demonstrações <mark style="background:#fff88f">**devem ser ajustadas extracontabilmente antes da consolidação**</mark>.
 
 3. **Demonstrações Separadas (CPC 35):**
-   - Demonstrações contábeis separadas são aquelas apresentadas por uma entidade além de suas demonstrações consolidadas ou de suas demonstrações individuais (comum em holdings puras).
+   - Demonstrações contábeis separadas são aquelas apresentadas por uma entidade <mark style="background:#fff88f">além de suas demonstrações consolidadas</mark> ou de suas demonstrações individuais (comum em holdings puras).
    - <mark style="background:#fff88f">**Critérios de Mensuração de Investimentos em Demonstrações Separadas (CPC 35, item 10 — com alteração da Revisão 07):**</mark>
      Nas demonstrações separadas, os investimentos em controladas, coligadas e empreendimentos controlados em conjunto devem ser contabilizados por **uma das 3 opções**:
      1. Pelo **Custo** (CPC 48);
      2. Pelo **Valor Justo** (CPC 48); ou
      3. Pelo **Método da Equivalência Patrimonial - MEP** (CPC 18).
-   - *Nota histórica de prova:* na redação original do CPC 35, o MEP era proibido nas demonstrações separadas (apenas custo ou valor justo eram admitidos). A **Revisão CPC 07 autorizou expressamente o MEP** nas demonstrações separadas.
+   - *Nota histórica de prova:* na redação original do CPC 35, o MEP era proibido nas demonstrações separadas (apenas custo ou valor justo eram admitidos). A <mark style="background:#fff88f">**Revisão CPC 07 autorizou expressamente o MEP**</mark> nas demonstrações separadas.
    - **Tratamento de Dividendos Recebidos nas Demonstrações Separadas (CPC 35, item 12):**
-     - Se o investimento for avaliado pelo **Custo ou Valor Justo**: o dividendo recebido é reconhecido como **Receita de Dividendos no Resultado (DRE)**.
-     - Se o investimento for avaliado pelo **MEP**: o dividendo recebido é contabilizado como **Redução do Valor Contábil do Investimento** no ativo (`D – Caixa/Dividendos a Receber / C – Investimentos`).
+     - Se o investimento for avaliado pelo **Custo ou Valor Justo**: o dividendo recebido é reconhecido como <mark style="background:#fff88f">**Receita de Dividendos no Resultado (DRE)**</mark>.
+     - Se o investimento for avaliado pelo **MEP**: o dividendo recebido é contabilizado como <mark style="background:rgba(255,0,0,0.25)">**Redução do Valor Contábil do Investimento**</mark> no ativo (`D – Caixa/Dividendos a Receber / C – Investimentos`).
 
 > [!info]- Ponte
 > - [[#- Investimentos MEP (CPC 18);|Investimentos MEP (CPC 18)]]: apuração do cálculo de equivalência patrimonial em coligadas e controladas e eliminação de lucros não realizados.
@@ -7808,7 +7808,7 @@ $$\text{Lucro Não Realizado (LNR)} = \text{Lucro Bruto da Operação Intercompa
 ## - Negócios em Conjunto (CPC 19);
 - [ ] status [dom:: 0] [peso:: 2]
 
-- **Negócio em conjunto** é aquele em que duas ou mais partes têm **controle conjunto**, vinculadas por acordo contratual. Ele é uma **operação em conjunto** ou um **empreendimento controlado em conjunto (*joint venture*)** (itens 4 a 6, p. 2).
+- **Negócio em conjunto** é aquele em que duas ou mais partes têm <mark style="background:#fff88f">**controle conjunto**</mark>, vinculadas por acordo contratual. Ele é uma **operação em conjunto** ou um **empreendimento controlado em conjunto (*joint venture*)** (itens 4 a 6, p. 2).
 - **Controle conjunto** é o compartilhamento contratual do controle, que só existe quando as decisões sobre as atividades relevantes exigem <mark style="background:#fff88f">consentimento unânime</mark> das partes que o compartilham (item 7, p. 2).
 - A classificação depende dos **direitos e obrigações** das partes (item 14, p. 3), não do nome do contrato:
 
@@ -7998,7 +7998,7 @@ O pagamento pode se limitar à parcela do lucro líquido já **realizada**, desd
 - **§ 1º:** o estatuto pode fixar o dividendo como % do lucro ou do capital, <span class="g-cond">com precisão e minúcia</span>, sem sujeitar os minoritários ao arbítrio da administração ou da maioria.
 - **§ 3º:** a assembleia pode aprovar dividendo menor que o obrigatório, ou reter todo o lucro, <span class="g-cond">desde que nenhum acionista presente se oponha</span>, em: **(I)** companhias abertas só para captar por debêntures não conversíveis em ações; **(II)** companhias fechadas, exceto as controladas por abertas que não se enquadrem no inciso I.
 - **§ 4º:** o dividendo não é obrigatório no exercício em que a administração informa à assembleia ordinária ser <mark style="background:#fff88f">incompatível com a situação financeira</mark>. O conselho fiscal, se em funcionamento, dá parecer; na aberta, a administração envia justificativa à CVM em <span class="g-prazo">5 dias</span> da assembleia.
-- **§ 5º:** o lucro não distribuído pelo § 4º vira **reserva especial** e, se não absorvido por prejuízo, é pago assim que a situação financeira permitir.
+- **§ 5º:** o lucro não distribuído pelo § 4º vira <mark style="background:#fff88f">**reserva especial**</mark> e, se não absorvido por prejuízo, é pago assim que a situação financeira permitir.
 - **§ 6º:** os lucros **não destinados** às reservas dos arts. 193 a 197 devem ser distribuídos como dividendos.
 
 Distribuir em desacordo gera responsabilidade **solidária** de administradores e fiscais, que devem repor o valor à caixa social. ⚠️ Os acionistas **não** são obrigados a restituir dividendos recebidos de **boa-fé**; presume-se má-fé quando distribuídos sem levantamento do balanço ou em desacordo com ele.
@@ -8077,7 +8077,7 @@ O montante dos JCP dedutível na apuração do Lucro Real e da base da CSLL não
 2. **50% do saldo de Lucros Acumulados + Reservas de Lucros** existentes no início do período.
 
 **Tributação:**
-- Sujeita-se à retenção de imposto de renda na fonte (**IRRF de 15%**) na data do pagamento ou crédito ao beneficiário. Para pessoas físicas, é tributação definitiva; para pessoas jurídicas no Lucro Real, é antecipação do devido na apuração trimestral/anual.
+- Sujeita-se à retenção de imposto de renda na fonte (<span class="g-num">**IRRF de 15%**</span>) na data do pagamento ou crédito ao beneficiário. Para pessoas físicas, é tributação definitiva; para pessoas jurídicas no Lucro Real, é <mark style="background:#fff88f">antecipação do devido</mark> na apuração trimestral/anual.
 
 **O Confronto Clássico: Tratamento Societário/Contábil (CPC 26 / Resolução CFC 1.151/09) vs Fiscal (Lei 9.249/95):**
 
@@ -8215,7 +8215,7 @@ No padrão IFRS internacional (IAS 1), admite-se apresentar a DRA dentro da DMPL
 As demonstrações contábeis de propósito geral destinam-se a usuários externos que não estão em posição de exigir relatórios sob medida. Constituem uma **representação estruturada da posição patrimonial, financeira e do desempenho da entidade** (CPC 26, item 9). ⚠️ <mark style="background:#fff88f">Não se destinam a calcular ou demonstrar o valor de mercado da entidade</mark>, mas a fornecer subsídios para que investidores e credores façam suas próprias avaliações econômicas.
 
 #### Apresentação Apropriada e Conformidade com os CPCs (itens 15 a 18)
-- A entidade cujas demonstrações contábeis estão em conformidade com as normas do CPC deve declarar essa **conformidade de forma explícita e sem reservas nas notas explicativas** (item 16).
+- A entidade cujas demonstrações contábeis estão em conformidade com as normas do CPC deve declarar essa <mark style="background:#fff88f">**conformidade de forma explícita e sem reservas nas notas explicativas**</mark> (item 16).
 - **Proibição de saneamento via Notas Explicativas (item 18):** <mark style="background:#fff88f">políticas contábeis inadequadas NÃO são retificadas por divulgação em notas explicativas nem por materiais explicativos</mark>. Uma omissão ou erro material no balanço não deixa de ser infração contábil porque foi "explicado" em nota.
 
 #### Desvio Necessário Muito Raro (*True and Fair View Override* — itens 19 a 24)
@@ -8231,9 +8231,9 @@ Todas as demonstrações contábeis são elaboradas sob o **regime de competênc
 Itens de natureza ou função similar devem ser agrupados, a menos que sejam materiais. Se um item não for individualmente material, deve ser agregado a outros itens nas demonstrações ou notas. <mark style="background:#fff88f">Um item imaterial não precisa cumprir exigências específicas de divulgação de um pronunciamento</mark>.
 
 #### Proibição Geral de Compensação e Contas Retificadoras (itens 32 a 35)
-- **Regra geral:** a entidade **não deve compensar** ativos e passivos, nem receitas e despesas, a menos que exigido ou expressamente permitido por um pronunciamento técnico (item 32). A apresentação separada preserva a capacidade dos usuários de avaliar transações e fluxos futuros.
+- **Regra geral:** a entidade <mark style="background:rgba(255,0,0,0.25)">**não deve compensar**</mark> ativos e passivos, nem receitas e despesas, a menos que exigido ou expressamente permitido por um pronunciamento técnico (item 32). A apresentação separada preserva a capacidade dos usuários de avaliar transações e fluxos futuros.
 - ⚠️ **Regra de Ouro em Provas (item 33):** a apresentação de **<mark style="background:rgba(255,0,0,0.25)">ativos líquidos de contas redutoras/retificadoras</mark>** (provisões para obsolescência de estoques ao VRL, Perdas Estimadas com Créditos de Liquidação Duvidosa - PECLD sobre clientes, depreciação acumulada, amortização e perdas por impairment) <mark style="background:#fff88f">NÃO É COMPENSAÇÃO</mark>! A banca tenta anular itens afirmando que abater PECLD de duplicatas a receber fere o princípio da não compensação.
-- **Transações acessórias (item 34):** ganhos e perdas na alienação de ativos não circulantes (imobilizado, intangível) são apresentados pelo montante líquido (preço de venda menos valor contábil e despesas de alienação).
+- **Transações acessórias (item 34):** ganhos e perdas na alienação de ativos não circulantes (imobilizado, intangível) são apresentados pelo <mark style="background:#fff88f">montante líquido</mark> (preço de venda menos valor contábil e despesas de alienação).
 
 #### Frequência e Alteração da Data de Encerramento (itens 36 e 37)
 O conjunto completo de demonstrações contábeis deve ser apresentado pelo menos anualmente. Se houver alteração estatutária ou constituição em que o exercício social termine mais longo ou mais curto que um ano (12 meses), a entidade deve divulgar:
@@ -8274,8 +8274,8 @@ A entidade deve apresentar um terceiro Balanço Patrimonial — posicionado no i
 
 **A ideia em uma frase:** o CPC 26 não impõe a ordem das contas, mas define o que é circulante: <mark style="background:#fff88f">basta atender a um dos quatro critérios</mark>, no ativo e no passivo.
 
-- **Ausência de formato e ordem rígida internacional:** O CPC 26 **não prescreve a ordem ou formato** em que as contas devem ser apresentadas no balanço. No Brasil, adota-se a ordem de liquidez e exigibilidade por força da Lei 6.404/76 (art. 178), mas o padrão IFRS autoriza apresentação baseada estritamente na ordem de liquidez quando for mais confiável e relevante (ex.: bancos e instituições financeiras, item 60).
-- **Linhas Mínimas Obrigatórias (item 54):** caixa e equivalentes, contas a receber, estoques, ativos biológicos, ativos mantidos para venda (CPC 31), investimentos por equivalência patrimonial, propriedades para investimento, imobilizado, intangíveis, fornecedores/contas a pagar, provisões, passivos financeiros, ativos/obrigações tributárias correntes, tributos diferidos ativos e passivos, participações de não controladores no PL e capital emitido/reservas.
+- **Ausência de formato e ordem rígida internacional:** O CPC 26 <mark style="background:rgba(255,0,0,0.25)">**não prescreve a ordem ou formato**</mark> em que as contas devem ser apresentadas no balanço. No Brasil, adota-se a ordem de liquidez e exigibilidade por força da Lei 6.404/76 (art. 178), mas o padrão IFRS autoriza apresentação baseada estritamente na ordem de liquidez quando for mais confiável e relevante (ex.: bancos e instituições financeiras, item 60).
+- **Linhas Mínimas Obrigatórias (item 54):** caixa e equivalentes, contas a receber, estoques, ativos biológicos, ativos mantidos para venda (CPC 31), investimentos por equivalência patrimonial, propriedades para investimento, imobilizado, intangíveis, fornecedores/contas a pagar, provisões, passivos financeiros, ativos/obrigações tributárias correntes, tributos diferidos ativos e passivos, <mark style="background:#fff88f">participações de não controladores no PL</mark> e capital emitido/reservas.
 - 🚨 **Proibição Absoluta de Tributos Diferidos no Circulante (item 56):** <mark style="background:#fff88f">impostos diferidos, ativos ou passivos, são SEMPRE classificados no Não Circulante</mark>, <mark style="background:rgba(255,0,0,0.25)">qualquer que seja o prazo esperado de recuperação</mark> ou realização do crédito tributário!
 - **Critérios Taxativos do Ativo Circulante (item 66):** um ativo é circulante se satisfizer **qualquer** das 4 condições alternativas:
   (a) espera-se realizar, vender ou consumir no decurso normal do ciclo operacional da entidade;
@@ -8288,9 +8288,9 @@ A entidade deve apresentar um terceiro Balanço Patrimonial — posicionado no i
   (b) mantido essencialmente para a finalidade de ser negociado;
   (c) deve ser liquidado no período de até doze meses após a data do balanço; ou
   (d) a entidade **não tem o direito** na data do balanço de diferir a liquidação do passivo por pelo menos doze meses após a referida data (a Revisão nº 23 tirou o "incondicional").
-- **Ciclo Operacional (item 68):** tempo entre a aquisição de ativos para processamento e sua realização em caixa ou equivalentes de caixa. Quando não for claramente identificável, **pressupõe-se que tenha a duração de 12 meses**.
-- **Refinanciamento de Dívidas (*Roll-Over* de Longo Prazo — item 73):** se a entidade tiver a faculdade contratual discricionária e a expectativa de refinanciar/rolar uma dívida de curto prazo por pelo menos doze meses sob linha contratada existente, classifica como **Passivo Não Circulante**. Se o refinanciamento não depender apenas da entidade (depender de novo acordo ou de aprovação do credor), é **Passivo Circulante**.
-- **Descumprimento de Covenants e Waiver (itens 74 e 75):** se uma entidade descumprir uma cláusula contratual (*covenant*) de empréstimo de longo prazo antes ou na data do balanço, tornando a obrigação exigível à vista:
+- **Ciclo Operacional (item 68):** tempo entre a aquisição de ativos para processamento e sua realização em caixa ou equivalentes de caixa. Quando não for claramente identificável, <span class="g-prazo">**pressupõe-se que tenha a duração de 12 meses**</span>.
+- **Refinanciamento de Dívidas (*Roll-Over* de Longo Prazo — item 73):** se a entidade tiver a <mark style="background:#fff88f">faculdade contratual discricionária</mark> e a expectativa de refinanciar/rolar uma dívida de curto prazo por pelo menos doze meses sob linha contratada existente, classifica como **Passivo Não Circulante**. Se o refinanciamento não depender apenas da entidade (depender de novo acordo ou de aprovação do credor), é <mark style="background:#fff88f">**Passivo Circulante**</mark>.
+- **Descumprimento de Covenants e Waiver (itens 74 e 75):** se uma entidade descumprir uma cláusula contratual (*covenant*) de empréstimo de longo prazo antes ou na data do balanço, <mark style="background:#fff88f">tornando a obrigação exigível à vista</mark>:
   - O passivo é classificado como **Circulante**, mesmo que o credor tenha concordado, **<mark style="background:rgba(255,0,0,0.25)">após a data do balanço</mark>** mas antes da autorização para emissão, em não exigir o pagamento antecipado em razão da violação (item 74).
   - O passivo só se mantém no **Não Circulante** se o credor tiver concordado formalmente, <mark style="background:#fff88f">ATÉ a data do balanço (31/12)</mark>, em conceder dilação de prazo (*waiver*) que impeça a cobrança por <mark style="background:rgba(255,0,0,0.25)">pelo menos doze meses após a data de encerramento</mark> (item 75).
 
@@ -8372,7 +8372,7 @@ A entidade deve apresentar uma análise das despesas utilizando uma de duas clas
 - **Conceito de Resultado Abrangente (item 7):** mutação que ocorre no patrimônio líquido durante o período decorrente de transações e outros eventos, **exceto** <mark style="background:rgba(255,0,0,0.25)">aquelas resultantes de transações com os sócios na sua qualidade de proprietários</mark> (aumentos de capital, dividendos, distribuição de JCP e recompra de ações em tesouraria).
 - **Relação fundamental:**
   $$\text{Resultado Abrangente Total} = \text{Lucro Líquido do Período (DRE)} + \text{Outros Resultados Abrangentes (ORA)}$$
-- **Apresentação no Brasil (Revisão CPC 01):** a DRA é elaborada partindo-se do Lucro Líquido apurado na DRE e somando-se os componentes de Outros Resultados Abrangentes (líquidos dos efeitos tributários ou brutos com dedução do imposto em linha separada). É apresentada em demonstrativo exclusivo e separado.
+- **Apresentação no Brasil (Revisão CPC 01):** a DRA é elaborada <mark style="background:#fff88f">partindo-se do Lucro Líquido apurado na DRE</mark> e somando-se os componentes de Outros Resultados Abrangentes (líquidos dos efeitos tributários ou brutos com dedução do imposto em linha separada). É apresentada em demonstrativo exclusivo e separado.
 
 **Quadro dos Componentes de ORA: Recicláveis × Não Recicláveis:**
 
@@ -8500,7 +8500,7 @@ resumo tec: (https://www.tecconcursos.com.br/aulas/materias/21/assuntos/996)
 
 #### Ordenação e Estrutura das Contas (Lei 6.404/76, art. 178)
 
-- **No Ativo:** as contas são dispostas em **ordem decrescente de grau de liquidez** dos elementos registrados (do mais rapidamente conversível em caixa para o mais lento):
+- **No Ativo:** as contas são dispostas em <mark style="background:#fff88f">**ordem decrescente de grau de liquidez**</mark> dos elementos registrados (do mais rapidamente conversível em caixa para o mais lento):
   1. **Ativo Circulante (AC)**
   2. **Ativo Não Circulante (ANC):** Realizável a Longo Prazo, Investimentos, Imobilizado e Intangível.
 - **No Passivo:** as contas são dispostas em **ordem decrescente de grau de exigibilidade** (do que vence mais cedo para o que vence mais tarde):
@@ -8515,14 +8515,14 @@ resumo tec: (https://www.tecconcursos.com.br/aulas/materias/21/assuntos/996)
 O Ativo Circulante é composto por três grupos fundamentais:
 
 1. **Disponibilidades:**
-   - Recursos financeiros imediatos: caixa, depósitos bancários à vista e aplicações em títulos com liquidez imediata e risco insignificante de mudança de valor.
+   - Recursos financeiros imediatos: caixa, depósitos bancários à vista e aplicações em títulos com <mark style="background:#fff88f">liquidez imediata e risco insignificante de mudança de valor</mark>.
    - ⚠️ **Restrições de liquidez:** depósitos em instituições financeiras sob **liquidação extrajudicial** ou saldos bancários bloqueados judicialmente com liberação estimada para além do exercício subsequente **<mark style="background:rgba(255,0,0,0.25)">deixam de ser disponibilidades imediatas</mark>** e devem ser reclassificados para o **Ativo Realizável a Longo Prazo (ARLP)** (<mark style="background:rgba(255,0,0,0.25)">com constituição de PECLD sobre o saldo duvidoso</mark>).
 2. **Direitos realizáveis no curso do exercício social subsequente:**
    - **Critério temporal ordinário:** todo direito cuja data de realização ocorra até o término do exercício social seguinte ao do balanço levantado.
-   - ⚠️ **Exceção do Ciclo Operacional maior que o exercício social (art. 179, parágrafo único c/c CPC 26, item 66):** se o ciclo operacional da entidade durar mais de 1 ano (ex.: estaleiros navais, construção aeronáutica, vinícolas de envelhecimento lento), a classificação no circulante **terá por base o prazo desse ciclo**. Logo, direitos realizáveis dentro do ciclo (mesmo após 14 ou 18 meses) são **Ativo Circulante**.
+   - ⚠️ **Exceção do Ciclo Operacional maior que o exercício social (art. 179, parágrafo único c/c CPC 26, item 66):** se o ciclo operacional da entidade durar <span class="g-cond">mais de 1 ano</span> (ex.: estaleiros navais, construção aeronáutica, vinícolas de envelhecimento lento), a classificação no circulante <mark style="background:rgba(255,0,0,0.25)">**terá por base o prazo desse ciclo**</mark>. Logo, direitos realizáveis dentro do ciclo (mesmo após 14 ou 18 meses) são **Ativo Circulante**.
 3. **Aplicações de recursos em despesas do exercício seguinte (Despesas Antecipadas):**
-   - Pagamentos antecipados cujos benefícios econômicos ou fatos geradores ocorrerão no exercício seguinte (prêmios de seguros a vencer, aluguéis pagos antecipadamente, assinaturas periódicas).
-   - Aplicam o **regime de competência**: o valor pago é registrado no Ativo Circulante (natureza devedora) e apropriado como **despesa no Resultado *pro rata tempore*** à medida que o tempo transcorre ou o serviço é fruído. Não representam dinheiro em caixa nem direito a receber em dinheiro, mas sim direito a receber serviços/coberturas já pagas.
+   - Pagamentos antecipados cujos benefícios econômicos ou fatos geradores ocorrerão <mark style="background:#fff88f">no exercício seguinte</mark> (prêmios de seguros a vencer, aluguéis pagos antecipadamente, assinaturas periódicas).
+   - Aplicam o **regime de competência**: o valor pago é registrado no Ativo Circulante (natureza devedora) e apropriado como <mark style="background:#fff88f">**despesa no Resultado *pro rata tempore***</mark> à medida que o tempo transcorre ou o serviço é fruído. Não representam dinheiro em caixa nem direito a receber em dinheiro, mas sim direito a receber serviços/coberturas já pagas.
 
 > [!tip]- Lupa: Critério Temporal do Ativo Circulante (Término do Exercício Seguinte × Ciclo Operacional)
 > **A ideia em uma frase:** O Circulante não se mede por "12 meses a partir do balanço", mas sim por tudo realizável até o último dia do **exercício social subsequente** — salvo se o ciclo operacional for mais longo, caso em que o ciclo estende a fronteira do circulante.
@@ -8539,7 +8539,7 @@ O Ativo Circulante é composto por três grupos fundamentais:
 
 #### Conciliação Bancária (NBC T 2.7 / ITG 2000)
 A conciliação bancária consiste no procedimento de confronto e cotejamento periódico entre o saldo da conta contábil **Bancos Conta Movimento** (Livro Razão da entidade) e o saldo apresentado no **Extrato Bancário** fornecido pela instituição financeira (CPC 14 LDI SEFAZ-RS, p. 30-38):
-- **Origem das divergências:** decorrem fundamentalmente de defasagens temporais de processamento bancário ou contábil e de eventuais erros de escrituração.
+- **Origem das divergências:** decorrem fundamentalmente de <mark style="background:#fff88f">defasagens temporais</mark> de processamento bancário ou contábil e de eventuais erros de escrituração.
 
 | Tipo de Pendência Conciliatória | Onde já consta registrado | Efeito no Ajuste Conciliatório | Exige Lançamento Contábil de Ajuste no Razão? |
 | --- | --- | --- | --- |
@@ -8553,10 +8553,10 @@ $$\text{Saldo Ajustado (Real)} = \text{Saldo do Extrato} + \text{Depósitos Pend
 $$\text{Saldo Ajustado (Real)} = \text{Saldo do Razão} + \text{Créditos Bancários não Lançados} - \text{Débitos Bancários não Lançados} \pm \text{Erros da Empresa}$$
 
 #### Depósitos Judiciais e Bloqueios Judiciais (BACENJUD)
-- **Recursos bloqueados judicialmente:** valores depositados em juízo ou bloqueados eletronicamente via SISBAJUD/BACENJUD em garantia de processos judiciais em curso.
+- **Recursos bloqueados judicialmente:** valores depositados em juízo ou bloqueados eletronicamente via SISBAJUD/BACENJUD <mark style="background:#fff88f">em garantia de processos judiciais em curso</mark>.
 - **Classificação patrimonial:**
   - **Ativo Circulante:** <mark style="background:rgba(255,0,0,0.25)">quando houver previsão fundamentada de levantamento</mark> ou encerramento da demanda <mark style="background:rgba(255,0,0,0.25)">no prazo de até 12 meses</mark>;
-  - **Ativo Realizável a Longo Prazo (ARLP):** quando a demanda tramitar por prazo indeterminado ou superior a 12 meses (regra geral das ações tributárias e trabalhistas).
+  - **Ativo Realizável a Longo Prazo (ARLP):** quando a demanda tramitar por <span class="g-cond">prazo indeterminado ou superior a 12 meses</span> (regra geral das ações tributárias e trabalhistas).
 - 🚨 **Proibição Absoluta de Compensação ([[#- Provisões, Passivos e Ativos Contingentes (CPC 25, Lei 6.404)|CPC 25, item 53]]):** os depósitos judiciais vinculados a litígios <mark style="background:#fff88f">NÃO DEVEM ser compensados com o passivo de provisão</mark> para contingências judiciais. A obrigação é apresentada integralmente no Passivo (Provisões para Litígios) e o depósito em garantia é evidenciado no Ativo (Depósitos Judiciais), assegurando a transparência do risco total da entidade.
 
 > [!tip]- Lupa: Mecânica Prática da Conciliação Bancária: Razão vs Extrato
@@ -8590,18 +8590,18 @@ Com a Lei 11.638/07, o antigo "Ativo Permanente" e o "Ativo Diferido" foram exti
    - Ativos fiscais diferidos (CPC 26 item 56) $\rightarrow$ sempre ARLP.
 2. **Investimentos (art. 179, III):**
    - Participações permanentes no capital de outras sociedades (coligadas, controladas ou simples participações de caráter duradouro).
-   - Direitos de qualquer natureza que não se destinem à manutenção da atividade operacional da entidade (ex.: obras de arte mantidas para exposição interna sem fim de venda, terrenos mantidos sem destinação definida de uso).
+   - Direitos de qualquer natureza que <mark style="background:#fff88f">não se destinem à manutenção da atividade operacional</mark> da entidade (ex.: obras de arte mantidas para exposição interna sem fim de venda, terrenos mantidos sem destinação definida de uso).
    - Títulos e valores mobiliários mantidos sem intenção de curto prazo e sem caráter de permanência societária:
      - **Intenção de negociar** $\rightarrow$ ativo financeiro $\rightarrow$ **AC ou ARLP** (conforme o prazo).
      - **Intenção de permanência societária** $\rightarrow$ participação societária $\rightarrow$ **Investimentos**.
      - **Sem informação de curto prazo e sem permanência** $\rightarrow$ tende a **ARLP**.
    - **Propriedade para Investimento (CPC 28):** terrenos ou edifícios mantidos para auferir rendimentos de aluguel ou para valorização de capital.
 3. **Imobilizado (art. 179, IV c/c CPC 27):**
-   - Bens corpóreos (tangíveis) destinados à manutenção das atividades da empresa ou exercidos com essa finalidade (máquinas, equipamentos, veículos, imóveis operacionais, móveis e utensílios).
+   - <mark style="background:#fff88f">Bens corpóreos (tangíveis)</mark> destinados à manutenção das atividades da empresa ou exercidos com essa finalidade (máquinas, equipamentos, veículos, imóveis operacionais, móveis e utensílios).
    - Inclui direitos de uso decorrentes de arrendamento mercantil (CPC 06) que transfiram riscos, benefícios e controle.
 4. **Intangível (art. 179, VI c/c CPC 04):**
-   - Bens incorpóreos (sem substância física) destinados à manutenção das atividades da empresa (marcas, patentes, softwares autônomos, direitos de concessão pública).
-   - **Fundo de comércio adquirido (Goodwill):** mais-valia paga por rentabilidade futura em combinação de negócios. ⚠️ Goodwill gerado internamente **NÃO pode ser ativado**.
+   - Bens incorpóreos (<mark style="background:#fff88f">sem substância física</mark>) destinados à manutenção das atividades da empresa (marcas, patentes, softwares autônomos, direitos de concessão pública).
+   - **Fundo de comércio adquirido (Goodwill):** mais-valia paga por rentabilidade futura em combinação de negócios. ⚠️ Goodwill gerado internamente <mark style="background:rgba(255,0,0,0.25)">**NÃO pode ser ativado**</mark>.
 
 ---
 
@@ -8670,10 +8670,10 @@ A classificação de um imóvel (terreno ou edificação) no balanço depende ex
 O **Passivo** representa as obrigações presentes da entidade derivadas de eventos passados, cuja liquidação se espera que resulte na saída de recursos capazes de gerar benefícios econômicos (CPC 00 (R2) c/c CPC 26).
 
 **Requisitos e Características:**
-- A obrigação é um dever que a entidade **não tem a capacidade prática de evitar**. Gastos futuros previstos/esperados (ex.: revisão preventiva ou troca programada de turbinas em 2 anos) **não** constituem passivo presente.
+- A obrigação é um dever que a entidade <mark style="background:#fff88f">**não tem a capacidade prática de evitar**</mark>. Gastos futuros previstos/esperados (ex.: revisão preventiva ou troca programada de turbinas em 2 anos) <mark style="background:rgba(255,0,0,0.25)">**não** constituem passivo presente</mark>.
 - **Não exige data futura pré-fixada:** o passivo pode vencer no presente ou já estar vencido.
-- **Não exige consentimento ou ciência do credor:** passivos estimados por práticas do negócio (ex.: provisão para garantias de produtos com defeito) são passivos válidos mesmo sem conhecimento do adquirente.
-- **Não exige valor líquido e certo:** obrigações de prazo ou valor incertos são reconhecidas como **Provisões** no passivo se puderem ser estimadas confiavelmente (CPC 25).
+- <mark style="background:rgba(255,0,0,0.25)">**Não exige consentimento ou ciência do credor:**</mark> passivos estimados por práticas do negócio (ex.: provisão para garantias de produtos com defeito) são passivos válidos mesmo sem conhecimento do adquirente.
+- <mark style="background:#fff88f">**Não exige valor líquido e certo:**</mark> obrigações de prazo ou valor incertos são reconhecidas como **Provisões** no passivo se puderem ser estimadas confiavelmente (CPC 25).
 
 #### Os Quatro Critérios Taxativos de Classificação no Circulante (CPC 26, item 69)
 
@@ -8688,24 +8688,24 @@ Todos os demais passivos que não se enquadrarem em nenhum dos quatro critérios
 #### Passivos Operacionais do Capital de Giro e o Ciclo Operacional
 
 Alguns passivos circulantes, tais como **contas a pagar a fornecedores comerciais** e provisões com **salários, encargos sociais e benefícios a empregados**, fazem parte do capital de giro utilizado no ciclo operacional normal da entidade:
-- De acordo com o CPC 26 (item 70) e o art. 180 c/c art. 179, parágrafo único da Lei 6.404/76, esses itens operacionais são classificados como **Passivo Circulante mesmo quando devam ser liquidados após mais de doze meses da data do balanço**, desde que dentro do ciclo operacional normal da entidade.
-- *Exemplo:* Indústria naval com ciclo operacional de 18 meses contrata fornecedores de aço para pagamento em 15 meses. Como 15 meses está dentro do ciclo operacional de 18 meses, a dívida é classificada como **Passivo Circulante**!
+- De acordo com o CPC 26 (item 70) e o art. 180 c/c art. 179, parágrafo único da Lei 6.404/76, esses itens operacionais são classificados como **Passivo Circulante <mark style="background:rgba(255,0,0,0.25)">mesmo quando devam ser liquidados após mais de doze meses</mark> da data do balanço**, desde que dentro do ciclo operacional normal da entidade.
+- *Exemplo:* Indústria naval com ciclo operacional de 18 meses contrata fornecedores de aço para pagamento em 15 meses. Como 15 meses está <mark style="background:#fff88f">dentro do ciclo operacional de 18 meses</mark>, a dívida é classificada como **Passivo Circulante**!
 
 #### Refinanciamento e Rolagem de Dívidas (Roll-Over — CPC 26, item 73)
 
 Quando a entidade possui um empréstimo de curto prazo (vencimento em até 12 meses):
-- **Classifica-se no Passivo Não Circulante (PNC):** SE, e SOMENTE SE, a entidade tiver a expectativa **E** tiver o **poder discricionário unilateral** para refinanciar ou rolar a obrigação por pelo menos 12 meses após a data do balanço, segundo dispositivo contratual de financiamento já existente.
-- **Classifica-se no Passivo Circulante (PC):** se o refinanciamento NÃO depender somente da entidade (ex.: depende de análise de crédito, aval, renegociação ou aceite do banco credor). O simples potencial ou intenção de refinanciar não autoriza a classificação como não circulante!
+- **Classifica-se no Passivo Não Circulante (PNC):** <span class="g-cond">SE, e SOMENTE SE</span>, a entidade tiver a expectativa **E** tiver o <mark style="background:#fff88f">**poder discricionário unilateral**</mark> para refinanciar ou rolar a obrigação por pelo menos 12 meses após a data do balanço, segundo dispositivo contratual de financiamento já existente.
+- **Classifica-se no Passivo Circulante (PC):** se o refinanciamento <span class="g-cond">NÃO depender somente da entidade</span> (ex.: depende de análise de crédito, aval, renegociação ou aceite do banco credor). O simples potencial ou intenção de refinanciar <mark style="background:rgba(255,0,0,0.25)">não autoriza a classificação como não circulante</mark>!
 
 #### Descumprimento de Cláusulas Contratuais (*Covenants*) e Perdão (*Waiver*) (CPC 26, itens 74 e 75)
 
 Empréstimos de longo prazo costumam conter cláusulas restritivas (*covenants*, tais como limite de endividamento ou índice mínimo de liquidez):
-- **A Regra da Quebra do Covenant:** se a entidade descumprir um *covenant* ao término ou antes do término do período de reporte (até 31/12), tornando o passivo vencido e exigível imediatamente pelo credor:
+- **A Regra da Quebra do Covenant:** se a entidade descumprir um *covenant* ao término ou antes do término do período de reporte (até 31/12), tornando o passivo <mark style="background:#fff88f">vencido e exigível imediatamente</mark> pelo credor:
   - O passivo deve ser classificado obrigatoriamente como **Passivo Circulante**!
 - ⚠️ **A Armadilha do Perdão Posterior (*Waiver*):**
-  - Mesmo que o banco/credor concorde formalmente, **após a data do balanço e antes da data de autorização para emissão das demonstrações contábeis**, em **NÃO exigir o pagamento antecipado** (concedendo perdão ou carência superior a 12 meses), a dívida **DEVE CONTINUAR CLASSIFICADA COMO PASSIVO CIRCULANTE NO BALANÇO PATRIMONIAL!**
-  - *Fundamento:* na data do balanço (31/12), a entidade não possuía o direito substantivo de diferir a liquidação por 12 meses. O acordo posterior é classificado como evento subsequente que não gera ajuste nas demonstrações (CPC 23 / CPC 24), sendo objeto exclusivo de divulgação em notas explicativas.
-  - *Única exceção para manter no PNC:* se o credor tiver concedido o perdão (*waiver*) formal garantindo prazo mínimo de 12 meses **ATÉ a data do balanço (ou antes dela)**.
+  - Mesmo que o banco/credor concorde formalmente, **após a data do balanço e antes da data de autorização para emissão das demonstrações contábeis**, em **NÃO exigir o pagamento antecipado** (concedendo perdão ou carência superior a 12 meses), a dívida **<mark style="background:rgba(255,0,0,0.25)">DEVE CONTINUAR CLASSIFICADA</mark> COMO PASSIVO CIRCULANTE NO BALANÇO PATRIMONIAL!**
+  - *Fundamento:* na data do balanço (31/12), a entidade não possuía o direito substantivo de diferir a liquidação por 12 meses. O acordo posterior é classificado como <mark style="background:#fff88f">evento subsequente que não gera ajuste</mark> nas demonstrações (CPC 23 / CPC 24), sendo objeto exclusivo de divulgação em notas explicativas.
+  - *Única exceção para manter no PNC:* se o credor tiver concedido o perdão (*waiver*) formal garantindo prazo mínimo de 12 meses <mark style="background:rgba(255,0,0,0.25)">**ATÉ a data do balanço (ou antes dela)**</mark>.
 
 > [!quote]- Texto literal: Lei 6.404/1976, art. 180
 > Art. 180. As obrigações da companhia, inclusive financiamentos para aquisição de direitos do ativo não circulante, serão classificadas no passivo circulante, quando se <mark>vencerem no exercício seguinte</mark>, e no passivo não circulante, se tiverem vencimento <span class="g-prazo">em prazo maior</span>, observado o disposto no parágrafo único do art. 179 desta Lei.
@@ -8771,10 +8771,10 @@ Empréstimos de longo prazo costumam conter cláusulas restritivas (*covenants*,
 A **Demonstração do Resultado do Exercício (DRE)** é a demonstração contábil de caráter **dinâmico** (cobre um período contábil, e não uma data estática) que evidencia a situação econômica da entidade através do confronto entre receitas e rendimentos ganhos no período e os custos, despesas, encargos e perdas incorridos, segundo o **regime de competência** (Lei 6.404/76, art. 177 c/c art. 187).
 
 - **Obrigatoriedade:** obrigatória para **todas** as sociedades por ações (abertas e fechadas) e entidades em geral.
-- **Encerramento das contas de resultado:** as contas de receitas e despesas são temporárias; seus saldos são zerados ao fim do exercício contra a conta transitória de Apuração do Resultado do Exercício (ARE), transferindo-se o saldo final líquido (Lucro ou Prejuízo Líquido) para o Patrimônio Líquido.
+- **Encerramento das contas de resultado:** as <mark style="background:#fff88f">contas de receitas e despesas são temporárias</mark>; seus saldos são zerados ao fim do exercício contra a conta transitória de Apuração do Resultado do Exercício (ARE), transferindo-se o saldo final líquido (Lucro ou Prejuízo Líquido) para o Patrimônio Líquido.
 - **Conceitos do CPC 00 (R2):**
-  - **Receitas:** aumentos nos ativos ou reduções nos passivos que resultam em aumentos no PL, exceto aqueles referentes a contribuições de detentores de direitos sobre o patrimônio (aportes de capital).
-  - **Despesas:** reduções nos ativos ou aumentos nos passivos que resultam em reduções no PL, exceto aqueles referentes a distribuições aos detentores de direitos sobre o patrimônio (dividendos e JCP).
+  - **Receitas:** aumentos nos ativos ou reduções nos passivos que resultam em aumentos no PL, <span class="g-cond">exceto aqueles referentes a contribuições</span> de detentores de direitos sobre o patrimônio (aportes de capital).
+  - **Despesas:** reduções nos ativos ou aumentos nos passivos que resultam em reduções no PL, <span class="g-cond">exceto aqueles referentes a distribuições</span> aos detentores de direitos sobre o patrimônio (dividendos e JCP).
 
 resumo tec: (https://www.tecconcursos.com.br/aulas/materias/21/assuntos/998)
 
@@ -8845,8 +8845,8 @@ Cada linha de dedução possui regras estritas reiteradamente exploradas em prov
    - Devoluções ocorridas **no próprio exercício social** da venda $\rightarrow$ <mark>Dedução da Receita Bruta</mark>.
    - ⚠️ Devoluções de vendas relativas a **exercícios anteriores** $\rightarrow$ classificadas como **<mark style="background:rgba(255,0,0,0.25)">Outras Despesas Operacionais</mark>** (não deduzem a receita bruta do ano corrente).
 3. **Abatimentos sobre Vendas:**
-   - Reduções de preço concedidas ao comprador após a entrega das mercadorias, decorrentes de defeitos, avarias de transporte ou divergências de especificação.
-   - ⚠️ Como o abatimento é formalizado **após a emissão da nota fiscal**, ele **NÃO reduz a base de cálculo** dos impostos já faturados (ICMS, IPI, PIS e COFINS).
+   - Reduções de preço concedidas ao comprador <mark style="background:#fff88f">após a entrega das mercadorias</mark>, decorrentes de defeitos, avarias de transporte ou divergências de especificação.
+   - ⚠️ Como o abatimento é formalizado **após a emissão da nota fiscal**, ele <mark style="background:rgba(255,0,0,0.25)">**NÃO reduz a base de cálculo**</mark> dos impostos já faturados (ICMS, IPI, PIS e COFINS).
 4. **Descontos Incondicionais (Comerciais) × Descontos Condicionais (Financeiros):**
    - **Desconto Incondicional / Comercial:** concedido no momento da negociação, destacado na própria nota fiscal, sem depender de nenhum evento posterior. <mark>É dedução direta da Receita Bruta</mark>.
    - **Desconto Condicional / Financeiro:** concedido sob condição suspensiva de pagamento antecipado da duplicata (ex.: 5% de abatimento se pagar em até 10 dias). <mark>NÃO é dedução da receita bruta!</mark> Para quem concede (vendedora), é **Despesa Financeira**; para quem obtém (compradora), é **Receita Financeira**.
@@ -8854,7 +8854,7 @@ Cada linha de dedução possui regras estritas reiteradamente exploradas em prov
 5. **Frete sobre Vendas (Frete CIF):**
    - Quando a empresa vendedora se responsabiliza pelo frete da entrega (cláusula CIF), o valor pago à transportadora é **Despesa com Vendas** (despesa operacional), <mark>NUNCA dedução da receita bruta</mark>.
 6. **Ajuste a Valor Presente (AVP) de Clientes (CPC 12):**
-   - Nas vendas a prazo com juros embutidos (financiamento pela vendedora), o montante relativo aos juros futuros deduz a receita bruta no momento da contratação. À medida que o prazo transcorre, essa dedução é apropriada como **Receita Financeira**.
+   - Nas vendas a prazo com juros embutidos (financiamento pela vendedora), o montante relativo aos juros futuros <mark style="background:#fff88f">deduz a receita bruta no momento da contratação</mark>. À medida que o prazo transcorre, essa dedução é apropriada como **Receita Financeira**.
 
 > [!tip]- Lupa: Faturamento Bruto × Receita Bruta × Receita Líquida (Pegadinhas de Frete, Tributos e Descontos)
 > **A ideia em uma frase:** Só deduz da Receita Bruta o que diminui o valor da venda na origem (devoluções do ano, abatimentos, descontos incondicionais na nota, tributos sobre vendas e AVP); frete CIF é despesa de vendas e desconto por pontualidade é despesa financeira.
@@ -8897,7 +8897,7 @@ O CPC 26 concede à entidade a faculdade de classificar suas despesas operaciona
    - *Exemplo de rubricas:* variação de estoques de produtos acabados, consumo de matérias-primas e materiais, despesas com benefícios a empregados (salários), despesas de depreciação e amortização, despesas de fretes e despesas com publicidade.
    - *Vantagem:* aplicação simples e direta, sem alocações arbitrárias de rateio.
 2. **Método da Função da Despesa ou "Custo das Vendas" (item 103):**
-   - As despesas são classificadas de acordo com a sua função como parte do custo das vendas, das despesas de distribuição/vendas ou das despesas administrativas.
+   - As despesas são classificadas <mark style="background:#fff88f">de acordo com a sua função</mark> como parte do custo das vendas, das despesas de distribuição/vendas ou das despesas administrativas.
    - *Vantagem:* oferece informação mais relevante aos usuários e analistas sobre a margem bruta da operação.
    - ⚠️ **Regra mandatória do item 104:** a entidade que escolher classificar as despesas pela função **<mark style="background:rgba(255,0,0,0.25)">É OBRIGADA a divulgar informação adicional sobre a natureza das despesas</mark>** (incluindo despesas de depreciação, amortização e gastos com benefícios a empregados) em Notas Explicativas.
 
@@ -8939,7 +8939,7 @@ O CPC 26 concede à entidade a faculdade de classificar suas despesas operaciona
   4. **P**artes beneficiárias
   5. **F**undos de assistência ou previdência de empregados
 - **Cálculo em Cascata:** cada participação incide sobre o lucro remanescente após deduzir a participação anterior.
-  - ⚠️ Se a participação de debêntures ou empregados for estipulada em **valor absoluto fixo** (ex.: R$ 50.000 contratuais, sem percentual sobre o lucro), ela é tratada como **Despesa Operacional** dedutível antes do LAIR e do IR/CSLL.
+  - ⚠️ Se a participação de debêntures ou empregados for estipulada em <mark style="background:#fff88f">**valor absoluto fixo**</mark> (ex.: R$ 50.000 contratuais, sem percentual sobre o lucro), ela é tratada como <mark style="background:#fff88f">**Despesa Operacional**</mark> dedutível antes do LAIR e do IR/CSLL.
 
 > [!example]- Prova anterior: IBAM 2026 · São Vicente · Q46 (gab. B · preliminar)
 > **Trecho usado:** "Cada participação incide sobre o que sobra depois da anterior, na ordem legal"
@@ -9074,7 +9074,7 @@ O CPC 26 classifica os ORA em dois grupos com base na possibilidade de futura tr
   - Hedge de fluxo de caixa (quando o fluxo previsto afetar o resultado).
 - **Itens que NUNCA serão reclassificados para a DRE:**
   - <mark style="background:rgba(255,0,0,0.25)">Ganhos e perdas atuariais em planos de benefícios definidos</mark> (CPC 33);
-  - Investimentos em instrumentos patrimoniais (ações) designados ao VJORA (CPC 48) — seus dividendos vão para a DRE, mas a variação de valor justo acumulada no AAP é reclassificada na alienação diretamente para Lucros/Prejuízos Acumulados.
+  - Investimentos em instrumentos patrimoniais (ações) designados ao VJORA (CPC 48) — seus dividendos vão para a DRE, mas a variação de valor justo acumulada no AAP é reclassificada na alienação <mark style="background:rgba(255,0,0,0.25)">diretamente para Lucros/Prejuízos Acumulados</mark>.
 
 > [!quote]- Resumo (sem conferência literal): CPC 26 (R1), Itens 7, 10A, 10B e 82A
 > 7. Resultado abrangente é a mutação que ocorre no patrimônio líquido durante um período que resulta de transações e outros eventos que <mark>não sejam derivados de transações com os sócios</mark> na sua qualidade de proprietários.
@@ -9124,7 +9124,7 @@ Demonstração matricial que evidencia todas as alterações ocorridas no Patrim
 - **Facultativa** pela Lei 6.404/76 (art. 186, § 2º: a DLPA pode ser incluída na DMPL, se elaborada e publicada pela companhia).
 - **Obrigatória** pela Instrução CVM nº 59/1986 para todas as companhias abertas.
 - **Obrigatória** pelo CPC 26 (R1), item 10, compondo o conjunto completo de demonstrações contábeis.
-- **Substituição da DLPA:** a publicação da DMPL dispensa a apresentação da DLPA, pois a coluna de "Lucros ou Prejuízos Acumulados" da DMPL cumpre rigorosamente todas as exigências legais do art. 186 da Lei 6.404/76.
+- **Substituição da DLPA:** a publicação da DMPL <mark style="background:#fff88f">dispensa a apresentação da DLPA</mark>, pois a coluna de "Lucros ou Prejuízos Acumulados" da DMPL cumpre rigorosamente todas as exigências legais do art. 186 da Lei 6.404/76.
 
 > [!example]- Prova anterior: FGV 2024 · SMF-Cuiabá (Manhã) · Q67 (gab. D · oficial, definitivo)
 > **Trecho usado:** "Demonstração matricial que evidencia todas as alterações ocorridas no Patrimônio Líquido da entidade durante o exercício social, tanto qualitativas (permutativas entre contas do próprio PL)…"
@@ -9221,8 +9221,8 @@ Demonstração contábil que evidencia a evolução e a destinação da conta **
 
 **Obrigatoriedade e Normativo:**
 - **Obrigatória** pela Lei 6.404/76 (art. 176, II e art. 186) para todas as sociedades por ações.
-- **Dispensada / Substituída** pelo CPC 26 se a companhia elaborar e publicar a **DMPL** (art. 186, § 2º). Como o CPC 26 exige a DMPL para todas as entidades no conjunto completo, na prática a DLPA é absorvida pela coluna de lucros acumulados da DMPL.
-- **Saldo da conta para S.A.:** em virtude do fim da retenção injustificada de lucros (Lei 11.638/2007), a conta "Lucros Acumulados" não pode apresentar saldo credor no Balanço Patrimonial de encerramento de sociedades por ações (todo o lucro deve ser integralmente destinado). Logo, o saldo inicial e final na DLPA de uma S.A. será nulo (se houver lucro) ou devedor (se houver prejuízo acumulado remanescente).
+- **Dispensada / Substituída** pelo CPC 26 se a companhia elaborar e publicar a **DMPL** (art. 186, § 2º). Como o CPC 26 exige a DMPL para todas as entidades no conjunto completo, na prática a DLPA é <mark style="background:#fff88f">absorvida pela coluna de lucros acumulados da DMPL</mark>.
+- **Saldo da conta para S.A.:** em virtude do fim da retenção injustificada de lucros (Lei 11.638/2007), a conta "Lucros Acumulados" <mark style="background:rgba(255,0,0,0.25)">não pode apresentar saldo credor</mark> no Balanço Patrimonial de encerramento de sociedades por ações (todo o lucro deve ser integralmente destinado). Logo, o saldo inicial e final na DLPA de uma S.A. será nulo (se houver lucro) ou devedor (se houver prejuízo acumulado remanescente).
 
 (https://www.tecconcursos.com.br/aulas/materias/21/assuntos/3859?indice=1&materia=4726)
 
@@ -9245,12 +9245,12 @@ Demonstração contábil que evidencia a evolução e a destinação da conta **
    - A **DLPA** indica obrigatoriamente o montante do **dividendo por ação** do capital social (art. 186, § 2º).
    - A **DRE** indica o **lucro ou prejuízo líquido por ação** (art. 187, VII e CPC 41).
 2. **Ajustes de Exercícios Anteriores (Art. 186, § 1º c/c CPC 23):**
-   - São lançados diretamente na conta de Lucros ou Prejuízos Acumulados, **sem transitar pela DRE do exercício atual**, em estrita observância ao princípio da competência.
+   - São lançados diretamente na conta de Lucros ou Prejuízos Acumulados, <mark style="background:rgba(255,0,0,0.25)">**sem transitar pela DRE do exercício atual**</mark>, em estrita observância ao princípio da competência.
    - **Hipóteses estritas autorizadas por lei:**
      1. Efeitos da **mudança de critério contábil** (política contábil, ex.: mudança voluntária ou obrigatória de método de avaliação de estoques ou receitas);
      2. **Retificação de erro imputável a determinado exercício anterior** (erros matemáticos, omissões, interpretação equivocada de fatos ou fraudes), desde que **materiais**;
      3. Condição negativa essencial: **que não possam ser atribuídos a fatos subsequentes**.
-   - ⚠️ **Pegadinha Fatal — Mudança de Estimativa Contábil:** mudanças em estimativas contábeis (revisão de vida útil de imobilizado, valor residual, taxa de depreciação, provisão para garantias ou estimativa de perdas de crédito esperadas) **NÃO são ajustes de exercícios anteriores!** Possuem aplicação **prospectiva** e devem ser reconhecidas diretamente no **resultado do exercício corrente (DRE)**, jamais em LPA ou DLPA.
+   - ⚠️ **Pegadinha Fatal — Mudança de Estimativa Contábil:** mudanças em estimativas contábeis (revisão de vida útil de imobilizado, valor residual, taxa de depreciação, provisão para garantias ou estimativa de perdas de crédito esperadas) <mark style="background:rgba(255,0,0,0.25)">**NÃO são ajustes de exercícios anteriores!**</mark> Possuem <mark style="background:#fff88f">aplicação **prospectiva**</mark> e devem ser reconhecidas diretamente no <mark style="background:#fff88f">**resultado do exercício corrente (DRE)**</mark>, jamais em LPA ou DLPA.
 
 > [!quote]- Texto literal: Lei 6.404/1976, art. 186
 > Art. 186. A demonstração de lucros ou prejuízos acumulados discriminará:
@@ -9308,26 +9308,26 @@ Os equivalentes de caixa são mantidos com a finalidade de atender a compromisso
 
 **Obrigatoriedade e Fundamentação Legal (Lei 6.404/76 e CPC 03 R2)**:
 - **Companhias Abertas:** elaboração e publicação obrigatórias em qualquer caso `(CPC 03, p. 3–4)`.
-- **Companhias Fechadas:** obrigatória somente se tiverem Patrimônio Líquido $\ge$ R$ 2.000.000,00 na data do balanço (art. 176, § 6º da Lei 6.404/76). Companhias fechadas com PL inferior a R$ 2 milhões estão legalmente desobrigadas `(CPC 03, p. 3–4)`.
-- **Segregação Mínima Legal:** as alterações ocorridas no saldo de caixa e equivalentes de caixa devem ser segregadas em no mínimo 3 fluxos: Operações, Financiamentos e Investimentos (art. 188, I da Lei 6.404/76) `(CPC 03, p. 3)`.
+- **Companhias Fechadas:** obrigatória <span class="g-cond">somente se</span> tiverem Patrimônio Líquido $\ge$ <span class="g-num">R$ 2.000.000,00</span> na data do balanço (art. 176, § 6º da Lei 6.404/76). Companhias fechadas com PL inferior a R$ 2 milhões estão <mark style="background:#fff88f">legalmente desobrigadas</mark> `(CPC 03, p. 3–4)`.
+- **Segregação Mínima Legal:** as alterações ocorridas no saldo de caixa e equivalentes de caixa devem ser segregadas em <span class="g-num">no mínimo 3 fluxos</span>: <mark style="background:#fff88f">Operações, Financiamentos e Investimentos</mark> (art. 188, I da Lei 6.404/76) `(CPC 03, p. 3)`.
 
 **Objetivos e Benefícios das Informações de Fluxo de Caixa (CPC 03 R2)**:
-- Permite aos usuários avaliar mudanças nos ativos líquidos, a estrutura financeira (liquidez e solvência) e a adaptabilidade às circunstâncias operacionais `(CPC 03, p. 5, 21)`.
+- Permite aos usuários avaliar mudanças nos ativos líquidos, <mark style="background:#fff88f">a estrutura financeira (liquidez e solvência)</mark> e a adaptabilidade às circunstâncias operacionais `(CPC 03, p. 5, 21)`.
 - Base para avaliar a capacidade de gerar caixa futuro, a época e a certeza de sua ocorrência `(CPC 03, p. 5, 21)`.
-- Incrementa a comparabilidade entre entidades, neutralizando as diferenças decorrentes da adoção de critérios contábeis distintos para as mesmas transações sob a competência `(CPC 03, p. 21)`.
+- <mark style="background:#fff88f">Incrementa a comparabilidade entre entidades</mark>, neutralizando as diferenças decorrentes da adoção de critérios contábeis distintos para as mesmas transações sob a competência `(CPC 03, p. 21)`.
 
 **Apresentação em Base Líquida e Moeda Estrangeira (CPC 03 R2)**:
 - **Regra geral:** os fluxos de caixa devem ser apresentados em **base bruta** (entradas e saídas separadas).
 - **Exceções em base líquida (itens 22 a 24):** admite-se a compensação entre entradas e saídas unicamente para:
   1. *Recebimentos e pagamentos em nome de clientes* quando o fluxo reflete a atividade do cliente e não da entidade (ex.: depósitos e saques à vista em bancos, recursos sob guarda de entidades de investimento, aluguéis cobrados em nome de terceiros e repassados aos proprietários) `(CPC 03, p. 31–32)`.
   2. *Itens de giro rápido, montantes expressivos e vencimentos de curto prazo* ($\le$ 3 meses, como compras e liquidações de cartões de crédito e giros rápidos de investimentos) `(CPC 03, p. 32–33)`.
-- **Fluxos em Moeda Estrangeira (itens 25 a 28):** são convertidos para a moeda funcional aplicando a taxa de câmbio observada na **data da ocorrência do fluxo de caixa**. Ganhos e perdas cambiais não realizados não são fluxos de caixa; seu efeito sobre caixa mantido em moeda estrangeira é reportado na DFC em linha de reconciliação para conciliar saldos de abertura e fechamento `(CPC 03, p. 33–34)`.
+- **Fluxos em Moeda Estrangeira (itens 25 a 28):** são convertidos para a moeda funcional aplicando a taxa de câmbio observada na <mark style="background:#fff88f">**data da ocorrência do fluxo de caixa**</mark>. Ganhos e perdas cambiais <mark style="background:rgba(255,0,0,0.25)">não realizados não são fluxos de caixa</mark>; seu efeito sobre caixa mantido em moeda estrangeira é reportado na DFC em linha de reconciliação para conciliar saldos de abertura e fechamento `(CPC 03, p. 33–34)`.
 
 - ⚠️ **Variação cambial sobre o caixa** (item 28, p. 8): ganho ou perda cambial não realizado não é fluxo de caixa. O efeito do câmbio sobre o caixa e equivalentes em moeda estrangeira aparece <mark style="background:#fff88f">separadamente das atividades operacionais, de investimento e de financiamento</mark>, só para conciliar o saldo inicial com o final.
 
 **Transações Não Caixa (Itens 43 e 44 do CPC 03 R2)**:
 - Transações de investimento e financiamento que **não demandam o uso de caixa ou equivalentes de caixa** <mark style="background:#fff88f">não devem ser incluídas no corpo da demonstração dos fluxos de caixa</mark> `(CPC 03, p. 34, 49)`.
-- Devem ser obrigatoriamente evidenciadas nas **Notas Explicativas**, de forma a fornecer todas as informações relevantes sobre essas operações (ex.: aquisição de ativos imobilizados mediante assunção de passivo de arrendamento mercantil, incorporação de dívidas em capital social, emissão de ações para aquisição de empresa ou permuta de ativos não monetários).
+- Devem ser obrigatoriamente <mark style="background:#fff88f">evidenciadas nas **Notas Explicativas**</mark>, de forma a fornecer todas as informações relevantes sobre essas operações (ex.: aquisição de ativos imobilizados mediante assunção de passivo de arrendamento mercantil, incorporação de dívidas em capital social, emissão de ações para aquisição de empresa ou permuta de ativos não monetários).
 
 > [!quote]- Texto literal: Art. 176, IV, § 6º e Art. 188, I da Lei 6.404/76 (CPC 03, p. 3, 4)
 > Art. 176. Ao fim de cada exercício social, a diretoria fará elaborar, com base na escrituração mercantil da companhia, as seguintes demonstrações financeiras, que deverão exprimir com clareza a situação do patrimônio da companhia e as mutações ocorridas no exercício:
@@ -9442,14 +9442,14 @@ FC = FCO + FCI + FCF
 | **Dividendos e JCP recebidos** | **Operacionais (FCO)** | Investimento (FCI) |
 
 *Mnemônica de prova (OFOO / FOII):*
-- Padrão encorajado (CPC 03, item 34A), **OFOO**: **O**peracional (juros pagos), **F**inanciamento (dividendos pagos), **O**peracional (juros recebidos), **O**peracional (dividendos recebidos).
-- Alternativa, com nota explicativa, **FOII**: **F**inanciamento (juros pagos), **O**peracional (dividendos pagos), **I**nvestimento (juros recebidos), **I**nvestimento (dividendos recebidos).
+- Padrão encorajado (CPC 03, item 34A), **OFOO**: **O**peracional (juros pagos), <mark style="background:#fff88f">**F**inanciamento (dividendos pagos)</mark>, **O**peracional (juros recebidos), **O**peracional (dividendos recebidos).
+- Alternativa, <mark style="background:#fff88f">com nota explicativa</mark>, **FOII**: **F**inanciamento (juros pagos), **O**peracional (dividendos pagos), **I**nvestimento (juros recebidos), **I**nvestimento (dividendos recebidos).
 - Regra resumida do CPC: todos são FCO, **exceto dividendos/JCP pagos que são FCF**!
 
 **Classificações Específicas e Pegadinhas Clássicas de Atividades (CPC 03 R2)**:
 - **Arrendamento Mercantil (CPC 06 R2):**
   - Pagamentos pelo arrendatário para amortização do principal do passivo relativo a arrendamento: <mark style="background:#fff88f"><mark style="background:rgba(255,0,0,0.25)">Atividade de Financiamento (FCF)</mark></mark> (item 17-e) `(CPC 03, p. 26–27, 34)`.
-  - Pagamentos de juros relativos ao arrendamento: seguem a política adotada para juros pagos (preferencialmente Operacional ou Financiamento) `(CPC 03, p. 34)`.
+  - Pagamentos de juros relativos ao arrendamento: seguem a <mark style="background:#fff88f">política adotada para juros pagos</mark> (preferencialmente Operacional ou Financiamento) `(CPC 03, p. 34)`.
   - Arrendamentos de curto prazo ou de ativos de pequeno valor pagos à vista: <mark style="background:#fff88f">Atividade Operacional (FCO)</mark> `(CPC 03, p. 23, 34)`.
 - ⚠️ **Ativos mantidos para locação a terceiros que são subsequentemente vendidos (CPC 27, item 68A c/c CPC 03, item 14):**
   - Tanto os pagamentos para produção/aquisição desses bens quanto os recebimentos de aluguéis e os recebimentos da venda subsequente são <mark style="background:#fff88f">Atividades Operacionais (FCO)</mark>! A banca tenta classificar como investimento por serem imóveis; errado, o ciclo de locação e venda comercial atrai o fluxo para o FCO `(CPC 03, p. 37–38)`.
@@ -9527,7 +9527,7 @@ FC = FCO + FCI + FCF
 - ↑Ativo ou ↓Passivo/PL = **aplicação** de recursos = consumo de caixa
 - ↓Ativo ou ↑Passivo/PL = **origem** de recursos = geração de caixa
 - Sem variação no BP, o valor pago/recebido é o mesmo da DRE.
-- ⚠️ Valor das **compras ≠ valor pago** pelas compras — as compras vêm do CMV (EI + CL − EF); Fornecedores e Adiantamento a Fornecedores é que mostram o que foi efetivamente pago.
+- ⚠️ Valor das <mark style="background:rgba(255,0,0,0.25)">**compras ≠ valor pago**</mark> pelas compras — <mark style="background:#fff88f">as compras vêm do CMV</mark> (EI + CL − EF); Fornecedores e Adiantamento a Fornecedores é que mostram o que foi efetivamente pago.
 - Abater das despesas totais o que **não tem efeito caixa**: depreciação, amortização, PECLD, variação cambial passiva, AAP.
 
 **Mecânica do Método Direto (Fórmula Universal do Razão)**:
@@ -9657,8 +9657,8 @@ Demonstração contábil de base **macroeconômica** que evidencia a **riqueza g
 **Obrigatoriedade e Normativo:**
 - **Obrigatória** pela Lei 6.404/76 (art. 176, V e art. 188, II) exclusivamente para as **companhias de capital aberto**.
 - **Dispensada** para as companhias fechadas (para estas, sua elaboração é meramente recomendada ou facultativa).
-- ⚠️ **Peculiaridade Brasileira:** a DVA **não é exigida pelas normas internacionais de contabilidade (IFRS / IASB)**. Trata-se de uma exigência societária brasileira e do Pronunciamento Técnico CPC 09.
-- **DVA Consolidada:** deve ser elaborada a partir das demonstrações consolidadas, evidenciando separadamente a parcela da riqueza atribuível à participação dos sócios não controladores.
+- ⚠️ **Peculiaridade Brasileira:** a DVA <mark style="background:rgba(255,0,0,0.25)">**não é exigida pelas normas internacionais de contabilidade (IFRS / IASB)**</mark>. Trata-se de uma exigência societária brasileira e do Pronunciamento Técnico CPC 09.
+- **DVA Consolidada:** deve ser elaborada a partir das demonstrações consolidadas, evidenciando separadamente a <mark style="background:#fff88f">parcela da riqueza atribuível à participação dos sócios não controladores</mark>.
 
 > [!example]- Prova anterior: FGV 2022 · SEFAZ-AM (Prova II) · Q6 (gab. D · oficial)
 > **Trecho usado:** "= VALOR ADICIONADO TOTAL A DISTRIBUIR (5 + 6)"
@@ -9679,8 +9679,8 @@ A DVA mensura a parcela de contribuição da entidade para o Produto Interno Bru
   - A **ciência econômica** mensura o PIB com base no momento da **produção**;
   - A **contabilidade** mensura o valor adicionado com base na realização da receita (**regime de competência / momento da venda**).
 - ⚠️ **Regra de Ouro (Convergência Contabilidade × Economia):**
-  - Existindo estoques, os valores contábeis e econômicos diferem, pois mercadorias produzidas mas não vendidas ficam estocadas (não geram receita contábil no período).
-  - Em uma situação hipotética de **inexistência de estoques iniciais e finais (EI = EF = 0)**, toda a produção é vendida no próprio período e os conceitos de **Valor Adicionado contábil e de Produto Interno Bruto (PIB) convergem exatamente**.
+  - Existindo estoques, os valores contábeis e econômicos diferem, pois <mark style="background:#fff88f">mercadorias produzidas mas não vendidas ficam estocadas</mark> (não geram receita contábil no período).
+  - Em uma situação hipotética de <span class="g-cond">**inexistência de estoques iniciais e finais (EI = EF = 0)**</span>, toda a produção é vendida no próprio período e os conceitos de **Valor Adicionado contábil e de Produto Interno Bruto (PIB) <mark style="background:#fff88f">convergem exatamente</mark>**.
 
 #### Estrutura Completa da DVA (CPC 09 (R1))
 
@@ -9757,9 +9757,9 @@ Diferentemente da DRE, onde receitas e custos são registrados líquidos dos tri
    - **Pessoal (Item 8.1):** lança-se a mão de obra própria alocada na construção;
    - **Capitais de Terceiros (Item 8.3):** lançam-se os eventuais juros capitalizados no ativo qualificável (CPC 20).
 2. **Propriedade para Investimento avaliada a Valor Justo (CPC 28):**
-   - Variações positivas ou negativas no valor justo de propriedades para investimento afetam a DRE e entram na DVA no item **1.2 (Outras Receitas)**, e não em receitas de transferência.
+   - Variações positivas ou negativas no valor justo de propriedades para investimento afetam a DRE e entram na DVA no item <mark style="background:rgba(255,0,0,0.25)">**1.2 (Outras Receitas)**, e não em receitas de transferência</mark>.
 3. **Dividendos de Anos Anteriores:**
-   - Se a empresa distribuir dividendos utilizando a conta de Reservas de Lucros ou Lucros Acumulados de exercícios anteriores, esses dividendos **NÃO entram na DVA do exercício atual**, pois essa riqueza já foi demonstrada como "lucro retido" no exercício em que foi gerada!
+   - Se a empresa distribuir dividendos utilizando a conta de Reservas de Lucros ou Lucros Acumulados de exercícios anteriores, esses dividendos <mark style="background:rgba(255,0,0,0.25)">**NÃO entram na DVA do exercício atual**</mark>, pois essa riqueza já foi demonstrada como "lucro retido" no exercício em que foi gerada!
 
 ⚠️ Devolvido na auditoria de 27/11 (estava na nota até 10/11).
 
@@ -9866,13 +9866,13 @@ A soma da distribuição (item 8) precisa **fechar** com o valor adicionado tota
 - [ ] status [dom:: 2] [peso:: 3]
 
 - **Parte relacionada** é a pessoa ou entidade relacionada com a entidade que reporta (item 9, p. 3–4). **Pessoa** (ou membro próximo da família): tem <mark style="background:#fff88f">controle pleno ou compartilhado</mark>, **influência significativa** ou é do **pessoal-chave da administração** da entidade ou da controladora. **Entidade**: mesmo grupo econômico; coligada ou *joint venture*; ambas sob controle conjunto de uma terceira; uma sob controle conjunto de terceira e a outra coligada dela; plano de benefício pós-emprego dos empregados; controlada por pessoa do grupo (a); entidade que fornece pessoal-chave da administração.
-- **Transação com parte relacionada** é a transferência de recursos, serviços ou obrigações, **independentemente de ser cobrado preço**. **Membros próximos da família**: filhos, cônjuge ou companheiro(a), filhos do cônjuge e dependentes (item 9, p. 4).
+- **Transação com parte relacionada** é a transferência de recursos, serviços ou obrigações, <mark style="background:#fff88f">**independentemente de ser cobrado preço**</mark>. **Membros próximos da família**: filhos, cônjuge ou companheiro(a), filhos do cônjuge e dependentes (item 9, p. 4).
 - Olha-se a <mark style="background:#fff88f">essência do relacionamento, não a forma legal</mark> (item 10, p. 5–6).
-- ⚠️ **Não são** partes relacionadas por si sós (item 11, p. 6): duas entidades só por terem administrador em comum; dois empreendedores só por compartilharem o controle de uma *joint venture*; financiadores, sindicatos, prestadoras de serviço público e órgãos do Estado, só pelos negócios normais; cliente, fornecedor, franqueador, distribuidor com volume significativo de negócios, só pela dependência econômica.
+- ⚠️ <mark style="background:rgba(255,0,0,0.25)">**Não são** partes relacionadas por si sós</mark> (item 11, p. 6): duas entidades só por terem administrador em comum; dois empreendedores só por compartilharem o controle de uma *joint venture*; financiadores, sindicatos, prestadoras de serviço público e órgãos do Estado, só pelos negócios normais; cliente, fornecedor, franqueador, distribuidor com volume significativo de negócios, <span class="g-cond">só pela dependência econômica</span>.
 - O relacionamento controladora–controlada é divulgado <mark style="background:#fff88f">mesmo sem transação</mark>, com o nome da controladora direta e da controladora final (item 13, p. 6).
-- **Remuneração do pessoal-chave**: total e por categoria — curto prazo, pós-emprego, outros de longo prazo, rescisão e remuneração baseada em ações (item 17, p. 7).
-- **Havendo transação**: natureza do relacionamento + no mínimo montante das transações, saldos (prazos, condições, garantias), perdas estimadas sobre os saldos e despesa com dívidas incobráveis do período (item 18, p. 7–8).
-- Isenção do item 18 para transações com **ente estatal** que controla ou influencia a entidade e com outras entidades sob o mesmo ente (item 25, p. 9).
+- **Remuneração do pessoal-chave**: <mark style="background:#fff88f">total e por categoria</mark> — curto prazo, pós-emprego, outros de longo prazo, rescisão e remuneração baseada em ações (item 17, p. 7).
+- **Havendo transação**: <mark style="background:#fff88f">natureza do relacionamento</mark> + no mínimo montante das transações, saldos (prazos, condições, garantias), <mark style="background:#fff88f">perdas estimadas sobre os saldos</mark> e despesa com dívidas incobráveis do período (item 18, p. 7–8).
+- Isenção do item 18 para transações com <span class="g-cond">**ente estatal** que controla ou influencia</span> a entidade e com outras entidades sob o mesmo ente (item 25, p. 9).
 
 > [!quote]- Texto literal: CPC 05 (R1), itens 9 (definições), 10, 11, 13, 17 e 18 (CPC 05 R1)
 >
@@ -9972,8 +9972,8 @@ ___
 
 **1.2. Contabilidade de Custos**
 
-- A Contabilidade de Custos nasceu da Contabilidade Financeira, quando da **necessidade de avaliar estoques** na indústria de manufatura (Revolução Industrial).
-- Com o tempo, a Contabilidade de Custos evoluiu não mais se restringiu a uma mera avaliação de estoques, mas a uma **poderosa aliada na função gerencial** da empresa.
+- A Contabilidade de Custos nasceu da Contabilidade Financeira, quando da <mark style="background:#fff88f">**necessidade de avaliar estoques**</mark> na indústria de manufatura (Revolução Industrial).
+- Com o tempo, a Contabilidade de Custos evoluiu não mais se restringiu a uma mera avaliação de estoques, mas a uma <mark style="background:#fff88f">**poderosa aliada na função gerencial**</mark> da empresa.
     - A Contabilidade Gerencial utiliza várias disciplinas em sua aplicação. A Contabilidade de Custos é somente uma delas.
 - A Contabilidade de Custos também se aplica ao setor de Prestação de Serviços.
 - A Contabilidade de Custos está ligada:
@@ -9994,20 +9994,20 @@ ___
 **2.1. Terminologia dos Gastos**
 
 - #revisar [cad:: 7d] [prox:: 2026-08-28]
-- **INVESTIMENTO** **⇒ Gasto** (aquisição) em bem/serviço que é **ativado** (registrado no ativo) em função de sua vida útil ou de benefícios atribuíveis a futuro(s) período(s).  
-    - são de caráter permanente e compõem o patrimônio para geração de benefícios futuros OU são mantidos em estoque até serem consumidos, incluídos no processo de fabricação de outros bens ou serviços. **Ex.:** Aquisição de máquinas, equipamentos, veículos; registro de marcas/patentes; aquisição de matéria-prima (enquanto estocada); aplicações financeiras.
+- **INVESTIMENTO** **⇒ Gasto** (aquisição) em bem/serviço que é <mark style="background:#fff88f">**ativado** (registrado no ativo)</mark> em função de sua vida útil ou de benefícios atribuíveis a futuro(s) período(s).  
+    - são de caráter permanente e compõem o patrimônio para geração de benefícios futuros OU são <mark style="background:#fff88f">mantidos em estoque até serem consumidos</mark>, incluídos no processo de fabricação de outros bens ou serviços. **Ex.:** Aquisição de máquinas, equipamentos, veículos; registro de marcas/patentes; aquisição de matéria-prima (enquanto estocada); aplicações financeiras.
     - **⚠️** Ativos Permanentes que são depreciados/amortizados, também passam, gradativamente, a integrar o grupo de despesa ou custo.
 
 - **CUSTOS** **⇒** **Gasto** (aquisição) em bem/serviço adquirido com finalidade de aplicação no processo de **fabricação de outros bens/serviços**.
-    - A cada fase da produção, os custos são agregados ao produto fabricado, aumentando o ativo gradativamente, até que o produto seja acabado. Assim, no ato da **venda, os custos passarão a ser registrados como despesa (CPV).** **Ex.:** Salários da mão de obra da fábrica; aluguel do local de produção; consumo de matéria-prima; depreciação de máquinas usadas na produção.
+    - A cada fase da produção, os custos são agregados ao produto fabricado, aumentando o ativo gradativamente, até que o produto seja acabado. Assim, no ato da <mark style="background:#fff88f">**venda, os custos passarão a ser registrados como despesa (CPV).**</mark> **Ex.:** Salários da mão de obra da fábrica; aluguel do local de produção; consumo de matéria-prima; depreciação de máquinas usadas na produção.
     - **⚠️** Mão-de-Obra INDIRETA também compõe os custos, pois faz parte do processo produtivo. **Ex.:** Manutenção de máquinas.
 
-- **DESPESAS ⇒** **Gasto** com bem/serviço aplicado nas áreas administrativa, comercial ou financeira com a **finalidade** de, direta ou indiretamente, **obter receitas**.
-    - Gasto **não utilizado nas Atividades de Produção.** **Ex.:** Salários de outras áreas que não as de produção, materiais de expediente; energia elétrica de áreas administrativas.
+- **DESPESAS ⇒** **Gasto** com bem/serviço aplicado nas <mark style="background:#fff88f">áreas administrativa, comercial ou financeira</mark> com a **finalidade** de, direta ou indiretamente, <mark style="background:#fff88f">**obter receitas**</mark>.
+    - Gasto <mark style="background:#fff88f">**não utilizado nas Atividades de Produção.**</mark> **Ex.:** Salários de outras áreas que não as de produção, materiais de expediente; energia elétrica de áreas administrativas.
 
 - **PERDAS** **⇒** **Gasto** em bem/serviço consumidos de forma **anormal e involuntária**.
-    - Perdas **Normais (produtivas)** → Inerentes ao processo produtivo e intencionais (já "previsíveis"). São **reconhecidas com Custo.** **Ex.:** perdas por evaporação, sobras normais em virtude do corte de materiais etc.
-    - Perdas **Anormais (improdutivas)****:** Consumo realizado **de forma anormal e involuntária**, não se confundindo com despesa (não é sacrifício voluntário para geração de receitas). **Ex.:** incêndios, furtos, deterioração de materiais etc. **Reconhecidas diretamente no Resultado.**
+    - Perdas **Normais (produtivas)** → <mark style="background:#fff88f">Inerentes ao processo produtivo</mark> e intencionais (já "previsíveis"). São <mark style="background:rgba(255,0,0,0.25)">**reconhecidas com Custo.**</mark> **Ex.:** perdas por evaporação, sobras normais em virtude do corte de materiais etc.
+    - Perdas **Anormais (improdutivas)****:** Consumo realizado <mark style="background:#fff88f">**de forma anormal e involuntária**</mark>, não se confundindo com despesa (não é sacrifício voluntário para geração de receitas). **Ex.:** incêndios, furtos, deterioração de materiais etc. <mark style="background:rgba(255,0,0,0.25)">**Reconhecidas diretamente no Resultado.**</mark>
         - **Ex.:** O gasto com **mão de obra** durante um período de **greve** é uma **perda**, **não um custo.**
         - **Ex.:** O material deteriorado por um **defeito anormal e raro** de um equipamento provoca uma **perda**, e **não um custo.**
 
@@ -10028,7 +10028,7 @@ ___
 **2. Investimento** (p.2–3)
 
 - A matéria-prima recebida vai para o estoque, e tudo que é estocado é <mark>investimento</mark> (gasto ativado em função da vida útil ou de benefícios de períodos futuros). Investimento é um tipo de gasto, e a conversão é "instantânea".
-- ⚠️ O conceito de investimento **não é o mesmo** na Contabilidade de Custos e na Geral (Financeira). Na de Custos, o **estoque** e o **ativo imobilizado**, por exemplo, são tratados como investimento.
+- ⚠️ O conceito de investimento <mark style="background:rgba(255,0,0,0.25)">**não é o mesmo** na Contabilidade de Custos e na Geral</mark> (Financeira). Na de Custos, o **estoque** e o **ativo imobilizado**, por exemplo, são tratados como investimento.
 
 > [!quote]- Texto literal: Gasto, Desembolso e Investimento (TEC / Eliseu Martins, p.1–3)
 > **Gasto:** <mark style="background:rgba(255,0,0,0.25)">compra de um produto ou serviço qualquer</mark>, que <mark>gera sacrifício financeiro</mark> para a entidade (desembolso), sacrifício esse representado pela entrega ou promessa de entrega de ativos (normalmente dinheiro).
@@ -10050,7 +10050,7 @@ ___
 | Produto pronto | Vai para o estoque até ser vendido | Volta a ser **investimento** |
 | Venda do produto | Os R$ 30,00 de matéria-prima saem do estoque | <mark style="background:rgba(255,0,0,0.25)">**Despesa**</mark> |
 
-- ⚠️ **CPV é nome ruim.** Na DRE da Contabilidade Geral aparece "Custo dos Produtos Vendidos", mas o que se reconhece na venda é **despesa** (o somatório dos itens que compuseram o custo de fabricação do produto vendido). O PDF mantém o nome pela "fama", com o alerta de que se trata de despesa.
+- ⚠️ **CPV é nome ruim.** Na DRE da Contabilidade Geral aparece "Custo dos Produtos Vendidos", mas <mark style="background:rgba(255,0,0,0.25)">o que se reconhece na venda é **despesa**</mark> (o somatório dos itens que compuseram o custo de fabricação do produto vendido). O PDF mantém o nome pela "fama", com o alerta de que se trata de despesa.
 
 > [!quote]- Texto literal: Custo, Despesa e a nota sobre o CPV (TEC / Eliseu Martins, p.4–6)
 > **Custo:** <mark style="background:rgba(255,0,0,0.25)">gasto relativo a bem ou serviço utilizado na produção</mark> de outros bens ou serviços.
@@ -10078,7 +10078,7 @@ ___
 **5. Custo × despesa: a fronteira é o produto pronto** (p.7)
 
 - Regra de Silvério das Neves e Paulo Viceconti: <mark>todos os gastos feitos no produto até ele estar pronto são custos; a partir daí, despesas</mark>.
-- ⚠️ **Embalagem:** se o produto só é considerado pronto embalado (a embalagem faz parte do processo produtivo), é **custo**. Exemplo: leite longa vida (não se vende sem a caixa). Se o produto pode ser vendido com ou sem embalagem, a embalagem vem depois do processo produtivo e é **despesa**. Exemplo: embalagem para presente em loja de roupa.
+- ⚠️ **Embalagem:** se o produto só é considerado pronto embalado (a embalagem <mark style="background:#fff88f">faz parte do processo produtivo), é **custo**</mark>. Exemplo: leite longa vida (não se vende sem a caixa). Se o produto pode ser vendido com ou sem embalagem, a embalagem vem <mark style="background:#fff88f">depois do processo produtivo e é **despesa**</mark>. Exemplo: embalagem para presente em loja de roupa.
 - Na indústria (fábrica, escritório administrativo e equipe de vendas):
 
 | Custo (relacionado à fabricação) | Despesa (administração) |
@@ -10102,8 +10102,8 @@ O PDF avisa que essa distinção é cobrada algumas vezes em concursos.
 
 - <mark>Perda</mark> = gasto **anormal e involuntário**.
 - **Enchente** invade a fábrica e deteriora matéria-prima: anormal e involuntário → **perda**, contabilizada como **DESPESA**.
-- **Sobras de chapa metálica** após fabricar o produto: costumam ser chamadas de "perda", mas **não** são, pois são normais e esperadas (é impossível aproveitar toda a chapa). São contabilizadas como **CUSTO** do produto.
-- ⚠️ **Estrito × lato sensu:** em sentido estrito, perda é só a anormal; em sentido amplo, pode ser normal ou anormal. Se a banca falar em "perda normal", lembre:
+- **Sobras de chapa metálica** após fabricar o produto: costumam ser chamadas de "perda", mas <mark style="background:rgba(255,0,0,0.25)">**não** são, pois são normais e esperadas</mark> (é impossível aproveitar toda a chapa). São contabilizadas <mark style="background:#fff88f">como **CUSTO** do produto</mark>.
+- ⚠️ **Estrito × lato sensu:** <mark style="background:#fff88f">em sentido estrito, perda é só a anormal</mark>; em sentido amplo, pode ser normal ou anormal. Se a banca falar em "perda normal", lembre:
 
 | Tipo | Característica | Contabilização |
 | --- | --- | --- |
@@ -10160,7 +10160,7 @@ O PDF avisa que essa distinção é cobrada algumas vezes em concursos.
 - **DIRETOS** **⇒** Custos **aplicados diretamente aos produtos**; mensurados em relação a cada produto.
     - **Ex.:** matérias-primas, embalagens etc.
 
-- **INDIRETOS** **⇒** Custos que não são facilmente atribuídos a cada produto, necessitando de critérios para serem **rateados entre os produtos fabricados (critérios de rateio).**
+- **INDIRETOS** **⇒** Custos que não são facilmente atribuídos a cada produto, necessitando de critérios para serem <mark style="background:#fff88f">**rateados entre os produtos fabricados (critérios de rateio).**</mark>
     - **Ex.:** energia elétrica da fábrica, depreciação* de máquinas de produção, salários dos chefes de departamentos etc.
 
 ⚠️ Se uma fábrica produz um **ÚNICO** **Produto → Todos os Custos serão DIRETOS**.
@@ -10173,20 +10173,20 @@ Para ser classificado como **Custo Direto,** um elemento de custo **não precisa
 
 **3.2. Quanto ao Nível de Atividade (Volume de Produção)**
 
-- **FIXOS** **⇒** Custos cujos valores **não se alteram quando o volume de produção aumenta ou diminui,** permanecendo estáveis até o limite da capacidade instalada.
-    - ⚠️ **Não** quer dizer que **são imutáveis!** Mudanças em seus valores são decorrentes de outros fatores que não a variação no volume de produção. Ex.: Aluguéis, seguros, segurança etc.
-    - Exemplo do limite de capacidade: o aluguel de uma fábrica com capacidade para 1.000 unidades é custo fixo entre 0 e 1.000 unidades — o valor é o mesmo produzindo 0 ou 1.000. Para produzir 1.500 unidades, seria necessário alugar outro imóvel, e o custo deixa de ser fixo.
+- **FIXOS** **⇒** Custos cujos valores <mark style="background:#fff88f">**não se alteram quando o volume de produção aumenta ou diminui,**</mark> permanecendo estáveis até o limite da capacidade instalada.
+    - ⚠️ <mark style="background:rgba(255,0,0,0.25)">**Não** quer dizer que **são imutáveis!**</mark> Mudanças em seus valores são decorrentes de outros fatores que não a variação no volume de produção. Ex.: Aluguéis, seguros, segurança etc.
+    - Exemplo do limite de capacidade: o aluguel de uma fábrica com capacidade para 1.000 unidades é custo fixo entre 0 e 1.000 unidades — o valor é o mesmo produzindo 0 ou 1.000. Para produzir 1.500 unidades, seria necessário alugar outro imóvel, e <mark style="background:#fff88f">o custo deixa de ser fixo</mark>.
 
-- **VARIÁVEIS** **⇒** Custos cujos valores **variam de acordo com o nível de produção** da empresa, pois são utilizados diretamente na produção. Quanto maior a produção, maiores serão os custos variáveis totais. Ex.: materiais e a mão de obra utilizados no processo produtivo.
+- **VARIÁVEIS** **⇒** Custos cujos valores <mark style="background:#fff88f">**variam de acordo com o nível de produção**</mark> da empresa, pois são utilizados diretamente na produção. Quanto maior a produção, maiores serão os custos variáveis totais. Ex.: materiais e a mão de obra utilizados no processo produtivo.
 
-- - Para ser classificado como custo variável, um elemento não precisa, necessariamente, variar de forma absolutamente proporcional ao volume de produção; basta que haja uma forte correlação entre ambos (o volume de produção e o recurso utilizado).
+- - Para ser classificado como custo variável, um elemento <mark style="background:rgba(255,0,0,0.25)">não precisa, necessariamente, variar de forma absolutamente proporcional</mark> ao volume de produção; basta que haja uma forte correlação entre ambos (o volume de produção e o recurso utilizado).
 
 - **SEMIFIXOS** (misto escalonado) **⇒** Possuem **Valores Fixos dentro de uma faixa, mas variam se há mudança de faixa.**
     - Ex.: mão de obra do departamento de manutenção.  
           
         
 - **SEMIVARIÁVEIS** (misto composto) ⇒ São **Variáveis, mas possuem parcela fixa que existirá mesmo que nada seja pro****duzido.**
-    - Ex.: energia elétrica, que possui uma parte que varia conforme o volume produzido (máquinas) e outra parte que não depende da produção (iluminação).
+    - Ex.: energia elétrica, que possui uma parte que varia conforme o volume produzido (máquinas) e outra <mark style="background:#fff88f">parte que não depende da produção</mark> (iluminação).
 
 **3.2.1. Comportamento dos Custos Fixos e Custos Variáveis** 
 
@@ -10472,13 +10472,13 @@ O PDF destaca nos razonetes (p. 17–18): as entradas em "produtos em elaboraç�
 
 **Produção por Ordem**:
 - Empresa programa sua atividade produtiva a partir de encomendas específicas de cada cliente. Ex: Indústria naval.
-- Custos são acumulados numa conta específica para cada ordem de produção, deixando de receber custos quando a ordem estiver finalizada. => Custos são acumulados até a finalização da ordem, sendo transferidos posteriormente para estoque de produtos acabados.
+- Custos são acumulados numa conta específica para cada ordem de produção, deixando de receber custos quando a ordem estiver finalizada. => Custos são acumulados <mark style="background:#fff88f">até a finalização da ordem</mark>, sendo transferidos posteriormente para estoque de produtos acabados.
 
 **Produção Contínua:**
 
 - Produção em série de um produto ou linha de produtos;
 - Empresa produz para estoques e não para atender encomendas específicas de clientes. Ex: Industria Têxtil, Farmacêutica, Aço;
-- Custos são acumulados em contas representativas dos produtos ou linha de produtos, nunca havendo o encerramento dessas contas. => Ao final de cada mês os custos de produção são transferidos para estoques acabados
+- Custos são acumulados em contas representativas dos produtos ou linha de produtos, <mark style="background:#fff88f">nunca havendo o encerramento dessas contas</mark>. => Ao <span class="g-prazo">final de cada mês</span> os custos de produção são transferidos para estoques acabados
 
  **Produção Equivalente ou Equivalente de Produção**:
 
@@ -10628,7 +10628,7 @@ Exemplo do PDF (p. 1): custo fixo R$ 300,00, custo variável R$ 2,00 por unidade
 
 - **Receita** (R = 6q) passa pela origem (0, 0) e por (75, 450).
 - **Custo total** (C = 300 + 2q) começa em (0, 300), no valor do custo fixo, e passa por (75, 450).
-- As retas se cruzam em **(75, 450)**: é o PE. ⚠️ Para quantidades **maiores** que 75, a receita fica acima do custo (lucro); para **menores**, o custo fica acima da receita (prejuízo). O PDF avisa que essa interpretação de gráfico é muito cobrada.
+- As retas se cruzam em **(75, 450)**: é o PE. ⚠️ Para quantidades <mark style="background:#fff88f">**maiores** que 75, a receita fica acima do custo</mark> (lucro); para **menores**, o custo fica acima da receita (prejuízo). O PDF avisa que essa interpretação de gráfico é muito cobrada.
 
 **Contábil, econômico e financeiro** (p. 4–7). Em todos, o custo fixo vai no numerador e a MCu no denominador; muda só o numerador.
 
@@ -10639,7 +10639,7 @@ Exemplo do PDF (p. 1): custo fixo R$ 300,00, custo variável R$ 2,00 por unidade
 | **Financeiro (PEF)** | receita total = custo total − depreciação | (CF − depreciação) ÷ MCu | depreciação de R$ 100,00 nos fixos → (300 − 100) ÷ 4 |
 
 - <mark>PEE ≥ PEC ≥ PEF</mark> (p. 7): o econômico aumenta o numerador (soma o custo de capital); o financeiro diminui (tira o que não é desembolso, como a depreciação).
-- **Custo de oportunidade** (p. 5): quanto a empresa sacrificou de remuneração ao aplicar os recursos num investimento em vez de outro de risco semelhante. Exemplo do PDF: para produzir 50 mil canetas, a fábrica deixa de fazer 60 mil lápis; esses 60 mil lápis são o custo de oportunidade.
+- **Custo de oportunidade** (p. 5): <mark style="background:#fff88f">quanto a empresa sacrificou de remuneração</mark> ao aplicar os recursos num investimento em vez de outro de risco semelhante. Exemplo do PDF: para produzir 50 mil canetas, a fábrica deixa de fazer 60 mil lápis; esses 60 mil lápis são o custo de oportunidade.
 
 ⚠️ Quando o ponto de equilíbrio contábil resulta em valor fracionário (ex.: 7,5 dias) mas a unidade de medida do enunciado só admite valores inteiros (ex.: aluguel cobrado por diária integral), **arredonda-se para cima** — não é possível "empatar o jogo" com fração de diária, então o ponto de equilíbrio real passa a ser 8,0 dias.
 

@@ -120,10 +120,10 @@ Vale notar duas outras importantes relações:
 
 - **Escalas de mensuração** *(p. 15–25)*:
   - **Nominal** (qualitativa): apenas classifica/rotula, sem ordem (ex.: UF, estado civil).
-  - **Ordinal** (qualitativa): classifica com **hierarquia/ordem**, mas sem distância métrica definida entre categorias (ex.: grau de satisfação, escolaridade).
-  - **Intervalar** (quantitativa): diferenças fazem sentido, mas o **zero é arbitrário** (não indica ausência absoluta; razões não valem — ex.: temperatura em °C, ano calendário).
-  - **Razão** (quantitativa): possui **zero absoluto** (ausência da grandeza; razões fazem sentido — ex.: altura, renda, temperatura em Kelvin) (PC-PI 2026; TJ-MS 2024).
-- **Séries estatísticas — nomenclatura clássica** *(p. 27–31)*: **Histórica/Temporal/Cronológica** (varia o tempo), **Geográfica/Espacial/Territorial** (varia o local), **Específica/Categórica** (varia o fenômeno/espécie) e **Conjugada/Mista** (tabela de dupla entrada com dois ou mais fatores variando).
+  - **Ordinal** (qualitativa): <mark style="background:#fff88f">classifica com **hierarquia/ordem**</mark>, mas sem distância métrica definida entre categorias (ex.: grau de satisfação, escolaridade).
+  - **Intervalar** (quantitativa): diferenças fazem sentido, mas o <mark style="background:rgba(255,0,0,0.25)">**zero é arbitrário**</mark> (não indica ausência absoluta; <mark style="background:#fff88f">razões não valem</mark> — ex.: temperatura em °C, ano calendário).
+  - **Razão** (quantitativa): <mark style="background:#fff88f">possui **zero absoluto**</mark> (ausência da grandeza; razões fazem sentido — ex.: altura, renda, temperatura em Kelvin) (PC-PI 2026; TJ-MS 2024).
+- **Séries estatísticas — nomenclatura clássica** *(p. 27–31)*: **Histórica/Temporal/Cronológica** (<mark style="background:#fff88f">varia o tempo</mark>), **Geográfica/Espacial/Territorial** (<mark style="background:#fff88f">varia o local</mark>), **Específica/Categórica** (<mark style="background:#fff88f">varia o fenômeno/espécie</mark>) e **Conjugada/Mista** (tabela de dupla entrada com dois ou mais fatores variando).
 
 **3. As séries**
 
@@ -197,8 +197,8 @@ Vale notar duas outras importantes relações:
 
 - **Histograma com classes de amplitudes diferentes** *(p. 65–76)*: a <mark>**área** do retângulo representa a frequência</mark> (absoluta ou relativa) e a **altura** representa a **densidade de frequência** ($d_i = \frac{f_i}{h_i}$ ou $\frac{f_{r,i}}{h_i}$). Com amplitudes iguais, a altura é diretamente proporcional à frequência (TCU 2021).
 - **Escolha do gráfico por tipo de variável** *(p. 77–120)*:
-  - **Quantitativa contínua:** histograma, polígono de frequências, ogiva, ramo-e-folhas, *box plot*, dispersão. ⚠️ Gráfico de setores (pizza) ou barras separadas **não** são próprios para contínuas sem discretização/agrupamento (Senado 2008).
-  - **Qualitativa / Discreta:** colunas/barras (separadas), setores (pizza — partes de um todo, soma 100%), gráfico de bastões/hastes (discreta), diagrama de Pareto (barras em ordem decrescente + linha de frequência acumulada).
+  - **Quantitativa contínua:** histograma, polígono de frequências, ogiva, ramo-e-folhas, *box plot*, dispersão. ⚠️ Gráfico de setores (pizza) ou barras separadas <mark style="background:rgba(255,0,0,0.25)">**não** são próprios para contínuas</mark> sem discretização/agrupamento (Senado 2008).
+  - **Qualitativa / Discreta:** colunas/barras (separadas), setores (pizza — <mark style="background:#fff88f">partes de um todo, soma 100%</mark>), gráfico de bastões/hastes (discreta), diagrama de Pareto (<mark style="background:#fff88f">barras em ordem decrescente</mark> + linha de frequência acumulada).
 
 > [!tip]- Lupa FGV: leitura de histograma com classes desiguais e ogiva
 > **A ideia em uma frase:** no histograma, quem guarda a frequência é a **área** (base × altura), e na ogiva o eixo horizontal usa os **limites das classes** (não o ponto médio).
@@ -390,7 +390,7 @@ Vale notar duas outras importantes relações:
 
 **Complementos do curso RFB e recalibração FGV — Médias** *(Estratégia RFB · Estatística, PDF 3 — Médias, p. 3–125)*
 
-- **Padrão FGV em Médias** *(p. 34–108)*: a banca privilegia **média combinada de subgrupos** ($\bar{x}_{\text{global}} = \frac{n_1\bar{x}_1 + n_2\bar{x}_2}{n_1+n_2}$), **impacto de entrada/saída de elemento** ($\sum x_i = n\bar{x}$), **dados agrupados em classes** via ponto médio $PM_i$ (AMAZUL 2026; CGE-MA 2013) e **média geométrica** para taxas compostas (Câmara 2023; TCE-GO 2024; TCE-TO 2022).
+- **Padrão FGV em Médias** *(p. 34–108)*: a banca privilegia <mark style="background:#fff88f">**média combinada de subgrupos**</mark> ($\bar{x}_{\text{global}} = \frac{n_1\bar{x}_1 + n_2\bar{x}_2}{n_1+n_2}$), **impacto de entrada/saída de elemento** ($\sum x_i = n\bar{x}$), **dados agrupados em classes** via ponto médio $PM_i$ (AMAZUL 2026; CGE-MA 2013) e <mark style="background:#fff88f">**média geométrica**</mark> para taxas compostas (Câmara 2023; TCE-GO 2024; TCE-TO 2022).
 
 > [!tip]- Lupa FGV: atalho da soma total e armadilha da média das médias
 > **A ideia em uma frase:** sempre converta médias em **somas totais** ($S = n \cdot \bar{x}$) antes de juntar grupos, retirar outliers ou alterar elementos.
@@ -493,7 +493,7 @@ Vale notar duas outras importantes relações:
 
 **Complementos do curso RFB e recalibração FGV — Moda** *(Estratégia RFB · Estatística, PDF 5 — Moda, p. 3–61)*
 
-- **Padrão FGV em Moda** *(p. 8–55)*: cobrança direta em conjuntos discretos combinada com média/mediana (**SEFAZ-MG 2023**, **SEFAZ-AM 2022 Q23** — [[FGV 2022 - SEFAZ-AM - AFTE (Prova I)#Q23]]) e aplicação de **Czuber/King** em tabelas com classes (AMAZUL 2026; IBGE 2017; MP-BA 2017; DPE-RJ 2014).
+- **Padrão FGV em Moda** *(p. 8–55)*: cobrança direta em conjuntos discretos combinada com média/mediana (**SEFAZ-MG 2023**, **SEFAZ-AM 2022 Q23** — [[FGV 2022 - SEFAZ-AM - AFTE (Prova I)#Q23]]) e <mark style="background:#fff88f">aplicação de **Czuber/King**</mark> em tabelas com classes (AMAZUL 2026; IBGE 2017; MP-BA 2017; DPE-RJ 2014).
 
 > [!question]- Cobrado em prova (FGV, 9 questões inéditas do PDF Est. 05 — Moda; +2 compartilhadas com PDF 04)
 > - **Moda — Dados Não Agrupados e Agrupados em Classes (9):** **SEFAZ-MG 2023** (gab. E, p. 8) · MP-GO 2022 (gab. C, p. 9) · CBM-AM 2021 (gab. E, p. 10) · **SEFAZ-AM 2022** (gab. C, p. 11) · IMBEL 2021 (gab. E, p. 13) · AMAZUL 2026 (gab. B, p. 51) · IBGE 2017 (gab. D, p. 52) · MPE-BA 2017 (gab. B, p. 53) · DPE-RJ 2014 (gab. A, p. 54).
@@ -556,7 +556,7 @@ Vale notar duas outras importantes relações:
 
 **Complementos do curso RFB e recalibração FGV — Mediana, Separatrizes e Box Plot** *(Estratégia RFB · Estatística, PDF 4 — Medidas Separatrizes ou Quantis, p. 3–140)*
 
-- **Padrão FGV em Separatrizes e Box Plot** *(p. 45–138)*: a FGV testa com alta recorrência (i) **mediana em listas ordenadas e com frequências acumuladas** (SEFAZ-MG 2023 Q9 — [[FGV 2023 - SEFAZ-MG - AFRE Tributação (Gerais)#Q9]]; TCE-TO 2022; CGE-MA 2013), (ii) **interpolação linear de mediana/quartis em classes** (IBGE 2016; DPE-RJ 2014) e (iii) **leitura de Box Plot e detecção de *outliers*** via cercas $Q_1 - 1{,}5\cdot DIQ$ e $Q_3 + 1{,}5\cdot DIQ$ (**CGE-SP 2025**, **CVM 2024**, Câmara 2023, TRT-13 PB 2022).
+- **Padrão FGV em Separatrizes e Box Plot** *(p. 45–138)*: a FGV testa com alta recorrência (i) <mark style="background:#fff88f">**mediana em listas ordenadas e com frequências acumuladas**</mark> (SEFAZ-MG 2023 Q9 — [[FGV 2023 - SEFAZ-MG - AFRE Tributação (Gerais)#Q9]]; TCE-TO 2022; CGE-MA 2013), (ii) **interpolação linear de mediana/quartis em classes** (IBGE 2016; DPE-RJ 2014) e (iii) <mark style="background:#fff88f">**leitura de Box Plot e detecção de *outliers***</mark> via cercas $Q_1 - 1{,}5\cdot DIQ$ e $Q_3 + 1{,}5\cdot DIQ$ (**CGE-SP 2025**, **CVM 2024**, Câmara 2023, TRT-13 PB 2022).
 
 > [!tip]- Lupa FGV: Box Plot, assimetria visual e cercas de outliers
 > **A ideia em uma frase:** no Box Plot, a caixa vai de $Q_1$ a $Q_3$ (largura $= DIQ = Q_3 - Q_1$), a linha interna é a **mediana ($Q_2$)** e os *outliers* ficam fora de $[Q_1 - 1{,}5\,DIQ;\; Q_3 + 1{,}5\,DIQ]$.
@@ -670,9 +670,9 @@ $$CV = \frac{\sigma}{\mu} \times 100\% \quad (\text{pop.}) \qquad \text{ou} \qqu
 **5. Somar ou multiplicar por uma constante**
 
 **Propriedades das medidas de dispersão** (o que a banca testa com "somando/multiplicando uma constante" em todos os valores do conjunto):
-- Somar ou subtrair uma constante $k$ de todos os valores: amplitude, amplitude interquartílica, desvio médio, variância e desvio padrão **não mudam** — a dispersão continua a mesma, só desloca a régua toda.
-- Multiplicar ou dividir todos os valores por uma constante $k$: a variância fica multiplicada por **$k^2$**; amplitude, $A_{IQ}$, desvio médio e desvio padrão ficam multiplicados por **$|k|$** (não $k^2$).
-- Essas duas regras valem só para as medidas **absolutas**. O coeficiente de variação (relativa) faz o oposto: soma/subtração de constante **altera** o CV (muda a média sem mudar o desvio padrão), e multiplicação/divisão por constante **não altera** (desvio padrão e média mudam na mesma proporção — o $k$ cancela na divisão).
+- Somar ou subtrair uma constante $k$ de todos os valores: amplitude, amplitude interquartílica, desvio médio, variância e desvio padrão <mark style="background:rgba(255,0,0,0.25)">**não mudam**</mark> — a dispersão continua a mesma, só desloca a régua toda.
+- Multiplicar ou dividir todos os valores por uma constante $k$: <mark style="background:#fff88f">a variância fica multiplicada</mark> por **$k^2$**; amplitude, $A_{IQ}$, desvio médio e <mark style="background:rgba(255,0,0,0.25)">desvio padrão ficam multiplicados</mark> por **$|k|$** (não $k^2$).
+- Essas duas regras valem só para as medidas **absolutas**. O coeficiente de variação (relativa) faz o oposto: <mark style="background:rgba(255,0,0,0.25)">soma/subtração de constante **altera** o CV</mark> (muda a média sem mudar o desvio padrão), e multiplicação/divisão por constante **não altera** (desvio padrão e média mudam na mesma proporção — o $k$ cancela na divisão).
 
 > [!example] 📊 Figura: transformação linear na dispersão ($Y = aX + b$), CV e denominador amostral
 > Exemplo ilustrativo (sem lastro). Mostra por que somar constante desloca a curva sem mudar $\sigma$ (mas muda o CV), enquanto multiplicar estica $\sigma$ por $|a|$ e $\sigma^2$ por $a^2$ (mantendo o CV).
@@ -686,12 +686,12 @@ $$CV = \frac{\sigma}{\mu} \times 100\% \quad (\text{pop.}) \qquad \text{ou} \qqu
 
 **Complementos do curso RFB e recalibração FGV** *(Estratégia RFB · Estatística, PDF 6 — Medidas de Dispersão, p. 11, 28–38, 68–117)*
 
-- **Amplitude Total em dados agrupados em classes (duas convenções)** *(p. 11)*: pode ser calculada como $A_T = L_{\text{sup (última)}} - l_{\text{inf (primeira)}}$ ou como a diferença entre os pontos médios das classes extremas, $A_T = PM_{\text{última}} - PM_{\text{primeira}}$.
+- **Amplitude Total em dados agrupados em classes (duas convenções)** *(p. 11)*: pode ser calculada como $A_T = L_{\text{sup (última)}} - l_{\text{inf (primeira)}}$ ou como a <mark style="background:#fff88f">diferença entre os pontos médios das classes extremas</mark>, $A_T = PM_{\text{última}} - PM_{\text{primeira}}$.
 - **As três propriedades dos desvios (Média × Mediana)** *(p. 28–38)*:
   1. $\sum (x_i - \bar{x}) = 0$ — a soma algébrica dos desvios em relação à **média aritmética** é sempre zero (⚠️ **não** vale em geral para a mediana).
   2. $\sum (x_i - a)^2$ é **mínima** quando $a = \bar{x}$ (média aritmética).
   3. <mark>$\sum |x_i - a|$ (soma dos módulos dos desvios) é **mínima** quando $a = \text{Mediana}$</mark>; se $n$ é **par**, o mínimo é atingido em **qualquer valor no intervalo entre os dois termos centrais** (p. 33–35).
-- **Comparação de desvio-padrão sem conta (padrão AFRFB 2023 Q27)** *(p. 99)*: o desvio-padrão depende apenas do **espaçamento entre os termos** (nunca da ordem de grandeza ou do deslocamento por constante). Em amostras de mesmo tamanho, a que tiver passos menores/valores mais concentrados tem menor desvio-padrão, ainda que centrada em números muito maiores (ex.: $\{100, 101, 102, 103\}$ tem menor $\sigma$ que $\{1, 3, 5, 7\}$).
+- **Comparação de desvio-padrão sem conta (padrão AFRFB 2023 Q27)** *(p. 99)*: o desvio-padrão depende <mark style="background:#fff88f">apenas do **espaçamento entre os termos**</mark> (<mark style="background:rgba(255,0,0,0.25)">nunca da ordem de grandeza</mark> ou do deslocamento por constante). Em amostras de mesmo tamanho, a que tiver passos menores/valores mais concentrados tem menor desvio-padrão, ainda que centrada em números muito maiores (ex.: $\{100, 101, 102, 103\}$ tem menor $\sigma$ que $\{1, 3, 5, 7\}$).
 
 > [!tip]- Lupa FGV: comparação sem conta (Q27), desvios mínimos e denominador `N` × `n − 1`
 > **A ideia em uma frase:** na FGV, antes de abrir conta de desvio-padrão, teste as propriedades (passo/constante); e antes de dividir a variância, leia se o enunciado diz *"variância amostral"* ($n - 1$) ou *"média dos quadrados dos desvios"* ($N$).
@@ -855,14 +855,14 @@ Mede o grau de achatamento ou afilamento de uma distribuição em relação à *
 
 Medem o grau de **concentração** de uma variável não negativa (como renda, patrimônio ou **arrecadação de ICMS por contribuinte**) — tema clássico de provas fiscais (Estatística e Finanças Públicas).
 
-- **Curva de Lorenz:** plota no eixo horizontal a **% acumulada da população** (ordenada do menor para o maior valor) e no eixo vertical a **% acumulada da renda/arrecadação**.
+- **Curva de Lorenz:** plota no eixo horizontal a <mark style="background:#fff88f">**% acumulada da população**</mark> (ordenada do menor para o maior valor) e no eixo vertical a <mark style="background:#fff88f">**% acumulada da renda/arrecadação**</mark>.
   - A **diagonal de 45°** representa a **igualdade perfeita** (ex.: 40% da população detém exatamente 40% da renda).
   - Quanto mais afastada ("barriguda") a curva ficar abaixo da diagonal, **maior a desigualdade / concentração**.
 - **Índice de Gini ($G$):** razão entre a área $A$ (entre a diagonal e a curva de Lorenz) e a área total do triângulo inferior ($A + B = 0{,}5$):
   $$G = \frac{A}{A + B} = 2A, \qquad 0 \le G \le 1$$
   - **$G = 0$:** igualdade perfeita (todos têm o mesmo valor; curva coincide com a diagonal).
   - **$G = 1$:** concentração máxima (um único indivíduo/contribuinte detém 100% do total).
-  - **Propriedade de escala:** multiplicar a renda de todos por uma constante positiva $k$ **não altera** o Índice de Gini (é invariante à escala, mas somar constante positiva a todos **reduz** o Gini).
+  - **Propriedade de escala:** multiplicar a renda de todos por uma constante positiva $k$ <mark style="background:rgba(255,0,0,0.25)">**não altera** o Índice de Gini</mark> (é invariante à escala, mas somar constante positiva a todos <mark style="background:#fff88f">**reduz** o Gini</mark>).
 
 > [!example] 📊 Figura: curva de Lorenz e Índice de Gini
 > Figura ilustrativa (sem lastro). Visualização das áreas $A$ e $B$ e interpretação fiscal do coeficiente de Gini.
@@ -952,17 +952,17 @@ Dessas três regras decorrem as propriedades operacionais:
 
 $$P(A) = \frac{n(A)}{n(U)} = \frac{\text{nº de casos favoráveis}}{\text{nº de casos possíveis}}$$
 
-- **Definição Frequentista (ou Empírica):** baseada na repetição observada do experimento. Se um evento ocorre $n$ vezes em $N$ repetições, sua **frequência relativa** é:
+- **Definição Frequentista (ou Empírica):** baseada na <mark style="background:#fff88f">repetição observada do experimento</mark>. Se um evento ocorre $n$ vezes em $N$ repetições, sua **frequência relativa** é:
 
 $$f = \frac{n}{N}$$
 
-  - Pela aproximação empírica (ligada à **Lei dos Grandes Números**), quanto maior o número de repetições $N$, mais a frequência relativa se aproxima da probabilidade teórica:
+  - Pela aproximação empírica (ligada à <mark style="background:#fff88f">**Lei dos Grandes Números**</mark>), quanto maior o número de repetições $N$, mais a frequência relativa se aproxima da probabilidade teórica:
 
 $$P(A) = \lim_{N \to \infty} \frac{n}{N}$$
 
 **Complementos do curso RFB e recalibração FGV — Definições, Combinações de Eventos e Axiomas** *(Estratégia RFB · Estatística, PDF 8 — Probabilidade, p. 3–74)*
 
-- **Três definições de probabilidade** *(p. 8–24)*: **Clássica (Laplace)** (espaço finito e equiprovável: $P(A) = n(A)/n(\Omega)$), **Frequentista (Estatística)** (limite da frequência relativa quando $n \to \infty$) e **Subjetiva** (grau de crença pessoal).
+- **Três definições de probabilidade** *(p. 8–24)*: **Clássica (Laplace)** (<mark style="background:#fff88f">espaço finito e equiprovável</mark>: $P(A) = n(A)/n(\Omega)$), **Frequentista (Estatística)** (<mark style="background:#fff88f">limite da frequência relativa</mark> quando $n \to \infty$) e **Subjetiva** (<mark style="background:#fff88f">grau de crença pessoal</mark>).
 - **Identidades de união e complementar mais cobradas pela FGV** *(p. 39–74)*: $P(A \cup B) = P(A) + P(B) - P(A \cap B)$; inclusão-exclusão para 3 eventos $P(A \cup B \cup C) = P(A)+P(B)+P(C) - P(A\cap B) - P(A\cap C) - P(B\cap C) + P(A\cap B\cap C)$; e Leis de De Morgan $P(\bar{A} \cap \bar{B}) = 1 - P(A \cup B)$.
 
 > [!question]- Cobrado em prova (FGV, 27 questões únicas do PDF Est. 08 — Conceitos, Definições, Combinações e Axiomas)
@@ -1068,11 +1068,11 @@ $$P(B \mid A) = P(B) \iff P(A \cap B) = P(A) \cdot P(B)$$
 
   - **Ida e volta:** se são independentes, $P(A \cap B) = P(A)\cdot P(B)$; reciprocamente, se $P(A \cap B) = P(A)\cdot P(B)$, então são independentes.
   - **Extensão aos complementares:** se $A$ e $B$ são independentes, então $(A^c, B)$, $(A, B^c)$ e $(A^c, B^c)$ **<mark style="background:rgba(255,0,0,0.25)">também são independentes</mark>**.
-- **Independência de 3 eventos ($A, B, C$):** exige **todas** as quatro condições simultaneamente (independência **dois a dois** + independência da **tripla**):
+- **Independência de 3 eventos ($A, B, C$):** <mark style="background:#fff88f">exige **todas** as quatro condições</mark> simultaneamente (independência **dois a dois** + independência da **tripla**):
 
 $$P(A \cap B) = P(A)P(B), \quad P(A \cap C) = P(A)P(C), \quad P(B \cap C) = P(B)P(C) \quad \text{e} \quad P(A \cap B \cap C) = P(A)P(B)P(C)$$
 
-  - **Atenção:** saber apenas que $P(A \cap B \cap C) = P(A)P(B)P(C)$ **não** garante que $A, B, C$ sejam independentes (nem que sejam independentes dois a dois).
+  - **Atenção:** saber apenas que $P(A \cap B \cap C) = P(A)P(B)P(C)$ <mark style="background:rgba(255,0,0,0.25)">**não** garante que</mark> $A, B, C$ sejam independentes (nem que sejam independentes dois a dois).
 
 > [!example]- 📊 Gráfico: excludentes × independentes × nem um nem outro (um lançamento de dado)
 > Exemplo ilustrativo (sem lastro). Os números saem das fórmulas da tabela acima.
@@ -1207,8 +1207,8 @@ $$P(A_i \mid B) = \frac{P(B \mid A_i) \cdot P(A_i)}{\sum_{j=1}^{n} P(B \mid A_j)
 
 **Complementos do curso RFB e recalibração FGV — Condicional, Probabilidade Total, Bayes e Independência** *(Estratégia RFB · Estatística, PDF 8 — Probabilidade, p. 75–183)*
 
-- **Padrão FGV em Probabilidade Condicional e Bayes** *(p. 114–144)*: maior concentração de questões da prova fiscal e de controle (**AFRFB 2023**, **ATRFB 2023**, **TCE-RR 2025** ×5, **CGM Cuiabá 2025**, **TCE-ES 2022**, **TCE-TO 2022**). A banca usa tabelas de contingência ($2\times 2$), testes diagnósticos (sensibilidade/especificidade/falso positivo) e urnas/extrações sem reposição.
-- **Independência × Exclusão Mútua** *(p. 145–175)*: dois eventos $A$ e $B$ com $P(A) > 0$ e $P(B) > 0$ são **independentes** se $P(A \cap B) = P(A)\cdot P(B)$ (equivalente a $P(A \mid B) = P(A)$), e **mutuamente excludentes** se $P(A \cap B) = 0$. Logo, dois eventos possíveis **nunca** podem ser simultaneamente independentes e mutuamente excludentes.
+- **Padrão FGV em Probabilidade Condicional e Bayes** *(p. 114–144)*: maior concentração de questões da prova fiscal e de controle (**AFRFB 2023**, **ATRFB 2023**, **TCE-RR 2025** ×5, **CGM Cuiabá 2025**, **TCE-ES 2022**, **TCE-TO 2022**). A banca usa <mark style="background:#fff88f">tabelas de contingência</mark> ($2\times 2$), testes diagnósticos (sensibilidade/especificidade/falso positivo) e urnas/extrações sem reposição.
+- **Independência × Exclusão Mútua** *(p. 145–175)*: dois eventos $A$ e $B$ com $P(A) > 0$ e $P(B) > 0$ são **independentes** se $P(A \cap B) = P(A)\cdot P(B)$ (equivalente a $P(A \mid B) = P(A)$), e **mutuamente excludentes** se $P(A \cap B) = 0$. Logo, dois eventos possíveis <mark style="background:rgba(255,0,0,0.25)">**nunca** podem ser simultaneamente independentes e mutuamente excludentes</mark>.
 
 > [!tip]- Lupa FGV: árvore de Bayes, teste diagnóstico e a pegadinha da independência
 > **A ideia em uma frase:** se o enunciado já restringe o universo ("sabendo que deu positivo...", "dado que foi sorteado..."), o denominador vira a soma apenas dos ramos que satisfazem a condição (Bayes).
@@ -1257,8 +1257,8 @@ Quando o espaço amostral é **contínuo** (um segmento de reta, uma região pla
 
 $$P(A) = \frac{\text{Comprimento / Área / Volume de } A}{\text{Comprimento / Área / Volume de } \Omega}$$
 
-- **Consequência direta (ponte com contínuas):** um ponto isolado tem área zero, logo $P(X = x_0) = 0$ — mesmo que o ponto pertença ao espaço amostral (ver [[#Axiomas de Kolmogorov e Propriedades]] e [[#Distribuições Contínuas]]).
-- **Aplicação típica em prova:** problemas de encontro em intervalos de tempo (quadrado $[0, T] \times [0, T]$ com faixa $|x - y| \le d$) ou áreas sob funções densidade de probabilidade (f.d.p.) triangulares/retangulares, onde a área total sob o gráfico vale sempre **$1$**.
+- **Consequência direta (ponte com contínuas):** <mark style="background:#fff88f">um ponto isolado tem área zero</mark>, logo $P(X = x_0) = 0$ — mesmo que o ponto pertença ao espaço amostral (ver [[#Axiomas de Kolmogorov e Propriedades]] e [[#Distribuições Contínuas]]).
+- **Aplicação típica em prova:** problemas de encontro em intervalos de tempo (quadrado $[0, T] \times [0, T]$ com faixa $|x - y| \le d$) ou áreas sob funções densidade de probabilidade (f.d.p.) triangulares/retangulares, onde a <mark style="background:#fff88f">área total sob o gráfico</mark> vale sempre **$1$**.
 
 (https://www.tecconcursos.com.br/aulas/materias/61/assuntos/9328?indice=1&materia=882)
 
@@ -1275,7 +1275,7 @@ $$P(A) = \frac{\text{Comprimento / Área / Volume de } A}{\text{Comprimento / Á
 
 **1. Esperança, variância e covariância**
 
-- **Função de Distribuição Acumulada (FDA):** $F(x) = P(X \le x)$ (monótona não decrescente, de $0$ a $1$; mediana é o valor com $F(\text{Med}) \ge 0{,}5$ e $P(X \ge \text{Med}) \ge 0{,}5$).
+- **Função de Distribuição Acumulada (FDA):** $F(x) = P(X \le x)$ (<mark style="background:#fff88f">monótona não decrescente</mark>, de $0$ a $1$; mediana é o valor com $F(\text{Med}) \ge 0{,}5$ e $P(X \ge \text{Med}) \ge 0{,}5$).
 - **Esperança Matemática ($\mu = E(X) = \sum x \cdot P(X = x)$) e Variância ($\sigma^2 = \text{Var}(X) = E(X^2) - [E(X)]^2$):**
   - $E(k) = k$, $E(aX + b) = aE(X) + b$, $E(X \pm Y) = E(X) \pm E(Y)$ (sempre!).
   - Se $X, Y$ são **independentes**: $E(X \cdot Y) = E(X) \cdot E(Y)$.
@@ -1286,7 +1286,7 @@ $$\text{Cov}(X, Y) = E(XY) - E(X)E(Y), \qquad \rho(X, Y) = \frac{\text{Cov}(X, Y
 
 $$\text{Var}(X + Y) = \text{Var}(X) + \text{Var}(Y) + 2\,\text{Cov}(X, Y), \qquad \text{Var}(X - Y) = \text{Var}(X) + \text{Var}(Y) - 2\,\text{Cov}(X, Y)$$
 
-  - Se $X, Y$ são **independentes**, então $\text{Cov}(X, Y) = 0$, $\rho = 0$ e $\text{Var}(X \pm Y) = \text{Var}(X) + \text{Var}(Y)$ (**soma** mesmo na diferença!).
+  - Se $X, Y$ são **independentes**, então $\text{Cov}(X, Y) = 0$, $\rho = 0$ e $\text{Var}(X \pm Y) = \text{Var}(X) + \text{Var}(Y)$ (<mark style="background:rgba(255,0,0,0.25)">**soma** mesmo na diferença</mark>!).
 - **Distribuição Multinomial (generalização da Binomial para $k$ categorias):** em $N$ ensaios independentes com probabilidades $p_1 + \dots + p_k = 1$ e contagens $n_1 + \dots + n_k = N$:
 
 $$P(X_1 = n_1, \dots, X_k = n_k) = \frac{N!}{n_1!\,n_2!\dots n_k!}\,p_1^{n_1} p_2^{n_2}\dots p_k^{n_k}$$
@@ -1346,17 +1346,17 @@ Variável aleatória **discreta** assume valores **enumeráveis** (contagem: 0, 
 
 - **Combinação linear de V.A.s e Covariância** *(PDF 9, p. 137–154)*:
   - $\text{Var}(aX \pm bY) = a^2\text{Var}(X) + b^2\text{Var}(Y) \pm 2ab\,\text{Cov}(X, Y)$ e $\text{Cov}(aX + b,\, cY + d) = a \cdot c \cdot \text{Cov}(X, Y)$.
-  - **Teste do sinal da correlação:** se $\text{Var}(X + Y) < \text{Var}(X) + \text{Var}(Y)$, então $\text{Cov}(X, Y) < 0$ (variáveis **negativamente correlacionadas** — IBGE).
-- **Variância da Hipergeométrica (fator de correção para população finita)** *(PDF 10, p. 79–82)*: sendo $p = S/N$ e $q = 1 - p$, a variância é a da Binomial multiplicada pelo fator de correção $(N - n)/(N - 1) < 1$:
+  - **Teste do sinal da correlação:** se $\text{Var}(X + Y) < \text{Var}(X) + \text{Var}(Y)$, então $\text{Cov}(X, Y) < 0$ (variáveis <mark style="background:#fff88f">**negativamente correlacionadas**</mark> — IBGE).
+- **Variância da Hipergeométrica (fator de correção para população finita)** *(PDF 10, p. 79–82)*: sendo $p = S/N$ e $q = 1 - p$, a variância é a da Binomial <mark style="background:#fff88f">multiplicada pelo fator de correção</mark> $(N - n)/(N - 1) < 1$:
   $$\text{Var}(X) = n \cdot p \cdot q \cdot \frac{N - n}{N - 1}$$
   Quando $N \gg n$, o fator tende a $1$ e a Hipergeométrica se aproxima da Binomial. Limites do suporte: $\max\{0,\, n - (N - S)\} \le k \le \min\{n, S\}$.
 - **Geométrica — falta de memória e parametrização alternativa** *(PDF 10, p. 68–74)*:
-  - **Falta de memória:** $P(X = m + k \mid X > m) = P(X = k)$ e $P(X \ge k) = q^{k-1}$ (DPE-RJ 2018: já havendo 18 pessoas na fila, a chance de atingir 20 é igual a $P(X = 2) = q \cdot p$).
+  - <mark style="background:#fff88f">**Falta de memória:**</mark> $P(X = m + k \mid X > m) = P(X = k)$ e $P(X \ge k) = q^{k-1}$ (DPE-RJ 2018: já havendo 18 pessoas na fila, a chance de atingir 20 é igual a $P(X = 2) = q \cdot p$).
   - **Parametrização alternativa (nº de fracassos antes do 1º sucesso):** $P(X = k) = q^k \cdot p$ ($k = 0, 1, 2, \dots$), com $E(X) = q/p$.
 - **Poisson — propriedade aditiva, mudança de escala e sobredispersão** *(PDF 10, p. 107–117)*:
-  - Se $X \sim \text{Poisson}(\lambda_1)$ e $Y \sim \text{Poisson}(\lambda_2)$ são **independentes**, então $X + Y \sim \text{Poisson}(\lambda_1 + \lambda_2)$. Mudando o tamanho do intervalo por um fator $c$, a taxa vira $c \cdot \lambda$ (SEFAZ-AM 2022 Q28).
+  - Se $X \sim \text{Poisson}(\lambda_1)$ e $Y \sim \text{Poisson}(\lambda_2)$ são **independentes**, então $X + Y \sim \text{Poisson}(\lambda_1 + \lambda_2)$. Mudando o tamanho do intervalo por um fator $c$, <mark style="background:#fff88f">a taxa vira</mark> $c \cdot \lambda$ (SEFAZ-AM 2022 Q28).
   - <mark>**Sobredispersão**</mark> (TCE-ES 2022): na Poisson, $\text{Var}(X) = E(X) = \lambda$; quando a variância observada é muito maior que a média (razão $R = s^2 / \bar{x} > 1$, na questão $R > 2$), há **sobredispersão** e os dados não se ajustam bem à Poisson.
-- **Distribuição Binomial Negativa (ou de Pascal)** *(PDF 10, p. 118–124)*: modela o **número total de ensaios $X$ até obter o $k$-ésimo sucesso** (generaliza a Geométrica, que é o caso $k = 1$; na Binomial fixa-se $n$ e conta-se $k$, na Binomial Negativa fixa-se $k$ e conta-se $n$):
+- **Distribuição Binomial Negativa (ou de Pascal)** *(PDF 10, p. 118–124)*: modela o **número total de ensaios $X$ <mark style="background:#fff88f">até obter o</mark> $k$-ésimo sucesso** (generaliza a Geométrica, que é o caso $k = 1$; na Binomial fixa-se $n$ e conta-se $k$, na Binomial Negativa fixa-se $k$ e conta-se $n$):
   $$P(X = x) = \binom{x - 1}{k - 1} p^k q^{x - k} \quad (x = k, k+1, \dots), \qquad E(X) = \frac{k}{p}, \qquad \text{Var}(X) = \frac{k \cdot q}{p^2}$$
 - **Binomial pelo complementar ("mais de um sucesso" — padrão AFRFB 2023 Q29)** *(PDF 10, p. 44)*:
   $$P(X > 1) = 1 - P(X = 0) - P(X = 1) = 1 - q^n - n \cdot p \cdot q^{n-1}$$
@@ -1537,15 +1537,15 @@ Variável aleatória **contínua** assume qualquer valor dentro de um intervalo 
 
 **Complementos do curso RFB e recalibração FGV** *(Estratégia RFB · Estatística, PDF 11 — Distribuições Contínuas, p. 15–144)*
 
-- **Teorema de Fisher-Cochran (amostra aleatória de população Normal — base da AFRFB 2023 Q30)** *(p. 116–123)*: se $X_1, \dots, X_n \stackrel{\text{i.i.d.}}{\sim} N(\mu, \sigma^2)$ e $Q = \sum_{i=1}^n (X_i - \bar{X})^2 = (n - 1)S^2$, então:
+- **Teorema de Fisher-Cochran (<mark style="background:#fff88f">amostra aleatória de população Normal</mark> — base da AFRFB 2023 Q30)** *(p. 116–123)*: se $X_1, \dots, X_n \stackrel{\text{i.i.d.}}{\sim} N(\mu, \sigma^2)$ e $Q = \sum_{i=1}^n (X_i - \bar{X})^2 = (n - 1)S^2$, então:
   1. $\bar{X} \sim N\!\left(\mu,\, \frac{\sigma^2}{n}\right)$;
   2. $\frac{Q}{\sigma^2} = \frac{(n - 1)S^2}{\sigma^2} \sim \chi^2_{n-1}$;
   3. <mark>$\bar{X}$ e $Q$ (logo, $\bar{X}$ e $S^2$) são **independentes**</mark>.
-- **Teorema Central do Limite (TCL)** *(p. 103–109)*: para $X_1, \dots, X_n$ i.i.d. com média $\mu$ e variância $\sigma^2$ finitas (qualquer que seja a distribuição original) e $n$ suficientemente grande, $\bar{X} \approx N(\mu, \sigma^2/n)$ e $\sum X_i \approx N(n\mu, n\sigma^2)$.
+- **Teorema Central do Limite (TCL)** *(p. 103–109)*: para $X_1, \dots, X_n$ i.i.d. com média $\mu$ e variância $\sigma^2$ finitas (<mark style="background:rgba(255,0,0,0.25)">qualquer que seja a distribuição original</mark>) e $n$ <span class="g-cond">suficientemente grande</span>, $\bar{X} \approx N(\mu, \sigma^2/n)$ e $\sum X_i \approx N(n\mu, n\sigma^2)$.
 - **Relações cobradas pela FGV** *(p. 54, 88, 141)*:
   - **Soma de $n$ Exponenciais independentes** $\text{Exp}(\lambda)$ segue **Gama($n, \lambda$)** (TRT-13 PB 2022).
   - **Lognormal:** se $\ln(X) \sim N(\mu, \sigma^2)$, padroniza-se $\ln(X)$ para consultar a tabela Normal $\Phi$ (CGU 2021).
-  - **Álgebra da $F$ de Snedecor:** se $X \sim \chi^2_n$ e $Y \sim \chi^2_m$ são independentes, então $F = \frac{X/n}{Y/m} = \frac{mX}{nY} \sim F_{n, m}$ (⚠️ atenção à inversão de $m$ e $n$ na simplificação — TRT-16 MA 2022).
+  - **Álgebra da $F$ de Snedecor:** se $X \sim \chi^2_n$ e $Y \sim \chi^2_m$ são independentes, então $F = \frac{X/n}{Y/m} = \frac{mX}{nY} \sim F_{n, m}$ (⚠️ <mark style="background:rgba(255,0,0,0.25)">atenção à inversão</mark> de $m$ e $n$ na simplificação — TRT-16 MA 2022).
 
 > [!tip]- Lupa FGV: Fisher-Cochran (Q30), padronização e álgebra de $\chi^2 / t / F$
 > **A ideia em uma frase:** na FGV, população Normal dá três resultados simultâneos (Fisher-Cochran), padronização usa $\sigma$ (não $\sigma^2$) e a razão de duas $\chi^2$ inverte os graus de liberdade na fração ($mX / nY$).
@@ -1642,9 +1642,9 @@ $$f_Y(y) = \frac{f_X(\sqrt{y}) + f_X(-\sqrt{y})}{2\sqrt{y}}, \quad y > 0$$
 ## Técnicas de Amostragem e Erros Amostrais
 
 - **Erro Amostral vs. Erro Não Amostral vs. Viés:**
-  - **Erro amostral ($e = \hat{\theta} - \theta$):** inerente ao fato de usar apenas uma amostra em vez do censo; é aleatório, mensurável pelo plano amostral, **diminui com o aumento de $n$** e é **nulo no censo**.
-  - **Erro não amostral (sistemático / alheio à amostragem):** decorre de falhas no processo (especificação incorreta da população, erro de cobertura / *selection bias*, não-resposta, *volunteer bias*, *attrition bias*). **Não** é reduzido aumentando $n$ e **existe mesmo no censo**.
-  - **Viés do estimador ($b(\hat{\theta}) = E(\hat{\theta}) - \theta$):** tendência sistemática da fórmula do estimador; pode e deve ser evitado (ver `## Estimação Pontual`).
+  - **Erro amostral ($e = \hat{\theta} - \theta$):** inerente ao fato de usar apenas uma amostra em vez do censo; é aleatório, mensurável pelo plano amostral, **diminui com o aumento de $n$** e é <mark style="background:#fff88f">**nulo no censo**</mark>.
+  - **Erro não amostral (sistemático / alheio à amostragem):** decorre de falhas no processo (especificação incorreta da população, erro de cobertura / *selection bias*, não-resposta, *volunteer bias*, *attrition bias*). <mark style="background:rgba(255,0,0,0.25)">**Não** é reduzido</mark> aumentando $n$ e <mark style="background:#fff88f">**existe mesmo no censo**</mark>.
+  - **Viés do estimador ($b(\hat{\theta}) = E(\hat{\theta}) - \theta$):** <mark style="background:#fff88f">tendência sistemática da fórmula do estimador</mark>; pode e deve ser evitado (ver `## Estimação Pontual`).
 
 ### Amostragem Probabilística (cada elemento tem probabilidade conhecida e $> 0$ de ser sorteado)
 
@@ -1668,7 +1668,7 @@ $$f_Y(y) = \frac{f_X(\sqrt{y}) + f_X(-\sqrt{y})}{2\sqrt{y}}, \quad y > 0$$
 
 - **Conveniência (acessibilidade):** seleciona quem está mais próximo/acessível; sem rigor estatístico.
 - **Julgamento (intencional):** pesquisador escolhe segundo **critério próprio**.
-- **Cotas:** respeita as **proporções** dos subgrupos da população (como na estratificada proporcional), **mas** a seleção final dentro de cada cota é **não probabilística**.
+- **Cotas:** respeita as **proporções** dos subgrupos da população (como na estratificada proporcional), **mas** a seleção final dentro de cada cota é <mark style="background:rgba(255,0,0,0.25)">**não probabilística**</mark>.
 - **Tipicidade:** seleciona casos julgados "típicos" ou representativos de cada subgrupo.
 - **Voluntários:** próprios indivíduos se oferecem para responder (gera **viés de autosseleção**).
 - **Bola de Neve (*snowball*):** participantes iniciais indicam conhecidos; útil para **populações raras ou de difícil acesso**.
@@ -1681,12 +1681,12 @@ $$f_Y(y) = \frac{f_X(\sqrt{y}) + f_X(-\sqrt{y})}{2\sqrt{y}}, \quad y > 0$$
 - **Alocação na Amostragem Estratificada** *(p. 20–30)*:
   - **Uniforme:** $n_i = n / L$ (mesmo tamanho em todos os $L$ estratos).
   - **Proporcional:** $n_i = n \cdot \frac{N_i}{N}$ (proporcional ao tamanho do estrato; amostra autoponderada).
-  - **Ótima de Neyman:** minimiza a variância de $\bar{x}_{\text{est}}$ para $n$ fixo alocando mais unidades nos estratos **maiores e mais heterogêneos**: $n_i = n \cdot \frac{N_i S_i}{\sum_{j=1}^L N_j S_j}$ (com custos distintos $c_i$, divide-se por $\sqrt{c_i}$).
-- **Lei dos Grandes Números (LGN)** *(p. 3–13)*: para variáveis aleatórias i.i.d. com média $\mu$, à medida que $n \to \infty$, a média amostral $\bar{X}_n$ converge para $\mu$ — **em probabilidade** (LGN Fraca: $\lim_{n\to\infty} P(|\bar{X}_n - \mu| > \varepsilon) = 0$) e **quase certamente** (LGN Forte). ⚠️ Não confundir **LGN** (diz que $\bar{X}_n$ converge para o **valor** $\mu$) com **TCL** (diz que a **distribuição** padronizada de $\bar{X}_n$ converge para a **Normal**).
+  - **Ótima de Neyman:** minimiza a variância de $\bar{x}_{\text{est}}$ para $n$ fixo alocando mais unidades nos estratos <mark style="background:#fff88f">**maiores e mais heterogêneos**</mark>: $n_i = n \cdot \frac{N_i S_i}{\sum_{j=1}^L N_j S_j}$ (com custos distintos $c_i$, divide-se por $\sqrt{c_i}$).
+- **Lei dos Grandes Números (LGN)** *(p. 3–13)*: para variáveis aleatórias i.i.d. com média $\mu$, à medida que $n \to \infty$, a média amostral $\bar{X}_n$ converge para $\mu$ — <mark style="background:#fff88f">**em probabilidade**</mark> (LGN Fraca: $\lim_{n\to\infty} P(|\bar{X}_n - \mu| > \varepsilon) = 0$) e <mark style="background:#fff88f">**quase certamente**</mark> (LGN Forte). ⚠️ <mark style="background:rgba(255,0,0,0.25)">Não confundir **LGN**</mark> (diz que $\bar{X}_n$ converge para o **valor** $\mu$) com **TCL** (diz que a **distribuição** padronizada de $\bar{X}_n$ converge para a **Normal**).
 
 ## Distribuições Amostrais: Fator de Correção e Variância
 
-- **Fator de correção para população finita (amostragem sem reposição):** quando a população tem tamanho $N$ finito (regra prática: $n/N > 5\%$), multiplica-se a variância da média (ou proporção) amostral por $\frac{N - n}{N - 1}$:
+- **Fator de correção para população finita (<span class="g-cond">amostragem sem reposição</span>):** quando a população tem tamanho $N$ finito (regra prática: $n/N > 5\%$), multiplica-se a variância da média (ou proporção) amostral por $\frac{N - n}{N - 1}$:
 
 $$\text{Var}(\bar{X}) = \frac{\sigma^2}{n} \cdot \frac{N - n}{N - 1}, \qquad EP(\bar{X}) = \frac{\sigma}{\sqrt{n}} \cdot \sqrt{\frac{N - n}{N - 1}}$$
 
@@ -1711,8 +1711,8 @@ $$EQM(\hat{\theta}) = E\big[(\hat{\theta} - \theta)^2\big] = \text{Var}(\hat{\th
   - Para estimador não viesado ($b = 0$), $EQM(\hat{\theta}) = \text{Var}(\hat{\theta})$.
 
 - **Métodos de Estimação (comparativo direto):**
-  - **Método dos Momentos:** iguala momentos amostrais aos populacionais. Gera $\bar{X}$ para $\mu$ e $\frac{\sum(X_i - \bar{X})^2}{n}$ para $\sigma^2$ (**viesado**).
-  - **Método da Máxima Verossimilhança (EMV):** maximiza $L(\theta)$ / $\ln L(\theta)$. Gera $\hat{p}$ para proporção; na Normal, gera $\bar{X}$ para $\mu$ e $\frac{\sum(X_i - \bar{X})^2}{n}$ para $\sigma^2$ (**viesado**, mas consistente e assintoticamente eficiente).
+  - **Método dos Momentos:** <mark style="background:#fff88f">iguala momentos amostrais aos populacionais</mark>. Gera $\bar{X}$ para $\mu$ e $\frac{\sum(X_i - \bar{X})^2}{n}$ para $\sigma^2$ (**viesado**).
+  - **Método da Máxima Verossimilhança (EMV):** maximiza $L(\theta)$ / $\ln L(\theta)$. Gera $\hat{p}$ para proporção; na Normal, gera $\bar{X}$ para $\mu$ e $\frac{\sum(X_i - \bar{X})^2}{n}$ para $\sigma^2$ (**viesado**, <mark style="background:rgba(255,0,0,0.25)">mas consistente e assintoticamente eficiente</mark>).
   - **Método dos Mínimos Quadrados (MQO):** minimiza a soma dos quadrados dos desvios; gera $\bar{X}$ para $\mu$ e $\hat{p}$ para $p$.
 
 > [!warning]- Lupa: eficiência e EMV da variância
@@ -1817,7 +1817,7 @@ $$n = \left(\frac{z_{\alpha/2} \cdot \sigma}{e}\right)^2$$
 
 $$n = \frac{z_{\alpha/2}^2 \cdot p(1 - p)}{e^2}$$
 
-    - Sem estimativa prévia de $p$, adota-se o **pior caso (variância máxima)**: $p = 0{,}5 \implies p(1-p) = 0{,}25$ (sempre arredonde $n$ **para cima**).
+    - Sem estimativa prévia de $p$, adota-se o <mark style="background:#fff88f">**pior caso (variância máxima)**</mark>: $p = 0{,}5 \implies p(1-p) = 0{,}25$ (sempre arredonde $n$ <mark style="background:rgba(255,0,0,0.25)">**para cima**</mark>).
 
 **2. Os outros intervalos de confiança**
 
@@ -1839,7 +1839,7 @@ $$IC(\sigma^2) = \left[\frac{(n - 1)s^2}{\chi^2_{\text{sup}}} \; ; \; \frac{(n -
 **Complementos do curso RFB e recalibração FGV — Estimação** *(Estratégia RFB · Estatística, PDF 13 — Estimação Pontual e Intervalar, p. 36–191)*
 
 - **Propriedades extras do EMV (Máxima Verossimilhança)** *(p. 108, 116)*: possui <mark>**invariância**</mark> (se $\hat{\theta}$ é EMV de $\theta$, então $g(\hat{\theta})$ é EMV de $g(\theta)$) e **distribuição assintoticamente normal** (INPE 2024). Na Normal, o EMV de $(\mu, \sigma^2)$ é $\left(\bar{X},\; \frac{(n-1)s^2}{n}\right)$ (SES-MT 2024).
-- **Dualidade IC × Teste Bilateral (padrão AFRFB 2023 Q31)** *(p. 171–191)*: dado um IC de confiança $1 - \alpha$ (ex.: $95\% \implies \alpha = 5\%$), qualquer valor hipotético $\theta_0$ **dentro** do IC **não é rejeitado** no teste bilateral a $\alpha$; qualquer $\theta_0$ **fora** do IC **é rejeitado** a $\alpha$ ([[FGV 2023 - RFB - Auditor-Fiscal (Gerais)#Q31]]).
+- **Dualidade IC × Teste Bilateral (padrão AFRFB 2023 Q31)** *(p. 171–191)*: dado um IC de confiança $1 - \alpha$ (ex.: $95\% \implies \alpha = 5\%$), qualquer valor hipotético $\theta_0$ **dentro** do IC <mark style="background:rgba(255,0,0,0.25)">**não é rejeitado**</mark> no teste bilateral a $\alpha$; qualquer $\theta_0$ **fora** do IC <mark style="background:#fff88f">**é rejeitado**</mark> a $\alpha$ ([[FGV 2023 - RFB - Auditor-Fiscal (Gerais)#Q31]]).
 
 > [!tip]- Lupa FGV: EMV, dimensionamento de $n$ e dualidade IC × Teste (Q31)
 > **A ideia em uma frase:** na FGV, o EMV da variância divide por $n$ (escreve-se $\frac{n-1}{n}s^2$), o dimensionamento de proporção sem $p$ prévio usa $p=0{,}5$ com arredondamento **para cima**, e o IC decide o teste bilateral sem conta.
@@ -2121,8 +2121,8 @@ Compara simultaneamente as médias de **$k \ge 3$ grupos (tratamentos)** sem inf
 - **Hipóteses:**
   - $H_0: \mu_1 = \mu_2 = \dots = \mu_k$ (todas as médias populacionais são iguais — o fator não tem efeito).
   - $H_1:$ existe pelo menos um par $(i, j)$ com $\mu_i \ne \mu_j$ (**pelo menos uma média difere**).
-- **Pressupostos sobre os erros / observações:** **Independência**, **Normalidade** ($\varepsilon \sim N(0, \sigma^2)$) e **Homocedasticidade** (variâncias iguais nos $k$ grupos).
-  - **Alternativa não paramétrica:** quando os pressupostos falham (sem exigir normalidade nem homocedasticidade, apenas independência e escala pelo menos ordinal), usa-se o **Teste de Kruskal-Wallis** (extensão de Mann-Whitney para $k \ge 3$ grupos).
+- **Pressupostos sobre os erros / observações:** <mark style="background:#fff88f">**Independência**, **Normalidade**</mark> ($\varepsilon \sim N(0, \sigma^2)$) e <mark style="background:#fff88f">**Homocedasticidade**</mark> (variâncias iguais nos $k$ grupos).
+  - **Alternativa não paramétrica:** <span class="g-cond">quando os pressupostos falham</span> (sem exigir normalidade nem homocedasticidade, apenas independência e escala pelo menos ordinal), usa-se o <mark style="background:#fff88f">**Teste de Kruskal-Wallis**</mark> (extensão de Mann-Whitney para $k \ge 3$ grupos).
 
 ### Tabela ANOVA (One-Way) — $k$ grupos e $N = \sum_{i=1}^k n_i$ observações
 
@@ -2134,7 +2134,7 @@ Partição da variabilidade total: $SQ_{\text{Total}} = SQ_{\text{Trat}} + SQ_{\
 | **Dentro dos grupos (Erro / Resíduo)** | $N - k$ | $SQ_{\text{Erro}} = \sum_{i=1}^k \sum_{j=1}^{n_i} (x_{ij} - \bar{x}_i)^2$ | $QM_{\text{Erro}} = \frac{SQ_{\text{Erro}}}{N - k}$ | — |
 | **Total** | $N - 1$ | $SQ_{\text{Total}} = \sum_{i=1}^k \sum_{j=1}^{n_i} (x_{ij} - \bar{\bar{x}})^2$ | — | — |
 
-- Em grupos **balanceados** ($n$ repetições em cada um dos $k$ grupos), $N = k \cdot n$, logo $GL_{\text{Erro}} = k(n - 1)$ e $GL_{\text{Total}} = kn - 1$.
+- Em <mark style="background:#fff88f">grupos **balanceados**</mark> ($n$ repetições em cada um dos $k$ grupos), $N = k \cdot n$, logo $GL_{\text{Erro}} = k(n - 1)$ e $GL_{\text{Total}} = kn - 1$.
 
 > [!warning]- Lupa: 2 pegadinhas clássicas da ANOVA
 > 1. **Sempre unilateral à direita:** rejeita-se $H_0$ quando $F_{\text{obs}} > F_{\text{crítico}}(k-1,\, N-k)$, pois diferenças entre médias inflam apenas o numerador ($QM_{\text{Trat}}$).
@@ -2180,11 +2180,11 @@ $$r = \frac{n\sum X_i Y_i - \left(\sum X_i\right)\left(\sum Y_i\right)}{\sqrt{\l
 
 **Correlação parcial e autocorrelação**
 
-- **Correlação Parcial ($r_{XY,Z}$):** mede a relação linear direta entre $X$ e $Y$ **controlando (removendo) o efeito** de uma terceira variável confundidora $Z$:
+- **Correlação Parcial ($r_{XY,Z}$):** mede a relação linear direta entre $X$ e $Y$ <mark style="background:#fff88f">**controlando (removendo) o efeito**</mark> de uma terceira variável confundidora $Z$:
 
 $$r_{XY,Z} = \frac{r_{XY} - r_{XZ} \cdot r_{YZ}}{\sqrt{(1 - r_{XZ}^2)(1 - r_{YZ}^2)}}$$
 
-- **Autocorrelação (correlação serial):** mede a correlação de uma mesma variável $X$ consigo mesma ao longo do tempo ou do espaço. Em regressão, autocorrelação nos resíduos viola o pressuposto de independência dos erros (comum em séries temporais).
+- **Autocorrelação (correlação serial):** mede a correlação de uma mesma variável $X$ <mark style="background:#fff88f">consigo mesma ao longo do tempo</mark> ou do espaço. Em regressão, autocorrelação nos resíduos viola o pressuposto de independência dos erros (comum em séries temporais).
 
 > [!example] 📊 Figura: diagramas de dispersão e padrões do coeficiente de Pearson ($r$)
 > Figura ilustrativa (sem lastro). Destaque para o 4º quadro: relação quadrática forte (parábola) com $r = 0$ — $r = 0$ significa ausência de relação **linear**, nunca independência.
@@ -2233,7 +2233,7 @@ Medida **não paramétrica** de associação entre duas variáveis baseada nos *
 A regressão linear simples estima **como Y varia em função de X**, <mark class="prova" style="background:rgba(0,170,170,0.28)">ajustando uma reta: **Yᵢ = α + β·Xᵢ + εᵢ**</mark>, onde α é o coeficiente **linear** (intercepto, valor de Y quando X=0), β é o coeficiente **angular** (quanto Y varia para cada unidade de X) e εᵢ é o erro/resíduo de cada ponto em relação à reta.
 
 **Método dos mínimos quadrados** — a reta "que melhor ajusta" é a que **minimiza a soma dos quadrados dos resíduos** (as distâncias verticais entre os pontos observados e a reta). Fórmulas dos coeficientes:
-- β (angular) = Cov(X,Y) / Var(X) — covariância de X e Y dividida pela variância de X (repare a semelhança com o r de Pearson: aqui a razão não é normalizada pelos dois desvios padrão, só pelo de X).
+- β (angular) = Cov(X,Y) / Var(X) — covariância de X e Y dividida pela variância de X (repare a semelhança com o r de Pearson: aqui a razão não é normalizada pelos dois desvios padrão, <mark style="background:rgba(255,0,0,0.25)">só pelo de X</mark>).
 - α (linear) = ȳ − β·x̄ — a reta sempre passa pelo ponto (x̄, ȳ), a média das duas variáveis.
 
 **2. A qualidade do ajuste**
@@ -2253,8 +2253,8 @@ $$\text{Var}(\hat{\beta}) = \frac{\sigma^2}{\sum (X_i - \bar{X})^2}, \qquad \tex
 
 $$b = \frac{\sum X_i Y_i}{\sum X_i^2}$$
 
-  - **Pegadinha:** no modelo sem intercepto, **não há garantia** de que $\sum e_i = 0$ (diferente do modelo com intercepto $\hat{\alpha}$, em que $\sum e_i = 0$ sempre vale).
-- **Estimativa por Máxima Verossimilhança (EMV):** assumindo $\varepsilon_i \stackrel{\text{iid}}{\sim} N(0, \sigma^2)$, os estimadores $\hat{a}$ e $\hat{b}$ da EMV **coincidem** com os do MQO, mas o estimador da variância dos erros difere no denominador:
+  - **Pegadinha:** no modelo sem intercepto, <mark style="background:rgba(255,0,0,0.25)">**não há garantia**</mark> de que $\sum e_i = 0$ (diferente do modelo com intercepto $\hat{\alpha}$, em que $\sum e_i = 0$ sempre vale).
+- **Estimativa por Máxima Verossimilhança (EMV):** assumindo $\varepsilon_i \stackrel{\text{iid}}{\sim} N(0, \sigma^2)$, os estimadores $\hat{a}$ e $\hat{b}$ da EMV **coincidem** com os do MQO, mas o estimador da variância dos erros <mark style="background:rgba(255,0,0,0.25)">difere no denominador</mark>:
 
 $$\hat{\sigma}^2_{\text{EMV}} = \frac{\sum (Y_i - \hat{Y}_i)^2}{n} = \frac{SQR}{n} \quad (\text{viesado, ao contrário do } \frac{SQR}{n-2} \text{ do MQO})$$
 
@@ -2300,7 +2300,7 @@ Partição da variabilidade total: $SQT = SQM + SQR$.
 | Resíduos (Erro) | $n - 2$ | $SQR = \sum (Y_i - \hat{Y}_i)^2$ | $QMR = \frac{SQR}{n - 2}$ | — |
 | Total | $n - 1$ | $SQT = \sum (Y_i - \bar{Y})^2$ | $QMT = \frac{SQT}{n - 1}$ | — |
 
-- **Teste $F$ da regressão:** testa $H_0: \beta = 0$ contra $H_1: \beta \ne 0$. Se $F^* > F_{\text{crítico}}(1,\, n-2)$, rejeita-se $H_0$ (há relação linear significativa). Na regressão simples, $F^* = t^2$ do teste para $\beta$.
+- **Teste $F$ da regressão:** testa $H_0: \beta = 0$ contra $H_1: \beta \ne 0$. Se $F^* > F_{\text{crítico}}(1,\, n-2)$, rejeita-se $H_0$ (<mark style="background:#fff88f">há relação linear significativa</mark>). Na regressão simples, $F^* = t^2$ do teste para $\beta$.
 - **Coeficiente de Determinação Ajustado ($R^2_{\text{aj}}$):** ajusta $R^2$ pelos graus de liberdade:
 
 $$R^2_{\text{aj}} = 1 - \frac{SQR/(n - 2)}{SQT/(n - 1)} = 1 - \frac{QMR}{QMT} = 1 - \frac{n - 1}{n - 2}(1 - R^2)$$
@@ -2337,7 +2337,7 @@ Os resíduos $e_i = y_i - \hat{y}_i$ servem para diagnosticar as 4 suposições 
 
 - **Propriedades algébricas dos resíduos no MQO com intercepto** *(p. 64–72)*: <mark>$\sum e_i = 0$</mark>, $\sum X_i e_i = 0$, $\sum \hat{Y}_i e_i = 0$ e $\bar{\hat{Y}} = \bar{Y}$ (a reta ajustada passa obrigatoriamente por $(\bar{X}, \bar{Y})$).
 - **Relação entre $r$, $\hat{\beta}$ e $R^2$ (padrão AFRFB/ATRFB 2023)** *(p. 66–68, 100–105)*: na regressão simples, $\hat{\beta} = r \cdot \frac{s_Y}{s_X}$ e <mark>$R^2 = r^2 = \frac{SQM}{SQT} = 1 - \frac{SQR}{SQT}$</mark>. Em **AFRFB 2023 Q32** ([[FGV 2023 - RFB - Auditor-Fiscal (Gerais)#Q32]]), dado $r$ ou as somas de quadrados, calcula-se diretamente $R^2 = 0{,}57$; em **ATRFB 2023** (p. 67), $r = 0{,}9 \implies R^2 = 0{,}81 > 60\%$ (e o intercepto $a = 3{,}4$ não mede associação positiva — quem mede é o sinal de $b$).
-- **Consistência entre MQO e EMV** *(p. 60–61)*: sob $\varepsilon_i \stackrel{\text{iid}}{\sim} N(0, \sigma^2)$, os estimadores de $\alpha$ e $\beta$ por EMV coincidem com MQO, mas $\hat{\sigma}^2_{\text{EMV}} = \frac{SQR}{n}$ é viesado, enquanto $QMR = \frac{SQR}{n-2}$ é não viesado (TJ-MS 2024).
+- **Consistência entre MQO e EMV** *(p. 60–61)*: sob $\varepsilon_i \stackrel{\text{iid}}{\sim} N(0, \sigma^2)$, os estimadores de $\alpha$ e $\beta$ por EMV coincidem com MQO, mas $\hat{\sigma}^2_{\text{EMV}} = \frac{SQR}{n}$ <mark style="background:rgba(255,0,0,0.25)">é viesado</mark>, enquanto $QMR = \frac{SQR}{n-2}$ <mark style="background:#fff88f">é não viesado</mark> (TJ-MS 2024).
 
 > [!tip]- Lupa FGV: fechando Q32/AFRFB 2023 e pegadinhas clássicas de Regressão Simples
 > **A ideia em uma frase:** na FGV, quase toda questão de regressão simples gira em torno de três identidades: $\hat{\beta} = r \cdot \frac{s_Y}{s_X}$, $\hat{\alpha} = \bar{Y} - \hat{\beta}\bar{X}$ e $R^2 = r^2 = \frac{SQM}{SQT}$.
@@ -2372,19 +2372,19 @@ Os resíduos $e_i = y_i - \hat{y}_i$ servem para diagnosticar as 4 suposições 
 
 $$Y_i = \beta_0 + \beta_1 X_{1i} + \beta_2 X_{2i} + \dots + \beta_k X_{ki} + \varepsilon_i$$
 
-  - **Interpretação *ceteris paribus*:** $\beta_j$ mede a variação média de $Y$ para $+1$ unidade em $X_j$, **mantendo todas as demais explicativas constantes**.
-  - **Graus de liberdade e variância dos resíduos** *(p. 14–16)*: $GL_{\text{modelo}} = k$, $GL_{\text{resíduo}} = n - k - 1$ (ou $n - p$), $GL_{\text{total}} = n - 1$; $QMR = \frac{SQR}{n - k - 1}$ é estimador não viesado de $\sigma^2$, enquanto $\hat{\sigma}^2_{\text{EMV}} = \frac{SQR}{n}$ é viesado.
+  - **Interpretação *ceteris paribus*:** $\beta_j$ mede a variação média de $Y$ para $+1$ unidade em $X_j$, <mark style="background:#fff88f">**mantendo todas as demais explicativas constantes**</mark>.
+  - **Graus de liberdade e variância dos resíduos** *(p. 14–16)*: $GL_{\text{modelo}} = k$, $GL_{\text{resíduo}} = n - k - 1$ (ou $n - p$), $GL_{\text{total}} = n - 1$; $QMR = \frac{SQR}{n - k - 1}$ é <mark style="background:#fff88f">estimador não viesado</mark> de $\sigma^2$, enquanto $\hat{\sigma}^2_{\text{EMV}} = \frac{SQR}{n}$ é viesado.
   - **Coeficiente de Determinação Ajustado ($R^2_{\text{aj}}$):** penaliza a inclusão de variáveis irrelevantes:
 
 $$R^2_{\text{aj}} = 1 - \frac{SQR/(n - k - 1)}{SQT/(n - 1)} = 1 - \frac{n - 1}{n - k - 1}(1 - R^2)$$
 
-  - **Teste $F$ global × Teste $t$ individual** *(p. 21–25)*: o **Teste $F$** testa a significância **conjunta** ($H_0: \beta_1 = \beta_2 = \dots = \beta_k = 0$) com $F \sim F_{k,\, n-k-1}$; o **Teste $t$** testa a significância **individual** de cada $\beta_j$ ($H_0: \beta_j = 0$) com $t \sim t_{n-k-1}$ (TJ-AP 2024).
-  - **Multicolinearidade** *(p. 4–6, 24, 52)*: alta correlação linear entre variáveis explicativas ($X_i$ e $X_j$). **Não** causa viés nos estimadores de MQO, mas **infla as variâncias e erros padrão** dos coeficientes $\hat{\beta}_j$, tornando testes $t$ individualmente não significativos mesmo com $R^2$ alto e Teste $F$ significativo (BANESTES 2023). ⚠️ Se houver multicolinearidade **perfeita**, a matriz $(X'X)$ torna-se singular (não invertível) e o MQO não tem solução única.
+  - **Teste $F$ global × Teste $t$ individual** *(p. 21–25)*: o **Teste $F$** testa a <mark style="background:#fff88f">significância **conjunta**</mark> ($H_0: \beta_1 = \beta_2 = \dots = \beta_k = 0$) com $F \sim F_{k,\, n-k-1}$; o **Teste $t$** testa a <mark style="background:#fff88f">significância **individual**</mark> de cada $\beta_j$ ($H_0: \beta_j = 0$) com $t \sim t_{n-k-1}$ (TJ-AP 2024).
+  - **Multicolinearidade** *(p. 4–6, 24, 52)*: alta correlação linear entre variáveis explicativas ($X_i$ e $X_j$). <mark style="background:rgba(255,0,0,0.25)">**Não** causa viés</mark> nos estimadores de MQO, mas <mark style="background:#fff88f">**infla as variâncias e erros padrão**</mark> dos coeficientes $\hat{\beta}_j$, tornando testes $t$ individualmente não significativos mesmo com $R^2$ alto e Teste $F$ significativo (BANESTES 2023). ⚠️ Se houver multicolinearidade **perfeita**, a matriz $(X'X)$ torna-se singular (não invertível) e o MQO não tem solução única.
 
 - **Variáveis Binárias (Dummy) e Armadilha das Dummies** *(p. 30–41)*:
-  - Variável **dummy** assume valores $0$ (categoria de referência/base) ou $1$ (presença do atributo qualitativo), evitando ponderação numérica arbitrária de categorias.
+  - Variável **dummy** assume valores $0$ (<mark style="background:#fff88f">categoria de referência/base</mark>) ou $1$ (presença do atributo qualitativo), evitando ponderação numérica arbitrária de categorias.
   - <mark>**Regra $m - 1$ (armadilha da variável dummy)**</mark> *(p. 36–37)*: se um atributo qualitativo possui **$m$ categorias** e o modelo tem **intercepto $\beta_0$**, incluem-se no máximo **$m - 1$ variáveis dummy**. Incluir todas as $m$ dummies junto com o intercepto gera **multicolinearidade perfeita** ($\sum_{j=1}^m D_j = 1$). A categoria omitida é a **categoria de referência**, absorvida no intercepto $\beta_0$.
-  - **Dummy aditiva** ($\beta_0 + \delta D_i + \beta_1 X_i$): desloca o **intercepto** (retas paralelas). **Dummy interativa** ($\gamma D_i X_i$): altera a **inclinação** (coeficiente angular) entre os grupos.
+  - **Dummy aditiva** ($\beta_0 + \delta D_i + \beta_1 X_i$): <mark style="background:#fff88f">desloca o **intercepto**</mark> (retas paralelas). **Dummy interativa** ($\gamma D_i X_i$): <mark style="background:#fff88f">altera a **inclinação**</mark> (coeficiente angular) entre os grupos.
 
 - **Problema da Especificação e Elasticidade Log-Log** *(p. 42–48)*: escolha da forma funcional adequada entre $Y$ e $X$.
 
@@ -2395,13 +2395,13 @@ $$R^2_{\text{aj}} = 1 - \frac{SQR/(n - k - 1)}{SQT/(n - 1)} = 1 - \frac{n - 1}{n
 | **Log-Lin (Exponencial)** | $\ln Y = \alpha + \beta X$ | Taxa de crescimento relativa: $+1$ unidade em $X \implies \approx (100\beta)\%$ em $Y$ |
 | **Lin-Log** | $Y = \alpha + \beta \ln X$ | $+1\%$ em $X \implies \Delta Y \approx \beta / 100$ unidades |
 
-- **Transformação de Box-Cox** *(p. 49–55)*: família de transformações de potência aplicada à variável resposta $Y > 0$ para corrigir **heterocedasticidade**, **não normalidade** e **linearizar** relações não lineares:
+- **Transformação de Box-Cox** *(p. 49–55)*: família de transformações de potência aplicada à variável resposta $Y > 0$ para corrigir <mark style="background:#fff88f">**heterocedasticidade**, **não normalidade**</mark> e **linearizar** relações não lineares:
 
 $$Y^{(\lambda)} = \begin{cases} \dfrac{Y^\lambda - 1}{\lambda}, & \text{se } \lambda \ne 0 \\ \ln(Y), & \text{se } \lambda = 0 \end{cases}$$
 
   - Casos particulares cobrados: $\lambda = 1$ (sem transformação, linear), $\lambda = 0{,}5$ (raiz quadrada), <mark>$\lambda = 0$ (logaritmo natural $\ln Y$)</mark>, $\lambda = -1$ (inverso $1/Y$) (IBGE 2017, p. 50).
 
-- **Regressão Logística** *(p. 55–75)*: usada quando a variável dependente $Y$ é **qualitativa binária** ($Y \in \{0, 1\}$, ex.: inadimplência, fraude fiscal, doença), modelando a probabilidade de sucesso $p = P(Y = 1 \mid X) \in (0, 1)$.
+- **Regressão Logística** *(p. 55–75)*: usada quando a variável dependente $Y$ é <mark style="background:#fff88f">**qualitativa binária**</mark> ($Y \in \{0, 1\}$, ex.: inadimplência, fraude fiscal, doença), modelando a probabilidade de sucesso $p = P(Y = 1 \mid X) \in (0, 1)$.
   - **Função logística (sigmoide):** garante previsão sempre entre $0$ e $1$:
 
 $$p(X) = \frac{1}{1 + e^{-Z}} = \frac{e^Z}{1 + e^Z}, \qquad Z = \beta_0 + \beta_1 X_1 + \dots + \beta_k X_k$$
@@ -2444,27 +2444,27 @@ $$\text{logit}(p) = \ln\!\left(\frac{p}{1 - p}\right) = \beta_0 + \beta_1 X_1 + 
 
 *Fonte: Estratégia RFB · Estatística, PDF 17 — Séries Temporais (p. 3–109).*
 
-- **Modelo Clássico de Decomposição** *(p. 6–16)*: uma série temporal $Z_t$ combina 4 componentes: **Tendência ($T_t$)** (movimento de longo prazo), **Ciclo ($C_t$)** (oscilações plurianuais de médio/longo prazo sem período fixo), **Sazonalidade ($S_t$)** (flutuações periódicas regulares de curto prazo, ex.: meses/trimestres) e **Componente Irregular / Ruído ($a_t$)**.
+- **Modelo Clássico de Decomposição** *(p. 6–16)*: uma série temporal $Z_t$ combina 4 componentes: **Tendência ($T_t$)** (movimento de longo prazo), **Ciclo ($C_t$)** (<mark style="background:rgba(255,0,0,0.25)">oscilações plurianuais de médio/longo prazo sem período fixo</mark>), **Sazonalidade ($S_t$)** (<mark style="background:#fff88f">flutuações periódicas regulares de curto prazo</mark>, ex.: meses/trimestres) e **Componente Irregular / Ruído ($a_t$)**.
   - **Modelo Aditivo:** $Z_t = T_t + C_t + S_t + a_t$ — adequado quando a amplitude sazonal é **constante** ao longo do tempo.
-  - **Modelo Multiplicativo:** $Z_t = T_t \cdot C_t \cdot S_t \cdot a_t$ — adequado quando a amplitude sazonal cresce/decresce **proporcionalmente ao nível** da série (linearizável via $\ln Z_t$) (IBGE 2016).
+  - **Modelo Multiplicativo:** $Z_t = T_t \cdot C_t \cdot S_t \cdot a_t$ — adequado quando a amplitude sazonal cresce/decresce <mark style="background:#fff88f">**proporcionalmente ao nível**</mark> da série (linearizável via $\ln Z_t$) (IBGE 2016).
 - **Tendência e Suavização** *(p. 17–38)*:
   - <mark class="prova" style="background:rgba(0,170,170,0.28)">**Médias Móveis (MM):** substituem cada observação pela média de uma janela de $k$ períodos</mark> (reduzem ruído e eliminam sazonalidade de período $k$; perdem observações nas extremidades; **ATRFB 2023**, **TCU 2021**).
   - **Suavização Exponencial Simples (SES):** pondera observações com pesos que decaem exponencialmente no passado:
 
 $$\hat{Z}_{t+1} = \alpha Z_t + (1 - \alpha)\hat{Z}_t, \qquad 0 < \alpha < 1$$
 
-    - Quanto maior $\alpha$ (próximo de $1$), maior o peso do dado mais recente (reage rápido a mudanças); quanto menor $\alpha$ (próximo de $0$), maior a suavização. Extensões: **Holt** (adiciona tendência) e **Holt-Winters** (adiciona tendência + sazonalidade).
+    - Quanto maior $\alpha$ (próximo de $1$), <mark style="background:#fff88f">maior o peso do dado mais recente</mark> (reage rápido a mudanças); quanto menor $\alpha$ (próximo de $0$), <mark style="background:#fff88f">maior a suavização</mark>. Extensões: **Holt** (adiciona tendência) e **Holt-Winters** (adiciona tendência + sazonalidade).
 - **Operadores de Defasagem ($B$) e Diferença ($\Delta$)** *(p. 39–41)*:
   - **Retardo/Defasagem ($B$ ou $L$):** $B Z_t = Z_{t-1}$ e $B^k Z_t = Z_{t-k}$.
-  - **Diferença ($\Delta = 1 - B$):** $\Delta Z_t = Z_t - Z_{t-1}$. A 1ª diferença remove tendência linear; $\Delta^d = (1-B)^d$ remove tendência polinomial de grau $d$; a diferença sazonal $\Delta_s = 1 - B^s$ remove sazonalidade de período $s$.
+  - **Diferença ($\Delta = 1 - B$):** $\Delta Z_t = Z_t - Z_{t-1}$. A 1ª diferença remove tendência linear; $\Delta^d = (1-B)^d$ remove tendência polinomial de grau $d$; <mark style="background:#fff88f">a diferença sazonal</mark> $\Delta_s = 1 - B^s$ remove sazonalidade de período $s$.
 - **Estacionariedade (Fraca / de 2ª Ordem) e Ruído Branco** *(p. 42–47)*:
   - Uma série $Z_t$ é **fracamente estacionária** se satisfaz simultaneamente: (1) <mark>$E[Z_t] = \mu$ constante</mark>, (2) <mark>$\text{Var}(Z_t) = \sigma^2 < \infty$ constante</mark>, e (3) <mark>$\text{Cov}(Z_t, Z_{t+k}) = \gamma_k$ depende apenas da defasagem $k$</mark> (e não do tempo $t$).
-  - **Ruído Branco ($\varepsilon_t$):** $E[\varepsilon_t] = 0$, $\text{Var}(\varepsilon_t) = \sigma^2$ constante e $\gamma_k = 0$ para todo $k \ne 0$ (sem autocorrelação).
-  - **Passeio Aleatório (*Random Walk*, $Z_t = Z_{t-1} + \varepsilon_t$):** **não estacionário** ($\text{Var}(Z_t) = t\sigma^2$ cresce com o tempo; possui raiz unitária), mas sua 1ª diferença $\Delta Z_t = \varepsilon_t$ é ruído branco estacionário $\implies$ série integrada de ordem 1, $I(1)$ (TRT-16 MA 2022; CGE-SC 2023).
+  - **Ruído Branco ($\varepsilon_t$):** $E[\varepsilon_t] = 0$, $\text{Var}(\varepsilon_t) = \sigma^2$ constante e $\gamma_k = 0$ para todo $k \ne 0$ (<mark style="background:#fff88f">sem autocorrelação</mark>).
+  - **Passeio Aleatório (*Random Walk*, $Z_t = Z_{t-1} + \varepsilon_t$):** <mark style="background:rgba(255,0,0,0.25)">**não estacionário**</mark> ($\text{Var}(Z_t) = t\sigma^2$ cresce com o tempo; possui raiz unitária), mas <mark style="background:#fff88f">sua 1ª diferença</mark> $\Delta Z_t = \varepsilon_t$ é ruído branco estacionário $\implies$ série integrada de ordem 1, $I(1)$ (TRT-16 MA 2022; CGE-SC 2023).
 - **Autocovariância ($\gamma_k$), Autocorrelação (FAC, $\rho_k = \gamma_k/\gamma_0$) e Modelos $ARIMA(p, d, q)$** *(p. 48–106)*:
-  - $p$: ordem **Autorregressiva ($AR$)** — dependência em $p$ valores passados $Z_{t-1}, \dots, Z_{t-p}$ (estacionariedade do $AR(1)$: $|\phi_1| < 1$).
+  - $p$: <mark style="background:#fff88f">ordem **Autorregressiva ($AR$)**</mark> — dependência em $p$ valores passados $Z_{t-1}, \dots, Z_{t-p}$ (estacionariedade do $AR(1)$: $|\phi_1| < 1$).
   - $d$: ordem de **Integração ($I$)** — número de diferenciações $\Delta^d$ para tornar a série estacionária.
-  - $q$: ordem de **Médias Móveis ($MA$)** — dependência em $q$ choques passados $\varepsilon_{t-1}, \dots, \varepsilon_{t-q}$ (invertibilidade do $MA(1)$: $|\theta_1| < 1$; todo $MA(q)$ finito é sempre estacionário).
+  - $q$: ordem de **Médias Móveis ($MA$)** — dependência em $q$ choques passados $\varepsilon_{t-1}, \dots, \varepsilon_{t-q}$ (invertibilidade do $MA(1)$: $|\theta_1| < 1$; todo $MA(q)$ finito <mark style="background:rgba(255,0,0,0.25)">é sempre estacionário</mark>).
 
 Identificação Box-Jenkins pela FAC e FACP:
 

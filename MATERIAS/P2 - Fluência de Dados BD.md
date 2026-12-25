@@ -104,9 +104,9 @@ Fluxo: os **programas de aplicação** consultam ou manipulam (inserem, atualiza
 - **Controle de redundância:** <mark class="prova" style="background:rgba(0,170,170,0.28)">redundância é a duplicação desnecessária dos dados</mark> e pode levar à inconsistência; o SGBD deve controlá-la.
 - **Restrição de acesso não autorizado:** vale para quem é de fora (nenhum acesso) e para usuários do banco que só podem ver parte das informações.
 - **Processamento eficiente de consulta:** acesso eficiente e mecanismos de monitoramento e melhoria de desempenho.
-- **Backup e recuperação:** técnicas de recuperação em caso de falha ou erro (ex.: queda de energia no meio de uma compra) e ferramentas de backup contra falha de disco.
+- **Backup e recuperação:** técnicas de <mark style="background:#fff88f">recuperação em caso de falha ou erro</mark> (ex.: queda de energia no meio de uma compra) e ferramentas de backup contra falha de disco.
 - **Relacionamentos complexos:** o SGBD permite especificar relacionamentos entre os dados.
-- **Restrições de integridade:** regras que os dados devem obedecer (ex.: produto vencido não pode ser vendido; salário não pode ficar abaixo do mínimo).
+- **Restrições de integridade:** <mark style="background:#fff88f">regras que os dados devem obedecer</mark> (ex.: produto vencido não pode ser vendido; salário não pode ficar abaixo do mínimo).
 
 > [!example]- Prova anterior: FCC 2026 · ISS Manaus (Específicos) · Q2 (gab. C · preliminar)
 > **Trecho usado:** "Controle de redundância: redundância é a duplicação desnecessária dos dados e pode levar à inconsistência; o SGBD deve controlá-la."
@@ -332,7 +332,7 @@ O projeto de banco de dados representa a estrutura em três níveis de abstraç�
 
 - **Escala serializável:** execução intercalada que produz o mesmo resultado de alguma execução serial das transações; liga-se diretamente ao <mark>Isolamento</mark> (p. 96).
 - **Durabilidade:** obtida por <mark>redundância</mark> (replicação em memória estável, log); não por *triggers*, *timestamp* ou *two-phase locking*, que são de concorrência (p. 100 e 108–109).
-- **Controle de concorrência** previne a **exposição de dados transitórios** (dado ainda não confirmado lido por outra transação), não falhas de sistema nem de mídia (p. 104).
+- **Controle de concorrência** previne a **exposição de dados transitórios** (dado ainda não confirmado lido por outra transação), <mark style="background:rgba(255,0,0,0.25)">não falhas de sistema nem de mídia</mark> (p. 104).
 
 > [!tip]- Lupa: qual letra do ACID o cenário viola
 > **A ideia em uma frase:** pergunte o que deu errado: ficou pela metade, outro viu o que não devia, sumiu depois do commit ou quebrou uma regra.
@@ -377,7 +377,7 @@ O projeto de banco de dados representa a estrutura em três níveis de abstraç�
 
 - View = <mark>consulta salva</mark>, usada como tabela; não armazena dados e **sempre mostra dado atualizado**, porque o SGBD refaz a visão a cada consulta (p. 202–204). Serve para segurança (mostrar só algumas colunas ou linhas) e para simplificar consultas. **Algumas** views são atualizáveis (aceitam INSERT, UPDATE e DELETE), conforme a complexidade da consulta e o SGBD (p. 203).
 - `CREATE VIEW nome AS SELECT ...`; `CREATE OR REPLACE VIEW` cria ou substitui sem apagar antes, mantendo nome e permissões; `DROP VIEW` remove a definição e <mark>não afeta os dados</mark> das tabelas (p. 204–206). Manipular views é DDL; alguns chamam de VDL (*View Definition Language*) (p. 206).
-- `CREATE DATABASE` e `DROP DATABASE` também são DDL; o DROP remove o banco com todos os objetos, e os dois exigem permissão administrativa (p. 200–201).
+- `CREATE DATABASE` e `DROP DATABASE` <mark style="background:#fff88f">também são DDL</mark>; o DROP remove o banco com todos os objetos, e os dois exigem permissão administrativa (p. 200–201).
 
 **Triggers** *(Estratégia RFB · SQL, p. 207–211)*: <mark class="prova" style="background:rgba(0,170,170,0.28)">rotina executada **automaticamente** quando ocorre um evento numa tabela ou visão</mark>. É mais comum em DML (INSERT, UPDATE, DELETE), mas, segundo o PDF, <mark>também pode disparar em DDL</mark> (CREATE, ALTER) (p. 208).
 
@@ -494,9 +494,9 @@ As tarefas do DA ocorrem principalmente **antes da construção** do banco, porq
 ⚠️ Na SELECON (CM Várzea Grande 2022), a estrutura em árvore com um só pai e irmãos ordenados era o modelo **hierárquico**. No CESPE (CAU-BR 2024), ocultar a implementação interna da classe e expor interfaces públicas é **encapsulamento**. *(p. 70-72)*
 
 - **SGBD Federado × Multibanco:**
-  - **Federado:** cada banco membro mantém **autonomia local** (esquema, armazenamento e DBA próprios), enquanto uma camada de integração (*middleware*) com **esquema global** permite consulta unificada.
+  - **Federado:** cada banco membro mantém <mark style="background:#fff88f">**autonomia local**</mark> (esquema, armazenamento e DBA próprios), enquanto uma camada de integração (*middleware*) com <mark style="background:#fff88f">**esquema global**</mark> permite consulta unificada.
   - **Multibanco:** autonomia completa, **sem esquema global** compartilhado.
-- **Banco de Dados Vetorial:** armazena dados como **vetores numéricos de dimensão fixa (*embeddings*)** e executa buscas por **similaridade** (ex.: distância cosseno/euclidiana) — muito usado em IA generativa (RAG) e busca semântica (não confundir com banco relacional!).
+- **Banco de Dados Vetorial:** armazena dados como **vetores numéricos de dimensão fixa (*embeddings*)** e executa <mark style="background:#fff88f">buscas por **similaridade**</mark> (ex.: distância cosseno/euclidiana) — muito usado em IA generativa (RAG) e busca semântica (não confundir com banco relacional!).
 
 > [!info]- Ponte
 > - [[P2 - Fluência de Dados BD#NoSQL]]: os modelos não relacionais em detalhe.
@@ -520,7 +520,7 @@ Incidência baixa em todos, segundo o próprio PDF *(Estratégia RFB · Principa
 *(p. 56–71; `postmaster`: questão comentada, p. 87)*
 
 - **SYNONYM** (Oracle): <mark>apelido</mark> (*alias*) para tabela, view, sequência, procedure e outros objetos; não ocupa armazenamento além da definição no dicionário de dados (p. 83).
-- **MongoDB:** o esquema é flexível (documentos da mesma collection podem ter campos e tipos diferentes), mas há **validação de esquema** opcional na inserção e na atualização (p. 75).
+- **MongoDB:** o esquema é flexível (documentos da mesma collection podem ter campos e tipos diferentes), mas há <mark style="background:#fff88f">**validação de esquema** opcional</mark> na inserção e na atualização (p. 75).
 
 > [!info]- Ponte
 > - [[P2 - Fluência de Dados BD#Os quatro modelos e quando usar cada um]]: documento (MongoDB) e família de colunas (Cassandra) no quadro dos modelos NoSQL.
@@ -596,7 +596,7 @@ Mais especificamente, '`preferencias'` é um **atributo composto** (ou docume
 
 *(p. 56)*
 
-- **Escalabilidade vertical:** aumentar os recursos de **um** servidor (RAM, processador, disco); tem limite físico e encarece rápido. **Horizontal:** acrescentar servidores e distribuir a carga entre eles (p. 58).
+- **Escalabilidade vertical:** <mark style="background:#fff88f">aumentar os recursos de **um** servidor</mark> (RAM, processador, disco); tem limite físico e encarece rápido. **Horizontal:** <mark style="background:#fff88f">acrescentar servidores e distribuir a carga</mark> entre eles (p. 58).
 - Em geral **não impõem integridade referencial** nem esquema rígido: a validação e a consistência passam para a **aplicação** (p. 57–58).
 - **Não há linguagem de consulta padrão** entre os NoSQL; cada tipo tem a sua (p. 57). Joins entre conjuntos são o ponto fraco.
 - Em geral **não garantem ACID pleno**: privilegiam disponibilidade e desempenho (ver ACID × BASE abaixo).
@@ -699,9 +699,9 @@ Mais especificamente, '`preferencias'` é um **atributo composto** (ou docume
 
 *(Estratégia RFB · NoSQL, p. 35–50 e 66–71)*
 
-- **Chave-valor:** é o modelo mais simples; não há linguagem padrão, só inserir, ler e remover pela chave; o relacionamento fica na aplicação (p. 35–37).
+- **Chave-valor:** é o modelo mais simples; não há linguagem padrão, só inserir, ler e remover pela chave; <mark style="background:#fff88f">o relacionamento fica na aplicação</mark> (p. 35–37).
 - **Documento:** o JSON permite campo multivalorado (lista) e documento aninhado; o **JSONPath** seleciona e extrai dados de um JSON (p. 44–45).
-- **Grafo:** os nós correspondem às **linhas** (tuplas) do relacional, não às colunas; as chaves de acesso aos nós são geradas pelo sistema; há dois modelos principais, o **RDF** (triplas sujeito–predicado–objeto, Web Semântica) e o **LPG** (*Labeled Property Graph*, nós e arestas com rótulos e propriedades) (p. 48–50).
+- **Grafo:** os nós correspondem às <mark style="background:rgba(255,0,0,0.25)">**linhas** (tuplas) do relacional, não às colunas</mark>; as chaves de acesso aos nós são geradas pelo sistema; há dois modelos principais, o **RDF** (triplas sujeito–predicado–objeto, Web Semântica) e o **LPG** (*Labeled Property Graph*, nós e arestas com rótulos e propriedades) (p. 48–50).
 
 > [!tip]- Lupa: o cenário decide o modelo
 > **A ideia em uma frase:** a FGV descreve um sistema e pergunta o modelo; a palavra-chave do cenário aponta a resposta.
@@ -756,7 +756,7 @@ Mais especificamente, '`preferencias'` é um **atributo composto** (ou docume
 
 - **São orientados a agregados:** chave-valor (o agregado é o valor), documento (o documento inteiro) e colunar (a linha ou família de colunas).
 - **Não é:** o **grafo**, porque o valor dele está em atravessar relacionamentos, sem fronteira rígida de agregado.
-- Vantagens: menos joins, leitura em bloco, particionamento fácil entre servidores (escala horizontal), modelagem flexível. O PDF marca incidência **baixíssima**.
+- Vantagens: menos joins, leitura em bloco, <mark style="background:#fff88f">particionamento fácil entre servidores</mark> (escala horizontal), modelagem flexível. O PDF marca incidência **baixíssima**.
 
 > [!info]- Ponte
 > - [[P2 - Fluência de Dados BD#SQL: consulta, agregação, junção]]: o join que o agregado evita, porque guarda junto o que o relacional espalha em tabelas.
@@ -773,8 +773,8 @@ O **catálogo de dados** (ou **dicionário de dados**) é a estrutura do SGBD qu
 
 - É o objeto que torna o banco <mark>autodescritivo</mark>: o banco conhece a própria estrutura.
 - Pode ser acessado pelos **usuários** e pelo **próprio SGBD**; por isso as aplicações não precisam guardar a estrutura dos dados (p. 1).
-- No SGBD relacional, costuma ficar em **tabelas especiais**, e o usuário acessa **views** criadas a partir delas. Exemplo do PDF: consultar o catálogo para saber se uma coluna é chave estrangeira de alguma outra tabela (p. 1–2).
-- ⚠️ Os usuários só têm permissão para **visualizar** o catálogo. Quem registra as alterações é o próprio SGBD: o usuário executa comandos DDL (ex.: CREATE TABLE, DROP INDEX) e o SGBD atualiza o catálogo (p. 2).
+- No SGBD relacional, costuma ficar em <mark style="background:#fff88f">**tabelas especiais**</mark>, e o usuário acessa **views** criadas a partir delas. Exemplo do PDF: consultar o catálogo para saber se uma coluna é chave estrangeira de alguma outra tabela (p. 1–2).
+- ⚠️ Os usuários <mark style="background:rgba(255,0,0,0.25)">só têm permissão para **visualizar**</mark> o catálogo. Quem registra as alterações é o próprio SGBD: o usuário executa comandos DDL (ex.: CREATE TABLE, DROP INDEX) e o SGBD atualiza o catálogo (p. 2).
 
 > [!info]- Ponte
 > - [[P2 - Fluência de Dados BD#1.6 AS REGRAS DE CODD|Regras de Codd]]: a #4 (catálogo online dinâmico, consultável com a mesma linguagem dos dados) e a #10 (restrições de integridade guardadas no catálogo, não nos programas).
@@ -823,10 +823,10 @@ Ao excluir um registro referenciado, o SGBD pode ser configurado para **proibir*
 
 **Complementos do curso RFB: a relação formal** *(Estratégia RFB · Bancos de dados relacionais, p. 99–103 e questões comentadas)*
 
-- O modelo relacional representa os dados por **teoria dos conjuntos** e lógica de predicados de primeira ordem: o banco é uma coleção de **relações** (tabelas) (p. 99).
+- O modelo relacional representa os dados por <mark style="background:#fff88f">**teoria dos conjuntos**</mark> e lógica de predicados de primeira ordem: o banco é uma coleção de **relações** (tabelas) (p. 99).
 - O **domínio** de cada atributo é um conjunto de <mark>valores atômicos</mark>: é o princípio da 1FN, base do modelo (p. 109 e 114).
 - A relação é um **conjunto**: <mark>as tuplas não têm ordem</mark>, nem pela chave primária (p. 109 e 114).
-- **NULL** é ausência de valor, nunca zero (p. 114). O **estado** da relação são as tuplas de agora (a instância). O **grau** (aridade) é o número de colunas (p. 100).
+- **NULL** é <mark style="background:rgba(255,0,0,0.25)">ausência de valor, nunca zero</mark> (p. 114). O **estado** da relação são as tuplas de agora (a instância). O **grau** (aridade) é o <mark style="background:#fff88f">número de colunas</mark> (p. 100).
 - **Restrições semânticas** (ou de regra de negócio): as que <mark>o modelo não consegue expressar</mark> e por isso são impostas pelos programas de aplicação (p. 122); correspondem à linha "definida pelo usuário" do quadro acima.
 
 **Forma normal de Boyce-Codd (FNBC)**
@@ -887,15 +887,15 @@ Assim, cada uma dessas dependências é "não trivial" pois não é uma repeti�
 Foram criadas para definir o que é necessário para que um SGBD seja considerado relacional:
 
 - #1: as regras para informações
-    - _"Todas as informações em um banco de dados relacional são representadas explicitamente no nível lógico e exatamente de uma maneira - por valores em tabelas"._
+    - _"Todas as informações em um banco de dados relacional são representadas explicitamente no nível lógico e exatamente de uma maneira - <mark style="background:#fff88f">por valores em tabelas</mark>"._
 - #2: a regra de acesso garantido
-    - _"Cada e todos os dados (valor atômico) em um banco de dados relacional têm a garantia de serem logicamente acessíveis pela reclassificação de uma combinação de nomes de tabelas, valor de chave primária e nome de coluna"._
+    - _"Cada e todos os dados (valor atômico) em um banco de dados relacional têm a garantia de serem logicamente acessíveis pela reclassificação de uma combinação de <mark style="background:#fff88f">nomes de tabelas, valor de chave primária e nome de coluna</mark>"._
 - #3: tratamento sistemático de valores nulos
-    - _"Valores nulos (distintos da string de caracteres vazia ou de uma string de caracteres em branco ou de qualquer outro número) são suportados completamente em um SGBD relacional para representar de maneira sistemática as informações ausentes, independentemente do tipo de dados"._
+    - _"Valores nulos (distintos da string de caracteres vazia ou de uma string de caracteres em branco ou de qualquer outro número) são suportados completamente em um SGBD relacional para representar <mark style="background:#fff88f">de maneira sistemática as informações ausentes</mark>, independentemente do tipo de dados"._
 - #4: Catálogo online dinâmico baseado no modelo relacional
-    - "A descrição da base de dados é representada no nível lógico da mesma maneira que os dados comuns, de modo que os usuários autorizados podem aplicar a sua interrogação a mesma linguagem relacional que se aplicam aos dados regulares."
+    - "A descrição da base de dados é representada no nível lógico <mark style="background:#fff88f">da mesma maneira que os dados comuns</mark>, de modo que os usuários autorizados podem aplicar a sua interrogação a mesma linguagem relacional que se aplicam aos dados regulares."
 - #5: A regra da sublinguagem de dados abrangentes
-    - "Um sistema relacional pode suportar vários idiomas e vários modos de uso do terminal (por exemplo, o modo de preencher as lacunas). No entanto, deve haver pelo menos uma linguagem cujas declarações sejam expressas, por alguma sintaxe bem definida, como cadeias de caracteres e que seja abrangente no suporte de todos os seguintes itens:
+    - "Um sistema relacional pode suportar vários idiomas e vários modos de uso do terminal (por exemplo, o modo de preencher as lacunas). No entanto, deve haver <mark style="background:#fff88f">pelo menos uma linguagem</mark> cujas declarações sejam expressas, por alguma sintaxe bem definida, como cadeias de caracteres e que seja abrangente no suporte de todos os seguintes itens:
         - Definição de dados.
         - Definição da visualização.
         - Manipulação de dados (interativa e por programa).
@@ -905,13 +905,13 @@ Foram criadas para definir o que é necessário para que um SGBD seja considerad
 - #6: A regra da visualização atualização
     - _"Todas as visualizações que são teoricamente atualizáveis também são atualizáveis pelo sistema."_
 - #7: Inserção, atualização e exclusão de alto nível
-    - _"A capacidade de lidar com uma relação de base ou uma relação derivada como um único operando se aplica não apenas à recuperação de dados, mas também à inserção, atualização e exclusão de dados."_
+    - _"A capacidade de lidar com uma relação de base ou uma relação derivada como um único operando se aplica não apenas à recuperação de dados, mas também à <mark style="background:#fff88f">inserção, atualização e exclusão</mark> de dados."_
 - #8: Independência de dados físicos
-    - _"Atividades de programas e atividades de terminais permanecem logicamente intactos sempre que alguma alteração ocorrer na representação de armazenamento ou métodos de acesso."_
+    - _"Atividades de programas e atividades de terminais permanecem logicamente intactos sempre que alguma alteração ocorrer na <mark style="background:#fff88f">representação de armazenamento ou métodos de acesso</mark>."_
 - #9: Independência lógica de dados
-    - "Programas de aplicações e as atividades de terminais permanecem logicamente intactos quando são feitas alterações de qualquer tipo as tabelas básicas que preservam informações que teoricamente permitem a estabilização dos dados."
+    - "Programas de aplicações e as atividades de terminais permanecem logicamente intactos quando são feitas <mark style="background:#fff88f">alterações de qualquer tipo as tabelas básicas</mark> que preservam informações que teoricamente permitem a estabilização dos dados."
 - #10: Independência de integridade
-    - _"Restrições de integridade específicas para um banco de dados relacional em particular devem ser definidas na sublinguagem de dados relacionais passíveis de serem armazenadas no catálogo, não nos programas de aplicação."_
+    - _"Restrições de integridade específicas para um banco de dados relacional em particular devem ser definidas na sublinguagem de dados relacionais passíveis de serem <mark style="background:rgba(255,0,0,0.25)">armazenadas no catálogo, não nos programas de aplicação</mark>."_
 - #11: Independência de distribuição
     - "Um SGBD relacional tem independência de distribuição"
 - #12: A regra de não subversão
@@ -969,10 +969,10 @@ Outros tipos de atributo (p. 2–5): **simples** (atômico) = indivisível (CPF)
 
 - **Grau** = quantas entidades participam: 1 (unário), 2 (binário, o mais comum), 3 (ternário).
 - **Papel** = função da entidade no relacionamento; pode ser omitido nos binários, mas é essencial nos **recursivos**.
-- **Recursivo** (unário, auto-relacionamento): a entidade se relaciona com ela mesma. Ex.: Empregado *supervisiona* Empregado, com papéis de supervisor e supervisionado.
-- **Cardinalidade** = número **mínimo e máximo** de instâncias de uma entidade que podem estar associadas a outra, na notação **(x, y)**. Mínimo **1** = associação **obrigatória**; mínimo **0** = **opcional**. Na prática é comum representar só os máximos: **1:1**, **1:N** (e N:1) e **N:N**.
+- **Recursivo** (unário, auto-relacionamento): a entidade <mark style="background:#fff88f">se relaciona com ela mesma</mark>. Ex.: Empregado *supervisiona* Empregado, com papéis de supervisor e supervisionado.
+- **Cardinalidade** = número <mark style="background:#fff88f">**mínimo e máximo**</mark> de instâncias de uma entidade que podem estar associadas a outra, na notação **(x, y)**. Mínimo **1** = associação **obrigatória**; mínimo **0** = **opcional**. Na prática é comum representar só os máximos: **1:1**, **1:N** (e N:1) e **N:N**.
 - **Restrição de participação** = <mark style="background:rgba(255,0,0,0.25)">forma alternativa de representar a cardinalidade mínima</mark>: *total* (dependência de existência, linha dupla) × *parcial* (linha simples). Ex.: Departamento tem participação total (precisa ser gerenciado por um empregado); Empregado, parcial.
-- **Atributo de relacionamento**: propriedade do relacionamento, não de uma entidade. Ex.: a data de matrícula do aluno na disciplina vai no relacionamento, porque o aluno cursa várias disciplinas e a disciplina tem vários alunos.
+- **Atributo de relacionamento**: <mark style="background:#fff88f">propriedade do relacionamento, não de uma entidade</mark>. Ex.: a data de matrícula do aluno na disciplina vai no relacionamento, porque o aluno cursa várias disciplinas e a disciplina tem vários alunos.
 
 **Notação pé de galinha** *(p. 9; legenda refeita da figura)*: notação alternativa para a cardinalidade, que as bancas gostam de explorar.
 
@@ -1003,8 +1003,8 @@ Outros tipos de atributo (p. 2–5): **simples** (atômico) = indivisível (CPF)
 
 **MER estendido** *(p. 12–15)*: o MER básico descreve a maioria dos bancos e, segundo o professor, representa 95% do que as bancas cobram; o estendido agrega conceitos para modelagens mais complexas.
 
-- **Herança**: entidades com atributos em comum e características particulares. As **subclasses** (subtipos) herdam **todos os atributos e relacionamentos** da **superclasse** (supertipo). Ex.: Cliente → Cliente PF (CPF, data de nascimento) e Cliente PJ (CNPJ).
-- **Especialização** = definir subclasses a partir de uma entidade. **Generalização** = o caminho inverso, definir a superclasse a partir das subclasses.
+- **Herança**: entidades com atributos em comum e características particulares. As **subclasses** (subtipos) <mark style="background:#fff88f">herdam **todos os atributos e relacionamentos**</mark> da **superclasse** (supertipo). Ex.: Cliente → Cliente PF (CPF, data de nascimento) e Cliente PJ (CNPJ).
+- **Especialização** = definir subclasses a partir de uma entidade. <mark style="background:rgba(255,0,0,0.25)">**Generalização** = o caminho inverso</mark>, definir a superclasse a partir das subclasses.
 - Não há padrão de representação (também se usa um triângulo ligando a superclasse às subclasses).
 
 | Restrição | Pergunta que responde | Tipos |
@@ -1033,7 +1033,7 @@ Uma restrição **não substitui** a outra; as combinações são disjunção to
 **Complementos do curso RFB: Chen e especialização** *(Estratégia RFB · Modelagem de dados, questões comentadas)*
 
 - Na notação de **Chen**: entidade = retângulo; relacionamento = losango; atributo = elipse. A **entidade associativa** (relacionamento tratado como entidade) é a do gab. B da questão de São José dos Campos, <mark>**losango dentro de um retângulo**</mark>; losango sozinho é só relacionamento (figuras conferidas em TI Descomplicada · MER, p. 7, 14, 67 e 68). O distrator é o inverso, o retângulo dentro do losango.
-- Especialização **incondicional** (total): toda ocorrência da genérica tem correspondente numa especializada; **condicional** (parcial): nem toda tem. As especializadas **herdam** atributos e relacionamentos (p. 121).
+- Especialização **incondicional** (total): <mark style="background:#fff88f">toda ocorrência da genérica tem correspondente</mark> numa especializada; **condicional** (parcial): <mark style="background:#fff88f">nem toda tem</mark>. As especializadas **herdam** atributos e relacionamentos (p. 121).
 
 > [!example]- Cobrado em prova (FGV, questões do PDF Flu. 13)
 > - **FGV, São José dos Campos 2024 (Auditor Tributário) → símbolo da entidade associativa na notação de Chen (gab. B, losango dentro de um retângulo) (p. 36; figura conferida em TI Descomplicada · MER, p. 67).**
@@ -1137,9 +1137,9 @@ A apostila resolve a primeira linha; as outras três aplicam as mesmas regras.
 
 IDEF1X (*Integration Definition for Information Modeling*) é um método de modelagem de dados com três estruturas: entidades, atributos e relacionamentos *(Estratégia RFB · Bancos de dados relacionais, p. 90–94)*.
 
-- **Entidade:** retângulo com linha divisória; cantos **retos** = independente; cantos **arredondados** = dependente (fraca). A chave primária fica **acima** da linha; os atributos levam (PK), (FK), (AK) ou (O, opcional) (p. 90–91).
+- **Entidade:** retângulo com linha divisória; <mark style="background:#fff88f">cantos **retos** = independente</mark>; <mark style="background:#fff88f">cantos **arredondados** = dependente</mark> (fraca). A chave primária fica **acima** da linha; os atributos levam (PK), (FK), (AK) ou (O, opcional) (p. 90–91).
 - **Relacionamento identificador** (E1 → E2): a filha E2 <mark>não se identifica sem a pai E1</mark>; a FK entra na chave primária (acima da linha) e o relacionamento é sempre obrigatório (p. 91–92).
-- **Não identificador:** E2 se identifica sozinha; a FK fica abaixo da linha e pode ser **obrigatória** (o negócio exige o pai) ou **opcional** (a FK pode ser nula; o lado pai leva um losango) (p. 91–94).
+- **Não identificador:** E2 se identifica sozinha; a <mark style="background:#fff88f">FK fica abaixo da linha</mark> e pode ser **obrigatória** (o negócio exige o pai) ou **opcional** (a FK pode ser nula; o lado pai leva um losango) (p. 91–94).
 
 | Marca junto à filha | Cardinalidade | Exemplo do PDF |
 | --- | --- | --- |
@@ -1417,7 +1417,7 @@ CPF_DONO CHAR(11) REFERENCES PESSOA(CPF) ON DELETE CASCADE ON UPDATE CASCADE
 
 - <mark>`PRIMARY KEY` = `NOT NULL` + `UNIQUE`</mark>: a coluna `UNIQUE` não se repete, mas **pode ser nula**; a `NOT NULL` não é nula, mas **pode se repetir** (p. 269). Ao definir a chave primária, o banco **cria um índice automaticamente** (p. 269).
 - Outros comandos DDL: `ALTER TABLE` (manipula colunas ou restrições) e `RENAME TABLE` (renomeia a tabela) (p. 266).
-- `CHECK` aceita qualquer expressão booleana e vale para uma coluna ou para a tabela inteira (combinação de colunas); `DEFAULT` aceita constante ou expressão, como `CURRENT_DATE` (p. 270–271).
+- `CHECK` aceita qualquer expressão booleana e vale para uma <mark style="background:#fff88f">coluna ou para a tabela inteira</mark> (combinação de colunas); `DEFAULT` aceita constante ou expressão, como `CURRENT_DATE` (p. 270–271).
 
 > [!example]- Cobrado em prova (FGV, questões do PDF Flu. 15)
 > - FGV, TJ-SE 2023 → restrição que identifica cada registro de forma única **sem aceitar nulo**: `PRIMARY KEY` (UNIQUE aceita nulo; NOT NULL não garante unicidade) (gab. E) (p. 58–59).
@@ -1483,7 +1483,7 @@ UPDATE produto SET estoque = estoque - 20, valor = valor * 1,2 WHERE codigo = 17
 `SELECT atributos FROM tabelas WHERE condição;` *(p. 12–13)*. `*` devolve todos os atributos; o `WHERE` é **opcional**; operadores `=`, `>`, `>=`, `<`, `<=`, `<>` (diferente); lógicos `AND`, `OR`, `NOT`.
 
 - **Junção** *(p. 13–14)*: tabelas relacionadas por chave estrangeira; a **condição de junção** vai no `WHERE`: `SELECT Nome, Titulo FROM Autor, Livro WHERE CPF = CPF_Autor AND VALOR < 100;`
-- **Nomes iguais em relações diferentes** *(p. 15)*: qualificar com `RELACAO.atributo`. Apelidos: `FROM FUNCIONARIO F, DEPARTAMENTO D` ou `FUNCIONARIO AS F`; renomear coluna: `NOME AS 'Aniversariante'`.
+- **Nomes iguais em relações diferentes** *(p. 15)*: <mark style="background:#fff88f">qualificar com</mark> `RELACAO.atributo`. Apelidos: `FROM FUNCIONARIO F, DEPARTAMENTO D` ou `FUNCIONARIO AS F`; renomear coluna: `NOME AS 'Aniversariante'`.
 
 | Operador | Função |
 | --- | --- |
@@ -1572,10 +1572,10 @@ O AND e o OR são simétricos: `NULL AND TRUE` dá o mesmo que `TRUE AND NULL` (
 
 **Tratar faltantes e duplicados** *(p. 227–228)*:
 
-- `COALESCE(a, b, ...)`: devolve o **primeiro argumento não nulo**, da esquerda para a direita; se todos forem nulos, devolve NULL. Ex.: `SELECT COALESCE(ENDERECO, 'ENDEREÇO NÃO INFORMADO') FROM CLIENTES;`
+- `COALESCE(a, b, ...)`: devolve o <mark style="background:#fff88f">**primeiro argumento não nulo**</mark>, da esquerda para a direita; se todos forem nulos, devolve NULL. Ex.: `SELECT COALESCE(ENDERECO, 'ENDEREÇO NÃO INFORMADO') FROM CLIENTES;`
 - `IFNULL(a, b)`: função do **MySQL**, com dois argumentos: se `a` é nulo, devolve `b`.
 - Excluir os nulos: `DELETE FROM CLIENTES WHERE ENDERECO IS NULL;`
-- Achar duplicados: `DISTINCT` ou `SELECT NOME FROM CLIENTES GROUP BY NOME HAVING COUNT(*) > 1;`. Tirar nulos e duplicados antes de processar é boa prática do ETL (p. 228).
+- <mark style="background:#fff88f">Achar duplicados</mark>: `DISTINCT` ou `SELECT NOME FROM CLIENTES GROUP BY NOME HAVING COUNT(*) > 1;`. Tirar nulos e duplicados antes de processar é boa prática do ETL (p. 228).
 
 > [!tip]- Lupa: o WHERE só deixa passar TRUE
 > **A ideia em uma frase:** o WHERE mantém só a linha cuja condição dá **TRUE**; o UNKNOWN cai fora junto com o FALSE.
@@ -1601,10 +1601,10 @@ Tabela `receita`: Vendas 120 e NULL (2025), Vendas 200 (2026), RH 60 (2025), RH 
 | TI 2026 | <mark>**0**</mark> | 1 |
 
 - O grupo que só tem nulo **continua aparecendo**, com contagem 0.
-- ⚠️ `COUNT(valor > 100)` **não** conta quem passa de 100: conta todo resultado não nulo (na tabela, 4; só 2 valores passam). O PDF ensina o contrário na p. 49. Contagem condicional se faz com `COUNT(CASE WHEN valor > 100 THEN 1 END)` ou com WHERE.
+- ⚠️ `COUNT(valor > 100)` <mark style="background:rgba(255,0,0,0.25)">**não** conta quem passa de 100</mark>: conta todo resultado não nulo (na tabela, 4; só 2 valores passam). O PDF ensina o contrário na p. 49. Contagem condicional se faz com `COUNT(CASE WHEN valor > 100 THEN 1 END)` ou com WHERE.
 - `AVG` ignora os nulos: `AVG(valor)` = 460 ÷ 4 = **115**; `AVG(COALESCE(valor, 0))` = 460 ÷ 6 ≈ **76,67** (teste próprio, com a tabela do PDF).
-- Sem nenhuma linha, `COUNT` dá **0** e `SUM` dá **NULL** ([documentação do PostgreSQL](https://www.postgresql.org/docs/current/functions-aggregate.html)).
-- `NULLIF(a, b)`: devolve **NULL se a = b**; senão, devolve `a` ([documentação do PostgreSQL](https://www.postgresql.org/docs/current/functions-conditional.html)). É distrator de `COALESCE` (p. 19).
+- <mark style="background:#fff88f">Sem nenhuma linha</mark>, `COUNT` dá **0** e `SUM` dá **NULL** ([documentação do PostgreSQL](https://www.postgresql.org/docs/current/functions-aggregate.html)).
+- `NULLIF(a, b)`: <mark style="background:#fff88f">devolve **NULL se a = b**</mark>; senão, devolve `a` ([documentação do PostgreSQL](https://www.postgresql.org/docs/current/functions-conditional.html)). É distrator de `COALESCE` (p. 19).
 
 **CHECK × WHERE** *(TI Descomplicada · SQL 1, p. 75–77)*: <mark>o WHERE só deixa passar TRUE; o CHECK só barra FALSE</mark>. Com UNKNOWN, a linha cai no WHERE e passa no CHECK ([documentação do PostgreSQL](https://www.postgresql.org/docs/current/ddl-constraints.html)).
 
@@ -1861,14 +1861,14 @@ SELECT cliente, valor FROM vendas_altas;
 **Complementos do curso RFB** *(Estratégia RFB · SQL, p. 104–233)*
 
 - **Produto cartesiano**: tabelas no `FROM` separadas por vírgula, sem condição de junção, combinam **cada linha de uma com todas as da outra**: <mark>linhas = produto das quantidades</mark> (3 × 2 = 6) (p. 104–105). O `CROSS JOIN` é o mesmo produto (p. 108). Colunas de mesmo nome pedem apelido (`P.CODIGO`, `E.CODIGO`) (p. 105–106).
-- **Os cinco JOINs do padrão ANSI**: INNER, LEFT, RIGHT, FULL OUTER e CROSS. O **SELF JOIN** (a tabela com ela mesma, como funcionário e gerente) não faz parte da padronização oficial (p. 108–109). `OUTER JOIN` sozinho é termo genérico: vem com LEFT, RIGHT ou FULL (p. 113).
-- **HAVING**: a coluna usada tem de estar no **`GROUP BY`** **ou dentro de uma função de agregação** (`HAVING MAX(VALOR_PAGO) > 100` vale mesmo sem VALOR_PAGO no SELECT) (p. 166; o PDF diz "no `SELECT`", corrigido em 23/12/2026 pela [documentação do PostgreSQL](https://www.postgresql.org/docs/current/sql-select.html), *HAVING Clause*). O `WHERE` não aceita função de agregação **nem apelido** definido no SELECT. O HAVING aceita função de agregação; **apelido, depende do SGBD**: no PostgreSQL não vale nem no WHERE nem no HAVING, só no ORDER BY e no GROUP BY (o PDF, p. 164–165, diz que o HAVING aceita os dois; corrigido em 24/12/2026 pela mesma documentação do PostgreSQL).
+- **Os cinco JOINs do padrão ANSI**: INNER, LEFT, RIGHT, FULL OUTER e CROSS. O **SELF JOIN** (a tabela com ela mesma, como funcionário e gerente) <mark style="background:rgba(255,0,0,0.25)">não faz parte da padronização oficial</mark> (p. 108–109). `OUTER JOIN` sozinho é termo genérico: vem com LEFT, RIGHT ou FULL (p. 113).
+- **HAVING**: a coluna usada tem de estar no **`GROUP BY`** <mark style="background:#fff88f">**ou dentro de uma função de agregação**</mark> (`HAVING MAX(VALOR_PAGO) > 100` vale mesmo sem VALOR_PAGO no SELECT) (p. 166; o PDF diz "no `SELECT`", corrigido em 23/12/2026 pela [documentação do PostgreSQL](https://www.postgresql.org/docs/current/sql-select.html), *HAVING Clause*). O `WHERE` não aceita função de agregação <mark style="background:rgba(255,0,0,0.25)">**nem apelido** definido no SELECT</mark>. O HAVING aceita função de agregação; **apelido, depende do SGBD**: no PostgreSQL não vale nem no WHERE nem no HAVING, só no ORDER BY e no GROUP BY (o PDF, p. 164–165, diz que o HAVING aceita os dois; corrigido em 24/12/2026 pela mesma documentação do PostgreSQL).
 - Função de agregação sem `GROUP BY` resume a tabela inteira (`SELECT MAX(VALOR_PAGO) FROM ALUNO_ESTRATEGIA`); todas aceitam `DISTINCT` (p. 159–162).
 - **ORDER BY**: ASC é o padrão; aceita várias colunas (a segunda desempata) e o **número da coluna** (`ORDER BY 6,1`) (p. 172–173).
-- **LIMIT** (incidência baixíssima): não é do SQL padrão; no SQL Server é `TOP`, no Oracle `ROWNUM`; se houver menos resultados que o limite, devolve o que há, sem erro (p. 177). O valor é número, não string: `LIMIT '10'` dá erro (p. 233).
+- **LIMIT** (incidência baixíssima): <mark style="background:rgba(255,0,0,0.25)">não é do SQL padrão</mark>; no SQL Server é `TOP`, no Oracle `ROWNUM`; se houver menos resultados que o limite, <mark style="background:#fff88f">devolve o que há, sem erro</mark> (p. 177). O valor é número, não string: `LIMIT '10'` dá erro (p. 233).
 - **UNION**: junta o resultado de dois SELECTs com <mark>o mesmo número de colunas, tipos semelhantes e a mesma ordem</mark>, e **elimina as duplicatas**; `UNION ALL` mantém as repetidas (p. 178–179).
 - **Ordem das cláusulas** (p. 179): FROM, JOIN, WHERE, GROUP BY, HAVING, ORDER BY, LIMIT.
-- **Erros comuns** (p. 232–233): coluna no SELECT que não está no `GROUP BY` nem numa agregação (`SELECT CIDADE, NOME, SUM(VALOR_COMPRA) FROM CLIENTES GROUP BY CIDADE`); subconsulta com `=` que devolve mais de um valor; subconsulta sem parênteses.
+- **Erros comuns** (p. 232–233): coluna no SELECT que não está no `GROUP BY` nem numa agregação (`SELECT CIDADE, NOME, SUM(VALOR_COMPRA) FROM CLIENTES GROUP BY CIDADE`); subconsulta com `=` que <mark style="background:#fff88f">devolve mais de um valor</mark>; subconsulta sem parênteses.
 - **Precedência dos operadores** (p. 217): 1 parênteses; 2 `*`, `/`, `%`; 3 `+`, `-`; 4 `||`; 5 comparação (`=`, `>`, `<`, `>=`, `<=`); 6 `IS [NOT] NULL`, `[NOT] LIKE`, `[NOT] IN`, `[NOT] BETWEEN`; 7 `NOT`; 8 <mark>`AND`</mark>; 9 `OR`. O AND é avaliado antes do OR.
 
 **Operadores de conjunto: UNION, INTERSECT e EXCEPT** *(TI Descomplicada · SQL 2, p. 100–107)*
@@ -1984,7 +1984,7 @@ As **chaves primárias** das tabelas <font color="#548dd4">Dimensão</font> s�
 
 **Modelagem dimensional** organiza os dados para análise em torno de um **fato** (evento mensurável do negócio) descrito por **dimensões** (contexto: tempo, produto, cliente, região). Privilegia consultas rápidas e intuitivas e usa os esquemas estrela, floco de neve e constelação de fatos. *(Estratégia, Modelagem Multidimensional, p. 4-14, 105-107)*
 
-- **Hipercubo denso**: a maioria das células tem valor (ex.: vendas diárias de milhares de produtos em centenas de lojas). **Esparso**: muitas células vazias (muitas dimensões ou eventos raros). *(p. 106)*
+- **Hipercubo denso**: a <mark style="background:#fff88f">maioria das células tem valor</mark> (ex.: vendas diárias de milhares de produtos em centenas de lojas). **Esparso**: <mark style="background:#fff88f">muitas células vazias</mark> (muitas dimensões ou eventos raros). *(p. 106)*
 
 | | Modelo dimensional | Modelo relacional |
 | --- | --- | --- |
@@ -2017,7 +2017,7 @@ As **chaves primárias** das tabelas <font color="#548dd4">Dimensão</font> s�
 | Kimball | recomendado como padrão | só quando necessário (dimensões muito grandes ou hierárquicas) |
 
 - **Constelação de fatos**: duas ou mais tabelas fato que <mark>compartilham dimensões</mark> (conformes); não há relacionamento direto entre as fatos; cada fato tem a sua granularidade. O CESPE (TCE-RJ 2021) errou ao dizer que as tabelas de fatos é que são compartilhadas. *(p. 38, 117-118)*
-- **FUNDATEC, SEFAZ-RS 2014**: a figura com a fato no centro e as dimensões em volta era o **esquema estrela**, e as três afirmativas (uso em DW, uso facilitado em OLAP, uso em BI) estavam certas. *(p. 188-190)*
+- **FUNDATEC, SEFAZ-RS 2014**: a figura com a fato no centro e as dimensões em volta era o <mark style="background:#fff88f">**esquema estrela**</mark>, e as três afirmativas (uso em DW, uso facilitado em OLAP, uso em BI) estavam certas. *(p. 188-190)*
 
 **Tipos de medidas** (incidência baixa) *(p. 39-42)*
 
@@ -2058,7 +2058,7 @@ As **chaves primárias** das tabelas <font color="#548dd4">Dimensão</font> s�
 - **Grão** = o menor nível de informação guardado na fato. Na prova: <mark>**mais detalhe = menor granularidade**</mark>; *drill-down* diminui a granularidade, *roll-up* aumenta. Mais detalhe também traz mais volume e mais possibilidades de agregação.
 - ⚠️ O Cebraspe já oscilou: no TCE-RJ 2021 tratou "nível de granularidade" como proporcional ao detalhe; no CNMP 2023 voltou ao inverso.
 - **Nulos:** a <mark>chave estrangeira da fato nunca é nula</mark>; a **medida pode ser nula** (SUM e AVG a ignoram); o atributo de dimensão nulo vira um valor padrão ("NA").
-- **Tabela centopeia** (*centipede fact table*): antipadrão em que a fato fica cercada de dimensões demais. Causas: quebrar uma hierarquia em várias dimensões ligadas direto à fato (dia, mês, trimestre, ano) ou criar uma dimensão para cada *flag*. Remédio: juntar a hierarquia numa dimensão só e reunir as *flags* numa dimensão *junk*.
+- **Tabela centopeia** (*centipede fact table*): antipadrão em que a <mark style="background:#fff88f">fato fica cercada de dimensões demais</mark>. Causas: quebrar uma hierarquia em várias dimensões ligadas direto à fato (dia, mês, trimestre, ano) ou criar uma dimensão para cada *flag*. Remédio: juntar a hierarquia numa dimensão só e reunir as *flags* numa <mark style="background:#fff88f">dimensão *junk*</mark>.
 
 > [!info]- Ponte
 > - Centopeia **não** é floco de neve: no floco, a subdimensão pendura na **dimensão**; na centopeia, todas penduram na **fato** (dedução dos dois desenhos; o PDF não escreve a frase).
@@ -2143,7 +2143,7 @@ As **operações OLAP** permitem explorar o cubo de dados de diferentes formas
 
 - **FCC, DPE-SP 2009**: "um usuário pode pular um nível intermediário dentro de uma mesma dimensão" por meio do **drill across**. *(p. 86-87)*
 - **CESPE, TCE-MG 2018**: navegação em que os detalhes são recuperados de **outra estrutura** é o **drill-through**. *(p. 88)*
-- **Pivot (rotação)**: reorganiza as dimensões nos eixos, sem agregar, filtrar ou detalhar. Passar de produtos × municípios para estados × produtos é **roll-up + pivot** (CESGRANRIO, BASA 2021). *(p. 89-90)*
+- **Pivot (rotação)**: reorganiza as dimensões nos eixos, <mark style="background:rgba(255,0,0,0.25)">sem agregar, filtrar ou detalhar</mark>. Passar de produtos × municípios para estados × produtos é **roll-up + pivot** (CESGRANRIO, BASA 2021). *(p. 89-90)*
 
 **Processamento em lote (batch)**
 
@@ -2204,9 +2204,9 @@ De forma geral, existem muitas formas de classificar os modelos de abordagens em
 
 - **IaaS (Infraestrutura como Serviço) -** Usualmente é o modelo usado por gestores de sistemas para a <mark style="background:rgba(255,0,0,0.25)">criação de máquinas virtuais, sistemas operacionais</mark>, memórias virtuais, etc. É considerada como a camada mais profunda da nuvem e tem como principal objetivo esboçar um ambiente conforme a demanda e necessidade, que seja de fácil compreensão para o usuário final e disponibilize seus múltiplos recursos. De forma geral, um IaaS oferece infraestrutura e recursos necessários para o modelo PaaS e o SaaS. Ou seja, resumidamente, o modelo permite dimensionar servidores, armazenamento, processamento e demais itens de acordo com sua demanda, tendo o usuário autonomia total e flexibilidade para aumentar e diminuir os recursos, realizar configurações de infraestrutura, gerenciamento da rede e diversas outras configurações. Algumas soluções de IaaS são: AWS, Microsoft Azure, Google Cloud, etc.
 
-- **PaaS (Plataforma como Serviço) -** A plataforma como serviço é considerada a camada intermediária entre os modelos de serviços de computação em nuvem. A camada é composta por hardwares virtuais oferecidos como serviço, que são virtualizados e oferecidos na internet por um fornecedor especializado de recursos. Através desse modelo, é possível obter o desenvolvimento de aplicações sem a necessidade de comportar capacidade com servidores, realização de testes e análises de massa de dados, integração com bancos de dados, etc. Através da PaaS é possível realizar a integração de aplicações, experimentações e inserção de _frameworks_. Basicamente, um PaaS oferece infraestrutura e recursos necessários para o modelo SaaS. Ou seja, resumidamente, nesse modelo são disponibilizadas plataformas para que possam ser desenvolvidas e implantadas soluções de tecnologia para a nuvem, como aplicações para disponibilizar sites, bancos de dados e diversas aplicações na internet.
+- **PaaS (Plataforma como Serviço) -** A plataforma como serviço é considerada a <mark style="background:#fff88f">camada intermediária</mark> entre os modelos de serviços de computação em nuvem. A camada é composta por hardwares virtuais oferecidos como serviço, que são virtualizados e oferecidos na internet por um fornecedor especializado de recursos. Através desse modelo, é possível obter o desenvolvimento de aplicações sem a necessidade de comportar capacidade com servidores, realização de testes e análises de massa de dados, integração com bancos de dados, etc. Através da PaaS é possível realizar a integração de aplicações, experimentações e inserção de _frameworks_. Basicamente, um PaaS oferece infraestrutura e recursos necessários para o modelo SaaS. Ou seja, resumidamente, nesse modelo são disponibilizadas plataformas para que possam ser <mark style="background:#fff88f">desenvolvidas e implantadas soluções de tecnologia</mark> para a nuvem, como aplicações para disponibilizar sites, bancos de dados e diversas aplicações na internet.
 
-- **SaaS (Software como Serviço) -** Por último, a camada de software é considerada a camada mais externa dos modelos de serviços em nuvem. O modelo de SaaS é formado por um grupo de aplicações que são executadas diretamente no ambiente virtual, através de um interface disponibilizada via web (browser, aplicativo, software, etc). Geralmente, são serviços disponibilizados e utilizados por usuários finais, permitindo acesso a serviços como e-mails, conteúdo on demand, serviços por assinatura, etc.
+- **SaaS (Software como Serviço) -** Por último, a camada de software é considerada a <mark style="background:#fff88f">camada mais externa</mark> dos modelos de serviços em nuvem. O modelo de SaaS é formado por um grupo de aplicações que são executadas diretamente no ambiente virtual, através de um interface disponibilizada via web (browser, aplicativo, software, etc). Geralmente, são serviços disponibilizados e <mark style="background:#fff88f">utilizados por usuários finais</mark>, permitindo acesso a serviços como e-mails, conteúdo on demand, serviços por assinatura, etc.
 **Exemplo:**
 
 ![[Pasted image 20260902140859.png|778]]
@@ -2216,8 +2216,8 @@ De forma geral, existem muitas formas de classificar os modelos de abordagens em
 <mark style="background:#b1ffff">Uma Zona de Disponibilidade (AZ - Availability Zone)</mark> é projetada para ser uma unidade isolada e independente dentro de uma região de um provedor de nuvem. Cada AZ possui:
 - **Datacenters próprios:** Um ou mais datacenters fisicamente separados.
 - **Infraestrutura independente:** Energia, refrigeração, rede e segurança próprios, para evitar que falhas em uma AZ afetem outras.
-- **Baixa latência entre AZs dentro da mesma região:** Embora isoladas, as AZs dentro de uma mesma região são conectadas por redes de alta velocidade e baixa latência, permitindo a replicação de dados e a criação de aplicações altamente disponíveis.
-- **Isolamento de falhas:** O objetivo principal é que, se uma AZ falhar (devido a desastres naturais, falhas de energia, etc.), as outras AZs na mesma região continuem operando, garantindo a resiliência das aplicações.
+- **Baixa latência entre AZs dentro da mesma região:** Embora isoladas, as AZs dentro de uma mesma região são conectadas por redes de <mark style="background:#fff88f">alta velocidade e baixa latência</mark>, permitindo a replicação de dados e a criação de aplicações altamente disponíveis.
+- **Isolamento de falhas:** O objetivo principal é que, se uma AZ falhar (devido a desastres naturais, falhas de energia, etc.), as <mark style="background:#fff88f">outras AZs na mesma região continuem operando</mark>, garantindo a resiliência das aplicações.
 
 Portanto, a afirmação de que uma zona de disponibilidade é composta por um conjunto de datacenters que <font color="#9bbb59">não são compartilhados com outras zonas de disponibilidade</font> está **correta**. O não compartilhamento é fundamental para o isolamento e a alta disponibilidade.
 
@@ -2326,7 +2326,7 @@ Pilha do mais baixo ao mais alto: rede, armazenamento, servidores, virtualizaç�
 
 Armazenamento em nuvem é **armazenamento virtualizado**, um *backup online*: guardar arquivos em servidores acessados pela internet, de qualquer lugar, sistema operacional ou dispositivo *(Estratégia RFB · Computação em nuvem, p. 40–41 e 66)*.
 
-- **Vantagens:** acesso de qualquer dispositivo, escalabilidade (plano grátis que cresce para pago) e **redundância** (cópias em vários servidores), com criptografia, autenticação em duas etapas e controle de acesso (p. 41).
+- **Vantagens:** acesso de qualquer dispositivo, escalabilidade (plano grátis que cresce para pago) e **redundância** (<mark style="background:#fff88f">cópias em vários servidores</mark>), com criptografia, autenticação em duas etapas e controle de acesso (p. 41).
 - **Limites:** depende de conexão com a internet e exige atenção à privacidade e à LGPD e ao GDPR (p. 42).
 
 | Serviço | Empresa | Integração nativa |
@@ -2376,9 +2376,9 @@ O **Apache Spark** é um motor distribuído baseado na abstração de **RDDs** (
 
 <mark style="background:#fff88f">Distinguir de conceitos vizinhos que a banca gosta de confundir:</mark>
 
-- **Big Data ≠ BI.** BI trabalha dados estruturados e predefinidos, com foco em análise descritiva de eventos passados (KPIs). Big Data lida com volume e variedade que superam a capacidade dos sistemas convencionais.
-- **Big Data ≠ Streaming.** Streaming é o processamento de fluxos com alta velocidade, cujo valor depende de reagir em tempo (quase) real — é a dimensão "velocidade" do Big Data isolada como conceito próprio.
-- **Big Data ≠ Ciência de Dados.** Ciência de Dados usa métodos científicos, estatísticos e modelos computacionais para análise preditiva e prescritiva — descoberta de padrões, antecipação de tendências.
+- **Big Data ≠ BI.** BI trabalha dados estruturados e predefinidos, com foco em <mark style="background:#fff88f">análise descritiva de eventos passados</mark> (KPIs). Big Data lida com volume e variedade que superam a capacidade dos sistemas convencionais.
+- **Big Data ≠ Streaming.** Streaming é o processamento de fluxos com alta velocidade, cujo valor depende de <mark style="background:#fff88f">reagir em tempo (quase) real</mark> — é a dimensão "velocidade" do Big Data isolada como conceito próprio.
+- **Big Data ≠ Ciência de Dados.** Ciência de Dados usa métodos científicos, estatísticos e modelos computacionais para <mark style="background:#fff88f">análise preditiva e prescritiva</mark> — descoberta de padrões, antecipação de tendências.
 
 > [!example]- Prova anterior: FGV 2023 · RFB Analista (Gerais) · Q63 (gab. A · oficial)
 > **Trecho usado:** "Primariamente em memória (RAM), com *spill* para disco se necessário"
@@ -2548,7 +2548,7 @@ Segundo o **DAMA-DMBOK**, os 3 Vs a mais são <mark>veracidade, volatilidade e v
 *(p. 57–58)*
 
 - **Lambda** tem três camadas: **lote** (armazenamento imutável, *append-only*, de todos os dados), **velocidade** (tempo real, reduz a latência em detrimento da precisão) e **serviço** (<mark>somente leitura</mark>, entrega as visões pré-processadas com baixa latência, com índices de busca, caches distribuídos e bancos em memória) (p. 58–59).
-- **Kappa** trata tudo como *stream* de eventos num único caminho, sobre **logs imutáveis**; o reprocessamento se faz pelo **replay** do fluxo (p. 60).
+- **Kappa** trata tudo como *stream* de eventos <mark style="background:#fff88f">num único caminho</mark>, sobre **logs imutáveis**; o reprocessamento se faz pelo <mark style="background:#fff88f">**replay** do fluxo</mark> (p. 60).
 - **Arquitetura IoT:** orientada a eventos, com dispositivos de borda, gateways, ingestão e processamento em tempo real (p. 61).
 
 > [!info]- Ponte
@@ -2712,9 +2712,9 @@ O PDF reúne várias definições de BI com as mesmas palavras-chave: **processo
 *(p. 90)*
 
 - **Fontes:** CRM/ERP, sistemas legados, bancos de dados, dados web (XML/JSON), planilhas, dados externos (p. 92).
-- **Ferramentas de consumo:** data mining, text mining, OLAP (*slice*, *dice*, *drill-down*), dashboards interativos, planilhas, relatórios gerenciais (p. 94–95).
+- **<mark style="background:#fff88f">Ferramentas de consumo</mark>:** data mining, text mining, OLAP (*slice*, *dice*, *drill-down*), dashboards interativos, planilhas, relatórios gerenciais (p. 94–95).
 - **Metadados** descrevem os dados e facilitam entender, localizar e usar; **KPIs** definidos para o projeto são prática fundamental; no mapeamento de fontes, <mark>coletar tudo sem filtro de qualidade e relevância é prática não recomendada</mark> (p. 149–154, nas questões comentadas).
-- **Análise exploratória** é o 5º tipo do PDF: exploração detalhada para achar padrões, tendências e relações ocultas, com histogramas e *scatter plots* (p. 89).
+- **Análise exploratória** é o 5º tipo do PDF: exploração detalhada para achar <mark style="background:#fff88f">padrões, tendências e relações ocultas</mark>, com histogramas e *scatter plots* (p. 89).
 
 O **processo de BI** segue esse fluxo: **Data Sources** (ERP, CRM, planilhas, APIs — lógica OLTP) → **ETL** → **Data Warehouse** (ou EDW) → ferramentas de consulta, relatório e visualização.
 
@@ -2767,15 +2767,15 @@ Em BI, vale a tríade: <mark class="prova" style="background:rgba(0,170,170,0.28
 ## - Definições e Funções de Data Warehouse e Data Mart
 - [ ] status [dom:: 2] [peso:: 3]
 
-- **Data Warehouse (DW — definição clássica de Bill Inmon):** repositório centralizado de dados corporativos para apoio à decisão, definido por **4 características obrigatórias** (decorar para FCC/CEBRASPE):
+- **Data Warehouse (DW — definição clássica de Bill Inmon):** <mark style="background:#fff88f">repositório centralizado de dados corporativos para apoio à decisão</mark>, definido por **4 características obrigatórias** (decorar para FCC/CEBRASPE):
   1. **Orientado a assuntos (*subject-oriented*):** organizado por temas de negócio (ex.: arrecadação, contribuinte, fiscalização), não por sistemas operacionais.
   2. **Integrado (*integrated*):** consolida dados de múltiplas fontes com padrões, códigos e formatos unificados (via ETL).
   3. **Variante no tempo (*time-variant*):** guarda séries **históricas** longas (anos), sempre associadas a uma dimensão de tempo.
   4. **Não volátil (*non-volatile*):** dados são **carregados e consultados**, não sobrescritos nem excluídos em operações rotineiras (só carga e leitura).
-- **Data Mart (DM):** subconjunto do Data Warehouse focado em **um único departamento ou área de negócio** (ex.: DM de ICMS, DM de IPVA) — menor custo e implementação mais rápida.
+- **Data Mart (DM):** subconjunto do Data Warehouse focado em <mark style="background:#fff88f">**um único departamento ou área de negócio**</mark> (ex.: DM de ICMS, DM de IPVA) — menor custo e implementação mais rápida.
   - **Abordagem *Top-Down* (Inmon):** constrói primeiro o DW corporativo normalizado (CIF) e dele deriva os Data Marts.
   - **Abordagem *Bottom-Up* (Kimball):** constrói primeiro os Data Marts dimensionais (com dimensões conformes) que, integrados, formam o DW.
-- **Data Lake** é um repositório centralizado que armazena **todos os tipos de dados** — estruturados, semiestruturados e não estruturados — geralmente em sua forma bruta/original (*schema-on-read*, enquanto o DW usa *schema-on-write*).
+- **Data Lake** é um repositório centralizado que armazena **todos os tipos de dados** — estruturados, semiestruturados e não estruturados — geralmente em sua forma bruta/original <mark style="background:rgba(255,0,0,0.25)">(*schema-on-read*, enquanto o DW usa *schema-on-write*)</mark>.
 
 | Critério | Data Warehouse (DW) | Data Mart (DM) | Data Lake |
 | --- | --- | --- | --- |
@@ -2798,7 +2798,7 @@ Em BI, vale a tríade: <mark class="prova" style="background:rgba(0,170,170,0.28
 
 *(Estratégia RFB · BI e DW, p. 99)*
 
-- **Não volátil:** o dado inserido **não é apagado nem atualizado**; cargas periódicas acrescentam, sem mudar o que já estava. **Variante no tempo:** o dado é posicionado no tempo e guarda histórico (p. 47–52).
+- **Não volátil:** o dado inserido <mark style="background:rgba(255,0,0,0.25)">**não é apagado nem atualizado**</mark>; cargas periódicas acrescentam, sem mudar o que já estava. **Variante no tempo:** o dado é posicionado no tempo e <mark style="background:#fff88f">guarda histórico</mark> (p. 47–52).
 
 | Critério | OLTP (transacional) | OLAP / DW (informacional) |
 | --- | --- | --- |
@@ -2836,7 +2836,7 @@ Em BI, vale a tríade: <mark class="prova" style="background:rgba(0,170,170,0.28
 *(p. 103)* Para os Data Marts de Kimball não virarem ilhas, ele propõe o **barramento** (*bus architecture*): <mark>dimensões conformadas</mark>, padronizadas e compartilhadas entre os DMs (p. 59–60).
 
 - **ODS:** pode permitir atualização direta (insert/update/delete), ao contrário do DW.
-- **Data mart híbrido** *(p. 110)*: além do dependente (Inmon) e do independente (Kimball), há o **híbrido**, que recebe dados tanto do DW quanto das fontes transacionais; é mais consistente que o independente, permite evolução gradual para um EDW e exige governança forte (risco de duplicidade).
+- **Data mart híbrido** *(p. 110)*: além do dependente (Inmon) e do independente (Kimball), há o **híbrido**, que recebe dados <mark style="background:#fff88f">tanto do DW quanto das fontes transacionais</mark>; é mais consistente que o independente, permite evolução gradual para um EDW e exige governança forte (risco de duplicidade).
 
 > [!tip]- Lupa: Data Mart dependente × independente (Inmon × Kimball)
 > **A ideia em uma frase:** a banca cobra quem defende cada abordagem e a direção do fluxo de dados.
@@ -2890,9 +2890,9 @@ Em BI, vale a tríade: <mark class="prova" style="background:rgba(0,170,170,0.28
 
 *(Estratégia RFB · BI e DW, p. 108–110)*
 
-- **Data Lake:** repositório central de dados **brutos**, no formato original, sem modelagem prévia; ingestão rápida (ELT); usuários típicos são cientistas e engenheiros de dados (p. 106–108).
-- **Data Lakehouse:** une a flexibilidade do lake com a governança e o desempenho do DW numa plataforma só: menos redundância (o dado não é copiado do lake para o DW), SQL de alto desempenho sobre dados brutos, BI e ML no mesmo lugar, formatos como Parquet, JSON, Avro (p. 108–109).
-- **Data Mesh:** gestão **descentralizada**; cada domínio de negócio é produtor e trata os dados como **produto** (*data products*); governança **federada** (p. 111–112).
+- **Data Lake:** repositório central de dados **brutos**, no formato original, <mark style="background:#fff88f">sem modelagem prévia</mark>; ingestão rápida (ELT); usuários típicos são cientistas e engenheiros de dados (p. 106–108).
+- **Data Lakehouse:** une a <mark style="background:#fff88f">flexibilidade do lake com a governança e o desempenho do DW</mark> numa plataforma só: menos redundância (o dado não é copiado do lake para o DW), SQL de alto desempenho sobre dados brutos, BI e ML no mesmo lugar, formatos como Parquet, JSON, Avro (p. 108–109).
+- **Data Mesh:** gestão **descentralizada**; <mark style="background:#fff88f">cada domínio de negócio é produtor</mark> e trata os dados como **produto** (*data products*); <mark style="background:#fff88f">governança **federada**</mark> (p. 111–112).
 
 O Data Lake adota <mark class="prova" style="background:rgba(0,170,170,0.28)">**schema-on-read**: os dados entram brutos e só são estruturados quando alguém precisa usá-los</mark>. O Data Warehouse, ao contrário, exige **schema-on-write**: <mark style="background:rgba(255,0,0,0.25)">a modelagem vem antes do armazenamento</mark>.
 
@@ -2993,7 +2993,7 @@ Pode impactar negativamente o desempenho do sistema de origem quando mal planeja
 
 <mark style="background:#fff88f">Junção, Transformação e Derivação não são sinônimos:</mark>
 
-- **Junção** só une registros de fontes diferentes por um campo-chave (ex.: ID do cliente) — não é, por si, responsável por criar novos valores com lógica de negócio.
+- **Junção** só une registros de fontes diferentes por um campo-chave (ex.: ID do cliente) — <mark style="background:rgba(255,0,0,0.25)">não é, por si, responsável por criar novos valores</mark> com lógica de negócio.
 - **Transformação** é a etapa em que se aplicam as regras de negócio: enriquecer, limpar ou alterar dados para o formato desejado.
 - **Derivação** é a técnica específica de aplicar regra de negócio aos dados para obter **novos valores** a partir de valores já existentes.
 
@@ -3003,8 +3003,8 @@ Pode impactar negativamente o desempenho do sistema de origem quando mal planeja
 
 Insere os dados extraídos e transformados no destino final — geralmente um Data Warehouse. O desafio técnico é otimizar a inserção massiva sem estourar a janela de carga disponível.
 
-- **Gerenciamento de índices:** índices aceleram leitura, mas degradam escrita — precisam ser atualizados a cada registro inserido. Prática comum: desabilitar ou remover índices antes do *bulk load* e recriá-los depois.
-- **Particionamento:** particionar a tabela de fato (ex.: por data) permite carregar só a partição específica, ou usar *partition switching* — reduz bloqueio (*locking*) e facilita manutenção sem afetar toda a tabela histórica.
+- **Gerenciamento de índices:** índices <mark style="background:rgba(255,0,0,0.25)">aceleram leitura, mas degradam escrita</mark> — precisam ser atualizados a cada registro inserido. Prática comum: desabilitar ou remover índices antes do *bulk load* e recriá-los depois.
+- **Particionamento:** particionar a tabela de fato (ex.: por data) permite <mark style="background:#fff88f">carregar só a partição específica</mark>, ou usar *partition switching* — reduz bloqueio (*locking*) e facilita manutenção sem afetar toda a tabela histórica.
 
 ### ETL × ELT e staging area
 - [ ] status [dom:: 0] [peso:: 2] [prova:: 1]
@@ -3037,7 +3037,7 @@ O ETL é considerado uma das etapas mais críticas e demoradas de um projeto de 
 
 No **ELT**, a ordem é Extrair → Carregar → **Transformar**: os dados brutos vão primeiro para o repositório e são transformados dentro dele, sob demanda.
 
-- **ELT não substitui ETL:** convivem em arquiteturas híbridas (ETL para dados críticos ou legados, ELT para Big Data em nuvem). Sem governança, o ELT pode virar *data swamp*.
+- <mark style="background:rgba(255,0,0,0.25)">**ELT não substitui ETL:**</mark> convivem em arquiteturas híbridas (ETL para dados críticos ou legados, ELT para Big Data em nuvem). Sem governança, o ELT pode virar *data swamp*.
 
 > [!example]- Prova anterior: FCC 2026 · SEFAZ-MT (FTE, Específicos) · Q20 (gab. A · preliminar)
 > **Trecho usado:** "No ELT, a ordem é Extrair → Carregar → Transformar"
@@ -3141,7 +3141,7 @@ C)** **Exclusive lock**: um bloqueio exclusivo previne outros usuários de aces
 
 *(p. 109–110)*
 
-- **Nomes de variável:** começam com letra ou `_`, nunca com número; só letras, números e `_` (`nome-variavel`, `nome variavel` e `nome#variavel` são inválidos) (p. 112).
+- **Nomes de variável:** começam com letra ou `_`, <mark style="background:rgba(255,0,0,0.25)">nunca com número</mark>; só letras, números e `_` (`nome-variavel`, `nome variavel` e `nome#variavel` são inválidos) (p. 112).
 - **Comentários:** `#` numa linha; três aspas simples ou três aspas duplas em várias (p. 40 e 111).
 
 > [!tip]- Lupa: os operadores que a banca troca entre Python e R
@@ -3200,12 +3200,12 @@ Tipos básicos: `bool`, `int`, `float`, `complex` (`2-9j`), `str` *(Estratégia 
 - [ ] status [dom:: 0] [peso:: 2] [prova:: 2]
 
 - **Função:** `def nome(argumentos):` e bloco indentado; `return` devolve o valor (p. 111).
-- **`lambda`:** função **anônima** de uma linha, sem `def` e sem `return` (o retorno é implícito): `s = lambda x, y: x + y`; aplicada direto, `(lambda x: x + 1)(5)` dá 6 *(Estratégia RFB · Python, p. 37–38)*.
+- **`lambda`:** <mark style="background:#fff88f">função **anônima** de uma linha</mark>, sem `def` e sem `return` (<mark style="background:#fff88f">o retorno é implícito</mark>): `s = lambda x, y: x + y`; aplicada direto, `(lambda x: x + 1)(5)` dá 6 *(Estratégia RFB · Python, p. 37–38)*.
 - **Decisão:** `if` / `elif` / `else`. **Repetição:** `while condição:` e `for variável in coleção:`, <mark class="prova" style="background:rgba(0,170,170,0.28)">com `range(início, fim)` (o fim fica de fora)</mark> (p. 60 e 115–116).
 - **`break`** encerra o laço; **`continue`** interrompe só a iteração atual e volta ao teste (p. 116).
 - **Exceções:** `try:` / `except ZeroDivisionError:` captura a divisão por zero (p. 35).
 - **Gerador:** a função com `yield` devolve uma série de valores, um por vez, a cada pedido do `for` (questão TCU 2022, p. 120).
-- **Protocolo de iteração:** o objeto iterável tem `__iter__()`, chamado por `iter(obj)`, que devolve o iterador; cada `next(iterador)` chama `__next__()` e devolve o próximo valor *(documentação oficial do Python, glossário "iterator" e tipos iteradores; o PDF não trata do tema)*.
+- **Protocolo de iteração:** o objeto iterável tem `__iter__()`, chamado por `iter(obj)`, que <mark style="background:#fff88f">devolve o iterador</mark>; cada `next(iterador)` chama `__next__()` e devolve o próximo valor *(documentação oficial do Python, glossário "iterator" e tipos iteradores; o PDF não trata do tema)*.
 
 > [!tip]- Lupa: como rastrear um iterador ou gerador
 > **A ideia em uma frase:** faça uma tabela com o estado antes e depois de cada `next`, e anote o que é **devolvido**, não o que foi guardado.
@@ -3276,9 +3276,9 @@ Linguagem especializada em **estatística** e gráficos (criada em 1993 para iss
 
 *(p. 169–170)*
 
-- **Nomes de variável:** letras, números, ponto e sublinhado; começam com letra ou com ponto seguido de letra, nunca com número (`1nota` é inválido); palavras reservadas (`if`, `else`, `TRUE`, `FALSE`, `for`) não servem (p. 170–171).
-- **Escopo:** a variável **global** é definida fora de qualquer função e vale em todo o código; a **local** nasce dentro da função e deixa de existir quando ela termina (p. 171).
-- **Funções genéricas:** `print()` exibe; `ls()` lista os objetos do ambiente; `class()` dá a classe (`"numeric"`, `"character"`, `"logical"`...); `xor()` é o OU exclusivo (p. 172).
+- **Nomes de variável:** letras, números, ponto e sublinhado; começam com letra ou com ponto seguido de letra, <mark style="background:rgba(255,0,0,0.25)">nunca com número</mark> (`1nota` é inválido); palavras reservadas (`if`, `else`, `TRUE`, `FALSE`, `for`) não servem (p. 170–171).
+- **Escopo:** a variável **global** é definida fora de qualquer função e vale em todo o código; a **local** nasce dentro da função e <mark style="background:#fff88f">deixa de existir quando ela termina</mark> (p. 171).
+- **Funções genéricas:** `print()` exibe; `ls()` lista os objetos do ambiente; `class()` dá a classe (`"numeric"`, `"character"`, `"logical"`...); `xor()` <mark style="background:#fff88f">é o OU exclusivo</mark> (p. 172).
 
 > [!info]- Ponte
 > - [[P2 - Fluência de Dados BD#Python]]: a outra linguagem cobrada; em Python a atribuição é só `=` e o índice começa em 0.
@@ -3288,11 +3288,11 @@ Linguagem especializada em **estatística** e gráficos (criada em 1993 para iss
 
 O vetor é a estrutura básica: **unidimensional e homogênea**. Misturar tipos faz o R <mark>converter tudo para o tipo mais inclusivo</mark> (por exemplo, caractere) *(Estratégia RFB · Linguagem R, p. 27)*.
 
-- **Criação:** `c()` (de *concatenar*): `notas <- c(7, 8, 6, 10)`; `c()` sozinho cria o vetor vazio (p. 28–29). `5:8` gera a sequência 5, 6, 7, 8; `seq()` controla passo (`by`) ou tamanho (`length.out`); `rep()` repete; `rev()` inverte; `sort()` ordena (p. 173).
+- **Criação:** `c()` (de *concatenar*): `notas <- c(7, 8, 6, 10)`; `c()` sozinho <mark style="background:#fff88f">cria o vetor vazio</mark> (p. 28–29). `5:8` gera a sequência 5, 6, 7, 8; `seq()` controla passo (`by`) ou tamanho (`length.out`); `rep()` repete; `rev()` inverte; `sort()` ordena (p. 173).
 - **Indexação:** entre colchetes e <mark>a partir de 1</mark> (não de 0): `notas[1]` é 7 (p. 29). Dentro dos colchetes pode ir um vetor de posições: `x[c(1, 3)]` devolve o 1º e o 3º elementos.
 - **Operações vetorizadas:** `x + y` soma elemento a elemento; `sum()` e `mean()` operam sobre o vetor inteiro (p. 27–29).
 - **NA** (*Not Available*): valor ausente ou indefinido; reatribuir a variável descarta o vetor anterior (p. 36).
-- **`grep(padrão, x)`** devolve as **posições** dos elementos de `x` que contêm o padrão; por isso `x[grep(padrão, x)]` devolve os próprios elementos *(documentação oficial do R, `?grep`; o PDF não trata do `grep`)*.
+- **`grep(padrão, x)`** <mark style="background:rgba(255,0,0,0.25)">devolve as **posições**</mark> dos elementos de `x` que contêm o padrão; por isso `x[grep(padrão, x)]` devolve os próprios elementos *(documentação oficial do R, `?grep`; o PDF não trata do `grep`)*.
 
 > [!tip]- Lupa: ler código R como a FGV cobra
 > **A ideia em uma frase:** as alternativas erradas misturam sintaxe de Python ou de outra linguagem num código que se diz R; quem conhece quatro marcas do R elimina quase tudo.
@@ -3323,8 +3323,8 @@ O vetor é a estrutura básica: **unidimensional e homogênea**. Misturar tipos 
 *(Estratégia RFB · Linguagem R, p. 54, 88–92)*
 
 - `matrix(vetor, nrow, ncol)` <mark>preenche por coluna</mark> por padrão; `array(1:24, dim = c(4, 3, 2))` também preenche coluna a coluna, camada a camada (p. 88–89).
-- `dim()` dá ou define as dimensões; `as.matrix()` transforma o vetor numa matriz de **uma coluna**; `is.matrix()` testa; `t()` transpõe; `diag()` cria matriz diagonal ou extrai a diagonal; `det()` dá o determinante; `cbind()` junta por colunas e `rbind()` por linhas (p. 174, 187).
-- `data.frame()` cria a tabela; `order()` devolve os **índices** da ordenação, não os valores; `aggregate(x, by, FUN)` aplica uma função por grupo (p. 175).
+- `dim()` dá ou define as dimensões; `as.matrix()` transforma o vetor numa <mark style="background:#fff88f">matriz de **uma coluna**</mark>; `is.matrix()` testa; `t()` transpõe; `diag()` cria matriz diagonal ou extrai a diagonal; `det()` dá o determinante; `cbind()` junta por colunas e `rbind()` por linhas (p. 174, 187).
+- `data.frame()` cria a tabela; `order()` <mark style="background:rgba(255,0,0,0.25)">devolve os **índices** da ordenação, não os valores</mark>; `aggregate(x, by, FUN)` aplica uma função por grupo (p. 175).
 
 > [!tip]- Lupa: matriz se preenche por coluna
 > **A ideia em uma frase:** o vetor desce pela 1ª coluna, depois pela 2ª, e assim por diante, salvo `byrow = TRUE`.
@@ -3363,13 +3363,13 @@ O vetor é a estrutura básica: **unidimensional e homogênea**. Misturar tipos 
 ### Gráficos, estatística e pacotes
 - [ ] status [dom:: 0] [peso:: 2]
 
-- **Gráficos do R base** (sem pacote): `barplot` (barras), `pie` (pizza), `plot` (dispersão, genérica), `boxplot` (mediana, quartis, outliers), `hist` (frequência por intervalo), além de `coplot`, `curve`, `dotplot`, `mosaicplot`, `pairs`, `qqnorm`, `stem` *(Estratégia RFB · Linguagem R, p. 109, 177)*.
-- **Argumentos do `plot`:** `type = "l"` liga por linha; `type = "b"` mostra pontos e linhas; `pch` escolhe o símbolo; `cex` o tamanho; `col` a cor; `main` o título (p. 117–120).
+- **Gráficos do R base** (<mark style="background:#fff88f">sem pacote</mark>): `barplot` (barras), `pie` (pizza), `plot` (dispersão, genérica), `boxplot` (mediana, quartis, outliers), `hist` (frequência por intervalo), além de `coplot`, `curve`, `dotplot`, `mosaicplot`, `pairs`, `qqnorm`, `stem` *(Estratégia RFB · Linguagem R, p. 109, 177)*.
+- **Argumentos do `plot`:** `type = "l"` liga por linha; `type = "b"` <mark style="background:#fff88f">mostra pontos e linhas</mark>; `pch` escolhe o símbolo; `cex` o tamanho; `col` a cor; `main` o título (p. 117–120).
 - **`ggplot2`:** pacote com as funções `geom_` (`geom_boxplot()`, `geom_histogram()`...), mais personalizável que o R base (p. 109–110).
-- **Estatística:** `sum`, `mean`, `median`, `min`, `max`, `var` (variância amostral), `sd` (desvio padrão); `cor()` dá a correlação de −1 a +1 (Pearson, Kendall ou Spearman); `lm()` ajusta a regressão linear e `predict()` prevê com ela (p. 176, 179–180).
-- **Pacote × biblioteca:** o **pacote** é a coleção de funções, dados e documentação que estende o R; a **biblioteca** é o local onde os pacotes ficam instalados. `install.packages()` baixa do CRAN; `library()` carrega o pacote já instalado (p. 178, 180).
-- **Diretório e arquivos:** `getwd()` e `setwd()`; `write.csv()` (vírgula) × `write.csv2()` (ponto e vírgula, para países com vírgula decimal); `head()` mostra as 6 primeiras linhas (p. 178).
-- **Python × R** (questão EPE): o Python tem estilo mais padronizado e se integra a aplicações web e à produção; o R é forte em análise estatística isolada (*standalone*); só o R nasceu para análise de dados (p. 184).
+- **Estatística:** `sum`, `mean`, `median`, `min`, `max`, `var` (<mark style="background:#fff88f">variância amostral</mark>), `sd` (desvio padrão); `cor()` dá a correlação de −1 a +1 (Pearson, Kendall ou Spearman); `lm()` ajusta a regressão linear e `predict()` prevê com ela (p. 176, 179–180).
+- **Pacote × biblioteca:** o **pacote** é a coleção de funções, dados e documentação que estende o R; a **biblioteca** é o <mark style="background:#fff88f">local onde os pacotes ficam instalados</mark>. `install.packages()` baixa do CRAN; `library()` <mark style="background:rgba(255,0,0,0.25)">carrega o pacote já instalado</mark> (p. 178, 180).
+- **Diretório e arquivos:** `getwd()` e `setwd()`; `write.csv()` (vírgula) × `write.csv2()` (<mark style="background:#fff88f">ponto e vírgula, para países com vírgula decimal</mark>); `head()` mostra as 6 primeiras linhas (p. 178).
+- **Python × R** (questão EPE): o Python tem estilo mais padronizado e se integra a aplicações web e à produção; o R é forte em análise estatística isolada (*standalone*); <mark style="background:#fff88f">só o R nasceu para análise de dados</mark> (p. 184).
 
 > [!info]- Ponte
 > - [[P2 - Fluência de Dados CD#- Ferramentas de BI e Visualização de Dados]]: escolha do gráfico conforme a pergunta.
@@ -3387,16 +3387,16 @@ Controle de versão distribuído com **Git**, estratégias de ramificação (**G
 - [ ] status [dom:: 0] [peso:: 2]
 
 - **Conceito e arquitetura:** sistema de controle de versão (VCS) **open source e distribuído**, criado em 2005 para o kernel do Linux *(Estratégia RFB · PDF 28, p. 3, 20)*. Diferente da maioria dos VCS (que guardam listas de diferenças), o Git trata os dados como uma <mark>série de snapshots</mark> (fotografias do estado do sistema) (p. 3).
-- **Working tree e os 3 estados dos arquivos:** a árvore de trabalho (*working tree*) é o diretório local de edição; a *staging area* (índice) é a área intermediária antes da confirmação (p. 3–4). Os três estados são:
+- **Working tree e os 3 estados dos arquivos:** a árvore de trabalho (*working tree*) é o diretório local de edição; a *staging area* (índice) é a <mark style="background:#fff88f">área intermediária antes da confirmação</mark> (p. 3–4). Os três estados são:
   1. **`modified`** — arquivo alterado localmente, ainda fora da *staging area*;
   2. **`staged`** — arquivo marcado na *staging area* (`git add`) para o próximo snapshot;
   3. **`commited`** — alterações confirmadas e gravadas no repositório (`git commit`) (p. 3, 39–40).
-- **Branches e `HEAD`:** cada commit gera um ponteiro (identificado por hash, ex. SHA-1) ligado aos ancestrais; um **branch** é uma ramificação independente (principal: `main`/`master`) que inclui o commit atual e seus ancestrais (p. 6–7, 14). **`HEAD`** é o ponteiro simbólico para a posição atual de trabalho (em geral o commit mais recente do branch ativo, mas pode ser solto via `checkout <hash>`); posicionamento relativo: `HEAD^` = commit pai e `HEAD~n` = n-ésimo ancestral (p. 13–14).
+- **Branches e `HEAD`:** cada commit gera um ponteiro (identificado por hash, ex. SHA-1) ligado aos ancestrais; um **branch** é uma <mark style="background:#fff88f">ramificação independente</mark> (principal: `main`/`master`) que inclui o commit atual e seus ancestrais (p. 6–7, 14). **`HEAD`** é o <mark style="background:#fff88f">ponteiro simbólico para a posição atual de trabalho</mark> (em geral o commit mais recente do branch ativo, mas pode ser solto via `checkout <hash>`); posicionamento relativo: `HEAD^` = commit pai e `HEAD~n` = n-ésimo ancestral (p. 13–14).
 - **Unindo branches (`merge` × `rebase`):** `git merge <branch>` é executado **a partir do branch de destino** (ex.: estando na `main`, puxa `novoBotao`) e cria um novo commit combinando ambos os ramos; `git rebase <branch>` é executado **a partir do branch que será unido** e <mark>reescreve o histórico de commits de forma linear</mark>, como se fossem sequenciais (p. 10–12).
 - **Revertendo mudanças (`reset` × `revert`):**
   - **`git reset [modo] [posição]`:** move `HEAD` para trás e <mark>remove commits locais</mark> posteriores (ideal para descartar commits feitos apenas localmente e voltar ao último `push`) (p. 15–17). Modos: `--soft` (mantém alterações na *staging area* e no diretório de trabalho), `--mixed` (desfaz staging, mantém no diretório de trabalho) e `--hard` (descarta tudo no índice e no diretório de trabalho) (p. 15).
   - **`git revert <commit>`:** abordagem segura para histórico compartilhado; <mark>cria um novo commit</mark> que desfaz as alterações do commit problemático sem apagar o histórico (p. 16).
-- **Repositórios remotos (`clone` × `fetch` × `pull` × `push`):** ⚠️ `git clone` **não sincroniza** — baixa o repositório remoto e o recria localmente (p. 20). `git fetch` baixa commits/branches/metadados do remoto **sem mesclar** nos arquivos locais (`-p`/`--prune` remove referências locais obsoletas); `git pull` equivale a **`fetch` + `merge`** (`-r`/`--rebase` faz rebase em vez de merge); `git push` envia commits locais para o remoto (`-u`/`--set-upstream` define o remoto padrão) (p. 19–20).
+- **Repositórios remotos (`clone` × `fetch` × `pull` × `push`):** ⚠️ `git clone` <mark style="background:rgba(255,0,0,0.25)">**não sincroniza**</mark> — baixa o repositório remoto e o recria localmente (p. 20). `git fetch` baixa commits/branches/metadados do remoto <mark style="background:#fff88f">**sem mesclar** nos arquivos locais</mark> (`-p`/`--prune` remove referências locais obsoletas); `git pull` equivale a **`fetch` + `merge`** (`-r`/`--rebase` <mark style="background:#fff88f">faz rebase em vez de merge</mark>); `git push` envia commits locais para o remoto (`-u`/`--set-upstream` define o remoto padrão) (p. 19–20).
 
 Principais comandos do Git cobrados em prova *(Estratégia RFB · PDF 28, p. 4–29, 36–49)*:
 
@@ -3438,12 +3438,12 @@ Principais comandos do Git cobrados em prova *(Estratégia RFB · PDF 28, p. 4�
 ### GitFlow, Trunk-Based Development e GitHub
 - [ ] status [dom:: 0] [peso:: 2]
 
-- **GitFlow (2010):** modelo de ramificação recomendado para projetos com versionamento semântico e ciclos de release planejados *(Estratégia RFB · PDF 28, p. 30–33)*. Classifica as branches em **2 de linha contínua** e **3 de suporte**:
+- **GitFlow (2010):** modelo de ramificação recomendado para projetos com <mark style="background:#fff88f">versionamento semântico e ciclos de release planejados</mark> *(Estratégia RFB · PDF 28, p. 30–33)*. Classifica as branches em <span class="g-num">**2 de linha contínua**</span> e <span class="g-num">**3 de suporte**</span>:
   - **`master`** (contínua): código-fonte em produção atual (p. 30).
   - **`develop`** (contínua): ramificação de integração onde funcionalidades são mescladas e testadas antes da `master` (p. 30).
   - **`feature`** (suporte): criada a partir de `develop` para cada nova funcionalidade e mesclada de volta em `develop` (p. 30).
   - **`release`** (suporte): criada a partir de `develop` quando estável para ajustes finais antes do merge na `master` (p. 30).
-  - **`hotfix`** (suporte): criada a partir de `master` para corrigir problema crítico em produção e mesclada **tanto na `master` quanto na `develop`** (p. 30).
+  - **`hotfix`** (suporte): criada a partir de `master` para corrigir <mark style="background:#fff88f">problema crítico em produção</mark> e mesclada **tanto na `master` quanto na `develop`** (p. 30).
 - **Trunk-Based Development (TBD):** estratégia oposta ao GitFlow — todos os desenvolvedores trabalham em uma **única branch principal** (`trunk`/`main`/`master`), com commits pequenos e frequentes ou branches de curtíssima duração (horas a 1–2 dias) (p. 32). O código do trunk permanece sempre implantável (*deployable*), apoiado em **CI/CD obrigatório** com testes automatizados e **<mark>feature flags</mark>** (*feature toggles*), que mantêm funcionalidades incompletas integradas no trunk porém desativadas até ficarem prontas (p. 32–33). Usado por equipes com deploys contínuos várias vezes ao dia (ex.: Google, Facebook, Netflix) (p. 33).
 
 Confronto GitFlow × Trunk-Based Development *(Estratégia RFB · PDF 28, p. 33)*:
@@ -3457,7 +3457,7 @@ Confronto GitFlow × Trunk-Based Development *(Estratégia RFB · PDF 28, p. 33)
 | Complexidade | Alta (muitas branches e regras) | Baixa (fluxo linear e direto) |
 | Ideal para | Releases planejadas, ciclos longos, múltiplas versões | Equipes ágeis com entrega contínua (CI/CD) |
 
-- **GitHub:** serviço baseado em nuvem que funciona como repositório centralizado para versionamento com Git (p. 34). Três recursos adicionais cobrados em prova:
+- **GitHub:** serviço baseado em nuvem que funciona como <mark style="background:#fff88f">repositório centralizado para versionamento com Git</mark> (p. 34). Três recursos adicionais cobrados em prova:
   - **GitHub Actions:** permite criar fluxos de trabalho personalizados de **CI/CD** diretamente no repositório (p. 34, 36).
   - **GitHub Pages:** hospedagem de sites diretamente do repositório, no padrão **`https://nomeDoUsuario.github.io`** (p. 34–35).
   - **Fork:** cria uma cópia **independente** de um repositório no Hub; <mark>alterações no fork não atualizam o repositório original</mark> (p. 35–36).
@@ -3477,12 +3477,12 @@ Confronto GitFlow × Trunk-Based Development *(Estratégia RFB · PDF 28, p. 33)
 ### GitLab CI/CD: pipeline, executores, artifacts × cache e merge
 - [ ] status [dom:: 0] [peso:: 2]
 
-- **GitLab (visão geral):** plataforma unificada para todo o ciclo de vida de software (planejamento, criação, verificação, segurança, release e monitoramento), baseada em Git (não é fork do GitHub nem substitui o Git), disponível em **SaaS (nuvem) e on-premises (self-hosted)** *(Estratégia RFB · PDF 28, p. 50–53)*. Inclui CI/CD nativo (tanto CI quanto CD sem depender de terceiros), segurança embutida (**SAST**, **DAST**, verificação de dependências e **Container Scanning** para imagens Docker), gestão de projetos (Kanban, issues, milestones, wikis) e **snippets** (trechos reutilizáveis pessoais, de projeto ou de grupo) (p. 51, 73–74, 82). Permissões: nível mínimo de **desenvolvedor** para criar branch (convidado só vê interface; relator vê/comenta sem push); tamanho máximo padrão do payload de webhook: **25 MB** (p. 72–73).
+- **GitLab (visão geral):** plataforma unificada para todo o ciclo de vida de software (planejamento, criação, verificação, segurança, release e monitoramento), baseada em Git (<mark style="background:rgba(255,0,0,0.25)">não é fork do GitHub nem substitui o Git</mark>), disponível em <mark style="background:#fff88f">**SaaS (nuvem) e on-premises (self-hosted)**</mark> *(Estratégia RFB · PDF 28, p. 50–53)*. Inclui CI/CD nativo (tanto CI quanto CD sem depender de terceiros), segurança embutida (**SAST**, **DAST**, verificação de dependências e **Container Scanning** para imagens Docker), gestão de projetos (Kanban, issues, milestones, wikis) e **snippets** (trechos reutilizáveis pessoais, de projeto ou de grupo) (p. 51, 73–74, 82). Permissões: nível mínimo de **desenvolvedor** para criar branch (convidado só vê interface; relator vê/comenta sem push); tamanho máximo padrão do payload de webhook: <span class="g-num">**25 MB**</span> (p. 72–73).
 - **Arquivo `.gitlab-ci.yml`:** arquivo em formato **YAML** na **raiz do repositório** que define o pipeline CI/CD (p. 53, 80, 84–85).
-  - **Pipeline, Stages e Jobs:** o pipeline roda em resposta a eventos (commits, merges). **`stages`** define a sequência das etapas; jobs do mesmo estágio rodam **em paralelo** (havendo runners), e o próximo estágio só inicia se todos os jobs do atual tiverem sucesso — falha interrompe o pipeline (salvo `allow_failure`) (p. 54–55, 59). Cada **job** tem nome, `stage` e `script` (comandos de terminal) (p. 55, 59).
-  - **Diretivas e palavras-chave globais:** `workflow: rules:` controla quando o pipeline inteiro é criado (ex.: `$CI_PIPELINE_SOURCE == "web"` → botão *Run Pipeline* na interface; `"push"` → push de **branches ou tags**) (p. 57–58); `default` define padrões globais (ex.: `interruptible`, `timeout`); `include` importa configurações externas (`local`, `remote`) (p. 83–84); `variables` declara variáveis globais (além das pré-definidas: `$CI_COMMIT_SHA`, `$CI_COMMIT_BRANCH`, `$CI_PIPELINE_ID`, `$CI_JOB_ID`, `$CI_PROJECT_NAME`, `$CI_COMMIT_TAG`) (p. 62).
-  - **Diretivas de job:** `parallel` (limite de instâncias simultâneas), `only` / `except` (legado: quando rodar / não rodar), `rules` (substitui `only`/`except` com condicionais flexíveis), `needs` (dependências entre jobs fora da ordem do estágio), `retry` (reexecuções em falha), `allow_failure` (permite falhar sem parar o pipeline), `when` (`on_success`, `on_failure`, `always`, `manual`) (p. 56–59).
-- **Runners e Executores:** **Runners** são agentes independentes que executam os jobs do `.gitlab-ci.yml` (⚠️ não fazem versionamento automático do código — isso é papel do Git) (p. 59–60, 76). Três tipos: **Shared** (compartilhados na instância), **Specific** (dedicados a um projeto/grupo) e **Group Runners** (compartilhados em um grupo) (p. 60).
+  - **Pipeline, Stages e Jobs:** o pipeline roda em resposta a eventos (commits, merges). **`stages`** define a sequência das etapas; <mark style="background:#fff88f">jobs do mesmo estágio rodam **em paralelo**</mark> (havendo runners), e o próximo estágio só inicia se todos os jobs do atual tiverem sucesso — falha interrompe o pipeline (salvo `allow_failure`) (p. 54–55, 59). Cada **job** tem nome, `stage` e `script` (comandos de terminal) (p. 55, 59).
+  - **Diretivas e palavras-chave globais:** `workflow: rules:` <mark style="background:#fff88f">controla quando o pipeline inteiro é criado</mark> (ex.: `$CI_PIPELINE_SOURCE == "web"` → botão *Run Pipeline* na interface; `"push"` → push de **branches ou tags**) (p. 57–58); `default` define padrões globais (ex.: `interruptible`, `timeout`); `include` importa configurações externas (`local`, `remote`) (p. 83–84); `variables` declara variáveis globais (além das pré-definidas: `$CI_COMMIT_SHA`, `$CI_COMMIT_BRANCH`, `$CI_PIPELINE_ID`, `$CI_JOB_ID`, `$CI_PROJECT_NAME`, `$CI_COMMIT_TAG`) (p. 62).
+  - **Diretivas de job:** `parallel` (limite de instâncias simultâneas), `only` / `except` (legado: quando rodar / não rodar), `rules` (substitui `only`/`except` com condicionais flexíveis), `needs` (<mark style="background:#fff88f">dependências entre jobs fora da ordem do estágio</mark>), `retry` (reexecuções em falha), `allow_failure` (<mark style="background:#fff88f">permite falhar sem parar o pipeline</mark>), `when` (`on_success`, `on_failure`, `always`, `manual`) (p. 56–59).
+- **Runners e Executores:** **Runners** são <mark style="background:#fff88f">agentes independentes que executam os jobs</mark> do `.gitlab-ci.yml` (⚠️ <mark style="background:rgba(255,0,0,0.25)">não fazem versionamento automático do código</mark> — isso é papel do Git) (p. 59–60, 76). Três tipos: **Shared** (compartilhados na instância), **Specific** (dedicados a um projeto/grupo) e **Group Runners** (compartilhados em um grupo) (p. 60).
 
 Executores do GitLab Runner *(Estratégia RFB · PDF 28, p. 60–62)*:
 
@@ -3498,8 +3498,8 @@ Executores do GitLab Runner *(Estratégia RFB · PDF 28, p. 60–62)*:
 - **`artifacts` × `cache` × `services`:**
   - **`artifacts`:** arquivos gerados por um job (binários, logs, relatórios) salvos temporariamente (`expire_in`, baixáveis na web) para compartilhamento entre jobs **<mark>do mesmo pipeline</mark>**; duas categorias: `paths` (arquivos de build) e `reports` (testes/segurança) (p. 63).
   - **`cache`:** armazena dependências e arquivos intermediários **<mark>entre diferentes execuções de pipeline</mark>** para acelerar builds e evitar downloads repetitivos (p. 63–64).
-  - **`services`:** contêineres auxiliares **efêmeros** (sobem antes do job e desligam ao final — ex.: PostgreSQL, MySQL, MongoDB, Redis, RabbitMQ, Kafka) usados com o executor Docker junto da seção **`image`** (que define o container principal do build) (p. 64, 81).
-- **Merge Requests (MR) e estratégias de Merge:** o principal objetivo da MR é iniciar a **revisão de código** antes da integração ao branch principal (com testes CI/CD, aprovações e rastreabilidade) (p. 65, 79–80).
+  - **`services`:** <mark style="background:#fff88f">contêineres auxiliares **efêmeros**</mark> (sobem antes do job e desligam ao final — ex.: PostgreSQL, MySQL, MongoDB, Redis, RabbitMQ, Kafka) usados com o executor Docker junto da seção **`image`** (que define o container principal do build) (p. 64, 81).
+- **Merge Requests (MR) e estratégias de Merge:** o principal objetivo da MR é iniciar a <mark style="background:#fff88f">**revisão de código** antes da integração</mark> ao branch principal (com testes CI/CD, aprovações e rastreabilidade) (p. 65, 79–80).
 
 Estratégias de merge no GitLab *(Estratégia RFB · PDF 28, p. 65–67)*:
 

@@ -62,7 +62,7 @@ cssclasses:
 
 📚Por exemplo:
 
-- Dada uma determinada variável aleatória contínua X, em que “a” e “b” são valores entre o intervalo de possibilidades dessa variável, a probabilidade de que X pertença ao intervalo [a, b] é igual à área abaixo da função. Assim:
+- Dada uma determinada variável aleatória contínua X, em que “a” e “b” são valores entre o intervalo de possibilidades dessa variável, a probabilidade de que X pertença ao intervalo [a, b] é <mark style="background:#fff88f">igual à área abaixo da função</mark>. Assim:
 
 **P(a<X<b) = área da superfície hachurada.**
 
@@ -76,10 +76,10 @@ cssclasses:
 
 **2.2.1 FDP utilizando propriedades de figuras geométricas** 
 
-- Muitas vezes as bancas fornecem a FDP de uma distribuição contínua e questionam acerca da probabilidade de algum evento nessa distribuição. Para encontrar esse valor, é necessário descobrir a área abaixo da FDP. Em regra, esse cálculo exige aplicação de matemática diferencial (derivadas e integral).  
+- Muitas vezes as bancas fornecem a FDP de uma distribuição contínua e questionam acerca da probabilidade de algum evento nessa distribuição. Para encontrar esse valor, é necessário descobrir a <mark style="background:#fff88f">área abaixo da FDP</mark>. Em regra, esse cálculo exige aplicação de matemática diferencial (derivadas e integral).  
       
     
-- Todavia, quando a função apresentada envolve apenas equações de 1º grau, é possível calcular a área apenas utilizando o cálculo de áreas de triângulo, retângulo ou trapézio.
+- Todavia, quando a função apresentada envolve <span class="g-cond">apenas equações de 1º grau</span>, é possível calcular a área apenas utilizando o cálculo de áreas de triângulo, retângulo ou trapézio.
 
     - 
         ### - FDP para variáveis contínuas

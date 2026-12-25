@@ -72,7 +72,7 @@ A Segurança da Informação (SI) é um conjunto de práticas, políticas, proce
 A literatura fala na "trindade" **CID** (<mark class="prova" style="background:rgba(0,170,170,0.28)">confidencialidade, integridade, disponibilidade</mark>). Se um dos princípios é desrespeitado, houve incidente de segurança. <mark>Não existe hierarquia entre os princípios</mark>, embora a figura usual seja uma pirâmide. *(Estratégia, Segurança da Informação, p. 5)*
 
 > [!quote]- Texto literal: Decreto 9.637/2018, Política Nacional de Segurança da Informação, como citado no PDF (Estratégia, Segurança da Informação, p. 5)
-> "Assegurar a disponibilidade, integridade, a confidencialidade e a autenticidade da informação a nível nacional. Para os fins do disposto neste Decreto, a segurança da informação abrange: I – a segurança cibernética; II – a defesa cibernética; III – a segurança física e a proteção de dados organizacionais; e IV – as ações destinadas a assegurar a disponibilidade, a integridade, a confidencialidade e a autenticidade da informação".
+> "Assegurar a disponibilidade, integridade, a confidencialidade e a autenticidade da informação a nível nacional. Para os fins do disposto neste Decreto, a segurança da informação abrange: I – <mark>a segurança cibernética; II – a defesa cibernética</mark>; III – a segurança física e a proteção de dados organizacionais; e IV – as ações destinadas a assegurar a disponibilidade, a integridade, a confidencialidade e a autenticidade da informação".
 
 > [!example]- Prova anterior: FCC 2026 · ISS Manaus (Específicos) · Q18 (gab. D · preliminar)
 > **Trecho usado:** "A literatura fala na "trindade" CID (confidencialidade, integridade, disponibilidade). Se um dos princípios é desrespeitado, houve incidente de segurança. Não existe hierarquia entre os princípios,…"
@@ -80,13 +80,13 @@ A literatura fala na "trindade" **CID** (<mark class="prova" style="background:r
 > **Lastro:** PDF p. 7 · [[FCC 2026 - ISS Manaus - AFTM (Específicos)#Q18]]
 
 > [!warning]- Pendência do texto literal
-> O PDF junta numa só citação o objetivo da PNSI e o rol do que a segurança da informação abrange, sem indicar os artigos. Antes de citar número de artigo, conferir no texto oficial do Decreto 9.637/2018.
+> O PDF junta numa só citação o objetivo da PNSI e o rol do que a segurança da informação abrange, <mark>sem indicar os artigos</mark>. Antes de citar número de artigo, conferir no texto oficial do Decreto 9.637/2018.
 
 ##### Conceitos Fundamentais
 - [x] status [dom:: 2] [peso:: 3] ✅ 2026-09-18
 
-- Ativo de Informação: Qualquer informação ou recurso que tenha valor para a organização (dados, hardware, software, pessoas, imagem da empresa, etc.).
-- Ameaça: Qualquer evento ou ação potencial que possa causar dano aos ativos de informação (ex: malware, desastres naturais, erro humano, ataque intencional).
+- Ativo de Informação: Qualquer informação ou recurso <mark style="background:#fff88f">que tenha valor para a organização</mark> (dados, hardware, software, pessoas, imagem da empresa, etc.).
+- Ameaça: Qualquer evento ou ação <mark style="background:#fff88f">potencial que possa causar dano</mark> aos ativos de informação (ex: malware, desastres naturais, erro humano, ataque intencional).
 - Vulnerabilidade: Uma fraqueza em um ativo ou controle que pode ser explorada por uma ou mais ameaças.
 - Risco: A probabilidade de uma ameaça explorar uma vulnerabilidade e o impacto resultante para a organização.
 - Impacto: O prejuízo ou consequência resultante da materialização de um risco.
@@ -121,7 +121,7 @@ Os pilares fundamentais da Segurança da Informação são frequentemente lembra
 
 - **Confidencialidade:** Garante que a informação seja <mark class="prova" style="background:rgba(0,170,170,0.28)">acessível somente por pessoas, entidades ou processos autorizados</mark>. É a proteção contra o acesso não autorizado. Pense em "segredo".
     - _Exemplo:_ Criptografar um e-mail para que apenas o destinatário possa lê-lo.
-- **Integridade:** Garante a exatidão, completeza e a não modificação não autorizada da informação e dos métodos de processamento. A informação deve ser mantida em seu estado original e confiável. Pense em "originalidade" ou "exatidão".
+- **Integridade:** Garante a exatidão, completeza e a <mark style="background:#fff88f">não modificação não autorizada</mark> da informação e dos métodos de processamento. A informação deve ser mantida em seu estado original e confiável. Pense em "originalidade" ou "exatidão".
     - _Exemplo:_ Usar uma função hash para verificar se um arquivo foi alterado durante o download.
 - **Disponibilidade:** Garante que os <mark class="prova" style="background:rgba(0,170,170,0.28)">usuários autorizados tenham acesso à informação e aos ativos associados sempre que necessário</mark>. A informação deve estar acessível quando solicitada. Pense em "acesso garantido".
     - _Exemplo:_ Ter servidores redundantes para que um sistema continue funcionando mesmo se um servidor falhar.
@@ -145,11 +145,11 @@ Os pilares fundamentais da Segurança da Informação são frequentemente lembra
 ##### Outros Atributos Essenciais
 - [x] status [dom:: 2] [peso:: 3] ✅ 2026-09-18
 
-- Autenticidade: Garante que a identidade de um usuário, processo, sistema ou informação seja aquela que se alega ser. É a prova da origem ou da identidade.
+- Autenticidade: Garante que a identidade de um usuário, processo, sistema ou informação <mark style="background:#fff88f">seja aquela que se alega ser</mark>. É a prova da origem ou da identidade.
     - _Exemplo:_ Um login e senha para acessar um sistema.
-- Não Repúdio (Irretratabilidade): Garante que uma entidade não possa negar a autoria de uma ação ou transação que realizou. Oferece prova da origem e da entrega.
+- Não Repúdio (Irretratabilidade): Garante que uma entidade <mark style="background:#fff88f">não possa negar a autoria</mark> de uma ação ou transação que realizou. Oferece prova da origem e da entrega.
     - _Exemplo:_ Uma assinatura digital em um contrato eletrônico impede que o signatário negue ter assinado.
-- Conformidade (Legalidade): Garante que as ações e os controles de segurança estejam de acordo com as leis, regulamentos, normas e obrigações contratuais.
+- Conformidade (Legalidade): Garante que as ações e os controles de segurança estejam <mark style="background:#fff88f">de acordo com as leis, regulamentos, normas</mark> e obrigações contratuais.
 - Responsabilização (Accountability): <mark class="prova" style="background:rgba(0,170,170,0.28)">Garante que as ações de uma entidade possam ser rastreadas unicamente até essa entidade. Permite auditoria e identificação de responsáveis.</mark>
 
 > [!example]- Prova anterior: IBAM 2026 · Guarulhos · Q26 (gab. B · preliminar)
@@ -159,10 +159,10 @@ Os pilares fundamentais da Segurança da Informação são frequentemente lembra
 
 **Complementos** *(Estratégia, Segurança da Informação, p. 11, 15-17)*
 
-- **Confidencialidade ≠ confiabilidade**: confiabilidade é a resistência do sistema a falhas e a capacidade de funcionar corretamente ao longo do tempo. A confidencialidade vale em toda a jornada da informação, inclusive no descarte seguro. *(p. 11)*
-- **Confidencialidade e integridade são independentes**: o carteiro que lê a carta contra a luz quebra a confidencialidade, mas não a integridade. *(p. 12)*
-- **Hexagrama Parkeriano** (Donn B. Parker): além de C, I, D e autenticidade, inclui **posse ou controle** (quem detém a informação; ex.: celular roubado com dados intactos) e **utilidade** (a informação precisa ser útil, em formato legível). *(p. 15)*
-- **Dois tipos de autenticação**: de **origem dos dados** (pode ocorrer sem conexão) e de **entidade par** (com conexão, garante a identidade das entidades conectadas). *(p. 17)*
+- **Confidencialidade ≠ confiabilidade**: confiabilidade é a <mark style="background:rgba(255,0,0,0.25)">resistência do sistema a falhas</mark> e a capacidade de funcionar corretamente ao longo do tempo. A confidencialidade vale em toda a jornada da informação, inclusive no descarte seguro. *(p. 11)*
+- **Confidencialidade e integridade são independentes**: o carteiro que lê a carta contra a luz <mark style="background:rgba(255,0,0,0.25)">quebra a confidencialidade, mas não a integridade</mark>. *(p. 12)*
+- **Hexagrama Parkeriano** (Donn B. Parker): além de C, I, D e autenticidade, inclui <mark style="background:#fff88f">**posse ou controle**</mark> (quem detém a informação; ex.: celular roubado com dados intactos) e <mark style="background:#fff88f">**utilidade**</mark> (a informação precisa ser útil, em formato legível). *(p. 15)*
+- **Dois tipos de autenticação**: de **origem dos dados** (<mark style="background:#fff88f">pode ocorrer sem conexão</mark>) e de **entidade par** (com conexão, garante a identidade das entidades conectadas). *(p. 17)*
 
 ⚠️ Na FCC TRF-4 2014, a garantia de que os remetentes ou autores identificados numa comunicação são exatamente os mencionados era **autenticidade**. Na FCC TCE-RS 2014, criptografar para proteger contra acesso não autorizado garante **confidencialidade**, não confiabilidade nem irretratabilidade. *(p. 11-12, 17)*
 
@@ -184,8 +184,8 @@ Os pilares fundamentais da Segurança da Informação são frequentemente lembra
 Com base na análise de questões de diversas bancas, os seguintes tópicos são frequentemente abordados:
 
 - A Tríade CID (Confidencialidade, Integridade, Disponibilidade): Definição, aplicação em cenários e diferenciação entre eles. É o tema mais central.
-- **Identificação de Violações:** Questões que apresentam um incidente (ex: vazamento de dados, alteração de informações, sistema indisponível) e pedem para identificar qual(is) princípio(s) foi(ram) violado(s).
-- **Autenticidade e Não Repúdio:** Conceitos, diferenças e mecanismos associados (ex: senhas, tokens, biometria para autenticidade; assinatura digital para não repúdio).
+- **Identificação de Violações:** Questões que apresentam um incidente (ex: vazamento de dados, alteração de informações, sistema indisponível) e pedem para identificar <mark style="background:#fff88f">qual(is) princípio(s) foi(ram) violado(s)</mark>.
+- **Autenticidade e Não Repúdio:** Conceitos, diferenças e mecanismos associados (ex: senhas, tokens, biometria para autenticidade; <mark style="background:#fff88f">assinatura digital para não repúdio</mark>).
 - **Mecanismos de Segurança e seus Princípios:**
     - Criptografia: Associada principalmente à Confidencialidade.
     - Funções Hash (Resumo): Associadas principalmente à Integridade.
@@ -206,11 +206,11 @@ A maioria das questões gira em torno da Tríade CID. Entender profundamente cad
 Candidatos frequentemente encontram dificuldades em:
 
 - **Diferenciar sutilmente os pilares da Tríade CID em cenários complexos.**
-    - _Exemplo:_ Um dado pode estar disponível, mas corrompido (falha na Integridade, não necessariamente na Disponibilidade de acesso ao dado corrompido).
+    - _Exemplo:_ Um dado pode estar <mark style="background:rgba(255,0,0,0.25)">disponível, mas corrompido</mark> (falha na Integridade, não necessariamente na Disponibilidade de acesso ao dado corrompido).
 - **Confundir Autenticidade com Não Repúdio.**
     - Autenticidade prova quem você é. Não Repúdio prova que você fez algo e não pode negar.
 - **Associar corretamente mecanismos de segurança aos princípios que eles garantem.**
-    - _Exemplo:_ Criptografia assimétrica (chaves pública/privada) é fundamental para assinaturas digitais, que por sua vez garantem Autenticidade, Integridade e Não Repúdio.
+    - _Exemplo:_ Criptografia assimétrica (chaves pública/privada) é fundamental para assinaturas digitais, que por sua vez garantem <mark style="background:#fff88f">Autenticidade, Integridade e Não Repúdio</mark>.
 - **Interpretar termos sinônimos:** Irretratabilidade é o mesmo que Não Repúdio.
 
 **Dica de Ouro: Mnemônico CIDA + NR!**
@@ -291,7 +291,7 @@ Boas práticas de senha: <mark class="prova" style="background:rgba(0,170,170,0.
 
 **Complementos do curso RFB: autenticação** *(Estratégia RFB · Segurança da informação aplicada, p. 103, 108, 112 e 140–141)*
 
-- **Verificação em duas etapas:** depois da senha, um segundo passo. O **código de verificação** gerado por aplicativo autenticador no celular é diferente do **token gerador de senhas** (dispositivo físico), do cartão de segurança e do dispositivo confiável (p. 103 e 111).
+- **Verificação em duas etapas:** depois da senha, um segundo passo. O **código de verificação** gerado por aplicativo autenticador no celular <mark style="background:rgba(255,0,0,0.25)">é diferente do **token gerador de senhas**</mark> (dispositivo físico), do cartão de segurança e do dispositivo confiável (p. 103 e 111).
 - O **controle de acesso físico** é a primeira barreira; biometria é procedimento típico dele (p. 108 e 134).
 - Biometria por **minúcias** (características de Galton) = reconhecimento da **impressão digital** (p. 112).
 - Ordem do acesso a um recurso: **identificação → autenticação → autorização → auditoria**; autenticação = validação do usuário (p. 140–141).
@@ -339,7 +339,7 @@ A **classificação de dados** identifica, categoriza e rotula informações con
 
 **Complemento do curso RFB: classificação da informação** *(Estratégia RFB · Classificação da informação, p. 3–10)*
 
-- Classificar = categorizar a informação por **sensibilidade** (dano da divulgação indevida) e **criticidade** (papel nos processos: a indisponibilidade paralisa a operação), para aplicar controles proporcionais e cumprir normas como a LGPD e a ISO/IEC 27001 (p. 3–4).
+- Classificar = categorizar a informação por <mark style="background:#fff88f">**sensibilidade** (dano da divulgação indevida)</mark> e <mark style="background:#fff88f">**criticidade**</mark> (papel nos processos: a indisponibilidade paralisa a operação), para aplicar controles proporcionais e cumprir normas como a LGPD e a ISO/IEC 27001 (p. 3–4).
 - A ISO/IEC 27002 não fixa os nomes dos níveis; cada organização define o seu esquema (p. 8).
 - ⚠️ **A ordem dos níveis muda conforme a fonte.** No esquema que a FGV cobrou, do mais alto ao mais baixo: <mark>confidencial → restrita → uso interno → pública</mark>; a restrita é o nível **médio**, para grupos restritos de colaboradores (p. 8–10). A tabela acima (e a p. 5 do PDF) põe o restrito ou secreto no topo; o próprio PDF avisa que há abordagens que invertem confidencial e restrita (p. 10, nota 1). Na prova, ancore no que o enunciado descreve.
 
@@ -348,7 +348,7 @@ A **classificação de dados** identifica, categoriza e rotula informações con
 > - FGV, Câmara de Salvador 2018 → níveis de classificação: pública, interna, confidencial e restrita; "privada" e "externa" não são níveis (gab. C) (p. 7).
 
 
-- **Compartilhamento seguro de arquivos, pastas, dashboards e relatórios (`[externa]` — boas práticas SI / ISO 27002; item `16.6` do programa RFB):** antes de compartilhar, verificar a **classificação da informação**; aplicar **princípio do menor privilégio (`RBAC`)** e, em ferramentas de BI/dashboards, **segurança em nível de linha (`RLS` — *Row-Level Security*)** para restringir registros por perfil; evitar links públicos irrestritos (preferir autenticação nominal, permissão somente leitura, **prazo de expiração** e proteção contra download/reencaminhamento); usar **criptografia em trânsito e em repouso** e políticas de **DLP (*Data Loss Prevention*)** para bloquear exfiltração de dados sensíveis ou sob sigilo fiscal.
+- **Compartilhamento seguro de arquivos, pastas, dashboards e relatórios (`[externa]` — boas práticas SI / ISO 27002; item `16.6` do programa RFB):** antes de compartilhar, verificar a **classificação da informação**; aplicar **<mark style="background:#fff88f">princípio do menor privilégio</mark> (`RBAC`)** e, em ferramentas de BI/dashboards, **segurança em nível de linha (`RLS` — *Row-Level Security*)** para restringir registros por perfil; evitar links públicos irrestritos (preferir autenticação nominal, permissão somente leitura, **prazo de expiração** e proteção contra download/reencaminhamento); usar **criptografia em trânsito e em repouso** e políticas de **DLP (*Data Loss Prevention*)** para bloquear exfiltração de dados sensíveis ou sob sigilo fiscal.
   - Ponte: [[P2 - Fluência de Dados CD#Política de IA da Receita Federal (Portaria RFB 647/2026)]].
 
 #### 4. Estratégias de Resolução de Questões
@@ -573,7 +573,7 @@ Certificados seguem o padrão **X.509** (versão, número de série, algoritmo, 
 
 - A criptografia, **por si só**, garante apenas <mark>confidencialidade</mark>.
 - Algoritmos **simétricos** podem garantir confidencialidade, integridade e autenticidade, mas <mark>não o não repúdio</mark>: como as duas partes conhecem a chave, uma sempre pode atribuir o envio à outra.
-- Algoritmos **assimétricos** podem garantir confidencialidade, integridade, autenticidade **e não repúdio** (nem todos ao mesmo tempo). Quem garante não repúdio garante autenticidade, mas não o contrário.
+- Algoritmos **assimétricos** podem garantir confidencialidade, integridade, autenticidade **e não repúdio** (nem todos ao mesmo tempo). Quem garante <mark style="background:rgba(255,0,0,0.25)">não repúdio garante autenticidade, mas não o contrário</mark>.
 
 **Sentido das chaves na criptografia assimétrica** *(p. 30-32, 83)*
 
@@ -618,10 +618,10 @@ Certificados seguem o padrão **X.509** (versão, número de série, algoritmo, 
 
 **Complementos do curso RFB: criptologia** *(Estratégia RFB · Segurança da informação aplicada, p. 22–24 e 121)*
 
-- **Criptologia** é a ciência que reúne a **criptografia** (tornar a mensagem ininteligível), a **criptoanálise** (quebrar a cifra sem a chave) e, para o PDF, a **esteganografia** (p. 22).
+- **Criptologia** é a ciência que reúne a **criptografia** (tornar a mensagem ininteligível), a <mark style="background:#fff88f">**criptoanálise** (quebrar a cifra sem a chave)</mark> e, para o PDF, a **esteganografia** (p. 22).
 - **Esteganografia:** <mark>esconde a existência</mark> da mensagem dentro de outra (imagem, áudio, a tinta de limão), sem necessariamente cifrá-la (p. 24).
 - As cifras clássicas fazem dois tipos de transformação: **substituição** (troca letras por outras) e **transposição** (muda a ordem). A cifra de César é de <mark>substituição</mark> (p. 22 e 121).
-- Algoritmos cobrados pela FGV: simétricos = DES, 3DES, AES (chave de 128, 192 ou 256 bits), IDEA, RC4, Blowfish; assimétricos = RSA (força na fatoração de inteiros grandes), ElGamal. SSL/HTTPS combina os dois (questões, p. 99, 108, 114, 122, 124).
+- Algoritmos cobrados pela FGV: simétricos = DES, 3DES, AES (chave de 128, 192 ou 256 bits), IDEA, RC4, Blowfish; assimétricos = RSA (<mark style="background:#fff88f">força na fatoração de inteiros grandes</mark>), ElGamal. <mark style="background:#fff88f">SSL/HTTPS combina os dois</mark> (questões, p. 99, 108, 114, 122, 124).
 
 > [!tip]- Lupa: esconder × embaralhar × quebrar
 > **A ideia em uma frase:** a esteganografia esconde que há mensagem; a criptografia deixa ver a mensagem, mas ilegível; a criptoanálise tenta lê-la sem a chave.
@@ -681,12 +681,12 @@ Propriedades de uma boa função hash: unidirecional, determinística e resisten
 **Certificado digital: complementos** *(p. 67-81, 91-92)*
 
 - Contém nome, registro civil e **chave pública do titular**, validade, versão, número de série, nome e assinatura da AC e algoritmo. <mark>Não contém a chave pública da AC emissora</mark> nem a chave privada de ninguém (FAURGS, TJ-RS 2013). *(p. 68, 72)*
-- A **chave privada** fica no computador do usuário (menos seguro), num token USB ou num smartcard; o token guarda o certificado e a chave privada, protegidos por senha. Ninguém decora a chave privada, só a senha do dispositivo. *(p. 71-72)*
+- A **chave privada** fica no computador do usuário (menos seguro), num token USB ou num smartcard; o token guarda o certificado e a chave privada, protegidos por senha. Ninguém decora a chave privada, <mark style="background:#fff88f">só a senha do dispositivo</mark>. *(p. 71-72)*
 - No **HTTPS**, o certificado garante a autenticidade do **servidor**, não do cliente. *(p. 68)*
-- **LCR** (Lista de Certificados Revogados): publicada periodicamente pela AC, com o número de série e a data de revogação dos certificados que deixaram de ser confiáveis. **EV-SSL**: certificado X.509 com exigências extras de validação. *(p. 69-70)*
+- **LCR** (Lista de Certificados Revogados): <mark style="background:#fff88f">publicada periodicamente pela AC</mark>, com o número de série e a data de revogação dos certificados que deixaram de ser confiáveis. **EV-SSL**: certificado X.509 com exigências extras de validação. *(p. 69-70)*
 - **AC-Raiz**: primeira autoridade da cadeia; executa as políticas do Comitê Gestor da ICP-Brasil; <mark style="background:rgba(255,0,0,0.25)">emite, expede, distribui, revoga e gerencia os certificados das ACs</mark> **de nível imediatamente subsequente**; emite a LCR; fiscaliza e audita ACs, ARs e prestadores. <mark>No Brasil, a AC-Raiz é o ITI</mark> (Consulplan, TRF-2 2016). O certificado da AC-Raiz é **autoassinado**. *(p. 74, 76, 79-80)*
 - **AC**: emite, distribui, renova, revoga e gerencia certificados; verifica se o titular possui a chave privada correspondente; segue a Declaração de Práticas de Certificação (DPC). **AR**: interface entre usuário e AC; recebe, valida e encaminha pedidos e identifica presencialmente; <mark>não emite certificado</mark>. *(p. 74-75)*
-- **Web of Trust**: confiança transitiva e descentralizada (se A confia em B e B confia em C, A confia em C); qualquer entidade pode assinar e atestar certificados de outras. *(p. 77-78)*
+- **Web of Trust**: <mark style="background:#fff88f">confiança transitiva e descentralizada</mark> (se A confia em B e B confia em C, A confia em C); qualquer entidade pode assinar e atestar certificados de outras. *(p. 77-78)*
 
 | Tipo | Geração do par | Chave | Armazenamento | Validade máxima |
 | --- | --- | --- | --- | --- |
@@ -742,12 +742,12 @@ Série **A** (assinatura): confirmação de identidade na web, em e-mails, VPNs 
 
 O tema gira em torno de dois princípios: **manter a disponibilidade** e **não perder a informação**. O **PCN** é o desenvolvimento **preventivo** de estratégias e planos de ação para que os serviços essenciais sejam identificados e preservados após um desastre, até o retorno à situação normal. *(Estratégia, PCN, p. 3-4)*
 
-- A forma mais básica de evitar perda é **duplicar** a informação: em discos diferentes, em servidores diferentes, em datacenters diferentes e distantes entre si, para suportar catástrofes regionais. *(p. 4-5)*
+- A forma mais básica de evitar perda é <mark style="background:#fff88f">**duplicar** a informação</mark>: em discos diferentes, em servidores diferentes, em datacenters diferentes e distantes entre si, para suportar catástrofes regionais. *(p. 4-5)*
 - **Hot site**: os dois datacenters funcionam ativamente e compartilham recursos; se um falha, não há prejuízo de dados nem de disponibilidade.
 - **Cold site**: <mark style="background:rgba(255,0,0,0.25)">ambiente preparado, mas inativo</mark>; em caso de falha há um <mark>pequeno intervalo de indisponibilidade</mark>, o tempo de "ligar" o novo datacenter.
-- ⚠️ O uso de ambientes temporários alternativos **não é obrigatório**: depende da criticidade e do custo. O CESPE (TJDFT 2015) trocou "pode" por "deve", e o item estava errado. *(p. 4, 19)*
-- Os planos precisam ser **testados periodicamente** (ex.: subir o cold site de vez em quando). Uma auditoria do PCN verifica se ele é exequível e se o pessoal está treinado (CESPE, EBSERH 2018). *(p. 5, 17)*
-- ⚠️ Manter os recursos em duplicidade **não é condição necessária**: há técnicas por paridade (RAID 5 e 6), e a criticidade decide (CESPE, EBSERH 2018). *(p. 17)*
+- ⚠️ O uso de ambientes temporários alternativos <mark style="background:rgba(255,0,0,0.25)">**não é obrigatório**</mark>: depende da criticidade e do custo. O CESPE (TJDFT 2015) trocou "pode" por "deve", e o item estava errado. *(p. 4, 19)*
+- Os planos precisam ser <mark style="background:#fff88f">**testados periodicamente**</mark> (ex.: subir o cold site de vez em quando). Uma auditoria do PCN verifica se ele é exequível e se o pessoal está treinado (CESPE, EBSERH 2018). *(p. 5, 17)*
+- ⚠️ Manter os recursos em duplicidade <mark style="background:rgba(255,0,0,0.25)">**não é condição necessária**</mark>: há técnicas por paridade (RAID 5 e 6), e a criticidade decide (CESPE, EBSERH 2018). *(p. 17)*
 
 **Os quatro subplanos do PCN** *(p. 5)*
 
@@ -775,7 +775,7 @@ As bancas cobram a norma de forma tangencial. O ciclo segue o **PDCA** e tem a *
 4. **Exercício, teste, manutenção e análise crítica**: testes realistas, planejados e acordados, que minimizem o risco de interrupção. *(p. 15)*
 
 - **Gestão do programa**: participação da alta direção; designação de responsabilidades (governança); <mark>criação e manutenção da documentação</mark> (política, escopo, AIN, avaliação de riscos, estratégias, programas de conscientização e de treinamento, planos de incidentes, de continuidade e de recuperação, agenda de testes, contratos e acordos de nível de serviço). *(p. 7-8)*
-- **Cultura**: **conscientização** (consulta à equipe, discussão em informativos e reuniões, intranet, aprendizado com incidentes, testes e visitas a locais alternativos) e **treinamento**. *(p. 15-16)*
+- **Cultura**: <mark style="background:#fff88f">**conscientização**</mark> (consulta à equipe, discussão em informativos e reuniões, intranet, aprendizado com incidentes, testes e visitas a locais alternativos) e **treinamento**. *(p. 15-16)*
 
 ⚠️ Como as bancas cobram:
 - A documentação de continuidade pertence à **gestão do programa** (CESPE, TRE-BA 2017).
@@ -783,7 +783,7 @@ As bancas cobram a norma de forma tangencial. O ciclo segue o **PDCA** e tem a *
 - Os recursos da estratégia incluem **instalações e informações** (FCC, Pref. Teresina 2016).
 - O PCN pode ser testado na totalidade, parcialmente ou por **simulações**, e os testes são periódicos, não únicos (FCC, TRT-14 2015).
 - Regras de confidencialidade, integridade e disponibilidade são da ISO 27001/27002, não do PCN (FCC, TRT-24 2016).
-- Quantificar e priorizar riscos é gestão de riscos (ISO 27005), embora a GCN faça a identificação e a avaliação das ameaças às atividades críticas (CESPE, TJDFT 2015).
+- Quantificar e priorizar riscos é <mark style="background:#fff88f">gestão de riscos (ISO 27005)</mark>, embora a GCN faça a identificação e a avaliação das ameaças às atividades críticas (CESPE, TJDFT 2015).
 
 *(p. 17-29)*
 
@@ -937,8 +937,8 @@ ou FOFA ( **F**orças, **O**portunidades, **F**raquezas e **A**meaças)
 
 **3.1 Métodos e técnicas da análise** *(Estratégia, BPM, p. 50-60, 91-92)*
 
-- **Levantamento de informações**: pesquisa; entrevista; workshop estruturado; conferência via web; observação direta; fazer em vez de observar; análise de vídeo; situação de atividades.
-- **Atividades comuns** a qualquer metodologia de análise: handoff, regras de negócio, análise de capacidade, gargalo, variação, custo, envolvimento humano, controle de processos e sistemas de informação.
+- **Levantamento de informações**: pesquisa; entrevista; workshop estruturado; conferência via web; observação direta; <mark style="background:#fff88f">fazer em vez de observar</mark>; análise de vídeo; situação de atividades.
+- **Atividades comuns** <mark style="background:#fff88f">a qualquer metodologia</mark> de análise: handoff, regras de negócio, análise de capacidade, gargalo, variação, custo, envolvimento humano, controle de processos e sistemas de informação.
 
 | Técnica | Descrição |
 | --- | --- |
@@ -958,7 +958,7 @@ Responsabilidades de alguns papéis
 
 - <mark>A mudança começa pelo entendimento do estado atual (AS-IS)</mark>; não se começa do zero, como se a organização não tivesse passado.
 - A cultura organizacional influencia os processos e pode gerar consequências não intencionais quando o novo processo é implantado.
-- Escopo interfuncional e ponta a ponta leva a mudança mais estratégica e a compromisso de longo prazo; um problema específico leva a escopo reduzido, centrado no fluxo de trabalho.
+- Escopo interfuncional e ponta a ponta leva a <mark style="background:#fff88f">mudança mais estratégica</mark> e a compromisso de longo prazo; um problema específico leva a escopo reduzido, centrado no fluxo de trabalho.
 
 | Nível do modelo | O que mostra |
 | --- | --- |
@@ -1020,7 +1020,7 @@ Abordagens de melhoria *(p. 75-77)*:
 
 - **Lean** (Sistema Toyota de Produção): reduz perdas. Os **sete desperdícios** do mapeamento da cadeia de valor são <mark>defeitos, movimentação, excesso de produção, transporte, estoque, processamento e espera</mark> (IBFC, INEP 2012).
 - **Six Sigma**: elimina defeitos com base em fatos e dados estatísticos; seis desvios-padrão entre a média e o limite de especificação mais próximo; <mark>no máximo 3,4 defeitos por milhão de oportunidades</mark>.
-- **TQM** (*Total Quality Management*): práticas para satisfazer ou exceder os requisitos do cliente, com ênfase em medição e controle de processo; é precursor do Six Sigma.
+- **TQM** (*Total Quality Management*): práticas para satisfazer ou exceder os requisitos do cliente, com ênfase em medição e controle de processo; é <mark style="background:#fff88f">precursor do Six Sigma</mark>.
 
 ⚠️ A reengenharia **não** é orientada à melhoria contínua (CESPE, TRE-ES 2010); modelagem e redesenho não são técnicas equivalentes (CESPE, SEEDF 2016). *(p. 78-80)*
 
@@ -1034,10 +1034,10 @@ Abordagens de melhoria *(p. 75-77)*:
 
 **Organização do gerenciamento de processos** (incidência baixíssima) *(Estratégia, BPM, p. 81-83, 97)*
 
-- Com a maturidade, a estrutura passa a incorporar uma dimensão horizontal de processos ponta a ponta, ao lado do comando e controle de cima para baixo.
+- Com a maturidade, a estrutura passa a incorporar uma <mark style="background:#fff88f">dimensão horizontal de processos ponta a ponta</mark>, ao lado do comando e controle de cima para baixo.
 - Papéis mais comuns: **dono**, **gerente**, **analista**, **designer** e **arquiteto** de processos; uma pessoa pode acumular papéis.
-- **Conselho de BPM** (líderes executivos, gestores funcionais e donos de processos): alinha processos à estratégia e pode resolver conflitos entre processos e alocar recursos. Outros organismos: **escritório de processos** e **centros de excelência**.
-- **Gerenciamento corporativo de processos (EPM)**: alinha o portfólio de processos à estratégia; tem três requisitos (estrutura de medição centrada no cliente, diagrama esquemático de processo em nível corporativo, plano de gerenciamento e transformação).
+- **Conselho de BPM** (líderes executivos, gestores funcionais e donos de processos): <mark style="background:#fff88f">alinha processos à estratégia</mark> e pode resolver conflitos entre processos e alocar recursos. Outros organismos: **escritório de processos** e **centros de excelência**.
+- **Gerenciamento corporativo de processos (EPM)**: <mark style="background:#fff88f">alinha o portfólio de processos à estratégia</mark>; tem três requisitos (estrutura de medição centrada no cliente, diagrama esquemático de processo em nível corporativo, plano de gerenciamento e transformação).
 
 **Tecnologias de BPM** *(p. 83-85)*
 
@@ -1064,7 +1064,7 @@ Abordagens de melhoria *(p. 75-77)*:
 
 **A ideia em uma frase:** BPMN é a notação padrão para desenhar processos, e <mark style="background:#fff88f">cada diagrama mostra uma visão</mark>: o processo por dentro (orquestração), a troca de mensagens (coreografia) ou a interação entre organizações (colaboração).
 
-- O BPMN é um conjunto de convenções gráficas para descrever processos de negócios, **especificamente projetada** para coordenar a **sequência de processos** e a **troca de mensagens** existente **entre processos**.
+- O BPMN é um conjunto de convenções gráficas para descrever processos de negócios, **especificamente projetada** para coordenar a <mark style="background:#fff88f">**sequência de processos** e a **troca de mensagens**</mark> existente **entre processos**.
 
 > Notação padrão para o desenho de fluxogramas em Processos de Negócios que refere-se um conjunto de regras e convenções, determinando como os fluxogramas devem ser desenhados (WHITE, 2006)
 
@@ -1233,8 +1233,8 @@ O **subprocesso** abstrai um conjunto lógico de atividades com propósito espec
 
 **Partições** *(p. 42-44)*
 
-- **Piscina (*pool*)**: representação gráfica de um participante do processo. Usada quando o diagrama envolve duas entidades de negócio separadas; especifica "quem faz o quê".
-- **Raia (*lane*)**: subpartição de uma piscina, que define o escopo e o responsável por cada parte do processo. Se a piscina é a organização, cada raia pode ser um departamento.
+- **Piscina (*pool*)**: representação gráfica de um <mark style="background:#fff88f">participante do processo</mark>. Usada quando o diagrama envolve duas entidades de negócio separadas; especifica "quem faz o quê".
+- **Raia (*lane*)**: <mark style="background:#fff88f">subpartição de uma piscina</mark>, que define o escopo e o responsável por cada parte do processo. Se a piscina é a organização, cada raia pode ser um departamento.
 
 ⚠️ Para mostrar, dentro do pool da organização, quem executa cada atividade departamental (vendas, contabilidade), o símbolo é a **lane** (FCC, TRT-8 2010). *(p. 44)*
 
@@ -1362,7 +1362,7 @@ Os **quatro valores** do gerenciamento de projetos são <mark>equidade, responsa
 *(p. 34, 163)*
 
 - **Qualidade** (princípio 8) se mede por: desempenho, conformidade, satisfação, uniformidade, eficiência e sustentabilidade. *(p. 171)*
-- **Fontes de complexidade** (princípio 9): comportamento humano, comportamento do sistema, incerteza e ambiguidade, inovação tecnológica. *(p. 172-173)*
+- **Fontes de complexidade** (princípio 9): comportamento humano, comportamento do sistema, <mark style="background:#fff88f">incerteza e ambiguidade</mark>, inovação tecnológica. *(p. 172-173)*
 
 > [!tip]- Lupa: princípio × domínio
 > **A ideia:** princípio diz <mark style="background:rgba(255,0,0,0.25)">**como se comportar** (é uma frase de conduta, no imperativo)</mark>; domínio diz **onde se concentra o trabalho** (é uma área de foco, um substantivo).
@@ -1421,7 +1421,7 @@ Domínio de desempenho é um <mark>grupo de atividades relacionadas, críticas p
 
 **Tailoring** é a <mark>adaptação deliberada da abordagem, da governança e dos processos do gerenciamento de projetos</mark> para torná-los mais adequados a determinado ambiente e ao trabalho a realizar. É conduzido pelos princípios, pela cultura e pelos valores organizacionais. *(p. 128-133)*
 
-- **O que se adapta**: ciclo de vida e abordagem de desenvolvimento; processos (adicionar, modificar, remover); engajamento (pessoas, empoderamento, integração); ferramentas; métodos e artefatos.
+- **O que se adapta**: <mark style="background:#fff88f">ciclo de vida e abordagem de desenvolvimento</mark>; processos (adicionar, modificar, remover); engajamento (pessoas, empoderamento, integração); ferramentas; métodos e artefatos.
 - **Benefícios**: mais comprometimento da equipe, foco no cliente e uso mais eficiente dos recursos (entre outros).
 - **Quatro etapas**: selecionar a abordagem inicial; tailoring da organização; tailoring do projeto; implementar melhorias contínuas.
 
@@ -1464,7 +1464,7 @@ A ITIL é um guia de **melhores práticas** para gerenciamento de serviços de T
 
 - **Serviço**: <mark>meio que permite a cocriação de valor</mark> ao facilitar os resultados que os clientes desejam, **sem que eles precisem gerenciar custos e riscos específicos**.
 - **Gerenciamento de serviço**: conjunto de recursos organizacionais especializados para gerar valor aos clientes na forma de serviços.
-- **Valor**: benefícios, utilidade ou importância percebidos; é subjetivo e definido pelo consumidor. **Produto**: configuração de recursos que pode gerar valor.
+- **Valor**: benefícios, utilidade ou importância percebidos; é subjetivo e <mark style="background:#fff88f">definido pelo consumidor</mark>. **Produto**: configuração de recursos que pode gerar valor.
 - ⚠️ A ITIL 4 **retirou o ciclo de vida do serviço** da v3 (estratégia, desenho, transição, operação e melhoria contínua). *(p. 4)*
 
 | Consumidor | Papel |
@@ -1575,11 +1575,11 @@ São 34 práticas em três grupos (relevância altíssima): **14 de gerenciament
 
 **Destaques das práticas gerais** *(p. 26-34)*
 
-- **Fornecedores**: quatro tipos, que são insourcing, outsourcing, *single source* (um só fornecedor; confiabilidade e cooperação) e *multi-sourcing* (vários fornecedores; especialização).
-- **Mudança organizacional ≠ controle de mudanças**: a primeira trata dos aspectos humanos das mudanças na organização (criar senso de urgência, gerenciar partes interessadas, gerenciar patrocinadores, comunicação); o controle de mudanças, prática de serviços, trata das mudanças em produtos e serviços.
+- **Fornecedores**: quatro tipos, que são insourcing, outsourcing, *single source* (<mark style="background:#fff88f">um só fornecedor</mark>; confiabilidade e cooperação) e *multi-sourcing* (vários fornecedores; especialização).
+- **Mudança organizacional ≠ controle de mudanças**: a primeira <mark style="background:rgba(255,0,0,0.25)">trata dos aspectos humanos das mudanças</mark> na organização (criar senso de urgência, gerenciar partes interessadas, gerenciar patrocinadores, comunicação); o controle de mudanças, prática de serviços, trata das mudanças em produtos e serviços.
 - **Projetos**: cascata (requisitos conhecidos, estabilidade importa mais que velocidade) × ágil (requisitos incertos, velocidade importa mais).
 - **Financeiro**: orçamentação (estimativas), contabilização (monitoramento) e cobrança (opcional, para quem visa lucro).
-- **Medição e relatórios**: **CSF** (fator crítico de sucesso, precondição para o resultado) × **KPI** (métrica para avaliar a probabilidade de atingir o resultado).
+- **Medição e relatórios**: **CSF** (fator crítico de sucesso, <mark style="background:#fff88f">precondição para o resultado</mark>) × **KPI** (métrica para avaliar a probabilidade de atingir o resultado).
 - **Riscos**: identificar, avaliar e tratar. **Portfólio**: de produtos/serviços, de projetos e de clientes (este mantido pelo relacionamento).
 - **Arquitetura**: de negócio, de serviço, de sistemas de informação e dados, de tecnologia e de ambiente.
 - **Segurança da informação**: equilíbrio entre prevenção, detecção e correção.
@@ -1601,8 +1601,8 @@ São 34 práticas em três grupos (relevância altíssima): **14 de gerenciament
 | **Disponibilidade** × **continuidade** | níveis de disponibilidade acordados × disponibilidade e desempenho suficientes em caso de desastre |
 | **Catálogo de serviços** | fonte única de informação sobre os serviços; o catálogo é **parte do portfólio** |
 
-- Problema = causa (em potencial) de um ou mais incidentes; **erro conhecido** = problema analisado e ainda não resolvido; **solução de contorno** = solução para problema ainda não totalmente resolvido. *(p. 44-45)*
-- Na ITIL 4 incidentes e problemas **continuam** como práticas distintas (CESPE, ME 2020); não se espera achar a causa-raiz para resolver o incidente (PG-DF 2021, adaptada). *(p. 46-48)*
+- Problema = causa (em potencial) de um ou mais incidentes; **erro conhecido** = <mark style="background:#fff88f">problema analisado e ainda não resolvido</mark>; **solução de contorno** = solução para problema ainda não totalmente resolvido. *(p. 44-45)*
+- Na ITIL 4 incidentes e problemas <mark style="background:rgba(255,0,0,0.25)">**continuam** como práticas distintas</mark> (CESPE, ME 2020); não se espera achar a causa-raiz para resolver o incidente (PG-DF 2021, adaptada). *(p. 46-48)*
 - Ativos de TI ≠ configuração: na v3 eram um processo só; na v4 são práticas separadas (FGV, SEFAZ-AM 2022). *(p. 40-42)*
 - "Gerenciamento de acidente" não existe na ITIL. *(p. 53)*
 
@@ -1774,7 +1774,7 @@ São 40 objetivos de governança e gestão em 5 domínios (relevância altíssim
 - Inclui os conceitos de **capacidade** e **maturidade**, alinhados ao CMMI (estende o CMMI Development V2.0; FGV, CGE-SC 2023).
 - **Nível de capacidade**: medido <mark>por processo</mark>, de **0 a 5** (seis níveis); mede quão bem o processo está implementado e atinge o propósito.
 - **Nível de maturidade**: associado às <mark>áreas de foco</mark>; uma área atinge certo nível quando **todos** os seus processos atingem aquele nível de capacidade (FCC, TRT-12 2023).
-- Estruturas organizacionais não têm padrão aceito de avaliação; o COBIT sugere critérios (princípios operacionais, composição, autoridade, escalonamento).
+- Estruturas organizacionais <mark style="background:#fff88f">não têm padrão aceito de avaliação</mark>; o COBIT sugere critérios (princípios operacionais, composição, autoridade, escalonamento).
 - **Qualidade da informação**: intrínseca (acurácia, objetividade, credibilidade, reputação); contextual (relevância, completude, atualidade, quantidade, representação concisa, interpretabilidade, compreensibilidade, facilidade de manipulação); segurança, privacidade e acessibilidade (disponibilidade, acesso restrito).
 - **Cultura e comportamento** também têm desempenho medido, por um conjunto de comportamentos desejáveis.
 

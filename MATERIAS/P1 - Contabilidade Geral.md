@@ -247,8 +247,8 @@ Exemplo: lucro líquido 1.000; reserva legal constituída 50 (5%); estatuto omis
 
 Como cada coisa mexe no PL:
 - **Dividendo obrigatório** é a única destinação do resultado que **reduz o PL** (as reservas só movem conta). Quando declarado, vira **passivo**.
-- **Dividendo adicional proposto**: declarado **antes** do encerramento do período, fica **no PL** até a assembleia aprovar (depois vai para o passivo); declarado **depois**, não se contabiliza e vai só em **nota explicativa**.
-- **Dividendos recebidos** de investida: pelo **MEP**, reduzem o saldo do investimento (`D Dividendos a Receber / C Investimentos`) e não são receita; pelo **método de custo**, são receita. Ver [[P2 - Contabilidade Avançada e de Custos#- Investimentos MEP (CPC 18);\|MEP]].
+- **Dividendo adicional proposto**: declarado **antes** do encerramento do período, <mark style="background:#fff88f">fica **no PL**</mark> até a assembleia aprovar (depois vai para o passivo); declarado **depois**, não se contabiliza e vai só em <mark style="background:#fff88f">**nota explicativa**</mark>.
+- **Dividendos recebidos** de investida: pelo **MEP**, <mark style="background:#fff88f">reduzem o saldo do investimento</mark> (`D Dividendos a Receber / C Investimentos`) e <mark style="background:rgba(255,0,0,0.25)">não são receita</mark>; pelo **método de custo**, são receita. Ver [[P2 - Contabilidade Avançada e de Custos#- Investimentos MEP (CPC 18);\|MEP]].
 
 → [[P2 - Contabilidade Avançada e de Custos#Juros sobre o Capital Próprio (JCP — Lei 9.249/1995, art. 9º)\|JCP]] — limites de dedutibilidade e por que não transita pelo resultado na contabilidade comercial.
 
@@ -441,7 +441,7 @@ PMRE e PMRV: quanto menor, melhor (gira mais rápido). PMPC: quanto maior, melho
 ### Ciclo Operacional e Ciclo Financeiro
 
 - **Ciclo Operacional (CO)** = PMRE + PMRV → da entrada da mercadoria no estoque até o recebimento da venda.
-- **Ciclo Financeiro (Ciclo de Caixa)** = Ciclo Operacional − PMPC = PMRE + PMRV − PMPC → tempo que a empresa precisa financiar com recursos próprios, não coberto pelo fornecedor.
+- **Ciclo Financeiro (Ciclo de Caixa)** = Ciclo Operacional − PMPC = PMRE + PMRV − PMPC → tempo que a empresa precisa financiar com recursos próprios, <mark style="background:#fff88f">não coberto pelo fornecedor</mark>.
 
 ⚠️ <mark class="prova" style="background:rgba(0,170,170,0.28)">Ciclo Financeiro maior = mais dias sem cobertura do fornecedor</mark> = mais Necessidade de Capital de Giro.
 
@@ -455,7 +455,7 @@ PMRE e PMRV: quanto menor, melhor (gira mais rápido). PMPC: quanto maior, melho
 **A ideia em uma frase:** o CCL olha todo o circulante; a NCG olha <mark style="background:#fff88f">só as contas da operação</mark> (estoques, clientes, fornecedores); a diferença entre os dois é o Saldo de Tesouraria.
 
 - **Capital Circulante Líquido (CCL)** <mark class="prova" style="background:rgba(0,170,170,0.28)">= AC − PC</mark> (a peça que já estava registrada no vault). CCL negativo = parte do Ativo Não Circulante financiada com dívida de curto prazo.
-- **Necessidade de Capital de Giro (NCG)**, também chamada Investimento Operacional em Giro (IOG): NCG = Ativo Circulante Operacional (ACO) − Passivo Circulante Operacional (PCO). Só entram contas **operacionais/cíclicas** (estoques, clientes, fornecedores) — caixa, aplicações financeiras e empréstimos de curto prazo ficam de fora, por serem financeiros/erráticos, não operacionais.
+- **Necessidade de Capital de Giro (NCG)**, também chamada Investimento Operacional em Giro (IOG): NCG = Ativo Circulante Operacional (ACO) − Passivo Circulante Operacional (PCO). Só entram <mark style="background:#fff88f">contas **operacionais/cíclicas**</mark> (estoques, clientes, fornecedores) — caixa, aplicações financeiras e empréstimos de curto prazo <mark style="background:rgba(255,0,0,0.25)">ficam de fora</mark>, por serem financeiros/erráticos, não operacionais.
 - Pela ótica do ciclo: a NCG cresce quando o Ciclo Financeiro se alonga (estoque parado, cliente demorando a pagar, fornecedor cobrando rápido).
 
 📌 Trio clássico de prova: **CCL** (visão contábil, todo o AC/PC) × **NCG** (visão operacional, só o cíclico) × **Saldo de Tesouraria (ST)** = CCL − NCG (folga ou aperto financeiro de curto prazo, olhando só a parte não operacional).
@@ -496,7 +496,7 @@ GAF > 1: a dívida trabalha a favor do acionista (o retorno sobre o Ativo supera
 
 **Como calcular** (o enunciado costuma dar os insumos):
 - ROE = Lucro Líquido / Patrimônio Líquido
-- ROA = retorno sobre o Ativo. Em boa parte das questões é Lucro Líquido / Ativo Total; alguns autores usam o resultado operacional (antes do custo da dívida) no numerador. **Use a base que o enunciado der**, e confira se pede Ativo ou Ativo médio.
+- ROA = retorno sobre o Ativo. Em boa parte das questões é Lucro Líquido / Ativo Total; alguns autores usam o resultado operacional (antes do custo da dívida) no numerador. <mark style="background:#fff88f">**Use a base que o enunciado der**</mark>, e confira se pede Ativo ou Ativo médio.
 
 Exemplo: LL 120; PL 400; Ativo Total 1.000.
 - ROE = 120 / 400 = 30%; ROA = 120 / 1.000 = 12%

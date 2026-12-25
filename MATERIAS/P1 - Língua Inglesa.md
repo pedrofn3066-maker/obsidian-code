@@ -29,7 +29,7 @@ cssclasses:
 - [ ] status [dom:: 0] [peso:: 2]
 
 - **Cognatos verdadeiros (*true friends*):** palavras similares ao português na grafia e no significado (ex.: *estimated*, *million*, *authorities*, *apparently*, *athleticism*, *creativity*, *offensive*, *elusive*). Reduzem a carga lexical na leitura — em prova, o foco de estudo recai sobre <mark>falsos cognatos e vocabulário recorrente não cognato</mark> (`1. Noções Iniciais de Inglês.md`, p. 8, 12–15).
-- **Falsos cognatos (*false friends*):** palavras parecidas com o português na grafia, mas com **significado diferente** (`1. Noções Iniciais de Inglês.md`, p. 8: *"por causa de um falso cognato, pode-se perder uma questão"*). As bancas raramente distinguem *falso cognato* de *falso amigo do tradutor* — cobram diretamente o sentido ou sinônimo em contexto (p. 12).
+- **Falsos cognatos (*false friends*):** palavras parecidas com o português na grafia, <mark style="background:#fff88f">mas com **significado diferente**</mark> (`1. Noções Iniciais de Inglês.md`, p. 8: *"por causa de um falso cognato, pode-se perder uma questão"*). As bancas raramente distinguem *falso cognato* de *falso amigo do tradutor* — cobram diretamente o sentido ou sinônimo em contexto (p. 12).
 - **Quadro integral dos 50 falsos cognatos do PDF 1 (p. 10–12) + pares corretos que a banca explora:**
 
 | Termo em inglês | Significado real | Armadilha / palavra correta para o "parecido" |
@@ -131,8 +131,8 @@ cssclasses:
   3. **Dedução pelo contexto anterior e/ou posterior:** essencial para termos polissêmicos — ex.: `traffic` só vira *"tráfego de dados"* quando precedido por *"Our broadband speed isn't fast enough"*; `balloon` só se define com especificadores (*spy balloon* → *Chinese spy balloon* → *shot down by U.S. military fighter jets*, p. 16–17).
   4. **Intuição + conhecimento de mundo + estrutura da oração:** a ordem canônica em inglês é <mark>Sujeito + Verbo + Complemento (`S + V + C`)</mark>, que ancora a leitura mesmo diante de vocabulário desconhecido (p. 18, 30).
 - **Modificadores decisivos e paráfrase por sinônimos (p. 17, 20–21):**
-  - ⚠️ **Uma única palavra muda o valor de verdade da frase:** trocar *"The Chinese spy balloon"* por *"The **suspected** Chinese spy balloon"* desloca o texto de afirmação categórica para **hipótese/suposição** (*suspected* ≈ *supposed* ≈ *alleged*). Em itens V/F da FGV, a banca explora exatamente esse deslocamento de certeza/modalidade.
-  - **Sinônimos preservam a interpretação:** trocar `spy` por `surveillance` não altera o sentido; a maioria das questões usa **sinônimos nos enunciados e alternativas** em vez de copiar o texto (p. 17). Na *CESPE EMBRAPA 2025* (p. 20–21), *"help extrapolate their applications to other conditions and locations"* foi parafraseado corretamente como *"can be of use and interest to farming communities somewhere else"*.
+  - ⚠️ **Uma única palavra <mark style="background:rgba(255,0,0,0.25)">muda o valor de verdade da frase</mark>:** trocar *"The Chinese spy balloon"* por *"The **suspected** Chinese spy balloon"* desloca o texto de afirmação categórica para <mark style="background:#fff88f">**hipótese/suposição**</mark> (*suspected* ≈ *supposed* ≈ *alleged*). Em itens V/F da FGV, a banca explora exatamente esse deslocamento de certeza/modalidade.
+  - **Sinônimos preservam a interpretação:** trocar `spy` por `surveillance` não altera o sentido; a maioria das questões usa <mark style="background:#fff88f">**sinônimos nos enunciados e alternativas**</mark> em vez de copiar o texto (p. 17). Na *CESPE EMBRAPA 2025* (p. 20–21), *"help extrapolate their applications to other conditions and locations"* foi parafraseado corretamente como *"can be of use and interest to farming communities somewhere else"*.
 - **Técnicas de leitura rápida e estratégia de prova (p. 18–20, 30):**
 
 | Técnica / Estratégia | O que faz | Quando usar na prova |
@@ -169,12 +169,12 @@ cssclasses:
 ### Compreensão de textos não verbais e mistos (cartuns, tirinhas e infográficos)
 - [ ] status [dom:: 0] [peso:: 2]
 
-- **Linguagem não verbal:** comunica sem palavras, por meio de figuras, ícones, rótulos, logotipos, gestos, mímicas, placas de sinalização, pintura e cores (ex.: símbolo de proibição do mosquito da dengue/zika, p. 21–23).
+- **Linguagem não verbal:** <mark style="background:#fff88f">comunica sem palavras</mark>, por meio de figuras, ícones, rótulos, logotipos, gestos, mímicas, placas de sinalização, pintura e cores (ex.: símbolo de proibição do mosquito da dengue/zika, p. 21–23).
 - **Textos mistos (verbal + não verbal):** cartuns, tirinhas, anúncios publicitários, campanhas e infográficos combinam imagem e texto escrito. **Regra de prova:** <mark>a informação decisiva pode estar apenas na imagem</mark>, ausente no texto verbal (p. 21–24).
   - *CESPE 2024 (MMA — tirinha):* o diálogo fala apenas em *"testing your products on animals"* e *"self-confidence"*; só o desenho no último quadrinho revela que o produto testado são **óculos de sol** (*sunglasses*) — gabarito **Certo** (p. 23–25).
 - **Leitura rigorosa de infográficos e dados numéricos (2 questões CESPE 2025 EMBRAPA, p. 26–28):**
-  - **Não inventar comparação não declarada:** afirmar que *"droughts, floods and unpredictable weather become more common"* **não** autoriza concluir que *"droughts are happening **as fast as** floods"* → gabarito **Errado** (p. 26).
-  - ⚠️ **Armadilha percentual clássica:** *"Need to produce more food – as much as 70% more than today"* (até 70% **a mais** que hoje até 2050) **não** significa que hoje os agricultores *"only produce 30% of the expected food"* → gabarito **Errado** (p. 27–28).
+  - **Não inventar comparação não declarada:** afirmar que *"droughts, floods and unpredictable weather become more common"* <mark style="background:rgba(255,0,0,0.25)">**não** autoriza concluir</mark> que *"droughts are happening **as fast as** floods"* → gabarito **Errado** (p. 26).
+  - ⚠️ **Armadilha percentual clássica:** *"Need to produce more food – as much as 70% more than today"* (até 70% **a mais** que hoje até 2050) <mark style="background:rgba(255,0,0,0.25)">**não** significa que hoje os agricultores</mark> *"only produce 30% of the expected food"* → gabarito **Errado** (p. 27–28).
 - ⚠️ **Notas de revisão sobre typos na transcrição do PDF 1 (p. 25–28):** na tradução da tirinha (p. 25) saiu `boots` em vez de `boosts` (*boosts their self-confidence*); no enunciado da p. 27 saiu `form` por `from`; e na p. 28 saiu `our word` por `our world`.
 
 > [!tip]- Lupa — Armadilha quantitativa em infográficos e textos econômicos
@@ -381,9 +381,9 @@ cssclasses:
 ### Substantivos: classificação, contáveis × incontáveis, formação do plural e gênero
 - [ ] status [dom:: 0] [peso:: 2]
 
-- **Substantivos simples (*one-word nouns*) × compostos (*compound nouns*):** podem unir dois substantivos, substantivo + adjetivo ou substantivo + advérbio, juntos, separados ou com hífen — sem regra fixa de grafia (*sunrise*, *sunset*, *mother-in-law*, *sister-in-law*, *ice cream*, p. 5–6).
+- **Substantivos simples (*one-word nouns*) × compostos (*compound nouns*):** podem unir dois substantivos, substantivo + adjetivo ou substantivo + advérbio, juntos, separados ou com hífen — <mark style="background:rgba(255,0,0,0.25)">sem regra fixa de grafia</mark> (*sunrise*, *sunset*, *mother-in-law*, *sister-in-law*, *ice cream*, p. 5–6).
   - **Plural de compostos:** em compostos do tipo `substantivo modificador + núcleo`, <mark>apenas a última palavra vai ao plural</mark> (ex.: `soda cans`, nunca *sodas can* ou *sodas cans* — *Instituto Darwin 2023*, p. 13–14).
-  - **Substantivos terminados em `-ing`:** precedidos de artigo ou determinante exercem função de **substantivo**, não de verbo (*"there isn't yet **an understanding** of..."* = "compreensão" — *CESPE MP-RO 2023*, p. 6–8).
+  - **Substantivos terminados em `-ing`:** precedidos de artigo ou determinante exercem <mark style="background:#fff88f">função de **substantivo**, não de verbo</mark> (*"there isn't yet **an understanding** of..."* = "compreensão" — *CESPE MP-RO 2023*, p. 6–8).
   - ⚠️ **Erro de letra no comentário do PDF 2 (p. 6–8):** na questão *CESPE MP-RO 2023* (`4001381959`), a alternativa correta é **`C) a noun`** (como consta no gabarito da p. 6), mas no comentário das p. 7–8 a professora trocou as letras C/D e escreveu `GABARITO: D`.
 - **Contáveis (*countable*) × incontáveis (*uncountable*, p. 9):**
   - **Contáveis:** unidades individuais distintas, admitem plural (`two bottles of Italian wine`).
@@ -426,8 +426,8 @@ cssclasses:
 | Apóstrofo **em cada nome** | *Bob's and Mary's children* | **Posse separada** (os filhos de Bob e os filhos de Mary, distintos) |
 
 - **Confronto direto em prova — Genitivo `'s` × Contração de `is` / `has` (2 questões IBFC 2023, p. 17–20):**
-  - *IBFC 2023 (SEC-BA):* em *"Tesla's interest in electrical invention was spurred by his mother"*, `'s` é **caso genitivo** (posse/associação), não contração de *to be* ou *to have* (gabarito B).
-  - *IBFC 2023 (SEE-AC):* entre `It's better...` (`It is`), `There's a way...` (`There is`), `That's storing...` (`That is`) e **`Teacher's PowerPoint presentation`**, apenas a última traz caso genitivo (gabarito D).
+  - *IBFC 2023 (SEC-BA):* em *"Tesla's interest in electrical invention was spurred by his mother"*, `'s` <mark style="background:#fff88f">é **caso genitivo**</mark> (posse/associação), não contração de *to be* ou *to have* (gabarito B).
+  - *IBFC 2023 (SEE-AC):* entre `It's better...` (`It is`), `There's a way...` (`There is`), `That's storing...` (`That is`) e **`Teacher's PowerPoint presentation`**, <mark style="background:#fff88f">apenas a última traz caso genitivo</mark> (gabarito D).
 
 > [!tip]- Lupa — Teste instantâneo para distinguir `'s` genitivo de contração
 > Se `'s` vem ligado a **substantivo/nome próprio** seguido de outro **substantivo** (sem verbo auxiliar de particípio/`-ing`), é **genitivo (posse)**: *Tesla's interest*, *Teacher's presentation*. Se vem em `It's`, `There's`, `That's` ou seguido de adjetivo/verbo/`-ing`/particípio, é **contração de `is` ou `has`**.
@@ -439,7 +439,7 @@ cssclasses:
 
 - **Artigo definido (`the` — o, a, os, as; singular ou plural, p. 21):**
   - Refere-se a algo **específico**, já mencionado ou identificável pelo interlocutor (*to the meeting*; *the thief who stole her purse*).
-  - **Geografia com `the` (p. 21, 23):** ~1% dos países (com `United`, nome plural ou arquipélago: *the United States*, *the United Kingdom*, *the Netherlands*, *the Dominican Republic*, *the Philippines*); **rios, oceanos e mares** (*the Nile*, *the Pacific*); **pontos do globo** (*the Equator*, *the North Pole*); **áreas geográficas** (*the Middle East*); **desertos, florestas, golfos e penínsulas** (*the Sahara*, *the Black Forest*); **cadeias de montanhas** (*the Andes*, *the Rockies*, e *the Matterhorn*); **grupos de lagos** (*The Great Lakes*); **cadeias de ilhas** (*the Aleutians*, *the Hebrides*, *the Canary Islands*); e **sobrenomes de família no plural** (*The Smiths*).
+  - **Geografia com `the` (p. 21, 23):** ~1% dos países (com `United`, nome plural ou arquipélago: *the United States*, *the United Kingdom*, *the Netherlands*, *the Dominican Republic*, *the Philippines*); <mark style="background:#fff88f">**rios, oceanos e mares**</mark> (*the Nile*, *the Pacific*); **pontos do globo** (*the Equator*, *the North Pole*); **áreas geográficas** (*the Middle East*); **desertos, florestas, golfos e penínsulas** (*the Sahara*, *the Black Forest*); <mark style="background:#fff88f">**cadeias de montanhas**</mark> (*the Andes*, *the Rockies*, e *the Matterhorn*); **grupos de lagos** (*The Great Lakes*); **cadeias de ilhas** (*the Aleutians*, *the Hebrides*, *the Canary Islands*); e <mark style="background:#fff88f">**sobrenomes de família no plural**</mark> (*The Smiths*).
 - **Artigos indefinidos (`a` / `an` — um, uma; apenas singular contável, sentido geral/não mencionado, p. 21–22):**
   - **Regra de ouro:** <mark>a escolha entre `a` e `an` depende do **som (fonética em inglês)** da palavra seguinte, nunca da letra escrita</mark> (p. 21–22):
 
@@ -480,18 +480,18 @@ cssclasses:
 | `they` | `them` | `themselves` | `their` | `theirs` |
 
 - **Pontos de prova nos pessoais, reflexivos e possessivos (p. 25–31):**
-  - **`it` sujeito vazio:** usado sem antecedente nominal para clima, temperatura, tempo, distância ou circunstância (*It's necessary to uphold the law*; *It's been raining*, p. 25).
+  - **`it` sujeito vazio:** <mark style="background:#fff88f">usado sem antecedente nominal</mark> para clima, temperatura, tempo, distância ou circunstância (*It's necessary to uphold the law*; *It's been raining*, p. 25).
   - ⚠️ **`It's` × `Its`:** `It's` = contração de `it is` (ou `it has`); `Its` (sem apóstrofo) = possessivo neutro (p. 26).
-  - **`they` / `them` neutro quanto ao gênero:** usado tanto para coisas quanto para pessoas quando não se sabe ou não se especifica o gênero (*If they call from the insurance company, tell them...*, p. 29).
-  - **Reflexivos:** recaem sobre o próprio sujeito (*she hurt herself*); `by + reflexivo` = *"por si só / sozinho"* (*it stopped by itself*); expressões fixas: *Enjoy yourselves!* / *Help yourself!* (p. 29–30).
-  - **Possessivo adjetivo × pronome substantivo:** *My wallet is the black one* (`my` antes do substantivo) × *The black wallet is mine* (`mine` substitui o substantivo, p. 30–31).
-- **Demonstrativos (p. 31–32):** `this` / `these` (perto — sing./pl.) e `that` / `those` (longe — sing./pl.); atuam como **pronome substantivo** antes de verbo (*This is my city*) ou **adjetivo demonstrativo** antes de substantivo (*This city is beautiful*).
-- **Interrogativos (p. 32):** `who` (quem), `whose` (de quem — posse), **`what`** (pergunta aberta/abrangente: *What can investors expect...*) × **`which`** (escolha **restrita** entre opções: *Which app is more secure: Telegram or WhatsApp?*).
+  - **`they` / `them` neutro quanto ao gênero:** usado <mark style="background:#fff88f">tanto para coisas quanto para pessoas</mark> quando não se sabe ou não se especifica o gênero (*If they call from the insurance company, tell them...*, p. 29).
+  - **Reflexivos:** <mark style="background:#fff88f">recaem sobre o próprio sujeito</mark> (*she hurt herself*); `by + reflexivo` = <mark style="background:#fff88f">*"por si só / sozinho"*</mark> (*it stopped by itself*); expressões fixas: *Enjoy yourselves!* / *Help yourself!* (p. 29–30).
+  - **Possessivo adjetivo × pronome substantivo:** *My wallet is the black one* (`my` antes do substantivo) × *The black wallet is mine* (`mine` <mark style="background:#fff88f">substitui o substantivo</mark>, p. 30–31).
+- **Demonstrativos (p. 31–32):** `this` / `these` (perto — sing./pl.) e `that` / `those` (longe — sing./pl.); atuam como **pronome substantivo** <mark style="background:#fff88f">antes de verbo</mark> (*This is my city*) ou **adjetivo demonstrativo** <mark style="background:#fff88f">antes de substantivo</mark> (*This city is beautiful*).
+- **Interrogativos (p. 32):** `who` (quem), `whose` (de quem — posse), **`what`** (<mark style="background:#fff88f">pergunta aberta/abrangente</mark>: *What can investors expect...*) × **`which`** (<mark style="background:rgba(255,0,0,0.25)">escolha **restrita** entre opções</mark>: *Which app is more secure: Telegram or WhatsApp?*).
 - **Pronomes relativos e referenciação textual (p. 32–37):**
   - `who` = apenas **pessoas**; `whom` = pessoas, mais formal — <mark>após preposição, só se usa `whom` e não pode ser trocado por `that`</mark> (*He visited the local people, most of whom were illiterate*, p. 33).
   - `whose` = **posse** ("cujo/a": *whose identity is known to us*).
   - `which` = apenas **coisas, situações, objetos e animais**.
-  - `that` = **pessoas e coisas**; quando o relativo atua como objeto (seguido de pronome/sujeito), pode ser **omitido** (*Jairus is the man [who/whom/that] we met last week*, p. 33).
+  - `that` = **pessoas e coisas**; quando o relativo atua como objeto (seguido de pronome/sujeito), <mark style="background:#fff88f">pode ser **omitido**</mark> (*Jairus is the man [who/whom/that] we met last week*, p. 33).
   - **Cobrado em prova (referenciação — 2 questões *CESGRANRIO BB 2023*, p. 26–29, 33–37):**
     - `4001849633`: *"Saving teaches goalsetting and planning. **It** emphasizes being prepared..."* → `It` retoma **`saving`** (gabarito A).
     - `4001849854`: *"...by using predictive analysis, **which** is the central point of AI and ML"* → `which` retoma **`predictive analysis`** (gabarito C).
@@ -510,7 +510,7 @@ cssclasses:
   - **Lugares:** `anywhere` (qualquer lugar em interrogativas / nenhum lugar em negativas), `everywhere` (em todo lugar), `somewhere` (em algum lugar).
   - **Em massa (sem plural):** `all`, `any`, `none`, `some`.
 - **Regras de uso — `some` × `any` (p. 39–40, 53):**
-  - **`some` (e compostos):** frases **afirmativas**; também em **interrogativas** quando for oferecimento, pedido ou quando se espera resposta positiva (*Do you need some help?*).
+  - **`some` (e compostos):** <mark style="background:#fff88f">frases **afirmativas**</mark>; também em **interrogativas** quando for oferecimento, pedido ou <mark style="background:#fff88f">quando se espera resposta positiva</mark> (*Do you need some help?*).
   - **`any` (e compostos):**
     1. **Negativas** (com auxiliar negativo `don't/doesn't/didn't` ou `to be + not`): significa **"nenhum(a)"** (*There aren't any mistakes*).
     2. **Interrogativas** (em geral): significa **"algum(a)"** (*Are there any tellers working now?*).
@@ -532,9 +532,9 @@ cssclasses:
 ### Numerais: concordância de número, cardinais (vírgula × ponto) e ordinais (-th, irregulares e -ieth)
 - [ ] status [dom:: 0] [peso:: 2]
 
-- **Número e concordância (`7. Expressões (Idioms).md`, p. 18):** a confusão de número ocorre sobretudo entre o **pronome e seu antecedente**; pronome singular retoma antecedente singular e plural retoma plural: *If a person does not keep up with household chores, **he or she** will find...* × *If people do not keep up..., **they** will find...*
+- **Número e concordância (`7. Expressões (Idioms).md`, p. 18):** a confusão de número ocorre sobretudo entre o <mark style="background:#fff88f">**pronome e seu antecedente**</mark>; pronome singular retoma antecedente singular e plural retoma plural: *If a person does not keep up with household chores, **he or she** will find...* × *If people do not keep up..., **they** will find...*
 - **Cardinais (p. 19):** expressam quantidade. ⚠️ <mark>Em inglês, os milhares se separam por **vírgula** e os decimais por **ponto**</mark> (o contrário do português): *They levied **$123,000** fines on ten economists* = multas de 123.000 dólares.
-- **Ordinais (p. 19–20):** indicam posição (datas, ordem de eventos, posição no espaço, ordem de qualidade); em geral com o artigo **`the`** (*His office is on **the second** floor*; *It's April twelfth. Today is their fiftieth anniversary*). Regra: cardinal + **`-th`** (`fourth` 4th, `sixth` 6th, `hundredth` 100th, `thousandth` 1000th).
+- **Ordinais (p. 19–20):** <mark style="background:#fff88f">indicam posição</mark> (datas, ordem de eventos, posição no espaço, ordem de qualidade); em geral com o artigo **`the`** (*His office is on **the second** floor*; *It's April twelfth. Today is their fiftieth anniversary*). Regra: cardinal + **`-th`** (`fourth` 4th, `sixth` 6th, `hundredth` 100th, `thousandth` 1000th).
 
 | Irregulares (p. 19–20) | Terminados em `-y` → `-ieth` (p. 20) |
 |---|---|
@@ -545,7 +545,7 @@ cssclasses:
 ### Quantificadores e determinantes: all/every/each, both/either/neither, too × enough, much × many e duplo negativo
 - [ ] status [dom:: 0] [peso:: 2]
 
-- **Conceito (`7. Expressões (Idioms).md`, p. 21):** **quantificadores** indicam quantidade **imprecisa**; **determinantes** indicam se a frase fala de algo específico ou geral (os específicos são os pronomes possessivos, os demonstrativos e o interrogativo `which`). A mesma palavra pode fazer os dois papéis.
+- **Conceito (`7. Expressões (Idioms).md`, p. 21):** **quantificadores** indicam <mark style="background:#fff88f">quantidade **imprecisa**</mark>; **determinantes** indicam se a frase fala de algo específico ou geral (os específicos são os pronomes possessivos, os demonstrativos e o interrogativo `which`). A mesma palavra pode fazer os dois papéis.
 - **Pares e regras (p. 21–22):**
 
 | Quantificador | Regra (PDF) | Exemplo do PDF |
@@ -565,7 +565,7 @@ cssclasses:
 |---|---|---|
 | `a large number of foreigners` · `a great number of houses` · `a lot of kids` · `many soldiers` · `many books` · `a few days` | `a bit of flour` · `a great deal of meat` · `a little vinegar` · `much wine` · `much juice` · `a large amount of energy` | `a lack of water` / `lack of books` · `a lot of governments` · `plenty of signs` / `plenty of exercise` · `most of the water` / `most homes` · `none/no sugar` / `no/none student` · `lots of knowledge/of books` · `some water/visitors` · `any help/rooms` |
 
-- **Duplo negativo (p. 24–25, "esta cai na prova"):** é informal e **foge da norma culta**. Basta **uma** palavra negativa: *She didn't do **anything*** ou *She did **nothing*** (nunca *She didn't do nothing*); *I haven't talked to **anybody*** (nunca *I ain't talked to nobody*). `ain't` = `am/is/are not`, `have/has not`, informal. ⚠️ Além de errado, o duplo negativo muda o sentido: *They don't want nothing* seria entendido como "não querem o nada", isto é, querem alguma coisa. Correto: *They don't want anything* ou *They want nothing*.
+- **Duplo negativo (p. 24–25, "esta cai na prova"):** é informal e **foge da norma culta**. <mark style="background:#fff88f">Basta **uma** palavra negativa</mark>: *She didn't do **anything*** ou *She did **nothing*** (nunca *She didn't do nothing*); *I haven't talked to **anybody*** (nunca *I ain't talked to nobody*). `ain't` = `am/is/are not`, `have/has not`, informal. ⚠️ Além de errado, <mark style="background:rgba(255,0,0,0.25)">o duplo negativo muda o sentido</mark>: *They don't want nothing* seria entendido como "não querem o nada", isto é, querem alguma coisa. Correto: *They don't want anything* ou *They want nothing*.
 
 > [!tip]- Lupa — Os pares que a banca troca nos quantificadores
 > **A ideia:** cada quantificador "pede" um tipo de substantivo ou um sentido, e o distrator viola essa exigência.
@@ -586,7 +586,7 @@ cssclasses:
 
 - **Confronto 2 — `ABOVE` × `OVER` (p. 43–45):**
   - *Atenção:* `over-` no início de palavra é **prefixo** (*overtime*, *overdose*), não preposição (p. 43).
-  - **`ABOVE`:** acima em qualquer direção, nível superior (*700 meters above sea level*), ponto em escala (*above mine*), **sem contato físico**, **sem movimento** (*hovered above*), temperaturas relativas a zero/média (*above zero*, *above average*), sentido figurado = *better than* (*above the law*).
+  - **`ABOVE`:** acima em qualquer direção, nível superior (*700 meters above sea level*), ponto em escala (*above mine*), <mark style="background:#fff88f">**sem contato físico**, **sem movimento**</mark> (*hovered above*), temperaturas relativas a zero/média (*above zero*, *above average*), sentido figurado = *better than* (*above the law*).
   - **`OVER`:** diretamente acima, **com contato ou cobertura** (*sheet over the baby*, *cream over the pie*), **com movimento** (*flies over the mountains*), ou sinônimo de <mark>**`more than`** com números/tempo</mark> (*Over 60% of voters*; *over 100kg*; *for over two hours*).
 - **Confronto 3 — `IN` × `ON` × `AT` (tempo, lugar e expressões-chave, p. 48–51):**
 
@@ -597,13 +597,13 @@ cssclasses:
 | **`IN`** | Meses (*in January*), estações (*in the spring*), anos/séculos/semanas (*in 1958*, *since its creation in 1930*) | Cidades, áreas, dentro de (*in this city*, *in New York*) | <mark>`in time`</mark> = **a tempo** (antes do prazo/início) |
 
 - **Confronto 4 — `DESPITE` × `IN SPITE OF` (p. 51–53):**
-  - São **sinônimos perfeitos de concessão/contraste** ("apesar de"), sem diferença de sentido (*Despite / In spite of doing awful...*; *Despite / In spite of increases...*).
-  - **Ponte direta com a AFRFB 2023:** na [[FGV 2023 - RFB - Auditor-Fiscal (Gerais)#Q14]], `regardless of` foi cobrado como equivalente a **`despite`**; na *Pref. SJC 2026* (PDF 1), `Despite this` equivaleu a `However`.
+  - São **sinônimos perfeitos de concessão/contraste** ("apesar de"), <mark style="background:#fff88f">sem diferença de sentido</mark> (*Despite / In spite of doing awful...*; *Despite / In spite of increases...*).
+  - **Ponte direta com a AFRFB 2023:** na [[FGV 2023 - RFB - Auditor-Fiscal (Gerais)#Q14]], `regardless of` <mark style="background:#fff88f">foi cobrado como equivalente</mark> a **`despite`**; na *Pref. SJC 2026* (PDF 1), `Despite this` equivaleu a `However`.
   - **Expressão idiomática:** `in spite of oneself` = *"contra a própria vontade / involuntariamente"* (*I laughed... in spite of myself!*, p. 51).
-  - ⚠️ **Correção de erro de digitação no PDF 2 (p. 51 e 53):** o texto traz *"Spite of"* sem o `in`; a locução correta em inglês é sempre **`in spite of`** (e **`despite`** nunca leva `of` — jamais *despite of*).
+  - ⚠️ **Correção de erro de digitação no PDF 2 (p. 51 e 53):** o texto traz *"Spite of"* sem o `in`; a locução correta em inglês é sempre **`in spite of`** (e **`despite`** <mark style="background:rgba(255,0,0,0.25)">nunca leva</mark> `of` — jamais *despite of*).
 - **Outras preposições essenciais de lugar, movimento e texto (p. 46–47, 52):**
-  - **Lugar:** `between` (entre **dois**) × `among` (entre elementos de um **grupo**, fazendo parte) × `amid` (em meio a); `below / beneath / under / underneath` (abaixo/sob); `beside / next to / by` (ao lado/junto a); `inside / within` (dentro de); `outside` (fora); `away from` (longe de); `in front of` × `behind`; `at the front` × `at the back`.
-  - **Movimento e conectivos preposicionais:** `across` (através de / de través) × `through` (através de, atravessando); `along` (ao longo de); `around / round` (em volta); `from` (origem); `into` (para dentro de) × `out of` (para fora de); `onto` (para cima de); `off` (afastamento); `towards` (em direção a); `about` (sobre, cerca de); `according to` (de acordo com); `ahead of` (à frente de); `during` (durante); `past` (após, além de).
+  - **Lugar:** `between` (<mark style="background:rgba(255,0,0,0.25)">entre **dois**</mark>) × `among` (<mark style="background:#fff88f">entre elementos de um **grupo**</mark>, fazendo parte) × `amid` (em meio a); `below / beneath / under / underneath` (abaixo/sob); `beside / next to / by` (ao lado/junto a); `inside / within` (dentro de); `outside` (fora); `away from` (longe de); `in front of` × `behind`; `at the front` × `at the back`.
+  - **Movimento e conectivos preposicionais:** `across` (através de / de través) × `through` (através de, atravessando); `along` (ao longo de); `around / round` (em volta); `from` (origem); `into` <mark style="background:#fff88f">(para dentro de)</mark> × `out of` <mark style="background:#fff88f">(para fora de)</mark>; `onto` (para cima de); `off` (afastamento); `towards` (em direção a); `about` (sobre, cerca de); `according to` (de acordo com); `ahead of` (à frente de); `during` (durante); `past` (após, além de).
 
 > [!tip]- Lupa — Quatro pegadinhas de preposição recorrentes na FGV
 > 1. **`on time` × `in time`:** `on time` = no horário exato (pontual); `in time` = antes do limite (a tempo de).
@@ -694,8 +694,8 @@ cssclasses:
 | DATAPREV 2024 (Analista de TI) | Artigo acadêmico *ACM* (ecossistema de apps) | 4 | Gênero acadêmico, classe/sentido de `rate` (substantivo = medida), modal `should` (sugestão), conversão de `browse` (verbo → substantivo) |
 
 - **Raio-X FGV (PDF 2 + RFB 2023):**
-  - Tanto na **AFRFB 2023** (8 questões) quanto na **ATRFB 2023** (2 questões — texto de auditoria), a FGV ancora a prova em **interpretação V/F + sinônimos de registro elevado + conectivos lógicos** (`regardless of = despite`, `unless`, `nevertheless`, `rather than`, `such as`, `if`).
-  - Quando cobra **morfologia/sintaxe** (MRE 2015 e DATAPREV 2024), a FGV testa **mudança de classe gramatical pelo contexto** (`rate` substantivo, `browse` verbo × substantivo, `-ing` substantivo, `then` adjetivo = `former`) e **estrutura de pergunta com preposição no final** (*What was he involved in?*).
+  - Tanto na **AFRFB 2023** (8 questões) quanto na **ATRFB 2023** (2 questões — texto de auditoria), a FGV ancora a prova em **<mark style="background:#fff88f">interpretação V/F + sinônimos de registro elevado + conectivos lógicos</mark>** (`regardless of = despite`, `unless`, `nevertheless`, `rather than`, `such as`, `if`).
+  - Quando cobra **morfologia/sintaxe** (MRE 2015 e DATAPREV 2024), a FGV testa **<mark style="background:#fff88f">mudança de classe gramatical pelo contexto</mark>** (`rate` substantivo, `browse` verbo × substantivo, `-ing` substantivo, `then` adjetivo = `former`) e **estrutura de pergunta com preposição no final** (*What was he involved in?*).
 
 - **Pontes:** [[FGV 2023 - RFB - Auditor-Fiscal (Gerais)#Q11]] · [[FGV 2023 - RFB - Auditor-Fiscal (Gerais)#Q14]] · [[FGV 2023 - RFB - Auditor-Fiscal (Gerais)#Q18]] · [[02 - Formação de Frases, Substantivos, Artigos, Pronomes e Preposições]].
 
@@ -708,9 +708,9 @@ cssclasses:
 
 - **Invariabilidade e posição (`3. Conjunções, Adjetivos, Advérbios,.md`, p. 8–9):**
   - Em inglês, adjetivos são <mark>invariáveis em gênero e número</mark> (mesma forma para masc./fem./sing./pl.) e vêm em regra **antes do substantivo** (*low trade barriers*, *international scenario*, *natural resources*).
-  - **Adjetivos compostos antes de substantivo:** levam hífen (*part-time jobs*, *full-time students*, *kid-friendly stores*, *eco-friendly companies*, *environmentally-friendly processes*, *user-friendly product*).
+  - **Adjetivos compostos antes de substantivo:** <mark style="background:#fff88f">levam hífen</mark> (*part-time jobs*, *full-time students*, *kid-friendly stores*, *eco-friendly companies*, *environmentally-friendly processes*, *user-friendly product*).
   - **Posição predicativa (após verbos de ligação):** `be`, `become`, `feel`, `get`, `look`, `seem`, `smell`, `sound`, `appear`, `make`, `taste` (*All of this sounds good*; *Some dogs can become aggressive*).
-  - **Substantivo em função adjetiva:** quando qualifica outro substantivo, **fica no singular** (*soccer team*), salvo se a palavra já tiver forma própria plural (*arms production*).
+  - **Substantivo em função adjetiva:** quando qualifica outro substantivo, **<mark style="background:#fff88f">fica no singular</mark>** (*soccer team*), <span class="g-cond">salvo se a palavra já tiver forma própria plural</span> (*arms production*).
 - **Regra especial — substantivação com `the` + adjetivo (p. 9):**
   - `the + adjetivo` designa **todo um grupo de pessoas** com aquela característica e <mark>exige verbo no plural</mark>: `the dead`, `the elderly`, `the deaf`, `the rich`, `the poor`, `the jobless`, `the old`, `the young` (*The old **are** very experienced*; *The poor **are** getting poorer*; *The Rich **Cut** Their Spending*).
 - **Formação dos adjetivos — `-ING` × `-ED` e sufixos (p. 11–13):**
@@ -753,7 +753,7 @@ cssclasses:
 | `far` | **`farther / further than`** | **`the farthest / the furthest`** | `farther` = distância física · <mark>`further`</mark> = distância física ou **figurada** + **"adicional/extra"** (*further information*) + **verbo** "promover/avançar" → gera `furthermore` ("além disso") |
 
 - **Aplicação direta — [[FGV 2023 - RFB - Auditor-Fiscal (Gerais)#Q18]] (`4001335989`, p. 16–18):**
-  - Comando: *"The adjective in **'the poorest countries'** (5th paragraph) is in the same form as"* → gabarito **D**: *"It is hard to point out **the most comfortable** places on Earth"* (ambos no **superlativo de superioridade**: curto `-est` = longo `the most + adj`).
+  - Comando: *"The adjective in **'the poorest countries'** (5th paragraph) is in the same form as"* → gabarito **D**: *"It is hard to point out **the most comfortable** places on Earth"* (ambos no **<mark style="background:#fff88f">superlativo de superioridade</mark>**: curto `-est` = longo `the most + adj`).
   - **Dissecção dos distratores da FGV (p. 17–18):**
     - (A) `more attentive` = **comparativo** de superioridade.
     - (B) `fine` = grau básico; ⚠️ **`harvest`** ("colheita") é **substantivo** colocado de propósito como isca por terminar em `-est`!
@@ -769,9 +769,9 @@ cssclasses:
 - [ ] status [dom:: 0] [peso:: 2]
 
 - **Funções e escopo (`3. Conjunções, Adjetivos, Advérbios,.md`, p. 20–21):**
-  - Modificam **verbo** (respondem a `How?`, `When?`, `Where?`: *cleans carefully*, *washed yesterday*), **adjetivo** (*extremely careful*, *very old*), **outro advérbio** (*completely below* — respondem a `How?` = "quão?"), **particípio** (*badly washed*) ou a **oração inteira** quando no início (*Certainly, you can...*; *Probably, you can...*).
+  - Modificam **verbo** (respondem a `How?`, `When?`, `Where?`: *cleans carefully*, *washed yesterday*), **adjetivo** (*extremely careful*, *very old*), **outro advérbio** (*completely below* — respondem a `How?` = "quão?"), **particípio** (*badly washed*) <mark style="background:#fff88f">ou a **oração inteira** quando no início</mark> (*Certainly, you can...*; *Probably, you can...*).
 - **Classificação semântica — 10 categorias do quadro (p. 26):**
-  - **Afirmação:** `certainly`, `surely`, `evidently` · **Dúvida:** `maybe`, `perhaps`, `possibly` · **Frequência:** `daily`, `often`, `rarely`, `always`, `never`, `sometimes` · **Intensidade:** `enough`, `rather`, `equally`, `thoroughly`, `extremely`, `very`, `pretty`, `really` · **Interrogação:** `how`, `when`, `why`, `where` · **Lugar:** `above`, `below`, `nowhere`, `there`, `outside` *(⚠️ typo no PDF p. 22: escreveu "advérbios de tempo indicam onde" por "advérbios de lugar")* · **Modo:** `faithfully`, `fast`, `straight`, `hard`, `steadily`, `peacefully` · **Negação:** `no longer`, `never` · **Ordem:** `firstly`, `secondly`, `thirdly` · **Tempo:** `already`, `shortly`, `tomorrow`, `yesterday`, `earlier`, `late`, `yet`.
+  - **Afirmação:** `certainly`, `surely`, `evidently` · **Dúvida:** `maybe`, `perhaps`, `possibly` · **Frequência:** `daily`, `often`, `rarely`, `always`, `never`, `sometimes` · **Intensidade:** `enough`, `rather`, `equally`, `thoroughly`, `extremely`, `very`, `pretty`, `really` · **Interrogação:** `how`, `when`, `why`, `where` · **Lugar:** `above`, `below`, `nowhere`, `there`, `outside` *(⚠️ typo no PDF p. 22: <mark style="background:rgba(255,0,0,0.25)">escreveu "advérbios de tempo indicam onde"</mark> por "advérbios de lugar")* · **Modo:** `faithfully`, `fast`, `straight`, `hard`, `steadily`, `peacefully` · **Negação:** `no longer`, `never` · **Ordem:** `firstly`, `secondly`, `thirdly` · **Tempo:** `already`, `shortly`, `tomorrow`, `yesterday`, `earlier`, `late`, `yet`.
 - **Três pegadinhas morfossintáticas clássicas (p. 22–24, 39):**
 
 | Par / grupo | Armadilha | Regra correta |
@@ -786,7 +786,7 @@ cssclasses:
 - **Posição sintática — `Adjunct` × `Disjunct` × `Conjunct` (p. 26–27):**
   - **Adjunct:** integrado à oração (*We **often** study English in the afternoon*).
   - **Disjunct:** separado da oração, atuando como **avaliador** (*"**Fortunately**, nobody was injured"*).
-  - **Conjunct:** separado (em regra por vírgula), funcionando como **conector** entre duas ideias (*"If they start fighting again, **then** we're not staying"*).
+  - **Conjunct:** separado (em regra por vírgula), funcionando como <mark style="background:#fff88f">**conector** entre duas ideias</mark> (*"If they start fighting again, **then** we're not staying"*).
 - **Cobrado pela FGV em 2023 (3 questões na teoria, p. 27–32 + Resumo FGV `3.7`, p. 40):**
   - *FGV 2023 (BB Tecnologia, `4001379307`):* **`pretty`** em *"The tool seems **pretty** knowledgeable"* indica <mark>**`intensity`**</mark> ("bastante" — gabarito C; ⚠️ pegadinha: como adjetivo indica aparência = "bonito", mas antes de adjetivo é advérbio de intensidade!).
   - *FGV 2023 (BB Tecnologia, `4001379308`):* **`yet`** em *"not omniscient or smart enough to replace all humans **yet**"* equivale a <mark>**`so far`**</mark> ("até agora" — gabarito A; ≠ `yet` conjunção adversativa = "mas/contudo").
@@ -830,7 +830,7 @@ cssclasses:
     1. **Verbo (*Present Participle*):** tempos contínuos (*she was walking very fast*).
     2. **Gerúndio = substantivo:** ocorre <mark>após preposição</mark> (*tired **of walking***; *point the way **to garnering***), após certos verbos (*avoids walking*, *stopped walking*) ou como **sujeito** (*Walking in the morning is...*) — traduz-se pelo infinitivo em português.
     3. **Adjetivo:** *hard-working woman*, *time-consuming task*.
-  - **Sufixo `-LESS` (substantivo → adjetivo de ausência/falta — 12 termos, p. 35):** `careless` (descuidado), `faultless` (impecável), `harmless` (inofensivo), `homeless` (sem-teto), `hopeless` (sem esperança), `measureless` (imensurável), `painless` (indolor), `seamless` (contínuo/sem interrupção), `doubtless` (indubitável), `meaningless` (sem sentido), `useless` (inútil), `boundless` (ilimitado).
+  - **Sufixo `-LESS` (substantivo → <mark style="background:#fff88f">adjetivo de ausência/falta</mark> — 12 termos, p. 35):** `careless` (descuidado), `faultless` (impecável), `harmless` (inofensivo), `homeless` (sem-teto), `hopeless` (sem esperança), `measureless` (imensurável), `painless` (indolor), `seamless` (contínuo/sem interrupção), `doubtless` (indubitável), `meaningless` (sem sentido), `useless` (inútil), `boundless` (ilimitado).
   - **Sufixo `-NESS` (adjetivo → substantivo abstrato — 10 termos, p. 36):** `boldness` (coragem), `darkness`, `forwardness` (presunção), `happiness`, <mark>`indebtedness`</mark> (**endividamento, obrigação, dever**), `youthfulness`, `weakness`, `kindness`, `richness`, `goodness`.
   - **Outros 18 sufixos-chave (p. 35, 37):** `-able` (adjetivo: *capable, teachable*), `-ade` (resultado: *blockade*), `-ance` / `-ence` (qualidade/estado: *brilliance, abstinence*), `-ation` (estado/processo: *starvation*), `-ator` / `-or` / `-er` (agente: *agitator, actor, teacher, photographer*), `-cian` (habilidade: *magician, optician*), `-cracy` / `-crat` (governo: *democracy, autocrat*), `-cule` (pequeno: *minuscule, molecule*), `-ent` (agente: *student*), `-escent` (processo: *convalescent, adolescent*), `-ess` (feminino: *actress, poetess*), `-ful` (cheio de: *careful, powerful, useful, beautiful*), `-hearted` (traço pessoal: *coldhearted, lighthearted*), `-ic` (adjetivo: *photographic*), `-ist` (adepto: *socialist*), `-logy` (estudo: *biology, geology*), `-ly` (advérbio: *photographically*), `-y` (substantivo/adjetivo: *photography, sunny*).
 - **Aplicação direta — [[FGV 2023 - RFB - Auditor-Fiscal (Gerais)#Q12]]:**
@@ -932,7 +932,7 @@ cssclasses:
 | **Seplag Niterói 2024 (Gestão Gov.)** | *IIA* (Auditoria Interna e ESG) | **6** | `mitigate = play down`, V/F (`F–F–T`), classe de `address` (`verb`), `spurred = prompted`, oposto de `faulty` (`flawless`), conclusão (`suggestion`) |
 
 - **Raio-X FGV (Auditoria, Controle e RFB):**
-  - Os tópicos da Nota 03 responderam diretamente por **4 das 8 questões da AFRFB 2023** ([[FGV 2023 - RFB - Auditor-Fiscal (Gerais)#Q12]], [[FGV 2023 - RFB - Auditor-Fiscal (Gerais)#Q13]], [[FGV 2023 - RFB - Auditor-Fiscal (Gerais)#Q14]] e [[FGV 2023 - RFB - Auditor-Fiscal (Gerais)#Q18]]).
+  - Os tópicos da Nota 03 responderam diretamente por <mark style="background:#fff88f">**4 das 8 questões da AFRFB 2023**</mark> ([[FGV 2023 - RFB - Auditor-Fiscal (Gerais)#Q12]], [[FGV 2023 - RFB - Auditor-Fiscal (Gerais)#Q13]], [[FGV 2023 - RFB - Auditor-Fiscal (Gerais)#Q14]] e [[FGV 2023 - RFB - Auditor-Fiscal (Gerais)#Q18]]).
   - Nos textos recentes de **Auditoria e Controle** (CGE-MA 2013, TCE-SP 2023 e Seplag Niterói 2024 — *IIA*), a FGV mantém o eixo **V/F + sinônimo/antônimo com afixo (`faulty × flawless`) + classe/valor de advérbio e conectivo (`pretty`, `yet`, `as`, `address`)**.
 
 - **Pontes:** [[FGV 2023 - RFB - Auditor-Fiscal (Gerais)#Q12]] · [[FGV 2023 - RFB - Auditor-Fiscal (Gerais)#Q13]] · [[FGV 2023 - RFB - Auditor-Fiscal (Gerais)#Q14]] · [[FGV 2023 - RFB - Auditor-Fiscal (Gerais)#Q18]] · [[03 - Conjunções, Adjetivos, Advérbios, Prefixos e Sufixos]].
@@ -950,7 +950,7 @@ cssclasses:
   3. **Futuro programado (horário fixo / agenda):** *The train **leaves** at 3:00.*
   4. **Manchetes jornalísticas:** *US House **passes** natural gas pipeline permitting reform bill.*
 - **Verbos irregulares `to be` e `there be` (dispensam `do/does`, p. 3–6):**
-  - `to be`: `am` (`I`), `is` (`he/she/it`), `are` (`you/we/they`). Interrogativa: inverte verbo + sujeito (*Are they...?*); negativa: `not` após o verbo (*They are not...*).
+  - `to be`: `am` (`I`), `is` (`he/she/it`), `are` (`you/we/they`). Interrogativa: <mark style="background:#fff88f">inverte verbo + sujeito</mark> (*Are they...?*); negativa: `not` após o verbo (*They are not...*).
   - `there be` (haver/existir): `there is` (sing.) / `there are` (pl.). Interrogativa: `Is/Are there...?`; negativa: `There is/are not...`.
 - **Demais verbos — regra da 3ª pessoa do singular (`he`, `she`, `it`, p. 4–7):**
   - Para `I, you, we, they`: usa-se a **forma base** (infinitivo sem `to`).
@@ -970,15 +970,15 @@ cssclasses:
 ### Passado Simples (Simple Past): regulares, 71 verbos irregulares de prova, passado definido e auxiliar did
 - [ ] status [dom:: 0] [peso:: 2]
 
-- **Uso central (`5. Tempos Verbais (Parte 1) - FGV.md`, p. 10, 16):** expressa ação **ocorrida e concluída em passado definido** (com ou sem data explícita). Marcadores típicos: *yesterday, last night/Thursday/year, two years ago, in 2001, earlier today, at six o'clock, first/last time*.
+- **Uso central (`5. Tempos Verbais (Parte 1) - FGV.md`, p. 10, 16):** expressa ação <mark style="background:#fff88f">**ocorrida e concluída em passado definido**</mark> (com ou sem data explícita). Marcadores típicos: *yesterday, last night/Thursday/year, two years ago, in 2001, earlier today, at six o'clock, first/last time*.
 - **Verbos regulares (mesma forma para todas as pessoas, p. 10):**
   - Regra geral: **`+ed`** (*looked*).
   - Terminados em `-e`: **`+d`** (*freed, arrived*).
   - Vogal + `y`: **`+ed`** (*played*) · Consoante + `y`: troca `y` por **`-ied`** (*dried, studied*).
   - Consoante + vogal tônica + consoante (CVC): **dobra a consoante final + `-ed`** (*planned*).
-- **Verbos `to be` e `there be` no passado (sem `did`, p. 11, 17):** `was` (`I, he, she, it`) / `were` (`you, we, they`); `there was` (sing.) / `there were` (pl.). Negativa: `was not / wasn't`, `were not / weren't`; interrogativa por inversão.
+- **Verbos `to be` e `there be` no passado (sem `did`, p. 11, 17):** `was` (`I, he, she, it`) / `were` (`you, we, they`); `there was` (sing.) / `there were` (pl.). Negativa: `was not / wasn't`, `were not / weren't`; <mark style="background:#fff88f">interrogativa por inversão</mark>.
 - **Demais verbos na interrogativa e negativa (p. 17–19):** usa-se **`did`** / **`did not (didn't)`** + <mark>**verbo principal no infinitivo sem `to`**</mark> (*Did you get...?*; *She didn't have...*).
-  - *IBFC 2023 (SEC-BA, p. 18–19):* única forma correta do *Simple Past* = **`Prudence studied music at school last year`** (gabarito C; elimina *Did Paige went* [verbo deve ficar no infinitivo `go`], *thinked* [irregular `thought`], *John not cooked* [falta `didn't`], e *Do John cook* [presente + auxiliar errado para 3ª pessoa]).
+  - *IBFC 2023 (SEC-BA, p. 18–19):* única forma correta do *Simple Past* = **`Prudence studied music at school last year`** (gabarito C; elimina *Did Paige went* [<mark style="background:rgba(255,0,0,0.25)">verbo deve ficar no infinitivo</mark> `go`], *thinked* [irregular `thought`], *John not cooked* [falta `didn't`], e *Do John cook* [presente + auxiliar errado para 3ª pessoa]).
   - *Pref. Bombinhas 2023 (p. 19–20):* *"Pamela **went** to Paris last year"* = **`Simple Past`** (gabarito D).
 - **Lista integral dos 71 verbos irregulares do PDF 5 (p. 13–16 — `Presente → Passado Simples`):**
   - `arise → arose` (surgir) · `bear → bore` (tolerar, produzir, dar à luz) · `beat → beat` (bater) · `begin → began` · `bite → bit` · `blow → blew` · `break → broke` · `bring → brought` · `build → built` · `buy → bought` · `catch → caught` · `choose → chose` · `come → came` · `cut → cut` · `do → did` · `draw → drew` · `drive → drove` · `eat → ate` · `fall → fell` · `feel → felt` · `find → found` · `fly → flew` · `forbid → forbade` (proibir) · `get → got` · `give → gave` · `go → went` · `grow → grew` · `hang → hung` · `have → had` · `hear → heard` · `hide → hid` · `hit → hit` · `hold → held` (manter/deter/segurar; no PDF: "abraçar") · `be → was/were` · `keep → kept` · `know → knew` · `lay → laid` (pôr/colocar) · `lead → led` (guiar/conduzir) · `learn → learnt/learned` · `leave → left` · `let → let` · `lie → lay` *(deitar — ver `⚠️` abaixo)* · `lose → lost` · `make → made` · `meet → met` · `pay → paid` · `put → put` · `read → read` *(pronúncia muda)* · `rise → rose` (subir/erguer-se) · `run → ran` · `say → said` · `see → saw` · `sell → sold` · `send → sent` · `set → set` (estabelecer) · `shoot → shot` · `shut → shut` · `sit → sat` · `sleep → slept` · `speak → spoke` · `spend → spent` · `stand → stood` · `swear → swore` (jurar) · `take → took` · `teach → taught` · `tell → told` · `think → thought` · `throw → threw` · `understand → understood` · `wear → wore` (usar/vestir) · `write → wrote`.
@@ -1011,7 +1011,7 @@ cssclasses:
 ### Tempos contínuos (Present, Past e Future Continuous): to be + -ING, usos, marcadores e grafia
 - [ ] status [dom:: 0] [peso:: 2]
 
-- **Forma `-ING` (`6. Tempos Verbais (Parte 2) - FGV.md`, p. 3):** os três contínuos usam o *Present Participle* (forma `-ing`), sempre com o `to be` conjugado antes.
+- **Forma `-ING` (`6. Tempos Verbais (Parte 2) - FGV.md`, p. 3):** os três contínuos <mark style="background:#fff88f">usam o *Present Participle*</mark> (forma `-ing`), sempre com o `to be` conjugado antes.
 
 | Tempo | Afirmativa | Negativa · interrogativa | Uso (PDF) | Exemplos do PDF |
 |---|---|---|---|---|
@@ -1060,7 +1060,7 @@ cssclasses:
 
 - **Posição do advérbio (p. 12):** <mark>entre o auxiliar e o verbo principal</mark> (*has **already** made*).
 - **Período ainda não terminado (p. 13):** *I have lived in U.S.A. for ten years.* ⚠️ O PDF fala em "palavras *in* e *for*" em ações ainda não terminadas, mas os exemplos são só com `for`.
-- **Negativa (p. 13–14):** `have/has + not` antes do particípio: *They have not finished their homework yet.* · *The policeman hasn't found any proof.*
+- **Negativa (p. 13–14):** `have/has + not` <mark style="background:#fff88f">antes do particípio</mark>: *They have not finished their homework yet.* · *The policeman hasn't found any proof.*
 - **Interrogativa (p. 14):** `Have/Has` + sujeito + particípio: *Have they finished their homework yet?* · *Has the policeman found any proof?*
 
 > [!tip]- Lupa — Present Perfect × Simple Past: quem decide é o marcador de tempo
@@ -1080,7 +1080,7 @@ cssclasses:
 | **Future Perfect Continuous** (p. 19) | `will + have + been` + verbo`-ing` | enfatiza o **tempo de duração** de algo até um ponto no futuro; segundo o PDF, sempre com **`for`** antes do termo de tempo | — | *By eight o'clock this evening I'll have been studying non-stop for ten hours.* · *By next month, I will have been working here for five years.* |
 
 - **Diferença do Present Perfect (p. 15):** no *Past Perfect* o auxiliar `have/has` vai para o passado: **`had`** ou **`'d`**.
-- **Cobrado em prova:** *IBFC 2023 (SEC-BA, Professor da Educação Básica, p. 17–18)*: *"We will have finished our new book by the end of the year"* = **Futuro Perfeito** (gabarito E). Os distratores trocam a fórmula: futuro simples (`will` + infinitivo), presente contínuo com sentido de futuro (`be` + gerúndio), futuro contínuo (`will + be` + gerúndio) e passado contínuo (`was/were` + `-ing`).
+- **Cobrado em prova:** *IBFC 2023 (SEC-BA, Professor da Educação Básica, p. 17–18)*: *"We will have finished our new book by the end of the year"* = <mark style="background:#fff88f">**Futuro Perfeito**</mark> (gabarito E). Os distratores trocam a fórmula: futuro simples (`will` + infinitivo), presente contínuo com sentido de futuro (`be` + gerúndio), futuro contínuo (`will + be` + gerúndio) e passado contínuo (`was/were` + `-ing`).
 
 > [!tip]- Lupa — Os tempos compostos pela fórmula
 > **A ideia:** quem diz o tempo é a sequência de auxiliares antes do verbo principal.
@@ -1102,11 +1102,11 @@ cssclasses:
 ### Voz ativa e voz passiva: to be + particípio, agente, quadro por tempo verbal e identificação em texto (FGV)
 - [ ] status [dom:: 0] [peso:: 2]
 
-- **Voz ativa (`6. Tempos Verbais (Parte 2) - FGV.md`, p. 19–20):** o agente vem primeiro, como sujeito: `sujeito + verbo principal + objeto` (*The law office employs three hundred people*).
+- **Voz ativa (`6. Tempos Verbais (Parte 2) - FGV.md`, p. 19–20):** <mark style="background:#fff88f">o agente vem primeiro, como sujeito</mark>: `sujeito + verbo principal + objeto` (*The law office employs three hundred people*).
 - **Voz passiva (p. 20):** usada para focalizar a pessoa ou coisa **afetada** pela ação. Formato: <mark>`sujeito + to be + past participle + by + agente`</mark> (*Three hundred people **are employed** by the law office*; *She was invited to the party by him*).
-- **Agente (`by` + agente, p. 20–21):** pode ser **omitido** se não for importante (*The room is cleaned every day*); fica quando é necessário para a clareza (*This poem was written by Drummond*; *The telephone was invented by Alexander Bell in 1876*).
-- **Quando se usa a passiva (p. 21):** (1) não se sabe quem é o autor (*my dog has been let out*); (2) o autor é óbvio (*I had been instructed to delete all the files*); (3) não importa quem é o autor (*new laws will be introduced aimed at stopping domestic violence*).
-- ⚠️ **Só verbo transitivo tem passiva (p. 21–22):** intransitivos como *cry, die, arrive, disappear* não têm objeto, então não há o que virar sujeito da passiva.
+- **Agente (`by` + agente, p. 20–21):** <mark style="background:#fff88f">pode ser **omitido** se não for importante</mark> (*The room is cleaned every day*); fica quando é necessário para a clareza (*This poem was written by Drummond*; *The telephone was invented by Alexander Bell in 1876*).
+- **Quando se usa a passiva (p. 21):** (1) <mark style="background:#fff88f">não se sabe quem é o autor</mark> (*my dog has been let out*); (2) <mark style="background:#fff88f">o autor é óbvio</mark> (*I had been instructed to delete all the files*); (3) <mark style="background:#fff88f">não importa quem é o autor</mark> (*new laws will be introduced aimed at stopping domestic violence*).
+- ⚠️ **Só verbo transitivo tem passiva (p. 21–22):** <mark style="background:rgba(255,0,0,0.25)">intransitivos</mark> como *cry, die, arrive, disappear* não têm objeto, então não há o que virar sujeito da passiva.
 
 | Tempo / estrutura (p. 22–26) | Passiva | Exemplo do PDF |
 |---|---|---|
@@ -1124,7 +1124,7 @@ cssclasses:
 | Modal `can` | `can + be` + pp | *This book **can be read** by children.* |
 
 - **Voz reflexiva (p. 26):** *Her song was sung by herself*; *A robotic car is driven by itself*.
-- **Cobrado em prova:** *FGV 2023 (Câmara dos Deputados, Analista Legislativo, Assistente Social, `4001477150`, p. 28–30)*, texto da *The Lancet* sobre edição do genoma humano. Pedia o trecho com verbo na voz passiva: **`little attention has been paid`** (gabarito D; `has been` + particípio de `pay`, Present Perfect passivo). Distratores: *They could have lived* (modal + `have` + particípio, sem `to be`: ativa), *these scenes still exist* (presente simples ativo), *resulting research can have* (modal + verbo base, ativa) e *the generation who have experienced* (Present Perfect ativo).
+- **Cobrado em prova:** *FGV 2023 (Câmara dos Deputados, Analista Legislativo, Assistente Social, `4001477150`, p. 28–30)*, texto da *The Lancet* sobre edição do genoma humano. Pedia o trecho com verbo na voz passiva: **`little attention has been paid`** (gabarito D; `has been` + particípio de `pay`, <mark style="background:#fff88f">Present Perfect passivo</mark>). Distratores: *They could have lived* (modal + `have` + particípio, sem `to be`: ativa), *these scenes still exist* (presente simples ativo), *resulting research can have* (modal + verbo base, ativa) e *the generation who have experienced* (Present Perfect ativo).
 
 > [!tip]- Lupa — Achar a passiva no texto (o que a FGV cobrou)
 > **A ideia:** passiva é `to be` em qualquer forma + particípio; particípio com `have` sozinho é tempo perfeito na ativa.
@@ -1136,7 +1136,7 @@ cssclasses:
 ### Estruturas causativas (have, make, get, let) e outras estruturas (wish, would rather)
 - [ ] status [dom:: 0] [peso:: 2]
 
-- **Causativa na voz ativa (`6. Tempos Verbais (Parte 2) - FGV.md`, p. 26–27):** uma pessoa faz outra fazer algo. Formato: `sujeito + verbo causativo + agente + verbo base + objeto`.
+- **Causativa na voz ativa (`6. Tempos Verbais (Parte 2) - FGV.md`, p. 26–27):** <mark style="background:#fff88f">uma pessoa faz outra fazer algo</mark>. Formato: `sujeito + verbo causativo + agente + verbo base + objeto`.
 
 | Verbo | Sentido (PDF) | Exemplo do PDF |
 |---|---|---|
@@ -1148,8 +1148,8 @@ cssclasses:
 - ⚠️ A fórmula da p. 26 traz **verbo base** sem `to`, mas o exemplo de `get` (p. 27) vem **com `to`** (*got them to clean up*).
 - **Causativa na voz passiva (p. 27):** principalmente com **`have`** e **`get`**; o agente costuma ser óbvio e é opcional. Formato: <mark>`sujeito + verbo causativo + objeto + particípio`</mark> (*I **had my motorcycle fixed**. (by a mechanic)*; *They **get their groceries delivered**.*).
 - **Outras estruturas (p. 27–28):**
-  - **`wish` e `if`:** arrependimento ou lamento sobre o que se gostaria de mudar, no passado ou no presente (*I wish you were here* = Gostaria que você estivesse aqui).
-  - **`would rather/sooner` = `would prefer`** numa preferência específica (são intercambiáveis): *Today he would rather/prefer go out for dinner*; *Would you rather/sooner have had salad than pasta?*
+  - **`wish` e `if`:** <mark style="background:#fff88f">arrependimento ou lamento</mark> sobre o que se gostaria de mudar, no passado ou no presente (*I wish you were here* = Gostaria que você estivesse aqui).
+  - **`would rather/sooner` = `would prefer`** <mark style="background:#fff88f">numa preferência específica</mark> (são intercambiáveis): *Today he would rather/prefer go out for dinner*; *Would you rather/sooner have had salad than pasta?*
   - ⚠️ O PDF põe `would rather/prefer go` na mesma frase, sem `to`; confira a regência de `prefer` em outra fonte antes de usar isso num item.
 
 > [!tip]- Lupa — Causativa: a ordem diz quem faz
@@ -1163,20 +1163,20 @@ cssclasses:
 - [ ] status [dom:: 0] [peso:: 2]
 
 - **Formação (`6. Tempos Verbais (Parte 2) - FGV.md`, p. 30):** <mark>infinitivo sem `to`, sem sujeito</mark>, para ordens, instruções, conselho e encorajamento (*Stand Up For Your Health – But Then Sit Down*, Forbes; *Be careful!*). ⚠️ O PDF imprime *"Take Cake of Russia"* (The Economist), traduzido como "Cuide da Rússia".
-- **Imperativo enfático (p. 30–31):** `do` antes do verbo. Torna a ordem mais determinada ou mais cortês, e o contexto decide se é raiva ou gentileza (*Welcome, do sit down*; *Oh do shut up!*).
+- **Imperativo enfático (p. 30–31):** `do` antes do verbo. Torna a ordem <mark style="background:#fff88f">mais determinada ou mais cortês</mark>, e o contexto decide se é raiva ou gentileza (*Welcome, do sit down*; *Oh do shut up!*).
 - **Imperativo negativo (p. 31):** `Don't` + verbo (*Don't sit down there!*; *Don't close that window!*; *Don't be sad!*).
-- **Vocativo e `you` (p. 31):** um nome ou pronome pode aparecer só para deixar claro com quem se fala (*John, come here!*); `you` antes do verbo expressa **autoridade** (*Don't you talk to me like that never again!*).
+- **Vocativo e `you` (p. 31):** um nome ou pronome pode aparecer só para deixar claro com quem se fala (*John, come here!*); `you` antes do verbo <mark style="background:#fff88f">expressa **autoridade**</mark> (*Don't you talk to me like that never again!*).
 - **Pontes:** [[05 - Tempos Verbais, Voz Passiva, Imperativo e Subjuntivo]] · [[P1 - Língua Inglesa#Verbos auxiliares (be, have, do/does/did): interrogativa, negativa, uso enfático e ain't]] (o mesmo `do` enfático da afirmativa) · [[P1 - Língua Inglesa#Verbos frasais, auxiliares e modais: mapa de cobrança (47 questões do PDF 4 — 40 FGV)]] (imperativo negativo em discurso indireto, *told the boy not to worry*, SEDUC-MT 2025).
 
 ### Subjuntivo: it is + adjetivo + that, recommend/suggest e 3ª pessoa sem -s
 - [ ] status [dom:: 0] [peso:: 2]
 
-- **Uso (`6. Tempos Verbais (Parte 2) - FGV.md`, p. 32):** expressa subjetividade, opinião pessoal, sugestão e situações possíveis, irreais, imaginárias ou desejáveis.
+- **Uso (`6. Tempos Verbais (Parte 2) - FGV.md`, p. 32):** expressa subjetividade, opinião pessoal, <mark style="background:#fff88f">sugestão e situações possíveis, irreais, imaginárias ou desejáveis</mark>.
 - **Onde aparece (p. 32):**
-  - **`It + be + adjetivo` (+ `that`):** *It is essential that you use these years to teach your child*; *It is important that he **go** as soon as possible*.
-  - **`recommend` e `suggest` (+ `that`):** *The doctor recommends that the kid **eat** vegetables daily*; *I suggest that you concentrate while driving*.
+  - **`It + be + adjetivo` (+ `that`):** *It is essential that you use these years to teach your child*; *It is important that <mark style="background:rgba(255,0,0,0.25)">he **go** as soon as possible</mark>*.
+  - **`recommend` e `suggest` (+ `that`):** *The doctor recommends that <mark style="background:rgba(255,0,0,0.25)">the kid **eat** vegetables daily</mark>*; *I suggest that you concentrate while driving*.
 - **Forma:** <mark>verbo no infinitivo sem `to`, também na 3ª pessoa do singular</mark> (*he go*, e não *he goes*; p. 32).
-- **Negativa (p. 32):** `not` entre o sujeito e o verbo no infinitivo (*It's best that you **not be** at the airport*; *They recommended that she **not arrive** late again*).
+- **Negativa (p. 32):** `not` <mark style="background:#fff88f">entre o sujeito e o verbo no infinitivo</mark> (*It's best that you **not be** at the airport*; *They recommended that she **not arrive** late again*).
 
 > [!tip]- Lupa — `he go` não é erro
 > **A ideia:** depois de *It is essential/important that...* e de *recommend/suggest that...*, o verbo fica na forma base para todas as pessoas.
@@ -1188,10 +1188,10 @@ cssclasses:
 ### Discurso direto e indireto (reported speech): recuo dos tempos verbais, pronomes e verbo introdutório no presente
 - [ ] status [dom:: 0] [peso:: 2]
 
-- **Discurso direto (`7. Expressões (Idioms).md`, p. 13):** *direct* ou *quoted speech*; reproduz as palavras exatas do falante, entre aspas (citações, ficção, teatro, relatórios, depoimentos): *She said: "I am enjoying my new house".*
+- **Discurso direto (`7. Expressões (Idioms).md`, p. 13):** *direct* ou *quoted speech*; <mark style="background:#fff88f">reproduz as palavras exatas do falante</mark>, entre aspas (citações, ficção, teatro, relatórios, depoimentos): *She said: "I am enjoying my new house".*
 - **Discurso indireto (p. 13–14):** *indirect* ou *reported speech*; conta o que foi dito com as palavras de quem relata, **sem aspas** e sem ser palavra por palavra: *She said that she was enjoying her new house.* Ao relatar, <mark>muda-se o tempo verbal, o advérbio e, às vezes, o pronome</mark>. ⚠️ O PDF cita a mudança de advérbio, mas não traz a tabela dos advérbios (no exemplo do `will`, o *tomorrow* continua).
-- **Por que recua (p. 14):** quem relata fala de algo dito no passado, então o verbo também vai para o passado (*She said: "It's cold"* → *She said it was cold*).
-- **Exceção (p. 15):** com o **verbo introdutório no presente**, o relato fica no presente e só o pronome muda: *Steve says: "My children are hungry"* → *Steve says (that) his children are hungry.*
+- **Por que recua (p. 14):** quem relata fala de algo dito no passado, então <mark style="background:#fff88f">o verbo também vai para o passado</mark> (*She said: "It's cold"* → *She said it was cold*).
+- **Exceção (p. 15):** <span class="g-cond">com o **verbo introdutório no presente**</span>, o relato fica no presente e <mark style="background:#fff88f">só o pronome muda</mark>: *Steve says: "My children are hungry"* → *Steve says (that) his children are hungry.*
 - **Os 6 recuos (p. 15–16): o verbo volta "um passo atrás" no passado:**
 
 | Discurso direto | Discurso indireto | Exemplo do PDF |
@@ -1203,7 +1203,7 @@ cssclasses:
 | `is/are going to` | `was/were going to` | *"We are going to the airport"* → *they were going to the airport* |
 | Futuro simples (`will`) | condicional com `would` | *"I will go to the bank tomorrow"* → *she would go to the bank tomorrow* |
 
-- **Cobrado em prova:** *FGV 2023 (SEDUC-TO, Professor de Inglês, `4001800406`, p. 16–18)*: o discurso indireto de *"I'm really hungry"* (cartum) é **`The boy said he was really hungry`** (gab. A; presente simples → passado simples, `I` → `he`). Distratores: *says ... will be* (futuro), *will say ... was* (mistura futuro e passado), *would say ... had been* (condicional) e *should say ... would be* (sugestão).
+- **Cobrado em prova:** *FGV 2023 (SEDUC-TO, Professor de Inglês, `4001800406`, p. 16–18)*: o discurso indireto de *"I'm really hungry"* (cartum) é **`The boy said he was really hungry`** (gab. A; <mark style="background:#fff88f">presente simples → passado simples</mark>, `I` → `he`). Distratores: *says ... will be* (futuro), *will say ... was* (mistura futuro e passado), *would say ... had been* (condicional) e *should say ... would be* (sugestão).
 
 > [!tip]- Lupa — Passar para o discurso indireto em três passos
 > **A ideia:** quem relata está num tempo depois da fala, então tudo recua um degrau.
@@ -1361,12 +1361,12 @@ cssclasses:
   - **Referência (`them`, `the latter`, `their`, `problem`, `24%`):** 6/73 (8,2%).
   - **Phrasal verbs (`take away`, `arrive at`, `cut back on`):** 3/73 (4,1%).
   - <mark>**Tempo verbal ou voz passiva pedidos diretamente: 0/73.**</mark> Só aparecem nas partes teóricas (FGV SEDUC-TO 2023, *simple present*; FGV Câmara 2023, voz passiva).
-- **Resumo FGV `6.10` (PDF 6, p. 113):** o tópico mais pedido foi **interpretação de textos**; na parte gramatical, **conectivos, verbos frasais, pronomes e expressões idiomáticas**. Também do resumo: `must` = necessidade (= `have to`), obrigação decidida por nós mesmos ou por outros; `if` é o conectivo mais usado para condição.
+- **Resumo FGV `6.10` (PDF 6, p. 113):** o tópico mais pedido foi <mark style="background:#fff88f">**interpretação de textos**</mark>; na parte gramatical, **conectivos, verbos frasais, pronomes e expressões idiomáticas**. Também do resumo: `must` = necessidade (= `have to`), obrigação decidida por nós mesmos ou por outros; `if` é o conectivo mais usado para condição.
 - **Modais por paráfrase (o que encosta na Nota 05):**
-  - *CGE-MA 2013:* *"Firms are thus **advised** to staff an internal audit department"* = a instrução `should be followed` (gab. D; distratores `has to be fulfilled`, `must be disregarded`, `can be harmful`, `will be detrimental`).
+  - *CGE-MA 2013:* <mark style="background:#fff88f">*"Firms are thus **advised** to staff an internal audit department"*</mark> = a instrução `should be followed` (gab. D; distratores `has to be fulfilled`, `must be disregarded`, `can be harmful`, `will be detrimental`).
   - *TJDFT 2022:* a passagem com necessidade é *"it **must** regulate a body"* (gab. E); no comentário, `may` = possibilidade e `can` = capacidade (PDF 6, p. 92).
   - *BB Tecnologia 2023* ↺: `might well be` = `possibility`.
-- **Raio-X FGV:** os textos de **auditoria** (CGE-MA 2013), **Judiciário** (TJDFT 2022, raciocínio judicial do Senado 2008) e **IA e direito autoral** (Câmara 2023) seguem a fórmula das provas de controle irmãs da RFB: V/F + sinônimo em contexto + conectivo + modal parafraseado.
+- **Raio-X FGV:** os textos de **auditoria** (CGE-MA 2013), **Judiciário** (TJDFT 2022, raciocínio judicial do Senado 2008) e **IA e direito autoral** (Câmara 2023) seguem a fórmula das provas de controle irmãs da RFB: <mark style="background:#fff88f">V/F + sinônimo em contexto + conectivo + modal parafraseado</mark>.
 
 - **Pontes:** [[05 - Tempos Verbais, Voz Passiva, Imperativo e Subjuntivo]] · [[P1 - Língua Inglesa#Verbos modais e semi-modais: obrigação, possibilidade/dedução, passado (modal + have + particípio) e confrontos de prova]] (`should`, `must`, `might`) · [[P1 - Língua Inglesa#Pronomes pessoais, reflexivos, possessivos, demonstrativos, interrogativos e relativos (referenciação)]] (as 6 de referência) · [[P1 - Língua Inglesa#Interpretação de textos (FGV): mapa de cobrança (39 questões do PDF 1 — 33 FGV)]] · [[P1 - Língua Inglesa#Voz ativa e voz passiva: to be + particípio, agente, quadro por tempo verbal e identificação em texto (FGV)]].
 
@@ -1392,7 +1392,7 @@ cssclasses:
 | `while` | enquanto, embora | **tempo ou contraste** |
 
 - **3. Conjunções correlativas (atuam em pares, p. 5–6):**
-  - `Both ... and` (ambos... e) · `Either ... or` (ou... ou) · `Neither ... nor` (nem... nem) · `Not ... but` (não... mas) · `Not only ... but also` (= `as well as` — não apenas... mas também).
+  - `Both ... and` (ambos... e) · `Either ... or` (ou... ou) · `Neither ... nor` (nem... nem) · `Not ... but` (não... mas) · `Not only ... but also` (= `as well as` — <mark style="background:#fff88f">não apenas... mas também</mark>).
   - ⚠️ **Inversão verbal obrigatória:** quando expressão com palavra negativa (`Not only...`) abre a frase, <mark>inverte-se auxiliar e sujeito</mark> (*"**Not only had I** read the newspaper but also a book"*, p. 5).
   - ⚠️ **Dupla pegadinha de `as well as` (p. 5–6):**
     1. **Não equivale exatamente a `and`:** `as well as` **destaca o primeiro termo** como mais importante (*"understand the meaning of the words **as well as** their interactions"*), enquanto `and` coloca os dois no mesmo patamar.
@@ -1424,7 +1424,7 @@ cssclasses:
 | `fortunately` · `I'm afraid` / `I'm sorry` · `if you ask me` / `in my opinion` · `of course` | **atitude**: satisfação, arrependimento, opinião | *Fortunately, his sense of humor helped him cope.* |
 | `the first ... the second ... third` | **ordem ou sequência** (em lista ou espalhada por parágrafos) | *The first was his mocking of a reporter... The second was...* (CNN) |
 
-- ⚠️ **`by the way` nem sempre é marcador (p. 26):** com sentido de "pelo modo", não é: *She was impressed **by the way** they treated her* = pelo modo como a trataram.
+- ⚠️ **`by the way` nem sempre é marcador (p. 26):** com sentido de "pelo modo", não é: *She was impressed **by the way** they treated her* = <mark style="background:rgba(255,0,0,0.25)">pelo modo como a trataram</mark>.
 - **Cobrado em prova:**
   - *CESGRANRIO 2023 (BB, Agente de Tecnologia, `4001849729`, p. 27–30):* *"One of the problems, **though**, was that counterfeiters had great success with paper bills"*: `though` = <mark>`opposition`</mark> (gab. E). Os distratores trazem um exemplo de cada categoria: tempo `as soon as`, adição `moreover`, condição `if`, ênfase `so`.
   - *FGV 2023 (ATRFB, `4001335309`, p. 30–31; texto "Trust and audit"):* *"<mark class="prova" style="background:rgba(0,170,170,0.28)">**unless** it can stake a stronger claim</mark> to supporting improvement"* introduz <mark>`condition`</mark> (gab. E). Os distratores trocam a função: `plea` (apelo: `please`), `averral` (afirmação: `indeed`, `certainly`), `account` (explicação: `because`) e `foresight` (previsão: `will`).
@@ -1444,7 +1444,7 @@ cssclasses:
 ### Infinitivo × gerúndio: verbos seguidos de -ING (avoid, enjoy, suggest) × de to + verbo (want, agree, decide)
 - [ ] status [dom:: 0] [peso:: 2]
 
-- **Gerúndio (`7. Expressões (Idioms).md`, p. 34–35):** verbo com `-ing` no papel de **substantivo**. Depois de preposição, vira substantivo e se traduz pelo infinitivo em português (*She is tired of **walking***); também pode ser **sujeito** (*Walking in the morning is a nice exercise*). O infinitivo inglês é `to` + verbo (*He asked me **to drive** his car*).
+- **Gerúndio (`7. Expressões (Idioms).md`, p. 34–35):** verbo com `-ing` <mark style="background:#fff88f">no papel de **substantivo**</mark>. Depois de preposição, vira substantivo e se <mark style="background:#fff88f">traduz pelo infinitivo em português</mark> (*She is tired of **walking***); também pode ser **sujeito** (*Walking in the morning is a nice exercise*). O infinitivo inglês é `to` + verbo (*He asked me **to drive** his car*).
 - **Alguns verbos só aceitam gerúndio, outros só infinitivo, e outros os dois (p. 35):**
 
 | Só com gerúndio (`-ing`) | Só com infinitivo (`to` + verbo) |
@@ -1490,10 +1490,10 @@ cssclasses:
 | **Explicativa** (*non-defining*) | **com** vírgulas | acrescenta uma explicação; <mark>se for retirada, não causa prejuízo</mark> | *Tom's sister, **who lives in London**, is an actress.* · *His suitcases, **which he left outside**, were stolen.* |
 | **Restritiva** (*defining*) | **sem** vírgulas | indica exatamente de que pessoa ou coisa se fala | *Tom's sister **who lives in London** is an actress.* · *He is the man **who sold me the book**.* |
 
-- **Pronomes (p. 37–38):** pessoas → `who`, `whom` ou `that`; coisas e situações → `which` ou `that`; `whose` (cujo, de quem) → pessoas e coisas. ⚠️ O PDF glosa `whom` como "cujo, quem"; "cujo" é `whose`, conforme a própria p. 38 e o heading de Pronomes da nota.
+- **Pronomes (p. 37–38):** pessoas → `who`, `whom` ou `that`; coisas e situações → `which` ou `that`; `whose` (cujo, de quem) → pessoas e coisas. ⚠️ O PDF glosa `whom` como <mark style="background:rgba(255,0,0,0.25)">"cujo, quem"</mark>; "cujo" é `whose`, conforme a própria p. 38 e o heading de Pronomes da nota.
 - **Aposto (*appositive*, p. 38–39):** substantivo ou pronome que segue (ou precede) outro para explicá-lo.
-  - **Entre vírgulas** quando a informação não é essencial: *Jeannette Rankin, **the first woman to hold national office in the United States**, was born in 1880* (sem ele, ainda se sabe quem é o sujeito).
-  - **Sem vírgulas** quando é essencial: *The first woman to hold national office in the United States Jeannette Rankin was born in 1880* (sem ele, não se saberia quem é a mulher).
+  - **Entre vírgulas** <mark style="background:#fff88f">quando a informação não é essencial</mark>: *Jeannette Rankin, **the first woman to hold national office in the United States**, was born in 1880* (sem ele, ainda se sabe quem é o sujeito).
+  - **Sem vírgulas** <mark style="background:#fff88f">quando é essencial</mark>: *The first woman to hold national office in the United States Jeannette Rankin was born in 1880* (sem ele, não se saberia quem é a mulher).
 
 > [!tip]- Lupa — Com vírgula × sem vírgula
 > **A ideia:** a vírgula marca o trecho que dá para tirar sem perder a identificação.
@@ -1506,8 +1506,8 @@ cssclasses:
 - [ ] status [dom:: 0] [peso:: 2]
 
 - **Estrutura e comportamento (`4. Verbos Frasais, Auxiliares e Moda.md`, p. 3–5):**
-  - Verbo principal seguido de partícula preposicional ou adverbial (`in, on, out, up, away, off, down` etc.), que modifica parcial ou completamente o sentido original (*break up* = separar-se, *break off* = romper noivado, *break down* = ficar arrasado).
-  - **Separáveis:** o objeto pode vir depois ou no meio (*Take off that black dress* = *Take that black dress off*; *drop me off*, *pick me up*, *let the guy down*).
+  - Verbo principal seguido de partícula preposicional ou adverbial (`in, on, out, up, away, off, down` etc.), que <mark style="background:#fff88f">modifica parcial ou completamente o sentido original</mark> (*break up* = separar-se, *break off* = romper noivado, *break down* = ficar arrasado).
+  - **Separáveis:** <mark style="background:#fff88f">o objeto pode vir depois ou no meio</mark> (*Take off that black dress* = *Take that black dress off*; *drop me off*, *pick me up*, *let the guy down*).
   - **Intransitivos (sem objeto):** *The plane took off*; *The bomb blew up*.
   - **Tripartidos (verbo + advérbio + preposição + objeto):** `find out about` (descobrir sobre), `look forward to` (estar na expectativa de), `put up with` (tolerar), `get away with` (escapar impune de), `get along with` (dar-se bem com).
 - **Quadro completo dos 35 verbos frasais parecidos com seus equivalentes formais (p. 6–7):**
@@ -1537,9 +1537,9 @@ cssclasses:
 - **Família `TO DO` (7 formas, p. 9–10):** `do away with` (eliminar, acabar com), `do down` (criticar, rebaixar), `do in` (esgotar, machucar), `do out` (limpar, decorar), `do over` (refazer), `do up` (fechar, arrumar), `do without` (passar sem, dispensar).
 - **Cobrado em prova (4 questões da parte teórica, p. 10–18):**
   - *CESGRANRIO 2011 (BNDES):* `pitching in` = **`contributing to`** e `come up` = **`arise`** (surgir — gabarito A).
-  - *CPCON 2023:* `to take over` = **`to get control of something`** (gabarito D; diferencia de `take on` = adquirir qualidade, `take down` = anotar, `take for granted` = dar como certo, `take into account` = levar em conta).
-  - *IVIN 2023:* `call out`, `look at` e `go over` (revisar) são *phrasal verbs*; `how come` ("como assim / por quê") é expressão idiomática/interjeição (gabarito B).
-  - *FUNCERN 2024:* `call off` = **`cancel`** (cancelar entrevista/evento — gabarito D; ≠ `hang up` desligar telefone, ≠ `tell off` dar bronca, ≠ `end it`).
+  - *CPCON 2023:* `to take over` = **`to get control of something`** (gabarito D; diferencia de `take on` = <mark style="background:#fff88f">adquirir qualidade</mark>, `take down` = anotar, `take for granted` = dar como certo, `take into account` = levar em conta).
+  - *IVIN 2023:* `call out`, `look at` e `go over` (revisar) são *phrasal verbs*; `how come` ("como assim / por quê") é <mark style="background:#fff88f">expressão idiomática/interjeição</mark> (gabarito B).
+  - *FUNCERN 2024:* `call off` = **`cancel`** (<mark style="background:#fff88f">cancelar entrevista/evento</mark> — gabarito D; ≠ `hang up` desligar telefone, ≠ `tell off` dar bronca, ≠ `end it`).
 
 > [!tip]- Lupa — Estratégia FGV para phrasal verbs
 > A FGV testa *phrasal verbs* em dois sentidos: dá o *phrasal verb* no texto e pede o **verbo formal latino** nas alternativas (`take over` → *assume control*, `put up with` → *tolerate*, `look into` → *investigate*, `call off` → *cancel*), ou dá o verbo formal no texto e pede o *phrasal verb* equivalente (`mitigate` → `play down`, Seplag Niterói 2024).
@@ -1549,7 +1549,7 @@ cssclasses:
 ### Verbos auxiliares (be, have, do/does/did): interrogativa, negativa, uso enfático e ain't
 - [ ] status [dom:: 0] [peso:: 2]
 
-- **Auxiliares comuns (`be`, `have`, `do`, p. 18–21):** apoiam o verbo principal na formação de tempos verbais, interrogativas e negativas **sem alterar o sentido lexical** do principal (ao contrário dos modais).
+- **Auxiliares comuns (`be`, `have`, `do`, p. 18–21):** apoiam o verbo principal na formação de tempos verbais, interrogativas e negativas <mark style="background:rgba(255,0,0,0.25)">**sem alterar o sentido lexical**</mark> do principal (ao contrário dos modais).
 - **`DO` / `DOES` (Presente Simples — exceto *to be*, p. 19–20):**
   - `does` = 3ª pessoa do singular (`he, she, it`); `do` = demais pessoas (`I, you, we, they`).
   - **Interrogativa:** antes do sujeito (*Do you like music?*; *What kinds of music does he like?*).
@@ -1558,9 +1558,9 @@ cssclasses:
 - **`DID` (Passado Simples — invariável para todas as pessoas, p. 20):**
   - Na interrogativa (*Did you visit...?*), negativa (*They didn't look back*) e **enfática** (*I **did** call you last night* = Eu liguei sim!), <mark>o verbo principal volta ao infinitivo sem `to`</mark>, pois `did` já marca o passado.
 - **`HAVE` auxiliar × `HAVE` principal (p. 21):**
-  - Como **auxiliar** (ex.: *Present Perfect* = `have/has + particípio`): faz interrogativa/negativa sozinho (*Have you invited...?*; *She has not delivered...*).
+  - Como **auxiliar** (ex.: *Present Perfect* = `have/has + particípio`): <mark style="background:#fff88f">faz interrogativa/negativa sozinho</mark> (*Have you invited...?*; *She has not delivered...*).
   - Como **verbo principal** ("ter/possuir"): exige `do/does/did` (*Do you have a pen?*; *I don't have a clue*).
-- **Contração `ain't` (p. 21–22):** forma **informal/coloquial (gíria)** usada para negar `to be`, `to have` ou `to do` (`am/is/are not`, `have/has not`, `do/does/did not`) — **não aceita na escrita formal ou acadêmica** (*They ain't happy* = *They aren't happy*).
+- **Contração `ain't` (p. 21–22):** forma **informal/coloquial (gíria)** usada para negar `to be`, `to have` ou `to do` (`am/is/are not`, `have/has not`, `do/does/did not`) — <mark style="background:rgba(255,0,0,0.25)">**não aceita na escrita formal ou acadêmica**</mark> (*They ain't happy* = *They aren't happy*).
 
 > [!tip]- Lupa — Pegadinha do `do`/`does`/`did` em frase afirmativa
 > Quando `do`, `does` ou `did` aparece antes do verbo principal numa **afirmativa** (*He does love her*, *I did call you*), trata-se de **uso enfático** ("realmente / de fato / sim"), nunca de erro gramatical — e o verbo principal permanece na forma base sem flexão.
@@ -1574,8 +1574,8 @@ cssclasses:
   - Com auxiliar na frase, a tag usa **o mesmo auxiliar**: *You haven't called your boss, **have you**?* · *She will travel with us, **won't she**?*
   - Afirmativa sem auxiliar e sem `to be` como verbo principal → **`do/does`** (presente) ou **`did`** (passado): *He likes his new house, **doesn't he**?* · *The plane arrived on time, **didn't it**?*
   - Com `to be`: *You are studying every day, **aren't you**? – Yes, I am.* · *It isn't that difficult to understand, **is it**? – No, it isn't.*
-- **Respostas curtas (p. 33):** `yes`/`no` + sujeito + auxiliar, respondendo a tags e a perguntas curtas: *She can't play the piano, can she? – No, she can't.* · *Has Mark come? – Yes, he has. / No, he hasn't.*
-- **WH-questions (p. 33–34):** `who` (quem), `what` (o que), `where` (onde), `when` (quando), `why` (por que), `which` (que, qual), `whose` (de quem) e `how` (como); **não** se respondem só com `yes`/`no` (*Why is the sky blue? – Because of Rayleigh scattering*; *Whose house is this? – It's Vicent's*).
+- **Respostas curtas (p. 33):** `yes`/`no` + sujeito + auxiliar, <mark style="background:#fff88f">respondendo a tags e a perguntas curtas</mark>: *She can't play the piano, can she? – No, she can't.* · *Has Mark come? – Yes, he has. / No, he hasn't.*
+- **WH-questions (p. 33–34):** `who` (quem), `what` (o que), `where` (onde), `when` (quando), `why` (por que), `which` (que, qual), `whose` (de quem) e `how` (como); <mark style="background:#fff88f">**não** se respondem</mark> só com `yes`/`no` (*Why is the sky blue? – Because of Rayleigh scattering*; *Whose house is this? – It's Vicent's*).
   - Presente/passado simples: `wh` + **`do/does/did`** + sujeito + infinitivo sem `to` (*Why did she buy a new car?*).
   - Presente contínuo: `wh` + **`am/is/are`** + sujeito + verbo`-ing` (*What are they doing?*).
 
@@ -1591,7 +1591,7 @@ cssclasses:
 
 - **Inventário dos modais e semi-modais (`4. Verbos Frasais, Auxiliares e Moda.md`, p. 22–23):**
   - **9 verbos modais:** `can` (`cannot/can't`), `could` (`couldn't`), `may` (`may not/mayn't`), `might` (`mightn't`), `must` (`mustn't`), `shall` (`shan't`), `should` (`shouldn't`), `will` (`won't`), `would` (`wouldn't`).
-  - **4 verbos semi-modais** *(⚠️ o texto da p. 22 diz "três", mas a tabela da p. 23 lista 4)*: `dare` (`daren't`), `need` (`needn't`, auxiliar só na negativa/interrogativa), `ought to` (`oughtn't to`), `used to` (`didn't use to`).
+  - **4 verbos semi-modais** *(⚠️ o texto da p. 22 diz "três", mas a tabela da p. 23 lista 4)*: `dare` (`daren't`), `need` (`needn't`, <mark style="background:#fff88f">auxiliar só na negativa/interrogativa</mark>), `ought to` (`oughtn't to`), `used to` (`didn't use to`).
   - **Regras estruturais (p. 27–28):** no presente/futuro, `modal + verbo base` **sem `to`** (única exceção: **`ought to`**); para eventos **passados**, usa-se <mark>**`Modal + have + past participle`**</mark> (*must have left*, *can't have left*, *might/may/could have stolen*; nunca `can` para passado — usa-se `could`).
 - **Os 6 confrontos essenciais de prova (p. 24–31):**
 
@@ -1688,7 +1688,7 @@ cssclasses:
 | **CGE-PB 2024 (Auditoria)** | *ScienceDirect* (RPA e teste integral × amostragem) | **5** | V/F (`F–F–T`), referenciação (`they → companies`), `like` (`similarity`), `foreseeable future = can be predicted`, `has been criticized` (*present perfect, passive voice*) |
 | SEDUC-MT 2025 (Professor de Inglês) | Collocations, verbos e tirinha | 3 | Collocation (`made the right choice`), `warned`, discurso indireto imperativo negativo (`told the boy not to worry`) |
 
-- **Raio-X FGV (TCU + Câmara Contador + CGE-PB 2024):** em três provas de **Controle, Auditoria e Contabilidade** irmãs da RFB, os textos trataram de **ESG na auditoria**, **automação na contabilidade** e **teste integral × amostragem**, replicando exatamente a fórmula RFB: V/F + léxico formal (`dearth`, `despondent`, `acumen`, `foreseeable`) + modais/conectivos (`should`, `hence`, `despite = notwithstanding`) + voz passiva (`has been criticized`).
+- **Raio-X FGV (TCU + Câmara Contador + CGE-PB 2024):** em três provas de **Controle, Auditoria e Contabilidade** irmãs da RFB, os textos trataram de **ESG na auditoria**, **automação na contabilidade** e **teste integral × amostragem**, replicando exatamente a fórmula RFB: V/F + léxico formal (`dearth`, `despondent`, `acumen`, `foreseeable`) + modais/conectivos (`should`, `hence`, `despite = notwithstanding`) + <mark style="background:#fff88f">voz passiva</mark> (`has been criticized`).
 
 - **Pontes:** [[04 - Verbos Frasais (Phrasal Verbs), Auxiliares e Modais]] · [[FGV 2023 - RFB - Auditor-Fiscal (Gerais)#Q17]].
 
@@ -1763,11 +1763,11 @@ cssclasses:
 | `work one's tail off` / `work like a dog` | trabalhar duro, diligentemente |
 | `you hit the nail on the head` | você acertou em cheio |
 
-- ⚠️ **Ressalvas do quadro (o lastro fica como está no PDF; conferir antes de usar num item):** `a slap on the wrist` vem como "punição severa", o que destoa da imagem literal (um tapa no pulso); `stop yank my chain` vem traduzido como "pare de puxar minha **cadeira**"; `nothing ventured, nothing gain` e `perish your thought` estão grafados assim no PDF.
+- ⚠️ **Ressalvas do quadro (o lastro fica como está no PDF; <mark style="background:#fff88f">conferir antes de usar num item</mark>):** `a slap on the wrist` vem como "punição severa", o que destoa da imagem literal (um tapa no pulso); `stop yank my chain` vem traduzido como "pare de puxar minha **cadeira**"; `nothing ventured, nothing gain` e `perish your thought` estão grafados assim no PDF.
 - **Cobrado em prova:**
-  - *CPCON 2023 (Pref. Dona Inês-PB, Professor de Inglês, `4001526065`, p. 9–10):* em cartum, o provérbio *"If you can't beat them, join them"* = se alguém é forte demais para ser vencido, melhor ficar do lado dele (item I, correto). O item II caiu por `are supposed to` ("dever", "ter que", "estar destinado a": `to be` + `supposed to` + verbo base). Gabarito A (`Only I and III`).
+  - *CPCON 2023 (Pref. Dona Inês-PB, Professor de Inglês, `4001526065`, p. 9–10):* em cartum, o provérbio *"If you can't beat them, join them"* = se alguém é forte demais para ser vencido, <mark style="background:#fff88f">melhor ficar do lado dele</mark> (item I, correto). O item II caiu por `are supposed to` ("dever", "ter que", "estar destinado a": `to be` + `supposed to` + verbo base). Gabarito A (`Only I and III`).
   - *CESGRANRIO 2023 (BB, Escriturário, `4001849624`, p. 10–13):* `day-in and day-out` = <mark>`every day`</mark> (gab. D). Os distratores (`in the past`, `in the future`, `previously`, `subsequently`) indicam tempo; a expressão indica **frequência ou regularidade**.
-  - *FGV 2023 (AFRFB, [[FGV 2023 - RFB - Auditor-Fiscal (Gerais)#Q15]]):* *"tradition [is] steeped in values of societies"* → os valores foram `imbued` (impregnados). O texto e a questão estão no PDF 2; aqui é a ponte.
+  - *FGV 2023 (AFRFB, [[FGV 2023 - RFB - Auditor-Fiscal (Gerais)#Q15]]):* *"tradition [is] steeped in values of societies"* → os valores foram `imbued` <mark style="background:#fff88f">(impregnados)</mark>. O texto e a questão estão no PDF 2; aqui é a ponte.
 
 > [!tip]- Lupa — Como resolver um idiom na prova
 > **A ideia:** idiom não se traduz palavra por palavra; ache a imagem e pergunte qual é o **resultado** dela.
@@ -1817,7 +1817,7 @@ cssclasses:
 | *officers believe possessing **it*** | *ability to recognize and locate individuals* | PM-SP 2020 | *new technological solutions* (o substantivo mais próximo) |
 | ***this extraordinary gift*** | `intelligence` | TCE-GO 2024 | `humanity`, `world` |
 
-- **Expressões que aparecem nos itens V/F da CGU 2021 (p. 61–62):** *in no time* (rapidamente; item falso), *on no account* (de jeito nenhum; com inversão: *On no account **should** ... be brushed aside*) e *brush aside* (deixar de lado, desconsiderar).
+- **Expressões que aparecem nos itens V/F da CGU 2021 (p. 61–62):** *in no time* (rapidamente; item falso), *on no account* (<mark style="background:#fff88f">de jeito nenhum</mark>; com inversão: *On no account **should** ... be brushed aside*) e *brush aside* (<mark style="background:#fff88f">deixar de lado, desconsiderar</mark>).
 
 > [!tip]- Lupa — `while`: tempo ou contraste?
 > **A ideia:** `while` tem duas leituras, e a FGV cobra as duas pelo par de sinônimos.
@@ -1831,7 +1831,7 @@ cssclasses:
 
 - **Inventário do PDF 7 (`7. Expressões (Idioms).md`, 137 p.): 41 questões impressas, 40 diferentes.**
   - **Parte teórica (já gravada nos headings acima), 5 questões:** CPCON Pref. Dona Inês 2023 e CESGRANRIO BB 2023 (`4001849624`) nos idioms; **FGV SEDUC-TO 2023** (`4001800406`) no discurso indireto; CESGRANRIO BB 2023 (`4001849729`, `though`) e **FGV ATRFB 2023** (`4001335309`, `unless`) nos marcadores de discurso.
-  - **Bateria comentada `7.12` (p. 46–135): 36 questões, 100% FGV (2018–2024).** ⚠️ A EPE 2022 `4001012097` (*rather disquieting*) aparece duas vezes (p. 79 e p. 92), então são 35 diferentes. ⚠️ Na `4001012081`, o gabarito sai impresso só como "D)"; o texto da alternativa vem na linha seguinte.
+  - **Bateria comentada `7.12` (p. 46–135): 36 questões, 100% FGV (2018–2024).** ⚠️ A EPE 2022 `4001012097` (*rather disquieting*) aparece duas vezes (p. 79 e p. 92), então <mark style="background:#fff88f">são 35 diferentes</mark>. ⚠️ Na `4001012081`, o gabarito sai impresso só como "D)"; o texto da alternativa vem na linha seguinte.
 
 | Prova FGV | Texto / tema | Qtd. | Itens cobrados (gabarito) |
 |---|---|---:|---|
@@ -1854,7 +1854,7 @@ cssclasses:
 | Referência (pronome ou metáfora) | 3 | `it`, *this extraordinary gift*, *most numerous dining tables* |
 | Tom ou opinião do autor | 3 | *rather disquieting* (×2), `apprehension` |
 
-- **Leitura (resumo `7.13`, p. 135):** o mais cobrado foi interpretação de texto, depois sinônimos; a FGV tem posto de 4 a 8 questões de inglês por prova.
+- **Leitura (resumo `7.13`, p. 135):** <mark style="background:#fff88f">o mais cobrado foi interpretação de texto, depois sinônimos</mark>; a FGV tem posto de 4 a 8 questões de inglês por prova.
 
 > [!tip]- Lupa — Item V/F da FGV: procure a palavra que exagera
 > **A ideia:** nos V/F e I-II-III da bateria, o item falso quase sempre troca a intensidade ou o tempo do que o texto diz.
@@ -1942,9 +1942,9 @@ cssclasses:
 | *workers **aren't shy*** | `forthright` | EPE 2024 | `shamefaced`, `diffident`, `bashful`, `coy` |
 | ***Yet** people are relying more and more on AI* | o mesmo `yet` de *...and **yet** were not brave enough* (contraste) | SEDUC-MT 2025 | `yet` de tempo (*We don't yet know*), *has yet to* |
 
-- **Padrão dos distratores:** a FGV põe o sinônimo certo entre palavras com o mesmo som inicial ou o mesmo prefixo (`enticed` × `embittered` × `enfeebled` × `endured`; `bonding` × `bouncing` × `boasting` × `bickering`) ou entre antônimos do mesmo campo (`forthright` × `shamefaced`, `bashful`, `coy`, `diffident`).
+- **Padrão dos distratores:** a FGV põe o sinônimo certo entre palavras com o <mark style="background:#fff88f">mesmo som inicial ou o mesmo prefixo</mark> (`enticed` × `embittered` × `enfeebled` × `endured`; `bonding` × `bouncing` × `boasting` × `bickering`) ou entre antônimos do mesmo campo (`forthright` × `shamefaced`, `bashful`, `coy`, `diffident`).
 
-- **Polissemia de `swathe` (ATRFB 2023, Texto II, Q25; não está no PDF 8):** no texto, *a swathe of largely reclaimed land* é uma grande extensão de terra ("a large piece or area of something", [Oxford, substantivo](https://www.oxfordlearnersdictionaries.com/us/definition/english/swathe_1)). A FGV pediu o **outro** uso da palavra: `cloth`, porque o verbo *to swathe* é envolver, enfaixar ("to wrap or cover somebody/something in something"; *swathed in bandages*, [Oxford, verbo](https://www.oxfordlearnersdictionaries.com/us/definition/english/swathe_2)). Variante de grafia: `swath`. Distratores sem relação com a palavra: `lather`, `foam`, `tide`, `fire`. Na AFRFB 2023, *swathes of Ghana and Côte d'Ivoire* tem o sentido de extensões de terra.
+- **Polissemia de `swathe` (ATRFB 2023, Texto II, Q25; não está no PDF 8):** no texto, *a swathe of largely reclaimed land* é uma grande extensão de terra ("a large piece or area of something", [Oxford, substantivo](https://www.oxfordlearnersdictionaries.com/us/definition/english/swathe_1)). <mark style="background:rgba(255,0,0,0.25)">A FGV pediu o **outro** uso da palavra</mark>: `cloth`, porque o verbo *to swathe* é <mark style="background:#fff88f">envolver, enfaixar</mark> ("to wrap or cover somebody/something in something"; *swathed in bandages*, [Oxford, verbo](https://www.oxfordlearnersdictionaries.com/us/definition/english/swathe_2)). Variante de grafia: `swath`. Distratores sem relação com a palavra: `lather`, `foam`, `tide`, `fire`. Na AFRFB 2023, *swathes of Ghana and Côte d'Ivoire* tem o sentido de extensões de terra.
 
 > [!tip]- Lupa — `regardless` sozinho × `regardless of`
 > **A ideia:** a mesma palavra muda de classe com ou sem `of`, e a FGV cobrou as duas formas em provas diferentes.
@@ -1981,7 +1981,7 @@ cssclasses:
 ### Bateria FGV (PDF 8): mapa de cobrança (38 questões, 100% FGV — CGU, Senado, CBM-RJ, SEFAZ-MG, ATRFB 2023, EPE e SEDUC-MT)
 - [ ] status [dom:: 0] [peso:: 2] [prova:: 1]
 
-- **Inventário do PDF 8 (`8. Questões Comentadas  FGV.md`, 112 p.): 48 questões impressas, 38 diferentes, todas FGV (2021–2025).** Textos em inglês com tradução parágrafo a parágrafo e comentário de cada alternativa.
+- **Inventário do PDF 8 (`8. Questões Comentadas  FGV.md`, 112 p.): 48 questões impressas, <mark style="background:#fff88f">38 diferentes</mark>, todas FGV (2021–2025).** Textos em inglês com tradução parágrafo a parágrafo e comentário de cada alternativa.
   - ⚠️ Repetições: a EPE 2024 sai nas p. 64–81 e de novo nas p. 89–97 (como itens 11–16, mesmos gabaritos); a SEDUC-MT 2025, nas p. 82–88 e nas p. 98–105.
   - ⚠️ O cabeçalho da CGU diz "Técnico Federal de Finanças e Controle – CGU – FGV – 2022", mas as questões trazem 2021 no código do TEC; o 1º item (V/F) vem sem código do TEC.
 
@@ -2007,7 +2007,7 @@ cssclasses:
 | Gramática | 2 | substantivo incontável (`research`), pronúncia do plural (/s/, /z/, /iz/) |
 | Referência | 1 | `they` = *audit firms* |
 
-- **Leitura (resumo `8.3`, p. 109–110):** o PDF recomenda treinar resolvendo questões e estudando as traduções dos textos; as provas fiscais da FGV usam textos de auditoria, tecnologia e comércio (CGU, SEFAZ-MG, ATRFB).
+- **Leitura (resumo `8.3`, p. 109–110):** o PDF recomenda treinar resolvendo questões e estudando as traduções dos textos; as provas fiscais da FGV usam textos de <mark style="background:#fff88f">auditoria, tecnologia e comércio</mark> (CGU, SEFAZ-MG, ATRFB).
 
 > [!tip]- Lupa — Item de tom ou atmosfera: adjetivo avaliativo → polaridade → grau
 > **A ideia:** a FGV pergunta o tom (*overall position*, *atmosphere*, *the text ends in a note of*) e põe nas alternativas adjetivos de polaridades opostas.

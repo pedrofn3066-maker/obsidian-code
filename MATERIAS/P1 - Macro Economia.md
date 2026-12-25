@@ -188,7 +188,7 @@ Portanto <mark>I = Sp + Sg + Sext</mark>. Governo que gasta mais do que arrecada
 **Renda Nacional e desdobramentos (p. 41–42, 46).**
 
 - <mark>Renda Nacional</mark>, sem indicação em contrário, = Produto Nacional Líquido a Custo de Fatores (<mark>RNLcf = PNLcf</mark>). ⚠️ RNB ≠ Renda Nacional.
-- Renda Pessoal = Renda Nacional − lucros retidos − impostos sobre lucros − contribuições previdenciárias + transferências de renda recebidas pelos cidadãos.
+- Renda Pessoal = Renda Nacional − lucros retidos − impostos sobre lucros − contribuições previdenciárias <mark style="background:#fff88f">+ transferências de renda</mark> recebidas pelos cidadãos.
 - Renda Pessoal Disponível = Renda Pessoal − impostos diretos.
 - Renda Disponível Bruta (RDB) = Renda Nacional Bruta + transferências unilaterais correntes.
 - Renda Líquida do Governo (RLG) = impostos diretos + impostos indiretos − transferências do governo − subsídios.
@@ -254,8 +254,8 @@ Quatro pares de termos a separar: <mark>interno × nacional</mark>, <mark>bruto 
 
 - **(i) Finais.** Só bens e serviços finais, para evitar dupla contagem. Bens de capital adquiridos no período (máquinas, instalações) <mark>entram</mark> no PIB; a parte consumida na produção é a **depreciação** (obsolescência, uso ou desgaste natural). Há recontagem: o preço do guarda-roupas inclui uma parcela do desgaste da serra, e a serra comprada no ano também entra. A recontagem é inerente ao PIB e some no PIL. **Estoques** também entram: produção não vendida no período e bens intermediários comprados e não usados são investimento em estoques, positivo ou negativo.
 - **(ii) Fronteiras.** Entram Ambev e Bradesco, e também BMW e TIM produzindo no Brasil; a filial da Ambev na Argentina não entra.
-- **(iii) Período.** Imóveis e veículos produzidos em 2019 não entram no PIB de 2020, nem os estoques formados antes. A venda de apartamento usado não entra no PIB, mas a corretagem entra, por ser serviço final (CEBRASPE, p. 57).
-- **(iv) Preços de mercado.** Ficam de fora o que não é comercializado (serviços das donas de casa em seu lar) e as atividades ilegais (jogo do bicho, tráfico).
+- **(iii) Período.** Imóveis e veículos produzidos em 2019 não entram no PIB de 2020, nem os estoques formados antes. A venda de <mark style="background:rgba(255,0,0,0.25)">apartamento usado não entra no PIB</mark>, mas <mark style="background:#fff88f">a corretagem entra, por ser serviço final</mark> (CEBRASPE, p. 57).
+- **(iv) Preços de mercado.** Ficam de fora o que não é comercializado (serviços das donas de casa em seu lar) e as <mark style="background:#fff88f">atividades ilegais</mark> (jogo do bicho, tráfico).
 
 **PIB a preços de mercado × a custo de fatores (p. 29–31).** Impostos diretos incidem sobre renda ou patrimônio; <mark>impostos indiretos</mark> incidem sobre produtos e transações e entram no preço. Subsídios funcionam como imposto indireto invertido. O PIBcf soma a remuneração dos fatores (custo de fatores): PIBcf = s + j + l + a.
 
@@ -345,12 +345,12 @@ Componentes de cada medida (tabela da p. 47):
 
 **As três óticas (p. 42–46).** O PDF monta o quebra-cabeça em quatro peças (P/R/D → interno/nacional → bruto/líquido → pm/cf): a primeira letra é identidade, então PIB = RIB = DIB em valor.
 
-- **Produção (p. 43).** Três maneiras: (1) valor adicionado em cada etapa; (2) valor total produzido − consumo intermediário; (3) soma do valor de bens e serviços finais. Os itens 1 e 2 dão o PIBcf; o item 3 dá o PIBpm. Rigorosamente, só o item 1 é a ótica da produção, o 2 é abordagem alternativa e o 3 é ótica da despesa. ⚠️ "O PIB é apurado pela ótica da produção somando o valor de bens e serviços finais": marque errado. "O PIB pode ser mensurado como o valor total de bens e serviços finais": marque certo.
-- **Despesa (p. 44).** Soma o dispêndio de todos os agentes e dá o PIBpm. Desdobramento: absorção interna (C total + I, com I = FBKF + ΔE) + absorção externa (exportações − importações).
+- **Produção (p. 43).** Três maneiras: (1) valor adicionado em cada etapa; (2) valor total produzido − consumo intermediário; (3) soma do valor de bens e serviços finais. Os itens <mark style="background:#fff88f">1 e 2 dão o PIBcf</mark>; o item 3 dá o PIBpm. Rigorosamente, <mark style="background:rgba(255,0,0,0.25)">só o item 1 é a ótica da produção</mark>, o 2 é abordagem alternativa e o 3 é ótica da despesa. ⚠️ "O PIB é apurado pela ótica da produção somando o valor de bens e serviços finais": marque errado. "O PIB pode ser mensurado como o valor total de bens e serviços finais": marque certo.
+- **Despesa (p. 44).** Soma o dispêndio de todos os agentes e <mark style="background:#fff88f">dá o PIBpm</mark>. Desdobramento: absorção interna (C total + I, com I = FBKF + ΔE) + absorção externa (exportações − importações).
 - **Renda (p. 44–45).** Soma a renda dos fatores: trabalho = salários dos empregados + rendimento misto bruto (autônomos); capital = <mark>EOB</mark> (excedente operacional bruto = lucros + juros + aluguéis, o que excede os salários). O total é a renda agregada = Renda Nacional (PNLcf).
 
 > [!quote]- Texto literal: ótica da despesa (Paulani e Braga, A Nova Contabilidade Social, Saraiva, citado na p. 43)
-> A ótica da despesa ou ótica do dispêndio avalia o produto de uma economia considerando a soma dos valores de todos os bens e serviços produzidos no período que não foram destruídos (ou absorvidos como insumos) na produção de outros bens e serviços.
+> A ótica da despesa ou ótica do dispêndio avalia o produto de uma economia considerando a soma dos valores de todos os bens e serviços produzidos no período que <mark>não foram destruídos (ou absorvidos como insumos)</mark> na produção de outros bens e serviços.
 
 > [!tip]- Lupa: qual ótica é qual
 > **A ideia em uma frase.** O produto é um número só, visto de três lados (o que se produz, o que se paga aos fatores, o que se gasta); a banca troca os rótulos.
@@ -466,7 +466,7 @@ Resumo tec: (https://www.tecconcursos.com.br/aulas/materias/33/assuntos/1654)
 **Conceito (p. 4–6; incidência MÉDIA).** BP é o registro sistemático das transações entre residentes e não residentes durante determinado período (variável <mark>fluxo</mark>). "Transações" é mais amplo que "pagamentos": o BP registra também o que não envolve pagamento (ajuda humanitária em produtos, dinheiro que um parente no exterior envia à mãe). Os registros são em <mark>dólares americanos</mark>. CEBRASPE/CAESB: o BP é um registro estatístico de todas as transações internacionais de um país em determinado período (gabarito e).
 
 > [!quote]- Texto literal: definição de Balanço de Pagamentos (Simonsen e Cysne, citados no cap. 12, p. 5)
-> o registro sistemático das transações entre residentes e não residentes de um país durante determinado período de tempo
+> o registro sistemático das transações <mark>entre residentes e não residentes</mark> de um país durante determinado período de tempo
 
 **Partidas dobradas (p. 6–8).** Cada registro em uma conta tem outro de mesmo valor em outra, um a débito e outro a crédito.
 
@@ -555,7 +555,7 @@ Receitas e despesas são lançadas com sinal positivo e o saldo é a diferença 
 **Renda primária (p. 25–28).** Remuneração de empregados e renda de investimentos: direto (lucros e dividendos remetidos, <mark style="background:rgba(255,0,0,0.25)">lucros reinvestidos</mark>, juros de operações intercompanhia), em carteira (lucros e dividendos, juros de títulos) e outros investimentos (juros), mais renda de reservas e demais rendas. Controle ou influência significativa = <mark>10% ou mais do poder de voto</mark> (BPM6). Dividendos de ação em carteira: o dividendo (ex.: US$ 0,30) vai para renda de investimento em carteira, e <mark style="background:rgba(255,0,0,0.25)">o valor pago pela ação (US$ 15), para a conta financeira</mark>. Remessa de rendas ao exterior é lançamento negativo (comum no Brasil). FGV/ALEP (p. 27–28): a conta de renda primária não inclui o aluguel de equipamentos (gabarito b).
 
 > [!quote]- Texto literal: investimento direto, 10% (BPM6, citado no cap. 12, p. 26)
-> Immediate direct investment relationships arise when a direct investor directly owns equity that entitles it to 10 percent or more of the voting power in the direct investment enterprise.
+> Immediate direct investment relationships arise when a direct investor directly owns equity that entitles it to <span class="g-num">10 percent or more</span> of the <mark>voting power</mark> in the direct investment enterprise.
 
 **Renda secundária (p. 28–30).** Antes chamada <mark>transferências unilaterais</mark> (BPM5; termo ainda usado por bancas): renda gerada numa economia e distribuída para outra. Principal item: transferências pessoais (<mark style="background:rgba(255,0,0,0.25)">remessas entre pessoas físicas</mark>, qualquer que seja a origem do dinheiro; ampliou a antiga "manutenção de residentes"). O patrimônio de migrantes não é registrado (sem mudança de titularidade). Entram doações em dinheiro. VUNESP/ISS-SP: doações do governo brasileiro a desabrigados da Ucrânia = débito em transferências unilaterais correntes, hoje renda secundária (gabarito d). O Brasil é historicamente deficitário em transações correntes, porque serviços e rendas costumam ser deficitários (p. 30).
 
@@ -688,11 +688,11 @@ O iPad (p. 49–50) não altera o saldo em transações correntes (a balança co
 
 No modelo keynesiano simples (curto prazo, preços rígidos e capacidade ociosa), é a **demanda agregada ($DA$)** que determina o nível de produto/renda ($Y$), invertendo a Lei de Say dos clássicos ("a oferta cria sua própria demanda").
 
-- **Função consumo:** $C = c_0 + c_1 \cdot Y_d$, onde $c_0$ é o consumo autônomo, $Y_d = Y - T$ é a renda disponível e $c_1 = \text{PMgC} = \frac{\Delta C}{\Delta Y_d}$ é a propensão marginal a consumir ($0 < c_1 < 1$, inclinação da curva). Como $c_1 < 1$, parte de cada real adicional é poupada ($\text{PMgS} = 1 - c_1$, logo $\text{PMgC} + \text{PMgS} = 1$).
+- **Função consumo:** $C = c_0 + c_1 \cdot Y_d$, onde $c_0$ é o <mark style="background:#fff88f">consumo autônomo</mark>, $Y_d = Y - T$ é a renda disponível e $c_1 = \text{PMgC} = \frac{\Delta C}{\Delta Y_d}$ é a <mark style="background:#fff88f">propensão marginal a consumir</mark> ($0 < c_1 < 1$, inclinação da curva). Como $c_1 < 1$, parte de cada real adicional é poupada ($\text{PMgS} = 1 - c_1$, logo $\text{PMgC} + \text{PMgS} = 1$).
 - **Equilíbrio (Cruz Keynesiana):** ocorre onde $DA = Y$ (reta de $45^\circ$), o que equivale a **Injeções = Vazamentos**: $I + G + X = S + T + M$.
-- **Multiplicador dos gastos ($k_G$):** em economia fechada com tributos autônomos, $k_G = \frac{1}{1 - c_1}$. Com imposto proporcional sobre a renda ($t$) e propensão marginal a importar ($m$), $k = \frac{1}{1 - c_1(1 - t) + m}$ — **quanto maiores os vazamentos ($s, t, m$), menor o multiplicador**.
-- **Multiplicador dos tributos ($k_T$):** $k_T = \frac{-c_1}{1 - c_1}$. Em módulo, $|k_T| < k_G$, porque um corte de imposto não vira $100\%$ consumo (uma fração $1 - c_1$ vaza para poupança).
-- **Teorema de Haavelmo (orçamento equilibrado):** se o governo aumenta gastos e tributos no mesmo valor ($\Delta G = \Delta T$), o impacto líquido sobre a renda **não é neutro** — o multiplicador líquido é exatamente $1$ ($k_G + k_T = \frac{1 - c_1}{1 - c_1} = 1 \Rightarrow \Delta Y = \Delta G$).
+- **Multiplicador dos gastos ($k_G$):** em economia fechada com tributos autônomos, $k_G = \frac{1}{1 - c_1}$. Com imposto proporcional sobre a renda ($t$) e propensão marginal a importar ($m$), $k = \frac{1}{1 - c_1(1 - t) + m}$ — **quanto maiores os vazamentos ($s, t, m$), <mark style="background:#fff88f">menor o multiplicador</mark>**.
+- **Multiplicador dos tributos ($k_T$):** $k_T = \frac{-c_1}{1 - c_1}$. Em módulo, $|k_T| < k_G$, porque <mark style="background:#fff88f">um corte de imposto não vira</mark> $100\%$ consumo (uma fração $1 - c_1$ vaza para poupança).
+- **Teorema de Haavelmo (orçamento equilibrado):** se o governo aumenta gastos e tributos no mesmo valor ($\Delta G = \Delta T$), o impacto líquido sobre a renda <mark style="background:rgba(255,0,0,0.25)">**não é neutro**</mark> — o multiplicador líquido é exatamente $1$ ($k_G + k_T = \frac{1 - c_1}{1 - c_1} = 1 \Rightarrow \Delta Y = \Delta G$).
 
 > [!example] 📊 Figura: Cruz Keynesiana, Função Consumo e Multiplicadores
 > ![[Excalidraw/Macro Economia/Grafico - modelo keynesiano cruz e multiplicador.svg]]
@@ -826,7 +826,7 @@ Resumo tec: (https://www.tecconcursos.com.br/aulas/materias/33/assuntos/1655)
 | <mark>Especulativo</mark> | só os juros; rola o principal | depende do crédito contínuo |
 | <mark>Ponzi</mark> | nem juros nem principal; depende da valorização dos ativos | o maior |
 
-- Na estabilidade prolongada, empresas e investidores migram do hedge para o especulativo e o Ponzi; uma inversão das expectativas precipita a crise. Minsky defendia regulação financeira para moderar o ciclo de boom e colapso (p. 15–16).
+- Na estabilidade prolongada, empresas e investidores <mark style="background:#fff88f">migram do hedge para o especulativo e o Ponzi</mark>; uma inversão das expectativas precipita a crise. Minsky defendia regulação financeira para moderar o ciclo de boom e colapso (p. 15–16).
 - Bancos captam depósitos à vista e emprestam a prazo (<mark>descasamento</mark> entre ativo e passivo); acumulam ativos líquidos, ainda que pouco rentáveis (títulos públicos), como estratégia de hedge (ESAF/STN 2013, gab. A). Os dois problemas: <mark>prociclicidade</mark> (na bonança acumulam-se riscos) e <mark>descasamento de ativos</mark> (p. 16–17).
 
 > [!tip]- Lupa: qual modelo explica qual rigidez
@@ -845,7 +845,7 @@ Resumo tec: (https://www.tecconcursos.com.br/aulas/materias/33/assuntos/1655)
 ## - Sistema Monetário;
 - [ ] status [dom:: 2] [peso:: 2]
 
-- **Base Monetária ($B$ ou $M_0$):** passivo monetário do Banco Central — $B = \text{PMPP} + R$ (papel-moeda em poder do público $+$ reservas bancárias voluntárias e compulsórias).
+- **Base Monetária ($B$ ou $M_0$):** <mark style="background:#fff88f">passivo monetário do Banco Central</mark> — $B = \text{PMPP} + R$ (papel-moeda em poder do público $+$ reservas bancárias voluntárias e compulsórias).
 - **Agregados monetários (liquidez decrescente):**
   - **$M_1 = \text{PMPP} + DV$** (depósitos à vista nos bancos comerciais — moeda em sentido estrito).
   - **$M_2 = M_1 +$** depósitos de poupança $+$ títulos privados (CDB, LCI, LCA).
@@ -930,9 +930,9 @@ Resumo tec: (https://www.tecconcursos.com.br/aulas/materias/33/assuntos/1655)
 **Base monetária (p. 9–10).** Passivo monetário do BC: <mark>BM = PMC + reservas bancárias (compulsórias + voluntárias) = PMPP + encaixes bancários</mark>, em que encaixes = reservas bancárias + caixa dos bancos comerciais. Os recolhimentos compulsórios são remunerados, e por isso há reservas voluntárias acima do exigido (p. 10).
 
 **Criação e destruição de moeda (p. 10–12).** Criar ou destruir moeda é aumentar ou reduzir o **M1**. Só há criação ou destruição em transação **entre o público e o setor bancário** (BC, bancos comerciais, múltiplos com carteira comercial e cooperativas de crédito):
-- **cria:** o público recebe haver monetário em troca de não monetário (ex.: transferir da poupança para a conta corrente; o BC comprar títulos de um **banco de investimento**, que é "público" porque não capta depósito à vista);
+- **cria:** o público recebe <mark style="background:#fff88f">haver monetário em troca de não monetário</mark> (ex.: transferir da poupança para a conta corrente; o BC comprar títulos de um **banco de investimento**, que <mark style="background:rgba(255,0,0,0.25)">é "público" porque não capta depósito à vista</mark>);
 - **destrói:** o público recebe haver não monetário em troca de monetário (ex.: aplicar em cotas de fundo debitando a conta corrente);
-- **neutra:** transação dentro do setor bancário (Itaú paga ao Bradesco na compensação; BC com banco comercial) ou dentro do público (governo pagando servidores).
+- **neutra:** transação <mark style="background:#fff88f">dentro do setor bancário</mark> (Itaú paga ao Bradesco na compensação; BC com banco comercial) <mark style="background:#fff88f">ou dentro do público</mark> (governo pagando servidores).
 
 O quadro de exemplos da p. 12 veio embaralhado no texto convertido; registrei só os casos que o texto corrido classifica.
 
@@ -1293,7 +1293,7 @@ Laspeyres e Paasche continuam sem texto no PDF. As faixas de renda vêm do curso
 - Cr$ 1.000,00 = Cz$ 1,00; salários +8% (16,1% para o mínimo); <mark>gatilho</mark>: reajuste sempre que a inflação acumulada passasse de <mark>20%</mark>.
 - Preços congelados no nível do dia anterior ao plano; aluguéis residenciais convertidos pelo <mark>valor real médio</mark> e inalterados até 28/2/1987.
 - Políticas fiscal e monetária <mark>passivas</mark> (sem metas: oferta de moeda e gasto se ajustavam ao mercado); câmbio <mark>fixado</mark> (âncora cambial).
-- Por que falhou: o congelamento de surpresa pegou preços defasados (distribuição injusta, escassez); com a inflação em queda a demanda por moeda subiu e a moeda passiva a supriu em excesso → juros baixos e demanda explosiva; receitas caíram (preços públicos congelados) e despesas subiram.
+- Por que falhou: o congelamento de surpresa pegou preços defasados (distribuição injusta, escassez); com a inflação em queda a demanda por moeda subiu e <mark style="background:#fff88f">a moeda passiva a supriu em excesso</mark> → juros baixos e demanda explosiva; receitas caíram (preços públicos congelados) e despesas subiram.
 - <mark>Cruzadinho</mark>: empréstimos compulsórios sobre combustíveis e automóveis (insuficiente). <mark>Cruzado II</mark> (fim de 1986, depois das eleições): diagnóstico passa a incluir excesso de demanda e escassez de oferta; realinhamento de preços → choque inflacionário. Déficits comerciais consumiram reservas e, em <mark>1987</mark>, veio a <mark>moratória</mark> da dívida externa (câmbio fixo por tempo demais).
 
 **Fim da conta movimento (p. 6–7).** Mecanismo de <mark>1965 a 1986</mark>: suprimento automático de recursos do BCB ao Banco do Brasil, que emprestava ao Tesouro; permitia gastar além do orçamento expandindo a moeda. A extinção em 1986 trouxe transparência.
@@ -1367,7 +1367,7 @@ Laspeyres e Paasche continuam sem texto no PDF. As faixas de renda vêm do curso
 
 **2. URV: desindexação pela indexação total (p. 14–15).** É a <mark>Larida</mark> de 1984 posta em prática, e a parte <mark>heterodoxa</mark>.
 - Lançada em <mark>1º/3/1994</mark>: índice atualizado <mark>diariamente</mark> pelo BCB, em cruzeiros reais, pelo <mark>IGP-M, IPC-FIPE e IPCA-Especial</mark>; paridade inicial <mark>1 URV = 1 dólar</mark>.
-- Preços oficiais, salários, impostos e câmbio convertidos de saída; os demais, voluntariamente. Contratos novos usavam a URV por lei; os antigos podiam ser repactuados.
+- Preços oficiais, salários, impostos e câmbio convertidos de saída; <mark style="background:rgba(255,0,0,0.25)">os demais, voluntariamente</mark>. Contratos novos usavam a URV por lei; os antigos podiam ser repactuados.
 - Por que funciona: com indexação parcial, cada preço reagia ao reajuste dos outros (corrida de reajustes, preços sempre desalinhados). Com tudo em URV, a retroalimentação cessa e o <mark>conflito distributivo</mark> se resolve sem congelamento.
 - Funções da moeda: a URV era <mark>unidade de conta</mark>; o <mark>meio de troca</mark> continuava o cruzeiro real.
 
@@ -1430,7 +1430,7 @@ Laspeyres e Paasche continuam sem texto no PDF. As faixas de renda vêm do curso
 8. privatizações;
 9. desregulamentação;
 10. garantia de direitos de propriedade.
-- No Brasil: Collor acelerou a abertura e começou as privatizações; FHC aprofundou (privatizações, metas de inflação, superávit primário, liberalização financeira).
+- No Brasil: <mark style="background:#fff88f">Collor acelerou a abertura e começou as privatizações</mark>; FHC aprofundou (privatizações, metas de inflação, superávit primário, liberalização financeira).
 - Resultados: inflação de mais de 900% a.a. (1994) para menos de 10% no fim da década; concorrência e IED. Efeitos adversos: desindustrialização precoce, vulnerabilidade externa (Ásia 1997, Rússia 1998, Argentina 2001). PIB médio de cerca de <mark>2,4% a.a.</mark> em 1995–2002; desemprego metropolitano de 4,6% (1995) para mais de 7% (1999); saldo comercial virou déficit.
 - Críticas: políticas uniformes, sem olhar o contexto nacional; <mark>Stiglitz</mark> (desigualdade, pobreza, instituições); o Banco Mundial reconheceu reformas de "<mark>segunda geração</mark>" no início dos anos 2000. A âncora fiscal depois combinou primário com regras de despesa (teto de 2016, arcabouço de 2023).
 
@@ -1752,9 +1752,9 @@ Pela convenção do incerto, quando a taxa **sobe** a moeda nacional **desvalori
 **Flutuação suja e bandas (p. 15–16).** Na <mark>flutuação suja</mark> (ou flutuação administrada) o BC intervém pontualmente para evitar oscilações bruscas por ataques especulativos; o câmbio flutua livremente enquanto o mercado está estável (p. 15). É o regime do Brasil desde o abandono da âncora cambial, em 1999 (p. 15). ⚠️ Se a banca disser que o Brasil adota câmbio flutuante, está **certo**: flutuação administrada ainda é flutuação, só não é flutuação pura (p. 16). Nas <mark>bandas cambiais</mark> o BC fixa um piso e um teto: perto do teto vende moeda estrangeira (reduz a taxa), perto do piso compra (eleva a taxa); dentro dos limites funciona como flutuante e perto deles, como fixo (p. 16).
 
 > [!quote]- Texto literal: o regime do Brasil no site do BCB (PDF 17, p. 15)
-> "O Brasil adota o regime de câmbio flutuante, o que significa que o BC não interfere no mercado para determinar a taxa de câmbio, mas para manter a funcionalidade do mercado de câmbio."
+> "O Brasil adota o regime de câmbio flutuante, o que significa que o BC não interfere no mercado para determinar a taxa de câmbio, mas <mark>para manter a funcionalidade do mercado de câmbio</mark>."
 >
-> O PDF reproduz essa frase como sendo do site do BCB e comenta que, se o BC interfere, trata-se de flutuação administrada e não pura. O site não está no cofre.
+> O PDF reproduz essa frase como sendo do site do BCB e comenta que, se o BC interfere, trata-se de <mark>flutuação administrada e não pura</mark>. O site não está no cofre.
 
 **Outros regimes (p. 17).**
 
@@ -1995,15 +1995,15 @@ O BC entra na dívida líquida porque (a) seu lucro vai ao Tesouro e seu prejuí
 Na dívida bruta do governo geral os débitos entram pelo valor bruto, e a dívida externa é convertida pela taxa de câmbio de final de período (compra). Os componentes são: dívida mobiliária do Governo Federal em mercado; operações compromissadas (a dívida mobiliária usa a posição de carteira, que não considera as compromissadas do BC, e por isso elas são somadas); dívida bancária dos três níveis; dívida assumida pela União (Lei 8.727/1993); dívida mobiliária de estados e municípios; e dívida externa bruta (p. 29). Deduzem-se os títulos públicos em poder de órgãos da administração, de fundos públicos federais, de estados e municípios (previdência, FAT e outros fundos) e os títulos em tesouraria de estados e municípios (p. 29–30).
 
 > [!quote]- Texto literal: conceitos do BCB como o PDF os transcreve (PDF 19, p. 26, 28, 29)
-> p. 26: "O conceito de setor público utilizado para mensuração da dívida pública e do déficit público é o do setor público não-financeiro mais Banco Central. Consideram-se setor público não-financeiro as administrações diretas federal, estaduais e municipais, as administrações indiretas, o sistema público de previdência social e as empresas estatais não-financeiras federais, estaduais e municipais."
+> p. 26: "O conceito de setor público utilizado para mensuração da dívida pública e do déficit público é o do <mark>setor público não-financeiro mais Banco Central</mark>. Consideram-se setor público não-financeiro as administrações diretas federal, estaduais e municipais, as administrações indiretas, o sistema público de previdência social e as empresas estatais não-financeiras federais, estaduais e municipais."
 >
-> p. 28: "Por fim, devemos conceituar “governo geral”: abrange as administrações diretas e indiretas federal, estaduais, municipais, bem como o sistema público de previdência social."
+> p. 28: "Por fim, devemos conceituar “governo geral”: abrange as <mark>administrações diretas e indiretas</mark> federal, estaduais, municipais, bem como o sistema público de previdência social."
 >
-> p. 28 (sob o título "Dívida líquida do setor público"): "Corresponde ao saldo líquido do endividamento do setor público não-financeiro e do BC frente ao sistema financeiro (público e privado), ao setor privado não-financeiro e ao resto do mundo."
+> p. 28 (sob o título "Dívida líquida do setor público"): "Corresponde ao <mark>saldo líquido do endividamento</mark> do setor público não-financeiro e do BC frente ao sistema financeiro (público e privado), ao setor privado não-financeiro e ao resto do mundo."
 >
-> p. 29: "A dívida bruta do governo geral abrange o total dos débitos de responsabilidade dos governos federal, estaduais e municipais, junto ao setor privado, ao setor público financeiro, ao BC e ao resto do mundo."
+> p. 29: "A dívida bruta do governo geral abrange o <mark>total dos débitos de responsabilidade</mark> dos governos federal, estaduais e municipais, junto ao setor privado, ao setor público financeiro, ao BC e ao resto do mundo."
 >
-> O PDF avisa que "as bancas, às vezes, gostam de cobrar estes conceitos de forma literal" (p. 26). As frases acima são a transcrição do PDF, e o PDF diz que as sistematizou; a fonte original é o Manual de Finanças Públicas do BCB, que não está no cofre.
+> O PDF avisa que "as bancas, às vezes, gostam de <mark>cobrar estes conceitos de forma literal</mark>" (p. 26). As frases acima são a transcrição do PDF, e o PDF diz que as sistematizou; a fonte original é o Manual de Finanças Públicas do BCB, que não está no cofre.
 
 **5. Inflação e finanças públicas**
 

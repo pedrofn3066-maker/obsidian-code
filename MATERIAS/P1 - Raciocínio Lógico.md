@@ -71,12 +71,12 @@ cssclasses:
 
 **Proposição — definição formal e o que NÃO é proposição** (Estratégia LDI — Estruturas Lógicas I, p. 4–26)
 
-- Proposição = oração **declarativa** **E** que admite **um, e apenas um**, dos dois valores lógicos (V ou F). Faltou qualquer um dos três requisitos → não é proposição.
-- **Não são proposições:** frase exclamativa, interrogativa, imperativa (ordem/pedido), optativa (desejo), sentença aberta (incógnita), paradoxo (ex.: "esta frase é falsa") e opinião subjetiva.
+- Proposição = oração **declarativa** **E** que admite <mark style="background:#fff88f">**um, e apenas um**</mark>, dos dois valores lógicos (V ou F). Faltou qualquer um dos três requisitos → não é proposição.
+- **Não são proposições:** frase exclamativa, interrogativa, imperativa (ordem/pedido), optativa (desejo), <mark style="background:#fff88f">sentença aberta</mark> (incógnita), paradoxo (ex.: "esta frase é falsa") e opinião subjetiva.
 - ⚠️ A banca joga frases subjetivas e com pronome ("Ainda é cedo", "Você estudou…") como se fossem proposição — a maioria das bancas, inclusive a FCC, relaxa essa exigência na prática.
 
 > [!quote]- Texto literal: proposição (Estratégia LDI — Estruturas Lógicas I, p. 4)
-> "Uma proposição deve ser uma oração; deve ser declarativa; e deve admitir um, e apenas um, dos dois possíveis valores lógicos."
+> "Uma proposição deve ser uma oração; <mark>deve ser declarativa</mark>; e deve admitir um, e apenas um, dos dois possíveis valores lógicos."
 
 **1.4 Sentenças Abertas e Fechadas**
 
@@ -108,10 +108,10 @@ cssclasses:
 
 **Conectivos — símbolos alternativos e conversão** (E1 p. 69–88; E2 p. 9–12)
 
-- "~" é **operador**, não conectivo. Símbolos alternativos: conjunção **∧ / & / ∩**; disjunção inclusiva **∨ / ∪**; disjunção exclusiva **⊻ / ⊕**; condicional **→ / ⊃**.
+- "~" <mark style="background:rgba(255,0,0,0.25)">é **operador**, não conectivo</mark>. Símbolos alternativos: conjunção **∧ / & / ∩**; disjunção inclusiva **∨ / ∪**; disjunção exclusiva **⊻ / ⊕**; condicional **→ / ⊃**.
 - **"mas", "entretanto", "embora" = conjunção "e" (∧)** — não são adversativas na lógica.
 - **"nem" = "e não"** (∧ com negação): "não estudo nem trabalho" = "não estudo E não trabalho".
-- Disjunção exclusiva: "**ou… ou…**" e "…ou…, **mas não ambos**". O "ou" sozinho só vira exclusivo quando as proposições não podem ser simultaneamente V (último recurso).
+- Disjunção exclusiva: "**ou… ou…**" e "…ou…, <mark style="background:#fff88f">**mas não ambos**</mark>". O "ou" sozinho só vira exclusivo quando as proposições não podem ser simultaneamente V (último recurso).
 
 **1.5** **Tabela Verdade**
 
@@ -151,7 +151,7 @@ cssclasses:
 4. **→**;
 5. **↔**.
 
-- ⚠️ **Vírgula = parênteses:** sem vírgula vale a precedência ("Se p então q e r" → p→(q∧r)); com vírgula força outro agrupamento ("(Se p então q), e r" → (p→q)∧r).
+- ⚠️ <mark style="background:#fff88f">**Vírgula = parênteses:**</mark> sem vírgula vale a precedência ("Se p então q e r" → p→(q∧r)); com vírgula força outro agrupamento ("(Se p então q), e r" → (p→q)∧r).
 
 > [!tip]- Lupa: ordem de precedência
 > **A ideia em uma frase:** é a "hierarquia das operações" da lógica — decide qual conectivo se liga primeiro quando não há parênteses.
@@ -162,7 +162,7 @@ cssclasses:
 
 **Condicional — formas alternativas e nomenclatura** (E1 p. 94–109; E2 p. 14–17)
 
-- Formas alternativas de p→q: "Se p, q"; "Como p, q"; "p, logo q"; "p implica q"; "Quando p, q"; "Toda vez que p, q"; "p **somente se** q"; "q, se p"; "q, **pois** p"; "q **porque** p" (as duas últimas **invertem a ordem**: "q, pois p" = p→q).
+- Formas alternativas de p→q: "Se p, q"; "Como p, q"; "p, logo q"; "p implica q"; "Quando p, q"; "Toda vez que p, q"; "p **somente se** q"; "q, se p"; "q, **pois** p"; "q **porque** p" (<mark style="background:rgba(255,0,0,0.25)">as duas últimas **invertem a ordem**</mark>: "q, pois p" = p→q).
 - Nomenclatura: p = antecedente/precedente/**condição suficiente**; q = consequente/subsequente/**condição necessária**.
 - ⚠️ **"somente se" = condicional** (p somente se q = p→q), **não** é bicondicional.
 - ⚠️ **"condição necessária e suficiente" = bicondicional** (↔).
@@ -209,8 +209,8 @@ cssclasses:
 **Negação da proposição simples** (p. 43–55)
 
 - **~p tem valor oposto a p.** Formas: "não…", "não é verdade que…", "é falso que…". Negar uma declarativa negativa = remover o "não".
-- ⚠️ **NUNCA negar por antônimo:** "O Grêmio venceu" → negação é "O Grêmio **não** venceu" (perdeu ou empatou), **não** "O Grêmio perdeu". "Frio" não nega "quente".
-- ⚠️ Em período composto por subordinação, nega-se a **oração principal**, nunca a subordinada: "Pedro respondeu que estudou" → "Pedro **não** respondeu que estudou".
+- ⚠️ <mark style="background:rgba(255,0,0,0.25)">**NUNCA negar por antônimo:**</mark> "O Grêmio venceu" → negação é "O Grêmio **não** venceu" (perdeu ou empatou), **não** "O Grêmio perdeu". "Frio" não nega "quente".
+- ⚠️ Em período composto por subordinação, <mark style="background:#fff88f">nega-se a **oração principal**</mark>, nunca a subordinada: "Pedro respondeu que estudou" → "Pedro **não** respondeu que estudou".
 - Várias negações em sequência: quantidade **par** = equivalente à original; **ímpar** = a negação (generaliza ~(~p) ≡ p).
 - Descompasso língua × lógica: "não vou comer nada" ≡ "vou comer" (dupla negação coloquial).
 
@@ -255,7 +255,7 @@ Ex. (quantificador + disjunção exclusiva): "Todas as empresas têm filiais no 
 **Quantificadores** (p. 13–22) — complementa o que já está acima
 
 - Símbolos: **∀** (todo/para todo), **∃** (existe/algum), **∄** (nenhum/não existe), **∃!** (existe um único).
-- "Ninguém" é variante de "nenhum". Pronome ("ele", "ela", "essa cidade") funciona como variável de sentença aberta, sem precisar ser expressão matemática.
+- "Ninguém" é variante de "nenhum". Pronome ("ele", "ela", "essa cidade") funciona como <mark style="background:#fff88f">variável de sentença aberta</mark>, sem precisar ser expressão matemática.
 
 **Negação de proposições quantificadas** (Diagramas Lógicos, p. 3–46)
 
@@ -271,7 +271,7 @@ Ex. (quantificador + disjunção exclusiva): "Todas as empresas têm filiais no 
 **Proposições categóricas e quadrado das oposições** (Diagramas Lógicos, p. 25–29)
 
 - Formas: **A** (Todo S é P) · **E** (Nenhum S é P) · **I** (Algum S é P) · **O** (Algum S não é P).
-- Quadrado das oposições: A e E = **contrárias** (não podem ser ambas V, mas podem ser ambas F); I e O = **subcontrárias** (não podem ser ambas F); A e O, E e I = **contraditórias** (uma V e outra F sempre); A→I e E→O = **subalternas**.
+- Quadrado das oposições: A e E = **contrárias** (<mark style="background:#fff88f">não podem ser ambas V, mas podem ser ambas F</mark>); I e O = **subcontrárias** (<mark style="background:#fff88f">não podem ser ambas F); A e O</mark>, E e I = **contraditórias** (uma V e outra F sempre); A→I e E→O = **subalternas**.
 - <mark>Todo A é B ≡ A → B ≡ ~B → ~A</mark> (via contrapositiva).
 
 **Aplicação:** "Se todas as bancas estão no lugar correto, então não há motivo para reclamação" (todo B → ¬M) ≡ M → algum ¬B ≡ algum ¬B ∨ ¬M → "Pelo menos uma banca não está no lugar correto ou não há motivo para reclamação."
@@ -299,8 +299,8 @@ Ex. (quantificador + disjunção exclusiva): "Todas as empresas têm filiais no 
 **Lógica de Argumentação — validade × verdade e regras de inferência** (Estratégia RFB — PDFs 2, 3 e 7)
 
 - **Argumento válido:** quando todas as premissas $P_1, P_2, \dots, P_n$ são verdadeiras, a conclusão $C$ é **obrigatoriamente** verdadeira — ou seja, $(P_1 \land P_2 \land \dots \land P_n) \rightarrow C$ é uma **tautologia** (PDF 3, p. 59–86).
-- **Validade ≠ verdade:** argumento válido pode ter premissas falsas e conclusão falsa; o único caso proibido é premissas todas **V** com conclusão **F**.
-- **Método da redução ao absurdo (falsificação):** suponha todas as premissas **V** e a conclusão **F**; se surgir contradição (uma proposição forçada a ser V e F simultaneamente), o argumento é **válido**; se todas as valorações fecharem sem contradição, o argumento é **inválido**.
+- <mark style="background:rgba(255,0,0,0.25)">**Validade ≠ verdade:**</mark> argumento válido pode ter premissas falsas e conclusão falsa; o único caso proibido é premissas todas **V** com conclusão **F**.
+- **Método da redução ao absurdo (falsificação):** suponha todas as premissas **V** e a conclusão **F**; <mark style="background:#fff88f">se surgir contradição</mark> (uma proposição forçada a ser V e F simultaneamente), o argumento é **válido**; se todas as valorações fecharem sem contradição, o argumento é **inválido**.
 
 Principais regras de inferência (tautologias clássicas):
 
@@ -325,7 +325,7 @@ Principais regras de inferência (tautologias clássicas):
 
 **Cartão de Wason** (E1 p. 136–189)
 
-- Para verificar "se é par, então tem vogal", vira-se o cartão que pode tornar a regra **falsa**: o **antecedente V** (o "par") e o **consequente F** (a "consoante"). Virar o "vogal" ou o "ímpar" é inútil.
+- Para verificar "se é par, então tem vogal", vira-se o cartão que pode tornar a regra **falsa**: o <mark style="background:#fff88f">**antecedente V**</mark> (o "par") e o <mark style="background:#fff88f">**consequente F**</mark> (a "consoante"). Virar o "vogal" ou o "ímpar" é inútil.
 - FCC 2025 SEFAZ-PI e FCC 2018 SEFAZ-SC já cobraram esse padrão.
 
 **Como caiu em prova**
@@ -391,7 +391,7 @@ Principais regras de inferência (tautologias clássicas):
 
 **Lógica de Primeira Ordem (LPO)** (Estratégia RFB — PDF 6, p. 3–14)
 
-- **Predicado (função proposicional):** $P(x)$ depende da variável $x$ tomada num **Universo de Discurso ($U$)**; só vira proposição (V ou F) ao atribuir valor a $x$ ou aplicar um quantificador ($\forall$ ou $\exists$).
+- **Predicado (função proposicional):** $P(x)$ depende da variável $x$ tomada num **Universo de Discurso ($U$)**; <mark style="background:#fff88f">só vira proposição</mark> (V ou F) ao atribuir valor a $x$ ou aplicar um quantificador ($\forall$ ou $\exists$).
 - **Tradução das 4 proposições categóricas em LPO** (PDF 6, p. 9–14):
 
 | Categórica | Forma em LPO | Negação em LPO |
@@ -402,7 +402,7 @@ Principais regras de inferência (tautologias clássicas):
 | **Algum $A$ não é $B$** | $\exists x\,[A(x) \land \neg B(x)]$ | $\forall x\,[A(x) \rightarrow B(x)]$ (Todo $A$ é $B$) |
 
 - **Leis de De Morgan para quantificadores** (PDF 6, p. 14): $\neg[\forall x\,P(x)] \equiv \exists x\,\neg P(x)$ e $\neg[\exists x\,P(x)] \equiv \forall x\,\neg P(x)$.
-- ⚠️ **Ordem de quantificadores aninhados importa:** $\forall x\,\exists y\,R(x,y)$ ("para cada $x$ existe um $y$, que pode variar com $x$") **não** equivale a $\exists y\,\forall x\,R(x,y)$ ("existe um único $y$ que serve para todos os $x$").
+- ⚠️ <mark style="background:rgba(255,0,0,0.25)">**Ordem de quantificadores aninhados importa:**</mark> $\forall x\,\exists y\,R(x,y)$ ("para cada $x$ existe um $y$, que pode variar com $x$") **não** equivale a $\exists y\,\forall x\,R(x,y)$ ("existe um único $y$ que serve para todos os $x$").
 
 > [!tip]- Lupa: por que $\forall$ usa condicional ($\rightarrow$) e $\exists$ usa conjunção ($\land$)
 > **A ideia em uma frase:** o quantificador universal restringe apenas os elementos que satisfazem $A(x)$ (por isso usa $\rightarrow$), enquanto o existencial afirma a existência de pelo menos um elemento que cumpre as duas propriedades ao mesmo tempo (por isso usa $\land$).
@@ -520,11 +520,11 @@ As fórmulas fundamentais (contrapositiva, →∨, ∨→, De Morgan, negação 
 
 **Lei de formação recursiva / reconhecimento de padrões** (p. 5–6, 18–42)
 
-- Padrões comuns: termo = antecessor **+ 2×anteantecessor**; termo = **produto dos dois anteriores** (1,2,2,4,8,32,256); termo = **produto de todos os anteriores** (FCC SEFAZ-RS 2018); **2ⁿ−1** (0,1,3,7,15,31,63); raiz do anterior (vira PG de expoentes); lei por **paridade**.
+- Padrões comuns: termo = antecessor **+ 2×anteantecessor**; termo = **produto dos dois anteriores** (1,2,2,4,8,32,256); termo = <mark style="background:#fff88f">**produto de todos os anteriores**</mark> (FCC SEFAZ-RS 2018); **2ⁿ−1** (0,1,3,7,15,31,63); raiz do anterior (vira PG de expoentes); lei por **paridade**.
 
 **Diferenças sucessivas** (p. 44–46)
 
-- Quando não é PA nem PG: calcular as **diferenças** entre termos; se as diferenças crescem em PA, a **2ª diferença** é constante. Ex. FGV TJ-RO: 4,10,18,28 → dif 6,8,10 (+2).
+- Quando não é PA nem PG: calcular as **diferenças** entre termos; se as diferenças crescem em PA, <mark style="background:#fff88f">a **2ª diferença** é constante</mark>. Ex. FGV TJ-RO: 4,10,18,28 → dif 6,8,10 (+2).
 
 > [!tip]- Lupa: diferenças sucessivas
 > **A ideia em uma frase:** quando a sequência "acelera", olhe a diferença entre termos — e a diferença da diferença.
@@ -533,12 +533,12 @@ As fórmulas fundamentais (contrapositiva, →∨, ∨→, De Morgan, negação 
 
 **Sequências intercaladas** (p. 12–13, 27–29)
 
-- Duas ou mais sequências independentes na mesma linha → separar por **posição par/ímpar**. Ex. PRF 2019: 25,75,50,150,100,300,200,600,400,1200,800… = duas PGs de razão 2; lei aₙ = 2·aₙ₋₂.
+- Duas ou mais sequências independentes na mesma linha → <mark style="background:#fff88f">separar por **posição par/ímpar**</mark>. Ex. PRF 2019: 25,75,50,150,100,300,200,600,400,1200,800… = duas PGs de razão 2; lei aₙ = 2·aₙ₋₂.
 - É o padrão FCC já registrado: SEFAZ-MT Q17 e Q20 (abaixo).
 
 **Sequências cíclicas/periódicas** (p. 24–25, 35–60)
 
-- Padrão que se repete a cada k termos → usar o **resto da divisão** da posição por k. Ex.: período 3 (3,5,1) → a posição n tem o valor da posição n mod 3.
+- Padrão que se repete a cada k termos → usar o <mark style="background:#fff88f">**resto da divisão**</mark> da posição por k. Ex.: período 3 (3,5,1) → a posição n tem o valor da posição n mod 3.
 
 **Fibonacci** (p. 6–8, 30–40)
 
@@ -579,13 +579,13 @@ As fórmulas fundamentais (contrapositiva, →∨, ∨→, De Morgan, negação 
 
 **Mesa (posições ao redor)** (Estratégia LDI — Problemas de Lógica, p. 35–38)
 
-- Em mesa (hexagonal etc.), fixar uma pessoa de referência e alocar as demais pelas restrições de **vizinho à esquerda/direita**, lugar **oposto** e lugar **vazio**. Testar cada posição possível até a única que satisfaz tudo.
+- Em mesa (hexagonal etc.), <mark style="background:#fff88f">fixar uma pessoa de referência</mark> e alocar as demais pelas restrições de **vizinho à esquerda/direita**, lugar **oposto** e lugar **vazio**. Testar cada posição possível até a única que satisfaz tudo.
 
 **Planificação de cubos/dados e deslocamentos no plano** (Estratégia RFB — PDF 9, p. 51–58)
 
 - **Dado comum:** faces opostas somam **7** ($1\leftrightarrow 6$, $2\leftrightarrow 5$, $3\leftrightarrow 4$).
 - **Planificação de cubo:** em uma faixa linear de 3 quadrados, o 1º e o 3º são faces **opostas** (nunca compartilham aresta no cubo montado).
-- **Deslocamentos e pontos cardeais:** decomponha cada trecho em eixo horizontal (Leste $+$ / Oeste $-$) e vertical (Norte $+$ / Sul $-$); a distância final ao ponto inicial sai por Pitágoras ($\Delta x^2 + \Delta y^2 = d^2$).
+- **Deslocamentos e pontos cardeais:** decomponha cada trecho em eixo horizontal (Leste $+$ / Oeste $-$) e vertical (Norte $+$ / Sul $-$); <mark style="background:#fff88f">a distância final ao ponto inicial sai por Pitágoras</mark> ($\Delta x^2 + \Delta y^2 = d^2$).
 
 > [!tip]- Lupa: planificação de cubos e dados na FGV
 > **A ideia em uma frase:** duas faces opostas nunca podem aparecer juntas (adjacentes) numa mesma vista 3D do cubo.
@@ -613,7 +613,7 @@ As fórmulas fundamentais (contrapositiva, →∨, ∨→, De Morgan, negação 
 - **Anos comuns × bissextos:**
   - Ano comum: $365 = 52 \times 7 + 1 \implies$ a mesma data avança **1 dia** da semana no ano seguinte.
   - Ano bissexto: $366 = 52 \times 7 + 2 \implies$ passando por **29/fev**, a data avança **2 dias** da semana.
-  - **Regra do ano bissexto:** divisível por 4, exceto anos terminados em `00` que só são bissextos se divisíveis por **400** (ex.: 2000 foi bissexto; 1900 e 2100 não).
+  - **Regra do ano bissexto:** divisível por 4, exceto anos terminados em `00` que <mark style="background:rgba(255,0,0,0.25)">só são bissextos se divisíveis por **400**</mark> (ex.: 2000 foi bissexto; 1900 e 2100 não).
 - **Meses:** 31 dias (jan, mar, mai, jul, ago, out, dez); 30 dias (abr, jun, set, nov); fev tem 28 (comum) ou 29 (bissexto).
 
 > [!tip]- Lupa: salto de datas entre anos (FGV)
@@ -812,7 +812,7 @@ As fórmulas fundamentais (contrapositiva, →∨, ∨→, De Morgan, negação 
 
 **Expressões numéricas e algébricas** (Estratégia RFB — PDF 13, p. 69–94)
 
-- **Ordem de resolução:** ① sinais de associação `()` $\to$ `[]` $\to$ `{}`; ② potências e raízes; ③ multiplicações e divisões (da esquerda para a direita); ④ adições e subtrações.
+- **Ordem de resolução:** ① sinais de associação `()` $\to$ `[]` $\to$ `{}`; ② potências e raízes; ③ multiplicações e divisões (<mark style="background:#fff88f">da esquerda para a direita</mark>); ④ adições e subtrações.
 - **Produtos notáveis:** $(a + b)^2 = a^2 + 2ab + b^2$; $(a - b)^2 = a^2 - 2ab + b^2$; $(a + b)(a - b) = a^2 - b^2$.
 
 **Relação fundamental da divisão** (p. 19)
@@ -846,7 +846,7 @@ As fórmulas fundamentais (contrapositiva, →∨, ∨→, De Morgan, negação 
 **Sistema Métrico Decimal, Potências de 10 e Tempo** (Estratégia RFB — PDF 14, p. 3–25 e 48–53)
 
 - **Notação científica:** $a \times 10^n$ com $1 \le a < 10$ e $n \in \mathbb{Z}$.
-- **Escala de prefixos:** $\text{k} \to \text{h} \to \text{da} \to \text{(base)} \to \text{d} \to \text{c} \to \text{m}$ (para a direita multiplica; para a esquerda divide):
+- **Escala de prefixos:** $\text{k} \to \text{h} \to \text{da} \to \text{(base)} \to \text{d} \to \text{c} \to \text{m}$ (<mark style="background:#fff88f">para a direita multiplica; para a esquerda divide</mark>):
 
 | Grandeza | Unidade base | Fator por "casa" | Relações essenciais |
 | --- | --- | --- | --- |
@@ -856,7 +856,7 @@ As fórmulas fundamentais (contrapositiva, →∨, ∨→, De Morgan, negação 
 
 - **Ponte Volume $\leftrightarrow$ Capacidade $\leftrightarrow$ Massa (água pura):** <mark>$1\text{ dm}^3 = 1\text{ L}$</mark> · <mark>$1\text{ m}^3 = 1.000\text{ L}$</mark> · $1\text{ cm}^3 = 1\text{ mL}$ · $1\text{ L de água} = 1\text{ kg}$ (PDF 14, p. 22–25).
 - **Unidades de tempo (base 60):** $1\text{ h} = 60\text{ min} = 3.600\text{ s}$; $1\text{ dia} = 24\text{ h} = 1.440\text{ min}$.
-  - ⚠️ **Hora decimal ≠ hora:minuto:** $1{,}25\text{ h} = 1\text{ h} + 0{,}25 \times 60\text{ min} = 1\text{ h }15\text{ min}$ (nunca $1\text{ h }25\text{ min}$!).
+  - ⚠️ <mark style="background:rgba(255,0,0,0.25)">**Hora decimal ≠ hora:minuto:**</mark> $1{,}25\text{ h} = 1\text{ h} + 0{,}25 \times 60\text{ min} = 1\text{ h }15\text{ min}$ (nunca $1\text{ h }25\text{ min}$!).
 
 > [!tip]- Lupa: saltos de área/volume e hora decimal
 > **A ideia em uma frase:** o expoente da unidade ($\text{m}^1, \text{m}^2, \text{m}^3$) diz quantas casas decimais a vírgula anda a cada degrau da escada; no tempo, multiplique a parte decimal por 60.
@@ -872,9 +872,9 @@ As fórmulas fundamentais (contrapositiva, →∨, ∨→, De Morgan, negação 
 **Leitura e interpretação de dados visuais** (Estratégia RFB — PDF 25, p. 3–38)
 
 - **Tabelas de dupla entrada:** confira sempre os totais marginais (linha × coluna) e a unidade no cabeçalho (milhares, milhões, percentuais).
-- **Gráficos de barras/colunas e linhas:** compare alturas/inclinações; ⚠️ atenção a **eixo vertical truncado** (não começa em zero), que exagera diferenças visuais.
+- **Gráficos de barras/colunas e linhas:** compare alturas/inclinações; ⚠️ atenção a <mark style="background:rgba(255,0,0,0.25)">**eixo vertical truncado**</mark> (não começa em zero), que exagera diferenças visuais.
 - **Gráfico de setores (pizza):** circunferência inteira $= 360^\circ = 100\% \implies$ cada $1\%$ equivale a **$3{,}6^\circ$** ($\theta = 3{,}6^\circ \times p\%$).
-- **Variação absoluta × relativa:** maior crescimento absoluto ($V_f - V_i$) não coincide necessariamente com maior crescimento percentual ($\frac{V_f - V_i}{V_i}$).
+- **Variação absoluta × relativa:** maior crescimento absoluto ($V_f - V_i$) <mark style="background:rgba(255,0,0,0.25)">não coincide necessariamente com maior crescimento percentual</mark> ($\frac{V_f - V_i}{V_i}$).
 
 > [!info]- Ponte
 > - [[P1 - Estatística#Distribuição de frequências]] e [[P1 - Estatística#Conceitos iniciais, variáveis e séries]]: tabelas de frequências, histograma e séries estatísticas.
@@ -908,7 +908,7 @@ As fórmulas fundamentais (contrapositiva, →∨, ∨→, De Morgan, negação 
 **Múltiplos, divisores e divisibilidade** (Raciocínio Matemático, p. 60–73)
 
 - "a é divisível por b" = "a é múltiplo de b". <mark>Regras de divisibilidade</mark>: por 2 (par), 3 (soma dos algarismos ÷ 3), 4 (2 últimos ÷ 4), 5 (termina 0/5), 6 (÷2 e ÷3), 8 (3 últimos ÷ 8), 9 (soma ÷ 9), 10 (termina 0), 11 (soma alternada ÷ 11), e as compostas 12, 15, 18.
-- **Primos:** fatorar até a raiz; **quantidade de divisores** = (e₁+1)(e₂+1)… (expoentes da fatoração + 1); divisores **inteiros** (com negativos) = 2× esse valor.
+- **Primos:** fatorar até a raiz; <mark style="background:#fff88f">**quantidade de divisores**</mark> = (e₁+1)(e₂+1)… (expoentes da fatoração + 1); divisores **inteiros** (com negativos) = 2× esse valor.
 - **Nº de múltiplos num intervalo:** (último − primeiro)/n + 1.
 
 **MMC × MDC** (p. 135–143)
@@ -957,8 +957,8 @@ As fórmulas fundamentais (contrapositiva, →∨, ∨→, De Morgan, negação 
 
 **Operações com Conjuntos e Relações Fundamentais** (Estratégia RFB — PDF 11, p. 3–28)
 
-- **Pertinência × Inclusão:** $\in$ e $\notin$ ligam **elemento** a **conjunto** ($a \in A$); $\subset$, $\not\subset$, $\supset$ ligam **conjunto** a **conjunto** ($\{a\} \subset A$).
-- **Conjunto vazio ($\emptyset$ ou $\{\}$):** é subconjunto de **qualquer** conjunto ($\emptyset \subset X$). ⚠️ $\{\emptyset\}$ **não** é vazio — é conjunto unitário cujo único elemento é $\emptyset$.
+- **Pertinência × Inclusão:** $\in$ e $\notin$ <mark style="background:#fff88f">ligam **elemento** a **conjunto**</mark> ($a \in A$); $\subset$, $\not\subset$, $\supset$ ligam **conjunto** a **conjunto** ($\{a\} \subset A$).
+- **Conjunto vazio ($\emptyset$ ou $\{\}$):** é <mark style="background:#fff88f">subconjunto de **qualquer** conjunto</mark> ($\emptyset \subset X$). ⚠️ $\{\emptyset\}$ **não** é vazio — é conjunto unitário cujo único elemento é $\emptyset$.
 - **Conjunto das partes $\mathcal{P}(A)$:** conjunto de todos os subconjuntos de $A$. Se $n(A) = k$, então <mark>$n[\mathcal{P}(A)] = 2^k$</mark> subconjuntos (e $2^k - 1$ subconjuntos **próprios**, excluindo o próprio $A$).
 
 Operações entre conjuntos (PDF 11, p. 13–28):
@@ -998,7 +998,7 @@ Operações entre conjuntos (PDF 11, p. 13–28):
 | **Algum** A **não** é B | parte do círculo de A **fora** da intersecção com B |
 
 > [!quote]- Texto literal: "Todo engenheiro é responsável" (Diagramas Lógicos, p. 47)
-> "…representar os engenheiros como um círculo menor, que está dentro de outro círculo maior… 'todo engenheiro é responsável' NÃO é o mesmo que dizer que 'todo responsável é engenheiro'."
+> "…representar os engenheiros como um círculo menor, que está dentro de outro círculo maior… 'todo engenheiro é responsável' <mark style="background:rgba(255,0,0,0.25)">NÃO é o mesmo que dizer que 'todo responsável é engenheiro'</mark>."
 
 **Validade de argumentos por diagramas** (p. 51–85)
 
@@ -1017,10 +1017,10 @@ Operações entre conjuntos (PDF 11, p. 13–28):
 
 - **Hierarquia:** $\mathbb{N} \subset \mathbb{Z} \subset \mathbb{Q} \subset \mathbb{R}$, e os Irracionais $\mathbb{I} = \mathbb{R} - \mathbb{Q}$ ($\mathbb{Q} \cap \mathbb{I} = \emptyset$, $\mathbb{Q} \cup \mathbb{I} = \mathbb{R}$).
 - **Notações:** $^*$ exclui o zero ($\mathbb{N}^* = \{1,2,3,\dots\}$); $_+$ não negativos ($\ge 0$); $_-$ não positivos ($\le 0$).
-- **Racionais ($\mathbb{Q}$):** todo número da forma $p/q$ ($p \in \mathbb{Z}, q \in \mathbb{Z}^*$): inteiros, decimais exatos e **dízimas periódicas**.
+- **Racionais ($\mathbb{Q}$):** todo número da forma $p/q$ ($p \in \mathbb{Z}, q \in \mathbb{Z}^*$): inteiros, decimais exatos e <mark style="background:#fff88f">**dízimas periódicas**</mark>.
   - **Fração geratriz:** dízima simples $0{,}\overline{ab} = \frac{ab}{99}$; dízima composta $0{,}c\overline{ab} = \frac{cab - c}{990}$ (um `9` por algarismo do período, um `0` por algarismo do anteperíodo).
-- **Irracionais ($\mathbb{I}$):** decimais infinitos **não periódicos** ($\sqrt{2}, \sqrt{3}, \pi, e$). ⚠️ Soma ou produto de dois irracionais **pode** ser racional (ex.: $\sqrt{2} \cdot \sqrt{2} = 2$; $\sqrt{2} + (-\sqrt{2}) = 0$).
-- **Intervalos reais:** $[a, b]$ inclui extremos; $]a, b[$ ou $(a, b)$ exclui extremos. Operações ($\cup, \cap, -$) resolvem-se empilhando retas paralelas e cuidando das bolinhas aberta/fechada.
+- **Irracionais ($\mathbb{I}$):** decimais infinitos **não periódicos** ($\sqrt{2}, \sqrt{3}, \pi, e$). ⚠️ Soma ou produto de dois irracionais <mark style="background:rgba(255,0,0,0.25)">**pode** ser racional</mark> (ex.: $\sqrt{2} \cdot \sqrt{2} = 2$; $\sqrt{2} + (-\sqrt{2}) = 0$).
+- **Intervalos reais:** $[a, b]$ <mark style="background:#fff88f">inclui extremos</mark>; $]a, b[$ ou $(a, b)$ <mark style="background:#fff88f">exclui extremos</mark>. Operações ($\cup, \cap, -$) resolvem-se empilhando retas paralelas e cuidando das bolinhas aberta/fechada.
 
 > [!example]- Prova anterior: FGV 2023 · SEFAZ-MG (Gerais) · Q11 (gab. B · oficial)
 > **Trecho usado:** — (a nota não traz o ponto decisivo; ver a prova resolvida)

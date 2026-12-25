@@ -132,8 +132,8 @@ Andar sobre a curva é um tradeoff: mais cerveja exige menos pizza (p. 21).
 **Fatores exógenos da demanda (p. 35–44).**
 
 - **Renda.** Em geral, renda maior desloca a curva para a direita (p. 35–36). <mark>Bem inferior</mark>: a demanda cai quando a renda sobe. <mark>Bem de Giffen</mark>: preço e quantidade demandada andam no mesmo sentido (exemplo do PDF com ovos e carne, p. 38). <mark>Todo bem de Giffen é inferior, mas nem todo inferior é de Giffen</mark> (p. 39). A curva de Giffen é a única curva de demanda de mercado ascendente (p. 45).
-- **Preço de bens relacionados (p. 40–43).** Complementares (arroz e feijão): o preço de um sobe e a demanda do outro cai. Substitutos (etanol e gasolina): o preço de um sobe e a demanda do outro sobe. ⚠️ TCE-CE (Errado): a demanda varia diretamente, e não inversamente, com o preço dos substitutos.
-- **Gostos e expectativas; tamanho do mercado (p. 43–44).** O número de consumidores desloca a demanda de mercado, não a individual. Outros fatores: clima, época do ano, guerra, catástrofes.
+- **Preço de bens relacionados (p. 40–43).** Complementares (arroz e feijão): <mark style="background:#fff88f">o preço de um sobe e a demanda do outro cai</mark>. Substitutos (etanol e gasolina): o preço de um sobe e a demanda do outro sobe. ⚠️ TCE-CE (Errado): <mark style="background:rgba(255,0,0,0.25)">a demanda varia diretamente, e não inversamente</mark>, com o preço dos substitutos.
+- **Gostos e expectativas; tamanho do mercado (p. 43–44).** O número de consumidores <mark style="background:rgba(255,0,0,0.25)">desloca a demanda de mercado, não a individual</mark>. Outros fatores: clima, época do ano, guerra, catástrofes.
 
 ⚠️ CEBRASPE (p. 46): a alta do preço do estacionamento aumenta a demanda por táxi (substituto) por deslocamento da curva, não ao longo dela.
 
@@ -508,7 +508,7 @@ Exemplos do PDF: com p₁ de R$ 3 para R$ 5, o máximo do bem 1 cai de 100 para 
 **Curvas de indiferença (p. 22–28).** Cestas sobre a mesma curva são indiferentes entre si. A taxa de substituição é Δq₂/Δq₁ (quantas unidades do bem 2 o consumidor aceita perder para ganhar mais do bem 1 e continuar na mesma curva). A <mark>TMS</mark> (taxa marginal de substituição) é essa taxa para variações muito pequenas de q₁: é a inclinação da reta tangente à curva.
 
 - **Convexas ("bem-comportadas").** Refletem a preferência por diversificar o consumo; vêm de uma <mark>TMS decrescente</mark> (da esquerda para a direita). A média entre duas cestas de uma curva convexa é preferida às duas.
-- **Monotonicidade forte** garante que as curvas sejam negativamente inclinadas, que as mais distantes da origem sejam preferíveis (I₃ ≻ I₂ ≻ I₁) e que representem preferências antes da saciedade.
+- **Monotonicidade forte** garante que as curvas sejam <mark style="background:#fff88f">negativamente inclinadas</mark>, que as mais distantes da origem sejam preferíveis (I₃ ≻ I₂ ≻ I₁) e que representem preferências antes da saciedade.
 - <mark>Curvas de indiferença não se cruzam</mark>: o cruzamento levaria a C ≻ B e B ≻ C ao mesmo tempo. SLU-DF/Economista: "duas curvas de indiferença bem comportadas não se cruzam" — Certo (p. 29).
 
 **3. A utilidade**
@@ -652,7 +652,7 @@ Bem inferior (p. 51): aquele cuja demanda se reduz quando a renda aumenta. No ex
 
 - <mark>Marshalliana</mark> = não compensada = ordinária = walrasiana (p. 57). Nasce da maximização da utilidade dada a renda, xᵢ(p, m); incorpora efeito substituição e efeito renda. A variação do preço do próprio bem é movimento ao longo da curva; renda ou preço de outro bem deslocam a curva.
 - <mark>Hicksiana</mark> = compensada. Nasce da minimização do gasto dado um nível de utilidade, hᵢ(p, u); como a utilidade é constante, elimina o efeito renda e isola o efeito substituição. Graficamente: desloca-se a reta até tangenciar a curva original.
-- **Equação de Slutsky (p. 61–63):** ∂xᵢ/∂pⱼ = ∂hᵢ/∂pⱼ − xⱼ · ∂xᵢ/∂m. O lado esquerdo é o efeito total; o primeiro termo do direito, o efeito substituição; o segundo, o efeito renda. Exemplos numéricos do PDF (p. 63):
+- **Equação de Slutsky (p. 61–63):** ∂xᵢ/∂pⱼ = ∂hᵢ/∂pⱼ − xⱼ · ∂xᵢ/∂m. O lado esquerdo é o efeito total; <mark style="background:#fff88f">o primeiro termo do direito, o efeito substituição</mark>; <mark style="background:#fff88f">o segundo, o efeito renda</mark>. Exemplos numéricos do PDF (p. 63):
 
 | Bem | Decomposição | O que acontece |
 | --- | --- | --- |
@@ -762,9 +762,9 @@ Observação do PDF: os resultados são negativos quando a lei da demanda é obs
 | <mark>Afeto</mark> | a emoção do momento influencia a escolha | feliz, vê mais benefícios que riscos; cansado, com raiva ou fome, fica mais negativo (p. 11) |
 | <mark>Enquadramento</mark> (*framing*) | o mesmo caso, apresentado de outra forma, leva a outra decisão | plano que "salva 400 empregos" × plano que "provoca 600 demissões" numa empresa de 1.000; "com 5% de suco"; embalagem menor em vez de preço maior (p. 11–12) |
 
-- **Reversão de preferências (p. 12).** O *framing* leva a pessoa a trocar de preferência de forma incompatível com a racionalidade. Exemplo do PDF: a maioria escolhe o plano B de segurança (R$ 329 milhões, 3.000 homicídios a menos) contra o A (R$ 50 milhões, 1.000 a menos); perguntada sobre quanto o B deveria custar para ficar indiferente, responde um número muito menor que R$ 329 milhões.
+- **Reversão de preferências (p. 12).** O *framing* leva a pessoa a <mark style="background:#fff88f">trocar de preferência de forma incompatível com a racionalidade</mark>. Exemplo do PDF: a maioria escolhe o plano B de segurança (R$ 329 milhões, 3.000 homicídios a menos) contra o A (R$ 50 milhões, 1.000 a menos); perguntada sobre quanto o B deveria custar para ficar indiferente, responde um número muito menor que R$ 329 milhões.
 - As heurísticas se combinam: a pergunta da renda média é ancoragem e também enquadramento (p. 11).
-- **Simulação × disponibilidade (p. 10).** Achou mais provável porque foi mais fácil de **imaginar**: simulação. Porque foi mais fácil de **lembrar**: disponibilidade.
+- **Simulação × disponibilidade (p. 10).** Achou mais provável porque foi mais fácil de <mark style="background:#fff88f">**imaginar**: simulação</mark>. Porque foi mais fácil de <mark style="background:#fff88f">**lembrar**: disponibilidade</mark>.
 
 > [!tip]- Lupa: os quatro nomes que a FGV troca
 > **1. O que é.** Quatro atalhos que a banca descreve em um caso e pede o nome: ancoragem, disponibilidade, representatividade e confirmação.
@@ -811,10 +811,10 @@ Observação do PDF: os resultados são negativos quando a lei da demanda é obs
 | <mark>Sobrecarga de opções</mark> (*choice overload*, paradoxo da escolha) | com opções demais, adia-se ou não se decide, escolhe-se pior e com menos satisfação | geleias: a banca de 24 sabores atraiu 60% dos clientes, a de 6 atraiu 40%; compraram cerca de 3% na de 24 e cerca de 30% na de 6 (p. 23–24) |
 | <mark>Excesso de confiança</mark> | superestimar as próprias habilidades, conhecimento e previsões | bem mais da metade dos motoristas diz dirigir melhor que a média; o investidor que negocia demais e diversifica de menos (p. 24) |
 
-- ⚠️ A teoria clássica aceita consumidores propensos **ou** avessos ao risco, mas não alguém que seja uma coisa diante de perdas e outra diante de ganhos. Isso é o efeito disposição (p. 18).
-- ⚠️ Sobrecarga de opções: pela teoria clássica, mais opções nunca pioram ninguém. Estudos posteriores mostraram que o efeito **não aparece sempre**: é mais forte quando as opções são difíceis de comparar e a pessoa não tem preferências claras (p. 23–24).
-- **Escalada do comprometimento (p. 32, comentário da CGE-PB).** Quando o raciocínio do custo afundado leva a pessoa a pôr **ainda mais** recursos no projeto que fracassou.
-- **Falácia da conjunção (p. 32).** Achar a combinação de dois eventos mais provável que um deles sozinho (é o erro do exemplo da simulação, no heading anterior).
+- ⚠️ A teoria clássica aceita consumidores propensos **ou** avessos ao risco, mas não alguém que seja uma coisa diante de perdas e outra diante de ganhos. Isso é o <mark style="background:#fff88f">efeito disposição</mark> (p. 18).
+- ⚠️ Sobrecarga de opções: pela teoria clássica, mais opções nunca pioram ninguém. Estudos posteriores mostraram que <mark style="background:rgba(255,0,0,0.25)">o efeito **não aparece sempre**</mark>: é mais forte quando as opções são difíceis de comparar e a pessoa não tem preferências claras (p. 23–24).
+- **Escalada do comprometimento (p. 32, comentário da CGE-PB).** Quando o raciocínio do custo afundado leva a pessoa a <mark style="background:#fff88f">pôr **ainda mais** recursos no projeto que fracassou</mark>.
+- **Falácia da conjunção (p. 32).** Achar a combinação de dois eventos <mark style="background:#fff88f">mais provável que um deles sozinho</mark> (é o erro do exemplo da simulação, no heading anterior).
 - Combinações que o PDF aponta: autoridade + confirmação; status quo + autoridade ou confirmação; sobrecarga + status quo (vale a opção padrão); excesso de confiança + confirmação (p. 22–24).
 
 > [!tip]- Lupa: aversão à perda × aversão ao risco, e o caso TJ-MT
@@ -1477,7 +1477,7 @@ Confessar é <mark>estratégia dominante</mark> para os dois, e o resultado é u
 | Monopólio, oligopólio, outros | RMg < P → <mark>CMg < P</mark> | perda líquida de excedentes → <mark>peso morto</mark> → ineficiência |
 
 - A regulação que limita o poder de mercado (por exemplo, um teto de preço abaixo do preço de monopólio) reduz a ineficiência (p. 13).
-- ⚠️ Preços mínimos e máximos, impostos, tarifas, cotas e subsídios aplicados a um mercado **competitivo** geram peso morto: são ineficientes. O PDF ressalva que isso não os torna ruins, porque podem atender a objetivos sociais, políticos ou arrecadatórios (p. 13).
+- ⚠️ Preços mínimos e máximos, impostos, tarifas, cotas e subsídios aplicados a um mercado **competitivo** <mark style="background:#fff88f">geram peso morto</mark>: são ineficientes. O PDF ressalva que isso <mark style="background:rgba(255,0,0,0.25)">não os torna ruins</mark>, porque podem atender a objetivos sociais, políticos ou arrecadatórios (p. 13).
 
 **2º teorema do bem-estar (p. 13–14).** <mark>Desde que as preferências dos consumidores sejam convexas</mark>, cada alocação eficiente (cada ponto da curva de contrato) corresponde a um equilíbrio competitivo. Outro enunciado: qualquer alocação eficiente pode ser atingida com um equilíbrio geral competitivo por meio de uma <mark>realocação dos recursos</mark>. Na prática, para chegar a um ótimo mais igualitário, basta redistribuir as dotações iniciais, com transferências que não distorçam preços, e deixar a concorrência funcionar. Por isso se diz que o 2º teorema <mark>separa a eficiência da distribuição</mark>.
 
@@ -1565,9 +1565,9 @@ Confessar é <mark>estratégia dominante</mark> para os dois, e o resultado é u
 ### Efeitos econômicos da tributação sobre o consumo
 - [ ] status [dom:: 2] [peso:: 2]
 
-- **Cunha fiscal ($t = P_c - P_v$):** o tributo sobre o consumo reduz a quantidade transacionada ($Q_t < Q_0$), eleva o preço pago pelo consumidor ($P_c > P_0$), reduz o preço líquido recebido pelo produtor ($P_v < P_0$) e gera **ônus excedente (peso morto)** proporcional ao **quadrado da alíquota** ($PM \propto t^2$).
-- **Incidência econômica:** recai em maior proporção sobre o lado **mais inelástico** (consumidor paga $\frac{EPO}{EPO + |EPD|}$); independe de quem recolhe a guia (incidência legal).
-- **Efeito distributivo:** tende a ser **regressivo** quando incide uniformemente sobre bens essenciais, atenuado por **seletividade** e **não cumulatividade** (IVA / IBS-CBS).
+- **Cunha fiscal ($t = P_c - P_v$):** o tributo sobre o consumo reduz a quantidade transacionada ($Q_t < Q_0$), eleva o preço pago pelo consumidor ($P_c > P_0$), reduz o preço líquido recebido pelo produtor ($P_v < P_0$) e gera **ônus excedente (peso morto)** proporcional ao <mark style="background:rgba(255,0,0,0.25)">**quadrado da alíquota**</mark> ($PM \propto t^2$).
+- **Incidência econômica:** recai em maior proporção <mark style="background:#fff88f">sobre o lado **mais inelástico**</mark> (consumidor paga $\frac{EPO}{EPO + |EPD|}$); <mark style="background:rgba(255,0,0,0.25)">independe de quem recolhe a guia</mark> (incidência legal).
+- **Efeito distributivo:** tende a ser <mark style="background:#fff88f">**regressivo**</mark> quando incide uniformemente sobre bens essenciais, atenuado por **seletividade** e **não cumulatividade** (IVA / IBS-CBS).
 
 > [!info]- Ponte (conteúdo completo e figuras)
 > Ver o desenvolvimento completo com as figuras da **Cunha Fiscal / Peso Morto**, **Curva de Laffer** e **Regra de Ramsey** em [[P2 - Finanças Públicas#Teoria da tributação: eficiência, equidade, progressividade]], [[P2 - Finanças Públicas#Incidência tributária e ônus excedente]] e [[P2 - Finanças Públicas#Tributação sobre consumo, renda e patrimônio]].

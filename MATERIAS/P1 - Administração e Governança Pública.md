@@ -96,7 +96,7 @@ cssclasses:
 Traço mais marcante: <mark>confusão entre a coisa pública (*res publica*) e a coisa privada (*res principis*)</mark> (PDF Modelos, p. 16). O soberano usa os bens públicos para fins particulares; é o modelo dos Estados absolutistas.
 
 - Base: **dominação tradicional** (tradição, costumes, hereditariedade; "sempre foi assim").
-- Cargos dados aos "amigos do rei", como **troca de favores** (clientelismo); sem concurso nem carreira; nomeação de amigos e parentes (**nepotismo**).
+- Cargos dados aos "amigos do rei", como **<mark style="background:#fff88f">troca de favores</mark>** (clientelismo); <mark style="background:rgba(255,0,0,0.25)">sem concurso nem carreira</mark>; nomeação de amigos e parentes (**nepotismo**).
 - Cargos como **sinecuras e prebendas**: bem remunerados e com pouco trabalho (p. 16).
 - **Corrupção** e sistema tributário injusto (os nobres pouco pagavam).
 - **Nenhuma** preocupação com as demandas sociais nem com o **controle** dos processos (p. 17).
@@ -132,15 +132,15 @@ Surge na **segunda metade do século XIX**, no Estado liberal, para <mark>combat
 
 - O modelo é **bom**: foi um avanço sobre o patrimonialismo. O modelo **puro** nunca foi aplicado (p. 20–21).
 - **Controle a priori**: os controles contra corrupção e nepotismo são feitos <mark>antes do ato</mark>, a partir de uma **desconfiança prévia** nos administradores e nos cidadãos (p. 22).
-- Efetiva em controlar abusos; o grande defeito é a **ineficiência**. É **autorreferida**: voltada para os próprios processos, não para o cidadão; o controle dos meios vira a razão de ser (p. 22).
+- Efetiva em controlar abusos; o grande defeito é a **ineficiência**. É **<mark style="background:#fff88f">autorreferida</mark>**: voltada para os próprios processos, não para o cidadão; o <mark style="background:#fff88f">controle dos meios vira a razão de ser</mark> (p. 22).
 
 **Disfunções** (p. 22–23): excesso de formalismo; excesso de papel; dificuldade em aceitar mudanças; internalização das regras e apego extremo às normas (os meios viram fins); excesso de rigidez; **categorização** como base do processo decisório (decide quem está mais alto, saiba ou não do assunto); despersonalização dos relacionamentos; **perda da visão "macro"** (miopia); controle sobre processos, não sobre resultados; excesso de conformidade às rotinas; **exibição de sinais de autoridade** (uniforme, mesa, sala); conflitos com os cidadãos.
 
 ⚠️ Pense em disfunção só quando a banca falar em "disfunções", "críticas", "problemas" ou "dilemas"; em "características", pense nos ideais de Weber (p. 23).
 
 **Weber, além do modelo** (comentários das questões FGV do PDF de Reformas):
-- A Administração Pública **weberiana** virou rótulo geral da administração tradicional, hierárquica e baseada em capacidade, aplicável **fora da Europa** e de outras épocas (TCE-RR 2025, p. 45).
-- **Weber × Wilson**: a herança de Weber é a **burocracia racional**; a de Woodrow Wilson é a **separação entre política e administração** (TCE-RR 2025, p. 46).
+- A Administração Pública **weberiana** virou rótulo geral da administração tradicional, hierárquica e baseada em capacidade, <mark style="background:rgba(255,0,0,0.25)">aplicável **fora da Europa** e de outras épocas</mark> (TCE-RR 2025, p. 45).
+- **Weber × Wilson**: a herança de Weber é a **<mark style="background:#fff88f">burocracia racional</mark>**; a de Woodrow Wilson é a **<mark style="background:#fff88f">separação entre política e administração</mark>** (TCE-RR 2025, p. 46).
 - A preocupação de Weber: o **domínio e o isolamento pelos *experts***, que exige **controle democrático** (TCE-RR 2025, p. 47).
 
 > [!tip]- Lupa: característica × disfunção
@@ -178,11 +178,11 @@ Surge na **segunda metade do século XIX**, no Estado liberal, para <mark>combat
 
 **Por que a burocracia perdeu espaço** (PDF Modelos, p. 28): funcionava no Estado liberal "enxugado"; com o Estado de bem-estar as demandas cresceram e o controle burocrático passou a custar mais do que protegia. Paludo: a gestão contemporânea, fundada na **confiança** e na **descentralização**, exige gestão flexível, horizontalização, descentralização de funções e incentivo à criatividade.
 
-- Não é abandonar a burocracia: mantêm-se meritocracia, carreiras e avaliação de desempenho, e acrescentam-se orientação para o cidadão, confiança, descentralização e, sobretudo, **controle por resultados**. O **pós-burocrático** é o "meio-termo" entre a burocrática e a gerencial (p. 28–29).
-- **Gerencial** (p. 29): surge na segunda metade do século XX, com a crise do Estado de bem-estar e a **crise fiscal**. No Brasil, liga-se a **Bresser-Pereira** e ao PDRAE (1995). Inspira-se na empresa privada, mas não se confunde com ela. Vê o cidadão como **contribuinte** e como **cliente**; o resultado é bom porque a necessidade do cidadão-cliente foi atendida, não porque o processo está sob controle.
-- **Bresser** (p. 31): orientada para o cidadão e para resultados; pressupõe que políticos e servidores merecem um grau **real, ainda que limitado, de confiança**; serve-se da descentralização e do incentivo à criatividade e à inovação.
+- <mark style="background:rgba(255,0,0,0.25)">Não é abandonar a burocracia</mark>: mantêm-se meritocracia, carreiras e avaliação de desempenho, e acrescentam-se orientação para o cidadão, confiança, descentralização e, sobretudo, **<mark style="background:#fff88f">controle por resultados</mark>**. O **pós-burocrático** é o "meio-termo" entre a burocrática e a gerencial (p. 28–29).
+- **Gerencial** (p. 29): surge na segunda metade do século XX, com a crise do Estado de bem-estar e a **<mark style="background:#fff88f">crise fiscal</mark>**. No Brasil, liga-se a **Bresser-Pereira** e ao PDRAE (1995). Inspira-se na empresa privada, mas não se confunde com ela. Vê o cidadão como <mark style="background:#fff88f">**contribuinte** e como **cliente**</mark>; o resultado é bom porque a necessidade do cidadão-cliente foi atendida, <mark style="background:rgba(255,0,0,0.25)">não porque o processo está sob controle</mark>.
+- **Bresser** (p. 31): orientada para o cidadão e para resultados; pressupõe que políticos e servidores merecem um grau <mark style="background:rgba(255,0,0,0.25)">**real, ainda que limitado, de confiança**</mark>; serve-se da descentralização e do incentivo à criatividade e à inovação.
 - <mark>Não é rompimento absoluto com a burocracia</mark> (p. 31). O PDRAE diz que é "um avanço e até um certo ponto um rompimento", mas não nega todos os princípios: conserva, flexibilizados, o mérito na admissão, a remuneração estruturada, as carreiras, a avaliação de desempenho e o treinamento; muda a **forma de controle**, dos processos para os **resultados** (comentário da Câmara dos Deputados 2023, p. 60).
-- **Rent-seeking** (p. 32): para Matias-Pereira, a "privatização do setor público" por grupos de pressão em torno do Estado para obter vantagens. Não é vender patrimônio, é auferir renda indevida usando o aparelho estatal. Para Bresser, é forma sutil de privatizar o Estado e deve ser combatida pelo gerencialismo.
+- **Rent-seeking** (p. 32): para Matias-Pereira, a "<mark style="background:#fff88f">privatização do setor público</mark>" por grupos de pressão em torno do Estado para obter vantagens. <mark style="background:rgba(255,0,0,0.25)">Não é vender patrimônio</mark>, é auferir renda indevida usando o aparelho estatal. Para Bresser, é forma sutil de privatizar o Estado e deve ser combatida pelo gerencialismo.
 - **Nova Gestão Pública** (NPM, NAP) (p. 33): conjunto de reformas e doutrinas para aplicar princípios gerenciais da empresa privada ao setor público. Surge primeiro na Europa, nos **anos 70**, na crise fiscal; impulsionada pela **globalização** (tecnologia, competitividade) e pela **democracia** (cobrança de eficiência e *accountability*). Ideologicamente, o governo passou a ser visto como **<mark style="background:rgba(255,0,0,0.25)">parte do problema</mark>** (FGV CGM Cuiabá 2025, Reformas p. 48).
 
 > [!example]- Cobrado em prova (FGV, questões do PDF)
@@ -250,8 +250,8 @@ Exemplo do PDF (p. 34): campanha para recolher 1.000 armas com 100 servidores e 
 
 **Nova Governança Pública** (NPG) (PDF Modelos, p. 42–43): resposta às limitações dos modelos anteriores, sobretudo à ênfase da NPM em **mercado e competição**. Incorpora avanços gerenciais da NPM, mas desloca o foco para <mark>coordenação, colaboração, participação, redes e arranjos colaborativos</mark>. Na definição citada pelo PDF (FGV, 2022), é um "modelo de gestão marcado pela participação", alternativa aos modelos de mercado e de justiça social, que busca expandir redes de serviços cujos beneficiários participam da formulação das políticas.
 
-- **Coprodução**: Estado e outros atores (cidadãos, organizações sociais, empresas) produzem e prestam o serviço juntos, compartilhando esforços, conhecimento, recursos e responsabilidades; o cidadão deixa de ser destinatário passivo (p. 43).
-- **Valor público**: os benefícios gerados pela atuação do Estado e de outros atores para a coletividade, diferente do valor privado (retorno econômico). Não é produzido só pelo Estado. Ex. do PDF: na segurança pública, o valor está na queda da criminalidade e na sensação de segurança, não no número de operações (p. 43).
+- **Coprodução**: Estado e outros atores (cidadãos, organizações sociais, empresas) <mark style="background:#fff88f">produzem e prestam o serviço juntos</mark>, compartilhando esforços, conhecimento, recursos e responsabilidades; o cidadão deixa de ser destinatário passivo (p. 43).
+- **Valor público**: os benefícios gerados pela atuação do Estado e de outros atores para a coletividade, diferente do valor privado (retorno econômico). <mark style="background:rgba(255,0,0,0.25)">Não é produzido só pelo Estado</mark>. Ex. do PDF: na segurança pública, o valor está na queda da criminalidade e na sensação de segurança, não no número de operações (p. 43).
 
 | | **Nova Gestão Pública** (NPM) | **Nova Governança Pública** (NPG) |
 | --- | --- | --- |
@@ -430,7 +430,7 @@ Na burocracia lembre-se sempre do FIP:
     - Contexto marcado pela crise de 1929:
         - forte **intervenção estatal** na produção de bens e serviços;
         - expansão das funções econômicas e sociais do Estado;
-    - **⚠️Em 1938 (estava previsto desde 1936)** - **criação do DASP** (Departamento Administrativo do Serviço Público). - **Marco principal da 1ª reforma**.
+    - **⚠️Em <span class="g-prazo">1938</span> (estava previsto desde 1936)** - **<mark style="background:#fff88f">criação do DASP</mark>** (Departamento Administrativo do Serviço Público). - **Marco principal da 1ª reforma**.
         - Principais objetivos do DAPS:
             - **modernizar** a administração pública e
             - **suprimir** o modelo patrimonialista.
@@ -440,12 +440,12 @@ Na burocracia lembre-se sempre do FIP:
             - Racionalizar métodos, procedimentos e processos administrativo
 2. **Decreto Lei de 1967** (alguns chamam de Reforma de 67):
 
-    - Buscou criar o **serviço público profissional competente e livre das amarras da burocracia**, desenvolvendo sistemas e estruturas voltadas ao planejamento e à gestão do Estado;
+    - Buscou criar o **<mark style="background:#fff88f">serviço público profissional competente</mark> e livre das amarras da burocracia**, desenvolvendo sistemas e estruturas voltadas ao planejamento e à gestão do Estado;
         - tentativa de **desburocratização**;
         - pode ser vista como um momento inicial do modelo gerencial no país;
         - **Descentralização administrativa, Delegação, Coordenação, planejamento e controle.**
     - contexto da época: governo militar, autoritarismo, centralização política.
-    - **Maior autonomia** da Administração facilitou a utilização de práticas patrimonialistas e clientelistas (ex.: contratação sem licitação ou concurso).
+    - **Maior autonomia** da Administração facilitou a utilização de <mark style="background:rgba(255,0,0,0.25)">práticas patrimonialistas e clientelistas</mark> (ex.: contratação sem licitação ou concurso).
     - criação da **Administração Indireta**;
     - Três níveis de descentralização:
         - ![[P1 - Administração e Governança Pública - 958ac497.png|635]]
@@ -459,7 +459,7 @@ Na burocracia lembre-se sempre do FIP:
         - Criação de grandes privilégios para servidores, como a aposentadoria integral
 4. **Reforma do Aparelho do Estado:**
 
-- Em 1995, no governo de FHC, **Bresser Pereira**, que chefiava o MARE (Ministério da Adm. Federal e reforma do Aparelho do Estado) publicou o **PDRAE (Plano Diretor de Reforma do Aparelho do Estado.**
+- Em <span class="g-prazo">1995</span>, no governo de FHC, **Bresser Pereira**, que chefiava o MARE (Ministério da Adm. Federal e reforma do Aparelho do Estado) publicou o **<mark style="background:#fff88f">PDRAE (Plano Diretor de Reforma do Aparelho do Estado</mark>.**
 - Marco principal do modelo gerencial brasileiro;
     - 🚨**O modelo gerencial torna-se predominante, mas ainda coexiste com traços do modelo burocrático e patrimonialista.**
 - Características:
@@ -546,9 +546,9 @@ Algumas informações cobradas com frequências nas provas:
 **Os três grandes momentos** das reformas, os mais cobrados (PDF Reformas, p. 4): <mark>1930</mark> (do patrimonialismo para a tentativa de **burocracia**), <mark>DL 200/1967</mark> (da burocracia para o **gerencial**) e o <mark>PDRAE de 1995</mark> (a reforma **gerencial**).
 
 **De 1808 a 1930** (p. 5): sem administração pública organizada.
-- A chegada da família real (1808) cria demanda por cargos, ocupados por critérios **pessoais e sociais**; a elite era um estrato aristocrático-burocrático sustentado pelo Estado.
-- A Constituição de 1891 traz **descentralização política** (mais poder aos governadores). Na **República Velha** (1889–1930) dominam o **patrimonialismo e o clientelismo**; a política do café com leite reveza paulistas e mineiros na Presidência.
-- **Coronelismo** e **voto de cabresto**: o fazendeiro rico usava o poder econômico para eleger seus candidatos, comprando votos ou obrigando, sob ameaça e violência, os eleitores da região a votar neles.
+- A chegada da família real (1808) cria demanda por cargos, ocupados por <mark style="background:#fff88f">critérios **pessoais e sociais**</mark>; a elite era um estrato aristocrático-burocrático sustentado pelo Estado.
+- A Constituição de 1891 traz <mark style="background:#fff88f">**descentralização política**</mark> (mais poder aos governadores). Na **República Velha** (1889–1930) dominam o <mark style="background:#fff88f">**patrimonialismo e o clientelismo**</mark>; a política do café com leite reveza paulistas e mineiros na Presidência.
+- **Coronelismo** e **voto de cabresto**: o fazendeiro rico usava o poder econômico para eleger seus candidatos, <mark style="background:#fff88f">comprando votos ou obrigando, sob ameaça e violência</mark>, os eleitores da região a votar neles.
 - Pressões por reforma: organizar a administração para o desenvolvimento, surgimento de organizações de grande porte, demandas sociais emergentes e combate ao nepotismo.
 
 > [!info]- Ponte
@@ -561,14 +561,14 @@ Algumas informações cobradas com frequências nas provas:
 **Contexto** (PDF Reformas, p. 6): até os anos 30, mistura de clientelismo e patrimonialismo, com troca de votos por cargos, quando a burocracia weberiana já era usada em boa parte do mundo. A crise de 1929 derruba o café; Vargas adota economia **centralizada e fechada** (protecionismo), com **centralização política, econômica e administrativa**.
 
 - Reforma para eliminar a desorganização administrativa, em **três eixos**: <mark>Administração Pública, Administração de Pessoal e Administração de Materiais</mark> (p. 6).
-- Órgão central: **DASP**, previsto desde **1936** e organizado em **1938**, pelo **Decreto-Lei 579/1938**. ⚠️ Aceite as duas datas: muitos autores dizem 1938, algumas bancas, 1936 (p. 6–7).
-- Missão (Lustosa da Costa): política de pessoal civil, inclusive **concurso público** e capacitação técnica; racionalização de métodos; **elaboração do orçamento da União** (p. 6).
+- Órgão central: **DASP**, previsto desde <span class="g-prazo">**1936**</span> e organizado em <span class="g-prazo">**1938**</span>, pelo **Decreto-Lei 579/1938**. ⚠️ <mark style="background:rgba(255,0,0,0.25)">Aceite as duas datas</mark>: muitos autores dizem 1938, algumas bancas, 1936 (p. 6–7).
+- Missão (Lustosa da Costa): política de pessoal civil, inclusive **concurso público** e capacitação técnica; racionalização de métodos; <mark style="background:#fff88f">**elaboração do orçamento da União**</mark> (p. 6).
 - Objetivos: <mark>modernizar a administração pública e suprimir o modelo patrimonialista</mark>; para isso, centralizar e reorganizar a administração, definir política de pessoal e racionalizar métodos e processos (p. 7).
-- **Primeira tentativa de implantar a burocracia** no Brasil, com foco nas **atividades-meio** e pouca atenção às atividades-fim. O coronelismo perde força para o **clientelismo** e o **fisiologismo**, e a administração caminha para a burocracia "através de suas disfunções" (p. 7).
+- <mark style="background:rgba(255,0,0,0.25)">**Primeira tentativa de implantar a burocracia**</mark> no Brasil, com <mark style="background:#fff88f">foco nas **atividades-meio**</mark> e pouca atenção às atividades-fim. O coronelismo perde força para o **clientelismo** e o **fisiologismo**, e a administração caminha para a burocracia "através de suas disfunções" (p. 7).
 - Base nos princípios de **Taylor**: planejamento, preparo, controle e execução (p. 7).
-- **Três níveis** de ação do DASP (p. 8): órgãos formuladores de políticas (conselhos); expansão da **administração direta** (ministérios e agências de fiscalização); expansão das **atividades empresariais** (estatais, fundações públicas e sociedades de economia mista).
-- Pessoal (p. 8): tentativa de burocracia pelo mérito, sem política consistente; **concurso em 1939** para algumas classes de nível superior; as carreiras "mais baixas" seguiram patrimonialistas.
-- O DASP perde funções depois de Vargas e existe **até 1986**. Contribuiu para o **Plano SALTE** (1948, governo Dutra: saúde, alimentação, transporte e energia), antecessor dos PPAs (p. 8).
+- **Três níveis** de ação do DASP (p. 8): órgãos formuladores de políticas (conselhos); expansão da <mark style="background:#fff88f">**administração direta**</mark> (ministérios e agências de fiscalização); expansão das <mark style="background:#fff88f">**atividades empresariais**</mark> (estatais, fundações públicas e sociedades de economia mista).
+- Pessoal (p. 8): tentativa de burocracia pelo mérito, <mark style="background:rgba(255,0,0,0.25)">sem política consistente</mark>; **concurso em 1939** para algumas classes de nível superior; as carreiras "mais baixas" seguiram patrimonialistas.
+- O DASP perde funções depois de Vargas e existe **<span class="g-prazo">até 1986</span>**. Contribuiu para o **Plano SALTE** (1948, governo Dutra: saúde, alimentação, transporte e energia), <mark style="background:#fff88f">antecessor dos PPAs</mark> (p. 8).
 
 > [!example]- Cobrado em prova (do PDF)
 > - FCC (Analista Judiciário, p. 9): a criação do DASP em 1938 marca a passagem do patrimonialismo para a forma **burocrática**.
@@ -584,55 +584,55 @@ Algumas informações cobradas com frequências nas provas:
 
 **Antecedentes** (PDF Reformas, p. 10–11): comissões especiais desde 1930 (no governo JK, a Comissão de Estudos e Projetos Administrativos e a Comissão de Simplificação Burocrática). A administração indireta cresce nos anos 50 e 60 e nasce a **dicotomia**: direta **burocrática, formal, defasada e rígida** × indireta **tecnocrática, moderna, ágil e flexível**.
 
-- Em 1967, no regime militar, com **centralização política**, mas a ideia de que o Estado não conseguiria gerir um aparelho tão grande → **descentralização administrativa** (p. 10).
+- Em 1967, no regime militar, com <mark style="background:#fff88f">**centralização política**</mark>, mas a ideia de que o Estado não conseguiria gerir um aparelho tão grande → <mark style="background:rgba(255,0,0,0.25)">**descentralização administrativa**</mark> (p. 10).
 - ⚠️ A reforma de 1930 (burocrática) e o DL 200/67 (gerencial) foram **ambos de governos autoritários** (p. 11).
 - Pelo PDRAE, a reforma de 1967 foi a <mark>primeira tentativa de implantar a administração gerencial</mark> no Brasil, para superar a rigidez burocrática (p. 11).
 - **Principal característica**: <mark>descentralização das atividades para a administração indireta</mark> (autarquias, fundações, empresas públicas e sociedades de economia mista) (p. 11). O DL divide a administração em **direta e indireta** (p. 12).
-- Bresser (1995): a transferência para a indireta buscou dinamismo pela **descentralização funcional**; princípios de racionalidade: planejamento e orçamento, descongestionamento das chefias (desconcentração/descentralização), reunir competência e informação no processo decisório, sistematização, coordenação e controle (p. 12).
+- Bresser (1995): a transferência para a indireta buscou dinamismo pela <mark style="background:#fff88f">**descentralização funcional**</mark>; princípios de racionalidade: planejamento e orçamento, descongestionamento das chefias (desconcentração/descentralização), reunir competência e informação no processo decisório, sistematização, coordenação e controle (p. 12).
 - **<mark style="background:rgba(255,0,0,0.25)">Cinco princípios</mark>** (art. 6º): <mark>planejamento, coordenação, descentralização, delegação de competência e controle</mark> (p. 12).
 
 **Descentralização em três planos** (art. 10, § 1º, p. 13–14): dentro da Administração Federal (direção × execução); da União para as unidades federadas aparelhadas, **mediante convênio**; da União para a órbita privada, **mediante contratos ou concessões**.
 
 > [!quote]- Texto literal: DL 200/67, arts. 7º a 14 (transcritos no PDF, p. 12–14)
-> **Art. 7º** A ação governamental obedecerá a planejamento que vise a promover o desenvolvimento econômico-social do País e a segurança nacional, norteando-se segundo planos e programas elaborados, na forma do Título III, e compreenderá a elaboração e atualização dos seguintes instrumentos básicos:
+> **Art. 7º** A ação governamental <mark>obedecerá a planejamento</mark> que vise a promover o <mark>desenvolvimento econômico-social do País e a segurança nacional</mark>, norteando-se segundo planos e programas elaborados, na forma do Título III, e compreenderá a elaboração e atualização dos seguintes instrumentos básicos:
 > a) plano geral de govêrno;
 > b) programas gerais, setoriais e regionais, de duração plurianual;
 > c) orçamento-programa anual;
 > d) programação financeira de desembôlso.
 >
-> **Art. 8º** As atividades da Administração Federal e, especialmente, a execução dos planos e programas de govêrno, serão objeto de permanente coordenação.
-> § 1º A coordenação será exercida em todos os níveis da administração, mediante a atuação das chefias individuais, a realização sistemática de reuniões com a participação das chefias subordinadas e a instituição e funcionamento de comissões de coordenação em cada nível administrativo.
-> § 2º No nível superior da Administração Federal, a coordenação será assegurada através de reuniões do Ministério, reuniões de Ministros de Estado responsáveis por áreas afins, atribuição de incumbência coordenadora a um dos Ministros de Estado (art. 36), funcionamento das Secretarias Gerais (art. 23, § 1º) e coordenação central dos sistemas de atividades auxiliares (art. 31).
-> § 3º Quando submetidos ao Presidente da República, os assuntos deverão ter sido prèviamente coordenados com todos os setores nêles interessados, inclusive no que respeita aos aspectos administrativos pertinentes, através de consultas e entendimentos, de modo a sempre compreenderem soluções integradas e que se harmonizem com a política geral e setorial do Govêrno. Idêntico procedimento será adotado nos demais níveis da Administração Federal, antes da submissão dos assuntos à decisão da autoridade competente.
+> **Art. 8º** As atividades da Administração Federal e, especialmente, a execução dos planos e programas de govêrno, serão <mark>objeto de permanente coordenação</mark>.
+> § 1º A coordenação será exercida <mark>em todos os níveis da administração</mark>, mediante a atuação das chefias individuais, a realização sistemática de reuniões com a participação das chefias subordinadas e a instituição e funcionamento de comissões de coordenação em cada nível administrativo.
+> § 2º No nível superior da Administração Federal, a coordenação será assegurada através de reuniões do Ministério, reuniões de Ministros de Estado responsáveis por áreas afins, atribuição de incumbência coordenadora a um dos Ministros de Estado (art. 36), funcionamento das Secretarias Gerais (art. 23, § 1º) e <mark>coordenação central dos sistemas de atividades auxiliares</mark> (art. 31).
+> § 3º <span class="g-cond">Quando submetidos ao Presidente da República</span>, os assuntos deverão ter sido <mark>prèviamente coordenados com todos os setores nêles interessados</mark>, inclusive no que respeita aos aspectos administrativos pertinentes, através de consultas e entendimentos, de modo a sempre compreenderem soluções integradas e que se harmonizem com a política geral e setorial do Govêrno. Idêntico procedimento será adotado nos demais níveis da Administração Federal, antes da submissão dos assuntos à decisão da autoridade competente.
 >
-> **Art. 9º** Os órgãos que operam na mesma área geográfica serão submetidos à coordenação com o objetivo de assegurar a programação e execução integrada dos serviços federais.
-> Parágrafo único. Quando ficar demonstrada a inviabilidade de celebração de convênio (alínea b do § 1º do art. 10) com os órgãos estaduais e municipais que exerçam atividades idênticas, os órgãos federais buscarão com êles coordenar-se, para evitar dispersão de esforços e de investimentos na mesma área geográfica.
+> **Art. 9º** Os órgãos que operam na <mark>mesma área geográfica serão submetidos à coordenação</mark> com o objetivo de assegurar a programação e execução integrada dos serviços federais.
+> Parágrafo único. <span class="g-cond">Quando ficar demonstrada a inviabilidade de celebração de convênio</span> (alínea b do § 1º do art. 10) com os órgãos estaduais e municipais que exerçam atividades idênticas, os órgãos federais buscarão com êles coordenar-se, para evitar dispersão de esforços e de investimentos na mesma área geográfica.
 >
-> **Art. 10.** A execução das atividades da Administração Federal deverá ser amplamente descentralizada.
-> § 1º A descentralização será posta em prática em três planos principais:
-> a) dentro dos quadros da Administração Federal, distinguindo-se claramente o nível de direção do de execução;
+> **Art. 10.** A execução das atividades da Administração Federal deverá ser <mark>amplamente descentralizada</mark>.
+> § 1º A descentralização será posta em prática em <span class="g-num">três planos</span> principais:
+> a) dentro dos quadros da Administração Federal, distinguindo-se claramente o <mark>nível de direção do de execução</mark>;
 > b) da Administração Federal para a das unidades federadas, quando estejam devidamente aparelhadas e mediante convênio;
-> c) da Administração Federal para a órbita privada, mediante contratos ou concessões.
+> c) da Administração Federal para a órbita privada, <mark>mediante contratos ou concessões</mark>.
 > (...)
 >
-> **Art. 11.** A delegação de competência será utilizada como instrumento de descentralização administrativa, com o objetivo de assegurar maior rapidez e objetividade às decisões, situando-as na proximidade dos fatos, pessoas ou problemas a atender.
+> **Art. 11.** A delegação de competência será utilizada como <mark>instrumento de descentralização administrativa</mark>, com o objetivo de assegurar maior rapidez e objetividade às decisões, situando-as na proximidade dos fatos, pessoas ou problemas a atender.
 >
-> **Art. 12.** É facultado ao Presidente da República, aos Ministros de Estado e, em geral, às autoridades da Administração Federal delegar competência para a prática de atos administrativos, conforme se dispuser em regulamento.
-> Parágrafo único. O ato de delegação indicará com precisão a autoridade delegante, a autoridade delegada e as atribuições objeto de delegação.
+> **Art. 12.** <mark>É facultado</mark> ao Presidente da República, aos Ministros de Estado e, em geral, às autoridades da Administração Federal <mark>delegar competência para a prática de atos administrativos</mark>, conforme se dispuser em regulamento.
+> Parágrafo único. O ato de delegação indicará com precisão a <mark>autoridade delegante, a autoridade delegada</mark> e as atribuições objeto de delegação.
 >
-> **Art. 13.** O contrôle das atividades da Administração Federal deverá exercer-se em todos os níveis e em todos os órgãos, compreendendo, particularmente:
-> a) o contrôle, pela chefia competente, da execução dos programas e da observância das normas que governam a atividade específica do órgão controlado;
-> b) o contrôle, pelos órgãos próprios de cada sistema, da observância das normas gerais que regulam o exercício das atividades auxiliares;
-> c) o contrôle da aplicação dos dinheiros públicos e da guarda dos bens da União pelos órgãos próprios do sistema de contabilidade e auditoria.
+> **Art. 13.** O contrôle das atividades da Administração Federal deverá exercer-se <mark>em todos os níveis e em todos os órgãos</mark>, compreendendo, particularmente:
+> a) o contrôle, pela <span class="g-comp">chefia competente</span>, da execução dos programas e da observância das normas que governam a atividade específica do órgão controlado;
+> b) o contrôle, pelos <span class="g-comp">órgãos próprios de cada sistema</span>, da observância das normas gerais que regulam o exercício das atividades auxiliares;
+> c) o contrôle da aplicação dos dinheiros públicos e da guarda dos bens da União pelos <span class="g-comp">órgãos próprios do sistema de contabilidade e auditoria</span>.
 >
-> **Art. 14.** O trabalho administrativo será racionalizado mediante simplificação de processos e supressão de contrôles que se evidenciarem como puramente formais ou cujo custo seja evidentemente superior ao risco.
+> **Art. 14.** O trabalho administrativo será racionalizado mediante simplificação de processos e supressão de contrôles que se evidenciarem como <mark>puramente formais</mark> ou cujo <span class="g-cond">custo seja evidentemente superior ao risco</span>.
 
 > [!warning]- Pendência: art. 6º e conferência no Planalto
 > O PDF só parafraseia o art. 6º (os cinco princípios) e corta o art. 10 depois do § 1º. A página do Planalto (del0200.htm) recusou a conexão em 08/12/2026; conferir o art. 6º e a redação vigente dos arts. 7º a 14 na fonte oficial.
 
 **Consequências inesperadas** (p. 15–16):
-- A autonomia da indireta permitiu contratar **sem concurso**, o que facilitou práticas **patrimonialistas e clientelistas** (FGV TJ-PI 2015 adaptada: nepotismo na indireta, certo; p. 10 e 16).
-- A administração direta foi deixada de lado: carreiras menos desenvolvidas, salários menores que os da indireta, que cresceu demais até o fim dos anos 70.
+- A autonomia da indireta permitiu contratar <mark style="background:rgba(255,0,0,0.25)">**sem concurso**</mark>, o que facilitou práticas **patrimonialistas e clientelistas** (FGV TJ-PI 2015 adaptada: nepotismo na indireta, certo; p. 10 e 16).
+- A <mark style="background:#fff88f">administração direta foi deixada de lado</mark>: carreiras menos desenvolvidas, salários menores que os da indireta, que cresceu demais até o fim dos anos 70.
 - Anos 70 e 80: **SEMOR** (Secretaria de Modernização Administrativa: planejamento, orçamento e gestão), **Ministério da Desburocratização** e **Programa Nacional de Desburocratização**, para simplificar processos, tornar a **direta** eficiente e <mark>conter a expansão excessiva da indireta</mark> (p. 15–16).
 
 > [!tip]- Lupa: 1930 × 1967 em uma linha
@@ -658,7 +658,7 @@ Algumas informações cobradas com frequências nas provas:
 - **<mark style="background:rgba(255,0,0,0.25)">Redução da flexibilidade e da autonomia da indireta</mark>**, que passa a funcionar com normas quase iguais às da direta; autarquias e fundações seguem as mesmas regras rígidas.
 - **Regime Jurídico Único** obrigatório para os servidores civis da União, dos Estados e dos Municípios.
 - **Privilégios**: aposentadoria integral sem a devida contribuição e estabilidade para antigos celetistas.
-- Consequências: volta à administração burocrática (abandono da abordagem gerencial) e benefícios concedidos sem olhar a capacidade do Estado de pagá-los.
+- Consequências: <mark style="background:#fff88f">volta à administração burocrática</mark> (abandono da abordagem gerencial) e benefícios concedidos sem olhar a capacidade do Estado de pagá-los.
 
 **Governo Collor** (p. 19): tentou minimizar os efeitos da CF/88, mas piorou o quadro e afastou ainda mais o modelo gerencial: campanha contra os servidores (**"marajás"**), redução da máquina, dos salários e do número de servidores (demissões em massa). Resultado: menos capacidade de governo, políticas públicas travadas e ações judiciais dos demitidos.
 
@@ -721,7 +721,7 @@ Algumas informações cobradas com frequências nas provas:
 | **Serviços não exclusivos** | o Estado atua junto com organizações públicas não estatais e privadas; sem poder de Estado, mas com direitos fundamentais (educação, saúde) ou economias externas relevantes: universidades, hospitais, centros de pesquisa, museus | pública **não estatal** | gerencial; **publicização** (terceiro setor), mais controle social e flexibilidade | transferir ao setor não estatal; autonomia e responsabilidade dos dirigentes; controle social direto; parceria com a OS; eficiência e qualidade |
 | **Produção para o mercado** | atividades econômicas voltadas para o lucro que ainda estão no Estado (infraestrutura), por falta de capital privado ou por serem monopólios naturais | **privada** | **privatização** | continuar privatizando; fortalecer a regulação dos monopólios privatizados; contratos de gestão com as empresas que não pudessem ser privatizadas |
 
-- **Publicização**: transferência dos serviços não exclusivos para o setor público **não estatal**, pessoas jurídicas de direito privado **sem fins lucrativos** (OS, OSCIP). **Privatização**: transferência ao setor privado **com fins lucrativos** do que o mercado pode coordenar (p. 25).
+- **Publicização**: transferência dos serviços não exclusivos para o setor <mark style="background:#fff88f">público **não estatal**</mark>, pessoas jurídicas de direito privado <mark style="background:rgba(255,0,0,0.25)">**sem fins lucrativos**</mark> (OS, OSCIP). **Privatização**: transferência ao setor privado <mark style="background:#fff88f">**com fins lucrativos**</mark> do que o mercado pode coordenar (p. 25).
 
 **Três projetos** (p. 25–26): **Avaliação Estrutural** (examinar a estrutura e as missões dos órgãos, achar superposições e possibilidades de descentralização); **Agências Autônomas** (transformar autarquias e fundações em agências com autonomia e responsabilidade por resultados); **Organizações Sociais e publicização** (transferir os serviços não exclusivos ao público não estatal).
 
@@ -753,7 +753,7 @@ Princípios do plano (p. 34): o Estado como **parte essencial da solução** (re
 
 **Governo Dilma** (p. 34–35): sem grandes reformas; criação da **Câmara de Políticas de Gestão, Desempenho e Competitividade (CGDC)**.
 - Objetivos: políticas para racionalizar o uso dos recursos públicos; controle e aperfeiçoamento da gestão; eficiência, efetividade, transparência e qualidade da gestão e dos serviços.
-- Atribuições: assessorar o Presidente nos mecanismos de controle e avaliação da qualidade do gasto; diretrizes e planos de melhoria da gestão federal; propor e avaliar iniciativas de gestão, desempenho e competitividade; supervisionar a implementação de suas decisões.
+- Atribuições: <mark style="background:#fff88f">assessorar o Presidente</mark> nos mecanismos de controle e avaliação da qualidade do gasto; diretrizes e planos de melhoria da gestão federal; propor e avaliar iniciativas de gestão, desempenho e competitividade; supervisionar a implementação de suas decisões.
 
 > [!warning]- Sigla no PDF
 > O PDF escreve "CGDC" no título e "CGDG" na frase seguinte (p. 34); a sigla do nome por extenso é CGDC.
@@ -785,9 +785,9 @@ O governo perde governabilidade quando perde o apoio do povo ou do **Poder Legis
 - [ ] status [dom:: 0] [peso:: 2]
 
 **Governança** (PDF p. 7–8): a **capacidade financeira e administrativa**, em sentido amplo, de o governo **implementar políticas públicas**. São capacidades **técnicas, financeiras e gerenciais**: a forma como o governo exerce o poder e gerencia os recursos do Estado.
-- **Banco Mundial (1992)**: a maneira como o poder é exercido na administração dos recursos econômicos e sociais do país, com vistas ao desenvolvimento.
-- **TCU, 3 aspectos**: a forma do regime político; o processo pelo qual a autoridade é exercida na gestão dos recursos; a capacidade de conceber, formular e implementar políticas.
-- **Governança no setor público** (Referencial do TCU): conjunto de mecanismos de **liderança, estratégia e controle** para **avaliar, direcionar e monitorar** a gestão.
+- **Banco Mundial (1992)**: <mark style="background:#fff88f">a maneira como o poder é exercido</mark> na administração dos recursos econômicos e sociais do país, com vistas ao desenvolvimento.
+- **TCU, 3 aspectos**: a <mark style="background:#fff88f">forma do regime político</mark>; o processo pelo qual a autoridade é exercida na gestão dos recursos; a capacidade de conceber, formular e implementar políticas.
+- **Governança no setor público** (Referencial do TCU): conjunto de mecanismos de **liderança, estratégia e controle** para <mark style="background:rgba(255,0,0,0.25)">**avaliar, direcionar e monitorar**</mark> a gestão.
 - **Governança em políticas públicas**: os arranjos institucionais que condicionam como as políticas são formuladas, implementadas e avaliadas.
 
 Para Matias-Pereira, a governança também significa a inserção do Estado na sociedade, rompendo com o governo fechado na alta burocracia (p. 8).
@@ -797,7 +797,7 @@ Para Matias-Pereira, a governança também significa a inserção do Estado na s
 
 **Origem** (Referencial do TCU, PDF p. 10): a governança surge quando as organizações deixam de ser geridas pelos **donos** e passam a **terceiros**. Os interesses divergem e há desequilíbrio de informação, poder e autoridade.
 
-- **Conflito de agência** (teoria principal-agente): a divergência de interesses entre o **principal** (proprietário, acionista) e o **agente** (gestor), cada um buscando maximizar o próprio benefício (p. 10–11).
+- **Conflito de agência** (teoria principal-agente): a <mark style="background:#fff88f">divergência de interesses</mark> entre o **principal** (proprietário, acionista) e o **agente** (gestor), cada um buscando maximizar o próprio benefício (p. 10–11).
 - **Assimetria de informação**: o **agente** tem mais informação que o principal, que por isso não consegue controlá-lo bem (p. 11).
 - **Estruturas de governança**: mecanismos para reduzir esse conflito, alinhar ações e dar segurança ao principal (p. 11).
 
@@ -855,7 +855,7 @@ Para Matias-Pereira, a governança também significa a inserção do Estado na s
 
 **Funções básicas da governança** (Referencial do TCU, PDF p. 17):
 - **Avaliar** o ambiente, os cenários, as alternativas e os resultados, com base em evidências. Avalia-se para poder direcionar.
-- **Direcionar**: priorizar e orientar políticas e planos, alinhando a organização às partes interessadas. O direcionamento dá os critérios do monitoramento.
+- **Direcionar**: priorizar e orientar políticas e planos, alinhando a organização às partes interessadas. <mark style="background:rgba(255,0,0,0.25)">O direcionamento dá os critérios do monitoramento</mark>.
 - **Monitorar** os resultados e o desempenho frente às metas. O monitoramento gera insumos para a avaliação.
 
 **Funções secundárias** (p. 18): definir o direcionamento estratégico, supervisionar a gestão, envolver as partes interessadas, gerenciar riscos estratégicos, gerenciar conflitos internos, auditar e avaliar o sistema de gestão e controle, promover a transparência e a accountability.
@@ -886,7 +886,7 @@ Para Matias-Pereira, a governança também significa a inserção do Estado na s
 <mark style="background:#fff88f">O governo não carecia de governabilidade</mark>, pela legitimidade democrática e pelo apoio da sociedade civil, mas tinha um problema de **governança**: a máquina rígida e ineficiente limitava a implementação das políticas (p. 19).
 
 **Agenda Nacional de Gestão Pública** (p. 19–20):
-- **3 problemas de governança**: a relação entre Estado, setor privado e sociedade civil carece de institucionalidade; os mecanismos de participação da sociedade são deficientes; o acesso à informação é limitado.
+- **3 problemas de governança**: a relação entre Estado, setor privado e sociedade civil <mark style="background:#fff88f">carece de institucionalidade</mark>; os mecanismos de participação da sociedade são deficientes; o acesso à informação é limitado.
 - **4 soluções**: participação, transparência e controle social; engajamento privado; coordenação horizontal e vertical; informação.
 
 > [!info]- Ponte
@@ -985,12 +985,12 @@ Transparência é divulgar o que interessa às partes, **não só o exigido por 
 
 **Estrutura** (p. 36–38):
 - **Sócios**: detêm o capital. "Uma ação, um voto" é a estrutura que mais alinha os interesses.
-- **Conselho de administração**: órgão colegiado do direcionamento estratégico, "guardião" do sistema e elo entre sócios e diretoria; monitora a diretoria e **não interfere** no operacional. Conselheiros:
+- **Conselho de administração**: órgão colegiado do <mark style="background:#fff88f">direcionamento estratégico</mark>, "guardião" do sistema e elo entre sócios e diretoria; monitora a diretoria e <mark style="background:rgba(255,0,0,0.25)">**não interfere** no operacional</mark>. Conselheiros:
   - **internos**: diretores ou empregados;
   - **externos**: sem vínculo atual, mas com vínculo passado (ex-diretores, consultores), por isso **não independentes**;
   - **independentes**: sem vínculo que influencie o julgamento.
 - **Diretoria**: gestão; executa a estratégia aprovada pelo conselho.
-- **Comitê de auditoria**: assessora o conselho de administração sobre demonstrações financeiras e controles internos; de preferência só conselheiros independentes.
+- **Comitê de auditoria**: <mark style="background:#fff88f">assessora o conselho de administração</mark> sobre demonstrações financeiras e controles internos; de preferência só conselheiros independentes.
 - **Conselho fiscal**: fiscalização independente dos administradores, eleito pelos sócios; atuação **individual** dos membros; permanente ou não.
 - **Auditoria independente**: opina se as demonstrações financeiras são fidedignas.
 - **Auditoria interna**: monitora e recomenda melhorias nos controles; reporta-se ao conselho de administração.
@@ -1008,7 +1008,7 @@ Transparência é divulgar o que interessa às partes, **não só o exigido por 
 
 No setor público, a governança corporativa é a administração das agências pela aplicação dos princípios de governança corporativa do setor privado (PDF p. 32).
 
-- **Timmers** (p. 39–40): a proteção do inter-relacionamento entre administração, controle e supervisão, visando relacionar os objetivos políticos de forma eficaz e eficiente.
+- **Timmers** (p. 39–40): a <mark style="background:#fff88f">proteção do inter-relacionamento</mark> entre administração, controle e supervisão, visando relacionar os objetivos políticos de forma eficaz e eficiente.
 - **Matias-Pereira, elementos** (p. 40): responsabilidade em atender à sociedade, supervisão, controle e assistência social.
 - **Marques, exigências** (p. 40): identificação clara das responsabilidades; compreensão da relação com as partes interessadas; suporte à administração de alto nível.
 - **Marques, fatores essenciais** (p. 40): estrutura administrativa, ambiente administrativo, administração de riscos, conformidade e complacência, monitoração e avaliação de desempenho, responsabilidade em prestar contas, conformidade *versus* desempenho.
@@ -1049,7 +1049,7 @@ Um tipo de relação **política**, em que uma pessoa (o patrão) dá proteçã
     - **Corporativismo estatal:** típico de governos autoritários, onde o Estado impõe regras.
 
 **3.3. NEOCORPORATIVISMO**
-- É um conceito **político** que descreve a relação entre o **Estado, os sindicatos e as empresas**. Esse conceito é usado para analisar as mudanças que ocorrem em países democráticos. 
+- É um conceito **político** que descreve a relação entre o <mark style="background:#fff88f">**Estado, os sindicatos e as empresas**</mark>. Esse conceito é usado para analisar as mudanças que ocorrem em países democráticos. 
     - É uma articulação entre o Estado, as empresas e os sindicatos 
     - Forma sistemas tripartites para a formulação de políticas públicas 
     - É um conceito usado para analisar as mudanças que ocorrem em países democrático. 
@@ -1076,7 +1076,7 @@ A situação descrita — **adoção de estratégia equivocada que compromete a
 
 Resposta correta: A **) estratégico**.
 **Vamos analisar:**
-- <font color="#000000">Risco estratégico: </font>relacionado a decisões equivocadas de longo prazo, que afetam diretamente os objetivos organizacionais, a reputação institucional e a capacidade de cumprir metas (como o plano plurianual).
+- <font color="#000000">Risco estratégico: </font>relacionado a <mark style="background:#fff88f">decisões equivocadas de longo prazo</mark>, que afetam diretamente os objetivos organizacionais, a reputação institucional e a capacidade de cumprir metas (como o plano plurianual).
 - <font color="#1f497d">Risco operacional</font>: ligado a falhas em processos, pessoas, sistemas ou infraestrutura.
 - <font color="#c0504d">Risco tático</font>: normalmente associado à execução de planos e ações intermediárias, mais de curto/médio prazo.
 - <font color="#9bbb59">Risco financeiro:</font> referente a impactos em receitas, despesas, orçamento, endividamento, etc.
@@ -1102,9 +1102,9 @@ Resposta correta: A **) estratégico**.
 
 **OGP** (Open Government Partnership, Parceria para Governo Aberto, p. 41): iniciativa internacional para difundir práticas de transparência, acesso à informação e participação social. Criada em <mark style="background:#fff88f">20/09/2011</mark> por **8 fundadores**: Brasil, Estados Unidos, Inglaterra, África do Sul, Noruega, México, Filipinas e Indonésia. O Brasil é tido como protagonista no tema (p. 42).
 
-- **Plano de Ação Nacional** (p. 42): onde cada país fixa os compromissos com a Parceria e as estratégias para cumpri-los, executados por um ou mais órgãos e alinhados aos princípios.
+- **Plano de Ação Nacional** (p. 42): <mark style="background:#fff88f">onde cada país fixa os compromissos</mark> com a Parceria e as estratégias para cumpri-los, executados por um ou mais órgãos e alinhados aos princípios.
 - **Ingresso** (p. 42): endossar a **Declaração de Governo Aberto**, atender aos critérios de elegibilidade e passar na "verificação de valores".
-- **Os 4 objetivos da Declaração** (p. 42), um para cada princípio: aumentar a disponibilidade de informações sobre as atividades do governo; implementar os mais altos padrões de integridade profissional; apoiar a participação social; ampliar o acesso a novas tecnologias para abertura e prestação de contas.
+- **Os 4 objetivos da Declaração** (p. 42), <mark style="background:#fff88f">um para cada princípio</mark>: aumentar a disponibilidade de informações sobre as atividades do governo; implementar os mais altos padrões de integridade profissional; apoiar a participação social; ampliar o acesso a novas tecnologias para abertura e prestação de contas.
 
 > [!tip]- Lupa: governo aberto × transparência
 > **A ideia:** transparência é só um dos 4 princípios; governo aberto soma prestação de contas, participação e tecnologia.
@@ -1315,9 +1315,9 @@ III - que exijam **trabalhos adicionais de análise, interpretação ou consoli
 | **Reservada** | <mark style="background:#fff88f">5 anos</mark> |
 
 - O prazo corre da **produção** da informação, não da classificação (p. 14).
-- Informação que ponha em risco a segurança do Presidente, do Vice e de cônjuges e filhos é **reservada** até o fim do mandato em exercício ou do último, em caso de reeleição (p. 14).
+- Informação que ponha em risco a segurança do Presidente, do Vice e de cônjuges e filhos é <mark style="background:#fff88f">**reservada**</mark> <span class="g-prazo">até o fim do mandato</span> em exercício ou do último, em caso de reeleição (p. 14).
 - A negativa de acesso tem de ser fundamentada (p. 14); informação **parcialmente** sigilosa é fornecida em parte (p. 17).
-- **Revisão** (p. 17): ultrassecretas e secretas são revistas em até **2 anos**, sob pena de acesso público automático; no âmbito federal, a **Comissão Mista de Reavaliação** pode rever o grau a qualquer tempo.
+- **Revisão** (p. 17): ultrassecretas e secretas são revistas em até **2 anos**, sob pena de acesso público automático; no âmbito federal, a <span class="g-comp">**Comissão Mista de Reavaliação**</span> pode rever o grau a qualquer tempo.
 
 > [!tip]- Lupa: contar o prazo do sigilo
 > **A ideia:** o relógio começa quando a informação nasce, não quando recebe o carimbo.
@@ -1582,8 +1582,8 @@ O estágio conectado tem 5 tipos de conexão (p. 8): **horizontais** (entre agê
 
 **Conceitos do art. 4º** (p. 31):
 - **governo digital**: abordagem de gestão para transformar as organizações públicas com tecnologias digitais, para entregar **valor público**;
-- **transformação digital de governo**: uso das tecnologias para atender o cidadão com eficiência, integrar serviços e políticas e promover transparência;
-- **infraestruturas públicas digitais (IPD)**: soluções estruturantes transversais, em rede, de interesse público, com **universalidade e interoperabilidade**, usáveis por entidades públicas e privadas, integrando canais físicos e digitais. Exemplos: Plataforma gov.br e Conecta gov.br (p. 35).
+- **transformação digital de governo**: <mark style="background:#fff88f">uso das tecnologias para atender o cidadão com eficiência</mark>, integrar serviços e políticas e promover transparência;
+- **infraestruturas públicas digitais (IPD)**: soluções estruturantes transversais, em rede, de interesse público, com <mark style="background:#fff88f">**universalidade e interoperabilidade**</mark>, usáveis por entidades <mark style="background:#fff88f">públicas e privadas</mark>, integrando canais físicos e digitais. Exemplos: Plataforma gov.br e Conecta gov.br (p. 35).
 
 **Estratégia 2024–2027** (p. 31–33): objetivo geral, um Estado **inclusivo, eficaz, proativo, participativo e sustentável** (art. 8º); 10 objetivos específicos (art. 9º), entre eles identificação única e nacional associada à **Carteira de Identidade Nacional**, reúso ético de dados e competências digitais. **7 prioridades** (art. 10): estratégias de governo digital em todos os entes; autenticação gov.br e Serviço de Identificação do Cidadão; apoio à transformação digital dos Municípios; processo administrativo eletrônico baseado no **PEN**; capacitação em inovação, governo digital e governo aberto; saúde e educação; compartilhamento seguro de dados por plataformas interoperáveis.
 
@@ -1597,7 +1597,7 @@ O estágio conectado tem 5 tipos de conexão (p. 8): **horizontais** (entre agê
 **Estratégia Federal de Governo Digital (EFGD) 2024–2027** (PDF p. 36): instituída pelo Decreto 12.198/2024 junto com a **Infraestrutura Nacional de Dados (IND)**, para a administração federal **direta, autárquica e fundacional**. Os **6 princípios** (p. 36–38) são os da lista no topo deste tópico: eficiente e sustentável; inteligente e inovador; centrado no cidadão e inclusivo; confiável e seguro; integrado e colaborativo; transparente, aberto e participativo.
 
 **Competências** (p. 38–39):
-- **Secretaria de Governo Digital** (art. 3º): publicar princípios, objetivos e iniciativas; coordenar e monitorar a EFGD; acompanhar os Planos de Transformação Digital; ofertar subsidiariamente soluções compartilhadas; definir normas técnicas; incentivar as IPD; capacitar as equipes com a Enap.
+- **Secretaria de Governo Digital** (art. 3º): publicar princípios, objetivos e iniciativas; coordenar e monitorar a EFGD; acompanhar os Planos de Transformação Digital; <mark style="background:#fff88f">ofertar subsidiariamente soluções compartilhadas</mark>; definir normas técnicas; incentivar as IPD; capacitar as equipes com a Enap.
 - **Secretaria-Executiva do MGI** (art. 4º): supervisionar a execução e **pactuar** os Planos de Transformação Digital com os órgãos.
 
 **Comitê de Governança Digital** (art. 5º, p. 39): cada órgão institui um, ou colegiado equivalente, para deliberar sobre governo digital e recursos de TIC; ele **aprova** os instrumentos de planejamento.
@@ -1637,30 +1637,30 @@ Outros que costumam aparecer: plataforma única (II); linguagem clara (VII); int
 > [!quote]- Texto literal: Lei 14.129/2021, art. 3º (transcrito no PDF, p. 40–42)
 > São princípios e diretrizes do Governo Digital e da eficiência pública:
 > I - a desburocratização, a modernização, o fortalecimento e a simplificação da relação do poder público com a sociedade, mediante serviços digitais, acessíveis inclusive por dispositivos móveis;
-> II - a disponibilização em plataforma única do acesso às informações e aos serviços públicos, observadas as restrições legalmente previstas e sem prejuízo, quando indispensável, da prestação de caráter presencial;
-> III - a possibilidade aos cidadãos, às pessoas jurídicas e aos outros entes públicos de demandar e de acessar serviços públicos por meio digital, sem necessidade de solicitação presencial;
+> II - a disponibilização em <mark>plataforma única</mark> do acesso às informações e aos serviços públicos, observadas as restrições legalmente previstas e <span class="g-cond">sem prejuízo, quando indispensável</span>, da prestação de caráter presencial;
+> III - a possibilidade aos cidadãos, às pessoas jurídicas e aos outros entes públicos de demandar e de acessar serviços públicos por meio digital, <span class="g-cond">sem necessidade de solicitação presencial</span>;
 > IV - a transparência na execução dos serviços públicos e o monitoramento da qualidade desses serviços;
 > V - o incentivo à participação social no controle e na fiscalização da administração pública;
-> VI - o dever do gestor público de prestar contas diretamente à população sobre a gestão dos recursos públicos;
+> VI - o dever do gestor público de <mark>prestar contas diretamente à população</mark> sobre a gestão dos recursos públicos;
 > VII - o uso de linguagem clara e compreensível a qualquer cidadão;
 > VIII - o uso da tecnologia para otimizar processos de trabalho da administração pública;
-> IX - a atuação integrada entre os órgãos e as entidades envolvidos na prestação e no controle dos serviços públicos, com o compartilhamento de dados pessoais em ambiente seguro quando for indispensável para a prestação do serviço, nos termos da Lei nº 13.709, de 14 de agosto de 2018 (Lei Geral de Proteção de Dados Pessoais), e, quando couber, com a transferência de sigilo, nos termos do art. 198 da Lei nº 5.172, de 25 de outubro de 1966 (Código Tributário Nacional), e da Lei Complementar nº 105, de 10 de janeiro de 2001;
+> IX - a atuação integrada entre os órgãos e as entidades envolvidos na prestação e no controle dos serviços públicos, com o compartilhamento de dados pessoais em ambiente seguro <span class="g-cond">quando for indispensável para a prestação do serviço</span>, nos termos da Lei nº 13.709, de 14 de agosto de 2018 (Lei Geral de Proteção de Dados Pessoais), e, <span class="g-cond">quando couber</span>, com a transferência de sigilo, nos termos do art. 198 da Lei nº 5.172, de 25 de outubro de 1966 (Código Tributário Nacional), e da Lei Complementar nº 105, de 10 de janeiro de 2001;
 > X - a simplificação dos procedimentos de solicitação, oferta e acompanhamento dos serviços públicos, com foco na universalização do acesso e no autosserviço;
-> XI - a eliminação de formalidades e de exigências cujo custo econômico ou social seja superior ao risco envolvido;
-> XII - a imposição imediata e de uma única vez ao interessado das exigências necessárias à prestação dos serviços públicos, justificada exigência posterior apenas em caso de dúvida superveniente;
-> XIII - a vedação de exigência de prova de fato já comprovado pela apresentação de documento ou de informação válida;
+> XI - a eliminação de formalidades e de exigências cujo custo econômico ou social seja <span class="g-cond">superior ao risco</span> envolvido;
+> XII - a <mark>imposição imediata e de uma única vez</mark> ao interessado das exigências necessárias à prestação dos serviços públicos, justificada exigência posterior <span class="g-cond">apenas em caso de dúvida superveniente</span>;
+> XIII - a vedação de exigência de prova de <mark>fato já comprovado</mark> pela apresentação de documento ou de informação válida;
 > XIV - a interoperabilidade de sistemas e a promoção de dados abertos;
-> XV - a presunção de boa-fé do usuário dos serviços públicos;
-> XVI - a permanência da possibilidade de atendimento presencial, de acordo com as características, a relevância e o público-alvo do serviço;
+> XV - a <mark>presunção de boa-fé</mark> do usuário dos serviços públicos;
+> XVI - a <mark>permanência da possibilidade de atendimento presencial</mark>, de acordo com as características, a relevância e o público-alvo do serviço;
 > XVII - a proteção de dados pessoais, nos termos da Lei nº 13.709, de 14 de agosto de 2018 (Lei Geral de Proteção de Dados Pessoais);
 > XVIII - o cumprimento de compromissos e de padrões de qualidade divulgados na Carta de Serviços ao Usuário;
 > XIX - a acessibilidade da pessoa com deficiência ou com mobilidade reduzida, nos termos da Lei nº 13.146, de 6 de julho de 2015 (Estatuto da Pessoa com Deficiência);
 > XX - o estímulo a ações educativas para qualificação dos servidores públicos para o uso das tecnologias digitais e para a inclusão digital da população;
 > XXI - o apoio técnico aos entes federados para implantação e adoção de estratégias que visem à transformação digital da administração pública;
 > XXII - o estímulo ao uso das assinaturas eletrônicas nas interações e nas comunicações entre órgãos públicos e entre estes e os cidadãos;
-> XXIII - a implantação do governo como plataforma e a promoção do uso de dados, preferencialmente anonimizados, por pessoas físicas e jurídicas de diferentes setores da sociedade, resguardado o disposto nos arts. 7º e 11 da Lei nº 13.709, de 14 de agosto de 2018 (Lei Geral de Proteção de Dados Pessoais), com vistas, especialmente, à formulação de políticas públicas, de pesquisas científicas, de geração de negócios e de controle social;
+> XXIII - a implantação do governo como plataforma e a promoção do uso de dados, <mark>preferencialmente anonimizados</mark>, por pessoas físicas e jurídicas de diferentes setores da sociedade, resguardado o disposto nos arts. 7º e 11 da Lei nº 13.709, de 14 de agosto de 2018 (Lei Geral de Proteção de Dados Pessoais), com vistas, especialmente, à formulação de políticas públicas, de pesquisas científicas, de geração de negócios e de controle social;
 > XXIV - o tratamento adequado a idosos, nos termos da Lei nº 10.741, de 1º de outubro de 2003 (Estatuto do Idoso);
-> XXV - a adoção preferencial, no uso da internet e de suas aplicações, de tecnologias, de padrões e de formatos abertos e livres, conforme disposto no inciso V do caput do art. 24 e no art. 25 da Lei nº 12.965, de 23 de abril de 2014 (Marco Civil da Internet); e
+> XXV - a <mark>adoção preferencial</mark>, no uso da internet e de suas aplicações, de tecnologias, de padrões e de formatos abertos e livres, conforme disposto no inciso V do caput do art. 24 e no art. 25 da Lei nº 12.965, de 23 de abril de 2014 (Marco Civil da Internet); e
 > XXVI - a promoção do desenvolvimento tecnológico e da inovação no setor público.
 
 > [!tip]- Lupa: digital sem abandonar o presencial
@@ -1687,8 +1687,8 @@ Outros que costumam aparecer: plataforma única (II); linguagem clara (VII); int
 **Conceito** *(TCU, *Referencial de Controle de Políticas Públicas*, 2020, p. 14–16)*:
 
 - Thomas Dye: política pública é <mark style="background:rgba(255,0,0,0.25)">"tudo aquilo que os governos escolhem fazer ou deixar de fazer"</mark>; Heidemann também conta a **omissão deliberada** como política. Guy Peters: a soma das ações do governo, diretas ou por agentes, que influenciam a vida dos cidadãos (p. 14).
-- Definição do TCU: conjunto de intervenções e diretrizes de atores governamentais que visam tratar, ou não, problemas públicos e que requerem, usam ou afetam recursos públicos; abordagem **estatista** (estadocêntrica). Vale também a política não escrita em ato normativo (p. 14).
-- **Origem do campo:** Lasswell (1951, processo decisório); Simon (racionalidade limitada); Lindblom, anos 60 (**incrementalismo**: pequenos ciclos ajustados continuamente); Cohen, March e Olsen (1972, **lata do lixo**); Pressman e Wildavsky (1973: a implementação transforma a política) (p. 15).
+- Definição do TCU: conjunto de intervenções e diretrizes de atores governamentais <mark style="background:rgba(255,0,0,0.25)">que visam tratar, ou não, problemas públicos</mark> e que requerem, usam ou afetam recursos públicos; <mark style="background:#fff88f">abordagem **estatista**</mark> (estadocêntrica). <mark style="background:#fff88f">Vale também a política não escrita</mark> em ato normativo (p. 14).
+- **Origem do campo:** Lasswell (1951, processo decisório); Simon (racionalidade limitada); Lindblom, anos 60 (<mark style="background:#fff88f">**incrementalismo**</mark>: pequenos ciclos ajustados continuamente); Cohen, March e Olsen (1972, <mark style="background:#fff88f">**lata do lixo**</mark>); Pressman e Wildavsky (1973: a implementação transforma a política) (p. 15).
 - **Top-down × nível de rua:** para Lipsky (1980), a decisão <mark style="background:rgba(255,0,0,0.25)">não se restringe à formulação</mark>, como na visão tradicional **top-down**: os **burocratas de nível de rua**, que implementam, adaptam a política com discricionariedade em situações concretas e imprevisíveis (p. 15–16).
 
 **Ciclo de políticas públicas** *(TCU, *Referencial de Controle de Políticas Públicas*, 2020, p. 25–27)*: é um **modelo**, simplificação da realidade, com estágios e fases <mark style="background:rgba(255,0,0,0.25)">não necessariamente sequenciais</mark>. O do TCU tem <mark style="background:rgba(255,0,0,0.25)">3 estágios e 9 fases</mark>:
@@ -1699,8 +1699,8 @@ Outros que costumam aparecer: plataforma única (II); linguagem clara (VII); int
 | **Implementação** | estruturação da governança e gestão; alocação e gestão de recursos orçamentários e financeiros; operação e monitoramento |
 | **Avaliação** | avaliação (pode anteceder, correr em paralelo ou vir depois dos demais); extinção |
 
-- **Extinção:** quando o problema é visto como resolvido, quando programas e leis são vistos como ineficazes ou quando o problema, mesmo sem solução, sai da agenda (p. 27).
-- **Ciclo clássico** (Baptista, 2012, nota 19): identificação do problema → agenda → formulação de propostas → legitimação (muitas vezes, a proposta vira lei) → implementação → avaliação (p. 25).
+- **Extinção:** quando o problema é visto como resolvido, quando programas e leis são vistos como ineficazes ou quando o problema, <mark style="background:rgba(255,0,0,0.25)">mesmo sem solução, sai da agenda</mark> (p. 27).
+- **Ciclo clássico** (Baptista, 2012, nota 19): identificação do problema → agenda → formulação de propostas → <mark style="background:#fff88f">legitimação</mark> (muitas vezes, a proposta vira lei) → implementação → avaliação (p. 25).
 
 **Análise de alternativas e tomada de decisão** *(TCU, *Referencial de Controle de Políticas Públicas*, 2020, p. 37–40)*: pelo modelo britânico, desenha-se a lógica de intervenção, levanta-se uma **lista longa** de alternativas, filtra-se a **lista curta** das viáveis e escolhe-se por critérios ponderados (**custo-benefício**, **custo-efetividade**), sempre comparando com a <mark style="background:rgba(255,0,0,0.25)">opção de não intervir (contrafactual)</mark>. A decisão ocorre numa arena com grupos de pressão; a racionalidade é muitas vezes limitada, com ajustes sucessivos (incremental) e restrições de contexto (fluxos múltiplos) (p. 38).
 
@@ -1775,8 +1775,8 @@ Modelos de tomada de decisão (Quadro 2, Bobbio apud Secchi, p. 39):
 **Papel das instituições** (neoinstitucionalismo; Souza, p. 37–40):
 - Instituições são <mark style="background:rgba(255,0,0,0.25)">regras formais e informais</mark> que moldam o comportamento dos atores (p. 38–39).
 - Tornam o curso de certas políticas **mais fácil** que o de outras, redefinem as alternativas e mudam a posição relativa dos atores (p. 39).
-- A luta por poder e recursos é **mediada** por instituições políticas e econômicas, que privilegiam alguns grupos; sozinhas não explicam tudo (p. 39–40).
-- **Escolha racional:** pede incentivos seletivos contra a captura (p. 37). **Histórico e estruturalista:** instituições moldam as preferências; a ação também depende de percepções, papéis, identidades e ideias (p. 37–38).
+- A luta por poder e recursos é <mark style="background:#fff88f">**mediada** por instituições</mark> políticas e econômicas, que privilegiam alguns grupos; sozinhas não explicam tudo (p. 39–40).
+- **Escolha racional:** pede <mark style="background:#fff88f">incentivos seletivos contra a captura</mark> (p. 37). **Histórico e estruturalista:** <mark style="background:#fff88f">instituições moldam as preferências</mark>; a ação também depende de percepções, papéis, identidades e ideias (p. 37–38).
 
 **Tipologia de Lowi** (1964; 1972): <mark style="background:#fff88f">"a política pública faz a política"</mark>, ou seja, cada tipo gera apoios, vetos e arenas diferentes (Souza, p. 28).
 
@@ -1815,7 +1815,7 @@ Modelos de tomada de decisão (Quadro 2, Bobbio apud Secchi, p. 39):
   - <mark style="background:rgba(255,0,0,0.25)">in itinere</mark> (de implementação): durante; gerencia problemas e riscos, otimiza operações e custos;
   - <mark style="background:rgba(255,0,0,0.25)">ex post</mark>: depois; mede efeitos concretos (relevância, utilidade, resultados, impactos, sustentabilidade) e orienta continuar, otimizar ou extinguir.
 - **Tipos** (p. 98): <mark style="background:rgba(255,0,0,0.25)">7 comuns</mark>: eficiência, eficácia, efetividade, economicidade, impacto, sustentabilidade e meta-avaliação; o GUID 9020 da Intosai acrescenta **relevância** e **utilidade**. A OCDE (1991) propôs 5 dimensões: eficácia, efetividade, eficiência, relevância e sustentabilidade.
-- **Relevância × utilidade** (p. 99): relevância = objetivos adequados às necessidades que a política quis enfrentar; utilidade = se a política **valeu a pena**, com todos os efeitos, inclusive os não previstos; liga-se ao **valor público**.
+- **Relevância × utilidade** (p. 99): relevância = <mark style="background:#fff88f">objetivos adequados às necessidades</mark> que a política quis enfrentar; utilidade = <mark style="background:#fff88f">se a política **valeu a pena**</mark>, com todos os efeitos, inclusive os não previstos; liga-se ao **valor público**.
 - **Efetividade e impacto** (p. 99): <mark class="prova" style="background:rgba(0,170,170,0.28)">efetividade = resultados atribuíveis à intervenção</mark> (impactos observados) × objetivos (impactos esperados): a alteração da realidade. Vai além da **eficácia** (metas de produção e atendimento). Exige mostrar <mark style="background:rgba(255,0,0,0.25)">causalidade, comparando com o que aconteceria sem o programa (contrafactual)</mark>; esse é o selo da **avaliação de impacto**.
 
 > [!tip]- Lupa: eficácia, efetividade, impacto e utilidade
@@ -1846,10 +1846,10 @@ Modelos de tomada de decisão (Quadro 2, Bobbio apud Secchi, p. 39):
 **A ideia em uma frase:** governança em políticas públicas é <mark style="background:#fff88f">o arranjo de papéis, regras e estruturas</mark> que condiciona como a política é formulada, implementada e avaliada.
 
 - **Governança em políticas públicas** (Referencial para Avaliação de Governança em Políticas Públicas do TCU, 2014): <mark style="background:rgba(255,0,0,0.25)">os arranjos institucionais que condicionam a forma pela qual as políticas são formuladas, implementadas e avaliadas</mark>: estruturas, processos, mecanismos, princípios, regras e normas (p. 58).
-- A fase de **estruturação da governança e gestão** (implementação) define os arranjos institucionais e a estratégia de implementação: papéis e responsabilidades em documento público, estruturas decisórias e consultivas (p. 57–58).
-- **Sistema de monitoramento e avaliação:** estruturas, processos, tecnologias e recursos que apresentam evidência quantificável do problema, de sua evolução e dos resultados e impactos (p. 58).
+- A fase de **estruturação da governança e gestão** (implementação) <mark style="background:#fff88f">define os arranjos institucionais</mark> e a estratégia de implementação: papéis e responsabilidades em documento público, estruturas decisórias e consultivas (p. 57–58).
+- **Sistema de monitoramento e avaliação:** estruturas, processos, tecnologias e recursos que apresentam <mark style="background:#fff88f">evidência quantificável</mark> do problema, de sua evolução e dos resultados e impactos (p. 58).
 - **Plano de implementação** (*business case*): sintetiza a estratégia, com objetivos, indicadores, metas, custos e recursos (p. 58).
-- **Boas práticas:** institucionalizar coordenação e coerência, gestão operacional, gestão de risco e controle interno, M&A e accountability; e elaborar o plano de implementação (escopo, dados, tempo, recursos, contratações, custos, qualidade, riscos, partes interessadas, comunicação, integração) (p. 58).
+- **Boas práticas:** <mark style="background:#fff88f">institucionalizar coordenação e coerência</mark>, gestão operacional, gestão de risco e controle interno, M&A e accountability; e elaborar o plano de implementação (escopo, dados, tempo, recursos, contratações, custos, qualidade, riscos, partes interessadas, comunicação, integração) (p. 58).
 
 > [!info]- Ponte
 > - [[#Governança: conceito e aspectos]] e [[#Sistema e instâncias de governança (TCU)]]: governança pública em geral, pelo PDF do curso.
@@ -1899,10 +1899,10 @@ Modelos de tomada de decisão (Quadro 2, Bobbio apud Secchi, p. 39):
 **Fraude × corrupção (Referencial TCU, como transcrito no PDF Aud. 20, p. 5):**
 - No **sentido penal estrito**, corrupção **ativa** (oferecer) e **passiva** (solicitar) vantagem indevida; no cotidiano, é termo guarda-chuva.
 - **Transparência Internacional:**
-  - **grande**: no alto nível de governo, distorce políticas e o funcionamento central do Estado, com somas expressivas, envolvendo classe política, altos funcionários e elite empresarial;
-  - **pequena**: pequenos valores, de forma isolada, abuso diário de servidores de nível baixo e médio no contato com o cidadão (hospitais, escolas, polícia);
-  - **política**: manipulação de políticas, instituições e regras na alocação de recursos pelos decisores políticos, para manter poder, status e riqueza.
-- **Corrupção sistêmica:** criada ou estimulada pelo **próprio sistema** (ineficiência, falta de rigor, informalidade ou burocracia em excesso); suborno como prática corrente, alta tolerância, instituições fracas, Judiciário não independente, sem supervisão legislativa, sociedade civil e mídia inativas.
+  - **grande**: no alto nível de governo, <mark style="background:#fff88f">distorce políticas e o funcionamento central do Estado</mark>, com somas expressivas, envolvendo classe política, altos funcionários e elite empresarial;
+  - **pequena**: pequenos valores, de forma isolada, <mark style="background:#fff88f">abuso diário de servidores de nível baixo e médio</mark> no contato com o cidadão (hospitais, escolas, polícia);
+  - **política**: <mark style="background:#fff88f">manipulação de políticas, instituições e regras</mark> na alocação de recursos pelos decisores políticos, para manter poder, status e riqueza.
+- **Corrupção sistêmica:** criada ou estimulada pelo <mark style="background:#fff88f">**próprio sistema**</mark> (ineficiência, falta de rigor, informalidade ou burocracia em excesso); suborno como prática corrente, alta tolerância, instituições fracas, Judiciário não independente, sem supervisão legislativa, sociedade civil e mídia inativas.
 
 > [!info]- Ponte
 > - [[P1 - Auditoria#Mecanismos de combate: prevenção, detecção, investigação, correção e monitoramento]]: os 5 mecanismos de combate do Referencial TCU.
@@ -1945,7 +1945,7 @@ A participação e o controle social podem ocorrer tanto no **planejamento** qua
 
 - **Gohn**: instrumentos de expressão, representação e participação; integram-se por lei aos órgãos do Executivo (p. 8).
 - Os conselhos **não pertencem** nem à sociedade nem ao Estado: os dois lados são **corresponsáveis** pelas decisões (p. 8).
-- **Carneiro**: estruturas jurídico-constitucionais **permanentes**, com representação **paritária** e amplos poderes de controle; instrumentos de **accountability societal** de institucionalidade híbrida (p. 8).
+- **Carneiro**: estruturas jurídico-constitucionais <mark style="background:#fff88f">**permanentes**</mark>, com representação <mark style="background:#fff88f">**paritária**</mark> e amplos poderes de controle; instrumentos de <mark style="background:#fff88f">**accountability societal**</mark> de institucionalidade híbrida (p. 8).
 - **Tatagiba**: uma das principais experiências de democracia participativa no Brasil, presente na maioria dos municípios (p. 9).
 
 Atuam nas **três esferas** e em várias áreas: saúde, educação, assistência social, meio ambiente, moradia (p. 9).
@@ -1976,10 +1976,10 @@ Atuam nas **três esferas** e em várias áreas: saúde, educação, assistênci
 **Covas, síntese das características** (PDF p. 10–11):
 - **Órgãos colegiados**, de deliberação conjunta entre poder público e sociedade.
 - **Permanentes**: previstos na Constituição, criados por lei.
-- **Paritários**: igual número de representantes do governo, em geral escolhidos pelo chefe do Executivo, e da sociedade civil, definidos pela lei (ONGs, associações, sindicatos).
+- **Paritários**: <mark style="background:#fff88f">igual número de representantes</mark> do governo, em geral escolhidos pelo chefe do Executivo, e da sociedade civil, definidos pela lei (ONGs, associações, sindicatos).
 - Formulam, supervisionam e avaliam políticas nas três esferas.
-- **Previsão legislativa**: a lei define atribuições, mandatos e funções. As funções são **fiscalizatória**, **mobilizadora**, **deliberativa** e **consultiva**.
-- **Serviço relevante**: os conselheiros **não recebem remuneração** nem gratificação. Em vários conselhos (Fundeb, assistência social, saúde), não podem ocupar cargo de livre nomeação na área.
+- **Previsão legislativa**: a lei define atribuições, mandatos e funções. As funções são <mark style="background:#fff88f">**fiscalizatória**</mark>, **mobilizadora**, **deliberativa** e **consultiva**.
+- **Serviço relevante**: os conselheiros <mark style="background:rgba(255,0,0,0.25)">**não recebem remuneração**</mark> nem gratificação. Em vários conselhos (Fundeb, assistência social, saúde), <span class="g-cond">não podem ocupar cargo de livre nomeação</span> na área.
 - Sujeitam-se à fiscalização dos **Tribunais de Contas**.
 
 **Conselho de Gestão Fiscal** (LRF, art. 67, transcrito no PDF, p. 11–12): acompanha e avalia, de forma permanente, a política e a operacionalidade da gestão fiscal. Reúne representantes de **todos os Poderes e esferas**, do **Ministério Público** e de entidades técnicas da sociedade. Visa:
@@ -2002,12 +2002,12 @@ Ainda institui premiação para titulares de Poder com resultados meritórios (�
 
 - A população define, **anualmente**, prioridades de investimento (p. 13).
 - Fortalece a cidadania, a transparência e a prestação de contas, e ajuda a reduzir a corrupção e o mau gasto (p. 13).
-- Só **parte** dos recursos de investimento vai a decisão; a participação ocorre na **elaboração** e muito timidamente na fiscalização (Paludo, p. 13).
+- <mark style="background:#fff88f">Só **parte** dos recursos</mark> de investimento vai a decisão; a participação ocorre na **elaboração** e muito timidamente na fiscalização (Paludo, p. 13).
 
 **Base normativa** (como transcrita no PDF, p. 14):
 - LRF, art. 48, § 1º, I: incentivo à participação popular e audiências públicas na elaboração dos planos, da LDO e dos orçamentos.
 - CF, art. 29, XIII: cooperação das associações representativas no planejamento municipal (alguns autores veem aí a base constitucional).
-- Estatuto da Cidade (Lei 10.257/2001): a gestão orçamentária participativa, com debates, audiências e consultas sobre PPA, LDO e LOA, é **condição obrigatória** para a Câmara aprovar essas leis.
+- Estatuto da Cidade (Lei 10.257/2001): a gestão orçamentária participativa, com debates, audiências e consultas sobre PPA, LDO e LOA, é <mark style="background:#fff88f">**condição obrigatória**</mark> para a Câmara aprovar essas leis.
 
 **Abrangência** (p. 14): **municipal** e, excepcionalmente, **estadual**. No nível **federal** não há orçamento participativo: as tentativas a partir do PPA 2004–2007 e as audiências regionais da Câmara não o configuram (Paludo).
 
@@ -2064,15 +2064,15 @@ A **LRF** também prevê audiências públicas na elaboração e discussão dos 
 
 **Características**:
 - **Chiavenato** (p. 8): visão própria e clara, paixão, persistência, risco com prudência, pensamento positivo, decisão.
-- **Leite** (p. 9): aceitação **moderada** de risco, responsabilidade individual, dinheiro como medida do resultado, previsão do futuro, aptidão para organizar.
-- **Espírito empreendedor, segundo Chiavenato** (p. 9): **necessidade de realização**, **disposição para assumir riscos** (até onde há controle pessoal, sem depender da sorte) e **autoconfiança**.
+- **Leite** (p. 9): <mark style="background:#fff88f">aceitação **moderada** de risco</mark>, responsabilidade individual, dinheiro como medida do resultado, previsão do futuro, aptidão para organizar.
+- **Espírito empreendedor, segundo Chiavenato** (p. 9): <mark style="background:#fff88f">**necessidade de realização**</mark>, **disposição para assumir riscos** (até onde há controle pessoal, <mark style="background:rgba(255,0,0,0.25)">sem depender da sorte</mark>) e **autoconfiança**.
 
 ### Inovação, Hélice Tríplice e Manual de Oslo
 - [ ] status [dom:: 0] [peso:: 2]
 
 **Inovação** (PDF p. 10–11): fazer algo novo e diferente que gere valor. Classificações:
 - **Incremental** (melhora algo existente) × **radical** (cria algo novo). Exemplo do PDF: a internet foi radical; a banda larga, incremental.
-- **Chiavenato**: **evolucionária** (gradual), **revolucionária** (drástica, rompe paradigmas) e **disruptiva** (começa mais barata e inferior, num espaço que os líderes ignoram, e depois os desloca).
+- **Chiavenato**: **evolucionária** (gradual), **revolucionária** (drástica, rompe paradigmas) e **disruptiva** (<mark style="background:#fff88f">começa mais barata e inferior</mark>, num espaço que os líderes ignoram, e depois os desloca).
 
 **Mudança × criatividade × inovação** (p. 11–12): mudança é passar de um estado a outro; criatividade é **gerar** ideias; inovação é **pôr em prática** e gerar valor. A inovação depende da criatividade.
 
@@ -2212,7 +2212,7 @@ Por isso o setor público fica mais empreendedor sem virar empresa (p. 35).
 **Fatores a combater no setor público** (PDF p. 39–40): hierarquia excessiva, descontinuidade, rotinas, burocracia, paternalismo, patrimonialismo, clientelismo e inflexibilidade.
 
 **Instrumentos de participação** (p. 41–42):
-- **Conselhos de gestão**: canais plurais e autônomos de sociedade e poder público, vinculados ao Executivo. Podem ser **consultivos** (opinam), **deliberativos** (decidem), **normativos** (fixam diretrizes) ou **fiscalizadores** (controlam a execução).
+- **Conselhos de gestão**: canais plurais e autônomos de sociedade e poder público, <mark style="background:#fff88f">vinculados ao Executivo</mark>. Podem ser **consultivos** (opinam), **deliberativos** (decidem), **normativos** (fixam diretrizes) ou **fiscalizadores** (controlam a execução).
 - **Orçamento participativo**: a população decide a alocação de **parte** dos recursos; predomina no âmbito **municipal**, excepcionalmente estadual.
 
 **Novas lideranças** (p. 43–45): primeiro mudar a legislação para dar liberdade ao gestor (recursos, parcerias, recompensas), depois formar o espírito empreendedor. O líder mantém a **atenção disciplinada** da equipe diante de problemas adaptativos. **Liderança × chefia**: o líder influencia por qualidades pessoais (processo informal); o chefe usa a **posição hierárquica** (autoridade formal). Um não é necessariamente o outro.
@@ -2234,9 +2234,9 @@ Por isso o setor público fica mais empreendedor sem virar empresa (p. 35).
 
 A **gestão para resultados (GPR)** nasce dentro da **administração pública gerencial** (Nova Gestão Pública), que surge na segunda metade do século XX com a crise do Estado de bem-estar e a **crise fiscal** (PDF p. 4).
 
-- Inspirada na empresa privada, contrapõe-se ao formalismo da burocracia, mas **incorpora** princípios dela: avaliação sistemática, recompensa pelo desempenho e capacitação permanente. Acrescenta orientação ao **cidadão-cliente**, **controle por resultados** e **competição administrada** (p. 4).
+- Inspirada na empresa privada, contrapõe-se ao formalismo da burocracia, <mark style="background:rgba(255,0,0,0.25)">mas **incorpora** princípios dela</mark>: avaliação sistemática, recompensa pelo desempenho e capacitação permanente. Acrescenta orientação ao **cidadão-cliente**, **controle por resultados** e <mark style="background:#fff88f">**competição administrada**</mark> (p. 4).
 - Foco nos **fins**, não nos meios: o controle passa a ser nos resultados, e não só nos processos (p. 5).
-- **Bresser-Pereira**: orientada ao cidadão e a resultados; pressupõe confiança **real, ainda que limitada**, em políticos e servidores; usa **descentralização** e incentivo à criatividade e à inovação (p. 5).
+- **Bresser-Pereira**: orientada ao cidadão e a resultados; pressupõe confiança <mark style="background:rgba(255,0,0,0.25)">**real, ainda que limitada**</mark>, em políticos e servidores; usa **descentralização** e incentivo à criatividade e à inovação (p. 5).
 
 **Pimenta, 8 princípios das reformas gerenciais** (p. 6–7): foco no cidadão, descentralização (com horizontalização), accountability, desburocratização, competitividade (quebrar monopólios), ética, transparência e profissionalismo.
 
@@ -2255,8 +2255,8 @@ A **gestão para resultados (GPR)** nasce dentro da **administração pública g
 **Paludo** (PDF p. 8–9): a GPR é uma ferramenta de monitoramento e avaliação das ações governamentais num sistema democrático.
 
 - **Introduzida** no Brasil pela reforma de 1995 (**PDRAE**).
-- **Formalizada** na administração federal pelos **programas** do **PPA 2000–2003** ("Avança Brasil"), que organizou as ações em programas com objetivos e metas.
-- **Programa**: instrumento que organiza a ação do governo para resolver um problema, atender uma demanda ou aproveitar uma oportunidade; é medido por indicadores.
+- **Formalizada** na administração federal pelos **programas** do <mark style="background:#fff88f">**PPA 2000–2003**</mark> ("Avança Brasil"), que organizou as ações em programas com objetivos e metas.
+- **Programa**: instrumento que organiza a ação do governo para resolver um problema, atender uma demanda ou aproveitar uma oportunidade; é <mark style="background:#fff88f">medido por indicadores</mark>.
 - **Gerente de programa**: o agente responsável pelo resultado, que resolve os problemas de implementação.
 
 **Dois aspectos essenciais** da GPR, qualquer que seja o caminho (p. 9):
@@ -2340,7 +2340,7 @@ O paradigma do cliente, apoiado na **PSO**, busca uma cultura que una servidores
 
 **Conceito** (PDF p. 19): ajuste entre o Poder Público e seus órgãos e entidades, ou entre ele e a sociedade civil, com **negociação de metas de desempenho**, para dar mais **flexibilidade e autonomia**. Fixa indicadores, responsabilidades, obrigações, recursos e metas: o "controle dos meios" cede ao **"controle dos fins"**.
 
-- **Instrumentos**: contrato de gestão, termo de parceria, acordo de desempenho, termo de compromisso e congêneres. O traço comum é a **pactuação de resultados** (p. 19).
+- **Instrumentos**: contrato de gestão, termo de parceria, acordo de desempenho, termo de compromisso e congêneres. O traço comum é a <mark style="background:#fff88f">**pactuação de resultados**</mark> (p. 19).
 - **Dentro do Poder Público**: amplia a capacidade interna de implementar políticas setoriais de forma coordenada.
 - **Com terceiros**: relação de fomento e parceria com a sociedade civil (p. 19).
 - **Gespública**: o contrato de gestão relaciona as secretarias formuladoras às entidades vinculadas (p. 20).
