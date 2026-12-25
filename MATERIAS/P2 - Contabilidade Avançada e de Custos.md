@@ -1022,6 +1022,25 @@ Os livros fiscais destinam-se ao controle, fiscalização e apuração de tribut
 - **Livros de Apuração do ICMS e IPI:** apuram o <mark style="background:#fff88f">confronto mensal</mark> entre o imposto a recuperar (crédito) e o imposto devido (débito) em virtude do princípio constitucional da não cumulatividade.
 - **LALUR (Livro de Apuração do Lucro Real) e LACS:** livro fiscal-societário obrigatório para <mark style="background:#fff88f">empresas tributadas pelo Lucro Real</mark> (Parte A: adições, exclusões e compensações ao lucro contábil; Parte B: controle de valores <mark style="background:#fff88f">que afetarão o lucro real futuro</mark>, como prejuízos fiscais acumulados a compensar).
 
+##### SPED Contábil: ECD, autenticação e diferença para a ECF
+
+**A ideia em uma frase:** a <mark>ECD</mark> leva a escrituração **contábil** ao SPED; a <mark>ECF</mark> demonstra a apuração do **IRPJ e da CSLL**. *(Sprint AFRFB, P2, p. 45)*
+
+| Ponto | ECD | ECF |
+| --- | --- | --- |
+| **Conteúdo** | Diário e Razão, com auxiliares; Balancetes Diários, Balanços e fichas de lançamento | apuração do IRPJ e da CSLL |
+| **O que substituiu** | os livros em papel | a <mark>DIPJ</mark> |
+| **Norma** | IN RFB 2.003/2021 | IN RFB 2.004/2021 |
+
+- **Autenticação:** comprovada pelo <mark>recibo de entrega</mark> emitido pelo SPED, que dispensa qualquer outra forma de autenticação.
+- ⚠️ A Receita Federal administra o sistema, mas <mark>não é o órgão de registro</mark> dos livros.
+
+> [!info] Fonte
+> Consultadas em 25/12/2026: [ECD no portal do SPED](https://www.gov.br/sped/pt-br/assuntos/escrituracoes-digitais/ecd), [serviço de entrega da ECD](https://www.gov.br/pt-br/servicos/entregar-escrituracao-contabil-digital) e [ECF no lugar da DIPJ](https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2015/julho/escrituracao-contabil-fiscal-ecf-substitui-a-dipj-a-partir-desse-ano). O texto das INs não foi lido.
+
+> [!info]- Ponte
+> - [[P1 - Auditoria#1.1 Conceitos de SPED e seus Módulos]]: o SPED e os módulos.
+
 ##### Guarda e Conservação de Livros e Documentos (Código Civil, art. 1.194)
 - A empresa é obrigada a conservar em boa guarda toda a escrituração contábil, livros, correspondências e documentos comprobatórios <mark style="background:rgba(255,0,0,0.25)">**enquanto não ocorrer a prescrição ou decadência**</mark> dos direitos e obrigações neles consubstanciados (Código Civil, art. 1.194 c/c CTN, art. 195, parágrafo único).
 - *Prazos de guarda de prova:* <span class="g-prazo">mínimo de **5 anos**</span> para a legislação tributária (prazo decadencial/prescricional do crédito tributário); <span class="g-prazo">**10 anos**</span> para o direito empresarial geral e responsabilidade societária; e **5 anos** para o FGTS (STF, Tema 608, ARE 709.212, de 13/11/2014, efeitos *ex nunc*; antes, 30 anos).
@@ -3797,6 +3816,11 @@ A correta mensuração do estoque depende da distinção entre **tributos por de
 >   `C – Fornecedores / Caixa = R$ 11.000`
 
 ⚠️ **Exclusão do ICMS da base de PIS e COFINS (Tema 69 STF):** o ICMS destacado na nota fiscal não integra a base de cálculo de PIS e COFINS nas operações de venda.
+
+**ICMS por substituição tributária:** a <mark>margem de valor agregado (MVA)</mark> é **somada** para formar a base de cálculo do imposto retido. *(Sprint AFRFB, P2, p. 27)*
+
+> [!info]- Ponte
+> - [[P2 - Direito Tributário#Sucessão empresarial, denúncia espontânea e responsabilidade do sócio]]: a substituição para a frente antecipa o pagamento, e não o fato gerador.
 
 #### Novos Tributos da Reforma Tributária (CBS e IBS — EC 132/2023)
 
@@ -7623,6 +7647,11 @@ Uma controladora **não precisa** apresentar demonstrações consolidadas se, e 
 2. **Exposição a retornos variáveis:** direitos sobre retornos que variam conforme o desempenho da investida (dividendos, economias de escala, sinergias de custos);
 3. **Capacidade de utilizar o poder:** capacidade de usar o poder para afetar o valor dos seus retornos (atuação como principal, e não mero agente/procurador).
 
+**Voto potencial:** na avaliação do controle, consideram-se os direitos de voto <mark>potenciais e exercíveis</mark>. ⚠️ Olhar só as ações que o investidor já tem pode levar ao erro. *(Sprint AFRFB, P2, p. 39)*
+
+> [!info]- Ponte
+> - [[#4.2. Controle Direto e Indireto]]: os outros caminhos do controle.
+
 **Exceção da Entidade de Investimento (CPC 36, itens 27 e 31):**
 - A entidade de investimento (fundos de private equity, venture capital) que obtém recursos de investidores com o <mark style="background:#fff88f">propósito exclusivo de auferir retornos</mark> de valorização do capital e mensura seus investimentos a valor justo:
 - <mark style="background:#fff88f">**NÃO DEVE CONSOLIDAR SUAS CONTROLADAS**</mark>.
@@ -9760,6 +9789,8 @@ Diferentemente da DRE, onde receitas e custos são registrados líquidos dos tri
    - Variações positivas ou negativas no valor justo de propriedades para investimento afetam a DRE e entram na DVA no item <mark style="background:rgba(255,0,0,0.25)">**1.2 (Outras Receitas)**, e não em receitas de transferência</mark>.
 3. **Dividendos de Anos Anteriores:**
    - Se a empresa distribuir dividendos utilizando a conta de Reservas de Lucros ou Lucros Acumulados de exercícios anteriores, esses dividendos <mark style="background:rgba(255,0,0,0.25)">**NÃO entram na DVA do exercício atual**</mark>, pois essa riqueza já foi demonstrada como "lucro retido" no exercício em que foi gerada!
+4. **Juros capitalizados em estoque de longa maturação** *(Sprint AFRFB, P2, p. 41)*:
+   - Só aparecem como remuneração de capitais de terceiros <mark>quando o ativo é vendido</mark>. ⚠️ Compare com o caso 1: na construção para uso próprio, os juros capitalizados entram na própria construção.
 
 ⚠️ Devolvido na auditoria de 27/11 (estava na nota até 10/11).
 

@@ -797,6 +797,13 @@ Art. 153, VIII: compete à União instituir imposto sobre <mark style="backgroun
 - I: alíquotas mínimas fixadas pelo <mark style="background:#fff88f">Senado Federal</mark>;
 - II: pode ter alíquotas <mark style="background:#fff88f">diferenciadas</mark> <mark class="prova" style="background:rgba(0,170,170,0.28)">em função do tipo, do valor, da utilização e do impacto ambiental</mark>;
 - III: incide sobre a propriedade de veículos automotores <mark style="background:#fff88f">terrestres, aquáticos e aéreos</mark>, **excetuados**: a) aeronaves agrícolas e de operador certificado para prestar serviços aéreos a terceiros; b) embarcações de PJ com outorga para transporte aquaviário **ou** de PF/PJ que pratique pesca industrial, artesanal, científica ou de subsistência; c) plataformas que se locomovem na água por meios próprios (inclusive as de exploração de atividades econômicas em águas territoriais e na zona econômica exclusiva) e embarcações com essa mesma finalidade principal; d) tratores e máquinas agrícolas.
+  - Também excetuados, desde a **EC 137/2025** (alínea e): veículos terrestres de passageiros, caminhonetes e mistos com <mark>20 anos ou mais de fabricação</mark>. ⚠️ Micro-ônibus, ônibus, reboques e semirreboques <mark>não entram</mark> na exceção. *(Sprint AFRFB, P2, p. 104)*
+
+> [!quote]- Texto literal: CF, art. 155, § 6º, III, e (EC 137/2025, [Planalto](https://www.planalto.gov.br/ccivil_03/constituicao/emendas/emc/emc137.htm))
+> e) veículos terrestres de passageiros, caminhonetes e mistos com <span class="g-num">20 (vinte) anos ou mais</span> de fabricação, <span class="g-cond">excetuados</span> os micro-ônibus, ônibus, reboques e semirreboques.
+
+> [!info]- Ponte
+> - [[P1 - Direito Constitucional#Dos Impostos dos Estados e Distrito Federal (art. 155 da CF/1988)]]: a mesma regra na nota de Constitucional.
 
 > [!quote]- Texto literal: Art. 155, § 1º, VI (CF/88, EC 132/23) e Súmula 112/STF (Aula 00 - LC 227/26, pp. 11-12)
 > Art. 155, § 1º O imposto previsto no inciso I:

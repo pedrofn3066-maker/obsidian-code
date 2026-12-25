@@ -2777,6 +2777,19 @@ VII - os sócios, no caso de liquidação de sociedade de pessoas.
 > [!quote]- Texto literal: Súmula STJ 554 (Resumo Responsabilidade Tributária, p. 30)
 > Na hipótese de sucessão empresarial, a responsabilidade da sucessora abrange não apenas os tributos devidos pela sucedida, mas <mark>também as multas moratórias ou punitivas</mark> referentes a fatos geradores ocorridos até a data da sucessão.
 
+**Incorporação não informada ao Fisco (STJ, Tema 1.049):** a execução fiscal pode ser redirecionada contra a **sucessora**, <mark>sem modificar a CDA</mark>, mesmo que o fato gerador seja **posterior** à incorporação e o lançamento tenha saído em nome da sucedida. *(Sprint AFRFB, P2, p. 94 e 95)*
+
+> [!quote]- Texto literal: tese do Tema 1.049 do STJ (REsp 1.848.993/SP e 1.856.403/SP, [STJ](https://processo.stj.jus.br/repetitivos/temas_repetitivos/pesquisa.jsp?novaConsulta=true&tipo_pesquisa=T&cod_tema_inicial=1049&cod_tema_final=1049))
+> A execução fiscal pode ser redirecionada em desfavor da empresa sucessora para cobrança de crédito tributário relativo a <mark>fato gerador ocorrido posteriormente à incorporação</mark> empresarial e ainda lançado em nome da sucedida, <mark>sem a necessidade de modificação da Certidão de Dívida Ativa</mark>, <span class="g-cond">quando verificado que esse negócio jurídico não foi informado oportunamente ao fisco</span>.
+
+> [!tip]- Lupa: por que a CDA não precisa mudar
+> **A ideia em uma frase:** quem não avisou o Fisco da incorporação não pode usar o próprio silêncio para anular a cobrança.
+> **O passo a passo:** exemplo ilustrativo (sem lastro): Alfa é incorporada por Beta em março e ninguém informa o Fisco. O tributo de junho sai em nome de Alfa. A execução segue contra Beta com a mesma CDA.
+> **O erro clássico:** aplicar a Súmula 392 e exigir nova CDA, ou esquecer a condição: a incorporação <mark>não foi informada</mark> oportunamente.
+
+> [!info]- Ponte
+> - [[#1.2.3. Substituição da CDA]]: a Súmula 392 do STJ, que veda trocar a CDA para mudar o sujeito passivo.
+
 **Responsabilidade do sócio (art. 135):** **Temas 962/981** (sócio que saiu antes da dissolução irregular não responde; quem administrava na data da dissolução responde); **Tema 444** (prazo de 5 anos para redirecionamento, da citação da PJ ou do ato inequívoco); **Tema 13/STF** (Lei 8.620/93 inconstitucional) e **Tema 103/STJ** (ônus da prova do sócio quando o nome consta da CDA). ⚠️ art. 134: a letra diz "solidariamente", mas o STJ lê como <mark>subsidiária</mark> (benefício de ordem). *(Resumo Responsabilidade Tributária, p. 38–44)*
 
 **Denúncia espontânea (art. 138, redação LC 236/2026):** exclui a responsabilidade <mark>inclusive quanto à multa de mora</mark> (incorporou o REsp 774.058); deve ser feita <mark>antes de qualquer procedimento fiscalizatório</mark> (não basta antes da notificação), <mark style="background:rgba(255,0,0,0.25)">acompanhada do pagamento do tributo e juros</mark>. ⚠️ **Tema 101:** <mark>parcelamento ≠ pagamento</mark> (não gera denúncia); a denúncia <mark>não alcança obrigações acessórias</mark>. Aplica-se, em regra, aos tributos por <mark>homologação</mark>. *(Resumo Responsabilidade Tributária, p. 55–57)*
@@ -4252,6 +4265,17 @@ O rol completo, inciso por inciso, está em [[P2 - Direito Tributário#Decadênc
 
 - **Art. 187:** o parágrafo único **não foi recepcionado** (ADPF 357, junho/2021: não há preferência da União sobre Estados e Municípios).
 - **Art. 191-A:** a recuperação judicial exige prova de quitação; a "quitação" inclui <mark style="background:#fff88f">exigibilidade **suspensa**</mark> (art. 151) ou <mark style="background:#fff88f">**certidão positiva com efeitos de negativa**</mark> (art. 206).
+
+**Honorários advocatícios (STF, Tema 1.220, RE 1.326.559):** inclusive os **contratuais**, têm <mark>preferência em relação ao crédito tributário</mark>. ⚠️ A banca nega a preferência ou a limita aos honorários de sucumbência. *(Sprint AFRFB, P2, p. 110)*
+
+> [!quote]- Texto literal: tese do Tema 1.220 do STF ([OAB, 01/07/2025](https://www.oab.org.br/noticia/63212/cfoab-celebra-decisao-unanime-do-stf-que-assegura-preferencia-dos-honorarios-advocaticios-sobre-tributos))
+> É formalmente constitucional o § 14 do artigo 85 do Código de Processo Civil (CPC) no que diz respeito à <mark>preferência dos honorários advocatícios, inclusive contratuais</mark>, em relação ao crédito tributário, considerando-se o teor do artigo 186 do Código Tributário Nacional (CTN).
+
+> [!warning]- Pendência: limite de valor
+> O site do STF não abriu em 25/12/2026, e a tese foi lida na página da OAB. Fontes secundárias divergem sobre aplicar aos honorários um limite de valor, como o dos créditos trabalhistas na falência. Conferir no acórdão.
+
+> [!info]- Ponte
+> - [[#Garantias e Privilégios do Crédito Tributário (arts. 183 a 193 do CTN)]]: o art. 186 e a ordem na falência, em que a legislação do trabalho vem antes do crédito tributário.
 
 > [!tip]- Lupa: ordem de preferência na falência e concurso entre entes
 > **A ideia em uma frase:** o crédito tributário tem preferência forte, mas na falência ele fica atrás de alguns créditos e a multa tributária vai para o fim; e entre os entes públicos a ordem do CTN foi afastada pelo STF.
@@ -5892,6 +5916,23 @@ O texto abaixo é o vigente, já com a <mark>LC 227/2026</mark>. Artigo por arti
 
 **Contagem** (arts. 5º a 5º-B): dias <mark>corridos</mark>, salvo disposição em contrário; exclui o início e inclui o vencimento; curso suspenso de <mark>20/12 a 20/01</mark>; sem prazo expresso, <mark>10 dias úteis</mark>.
 
+**Atos da administração e da prova** *(Sprint AFRFB, P2, p. 106 e 107)*
+- O **servidor** pratica os atos processuais em <mark>8 dias</mark>, <span class="g-cond">salvo disposição em contrário</span> (art. 4º); a **autoridade local** cumpre em <mark>30 dias</mark> os atos pedidos por outra (art. 3º).
+- No **regime especial unificado de arrecadação**, o auto pode ter <mark>lançamento único</mark> para todos os tributos abrangidos (art. 9º, § 5º). É a exceção à regra de um auto para cada tributo.
+- Direito **municipal, estadual ou estrangeiro**: quem alega prova o teor e a vigência <mark>só se o julgador determinar</mark> (art. 16, § 3º).
+
+> [!quote]- Texto literal: Decreto 70.235/1972, arts. 3º, 4º, 9º, § 5º, e 16, § 3º ([Planalto](https://www.planalto.gov.br/ccivil_03/decreto/d70235cons.htm))
+> Art. 3º A autoridade local fará realizar, no prazo de <span class="g-prazo">trinta dias</span>, os atos processuais que devam ser praticados em sua jurisdição, por solicitação de outra autoridade preparadora ou julgadora.
+>
+> Art. 4º <span class="g-cond">Salvo disposição em contrário</span>, o servidor executará os atos processuais no prazo de <span class="g-prazo">oito dias</span>.
+>
+> Art. 9º, § 5º Os autos de infração e as notificações de lançamento de que trata o caput deste artigo, formalizados em decorrência de fiscalização relacionada a regime especial unificado de arrecadação de tributos, <mark>poderão conter lançamento único</mark> para todos os tributos por eles abrangidos.
+>
+> Art. 16, § 3º Quando o impugnante alegar direito municipal, estadual ou estrangeiro, provar-lhe-á o teor e a vigência, <span class="g-cond">se assim o determinar o julgador</span>.
+
+> [!info]- Ponte
+> - [[#Processo Administrativo Fiscal (arts. 208-A a 208-J do CTN)]]: as normas gerais do PAF no CTN.
+
 **Impugnação** (arts. 16 e 17)
 - A **prova documental** vem com a impugnação, <mark style="background:rgba(255,0,0,0.25)">sob pena de preclusão</mark>, <span class="g-cond">salvo força maior, fato ou direito superveniente</span>, ou para contrapor fatos ou razões trazidos depois (art. 16, § 4º).
 - Matéria não contestada **expressamente** considera-se <mark>não impugnada</mark> (art. 17). Na impugnação parcial, a parte não contestada segue para cobrança em autos apartados (art. 21, § 1º).
@@ -7338,6 +7379,14 @@ Art. 76 (imposto extraordinário de guerra) ↔ CF 154, II: impostos extraordin�
 - **Súmula 331 do STF:** incide ITCMD no inventário por **morte presumida**. *(p. 62)*
 - **RE 213.266 do STF:** é inconstitucional lei que vincula automaticamente a alíquota do ITCMD ao **teto** da resolução do Senado. *(p. 69)*
 - **RE 1.016.605 do STF (Tema 708):** o IPVA é do Estado do **<mark style="background:rgba(255,0,0,0.25)">domicílio do proprietário</mark>**, onde o veículo é licenciado e registrado. *(p. 76)*
+
+**Venda do veículo não comunicada (STJ, Tema 1.118):** o antigo dono só responde solidariamente pelo IPVA se houver <mark>lei estadual ou distrital específica</mark>. ⚠️ Decreto não basta, e o Código de Trânsito, sozinho, não cria essa responsabilidade pelo imposto. *(Sprint AFRFB, P2, p. 94)*
+
+> [!quote]- Texto literal: tese do Tema 1.118 do STJ (REsp 1.881.788/SP, 1.937.040/RJ e 1.953.201/SP, [STJ](https://processo.stj.jus.br/repetitivos/temas_repetitivos/pesquisa.jsp?novaConsulta=true&tipo_pesquisa=T&cod_tema_inicial=1118&cod_tema_final=1118))
+> <span class="g-cond">Somente mediante lei estadual/distrital específica</span> poderá ser atribuída ao alienante responsabilidade solidária pelo pagamento do Imposto sobre a Propriedade de Veículos Automotores - IPVA do veículo alienado, na hipótese de <mark>ausência de comunicação da venda</mark> do bem ao órgão de trânsito competente.
+
+> [!info]- Ponte
+> - [[#Responsabilidade Tributária (arts. 128 a 138 do CTN);]]: a solidariedade depende de previsão em lei.
 
 > [!example]- Prova anterior: FGV 2023 · SEFAZ-MG (Gerais) · Q57 (gab. D · oficial)
 > **Trecho usado:** — (a nota não traz o ponto decisivo; ver a prova resolvida)

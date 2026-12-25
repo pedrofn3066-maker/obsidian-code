@@ -425,3 +425,36 @@ Segundo o VINTEUM, o conteúdo do Auditor é o mesmo da versão provisória; só
 | Fluência em Dados | SQL, Python e R, bancos de dados, IA generativa, Portaria RFB 647/2026 na íntegra | Sem padrão próprio: treinar com questões FGV de áreas próximas | 45 |
 
 **Discursiva** (p. 12, 54 e 67): ele recomenda treinar respostas manuscritas de 20 a 30 linhas desde o início. Temas sugeridos: lançamento, responsabilidade, suspensão e extinção do crédito, decadência e prescrição (Tributário); despacho, regimes especiais, tributos na importação e perdimento (Aduaneira).
+
+## 8. Sprint AFRFB: percentual de cobrança por bloco
+
+> [!warning] Estimativa de curso, não medição do cofre
+> Fonte: `SPRINT-Receita-Federal-AFRFB-P1-V1.0.pdf` e `SPRINT-Receita-Federal-AFRFB-P2-V1.0.pdf` (VINTEUM, lidos em 25/12/2026). O curso diz usar o histórico da FGV de 2021 a 2026, sobretudo da área fiscal (P1, p. 6). Não altera `[peso::]` nem a incidência do plano. As prioridades por bloco já estão em [[Lacunas]].
+
+Cada número é o percentual do bloco dentro da matéria. Os blocos são os do Sprint, e a numeração pode diferir da de outros cadernos.
+
+| Matéria | Prioridade alta (%) | Média (%) | Baixa (%) | Pág. |
+| --- | --- | --- | --- | --- |
+| Contabilidade | V 12 · VIII 10,5 · VI 10 · III 9 · X 8 · XII 8 | XI 7 · II 6 · IV 6 · VII 6 · Extra II 6 | I 5 · IX 5 · Extra I 1,5 | P2, p. 23 |
+| Auditoria | VI e VII 25 · II 16,5 · III 16,5 · V 16 | IV 13 · I 8 | VIII 5 | P2, p. 56 |
+| Direito Tributário | Extra (jurisprudência) 20 · II 10 · VII 9,5 · I 9 · IV 9 · V 9 | III 8 · VI 6,5 · VIII 6,5 · X 5 · XI 1 | IX 4 · XII 2,5 | P2, p. 85 |
+| Previdenciário | II 38 · III 29 · I 28 | IV 5 | — | P2, p. 120 |
+| Tributária Federal | II 15 · VI 14 · III 12 · IX 12 · I 11 | VIII 10 · IV 8 · VII 7 | V 5,5 · X 5,5 | P2, p. 143 |
+| Legislação Aduaneira | IV 28 · VI 17,5 · II 14,5 · III 12 | V 9 · I 8 · VIII 6,5 | VII 4,5 | P2, p. 175 |
+| Comércio Internacional | VII 13 · V 12 · X 12 · II 11 · I 10 | III 9 · IV 9 · IX 9 · VI 8 · VIII 7 | — | P2, p. 202 |
+| Português | VIII 32 · VII 14 · V 12 | I 10,5 · VI 10 · II 8,5 · III 8 | IV 5 | P1, p. 18 |
+| Inglês | I a V (interpretação) 75 | VI 25 | — | P1, p. 36 |
+| Raciocínio Lógico | VII 20 · VI 17,5 · VIII 15 | IV 12,5 · V 12,5 · I 10 | II 6,5 · III 6 | P1, p. 53 |
+| Estatística | III 31 · I 16,5 · II 14 | IV 12,5 · V 10 | VI 8 · VII 6 · VIII 2 | P1, p. 68 |
+| Direito Administrativo | VIII 20 · Extra (jurisprudência) 20 · VI 16 | VII 12 · IV 9 · III 7 | V 6 · I 5 · II 5 | P1, p. 85 |
+| Direito Constitucional | I 16,5 · VIII 16,5 · III 14 · II 13 | V 10 · IV 8,5 · VI 8,5 | Extra 7 · VII 6 | P1, p. 109 |
+| Economia e Finanças | VIII 13 · V 11,5 · II 10,5 · I 10 | III 9 · IV 9 · IX 9 · VII sem percentual | VI 7,5 · X 7,5 · XI 6,5 · XII 6,5 | P1, p. 134 |
+| Administração Geral | II 15 · IV 13,5 · III 12,5 · VI 12 | I 9 · V 9 · VII 9 · X 5 | VIII 7,5 · IX 7,5 | P1, p. 161 |
+| Administração Pública | II 30 · I 26 | III 16 · IV 14 · V 14 | — | P1, p. 186 |
+| Fluência em Dados | VI 16 · III 15 · X 15 · VIII 11 · VII 8,5 · Extra 3 | II 10 · IV 7 · IX 6,5 | V 5 · I 3 | P1, p. 206 |
+
+> [!warning] Desatualizado no Sprint: multa aduaneira de 1%
+> O PDF (P2, p. 190) ensina como vigente a multa de 1% do valor aduaneiro (RA, art. 711). A [LC 227/2026](https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp227.htm), art. 181, II e III, revogou a base legal. Vale o que está em [[P2 - Legislação Aduaneira#Multa de 1%: classificação, unidade estatística e informação inexata (RA, art. 711)]].
+
+> [!warning] Incompleto no Sprint: LC 236/2026
+> O PDF não cita a LC 236/2026. A lista de suspensão (P2, p. 97) para no parcelamento, e o [art. 151 do CTN](https://www.planalto.gov.br/ccivil_03/leis/l5172compilado.htm) hoje tem também arbitragem, transação aceita, acordo de mediação e seguro garantia ou fiança aceitos (incisos VII a X). As causas de interrupção da prescrição (p. 99) também cresceram. Valem [[P2 - Direito Tributário#Art. 151 atualizado (LC 236/2026), parcelamento e depósito]] e [[P2 - Direito Tributário#Decadência e prescrição (arts. 173 e 174)]].

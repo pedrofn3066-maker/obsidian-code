@@ -208,6 +208,26 @@ cssclasses:
 - **DES (direito especial de saque):** ativo de reserva criado pelo FMI em <mark>1969</mark>. <mark style="background:rgba(255,0,0,0.25)">Não é moeda</mark>; o valor segue uma **cesta de cinco moedas**: dólar, euro, renminbi, iene e libra.
 - **Hoje, no Convênio Constitutivo do FMI** (art. IV, seção 2, b): o país pode fixar o valor da moeda em DES ou em outro denominador, <mark style="background:rgba(255,0,0,0.25)">menos o ouro</mark>, vincular-se à moeda de outro membro ou adotar outro regime da sua escolha.
 
+**Trilema monetário** *(Sprint AFRFB, P2, p. 204)*: um país não consegue ter, ao mesmo tempo, <mark>câmbio fixo, livre mobilidade de capitais e política monetária autônoma</mark>. Escolhe dois. Câmbio fixo com capital livre custa a autonomia monetária.
+
+**Quem faz o quê** *(Sprint AFRFB, P2, p. 204)*
+
+| Instituição | Função | O que não faz |
+| --- | --- | --- |
+| **FMI** | estabilidade monetária, supervisão macroeconômica e assistência financeira <mark>condicionada</mark> a país com problema no balanço de pagamentos | não financia infraestrutura nem empresas |
+| **Banco Mundial e BID** | financiam <mark>projetos de desenvolvimento e infraestrutura</mark> e prestam assistência técnica | não regulam o comércio |
+| **BIS** | apoia a <mark>cooperação entre bancos centrais</mark> | não empresta a países em crise |
+| **Comitê de Basileia** | define padrões de <mark>capital e liquidez</mark> para os bancos absorverem choques | não empresta a países em crise |
+
+> [!tip]- Lupa: trilema e instituições
+> **A ideia em uma frase:** o trilema diz do que o país abre mão; as instituições se separam pelo que cada uma financia ou regula.
+> **O passo a passo:** exemplo ilustrativo (sem lastro): o país fixa o câmbio e deixa o capital livre. Se baixar os juros, o capital sai e pressiona a moeda. Para segurar o câmbio, ele desiste dos juros que queria.
+> **O erro clássico:** marcar que os três objetivos cabem juntos, ou dar ao FMI o financiamento de obras, que é do Banco Mundial e do BID.
+
+> [!info]- Ponte
+> - [[P1 - Macro Economia#- IS/LM BP;]]: o modelo de economia aberta com mobilidade de capitais.
+> - [[P1 - Macro Economia#Pós-estabilização, reformas FHC e Consenso de Washington (1994–2002)]]: as recomendações ligadas ao FMI e ao Banco Mundial.
+
 > [!tip]- Lupa: 1971 não é 1973
 > **A ideia em uma frase:** em 1971 caiu a ligação do dólar com o **ouro**; em 1973 caiu o **câmbio fixo**.
 > **O erro clássico:** dizer que Bretton Woods era câmbio fixo e imutável (era fixo, porém **ajustável**), que todas as moedas eram conversíveis em ouro (só o dólar, e as outras em dólar) ou que hoje o FMI impõe câmbio flutuante.
@@ -742,6 +762,30 @@ Tudo neste `###` é só pelo PDF (p. 15–21).
 > [!info]- Ponte
 > - [[P2 - Legislação Aduaneira#Verificação de origem não preferencial: país de origem, transformação substancial, competência e multas (Lei 12.546/2011, arts. 28 a 45)]]: como o Brasil aplica (posição do SH, 50% do FOB, Secex × RFB).
 > - [[#Mercosul: Regime de Origem (Decreto 12.058/2024; Decisão CMC 05/2023)]]: a origem **preferencial**.
+
+### Solução de controvérsias na OMC: fases, consenso negativo, apelação e retaliação
+- [ ] status [dom:: 0] [peso:: 2]
+
+**A ideia em uma frase:** a disputa começa em <mark>consultas</mark> entre as partes e o relatório é adotado quase automaticamente, porque só um consenso **contra** ele o barra. *(Sprint AFRFB, P2, p. 208)*
+
+| Ponto | Regra | Como a banca troca |
+| --- | --- | --- |
+| **Fases** | consultas → painel → apelação → adoção do relatório → implementação | começar pelo painel |
+| **Bons ofícios, conciliação e mediação** | voluntários | tratá-los como etapa obrigatória |
+| **Consenso negativo** | o relatório é adotado, <mark>salvo se todos decidirem o contrário</mark>, inclusive o vencedor | aprovação por unanimidade |
+| **Apelação** | só <mark>questões de direito</mark>; o Órgão de Apelação não emite opinião consultiva | reexame dos fatos |
+| **Quem participa** | só **membros** iniciam disputas; a União Europeia atua como membro; ONG pode se manifestar, sem virar parte | empresa como autora |
+| **Retaliação** | suspensão de concessões <mark>autorizada pela OMC</mark>, de preferência no mesmo setor; admite-se a **cruzada**, em outro setor ou acordo | retaliação por conta própria ou só no mesmo setor |
+
+> [!tip]- Lupa: consenso negativo
+> **A ideia em uma frase:** nas decisões comuns, um membro que discorda trava; aqui, um membro que concorda destrava.
+> **O passo a passo:** exemplo ilustrativo (sem lastro): A vence B. Para derrubar o relatório, todos teriam de rejeitá-lo, inclusive A, que ganhou. Como A não faz isso, o relatório é adotado.
+> **O erro clássico:** ler "consenso" e marcar que todos precisam **aprovar** o relatório.
+
+> [!info]- Ponte
+> - [[#Desafios institucionais da OMC: Órgão de Apelação parado, MPIA e reforma]]: a fase de apelação está parada.
+> - [[#Estrutura institucional e processo decisório da OMC (Acordo Constitutivo, arts. IV, VI, VIII e IX)]]: o Conselho Geral atua como Órgão de Solução de Controvérsias, e lá o consenso é o comum.
+> - [[#Mercosul: solução de controvérsias — evolução, escolha de foro e fases do Protocolo de Olivos (negociações diretas, GMC, TAH e TPR)]]: no Mercosul, o tribunal permanente emite opiniões consultivas; o Órgão de Apelação da OMC, não.
 
 ### Desafios institucionais da OMC: Órgão de Apelação parado, MPIA e reforma
 - [ ] status [dom:: 0] [peso:: 2]
@@ -3721,6 +3765,7 @@ Tudo neste `###` é só pelo PDF (p. 15–21).
   - Pagamentos ocorrem sem movimentação física de moeda, via **contas recíprocas** entre bancos correspondentes.
   - **3 riscos específicos:** **financeiros** (atraso/não pagamento), **operacionais** (entrega da mercadoria) e <mark style="background:#fff88f">**políticos**</mark> (instabilidades/mudanças cambiais ou conflitos).
   - **Instrumentos atenuantes:** *inspeção pré-embarque*; **garantia de antecipação de pagamento (ou garantia de reembolso)** (<mark style="background:#fff88f">garante devolução do valor pago</mark> pelo comprador no pagamento antecipado); e **garantia de desempenho** (paga quantia ao comprador <mark style="background:#fff88f">em caso de falha do vendedor</mark>).
+  - **Garantias pelo nome em inglês (Sprint AFRFB, P2, p. 223):** <mark>*bid bond*</mark> garante a **proposta**; <mark>*performance bond*</mark>, a **execução** do contrato; <mark>*refundment bond*</mark>, a **devolução** do valor antecipado. ⚠️ Associe cada uma ao momento da negociação: proposta, execução, pagamento antecipado.
   - **Saque / cambial:** na linguagem bancária, designa a <mark style="background:#fff88f">**letra de câmbio**</mark> (ordem de pagamento à vista ou a prazo; sacador → sacado/aceitante → beneficiário).
   - **<mark style="background:#fff88f">Ranking decrescente de garantia financeira</mark> para o exportador (`Consulplan 2008`):** `1º Pagamento antecipado` > `2º Carta de crédito` > `3º Cobrança à vista` > `4º Remessa sem saque`.
 - **Seguros Internacionais (`11.7`, p. 39–40, `só pelo PDF`):**

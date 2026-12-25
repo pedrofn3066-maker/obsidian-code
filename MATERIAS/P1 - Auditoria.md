@@ -361,6 +361,7 @@ O profissional cumpre **cada um** dos <span class="g-num">cinco</span> princípi
 | <mark style="background:#fff88f">**postura**</mark>: concluir sem influências que comprometam o julgamento | <mark style="background:#fff88f">**prevenir fatos e circunstâncias**</mark> que levariam um terceiro informado e prudente a concluir que houve comprometimento |
 
 - As categorias de ameaça à independência são **as mesmas cinco** do 120.6A3 (120.15A2, p. 24).
+- **Período** *(Sprint AFRFB, P2, p. 58)*: a independência cobre o <mark>período de contratação **e** o período coberto pelas demonstrações</mark>. Em trabalho **recorrente**, termina com a notificação do fim da relação ou com o relatório final, <mark>o que ocorrer por último</mark>.
 
 > [!quote]- Texto literal: NBC PG 100 (R1), 120.15A1 e 120.15A2 (CFC, p. 24)
 > 120.15A1 As normas internacionais de independência exigem que os contadores que prestam serviços (contadores externos) sejam independentes ao realizar trabalhos de auditoria, de revisão e de outros trabalhos de asseguração. A independência está relacionada com os princípios fundamentais de objetividade e de integridade. Ela compreende:
@@ -1794,6 +1795,15 @@ Resumo tec:
 > **Lastro:** PDF p. 15 · [[FGV 2021 - SEFAZ-ES - AFRE (Específicos)#Q53]]
 
 - **Item selecionado sem possibilidade de aplicar o procedimento (item 11):** se não puder aplicar o procedimento nem procedimento alternativo adequado, o auditor deve tratar o item como <mark style="background:#fff88f">**desvio do controle**</mark> (testes de controles) ou <mark style="background:#fff88f">**distorção**</mark> (testes de detalhes) *(SMF Cuiabá 2024)*.
+- **Cálculo pelo fator de confiabilidade** *(Sprint AFRFB, P2, p. 63; cobrança rara)*: tamanho da amostra = <mark>fator da tabela ÷ taxa máxima de erro</mark>. Com 95% de confiança, um erro previsto e limite de 3%: 4,75 ÷ 0,03, cerca de **158 itens**.
+
+> [!tip]- Lupa: fator de confiabilidade
+> **A ideia em uma frase:** quanto menor o erro que o auditor tolera, maior a amostra.
+> **O passo a passo:** (1) ache na tabela o fator da confiança e do número de erros previstos; (2) passe a taxa para decimal, 3% = 0,03; (3) divida. Exemplo ilustrativo (sem lastro): com o mesmo fator e limite de 5%, 4,75 ÷ 0,05 = 95 itens.
+> **O erro clássico:** escolher a coluna errada da tabela ou multiplicar em vez de dividir.
+
+> [!info]- Ponte
+> - A tabela dos fatores, logo acima: taxa tolerável maior diminui a amostra.
 
 > [!quote]- Texto literal: NBC TA 530 — definição de amostragem e distorção tolerável *(PDF 6, pp. 3 e 11)*
 > "Amostragem em auditoria é a aplicação de procedimentos de auditoria em <span class="g-num">menos de 100%</span> dos itens de população relevante para fins de auditoria, de maneira que todas as unidades de amostragem tenham a <mark>mesma chance de serem selecionadas</mark> para proporcionar uma base razoável que possibilite o auditor concluir sobre toda a população." (NBC TA 530, item 5, *a*)
