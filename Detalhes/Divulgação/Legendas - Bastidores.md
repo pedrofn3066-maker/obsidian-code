@@ -297,3 +297,27 @@ Nada disso nasceu pronto. Os traços são de setembro, as cores dos callouts sã
 **Story** (uma linha, se quiser escrever por cima)
 
 Se tudo estiver grifado, nada está.
+
+---
+
+## Saí da mesa. O estudo veio junto.
+
+Carrossel de 5 (`materias-carrossel.py Celular`): `Celular - 1 Capa` → `2 Na palma da mão` → `3 A janela` → `4 O embalo` → `5 Cada lugar`.
+
+**Feed**
+
+O que mais me custa no estudo é recomeçar. Depois de uma pausa longa, os primeiros minutos vão embora só para lembrar onde eu estava.
+
+O celular resolveu essa parte. A sessão do Claude Code fica aberta no Mac, e eu continuo a mesma conversa pelo aplicativo. O comando é o mesmo, /revisao. As questões saem das mesmas notas, e a correção fica gravada no mesmo cofre do Obsidian.
+
+O print é de hoje: uma questão de Direito Tributário sobre imposto extraordinário, outra de Previdenciário logo abaixo. Leio o caso, respondo com a letra e sigo.
+
+Não troco a mesa por isso. Matéria nova, lei artigo por artigo e discursiva pedem tela grande e silêncio. O celular fica com o que cabe num intervalo: uma rodada curta, a correção de um erro, uma dúvida que surgiu agora.
+
+É pouco de cada vez. Mas, quando volto para a mesa, o assunto ainda está quente.
+
+#claudecode #obsidian #receitafederal #concursopublico #diariodeestudos
+
+**Story** (uma linha, se quiser escrever por cima)
+
+Dez minutos também contam.

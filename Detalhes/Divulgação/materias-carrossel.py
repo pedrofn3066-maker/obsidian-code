@@ -4,13 +4,15 @@
   Janeiro  — a lei mudou de mês: a redação antiga fica guardada ao lado da nova
   Destravar — erro repetido: parar as questões, entender por outro caminho e só então provar
   Cores    — o que cada grifo e cada callout quer dizer, e como esse sistema vem mudando
-Uso: python3 materias-carrossel.py [Subsolo|PDF|Janeiro|Destravar|Cores]  →  "<série> - <n> <slide> (claro|escuro).png"
+  Celular  — a mesma sessão do Mac continuada pelo celular, em rodadas curtas
+Uso: python3 materias-carrossel.py [Subsolo|PDF|Janeiro|Destravar|Cores|Celular]  →  "<série> - <n> <slide> (claro|escuro).png"
 Paleta, fontes, grão e janela vêm do questoes-carrossel.py (tudo menos os slides e o laço final).
 Fatos: .agents/skills/absorver-pdf/SKILL.md; MATERIAS/P2 - Direito Tributário (LC 123, art. 16; Res. CGSN 140, art. 15);
 cores dos grifos em .obsidian/snippets/grifos.css;
 Destravar: .agents/skills/_shared/destravar.md e MATERIAS/P2 - Legislação Aduaneira (IN RFB 1.984/2020, arts. 16, 17 e 19);
 Cores: P1 - Direito Administrativo (Lei 14.133/2021, arts. 147 a 150), grifos.css, foco-energia.css (cor por callout),
-_shared/grifos-literal.md (8% a 20%) e as datas dos commits 0cd95fe, 577ba40, 1f6c189 e 6ffe3ce."""
+_shared/grifos-literal.md (8% a 20%) e as datas dos commits 0cd95fe, 577ba40, 1f6c189 e 6ffe3ce.
+Celular: print de 25/12/2026 (prints/celular-revisao.jpg); a sessão roda no Mac e o celular entra pelo Remote Control."""
 import sys,pathlib
 _d=pathlib.Path(__file__).resolve().parent
 _b=(_d/'questoes-carrossel.py').read_text()
@@ -271,11 +273,63 @@ def cor6():
         o+=f'<div style="position:absolute;left:172px;top:{y}px;width:812px"><p class="mini">{m}</p><p class="sr" style="font-size:44px;line-height:1.1;margin-top:8px{";color:var(--acao)" if u else ""}">{t}</p><p style="font-size:25px;color:var(--mudo);margin-top:6px">{d}</p></div>'
     return o+svg(a)+fig('Claude - 18 anotando',800,560,184)+cap(1076,'Quando a leitura cansa, eu mudo a página. <br><em>O cofre não fica pronto, e isso é bom.</em>',37)
 
+# ---------------------------------------------------------------- Celular
+CEL=('prints/celular-revisao.jpg',1080,2340); TM='o estudo no celular'
+def fone(x,y,w,ate=2340,rot=0):
+    """Celular com o print; ate = até que linha do print mostrar (menor que 2340: o aparelho some embaixo)."""
+    c,h=crop(0,0,1080,ate,w,CEL); b=w*.028; r=w*.115; corta=ate<2340
+    m='-webkit-mask-image:linear-gradient(#000 82%,transparent);' if corta else ''
+    return (f'<div style="position:absolute;left:{x}px;top:{y}px;width:{w+2*b:.0f}px;height:{h+(1 if corta else 2)*b:.0f}px;transform:rotate({rot}deg);{m}'
+            f'background:#0B0F1C;padding:{b:.0f}px;border-radius:{r+b:.0f}px {r+b:.0f}px {"0 0" if corta else f"{r+b:.0f}px {r+b:.0f}px"};box-shadow:0 0 0 2px #4A5478,0 40px 60px -16px var(--sombra)">'
+            f'<div style="border-radius:{r:.0f}px {r:.0f}px {"0 0" if corta else f"{r:.0f}px {r:.0f}px"};overflow:hidden">{c}</div></div>')
+def cel1():
+    a='<path d="M-20 800 C 150 800, 210 640, 330 600 S 760 620, 860 420 S 1010 250, 1110 230" fill="none" stroke="var(--ouro)" stroke-width="3"/>'
+    return svg(a)+fone(376,176,346,rot=6)+fig('Claude - 27 bolso',84,360,262,-5)+fig('1 nexus',800,560,190,6)+capa(TM,'Saí da mesa.','O estudo veio junto.',1030)
+def cel2():
+    X,Y,W=96,372,540; b=W*.028; s=W/1080; yy=lambda py:Y+b+py*s
+    o=topo(TM,'A mesma revisão,','na palma da mão.',2,5)+fone(X,Y,W,1330)
+    a=''
+    N=((188,'o comando','/revisao, o mesmo <br>que uso no Mac'),(336,'a matéria','cada questão diz <br>de onde vem'),(640,'uma tela','o caso e as cinco <br>alternativas'))
+    ys=(400,590,780)
+    for (py,t,d),ty in zip(N,ys):
+        a+=f'<path d="M{X+W-6} {yy(py):.0f} C {X+W+50} {yy(py):.0f}, {X+W+30} {ty+24}, {X+W+78} {ty+24}" fill="none" stroke="var(--ouro)" stroke-width="2.5"/><circle cx="{X+W-8}" cy="{yy(py):.0f}" r="6" fill="var(--ouro)"/>'
+        o+=f'<div style="position:absolute;left:{X+W+92}px;top:{ty}px;width:290px"><p class="sr" style="font-size:42px;line-height:1.1">{t}</p><p style="font-size:25px;line-height:1.3;color:var(--mudo);margin-top:8px">{d}</p></div>'
+    for x0,x1,py in ((203,358,214),(58,895,364)): a+=f'<path d="M{X+b+x0*s:.0f} {yy(py):.0f} H{X+b+x1*s:.0f}" stroke="var(--ouro)" stroke-width="3" stroke-linecap="round"/>'
+    return o+svg(a)+cap(1078,'Leio, respondo com a letra e sigo. <br><em>Não preciso abrir mais nada.</em>',38)
+def cel3():
+    o=topo(TM,'O celular é a janela.','O cofre é o mesmo.',3,5)
+    a='<path d="M340 560 H440 M640 560 H740" stroke="var(--ouro)" stroke-width="3"/>'
+    for x,k in ((340,-1),(440,1),(640,-1),(740,1)): a+=f'<path d="M{x-10*k} 550 L{x} 560 L{x-10*k} 570" fill="none" stroke="var(--ouro)" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>'
+    o+=svg(a)
+    for x,f,t,d in ((210,'1 nexus','o cofre','as notas e os erros, <br>no Obsidian'),(540,'Claude - 4 revisao','o Claude Code','lê o cofre, pergunta <br>e corrige, no Mac'),(870,'Claude - 28 cofrenamao','o celular','a mesma conversa, <br>onde eu estiver')):
+        o+=fig(f,x-125,400,250)+f'<div style="position:absolute;left:{x-160}px;top:716px;width:320px;text-align:center"><p class="sr" style="font-size:40px">{t}</p><p style="font-size:25px;line-height:1.35;color:var(--mudo);margin-top:10px">{d}</p></div>'
+    o+='<div class="cx" style="left:96px;top:890px;width:888px;height:120px;display:flex;align-items:center;justify-content:center"><p class="sr" style="font-size:35px">O que respondo no celular fica gravado no cofre.</p></div>'
+    return o+cap(1076,'A sessão continua aberta no computador. <br><em>Eu só mudo de tela.</em>',38)
+def cel4():
+    # ilustração, sem dado: em cima o ritmo que para; embaixo o que as rodadas curtas sustentam
+    o=topo(TM,'Recomeçar do zero','é o que mais cansa.',4,5)
+    a='<path d="M96 560 C 190 560, 220 440, 320 430 S 400 590, 470 592 H700 C 800 592, 840 470, 984 440" fill="none" stroke="var(--mudo)" stroke-width="4" stroke-dasharray="3 11" stroke-linecap="round" opacity=".8"/>'
+    a+='<path d="M96 930 C 190 930, 220 810, 320 800 C 400 794, 430 822, 490 812 S 590 780, 660 784 S 830 720, 984 660" fill="none" stroke="var(--acao)" stroke-width="6" stroke-linecap="round"/>'
+    for x,y in ((440,814),(560,795),(680,783)): a+=f'<circle cx="{x}" cy="{y}" r="13" fill="var(--ouro)" stroke="var(--fundo)" stroke-width="4"/>'
+    a+='<path d="M96 650 H984" stroke="var(--linha)" stroke-width="2"/>'
+    o+=svg(a)+mao(440,520,330,'<span style="color:var(--mudo)">parei. e agora?</span>',36)
+    o+='<p class="mini" style="position:absolute;left:96px;top:380px">quando eu paro de vez</p><p class="mini" style="position:absolute;left:96px;top:690px">quando sigo no celular</p>'
+    o+=mao(420,860,340,'três rodadas curtas.',36)+fig('Claude - 26 embalo',800,730,200)
+    return o+cap(1062,'A rodada é pequena e não substitui a mesa. <br><em>Só não deixa o assunto esfriar.</em>',37)
+def cel5():
+    o=topo(TM,'Cada lugar','com o seu estudo.',5,5)
+    for x,f,t,L,c in ((96,'Claude - 25 celular','no celular',('uma rodada de revisão','a correção de um erro','a dúvida que surgiu agora'),'var(--acao)'),(550,'Claude - 11 cafe','na mesa',('a matéria nova','a lei, artigo por artigo','a discursiva'),'var(--ouro)')):
+        o+=f'<div class="cx" style="left:{x}px;top:372px;width:434px;height:640px;border-top:6px solid {c}"></div>'+fig(f,x+107,396,220)
+        o+=f'<p class="sr" style="position:absolute;left:{x+36}px;top:684px;font-size:46px">{t}</p>'
+        for i,l in enumerate(L): o+=f'<p style="position:absolute;left:{x+36}px;top:{770+i*70}px;width:380px;font-size:27px;color:var(--mudo)"><span style="color:{c};margin-right:12px">•</span>{l}</p>'
+    return o+cap(1070,'A mesa constrói. O celular mantém. <br><em>Dez minutos também contam.</em>',40)
+
 SERIES={'Subsolo':{'1 Capa':sub1,'2 Fechada':sub2,'3 Aberta':sub3,'4 As cores':sub4},
         'PDF':{'1 Capa':pdf1,'2 Eu aprovo':pdf2,'3 Três coisas':pdf3,'4 Quatro linhas':pdf4},
         'Janeiro':{'1 Capa':jan1,'2 Antes e agora':jan2,'3 A ponte':jan3,'4 Duas respostas':jan4},
         'Destravar':{'1 Capa':des1,'2 O sinal':des2,'3 Quatro peças':des3,'4 Duas perguntas':des4,'5 A lógica':des5,'6 Sem olhar':des6},
-        'Cores':{'1 Capa':cor1,'2 De longe':cor2,'3 O fundo':cor3,'4 O traço':cor4,'5 Os callouts':cor5,'6 Melhora contínua':cor6}}
+        'Cores':{'1 Capa':cor1,'2 De longe':cor2,'3 O fundo':cor3,'4 O traço':cor4,'5 Os callouts':cor5,'6 Melhora contínua':cor6},
+        'Celular':{'1 Capa':cel1,'2 Na palma da mão':cel2,'3 A janela':cel3,'4 O embalo':cel4,'5 Cada lugar':cel5}}
 for serie in (sys.argv[1:] or SERIES):
     for nome,fn in SERIES[serie].items():
         corpo=fn()

@@ -114,6 +114,17 @@ F3=[('bomdia','bom dia.',masc(60,190,22,'feliz')+SOL),
     ('cofre','tudo no cofre.',masc(40,210,19)+COFRE),
     ('diacheio','dia cheio.',masc(40,210,19,'feliz')+calendario()),
     ('boanoite','boa noite.',masc(60,190,22,'fechado')+LUA)]
+def fone(x,y,w=92,h=160,dentro=''):
+    return (f'<rect x="{x}" y="{y}" width="{w}" height="{h}" rx="16" fill="{NAV}"/><rect x="{x+8}" y="{y+8}" width="{w-16}" height="{h-16}" rx="9" fill="{CR}"/>'
+            f'<rect x="{x+w/2-12}" y="{y+14}" width="24" height="6" rx="3" fill="{NAV}"/>{dentro}')
+def linhas(x,y): return ''.join(f'<path d="M{x} {y+i*20} h{w}" stroke="#C9C5D6" stroke-width="7" stroke-linecap="round"/>' for i,w in enumerate((48,36)))+''.join(f'<circle cx="{x+4}" cy="{y+50+i*22}" r="7" fill="{OU if i==1 else "#C9C5D6"}"/><path d="M{x+20} {y+50+i*22} h28" stroke="#C9C5D6" stroke-width="6" stroke-linecap="round"/>' for i in range(3))
+MOVE=''.join(f'<path d="M{x} {y} h{w}" stroke="{OU}" stroke-width="10" stroke-linecap="round"/>' for x,y,w in ((22,190,66),(6,232,72),(30,274,52)))
+BOLSO=(f'<path d="M96 236 h228 v96 q0 62 -114 84 q-114 -22 -114 -84z" fill="{NAV}" stroke="{NAV}" stroke-width="8" stroke-linejoin="round"/>'
+       f'<path d="M96 262 h228" stroke="{OU}" stroke-width="6" stroke-dasharray="14 9"/><path d="M112 280 v50 q0 48 98 68 q98 -20 98 -68 v-50" fill="none" stroke="{OU}" stroke-width="5" stroke-dasharray="14 9"/>')
+F4=[('celular','na mão.',masc(30,200,20,'feliz')+fone(290,40,dentro=linhas(312,82))),
+    ('embalo','no embalo.',f'<g transform="rotate(-7 250 230)">{masc(122,150,22,"feliz")}</g>'+MOVE),
+    ('bolso','no bolso.',f'<g transform="translate(0 -26)">{masc(78,96,22,"feliz","acena")}{BOLSO}</g>'),
+    ('cofrenamao','o cofre inteiro.',fone(120,24,180,350,cristal(210,206,.5)))]
 FILTRO='''<filter id="b" x="-20%" y="-20%" width="140%" height="140%"><feMorphology in="SourceAlpha" operator="dilate" radius="11" result="d"/>
 <feFlood flood-color="#fff"/><feComposite in2="d" operator="in" result="w"/><feGaussianBlur in="d" stdDeviation="6" result="s"/>
 <feFlood flood-color="#101629" flood-opacity=".28"/><feComposite in2="s" operator="in" result="sh"/><feOffset in="sh" dy="5" result="sh2"/>
@@ -125,14 +136,14 @@ def shot(h,png):
     (S/'x.html').write_text(h)
     subprocess.run(['/Applications/Google Chrome.app/Contents/MacOS/Google Chrome','--headless=new','--user-data-dir='+str(S/'cr'),'--hide-scrollbars','--force-device-scale-factor=1','--window-size=512,512','--default-background-color=00000000','--screenshot='+str(d/png),(S/'x.html').as_uri()],stderr=subprocess.DEVNULL,timeout=60)
 import sys
-RODADAS={1:(F,1),2:(F2,9),3:(F3,17)}
-for rod in ([int(x) for x in sys.argv[1:]] or [1,2,3]):
+RODADAS={1:(F,1),2:(F2,9),3:(F3,17),4:(F4,25)}
+for rod in ([int(x) for x in sys.argv[1:]] or [1,2,3,4]):
     lista,ini=RODADAS[rod]
     for i,(k,txt,desenho) in enumerate(lista,ini):
         nome=f'Claude - {i} {k}'
         shot(f'<!doctype html><meta charset="utf-8"><style>{NY}*{{margin:0}}body{{background:transparent;width:512px;height:512px}}</style>{svg(desenho,txt)}',nome+'.png')
         Image.open(nome+'.png').save(nome+'.webp','WEBP',quality=90,method=6)
-    pv=Image.new('RGB',(1300,720),'#E7DED3')
+    pv=Image.new('RGB',(1300,720 if len(lista)>4 else 370),'#E7DED3')
     for j,(k,_,_) in enumerate(lista):
         im=Image.open(f'Claude - {ini+j} {k}.png').convert('RGBA').resize((270,270),Image.LANCZOS)
         pv.paste(im,(50+(j%4)*300,50+(j//4)*320),im)
