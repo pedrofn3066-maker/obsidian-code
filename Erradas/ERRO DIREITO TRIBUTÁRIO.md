@@ -1163,7 +1163,9 @@ tags:
 > > **Marquei:** 🟥 B · **Gabarito:** 🟩 E
 > >
 > > > [!success] ✅ Resposta — E
-> > > Entidade fechada **com contribuição dos participantes** <mark style="background:#fff88f">não é imune</mark> (Súmula 730). Não ter fim lucrativo não impede acréscimo patrimonial: IRRF e CSLL são devidos (STF, Tema 699), e a COFINS alcança as aplicações, que são atividade típica dela (Tema 1.280).
+> > > Entidade fechada **com contribuição dos participantes** <mark style="background:#fff88f">não é imune</mark> (Súmula 730). Não ter fim lucrativo não impede acréscimo patrimonial: a cobrança de IRRF e CSLL é **constitucional** (STF, Tema 699), e a da COFINS sobre as aplicações também, porque são atividade típica dela (Tema 1.280).
+> > >
+> > > **Constitucional não quer dizer cobrado hoje:** a lei isenta da CSLL (Lei 10.426/2002, art. 5º) e dispensa a retenção do IR nas aplicações dos planos (Lei 11.053/2004, art. 5º). A COFINS acaba a partir de 2027 (ADCT, art. 126, II).
 > > >
 > > > **(B)** cita a súmula ao contrário: ela só dá imunidade quando **não há** contribuição dos beneficiários.
 > > >

@@ -6,9 +6,9 @@ bloco: "Cont. Geral e Pública"
 assuntos:
   - "DRA"
 slot:
-total: 1
-acertos: 0
-tempo_min: 2
+total: 2
+acertos: 1
+tempo_min: 4
 erro_tipo:
 banca: FGV
 origem: aula
@@ -18,6 +18,6 @@ obs: "Gerado de Questoes/Aula/2026-12-25.md pela /aula. Itens inéditos curtos, 
 
 ## Erros a revisar
 
-- DRA — 0/1
+- DRA — 1/2
 
 Log completo: [[2026-12-25]] (`Questoes/Aula/`).

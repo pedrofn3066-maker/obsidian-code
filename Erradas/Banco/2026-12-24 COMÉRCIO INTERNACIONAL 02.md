@@ -19,8 +19,8 @@ causa: "não sabia"
 nivel: "avançado"
 lote: "R2"
 situacao: ainda errando
-volta_em: 2026-12-25
-erros_heading: 6
+volta_em: 2026-12-26
+erros_heading: 7
 ---
 # taxa na contratação e autonomia da carta de crédito
 

@@ -18,6 +18,37 @@ tags:
 
 *(Dúvidas tiradas com `/tirar-duvida`, com a questão e o apontamento. Uma por callout, agrupadas por dia: o dia mais novo fica no topo e cada dia é um bloco recolhível.)*
 
+### 25/12
+
+> [!calendar]- 📅 25/12/2026 (1 dúvida · clique para expandir)
+> > [!question]- 25/12 14:25 · Comércio Internacional · Treino de mercado de câmbio pela /revisao (estilo FGV, item ilustrativo, sem lastro de prova) — liquidação em D+3 já é câmbio futuro
+> > A importadora Lírio contratou câmbio em uma segunda-feira para pagar um fornecedor estrangeiro. A liquidação ocorreu na quinta-feira da mesma semana, sem feriados no período. Quanto à classificação da operação, à definição da taxa e ao IOF-câmbio, assinale a afirmativa correta.
+> >
+> > (A) <mark style="background:#affad1">A operação é futura, a taxa foi definida na segunda-feira e o IOF tornou-se devido na quinta-feira.</mark>
+> > (B) <mark style="background:rgba(163, 67, 31, 0.2)">A operação é pronta, a taxa foi definida na segunda-feira e o IOF tornou-se devido na quinta-feira.</mark>
+> > (C) A operação é futura, e tanto a taxa quanto o IOF se definiram na quinta-feira.
+> > (D) A operação é futura, e tanto a taxa quanto o IOF se definiram na segunda-feira.
+> > (E) A operação é pronta, a taxa foi definida na quinta-feira e o IOF tornou-se devido na segunda-feira.
+> >
+> > **Marquei:** 🟥 B · **Gabarito:** 🟩 A
+> >
+> > > [!success] ✅ Resposta — A
+> > > O câmbio é ==pronto== quando se liquida em <span class="g-prazo">até 2 dias úteis</span> da contratação; acima disso é ==futuro==. De segunda a quinta são 3 dias úteis (D+3), portanto futuro. A (B) acerta a taxa na contratação e o IOF na liquidação, e erra só a classificação.
+> >
+> > > [!example]- 🧩 Quadro
+> > > | Marco | O que acontece |
+> > > | --- | --- |
+> > > | Contratação (segunda) | a taxa é definida |
+> > > | D+2 (quarta) | último dia do câmbio pronto |
+> > > | Liquidação (quinta, D+3) | câmbio futuro; IOF devido |
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Achar que câmbio futuro exige prazo longo: D+3 já é futuro. O conceito já tinha caído em 24/12, no ponto da taxa.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Comércio Internacional#Mercado de câmbio e taxas cambiais: agentes, cotação do certo × incerto, regimes, classificações e prazos]]
+> > > **Fonte:** `MATERIAS/P2 - Comércio Internacional.md:3378` e `:3386` · IOF: `MATERIAS/P2 - Legislação Tributária Federal.md:7554`
+
 ### 24/12
 
 > [!calendar]- 📅 24/12/2026 (2 dúvidas · clique para expandir)

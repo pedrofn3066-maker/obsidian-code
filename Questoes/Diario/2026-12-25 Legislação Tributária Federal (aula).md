@@ -6,10 +6,12 @@ bloco: "Legislação Tributária Federal"
 assuntos:
   - "IRPJ: lucro real anual - estimativas mensais e balancetes de suspensão ou redução (RIR/2018, arts. 208, 218 a 222 e 227)"
   - "CIDE-Combustíveis: base de cálculo, alíquotas específicas, redução e restabelecimento (Lei 10.336, arts. 4º, 5º e 9º; Decreto 5.060/2004)"
+  - "IOF-câmbio: fato gerador na liquidação, contribuinte, responsável, base e cobrança (RIOF, arts. 11 a 14 e 17)"
+  - "CSLL: indedutibilidade e regras comuns ao IRPJ (Lei 9.316/1996, art. 1º; RE 582.525; Lei 8.981/1995, art. 57; Lei 9.430/1996, art. 28)"
 slot:
-total: 3
-acertos: 3
-tempo_min: 8
+total: 5
+acertos: 5
+tempo_min: 12
 erro_tipo:
 banca: FGV
 origem: aula

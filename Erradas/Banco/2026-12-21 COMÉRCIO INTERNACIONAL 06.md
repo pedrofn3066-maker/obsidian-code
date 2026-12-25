@@ -19,8 +19,8 @@ causa: "não sabia"
 nivel: "intermediário"
 lote: "P6"
 situacao: ainda errando
-volta_em: 2026-12-25
-erros_heading: 6
+volta_em: 2026-12-26
+erros_heading: 7
 ---
 # acima de 2 dias úteis é câmbio futuro; taxa na contratação, IOF na liquidação
 

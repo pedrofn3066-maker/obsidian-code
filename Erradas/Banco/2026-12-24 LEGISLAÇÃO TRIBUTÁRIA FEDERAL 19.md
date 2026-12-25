@@ -18,8 +18,8 @@ conf: ""
 causa: "não sabia"
 nivel: "intermediário"
 lote: "P4"
-situacao: ainda errando
-volta_em: 2026-12-25
+situacao: acertou depois
+volta_em: 2026-12-27
 erros_heading: 1
 ---
 # a CSLL paga continua sendo parte do lucro

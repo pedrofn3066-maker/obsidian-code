@@ -5,10 +5,11 @@ materia: "Penal"
 bloco: "Const./Adm./Civil/Penal"
 assuntos:
   - "Extinção da punibilidade, parcelamento e devedor contumaz"
+  - "Concussão, excesso de exação e corrupção passiva (arts. 316 e 317 do CP)"
 slot:
-total: 1
-acertos: 1
-tempo_min: 2
+total: 2
+acertos: 2
+tempo_min: 4
 erro_tipo:
 banca: FGV
 origem: aula

@@ -27,6 +27,12 @@ tags:
 > * **Matéria:** [[Claude - P1 - Contabilidade Geral|P1 - Contabilidade Geral]]
 >   * **Assunto:** da variação do PL ao resultado abrangente: somar dividendos e tirar o aumento de capital (lote R2 da /revisao).
 >   * **Ação:** Salvo em Claude - P1 - Contabilidade Geral (análise enxuta, com quadro).
+> * **Matéria:** [[Claude - P2 - Comércio Internacional|P2 - Comércio Internacional]]
+>   * **Assunto:** liquidação em D+3 já é câmbio futuro (lote R3 da /revisao).
+>   * **Ação:** Salvo em Claude - P2 - Comércio Internacional (análise enxuta, com quadro).
+> * **Matéria:** [[Claude - P1 - Auditoria|P1 - Auditoria]]
+>   * **Assunto:** o auditor só mexe no risco de detecção, não no de controle (lote R3 da /revisao).
+>   * **Ação:** Salvo em Claude - P1 - Auditoria (análise enxuta, com quadro).
 
 > [!calendar]- 📅 24/12/2026 (Clique para expandir)
 > * **Matéria:** [[Claude - P2 - Legislação Aduaneira|P2 - Legislação Aduaneira]]

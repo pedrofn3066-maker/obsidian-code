@@ -8,6 +8,25 @@ tags:
 
 ## 💭 Dúvidas respondidas
 
+### 25/12
+
+> [!question]- 25/12/2026 · P1 - Auditoria · o auditor só mexe no risco de detecção, não no de controle (análise enxuta do lote R3 da /revisao)
+> **Explicação do Tutor:**
+> Inerente e controle são ==da entidade==: o auditor avalia.
+> Detecção é ==do auditor==: ele reduz, mas não zera.
+> Distorção alta pede detecção baixa.
+> Detecção baixa pede evidência mais persuasiva.
+>
+> > [!example]- 📊 Quadro de Confronto
+> > | Risco | De quem é | O auditor |
+> > | --- | --- | --- |
+> > | Inerente | entidade | avalia |
+> > | De controle | entidade | avalia |
+> > | De detecção | auditor | reduz, sem eliminar |
+>
+> > [!info]- 🔗 Na matéria
+> > [[P1 - Auditoria#2. RISCO DE AUDITORIA]] — `MATERIAS/P1 - Auditoria.md:973`, `:986-988` e `:996`
+
 ### 24/12
 
 > [!question]- 24/12/2026 · P1 - Auditoria · risco de detecção × risco de controle (análise enxuta do lote R4 da /revisao)

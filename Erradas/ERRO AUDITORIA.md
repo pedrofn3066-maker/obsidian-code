@@ -30,6 +30,37 @@ tags:
 
 *(Dúvidas tiradas com `/tirar-duvida`, com a questão e o apontamento. Uma por callout, agrupadas por dia: o dia mais novo fica no topo e cada dia é um bloco recolhível.)*
 
+### 25/12
+
+> [!calendar]- 📅 25/12/2026 (1 dúvida · clique para expandir)
+> > [!question]- 25/12 14:25 · Auditoria · Treino de risco de auditoria pela /revisao (estilo FGV, item ilustrativo, sem lastro de prova) — o auditor só mexe no risco de detecção, não no de controle
+> > Ao planejar a auditoria da Cia. Ébano, o auditor avaliou como altos os riscos de distorção relevante no nível da afirmação. Para manter o risco de auditoria em nível aceitável, ele deve
+> >
+> > (A) reduzir o risco inerente, ampliando a extensão dos testes.
+> > (B) aceitar um risco de detecção maior, dispensando parte dos procedimentos.
+> > (C) eliminar o risco de detecção, examinando todas as transações.
+> > (D) <mark style="background:rgba(163, 67, 31, 0.2)">reduzir o risco de controle, executando mais procedimentos substantivos.</mark>
+> > (E) <mark style="background:#affad1">buscar um risco de detecção menor, com evidências mais persuasivas.</mark>
+> >
+> > **Marquei:** 🟥 D · **Gabarito:** 🟩 E
+> >
+> > > [!success] ✅ Resposta — E
+> > > Os riscos inerente e de controle são ==da entidade== e existem <span class="g-cond">antes da auditoria</span>: o auditor os avalia, não os reduz. O único que ele controla é o ==risco de detecção==. Risco de distorção alto pede risco de detecção menor, com evidências mais persuasivas. A (D) atribui ao procedimento do auditor o poder de mudar o controle da empresa.
+> >
+> > > [!example]- 🧩 Quadro
+> > > | Risco | De quem é | O auditor |
+> > > | --- | --- | --- |
+> > > | Inerente | entidade | avalia |
+> > > | De controle | entidade | avalia |
+> > > | De detecção | auditor | reduz, sem eliminar |
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > A ação da alternativa é do auditor, mas o risco citado é da entidade. Segundo erro seguido trocando detecção por controle (24/12 e 25/12).
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P1 - Auditoria#2. RISCO DE AUDITORIA]]
+> > > **Fonte:** `MATERIAS/P1 - Auditoria.md:973`, `:986-988` e `:996`
+
 ### 24/12
 
 > [!calendar]- 📅 24/12/2026 (1 dúvida · clique para expandir)

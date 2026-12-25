@@ -412,3 +412,12 @@ O | (B) A taxa de câmbio da operação só será definida na data da liquidaç�
 O | (C) O IOF-câmbio torna-se devido na data da contratação, quando a taxa é travada. |
 O | (D) O banco confirmador só responde pelo pagamento se o banco emitente ficar inadimplente. |
 I | Você marcou B; gabarito E. Causa: não sabia. No câmbio, a taxa é definida na contratação, tanto na operação pronta quanto na futura. Na liquidação ocorrem a entrega das moedas e o IOF. A B erra ao levar a taxa para a liquidação. A certa é a E: a carta de crédito é autônoma em relação à compra e venda. O banco examina documentos, não mercadoria; a briga sobre a qualidade corre à parte. Fonte: MATERIAS/P2 - Comércio Internacional.md:3378, :3386, :3608 e :3609 · MATERIAS/P2 - Legislação Tributária Federal.md:7554. [[P2 - Comércio Internacional#Mercado de câmbio e taxas cambiais: agentes, cotação do certo × incerto, regimes, classificações e prazos]] |
+
+T | 25/12 14:25 · liquidação em D+3 já é câmbio futuro |
+MCQ | A importadora Lírio contratou câmbio em uma segunda-feira para pagar um fornecedor estrangeiro. A liquidação ocorreu na quinta-feira da mesma semana, sem feriados no período. Quanto à classificação da operação, à definição da taxa e ao IOF-câmbio, assinale a afirmativa correta. |
+A | (A) A operação é futura, a taxa foi definida na segunda-feira e o IOF tornou-se devido na quinta-feira. |
+O | (B) A operação é pronta, a taxa foi definida na segunda-feira e o IOF tornou-se devido na quinta-feira. |
+O | (C) A operação é futura, e tanto a taxa quanto o IOF se definiram na quinta-feira. |
+O | (D) A operação é futura, e tanto a taxa quanto o IOF se definiram na segunda-feira. |
+O | (E) A operação é pronta, a taxa foi definida na quinta-feira e o IOF tornou-se devido na segunda-feira. |
+I | Você marcou B; gabarito A. O câmbio é pronto quando se liquida em até 2 dias úteis da contratação; acima disso é futuro. De segunda a quinta são 3 dias úteis (D+3), portanto futuro. A (B) acerta a taxa na contratação e o IOF na liquidação, e erra só a classificação. Fonte: `MATERIAS/P2 - Comércio Internacional.md:3378` e `:3386` · IOF: `MATERIAS/P2 - Legislação Tributária Federal.md:7554`. [[P2 - Comércio Internacional#Mercado de câmbio e taxas cambiais: agentes, cotação do certo × incerto, regimes, classificações e prazos]] |

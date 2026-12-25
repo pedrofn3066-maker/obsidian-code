@@ -300,3 +300,12 @@ O | (B) É a suscetibilidade de uma afirmação a distorção relevante, antes d
 O | (C) É o risco de o controle interno não prevenir nem corrigir a tempo uma distorção relevante. |
 O | (D) É o risco de a entidade não alcançar seus objetivos nem executar suas estratégias. |
 I | Você marcou C; gabarito E. Causa: não sabia. Pergunte de quem é a falha. Se quem deixou passar foi o controle interno da entidade, é risco de controle. Se foram os procedimentos do auditor, é risco de detecção, o único que ele controla. A C descreve o risco de controle. O de detecção pode ser reduzido, mas nunca eliminado. Fonte: MATERIAS/P1 - Auditoria.md:701-720 e :765 · FGV 2024, AL-TO (Estratégia, p. 178). [[P1 - Auditoria#2. RISCO DE AUDITORIA]] |
+
+T | 25/12 14:25 · o auditor só mexe no risco de detecção, não no de controle |
+MCQ | Ao planejar a auditoria da Cia. Ébano, o auditor avaliou como altos os riscos de distorção relevante no nível da afirmação. Para manter o risco de auditoria em nível aceitável, ele deve |
+A | (E) buscar um risco de detecção menor, com evidências mais persuasivas. |
+O | (A) reduzir o risco inerente, ampliando a extensão dos testes. |
+O | (B) aceitar um risco de detecção maior, dispensando parte dos procedimentos. |
+O | (C) eliminar o risco de detecção, examinando todas as transações. |
+O | (D) reduzir o risco de controle, executando mais procedimentos substantivos. |
+I | Você marcou D; gabarito E. Causa: chute. Os riscos inerente e de controle são da entidade e existem antes da auditoria: o auditor os avalia, não os reduz. O único que ele controla é o risco de detecção. Risco de distorção alto pede risco de detecção menor, com evidências mais persuasivas. A (D) atribui ao procedimento do auditor o poder de mudar o controle da empresa. Fonte: `MATERIAS/P1 - Auditoria.md:973`, `:986-988` e `:996`. [[P1 - Auditoria#2. RISCO DE AUDITORIA]] |

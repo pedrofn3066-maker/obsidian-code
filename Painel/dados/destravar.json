@@ -1471,5 +1471,70 @@
    ],
    "fonte": "P1 - Direito Administrativo:8480-8481 e 8496-8497 (Lei 14.133/2021, arts. 94 e 95; Decreto 12.807/2025)"
   }
+ },
+ {
+  "nota": "P2 - Legislação Aduaneira",
+  "heading": "Direito aduaneiro e fontes (CF, art. 22, VIII)",
+  "dia": "2026-12-25",
+  "n": 8,
+  "formato": "confronto",
+  "motivo": "o mesmo ponto caiu 2 vezes (Regulamento Aduaneiro é norma infralegal: não traz norma primária, consolida leis esparsas)",
+  "endereco": "Direito aduaneiro e fontes (CF, art. 22, VIII)",
+  "min": 2,
+  "conteudo": {
+   "logica": "1. A aduana existe para **controlar** o que entra e sai do país. O tributo é uma das coisas que ela cuida, não a única: há também segurança nacional, saúde e concorrência leal.\n2. Por isso o Direito Aduaneiro é ramo **autônomo**, e não um capítulo do Tributário.\n3. Se o bem protegido é o controle, a infração existe quando o controle é enganado, mesmo com todo o tributo pago. Daí o perdimento **sem prejuízo à arrecadação**.\n4. Quem cria essas regras e penas é a **lei**, de competência privativa da União.\n5. As leis são muitas e esparsas. O Regulamento Aduaneiro é o **decreto** que as reúne e disciplina: não cria norma primária, não revoga as leis e não esgota o assunto, porque há também as instruções normativas da RFB.\n6. O fio dos seus três erros é tomar a parte mais visível pelo todo: o livro grande pela lei, e o tributo pela aduana.",
+   "exemplo": "Uma empresa importa em nome próprio, mas o comprador real é outro, escondido por fraude. Todos os tributos foram pagos. O Fisco não perdeu um real, mas foi enganado sobre quem opera: cabe perdimento. Na autuação, o fiscal cita o artigo do Regulamento, mas a pena vem da lei que o Regulamento reproduz.",
+   "bizu": [
+    "A lei cria; o Regulamento reúne e disciplina.",
+    "Reunir não é revogar: as leis esparsas continuam valendo.",
+    "O Regulamento é o texto mais usado, não o único: há as instruções normativas da RFB.",
+    "A aduana protege o controle; o tributo é só uma parte.",
+    "Tributo pago não afasta o perdimento."
+   ],
+   "confronto": {
+    "colunas": [
+     "",
+     "Lei",
+     "Regulamento Aduaneiro (decreto)"
+    ],
+    "linhas": [
+     [
+      "papel",
+      "cria a norma primária",
+      "reúne e disciplina o que a lei criou"
+     ],
+     [
+      "nível",
+      "legal",
+      "infralegal"
+     ],
+     [
+      "em relação ao outro",
+      "continua em vigor",
+      "não revoga nem substitui a lei"
+     ],
+     [
+      "alcance",
+      "leis esparsas",
+      "não esgota a legislação aduaneira"
+     ]
+    ]
+   },
+   "perguntas": [
+    {
+     "p": "O Regulamento juntou várias leis num só texto. O que aconteceu com essas leis, e por quê?",
+     "r": "Continuam em vigor: o Regulamento é decreto, está abaixo da lei e só as consolida."
+    },
+    {
+     "p": "Uma importação pagou todos os tributos, mas escondeu o comprador real. Por que ainda cabe perdimento?",
+     "r": "Porque a infração atinge o controle aduaneiro, que não depende de prejuízo à arrecadação."
+    },
+    {
+     "p": "O que o Direito Aduaneiro protege além da arrecadação?",
+     "r": "Segurança nacional, saúde e concorrência leal, por meio do controle do comércio exterior."
+    }
+   ],
+   "fonte": "MATERIAS/P2 - Legislação Aduaneira.md:42-46; interposição fraudulenta em :6376 e :6430 (RA, art. 689, XXII); a lógica é leitura didática"
+  }
  }
 ]

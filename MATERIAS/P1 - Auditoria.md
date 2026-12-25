@@ -985,7 +985,7 @@ Na auditoria de demonstrações contábeis, o gabarito está correto porque **a
         - É uma função da <mark style="background:rgba(255,0,0,0.25)">**EFICÁCIA do procedimento de auditoria**</mark> e de sua aplicação pelo auditor.
     - **Risco de Distorção Relevante:** Risco de que as DCs contenham **DISTORÇÃO RELEVANTE <mark style="background:#fff88f">antes da auditoria**.</mark>
 
-        - Este risco é composto pelo **Risco Inerente** e **Risco de Controle**.
+        - Este risco é composto pelo **Risco Inerente** e **<mark style="background:rgba(255,0,0,0.25)">Risco de Controle</mark>**.
 
 ⚠️ <mark class="prova" style="background:rgba(0,170,170,0.28)">Os riscos de distorção relevante **no nível da afirmação** são avaliados para que se determine a natureza, a época e a extensão dos **procedimentos adicionais de auditoria**</mark> necessários para a obtenção de evidência de auditoria apropriada e suficiente.
 

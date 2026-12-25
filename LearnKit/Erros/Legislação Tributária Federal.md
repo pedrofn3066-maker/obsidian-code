@@ -409,15 +409,6 @@ O | (D) a distribuidora que vende chapas de aço apenas a consumidores finais. |
 O | (E) a transportadora que leva insumos de terceiros até as indústrias. |
 I | Você marcou A; gabarito B. Causa: não sabia. A opção serve para o comprador se creditar do IPI. Por isso, exige dois requisitos: bem de produção e venda a estabelecimento industrial ou revendedor. A loja da letra A falha nos dois: vende produto pronto, a consumidor final. Fonte: P2 - Legislação Tributária Federal:6968-6971 e 6975-6979 (RIPI, art. 11). [[P2 - Legislação Tributária Federal#IPI: equiparação por opção e desistência (RIPI, arts. 11 a 13)]] |
 
-T | 24/12 17:12 · a CSLL paga continua sendo parte do lucro |
-MCQ | A ABC Ltda., tributada pelo lucro real, vai a juízo para deduzir a CSLL da base de cálculo do IRPJ. À luz da jurisprudência do STF, a **vedação à dedução** é |
-A | (C) válida, pois o valor pago de CSLL não deixa de ser parte do lucro. |
-O | (A) inválida, pois a matéria exige lei complementar. |
-O | (B) inválida, pois ofende a capacidade contributiva. |
-O | (D) inválida, pois a CSLL é despesa necessária, e não renda. |
-O | (E) válida, pois não há lei que trate do assunto. |
-I | Você marcou D; gabarito C. Causa: não sabia. A CSLL incide sobre o lucro: primeiro a empresa lucra, depois paga. O valor é parte do lucro destinada a um tributo, e não gasto para obtê-lo. Por isso, o STF validou a vedação. A letra D é a tese do contribuinte, que foi rejeitada. Fonte: P2 - Legislação Tributária Federal:5400-5401 e 5407 (Lei 9.316/1996, art. 1º; RE 582.525). [[P2 - Legislação Tributária Federal#CSLL: indedutibilidade e regras comuns ao IRPJ (Lei 9.316/1996, art. 1º; RE 582.525; Lei 8.981/1995, art. 57; Lei 9.430/1996, art. 28)]] |
-
 T | 24/12 17:17 · preço maior não muda a CIDE, só a quantidade muda |
 MCQ | Em abril, a refinaria Beta vendeu 500 m³ de gasolina. Em maio, vendeu os mesmos 500 m³, mas com preço 20% maior. Mantida a legislação, a CIDE incidente sobre as vendas de maio, antes de qualquer dedução, será |
 A | (A) igual à de abril, pois a base é a quantidade vendida. |

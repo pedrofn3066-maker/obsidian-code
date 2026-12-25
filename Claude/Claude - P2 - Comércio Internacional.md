@@ -8,6 +8,25 @@ tags:
 
 ## 💭 Dúvidas respondidas
 
+### 25/12
+
+> [!question]- 25/12/2026 · P2 - Comércio Internacional · liquidação em D+3 já é câmbio futuro (análise enxuta do lote R3 da /revisao)
+> **Explicação do Tutor:**
+> Pronto: liquida em ==até 2 dias úteis==.
+> D+3 já é ==futuro==, mesmo na mesma semana.
+> A taxa se define na contratação, nos dois casos.
+> O IOF é devido na liquidação.
+>
+> > [!example]- 📊 Quadro de Confronto
+> > | Marco | O que acontece |
+> > | --- | --- |
+> > | Contratação (segunda) | a taxa é definida |
+> > | D+2 (quarta) | último dia do câmbio pronto |
+> > | Liquidação (quinta, D+3) | câmbio futuro; IOF devido |
+>
+> > [!info]- 🔗 Na matéria
+> > [[P2 - Comércio Internacional#Mercado de câmbio e taxas cambiais: agentes, cotação do certo × incerto, regimes, classificações e prazos]] — `MATERIAS/P2 - Comércio Internacional.md:3378` e `:3386` · IOF: `MATERIAS/P2 - Legislação Tributária Federal.md:7554`
+
 ### 24/12
 
 > [!question]- 24/12/2026 · P2 - Comércio Internacional · repasse × cobertura, do lado do BACEN (análise enxuta do lote R1 da /revisao S1)
