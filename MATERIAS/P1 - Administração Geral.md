@@ -3361,6 +3361,13 @@ A gestão do desempenho mantém e melhora o desempenho e estimula o desenvolvime
 - **Padrões de trabalho**: metas fixadas **só pela organização** e comunicadas.
 - **BSC**.
 
+**Matriz Nine Box** *(Sprint AFRFB, P1, p. 172)*: cruza <mark>desempenho × potencial</mark>.
+- **Alto potencial com baixo desempenho:** enigma. **Alto nos dois eixos:** futuro líder.
+- ⚠️ Boa capacitação com entrega insuficiente: a ação indicada é <mark>rever a área ou a função</mark>, e não promover.
+
+> [!info]- Ponte (vieses)
+> - [[#Erros e vieses da avaliação de desempenho]]: o que distorce a nota que alimenta a matriz.
+
 > [!example]- Prova anterior: FGV 2023 · RFB (Gerais) · Q45 (gab. A · oficial)
 > **Trecho usado:** a 360° acima (quem avalia, vantagens e desvantagens) e a linha da 360° em [[#Avaliação de desempenho: objetivos, critérios e quem avalia]].
 > **Como cobrou:** V/F em 3 itens; a certa é "(A) V, F e V". 1º (com todas as avaliações reunidas, monta-se um plano de desenvolvimento individual a partir das diferentes perspectivas): verdadeiro. 2º (só colaboradores internos, evitando pessoas de fora): **falso**, porque a 360° inclui clientes externos, fornecedores e parceiros. 3º (informação diversificada, mas de sistematização complexa, dependente de treinar os avaliadores e sujeita a conluio): verdadeiro.

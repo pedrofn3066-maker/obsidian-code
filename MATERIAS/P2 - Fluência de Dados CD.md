@@ -123,6 +123,8 @@ Em 2007, um grupo de trabalho de 30 pessoas reuniu-se na Califórnia, Estados 
 - **Disponibilidade e Acesso:** Dados abertos devem estar disponíveis de forma <span class="cloze-span">acessível</span> e <span class="cloze-span">fácil</span>, <mark style="background:#fff88f">sem barreiras técnicas ou comerciais </mark>que impeçam o acesso. Isso inclui a disponibilidade de metadados, documentação e formatos de arquivo apropriados para seu uso e reutilização.
 - **Participação Universal:** A ideia por trás dos dados abertos é fomentar a colaboração, a inovação e a participação universal na sociedade. Todos devem ter acesso e liberdade para utilizar, compartilhar e contribuir com os dados abertos, <mark style="background:#fff88f">independentemente de sua localização, capacidade financeira</mark> ou outros fatores. Essa abertura e acessibilidade permitem que todos tenham a chance de aprender, colaborar e construir soluções juntos, independentemente das fronteiras.
 
+- **Escala de 5 estrelas** *(Sprint AFRFB, P1, p. 208)*: a <mark>terceira estrela</mark> exige formato estruturado **e** não proprietário, como o **CSV**.
+
 >**accessURL → acesso direto ao dado**  
  **landingPage → página explicativa**  
  **contactPoint → contato**  

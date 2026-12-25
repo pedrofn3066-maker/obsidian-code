@@ -260,6 +260,7 @@ Ex. (quantificador + disjunção exclusiva): "Todas as empresas têm filiais no 
 **Negação de proposições quantificadas** (Diagramas Lógicos, p. 3–46)
 
 - **Nenhum** → nega por **Algum/Pelo menos um** (nunca "todo"); **Algum** → nega por **Nenhum**.
+- **Limites de quantidade** *(Sprint AFRFB, P1, p. 54)*: "<mark>no máximo 3</mark>" nega-se por "<mark>pelo menos 4</mark>". ⚠️ "Pelo menos 3" está errado, porque o 3 caberia nas duas frases.
 - Termos adicionais ("com óculos", "à noite") **não mudam** a negação.
 - De Morgan em quantificadas: negação de "todo…ou…algum…" troca "ou" por "e".
 - Sentença aberta que vira proposição ao simplificar: 3x+4−x−3−2x=0 → 1=0 (a variável some → é proposição falsa).
@@ -1419,6 +1420,17 @@ Sólidos geométricos — áreas e volumes (PDF 21, p. 17–89):
 
 ### - Matrizes;
 - [ ] status [dom:: 3] [peso:: 2]
+
+**A ideia em uma frase:** a matriz é uma tabela em que cada elemento $a_{ij}$ está na linha $i$ e na coluna $j$; a <mark>lei de formação</mark> diz quanto ele vale. A FGV pede a soma dos elementos: monte as primeiras linhas e ache o padrão *(Sprint AFRFB, P1, p. 59)*.
+
+> [!tip]- Lupa: soma de matriz definida por paridade
+> **A ideia em uma frase:** não escreva a matriz inteira; conte quantas casas têm cada valor.
+> **O passo a passo:** exemplo ilustrativo (sem lastro): matriz 11 × 11 em que $a_{ij} = 1$ se $i + j$ é par e $a_{ij} = 0$ se é ímpar. (1) A linha 1 começa em 1 e alterna: 6 uns. (2) A linha 2 começa em 0: 5 uns. (3) São 6 linhas ímpares e 5 pares: $6 \times 6 + 5 \times 5 = 61$.
+> **O erro clássico:** dividir 121 por 2. Com número ímpar de casas, um dos valores aparece uma vez a mais. Também derruba trocar linha por coluna: em $a_{23}$, a linha é 2 e a coluna é 3.
+
+> [!info]- Ponte
+> - [[#- Sequência de Números, Figuras, Letras;]]: a lei de formação e o reconhecimento de padrões.
+
 ### - Plano Cartesiano.
 - [ ] status [dom:: 3] [peso:: 2] [prova:: 1]
 

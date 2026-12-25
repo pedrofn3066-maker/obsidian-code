@@ -493,6 +493,42 @@ Estuda como desenhar um sistema tributário que arrecade minimizando distorçõe
 ### Receita pública: classificação e estágios
 - [ ] status [dom:: 2] [peso:: 3] [prova:: 1]
 
+**A ideia em uma frase:** só é receita orçamentária o dinheiro que <mark>fica com o Estado</mark>; o que entra para ser devolvido é ingresso extraorçamentário *(Sprint AFRFB, P1, p. 136 e 137)*.
+
+| Critério | De um lado | Do outro |
+| --- | --- | --- |
+| **Pertence ao Estado?** | <mark>orçamentária</mark>: pertence e financia o gasto | <mark>extraorçamentária</mark>: caução, fiança, depósito em garantia e ARO; o Estado é depositário |
+| **Categoria econômica** | <mark>corrente</mark>: tributária, de contribuições, patrimonial, agropecuária, industrial, de serviços, transferências correntes | <mark>de capital</mark>: operações de crédito, alienação de bens, amortização de empréstimos, transferências de capital |
+| **Efeito no patrimônio líquido** | <mark>efetiva</mark>: aumenta o PL | <mark>não efetiva</mark>: só permuta elementos, como no empréstimo obtido |
+| **Resultado primário** | <mark>primária</mark>: tributos e contribuições | <mark>financeira</mark>: emissão de títulos, operações de crédito, rendimento de aplicações |
+
+- ⚠️ **Empréstimo que o Estado concedeu:** os <mark>juros</mark> recebidos são receita de serviços (**corrente**); o <mark>principal</mark> devolvido é amortização (**de capital**).
+- ⚠️ **Imóvel público:** o aluguel é receita patrimonial (corrente); a venda é alienação de bens (de capital).
+- **Código da natureza:** <span class="g-num">8 dígitos</span>; o primeiro é a categoria econômica e o último, o tipo.
+- **Intraorçamentárias:** servem para evitar dupla contagem.
+
+> [!quote]- Texto literal: Lei 4.320/1964, art. 3º, parágrafo único, e art. 11, caput e §§ 1º a 3º
+> Art. 3º, parágrafo único. <span class="g-cond">Não se consideram</span> para os fins deste artigo as operações de crédito por antecipação da receita, as emissões de papel-moeda e outras entradas compensatórias, no ativo e passivo financeiros.
+>
+> Art. 11 - A receita classificar-se-á nas seguintes categorias econômicas: <mark>Receitas Correntes e Receitas de Capital</mark>.
+>
+> § 1º - São Receitas Correntes as receitas tributária, de contribuições, patrimonial, agropecuária, industrial, de serviços e outras e, ainda, as provenientes de recursos financeiros recebidos de outras pessoas de direito público ou privado, <span class="g-cond">quando destinadas a atender despesas classificáveis em Despesas Correntes</span>.
+>
+> § 2º - São Receitas de Capital as provenientes da realização de recursos financeiros oriundos de constituição de dívidas; da conversão, em espécie, de bens e direitos; os recursos recebidos de outras pessoas de direito público ou privado, destinados a atender despesas classificáveis em Despesas de Capital e, ainda, <mark>o superávit do Orçamento Corrente</mark>.
+>
+> § 3º - O superávit do Orçamento Corrente resultante do balanceamento dos totais das receitas e despesas correntes, apurado na demonstração a que se refere o Anexo nº 1, <mark>não constituirá item de receita orçamentária</mark>.
+
+> [!tip]- Lupa: quatro perguntas para classificar um ingresso
+> **A ideia em uma frase:** cada critério responde a uma pergunta diferente, e a mesma receita tem uma resposta em cada um.
+> **O passo a passo:** exemplo ilustrativo (sem lastro): o Estado toma 100 emprestados no banco. (1) Vai devolver? Sim, mas é operação de crédito comum, não ARO: é **orçamentária**. (2) Categoria? Constitui dívida: **de capital**. (3) O PL aumentou? Não, entrou caixa e entrou dívida: **não efetiva**. (4) É primária? Não: **financeira**.
+> **O erro clássico:** tratar toda operação de crédito como extraorçamentária. Só a <mark>ARO</mark> é.
+
+> [!info] Fonte
+> Sprint AFRFB, P1, p. 136 e 137. Os ingressos extraorçamentários e a divisão efetiva × não efetiva foram conferidos no MCASP, 11ª edição, p. 36 e 37.
+
+> [!info]- Ponte
+> - [[#Financiamento do Estado: receitas e as quatro fontes]]: ingresso × receita e originária × derivada.
+
 ### Despesa pública: classificação e estágios
 - [ ] status [dom:: 2] [peso:: 3]
 

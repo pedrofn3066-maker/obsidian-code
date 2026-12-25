@@ -7373,6 +7373,37 @@ O mapa completo, com os percentuais, está na lupa a seguir.
 - **Conselho Federal de Governança Fiscal (art. 165-B):** zela pelo equilíbrio fiscal; reúne os Presidentes da República, da Câmara, do Senado, do STF e do TCU, os Ministros da Fazenda e do Planejamento, o AGU, o PGR e o Defensor Público-Geral federal.
 - **Gatilho da dívida (art. 166, §§ 21 a 25, a partir da LOA de 2027):** se a dívida bruta em % do PIB crescer, a LOA fica limitada a **70%** da dotação de 2026, corrigida pelo IPCA, para custeio administrativo (fora ações de saúde e manutenção do ensino, § 22), **90%** para emendas, **80%** para gastos tributários e **70%** da dotação de 2026 do fundo eleitoral, corrigida pelo IPCA. A despesa de pessoal só se corrige pelo **IPCA**, com exceções. Fica **vedado compensar** débito das contribuições do art. 195 com crédito de outros tributos da RFB, salvo crédito de **PIS/Pasep e Cofins com débito de CBS** (§ 25).
 
+**Despesas correntes acima de 95% das receitas correntes (art. 167-A):** vale para <mark>Estados, DF e Municípios</mark>, com apuração em <span class="g-num">12 meses</span>, feita a cada bimestre *(Sprint AFRFB, P1, p. 118)*.
+
+| Relação despesa/receita corrente | O que acontece |
+| --- | --- |
+| acima de <span class="g-num">85%</span>, até 95% | o Chefe do Executivo pode adotar as medidas por ato próprio, com vigência imediata, submetido ao Legislativo em urgência |
+| acima de <span class="g-num">95%</span> | <mark>é facultado</mark> a cada Poder e órgão autônomo aplicar as vedações: reajuste, criação de cargo, concurso, despesa obrigatória, benefício tributário |
+
+- ⚠️ Aplicar as vedações é **faculdade**. Mas, enquanto nem todos adotarem todas elas, o ente <mark>não recebe garantia</mark> de outro ente nem toma crédito com ele, <span class="g-cond">salvo projeto específico com agência oficial de fomento</span>.
+
+> [!quote]- Texto literal: CF, art. 167-A, caput e §§ 1º, 3º, 4º e 6º (EC 109/2021)
+> Art. 167-A. Apurado que, no período de 12 (doze) meses, a relação entre despesas correntes e receitas correntes supera 95% (noventa e cinco por cento), no âmbito dos Estados, do Distrito Federal e dos Municípios, <mark>é facultado</mark> aos Poderes Executivo, Legislativo e Judiciário, ao Ministério Público, ao Tribunal de Contas e à Defensoria Pública do ente, enquanto permanecer a situação, aplicar o mecanismo de ajuste fiscal de vedação da: (...)
+>
+> § 1º Apurado que a despesa corrente supera 85% (oitenta e cinco por cento) da receita corrente, sem exceder o percentual mencionado no caput deste artigo, as medidas nele indicadas podem ser, no todo ou em parte, implementadas por atos do Chefe do Poder Executivo com vigência imediata, facultado aos demais Poderes e órgãos autônomos implementá-las em seus respectivos âmbitos.
+>
+> § 3º O ato perde a eficácia, reconhecida a validade dos atos praticados na sua vigência, quando: I – rejeitado pelo Poder Legislativo; II – transcorrido o prazo de <span class="g-prazo">180 (cento e oitenta) dias</span> sem que se ultime a sua apreciação; ou III – apurado que não mais se verifica a hipótese prevista no § 1º deste artigo, mesmo após a sua aprovação pelo Poder Legislativo.
+>
+> § 4º A apuração referida neste artigo deve ser realizada <mark>bimestralmente</mark>.
+>
+> § 6º Ocorrendo a hipótese de que trata o caput deste artigo, até que todas as medidas nele previstas tenham sido adotadas por todos os Poderes e órgãos nele mencionados, de acordo com declaração do respectivo Tribunal de Contas, é vedada: I – a concessão, por qualquer outro ente da Federação, de garantias ao ente envolvido; II – a tomada de operação de crédito por parte do ente envolvido com outro ente da Federação (...), ressalvados os financiamentos destinados a projetos específicos celebrados na forma de operações típicas das agências financeiras oficiais de fomento.
+
+> [!tip]- Lupa: por que facultativo não quer dizer sem consequência
+> **A ideia em uma frase:** a Constituição não obriga o ajuste, mas fecha a porta do crédito e da garantia para quem não ajusta.
+> **O passo a passo:** exemplo ilustrativo (sem lastro): o Estado arrecada 100 e gasta 96 em despesas correntes. O Executivo adota todas as vedações, mas a Assembleia não. Falta um Poder, então a União não pode garantir um empréstimo desse Estado.
+> **O erro clássico:** trocar "é facultado" por "é obrigatório", ou incluir a União no caput.
+
+> [!info] Fonte
+> Texto da CF (edição com a EC 139). A [EC 143/2026](https://www.planalto.gov.br/ccivil_03/constituicao/Emendas/Emc/emc143.htm), consultada em 25/12/2026, não alterou o art. 167-A.
+
+> [!info]- Ponte
+> - [[#Calamidade pública nacional e regime extraordinário fiscal (arts. 167-B a 167-G)]]: lá o regime é da União; aqui, dos Estados, do DF e dos Municípios.
+
 > [!tip]- Lupa: PPA → LDO → LOA — a cadeia de compatibilidade e o "orçamento tríplice"
 > **A ideia em uma frase:** os três instrumentos formam uma **cadeia hierárquica de planejamento**, todos de iniciativa **privativa do Executivo**: o **PPA** (4 anos, regionalizado, fixa diretrizes/objetivos/metas de médio prazo para despesas de capital e programas de duração continuada) → a **LDO** (metas fiscais anuais, orienta a LOA, dispõe sobre as alterações na legislação tributária, define a política das agências de fomento) → a **LOA** (executa, no ano seguinte, o que a LDO orientou e o PPA planejou). Uma lei orçamentária incompatível com a LDO, ou uma LDO incompatível com o PPA, é formalmente inconstitucional.
 > - **§ 5º — orçamento tríplice:** a LOA **não é uma peça só** — reúne **três orçamentos**: fiscal (Poderes/fundos/órgãos/entidades), de investimento (estatais com maioria de capital votante da União) e da seguridade social (saúde + previdência + assistência).

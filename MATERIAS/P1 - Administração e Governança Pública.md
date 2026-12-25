@@ -1663,17 +1663,66 @@ Outros que costumam aparecer: plataforma única (II); linguagem clara (VII); int
 > XXV - a <mark>adoção preferencial</mark>, no uso da internet e de suas aplicações, de tecnologias, de padrões e de formatos abertos e livres, conforme disposto no inciso V do caput do art. 24 e no art. 25 da Lei nº 12.965, de 23 de abril de 2014 (Marco Civil da Internet); e
 > XXVI - a promoção do desenvolvimento tecnológico e da inovação no setor público.
 
+**Conceitos do art. 4º** *(Sprint AFRFB, P1, p. 194)*: a banca dá a definição e pede o nome.
+
+| Conceito | Palavra que identifica |
+| --- | --- |
+| **Governo como plataforma** | <mark>infraestrutura tecnológica</mark> que facilita o uso de dados e a interação entre agentes |
+| **Laboratório de inovação** | <mark>espaço aberto</mark> à colaboração da sociedade |
+| **Registros de referência** | informação <mark>íntegra e precisa</mark>, de uma ou mais fontes |
+
+- **A quem se aplica (art. 2º):** à administração federal; aos Estados, DF e Municípios, <span class="g-cond">só se adotarem a lei por atos normativos próprios</span>.
+
+> [!quote]- Texto literal: Lei 14.129/2021, arts. 2º, III, e 4º, VII, VIII e X ([Planalto](https://www.planalto.gov.br/ccivil_03/_ato2019-2022/2021/lei/l14129.htm), 25/12/2026)
+> Art. 2º, III - às administrações diretas e indiretas dos demais entes federados, nos termos dos incisos I e II do caput deste artigo, <span class="g-cond">desde que adotem os comandos desta Lei por meio de atos normativos próprios</span>.
+>
+> Art. 4º, VII - governo como plataforma: infraestrutura tecnológica que facilite o uso de dados de acesso público e promova a interação entre diversos agentes, de forma segura, eficiente e responsável, para estímulo à inovação, à exploração de atividade econômica e à prestação de serviços à população;
+>
+> VIII - laboratório de inovação: espaço aberto à participação e à colaboração da sociedade para o desenvolvimento de ideias, de ferramentas e de métodos inovadores para a gestão pública, a prestação de serviços públicos e a participação do cidadão para o exercício do controle sobre a administração pública;
+>
+> X - registros de referência: informação íntegra e precisa oriunda de uma ou mais fontes de dados, centralizadas ou descentralizadas, sobre elementos fundamentais para a prestação de serviços e para a gestão de políticas públicas; e
+
+> [!info]- Ponte (dados abertos)
+> - [[P2 - Fluência de Dados CD#- 2 Dados Abertos: princípios (abertos por padrão, acessíveis, reutilizáveis), transparência governamental e interoperabilidade.]]: os princípios dos dados abertos, que a lei também define no art. 4º.
+
 > [!tip]- Lupa: digital sem abandonar o presencial
 > **A ideia:** a lei empurra para o digital, mas não fecha o balcão.
 > **Passo a passo:** o inciso III garante pedir sem ir pessoalmente; o II e o XVI mantêm o presencial quando indispensável ou conforme o público-alvo.
 > **Erro clássico:** dizer que a Lei 14.129 extinguiu o atendimento presencial, ou que o órgão pode pedir de novo prova de fato já comprovado (veda o XIII).
 
 > [!warning]- Pendência
-> O PDF só transcreve o art. 3º. O resto da Lei 14.129/2021 (Base Nacional de Serviços Públicos, laboratórios de inovação, plataformas de governo digital, dados abertos) sai da fonte oficial (planalto.gov.br), se a FGV cobrar.
+> O PDF só transcreve o art. 3º; os arts. 2º, III, e 4º, VII, VIII e X entraram em 25/12/2026. O resto da Lei 14.129/2021 (Base Nacional de Serviços Públicos, laboratórios de inovação, plataformas de governo digital, dados abertos) sai da fonte oficial (planalto.gov.br), se a FGV cobrar.
 
 > [!info]- Ponte
 > - [[P1 - Administração Geral#Decreto 9.094/2017: diretrizes e Carta de Serviços]]: presunção de boa-fé, vedação de exigir documento que o Estado já tem e a Carta de Serviços (inciso XVIII).
 > - [[P1 - Direito Administrativo#- Tratamento de dados pessoais pelo Poder Público: Lei nº 13.709/2018 (Lei Geral de Proteção de Dados Pessoais - LGPD).]]: os incisos IX, XVII e XXIII remetem à LGPD.
+
+### Lei 13.726/2018: desburocratização e simplificação
+- [ ] status [dom:: 0] [peso:: 2]
+
+**A ideia em uma frase:** cai a exigência cujo <mark>custo econômico ou social supere o risco de fraude</mark>. Vale para <mark>todos os Poderes de todos os entes</mark> *(Sprint AFRFB, P1, p. 193; Lei 13.726, art. 1º)*.
+
+| Dispensado na relação com o cidadão (art. 3º) | Como se resolve |
+| --- | --- |
+| Reconhecimento de firma | o agente confronta a assinatura com o documento de identidade |
+| Autenticação de cópia | o agente compara com o original |
+| Certidão de nascimento | cédula de identidade, título de eleitor, passaporte e outros |
+| Título de eleitor | <span class="g-cond">exceto para votar ou registrar candidatura</span> |
+
+- ⚠️ O órgão não pode pedir certidão de outro órgão <mark>do mesmo Poder</mark>, <span class="g-cond">salvo antecedentes criminais, informações sobre pessoa jurídica e outras previstas em lei</span> (§ 3º).
+- **Selo de Desburocratização e Simplificação** (art. 7º): reconhece e estimula projetos, programas e práticas; comissão com a administração <mark>e a sociedade civil</mark>.
+
+> [!quote]- Texto literal: Lei 13.726/2018, arts. 1º, 3º, §§ 1º e 3º, e 7º ([Planalto](https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/l13726.htm), 25/12/2026)
+> Art. 1º Esta Lei racionaliza atos e procedimentos administrativos dos Poderes da União, dos Estados, do Distrito Federal e dos Municípios mediante a supressão ou a simplificação de formalidades ou exigências desnecessárias ou superpostas, <mark>cujo custo econômico ou social, tanto para o erário como para o cidadão, seja superior ao eventual risco de fraude</mark>, e institui o Selo de Desburocratização e Simplificação.
+>
+> Art. 3º, § 1º É vedada a exigência de prova relativa a fato que já houver sido comprovado pela apresentação de outro documento válido.
+>
+> § 3º Os órgãos e entidades integrantes de Poder da União, de Estado, do Distrito Federal ou de Município não poderão exigir do cidadão a apresentação de certidão ou documento expedido por outro órgão ou entidade do mesmo Poder, <span class="g-cond">ressalvadas as seguintes hipóteses</span>: I - certidão de antecedentes criminais; II - informações sobre pessoa jurídica; III - outras expressamente previstas em lei.
+>
+> Art. 7º É instituído o Selo de Desburocratização e Simplificação, destinado a reconhecer e a estimular projetos, programas e práticas que simplifiquem o funcionamento da administração pública e melhorem o atendimento aos usuários dos serviços públicos.
+
+> [!info]- Ponte
+> - [[P1 - Administração Geral#Decreto 9.094/2017: diretrizes e Carta de Serviços]]: a mesma lógica de não exigir documento que o Estado já tem.
 
 # - Bloco B:
 
@@ -2435,6 +2484,19 @@ O paradigma do cliente, apoiado na **PSO**, busca uma cultura que una servidores
 | **Tratamento de riscos** (6.5) | Seleciona e implementa opções para modificar o risco: <mark style="background:#fff88f">evitar o risco (não iniciar ou descontinuar a atividade), remover a fonte de risco</mark>, alterar probabilidade/consequências, compartilhar (seguro/contrato) ou reter por decisão informada. |
 | **Monitoramento e análise crítica** (6.6) | Acompanha continuamente a eficácia e os resultados do processo e dos controles. |
 | **Registro e relato** (6.7) | Documenta e comunica resultados e decisões de gestão de riscos. |
+
+**Estrutura × processo na ISO 31000** *(Sprint AFRFB, P1, p. 177)*
+
+| | Partes |
+| --- | --- |
+| **Estrutura** | integração, concepção, implementação, avaliação e melhoria, com <mark>liderança no centro</mark> |
+| **Processo** | contexto, identificação, análise, avaliação e tratamento |
+
+- ⚠️ Medir o desempenho da própria gestão de riscos é <mark>avaliação da estrutura</mark>, e não avaliação de riscos. A norma traz diretrizes e **não serve para certificação** (p. 177).
+- **Bow Tie (gravata-borboleta):** reúne <mark>causas, evento e consequências</mark> numa só figura (p. 178).
+
+> [!info]- Ponte (fraude)
+> - [[P1 - Auditoria#Gestão de risco de fraude e corrupção (Referencial TCU)]]: o mesmo raciocínio aplicado ao risco de fraude.
 
 > [!example]- Prova anterior: FGV 2023 · RFB (Gerais) · Q51 (gab. E · oficial)
 > **Trecho usado:** a tabela das três linhas e a lupa acima.
