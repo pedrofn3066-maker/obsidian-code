@@ -20,6 +20,93 @@ tags:
 
 *(Dúvidas tiradas com `/tirar-duvida`, com a questão e o apontamento. Uma por callout, agrupadas por dia: o dia mais novo fica no topo e cada dia é um bloco recolhível.)*
 
+### 25/12
+
+> [!calendar]- 📅 25/12/2026 (4 dúvidas · clique para expandir)
+> > [!question]- 25/12 16:08 · Direito Previdenciário · Treino de Motorista particular da família pela /slot S2 (estilo FGV, item ilustrativo, sem lastro de prova) — Motorista de família, 5 dias por semana, subordinado e assalariado: empregado doméstico
+> > Carlos é motorista particular de uma família, cinco dias por semana, com salário e subordinação. Leva os filhos à escola e acompanha a família em viagens. Perante a Previdência, ele é
+> >
+> > (A) <mark style="background:#affad1">empregado doméstico.</mark>
+> > (B) segurado empregado, pois trabalha fora da residência.
+> > (C) contribuinte individual, pois atende várias pessoas da família.
+> > (D) trabalhador avulso.
+> > (E) <mark style="background:rgba(163, 67, 31, 0.2)">contribuinte individual, pois a família não tem lucro com o serviço.</mark>
+> >
+> > **Marquei:** 🟥 E · **Gabarito:** 🟩 A
+> >
+> > > [!success] ✅ Resposta — A
+> > > A ausência de lucro da família é requisito do doméstico, não motivo para ser contribuinte individual. Há continuidade (mais de 2 dias por semana), subordinação, onerosidade e pessoalidade; o âmbito residencial é amplo e alcança o motorista que sai da casa.
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Usar a finalidade não lucrativa, que caracteriza o doméstico, como se o afastasse.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Direito Previdenciário#Empregado doméstico: requisitos, mais de 2 dias por semana e diarista (LC 150/2015, art. 1º; Lei 8.212/1991, art. 12, II; RPS, art. 9º, II e § 15, VI)]]
+> > > **Fonte:** LC 150/2015, art. 1º; RPS, art. 9º, II; nota P2 - Direito Previdenciário, linhas 1166 a 1170
+>
+> > [!question]- 25/12 16:08 · Direito Previdenciário · Treino de Diarista até 2 dias por semana pela /slot S2 (estilo FGV, item ilustrativo, sem lastro de prova) — Faxineira em 2 dias por semana, por conta própria, é contribuinte individual
+> > Júlia faz faxina na casa de uma família às terças e sextas-feiras, por conta própria, sem outros dias de trabalho ali. Ela é
+> >
+> > (A) empregada doméstica, por trabalhar em âmbito residencial.
+> > (B) <mark style="background:#affad1">contribuinte individual.</mark>
+> > (C) segurada empregada da família.
+> > (D) segurada facultativa.
+> > (E) <mark style="background:rgba(163, 67, 31, 0.2)">trabalhadora avulsa.</mark>
+> >
+> > **Marquei:** 🟥 E · **Gabarito:** 🟩 B
+> >
+> > > [!success] ✅ Resposta — B
+> > > São 2 dias por semana. O doméstico exige mais de 2; até 2 dias, por conta própria, a diarista é contribuinte individual. O avulso presta serviço a diversas empresas com intermediação obrigatória do sindicato ou do órgão gestor de mão de obra.
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Tomar 'avulsa' no sentido comum de trabalho solto.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Direito Previdenciário#Empregado doméstico: requisitos, mais de 2 dias por semana e diarista (LC 150/2015, art. 1º; Lei 8.212/1991, art. 12, II; RPS, art. 9º, II e § 15, VI)]]
+> > > **Fonte:** RPS, art. 9º, § 15, VI, e VI do caput (avulso); LC 150/2015, art. 1º; nota P2 - Direito Previdenciário, linha 1171
+>
+> > [!question]- 25/12 16:08 · Direito Previdenciário · Treino de CI contratado por CI equiparado a empresa pela /slot S2 (estilo FGV, item ilustrativo, sem lastro de prova) — CI contratado por outro CI equiparado a empresa recolhe a própria contribuição, sem desconto
+> > Caio, dentista e contribuinte individual equiparado a empresa, contratou Ana, também contribuinte individual, para um serviço eventual. A contribuição de Ana deve ser
+> >
+> > (A) <mark style="background:rgba(163, 67, 31, 0.2)">descontada e recolhida por Caio até o dia 20 do mês seguinte.</mark>
+> > (B) recolhida por Caio, sem desconto na remuneração.
+> > (C) <mark style="background:#affad1">recolhida pela própria Ana, sem desconto por Caio.</mark>
+> > (D) dividida entre os dois, em partes iguais.
+> > (E) dispensada, por ser serviço eventual.
+> >
+> > **Marquei:** 🟥 A · **Gabarito:** 🟩 C
+> >
+> > > [!success] ✅ Resposta — C
+> > > A regra de descontar e recolher até o dia 20 vale para a empresa. A lei a afasta quando o contratante é outro contribuinte individual equiparado a empresa, produtor rural pessoa física ou missão diplomática. Aí o próprio contratado recolhe.
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Aplicar a regra da empresa ao equiparado a empresa.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Direito Previdenciário#MEI e quem recolhe pelo contribuinte individual: Q17 FGV 2023 (LC 123/2006, arts. 18-A e 18-C; LC 238/2026; Lei 10.666/2003, arts. 4º e 4º-A)]]
+> > > **Fonte:** Lei 10.666/2003, art. 4º, caput e § 3º; nota P2 - Direito Previdenciário, linhas 1275, 1276 e 1294
+>
+> > [!question]- 25/12 16:32 · Direito Previdenciário · Treino de Empregado, doméstico e contribuinte individual na mesma casa pela /slot S2 (estilo FGV, item ilustrativo, sem lastro de prova) — Pousada: empregada; babá de segunda a sexta: doméstica; um sábado por conta própria: contribuinte individual
+> > Uma família mora numa casa e mantém, ao lado, uma pousada com hóspedes pagantes. Marta cozinha para os hóspedes, cinco dias por semana, com salário e subordinação. Bia é babá dos filhos, de segunda a sexta, também assalariada e subordinada. Nilo lava as roupas da família aos sábados, por conta própria. São, respectivamente,
+> >
+> > (A) doméstica, doméstica e contribuinte individual.
+> > (B) doméstica, empregada e avulso.
+> > (C) empregada, doméstica e avulso.
+> > (D) <mark style="background:rgba(163, 67, 31, 0.2)">empregada, empregada e doméstico.</mark>
+> > (E) <mark style="background:#affad1">empregada, doméstica e contribuinte individual.</mark>
+> >
+> > **Marquei:** 🟥 D · **Gabarito:** 🟩 E
+> >
+> > > [!success] ✅ Resposta — E
+> > > Marta serve a uma atividade com lucro: empregada. Bia serve à família, sem lucro, cinco dias por semana: doméstica. Nilo serve à família um dia por semana, por conta própria: contribuinte individual. A pousada só muda a categoria de quem trabalha nela.
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Estender a atividade lucrativa a todos os que trabalham para a família e esquecer a contagem dos dias.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Direito Previdenciário#Empregado doméstico: requisitos, mais de 2 dias por semana e diarista (LC 150/2015, art. 1º; Lei 8.212/1991, art. 12, II; RPS, art. 9º, II e § 15, VI)]]
+> > > **Fonte:** LC 150/2015, art. 1º; RPS, art. 9º, II e § 15, VI; nota P2 - Direito Previdenciário, linhas 1166 a 1171
+
 ### 24/12
 
 > [!calendar]- 📅 24/12/2026 (5 dúvidas · clique para expandir)

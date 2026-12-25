@@ -19,8 +19,8 @@ causa: ""
 nivel: ""
 lote: "13"
 situacao: ainda errando
-volta_em: 2026-10-14
-erros_heading: 3
+volta_em: 2026-12-26
+erros_heading: 5
 ---
 # prazos: 15 dias para disponibilizar, 10 dias para o agente financeiro transferir (art. 116)
 

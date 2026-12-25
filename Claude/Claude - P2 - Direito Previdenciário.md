@@ -8,6 +8,36 @@ tags:
 
 ## 💭 Dúvidas respondidas
 
+### 25/12
+
+> [!question]- 25/12/2026 · P2 - Direito Previdenciário · Motorista de família, 5 dias por semana, subordinado e assalariado: empregado doméstico (análise enxuta do lote P1 da /slot S2)
+> **Explicação do Tutor:**
+> Sem lucro + mais de 2 dias por semana + subordinação = doméstico.
+>
+> > [!info]- 🔗 Na matéria
+> > [[P2 - Direito Previdenciário#Empregado doméstico: requisitos, mais de 2 dias por semana e diarista (LC 150/2015, art. 1º; Lei 8.212/1991, art. 12, II; RPS, art. 9º, II e § 15, VI)]] — LC 150/2015, art. 1º; RPS, art. 9º, II; nota P2 - Direito Previdenciário, linhas 1166 a 1170
+
+> [!question]- 25/12/2026 · P2 - Direito Previdenciário · Faxineira em 2 dias por semana, por conta própria, é contribuinte individual (análise enxuta do lote P1 da /slot S2)
+> **Explicação do Tutor:**
+> Até 2 dias: contribuinte individual. De 3 em diante: doméstico.
+>
+> > [!info]- 🔗 Na matéria
+> > [[P2 - Direito Previdenciário#Empregado doméstico: requisitos, mais de 2 dias por semana e diarista (LC 150/2015, art. 1º; Lei 8.212/1991, art. 12, II; RPS, art. 9º, II e § 15, VI)]] — RPS, art. 9º, § 15, VI, e VI do caput (avulso); LC 150/2015, art. 1º; nota P2 - Direito Previdenciário, linha 1171
+
+> [!question]- 25/12/2026 · P2 - Direito Previdenciário · CI contratado por outro CI equiparado a empresa recolhe a própria contribuição, sem desconto (análise enxuta do lote P1 da /slot S2)
+> **Explicação do Tutor:**
+> Contratante pessoa física equiparada: cada um recolhe o seu.
+>
+> > [!info]- 🔗 Na matéria
+> > [[P2 - Direito Previdenciário#MEI e quem recolhe pelo contribuinte individual: Q17 FGV 2023 (LC 123/2006, arts. 18-A e 18-C; LC 238/2026; Lei 10.666/2003, arts. 4º e 4º-A)]] — Lei 10.666/2003, art. 4º, caput e § 3º; nota P2 - Direito Previdenciário, linhas 1275, 1276 e 1294
+
+> [!question]- 25/12/2026 · P2 - Direito Previdenciário · Pousada: empregada; babá de segunda a sexta: doméstica; um sábado por conta própria: contribuinte individual (análise enxuta do lote P2 da /slot S2)
+> **Explicação do Tutor:**
+> Pergunte por trabalhador, não por família: a quem serve este serviço, e quantos dias?
+>
+> > [!info]- 🔗 Na matéria
+> > [[P2 - Direito Previdenciário#Empregado doméstico: requisitos, mais de 2 dias por semana e diarista (LC 150/2015, art. 1º; Lei 8.212/1991, art. 12, II; RPS, art. 9º, II e § 15, VI)]] — LC 150/2015, art. 1º; RPS, art. 9º, II e § 15, VI; nota P2 - Direito Previdenciário, linhas 1166 a 1171
+
 ### 24/12
 
 > [!question]- 24/12/2026 · P2 - Direito Previdenciário · base do sócio-gerente é a remuneração, limitada ao teto (análise enxuta do lote P5 da /slot S4)

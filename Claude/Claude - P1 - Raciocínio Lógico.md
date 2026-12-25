@@ -8,6 +8,15 @@ tags:
 
 ## 💭 Dúvidas respondidas
 
+### 25/12
+
+> [!question]- 25/12/2026 · P1 - Raciocínio Lógico · A negação de 'todo... ou...' troca todo por há, nega as duas partes e troca ou por e (análise enxuta do lote P1 da /slot S2)
+> **Explicação do Tutor:**
+> Um só candidato sem as duas coisas já derruba a frase.
+>
+> > [!info]- 🔗 Na matéria
+> > [[P1 - Raciocínio Lógico#Diagramas Lógicos e Lógica de Primeira Ordem]] — Leis de De Morgan para quantificadores; nota P1 - Raciocínio Lógico, heading Diagramas Lógicos e Lógica de Primeira Ordem
+
 ### 16/12
 
 > [!question]- 16/12/2026 · P1 - Raciocínio Lógico · negar "Bruno não trabalhou" é "Bruno trabalhou" (análise enxuta do lote P5 da /slot S5)

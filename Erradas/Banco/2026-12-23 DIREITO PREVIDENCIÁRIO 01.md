@@ -18,9 +18,9 @@ conf: "?"
 causa: "não sabia"
 nivel: "intermediário"
 lote: "R2"
-situacao: ainda errando
-volta_em: 2026-12-25
-erros_heading: 5
+situacao: acertou depois
+volta_em: 2026-12-27
+erros_heading: 6
 ---
 # CI equiparado a empresa e missão diplomática não descontam
 

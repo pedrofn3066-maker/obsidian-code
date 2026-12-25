@@ -528,3 +528,57 @@ O | (B) há necessidade de ato administrativo regulamentar para a eficácia da l
 O | (D) na dúvida, há que ser recolhido o imposto, já que a interpretação da lei tributária se dá restritivamente. |
 O | (E) o fato gerador do ITR se aperfeiçoa em 1º de janeiro de cada ano. A lei só se aplicará no exercício fiscal seguinte, sendo devida a cobrança. |
 I | Você marcou A; gabarito C. Causa: desatenção. A área de preservação permanente sai da área tributável do ITR sem ato específico do Ibama. Para a banca, a lei mais benéfica alcança a autuação ainda não julgada. **(A)** nega qualquer efeito a fato passado, e o CTN, art. 106, II, abre exceção para a **penalidade**. 🔁 Desde a prova: a Lei 14.932/2024 revogou o § 1º do art. 17-O da Lei 6.938/1981, que obrigava a usar o ADA para reduzir o ITR. O gabarito se mantém. Fonte: cofre `MATERIAS/P2 - Legislação Tributária Federal.md:8132` · internet https://www.planalto.gov.br/ccivil_03/leis/l9393.htm, https://www.planalto.gov.br/ccivil_03/leis/l5172compilado.htm (lido em 25/12/2026). [[P2 - Legislação Tributária Federal#ITR: apuração — VTN, área tributável, VTNt, GU e alíquotas (Lei 9.393/1996, arts. 10, § 1º a § 6º, e 11; Lei 12.651/2012, art. 29, § 5º)]] |
+
+T | 25/12 16:08 · Imposto residual exige LC, não cumulatividade e FG/BC novos; 20% vão aos Estados e ao DF |
+MCQ | A União criou, no exercício da competência residual, um novo imposto sobre movimentações financeiras. Esse imposto |
+A | (E) terá 20% de sua arrecadação destinados aos Estados e ao Distrito Federal. |
+O | (A) pode ser instituído por lei ordinária. |
+O | (B) pode ser cumulativo. |
+O | (C) pode ter fato gerador igual ao de outro imposto previsto na Constituição. |
+O | (D) pode ter base de cálculo igual à de outro imposto previsto na Constituição. |
+I | Você marcou C; gabarito E. O imposto residual precisa de fato gerador e base de cálculo diversos dos impostos já discriminados na Constituição, lei complementar e não cumulatividade. Do produto da arrecadação, 20% pertencem aos Estados e ao DF. Fonte: CF, arts. 154, I, e 157, II; nota P2 - Direito Tributário, linhas 983 e 1003. [[P2 - Direito Tributário#Características e classificação da competência]] |
+
+T | 25/12 16:08 · O art. 150, § 5º, diz impostos; a Lei 12.741/2012 foi além e alcançou tributos |
+MCQ | Quanto ao esclarecimento do consumidor, compare o art. 150, § 5º, da Constituição com a lei que o concretizou. |
+A | (A) A Constituição menciona impostos, e a lei alcança tributos. |
+O | (B) A Constituição menciona tributos, e a lei se limita a impostos. |
+O | (C) Ambas se limitam a impostos. |
+O | (D) Ambas mencionam tributos. |
+O | (E) A Constituição menciona impostos, e a lei se limita a contribuições. |
+I | Você marcou B; gabarito A. Causa: chute. A Constituição manda esclarecer os consumidores sobre os impostos que incidam sobre mercadorias e serviços. A lei ampliou: totalidade dos tributos federais, estaduais e municipais. Fonte: CF, art. 150, § 5º; Lei 12.741/2012, art. 1º; nota P2 - Direito Tributário, linha 1647. [[P2 - Direito Tributário#Transparência (art. 150, §5º) — Lei 12.741/2012]] |
+
+T | 25/12 16:08 · Documento fiscal traz valor aproximado de todos os tributos que influem no preço, dos três níveis |
+MCQ | Na venda ao consumidor, o documento fiscal deve informar |
+A | (E) o valor aproximado da totalidade dos tributos federais, estaduais e municipais que influem no preço. |
+O | (A) o valor exato dos tributos federais, estaduais e municipais. |
+O | (B) o valor aproximado apenas dos tributos federais. |
+O | (C) o valor exato dos tributos devidos ao ente que autorizou o documento. |
+O | (D) o valor aproximado dos tributos federais e estaduais, dispensados os municipais. |
+I | Você marcou C; gabarito E. A lei pede valor aproximado, não exato, e a totalidade dos tributos federais, estaduais e municipais que influem na formação do preço, não só os do ente que autorizou o documento. Fonte: Lei 12.741/2012, art. 1º; nota P2 - Direito Tributário, linhas 1647 a 1650. [[P2 - Direito Tributário#Transparência (art. 150, §5º) — Lei 12.741/2012]] |
+
+T | 25/12 16:32 · Trânsito em julgado com efeito vinculante vincula também a administração tributária |
+MCQ | Transitou em julgado decisão definitiva do STF, com efeito vinculante no âmbito judicial, sobre um tributo federal. Quanto à Receita Federal, essa decisão |
+A | (D) também a vincula. |
+O | (A) só a vincula depois de lei que a incorpore. |
+O | (B) só a vincula nos processos em que ela foi parte. |
+O | (C) serve apenas de orientação, sem vincular. |
+O | (E) só a vincula depois de confirmada pelo STJ. |
+I | Você marcou B; gabarito D. Causa: chute. O CTN estende à administração tributária a decisão definitiva do STF ou do STJ que já vincula os juízes. Limitar às partes seria tratar a decisão como comum, sem efeito vinculante. Fonte: CTN, art. 194-A (LC 236/2026); nota P2 - Direito Tributário, heading Fiscalização e Dívida Ativa. [[P2 - Direito Tributário#Fiscalização e Dívida Ativa (LC 236/2026)]] |
+
+T | 25/12 16:32 · Baixo recolhimento espontâneo: 60 dias úteis da exigibilidade |
+MCQ | Um contribuinte tem histórico de baixo recolhimento espontâneo. Salvo lei em sentido contrário, o crédito definitivamente constituído contra ele deve ser encaminhado para inscrição em dívida ativa em até |
+A | (A) 60 dias úteis da exigibilidade. |
+O | (B) 60 dias corridos da exigibilidade. |
+O | (C) 90 dias úteis da exigibilidade. |
+O | (D) 120 dias úteis da exigibilidade. |
+O | (E) 180 dias corridos da exigibilidade. |
+I | Você marcou B; gabarito A. Causa: chute. O número estava certo; a contagem, não. Os três prazos são em dias úteis: 90 na regra, até 120 para maior conformidade e 60 para baixo recolhimento espontâneo. Fonte: CTN, art. 201, § 3º (LC 236/2026); nota P2 - Direito Tributário, heading Fiscalização e Dívida Ativa. [[P2 - Direito Tributário#Fiscalização e Dívida Ativa (LC 236/2026)]] |
+
+T | 25/12 16:32 · Terceiro intimado por escrito pelo Fisco deve informar, sem ordem judicial |
+MCQ | A Receita Federal intimou por escrito uma administradora de imóveis a informar os aluguéis de um cliente. Orientada por advogado, ela não respondeu. A conduta da administradora foi |
+A | (D) incorreta, pois ela deve informar o que souber sobre bens e negócios de terceiros. |
+O | (A) correta, pois o pedido da Receita é ilegal. |
+O | (B) correta, pois só ordem judicial a obrigaria. |
+O | (C) correta, pois só o Banco Central poderia pedir os dados. |
+O | (E) incorreta, salvo se o contrato com o cliente vedar a informação. |
+I | Você marcou B; gabarito D. Basta a intimação escrita da autoridade administrativa. As administradoras de bens estão entre os terceiros obrigados a informar. A ressalva é o segredo profissional imposto por lei, não o contrato. Fonte: CTN, art. 197, III e parágrafo único; nota P2 - Direito Tributário, heading Fiscalização Tributária. [[P2 - Direito Tributário#Fiscalização Tributária (arts. 194 a 200 do CTN)]] |

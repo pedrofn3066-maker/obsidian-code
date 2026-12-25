@@ -31,3 +31,12 @@ O | (B) Ana não viajou e Bruno não trabalhou. |
 O | (C) Ana viajou e Bruno não trabalhou. |
 O | (D) Ana não viajou e Carla não foi promovida. |
 I | Você marcou B; gabarito E. Causa: não sabia. Com Davi não transferido, o "então" é falso; como a condicional é verdadeira, o "se" também é falso. Um "ou" falso tem as duas partes falsas. A segunda parte é "Bruno **não** trabalhou": se ela é falsa, Bruno trabalhou. **(B)** acertou Ana, mas repetiu a frase do Bruno em vez de negá-la. Fonte: `MATERIAS/P1 - Raciocínio Lógico.md:429`. [[P1 - Raciocínio Lógico#Equivalências Lógicas]] |
+
+T | 25/12 16:08 · A negação de 'todo... ou...' troca todo por há, nega as duas partes e troca ou por e |
+MCQ | A negação de "Todo candidato possui curso superior ou 5 anos de experiência" é: |
+A | (B) Há candidato que não possui curso superior e não possui 5 anos de experiência. |
+O | (A) Todo candidato não possui curso superior e não possui 5 anos de experiência. |
+O | (C) Há candidato que não possui curso superior ou não possui 5 anos de experiência. |
+O | (D) Todo candidato não possui curso superior ou não possui 5 anos de experiência. |
+O | (E) Há candidato que possui curso superior, mas não possui 5 anos de experiência. |
+I | Você marcou A; gabarito B. Para desmentir um 'todo' basta um caso contrário: 'todo' vira 'há'. Dentro, a negação de 'P ou Q' é 'não P e não Q'. A alternativa A acertou a parte de dentro, mas manteve o 'todo'. Fonte: Leis de De Morgan para quantificadores; nota P1 - Raciocínio Lógico, heading Diagramas Lógicos e Lógica de Primeira Ordem. [[P1 - Raciocínio Lógico#Diagramas Lógicos e Lógica de Primeira Ordem]] |

@@ -8,6 +8,50 @@ tags:
 
 ## 💭 Dúvidas respondidas
 
+### 25/12
+
+> [!question]- 25/12/2026 · P2 - Direito Tributário · Documento fiscal traz valor aproximado de todos os tributos que influem no preço, dos três níveis (análise enxuta do lote P1 da /slot S2)
+> **Explicação do Tutor:**
+> Aproximado no valor, total nos entes.
+>
+> > [!info]- 🔗 Na matéria
+> > [[P2 - Direito Tributário#Transparência (art. 150, §5º) — Lei 12.741/2012]] — Lei 12.741/2012, art. 1º; nota P2 - Direito Tributário, linhas 1647 a 1650
+
+> [!question]- 25/12/2026 · P2 - Direito Tributário · Imposto residual exige LC, não cumulatividade e FG/BC novos; 20% vão aos Estados e ao DF (análise enxuta do lote P1 da /slot S2)
+> **Explicação do Tutor:**
+> Residual é novo em tudo; o de guerra pode repetir.
+>
+> > [!info]- 🔗 Na matéria
+> > [[P2 - Direito Tributário#Características e classificação da competência]] — CF, arts. 154, I, e 157, II; nota P2 - Direito Tributário, linhas 983 e 1003
+
+> [!question]- 25/12/2026 · P2 - Direito Tributário · O art. 150, § 5º, diz impostos; a Lei 12.741/2012 foi além e alcançou tributos (análise enxuta do lote P1 da /slot S2)
+> **Explicação do Tutor:**
+> A lei ampliou o que a Constituição pediu: de impostos para tributos.
+>
+> > [!info]- 🔗 Na matéria
+> > [[P2 - Direito Tributário#Transparência (art. 150, §5º) — Lei 12.741/2012]] — CF, art. 150, § 5º; Lei 12.741/2012, art. 1º; nota P2 - Direito Tributário, linha 1647
+
+> [!question]- 25/12/2026 · P2 - Direito Tributário · Baixo recolhimento espontâneo: 60 dias úteis da exigibilidade (análise enxuta do lote P2 da /slot S2)
+> **Explicação do Tutor:**
+> 60, 90 e 120: todos em dias úteis.
+>
+> > [!info]- 🔗 Na matéria
+> > [[P2 - Direito Tributário#Fiscalização e Dívida Ativa (LC 236/2026)]] — CTN, art. 201, § 3º (LC 236/2026); nota P2 - Direito Tributário, heading Fiscalização e Dívida Ativa
+
+> [!question]- 25/12/2026 · P2 - Direito Tributário · Terceiro intimado por escrito pelo Fisco deve informar, sem ordem judicial (análise enxuta do lote P2 da /slot S2)
+> **Explicação do Tutor:**
+> Terceiro intimado por escrito informa; só o segredo profissional legal dispensa.
+>
+> > [!info]- 🔗 Na matéria
+> > [[P2 - Direito Tributário#Fiscalização Tributária (arts. 194 a 200 do CTN)]] — CTN, art. 197, III e parágrafo único; nota P2 - Direito Tributário, heading Fiscalização Tributária
+
+> [!question]- 25/12/2026 · P2 - Direito Tributário · Trânsito em julgado com efeito vinculante vincula também a administração tributária (análise enxuta do lote P2 da /slot S2)
+> **Explicação do Tutor:**
+> Vinculou os juízes, vinculou o Fisco.
+>
+> > [!info]- 🔗 Na matéria
+> > [[P2 - Direito Tributário#Fiscalização e Dívida Ativa (LC 236/2026)]] — CTN, art. 194-A (LC 236/2026); nota P2 - Direito Tributário, heading Fiscalização e Dívida Ativa
+
 ### 24/12
 
 > [!question]- 24/12/2026 · P2 - Direito Tributário · pedido de parcelamento indeferido interrompe, não suspende (análise enxuta do lote R3 da /revisao)

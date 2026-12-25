@@ -8,6 +8,22 @@ tags:
 
 ## 💭 Dúvidas respondidas
 
+### 25/12
+
+> [!question]- 25/12/2026 · P2 - Reforma Tributária · Devolução na cobrança: energia, água, esgoto, gás canalizado e telecom; botijão fica fora (análise enxuta do lote P2 da /slot S2)
+> **Explicação do Tutor:**
+> Chega em conta na casa: devolve na conta. Botijão se compra, não vem em conta.
+>
+> > [!info]- 🔗 Na matéria
+> > [[P2 - Reforma Tributária#BLOCO 4 . LC 214: Operacionalização, Cashback, Cesta Básica Nacional, Importações e Exportações]] — LC 214/2025, arts. 116, caput e § 1º, e 118, I (Planalto, lido em 25/12/2026)
+
+> [!question]- 25/12/2026 · P2 - Reforma Tributária · Órgão gestor tem 15 dias; agente financeiro, 10 (análise enxuta do lote P2 da /slot S2)
+> **Explicação do Tutor:**
+> Quem apura tem mais trabalho e mais prazo: 15. Quem só repassa: 10.
+>
+> > [!info]- 🔗 Na matéria
+> > [[P2 - Reforma Tributária#BLOCO 4 . LC 214: Operacionalização, Cashback, Cesta Básica Nacional, Importações e Exportações]] — LC 214/2025, art. 116, §§ 3º e 4º (Planalto, lido em 25/12/2026)
+
 ### 22/12
 
 > [!question]- 22/12/2026 · P2 - Reforma Tributária · sem comprovação em 180 dias, o tributo é cobrado do exportador, não do comprador (análise enxuta do lote R2 da /revisao)

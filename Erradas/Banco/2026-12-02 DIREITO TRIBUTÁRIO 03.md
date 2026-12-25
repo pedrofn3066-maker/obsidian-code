@@ -19,7 +19,7 @@ causa: ""
 nivel: "intermediário"
 lote: "P1"
 situacao: dominado
-volta_em: 2026-12-11
+volta_em: 2027-01-09
 erros_heading: 7
 ---
 # cartão de crédito é instituição financeira; factoring só por equiparação

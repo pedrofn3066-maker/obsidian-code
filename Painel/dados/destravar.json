@@ -1536,5 +1536,75 @@
    ],
    "fonte": "MATERIAS/P2 - Legislação Aduaneira.md:42-46; interposição fraudulenta em :6376 e :6430 (RA, art. 689, XXII); a lógica é leitura didática"
   }
+ },
+ {
+  "nota": "P2 - Direito Previdenciário",
+  "heading": "Empregado doméstico: requisitos, mais de 2 dias por semana e diarista (LC 150/2015, art. 1º; Lei 8.212/1991, art. 12, II; RPS, art. 9º, II e § 15, VI)",
+  "dia": "2026-12-25",
+  "n": 3,
+  "formato": "confronto",
+  "motivo": "o mesmo ponto caiu 2 vezes (piloto de avião particular de família, contínuo e sem lucro, é empregado doméstico)",
+  "endereco": "Empregado doméstico: requisitos, mais de 2 dias por semana e diarista (LC 150/2015, art. 1º; Lei 8.212/1991, art. 12, II; RPS, art. 9º, II e § 15, VI)",
+  "min": 4,
+  "conteudo": {
+   "logica": "1. A categoria do segurado depende da **relação de trabalho**, não da profissão nem do lugar onde a pessoa está.\n2. Primeira pergunta: **quem recebe o serviço?** Se é uma família, para o interesse dela e sem gerar lucro, sobram duas saídas: doméstico ou diarista. O avulso já caiu, porque trabalha para diversas empresas.\n3. Segunda pergunta: **quantos dias por semana?** Mais de 2 mostra continuidade: é doméstico. Até 2, por conta própria, é contribuinte individual.\n4. A falta de lucro é da **família**, não do trabalhador, que recebe salário. Ela abre a porta do doméstico; não o expulsa.\n5. Se o serviço passa a gerar lucro para o patrão, a casa funciona como negócio, e o trabalhador vira **empregado**.\n6. O fio dos seus três erros é decidir pela aparência: piloto parece autônomo, motorista trabalha na rua, faxineira parece solta. Nenhuma dessas pistas é critério.",
+   "exemplo": "Rosa é enfermeira e cuida do avô de uma família, de segunda a quinta, com horário fixado pela filha dele. Às vezes o acompanha ao hospital. Quem recebe o serviço? A família, sem lucro. Quantos dias? Quatro. É doméstica, mesmo com diploma e mesmo no hospital. Se fosse só às segundas, por conta própria, seria contribuinte individual. Se a família abrisse uma casa de repouso paga e Rosa cuidasse dos hóspedes, seria empregada.",
+   "bizu": [
+    "Pergunte para quem e quantos dias; ignore a profissão e o lugar.",
+    "Família, sem lucro, 3 dias ou mais: doméstico.",
+    "Família, sem lucro, até 2 dias, por conta própria: contribuinte individual.",
+    "Sem lucro é da família, não do salário.",
+    "Avulso só com OGMO ou sindicato no meio."
+   ],
+   "confronto": {
+    "colunas": [
+     "",
+     "Doméstico",
+     "Diarista (contribuinte individual)",
+     "Avulso"
+    ],
+    "linhas": [
+     [
+      "para quem trabalha",
+      "pessoa ou família",
+      "pessoa ou família",
+      "diversas empresas"
+     ],
+     [
+      "lucro na atividade",
+      "não",
+      "não",
+      "não é o critério"
+     ],
+     [
+      "frequência",
+      "mais de 2 dias por semana",
+      "até 2 dias por semana",
+      "não é o critério"
+     ],
+     [
+      "como trabalha",
+      "subordinado",
+      "por conta própria",
+      "sem vínculo, com intermediação obrigatória do OGMO ou do sindicato"
+     ]
+    ]
+   },
+   "perguntas": [
+    {
+     "p": "Por que a profissão e o lugar do serviço não decidem a categoria?",
+     "r": "Porque o que conta é a relação: para quem se trabalha, se há lucro na atividade e com que frequência."
+    },
+    {
+     "p": "A atividade sem lucro aproxima ou afasta do doméstico? De quem é esse lucro?",
+     "r": "Aproxima: é requisito. O lucro é o do empregador; o trabalhador recebe salário normalmente."
+    },
+    {
+     "p": "O que precisa aparecer no enunciado para a resposta ser avulso?",
+     "r": "Serviço a diversas empresas, sem vínculo, com intermediação obrigatória do OGMO ou do sindicato."
+    }
+   ],
+   "fonte": "MATERIAS/P2 - Direito Previdenciário.md:1166-1171 (doméstico e diarista) e 1204-1207 (avulso); LC 150/2015, art. 1º; RPS, art. 9º, II, VI e § 15, VI; a lógica é leitura didática"
+  }
  }
 ]

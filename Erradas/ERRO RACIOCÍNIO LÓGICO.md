@@ -20,6 +20,30 @@ tags:
 
 *(Dúvidas tiradas com `/tirar-duvida`, com a questão e o apontamento. Uma por callout, agrupadas por dia: o dia mais novo fica no topo e cada dia é um bloco recolhível.)*
 
+### 25/12
+
+> [!calendar]- 📅 25/12/2026 (1 dúvida · clique para expandir)
+> > [!question]- 25/12 16:08 · Raciocínio Lógico · Treino de Negação de todo com ou pela /slot S2 (estilo FGV, item ilustrativo, sem lastro de prova) — A negação de 'todo... ou...' troca todo por há, nega as duas partes e troca ou por e
+> > A negação de "Todo candidato possui curso superior ou 5 anos de experiência" é:
+> >
+> > (A) <mark style="background:rgba(163, 67, 31, 0.2)">Todo candidato não possui curso superior e não possui 5 anos de experiência.</mark>
+> > (B) <mark style="background:#affad1">Há candidato que não possui curso superior e não possui 5 anos de experiência.</mark>
+> > (C) Há candidato que não possui curso superior ou não possui 5 anos de experiência.
+> > (D) Todo candidato não possui curso superior ou não possui 5 anos de experiência.
+> > (E) Há candidato que possui curso superior, mas não possui 5 anos de experiência.
+> >
+> > **Marquei:** 🟥 A · **Gabarito:** 🟩 B
+> >
+> > > [!success] ✅ Resposta — B
+> > > Para desmentir um 'todo' basta um caso contrário: 'todo' vira 'há'. Dentro, a negação de 'P ou Q' é 'não P e não Q'. A alternativa A acertou a parte de dentro, mas manteve o 'todo'.
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Negar só o conteúdo e manter o quantificador 'todo'.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P1 - Raciocínio Lógico#Diagramas Lógicos e Lógica de Primeira Ordem]]
+> > > **Fonte:** Leis de De Morgan para quantificadores; nota P1 - Raciocínio Lógico, heading Diagramas Lógicos e Lógica de Primeira Ordem
+
 ### 16/12
 
 > [!calendar]- 📅 16/12/2026 (4 dúvidas · clique para expandir)

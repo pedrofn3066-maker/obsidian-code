@@ -18,9 +18,9 @@ conf: ""
 causa: ""
 nivel: "iniciante"
 lote: "P2"
-situacao: acertou depois
-volta_em: 2026-11-25
-erros_heading: 3
+situacao: dominado
+volta_em: 2027-01-01
+erros_heading: 4
 ---
 # facultativa; LRF só sanciona imposto não instituído
 

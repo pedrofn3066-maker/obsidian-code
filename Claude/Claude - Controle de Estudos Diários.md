@@ -43,6 +43,8 @@ tags:
 >   * **Ação:** Salvo em Claude - P2 - Direito Previdenciário (análise enxuta).
 >   * **Assunto:** CI contratado por outro CI equiparado a empresa recolhe a própria contribuição, sem desconto (lote P1 da /slot S2).
 >   * **Ação:** Salvo em Claude - P2 - Direito Previdenciário (análise enxuta).
+>   * **Assunto:** Pousada: empregada; babá de segunda a sexta: doméstica; um sábado por conta própria: contribuinte individual (lote P2 da /slot S2).
+>   * **Ação:** Salvo em Claude - P2 - Direito Previdenciário (análise enxuta).
 > * **Matéria:** [[Claude - P2 - Direito Tributário|P2 - Direito Tributário]]
 >   * **Assunto:** Documento fiscal traz valor aproximado de todos os tributos que influem no preço, dos três níveis (lote P1 da /slot S2).
 >   * **Ação:** Salvo em Claude - P2 - Direito Tributário (análise enxuta).
@@ -50,9 +52,20 @@ tags:
 >   * **Ação:** Salvo em Claude - P2 - Direito Tributário (análise enxuta).
 >   * **Assunto:** O art. 150, § 5º, diz impostos; a Lei 12.741/2012 foi além e alcançou tributos (lote P1 da /slot S2).
 >   * **Ação:** Salvo em Claude - P2 - Direito Tributário (análise enxuta).
+>   * **Assunto:** Baixo recolhimento espontâneo: 60 dias úteis da exigibilidade (lote P2 da /slot S2).
+>   * **Ação:** Salvo em Claude - P2 - Direito Tributário (análise enxuta).
+>   * **Assunto:** Terceiro intimado por escrito pelo Fisco deve informar, sem ordem judicial (lote P2 da /slot S2).
+>   * **Ação:** Salvo em Claude - P2 - Direito Tributário (análise enxuta).
+>   * **Assunto:** Trânsito em julgado com efeito vinculante vincula também a administração tributária (lote P2 da /slot S2).
+>   * **Ação:** Salvo em Claude - P2 - Direito Tributário (análise enxuta).
 > * **Matéria:** [[Claude - P1 - Raciocínio Lógico|P1 - Raciocínio Lógico]]
 >   * **Assunto:** A negação de 'todo... ou...' troca todo por há, nega as duas partes e troca ou por e (lote P1 da /slot S2).
 >   * **Ação:** Salvo em Claude - P1 - Raciocínio Lógico (análise enxuta).
+> * **Matéria:** [[Claude - P2 - Reforma Tributária|P2 - Reforma Tributária]]
+>   * **Assunto:** Devolução na cobrança: energia, água, esgoto, gás canalizado e telecom; botijão fica fora (lote P2 da /slot S2).
+>   * **Ação:** Salvo em Claude - P2 - Reforma Tributária (análise enxuta).
+>   * **Assunto:** Órgão gestor tem 15 dias; agente financeiro, 10 (lote P2 da /slot S2).
+>   * **Ação:** Salvo em Claude - P2 - Reforma Tributária (análise enxuta).
 
 > [!calendar]- 📅 24/12/2026 (Clique para expandir)
 > * **Matéria:** [[Claude - P2 - Legislação Aduaneira|P2 - Legislação Aduaneira]]

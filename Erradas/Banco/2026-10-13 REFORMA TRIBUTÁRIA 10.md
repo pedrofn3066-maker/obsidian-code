@@ -19,8 +19,8 @@ causa: ""
 nivel: ""
 lote: "14"
 situacao: ainda errando
-volta_em: 2026-10-14
-erros_heading: 3
+volta_em: 2026-12-26
+erros_heading: 5
 ---
 # prazos somam: 15 dias do órgão + 10 dias do agente financeiro (reincidência; art. 116)
 

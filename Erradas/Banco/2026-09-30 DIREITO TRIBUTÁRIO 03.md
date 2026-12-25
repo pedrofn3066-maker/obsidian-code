@@ -20,7 +20,7 @@ nivel: ""
 lote: ""
 situacao: acertou o heading depois
 volta_em: 
-erros_heading: 7
+erros_heading: 8
 ---
 # Intimação à administradora de imóveis: dever de informar (art. 197, III)
 

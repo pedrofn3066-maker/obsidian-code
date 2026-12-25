@@ -36,15 +36,6 @@ O | (D) o benefício tem reajuste automático pela inflação, sem necessidade d
 O | (E) o benefício tem irredutibilidade apenas do valor real, e não do nominal. |
 I | Você marcou E; gabarito B. Causa: não sabia. A seguridade social garante a irredutibilidade do valor nominal dos benefícios, e a assistência e a saúde só têm isso. O valor real (poder de compra) é garantia da previdência, e mesmo ali conforme critérios definidos em lei. Na E você inverteu: o piso é o nominal, o real é extra e só previdenciário. Fonte: MATERIAS/P2 - Direito Previdenciário.md:202-203, 208-212. [[P2 - Direito Previdenciário#Irredutibilidade do valor dos benefícios × preservação do valor real e deflação (CF, arts. 194, parágrafo único, IV, e 201, § 4º)]] |
 
-T | 13/12 18:02 · segurado obrigatório; recolhimento pode ser da fonte pagadora, sem teto obrigatório |
-MCQ | Larissa é empresária, titular de uma rede de escolas de idiomas, e às vezes presta consultoria pedagógica a outras empresas. Ela procura orientação para regularizar seus recolhimentos previdenciários. Diante dessa situação hipotética, assinale a afirmativa **correta**. |
-A | (B) Como exerce atividade remunerada, Larissa é segurada obrigatória do RGPS e, conforme a forma de atuação, o recolhimento das suas contribuições pode caber à fonte pagadora. |
-O | (A) Por ser empresária, Larissa é contribuinte individual e deve recolher todo mês, necessariamente, sobre o limite máximo do salário de contribuição. |
-O | (C) Sem vínculo empregatício, Larissa é segurada facultativa e pode recolher sobre qualquer valor entre os limites mínimo e máximo do salário de contribuição. |
-O | (D) Larissa é trabalhadora autônoma na modalidade empresária, e sua contribuição é opcional, salvo se ela se formalizar como microempreendedora individual. |
-O | (E) Larissa é trabalhadora avulsa, e o recolhimento mensal cabe a ela própria, variando conforme a remuneração obtida no mês. |
-I | Você marcou A; gabarito B. Causa: chute. Quem exerce atividade remunerada é segurado obrigatório; o empresário é contribuinte individual. Quando presta serviço a empresa, a empresa contratante desconta e recolhe a contribuição dele (Lei 10.666, art. 4º). **(A)** acerta a classificação, mas inventa a base: o CI contribui sobre a remuneração auferida, até o teto, e não necessariamente sobre o teto. Fonte: `MATERIAS/P2 - Direito Previdenciário.md:1215-1216` · Lei 8.212/91, art. 12, V, "f"; Lei 10.666/03, art. 4º. [[P2 - Direito Previdenciário#MEI e quem recolhe pelo contribuinte individual: Q17 FGV 2023 (LC 123/2006, arts. 18-A e 18-C; LC 238/2026; Lei 10.666/2003, arts. 4º e 4º-A)]] |
-
 T | 18/12 19:39 · advocacia paga a CPP fora do DAS; não há retenção de 11% |
 MCQ | Um escritório de advocacia optante pelo Simples Nacional tem empregados. A contribuição previdenciária patronal do escritório |
 A | (E) é recolhida fora do documento único, segundo as regras dos demais contribuintes. |
@@ -122,24 +113,6 @@ O | (C) concorrente em ambos os casos. |
 O | (E) exclusiva da União e comum. |
 I | Você marcou A; gabarito D. Causa: não sabia. O sistema inteiro, a seguridade social, é privativo da União (lei complementar pode autorizar os Estados em questões específicas). A parte, previdência social, é concorrente, porque Estados e DF também legislam sobre previdência. A marcada inverteu os dois. Fonte: MATERIAS/P2 - Direito Previdenciário.md:747 (CF, art. 22, XXIII, e art. 24, XII). [[P2 - Direito Previdenciário#Legislação previdenciária: direito adquirido e mapa de cobrança (14 questões do PDF 2)]] |
 
-T | 22/12 15:41 · empresário não recolhe necessariamente sobre o teto |
-MCQ | Humberto, empresário do setor educacional, exerce atividade remunerada e quer regularizar seus recolhimentos. Ele é |
-A | (B) segurado obrigatório, e o recolhimento pode caber à fonte pagadora, conforme sua atuação. |
-O | (A) contribuinte individual, com recolhimento necessariamente sobre o teto. |
-O | (C) segurado facultativo, por não ter vínculo de emprego. |
-O | (D) trabalhador autônomo, com recolhimento opcional, salvo se for MEI. |
-O | (E) trabalhador avulso, com recolhimento a seu próprio encargo. |
-I | Você marcou A; gabarito B. Causa: não sabia. Quem exerce atividade remunerada é segurado obrigatório; o empresário entra como contribuinte individual. Conforme a forma de atuação, quem recolhe é a fonte pagadora. A marcada acerta a categoria e erra no recolhimento: o teto é limite da base, não valor obrigatório. Fonte: MATERIAS/P2 - Direito Previdenciário.md:1274; FGV 2023 RFB (Específicos), Q17. [[P2 - Direito Previdenciário#MEI e quem recolhe pelo contribuinte individual: Q17 FGV 2023 (LC 123/2006, arts. 18-A e 18-C; LC 238/2026; Lei 10.666/2003, arts. 4º e 4º-A)]] |
-
-T | 23/12 11:55 · CI equiparado a empresa e missão diplomática não descontam |
-MCQ | Marta, contribuinte individual, prestou serviços no mesmo mês a três contratantes: a empresa Alfa Ltda.; Paulo, contribuinte individual equiparado a empresa; e a missão diplomática de um país estrangeiro. Quanto à contribuição devida **pela própria Marta**, assinale a afirmativa correta. |
-A | (C) A Alfa deve descontá-la e recolhê-la; nos outros dois casos, cabe a Marta. |
-O | (A) Os três contratantes devem descontá-la e recolhê-la. |
-O | (B) Marta deve recolhê-la por conta própria nos três casos. |
-O | (D) A Alfa e Paulo devem descontá-la e recolhê-la; no caso da missão, cabe a Marta. |
-O | (E) O recolhimento é opcional, pois Marta não tem vínculo empregatício. |
-I | Você marcou A; gabarito C. Causa: não sabia. A regra é a empresa descontar e recolher a contribuição do contribuinte individual que lhe presta serviço. Ela não vale quando o contratante é outro contribuinte individual equiparado a empresa, produtor rural pessoa física ou missão diplomática e repartição consular. Nesses casos, Marta recolhe a própria contribuição. Fonte: P2 - Direito Previdenciário:1275-1276 e 1292-1294 (Lei 10.666/2003, art. 4º, caput e § 3º). [[P2 - Direito Previdenciário#MEI e quem recolhe pelo contribuinte individual: Q17 FGV 2023 (LC 123/2006, arts. 18-A e 18-C; LC 238/2026; Lei 10.666/2003, arts. 4º e 4º-A)]] |
-
 T | 24/12 19:22 · piloto particular da família é doméstico |
 MCQ | Antônio pilota o avião particular de uma família, de forma contínua e exclusiva, sem finalidade lucrativa para ela. Ele é segurado |
 A | (E) empregado doméstico, com contribuição sobre o salário de contribuição. |
@@ -148,15 +121,6 @@ O | (B) contribuinte individual, com contribuição sobre a retribuição mensal
 O | (C) trabalhador avulso, com contribuição sobre a remuneração efetiva. |
 O | (D) facultativo, com contribuição sobre o valor que declarar. |
 I | Você marcou B; gabarito E. Causa: não sabia. Quem presta serviço contínuo a uma família, em atividade sem fins lucrativos, é empregado doméstico. A profissão não importa, e o âmbito residencial vale pelo interesse da família, não pelo local: o piloto entra como o motorista. A marcada serviria ao serviço não contínuo, por conta própria, até 2 dias por semana. Fonte: P2 - Direito Previdenciário:1166-1171 e 1180 (LC 150/2015, art. 1º; Lei 8.212/1991, art. 12, II); FGV, PGM Niterói 2023. [[P2 - Direito Previdenciário#Empregado doméstico: requisitos, mais de 2 dias por semana e diarista (LC 150/2015, art. 1º; Lei 8.212/1991, art. 12, II; RPS, art. 9º, II e § 15, VI)]] |
-
-T | 24/12 19:22 · base do sócio-gerente é a remuneração, limitada ao teto |
-MCQ | Sérgio é sócio-gerente de uma padaria e retira pró-labore todo mês. Perante o RGPS, ele é |
-A | (A) contribuinte individual, e sua base é a remuneração auferida, limitada ao teto. |
-O | (B) contribuinte individual, e sua base é fixada no limite máximo do salário de contribuição. |
-O | (C) segurado facultativo, e sua base é o valor que ele declarar. |
-O | (D) segurado empregado da padaria, e sua base é o pró-labore recebido. |
-O | (E) contribuinte individual, e seu recolhimento é opcional, por não haver vínculo. |
-I | Você marcou B; gabarito A. Causa: não sabia. O contribuinte individual contribui sobre a remuneração auferida no mês. O teto só limita essa base: quem ganha menos que ele contribui sobre o que ganhou. A marcada acerta a categoria e transforma o limite em valor fixo. Fonte: P2 - Direito Previdenciário:1274 e 2065 (Lei 8.212/1991, art. 28, III). [[P2 - Direito Previdenciário#MEI e quem recolhe pelo contribuinte individual: Q17 FGV 2023 (LC 123/2006, arts. 18-A e 18-C; LC 238/2026; Lei 10.666/2003, arts. 4º e 4º-A)]] |
 
 T | 24/12 19:22 · CI equiparado não desconta; cooperativa de trabalho desconta |
 MCQ | Lúcia, engenheira e contribuinte individual, prestou três serviços no mês. Quanto à contribuição devida por ela, analise:
@@ -188,3 +152,39 @@ O | (B) 10 de agosto do mesmo ano. |
 O | (D) 31 de dezembro do mesmo ano. |
 O | (E) 1º de janeiro do ano seguinte. |
 I | Você marcou E; gabarito C. Causa: não sabia. Quem ultrapassa um dos limites de 120 sai da categoria no 1º dia do mês seguinte ao da ocorrência: passou em agosto, sai em 1º de setembro. A marcada usa o ano civil, que serve para contar o limite, não para marcar a saída. Fonte: P2 - Direito Previdenciário:1363 e 1393-1394 (Lei 8.212/1991, art. 12, § 11, II). [[P2 - Direito Previdenciário#Segurado especial: o que não descaracteriza, rendas permitidas, exclusão e comprovação pelo CNIS (Lei 8.212/1991, art. 12, §§ 9º a 11, 13 e 14; Lei 8.213/1991, arts. 38-A e 38-B)]] |
+
+T | 25/12 16:08 · Motorista de família, 5 dias por semana, subordinado e assalariado: empregado doméstico |
+MCQ | Carlos é motorista particular de uma família, cinco dias por semana, com salário e subordinação. Leva os filhos à escola e acompanha a família em viagens. Perante a Previdência, ele é |
+A | (A) empregado doméstico. |
+O | (B) segurado empregado, pois trabalha fora da residência. |
+O | (C) contribuinte individual, pois atende várias pessoas da família. |
+O | (D) trabalhador avulso. |
+O | (E) contribuinte individual, pois a família não tem lucro com o serviço. |
+I | Você marcou E; gabarito A. Causa: chute. A ausência de lucro da família é requisito do doméstico, não motivo para ser contribuinte individual. Há continuidade (mais de 2 dias por semana), subordinação, onerosidade e pessoalidade; o âmbito residencial é amplo e alcança o motorista que sai da casa. Fonte: LC 150/2015, art. 1º; RPS, art. 9º, II; nota P2 - Direito Previdenciário, linhas 1166 a 1170. [[P2 - Direito Previdenciário#Empregado doméstico: requisitos, mais de 2 dias por semana e diarista (LC 150/2015, art. 1º; Lei 8.212/1991, art. 12, II; RPS, art. 9º, II e § 15, VI)]] |
+
+T | 25/12 16:08 · Faxineira em 2 dias por semana, por conta própria, é contribuinte individual |
+MCQ | Júlia faz faxina na casa de uma família às terças e sextas-feiras, por conta própria, sem outros dias de trabalho ali. Ela é |
+A | (B) contribuinte individual. |
+O | (A) empregada doméstica, por trabalhar em âmbito residencial. |
+O | (C) segurada empregada da família. |
+O | (D) segurada facultativa. |
+O | (E) trabalhadora avulsa. |
+I | Você marcou E; gabarito B. São 2 dias por semana. O doméstico exige mais de 2; até 2 dias, por conta própria, a diarista é contribuinte individual. O avulso presta serviço a diversas empresas com intermediação obrigatória do sindicato ou do órgão gestor de mão de obra. Fonte: RPS, art. 9º, § 15, VI, e VI do caput (avulso); LC 150/2015, art. 1º; nota P2 - Direito Previdenciário, linha 1171. [[P2 - Direito Previdenciário#Empregado doméstico: requisitos, mais de 2 dias por semana e diarista (LC 150/2015, art. 1º; Lei 8.212/1991, art. 12, II; RPS, art. 9º, II e § 15, VI)]] |
+
+T | 25/12 16:08 · CI contratado por outro CI equiparado a empresa recolhe a própria contribuição, sem desconto |
+MCQ | Caio, dentista e contribuinte individual equiparado a empresa, contratou Ana, também contribuinte individual, para um serviço eventual. A contribuição de Ana deve ser |
+A | (C) recolhida pela própria Ana, sem desconto por Caio. |
+O | (A) descontada e recolhida por Caio até o dia 20 do mês seguinte. |
+O | (B) recolhida por Caio, sem desconto na remuneração. |
+O | (D) dividida entre os dois, em partes iguais. |
+O | (E) dispensada, por ser serviço eventual. |
+I | Você marcou A; gabarito C. Causa: chute. A regra de descontar e recolher até o dia 20 vale para a empresa. A lei a afasta quando o contratante é outro contribuinte individual equiparado a empresa, produtor rural pessoa física ou missão diplomática. Aí o próprio contratado recolhe. Fonte: Lei 10.666/2003, art. 4º, caput e § 3º; nota P2 - Direito Previdenciário, linhas 1275, 1276 e 1294. [[P2 - Direito Previdenciário#MEI e quem recolhe pelo contribuinte individual: Q17 FGV 2023 (LC 123/2006, arts. 18-A e 18-C; LC 238/2026; Lei 10.666/2003, arts. 4º e 4º-A)]] |
+
+T | 25/12 16:32 · Pousada: empregada; babá de segunda a sexta: doméstica; um sábado por conta própria: contribuinte individual |
+MCQ | Uma família mora numa casa e mantém, ao lado, uma pousada com hóspedes pagantes. Marta cozinha para os hóspedes, cinco dias por semana, com salário e subordinação. Bia é babá dos filhos, de segunda a sexta, também assalariada e subordinada. Nilo lava as roupas da família aos sábados, por conta própria. São, respectivamente, |
+A | (E) empregada, doméstica e contribuinte individual. |
+O | (A) doméstica, doméstica e contribuinte individual. |
+O | (B) doméstica, empregada e avulso. |
+O | (C) empregada, doméstica e avulso. |
+O | (D) empregada, empregada e doméstico. |
+I | Você marcou D; gabarito E. Marta serve a uma atividade com lucro: empregada. Bia serve à família, sem lucro, cinco dias por semana: doméstica. Nilo serve à família um dia por semana, por conta própria: contribuinte individual. A pousada só muda a categoria de quem trabalha nela. Fonte: LC 150/2015, art. 1º; RPS, art. 9º, II e § 15, VI; nota P2 - Direito Previdenciário, linhas 1166 a 1171. [[P2 - Direito Previdenciário#Empregado doméstico: requisitos, mais de 2 dias por semana e diarista (LC 150/2015, art. 1º; Lei 8.212/1991, art. 12, II; RPS, art. 9º, II e § 15, VI)]] |

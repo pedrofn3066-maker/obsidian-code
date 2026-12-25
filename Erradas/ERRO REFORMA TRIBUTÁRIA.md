@@ -46,6 +46,51 @@ tags:
 
 *(Dúvidas tiradas com `/tirar-duvida`, com a questão e o apontamento. Uma por callout, agrupadas por dia: o dia mais novo fica no topo e cada dia é um bloco recolhível.)*
 
+### 25/12
+
+> [!calendar]- 📅 25/12/2026 (2 dúvidas · clique para expandir)
+> > [!question]- 25/12 16:32 · Reforma Tributária · Treino de Cashback no momento da cobrança pela /slot S2 (estilo FGV, item ilustrativo, sem lastro de prova) — Devolução na cobrança: energia, água, esgoto, gás canalizado e telecom; botijão fica fora
+> > No mesmo mês, uma família beneficiária pagou a conta de água, comprou um botijão de gás de 13 kg e fez compras no mercado. A lei determina a devolução no momento da cobrança
+> >
+> > (A) nas três operações.
+> > (B) apenas no botijão de gás.
+> > (C) <mark style="background:rgba(163, 67, 31, 0.2)">na conta de água e no botijão de gás.</mark>
+> > (D) <mark style="background:#affad1">apenas na conta de água.</mark>
+> > (E) apenas nas compras do mercado.
+> >
+> > **Marquei:** 🟥 C · **Gabarito:** 🟩 D
+> >
+> > > [!success] ✅ Resposta — D
+> > > A lei manda devolver na cobrança nos serviços que chegam à casa em conta: energia, água, esgoto, gás canalizado e telecomunicações. O botijão tem o percentual maior de devolução (100% da CBS e 20% do IBS), mas não está na lista do momento da cobrança; segue o momento definido em regulamento, como o mercado.
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Trocar gás canalizado por botijão, que está na lista do percentual, não na do momento.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Reforma Tributária#BLOCO 4 . LC 214: Operacionalização, Cashback, Cesta Básica Nacional, Importações e Exportações]]
+> > > **Fonte:** LC 214/2025, arts. 116, caput e § 1º, e 118, I (Planalto, lido em 25/12/2026)
+>
+> > [!question]- 25/12 16:32 · Reforma Tributária · Treino de Prazos do cashback pela /slot S2 (estilo FGV, item ilustrativo, sem lastro de prova) — Órgão gestor tem 15 dias; agente financeiro, 10
+> > Apurada a devolução, o órgão gestor liberou o valor ao agente financeiro no 12º dia. O agente o transferiu à família 14 dias após a liberação. Quanto aos prazos legais,
+> >
+> > (A) <mark style="background:rgba(163, 67, 31, 0.2)">os dois cumpriram o prazo.</mark>
+> > (B) os dois descumpriram o prazo.
+> > (C) <mark style="background:#affad1">só o agente financeiro descumpriu o prazo.</mark>
+> > (D) só o órgão gestor descumpriu o prazo.
+> > (E) a lei não fixa prazo para nenhum dos dois.
+> >
+> > **Marquei:** 🟥 A · **Gabarito:** 🟩 C
+> >
+> > > [!success] ✅ Resposta — C
+> > > O órgão gestor tem até 15 dias após a apuração para liberar: 12 está no prazo. O agente financeiro tem até 10 dias após a liberação para transferir: 14 passou.
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Aplicar os 15 dias aos dois.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Reforma Tributária#BLOCO 4 . LC 214: Operacionalização, Cashback, Cesta Básica Nacional, Importações e Exportações]]
+> > > **Fonte:** LC 214/2025, art. 116, §§ 3º e 4º (Planalto, lido em 25/12/2026)
+
 ### 22/12
 
 > [!calendar]- 📅 22/12/2026 (1 dúvida · clique para expandir)

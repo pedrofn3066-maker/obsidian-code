@@ -3,7 +3,7 @@
     "expandedKeys": [
       "item-1-0"
     ],
-    "scroll": 8.968385362712937,
+    "scroll": 0,
     "cursor": {
       "from": {
         "line": 6,
@@ -716,7 +716,7 @@
   },
   "Revisar hoje.md": {
     "expandedKeys": [],
-    "scroll": 0,
+    "scroll": 18.810445684368283,
     "cursor": {
       "from": {
         "line": 6,
@@ -1196,7 +1196,7 @@
     "scroll": 0
   },
   "RFB/RFB.md": {
-    "scroll": 82.53625269203158,
+    "scroll": 0,
     "expandedKeys": [
       "item-2-2",
       "item-1-0"
@@ -1630,9 +1630,12 @@
     "scroll": 2.819444274902344
   },
   "Painel/Dia/Destravar 2026-12-25.md": {
-    "scroll": 0
+    "scroll": 89.43340806558099
   },
   "Destravar 2026-12-21.md": {
     "scroll": 0.1844516703815084
+  },
+  "Painel/Dia/Leitura 2026-12-25.md": {
+    "scroll": 17.037900855013785
   }
 }

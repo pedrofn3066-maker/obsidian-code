@@ -66,6 +66,135 @@ tags:
 
 *(Dúvidas tiradas com `/tirar-duvida`, com a questão e o apontamento. Uma por callout, agrupadas por dia: o dia mais novo fica no topo e cada dia é um bloco recolhível.)*
 
+### 25/12
+
+> [!calendar]- 📅 25/12/2026 (6 dúvidas · clique para expandir)
+> > [!question]- 25/12 16:08 · Direito Tributário · Treino de Lei 12.741/2012: o que a nota fiscal informa pela /slot S2 (estilo FGV, item ilustrativo, sem lastro de prova) — Documento fiscal traz valor aproximado de todos os tributos que influem no preço, dos três níveis
+> > Na venda ao consumidor, o documento fiscal deve informar
+> >
+> > (A) o valor exato dos tributos federais, estaduais e municipais.
+> > (B) o valor aproximado apenas dos tributos federais.
+> > (C) <mark style="background:rgba(163, 67, 31, 0.2)">o valor exato dos tributos devidos ao ente que autorizou o documento.</mark>
+> > (D) o valor aproximado dos tributos federais e estaduais, dispensados os municipais.
+> > (E) <mark style="background:#affad1">o valor aproximado da totalidade dos tributos federais, estaduais e municipais que influem no preço.</mark>
+> >
+> > **Marquei:** 🟥 C · **Gabarito:** 🟩 E
+> >
+> > > [!success] ✅ Resposta — E
+> > > A lei pede valor aproximado, não exato, e a totalidade dos tributos federais, estaduais e municipais que influem na formação do preço, não só os do ente que autorizou o documento.
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Trocar aproximado por exato e totalidade por um só ente.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Direito Tributário#Transparência (art. 150, §5º) — Lei 12.741/2012]]
+> > > **Fonte:** Lei 12.741/2012, art. 1º; nota P2 - Direito Tributário, linhas 1647 a 1650
+>
+> > [!question]- 25/12 16:08 · Direito Tributário · Treino de Imposto residual: requisitos e repartição pela /slot S2 (estilo FGV, item ilustrativo, sem lastro de prova) — Imposto residual exige LC, não cumulatividade e FG/BC novos; 20% vão aos Estados e ao DF
+> > A União criou, no exercício da competência residual, um novo imposto sobre movimentações financeiras. Esse imposto
+> >
+> > (A) pode ser instituído por lei ordinária.
+> > (B) pode ser cumulativo.
+> > (C) <mark style="background:rgba(163, 67, 31, 0.2)">pode ter fato gerador igual ao de outro imposto previsto na Constituição.</mark>
+> > (D) pode ter base de cálculo igual à de outro imposto previsto na Constituição.
+> > (E) <mark style="background:#affad1">terá 20% de sua arrecadação destinados aos Estados e ao Distrito Federal.</mark>
+> >
+> > **Marquei:** 🟥 C · **Gabarito:** 🟩 E
+> >
+> > > [!success] ✅ Resposta — E
+> > > O imposto residual precisa de fato gerador e base de cálculo diversos dos impostos já discriminados na Constituição, lei complementar e não cumulatividade. Do produto da arrecadação, 20% pertencem aos Estados e ao DF.
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Confundir com o imposto extraordinário de guerra, que pode ter fato gerador de imposto já existente e ser cumulativo.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Direito Tributário#Características e classificação da competência]]
+> > > **Fonte:** CF, arts. 154, I, e 157, II; nota P2 - Direito Tributário, linhas 983 e 1003
+>
+> > [!question]- 25/12 16:08 · Direito Tributário · Treino de Transparência: CF fala em impostos, lei em tributos pela /slot S2 (estilo FGV, item ilustrativo, sem lastro de prova) — O art. 150, § 5º, diz impostos; a Lei 12.741/2012 foi além e alcançou tributos
+> > Quanto ao esclarecimento do consumidor, compare o art. 150, § 5º, da Constituição com a lei que o concretizou.
+> >
+> > (A) <mark style="background:#affad1">A Constituição menciona impostos, e a lei alcança tributos.</mark>
+> > (B) <mark style="background:rgba(163, 67, 31, 0.2)">A Constituição menciona tributos, e a lei se limita a impostos.</mark>
+> > (C) Ambas se limitam a impostos.
+> > (D) Ambas mencionam tributos.
+> > (E) A Constituição menciona impostos, e a lei se limita a contribuições.
+> >
+> > **Marquei:** 🟥 B · **Gabarito:** 🟩 A
+> >
+> > > [!success] ✅ Resposta — A
+> > > A Constituição manda esclarecer os consumidores sobre os impostos que incidam sobre mercadorias e serviços. A lei ampliou: totalidade dos tributos federais, estaduais e municipais.
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Inverter os dois textos.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Direito Tributário#Transparência (art. 150, §5º) — Lei 12.741/2012]]
+> > > **Fonte:** CF, art. 150, § 5º; Lei 12.741/2012, art. 1º; nota P2 - Direito Tributário, linha 1647
+>
+> > [!question]- 25/12 16:32 · Direito Tributário · Treino de Prazo de encaminhamento à dívida ativa pela /slot S2 (estilo FGV, item ilustrativo, sem lastro de prova) — Baixo recolhimento espontâneo: 60 dias úteis da exigibilidade
+> > Um contribuinte tem histórico de baixo recolhimento espontâneo. Salvo lei em sentido contrário, o crédito definitivamente constituído contra ele deve ser encaminhado para inscrição em dívida ativa em até
+> >
+> > (A) <mark style="background:#affad1">60 dias úteis da exigibilidade.</mark>
+> > (B) <mark style="background:rgba(163, 67, 31, 0.2)">60 dias corridos da exigibilidade.</mark>
+> > (C) 90 dias úteis da exigibilidade.
+> > (D) 120 dias úteis da exigibilidade.
+> > (E) 180 dias corridos da exigibilidade.
+> >
+> > **Marquei:** 🟥 B · **Gabarito:** 🟩 A
+> >
+> > > [!success] ✅ Resposta — A
+> > > O número estava certo; a contagem, não. Os três prazos são em dias úteis: 90 na regra, até 120 para maior conformidade e 60 para baixo recolhimento espontâneo.
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Acertar o número e trocar úteis por corridos.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Direito Tributário#Fiscalização e Dívida Ativa (LC 236/2026)]]
+> > > **Fonte:** CTN, art. 201, § 3º (LC 236/2026); nota P2 - Direito Tributário, heading Fiscalização e Dívida Ativa
+>
+> > [!question]- 25/12 16:32 · Direito Tributário · Treino de Informações de terceiros: administradora de imóveis pela /slot S2 (estilo FGV, item ilustrativo, sem lastro de prova) — Terceiro intimado por escrito pelo Fisco deve informar, sem ordem judicial
+> > A Receita Federal intimou por escrito uma administradora de imóveis a informar os aluguéis de um cliente. Orientada por advogado, ela não respondeu. A conduta da administradora foi
+> >
+> > (A) correta, pois o pedido da Receita é ilegal.
+> > (B) <mark style="background:rgba(163, 67, 31, 0.2)">correta, pois só ordem judicial a obrigaria.</mark>
+> > (C) correta, pois só o Banco Central poderia pedir os dados.
+> > (D) <mark style="background:#affad1">incorreta, pois ela deve informar o que souber sobre bens e negócios de terceiros.</mark>
+> > (E) incorreta, salvo se o contrato com o cliente vedar a informação.
+> >
+> > **Marquei:** 🟥 B · **Gabarito:** 🟩 D
+> >
+> > > [!success] ✅ Resposta — D
+> > > Basta a intimação escrita da autoridade administrativa. As administradoras de bens estão entre os terceiros obrigados a informar. A ressalva é o segredo profissional imposto por lei, não o contrato.
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Exigir ordem judicial onde a lei só pede intimação escrita.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Direito Tributário#Fiscalização Tributária (arts. 194 a 200 do CTN)]]
+> > > **Fonte:** CTN, art. 197, III e parágrafo único; nota P2 - Direito Tributário, heading Fiscalização Tributária
+>
+> > [!question]- 25/12 16:32 · Direito Tributário · Treino de Decisão vinculante do STF e do STJ obriga o Fisco pela /slot S2 (estilo FGV, item ilustrativo, sem lastro de prova) — Trânsito em julgado com efeito vinculante vincula também a administração tributária
+> > Transitou em julgado decisão definitiva do STF, com efeito vinculante no âmbito judicial, sobre um tributo federal. Quanto à Receita Federal, essa decisão
+> >
+> > (A) só a vincula depois de lei que a incorpore.
+> > (B) <mark style="background:rgba(163, 67, 31, 0.2)">só a vincula nos processos em que ela foi parte.</mark>
+> > (C) serve apenas de orientação, sem vincular.
+> > (D) <mark style="background:#affad1">também a vincula.</mark>
+> > (E) só a vincula depois de confirmada pelo STJ.
+> >
+> > **Marquei:** 🟥 B · **Gabarito:** 🟩 D
+> >
+> > > [!success] ✅ Resposta — D
+> > > O CTN estende à administração tributária a decisão definitiva do STF ou do STJ que já vincula os juízes. Limitar às partes seria tratar a decisão como comum, sem efeito vinculante.
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Limitar o efeito vinculante às partes do processo.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Direito Tributário#Fiscalização e Dívida Ativa (LC 236/2026)]]
+> > > **Fonte:** CTN, art. 194-A (LC 236/2026); nota P2 - Direito Tributário, heading Fiscalização e Dívida Ativa
+
 ### 24/12
 
 > [!calendar]- 📅 24/12/2026 (1 dúvida · clique para expandir)
