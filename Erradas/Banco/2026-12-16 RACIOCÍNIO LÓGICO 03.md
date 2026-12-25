@@ -19,8 +19,8 @@ causa: "não sabia"
 nivel: ""
 lote: "TEC2"
 situacao: ainda errando
-volta_em: 2026-12-17
-erros_heading: 3
+volta_em: 2026-12-26
+erros_heading: 4
 ---
 # negar "Bruno não trabalhou" é "Bruno trabalhou"
 

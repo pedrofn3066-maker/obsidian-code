@@ -79,11 +79,16 @@ tags:
 > * **Matéria:** [[Claude - P1 - Raciocínio Lógico|P1 - Raciocínio Lógico]]
 >   * **Assunto:** A negação de 'todo... ou...' troca todo por há, nega as duas partes e troca ou por e (lote P1 da /slot S2).
 >   * **Ação:** Salvo em Claude - P1 - Raciocínio Lógico (análise enxuta).
+>   * **Assunto:** (p e q) → r vira ~p ou ~q ou r; a recíproca não equivale (lote P5 da /slot S4).
+>   * **Ação:** Salvo em Claude - P1 - Raciocínio Lógico (análise enxuta, com quadro).
 > * **Matéria:** [[Claude - P2 - Reforma Tributária|P2 - Reforma Tributária]]
 >   * **Assunto:** Devolução na cobrança: energia, água, esgoto, gás canalizado e telecom; botijão fica fora (lote P2 da /slot S2).
 >   * **Ação:** Salvo em Claude - P2 - Reforma Tributária (análise enxuta).
 >   * **Assunto:** Órgão gestor tem 15 dias; agente financeiro, 10 (lote P2 da /slot S2).
 >   * **Ação:** Salvo em Claude - P2 - Reforma Tributária (análise enxuta).
+> * **Matéria:** [[Claude - P1 - Estatística|P1 - Estatística]]
+>   * **Assunto:** pelo menos um dia sem chuva = 1 − P(chuva nos dois) (lote P5 da /slot S4).
+>   * **Ação:** Salvo em Claude - P1 - Estatística (análise enxuta, com quadro).
 
 > [!calendar]- 📅 24/12/2026 (Clique para expandir)
 > * **Matéria:** [[Claude - P2 - Legislação Aduaneira|P2 - Legislação Aduaneira]]

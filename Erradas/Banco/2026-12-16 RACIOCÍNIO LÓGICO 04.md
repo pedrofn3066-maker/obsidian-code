@@ -20,7 +20,7 @@ nivel: "iniciante"
 lote: "P5"
 situacao: acertou depois
 volta_em: 2026-12-22
-erros_heading: 3
+erros_heading: 4
 ---
 # uma condição fica no "se", a outra passa negada com "ou"
 

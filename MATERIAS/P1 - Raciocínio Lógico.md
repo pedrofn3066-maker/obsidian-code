@@ -437,7 +437,7 @@ As fórmulas fundamentais (contrapositiva, →∨, ∨→, De Morgan, negação 
 
 | Transformação | Passos |
 | --- | --- |
-| Contrapositiva p→q ≡ ~q→~p | inverte as posições **e** nega os dois termos |
+| Contrapositiva p→q ≡ ~q→~p | inverte as posições **e** <mark style="background:rgba(255,0,0,0.25)">nega os dois termos</mark> |
 | p→q ≡ ~p∨q | nega o 1º, troca → por ∨, mantém o 2º |
 | p∨q ≡ ~p→q | nega o 1º, troca ∨ por →, mantém o 2º |
 | ~(p∧q) ≡ ~p∨~q | <mark style="background:rgba(255,0,0,0.25)">nega as duas, troca "e" por "ou"</mark> |
@@ -1384,6 +1384,10 @@ Quadriláteros e Polígonos (PDF 20, p. 109–138):
 > **Passo a passo:** ① identifique o vértice comum e a reta que contém as bases; ② marque a razão dos segmentos na base ($m : n$); ③ divida a área total proporcionalmente a $m$ e $n$ (se for mediana, divide a área ao meio); ④ em figuras compostas, repita o processo de fora para dentro sem precisar calcular a altura $h$.
 > **O erro clássico:** tentar descobrir ângulos ou comprimentos desnecessários quando a razão das bases já entrega a área diretamente.
 
+> [!example] 📊 Figura: o triângulo da Q26 (AFRFB 2023) em 4 fatias iguais
+> Com $BD = 3x$ e $DC = x$, a base $BC$ mede $4x$. A altura é a mesma, então $\frac{A_{ABD}}{A_{ABC}} = \frac{3x}{4x} = \frac{3}{4}$ e $A_{ABD} = \frac{3}{4}\cdot 24 = 18\text{ cm}^2$.
+> ![[Grafico - triangulo mesma altura Q26.svg]]
+
 **2. Geometria espacial**
 
 **Geometria Espacial** (Estratégia RFB — PDF 21, p. 3–89)
@@ -1405,6 +1409,30 @@ Sólidos geométricos — áreas e volumes (PDF 21, p. 17–89):
 > **A ideia em uma frase:** todo sólido "com ponta" (pirâmide e cone) tem exatamente **$1/3$** do volume do sólido "de teto plano" (prisma e cilindro) de mesma base e altura; e escalar o lado por $k$ multiplica o volume por $k^3$.
 > **Passo a passo:** ① classifique o sólido: teto igual à base $\implies V = A_b \cdot h$; afunila num vértice $\implies V = \frac{1}{3}A_b \cdot h$; ② se a questão cortar um cone/pirâmide na metade da altura ($k = 1/2$), a pontinha tem volume $(1/2)^3 = 1/8$ do total, logo o **tronco** fica com $7/8$.
 > **O erro clássico:** esquecer o fator $1/3$ no cone/pirâmide ou achar que dobrar o raio de uma esfera dobra o volume (na verdade multiplica por $2^3 = 8$).
+
+> [!example]- 📊 Curiosidade: o volume do cone por integral tripla (de onde sai o $1/3$)
+> Demonstração didática (sem lastro). Para a prova basta a fórmula $V = \frac{1}{3}\pi R^2 h$.
+> ![[Grafico - cone integral tripla.svg]]
+>
+> **1. A região.** Em coordenadas cilíndricas, com o vértice na origem e $z$ medido do vértice até a base, a semelhança de triângulos dá o raio na altura $z$: $\frac{r}{z} = \frac{R}{h}$, ou seja, $r = \frac{Rz}{h}$. O elemento de volume é $dV = r\,dr\,d\theta\,dz$.
+>
+> $$V = \int_0^h \int_0^{2\pi} \int_0^{\frac{Rz}{h}} r\,dr\,d\theta\,dz$$
+>
+> **2. Em $r$** (do eixo até a parede):
+>
+> $$\int_0^{\frac{Rz}{h}} r\,dr = \frac{R^2 z^2}{2h^2}$$
+>
+> **3. Em $\theta$** (a volta completa, que forma o disco):
+>
+> $$\int_0^{2\pi} \frac{R^2 z^2}{2h^2}\,d\theta = \frac{\pi R^2 z^2}{h^2}$$
+>
+> **4. Em $z$** (empilhar os discos, do vértice à base):
+>
+> $$V = \frac{\pi R^2}{h^2}\int_0^h z^2\,dz = \frac{\pi R^2}{h^2}\cdot\frac{h^3}{3} = \frac{1}{3}\pi R^2 h$$
+>
+> **A beleza:** no cilindro o raio não muda, o último passo é $\int_0^h dz = h$ e o volume é $\pi R^2 h$. No cone o raio cresce com $z$, a área do disco cresce com $z^2$, e $\int_0^h z^2\,dz = \frac{h^3}{3}$ traz o $\frac{1}{3}$.
+>
+> **Na questão do TCE-SP 2023:** cilindro de raio $R$ e altura 60, cone de raio $2R$ e altura $H$, volumes iguais: $\pi R^2\cdot 60 = \frac{1}{3}\pi(2R)^2 H \implies 60 = \frac{4H}{3} \implies H = 45\text{ cm}$.
 
 > [!example]- Prova anterior: FGV 2023 · RFB (Gerais) · Q26 (gab. C · oficial)
 > **Trecho usado:** — (a nota não traz o ponto decisivo; ver a prova resolvida)

@@ -26,6 +26,40 @@ tags:
 
 *(Dúvidas tiradas com `/tirar-duvida`, com a questão e o apontamento. Uma por callout, agrupadas por dia: o dia mais novo fica no topo e cada dia é um bloco recolhível.)*
 
+### 25/12
+
+> [!calendar]- 📅 25/12/2026 (1 dúvida · clique para expandir)
+> > [!question]- 25/12 20:13 · Estatística · Treino de evento complementar pela /slot S4 (estilo FGV, item ilustrativo, sem lastro de prova) — pelo menos um dia sem chuva = 1 − P(chuva nos dois)
+> > Ana vai passar o fim de semana na praia. A probabilidade de chuva é de 30% no sábado e de 40% no domingo, e os eventos são independentes. A probabilidade de que ela tenha **pelo menos um dia sem chuva** é de
+> >
+> > (A) 42%.
+> > (B) 46%.
+> > (C) <mark style="background:rgba(163, 67, 31, 0.2)">58%.</mark>
+> > (D) <mark style="background:#affad1">88%.</mark>
+> > (E) 92%.
+> >
+> > **Marquei:** 🟥 C · **Gabarito:** 🟩 D
+> >
+> > > [!success] ✅ Resposta — D
+> > > O contrário de "pelo menos um dia **sem** chuva" é ==chover nos dois dias==. Como os dias são independentes, a chance de chover nos dois é 0,3 × 0,4 = 0,12. Logo, 1 − 0,12 = <span class="g-num">88%</span>. **(C)** 58% é 1 − 0,7 × 0,6: a chance de pelo menos um dia **com** chuva, que é a pergunta trocada.
+> >
+> > > [!example]- 🧩 Quadro
+> > > | Pedido | Contrário | Conta | Resultado |
+> > > | --- | --- | --- | --- |
+> > > | pelo menos um dia **sem** chuva | chuva nos dois | 1 − 0,3 × 0,4 | **88%** |
+> > > | pelo menos um dia **com** chuva | nenhum com chuva | 1 − 0,7 × 0,6 | 58% |
+> > > | nenhum dia com chuva | pelo menos um com chuva | 0,7 × 0,6 | 42% |
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Reincidência: o par "não ocorrem ambos" × "nenhum" já caiu em erros anteriores. Aqui a troca foi do evento: 58% responde "com chuva".
+> >
+> > > [!tip] 💡 Macete
+> > > Escreva o contrário da frase antes da conta: "pelo menos um sem" → "todos com".
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P1 - Estatística#Probabilidade do Evento Complementar]]
+> > > **Fonte:** `MATERIAS/P1 - Estatística.md:1117` · [[FGV 2023 - RFB - Analista-Tributário (Gerais)#Q27]]
+
 ### 23/12
 
 > [!calendar]- 📅 23/12/2026 (1 dúvida · clique para expandir)

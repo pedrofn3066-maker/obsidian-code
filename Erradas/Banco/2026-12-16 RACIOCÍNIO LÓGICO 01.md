@@ -18,8 +18,8 @@ conf: ""
 causa: "não sabia"
 nivel: ""
 lote: "TEC2"
-situacao: ainda errando
-volta_em: 2026-12-17
+situacao: acertou depois
+volta_em: 2026-12-27
 erros_heading: 1
 ---
 # condicional verdadeira com o fim falso

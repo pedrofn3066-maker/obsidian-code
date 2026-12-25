@@ -19,8 +19,8 @@ causa: ""
 nivel: "intermediário"
 lote: "P5"
 situacao: ainda errando
-volta_em: 2026-12-17
-erros_heading: 3
+volta_em: 2026-12-26
+erros_heading: 4
 ---
 # (p e q) → r em outra forma
 

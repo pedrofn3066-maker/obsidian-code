@@ -17,6 +17,21 @@ tags:
 > > [!info]- 🔗 Na matéria
 > > [[P1 - Raciocínio Lógico#Diagramas Lógicos e Lógica de Primeira Ordem]] — Leis de De Morgan para quantificadores; nota P1 - Raciocínio Lógico, heading Diagramas Lógicos e Lógica de Primeira Ordem
 
+> [!question]- 25/12/2026 · P1 - Raciocínio Lógico · (p e q) → r vira ~p ou ~q ou r; a recíproca não equivale (análise enxuta do lote P5 da /slot S4)
+> **Explicação do Tutor:**
+> A condicional só tem duas equivalentes: a contrapositiva (inverte **e** nega) e a forma com "ou" (==nega o antecedente, mantém o consequente==). Com antecedente composto, negar troca o "e" por "ou": ~p ou ~q ou r. A recíproca, que só inverte, não equivale.
+>
+> > [!example]- 📊 Quadro de Confronto
+> > | Forma | Em símbolos | Equivale? |
+> > | --- | --- | --- |
+> > | contrapositiva | ~r → (~p ou ~q) | sim |
+> > | com "ou" | ~p ou ~q ou r | **sim (D)** |
+> > | recíproca | r → (p e q) | não (B) |
+> > | inversa | (~p ou ~q) → ~r | não (C) |
+>
+> > [!info]- 🔗 Na matéria
+> > [[P1 - Raciocínio Lógico#Equivalências Lógicas]] — `MATERIAS/P1 - Raciocínio Lógico.md:440-441`
+
 ### 16/12
 
 > [!question]- 16/12/2026 · P1 - Raciocínio Lógico · negar "Bruno não trabalhou" é "Bruno trabalhou" (análise enxuta do lote P5 da /slot S5)

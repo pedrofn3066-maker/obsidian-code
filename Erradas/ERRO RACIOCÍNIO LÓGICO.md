@@ -22,7 +22,7 @@ tags:
 
 ### 25/12
 
-> [!calendar]- 📅 25/12/2026 (1 dúvida · clique para expandir)
+> [!calendar]- 📅 25/12/2026 (2 dúvidas · clique para expandir)
 > > [!question]- 25/12 16:08 · Raciocínio Lógico · Treino de Negação de todo com ou pela /slot S2 (estilo FGV, item ilustrativo, sem lastro de prova) — A negação de 'todo... ou...' troca todo por há, nega as duas partes e troca ou por e
 > > A negação de "Todo candidato possui curso superior ou 5 anos de experiência" é:
 > >
@@ -43,6 +43,38 @@ tags:
 > > > [!info] 🔗 Na matéria
 > > > [[P1 - Raciocínio Lógico#Diagramas Lógicos e Lógica de Primeira Ordem]]
 > > > **Fonte:** Leis de De Morgan para quantificadores; nota P1 - Raciocínio Lógico, heading Diagramas Lógicos e Lógica de Primeira Ordem
+>
+> > [!question]- 25/12 20:13 · Raciocínio Lógico · Treino de equivalências lógicas pela /slot S4 (estilo FGV, item ilustrativo, sem lastro de prova) — (p e q) → r vira ~p ou ~q ou r; a recíproca não equivale
+> > Considere a sentença: "Se x ≤ 6 e y > 4, então x − y ≤ 2". Uma sentença **logicamente equivalente** é
+> >
+> > (A) Se x > 6 e y ≤ 4, então x − y > 2.
+> > (B) <mark style="background:rgba(163, 67, 31, 0.2)">Se x − y ≤ 2, então x ≤ 6 e y > 4.</mark>
+> > (C) Se x > 6 ou y ≤ 4, então x − y > 2.
+> > (D) <mark style="background:#affad1">x > 6 ou y ≤ 4 ou x − y ≤ 2.</mark>
+> > (E) x > 6 e y ≤ 4 ou x − y ≤ 2.
+> >
+> > **Marquei:** 🟥 B · **Gabarito:** 🟩 D
+> >
+> > > [!success] ✅ Resposta — D
+> > > A condicional vira "ou" quando se ==nega o antecedente e mantém o consequente==. O antecedente é "x ≤ 6 **e** y > 4"; negado, o "e" vira "ou": x > 6 **ou** y ≤ 4. Juntando: x > 6 ou y ≤ 4 ou x − y ≤ 2. **(B)** só inverte a ordem (recíproca), sem negar nada, e a recíproca não equivale à condicional.
+> >
+> > > [!example]- 🧩 Quadro
+> > > | Forma | Em símbolos | Equivale? |
+> > > | --- | --- | --- |
+> > > | contrapositiva | ~r → (~p ou ~q) | sim |
+> > > | com "ou" | ~p ou ~q ou r | **sim (D)** |
+> > > | recíproca | r → (p e q) | não (B) |
+> > > | inversa | (~p ou ~q) → ~r | não (C) |
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Sem a contrapositiva entre as alternativas, a recíproca parece a mais próxima. Procure então a forma com "ou".
+> >
+> > > [!tip] 💡 Macete
+> > > Inverteu sem negar, ou negou sem inverter: fora.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P1 - Raciocínio Lógico#Equivalências Lógicas]]
+> > > **Fonte:** `MATERIAS/P1 - Raciocínio Lógico.md:440-441`
 
 ### 16/12
 

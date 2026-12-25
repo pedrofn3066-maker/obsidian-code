@@ -8,6 +8,22 @@ tags:
 
 ## 💭 Dúvidas respondidas
 
+### 25/12
+
+> [!question]- 25/12/2026 · P1 - Estatística · pelo menos um dia sem chuva = 1 − P(chuva nos dois) (análise enxuta do lote P5 da /slot S4)
+> **Explicação do Tutor:**
+> "Pelo menos um dia **sem** chuva" tem como contrário ==chuva nos dois dias==. A conta é 1 − 0,3 × 0,4 = 88%. O 58% sai de 1 − 0,7 × 0,6 e responde a outra pergunta: pelo menos um dia **com** chuva. Na prova, escreva o contrário da frase antes de multiplicar.
+>
+> > [!example]- 📊 Quadro de Confronto
+> > | Pedido | Contrário | Conta | Resultado |
+> > | --- | --- | --- | --- |
+> > | pelo menos um dia **sem** chuva | chuva nos dois | 1 − 0,3 × 0,4 | **88%** |
+> > | pelo menos um dia **com** chuva | nenhum com chuva | 1 − 0,7 × 0,6 | 58% |
+> > | nenhum dia com chuva | pelo menos um com chuva | 0,7 × 0,6 | 42% |
+>
+> > [!info]- 🔗 Na matéria
+> > [[P1 - Estatística#Probabilidade do Evento Complementar]] — `MATERIAS/P1 - Estatística.md:1117` · [[FGV 2023 - RFB - Analista-Tributário (Gerais)#Q27]]
+
 ### 23/12
 
 > [!question]- 23/12/2026 · P1 - Estatística · variância pede raiz; valor dentro do intervalo não se rejeita (análise enxuta do lote R2 da /revisao)

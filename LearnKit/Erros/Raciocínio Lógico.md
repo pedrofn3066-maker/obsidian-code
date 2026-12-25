@@ -2,16 +2,6 @@
 
 Gerado por `python3 PY/learnkit-erros.py` em 25/12/2026: erros ainda errando, sem retreino do `Erradas/Banco`. **Não edite à mão**: regerar sobrescreve (as linhas de id do LearnKit são mantidas). As letras (A)–(E) são as da questão original, para a explicação fazer sentido mesmo com as alternativas embaralhadas.
 
-T | 16/12 · condicional verdadeira com o fim falso |
-MCQ | A proposição lógica “se q ou t, então p e r e s” tem valor lógico verdadeiro.
-Dado que o valor lógico de s é falso, conclui-se corretamente que |
-A | (C) q tem valor lógico falso e t tem valor lógico falso. |
-O | (A) p tem valor lógico falso e r tem valor lógico verdadeiro. |
-O | (B) p tem valor lógico verdadeiro e r tem valor lógico falso. |
-O | (D) q tem valor lógico falso e t tem valor lógico verdadeiro. |
-O | (E) q tem valor lógico verdadeiro e t tem valor lógico falso. |
-I | Você marcou D; gabarito C. Causa: não sabia. Se **s** é falso, “p e r e s” é falso. Para a condicional ser verdadeira, o começo tem de ser falso. E “q ou t” só é falso com **q e t falsos**. **(D)** deixa t verdadeiro: “q ou t” seria verdadeiro, e a condicional daria V → F, que é falsa. **(A)** e **(B)** não se concluem: basta s falso. Fonte: cofre `MATERIAS/P1 - Raciocínio Lógico.md:122`. [[P1 - Raciocínio Lógico#- Lógica de Proposição e Lógica de Argumentação.]] |
-
 T | 16/12 · (p e q) → r em outra forma |
 MCQ | Considere a sentença “Se a borracha é vermelha e o lápis é preto, então o caderno é azul”.
 Uma sentença logicamente equivalente a essa é |
@@ -40,3 +30,12 @@ O | (C) Há candidato que não possui curso superior ou não possui 5 anos de ex
 O | (D) Todo candidato não possui curso superior ou não possui 5 anos de experiência. |
 O | (E) Há candidato que possui curso superior, mas não possui 5 anos de experiência. |
 I | Você marcou A; gabarito B. Causa: não sabia. Para desmentir um 'todo' basta um caso contrário: 'todo' vira 'há'. Dentro, a negação de 'P ou Q' é 'não P e não Q'. A alternativa A acertou a parte de dentro, mas manteve o 'todo'. Fonte: Leis de De Morgan para quantificadores; nota P1 - Raciocínio Lógico, heading Diagramas Lógicos e Lógica de Primeira Ordem. [[P1 - Raciocínio Lógico#Diagramas Lógicos e Lógica de Primeira Ordem]] |
+
+T | 25/12 20:13 · (p e q) → r vira ~p ou ~q ou r; a recíproca não equivale |
+MCQ | Considere a sentença: "Se x ≤ 6 e y > 4, então x − y ≤ 2". Uma sentença **logicamente equivalente** é |
+A | (D) x > 6 ou y ≤ 4 ou x − y ≤ 2. |
+O | (A) Se x > 6 e y ≤ 4, então x − y > 2. |
+O | (B) Se x − y ≤ 2, então x ≤ 6 e y > 4. |
+O | (C) Se x > 6 ou y ≤ 4, então x − y > 2. |
+O | (E) x > 6 e y ≤ 4 ou x − y ≤ 2. |
+I | Você marcou B; gabarito D. Causa: não sabia. A condicional vira "ou" quando se nega o antecedente e mantém o consequente. O antecedente é "x ≤ 6 **e** y > 4"; negado, o "e" vira "ou": x > 6 **ou** y ≤ 4. Juntando: x > 6 ou y ≤ 4 ou x − y ≤ 2. **(B)** só inverte a ordem (recíproca), sem negar nada, e a recíproca não equivale à condicional. Fonte: `MATERIAS/P1 - Raciocínio Lógico.md:440-441`. [[P1 - Raciocínio Lógico#Equivalências Lógicas]] |
