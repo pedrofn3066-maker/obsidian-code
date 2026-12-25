@@ -1,7 +1,7 @@
 """Story de Natal (9:16, 1080x1920) sem nada escrito: o Claude e o cristal do Nexus de gorro.
   plano  — os dois sentados no cartão "Hoje" do painel (só os seis blocos do dia, sem métrica)
   arvore — a árvore de Natal é o grafo do cofre; embaixo, livros com laço de presente
-Uso: python3 story-natal.py [plano|arvore]  →  "Story - Natal <cena> (claro|escuro).png"
+Uso: python3 story-natal.py [plano|arvore]  →  "Story - Natal <cena> (claro|escuro).png" e, em 4:5 (1080x1350), "Feed - Natal <cena> (…).png"
 Personagens de marca/figurinhas/claude.py. O texto o Pedro escreve no Instagram."""
 import pathlib,random,math,sys
 _d=pathlib.Path(__file__).resolve().parent
@@ -37,11 +37,12 @@ def luzes(y,amp):
             o+=f'<circle cx="{px:.0f}" cy="{py+26:.0f}" r="34" fill="{c}" opacity=".16"/><rect x="{px-6:.0f}" y="{py-2:.0f}" width="12" height="13" rx="3" fill="var(--texto)"/><path d="M{px-11:.0f} {py+11:.0f} h22 c5 16 -4 29 -11 34 c-7 -5 -16 -18 -11 -34z" fill="{c}"/>'
     return o
 def chao(y): return f'<path d="M0 {y+34} C200 {y-26},420 {y-10},600 {y+18} S940 {y+30},1080 {y-14} V1920 H0Z" fill="var(--chao)"/>'
+CHAO=1700
 def plano():
     X,Y,w=96,850,888; s=w/1026; pad=56; h=604*s+pad
     cart=f'<div style="position:absolute;left:{X}px;top:{Y}px;width:{w}px;height:{h:.0f}px;border-radius:30px;box-shadow:0 30px 60px -14px var(--sombra);background:#fff;overflow:hidden"><div style="position:absolute;left:0;top:{pad}px;width:{w}px;height:{h-pad:.0f}px;background:url(prints/obsidian-hoje.png) {-19*s:.1f}px {-24*s:.1f}px/{1068*s:.1f}px auto no-repeat"></div></div>'
     neve=f'M{X-14} {Y+10} C{X-10} {Y-30},{X+70} {Y-26},{X+130} {Y-22} S{X+330} {Y-40},{X+460} {Y-24} S{X+700} {Y-36},{X+800} {Y-22} S{X+w+16} {Y-24},{X+w+14} {Y+12} C{X+w+10} {Y+52},{X+w-34} {Y+46},{X+w-46} {Y+22} C{X+w-90} {Y+8},{X+w-150} {Y+32},{X+w-210} {Y+14} S{X+470} {Y+30},{X+400} {Y+12} S{X+230} {Y+34},{X+170} {Y+14} S{X+70} {Y+52},{X+34} {Y+38} S{X-10} {Y+34},{X-14} {Y+10}Z'
-    a=FIL+luzes(300,60)+flocos(80,4,470,1840,((X,Y-300,X+w,Y+h),))+chao(1700)
+    a=FIL+luzes(300,60)+flocos(80,4,470,1840,((X,Y-300,X+w,Y+h),))+chao(CHAO)
     b=FIL+claude(190,Y-6,23)+nexus(770,Y-4,.86)+f'<path d="{neve}" fill="#FFFFFF" stroke="var(--linhaneve)" stroke-width="2.5"/>'
     return a,cart,b
 def arvore():
@@ -72,13 +73,14 @@ def arvore():
     liv+=f'<rect x="{bx-13}" y="{by-120}" width="26" height="120" fill="{OU}" stroke="{NAV}" stroke-width="4"/>'
     liv+=f'<g fill="{OU}" stroke="{NAV}" stroke-width="4" stroke-linejoin="round"><path d="M{bx} {by-122} c-20 -44,-74 -46,-70 -14 c4 24,46 20,70 14z"/><path d="M{bx} {by-122} c20 -44,74 -46,70 -14 c-4 24,-46 20,-70 14z"/><circle cx="{bx}" cy="{by-124}" r="12"/></g>'
     return a+claude(120,1520,21)+nexus(880,1516,.76)+f'<g filter="url(#ad)">{liv}</g>',
-CSS+=f'body{{height:{H}px}}'
 SV=lambda x:f'<svg style="position:absolute;left:0;top:0" width="{W}" height="{H}" viewBox="0 0 {W} {H}">{x}</svg>'
 NEV={'claro':'--neve:#CFC8E6;--chao:#FFFFFF;--linhaneve:#DDD8EA','escuro':'--neve:#F4F3EE;--chao:#1E2748;--linhaneve:#CFC8E6'}
 CENAS={'plano':plano,'arvore':arvore}
-for k in (sys.argv[1:] or CENAS):
-    corpo=''.join(p if p.startswith('<div') else SV(p) for p in CENAS[k]())
-    for n,c in PAL.items():
-        f=f'Story - Natal {k} ({n})'; v=';'.join(f'--{a}:{x}' for a,x in c.items())+';'+NEV[n]
-        (d/(f+'.html')).write_text(f'<!doctype html><html lang="pt-BR"><meta charset="utf-8"><title>{f}</title><style>:root{{{v}}}{CSS}</style><body>{corpo}</body></html>')
-        subprocess.run(['/Applications/Google Chrome.app/Contents/MacOS/Google Chrome','--headless=new','--hide-scrollbars','--allow-file-access-from-files',f'--user-data-dir={S}',f'--window-size={W},{H}','--virtual-time-budget=3000',f'--screenshot={d/(f+".png")}',(d/(f+'.html')).as_uri()],check=True,capture_output=True,timeout=90)
+# formato: altura da imagem, quanto a cena sobe e onde começa a neve do chão na cena do plano
+for fmt,(alt,sobe,CHAO) in {'Story':(1920,0,1700),'Feed':(1350,225,1478)}.items():
+    for k in (sys.argv[1:] or CENAS):
+        corpo=''.join(p if p.startswith('<div') else SV(p) for p in CENAS[k]())
+        for n,c in PAL.items():
+            f=f'{fmt} - Natal {k} ({n})'; v=';'.join(f'--{a}:{x}' for a,x in c.items())+';'+NEV[n]
+            (d/(f+'.html')).write_text(f'<!doctype html><html lang="pt-BR"><meta charset="utf-8"><title>{f}</title><style>:root{{{v}}}{CSS}body{{height:{alt}px}}</style><body><div style="position:absolute;left:0;top:{-sobe}px;width:{W}px;height:{H}px">{corpo}</div></body></html>')
+            subprocess.run(['/Applications/Google Chrome.app/Contents/MacOS/Google Chrome','--headless=new','--hide-scrollbars','--allow-file-access-from-files',f'--user-data-dir={S}',f'--window-size={W},{alt}','--virtual-time-budget=3000',f'--screenshot={d/(f+".png")}',(d/(f+'.html')).as_uri()],check=True,capture_output=True,timeout=90)
