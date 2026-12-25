@@ -190,6 +190,20 @@ cssclasses:
 >
 > A29. O julgamento profissional precisa ser exercido ao longo de toda a auditoria. Ele também precisa ser <mark>adequadamente documentado</mark>. Neste aspecto, exige-se que o auditor elabore documentação de auditoria suficiente para possibilitar que outro auditor experiente, sem nenhuma ligação prévia com a auditoria, entenda os julgamentos profissionais significativos exercidos para se atingir as conclusões sobre assuntos significativos surgidos durante a auditoria. O julgamento profissional <span class="g-cond">não deve ser usado como justificativa</span> para decisões que, de outra forma, não são sustentados pelos fatos e circunstâncias do trabalho nem por evidência de auditoria apropriada e suficiente.
 
+**Cumprimento das normas** (NBC TA 200, itens 14 e 18 a 20)
+
+- O auditor cumpre as **exigências éticas**, inclusive independência (item 14), e observa **todas** as NBC TA relevantes: a que está em vigor e trata de circunstância existente no trabalho (item 18).
+- Deve entender o <mark style="background:#fff88f">**texto inteiro**</mark> de cada NBC TA, inclusive a aplicação (item 19), e <mark style="background:rgba(255,0,0,0.25)">**só declara conformidade**</mark> se cumpriu todas as relevantes (item 20). Errou em [[ERRO AUDITORIA#16/12]] (#1916576).
+
+> [!quote]- Texto literal: NBC TA 200 (R1), itens 14 e 18 a 20 (CFC)
+> 14. O auditor deve cumprir as exigências éticas relevantes, inclusive as pertinentes à independência, no que se refere aos trabalhos de auditoria de demonstrações contábeis (ver itens A14 a A17).
+>
+> 18. O auditor deve observar todas as NBCs TA relevantes para a auditoria. Uma NBC TA é relevante para a auditoria quando ela está em vigor e as circunstâncias tratadas nela existem na situação específica (ver itens A55 a A59).
+>
+> 19. O auditor deve entender o texto inteiro de cada NBC TA, inclusive sua aplicação e outros materiais explicativos para entender os seus objetivos e aplicar as suas exigências adequadamente (ver itens A60 a A68).
+>
+> 20. O auditor não deve declarar conformidade com as normas de auditoria (brasileiras e internacionais) no seu relatório, a menos que ele tenha cumprido com as exigências desta Norma e de todas as demais NBCs TA relevantes para a auditoria.
+
 > [!tip]- Lupa: ceticismo × julgamento
 > **A ideia:** o ceticismo é uma **atitude** (desconfiar e avaliar criticamente); o julgamento é uma **competência** (usar a bagagem técnica para decidir). Um olha a evidência; o outro escolhe o que fazer com ela.
 > **Passo a passo:** diante da afirmativa, procure o verbo. "Questionar", "estar alerta", "avaliar criticamente", "não se satisfazer com evidência fraca" → ceticismo. "Decidir", "determinar materialidade", "escolher natureza, época e extensão", "avaliar a razoabilidade da estimativa" → julgamento. Exemplo do PDF: confiar na honestidade passada da administração não dispensa o ceticismo (A24).
@@ -198,6 +212,254 @@ cssclasses:
 > [!info]- Ponte
 > - [[#- Fraude e Erro;]]: o ceticismo é a defesa do auditor contra a fraude; a lupa NBC TA 240, acima neste heading, trata de quem tem a responsabilidade primária.
 > - [[#- Materialidade, Relevância e Risco em Auditoria Independente;]]: risco de auditoria = risco de distorção relevante × risco de detecção, desenvolvido lá.
+
+
+### Princípios fundamentais de ética (NBC PG 100 R1, itens 110 a 115)
+- [ ] status [dom:: 0] [peso:: 2]
+
+O profissional cumpre **cada um** dos <span class="g-num">cinco</span> princípios (R110.2). Se dois entrarem em conflito, pode consultar outros, até de forma anônima, mas a decisão continua sendo dele (110.2A2) (NBC PG 100, p. 7–8).
+
+| Princípio | Núcleo |
+| --- | --- |
+| **Integridade** | ser <mark style="background:#fff88f">**direto e honesto**</mark> em todas as relações profissionais e comerciais |
+| **Objetividade** | julgar sem se comprometer por <mark style="background:#fff88f">**comportamento tendencioso, conflito de interesses ou influência indevida**</mark> |
+| **Competência profissional e devido zelo** | obter e **manter** conhecimento e habilidade; atuar com diligência, conforme os padrões |
+| **Confidencialidade** | respeitar o sigilo das informações obtidas nas relações profissionais e comerciais |
+| **Comportamento profissional** | cumprir leis e regulamentos, agir conforme o interesse público e não **desacreditar a profissão** |
+
+- **Associação a informação falsa** (R111.2 e R111.3): o profissional não se associa, <mark style="background:rgba(255,0,0,0.25)">de forma consciente</mark>, a informação falsa, enganosa, leviana ou com omissão enganosa. Descobriu depois: toma providências para **desassociar-se** (p. 9).
+- **Relação que influencia o julgamento** (R112.2): se influencia de forma indevida, ele **não realiza** a atividade (p. 9).
+
+> [!quote]- Texto literal: NBC PG 100 (R1), 110.1A1, R111.1 a R111.3, R112.1, R112.2 e R115.1 (CFC, p. 7–9 e 14)
+> 110.1A1 Existem cinco princípios fundamentais de ética para os profissionais da contabilidade:
+> (a) Integridade – ser direto e honesto em todas as relações profissionais e comerciais.
+> (b) Objetividade – exercer julgamentos profissional ou comercial sem que seja comprometido por: (i) comportamento tendencioso; (ii) conflito de interesses; ou (iii) influência indevida de, ou confiança indevida, em pessoas, organizações, tecnologia ou outros fatores.
+> (c) Competência profissional e devido zelo – para: (i) obter e manter conhecimento profissional e habilidade no nível necessário para assegurar que o cliente ou a organização empregadora receba serviço profissional competente, com base em padrões técnicos e profissionais atuais e legislação relevante; e (ii) atuar de forma diligente e de acordo com os padrões técnicos e profissionais aplicáveis.
+> (d) Confidencialidade – respeitar a confidencialidade das informações obtidas em decorrência de relações profissionais e comerciais.
+> (e) Comportamento profissional – Para: (i) cumprir com as leis e os regulamentos pertinentes relevantes. (ii) comportar-se de maneira consistente com a responsabilidade da profissão para agir de acordo com o interesse público em todas as atividades profissionais; e (iii) evitar qualquer conduta da qual o profissional da contabilidade tenha conhecimento ou deva ter conhecimento que possa desacreditar a profissão.
+>
+> R111.1 O profissional da contabilidade deve cumprir com o princípio da integridade que requer que ele seja direto e honesto em todos os relacionamentos profissionais e comerciais.
+>
+> R111.2 O profissional da contabilidade não deve, de forma consciente, estar associado com relatórios, declarações, comunicações ou outras informações nos quais ele acredita que as informações:
+> (a) contenham declaração significativamente falsa ou enganosa;
+> (b) contenham declarações ou informações fornecidas de maneira leviana; ou
+> (c) omitam ou ocultem informações necessárias em casos em que essa omissão ou ocultação seria enganosa.
+>
+> R111.3 Quando o profissional da contabilidade toma conhecimento de que esteve associado com as informações descritas no item R111.2, ele deve tomar providências para desassociar-se dessas informações.
+>
+> R112.1 O profissional da contabilidade deve cumprir com o princípio da objetividade que requer que ele exerça seu julgamento profissional ou comercial sem estar comprometido por:
+> (a) comportamento tendencioso;
+> (b) conflito de interesses; ou
+> (c) influência indevida ou confiança indevida, em pessoas, organizações, tecnologia ou outros fatores.
+>
+> R112.2 O profissional da contabilidade não deve realizar uma atividade profissional se uma circunstância ou relação influenciar, de forma indevida, o seu julgamento com relação a essa atividade.
+>
+> R115.1 O profissional da contabilidade deve cumprir com o princípio de comportamento profissional que requer que:
+> (a) ele cumpra com as leis e os regulamentos pertinentes;
+> (b) ele comporte-se de maneira consistente com a responsabilidade da profissão em agir de acordo com o interesse público em todas as atividades profissionais e relações comerciais; e
+> (c) ele evite qualquer conduta da qual ele tem conhecimento ou deveria ter conhecimento que pode desacreditar a profissão.
+
+> [!tip]- Lupa: integridade × objetividade
+> **A ideia:** integridade é sobre **dizer a verdade**; objetividade é sobre **julgar sem interferência**.
+> **Passo a passo:** procure o que está em risco. Se é a honestidade da informação ou da conduta → integridade. Se alguém ou algum interesse puxa o julgamento → objetividade. Exemplo ilustrativo (sem lastro): omitir do cliente um erro próprio fere a integridade; auditar a empresa dirigida pelo cônjuge ameaça a objetividade.
+> **O erro clássico:** a banca descreve conflito de interesses ou relação pessoal e oferece "integridade" como resposta. Relação que influencia o julgamento é **objetividade** (R112.1 e R112.2).
+
+**Confidencialidade** (R114.1 a R114.4, p. 11–14)
+
+- **Não pode** (R114.2): divulgar fora da firma; usar em benefício próprio, da firma, da organização empregadora ou de terceiro; usar ou divulgar <mark style="background:rgba(255,0,0,0.25)">**após o fim da relação**</mark>; nem usar ou divulgar <mark style="background:rgba(255,0,0,0.25)">**mesmo que a informação tenha se tornado pública**</mark>.
+- **Exceções** (R114.3): <span class="g-cond">(a) dever ou direito legal ou profissional; ou (b) autorização do cliente ou de quem tenha autoridade, se lei ou regulamento não proibir</span>.
+- Ao mudar de emprego ou de cliente, <mark style="background:#fff88f">**pode usar a experiência anterior**</mark>, mas não a informação confidencial (R114.4).
+  ⚠️ O dever também alcança o ambiente social, os familiares e a informação de cliente **em potencial** (R114.1).
+
+> [!quote]- Texto literal: NBC PG 100 (R1), R114.1 a R114.4 (CFC, p. 11–14)
+> R114.1 O profissional da contabilidade deverá cumprir o princípio da confidencialidade, que exige que o profissional da contabilidade respeite a confidencialidade das informações adquiridas no curso das relações profissionais e comerciais. O profissional da contabilidade deverá:
+> (a) estar alerta para a possibilidade de divulgação inadvertida, inclusive em um ambiente social, e particularmente a um parceiro de negócios próximo ou um familiar imediato ou próximo;
+> (b) manter a confidencialidade das informações dentro da firma ou organização empregadora;
+> (c) manter a confidencialidade das informações divulgadas por um cliente em potencial ou organização empregadora; e
+> (d) tomar medidas razoáveis para garantir que o pessoal sob o controle do profissional da contabilidade e os profissionais de quem se obtém assessoria e assistência cumpram o dever de confidencialidade do profissional da contabilidade.
+>
+> R114.2 Sujeito ao item R114.3, o profissional da contabilidade não deverá:
+> a) divulgar fora da firma ou da organização empregadora informações confidenciais obtidas no curso de relações profissionais e comerciais;
+> b) usar informações confidenciais obtidas no curso de relações profissionais e comerciais para seu benefício, da firma, da organização empregadora ou de terceiro;
+> c) usar ou divulgar nenhuma informação confidencial obtida ou recebida no curso da relação profissional ou comercial após o término dessa relação; e
+> d) utilizar ou divulgar informações às quais se aplica o dever de confidencialidade independentemente de essas informações terem se tornado publicamente disponíveis, seja devida ou indevidamente.
+>
+> R114.3 Como exceção ao item R114.2, o profissional da contabilidade poderá divulgar ou usar informações confidenciais quando:
+> a) houver um dever ou direito legal ou profissional de fazê-lo; ou
+> b) essa prática for autorizada pelo cliente ou qualquer pessoa com autoridade para permitir a divulgação ou uso das informações confidenciais e não for proibida por lei ou regulamento.
+>
+> R114.4 O profissional da contabilidade deve continuar a cumprir com o princípio de confidencialidade, mesmo após o término da sua relação com o cliente ou com a organização empregadora. Ao mudar de emprego ou obter novo cliente, ele pode usar a experiência anterior, mas não deve usar ou divulgar nenhuma informação confidencial obtida ou recebida no curso da relação profissional ou comercial.
+
+> [!info]- Ponte
+> - [[#Definições, ceticismo e julgamento profissional (NBC TA 200, itens 13, 15 e 16)]]: a mente questionadora da ética é a mesma postura do ceticismo.
+> - [[#Comunicação de Fraude e Retirada do Trabalho (NBC TA 240)]]: a confidencialidade não é absoluta quando a lei exige comunicar a fraude.
+> - [[#Propriedade e confidencialidade dos papéis de trabalho (normas revogadas)]]: a mesma regra aplicada aos papéis.
+> - [[ERRO AUDITORIA#16/12]]: #2888313 e #2709695, integridade × objetividade.
+
+
+### Ameaças, salvaguardas e independência (NBC PG 100 R1, item 120)
+- [ ] status [dom:: 0] [peso:: 2]
+
+- **Estrutura conceitual** (120.2, p. 15): <mark style="background:#fff88f">**identificar → avaliar → tratar**</mark> as ameaças aos princípios fundamentais. Em toda a aplicação, o profissional tem mente questionadora, exerce julgamento profissional e usa o teste do terceiro informado e prudente (R120.5).
+
+| Ameaça (120.6A3, p. 19) | O que acontece |
+| --- | --- |
+| **Interesse próprio** | <mark style="background:#fff88f">interesse financeiro ou outro</mark> influencia o julgamento ou o comportamento |
+| **Autorrevisão** | não avalia bem o <mark style="background:#fff88f">resultado de julgamento ou atividade anterior</mark>, próprio ou de outra pessoa da firma, em que vai se apoiar |
+| **Defesa de interesse do cliente** | <mark style="background:#fff88f">promove ou defende a posição do cliente</mark> a ponto de comprometer a objetividade |
+| **Familiaridade** | <mark style="background:#fff88f">relacionamento longo ou próximo</mark> o torna solidário ao cliente ou pouco questionador |
+| **Intimidação** | é <mark style="background:#fff88f">dissuadido de agir com objetividade por pressões</mark>, reais ou aparentes |
+
+- Uma circunstância pode criar **mais de uma** ameaça, e uma ameaça pode afetar **mais de um** princípio (120.6A4, p. 19).
+- **Nível aceitável** (120.7A1, p. 19): aquele em que o profissional, usando o teste do terceiro informado e prudente, provavelmente concluiria que cumpre os princípios.
+- **Fora do nível aceitável** (R120.10, p. 20), elimina ou reduz a ameaça por um de três caminhos: (a) **eliminar a circunstância**; (b) **aplicar salvaguarda**, quando disponível; (c) **recusar ou encerrar** a atividade.
+  ⚠️ Salvaguarda é ação que <mark style="background:rgba(255,0,0,0.25)">**reduz** a ameaça a nível aceitável</mark> (120.10A2). Eliminar a circunstância é outro caminho.
+  ⚠️ O terceiro informado e prudente **não precisa ser** profissional da contabilidade (120.5A9, p. 18).
+
+> [!quote]- Texto literal: NBC PG 100 (R1), 120.2, R120.5, 120.5A9, 120.6A3, 120.6A4, R120.7, 120.7A1, R120.10 e 120.10A2 (CFC, p. 15 e 18–20)
+> 120.2 A estrutura conceitual especifica uma abordagem para que o profissional da contabilidade:
+> (a) identifique ameaças ao cumprimento dos princípios fundamentais;
+> (b) avalie as ameaças identificadas; e
+> (c) trate as ameaças de forma a eliminá-las ou reduzi-las a um nível aceitável.
+>
+> R120.5 Ao aplicar a estrutura conceitual, o profissional da contabilidade deve:
+> (a) ter uma mente questionadora;
+> (b) exercer o julgamento profissional; e
+> (c) usar o teste do terceiro informado e prudente descrito no item 120.5A9.
+>
+> 120.5A9 O teste do terceiro informado e prudente é a consideração por parte do profissional da contabilidade quanto a se as mesmas conclusões seriam provavelmente obtidas por outra parte. Essa consideração é feita do ponto de vista de um terceiro informado e prudente que pondera todos os fatos e circunstâncias relevantes dos quais o profissional da contabilidade tem conhecimento ou dos quais poderia, de forma razoável, ter conhecimento, na época em que as conclusões são feitas. O terceiro informado e prudente não precisa ser profissional da contabilidade, mas teria o conhecimento e a experiência pertinentes para entender e avaliar a adequação das conclusões do profissional da contabilidade de forma imparcial.
+>
+> 120.6A3 As ameaças ao cumprimento dos princípios fundamentais se enquadram em uma ou mais das seguintes categorias:
+> (a) ameaça de interesse próprio – a ameaça de que interesse financeiro ou outro interesse influenciará, de forma inadequada, o julgamento ou o comportamento do profissional da contabilidade;
+> (b) ameaça de autorrevisão – a ameaça de que o profissional da contabilidade não avaliará adequadamente os resultados de julgamento feito anteriormente ou de atividade desenvolvida pelo profissional da contabilidade ou por outra pessoa da firma ou organização empregadora do profissional da contabilidade nos quais o profissional da contabilidade confiará para formar um julgamento como parte do desenvolvimento da atividade atual;
+> (c) ameaça de defesa de interesse do cliente – a ameaça de que o profissional da contabilidade promoverá ou defenderá uma posição de cliente ou da organização empregadora a ponto em que sua objetividade fique comprometida;
+> (d) ameaça de familiaridade – a ameaça de que, devido ao relacionamento longo ou próximo com o cliente ou a organização empregadora, o profissional da contabilidade torne-se solidário aos interesses deles ou aceitar seu trabalho sem muito questionamento; e
+> (e) ameaça de intimidação – a ameaça de que o profissional da contabilidade será dissuadido de agir de forma objetiva devido a pressões reais ou aparentes, incluindo tentativas de exercer influência indevida sobre o profissional da contabilidade.
+>
+> 120.6A4 Uma circunstância pode criar mais de uma ameaça, e uma ameaça pode afetar o cumprimento de mais de um dos princípios fundamentais.
+>
+> R120.7 Quando o profissional da contabilidade identificar uma ameaça ao cumprimento dos princípios fundamentais, ele deve avaliar se essa ameaça está em nível aceitável.
+>
+> 120.7A1 Nível aceitável é o nível no qual o profissional da contabilidade que usa o teste do terceiro informado e prudente provavelmente concluiria que ele está cumprindo com os princípios fundamentais.
+>
+> R120.10 Se o profissional da contabilidade determinar que as ameaças ao cumprimento dos princípios fundamentais identificadas não estão em nível aceitável, ele deve tratar essas ameaças mediante a sua eliminação ou redução a um nível aceitável. O profissional da contabilidade deve assim fazê-lo, mediante:
+> (a) a eliminação das circunstâncias, incluindo interesses ou relacionamentos, que estão gerando as ameaças;
+> (b) a aplicação de salvaguardas, quando disponíveis e que possam ser aplicadas, para reduzir as ameaças a um nível aceitável; ou
+> (c) a recusa ou o término da atividade profissional específica.
+>
+> 120.10A2 As salvaguardas são ações isoladas ou combinadas que o profissional da contabilidade toma que, efetivamente, reduzem as ameaças ao cumprimento dos princípios fundamentais a um nível aceitável.
+
+> [!tip]- Lupa: qual é a ameaça?
+> **A ideia:** cada ameaça tem uma pergunta própria. Ache o que está pressionando o julgamento.
+> **Passo a passo:** ele ganha ou perde algo? → interesse próprio. Vai conferir o que ele ou a firma fez? → autorrevisão. Está advogando pelo cliente? → defesa de interesse. Está próximo demais? → familiaridade. Está com medo ou pressionado? → intimidação. Exemplos ilustrativos (sem lastro): ter ações da auditada é interesse próprio; auditar a contabilidade que a própria firma escriturou é autorrevisão; ouvir que perderá o contrato se ressalvar é intimidação.
+> **O erro clássico:** trocar familiaridade (relação longa ou próxima) por interesse próprio (ganho), ou chamar de defesa do cliente a simples proximidade com ele.
+
+**Independência** (120.15A1, p. 24): ligada aos princípios de **objetividade e integridade**, compreende duas partes.
+
+| Independência de pensamento | Aparência de independência |
+| --- | --- |
+| <mark style="background:#fff88f">**postura**</mark>: concluir sem influências que comprometam o julgamento | <mark style="background:#fff88f">**prevenir fatos e circunstâncias**</mark> que levariam um terceiro informado e prudente a concluir que houve comprometimento |
+
+- As categorias de ameaça à independência são **as mesmas cinco** do 120.6A3 (120.15A2, p. 24).
+
+> [!quote]- Texto literal: NBC PG 100 (R1), 120.15A1 e 120.15A2 (CFC, p. 24)
+> 120.15A1 As normas internacionais de independência exigem que os contadores que prestam serviços (contadores externos) sejam independentes ao realizar trabalhos de auditoria, de revisão e de outros trabalhos de asseguração. A independência está relacionada com os princípios fundamentais de objetividade e de integridade. Ela compreende:
+> a) independência de pensamento – postura que permite a expressão de uma conclusão que não seja afetada por influências que comprometem o julgamento profissional, permitindo assim que pessoa atue com integridade e exerça a objetividade e o ceticismo profissional;
+> b) aparência de independência – a prevenção de fatos e circunstâncias que sejam tão significativos que um terceiro informado e prudente provavelmente concluiria que a integridade, a objetividade ou o ceticismo profissional da firma ou de membro da equipe de auditoria ou asseguração tenham sido comprometidos. (Renumerado de
+>
+> 120.15A2 As normas internacionais de independência apresentam os requisitos e o material de aplicação sobre a forma de aplicar a estrutura conceitual para manter a independência na realização de trabalhos de auditoria, de revisão ou de outros trabalhos de asseguração. Os profissionais da contabilidade e as firmas têm que cumprir com essas normas para que sejam independentes na condução desses trabalhos. A estrutura conceitual para identificar, avaliar e tratar as ameaças ao cumprimento dos princípios fundamentais se aplica da mesma forma ao cumprimento dos requisitos de independência. As categorias de ameaças ao cumprimento dos princípios fundamentais descritas no item 120.6A3 também são as categorias de ameaças ao cumprimento dos requisitos de independência.
+
+> [!info]- Ponte
+> - [[#Princípios fundamentais de ética (NBC PG 100 R1, itens 110 a 115)]]: os cinco princípios que as ameaças atingem.
+> - [[#Definições, ceticismo e julgamento profissional (NBC TA 200, itens 13, 15 e 16)]]: julgamento e ceticismo na execução da auditoria.
+> - [[#Benefícios do planejamento e atividades preliminares (NBC TA 300, itens 2, 5 e 6)]]: a independência é conferida já nas atividades preliminares.
+
+
+### Gestão de qualidade no trabalho de auditoria (NBC TA 220 R3)
+- [ ] status [dom:: 0] [peso:: 2]
+
+- **Vigência:** períodos iniciados <span class="g-prazo">a partir de 1º/1/2023</span> (item 10, p. 4). A norma antiga (R2) falava em "controle de qualidade".
+- **Revisão de qualidade do trabalho** (item 12(b), p. 5): <mark style="background:#fff88f">**avaliação objetiva dos julgamentos significativos**</mark> da equipe e das conclusões sobre eles, concluída <span class="g-prazo">na data do relatório ou antes dela</span>.
+- **Revisor da qualidade** (item 12(c), p. 5): sócio, outro indivíduo da firma ou <mark style="background:#fff88f">**indivíduo externo**</mark>, <span class="g-comp">nomeado pela firma</span>.
+  ⚠️ O sócio do trabalho <mark style="background:rgba(255,0,0,0.25)">**não data o relatório** antes de concluída essa revisão</mark> (item 36(d), p. 8) nem antes de resolvidas as diferenças de opinião (item 38(c), p. 9).
+
+| | Revisão pelo sócio do trabalho | Revisão de qualidade do trabalho |
+| --- | --- | --- |
+| Quem faz | <span class="g-comp">sócio do trabalho</span> | <span class="g-comp">revisor nomeado pela firma</span>, interno ou externo |
+| O que olha | documentação, demonstrações e relatório | julgamentos significativos e conclusões |
+| Quando cabe | nas auditorias em geral (itens 31 a 33) | só nos trabalhos em que é **necessária** (item 36) |
+
+> [!quote]- Texto literal: NBC TA 220 (R3), itens 10, 12(b), 12(c), 36 e 38 (CFC, p. 4, 5, 8 e 9)
+> 10. Esta Norma aplica-se às auditorias de demonstrações contábeis para períodos iniciados em, ou após, 1º de janeiro de 2023.
+>
+> (b) Revisão de qualidade do trabalho – Uma avaliação objetiva dos julgamentos significativos feitos pela equipe de trabalho e das conclusões obtidas sobre eles, realizada pelo revisor da qualidade do trabalho e concluída na data, ou antes da data, do relatório do trabalho.
+>
+> (c) Revisor da qualidade do trabalho – O sócio, outro indivíduo dentro da firma ou indivíduo externo, nomeado pela firma para realizar a revisão de qualidade do trabalho.
+>
+> 36. Para os trabalhos de auditoria para os quais a revisão de qualidade do trabalho é necessária, o sócio do trabalho deve (ver item A103):
+> (a) determinar que o revisor de qualidade do trabalho foi nomeado;
+> (b) cooperar com o revisor de qualidade do trabalho e informar os outros membros da equipe de trabalho sobre sua responsabilidade de cooperar;
+> (c) discutir assuntos e julgamentos significativos levantados durante o trabalho de auditoria, incluindo aqueles identificados durante a revisão de qualidade do trabalho, com o revisor de qualidade do trabalho; e
+> (d) não datar o relatório do auditor antes da conclusão da revisão de qualidade do trabalho (ver itens de A104 a A106).
+>
+> 38. O sócio do trabalho deve:
+> (a) assumir a responsabilidade pelas diferenças de opinião que estão sendo tratadas e resolvidas de acordo com as políticas ou os procedimentos da firma;
+> (b) determinar que as conclusões obtidas estão documentadas e implementadas; e
+> (c) não datar o relatório do auditor até a solução de quaisquer diferenças de opinião.
+
+> [!tip]- Lupa: revisão de qualidade × supervisão e revisão do sócio
+> **A ideia:** a revisão de qualidade é um **segundo olhar** sobre as decisões mais importantes da equipe.
+> **Passo a passo:** leia o objeto. "Julgamentos significativos" e "conclusões" → revisão de qualidade do trabalho. Dirigir, acompanhar e revisar o trabalho dos membros → direção, supervisão e revisão, do sócio.
+> **O erro clássico:** a banca dá a definição exata e oferece "supervisão", "controle" ou "avaliação da qualidade" como nome.
+
+**Responsabilidades do sócio do trabalho** (itens 9 e 13 a 40, p. 4–9)
+
+- Tem a <mark style="background:#fff88f">**responsabilidade final**</mark> (item 9). Pode **designar tarefas**, mas <mark style="background:rgba(255,0,0,0.25)">**continua com a responsabilidade geral**</mark> (item 15).
+
+| Etapa | O que o sócio faz | Itens |
+| --- | --- | --- |
+| Ética | entende os requisitos, fica atento a violações e, <span class="g-prazo">antes de datar o relatório</span>, determina se foram cumpridos | 16 a 21 |
+| Aceitação e continuidade | determina que as políticas da firma foram seguidas; informação que teria levado à recusa é comunicada **prontamente** à firma | 22 a 24 |
+| Recursos | determina que são suficientes, apropriados e tempestivos | 25 a 28 |
+| Direção, supervisão e revisão | assume a responsabilidade e revisa a documentação sobre assuntos e julgamentos significativos | 29 a 34 |
+| Consulta | responde pela consulta sobre assuntos difíceis ou controversos e determina que as conclusões foram implementadas | 35 |
+| Fecho | antes de datar o relatório, determina que seu envolvimento foi suficiente e apropriado | 40 |
+
+> [!quote]- Texto literal: NBC TA 220 (R3), itens 9, 13, 15, 21, 22, 24, 25, 29, 32, 35 e 40 (CFC, p. 4–9)
+> 9. O sócio do trabalho tem a responsabilidade final e é, portanto, responsável pelo cumprimento dos requisitos desta Norma. A expressão “o sócio do trabalho deve assumir a responsabilidade por…” é usada para os requisitos em relação aos quais o sócio do trabalho pode designar o planejamento ou a execução de procedimentos, tarefas ou ações a membros da equipe de trabalho com habilidades apropriadas ou experiência adequada. Para outros requisitos, o objetivo desta Norma é o de que o requisito ou a responsabilidade seja cumprida pelo sócio do trabalho, e o sócio do trabalho possa obter informações da firma ou de outros membros da equipe de trabalho (ver itens de A22 a A25).
+>
+> 13. O sócio do trabalho deve assumir a responsabilidade geral pela gestão e pelo alcance da qualidade no trabalho de auditoria, incluindo a responsabilidade por criar ambiente para o trabalho que enfatiza a cultura da firma e o comportamento esperado dos membros da equipe de trabalho. Ao fazer isso, o sócio do trabalho deve estar suficiente e apropriadamente envolvido durante todo o trabalho de auditoria de modo a ter a base para determinar se os julgamentos significativos feitos e as conclusões obtidas são apropriados, dadas a natureza e as circunstâncias do trabalho (ver itens de A28 a A37).
+>
+> 15. Se o sócio do trabalho designa o planejamento ou a execução de procedimentos, tarefas ou ações relacionadas com um requisito desta Norma a outros membros da equipe de trabalho para auxiliá-lo no cumprimento dos requisitos desta Norma, ele deve continuar a assumir a responsabilidade geral pela gestão e pelo alcance da qualidade no trabalho de auditoria por meio do direcionamento e da supervisão desses membros da equipe de trabalho e da revisão do seu trabalho (ver itens 9 e A37).
+>
+> 21. Antes de datar o relatório do auditor, o sócio do trabalho deve assumir a responsabilidade por determinar se os requisitos éticos relevantes, incluindo aqueles relacionados com independência, foram cumpridos (ver itens A38 e A47).
+>
+> 22. O sócio do trabalho deve determinar que as políticas ou os procedimentos para a aceitação e a continuidade de relacionamentos com clientes e trabalhos de auditoria foram seguidos e que as conclusões obtidas sobre esse aspecto são apropriadas (ver itens de A49 a A52 e A58).
+>
+> 24. Se a equipe de trabalho tomar conhecimento de informações que poderiam ter levado a firma a recusar o trabalho de auditoria, caso essas informações fossem conhecidas antes da aceitação ou da continuidade do relacionamento com o cliente ou do trabalho específico, o sócio do trabalho deve comunicar essas informações prontamente para a firma, de modo que a firma e o sócio do trabalho possam tomar a ação necessária (ver item A57).
+>
+> 25. O sócio do trabalho deve determinar que recursos suficientes e apropriados para a execução do trabalho foram designados ou disponibilizados de maneira tempestiva para a equipe de trabalho, levando em consideração a natureza e as circunstâncias do trabalho de auditoria, as políticas ou os procedimentos da firma e quaisquer mudanças que possam surgir durante o trabalho (ver itens de A59 a A70, A73, A74 e A79).
+>
+> 29. O sócio do trabalho deve assumir a responsabilidade pela direção e supervisão dos membros da equipe de trabalho e pela revisão do trabalho deles (ver item A80).
+>
+> 32. Na data, ou antes da data, do relatório do auditor, o sócio do trabalho deve determinar, por meio da revisão da documentação de auditoria e da discussão com a equipe de trabalho, que foi obtida evidência de auditoria apropriada e suficiente para suportar as conclusões obtidas e o relatório do auditor a ser emitido (ver itens de A90 a A94).
+>
+> 35. O sócio do trabalho deve (ver itens de A99 a A102):
+> (a) assumir a responsabilidade pela realização de consulta por parte da equipe de trabalho sobre:
+> (i) assuntos difíceis ou controversos e assuntos sobre os quais as políticas ou os procedimentos da firma requerem consulta; e
+> (ii) outros assuntos que, no julgamento profissional do sócio do trabalho, requerem consulta;
+> (b) determinar que os membros da equipe de trabalho realizaram consultas apropriadas durante o trabalho de auditoria, tanto dentro da equipe de trabalho quanto entre a equipe de trabalho e outros indivíduos no nível apropriado dentro ou fora da firma;
+> (c) determinar que a natureza e o alcance dessas consultas e das conclusões resultantes foram acordados com a parte consultada; e
+> (d) determinar que as conclusões acordadas foram implementadas.
+>
+> 40. Antes de datar o relatório do auditor, o sócio do trabalho deve determinar que assumiu a responsabilidade geral pela gestão e pelo alcance da qualidade no trabalho de auditoria. Ao fazer isso, o sócio do trabalho deve determinar que (ver itens de A113 a A116):
+> (a) seu envolvimento foi suficiente e apropriado durante todo o trabalho de auditoria de modo a ter a base para determinar que os julgamentos significativos feitos e as conclusões obtidas são apropriados dadas a natureza e as circunstâncias do trabalho; e
+> (b) a natureza e as circunstâncias do trabalho de auditoria, quaisquer mudanças na natureza e nas circunstâncias do trabalho de auditoria, e as políticas ou os procedimentos relacionados da firma foram levados em consideração no cumprimento dos requisitos desta Norma.
+
+> [!info]- Ponte
+> - [[#Direcionamento, supervisão e revisão da equipe (NBC TA 300, item 11; A16 e A17)]]: como a direção e a supervisão são planejadas.
+> - [[#Ameaças, salvaguardas e independência (NBC PG 100 R1, item 120)]]: as ameaças que o sócio avalia no item 18.
+> - [[ERRO AUDITORIA#23/12]]: #2849368, o nome certo é revisão de qualidade do trabalho.
 
 
 ## - Planejamento de Auditoria Independente;
@@ -272,6 +534,9 @@ cssclasses:
 > (a) realizar os procedimentos exigidos pela NBC TA 220 – Controle de Qualidade da Auditoria de Demonstrações Contábeis relacionados à <mark>aceitação a continuidade do relacionamento</mark> e do trabalho;
 > (b) avaliação da conformidade com os <mark>requisitos éticos, inclusive independência</mark>, conforme exigido pela NBC TA 220, itens 9 a 11; e
 > (c) estabelecimento do <mark>entendimento dos termos do trabalho</mark>, conforme exigido pela NBC TA 210 – Concordância com os Termos do Trabalho de Auditoria, itens 9 a 13.
+
+> [!warning]- Numeração antiga da NBC TA 220
+> O item 6 da NBC TA 300 ainda chama a TA 220 de "Controle de Qualidade" e cita a numeração antiga. Na **NBC TA 220 (R3)**, "Gestão de Qualidade": requisitos éticos, antes itens 9 a 11, hoje **16 a 21**; aceitação e continuidade, antes itens 12 e 13, hoje **22 a 24**. No texto oficial, o item 6(a) cita "itens 12 e 13" (CFC, NBC TA 300 R1). Ver [[#Gestão de qualidade no trabalho de auditoria (NBC TA 220 R3)]].
 
 > [!warning]- Pendência
 > O item 2 aparece na aula 3 dentro do comentário de uma questão (p. 8), com a lista em bullets; a lista da p. 6 é imagem. Conferir a redação contra o texto oficial do CFC.
@@ -398,7 +663,7 @@ cssclasses:
 ### Auditoria inicial (NBC TA 300, item 13 e A22)
 - [ ] status [dom:: 0] [peso:: 2] [prova:: 1]
 
-- Antes de começar uma auditoria inicial, o auditor: (a) aplica os procedimentos de controle de qualidade (NBC TA 220) de **aceitação do cliente** e do trabalho; (b) <mark style="background:#fff88f">**contata o auditor antecessor**</mark>, se houve troca, conforme os requisitos éticos (aula 3, p. 17, em paráfrase do PDF).
+- Antes de começar uma auditoria inicial, o auditor: (a) aplica os procedimentos de controle de qualidade (NBC TA 220) de **aceitação do cliente** e do trabalho; (b) <mark style="background:#fff88f">**contata o auditor antecessor**</mark>, se houve troca, conforme os requisitos éticos (item 13; aula 3, p. 17).
 - A finalidade do planejamento <mark style="background:rgba(255,0,0,0.25)">**não muda**</mark> entre auditoria inicial e recorrente; na inicial, o auditor pode **estender** o planejamento por falta de experiência anterior e considerar: contato com o antecessor para revisar seus papéis de trabalho (<span class="g-cond">salvo proibição legal</span>); assuntos discutidos com a administração na escolha do auditor; procedimentos sobre os **saldos iniciais**; e procedimentos extras do controle de qualidade da firma (A22) (aula 3, p. 23–24).
 
 > [!quote]- Texto literal: NBC TA 300 (R1), A22 (aula 3, p. 23–24)
@@ -408,8 +673,12 @@ cssclasses:
 > os procedimentos de auditoria necessários para obter evidência de auditoria suficiente e apropriada relativa aos <mark>saldos iniciais</mark>;
 > outros procedimentos exigidos pelo sistema de controle de qualidade da firma para trabalhos de auditoria inicial (por exemplo, esse sistema pode exigir o <mark>envolvimento de outro sócio ou profissional experiente</mark> para a revisão da estratégia global de auditoria antes de iniciar procedimentos de auditoria significativos ou de revisão dos relatórios antes da sua emissão).
 
-> [!warning]- Pendência
-> As duas atividades "antes de começar a auditoria inicial" vêm em paráfrase do PDF (p. 17), sem o número do item. Conferir a redação no texto oficial da NBC TA 300 (R1).
+> [!quote]- Texto literal: NBC TA 300 (R1), item 13 (CFC, p. 3–4)
+> 13. O auditor deve realizar as seguintes atividades antes de começar os trabalhos de auditoria inicial:
+> (a) aplicar procedimentos exigidos pela NBC TA 220, itens 12 e 13, relativos à aceitação do cliente e do trabalho de auditoria específico; e
+> (b) entrar em contato com o auditor antecessor, caso haja mudança de auditores, de acordo com os requisitos éticos pertinentes (ver item A22).
+>
+> ⚠️ Na NBC TA 220 (R3), a aceitação e a continuidade estão nos itens **22 a 24**; a TA 300 ainda cita a numeração antiga. Ver [[#Gestão de qualidade no trabalho de auditoria (NBC TA 220 R3)]].
 
 **Saldos iniciais (NBC TA 510 R1)** (TEC, Planejamento, p. 16–20)
 
