@@ -345,7 +345,7 @@ Matéria grande para poucas questões: priorize o que a FGV já cobrou.
   - **responsividade**: o administrador presta contas e responde pelos atos;
   - **subsidiariedade**: o Estado faz o que lhe é próprio e atua de forma supletiva no resto;
   - **consensualidade**: <mark style="background:#fff88f">troca a imposição unilateral pelo consenso</mark> (TAC, contrato de gestão, consórcios, PPP, audiências públicas, conciliação, mediação e arbitragem).
-- Jurisprudência do compilado do PDF (p. 55–56): <mark style="background:#fff88f">é constitucional a regra que veda, no SUS, acomodação superior</mark> ou médico diferenciado mediante pagamento da diferença (RE 581.488, 2015), o caso da questão da Câmara dos Deputados 2023 no `###` de impessoalidade; e <mark style="background:#fff88f">é inconstitucional lei municipal que dá pensão vitalícia</mark> a viúva de ex-prefeito (ADI 975, 2022).
+- Jurisprudência do compilado do PDF (p. 55–56): <mark style="background:#fff88f">é constitucional a regra que veda, no SUS, acomodação superior</mark> ou médico diferenciado mediante pagamento da diferença (RE 581.488, 2015), o caso da questão da Câmara dos Deputados 2023 no `###` de impessoalidade; e <mark style="background:#fff88f">é inconstitucional lei municipal que dá pensão vitalícia</mark> a viúva de ex-prefeito (ADPF 975, 2022).
 
 > [!example]- Cobrado em prova (FGV, questões do PDF Estratégia, Princípios)
 > - FGV, CVM 2024 (Analista) → a União não pode negar crédito e transferências ao Executivo estadual por irregularidade da Assembleia Legislativa: viola a **intranscendência** (gab. D, p. 102).
@@ -676,7 +676,7 @@ A avocação é o ato discricionário mediante o qual **o superior hierárquico
 - **Exemplos:** multa, interdição, suspensão de direitos, demolição, embargo de obra, destruição de alimentos impróprios, apreensão de mercadoria irregular (p. 54). Parte da doutrina separa **medida de polícia** (<mark style="background:#fff88f">proteger a coletividade de um mal maior</mark>) de **sanção** (punir), mas na prática a interdição é as duas coisas (p. 54–55).
 - **Prescrição (âmbito federal):** <mark style="background:#fff88f">5 anos</mark> para a ação punitiva, contados da prática do ato ou, na infração permanente ou continuada, do dia em que cessou; se o fato também for crime, vale o prazo da lei penal (Lei 9.873/1999, art. 1º e § 2º). O prazo é para **instaurar** o processo, não para aplicar a sanção; a execução da multa ambiental prescreve em 5 anos do **término** do processo (Súmula 467 do STJ) (p. 55).
 - **Taxa de polícia (CF, art. 145, II):** custeia o poder de polícia e <mark style="background:rgba(255,0,0,0.25)">não exige vistoria in loco</mark>: basta órgão e estrutura competentes, com exercício efetivo (STF, RE 588.322) (p. 55–56). <mark style="background:#fff88f">É inconstitucional a taxa de segurança para eventos</mark>, porque segurança pública é serviço geral e indivisível (STF, ADI 2692) (p. 63).
-- **Taxa de incêndio e de policiamento:** é <mark>inconstitucional</mark> a taxa anual de segurança contra incêndio: o combate pelos Bombeiros se paga com **impostos**. O mesmo vale para o policiamento ostensivo e investigativo. Cabe taxa para **atividades acessórias**: emissão de documentos, reboque, laudos (Passo Estratégico, PDF 26, p. 29–30).
+- **Taxa de incêndio e de policiamento:** o Município não pode cobrar taxa de combate a incêndio (Tema 16 do STF), mas são constitucionais as taxas **estaduais** de prevenção e combate a incêndio, busca, salvamento ou resgate prestados pelos bombeiros militares ou postos à disposição (Tema 1282, RE 1.417.155, 2025). Continua vedada a taxa pelo policiamento ostensivo e investigativo. Cabe taxa para **atividades acessórias**: emissão de documentos, reboque, laudos (Passo Estratégico, PDF 26, p. 29–30).
 
 > [!quote]- Texto literal: Súmulas 434 e 467 do STJ; Lei 9.873/1999, art. 1º; RE 588.322 (como transcritos no PDF Poderes, p. 54–56)
 > Súmula 434: "o pagamento da multa por infração de trânsito <mark style="background:rgba(255,0,0,0.25)">não inibe a discussão judicial do débito</mark>".
@@ -1049,17 +1049,17 @@ A avocação é o ato discricionário mediante o qual **o superior hierárquico
 - [ ] status [dom:: 0] [peso:: 2]
 - **Conselhos profissionais** (CFM, CRM, Confea, CFN etc.): **autarquias federais** corporativas (STF, MS 22.643/SC; RE 539.224/CE): criados por lei, direito público, fiscalizam exercício profissional (atividade tipicamente pública), <mark>prestam contas ao TCU</mark>, fazem concurso e licitação (Estratégia, Organização, p. 47–48).
   - ⚠️ São "autarquias **sui generis**", de regime híbrido: o STF admite pessoal **celetista** (empregados públicos, concursados, **sem estabilidade**) e decidiu que seus pagamentos judiciais <mark>não se submetem a precatório</mark> (RE 938.837) (p. 48).
-- **OAB:** **não integra** a Administração; "serviço público independente, categoria ímpar" (ADI 3.026/DF). Por isso não faz concurso, não licita e <mark>não presta contas ao TCU nem a qualquer entidade externa</mark> (RE 1.182.189, Tema 1024, julgado em 24/4/2023) (p. 48 e 64).
+- **OAB:** **não integra** a Administração; "serviço público independente, categoria ímpar" (ADI 3.026/DF). Por isso não faz concurso, não licita e <mark>não presta contas ao TCU nem a qualquer entidade externa</mark> (RE 1.182.189, Tema 1054, julgado em 24/4/2023) (p. 48 e 64).
 
 | | Conselho profissional | OAB |
 | --- | --- | --- |
 | Natureza | Autarquia federal (regime especial) | Fora da Administração |
 | Concurso | Sim (pode ser CLT) | Não |
 | Licitação | Sim | Não |
-| TCU | Presta contas | Não presta (Tema 1024) |
+| TCU | Presta contas | Não presta (Tema 1054) |
 | Precatório | Não se submete | — |
 
-> [!quote]- Texto literal: tese do Tema 1024 do STF (como transcrita no PDF Organização, p. 48 e 64)
+> [!quote]- Texto literal: tese do Tema 1054 do STF (como transcrita no PDF Organização, p. 48 e 64)
 > "O Conselho Federal e os Conselhos Seccionais da Ordem dos Advogados do Brasil <mark style="background:rgba(255,0,0,0.25)">não estão obrigados a prestar contas</mark> ao Tribunal de Contas da União nem a qualquer outra entidade externa".
 
 > [!info]- Ponte
@@ -1108,7 +1108,7 @@ A avocação é o ato discricionário mediante o qual **o superior hierárquico
   - ⚠️ Autarquia de regime especial ≠ **agência executiva** (qualificação de autarquia ou fundação, inclusive "comum") (p. 51).
 - **Origem:** reforma gerencial (a partir de 1995); as EC 8 e 9/1995 puseram "órgão regulador" na CF para telecomunicações (art. 21, XI) e petróleo (art. 177, § 2º, III). <mark>Só Anatel e ANP têm previsão constitucional</mark>; a primeira agência federal foi a **Aneel** (Lei 9.427/1996) (p. 52–53).
 - **Funções:** assumir os <mark style="background:#fff88f">poderes do poder concedente</mark> (licitar, contratar, fiscalizar, punir, encampar) e regular em sentido amplo (normas, fiscalização, solução de conflitos); outras agências (Anvisa, ANS, ANA) <mark style="background:rgba(255,0,0,0.25)">exercem poder de polícia sem concessão</mark> (p. 53–54).
-- **Conceito estrito** (o usado em prova): autarquia com dirigentes de **mandato fixo**, **competência regulatória** num setor e **designação legal** como agência. ⚠️ O <mark>Banco Central não é agência reguladora</mark>, embora regule e tenha mandato fixo (LC 179/2021), porque a lei não o chama assim; Bacen, CVM e Cade só cabem no conceito amplo (p. 54–56). São **11** as federais (Lei 13.848, art. 2º).
+- **Conceito estrito** (o usado em prova): autarquia com dirigentes de **mandato fixo**, **competência regulatória** num setor e **designação legal** como agência. ⚠️ O <mark>Banco Central não é agência reguladora</mark>, embora regule e tenha mandato fixo (LC 179/2021), porque a lei não o chama assim; Bacen, CVM e Cade só cabem no conceito amplo (p. 54–56). São **12** as federais, com a ANPD (Lei 13.848, art. 2º).
 - **Regime especial (Lei 13.848, art. 3º):** <mark>ausência de tutela ou de subordinação hierárquica</mark>, autonomia funcional, decisória, administrativa e financeira, investidura a termo e estabilidade durante os mandatos. ⚠️ A doutrina fala em tutela (vinculação ao ministério), mas para a prova vale a lei: **não há tutela** (p. 58).
   - **Autonomia administrativa:** solicitar <mark style="background:#fff88f">**diretamente ao Ministério da Economia**</mark> autorização de concurso, provimento de cargos e mudanças de quadro; conceder diárias e passagens; celebrar e prorrogar contratos de custeio <mark style="background:#fff88f">**independentemente do valor**</mark> (p. 58–59). ⚠️ Não faz concurso "independentemente de autorização" (TJ-SE 2023).
 - **Dirigentes:** colegiado nomeado pelo Presidente após <mark style="background:#fff88f">**aprovação do Senado**</mark>, vedada a exoneração *ad nutum*. Mandato de **<span class="g-prazo">5 anos</span>, <span class="g-cond">vedada a recondução</span>** (Lei 13.848). Perda do mandato <span class="g-cond">só por renúncia, condenação judicial transitada em julgado</span>, condenação em PAD ou infração às vedações (Lei 9.986, art. 9º) (p. 59).
@@ -1118,7 +1118,7 @@ A avocação é o ato discricionário mediante o qual **o superior hierárquico
 
 > [!quote]- Texto literal: Lei 9.472/1997, art. 8º, § 2º; Lei 13.848/2019, arts. 2º e 3º (como transcritos no PDF Organização, p. 51, 55–56 e 58)
 > **Lei 9.472, art. 8º, § 2º.** A natureza de autarquia especial conferida à Agência é caracterizada por independência administrativa, <mark>ausência de subordinação hierárquica</mark>, mandato fixo e estabilidade de seus dirigentes e <mark>autonomia financeira</mark>.
-> **Lei 13.848, art. 2º** (incisos abreviados às siglas; nomes completos no PDF, p. 55–56). <mark>Consideram-se agências reguladoras</mark>, para os fins desta Lei e para os fins da Lei nº 9.986, de 18 de julho de 2000: I - Aneel; II - ANP; III - Anatel; IV - Anvisa; V - ANS; VI - ANA; VII - Antaq; VIII - ANTT; IX - Ancine; X - Anac; XI - ANM.
+> **Lei 13.848, art. 2º** (incisos abreviados às siglas; nomes completos no PDF, p. 55–56). <mark>Consideram-se agências reguladoras</mark>, para os fins desta Lei e para os fins da Lei nº 9.986, de 18 de julho de 2000: I - Aneel; II - ANP; III - Anatel; IV - Anvisa; V - ANS; VI - ANA; VII - Antaq; VIII - ANTT; IX - Ancine; X - Anac; XI - ANM; XII - ANPD (inciso acrescido pela MP 1.317/2025, convertida na Lei 15.352/2026).
 > **Art. 3º.** A natureza especial conferida à agência reguladora é caracterizada pela <mark>ausência de tutela ou de subordinação hierárquica</mark>, pela autonomia funcional, decisória, administrativa e financeira e pela <mark>investidura a termo de seus dirigentes</mark> e estabilidade durante os mandatos, bem como pelas demais disposições constantes desta Lei ou de leis específicas voltadas à sua implementação.
 
 > [!tip]- Lupa: o que faz da agência uma agência
@@ -1206,7 +1206,7 @@ Consórcio público é a pessoa jurídica formada por **dois ou mais entes feder
   - **Estatais Exploradoras de Atividade Econômica**: sujeitam-se ao regime próprio das empresas privadas (CF, art. 173, § 1º, II), inclusive quanto aos direitos e obrigações civis, comerciais, trabalhistas e tributários; <mark style="background:#fff88f">**vedados privilégios fiscais não extensivos ao setor privado**</mark> (CF, art. 173, § 2º); <mark style="background:rgba(255,0,0,0.25)">responsabilidade civil subjetiva</mark> regida pelo Código Civil.
   - **Regra Falimentar Comum**: as empresas públicas e as sociedades de economia mista <mark style="background:rgba(255,0,0,0.25)">**NÃO se sujeitam à falência nem à recuperação judicial**</mark> (Lei nº 11.101/2005, art. 2º, I).
 - **Estatuto Jurídico das Empresas Estatais (Lei nº 13.303/2016 e Dec. nº 8.945/2016)**:
-  - **Licitações Próprias**: as estatais regem suas licitações pelos arts. 28 a 91 da Lei 13.303/2016 (<mark style="background:rgba(255,0,0,0.25)">não pela Lei 14.133/2021</mark>, salvo matérias penais e critérios subsidiários expressos).
+  - **Licitações Próprias**: as estatais regem suas licitações pelos arts. 28 a 84 da Lei 13.303/2016 (<mark style="background:rgba(255,0,0,0.25)">não pela Lei 14.133/2021</mark>, salvo matérias penais e critérios subsidiários expressos).
   - **Dispensa de Licitação para Atividade-Fim e Oportunidades de Negócio**: <mark style="background:#fff88f">é dispensada a licitação</mark> para a comercialização, prestação ou execução direta de produtos e serviços ligados ao seu objeto social, e para parcerias/aquisições societárias estratégicas (art. 28, § 3º).
   - **Governança Corporativa**: exigência de Conselho de Administração com membros independentes (<span class="g-num">mínimo de 25%</span>), Comitê de Auditoria Estatutário, Comitê de Elegibilidade e <mark style="background:#fff88f">vedações de indicação política</mark> (art. 17).
 
@@ -1697,7 +1697,7 @@ Consórcio público é a pessoa jurídica formada por **dois ou mais entes feder
 - **Áreas (art. 3º):** assistência social; cultura e patrimônio histórico e artístico; <mark style="background:#fff88f">educação **gratuita**; saúde **gratuita**</mark>; segurança alimentar; meio ambiente e desenvolvimento sustentável; voluntariado; desenvolvimento econômico e social e combate à pobreza; novos modelos sócio-produtivos; direitos e assessoria jurídica gratuita; ética, paz, cidadania e direitos humanos; estudos e pesquisas; mobilidade; e (XIV) <mark style="background:#fff88f">microcrédito e microfinanças</mark> (p. 25–26).
 - **Não podem ser OSCIP (art. 2º):** sociedades comerciais; sindicatos e associações de classe; instituições religiosas; partidos e suas fundações; entidades de benefício mútuo; planos de saúde; hospitais e escolas privados **não gratuitos**; <mark>organizações sociais</mark>; **cooperativas**; fundações públicas; entidades criadas por órgão público ou fundação pública; organizações creditícias do sistema financeiro (p. 26–27).
   - ⚠️ Nenhuma entidade é OS e OSCIP ao mesmo tempo (p. 27).
-  - Exceção (Lei 13.999/2020, Pronampe): operações de microcrédito com instituições financeiras <mark style="background:rgba(255,0,0,0.25)">**não impedem** a qualificação</mark> (art. 2º, parágrafo único) (p. 27–28).
+  - Exceção (incluída pela Lei 13.999/2020, redação da Lei 15.364/2026): operações de microcrédito, microcrédito produtivo orientado e microfinanças com instituições financeiras <mark style="background:rgba(255,0,0,0.25)">**não impedem** a qualificação</mark> (art. 2º, parágrafo único) (p. 27–28).
 - **Qualificação vinculada:** requerimento escrito ao **Ministério da Justiça**, que, cumpridos os requisitos, <mark>deve</mark> deferir e expedir o certificado. Documentos: estatuto registrado, ata de eleição da diretoria, balanço e DRE, declaração de isenção do IR e CNPJ. Indeferimento só em três casos: entidade vedada (art. 2º), requisitos dos arts. 3º e 4º não atendidos ou documentação incompleta (p. 28).
   - Prazos: o Ministério decide em **30 dias** e emite o certificado em **15 dias** da decisão (art. 6º, caput e § 1º; comentário da questão, p. 77).
 - **Organização interna:** <mark style="background:#fff88f">**conselho fiscal** obrigatório</mark> (com parecer sobre os relatórios de desempenho; questão, p. 96); <mark style="background:rgba(255,0,0,0.25)">é permitida a participação de **servidores públicos**</mark> no conselho ou na diretoria (art. 4º, parágrafo único; quadro p. 34 e questão p. 71).
@@ -2507,7 +2507,7 @@ resumo tec: (https://www.tecconcursos.com.br/aulas/materias/1/assuntos/504).
 - **Nomeação e posse (Passo Estratégico, PDF 26):**
   - **Preterição por vínculo precário:** contratar comissionado, temporário ou terceirizado para as atribuições do cargo efetivo, com aprovado esperando na validade do concurso, <mark style="background:#fff88f">gera **direito à nomeação**</mark> (p. 7).
   - **Cadastro de reserva sem número de vagas:** <mark style="background:#fff88f">o **1º colocado** tem direito à nomeação</mark>; se o nomeado desiste ou é desclassificado, o direito passa ao seguinte (p. 6).
-  - **Posse por liminar:** o não aprovado que tomou posse por decisão provisória, depois cassada, <mark>não fica no cargo por fato consumado</mark>, ainda que após muitos anos (RE 608.402, p. 7).
+  - **Posse por liminar:** o não aprovado que tomou posse por decisão provisória, depois cassada, <mark>não fica no cargo por fato consumado</mark>, ainda que após muitos anos (RE 608.482, Tema 476, p. 7).
 - **Foro (Passo Estratégico, PDF 26):** a fase **pré-contratual** (seleção, admissão, nulidade do certame) vai à <mark style="background:rgba(255,0,0,0.25)">**Justiça Comum**, mesmo quando o regime é celetista</mark> (p. 9).
 
 > [!quote]- Texto literal: Tema 1190 do STF (como transcrito no PDF Agentes Públicos, p. 77–78)
@@ -4512,7 +4512,7 @@ O art. 25 foi vetado. Os arts. 20, 21, 23, 24 e 27 valem nas esferas **administr
 > **Súmula 346, STF** — A Administração Pública pode declarar a nulidade dos seus próprios atos.
 > **Súmula 473, STF** — A Administração pode anular seus próprios atos, quando eivados de vícios que os tornam ilegais, porque deles não se originam direitos; ou revogá-los, por motivo de conveniência ou oportunidade, respeitados os direitos adquiridos, e ressalvada, em todos os casos, a apreciação judicial.
 
-⚠️ A Lei nº 9.784/1999, art. 54, limita esse poder: a Administração **decai** do direito de anular atos administrativos favoráveis a destinatários, de que não decorram efeitos patrimoniais contínuos, em **5 anos**, contados da prática, salvo comprovada **má-fé**.
+⚠️ A Lei nº 9.784/1999, art. 54, limita esse poder: a Administração **decai** do direito de anular atos administrativos favoráveis a destinatários, em **5 anos**, contados da prática (ou, se houver efeitos patrimoniais contínuos, da percepção do primeiro pagamento, § 1º), salvo comprovada **má-fé**.
 
 **Prazos no controle administrativo** (Guruja Bizu, p. 4): o poder de anular atos não é ilimitado no tempo; a **segurança jurídica** impõe limites.
 
@@ -4583,7 +4583,7 @@ O art. 25 foi vetado. Os arts. 20, 21, 23, 24 e 27 valem nas esferas **administr
 > **A ideia em uma frase:** para as contas do **Chefe do Executivo**, o TCU só **opina** (quem julga é o Legislativo); para as contas de **todo o resto**, o TCU **julga** de forma definitiva.
 >
 > **O passo a passo:**
-> 1. **Contas do Presidente/Governador/Prefeito**: TCU emite **parecer prévio** (opinativo, mas só pode ser afastado por decisão de **2/3** dos membros da Casa Legislativa) — quem **julga** é o **Legislativo**.
+> 1. **Contas do Presidente/Governador/Prefeito**: TCU emite **parecer prévio** (opinativo, e, nas contas do **Prefeito**, só deixa de prevalecer por decisão de **2/3** dos membros da Câmara Municipal) — quem **julga** é o **Legislativo**.
 > 2. **Contas de administradores e demais responsáveis** (ordenadores de despesa, gestores de autarquias etc.): o TCU **julga diretamente**, sem passar pelo Legislativo — a decisão, se imputar débito ou multa, tem **eficácia de título executivo extrajudicial** (CF, art. 71, § 3º).
 > 3. **Sustar ato**: <mark style="background:rgba(255,0,0,0.25)">o TCU pode sustar diretamente</mark>, comunicando ao Legislativo. **Sustar contrato**: o TCU <mark style="background:rgba(255,0,0,0.25)">**não pode sustar diretamente**</mark> — comunica ao Legislativo, que aciona o Executivo; só se ninguém agir em 90 dias o TCU decide.
 >
@@ -5003,7 +5003,7 @@ O art. 25 foi vetado. Os arts. 20, 21, 23, 24 e 27 valem nas esferas **administr
 ### Dupla garantia, regresso e prescrição
 - **Dupla garantia**: a vítima aciona o Estado ou a prestadora, sem provar culpa; o agente responde só ao ente, em regresso. O agente é <mark style="background:#fff88f">**parte ilegítima**</mark> para a ação da vítima (Tema 940, RE 1.027.633) (PDF 13, p. 30 e 47–48).
 - O **regresso** <span class="g-cond">exige dolo ou culpa do agente</span> (responsabilidade subjetiva) e a condenação do ente; a denunciação da lide ao agente <mark style="background:#fff88f">não é obrigatória</mark> (PDF 13, p. 31–33).
-- Prescrição: a ação da vítima contra a Fazenda prescreve em <span class="g-prazo">**5 anos**</span> (Decreto 20.910/1932; Lei 9.494/1997, art. 1º-C), <mark style="background:rgba(255,0,0,0.25)">não no prazo trienal do Código Civil</mark> (Tema 553 do STJ); a pretensão regressiva por ilícito civil também prescreve, em 5 anos (RE 669.069) (PDF 13, p. 37, 40 e 49).
+- Prescrição: a ação da vítima contra a Fazenda prescreve em <span class="g-prazo">**5 anos**</span> (Decreto 20.910/1932; Lei 9.494/1997, art. 1º-C), <mark style="background:rgba(255,0,0,0.25)">não no prazo trienal do Código Civil</mark> (Tema 553 do STJ); a pretensão regressiva por ilícito civil também prescreve (RE 669.069, Tema 666; a tese não fixa o prazo) (PDF 13, p. 37, 40 e 49).
 - O Estado responde civilmente ainda que o agente esteja amparado por **excludente de ilicitude penal** (PDF 13, p. 49).
 
 > [!example]- Cobrado em prova (FGV, questões do PDF Estratégia, Responsabilidade Civil)
@@ -10110,7 +10110,7 @@ O art. 25 foi vetado. Os arts. 20, 21, 23, 24 e 27 valem nas esferas **administr
   - <mark style="background:rgba(240, 200, 0, 0.2)">Servidão Administrativa</mark>: direito real público sobre coisa alheia; incide sobre imóvel determinado para viabilizar obras e serviços de interesse coletivo (ex.: passagem de rede elétrica de alta tensão, tubulação de saneamento básico, gasoduto). Indenização apenas se houver prejuízo efetivo demonstrado; perpétua em regra; registrada no Cartório de Registro de Imóveis (CRI).
   - <mark style="background:rgba(240, 200, 0, 0.2)">Requisição Administrativa</mark>: utilização coercitiva e temporária de bens móveis, imóveis ou serviços particulares em situação de **iminente perigo público** (guerra, epidemia, calamidade pública). Autoexecutória; indenização **ulterior** (posterior) e somente se houver dano efetivo decorrente do uso (CF, art. 5º, XXV).
   - <mark style="background:rgba(240, 200, 0, 0.2)">Ocupação Temporária</mark>: utilização transitória de propriedade privada imóvel não edificada para servir de apoio operacional à realização de obras e serviços públicos vizinhos (ex.: canteiro de obras, depósito transitório de máquinas da rodovia). Indenização devida se houver prejuízo comprovado.
-  - <mark style="background:rgba(240, 200, 0, 0.2)">Tombamento</mark>: intervenção voltada à preservação da memória histórica, cultural, arquitetônica, artística ou paisagística de bens móveis ou imóveis, materiais ou imateriais. Não retira o domínio; impõe restrições de reforma e dever de conservação; averbado no registro imobiliário; indenização apenas se houver esvaziamento econômico total da exploração do bem.
+  - <mark style="background:rgba(240, 200, 0, 0.2)">Tombamento</mark>: intervenção voltada à preservação da memória histórica, cultural, arquitetônica, artística ou paisagística de bens móveis ou imóveis (o patrimônio imaterial se protege por registro, não por tombamento). Não retira o domínio; impõe restrições de reforma e dever de conservação; averbado no registro imobiliário; indenização apenas se houver esvaziamento econômico total da exploração do bem.
   - <mark style="background:rgba(240, 200, 0, 0.2)">Limitação Administrativa</mark>: imposição geral, abstrata e gratuita a número indeterminado de propriedades urbanas ou rurais, decorrente do poder de polícia da Administração (ex.: recuo de calçada, limite de altura de gabarito de prédios, proibição de queimar vegetação). Em regra, **não gera qualquer indenização**.
 - **2. Modalidade Supressiva — Desapropriação (Transfere o domínio ao Estado)**:
   - Ato unilateral pelo qual o Poder Público <mark style="background:#fff88f">retira a propriedade do particular</mark> por motivo de **necessidade pública**, **utilidade pública** ou **interesse social** (CF, art. 5º, XXIV).

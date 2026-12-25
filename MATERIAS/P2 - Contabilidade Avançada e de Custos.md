@@ -728,7 +728,7 @@ A evolução dos princípios fundamentais no Brasil divide-se em três marcos cr
    - <mark style="background:#fff88f">Revogou expressamente o princípio autônomo da Atualização Monetária</mark>, incorporando-o como uma das formas de variação admitidas no Princípio do Registro pelo Valor Original;
    - Passaram a vigorar **seis princípios**: Entidade, Continuidade, Oportunidade, Registro pelo Valor Original, Competência e Prudência;
    - Retirou o termo "Fundamentais", passando a denominá-los estritamente de "Princípios de Contabilidade".
-3. **Resolução CFC nº 1.530/2017 e a convergência ao CPC 00 (R2):**
+3. **Revogação da Resolução 750/93 (pela NBC TSP Estrutura Conceitual, DOU de 04/10/2016) e a convergência ao CPC 00 (R2):**
    - O CFC revogou formalmente a Resolução 750/93 para harmonizar o arcabouço brasileiro com as IFRS emitidas pelo IASB;
    - Os preceitos materiais dos antigos princípios foram absorvidos e integrados no **CPC 00 (R2)**: a Continuidade como premissa subjacente; a Oportunidade dividida entre a Representação Fidedigna (integridade) e a Tempestividade; a <mark style="background:#fff88f">Prudência como componente da Neutralidade</mark>; a Competência como regime de elaboração; e o Valor Original dentro do capítulo de Bases de Mensuração;
    - 🚨 **Por que as bancas (CEBRASPE, FCC, FGV, FUNDATEC, IDECAN) continuam cobrando a Resolução 750/93?** As bancas consideram os 6 princípios como <mark style="background:#fff88f">patrimônio doutrinário e teórico permanente</mark> da Contabilidade, cobrando frequentemente a sua literalidade e suas distinções com base na redação da Resolução 1.282/10.
@@ -875,7 +875,7 @@ Requisitos formais que a lei impõe à escrituração — cada um já foi enunci
 
 Erros cometidos na escrituração contábil <mark style="background:#fff88f">NUNCA podem ser corrigidos por rasuras, entrelinhas, borrões, raspagens ou uso de corretivo líquido</mark>. Toda e qualquer correção deve ser processada mediante **novo lançamento contábil de retificação**, devidamente fundamentado no histórico com a indicação da data e da folha do lançamento retificado (ITG 2000 R1, itens 31 a 35 c/c LDI Aula 04, p. 29-33).
 
-A norma contábil admite exclusivamente quatro formas legais de retificação:
+A norma contábil admite três formas de retificação (estorno, transferência e complementação; a ressalva de histórico, linha 4 do quadro, não está no item 31 da ITG 2000):
 
 | Modalidade de Retificação | Definição Normativa (ITG 2000) | Quando deve ser utilizada | Mecânica Prática de Lançamento |
 | :--- | :--- | :--- | :--- |
@@ -1268,7 +1268,7 @@ A conta **ARE (Apuração do Resultado do Exercício)** é uma conta transitóri
 
 ##### 3. A Proibição de Saldo em Lucros Acumulados nas S/A (Lei 11.638/07)
 
-🚨 **Mudança Estrutural da Lei 11.638/07 (art. 176, § 6º da Lei 6.404/76):**
+🚨 **Mudança Estrutural da Lei 11.638/07 (art. 178, § 2º, III, c/c art. 202, § 6º, da Lei 6.404/76):**
 Para as **Sociedades por Ações (S/A abertas e fechadas)**, a conta Lucros Acumulados é uma conta estritamente de trânsito e <mark style="background:#fff88f">NÃO PODE apresentar saldo positivo no Balanço Patrimonial</mark> ao fim do exercício social:
 - A totalidade do lucro líquido apurado deve ser <mark style="background:#fff88f">**obrigatoriamente destinada**</mark> pela Assembleia Geral Ordinária (AGO), mediante proposta da administração, para:
   1. **Absorção de Prejuízos Acumulados** de exercícios anteriores (prioridade legal absoluta, art. 189);
@@ -1282,12 +1282,12 @@ Para as **Sociedades por Ações (S/A abertas e fechadas)**, a conta Lucros Acum
 
 ##### 4. Participações Estatutárias nos Lucros (Ordem Legal em Cascata)
 
-A Lei das S/A estabelece a ordem legal rigorosa de cálculo das participações no lucro, deduzidas sucessivamente antes da determinação do Lucro Líquido do Exercício (Lei 6.404/76, arts. 189 e 190):
+A Lei das S/A estabelece a ordem legal rigorosa de cálculo das participações no lucro, deduzidas sucessivamente antes da determinação do Lucro Líquido do Exercício (Lei 6.404/76, arts. 187, VI, 189 e 190):
 
 $$\text{Lucro Base Inicial} = \text{Resultado do Exercício antes das Participações} - \text{Prejuízos Acumulados Anteriores} - \text{Provisão para IRPJ e CSLL}$$
 
 ###### A Ordem Legal em Cascata — Macete "DEABP":
-1. **D** — **Debêntures** (art. 190);
+1. **D** — **Debêntures** (art. 187, VI);
 2. **E** — **Empregados** (participação nos lucros e resultados);
 3. **A** — **Administradores** (diretores e conselheiros de administração);
 4. **B** — **Partes Beneficiárias** (títulos emitidos por companhias fechadas);
@@ -1328,7 +1328,7 @@ $$\text{Lucro Base Inicial} = \text{Resultado do Exercício antes das Participa�
 > (C) As contas de receitas e despesas são transferidas para o Balanço Patrimonial sem necessidade de encerramento de saldos;
 > (D) A conta Lucros Acumulados não pode apresentar saldo positivo no Balanço Patrimonial ao fim do exercício, devendo o lucro líquido ser totalmente destinado para reservas, dividendos ou aumento de capital;
 > (E) As despesas antecipadas devem ser lançadas diretamente como despesa do exercício em que ocorreu o pagamento financeiro.
-> **Comentário:** A Lei 11.638/07 eliminou a possibilidade de manutenção de saldo positivo na conta "Lucros Acumulados" no balanço de encerramento do exercício de companhias abertas e fechadas (Lei 6.404/76, art. 176, § 6º). Todo o lucro remanescente deve ser destinado (reservas, dividendos ou aumento de capital). Gabarito: D.
+> **Comentário:** A Lei 11.638/07 eliminou a possibilidade de manutenção de saldo positivo na conta "Lucros Acumulados" no balanço de encerramento do exercício de companhias abertas e fechadas (Lei 6.404/76, art. 178, § 2º, III, c/c art. 202, § 6º). Todo o lucro remanescente deve ser destinado (reservas, dividendos ou aumento de capital). Gabarito: D.
 
 > [!example]- Prova anterior: FCC 2014 · SEFAZ-RJ · Auditor Fiscal da Receita Estadual (gab. A)
 > **Enunciado:** A Cia. Guanabara apurou, no encerramento do exercício, um lucro de R$ 500.000,00 antes das participações estatutárias e do imposto de renda. O estatuto da companhia prevê participações de 10% para os debenturistas e de 10% para os empregados. Sabendo que não havia prejuízos anteriores e que o imposto de renda e contribuição social totalizaram R$ 100.000,00, o valor da participação devida aos empregados é:
@@ -2644,7 +2644,7 @@ O **Ativo Realizável a Longo Prazo (ARLP)** compreende duas ordens de direitos 
 > **Lastro:** PDF p. 13 · [[FGV 2021 - SEFAZ-ES - AFRE (Gerais)#Q46]]
 
 **Crédito tributário diferido (IR/CSLL sobre prejuízo fiscal e diferenças temporárias):**
-- **Resolução definitiva da classificação:** o CPC 26 (R1), item 56, e o CPC 32 (Tributos sobre o Lucro), item 70, estabelecem expressamente que a entidade <mark style="background:rgba(255,0,0,0.25)">**não deve classificar ativos (passivos) fiscais diferidos como ativos (passivos) circulantes**</mark>.
+- **Resolução definitiva da classificação:** o CPC 26 (R1), item 56, estabelece expressamente que a entidade <mark style="background:rgba(255,0,0,0.25)">**não deve classificar ativos (passivos) fiscais diferidos como ativos (passivos) circulantes**</mark>.
 - Portanto, o crédito tributário diferido é **<mark style="background:#fff88f">obrigatoriamente classificado</mark> no Não Circulante (ARLP no ativo, Passivo Não Circulante no passivo)**, qualquer que seja o prazo estimado de realização ou compensação. Fica superada qualquer classificação em Ativo Circulante.
 
 > [!quote]- Texto literal: Art. 179, II da Lei 6.404/76 (LDI Contabilidade Aula 07, p. 51-53)
@@ -3216,7 +3216,7 @@ Valor Depreciável = Custo de Aquisição/Produção − Valor Residual Estimado
 - Depreciação de bens usados **diretamente na produção** (máquinas de fábrica): entra como <mark style="background:#fff88f">**custo indireto de fabricação**</mark> no estoque de produtos em elaboração (ativação via CPC 16). Só impacta a DRE via CPV quando os produtos forem vendidos.
 - Depreciação de bens da administração, vendas ou diretoria: **despesa operacional imediata na DRE**.
 
-**Bens usados adquiridos:** vida útil contábil é a **maior** entre a vida útil restante estimada e metade da vida útil admissível para o bem novo.
+**Bens usados adquiridos:** vida útil contábil é a estimada pela entidade (CPC 27); para a **taxa fiscal** de depreciação usa-se a **maior** entre a vida útil restante estimada e metade da vida útil admissível para o bem novo.
 
 **Benfeitorias em imóvel de terceiros (CPC 06 / CPC 27):**
 - Se a vida útil da benfeitoria for <span class="g-cond">**menor** que o prazo</span> do contrato de locação, ou se a locação for por tempo **indeterminado**: <mark style="background:#fff88f">**deprecia** pela vida útil da benfeitoria</mark>.
@@ -3801,7 +3801,7 @@ A correta mensuração do estoque depende da distinção entre **tributos por de
 #### Novos Tributos da Reforma Tributária (CBS e IBS — EC 132/2023)
 
 A Reforma Tributária institui o modelo de IVA dual neutro e não cumulativo:
-- **CBS (federal):** substitui PIS, COFINS e IPI residual.
+- **CBS (federal):** substitui PIS e COFINS (o IPI não é substituído: a partir de 2027 vai a alíquota zero, salvo produtos com industrialização incentivada na ZFM).
 - **IBS (estados e municípios):** substitui ICMS e ISS.
 - Ambos são calculados <mark style="background:#fff88f">**"por fora"**</mark> com **não cumulatividade plena**. Nas compras, o CBS e o IBS destacados geram créditos tributários imediatos (`D – CBS a Recuperar` e `D – IBS a Recuperar`), <mark style="background:rgba(255,0,0,0.25)">não integrando em nenhuma hipótese o custo do estoque</mark>.
 - Nas vendas, as receitas são registradas e a CBS/IBS incidentes são contabilizadas como obrigações tributárias (`C – CBS a Recolher / C – IBS a Recolher`) <mark style="background:#fff88f">deduzidas da receita bruta</mark> na apuração da receita líquida. A empresa recolhe ao fisco apenas o saldo líquido apurado entre os débitos de saída e os créditos de entrada.
@@ -3831,7 +3831,7 @@ A correta contabilização desses eventos exige confronto sistemático:
 2. **Frete sobre Vendas:**
    - Se pago pelo vendedor (CIF), é reconhecido como **despesa operacional de comercialização/venda na DRE**, <mark style="background:rgba(255,0,0,0.25)">não deduzindo a receita bruta nem integrando o CMV</mark>.
 3. **Frete na Devolução de Mercadorias:**
-   - Havendo devolução de parcela das compras efetuadas com frete CIF pago pelo adquirente, a parcela proporcional do frete ativada no estoque que se refere aos bens devolvidos deve ser desreconhecida do estoque e reconhecida como <mark style="background:#fff88f">**despesa operacional na DRE**</mark>.
+   - Havendo devolução de parcela das compras efetuadas com frete FOB pago pelo adquirente, a parcela proporcional do frete ativada no estoque que se refere aos bens devolvidos deve ser desreconhecida do estoque e reconhecida como <mark style="background:#fff88f">**despesa operacional na DRE**</mark>.
 
 > [!tip]- Lupa Didática: Operações Comerciais — Descontos Comerciais vs Financeiros e Devoluções com Tributos
 > **1. A ideia central:**
@@ -4593,21 +4593,21 @@ O Apêndice C do CPC 25 elenca situações práticas que são cobradas de forma 
 1. **Garantias de produtos vendidos (Exemplo 1):**
    - Evento que gera obrigação: a **venda do produto** com garantia contratual ou implícita.
    - Tratamento: reconhece-se **Provisão para Garantias** no momento da venda pelo método do **Valor Esperado**.
-2. **Grandes Manutenções Periódicas / Vistorias Obrigatórias (Exemplos 11 e 12):**
+2. **Grandes Manutenções Periódicas / Vistorias Obrigatórias (Exemplos 11A e 11B):**
    - Casos: revisão trienal obrigatória de aeronaves, reformas quinquenais de revestimento de fornos industriais ou docagem a seco de navios, **<mark style="background:rgba(255,0,0,0.25)">mesmo quando exigidas por lei</mark>**.
    - ⚠️ **NÃO se constitui provisão!**
    - *Fundamento:* <mark style="background:#fff88f">não há obrigação presente</mark> resultante de evento passado, pois a entidade pode evitar o desembolso futuro por suas ações futuras (ex.: vendendo a aeronave ou desativando o forno).
    - *Tratamento contábil:* o custo estimado dessas revisões é segregado e <mark style="background:#fff88f">**depreciado separadamente por componentes**</mark> ao longo do intervalo entre revisões (CPC 27). Quando a reforma é realizada, o custo novo é capitalizado no Imobilizado.
-3. **Reestruturação e Fechamento de Unidade (Exemplos 5 e 6 c/c itens 70 a 83):**
-   - *Decisão interna de diretoria (Exemplo 5):* a diretoria decide em reunião fechar uma fábrica, mas antes da data do balanço a decisão **não foi comunicada** aos afetados $\rightarrow$ <mark style="background:rgba(255,0,0,0.25)">**NÃO reconhece provisão**</mark> (a empresa pode mudar de ideia; não gerou expectativa válida).
-   - *Comunicação formal prévia (Exemplo 6):* plano detalhado aprovado E <mark style="background:#fff88f">formalmente comunicado</mark> aos empregados/clientes <span class="g-cond">**antes da data do balanço**</span> $\rightarrow$ **Reconhece Provisão para Reestruturação** (gerou obrigação não formalizada).
+3. **Reestruturação e Fechamento de Unidade (Exemplos 5A e 5B c/c itens 70 a 83):**
+   - *Decisão interna de diretoria (Exemplo 5A):* a diretoria decide em reunião fechar uma fábrica, mas antes da data do balanço a decisão **não foi comunicada** aos afetados $\rightarrow$ <mark style="background:rgba(255,0,0,0.25)">**NÃO reconhece provisão**</mark> (a empresa pode mudar de ideia; não gerou expectativa válida).
+   - *Comunicação formal prévia (Exemplo 5B):* plano detalhado aprovado E <mark style="background:#fff88f">formalmente comunicado</mark> aos empregados/clientes <span class="g-cond">**antes da data do balanço**</span> $\rightarrow$ **Reconhece Provisão para Reestruturação** (gerou obrigação não formalizada).
    - *Gastos que NÃO entram na provisão de reestruturação (item 81):* custos com treinamento ou remanejamento de pessoal remanescente, investimentos em novos sistemas e despesas de marketing/comercialização (<mark style="background:#fff88f">beneficiam o negócio futuro</mark>).
 4. **Contratos Onerosos (itens 66 a 69):**
    - Contrato em que os custos inevitáveis para satisfazer as obrigações excedem os benefícios econômicos esperados.
    - Tratamento: a obrigação presente **deve ser reconhecida como provisão**.
    - Mensuração: <mark style="background:rgba(255,0,0,0.25)">pelo **menor valor**</mark> entre o custo de cumprimento do contrato e qualquer compensação ou penalidade decorrente de seu descumprimento (rescisão).
    - ⚠️ **Regra de precedência:** <mark style="background:#fff88f">antes de constituir a provisão</mark> para contrato oneroso, a entidade deve reconhecer qualquer perda por desvalorização (impairment) nos ativos dedicados à execução do contrato.
-5. **Treinamento de Pessoal decorrente de Lei Nova (Exemplo 8):**
+5. **Treinamento de Pessoal decorrente de Lei Nova (Exemplo 7):**
    - Nova legislação exige que os funcionários bancários passem por curso de reciclagem obrigatório.
    - ⚠️ <mark style="background:rgba(255,0,0,0.25)">**NÃO se constitui provisão**</mark> na data do balanço se o treinamento ainda não foi realizado. A lei cria a exigência para operações futuras, não decorrendo de evento passado consumado.
 6. **Legislação Ambiental Posterior (Exemplo 2):**
@@ -4674,11 +4674,11 @@ O Apêndice C do CPC 25 elenca situações práticas que são cobradas de forma 
 > 53. Quando se espera que algum ou todos os desembolsos necessários para liquidar uma provisão sejam reembolsados por outra parte, o reembolso deve ser reconhecido <span class="g-cond">quando, e somente quando</span>, for <mark>praticamente certo</mark> que o reembolso será recebido se a entidade liquidar a obrigação. O reembolso deve ser tratado como ativo separado. O valor reconhecido para o reembolso <span class="g-cond">não deve ultrapassar</span> o valor da provisão.
 > 54. Na demonstração do resultado, a despesa relativa à provisão <mark style="background:rgba(255,0,0,0.25)">pode ser apresentada líquida do valor reconhecido do reembolso</mark>."
 
-> [!quote]- Resumo (sem conferência literal): CPC 25, Apêndice C (Exemplos 1, 6, 11 e 12 — Garantias, Reestruturação e Manutenção)
+> [!quote]- Resumo (sem conferência literal): CPC 25, Apêndice C (Exemplos 1, 5B, 11A e 11B — Garantias, Reestruturação e Manutenção)
 > "Exemplo 1: Garantias. O evento que gera a obrigação é a <mark>venda do produto com a garantia</mark>, o que dá origem a uma obrigação legal. Saída de recursos: provável para as garantias como um todo. Conclusão: a provisão é reconhecida pela melhor estimativa dos custos de conserto (...).
-> Exemplo 6: Fechamento de Divisão - Comunicação antes do Balanço. Um plano detalhado para o fechamento foi aprovado pelo conselho; cartas foram enviadas aos clientes e comunicações sobre demissões enviadas ao pessoal. O evento que gera a obrigação é a <mark>comunicação aos clientes e empregados</mark> (...). Conclusão: uma provisão é reconhecida em 31 de dezembro pela melhor estimativa dos custos de fechamento.
-> Exemplo 11: Custo de Reforma - Sem Requisito Legal. Na data do balanço, <mark>não há obrigação</mark> de substituir o revestimento existente independentemente das ações futuras da companhia (...). Ao invés de uma provisão ser reconhecida, a depreciação do revestimento leva em consideração o seu consumo (...).
-> Exemplo 12: Custo de Reforma - Com Requisito Legal. Uma companhia aérea é requerida por lei a vistoriar as suas aeronaves a cada três anos. Não há obrigação presente. <mark>Nenhuma provisão é reconhecida</mark>. Mesmo o requisito legal (...) não torna os custos de vistoria um passivo, porque nenhuma obrigação existe para vistoriar a aeronave <span class="g-cond">independentemente das ações futuras</span> da entidade (...)."
+> Exemplo 5B: Fechamento de Divisão - Comunicação antes do Balanço. Um plano detalhado para o fechamento foi aprovado pelo conselho; cartas foram enviadas aos clientes e comunicações sobre demissões enviadas ao pessoal. O evento que gera a obrigação é a <mark>comunicação aos clientes e empregados</mark> (...). Conclusão: uma provisão é reconhecida em 31 de dezembro pela melhor estimativa dos custos de fechamento.
+> Exemplo 11A: Custo de Reforma - Sem Requisito Legal. Na data do balanço, <mark>não há obrigação</mark> de substituir o revestimento existente independentemente das ações futuras da companhia (...). Ao invés de uma provisão ser reconhecida, a depreciação do revestimento leva em consideração o seu consumo (...).
+> Exemplo 11B: Custo de Reforma - Com Requisito Legal. Uma companhia aérea é requerida por lei a vistoriar as suas aeronaves a cada três anos. Não há obrigação presente. <mark>Nenhuma provisão é reconhecida</mark>. Mesmo o requisito legal (...) não torna os custos de vistoria um passivo, porque nenhuma obrigação existe para vistoriar a aeronave <span class="g-cond">independentemente das ações futuras</span> da entidade (...)."
 
 > [!tip]- Lupa: As 4 Pegadinhas Clássicas do CPC 25 (Reforma de Aeronave, Treinamento, Reestruturação e Garantia)
 > **A ideia em uma frase:** Só existe provisão se houver evento passado que gere obrigação presente inescapável; se o gasto futuro puder ser evitado vendendo o bem ou cancelando a decisão interna, **não há provisão**.
@@ -4716,7 +4716,7 @@ O Apêndice C do CPC 25 elenca situações práticas que são cobradas de forma 
 | | Fato gerador | Lançamento |
 | --- | --- | --- |
 | **Provisão** para contingência | **PASSADO** — já ocorreu | `C Provisão para Contingência (passivo) / D Despesa com Provisão (adição no LALUR)` |
-| **Reserva** de contingência | **FUTURO** — perda ainda não ocorreu, só é provável | `C Reserva de Contingência — destinação do lucro (exclusão no LALUR) / D Lucros Acumulados` |
+| **Reserva** de contingência | **FUTURO** — perda ainda não ocorreu, só é provável | `C Reserva de Contingência — destinação do lucro (não passa pelo resultado; não é exclusão no LALUR) / D Lucros Acumulados` |
 
 (https://www.tecconcursos.com.br/aulas/materias/21/assuntos/4724?indice=1&materia=)
 
@@ -4756,7 +4756,7 @@ Ainda... ( a pegadinha é que IR corrente é sobre 300.000 e não sobre 290.000)
 
 **Quanto a se pagar ?**
  IR corrente **-**  IR diferido
-102.000  -   3.400   =   98.600
+a pagar = IR corrente = 102.000; despesa líquida de IR = 102.000 - 3.400 = 98.600
 D - Despesa IR
 C - IR corrente a recolher (Provisão IR)  102.000
 
@@ -4969,7 +4969,7 @@ Percentuais do quadro da perg. 015 (p. 15–16, conferido na imagem da página):
 **Alíquota, adicional e distribuição de lucros**
 
 - IRPJ de <mark>15%</mark> sobre a base. **Adicional** de <mark>10% sobre a parcela que exceder R$ 20.000,00 × número de meses do período</mark> de apuração, recolhido integralmente, <mark>sem nenhuma dedução</mark>. *(p. 25)*
-- Lucro distribuído sem IR (e sem retenção) até o <mark>lucro presumido diminuído de todos os tributos</mark> (IRPJ com adicional, CSLL, Cofins, PIS/Pasep); acima disso, até o lucro contábil, se a escrituração demonstrar que ele é maior. *(perg. 029, p. 28)*
+- ⚠️ Desde 1º/1/2026 (Lei 15.270/2025), lucros acima de R$ 50.000,00 no mês, da mesma PJ à mesma PF residente, sofrem IRRF de 10%. Regra do P&R 2019: lucro distribuído sem IR (e sem retenção) até o <mark>lucro presumido diminuído de todos os tributos</mark> (IRPJ com adicional, CSLL, Cofins, PIS/Pasep); acima disso, até o lucro contábil, se a escrituração demonstrar que ele é maior. *(perg. 029, p. 28)*
 
 > [!tip]- Lupa: cálculo do Lucro Presumido
 > **A ideia em uma frase:** o fisco não usa o lucro contábil; presume o lucro como uma fração da receita de cada atividade e tributa essa fração.
@@ -5035,7 +5035,7 @@ Percentuais do quadro da perg. 015 (p. 15–16, conferido na imagem da página):
 > Poderá ser distribuído a título de lucros, <span class="g-cond">sem incidência</span> de imposto de renda (dispensada, portanto, a retenção na fonte), ao titular, sócio ou acionista da pessoa jurídica, o valor correspondente ao lucro presumido, diminuído de todos os impostos e contribuições (inclusive adicional do IR, CSLL, Cofins, PIS/Pasep) a que estiver sujeita a pessoa jurídica. Acima desse valor, a pessoa jurídica poderá distribuir, sem incidência do imposto de renda, <mark>até o limite do lucro contábil efetivo</mark>, <span class="g-cond">desde que</span> ela demonstre, via escrituração contábil feita de acordo com as leis comerciais, que esse último é maior que o lucro presumido.
 
 > [!warning]- Vigência não conferida
-> Fonte: capítulo XIII do Perguntas e Respostas IRPJ 2019 da RFB, "arquivo atualizado até 31/12/2018". Alterações posteriores (inclusive nos percentuais de presunção) não foram conferidas. A CSLL não está neste capítulo: a alíquota de 9% cobrada no caderno C07 ficou sem lastro.
+> Fonte: capítulo XIII do Perguntas e Respostas IRPJ 2019 da RFB, "arquivo atualizado até 31/12/2018". ⚠️ LC 224/2025, art. 4º, § 4º, VII, e § 5º: acréscimo de 10% nos percentuais de presunção sobre a receita que exceder R$ 5 milhões no ano; a LC 239/2026 eleva o acréscimo a 20% (IRPJ: a partir de 1º/1/2027; CSLL: 1º/3/2027). Outras alterações não foram conferidas. A CSLL não está neste capítulo: a alíquota de 9% cobrada no caderno C07 ficou sem lastro.
 
 > [!warning]- Ponto confuso na fonte
 > A perg. 021 (p. 21) diz que na receita bruta "incluem-se os tributos sobre ela incidentes" e, na mesma frase, lista "os tributos sobre ela incidentes" entre as exclusões. A perg. 022 (p. 22) resolve o caso do ICMS: não se deduz. Fica registrado como está; não completei com outra fonte.
@@ -6544,7 +6544,7 @@ O ativo biológico deve ser mensurado ao <mark style="background:#fff88f">Valor 
 - **Classificação:** Ativo Circulante (se <mark style="background:#fff88f">destinado à venda no curto prazo</mark>, como bezerros de engorda ou safras anuais) ou Ativo Não Circulante (se reprodutores de longo prazo ou rebanho matriz).
 
 #### Exceção do Custo para Ativo Biológico (item 30)
-Há presunção absoluta de que o valor justo é mensurável, a qual <mark style="background:#fff88f">só pode ser refutada no momento do reconhecimento inicial</mark> caso não existam cotações de mercado e estimativas alternativas de valor justo sejam manifestamente não confiáveis:
+Há presunção refutável de que o valor justo é mensurável, a qual <mark style="background:#fff88f">só pode ser refutada no momento do reconhecimento inicial</mark> caso não existam cotações de mercado e estimativas alternativas de valor justo sejam manifestamente não confiáveis:
 - **Tratamento transitório:** mensura-se ao **<mark style="background:#fff88f">Custo histórico deduzido de Depreciação Acumulada</mark> e Perdas por Irrecuperabilidade (Impairment) acumuladas**.
 - **Caráter definitivo do valor justo:** assim que o valor justo se tornar mensurável com confiabilidade, a entidade **passa obrigatoriamente a mensurá-lo a VJ - DV**, reconhecendo a diferença na DRE. A entidade que já mensurou o ativo biológico a VJ - DV <mark style="background:rgba(255,0,0,0.25)">**nunca mais** pode regredir para o custo</mark>.
 
@@ -6998,7 +6998,7 @@ R$ 6.500.000 - R$ 4.600.000 = **R$ 1.900.000**
 
 **Conceito de Coligada e Influência Significativa (Art. 243 Lei 6.404/76 e CPC 18 R3)**:
 - **Coligada:** entidade sobre a qual o investidor detém <mark style="background:#fff88f">influência significativa</mark>, sem controlá-la (art. 243, § 1º Lei 6.404 e item 3 CPC 18 R3) `(CPC 18, p. 26, 46)`.
-- **Presunção relativa de 20%:** presume-se influência significativa quando o investidor detém direta ou indiretamente <mark style="background:#fff88f">20% ou mais do capital votante</mark> da investida (art. 243, § 5º da Lei 6.404 e item 5 do CPC 18 R3). Menos de 20% presume ausência de influência, salvo se claramente demonstrada. Admite prova em contrário (presunção *juris tantum*). A propriedade majoritária por terceiro não impede que o investidor minoritário tenha influência significativa `(CPC 18, p. 26–27, 47)`.
+- **Presunção relativa de 20%:** presume-se influência significativa quando o investidor detém direta ou indiretamente <mark style="background:#fff88f">20% ou mais dos votos conferidos pelo capital</mark> da investida (art. 243, § 5º da Lei 6.404 e item 5 do CPC 18 R3). Menos de 20% presume ausência de influência, salvo se claramente demonstrada. Admite prova em contrário (presunção *juris tantum*). A propriedade majoritária por terceiro não impede que o investidor minoritário tenha influência significativa `(CPC 18, p. 26–27, 47)`.
 - **Rol de 5 evidências da influência significativa (item 6 CPC 18 R3):**
   1. Representação no conselho de administração ou na diretoria;
   2. Participação nos processos de elaboração de políticas, inclusive decisões sobre dividendos e distribuições;
@@ -7010,7 +7010,7 @@ R$ 6.500.000 - R$ 4.600.000 = **R$ 1.900.000**
 > [!quote]- Texto literal: Art. 243, §§ 1º, 4º e 5º da Lei 6.404/76 (CPC 18, p. 26, 47)
 > Art. 243. § 1º São coligadas as sociedades nas quais a investidora tenha influência significativa.
 > § 4º Considera-se que há influência significativa quando a investidora detém ou exerce o <mark>poder de participar nas decisões</mark> das políticas financeira ou operacional da investida, <span class="g-cond">sem controlá-la</span>.
-> § 5º É presumida influência significativa quando a investidora for titular de <span class="g-num">20% (vinte por cento) ou mais</span> do <mark>capital votante da investida</mark>, sem controlá-la.
+> § 5º É presumida influência significativa quando a investidora for titular de <span class="g-num">20% (vinte por cento) ou mais</span> dos votos conferidos pelo capital da investida, sem controlá-la.
 
 > [!quote]- Texto literal: Itens 5 e 6 do CPC 18 (R3) - Evidências de Influência Significativa (CPC 18, p. 47, 48)
 > 5. Se o investidor mantém direta ou indiretamente (por meio de controladas, por exemplo), <span class="g-num">vinte por cento ou mais</span> do poder de voto da investida, <mark>presume-se que ele tenha influência significativa</mark>, <span class="g-cond">a menos que</span> possa ser claramente demonstrado o contrário. Por outro lado, se o investidor detém, direta ou indiretamente (por meio de controladas, por exemplo), <span class="g-num">menos de vinte por cento</span> do poder de voto da investida, presume-se que ele não tenha influência significativa, a menos que essa influência possa ser claramente demonstrada. A propriedade substancial ou majoritária da investida por outro investidor <span class="g-cond">não necessariamente impede</span> que um investidor tenha influência significativa sobre ela.
@@ -7335,12 +7335,12 @@ Ao adquirir participação avaliada por MEP com valor desembolsado superior ao p
   - A Mais-valia é realizada (reduzida contra o resultado da equivalência) na medida em que os ativos que a originaram <mark style="background:#fff88f">forem depreciados, amortizados ou baixados/vendidos</mark> `(CPC 18, p. 31)`.
   - O Goodwill <mark style="background:#fff88f">não é amortizável</mark>; submete-se exclusivamente ao teste anual de redução ao valor recuperável (*impairment test*, CPC 01) `(CPC 18, p. 31)`.
 
-> [!quote]- Resumo (sem conferência literal): Itens 10, 23 e 24 do CPC 18 (R3) c/c CPC 15 (R1) - Mais-Valia e Goodwill (CPC 18, p. 28, 30, 31)
+> [!quote]- Resumo (sem conferência literal): Itens 10 e 32 do CPC 18 (R3) c/c CPC 15 (R1) - Mais-Valia e Goodwill (CPC 18, p. 28, 30, 31)
 > 10. O investimento em coligada ou em empreendimento controlado em conjunto deve ser inicialmente <mark>reconhecido pelo custo</mark> (...).
-> 23. Na aquisição do investimento, qualquer diferença entre o custo do investimento e a parte do investidor no valor justo líquido dos ativos e passivos identificáveis da investida deve ser contabilizada como segue:
+> 32. Na aquisição do investimento, qualquer diferença entre o custo do investimento e a parte do investidor no valor justo líquido dos ativos e passivos identificáveis da investida deve ser contabilizada como segue:
 > (a) o ágio por rentabilidade futura (goodwill) relativo a uma coligada ou a um empreendimento controlado em conjunto deve ser <mark>incluído no valor contábil do investimento</mark>. A amortização desse ágio <span class="g-cond">não é permitida</span>;
 > (b) qualquer parcela da participação do investidor no valor justo líquido dos ativos e passivos identificáveis da investida que exceder o custo do investimento (ganho por compra vantajosa) deve ser <mark>incluída como receita</mark> na determinação da participação do investidor no lucro ou prejuízo da investida <span class="g-prazo">no período em que o investimento for adquirido</span>.
-> 24. Devem ser feitos <mark>ajustes apropriados na participação do investidor</mark> nos lucros ou prejuízos da investida <span class="g-cond">após a aquisição</span> para considerar, por exemplo, a depreciação dos ativos depreciáveis com base em seus valores justos na data da aquisição. Similarmente, devem ser feitos ajustes apropriados na participação do investidor nos lucros ou prejuízos da investida decorrentes de perdas por redução ao valor recuperável reconhecidas pela coligada ou pelo empreendimento controlado em conjunto, como no caso do ágio por expectativa de rentabilidade futura (goodwill) ou do ativo imobilizado.
+> (item 32, continuação) Devem ser feitos <mark>ajustes apropriados na participação do investidor</mark> nos lucros ou prejuízos da investida <span class="g-cond">após a aquisição</span> para considerar, por exemplo, a depreciação dos ativos depreciáveis com base em seus valores justos na data da aquisição. Similarmente, devem ser feitos ajustes apropriados na participação do investidor nos lucros ou prejuízos da investida decorrentes de perdas por redução ao valor recuperável reconhecidas pela coligada ou pelo empreendimento controlado em conjunto, como no caso do ágio por expectativa de rentabilidade futura (goodwill) ou do ativo imobilizado.
 
 > [!info]- Ponte: [[P2 - Contabilidade Avançada e de Custos#- Combinação de Negócios (CPC 15);|Combinação de Negócios (CPC 15)]] — alocação do preço de compra e mensuração a valor justo; [[P2 - Contabilidade Avançada e de Custos#- Redução ao Valor Recuperável (CPC 01);|Redução ao Valor Recuperável (CPC 01)]] — teste anual obrigatório de impairment sobre o goodwill.
 
@@ -7406,7 +7406,7 @@ Regra geral: os ativos identificáveis adquiridos e os passivos assumidos são m
 <mark class="prova" style="background:rgba(0,170,170,0.28)">**A Regra de Ouro do Passivo Contingente (CPC 15, item 23 × CPC 25):**</mark>
 - Pelo **CPC 25 geral**, passivos contingentes com risco de saída classificado como "possível" <mark style="background:#fff88f">**não são reconhecidos no Balanço**</mark>, apenas divulgados em notas explicativas.
 - <mark style="background:#fff88f">**No CPC 15 (Combinação de Negócios):**</mark> o adquirente **DEVE RECONHECER COMO PASSIVO NA DATA DA AQUISIÇÃO um passivo contingente assumido**, desde que ele seja uma obrigação presente derivada de eventos passados e seu valor justo possa ser mensurado com confiabilidade, <mark style="background:#fff88f">**MESMO QUE NÃO SEJA PROVÁVEL A SAÍDA DE RECURSOS**</mark>!
-- *Lógica econômica:* o adquirente pagou menos pela empresa em função desse risco processual/trabalhista. Se esse passivo não fosse registrado, o valor do Goodwill <mark style="background:#fff88f">ficaria superestimado</mark>.
+- *Lógica econômica:* o adquirente pagou menos pela empresa em função desse risco processual/trabalhista. Se esse passivo não fosse registrado, o valor do Goodwill <mark style="background:#fff88f">ficaria subestimado</mark>.
 
 > [!quote]- Resumo (sem conferência literal): CPC 15 (R1), item 23
 > O adquirente deve <mark>reconhecer, na data da aquisição, um passivo contingente</mark> assumido em combinação de negócios se ele for uma obrigação presente que surge de eventos passados e se o seu valor justo puder ser mensurado com confiabilidade. Portanto, de forma contrária ao Pronunciamento Técnico CPC 25 – Provisões, Passivos Contingentes e Ativos Contingentes, o adquirente deve reconhecer, na data da aquisição, um passivo contingente assumido em combinação de negócios, <span class="g-cond">mesmo se não for provável</span> que sejam requeridas saídas de recursos (incorporando benefícios econômicos) para liquidar a obrigação.
@@ -7560,7 +7560,7 @@ As operações de reorganização societária são instrumentos jurídicos que f
 | **Transformação** (Arts. 220–222) | Operação pela qual a sociedade passa de um tipo societário para outro (ex.: de LTDA para S/A ou vice-versa). | **Não há dissolução nem extinção**. A sociedade permanece a mesma. | Continuidade absoluta de todas as relações jurídicas. | Não prejudica os direitos dos credores anteriores. Exige unanimidade dos sócios, salvo previsão diversa no contrato (com direito de recesso). |
 | **Incorporação** (Arts. 223–227) | Uma ou várias sociedades são absorvidas por outra, preexistente. (Ex.: A + B = A). | **A sociedade incorporada é extinta**. A incorporadora subsiste. | A incorporadora **sucede a incorporada em todos os seus direitos e obrigações** a título universal. | Credor anterior que se julgar prejudicado tem prazo de **60 dias** após publicação para pleitear judicialmente a anulação. Acionistas dissidentes têm direito de retirada/recesso. |
 | **Fusão** (Arts. 228–229) | União de duas ou mais sociedades para formar **uma nova sociedade**. (Ex.: A + B = C). | **Todas as sociedades que se unem são extintas**. | A nova sociedade criada **sucede todas as fusionadas em direitos e obrigações**. | Credores têm prazo de **60 dias** para impugnar a operação. Não há manutenção de benefícios fiscais privativos das PJs extintas. |
-| **Cisão Total** (Arts. 229–234) | A companhia transfere a totalidade de seu patrimônio para duas ou mais sociedades. | **A companhia cindida é extinta**. | As sociedades receptoras sucedem nas obrigações transferidas e respondem **solidariamente** pelas dívidas da cindida. | Credores podem se opor à extinção da solidariedade no prazo de **90 dias**. |
+| **Cisão Total** (Arts. 229–234) | A companhia transfere a totalidade de seu patrimônio para duas ou mais sociedades. | **A companhia cindida é extinta**. | As sociedades receptoras sucedem nas obrigações transferidas e respondem **solidariamente** pelas dívidas da cindida. | Não há exclusão da solidariedade na cisão total; a oposição dos credores em **90 dias** só existe na **cisão parcial** cujo ato afaste a solidariedade (art. 233, parágrafo único). |
 | **Cisão Parcial** (Arts. 229–234) | A companhia transfere parcelas do seu patrimônio para uma ou mais sociedades, absorventes ou novas. | **A cindida NÃO é extinta**; continua existindo com o patrimônio remanescente. | As sociedades receptoras sucedem nas obrigações transferidas no protocolo. | Em regra, há solidariedade legal entre cindida e receptora, mas o protocolo de cisão pode **afastar a solidariedade** expressamente (art. 233, p. único). Credores anteriores têm **90 dias** para notificar a oposição. |
 
 ⚠️ Devolvido na auditoria de 27/11 (estava na nota até 10/11).
@@ -7868,7 +7868,7 @@ Uma entidade mantém atividades em moeda estrangeira de duas formas: **transaç�
 | O que | Taxa |
 | --- | --- |
 | Resultados (receitas e despesas) | da <mark style="background:rgba(255,0,0,0.25)">**transação**</mark>, se houver, ou a **média** do período — inadequada se as taxas flutuarem demais |
-| Conversão das DC (ativo, passivo e PL) | de **fechamento**, na data do balanço |
+| Conversão das DC (ativo e passivo) | de **fechamento**, na data do balanço |
 | **Capital social** | **histórica** — a do dia da integralização |
 
 **Ajuste Acumulado de Conversão (AAC)** é a diferença originada entre a taxa de fechamento e a histórica na conversão do **capital social**, e entre a taxa de fechamento e a média na conversão dos **lucros acumulados**.
@@ -8077,7 +8077,7 @@ O montante dos JCP dedutível na apuração do Lucro Real e da base da CSLL não
 2. **50% do saldo de Lucros Acumulados + Reservas de Lucros** existentes no início do período.
 
 **Tributação:**
-- Sujeita-se à retenção de imposto de renda na fonte (<span class="g-num">**IRRF de 15%**</span>) na data do pagamento ou crédito ao beneficiário. Para pessoas físicas, é tributação definitiva; para pessoas jurídicas no Lucro Real, é <mark style="background:#fff88f">antecipação do devido</mark> na apuração trimestral/anual.
+- Sujeita-se à retenção de imposto de renda na fonte (<span class="g-num">**IRRF de 17,5%**</span>) na data do pagamento ou crédito ao beneficiário. Para pessoas físicas, é tributação definitiva; para pessoas jurídicas no Lucro Real, é <mark style="background:#fff88f">antecipação do devido</mark> na apuração trimestral/anual.
 
 **O Confronto Clássico: Tratamento Societário/Contábil (CPC 26 / Resolução CFC 1.151/09) vs Fiscal (Lei 9.249/95):**
 
@@ -8095,7 +8095,7 @@ O montante dos JCP dedutível na apuração do Lucro Real e da base da CSLL não
 >
 > § 1º O efetivo pagamento ou crédito dos juros fica <span class="g-cond">condicionado</span> à existência de lucros, computados antes da dedução dos juros, ou de lucros acumulados e reservas de lucros, em montante <span class="g-num">igual ou superior ao dobro</span> dos juros a serem pagos ou creditados.
 >
-> § 2º Os juros ficarão sujeitos à incidência do imposto de renda na fonte à alíquota de <span class="g-num">15% (quinze por cento)</span>, na data do pagamento ou crédito ao beneficiário.
+> § 2º Os juros ficarão sujeitos à incidência do imposto de renda na fonte à alíquota de <span class="g-num">17,5% (dezessete inteiros e cinco décimos por cento)</span>, na data do pagamento ou crédito ao beneficiário.
 >
 > § 7º O valor dos juros pagos ou creditados pela pessoa jurídica, a título de remuneração do capital próprio, poderá ser <mark>imputado ao valor do dividendo obrigatório</mark> de que trata o art. 202 da Lei nº 6.404, de 15 de dezembro de 1976.
 
@@ -8109,11 +8109,11 @@ O montante dos JCP dedutível na apuração do Lucro Real e da base da CSLL não
 > - Saldo de reservas de lucros e lucros acumulados = R$ 200.000. Teto das reservas: 50% de 200.000 = **R$ 100.000**.
 > - Maior limite entre lucro e reservas: R$ 100.000.
 > - Logo, o limite que restringe é a TJLP (R$ 26.000), pois R$ 26.000 ≤ R$ 100.000.
-> - JCP aprovado = R$ 26.000. IRRF retido (15%) = R$ 3.900. Valor líquido ao acionista = R$ 22.100.
+> - JCP aprovado = R$ 26.000. IRRF retido (17,5%) = R$ 4.550. Valor líquido ao acionista = R$ 21.450.
 > - **Lançamento societário (CPC 26):**
 >   - `D – Lucros Acumulados (PL) ................... R$ 26.000`
->   - `C – IRRF a Recolher (Passivo Circulante) ..... R$  3.900`
->   - `C – JCP a Pagar (Passivo Circulante) ......... R$ 22.100`
+>   - `C – IRRF a Recolher (Passivo Circulante) ..... R$  4.550`
+>   - `C – JCP a Pagar (Passivo Circulante) ......... R$ 21.450`
 >
 > **Onde erra / como a banca cobra:**
 > 1. A banca pergunta se JCP reduz o PL: **SIM**, reduz o PL diretamente (debita Lucros Acumulados).
@@ -8138,7 +8138,7 @@ O montante dos JCP dedutível na apuração do Lucro Real e da base da CSLL não
 
 **A ideia em uma frase:** o CPC 26 define como apresentar as demonstrações para que sejam <mark style="background:#fff88f">comparáveis</mark> com outros períodos e com outras entidades.
 
-O **CPC 26 (R1) / NBC TG 26** estabelece a estrutura conceitual e operacional para a apresentação das demonstrações contábeis de propósito geral, assegurando comparabilidade tanto com períodos anteriores da própria entidade quanto com outras entidades (CPC 26 LDI SEFAZ-RS, p. 3-26, 75).
+⚠️ O CPC 26 vale até os exercícios iniciados em 2026; para os iniciados a partir de 1º/1/2027, o **CPC 51** (IFRS 18, Resolução CVM 237/2025) o substitui e traz na DRE cinco categorias: operacional, investimento, financiamento, tributos sobre o lucro e operações descontinuadas. O **CPC 26 (R1) / NBC TG 26** estabelece a estrutura conceitual e operacional para a apresentação das demonstrações contábeis de propósito geral, assegurando comparabilidade tanto com períodos anteriores da própria entidade quanto com outras entidades (CPC 26 LDI SEFAZ-RS, p. 3-26, 75).
 
 > [!example]- Prova anterior: FGV 2023 · SEFAZ-MG (Gerais) · Q65 (gab. C · oficial)
 > **Trecho usado:** — (a nota não traz o ponto decisivo; ver a prova resolvida)
@@ -8582,7 +8582,7 @@ $$\text{Saldo Ajustado (Real)} = \text{Saldo do Razão} + \text{Créditos Bancá
 
 ### Ativo Não Circulante (ANC) — Estrutura dos 4 Subgrupos (art. 178, § 1º, II)
 
-Com a Lei 11.638/07, o antigo "Ativo Permanente" e o "Ativo Diferido" foram extintos. O ANC compõe-se de:
+Com a MP 449/2008, convertida na Lei 11.941/2009, o antigo "Ativo Permanente" e o "Ativo Diferido" foram extintos. O ANC compõe-se de:
 
 1. **Ativo Realizável a Longo Prazo (ARLP):**
    - Direitos realizáveis após o término do exercício social subsequente.
@@ -8681,7 +8681,7 @@ O passivo deve ser classificado como **Passivo Circulante** se satisfizer a **qu
 1. **Ciclo Operacional:** espera-se que seja liquidado durante o ciclo operacional normal da entidade (mesmo que ultrapasse 12 meses);
 2. **Finalidade de Negociação:** está mantido essencialmente para a finalidade de ser negociado (passivos financeiros derivativos para negociação);
 3. **Prazo Ordinário de 12 Meses:** deve ser liquidado no período de até doze meses após a data do balanço;
-4. **Ausência de Direito Incondicional de Diferimento:** a entidade **não tem o direito** na data do balanço de diferir a liquidação do passivo por pelo menos doze meses após a data do balanço.
+4. **Ausência de Direito de Diferimento:** a entidade **não tem o direito** na data do balanço de diferir a liquidação do passivo por pelo menos doze meses após a data do balanço.
 
 Todos os demais passivos que não se enquadrarem em nenhum dos quatro critérios acima devem ser classificados como **Passivo Não Circulante (PNC)**.
 
@@ -9122,7 +9122,7 @@ Demonstração matricial que evidencia todas as alterações ocorridas no Patrim
 
 **Obrigatoriedade e Normativo:**
 - **Facultativa** pela Lei 6.404/76 (art. 186, § 2º: a DLPA pode ser incluída na DMPL, se elaborada e publicada pela companhia).
-- **Obrigatória** pela Instrução CVM nº 59/1986 para todas as companhias abertas.
+- A Instrução CVM nº 59/1986, que a exigia das companhias abertas, foi **revogada** pela Resolução CVM 2/2020; a exigência hoje vem do CPC 26.
 - **Obrigatória** pelo CPC 26 (R1), item 10, compondo o conjunto completo de demonstrações contábeis.
 - **Substituição da DLPA:** a publicação da DMPL <mark style="background:#fff88f">dispensa a apresentação da DLPA</mark>, pois a coluna de "Lucros ou Prejuízos Acumulados" da DMPL cumpre rigorosamente todas as exigências legais do art. 186 da Lei 6.404/76.
 

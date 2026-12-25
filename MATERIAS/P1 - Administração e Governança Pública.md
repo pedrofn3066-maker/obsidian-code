@@ -431,7 +431,7 @@ Na burocracia lembre-se sempre do FIP:
         - forte **intervenção estatal** na produção de bens e serviços;
         - expansão das funções econômicas e sociais do Estado;
     - **⚠️Em <span class="g-prazo">1938</span> (estava previsto desde 1936)** - **<mark style="background:#fff88f">criação do DASP</mark>** (Departamento Administrativo do Serviço Público). - **Marco principal da 1ª reforma**.
-        - Principais objetivos do DAPS:
+        - Principais objetivos do DASP:
             - **modernizar** a administração pública e
             - **suprimir** o modelo patrimonialista.
         - **Foco** do DASP:
@@ -518,7 +518,7 @@ Na burocracia lembre-se sempre do FIP:
             - Três formas de responsabilização:
                 - Administração por resultados;
                 - Controle social;
-                - Administração por excelência.
+                - Competição administrada por excelência.
 
 Algumas informações cobradas com frequências nas provas:
 
@@ -1179,7 +1179,7 @@ As três previnem o abuso de poder: obrigam a transparência, forçam a justific
 
 _Art. 10. Qualquer interessado poderá apresentar pedido de acesso a informações aos órgãos e entidades referidos no art. 1º desta Lei, **por qualquer meio legítimo**, **devendo o pedido conter a identificação do requerente** e a **especificação da informação requerida**._
 - #acao/pesquisar 
-_Art. 16. **Não** serão atendidos pedidos de acesso à informação:_
+_Art. 13 do Decreto 7.724/2012 (regulamento da LAI). **Não** serão atendidos pedidos de acesso à informação:_
 _[...]_
 III - que exijam **trabalhos adicionais de análise, interpretação ou consolidação de dados e informações**, ou serviço de produção ou tratamento de dados que não seja de competência do órgão ou entidade.
 
@@ -1512,7 +1512,7 @@ O estágio conectado tem 5 tipos de conexão (p. 8): **horizontais** (entre agê
 | **SIAPE** | folha de pessoal federal; integra direta, autárquica e fundacional dependentes do Tesouro |
 | **SIAFI** | registro, acompanhamento e controle da execução orçamentária, financeira e patrimonial |
 | **SIASG** / Compras.gov.br | licitações, notas de empenho, contratos, catálogo de materiais e serviços, cadastro de fornecedores |
-| **SISCONV** | transferências voluntárias da União por convênio |
+| **SICONV (depois Plataforma +Brasil, hoje Transferegov.br)** | transferências voluntárias da União por convênio |
 | **DOU** | publicidade dos atos federais, hoje só pela internet |
 
 **SEI** (Sistema Eletrônico de Informações, p. 22–24): criado pelo <mark style="background:#fff88f">TRF4</mark>; gestão de documentos e processos eletrônicos, para tirar o papel do suporte. Integra o **PEN** (Processo Eletrônico Nacional). É **cedido gratuitamente** às instituições públicas, o que o fez projeto estratégico (inovação, economia, transparência, compartilhamento do conhecimento, sustentabilidade). Vantagens: 100% web; acesso remoto por vários equipamentos; usuários externos (assinatura remota); controle de nível de acesso; **tramitação simultânea** em várias unidades (rompe a tramitação linear do papel); menos custo de impressão e de armazenamento.

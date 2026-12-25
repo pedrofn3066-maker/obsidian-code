@@ -1579,7 +1579,7 @@ Variável aleatória **contínua** assume qualquer valor dentro de um intervalo 
 
 > [!example]- Prova anterior: FCC 2026 · SEFAZ-GO (Básicos) · Q11 (gab. E · preliminar)
 > **Trecho usado:** "Modela tempo até o próximo evento (fila, falha de equipamento). Liga direto com a Poisson: se o número de eventos por intervalo segue Poisson(λ), o…"
-> **Como cobrou:** conceito — componente que já funciona 500 horas, com vida exponencial; a certa é "(E) é exatamente a mesma, pois a distribuição assume que a chance de falha futura não depende do tempo que já passou". A nota traz a exponencial (tempo até o próximo evento), não a falta de memória; as erradas falam em tempo máximo fixo (A), desgaste (C) e qualidade (D)
+> **Como cobrou:** conceito — componente que já funciona 500 horas, com vida exponencial; a certa é "(E) é exatamente a mesma, pois a distribuição assume que a chance de falha futura não depende do tempo que já passou". A nota traz a exponencial (tempo até o próximo evento) e a falta de memória; as erradas falam em tempo máximo fixo (A), desgaste (C) e qualidade (D)
 > **Lastro:** PDF p. 4 · [[FCC 2026 - SEFAZ-GO - Auditor-Fiscal da Receita Estadual (Básicos)#Q11]]
 
 > [!info]- Ponte do cofre: TCL, Binomial e Inferência
@@ -2007,7 +2007,7 @@ $$IC(\sigma^2) = \left[\frac{(n - 1)s^2}{\chi^2_{\text{sup}}} \; ; \; \frac{(n -
 > **O passo a passo:**
 > 1. **Erro Tipo I em distribuição discreta (Nova Iguaçu AFTM 2024):** se a regra rejeita $H_0: \lambda=20$ quando $X \ge 27$, então $\alpha = P(X \ge 27 \mid \lambda = 20)$.
 > 2. **Decisão pelo p-valor (CGE-SC 2023, TCE-RR 2025):** rejeitou a $5\%$ $\iff$ $\text{p-valor} < 5\%$; **não rejeitou** a $5\%$ $\iff$ $\text{p-valor} > 5\%$.
-> 3. **Graus de liberdade:** em 2 médias independentes com $\sigma$ igual desconhecido, $g.l. = n_1 + n_2 - 2$ (SEFAZ-AM 2022: $15$ g.l.); em tabela de contingência $L \times C$, $g.l. = (L-1)(C-1)$ (SEFAZ-AM 2022 / TJ-SE 2023: $20$ g.l.).
+> 3. **Graus de liberdade:** em 2 médias independentes com $\sigma$ igual desconhecido, $g.l. = n_1 + n_2 - 2$; em uma só média com $\sigma$ desconhecido, $g.l. = n - 1$ (SEFAZ-AM 2022 Q27: $n = 16$, $15$ g.l.); em tabela de contingência $L \times C$, $g.l. = (L-1)(C-1)$ (SEFAZ-AM 2022 / TJ-SE 2023: $20$ g.l.).
 >
 > **O erro clássico:** chamar p-valor de "probabilidade de $H_0$ ser verdadeira", confundir $\alpha$ com $\beta$, ou usar $L \times C$ em vez de $(L-1)(C-1)$ no Qui-Quadrado.
 
@@ -2336,7 +2336,7 @@ Os resíduos $e_i = y_i - \hat{y}_i$ servem para diagnosticar as 4 suposições 
 **Complementos do curso RFB e recalibração FGV — Regressão Linear Simples e ANOVA** *(Estratégia RFB · Estatística, PDF 15 — Correlação e Regressão Linear Simples, p. 41–105)*
 
 - **Propriedades algébricas dos resíduos no MQO com intercepto** *(p. 64–72)*: <mark>$\sum e_i = 0$</mark>, $\sum X_i e_i = 0$, $\sum \hat{Y}_i e_i = 0$ e $\bar{\hat{Y}} = \bar{Y}$ (a reta ajustada passa obrigatoriamente por $(\bar{X}, \bar{Y})$).
-- **Relação entre $r$, $\hat{\beta}$ e $R^2$ (padrão AFRFB/ATRFB 2023)** *(p. 66–68, 100–105)*: na regressão simples, $\hat{\beta} = r \cdot \frac{s_Y}{s_X}$ e <mark>$R^2 = r^2 = \frac{SQM}{SQT} = 1 - \frac{SQR}{SQT}$</mark>. Em **AFRFB 2023 Q32** ([[FGV 2023 - RFB - Auditor-Fiscal (Gerais)#Q32]]), dado $r$ ou as somas de quadrados, calcula-se diretamente $R^2 = 0{,}57$; em **ATRFB 2023** (p. 67), $r = 0{,}9 \implies R^2 = 0{,}81 > 60\%$ (e o intercepto $a = 3{,}4$ não mede associação positiva — quem mede é o sinal de $b$).
+- **Relação entre $r$, $\hat{\beta}$ e $R^2$ (padrão AFRFB/ATRFB 2023)** *(p. 66–68, 100–105)*: na regressão simples, $\hat{\beta} = r \cdot \frac{s_Y}{s_X}$ e <mark>$R^2 = r^2 = \frac{SQM}{SQT} = 1 - \frac{SQR}{SQT}$</mark>. Em **AFRFB 2023 Q32** ([[FGV 2023 - RFB - Auditor-Fiscal (Gerais)#Q32]]), dado $r$ ou as somas de quadrados, calcula-se diretamente $R^2 = 0{,}57$; em **ATRFB 2023** (p. 67), $r = 0{,}9 \implies R^2 = 0{,}81 > 60\%$ (e $a = 3{,}4$ é a inclinação de $Y = aX + b$: o sinal positivo indica associação positiva; o intercepto é $b = 0{,}5$).
 - **Consistência entre MQO e EMV** *(p. 60–61)*: sob $\varepsilon_i \stackrel{\text{iid}}{\sim} N(0, \sigma^2)$, os estimadores de $\alpha$ e $\beta$ por EMV coincidem com MQO, mas $\hat{\sigma}^2_{\text{EMV}} = \frac{SQR}{n}$ <mark style="background:rgba(255,0,0,0.25)">é viesado</mark>, enquanto $QMR = \frac{SQR}{n-2}$ <mark style="background:#fff88f">é não viesado</mark> (TJ-MS 2024).
 
 > [!tip]- Lupa FGV: fechando Q32/AFRFB 2023 e pegadinhas clássicas de Regressão Simples

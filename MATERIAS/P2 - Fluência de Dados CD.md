@@ -759,7 +759,7 @@ Mnemônico do bizu: <mark style="background:#fff88f">NEGÓCIO → DADOS → PREP
 ## Ciência de dados: análises, processo e papéis
 - [ ] status [dom:: 0] [peso:: 2] [prova:: 1]
 
-**Ciência de dados** é o campo interdisciplinar que usa métodos científicos, processos, algoritmos e sistemas para extrair conhecimento de dados **estruturados e não estruturados**, com técnicas da matemática, da estatística e da ciência da computação. O termo apareceu pela primeira vez em <mark>1962, num estudo de Peter Naur</mark>, e ganhou força com o Big Data *(Estratégia RFB · Ciência de Dados, p. 3)*. O PDF marca incidência baixa em prova.
+**Ciência de dados** é o campo interdisciplinar que usa métodos científicos, processos, algoritmos e sistemas para extrair conhecimento de dados **estruturados e não estruturados**, com técnicas da matemática, da estatística e da ciência da computação. A ideia vem de John Tukey (1962, "análise de dados"); Peter Naur propôs o termo "ciência de dados" em 1974, e ganhou força com o Big Data *(Estratégia RFB · Ciência de Dados, p. 3)*. O PDF marca incidência baixa em prova.
 
 Desafios listados: dados ausentes ou incompletos, erros e inconsistências, volume (Big Data), velocidade, seleção de modelos, **interpretabilidade** (redes profundas são difíceis de explicar), viés nos dados e justiça e ética (p. 6).
 
@@ -2255,7 +2255,7 @@ O envenenamento também atinge a **base do RAG**, não só o treino. *Guardrails
 
 - **FAT**: *Fairness* (justiça), *Accountability* (responsabilidade) e *Transparency* (transparência) (p. 129).
 - **Supervisão humana**: *human-in-the-loop* (o humano dá a decisão final) e *human-on-the-loop* (vigilância constante) (p. 130).
-- A **LGPD** exige consentimento claro, transparência de finalidade e prestação de contas em decisões automatizadas (p. 130).
+- A **LGPD** exige base legal para o tratamento (o consentimento é só uma das hipóteses do art. 7º), transparência de finalidade e, nas decisões só automatizadas, dá ao titular direito a pedir revisão e informação sobre os critérios (art. 20) (p. 130).
 
 > [!tip]- Lupa: responsável × explicável
 > **A ideia em uma frase:** "responsável" é o guarda-chuva (ética, lei, ciclo de vida); "explicável" é uma das peças embaixo dele.

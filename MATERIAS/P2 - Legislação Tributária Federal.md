@@ -473,7 +473,7 @@ Comparativo entre declaração em separado e em conjunto:
 - **Declarações do falecido × declarações do espólio (RIR/2018, art. 10, caput e § 1º; IN SRF 81/2001, art. 3º, §§ 1º e 2º, p. 17–19):**
   - **Anos-calendário anteriores ao óbito** ainda não entregues → <mark style="background:#fff88f">**declarações do falecido**</mark> (apresentadas pelo inventariante em nome do espólio como se vivo estivesse; ex. do PDF, p. 19: morte em 20/01/2014 → a DIRPF entregue em 2014 referente a 2013 ainda é do falecido).
   - **A partir do ano-calendário do óbito** → <mark style="background:#fff88f">**declarações do espólio**</mark>: **(I) inicial** (ano-calendário do falecimento); **(II) intermediárias** (anos seguintes até o anterior ao trânsito em julgado / escritura); **(III) final** (correspondente ao <mark style="background:#fff88f">ano-calendário **em que** ocorrer a decisão judicial transitada em julgado</mark> ou a escritura pública, cobrindo de 1º/1 até essa data — art. 11) (p. 18 e 37).
-- **Prazo de entrega da Declaração Final de Espólio (IN SRF 81/2001, p. 18–19):** sempre até o <mark>último dia útil de abril</mark>, mas o ano de entrega depende da data do **trânsito em julgado**:
+- **Prazo de entrega da Declaração Final de Espólio (IN SRF 81/2001, p. 18–19):** em regra até o último dia útil de abril (em 2026, prorrogado para 29/05 pela IN RFB 2.312/2026), mas o ano de entrega depende da data do **trânsito em julgado**:
 
 Prazo da Declaração Final de Espólio conforme o marco de encerramento:
 
@@ -1787,8 +1787,8 @@ Incentivos e vigência para o ano-calendário de 2026 (p. 39–41):
 | 3 | Projetos culturais (**Pronac**) | sem prazo final |
 | 4 | **Audiovisual** (quotas, patrocínio, Funcines) | até o exercício de 2030, ano-calendário de 2029 |
 | 5 | **Desporto e paradesporto** | sem prazo final na redação vigente |
-| 6 | **Pronon** | expirado para 2026 (valeu até o ano-calendário de 2025), salvo prorrogação |
-| 7 | **Pronas/PCD** | expirado para 2026 (valeu até o ano-calendário de 2025), salvo prorrogação |
+| 6 | **Pronon** | expirado para a PF (valeu até o ano-calendário de 2025); a Lei 15.513/2026 prorrogou só para a **PJ**, até 2031 |
+| 7 | **Pronas/PCD** | expirado para a PF (valeu até o ano-calendário de 2025); a Lei 15.513/2026 prorrogou só para a **PJ**, até 2031 |
 | 8 | **Reciclagem e resíduos sólidos** | do ano-calendário de 2023 ao de 2027 |
 
 - **Fundos da Criança (p. 41):** só doação feita **diretamente ao fundo** controlado pelo conselho; doação a orfanato não se deduz.
@@ -1962,7 +1962,7 @@ Alíquotas do ganho de capital da pessoa física (RIR/2018, art. 153; p. 54):
   - **Sem deduções** da base: vale o valor bruto (§ 1º).
   - **Vários pagamentos no mês (§ 2º):** <mark style="background:#fff88f">a fonte **soma** e **recalcula** a retenção</mark>. Ex. da p. 56–57: R$ 30.000,00 em 10/01 e R$ 25.000,00 em 20/01 → total de R$ 55.000,00 → retenção de **R$ 5.500,00** no mês, ajustada na segunda parcela.
   - É **antecipação** da tributação mínima anual (art. 16-A, § 5º), não tributação definitiva (p. 56).
-- **Transição (§ 3º, p. 57):** fora da retenção os lucros e dividendos de resultados <span class="g-prazo">**até 2025**</span>, com distribuição <span class="g-prazo">**aprovada até 31/12/2025**</span> e **exigíveis**, pagos nos termos originais do ato de aprovação (<span class="g-cond">os três requisitos juntos</span>).
+- **Transição (§ 3º, p. 57):** fora da retenção os lucros e dividendos de resultados <span class="g-prazo">**até 2025**</span>, com distribuição <span class="g-prazo">**aprovada até 31/12/2025**</span> (prazo da lei; ⚠️ o STF, em liminar nas ADIs 7.912 e 7.914, estendeu a aprovação até **31/01/2026**; o referendo foi para o plenário físico, e o desfecho precisa ser conferido) e **exigíveis**, pagos nos termos originais do ato de aprovação (<span class="g-cond">os três requisitos juntos</span>).
 - **Informação (p. 75):** a PJ pagadora informa os dividendos à RFB <mark style="background:#fff88f">na **EFD-Reinf**, evento **R-4010**</mark> quando o beneficiário é PF: valor bruto e, se houver retenção, o rendimento tributável e o IRRF; <mark style="background:rgba(255,0,0,0.25)">os valores isentos também são informados</mark>.
 
 > [!quote]- Texto literal: Lei 9.250/1995, art. 6º-A (incluído pela Lei 15.270/2025; Planalto, vigente)
@@ -2004,7 +2004,7 @@ Exclusões da base da tributação mínima (Lei 9.250, art. 16-A, § 1º; p. 61�
 | IX | indenização por **acidente de trabalho**, danos materiais, corporais ou **morais**, salvo lucros cessantes |
 | X | isenções da Lei 7.713/1988, art. 6º, XIV e XXI (moléstia grave) |
 | XI | títulos isentos ou de alíquota zero, **salvo ações e participações societárias** |
-| XII | lucros e dividendos "antigos": resultados até 2025, aprovados até 31/12/2025, pagos em **2026, 2027 ou 2028** nos termos do ato |
+| XII | lucros e dividendos "antigos": resultados até 2025, aprovados até 31/12/2025 (31/01/2026 pela liminar das ADIs 7.912 e 7.914), pagos em **2026, 2027 ou 2028** nos termos do ato |
 
   - ⚠️ **Dividendos novos ficam na base** (o inciso XI exclui os títulos isentos, menos ações e participações).
   - Cartórios: saem da base os **repasses obrigatórios** sobre os emolumentos (§ 7º).
@@ -2182,7 +2182,7 @@ Exclusões da base da tributação mínima (Lei 9.250, art. 16-A, § 1º; p. 61�
 - **Prazo (p. 27; Lei 9.250, art. 7º):** até o último dia útil de **abril** do ano seguinte.
 
 > [!warning]- Pendência: valores do exercício de 2025 e norma só pelo PDF
-> Os limites acima são do exercício de 2025 (ano-calendário de 2024), na instrução normativa anual da RFB, que o PDF não identifica e que não foi conferida na fonte oficial. Para o exercício de 2027 (ano-calendário de 2026), conferir a IN do ano e o efeito da Lei 15.270/2025 (tributação mínima acima de R$ 600.000,00).
+> Os limites acima são do exercício de 2025 (ano-calendário de 2024), na instrução normativa anual da RFB, que o PDF não identifica e que não foi conferida na fonte oficial. No exercício de 2026 (IN RFB 2.312/2026), os tributáveis passaram a **R$ 35.584,00** e a receita rural a **R$ 177.920,00** (isentos R$ 200.000,00, bolsa R$ 40.000,00 e bens R$ 800.000,00 não mudaram), com entrega até 29/05/2026. Para o exercício de 2027 (ano-calendário de 2026), conferir a IN do ano e o efeito da Lei 15.270/2025 (tributação mínima acima de R$ 600.000,00).
 
 > [!info]- Ponte
 > - [[P2 - Legislação Tributária Federal#IRPF: transferência de residência — chegada ao País, saída definitiva ou temporária e ausentes a serviço do Brasil (RIR/2018, arts. 14 a 19, 37, 684 e 918)]]: quem passa a ser residente no ano.
@@ -2778,7 +2778,7 @@ Exclusões da base da tributação mínima (Lei 9.250, art. 16-A, § 1º; p. 61�
 - **Exportação** não é lucro do exterior: sozinha, não obriga ao lucro real (ADI SRF 5/2001, p. 19).
 
 > [!warning]- Pontos que vêm só do PDF
-> - Na p. 18 o PDF diz que o limite de R$ 78 milhões "está desatualizado", sem dar o valor novo. O **RIR/2018, art. 257, I**, traz R$ 78.000.000,00 com base na Lei 9.718/1998, art. 14, I. Confira a lei antes de cair na prova.
+> - Na p. 18 o PDF diz que o limite de R$ 78 milhões "está desatualizado", sem dar o valor novo. O **RIR/2018, art. 257, I**, traz R$ 78.000.000,00 com base na Lei 9.718/1998, art. 14, I. Conferido no Planalto: a Lei 9.718/1998, arts. 13 e 14, I (redação da Lei 12.814/2013), mantém **R$ 78 milhões**; o PDF está errado neste ponto.
 > - **ADI SRF 5/2001** (exportação) vem só pelo PDF.
 
 > [!quote]- Texto literal: RIR/2018, art. 257 (Planalto, vigente)
@@ -3988,7 +3988,7 @@ Exclusões da base da tributação mínima (Lei 9.250, art. 16-A, § 1º; p. 61�
 
 > [!warning]- Divergências e atualizações
 > - O RIR/2018, art. 626, IV, ainda lista a exclusão das **subvenções para investimento e doações do Poder Público**; ela foi revogada no DL 1.598, art. 19, pela **Lei 14.789/2023**, com efeitos desde 1º/1/2024 (Planalto e PDF, p. 22).
-> - Os arts. 628, 629, 634 e 635 do RIR falam em projetos aprovados "até 31 de dezembro de 2018"; o PDF dá o prazo de **2028** pela Lei 14.753/2023, que não foi conferida.
+> - Os arts. 628, 629, 634 e 635 do RIR falam em projetos aprovados "até 31 de dezembro de 2018"; o PDF dá o prazo de **2028** pela Lei 14.753/2023, conferida no Planalto em 13/12/2026 (MP 2.199-14/2001, art. 1º).
 
 > [!quote]- Texto literal: DL 1.598/1977, art. 19, caput (Planalto, vigente)
 > Art. 19. Considera-se lucro da exploração o lucro líquido do período-base, ajustado pela exclusão dos seguintes valores: (Redação dada pela Lei nº 7.959, de 1989)
@@ -4085,7 +4085,7 @@ Exclusões da base da tributação mínima (Lei 9.250, art. 16-A, § 1º; p. 61�
 > | Fundos da criança e do idoso | 1% cada | não |
 > | Rouanet, art. 18 (segmentos) | 4% (somado) | não |
 > | Rouanet, art. 26 (demais) | 40% das doações, 30% dos patrocínios, até 4% | sim |
-> | Audiovisual, investimento | ver divergência | sim |
+> | Audiovisual, investimento | 3% (o PDF diz 1%) | sim |
 > | Audiovisual, patrocínio | 4% | não |
 > | Desporto (LC 222/2025) | 2% até 2027; 3% depois; 4% inclusão social | não |
 > | Pronon e Pronas/PCD | 1% cada | não |
@@ -4104,13 +4104,13 @@ Exclusões da base da tributação mínima (Lei 9.250, art. 16-A, § 1º; p. 61�
 - **Rouanet, art. 26 — demais projetos (art. 539, p. 29):** deduz <mark>40% das doações e 30% dos patrocínios</mark>, até **4%** do IRPJ, e ainda pode lançar o valor integral como **despesa operacional** (§ 2º). A soma de Rouanet e audiovisual não passa de 4% do imposto (art. 556).
 - **Audiovisual (arts. 546 e 547, p. 29–31):** (I) **investimento** em quotas de obras brasileiras independentes, aprovadas pela Ancine, pelo mercado de capitais: deduz do imposto **e** é despesa operacional; (II) **patrocínio**: deduz até <mark>4%</mark> do imposto, só o despendido no período, e <mark>não é despesa</mark> nem no lucro real nem na base da CSLL. A Lei 15.132/2025 prorrogou os dois até **2029** (só pelo PDF). Investimento compra direitos de comercialização; patrocínio é apoio institucional ou promocional.
 - **Desporto e paradesporto (LC 222/2025, p. 31):** a LC 222/2025 revogou a Lei 11.438/2006 (base do art. 557 do RIR). Doação ou patrocínio a projeto aprovado pelo Ministério do Esporte: limite permanente de <mark>3%</mark>, mas <mark>2% até 2027</mark> (art. 23); <mark>4%</mark> para projeto de inclusão social, somado à Rouanet (art. 26) e ao audiovisual (art. 1º). Não é despesa no lucro real nem na CSLL.
-- **Pronon e Pronas/PCD (art. 578, p. 31–32):** doações e patrocínios a ações aprovadas pelo Ministério da Saúde: até <mark>1% para cada programa</mark>; bens pelo valor contábil; não é despesa. Pelo PDF, vale até o ano-calendário de **2026** (Leis 12.715/2012 e 14.564/2023, só pelo PDF; o RIR diz 2021).
+- **Pronon e Pronas/PCD (art. 578, p. 31–32):** doações e patrocínios a ações aprovadas pelo Ministério da Saúde: até <mark>1% para cada programa</mark>; bens pelo valor contábil; não é despesa. Para a PJ, vale até o ano-calendário de **2031** (Lei 12.715/2012, art. 4º, redação da Lei 15.513/2026; o PDF diz 2026 e o RIR, 2021).
 - **Finor e Finam (arts. 653 a 660, p. 32):** aplicação de até 6% do imposto <span class="g-prazo">só até 31/12/2017</span>; o Funres acabou em 2013. Hoje só interessa como história.
 
 > [!warning]- Divergências do PDF com o RIR/2018
-> - **Investimento audiovisual:** o PDF diz que a dedução da PJ é limitada a **1%** do IRPJ (p. 30); o RIR, art. 546, § 3º, diz **3%**. A redação nova da Lei 8.685/1993 (pela Lei 15.132/2025) não foi conferida.
+> - **Investimento audiovisual:** o PDF diz que a dedução da PJ é limitada a **1%** do IRPJ (p. 30); o RIR, art. 546, § 3º, diz **3%**. Vale **3%**: o 1% é o texto original da Lei 8.685/1993, art. 1º, § 2º, alterado pela **Lei 9.323/1996, art. 1º**; a Lei 15.132/2025 só prorrogou o prazo até 2029.
 > - **Rouanet, art. 18:** o PDF acrescenta música **regional** e **jogos eletrônicos** independentes (p. 28–29), que o RIR, art. 538, não traz (alterações posteriores da Lei 8.313/1991, não conferidas).
-> - Os prazos do RIR (audiovisual "até 2017", Pronon "até 2021") estão vencidos; os do PDF (2029 e 2026) vêm de leis não conferidas.
+> - Os prazos do RIR (audiovisual "até 2017", Pronon "até 2021") estão vencidos; os vigentes são 2029 para o audiovisual (Lei 8.685/1993, redação da Lei 15.132/2025) e **2031** para Pronon e Pronas na PJ (Lei 15.513/2026; o PDF ainda diz 2026).
 
 > [!quote]- Texto literal: RIR/2018, arts. 538, 539, 546, 547, 556 e 578 (Planalto; prazos do RIR desatualizados)
 > Art. 538. Na forma e nas condições previstas no caput do art. 537, a pessoa jurídica tributada com base no lucro real poderá deduzir do imposto sobre a renda devido as quantias <mark>efetivamente despendidas</mark>, a título de doações e patrocínios, com base no art. 18 da Lei nº 8.313, de 1991, na produção cultural dos seguintes segmentos (Lei nº 8.313, de 1991, art. 18, caput e § 1º e § 3º):
@@ -5141,7 +5141,7 @@ Exclusões da base da tributação mínima (Lei 9.250, art. 16-A, § 1º; p. 61�
   - **Beneficiário PF no País:** a não incidência do art. 10 fica condicionada aos arts. 6º-A e 16-A. Se os dividendos pagos por uma **mesma PJ a uma mesma PF** ultrapassarem <mark>R$ 50.000,00 no mês</mark>, incide IRRF de **10% sobre o total do mês** (não só sobre o excedente), a título de antecipação da tributação mínima anual;
   - **Simples Nacional (P&R RFB, p. 17–18):** a RFB entende que a retenção de 10% acima de R$ 50.000/mês <mark style="background:rgba(255,0,0,0.25)">**também alcança** ME/EPP do Simples</mark> (a tributação do sócio não é matéria reservada à LC, afastando o art. 14 da LC 123/2006);
   - **Remessas ao exterior (§ 4º):** IRRF de <mark>10%</mark>, salvo exceções (governos estrangeiros com reciprocidade, fundos soberanos qualificados e entidades previdenciárias equivalentes, além de tratados);
-  - **Regra de transição (§ 5º, I):** ficam fora do IRRF de 10% (mensal e exterior) e da tributação mínima os <mark style="background:#fff88f">lucros apurados até **2025**</mark> cuja distribuição tenha sido <span class="g-cond">aprovada até **31/12/2025**</span> (desde que pagos nos termos originalmente aprovados; PDF cita 2026–2028).
+  - **Regra de transição (§ 5º, I):** ficam fora do IRRF de 10% (mensal e exterior) e da tributação mínima os <mark style="background:#fff88f">lucros apurados até **2025**</mark> cuja distribuição tenha sido <span class="g-cond">aprovada até **31/12/2025**</span> (31/01/2026 pela liminar das ADIs 7.912 e 7.914) (desde que pagos nos termos originalmente aprovados; PDF cita 2026–2028).
 - **Juros sobre o Capital Próprio — JCP (RIR/2018, art. 726, p. 18):** IRRF de <mark>17,5%</mark> na data do pagamento ou crédito (Lei 9.249/1995, art. 9º, § 2º, redação da LC 224/2025; ⚠️ o RIR, art. 726, ainda diz 15%) (antecipação para PJ no real/presumido/arbitrado; definitiva para PF e PJ isenta; isento para fundos de investimento).
 - **Partes beneficiárias ou de fundador (RIR/2018, arts. 727–729, p. 18–19):** tabela progressiva se pagos a **PF**; **15%** se pagos a **PJ**. Dispensa de retenção quando a beneficiária tem ações em bolsa/balcão (ou controlada por quem tem) ou é imune/isenta — <mark>exceto se a PJ isenta for entidade de previdência complementar</mark>.
 
@@ -5610,7 +5610,7 @@ Exclusões da base da tributação mínima (Lei 9.250, art. 16-A, § 1º; p. 61�
 
 - **Extinção pela Reforma Tributária (ADCT, art. 126, I e II, EC 132/2023, p. 4):** a partir de <mark>2027</mark>, entram a **CBS** (art. 195, V) e o **Imposto Seletivo** (art. 153, VIII), e são **extintas** as contribuições do art. 195, I, "b" e IV, e do art. 239 (PIS/PASEP, COFINS e importação), desde que instituída a CBS.
 
-> [!quote]- Texto literal: CF, arts. 195, caput, I, b, IV, V, §§ 4º e 12, e 239, caput, §§ 1º, 3º e 3º-A; ADCT, art. 126 (Planalto, vigente)
+> [!quote]- Texto literal: CF, arts. 195, caput, I, b, IV, V, §§ 4º e 12, e 239, caput, §§ 1º, 3º e 3º-A; ADCT, art. 126 (Planalto; ⚠️ incisos I e III do art. 126 em redação anterior à EC 143/2026, que também criou o art. 126-A)
 > Art. 195. A seguridade social será financiada por toda a sociedade, de forma direta e indireta, nos termos da lei, mediante recursos provenientes dos orçamentos da União, dos Estados, do Distrito Federal e dos Municípios, e das seguintes contribuições sociais: (Vide Emenda Constitucional nº 20, de 1998)
 > I - do empregador, da empresa e da entidade a ela equiparada na forma da lei, incidentes sobre: (Redação dada pela Emenda Constitucional nº 20, de 1998)
 > b) <mark>a receita ou o faturamento</mark>; (Incluído pela Emenda Constitucional nº 20, de 1998) (Vide Emenda Constitucional nº 132, de 2023) Vigência
@@ -6183,7 +6183,7 @@ Exclusões da base da tributação mínima (Lei 9.250, art. 16-A, § 1º; p. 61�
 - Imposto de <mark>competência privativa da União</mark> (CF, art. 153, IV), instituído pela Lei 4.502/1964 e consolidado no **Regulamento do IPI (RIPI, Decreto 7.212/2010)**; o CTN faz o papel de lei complementar de normas gerais (CF, art. 146, III). Arrecadado e administrado pela RFB, com Instruções Normativas próprias (p. 3).
 - **Extrafiscal** por vocação: a finalidade principal é <mark style="background:#fff88f">intervir no comportamento dos agentes econômicos</mark> (ex. do PDF: redução do IPI de veículos para estimular o consumo). Cada produto tem alíquota própria na **TIPI** (Tabela de Incidência do IPI), com código específico definido pelas regras de classificação fiscal (p. 3).
 - **Tributo indireto:** <mark style="background:rgba(255,0,0,0.25)">quem recolhe (contribuinte de direito) não é quem suporta o ônus</mark>; o imposto vai embutido no preço até o **consumidor final** (p. 3).
-- **EC 132/2023 (ADCT, art. 126, III):** a partir de **2027**, o IPI terá <mark>alíquotas reduzidas a zero</mark>, **exceto** para os produtos com industrialização incentivada na **Zona Franca de Manaus** (critérios em lei complementar), e <mark>não incidirá de forma cumulativa com o Imposto Seletivo</mark> (art. 153, VIII). Finalidade da exceção: preservar o diferencial competitivo da ZFM (p. 4).
+- **EC 132/2023 (ADCT, art. 126, III):** a partir de **2027**, o IPI terá <mark>alíquotas reduzidas a zero</mark>, **exceto** para os produtos com industrialização incentivada na **Zona Franca de Manaus** (critérios em lei complementar) e, pela **EC 143/2026**, para os bens **prejudiciais à saúde ou ao meio ambiente**, até que as alíquotas do Imposto Seletivo produzam efeito (ADCT, art. 126-A), e <mark>não incidirá de forma cumulativa com o Imposto Seletivo</mark> (art. 153, VIII). Finalidade da exceção: preservar o diferencial competitivo da ZFM (p. 4).
 - ⚠️ <mark style="background:rgba(255,0,0,0.25)">"O IPI será extinto em 2027" está errado</mark>: a regra é alíquota zero, com exceção, e o imposto continua existindo (p. 4).
 - **LC 214/2025, art. 454:** a partir de 1º/1/2027, alíquota zero para os produtos com alíquota <span class="g-num">**inferior a 6,5%**</span> na TIPI vigente em 31/12/2023 que tenham sido industrializados na ZFM em 2024 **ou** tenham projeto técnico-econômico aprovado pelo CAS da Suframa entre 1º/1/2022 e a publicação da LC; a redução <mark style="background:rgba(255,0,0,0.25)">**não alcança** os bens de tecnologia da informação</mark> e comunicação (p. 4).
 
@@ -7469,7 +7469,7 @@ Exclusões da base da tributação mínima (Lei 9.250, art. 16-A, § 1º; p. 61�
 
 - **Exemplos do PDF (p. 11):** empréstimo de R$ 20.000 recebido de uma vez → base de R$ 20.000; loja que cede um crédito de R$ 10.000 e recebe R$ 9.500 → <mark style="background:#fff88f">base de R$ 9.500</mark>.
 - **Alíquotas (fora do PDF):** máxima de <mark>1,5% ao dia</mark> (art. 6º; Lei 8.894/1994, art. 1º). Na regra do art. 7º, 0,0082% ao dia para o mutuário PF e, desde o Decreto 12.499/2025, também para o PJ. A alíquota **adicional** do § 15 (independente do prazo) é de <mark>0,38%</mark> para **PF e PJ** (redação do Decreto 12.499/2025, que revogou o Decreto 12.466/2025, dos 0,95% para PJ).
-- **Risco sacado (art. 7º, § 23, Decreto 12.499/2025, fora do PDF):** a antecipação de pagamentos a fornecedores (*forfait* ou risco sacado) passou a ser <mark style="background:#fff88f">considerada **operação de crédito**</mark>. O Planalto anota "Vide Decreto Legislativo nº 176/2025" e "Vide ADC nº 96": **conferir a decisão do STF** antes de usar em prova.
+- **Risco sacado (art. 7º, § 23, Decreto 12.499/2025, fora do PDF):** a antecipação de pagamentos a fornecedores (*forfait* ou risco sacado) passou a ser <mark style="background:#fff88f">considerada **operação de crédito**</mark>. O Planalto anota "Vide Decreto Legislativo nº 176/2025" e "Vide ADC nº 96": o STF, em liminar (ADC 96 e ADIs 7827 e 7839, Min. Alexandre de Moraes, 16/07/2025), restabeleceu o decreto, **exceto** no risco sacado, cuja cobrança está **suspensa**: o decreto criou fato gerador sem lei. Falta o julgamento do Plenário.
 - **Quando se cobra (art. 10, p. 13):** <mark style="background:#fff88f">no 1º dia útil do mês seguinte</mark>, quando a base é apurada no último dia do mês; na data da prorrogação, renovação, consolidação ou composição; na data do desconto; na data do pagamento, se a operação não foi liquidada no vencimento; <span class="g-prazo">**até o 10º dia**</span> depois do descumprimento das condições de operação isenta ou com alíquota zero, ou do desvio de finalidade; <span class="g-prazo">**até o 10º dia**</span> depois da desclassificação de crédito rural ou de ACC; nos demais casos, na data da entrega dos recursos.
 - **Recolhimento (art. 10, p. u.):** até o <mark>3º dia útil subsequente ao decêndio</mark> da cobrança ou do registro contábil.
 
@@ -7583,9 +7583,9 @@ Exclusões da base da tributação mínima (Lei 9.250, art. 16-A, § 1º; p. 61�
 ### IOF-câmbio: alíquotas do art. 15-B e isenções do art. 16
 - [ ] status [dom:: 0] [peso:: 2]
 
-- **Regra geral (art. 15-B, caput, fora do PDF):** o art. 15-B lista as alíquotas reduzidas sob o <span class="g-num">teto de 25%</span> do art. 15. A redação do caput e de vários incisos é do **Decreto 12.499/2025**, com as notas "Vide Decreto Legislativo nº 176/2025" e "Vide ADC nº 96" (ver a pendência no `###` do crédito).
+- **Regra geral (art. 15-B, caput, fora do PDF):** o art. 15-B lista as alíquotas reduzidas sob o <span class="g-num">teto de 25%</span> do art. 15. A redação do caput e de vários incisos é do **Decreto 12.499/2025**, com as notas "Vide Decreto Legislativo nº 176/2025" e "Vide ADC nº 96" (o STF, em liminar de 16/07/2025, manteve essas alíquotas e suspendeu só o risco sacado; ver o `###` do crédito).
 - **Alíquota zero, os incisos que mais caem:** <mark style="background:#fff88f">ingresso de **receita de exportação**</mark> de bens e serviços (I); <mark style="background:#fff88f">câmbio **interbancário**</mark> (II); ingresso para cobrir gastos no País com **cartão emitido no exterior** (V); empréstimo e financiamento **externo** em geral (XI, <span class="g-cond">salvo o XII</span>); <mark style="background:#fff88f">remessa de **JCP e dividendos** a investidor estrangeiro</mark> (XIII); ingresso e retorno de **investidor estrangeiro** nos mercados financeiro e de capitais (XVI e XVII) e, desde o Decreto 12.499/2025, retorno do investimento em **participações societárias** (XVII-A); uso de cartão no exterior pela **União, Estados, DF, Municípios, suas fundações e autarquias** (VIII).
-- **<span class="g-num">3,5%</span> (redação do Decreto 12.499/2025):** obrigações da **emissora de cartão** por compras no exterior (VII) e por **saques** no exterior (IX); compra de **cheques de viagem** e carga de **cartão pré-pago** para gastos pessoais em viagem (X); ingresso de **empréstimo externo** com prazo médio mínimo de <span class="g-prazo">**até 364 dias**</span> (XII). Antes, as quatro alíquotas eram de 6,38% (VII, IX e X) e 6% (XII, com prazo de até 180 dias).
+- **<span class="g-num">3,5%</span> (redação do Decreto 12.499/2025):** obrigações da **emissora de cartão** por compras no exterior (VII) e por **saques** no exterior (IX); compra de **cheques de viagem** e carga de **cartão pré-pago** para gastos pessoais em viagem (X); ingresso de **empréstimo externo** com prazo médio mínimo de <span class="g-prazo">**até 364 dias**</span> (XII). Antes, as alíquotas nominais eram de 6,38% (VII, IX e X) e 6% (XII, prazo de até 180 dias), mas o art. 15-C (Decreto 10.997/2022) já as reduzia: em 2025 cobravam-se **3,38%** em VII, IX e X e **zero** no XII.
 - **Isenções (art. 16):** câmbio para <mark style="background:#fff88f">**pagamento de bens importados**</mark> (I); **Itaipu** compradora ou vendedora (II); **missões diplomáticas e repartições consulares de carreira** (V) e seus **funcionários estrangeiros** (VI), com as mesmas exceções do art. 9º (<span class="g-cond">consulado honorário, residência permanente</span>).
 - ⚠️ Importação de **bens** é isenta de IOF-câmbio; <mark style="background:rgba(255,0,0,0.25)">a de **serviços** não está no art. 16</mark>. E a isenção da importação convive com o II, o IPI e o ICMS na entrada.
 
@@ -7754,7 +7754,7 @@ Exclusões da base da tributação mínima (Lei 9.250, art. 16-A, § 1º; p. 61�
 - **<mark style="background:#fff88f">Fora do IOF regressivo</mark>, com alíquota zero (art. 32, § 2º):** operações de **instituições financeiras**; carteiras dos **fundos e clubes**; <mark style="background:#fff88f">**renda variável**</mark>, inclusive em bolsa; resgate de fundos e clubes **de ações**; **CDCA, LCA e CRA**; **debêntures, CRI e Letras Financeiras**; cotas de **ETF de renda fixa** em bolsa; operações do **FGC** e do **FGCoop**.
 - **Carência (art. 31):** <mark>0,5% ao dia</mark> no resgate de cotas de fundo **antes de completar o prazo de carência** para crédito dos rendimentos, limitado ao que o cotista deixou de receber; nesse caso, não se cobra o IOF regressivo do art. 32 (art. 32, § 5º).
 - **FII e fundos de empresas emergentes com recursos de estrangeiros (art. 30):** <span class="g-num">10%</span> se o fundo não foi constituído ou não funciona regularmente; <span class="g-num">5%</span> até <span class="g-prazo">um ano</span> do registro das cotas na CVM.
-- **FIDC (art. 32-D, Decreto 12.499/2025):** <mark>0,38%</mark> na **aquisição primária** de cotas, inclusive por instituição financeira (com as exceções de cotas subscritas até 13/6/2025 e do mercado secundário). Vale a mesma pendência da ADC 96.
+- **FIDC (art. 32-D, Decreto 12.499/2025):** <mark>0,38%</mark> na **aquisição primária** de cotas, inclusive por instituição financeira (com as exceções de cotas subscritas até 13/6/2025 e do mercado secundário). A liminar da ADC 96 (16/07/2025) manteve esta cobrança: só o risco sacado ficou suspenso.
 - **Demais operações (art. 33):** zero, inclusive o resgate de cotas do FAPI.
 - **Isenções (art. 34):** adquirente **Itaipu**; operações com recursos e <span class="g-cond">em benefício do **FNO, FNE e FCO**</span>; **Cédula de Produto Rural** em bolsa e balcão; **CDA e WA**; diplomatas, com as exceções de sempre.
 
@@ -8610,7 +8610,7 @@ Exclusões da base da tributação mínima (Lei 9.250, art. 16-A, § 1º; p. 61�
 > [!tip]- Lupa: de onde sai o 7,25%
 > **A ideia em uma frase:** o Município recebe um quarto do que o Estado recebeu.
 > **O passo a passo:** (1) 100 de arrecadação; (2) 29 vão aos Estados e DF; (3) 25% de 29 = 7,25 vão aos Municípios; (4) o Estado fica com 21,75. Para o Município, o dinheiro é **receita de transferência**, não receita tributária própria (VUNESP 2023, Bady Bassit).
-> **O erro clássico:** dar 25% do total aos Municípios, ou esquecer que a CIDE-Combustíveis é a única contribuição cuja arrecadação a CF reparte (PDF, p. 9).
+> **O erro clássico:** dar 25% do total aos Municípios, ou esquecer que a CIDE-Combustíveis é a única **CIDE** cuja arrecadação a CF reparte (o PDF, p. 9, diz "única contribuição", mas o **salário-educação** também tem cotas estaduais e municipais: CF, art. 212, § 6º).
 
 > [!info]- Ponte
 > - [[P2 - Direito Tributário#Repartição: IRRF, ICMS (EC 108/2020), FPM e não repartidos]]: o quadro geral da repartição de receitas (arts. 157 a 159).

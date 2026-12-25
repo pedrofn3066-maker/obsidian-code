@@ -382,7 +382,7 @@ Principais regras de inferência (tautologias clássicas):
 > **Lastro:** PDF p. 10 · Q20
 
 > [!tip]- Lupa de prova: contrapositiva não é inversa nem recíproca
-> **O padrão:** a prova lista formas de P → Q e pede quais são equivalentes: valem a disjunção (¬P v Q), a contrapositiva (¬Q → ¬P) e a negação (P ^ ¬Q). (padrão de 1 prova, não confirmado)
+> **O padrão:** a prova lista formas de P → Q e pede quais são equivalentes: valem a disjunção (¬P v Q) e a contrapositiva (¬Q → ¬P); a negação (P ^ ¬Q) não é equivalente. (padrão de 1 prova, não confirmado)
 > **A armadilha:** "¬P → ¬Q é equivalente a P → Q" (inversa) e "P → Q é equivalente a Q → P" (recíproca) trocam a contrapositiva por formas que só negam ou só invertem a ordem.
 > **Como resolver:** confira cada afirmação com a lista de 1.6: só valem ~q → ~p (nega e inverte os dois lados) e ~p ∨ q; ¬P → ¬Q mantém a ordem e Q → P não nega nada, então nenhuma das duas aparece ali. A nota ainda não diz em palavras que inversa e recíproca não são equivalentes à condicional (lacuna registrada na prova resolvida).
 
@@ -466,7 +466,7 @@ As fórmulas fundamentais (contrapositiva, →∨, ∨→, De Morgan, negação 
 > [!tip]- Lupa: conjunção de condicionais
 > **A ideia:** juntar duas regras com a mesma ponta. Se dois caminhos levam ao mesmo lugar, basta um **ou** outro; se um ponto de partida leva a dois lugares, leva a um **e** a outro.
 > **Passo a passo:** ① confira que as duas condicionais estão ligadas por **"e"**. ② Ache o termo comum. ③ Comum à direita (r) → junte os antecedentes com "ou"; comum à esquerda (p) → junte os consequentes com "e". Exemplo do PDF (p. 90): "Se há carência de recursos, o trabalho fica prejudicado" e "Se há carência de recursos, os beneficiários são mal atendidos" ≡ "Se há carência, então o trabalho fica prejudicado **e** os beneficiários são mal atendidos".
-> **O erro clássico:** trocar "ou" por "e" no antecedente comum, ou partir de duas condicionais ligadas por "ou" (P→S)∨(Q→S), que não tem a mesma tabela (p. 93).
+> **O erro clássico:** trocar "ou" por "e" no consequente comum, ou partir de duas condicionais ligadas por "ou" (P→S)∨(Q→S), que não tem a mesma tabela (p. 93).
 
 **Disjunção exclusiva (⊻) e bicondicional (↔): equivalências e negações** (aula 4, p. 84–85, 93–109)
 

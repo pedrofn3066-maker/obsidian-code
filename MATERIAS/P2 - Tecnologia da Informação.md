@@ -71,7 +71,7 @@ A Segurança da Informação (SI) é um conjunto de práticas, políticas, proce
 
 A literatura fala na "trindade" **CID** (<mark class="prova" style="background:rgba(0,170,170,0.28)">confidencialidade, integridade, disponibilidade</mark>). Se um dos princípios é desrespeitado, houve incidente de segurança. <mark>Não existe hierarquia entre os princípios</mark>, embora a figura usual seja uma pirâmide. *(Estratégia, Segurança da Informação, p. 5)*
 
-> [!quote]- Texto literal: Decreto 9.637/2018, Política Nacional de Segurança da Informação, como citado no PDF (Estratégia, Segurança da Informação, p. 5)
+> [!quote]- Texto literal (revogado): Decreto 9.637/2018, antiga Política Nacional de Segurança da Informação, revogado pelo Decreto 12.572/2025, como citado no PDF (Estratégia, Segurança da Informação, p. 5)
 > "Assegurar a disponibilidade, integridade, a confidencialidade e a autenticidade da informação a nível nacional. Para os fins do disposto neste Decreto, a segurança da informação abrange: I – <mark>a segurança cibernética; II – a defesa cibernética</mark>; III – a segurança física e a proteção de dados organizacionais; e IV – as ações destinadas a assegurar a disponibilidade, a integridade, a confidencialidade e a autenticidade da informação".
 
 > [!example]- Prova anterior: FCC 2026 · ISS Manaus (Específicos) · Q18 (gab. D · preliminar)
@@ -80,7 +80,7 @@ A literatura fala na "trindade" **CID** (<mark class="prova" style="background:r
 > **Lastro:** PDF p. 7 · [[FCC 2026 - ISS Manaus - AFTM (Específicos)#Q18]]
 
 > [!warning]- Pendência do texto literal
-> O PDF junta numa só citação o objetivo da PNSI e o rol do que a segurança da informação abrange, <mark>sem indicar os artigos</mark>. Antes de citar número de artigo, conferir no texto oficial do Decreto 9.637/2018.
+> O PDF junta numa só citação o objetivo da PNSI e o rol do que a segurança da informação abrange, <mark>sem indicar os artigos</mark>. Antes de citar número de artigo, usar o Decreto 12.572/2025, arts. 1º e 2º: o Decreto 9.637/2018 foi revogado.
 
 ##### Conceitos Fundamentais
 - [x] status [dom:: 2] [peso:: 3] ✅ 2026-09-18
@@ -538,7 +538,7 @@ Hierarquia da ICP-Brasil: <mark class="prova" style="background:rgba(0,170,170,0
 
 Certificados seguem o padrão **X.509** (versão, número de série, algoritmo, emissor, validade, titular, chave pública, assinatura da AC), validados por uma **cadeia de certificação** até uma raiz confiável (existe também o **Web of Trust**, modelo alternativo descentralizado, sem AC central).
 
-**Tipos de certificado:** **A** (Assinatura digital — autenticidade/integridade de documentos) × **S** (Sigilo — criptografia de documentos/dados). Cada tipo tem categorias A1/S1 a A4/S4, conforme geração das chaves, armazenamento e validade.
+**Tipos de certificado:** **A** (Assinatura digital — autenticidade/integridade de documentos) × **S** (Sigilo — criptografia de documentos/dados). No modelo clássico, cada tipo tem categorias A1/S1 a A4/S4, conforme geração das chaves, armazenamento e validade. ⚠️ A Resolução CG ICP-Brasil 211/2024 extinguiu A1, A2 e S1 a S4, com transição (cadeia V5 até 02/03/2029; A1 na V10 até 31/12/2026, uso restrito), e criou o selo eletrônico (SE-S e SE-H) para pessoa jurídica.
 
 > [!example]- 🧩 Mapa de Fixação (Super Bizu Final da Guruja)
 > CID → Confidencialidade + Integridade + Disponibilidade
@@ -685,7 +685,7 @@ Propriedades de uma boa função hash: unidirecional, determinística e resisten
 - No **HTTPS**, o certificado garante a autenticidade do **servidor**, não do cliente. *(p. 68)*
 - **LCR** (Lista de Certificados Revogados): <mark style="background:#fff88f">publicada periodicamente pela AC</mark>, com o número de série e a data de revogação dos certificados que deixaram de ser confiáveis. **EV-SSL**: certificado X.509 com exigências extras de validação. *(p. 69-70)*
 - **AC-Raiz**: primeira autoridade da cadeia; executa as políticas do Comitê Gestor da ICP-Brasil; <mark style="background:rgba(255,0,0,0.25)">emite, expede, distribui, revoga e gerencia os certificados das ACs</mark> **de nível imediatamente subsequente**; emite a LCR; fiscaliza e audita ACs, ARs e prestadores. <mark>No Brasil, a AC-Raiz é o ITI</mark> (Consulplan, TRF-2 2016). O certificado da AC-Raiz é **autoassinado**. *(p. 74, 76, 79-80)*
-- **AC**: emite, distribui, renova, revoga e gerencia certificados; verifica se o titular possui a chave privada correspondente; segue a Declaração de Práticas de Certificação (DPC). **AR**: interface entre usuário e AC; recebe, valida e encaminha pedidos e identifica presencialmente; <mark>não emite certificado</mark>. *(p. 74-75)*
+- **AC**: emite, distribui, renova, revoga e gerencia certificados; verifica se o titular possui a chave privada correspondente; segue a Declaração de Práticas de Certificação (DPC). **AR**: interface entre usuário e AC; recebe, valida e encaminha pedidos e identifica o usuário presencialmente ou por outro meio de segurança equivalente; <mark>não emite certificado</mark>. *(p. 74-75)*
 - **Web of Trust**: <mark style="background:#fff88f">confiança transitiva e descentralizada</mark> (se A confia em B e B confia em C, A confia em C); qualquer entidade pode assinar e atestar certificados de outras. *(p. 77-78)*
 
 | Tipo | Geração do par | Chave | Armazenamento | Validade máxima |
@@ -693,7 +693,7 @@ Propriedades de uma boa função hash: unidirecional, determinística e resisten
 | A1/S1 | software | RSA 1024 ou 2048 | disco rígido ou pendrive | <mark>1 ano</mark> |
 | A2/S2 | software | RSA 1024 ou 2048 | smartcard ou token USB | 2 anos |
 | A3/S3 | hardware | RSA 1024 ou 2048 | smartcard ou token USB | 5 anos |
-| A4/S4 | hardware | RSA 2048 ou 4096 | smartcard ou token USB | 6 anos |
+| A4/S4 | hardware | RSA 2048 ou 4096 | smartcard ou token USB | 6 anos (A4: 11 anos em cadeia toda de curvas elípticas) |
 
 > [!example]- Prova anterior: FGV 2021 · SEFAZ-ES (Específicos) · Q46 (gab. B · oficial)
 > **Trecho usado:** "A1/S1 | software | RSA 1024 ou 2048 | disco rígido ou pendrive | 1 ano"
@@ -1178,7 +1178,7 @@ A **tarefa** é atômica (o menor nível de granularidade) e é desenhada como r
 | De recebimento | recebe mensagem; parecida com o evento intermediário de recebimento |
 | De envio | envia mensagem; parecida com o evento intermediário de envio |
 | De usuário | uma pessoa executa **com auxílio de um sistema** |
-| De execução de script | há um roteiro a seguir (*checklist*) |
+| De execução de script | o motor de processos executa automaticamente um script definido na modelagem |
 | Manual | uma pessoa executa **sem** qualquer intervenção de sistema |
 | De regra de negócio | envia informações a um motor de regras (*Business Rules Engine*) e recebe o resultado do cálculo |
 

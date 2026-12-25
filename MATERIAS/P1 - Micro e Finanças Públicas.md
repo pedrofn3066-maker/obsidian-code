@@ -1204,7 +1204,7 @@ O <mark>CVMe mínimo é o preço de encerramento</mark>, e a firma só produz no
 
 Enquanto a RMg é positiva a RT cresce; negativa, a RT cai. Relação com a elasticidade (p. 11–12): <mark>RMg = p(1 − 1/|EPD|)</mark>. Com EPD = 2, RMg = p/2 (positiva); com EPD = 0,5, RMg = −p. ⚠️ <mark>O monopolista não opera no trecho inelástico</mark> da demanda: lá a RMg é negativa e não há CMg negativo para igualá-la; além disso, subir o preço aumentaria a receita e reduziria o custo (p. 12–13). Com demanda linear, <mark>a RMg tem o dobro da inclinação da demanda</mark> (p. 13).
 
-**Maximização e preço (p. 13–22).** Produz onde <mark>RMg = CMg</mark> e cobra o preço da curva de demanda nessa quantidade (CEBRASPE/FUNPRESP, Certo, p. 14). Regra de determinação do preço (p. 17): <mark>p = CMg ÷ (1 − 1/|EPD|)</mark>. Quanto mais elástica a demanda, mais o preço se aproxima do CMg; com EPD infinita (concorrência perfeita), p = CMg. Exemplo do PDF (p. 18), CMg = 5: com EPD = 100, p = 5,05; com EPD = 1,1, p = 55,55. A margem sobre o CMg é o <mark>mark-up</mark>: p/CMg = 1 ÷ (1 − 1/|EPD|).
+**Maximização e preço (p. 13–22).** Produz onde <mark>RMg = CMg</mark> e cobra o preço da curva de demanda nessa quantidade (CEBRASPE/FUNPRESP, Certo, p. 14). Regra de determinação do preço (p. 17): <mark>p = CMg ÷ (1 − 1/|EPD|)</mark>. Quanto mais elástica a demanda, mais o preço se aproxima do CMg; com EPD infinita (concorrência perfeita), p = CMg. Exemplo do PDF (p. 18), CMg = 5: com EPD = 100, p = 5,05; com EPD = 1,1, p = 55. A margem sobre o CMg é o <mark>mark-up</mark>: p/CMg = 1 ÷ (1 − 1/|EPD|).
 
 **Índice de Lerner (p. 19).** <mark>L = (p − CMg) ÷ p</mark>, entre 0 e 1. Zero quando p = CMg (sem poder de monopólio, mercado competitivo); perto de 1, grande poder de monopólio.
 

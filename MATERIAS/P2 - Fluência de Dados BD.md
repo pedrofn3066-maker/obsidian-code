@@ -124,7 +124,7 @@ Fluxo: os **programas de aplicação** consultam ou manipulam (inserem, atualiza
 > [!info]- Ponte
 > - [[P2 - Fluência de Dados BD#- Catálogo e Dicionário de Dados|Catálogo e Dicionário de Dados]]: o catálogo é o objeto que materializa a natureza autodescritiva.
 > - [[P2 - Fluência de Dados BD#- Transações (Locks, ACID, etc.)|Transações (Locks, ACID, etc.)]]: ACID e controle de concorrência estão desenvolvidos lá.
-> - [[P2 - Fluência de Dados BD#- Visão (View), Triggers, Índices|Visão (View), Triggers, Índices]]: "múltiplas visões" liga a esse heading, ainda sem corpo.
+> - [[P2 - Fluência de Dados BD#- Visão (View), Triggers, Índices|Visão (View), Triggers, Índices]]: "múltiplas visões" liga a esse heading.
 > - [[P2 - Fluência de Dados BD#modelagem de um banco de dados|Modelagem de um banco de dados]]: no projeto físico se escolhe o SGBD.
 > - [[P2 - Fluência de Dados BD#- Arquitetura ANSI/SPARC (três esquemas)|Arquitetura ANSI/SPARC]]: a separação entre aplicação e banco que dá a independência de dados.
 
@@ -208,7 +208,7 @@ Antes dos SGBDs, cada setor mantinha seus próprios **arquivos esparsos**, com d
 > [!info]- Ponte
 > - [[P2 - Fluência de Dados BD#- Conceitos e Fases de Projeto e Modelagem de Dados|Conceitos e Fases de Projeto]] e [[P2 - Fluência de Dados BD#modelagem de um banco de dados|Modelagem de um banco de dados]]: as fases conceitual, lógica e física **não** são os três esquemas.
 > - [[P2 - Fluência de Dados BD#1.6 AS REGRAS DE CODD|Regras de Codd]]: a #8 (independência de dados físicos) e a #9 (independência lógica de dados) cobrem o mesmo par.
-> - [[P2 - Fluência de Dados BD#- Visão (View), Triggers, Índices|Visão (View), Triggers, Índices]]: índices (nível interno) e visões (nível externo), heading ainda sem corpo.
+> - [[P2 - Fluência de Dados BD#- Visão (View), Triggers, Índices|Visão (View), Triggers, Índices]]: índices (nível interno) e visões (nível externo).
 
 > [!example]- Cobrado em prova (FGV, questões do PDF Flu. 12)
 > - FGV, DNIT 2024 → F (não há independência "semântica"; são só duas), V (lógica = alterar o conceitual sem mexer nos externos), F (na física, os externos **não** precisam mudar) (gab. B) (p. 91).
@@ -889,7 +889,7 @@ Foram criadas para definir o que é necessário para que um SGBD seja considerad
 - #1: as regras para informações
     - _"Todas as informações em um banco de dados relacional são representadas explicitamente no nível lógico e exatamente de uma maneira - <mark style="background:#fff88f">por valores em tabelas</mark>"._
 - #2: a regra de acesso garantido
-    - _"Cada e todos os dados (valor atômico) em um banco de dados relacional têm a garantia de serem logicamente acessíveis pela reclassificação de uma combinação de <mark style="background:#fff88f">nomes de tabelas, valor de chave primária e nome de coluna</mark>"._
+    - _"Cada e todos os dados (valor atômico) em um banco de dados relacional têm a garantia de serem logicamente acessíveis recorrendo a uma combinação de <mark style="background:#fff88f">nomes de tabelas, valor de chave primária e nome de coluna</mark>"._
 - #3: tratamento sistemático de valores nulos
     - _"Valores nulos (distintos da string de caracteres vazia ou de uma string de caracteres em branco ou de qualquer outro número) são suportados completamente em um SGBD relacional para representar <mark style="background:#fff88f">de maneira sistemática as informações ausentes</mark>, independentemente do tipo de dados"._
 - #4: Catálogo online dinâmico baseado no modelo relacional
@@ -2066,7 +2066,7 @@ As **chaves primárias** das tabelas <font color="#548dd4">Dimensão</font> s�
 > - [[P2 - Fluência de Dados BD#NULL e lógica de três valores]]: por que SUM e AVG ignoram o nulo.
 
 > [!tip]- Lupa: estrela × floco de neve
-> **A ideia:** a diferença está só nas **dimensões**. A fato fica no centro, desnormalizada nos dois esquemas. Na estrela, cada dimensão é uma tabela larga; no floco de neve, a dimensão se ramifica em subtabelas normalizadas (produto → categoria → departamento).
+> **A ideia:** a diferença está só nas **dimensões**. A fato fica no centro, igual nos dois esquemas. Na estrela, cada dimensão é uma tabela larga; no floco de neve, a dimensão se ramifica em subtabelas normalizadas (produto → categoria → departamento).
 > **Passo a passo:** (1) Olhe se alguma dimensão aponta para outra tabela além da fato. Se sim, é floco de neve. (2) Se há mais de uma fato compartilhando dimensões, é constelação. (3) Para desempenho e simplicidade, a resposta da banca é a estrela.
 > **Erro clássico:** dizer que no floco de neve a fato é normalizada, chamar a fato de "desnormalizada" (o PDF diz que não é correto, p. 109) ou afirmar que na constelação as fatos é que são compartilhadas (CESPE, TCE-RJ 2021).
 
@@ -3272,7 +3272,7 @@ Linguagem especializada em **estatística** e gráficos (criada em 1993 para iss
 | Atribuição | `x <- 5`, `x = 5`, `5 -> x` | `=` atribui; <mark>`==` compara</mark> |
 | Aritméticos | `+ - * /`, `^` ou `**`, `%%` (resto), `%/%` (divisão inteira) | `10 %% 3` = 1; `10 %/% 3` = 3 |
 | Relacionais | `> < >= <= == !=` | devolvem `TRUE` ou `FALSE` |
-| Lógicos | `&`, `\|`, `!`, `&&`, `\|\|` | `&` e `\|` avaliam elemento a elemento; `&&` e `\|\|`, só o primeiro elemento |
+| Lógicos | `&`, `\|`, `!`, `&&`, `\|\|` | `&` e `\|` avaliam elemento a elemento; `&&` e `\|\|` exigem operandos de um só elemento (desde o R 4.3.0, vetor maior dá erro; antes usavam só o primeiro) |
 
 *(p. 169–170)*
 
@@ -3363,7 +3363,7 @@ O vetor é a estrutura básica: **unidimensional e homogênea**. Misturar tipos 
 ### Gráficos, estatística e pacotes
 - [ ] status [dom:: 0] [peso:: 2]
 
-- **Gráficos do R base** (<mark style="background:#fff88f">sem pacote</mark>): `barplot` (barras), `pie` (pizza), `plot` (dispersão, genérica), `boxplot` (mediana, quartis, outliers), `hist` (frequência por intervalo), além de `coplot`, `curve`, `dotplot`, `mosaicplot`, `pairs`, `qqnorm`, `stem` *(Estratégia RFB · Linguagem R, p. 109, 177)*.
+- **Gráficos do R base** (<mark style="background:#fff88f">sem pacote</mark>): `barplot` (barras), `pie` (pizza), `plot` (dispersão, genérica), `boxplot` (mediana, quartis, outliers), `hist` (frequência por intervalo), além de `coplot`, `curve`, `dotchart`, `mosaicplot`, `pairs`, `qqnorm`, `stem` *(Estratégia RFB · Linguagem R, p. 109, 177)*.
 - **Argumentos do `plot`:** `type = "l"` liga por linha; `type = "b"` <mark style="background:#fff88f">mostra pontos e linhas</mark>; `pch` escolhe o símbolo; `cex` o tamanho; `col` a cor; `main` o título (p. 117–120).
 - **`ggplot2`:** pacote com as funções `geom_` (`geom_boxplot()`, `geom_histogram()`...), mais personalizável que o R base (p. 109–110).
 - **Estatística:** `sum`, `mean`, `median`, `min`, `max`, `var` (<mark style="background:#fff88f">variância amostral</mark>), `sd` (desvio padrão); `cor()` dá a correlação de −1 a +1 (Pearson, Kendall ou Spearman); `lm()` ajusta a regressão linear e `predict()` prevê com ela (p. 176, 179–180).

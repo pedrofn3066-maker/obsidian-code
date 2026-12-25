@@ -528,7 +528,7 @@ Segundo o STF, as contribuições residuais não poderão ter fato gerador ou b
 **A ideia em uma frase:** só cabe taxa quando dá para <mark style="background:#fff88f">ligar o serviço ou a fiscalização a cada contribuinte</mark>, e o valor precisa ter relação razoável com o custo da atividade.
 
 **Taxa de serviço — o que pode e o que não pode ser taxa:**
-- ⚠️ **pode** (específico e divisível): **coleta domiciliar de lixo** (SV 19); **não pode** (indivisível/*uti universi*): **iluminação pública** (SV 41 → COSIP, art. 149-A), **segurança pública** (ADI 1.942 — <mark style="background:rgba(255,0,0,0.25)">só por imposto</mark>), **limpeza de logradouros** (varrição/capinação — RE 576.321). Taxa de **incêndio**: era inconstitucional (ADI 2.908), mas o **Tema 1.282** (2025) reconheceu como constitucional a taxa estadual pelos serviços de prevenção/combate a incêndio dos bombeiros militares. Taxa de **carnê** = ilegal (RE 789.218/Tema 721 — mera forma de cobrança). *(Resumo Conceito de Tributo, p. 40–43)*
+- ⚠️ **pode** (específico e divisível): **coleta domiciliar de lixo** (SV 19); **não pode** (indivisível/*uti universi*): **iluminação pública** (SV 41 → COSIP, art. 149-A), **segurança pública** (ADI 1.942 — <mark style="background:rgba(255,0,0,0.25)">só por imposto</mark>), **limpeza de logradouros** (varrição/capinação — RE 576.321). Taxa de **incêndio**: era inconstitucional (ADI 2.908), mas o **Tema 1.282** (2025) reconheceu como constitucional a taxa estadual pelos serviços de prevenção/combate a incêndio dos bombeiros militares. Taxa de **carnê** = inconstitucional (RE 789.218/Tema 721 — mera forma de cobrança). *(Resumo Conceito de Tributo, p. 40–43)*
 
 > [!quote]- Texto literal: Súmula Vinculante 19 (Resumo Conceito de Tributo, p. 40)
 > A taxa cobrada exclusivamente em razão dos serviços públicos de <mark>coleta, remoção e tratamento ou destinação de lixo</mark> ou resíduos provenientes de imóveis, não viola o artigo 145, II, da Constituição Federal.
@@ -538,7 +538,7 @@ Segundo o STF, as contribuições residuais não poderão ter fato gerador ou b
 > [!quote]- Texto literal: Súmula STJ 407 (Resumo Conceito de Tributo, p. 44)
 > Súmula 407/STJ: É legítima a cobrança da tarifa de água fixada de acordo com as <mark>categorias de usuários e as faixas de consumo</mark>.
 
-**Taxa de polícia (art. 78):** exige <mark>órgão estruturado</mark> (potencialidade da fiscalização), mas <mark>não exige visita</mark> porta a porta (RE 588.322); o elemento "órgão" serve para inferir a divisibilidade (RE 222.252). Casos: alvará, TCFA, CVM (Súm. 665); **mineração e recursos hídricos** (ADIs 4.785 e 4.700: competência legislativa privativa da União sobre minas não impede os Estados de exercer poder de polícia ambiental; ADI 4.786: volume de minério como elemento; ADI 5.374: constitucional usar o volume hídrico como critério proporcional ao custo da fiscalização; ADI 7.400: inconstitucional quando a arrecadação excede desproporcionalmente o custo total da fiscalização); **postes de energia** — inconstitucional (ADPF 512, competência da União); **TVPHCI** (vistoria veicular) — inconstitucional (ADPF 1.028, matéria de trânsito/transporte). ⚠️ a banca troca "incêndio municipal (inconstitucional)" por "incêndio dos bombeiros militares (Tema 1.282, constitucional)". *(Resumo Conceito de Tributo, p. 45–50)*
+**Taxa de polícia (art. 78):** exige <mark>órgão estruturado</mark> (potencialidade da fiscalização), mas <mark>não exige visita</mark> porta a porta (RE 588.322); o elemento "órgão" serve para inferir a divisibilidade (RE 222.252). Casos: alvará, TCFA, CVM (Súm. 665); **mineração e recursos hídricos** (ADIs 4.785 e 4.700: competência legislativa privativa da União sobre minas não impede os Estados de exercer poder de polícia ambiental; ADI 4.786: volume de minério como elemento; ADI 5.374: o Estado pode instituir a taxa, mas a do Pará (TFRH) foi declarada inconstitucional porque a arrecadação excedia de forma desproporcional o custo da fiscalização; ADI 7.400: inconstitucional quando a arrecadação excede desproporcionalmente o custo total da fiscalização); **postes de energia** — inconstitucional (ADPF 512, competência da União); **TVPHCI** (vistoria veicular) — inconstitucional (ADPF 1.028, matéria de trânsito/transporte). ⚠️ a banca troca "incêndio municipal (inconstitucional)" por "incêndio dos bombeiros militares (Tema 1.282, constitucional)". *(Resumo Conceito de Tributo, p. 45–50)*
 
 **Base de cálculo da taxa:** exige <mark>equivalência razoável</mark> com o custo da atividade estatal. Inconstitucional base em <mark>nº de empregados</mark> (RE 614.246) e em <mark>capital social</mark> (art. 77, p.u., CTN). A SV 29 admite um ou mais elementos da base de imposto, <mark>sem integral identidade</mark> (RE 232.393: metragem do imóvel na taxa de lixo ≠ IPTU). **Tema 829:** é válida a lei que fixa <mark>teto</mark> e delega ao ato infralegal o valor da taxa em proporção razoável com os custos (sem atualização por conselho acima da correção monetária). **Súm. 545:** taxa (compulsória) × preço público (facultativo). *(Resumo Conceito de Tributo, p. 51–60)*
 
@@ -819,7 +819,7 @@ A assembleia geral <mark style="background:#fff88f">fixa</mark> a contribuição
 > [!quote]- Texto literal: Tema 495, tese (Resumo Conceito de Tributo, p. 92)
 > É constitucional a contribuição de intervenção no domínio econômico destinada ao INCRA devida pelas empresas <mark>urbanas e rurais</mark>, inclusive após o advento da EC nº 33/2001.
 
-**Corporativas (art. 149):** conselhos profissionais (CREA, CRC, CRM) têm anuidade com natureza <mark>tributária</mark>; a **OAB** é exceção — <mark>não é tributária</mark> (Tema 1.054/RE 1.182.189). ⚠️ **Tema 732:** é inconstitucional o conselho <mark>suspender o exercício profissional</mark> por inadimplência de anuidade (sanção política). A contribuição sindical tem natureza tributária (MS 28.465), mas a Lei 13.467/2017 (reforma trabalhista) acabou com a compulsoriedade. *(Resumo Conceito de Tributo, p. 97–100)*
+**Corporativas (art. 149):** conselhos profissionais (CREA, CRC, CRM) têm anuidade com natureza <mark>tributária</mark>; a **OAB** é exceção — <mark>não é tributária</mark> (natureza *sui generis*, ADI 3.026; o Tema 1.054/RE 1.182.189 é outro ponto: a OAB não presta contas ao TCU). ⚠️ **Tema 732:** é inconstitucional o conselho <mark>suspender o exercício profissional</mark> por inadimplência de anuidade (sanção política). A contribuição sindical tem natureza tributária (MS 28.465), mas a Lei 13.467/2017 (reforma trabalhista) acabou com a compulsoriedade. *(Resumo Conceito de Tributo, p. 97–100)*
 
 **Valor da anuidade — Tema 540 do STF:** a lei não pode deixar o conselho fixar ou aumentar a anuidade <mark style="background:#fff88f">sem parâmetro legal</mark>, nem atualizá-la acima dos índices da lei. Se a lei dá o **teto**, a diretoria pode fixar o valor dentro dele: foi o caso da RFB 2023, com limite de R$ 500. *(Passo Estratégico, PDF 2, p. 6; conferir no STF)*
 
@@ -1395,7 +1395,7 @@ Distinção de regime: <mark style="background:#fff88f">preço público/tarifa �
 
 > [!example]- Prova anterior: FGV 2024 · SMF-Cuiabá (Manhã) · Q36 (gab. B · oficial, definitivo)
 > **Trecho usado:** "Recíproca | Tema 224 (RE 599.176) | A imunidade não livra o sucessor dos débitos de fatos anteriores à sucessão | p. 22 |"
-> **Como cobrou:** Imunidade recíproca e sucessão tributária anterior (STF, Tema 1140) — Aplicar a imunidade recíproca retroativamente a débitos de IPTU anteriores à aquisição pela União; a certa é "(B) a União está incorreta, pois a imunidade tributária recíproca não exonera o sucessor das obrigações tributárias relativas aos fatos geradores ocorridos antes da sucessão."
+> **Como cobrou:** Imunidade recíproca e sucessão tributária anterior (STF, Tema 224) — Aplicar a imunidade recíproca retroativamente a débitos de IPTU anteriores à aquisição pela União; a certa é "(B) a União está incorreta, pois a imunidade tributária recíproca não exonera o sucessor das obrigações tributárias relativas aos fatos geradores ocorridos antes da sucessão."
 > **Lastro:** [[FGV 2024 - SMF-Cuiabá - Auditor Fiscal Tributário (Manhã)#Q36]]
 
 > [!example]- Prova anterior: FGV 2024 · SMF-Cuiabá (Manhã) · Q34 (gab. B · oficial, definitivo)
@@ -2533,7 +2533,7 @@ VII - os sócios, no caso de liquidação de sociedade de pessoas.
 
 **Jurisprudência (Resumo VINTEUM D. Tributário)**
 - **Súmula STJ 430:** o inadimplemento da obrigação tributária pela sociedade <mark>não gera, por si só, responsabilidade solidária do sócio-gerente</mark>. **Súmula STJ 435:** presume-se **dissolvida irregularmente** a empresa que deixa de funcionar no domicílio fiscal, sem comunicar os órgãos competentes, o que legitima o redirecionamento da execução fiscal ao sócio-gerente. — *Resumo Jurisp. Trib., p. 19*
-- A responsabilidade pelos débitos tributários que recaem sobre o **bem imóvel** arrematado **não** é do arrematante: pelo art. 130, parágrafo único, do CTN, os débitos **sub-rogam-se no preço** da arrematação, sendo <mark>inválida</mark> cláusula de edital que transfira essa responsabilidade ao arrematante (STJ, 1ª Seção, **Tema 1.134**, Rel. Min. Teodoro Silva Santos, julgado em 30/10/2024, com modulação: a tese vale para os leilões cujos editais tenham sido divulgados após o julgamento). ⚠️ *Corrige o entendimento anterior (Info 767), que admitia a transferência por menção no edital.* — *Resumo Jurisp. Trib., p. 23*
+- A responsabilidade pelos débitos tributários que recaem sobre o **bem imóvel** arrematado **não** é do arrematante: pelo art. 130, parágrafo único, do CTN, os débitos **sub-rogam-se no preço** da arrematação, sendo <mark>inválida</mark> cláusula de edital que transfira essa responsabilidade ao arrematante (STJ, 1ª Seção, **Tema 1.134**, Rel. Min. Teodoro Silva Santos, julgado em 09/10/2024, com modulação: a tese vale para os leilões cujos editais sejam divulgados após a publicação da ata de julgamento, ressalvadas as ações judiciais e os pedidos administrativos pendentes, aos quais se aplica de imediato). ⚠️ *Corrige o entendimento anterior (Info 767), que admitia a transferência por menção no edital.* — *Resumo Jurisp. Trib., p. 23*
 
 > [!tip]- Lupa: quem responde pelo débito de outro: 133, 134 e 135
 > **A ideia em uma frase:** o CTN diz em que casos alguém responde por tributo que não é seu; a banca cobra o **grau** da responsabilidade (integral, subsidiária, solidária, pessoal).
@@ -4014,7 +4014,7 @@ O rol completo, inciso por inciso, está em [[P2 - Direito Tributário#Decadênc
 > A prescrição se interrompia por: despacho do juiz que ordena a citação; protesto judicial ou extrajudicial; ato judicial que constitua o devedor em mora; reconhecimento do débito pelo devedor, ainda que em ato extrajudicial.
 
 > [!note]- Protesto extrajudicial (LC 208/2024)
-> Até a LC 208/2024 o inciso II previa só o **protesto judicial**; desde então prevê "protesto judicial ou extrajudicial". Provas anteriores a julho/2024 (ex.: IBAM Caruaru 2023) seguem a redação antiga. Conferido em 20/09/2026 em fontes secundárias (vademecumprevidenciario.com.br, portelasj.com); o Planalto não abriu na checagem, vale reconferir lá.
+> Até a LC 208/2024 o inciso II previa só o **protesto judicial**; de julho/2024 até a LC 236/2026 previu "protesto judicial ou extrajudicial"; hoje, com a LC 236/2026, "pelo protesto extrajudicial da certidão de dívida ativa ou pelo protesto judicial" (art. 174, § 1º, II). Provas anteriores a julho/2024 (ex.: IBAM Caruaru 2023) seguem a redação antiga. Conferido em 20/09/2026 em fontes secundárias (vademecumprevidenciario.com.br, portelasj.com); o Planalto não abriu na checagem, vale reconferir lá.
 
 > [!example]- Prova anterior: FGV 2024 · SMF-Cuiabá (Manhã) · Q39 (gab. C · oficial, definitivo)
 > **Trecho usado:** "ADI 124/SC (reserva de lei complementar): a Constituição de Santa Catarina mandava arquivar o processo administrativo tributário não julgado no prazo e impedia revisar ou…"
@@ -5827,7 +5827,7 @@ Os prazos são contados em <mark>dias úteis</mark>, excluindo o dia de início 
 > [!tip]- Lupa: PAF do CTN × PAT do IBS — a mesma mecânica, com números diferentes
 > **A ideia:** a LC 236/2026 criou normas **gerais** de processo administrativo fiscal, válidas para qualquer tributo de qualquer ente; a LC 227/2026 já tinha criado normas **específicas** para o IBS (arts. 56 a 102), com o CGIBS como pano de fundo. São regimes vizinhos, não o mesmo texto.
 >
-> **O passo a passo (onde coincidem e onde não):** prazo de impugnação e de recurso: **20 dias** nos dois regimes. Embargos de declaração: **5 dias** nos dois. Contagem: **dias úteis**, exclui o começo e inclui o fim, nos dois. Mas o **PAF geral** (CTN) tem uma regra que o PAT do IBS não repete no mesmo lugar — a **suspensão do prazo entre 20/dez e 20/jan** —, e o **PAT do IBS** tem uma regra que o PAF geral não tem — o **prazo em dobro** para recurso quando quem perde é a administração tributária estadual, distrital ou municipal (LC 227/26, art. 75, §2º). *Exemplo ilustrativo (sem lastro):* um PAF de IPTU (tributo municipal comum) segue só o CTN — sem prazo em dobro; um contencioso de IBS segue a LC 227 — com prazo em dobro para a Fazenda recorrer.
+> **O passo a passo (onde coincidem e onde não):** prazo de impugnação e de recurso: **20 dias** nos dois regimes. Embargos de declaração: **5 dias** nos dois. Contagem: **dias úteis**, exclui o começo e inclui o fim, nos dois. Mas o **PAF geral** (CTN) também suspende o prazo **entre 20/dez e 20/jan**, como o PAT do IBS (LC 227/26, art. 62, § 2º); a diferença é que o **PAT do IBS** tem uma regra que o PAF geral não tem — o **prazo em dobro** para recurso quando quem perde é a administração tributária estadual, distrital ou municipal (LC 227/26, art. 75, §2º). *Exemplo ilustrativo (sem lastro):* um PAF de IPTU (tributo municipal comum) segue só o CTN — sem prazo em dobro; um contencioso de IBS segue a LC 227 — com prazo em dobro para a Fazenda recorrer.
 >
 > **O erro clássico:** aplicar uma regra do regime do IBS (prazo em dobro, CGIBS, Câmara Superior) a um PAF comum de ISS ou IPTU, ou vice-versa — cada um usa a sua lei complementar, mesmo quando o número do prazo coincide.
 
@@ -6721,7 +6721,7 @@ Ex: _Se você, futuro aprovado, mora no município de Recife e guarda sua Merce
 
 **🎯Dica!** Vamos usar um exemplo: uma empresa de demolição com sede em São Paulo realiza um trabalho de demolição na cidade do Rio de Janeiro. Geralmente, o imposto seria cobrado pelo município onde a empresa está estabelecida, ou seja, São Paulo. No entanto, você não acha mais justo que o imposto seja cobrado pelo município onde o serviço foi realizado, ou seja, Rio de Janeiro?
 
-**🚨Cuidado!!** Observe que **a maioria dos serviços deve ter o imposto cobrado pelo município onde o serviço foi realizado** (**EXECUÇÃO**). Porém, há algumas exceções que indicam que o critério espacial para a cobrança do imposto será onde o **tomador de serviços está localizado**. No entanto, é importante ter cuidado com essa decisão do STF, que suspendeu a eficácia dos dispositivos que se referem à localização do tomador de serviços. (_Dificilmente a banca explorará essa suspensão!_)
+**🚨Cuidado!!** Observe que **a maioria dos serviços deve ter o imposto cobrado pelo município onde o serviço foi realizado** (**EXECUÇÃO**). Porém, há algumas exceções que indicam que o critério espacial para a cobrança do imposto será onde o **tomador de serviços está localizado**. No entanto, é importante ter cuidado com a decisão de mérito do STF (ADIs 5.835 e 5.862 e ADPF 499, junho/2023), que declarou **inconstitucionais** as regras das LCs 157/2016 e 175/2020 que levavam o ISS ao domicílio do tomador em planos de saúde, fundos, consórcios, cartões e leasing. Nesses serviços vale o município do prestador.
 
 **1.4. Aspecto Pessoal**
 
@@ -6916,14 +6916,14 @@ Jurisprudência: incidência do ISS sobre leasing financeiro e lease-back, mas n
 | --- | --- |
 | Competência | Município |
 | Fato gerador | (I) transmissão onerosa da propriedade ou do domínio útil de bens imóveis por natureza ou acessão física; (II) transmissão onerosa de **direitos reais** sobre imóveis, **exceto os de garantia**; cessão onerosa de direitos relativos aos incisos I e II |
-| Momento do FG | registro da transmissão no Cartório de Registro de Imóveis (RGI) — promessa de compra e venda não é fato gerador (STF, Tema 1.124) |
+| Momento do FG | registro da transmissão no Cartório de Registro de Imóveis (RGI) — promessa de compra e venda não é fato gerador (jurisprudência do STF e CC, art. 1.245; no Tema 1.124, sobre cessão de direitos, a tese de 2021 deixou de valer em 08/2022 e o mérito está pendente) |
 | Base de cálculo | valor venal em condições normais de mercado à vista (CTN art. 38, § 1º, LC 227/26); critérios técnicos objetivos (§ 2º, I a IV); dever de divulgação pelo Fisco e garantia de procedimento contraditório específico (§ 3º); compartilhamento obrigatório pelos cartórios (§ 4º) |
 | Imunidades | integralização de capital social de PJ (limitada ao capital subscrito, STF Tema 796; sem a condição da atividade preponderante, Tema 1.348) e incorporação/fusão/cisão/extinção de PJ, estas salvo atividade imobiliária preponderante (CTN arts. 36 e 37) |
 | Contribuinte | qualquer das partes, conforme a lei municipal decidir |
 
-**Momento do fato gerador (STF, Tema 1.124 / ARE 1.294.969):**
+**Momento do fato gerador (CC, art. 1.245; STF, Tema 1.124 / ARE 1.294.969 com mérito pendente quanto à cessão de direitos):**
 O fato gerador do ITBI <mark style="background:#fff88f">ocorre exclusivamente com o registro da transferência da propriedade imobiliária no Cartório de Registro de Imóveis (RGI)</mark>, nos termos do art. 1.245 do Código Civil (Aula 01 - LC 227/26, pp. 6–7, 14–16).
-⚠️ **Pegadinha clássica:** a promessa de compra e venda, o compromisso particular de cessão ou o contrato de gaveta (mesmo quitados ou registrados em cartório de títulos e documentos) **<mark style="background:rgba(255,0,0,0.25)">não configuram fato gerador do ITBI</mark>**. O STF fixou que a cobrança do tributo antes da transferência definitiva no RGI é inconstitucional.
+⚠️ **Pegadinha clássica:** a promessa de compra e venda, o compromisso particular de cessão ou o contrato de gaveta (mesmo quitados ou registrados em cartório de títulos e documentos) **<mark style="background:rgba(255,0,0,0.25)">não configuram fato gerador do ITBI</mark>**. Há precedentes do STF nesse sentido para a promessa de compra e venda. Para a cessão de direitos, a tese fixada em 2021 no Tema 1.124 foi afastada nos embargos de 08/2022 e o mérito ainda será julgado. ⚠️ O CTN, art. 35, III (LC 227/2026), já traz a cessão onerosa desses direitos como fato gerador.
 
 **Base de cálculo no CTN (art. 38 alterado pela LC nº 227/2026):**
 O art. 38 do CTN foi reformado pela LC 227/2026 para positivar a jurisprudência e criar balizas técnicas uniformes (Aula 01 - LC 227/26, pp. 21–25):
@@ -6973,7 +6973,7 @@ Art. 39: **revogado (2026)**.
 
 > [!tip]- Lupa: Momento do fato gerador do ITBI — promessa de compra e venda × registro no RGI
 > **A ideia em uma frase:** assinar contrato de gaveta ou promessa de compra e venda não transfere imóvel perante a lei; o ITBI só pode ser cobrado quando a escritura for registrada no Cartório de Registro de Imóveis.
-> **O passo a passo:** (1) Houve celebração de promessa de compra e venda ou cessão de direitos preliminares, mesmo com quitação integral do preço? Não há fato gerador de ITBI. (2) Houve lavratura de escritura pública no tabelionato de notas? Ainda não há fato gerador. (3) A escritura foi levada a registro na matrícula do imóvel no Cartório de Registro de Imóveis (RGI)? **Neste momento nasce o fato gerador do ITBI** (CC art. 1.245 c/c STF Tema 1.124).
+> **O passo a passo:** (1) Houve celebração de promessa de compra e venda ou cessão de direitos preliminares, mesmo com quitação integral do preço? Não há fato gerador de ITBI. (2) Houve lavratura de escritura pública no tabelionato de notas? Ainda não há fato gerador. (3) A escritura foi levada a registro na matrícula do imóvel no Cartório de Registro de Imóveis (RGI)? **Neste momento nasce o fato gerador do ITBI** (CC, art. 1.245; o Tema 1.124 do STF aguarda julgamento de mérito quanto à cessão de direitos).
 > **O erro clássico:** cobrar ITBI antecipadamente na promessa de compra e venda ou na lavratura da escritura no cartório de notas; qualquer lei municipal que antecipe o fato gerador para antes do RGI é inconstitucional.
 
 > [!tip]- Lupa: Imunidade na integralização de capital social — o limite do Tema 796 do STF
@@ -7025,7 +7025,7 @@ Art. 39: **revogado (2026)**.
 > Art. 41 O imposto compete ao <span class="g-comp">Município da situação do bem</span>, ou ao Distrito Federal.
 
 > [!quote]- Teses dos Temas 1.124 e 796 do STF (Momento do FG e Integralização) (Aula 01 - LC 227/26, pp. 6-7)
-> Tema 1.124 STF: "O fato gerador do imposto sobre transmissão inter vivos de bens imóveis (ITBI) somente ocorre com a efetiva transferência da propriedade imobiliária, que se dá mediante o registro."
+> Tema 1.124 STF (tese de 2021, sem efeito desde os embargos de 08/2022; mérito pendente): "O fato gerador do imposto sobre transmissão inter vivos de bens imóveis (ITBI) somente ocorre com a efetiva transferência da propriedade imobiliária, que se dá mediante o registro."
 > Tema 796 STF: "A imunidade em relação ITBI, prevista no inciso I do § 2º do art. 156 da Constituição Federal, não alcança o valor dos bens que exceder o limite do capital social a ser integralizado."
 
 > [!quote]- Teses do Tema 1.113 do STJ (REsp 1.937.821, 1.894.741 e 1.895.909)
@@ -7119,7 +7119,7 @@ back: **Não.** A administração tributária deve **divulgar os critérios** de
 | ISS | Incide no **leasing de coisas móveis** | Súmula 138 do STJ (p. 33) |
 | ISS | Incide sobre **franquia** (e **franquia postal**: relação complexa dar + fazer) | Tema 300, RE 603.136 e **ADI 4.784** do STF (p. 33; DT Jurisprudencial PDF 5, p. 73) |
 | ISS | Incide sobre **registros públicos, cartorários e notariais** | Tema 688 do STF (p. 33) |
-| ISS | Incide na distribuição e venda de **loteria**; a base é a remuneração do serviço, não o valor da aposta | Tema 700, RE 756.915 e RE 634.764 do STF (p. 34) |
+| ISS | Incide na distribuição e venda de **loteria**; a base é a remuneração do serviço, não o valor da aposta | Tema 700, RE 634.764 do STF (p. 34) |
 | ISS | Na **assistência médica**, a base inclui refeições, medicamentos e diárias hospitalares | Súmula 274 do STJ (p. 34) |
 | ISS | Não incide sobre depósitos, comissões e taxas de desconto dos **bancos** | Súmula 588 do STF (p. 35; o PDF a rotula como do STJ) |
 | ISS | O ISS **integra a base da CPRB** | RE 1.285.845 do STF (p. 35) |
@@ -7225,7 +7225,7 @@ Art. 76 (imposto extraordinário de guerra) ↔ CF 154, II: impostos extraordin�
 | Descontos **incondicionais** não entram na base | Súmula 457 do STJ (p. 39) |
 | Encargos do **financiamento no cartão** não entram na base | Súmula 237 do STJ (p. 40) |
 | Energia: incide só sobre a demanda de potência **efetivamente utilizada** | Súmula 391 do STJ e Tema 176 do STF (p. 39) |
-| TUST e TUSD: a não incidência da LC 194/2022 (LC 87/96, art. 3º, X) está **suspensa** em cautelar; a controvérsia é infraconstitucional | ADI 7195 e Tema 956 do STF (p. 49) |
+| TUST e TUSD: a não incidência da LC 194/2022 (LC 87/96, art. 3º, X) está **suspensa** em cautelar; a controvérsia é infraconstitucional, e o STJ decidiu no **Tema 986** (13/03/2024, com modulação) que TUST e TUSD **integram** a base do ICMS quando lançadas na fatura como encargo do consumidor final | ADI 7195 e Tema 956 do STF (p. 49) |
 | Energia e telecomunicações **não podem** ter alíquota acima da das operações em geral (seletividade adotada) | Tema 745 do STF (p. 7) |
 | Crédito só de insumo que **se incorpora** ao produto ou se consome na industrialização | REsp 889.414 do STJ (p. 42) |
 | Comerciante de **boa-fé** aproveita crédito de nota depois declarada inidônea, provada a compra | Súmula 509 do STJ e REsp 1.148.444 (p. 45) |
@@ -7536,7 +7536,7 @@ A **LEI COMPLEMENTAR** também **poderá** **instituir** um regime único d
 
 - a **arrecadação**, a **fiscalização** e a **cobrança** <mark style="background:rgba(255,0,0,0.25)">**poderão** ser compartilhadas</mark> pelos entes federados, adotado <mark style="background:#fff88f">**cadastro nacional único**</mark> de contribuintes.
 
-Características principais do Regime do Simples Nacional: ser facultativo; ser irretratável para todo o ano-calendário; abrange os seguintes tributos: IRPJ, CSLL, PIS/Pasep, Cofins, IPI, ICMS, ISS e a Contribuição para a Seguridade Social destinada à Previdência Social a cargo da pessoa jurídica (CPP);
+Características principais do Regime do Simples Nacional: ser facultativo; ser irretratável para todo o ano-calendário; abrange os seguintes tributos: IRPJ, CSLL, PIS/Pasep e Cofins (até 2026; desde 1º/01/2027, IBS e CBS, LC 214/2025), IPI, ICMS, ISS e a Contribuição para a Seguridade Social destinada à Previdência Social a cargo da pessoa jurídica (CPP);
 
 O Simples Nacional **NÃO é facultativo para Estados e Municípios**!!!
 
@@ -8035,7 +8035,7 @@ Mudança na relação de códigos *(art. 8º, §4º, p. 13)*:
 ### Dos Tributos e Contribuições (arts. 12 a 41 da LC nº 123/2006)
 - [x] status [dom:: 1] [peso:: 3] [prova:: 4] ✅ 2026-09-22
 
-**A ideia em uma frase:** no Simples, a empresa paga <mark style="background:#fff88f">oito tributos num documento só (DAS)</mark>, com uma alíquota que depende da receita dos 12 meses anteriores e do tipo de atividade.
+**A ideia em uma frase:** no Simples, a empresa paga <mark style="background:#fff88f">oito tributos num documento só (DAS; desde 1º/01/2027, IBS e CBS no lugar de PIS/Pasep e Cofins)</mark>, com uma alíquota que depende da receita dos 12 meses anteriores e do tipo de atividade.
 
 **Roteiro do trecho** *(leitura didática)*:
 
@@ -8048,7 +8048,7 @@ Mudança na relação de códigos *(art. 8º, §4º, p. 13)*:
 
 *Isenção do IR sobre lucros distribuídos (art. 14), MEI (arts. 18-A a 18-F), Presunção de Omissão de Receita (art. 34) e Processo Administrativo/Judicial (arts. 39 a 41) têm headings próprios logo abaixo — fora da ordem de artigo dentro deste bloco, que segue os temas da Res. CGSN 140, não a numeração da LC 123.*
 
->O Simples Nacional unifica **oito** tributos no documento único de arrecadação (Art. 13 da LC 123/06). São eles:
+>O Simples Nacional unifica **oito** tributos no documento único de arrecadação (Art. 13 da LC 123/06). São eles, até 31/12/2026 (desde 1º/01/2027 saem PIS/Pasep e Cofins e entram IBS e CBS, LC 214/2025, arts. 517 e 542, com a opção de apurar IBS e CBS pelo regime regular, LC 123, art. 13, § 9º):
 1. **IRPJ** (Renda)
 2. **CSLL** (Lucro Líquido)
 3. **PIS/Pasep**
@@ -9010,19 +9010,19 @@ Recolhimento e DAS *(arts. 40 a 45, p. 51–55)*:
 
 | Situação | Número |
 | --- | --- |
-| Limite anual de receita | R$ 81.000,00 |
-| Início de atividade | R$ 6.750,00 × meses, com a fração contada como mês inteiro |
+| Limite anual de receita | R$ 81.000,00 até 2026; R$ 110.000,00 em 2027 e R$ 140.000,00 desde 1º/01/2028 (LC 238/2026, com a ampliação condicionada à previsão da renúncia na LOA, art. 3º) |
+| Início de atividade | R$ 6.750,00 × meses até 2026; R$ 9.166,67 × meses em 2027 e R$ 11.666,67 × meses desde 2028 (LC 238/2026), com a fração contada como mês inteiro |
 | Transportador autônomo de cargas | R$ 251.600,00, com contribuição de 12% sobre o salário mínimo |
 | Excesso que muda a data do desenquadramento | até 20% ou acima de 20% |
 | Cancelamento automático | 12 meses consecutivos sem recolhimento ou declarações |
 
 - **Regime:** o MEI recolhe os tributos do Simples em <mark>valores fixos mensais, independentemente da receita bruta do mês</mark> (art. 18-A, caput).
-- **Quem é MEI** *(§1º)*: o empresário individual (art. 966 do Código Civil) ou o empreendedor rural que auferiu receita bruta, no ano-calendário anterior, de até <mark>R$ 81.000,00</mark>, seja optante do Simples Nacional e não esteja impedido. O PDF do Planalto traz o texto antigo (R$ 60 mil) e o novo lado a lado: vale <mark>R$ 81 mil</mark>.
+- **Quem é MEI** *(§1º)*: o empresário individual (art. 966 do Código Civil) ou o empreendedor rural que auferiu receita bruta, no ano-calendário anterior, de até <mark>R$ 81.000,00</mark>, seja optante do Simples Nacional e não esteja impedido. O PDF do Planalto traz o texto antigo (R$ 60 mil) e o novo lado a lado: vale <mark>R$ 81 mil</mark> até 2026. Pela LC 238/2026, R$ 110 mil em 2027 e R$ 140 mil desde 1º/01/2028 (ampliação condicionada à LOA, art. 3º).
 - **Vedações da sistemática (§4º):** I (atividade tributada pelos Anexos V ou VI, salvo atividade isolada autorizada pelo CGSN); II (<mark>mais de um estabelecimento</mark>); III (participa de outra empresa como titular, sócio ou administrador); IV (empregado, **revogado** em 2016); V (<mark>constituído na forma de startup</mark>, LC 167/2019).
 - **Extrativista** *(§4º-A)*: observadas as demais condições, <mark>pode optar</mark> o empresário individual que exerça **comercialização e processamento de produtos de natureza extrativista**.
 - **Empresa contratante de serviço do MEI** *(art. 18-B)*: quem contrata o MEI para <mark>hidráulica, eletricidade, pintura, alvenaria, carpintaria ou manutenção/reparo de veículos</mark> mantém a obrigação de recolher a contribuição previdenciária sobre contribuinte individual (Lei 8.212/91, art. 22, III e §1º) e cumprir as obrigações acessórias dessa contratação. ⚠️ Isso **não se aplica** havendo elementos de vínculo empregatício — aí a contratante responde por todas as obrigações trabalhistas, tributárias e previdenciárias normais (§2º).
-- **Empregado** *(art. 18-C, caput)*: pode ser MEI quem tiver <mark>um único empregado</mark> que receba <mark>exclusivamente 1 salário mínimo ou o piso da categoria</mark>.
-- **Obrigações do MEI com empregado** *(art. 18-C, §§1º e 2º)*: deve <mark>reter e recolher a contribuição previdenciária</mark> do segurado a seu serviço e prestar informações ao CGSN, além de recolher <mark>3%</mark> sobre o salário de contribuição (contribuição do art. 13, VI, a CPP). Em afastamento legal do único empregado, pode contratar outro, inclusive por prazo determinado, até cessar o afastamento.
+- **Empregado** *(art. 18-C, caput)*: pode ser MEI quem tiver até 2 empregados (um só até 31/12/2026; LC 238/2026) que recebam <mark>exclusivamente 1 salário mínimo ou o piso da categoria</mark>.
+- **Obrigações do MEI com empregado** *(art. 18-C, §§1º e 2º)*: deve <mark>reter e recolher a contribuição previdenciária</mark> do segurado a seu serviço e prestar informações ao CGSN, além de recolher <mark>3%</mark> sobre o salário de contribuição (contribuição do art. 13, VI, a CPP). Em afastamento legal de qualquer empregado, pode contratar em número equivalente ao dos afastados, inclusive por prazo determinado, até cessar o afastamento.
 - **IPTU favorecido ao MEI residencial** *(art. 18-D)*: o município deve aplicar ao MEI que exerce a atividade <mark>na própria residência</mark> a menor alíquota de IPTU vigente na localidade, seja ela a residencial ou a comercial, sem prejuízo de isenção ou imunidade já existente.
 - **Opção** *(§5º, I)*: <mark>irretratável para todo o ano-calendário</mark>.
 - **Natureza** *(art. 18-E)*: política pública de <mark>formalização de pequenos empreendimentos</mark> e inclusão social e previdenciária; a formalização <mark>não tem caráter eminentemente econômico ou fiscal</mark> (§1º).
@@ -9030,8 +9030,8 @@ Recolhimento e DAS *(arts. 40 a 45, p. 51–55)*:
 
 **LC 123/2006: valores fixos, limites e desenquadramento do MEI (art. 18-A, §§2º a 12, 15, 15-A e 17)**
 
-- **Limite no início de atividade** *(§2º, p. 2)*: <span class="g-num">R$ 6.750,00</span> multiplicados pelo número de meses entre o início da atividade e o fim do ano-calendário, contada a fração de mês como mês inteiro.
-- **Valores fixos mensais** *(§3º, V)*: o MEI com receita anual até R$ 81.000,00 recolhe a soma de <span class="g-num">R$ 45,65</span> (contribuição previdenciária do inciso IV) + <span class="g-num">R$ 1,00</span> de ICMS, se contribuinte do ICMS, + <span class="g-num">R$ 5,00</span> de ISS, se contribuinte do ISS. O valor da alínea "a" é reajustado na mesma data dos benefícios do RGPS, mantendo a equivalência com a contribuição do art. 21, §2º da Lei 8.212/1991 (§11).
+- **Limite no início de atividade** *(§2º, p. 2)*: <span class="g-num">R$ 6.750,00</span> (R$ 9.166,67 em 2027 e R$ 11.666,67 desde 2028, LC 238/2026) multiplicados pelo número de meses entre o início da atividade e o fim do ano-calendário, contada a fração de mês como mês inteiro.
+- **Valores fixos mensais** *(§3º, V)*: até 31/12/2026, o MEI recolhe a soma de R$ 45,65 (contribuição previdenciária do inciso IV) + R$ 1,00 de ICMS, se contribuinte do ICMS, + R$ 5,00 de ISS, se contribuinte do ISS. Desde 1º/01/2027 (LC 214/2025, arts. 517 e 542), as parcelas de R$ 1,00 e R$ 5,00 dão lugar aos valores do Anexo VII da LC 123: IBS e CBS (alínea "d") e ICMS e ISS (alínea "e"). O valor da alínea "a" é reajustado na mesma data dos benefícios do RGPS, mantendo a equivalência com a contribuição do art. 21, §2º da Lei 8.212/1991 (§11).
 - **O que não vale na vigência da opção** *(§3º, I a III e VI)*: não se aplicam o §18 do art. 18 (valores fixos de ICMS e ISS), a redução do §20 do art. 18 nem qualquer dedução na base de cálculo, nem as isenções específicas estaduais ou municipais para ME/EPP que abranjam a faixa até o limite; o MEI tem <mark style="background:#fff88f">isenção dos tributos dos incisos I a VI do art. 13</mark> (IRPJ, IPI, CSLL, Cofins, PIS/Pasep e CPP), ressalvado o art. 18-C.
 - **Efeitos da opção** *(§5º, I a III)*: <mark style="background:rgba(255,0,0,0.25)">irretratável para todo o ano-calendário</mark>, no início do ano com efeitos de 1º de janeiro, ou desde o início de atividade nas condições do ato do CGSN.
 - **Desenquadramento** *(§§6º a 10)*: de ofício ou por comunicação do MEI à RFB (§6º). Comunicação (§7º): (I) **por opção**, no início do ano-calendário, com efeitos de 1º de janeiro; (II) **obrigatória** se incorrer em alguma vedação do §4º, até o último dia útil do mês seguinte, com efeitos a partir do <span class="g-prazo">mês subsequente</span> à situação; (III) **obrigatória** se exceder o limite do §1º: até <span class="g-num">20%</span>, efeitos em 1º de janeiro do ano seguinte; acima de <span class="g-num">20%</span>, <span class="g-comp">retroativos a 1º de janeiro</span> do ano do excesso; (IV) o mesmo para o limite do §2º (início de atividade), com retroação ao início de atividade acima de 20%. Sem a comunicação, o desenquadramento é de ofício (§8º). O desenquadrado passa a recolher pela regra geral do Simples (§9º). No excesso de até 20%, recolhe-se a diferença sem acréscimos, em parcela única, com a apuração de janeiro do ano seguinte (§10).
@@ -9052,13 +9052,13 @@ Recolhimento e DAS *(arts. 40 a 45, p. 51–55)*:
 > **A ideia em uma frase:** o MEI é um regime pequeno e fixo; as vedações do §4º barram estrutura (mais de um estabelecimento, startup, sócio em outra empresa), o empregado só entra dentro de uma regra estrita, e há dois desvios do padrão que a banca adora testar: o transportador de cargas (limite e alíquota maiores) e a empresa que contrata o MEI (que não se livra sozinha do INSS).
 >
 > **Passo a passo:**
-> 1. Receita: até **R$ 81 mil** no ano anterior, sem confundir com o limite antigo ou com o da ME (R$ 360 mil) — **exceto** o transportador autônomo de cargas, que vai a **R$ 251.600** (art. 18-F).
+> 1. Receita: até **R$ 81 mil** no ano anterior (**R$ 110 mil** em 2027 e **R$ 140 mil** desde 2028, LC 238/2026), sem confundir com o limite antigo ou com o da ME (R$ 360 mil) — **exceto** o transportador autônomo de cargas, que vai a **R$ 251.600** (art. 18-F).
 > 2. Estrutura: **um** estabelecimento, sem participar de outra empresa, **nunca startup**.
-> 3. Empregado: **um só**, com **1 salário mínimo ou o piso**, e o MEI recolhe **3%** de CPP sobre ele; dois empregados ou salário maior tira o MEI.
+> 3. Empregado: **até dois** desde 1º/01/2027 (**um só** até 2026; LC 238/2026), com **1 salário mínimo ou o piso**, e o MEI recolhe **3%** de CPP sobre ele; três empregados (dois, até 2026) ou salário maior tira o MEI.
 > 4. Extrativista pode; a atividade tributada pelos Anexos V ou VI, não.
 > 5. Quem contrata o MEI para hidráulica, elétrica, pintura, alvenaria, carpintaria ou conserto de veículo **não fica livre do INSS** por isso — só fica livre se não houver vínculo de emprego disfarçado.
 >
-> **O erro clássico:** trocar o limite (R$ 180 mil, das questões CEBRASPE SEFAZ AC 2024), dizer que o MEI é "lucro presumido" (é optante do Simples) ou tratar startup como permitida (VUNESP Pref SP 2023); confundir o limite geral do MEI (R$ 81 mil) com o do transportador autônomo de cargas (R$ 251.600, art. 18-F); e achar que a empresa contratante do MEI (art. 18-B) está sempre livre de obrigação previdenciária. Também erra quem descreve o MEI como política de "pequenos e médios empresários" com caráter "eminentemente fiscal": o art. 18-E diz o contrário.
+> **O erro clássico:** trocar o limite (R$ 180 mil, das questões CEBRASPE SEFAZ AC 2024), dizer que o MEI é "lucro presumido" (é optante do Simples) ou tratar startup como permitida (VUNESP Pref SP 2023); confundir o limite geral do MEI (R$ 81 mil até 2026; R$ 110 mil em 2027, LC 238/2026) com o do transportador autônomo de cargas (R$ 251.600, art. 18-F); e achar que a empresa contratante do MEI (art. 18-B) está sempre livre de obrigação previdenciária. Também erra quem descreve o MEI como política de "pequenos e médios empresários" com caráter "eminentemente fiscal": o art. 18-E diz o contrário.
 
 > [!tip]- Lupa: a mecânica do desenquadramento do MEI
 > **A ideia em uma frase:** o MEI sai da sistemática de valores fixos por três portas (opção, vedação nova, excesso de receita) e o momento dos efeitos depende da porta e do tamanho do excesso.
@@ -9090,7 +9090,7 @@ Recolhimento e DAS *(arts. 40 a 45, p. 51–55)*:
 > [!quote]- Texto literal: Art. 18-A (caput, §1º, §4º e §4º-A), Art. 18-B, Art. 18-C (caput e §§1º e 2º), Art. 18-D, Art. 18-E e Art. 18-F (LC 123/2006, p. 1-2)
 > Art. 18-A. O Microempreendedor Individual - MEI poderá optar pelo recolhimento dos impostos e contribuições abrangidos pelo Simples Nacional <mark>em valores fixos mensais, <span class="g-cond">independentemente da receita bruta</span> por ele auferida no mês</mark>, na forma prevista neste artigo.
 >
-> § 1º Para os efeitos desta Lei Complementar, considera-se MEI o empresário individual que se enquadre na definição do art. 966 da Lei nº 10.406, de 10 de janeiro de 2002 - Código Civil, ou o empreendedor que exerça as atividades de industrialização, comercialização e prestação de serviços no âmbito rural, que tenha auferido receita bruta, no <span class="g-prazo">ano-calendário anterior</span>, de até <mark><span class="g-num">R$ 81.000,00 (oitenta e um mil reais)</span></mark>, que seja optante pelo Simples Nacional e que não esteja impedido de optar pela sistemática prevista neste artigo.
+> § 1º Para os efeitos desta Lei Complementar, considera-se MEI quem tenha auferido receita bruta, no ano-calendário anterior, de até R$ 81.000,00 (oitenta e um mil reais), que seja optante pelo Simples Nacional e que não esteja impedido de optar pela sistemática prevista neste artigo, e seja empresário individual que se enquadre na definição do art. 966 da Lei nº 10.406, de 10 de janeiro de 2002 (Código Civil), ou o empreendedor que exerça: I - as atividades de que trata o § 4º-A deste artigo; II - as atividades de que trata o § 4º-B deste artigo estabelecidas pelo CGSN; e III - as atividades de industrialização, comercialização e prestação de serviços no âmbito rural. (Redação dada pela LC 188/2021; limite de R$ 110.000,00 em 2027 e de R$ 140.000,00 desde 2028, LC 238/2026)
 >
 > § 4º <span class="g-cond">Não poderá optar</span> pela sistemática de recolhimento prevista no caput deste artigo o MEI:
 > I - cuja atividade seja tributada na forma dos Anexos V ou VI desta Lei Complementar, <span class="g-cond">salvo</span> autorização relativa a exercício de atividade isolada na forma regulamentada pelo CGSN; (Redação dada pela Lei Complementar nº 147, de 2014)
@@ -9105,7 +9105,7 @@ Recolhimento e DAS *(arts. 40 a 45, p. 51–55)*:
 > § 1º Aplica-se o disposto neste artigo <span class="g-cond">exclusivamente</span> em relação ao MEI que for contratado para prestar serviços de hidráulica, eletricidade, pintura, alvenaria, carpintaria e de manutenção ou reparo de veículos.
 > § 2º O disposto no caput e no § 1º <span class="g-cond">não se aplica</span> quando presentes os <mark>elementos da relação de emprego</mark>, ficando a contratante sujeita a todas as obrigações dela decorrentes, inclusive trabalhistas, tributárias e previdenciárias.
 >
-> Art. 18-C. Observado o disposto no caput e nos §§ 1º a 25 do art. 18-A desta Lei Complementar, poderá enquadrar-se como MEI o empresário individual ou o empreendedor que exerça as atividades de industrialização, comercialização e prestação de serviços no âmbito rural que possua <span class="g-num">um único empregado</span> que receba <span class="g-cond">exclusivamente</span> um salário mínimo ou o piso salarial da categoria profissional. (Redação dada pela Lei Complementar nº 155, de 2016)
+> Art. 18-C. Observado o disposto no caput e nos §§ 1º a 25 do art. 18-A desta Lei Complementar, poderá enquadrar-se como MEI o empresário individual ou o empreendedor que exerça as atividades de industrialização, comercialização e prestação de serviços no âmbito rural que possua até 2 (dois) empregados que recebam exclusivamente 1 (um) salário mínimo ou o piso salarial da categoria profissional. (Redação dada pela LC 238/2026, efeitos desde 1º/01/2027; até 2026, um único empregado)
 > § 1º Na hipótese referida no caput, o MEI:
 > I - deverá <mark>reter e recolher</mark> a contribuição previdenciária relativa ao segurado a seu serviço na forma da lei, observados prazo e condições estabelecidos pelo CGSN;
 > II - é obrigado a prestar informações relativas ao segurado a seu serviço, na forma estabelecida pelo CGSN; e
@@ -9122,7 +9122,7 @@ Recolhimento e DAS *(arts. 40 a 45, p. 51–55)*:
 > II - o limite será de <span class="g-num">R$ 20.966,67</span> (vinte mil, novecentos e sessenta e seis reais e sessenta e sete centavos) multiplicados pelo número de meses compreendidos entre o início da atividade e o final do respectivo ano-calendário, consideradas as frações de meses como um mês inteiro, no caso de início de atividades de que trata o § 2º do art. 18-A desta Lei Complementar;
 > III - o valor mensal da contribuição de que trata o inciso X do § 1º do art. 13 desta Lei Complementar corresponderá ao valor resultante da aplicação da alíquota de <span class="g-num">12% (doze por cento)</span> sobre o salário-mínimo mensal.
 
-> [!quote]- Texto literal: Art. 18-A, §§2º, 3º, 5º a 12, 15, 15-A e 17 (LC 123/2006, p. 2)
+> [!quote]- Texto literal: Art. 18-A, §§2º, 3º, 5º a 12, 15, 15-A e 17 (LC 123/2006, p. 2), redação até 31/12/2026: §§ 2º e 3º, V, alterados pelas LCs 214/2025 e 238/2026
 > § 2º No caso de início de atividades, o limite de que trata o § 1º será de <span class="g-num">R$ 6.750,00</span> (seis mil, setecentos e cinquenta reais) multiplicados pelo número de meses compreendido entre o início da atividade e o final do respectivo ano-calendário, consideradas as frações de meses como um mês inteiro. (Redação dada pela Lei Complementar nº 155, de 2016)
 > § 3º Na vigência da opção pela sistemática de recolhimento prevista no caput deste artigo:
 > I - não se aplica o disposto no § 18 do art. 18 desta Lei Complementar;
@@ -9188,7 +9188,7 @@ Recolhimento e DAS *(arts. 40 a 45, p. 51–55)*:
 > [!tip]- Lupa de prova: MEI rural e empregado
 > **O padrão:** regra certa do MEI com um requisito a mais. (padrão de 1 prova, não confirmado)
 > **A armadilha:** "desde que **não tenha empregados**".
-> **Como resolver:** desconfie da condição acrescentada: MEI pode ter um empregado.
+> **Como resolver:** desconfie da condição acrescentada: MEI pode ter empregado (um até 2026; até dois desde 1º/01/2027, LC 238/2026).
 
 > [!info]- Ponte
 > - [[P2 - Direito Tributário#Do MEI (Res. CGSN 140, arts. 100 a 120)]]: onde a nota trata do MEI pela Res. CGSN 140 (opção, desenquadramento e obrigações).
@@ -9271,7 +9271,7 @@ Recolhimento e DAS *(arts. 40 a 45, p. 51–55)*:
 
 - **Regularidade fiscal e trabalhista** *(arts. 42 e 43)*: só é exigida para <mark>assinatura do contrato</mark>. Na licitação a ME/EPP <mark>deve apresentar toda a documentação, mesmo com restrição</mark>, e <mark>pode participar</mark>. Havendo restrição, tem <mark>5 dias úteis</mark> (a partir de ser declarada vencedora), prorrogáveis por igual período, para regularizar, pagar ou parcelar o débito e emitir certidões. Sem regularizar, decai do direito à contratação (§2º).
 - **Empate ficto** *(art. 44)*: preferência de contratação como critério de desempate. Empate é proposta <mark>igual ou até 10% superior</mark> à mais bem classificada (§1º); no **pregão**, <mark>até 5%</mark> (§2º).
-- **Licitações direcionadas** *(art. 48, com a redação da LC 147/2014)*: a administração <mark>deverá</mark> realizar processo licitatório <mark>exclusivo para ME/EPP nos itens de até R$ 80.000,00</mark> (I); <mark>poderá</mark> exigir **subcontratação** de ME/EPP nas obras e serviços (II); e <mark>deverá</mark> estabelecer **cota de até 25%** do objeto em bens de natureza divisível (III). O §3º permite prioridade a ME/EPP local ou regional, até 10% do melhor preço válido.
+- **Licitações direcionadas** *(art. 48, com a redação da LC 147/2014)*: a administração <mark>deverá</mark> realizar processo licitatório <mark>exclusivo para ME/EPP nos itens de até R$ 80.000,00</mark> até 2026 e, desde 1º/01/2027, até o limite do art. 75, I, da Lei 14.133/2021 (I, redação da LC 238/2026); o novo inciso IV permite licitação exclusiva para MEI até a metade do limite do art. 75, II; <mark>poderá</mark> exigir **subcontratação** de ME/EPP nas obras e serviços (II); e <mark>deverá</mark> estabelecer **cota de até 25%** do objeto em bens de natureza divisível (III). O §3º permite prioridade a ME/EPP local ou regional, até 10% do melhor preço válido.
 - **Quando o tratamento não se aplica** *(art. 49)*: não há mínimo de <span class="g-num">**3 fornecedores**</span> competitivos ME/EPP local ou regionalmente; o tratamento não for vantajoso para a administração ou causar prejuízo ao conjunto do objeto; a licitação for <mark style="background:#fff88f">dispensável ou inexigível</mark> (nos termos da lei de licitações).
 - **Cédula de crédito microempresarial** *(art. 46)*: a ME/EPP titular de direitos creditórios decorrentes de <mark>empenhos liquidados</mark> por órgãos e entidades da União, Estados, DF e Municípios <mark>não pagos em até 30 dias</mark> da liquidação pode emitir a cédula.
 - ⚠️ O PDF marca os arts. 42 a 49 com "Vide Lei nº 14.133/2021": a Lei de Licitações atual convive com essas regras.
@@ -9289,7 +9289,7 @@ Recolhimento e DAS *(arts. 40 a 45, p. 51–55)*:
 > Art. 46. A microempresa e a empresa de pequeno porte titular de direitos creditórios decorrentes de empenhos liquidados por órgãos e entidades da União, Estados, Distrito Federal e Município <mark>não pagos em até <span class="g-prazo">30 (trinta) dias</span></mark> contados da data de liquidação poderão emitir <mark>cédula de crédito microempresarial</mark>.
 >
 > Art. 48. Para o cumprimento do disposto no art. 47 desta Lei Complementar, a administração pública: (Redação dada pela Lei Complementar nº 147, de 2014)
-> I - deverá realizar processo licitatório destinado <span class="g-cond">exclusivamente</span> à participação de microempresas e empresas de pequeno porte nos itens de contratação cujo valor seja de até <mark><span class="g-num">R$ 80.000,00 (oitenta mil reais)</span></mark>;
+> I - deverá realizar processo licitatório destinado <span class="g-cond">exclusivamente</span> à participação de microempresas e empresas de pequeno porte nos itens de contratação cujo valor seja de até <mark><span class="g-num">R$ 80.000,00 (oitenta mil reais)</span></mark>; [redação até 31/12/2026; a LC 238/2026 passa a remeter ao limite do art. 75, I, da Lei 14.133/2021]
 > II - <span class="g-cond">poderá</span>, em relação aos processos licitatórios destinados à aquisição de obras e serviços, exigir dos licitantes a <mark>subcontratação</mark> de microempresa ou empresa de pequeno porte;
 > III - <span class="g-cond">deverá</span> estabelecer, em certames para aquisição de bens de natureza divisível, <mark>cota de até <span class="g-num">25% (vinte e cinco por cento)</span></mark> do objeto para a contratação de microempresas e empresas de pequeno porte.
 
@@ -9629,7 +9629,7 @@ Condições gerais *(art. 46, p. 55–56)*:
 - **Documentos fiscais** *(art. 59, p. 61–64)*: os autorizados pelos entes federados onde há estabelecimento ou os emitidos por sistema nacional informatizado, sem custo, quando disponível no Portal. Serviços sujeitos a ISS: Nota Fiscal de Serviços do Município/DF (§1º). A utilização exige a <mark>inutilização dos campos de base de cálculo e imposto destacado</mark> e as expressões "DOCUMENTO EMITIDO POR ME OU EPP OPTANTE PELO SIMPLES NACIONAL" e "NÃO GERA DIREITO A CRÉDITO FISCAL DE IPI" (§4º). Se o estabelecimento está <mark>impedido</mark> de recolher ICMS/ISS pelo Simples (sublimite, art. 12), <mark>não se inutilizam</mark> os campos e a expressão é outra (§5º).
 - **Vedação de exigências adicionais** *(art. 64, p. 67)*: RFB, Estados, DF e Municípios <mark>não podem</mark> instituir obrigações acessórias ou exigências adicionais e unilaterais além das previstas na Resolução e atendidas pelo Portal. Exceções do §1º: programas de cidadania fiscal, norma publicada até 31/3/2014, procedimento administrativo fiscal, SCANC e informações do Fundo de Combate à Pobreza.
 - **Escrituração fiscal digital** *(art. 65, p. 68–69)*: só pode ser exigida se as informações forem <mark>pré-escrituradas pelo ente</mark>, o programa for <mark>gratuito</mark> e houver <mark>dispensa de certificação digital</mark> (salvo art. 79). ⚠️ Exceção: se a EPP <mark>ultrapassou o sublimite</mark> do Estado/DF, o Sped pode ser exigido, em perfil que não exija apuração de tributos (art. 64, §4º, I; art. 65, §4º).
-- **Contabilidade** *(art. 71, p. 70)*: a ME/EPP <mark>pode</mark> adotar contabilidade simplificada; o empresário individual com receita bruta anual de até <mark>R$ 81.000,00</mark> tem a dispensa do art. 1.179, §2º, do Código Civil.
+- **Contabilidade** *(art. 71, p. 70)*: a ME/EPP <mark>pode</mark> adotar contabilidade simplificada; o empresário individual com receita bruta anual de até <mark>o limite do MEI (R$ 81.000,00 até 2026; R$ 110.000,00 em 2027, LC 238/2026)</mark> tem a dispensa do art. 1.179, §2º, do Código Civil.
 - **Declaração Eletrônica de Serviços** *(art. 74, p. 71–72)*: obrigatória <span class="g-cond">quando exigida pelo Município ou DF</span>; o Município que adotou NFS-e deve adotar medidas para revogá-la (art. 64, §4º, II).
 - **Certificação digital** *(art. 79, p. 74)*: a ME/EPP <mark>poderá</mark> ser obrigada ao certificado para GFIP/FGTS/eSocial (empresa com empregado), documento fiscal eletrônico exigido por Confaz ou Município, informações de ICMS do art. 76 e informações sobre recursos no exterior; para as demais obrigações, códigos de acesso. Com até 1 empregado, o eSocial pode ser cumprido com código de acesso online.
 - **Registro dos valores a receber** *(regime de caixa)*: ver arts. 77 e 78 na seção "Dos Tributos e Contribuições".
@@ -9920,13 +9920,13 @@ Multas por declaração e comunicação *(arts. 97-A, 98 e 99)*:
 
 | Aspecto | MEI comum | Transportador autônomo de cargas |
 | --- | --- | --- |
-| Limite anual de receita bruta | <mark>R$ 81.000,00</mark> | <mark>R$ 251.600,00</mark> |
-| Início de atividade | R$ 6.750,00 × meses (fração conta como mês) | R$ 20.966,67 × meses |
+| Limite anual de receita bruta | <mark>R$ 81.000,00</mark> até 2026; R$ 110.000,00 em 2027 e R$ 140.000,00 desde 1º/01/2028 (LC 238/2026, com a ampliação condicionada à previsão da renúncia na LOA, art. 3º) | <mark>R$ 251.600,00</mark> |
+| Início de atividade | R$ 6.750,00 × meses até 2026; R$ 9.166,67 × meses em 2027 e R$ 11.666,67 × meses desde 2028 (LC 238/2026) (fração conta como mês) | R$ 20.966,67 × meses |
 | Contribuição previdenciária (Simei) | <mark>5%</mark> do limite mínimo mensal do salário de contribuição | <mark>12%</mark> |
-| ICMS / ISS (se contribuinte) | R$ 1,00 / R$ 5,00 | R$ 1,00 / R$ 5,00 |
+| ICMS / ISS (se contribuinte), até 2026; desde 1º/01/2027, IBS, CBS, ICMS e ISS nos valores do Anexo VII da LC 123 (LC 214/2025, art. 517) | R$ 1,00 / R$ 5,00 | R$ 1,00 / R$ 5,00 |
 
 - MEI é o empresário individual do art. 966 do Código Civil (ou o empreendedor) optante pelo Simples que exerce, de forma <mark>independente e exclusiva</mark>, apenas as ocupações do <mark>Anexo XI</mark>. É modalidade de microempresa (§5º).
-- ⚠️ É <mark>vedado</mark> ao MEI: ocupação fora do Anexo XI; mais de um estabelecimento; participar de outra empresa como titular, sócio ou administrador; constituir-se como startup; contratar <mark>mais de um empregado</mark>; cessão ou locação de mão de obra (§1º-C).
+- ⚠️ É <mark>vedado</mark> ao MEI: ocupação fora do Anexo XI; mais de um estabelecimento; participar de outra empresa como titular, sócio ou administrador; constituir-se como startup; contratar <mark>mais de um empregado</mark> (mais de dois desde 1º/01/2027, LC 238/2026; a Resolução transcrita ainda traz um); cessão ou locação de mão de obra (§1º-C).
 - Não pode guardar, cumulativamente, com o contratante, relação de <mark>pessoalidade, subordinação e habitualidade</mark>, sob pena de exclusão do Simples (§4º). O **profissional-parceiro** conta como receita a **totalidade da cota-parte** recebida; o **salão-parceiro não pode ser MEI** (§§6º e 7º).
 - Se o transportador exerce ocupação permitida ao Simei fora da tabela B do Anexo XI, passam a valer os limites do caput e do §1º (MEI comum) e a contribuição de <span class="g-num">5%</span> (art. 101, I, "b") (§1º-B).
 
@@ -9940,7 +9940,7 @@ Multas por declaração e comunicação *(arts. 97-A, 98 e 99)*:
 
 **Empregado do MEI** *(arts. 105 e 105-A, p. 105–106)*
 
-- O MEI pode ter <mark>um único empregado</mark> que receba exclusivamente <mark>1 salário mínimo</mark> ou o piso da categoria. Nesse caso, retém e recolhe a contribuição do segurado, presta as informações e recolhe a CPP à alíquota de <mark>3%</mark> sobre o salário de contribuição (§1º). No afastamento legal do empregado, pode contratar outro até cessar o afastamento (§2º).
+- O MEI pode ter até dois empregados desde 1º/01/2027 (LC 238/2026; um único até 2026 e no texto da Resolução) que recebam exclusivamente <mark>1 salário mínimo</mark> ou o piso da categoria. Nesse caso, retém e recolhe a contribuição do segurado, presta as informações e recolhe a CPP à alíquota de <mark>3%</mark> sobre o salário de contribuição (§1º). No afastamento legal do empregado, pode contratar outro até cessar o afastamento (§2º).
 - Não entram no limite: horas extras, adicionais de insalubridade, periculosidade e trabalho noturno e demais direitos inerentes à jornada. ⚠️ <mark>Violam</mark> o limite: gratificações, gorjetas, percentagens, abonos e outras remunerações de caráter variável (§§3º e 4º).
 - Obrigações e FGTS pelo **eSocial**, com **DAE** pago até o <mark>dia 20</mark> do mês subsequente; FGTS de rescisão até o <mark>décimo dia</mark> após a rescisão. ⚠️ Sem expediente bancário, o DAE vence no <mark>dia útil imediatamente ANTERIOR</mark> (art. 105-A, §4º), ao contrário do DAS, que vai para o dia útil **posterior** (art. 40, §3º).
 
@@ -10054,7 +10054,7 @@ Multas por declaração e comunicação *(arts. 97-A, 98 e 99)*:
 > **A ideia em uma frase:** o Simei é só a forma de pagar valor fixo; sair dele em regra devolve o contribuinte à regra geral do Simples Nacional, e o tamanho do excesso de receita define quando e como se paga a diferença.
 >
 > **Passo a passo:**
-> 1. Compare a receita do ano com o limite (R$ 81 mil, ou o proporcional no início de atividade) e calcule 20% dele.
+> 1. Compare a receita do ano com o limite (R$ 81 mil até 2026 e R$ 110 mil em 2027 (LC 238/2026), ou o proporcional no início de atividade) e calcule 20% dele.
 > 2. Excesso **até 20%**: comunica até o último dia útil do mês seguinte ao excesso; efeitos em 1º de janeiro do ano seguinte; paga a diferença **sem acréscimos** no DAS de janeiro (art. 115, §8º).
 > 3. Excesso **acima de 20%**: comunica no mesmo prazo; efeitos **retroativos** (1º de janeiro do ano do excesso; no início de atividade, ao início); informa as receitas mensais no PGDAS-D e paga a diferença **com acréscimos** (§9º).
 > 4. Em ambos os casos o MEI continua no Simples pela regra geral, salvo se também for excluído (§§1º, 6º e 7º).
@@ -10443,7 +10443,7 @@ Para **promover a ação de execução fiscal**, são necessários **dois requis
     
 
 
-🚨 O **interesse de agir não se presume ausente** só pelo valor diminuto da execução — a arrecadação tributária sustenta o financiamento do Estado, e lei que autoriza a não inscrição ou o não ajuizamento de débitos de pequeno valor não pode ser aplicada a Município, sob pena de violar sua competência tributária. (STF, RE 591033, Rel. Min. Ellen Gracie, Repercussão Geral)
+🚨 O **interesse de agir não se presume ausente** só pelo valor diminuto da execução — a arrecadação tributária sustenta o financiamento do Estado, e lei que autoriza a não inscrição ou o não ajuizamento de débitos de pequeno valor não pode ser aplicada a Município, sob pena de violar sua competência tributária. (STF, RE 591033, Rel. Min. Ellen Gracie, Repercussão Geral). ⚠️ Desde 19/12/2023, ler com o **Tema 1.184** (RE 1.355.208): é legítima a extinção de execução fiscal de baixo valor por falta de interesse de agir, pela eficiência administrativa, respeitada a competência de cada ente; antes de ajuizar, exige-se tentativa de conciliação ou solução administrativa e protesto do título, salvo ineficiência comprovada.
 
 ### 2.5. Procedimento da Execução Fiscal
 - [ ] status [dom:: 3] [peso:: 3]
@@ -10644,7 +10644,7 @@ Com o arquivamento, retoma-se a contagem do prazo prescricional, findo o qual o 
 > **Erro clássico:** a banca condiciona o início da contagem ao *despacho de arquivamento*. Errado: o fluxo é automático após o ano de suspensão (Súmula 314 do STJ e Tema 390 do STF).
 
 > [!info]- Ponte
-> - [[P2 - Direito Tributário#1.3. Inscrição em Dívida Ativa e Suspensão da Prescrição]]: outra suspensão distinta — a inscrição em dívida ativa suspende a prescrição por 180 dias (CTN, art. 201, § 3º); o art. 40 da LEF suspende por 1 ano no curso da execução.
+> - [[P2 - Direito Tributário#1.3. Inscrição em Dívida Ativa e Suspensão da Prescrição]]: outra suspensão distinta — a inscrição em dívida ativa suspende a prescrição por 180 dias (LEF, art. 2º, § 3º; para o STJ, só na dívida não tributária); o art. 40 da LEF suspende por 1 ano no curso da execução.
 > - **Súmula 314 do STJ** (já registrada acima): condensa a regra da prescrição quinquenal intercorrente após 1 ano de suspensão.
 
 
@@ -10688,7 +10688,7 @@ A penhora online está prevista no art. 185-A do CTN, acrescentado pela LC 118/2
 ### 2.7. ADPF 357: O Concurso de Preferência Entre os Entes Políticos
 - [ ] status [dom:: 3] [peso:: 3]
 
-Em junho de 2021, o STF decidiu pela **não recepção** do art. 29 da LEF e do art. 187 do CTN pela Constituição Federal de 1988, que estabeleciam a preferência da União sobre os demais entes federativos.
+Em junho de 2021, o STF decidiu pela **não recepção** do **parágrafo único** do art. 29 da LEF e do **parágrafo único** do art. 187 do CTN pela Constituição Federal de 1988, que estabeleciam a preferência da União sobre os demais entes federativos.
 
 ❗ O Supremo também cancelou a Súmula 563 que tratava do concurso de preferência entre os entes federados.
 
@@ -11113,7 +11113,7 @@ A **eficácia** da medida cautelar fiscal **cessa** (art. 13):
 [[MATERIAL/JURISPRUDENCIAS/Resumo-Jurisprudencia-D.-Tributario-Fiscal-4.0-V1.0.pdf|Resumo-Jurisprudencia-D.-Tributario-Fiscal-4.0-V1.0]]
 Súmulas Vinculantes de Direito Tributário (as 15 do resumo): [[Sumulas Vinculantes - Direito Tributario]]
 **Súmula nº 554 do Superior Tribunal de Justiça (STJ)**
-"**Na hipótese de sucessão empresarial, <mark style="background:rgba(255,0,0,0.25)">a responsabilidade da sucessora abrange as multas moratórias e punitivas a ela aplicadas no período anterior à sucessão.</mark>**" 
+"**Na hipótese de sucessão empresarial, <mark style="background:rgba(255,0,0,0.25)">a responsabilidade da sucessora abrange não apenas os tributos devidos pela sucedida, mas também as multas moratórias ou punitivas referentes a fatos geradores ocorridos até a data da sucessão.</mark>**" 
 
 - #jurisprudencia
 > Súmula STJ nº 653: **O pedido de parcelamento fiscal, <mark style="background:rgba(255,0,0,0.25)">ainda que indeferido</mark>, interrompe o prazo prescricional**, pois caracteriza confissão extrajudicial do débito.  [[#Decadência e prescrição (arts. 173 e 174)]]

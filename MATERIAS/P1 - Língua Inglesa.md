@@ -563,7 +563,7 @@ cssclasses:
 
 | Contáveis | Incontáveis | Contáveis e incontáveis |
 |---|---|---|
-| `a large number of foreigners` · `a great number of houses` · `a lot of kids` · `many soldiers` · `many books` · `a few days` | `a bit of flour` · `a great deal of meat` · `a little vinegar` · `much wine` · `much juice` · `a large amount of energy` | `a lack of water` / `lack of books` · `a lot of governments` · `plenty of signs` / `plenty of exercise` · `most of the water` / `most homes` · `none/no sugar` / `no/none student` · `lots of knowledge/of books` · `some water/visitors` · `any help/rooms` |
+| `a large number of foreigners` · `a great number of houses` · `a lot of kids` · `many soldiers` · `many books` · `a few days` | `a bit of flour` · `a great deal of meat` · `a little vinegar` · `much wine` · `much juice` · `a large amount of energy` | `a lack of water` / `lack of books` · `a lot of governments` · `plenty of signs` / `plenty of exercise` · `most of the water` / `most homes` · `no sugar / none of the sugar` / `no student / none of the students` · `lots of knowledge/of books` · `some water/visitors` · `any help/rooms` |
 
 - **Duplo negativo (p. 24–25, "esta cai na prova"):** é informal e **foge da norma culta**. <mark style="background:#fff88f">Basta **uma** palavra negativa</mark>: *She didn't do **anything*** ou *She did **nothing*** (nunca *She didn't do nothing*); *I haven't talked to **anybody*** (nunca *I ain't talked to nobody*). `ain't` = `am/is/are not`, `have/has not`, informal. ⚠️ Além de errado, <mark style="background:rgba(255,0,0,0.25)">o duplo negativo muda o sentido</mark>: *They don't want nothing* seria entendido como "não querem o nada", isto é, querem alguma coisa. Correto: *They don't want anything* ou *They want nothing*.
 
@@ -1165,7 +1165,7 @@ cssclasses:
 - **Formação (`6. Tempos Verbais (Parte 2) - FGV.md`, p. 30):** <mark>infinitivo sem `to`, sem sujeito</mark>, para ordens, instruções, conselho e encorajamento (*Stand Up For Your Health – But Then Sit Down*, Forbes; *Be careful!*). ⚠️ O PDF imprime *"Take Cake of Russia"* (The Economist), traduzido como "Cuide da Rússia".
 - **Imperativo enfático (p. 30–31):** `do` antes do verbo. Torna a ordem <mark style="background:#fff88f">mais determinada ou mais cortês</mark>, e o contexto decide se é raiva ou gentileza (*Welcome, do sit down*; *Oh do shut up!*).
 - **Imperativo negativo (p. 31):** `Don't` + verbo (*Don't sit down there!*; *Don't close that window!*; *Don't be sad!*).
-- **Vocativo e `you` (p. 31):** um nome ou pronome pode aparecer só para deixar claro com quem se fala (*John, come here!*); `you` antes do verbo <mark style="background:#fff88f">expressa **autoridade**</mark> (*Don't you talk to me like that never again!*).
+- **Vocativo e `you` (p. 31):** um nome ou pronome pode aparecer só para deixar claro com quem se fala (*John, come here!*); `you` antes do verbo <mark style="background:#fff88f">expressa **autoridade**</mark> (*Don't you talk to me like that ever again!*).
 - **Pontes:** [[05 - Tempos Verbais, Voz Passiva, Imperativo e Subjuntivo]] · [[P1 - Língua Inglesa#Verbos auxiliares (be, have, do/does/did): interrogativa, negativa, uso enfático e ain't]] (o mesmo `do` enfático da afirmativa) · [[P1 - Língua Inglesa#Verbos frasais, auxiliares e modais: mapa de cobrança (47 questões do PDF 4 — 40 FGV)]] (imperativo negativo em discurso indireto, *told the boy not to worry*, SEDUC-MT 2025).
 
 ### Subjuntivo: it is + adjetivo + that, recommend/suggest e 3ª pessoa sem -s
@@ -1598,7 +1598,7 @@ cssclasses:
 | Confronto | Regra decisiva | Exemplo / questão do PDF 4 |
 |---|---|---|
 | **`must` × `have to`** | **Afirmativa:** equivalentes (*must* = obrigação interna do falante; *have to* = obrigação imposta externamente; passado `had to`; futuro `will have to`) · **Negativa = OPOSTOS:** <mark>`mustn't` = proibição/obrigação negativa</mark> × <mark>`don't have to` = opcional (sem obrigação)</mark> *(⚠️ typo p. 24: `tmustn't`)* | *CESGRANRIO BNDES:* `have to` = **`must`** (gabarito C) · *You don't have to pay* (não precisa pagar) ≠ *We mustn't let...* |
-| **Escala de dedução / possibilidade** | `must be` = quase certeza positiva · `may / might / could be` = **~50% de possibilidade** · `can't be` = **99% de impossibilidade** (presente) · `couldn't be` = impossibilidade no passado | *FGV 2023 (BB Tecnologia, `4001379306`):* `might well be` = **`possibility`** (gabarito E) |
+| **Escala de dedução / possibilidade** | `must be` = quase certeza positiva · `may / might / could be` = **~50% de possibilidade** · `can't be` = **99% de impossibilidade** (presente) · `can't/couldn't have been` = impossibilidade no passado | *FGV 2023 (BB Tecnologia, `4001379306`):* `might well be` = **`possibility`** (gabarito E) |
 | **`can` × `could`** | `can` = possibilidade geral/específica, habilidade presente, permissão informal · `could` = passado, possibilidade condicional ou pedido polido — **não intercambiáveis** em habilidade/possibilidade passada | *That church can hold 500* (real) × *could hold 1,000* (condicional) |
 | **`didn't need to` × `needn't have + particípio`** | `didn't need to prepare` = não precisou e **não fez** · <mark>`needn't have prepared` = **fez**, mas não era necessário</mark> | Interr. semi-modal: *Need we study every day?* |
 | **`should` = `ought to`** | Conselho/ação desejável, forte probabilidade, necessidade lógica, pedido de sugestão (`I/We`) e arrependimento no passado (`should have + particípio`); `ought to` é mais formal e **único com `to`** | *CESGRANRIO 2023 (Transpetro):* `should` = **`a desirable action`** (gabarito A) · **Ponte [[FGV 2023 - RFB - Auditor-Fiscal (Gerais)#Q17]]:** `must` → `ought to` |
@@ -1720,7 +1720,7 @@ cssclasses:
 | `a lot on my plate` | muito ocupado, com muitos compromissos |
 | `a penny for your thoughts` | perguntar a alguém o que está pensando |
 | `a piece of cake` | tarefa muito fácil |
-| `a slap on the wrist` ⚠️ | o PDF traduz "uma punição severa" |
+| `a slap on the wrist` ⚠️ | punição leve, branda demais para a falta (o PDF traduz, errado, "uma punição severa") |
 | `a word to the wise` | para bom entendedor, meia palavra basta |
 | `an arm and a leg` | muito caro, grande quantia |
 | `be caught between a rock and a hard place` | entre a cruz e a espada, num dilema |
@@ -1763,7 +1763,7 @@ cssclasses:
 | `work one's tail off` / `work like a dog` | trabalhar duro, diligentemente |
 | `you hit the nail on the head` | você acertou em cheio |
 
-- ⚠️ **Ressalvas do quadro (o lastro fica como está no PDF; <mark style="background:#fff88f">conferir antes de usar num item</mark>):** `a slap on the wrist` vem como "punição severa", o que destoa da imagem literal (um tapa no pulso); `stop yank my chain` vem traduzido como "pare de puxar minha **cadeira**"; `nothing ventured, nothing gain` e `perish your thought` estão grafados assim no PDF.
+- ⚠️ **Ressalvas do quadro (o lastro fica como está no PDF; <mark style="background:#fff88f">conferir antes de usar num item</mark>):** `a slap on the wrist` vem como "punição severa", mas o sentido é o oposto: punição leve; `stop yank my chain` vem traduzido como "pare de puxar minha **cadeira**"; `nothing ventured, nothing gain` e `perish your thought` estão grafados assim no PDF.
 - **Cobrado em prova:**
   - *CPCON 2023 (Pref. Dona Inês-PB, Professor de Inglês, `4001526065`, p. 9–10):* em cartum, o provérbio *"If you can't beat them, join them"* = se alguém é forte demais para ser vencido, <mark style="background:#fff88f">melhor ficar do lado dele</mark> (item I, correto). O item II caiu por `are supposed to` ("dever", "ter que", "estar destinado a": `to be` + `supposed to` + verbo base). Gabarito A (`Only I and III`).
   - *CESGRANRIO 2023 (BB, Escriturário, `4001849624`, p. 10–13):* `day-in and day-out` = <mark>`every day`</mark> (gab. D). Os distratores (`in the past`, `in the future`, `previously`, `subsequently`) indicam tempo; a expressão indica **frequência ou regularidade**.

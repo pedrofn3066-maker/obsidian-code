@@ -1058,7 +1058,7 @@ O quadro de Lida com as diferenças entre os dois (p. 55) é imagem e não foi t
 > - Comece perguntando se o fator é **interno** (controlável) ou **externo**. Um quadro de pessoal pequeno é fraqueza, não ameaça, porque a organização pode contratar (p. 12).
 > - Nos cenários, **forças** dão alavancagem e vulnerabilidade; **fraquezas** dão limitações e problemas.
 > - Nas estratégias, **oportunidade** pede desenvolvimento ou crescimento; **ameaça** pede manutenção ou sobrevivência.
-> - Na troca mais comum, limitações (F + O) vira vulnerabilidade (Fr + A) e vice-versa.
+> - Na troca mais comum, limitações (Fraquezas + O) vira vulnerabilidade (Forças + A) e vice-versa.
 
 > [!info]- Ponte
 > - [[#Etapas do planejamento estratégico (Chiavenato × Djalma Oliveira)]]: a análise interna e externa da fase de diagnóstico.

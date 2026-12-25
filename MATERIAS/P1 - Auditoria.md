@@ -1301,7 +1301,7 @@ _Representação_:
 ### Responsabilidades, Tipos de Fraude, Ceticismo e Respostas (NBC TA 240)
 - [ ] status [dom:: 0] [peso:: 2] [prova:: 1]
 
-**Responsabilidades (NBC TA 240 R1, itens 4–7 e 10; PDF Aud. 7, p. 7–8 e 74–80):**
+**Responsabilidades (NBC TA 240 (R1), vigente até os períodos iniciados em 2026; a NBC TA 240 (R2) vale para os iniciados a partir de 1º/1/2027, itens 4–7 e 10; PDF Aud. 7, p. 7–8 e 74–80):**
 - **Prevenção e detecção da fraude:** a **principal responsabilidade** é dos <span class="g-comp">**responsáveis pela governança da entidade e da sua administração**</span> (criar cultura de honestidade/ética, prevenção e dissuasão). O auditor **não** tem essa responsabilidade principal e <mark style="background:rgba(255,0,0,0.25)">**não** estabelece juridicamente se houve fraude</mark>.
 - **Responsabilidade e objetivos do auditor (itens 5 e 10):** obter <mark style="background:#fff88f">**segurança razoável**</mark> (nunca garantia/absoluta, devido às limitações inerentes) de que as DCs como um todo não contêm distorções relevantes causadas por fraude ou erro. Seus 3 objetivos (item 10): (a) identificar e avaliar os riscos de distorção relevante decorrente de fraude; (b) obter evidência suficiente e apropriada sobre esses riscos por meio de respostas apropriadas; (c) responder adequadamente face à fraude ou suspeita de fraude identificada.
 - **Hierarquia do risco de não detecção (itens 6 e 7):**
@@ -1357,7 +1357,7 @@ _Representação_:
 **Comunicação de fraude ou suspeita de fraude (NBC TA 240 R1, itens 41, 42 e 44; PDF Aud. 7, p. 12–13):**
 - **À administração (item 41):** tempestivamente, à pessoa de **nível apropriado** (um nível acima dos suspeitos), <mark style="background:rgba(255,0,0,0.25)">**mesmo que o assunto pareça inconsequente/não relevante**</mark> (ex.: pequeno furto de funcionário de baixo escalão), <span class="g-cond">salvo proibição legal</span>.
 - **Aos responsáveis pela governança (item 42):** tempestivamente (<mark style="background:rgba(255,0,0,0.25)">**verbalmente ou por escrito**</mark>), <span class="g-cond">salvo se todos os responsáveis pela governança estiverem envolvidos na administração</span> ou houver proibição legal, quando envolver: (a) a **administração**; (b) **empregados com funções significativas no controle interno**; ou (c) **outros** cuja fraude gere distorção relevante nas DCs. Se suspeitar da administração, discutir com a governança a natureza, época e extensão dos procedimentos necessários para concluir a auditoria.
-- **Às autoridades reguladoras e de controle (item 44):** o dever de confidencialidade <mark style="background:rgba(255,0,0,0.25)">**não é absoluto**</mark> — quando lei, regulamento ou norma ética exigir (no Brasil: <span class="g-cond">apenas quando a legislação previr expressamente</span>, como BCB, CVM e Lei 9.613/98 — lavagem de dinheiro / Res. CFC 1.530/2017), o auditor deve comunicar à autoridade externa competente.
+- **Às autoridades reguladoras e de controle (item 44):** o dever de confidencialidade <mark style="background:rgba(255,0,0,0.25)">**não é absoluto**</mark> — quando lei, regulamento ou norma ética exigir (no Brasil: <span class="g-cond">apenas quando a legislação previr expressamente</span>, como BCB, CVM e Lei 9.613/98 — lavagem de dinheiro / Res. CFC 1.721/2024), o auditor deve comunicar à autoridade externa competente.
 - **Representação formal específica sobre fraude (item 40):** administração (e governança, quando apropriado) declara que: (a) reconhece <mark style="background:#fff88f">responsabilidade pelo controle interno antifraude</mark>; (b) revelou os resultados da sua avaliação de risco de fraude; (c) revelou conhecimento de fraude/suspeita envolvendo administração, empregados-chave ou outros com efeito relevante; (d) revelou suspeitas/indícios comunicados por empregados, ex-empregados, analistas, reguladores ou outros.
 
 **Impossibilidade de continuar e retirada do trabalho (itens 39 e A55; PDF Aud. 7, p. 11):**
@@ -2045,7 +2045,7 @@ Quadro: parágrafo de ênfase × parágrafo de outros assuntos (NBC TA 706)
 > - **FGV · ALE-RO 2018** → controlada auditada por outra firma de auditoria (NBC T 11, 11.3.9.2): o relatório da **controladora** deve destacar o fato em **parágrafo de ênfase** (gab. C) (p. 70).
 > - **FGV · ALE-RO 2018 (2ª)** → circunstância que exige **ressalva** (e não parágrafo de ênfase): **constituição de PECLD com saldo julgado insuficiente** (os outros 4 — ação regulatória, catástrofe, evento subsequente significativo, aplicação antecipada de norma — são exemplos de ênfase no A5) (gab. C) (p. 71).
 > - **FGV · SEPOG-RO 2017** → **exceção** aos exemplos de parágrafo de ênfase (A5): **descumprimento de norma contábil com efeito relevante no resultado** (gera modificação de opinião, nunca ênfase) (gab. E) (p. 72–73).
-> - **FGV · Pref. Salvador 2017** → uso da continuidade operacional apropriado, mas com incerteza significativa **adequadamente divulgada** nas DCs: **opinião sem ressalva** com destaque (na questão de 2017, *parágrafo de ênfase*; na NBC TA 570 vigente, item 22, seção separada *"Incerteza significativa relacionada com a continuidade operacional"*) (gab. B) (p. 36).
+> - **FGV · Pref. Salvador 2017** → uso da continuidade operacional apropriado, mas com incerteza significativa **adequadamente divulgada** nas DCs: **opinião sem ressalva** com destaque (na questão de 2017, *parágrafo de ênfase*; na NBC TA 570 vigente, item 22, seção separada *"Incerteza relevante relacionada com a continuidade operacional"*) (gab. B) (p. 36).
 
 **Outra banca**
 
@@ -2270,7 +2270,7 @@ O PDF resume: um é contabilizado, mas não existe; o outro existe, mas não é 
 > "A prova da <mark>origem e efetiva entrega dos recursos</mark>, tanto para suprimento de caixa, como para integralização de capital, deve ser comprovada por documentação hábil, idônea e <span class="g-cond">coincidente, em datas e valores</span>, por administradores, sócios da sociedade não anônima, titular da empresa individual ou pelo acionista controlador da companhia." [Acórdão 1025, DF/Fortaleza/3ª Turma – de 04/04/2002]
 
 **Levantamento quantitativo por espécie** *(p. 6)*. Compara, por espécie, as quantidades de matérias-primas e produtos intermediários usados no processo produtivo:
-- **lado A:** <mark class="prova" style="background:rgba(0,170,170,0.28)">estoque inicial de produtos (Registro de Inventário) + produtos fabricados + matérias-primas e produtos intermediários utilizados no período</mark>;
+- **lado A:** <mark class="prova" style="background:rgba(0,170,170,0.28)">estoque inicial de produtos (Registro de Inventário) + produtos fabricados com as matérias-primas e os produtos intermediários utilizados no período</mark>;
 - **lado B:** produtos vendidos escriturados no Diário + estoque final (Registro de Inventário);
 - <mark style="background:rgba(240, 200, 0, 0.2)">A maior que B</mark> (diferença positiva): presume-se venda de produtos sem emissão ou sem registro de notas fiscais;
 - <mark style="background:rgba(240, 200, 0, 0.2)">A menor que B</mark> (diferença negativa): presume-se compra de matérias-primas ou produtos intermediários com recursos de ingressos não escriturados;
@@ -2335,7 +2335,7 @@ O PDF resume: um é contabilizado, mas não existe; o outro existe, mas não é 
 > **Lastro:** PDF p. 15 · [[FCC 2026 - SEFAZ-MT - Fiscal de Tributos Estaduais (Gerais e Básicos)#Q53]]
 
 > [!example]- Prova anterior: FCC 2026 · SEFAZ-MT (FTE, Gerais e Básicos) · Q57 (gab. D · preliminar)
-> **Trecho usado:** "estoque inicial de produtos (Registro de Inventário) + produtos fabricados + matérias-primas e produtos intermediários utilizados no período"
+> **Trecho usado:** "estoque inicial de produtos (Registro de Inventário) + produtos fabricados com as matérias-primas e os produtos intermediários utilizados no período"
 > **Como cobrou:** conceito — a certa é «(D) a ausência de documentação para comprovação de baixa do estoque … pode caracterizar presunção de saída de mercadorias não registrada»
 > **Lastro:** PDF p. 16 · [[FCC 2026 - SEFAZ-MT - Fiscal de Tributos Estaduais (Gerais e Básicos)#Q57]]
 
@@ -3482,7 +3482,7 @@ As alíneas b a f do inciso I valem para os industriais de empresa com faturamen
 
 > NBC TA 501, item 10 — identificado risco de distorção relevante relativo a litígios ou reclamações (ou indícios de que outros possam existir), o auditor deve, além dos demais procedimentos exigidos, <mark style="background:rgba(240, 200, 0, 0.2)">comunicar-se diretamente com os consultores jurídicos externos da entidade</mark>, por meio de circularização (carta de indagação aos advogados) elaborada pela administração e enviada pelo auditor, solicitando que os consultores se comuniquem diretamente com o auditor. Se lei, regulamento ou o órgão jurídico proibir o contato direto, o auditor executa procedimentos alternativos.
 
-**CPC 25 (R2): Provisões, Passivos Contingentes e Ativos Contingentes** *(TEC, pp. 13–18, 28)*. O capítulo o trata como dispositivo que aparece com frequência em Auditoria.
+**CPC 25 / NBC TG 25 (R2): Provisões, Passivos Contingentes e Ativos Contingentes** *(TEC, pp. 13–18, 28)*. O capítulo o trata como dispositivo que aparece com frequência em Auditoria.
 
 - **Provisão** é <mark style="background:#fff88f">passivo de prazo ou de valor incertos</mark>; **passivo** é obrigação presente, derivada de evento passado, cuja liquidação deve resultar em saída de recursos *(p. 14)*.
 - <mark style="background:rgba(240, 200, 0, 0.2)">Provisão se reconhece quando</mark> há obrigação presente (legal ou não formalizada) de evento passado, saída de recursos provável e estimativa confiável. Faltando uma das três, nenhuma provisão *(p. 16)*.
@@ -3571,7 +3571,7 @@ As alíneas b a f do inciso I valem para os industriais de empresa com faturamen
 ### Avaliação, Prazo (12 Meses), Outros Indicadores e Impacto no Relatório (NBC TA 570)
 - [ ] status [dom:: 0] [peso:: 2]
 
-**Responsabilidades e período mínimo de avaliação (NBC TA 570; PDF Aud. 12, p. 3–8):**
+**Responsabilidades e período mínimo de avaliação (NBC TA 570, vigente até os períodos iniciados em 2026; a NBC TA 570 (R1) vale para os iniciados a partir de 1º/1/2027; PDF Aud. 12, p. 3–8):**
 - **Base contábil de continuidade operacional:** DCs para fins gerais são elaboradas sob o pressuposto de que a entidade continuará operando em futuro previsível, <span class="g-cond">salvo se a administração pretender liquidá-la</span>/cessar operações ou não tiver alternativa realista.
 - **Responsabilidade do auditor:** obter evidência apropriada e suficiente e concluir sobre (a) a adequação do uso da base contábil de continuidade pela administração e (b) se existe <mark style="background:#fff88f">**incerteza relevante**</mark> — mesmo que a estrutura de relatório financeiro não exija explicitamente avaliação pela administração. **Atenção:** o auditor **não pode prever eventos futuros**, logo a ausência de referência à incerteza no relatório <mark style="background:rgba(255,0,0,0.25)">**não é garantia** de continuidade</mark>.
 - **Período mínimo de 12 meses:** ao revisar a avaliação da administração, o auditor cobre o mesmo período usado por ela; se cobrir **menos de 12 meses <mark style="background:rgba(255,0,0,0.25)">a partir da data das DCs</mark>**, deve solicitar que a administração **estenda o período para <span class="g-prazo">pelo menos 12 meses</span>** a partir daquela data, além de indagar sobre eventos posteriores a esse período.
@@ -4039,7 +4039,7 @@ i) o conhecimento da missão e objetivos estratégicos da entidade.
 
 - <mark>**Companhias abertas**: auditoria obrigatória, por auditores independentes **registrados na CVM**</mark> (Lei 6.404/1976, art. 177, § 3º).
 - Também se submetem: **sociedades de grande porte** (no exercício anterior, ativo total > <span class="g-num">**R$ 240 milhões**</span> ou receita bruta anual > <span class="g-num">**R$ 300 milhões**</span>), instituições financeiras, seguradoras, fundos de previdência complementar, fundações públicas ou privadas de interesse público e empresas subordinadas a agências reguladoras.
-- ⚠️ **Não há previsão legal** de auditoria **interna** obrigatória (comentário de questão AOCP 2024, p. 7).
+- ⚠️ Não há previsão legal **geral** de auditoria **interna** obrigatória; exceção: **estatais** (Lei 13.303/2016, art. 9º, III e § 3º) (comentário de questão AOCP 2024, p. 7).
 
 > [!quote]- Texto literal: Lei 6.404/1976, art. 177, § 3º (aula 1, p. 5)
 > § 3º As demonstrações financeiras das companhias abertas observarão, ainda, as normas expedidas pela Comissão de Valores Mobiliários e serão <span class="g-cond">obrigatoriamente</span> submetidas a auditoria por auditores independentes <mark>nela registrados</mark>.

@@ -737,7 +737,7 @@ Quadro: conversão do Discurso Direto para o Discurso Indireto (PDF 15, p. 11–
 > - **Homônimos** (duas palavras diferentes): **homógrafos** (mesma grafia; ex.: colher verbo × colher substantivo), **homófonos** (mesmo som; ex.: censo × senso), **perfeitos** (mesma grafia e mesmo som; ex.: cedo verbo × cedo advérbio). Podem ser de classes gramaticais diferentes.
 > - **Parônimos:** palavras parecidas com sentidos diferentes (comprimento × cumprimento).
 > - **Polissemia:** uma mesma palavra com vários sentidos, **sem mudar de classe gramatical** (ex.: "vela" de barco, de parafina, de motor; "peça" de carro, de teatro, de bronze, de carne).
-> - Observação: o par colher/colher que o bizu usa como homógrafo também é homófono, o que o enquadra em homônimos perfeitos.
+> - Observação: o par colher/colher que o bizu usa como homógrafo não é homófono: a vogal tônica muda de timbre; são homógrafos heterófonos, como o bizu indica.
 > **Lastro:** bizu Guruja, atividade PORT.3827.109090 · `inbox/guruja-meta-20261020-1648.md`
 
 > [!tip]- Bizu do Guruja: ambiguidade
