@@ -720,7 +720,7 @@ class Nota:
             if out is None:
                 try:
                     out = subprocess.run(
-                        ["git", "blame", "-M1", "--minimal", "--line-porcelain", "--", self.path.relative_to(VAULT).as_posix()],
+                        comando_blame(self.path),
                         cwd=VAULT, capture_output=True, check=True,
                     ).stdout.decode("utf-8", errors="replace")
                 except (subprocess.CalledProcessError, FileNotFoundError):
@@ -739,6 +739,15 @@ class Nota:
         return self._blame
 
 
+def comando_blame(path):
+    """git blame da nota, sem contar os commits só de cor listados em .git-blame-ignore-revs."""
+    cmd = ["git", "blame", "-M1", "--minimal", "--line-porcelain"]
+    ignorar = VAULT / ".git-blame-ignore-revs"
+    if ignorar.exists():
+        cmd += ["--ignore-revs-file", str(ignorar)]
+    return cmd + ["--", path.relative_to(VAULT).as_posix()]
+
+
 RE_BLAME_LINHA = re.compile(r"^[0-9a-f]{40} \d+ (\d+)")
 _blame_pronto = {}  # path -> saída do git blame adiantada (False se falhou)
 
@@ -751,7 +760,7 @@ def adiantar_blame(stems, paralelos=8):
     def um(path):
         try:
             return path, subprocess.run(
-                ["git", "blame", "-M1", "--minimal", "--line-porcelain", "--", path.relative_to(VAULT).as_posix()],
+                comando_blame(path),
                 cwd=VAULT, capture_output=True, check=True,
             ).stdout.decode("utf-8", errors="replace")
         except (subprocess.CalledProcessError, FileNotFoundError):

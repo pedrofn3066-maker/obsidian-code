@@ -1,0 +1,5 @@
+# Commits que só mudam a aparência (cor, formatação), sem mudar o texto das notas.
+# O PY/plano-dia.py passa este arquivo ao git blame, para a linha recolorida não virar conteúdo novo.
+
+# 24/12/2026: grifos semânticos em 25 notas de MATERIAS
+6ffe3ce789866f6332f3da72d5cf21f74e25b282
