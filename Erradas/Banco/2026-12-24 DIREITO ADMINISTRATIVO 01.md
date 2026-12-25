@@ -19,7 +19,7 @@ causa: "não sabia"
 nivel: ""
 lote: "TEC2"
 situacao: ainda errando
-volta_em: 2026-12-25
+volta_em: 2026-12-26
 erros_heading: 1
 ---
 # delegação do poder de polícia a estatal (Tema 532)

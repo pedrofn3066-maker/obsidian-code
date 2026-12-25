@@ -2088,6 +2088,46 @@ Tudo neste `###` é só pelo PDF (p. 15–21).
 >
 > **O erro clássico:** achar que a salvaguarda, por ser não seletiva, nunca poupa ninguém. Ela poupa o país em desenvolvimento pequeno (art. 12) e, no passado, admitiu as transitórias seletivas (têxteis e China).
 
+### Salvaguardas bilaterais: preferência tarifária, competências e forma da medida (Decreto 12.866/2026, arts. 1º a 5º, 10 a 16 e 32)
+- [ ] status [dom:: 0] [peso:: 2]
+
+- **O que é** (arts. 1º e 5º): salvaguarda prevista em **acordo de livre comércio ou de preferência tarifária**. Só alcança o produto importado em <mark>condições preferenciais</mark>. A global (Decreto 1.488/1995) alcança o produto de qualquer origem.
+- **Requisitos** (arts. 5º e 8º): aumento das importações + <mark>prejuízo grave ou ameaça</mark>. O nexo causal tem de ser demonstrado **se o acordo o previr** (art. 8º).
+- **Surto** (art. 5º, parágrafo único): em termos absolutos, em relação à produção nacional **ou**, se o acordo previr, em relação ao <mark>consumo doméstico</mark>.
+- **Quem faz o quê** (arts. 2º a 4º): a **CAMEX** <mark>aplica e prorroga</mark>, e pode não aplicar, modular ou mudar a forma por conveniência e oportunidade, com motivação; a **SECEX** <mark>inicia</mark> a investigação ou a revisão e as encerra sem medida; o **DECOM** <mark>investiga</mark> e recomenda.
+- **Quem pede** (art. 10): a **indústria doméstica**, por petição escrita. A SECEX abre **de ofício** só em circunstâncias excepcionais e justificadas.
+- **Investigação antes da medida** (art. 1º, parágrafo único): só há medida depois de iniciada a investigação. Os dados cobrem, em regra, os últimos <mark>36 meses</mark>, e a petição entra em até <mark>4 meses</mark> do fim desse período (art. 9º).
+- **Provisória** (art. 11): a qualquer tempo no processo, **desde que prevista no acordo**.
+- **Definitiva** (art. 13): suspender o cronograma de **desgravação**, reduzir a **preferência**, fixar **cota** ou outra modalidade do acordo.
+- **Reconsideração** (arts. 22 e 23): <mark>10 dias</mark> improrrogáveis, sem efeito suspensivo.
+- **Conflito** (art. 32): se o acordo tiver regra procedimental própria, <mark>prevalece o acordo</mark>.
+
+> [!quote]- Texto literal: Decreto 12.866/2026, arts. 5º, 13 e 32 (Planalto, 25/12/2026)
+> Art. 5º As medidas de salvaguardas bilaterais constantes deste Decreto poderão ser aplicadas quando as importações de um <mark>produto sujeito a condições preferenciais</mark> aumentarem em quantidade e em condições tais que causem ou ameacem causar um prejuízo grave à indústria doméstica, consideradas as obrigações assumidas pela República Federativa do Brasil no âmbito do acordo comercial pertinente.
+> Parágrafo único. O aumento de importações a que se refere o caput poderá ser caracterizado em termos absolutos, em relação à produção nacional ou, <span class="g-cond">quando previsto no acordo comercial pertinente</span>, em relação ao <mark>consumo doméstico</mark>.
+>
+> Art. 13. Observadas as disposições do acordo comercial pertinente, as medidas de salvaguardas bilaterais definitivas poderão ser aplicadas por meio de:
+> I - <mark>suspensão do cronograma de desgravação tarifária</mark> previsto no respectivo acordo;
+> II - <mark>redução das preferências tarifárias</mark> outorgadas para o produto afetado;
+> III - estabelecimento de <mark>cotas tarifárias ou restrições quantitativas</mark>; ou
+> IV - outras modalidades previstas no acordo comercial pertinente.
+>
+> Art. 32. Na hipótese de divergência entre o disposto neste Decreto e as disposições específicas sobre procedimentos administrativos relativas à investigação e à aplicação de medidas de salvaguardas bilaterais constantes de acordos comerciais pertinentes, <mark>prevalecerão as últimas</mark>.
+
+> [!tip]- Lupa: global × bilateral
+> **A ideia em uma frase:** a global freia o surto de qualquer origem; a bilateral só recua na vantagem que o acordo deu.
+>
+> | | Global (D. 1.488/1995) | Bilateral (D. 12.866/2026) |
+> | --- | --- | --- |
+> | Alcança | produto de qualquer origem | produto importado com preferência de um acordo |
+> | Surto medido por | volume absoluto ou produção nacional | os mesmos e, se o acordo previr, consumo doméstico |
+> | Definitiva | adicional à TEC ou restrição quantitativa | suspender desgravação, reduzir preferência, cota ou outra do acordo |
+> | Quem pede | SECEX, órgãos federais, empresas ou associações | indústria doméstica; SECEX de ofício só em caso excepcional |
+
+> [!info]- Ponte
+> - [[#Aplicação da salvaguarda: não seletividade, cotas, liberalização e reaplicação (Decreto 1.488/1995, arts. 5º, 8º, §§ 1º a 4º, 9º, §§ 4º a 10, e 10)]]: a salvaguarda global, não seletiva.
+> - [[#Quem faz o quê na defesa comercial: SECEX/DECOM, CAMEX e RFB; interesse público (Decreto 8.058/2013, arts. 2º a 6º)]]: a mesma divisão de papéis no antidumping. O mesmo Decreto 12.866/2026 (art. 33) mudou o art. 3º, III, do Decreto 8.058.
+
 ## Barreiras técnicas ao comércio
 - [ ] status [dom:: 0] [peso:: 2]
 - Ficha RFB/FGV (`fichado` em 06/12/2026, lotes A–D): [[11 - Acordos OMC - TBT, Inspeção Pré-Embarque, Licenciamento e Facilitação (AFC)]]

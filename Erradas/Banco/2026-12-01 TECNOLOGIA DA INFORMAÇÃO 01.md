@@ -19,7 +19,7 @@ causa: ""
 nivel: "iniciante"
 lote: "R1"
 situacao: ainda errando
-volta_em: 2026-12-25
+volta_em: 2026-12-26
 erros_heading: 7
 ---
 # domínio abordagem de desenvolvimento e ciclo de vida

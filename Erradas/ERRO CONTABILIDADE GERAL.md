@@ -43,6 +43,38 @@ tags:
 
 *(Dúvidas tiradas com `/tirar-duvida`, com a questão e o apontamento. Uma por callout, agrupadas por dia: o dia mais novo fica no topo e cada dia é um bloco recolhível.)*
 
+### 25/12
+
+> [!calendar]- 📅 25/12/2026 (1 dúvida · clique para expandir)
+> > [!question]- 25/12 14:09 · Contabilidade Geral · Treino de DRA pela /revisao (estilo FGV, item ilustrativo, sem lastro de prova) — da variação do PL ao resultado abrangente: somar dividendos e tirar o aumento de capital
+> > O patrimônio líquido da Cia. Jatobá passou de R$ 800.000 para R$ 1.010.000 no exercício. No período, houve lucro líquido de R$ 120.000, dividendos distribuídos de R$ 90.000 e aumento de capital em dinheiro, pelos sócios, de R$ 150.000. As demais variações são outros resultados abrangentes. O resultado abrangente total foi de
+> >
+> > (A) <mark style="background:#affad1">R$ 150.000.</mark>
+> > (B) R$ 210.000.
+> > (C) R$ 270.000.
+> > (D) R$ 120.000.
+> > (E) <mark style="background:rgba(163, 67, 31, 0.2)">R$ 300.000.</mark>
+> >
+> > **Marquei:** 🟥 E · **Gabarito:** 🟩 A
+> >
+> > > [!success] ✅ Resposta — A
+> > > O resultado abrangente é o que mudou no PL ==sem contar os sócios==. Partindo da variação de 210.000, desfaz-se o que veio deles: soma os dividendos, que <span class="g-cond">reduziram</span> o PL (+90.000), e tira o aumento de capital, que <span class="g-cond">aumentou</span> o PL (−150.000). Resultado: ==150.000==, ou lucro de 120.000 mais ORA de 30.000. A (E), 300.000, corresponde a somar os dividendos e não tirar o aumento de capital.
+> >
+> > > [!example]- 🧩 Quadro
+> > > | Passo | Valor |
+> > > | --- | --- |
+> > > | Variação do PL | 210.000 |
+> > > | + dividendos | 90.000 |
+> > > | − aumento de capital | 150.000 |
+> > > | = resultado abrangente | 150.000 |
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Desfazer só uma das duas transações com os sócios. Segundo erro seguido neste conceito (24/12 e 25/12).
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P1 - Contabilidade Geral#DRA]]
+> > > **Fonte:** `MATERIAS/P1 - Contabilidade Geral.md:184` (fórmula) e a definição logo acima, no mesmo heading
+
 ### 24/12
 
 > [!calendar]- 📅 24/12/2026 (1 dúvida · clique para expandir)

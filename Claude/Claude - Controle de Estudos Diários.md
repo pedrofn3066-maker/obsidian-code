@@ -24,6 +24,9 @@ tags:
 > * **Matéria:** [[Claude - P1 - Direito Constitucional|P1 - Direito Constitucional]]
 >   * **Assunto:** concessão e PPP fora do precatório, com sequestro ao fim do prazo judicial (lote S1 da /revisao S1).
 >   * **Ação:** Salvo em Claude - P1 - Direito Constitucional (análise enxuta).
+> * **Matéria:** [[Claude - P1 - Contabilidade Geral|P1 - Contabilidade Geral]]
+>   * **Assunto:** da variação do PL ao resultado abrangente: somar dividendos e tirar o aumento de capital (lote R2 da /revisao).
+>   * **Ação:** Salvo em Claude - P1 - Contabilidade Geral (análise enxuta, com quadro).
 
 > [!calendar]- 📅 24/12/2026 (Clique para expandir)
 > * **Matéria:** [[Claude - P2 - Legislação Aduaneira|P2 - Legislação Aduaneira]]

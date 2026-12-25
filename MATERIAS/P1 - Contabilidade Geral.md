@@ -181,7 +181,7 @@ Nível P1: **resultado abrangente = lucro líquido + outros resultados abrangent
 
 **Definição que a banca repete:** resultado abrangente é a mutação do PL no período que **não** vem de <mark style="background:rgba(255,0,0,0.25)">transações com os sócios</mark> na qualidade de proprietários. Então aumento de capital, dividendos e compra de ações em tesouraria **ficam fora**.
 
-**Fórmula que fecha a conta:** variação do PL = resultado abrangente ± transações com os sócios.
+**Fórmula que fecha a conta:** variação do PL = resultado abrangente ± <mark style="background:rgba(255,0,0,0.25)">transações com os sócios</mark>.
 
 Exemplo: PL inicial 1.000; lucro líquido 200; ORA de hedge de fluxo de caixa +50; dividendos pagos 80; aumento de capital com recursos dos sócios 100.
 - Resultado abrangente = 200 + 50 = **250** (dividendos e aumento de capital não entram)

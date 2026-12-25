@@ -23,3 +23,8 @@ Extraídos do caderno 112358424 pela `/absorver-caderno` em 23/12/2026, no turno
 **Ressalva do ponto 1:** gabarito discutível. O CEBRASPE deu a versão sem "valor normal" como errada (#1935500, #2855704), a SELECON a aceitou (#1696001) e a professora do TEC discorda do gabarito da #1935500. O comentário da #2855704 atribui o erro à falta de dano, mas pela nota o dano é requisito da medida, não da existência do dumping.
 
 **Padrão do caderno:** tira uma palavra do conceito (valor "normal"), troca o órgão e transforma faculdade em dever.
+
+## Vigência
+Conferida em 25/12/2026: Q1 a Q16 (Decretos 8.058/2013, 1.488/1995 e 10.839/2021 e Lei 9.019/1995, no Planalto; as conceituais do GATT, pela nota da matéria). Q17 a Q40, sem resposta, ainda não conferidas.
+- 🔁 #179591 (ESAF 2014): medida compensatória pelo Decreto 1.751/1995 → Decreto 10.839/2021, que o revogou (art. 193); gabarito mantido (salvaguarda definitiva também por alíquota específica, combinação ou restrição quantitativa: Decreto 1.488/1995, art. 8º). Fonte: https://www.planalto.gov.br/ccivil_03/decreto/1995/d1488.htm
+- 🔁 #461841 (ESAF 2017): antidumping de calçados da China pela Resolução CAMEX 20/2016 → prorrogado por até 5 anos pela Resolução GECEX 303/2022; gabarito mantido (lançamento de ofício por auto de infração: Lei 9.019/1995, art. 7º, § 5º). Fonte: Lei 9.019/1995 lida no Planalto; a Resolução 303 só por resultado de busca (https://www.legisweb.com.br/legislacao/?id=427960)

@@ -19,7 +19,7 @@ causa: "não sabia"
 nivel: "iniciante"
 lote: "P5"
 situacao: ainda errando
-volta_em: 2026-12-25
+volta_em: 2026-12-26
 erros_heading: 4
 ---
 # passou de um dos 120, exclusão no 1º dia do mês seguinte

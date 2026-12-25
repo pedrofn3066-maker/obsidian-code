@@ -19,7 +19,7 @@ causa: "chute"
 nivel: "intermediário"
 lote: "CD12"
 situacao: ainda errando
-volta_em: 2026-12-25
+volta_em: 2026-12-26
 erros_heading: 7
 ---
 # abordagem de desenvolvimento e ciclo de vida trata de abordagem, cadência e fases (não de métricas)

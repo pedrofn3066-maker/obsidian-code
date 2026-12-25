@@ -293,3 +293,12 @@ O | (B) R$ 660.000. |
 O | (D) R$ 880.000. |
 O | (E) R$ 1.280.000. |
 I | Você marcou D; gabarito C. Causa: não sabia. Resultado abrangente é a mutação do PL que não vem de transação com os sócios. Conta: 900 − 180 − 60 + 140 = 800 mil. A D dá 880 mil porque soma o ágio de 80 mil. Ágio na emissão é dinheiro que o sócio pôs a mais pela ação: fica fora, como os dividendos. Fonte: MATERIAS/P1 - Contabilidade Geral.md:178, :182 e :189-194 · FCC 2025, SEFAZ-SP, Q68 (valores alterados). [[P1 - Contabilidade Geral#DRA]] |
+
+T | 25/12 14:09 · da variação do PL ao resultado abrangente: somar dividendos e tirar o aumento de capital |
+MCQ | O patrimônio líquido da Cia. Jatobá passou de R$ 800.000 para R$ 1.010.000 no exercício. No período, houve lucro líquido de R$ 120.000, dividendos distribuídos de R$ 90.000 e aumento de capital em dinheiro, pelos sócios, de R$ 150.000. As demais variações são outros resultados abrangentes. O resultado abrangente total foi de |
+A | (A) R$ 150.000. |
+O | (B) R$ 210.000. |
+O | (C) R$ 270.000. |
+O | (D) R$ 120.000. |
+O | (E) R$ 300.000. |
+I | Você marcou E; gabarito A. Causa: chute. O resultado abrangente é o que mudou no PL sem contar os sócios. Partindo da variação de 210.000, desfaz-se o que veio deles: soma os dividendos, que reduziram o PL (+90.000), e tira o aumento de capital, que aumentou o PL (−150.000). Resultado: 150.000, ou lucro de 120.000 mais ORA de 30.000. A (E), 300.000, corresponde a somar os dividendos e não tirar o aumento de capital. Fonte: `MATERIAS/P1 - Contabilidade Geral.md:184` (fórmula) e a definição logo acima, no mesmo heading. [[P1 - Contabilidade Geral#DRA]] |

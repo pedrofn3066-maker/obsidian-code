@@ -18,8 +18,8 @@ conf: "!"
 causa: "ilusão de saber"
 nivel: "iniciante"
 lote: "R1"
-situacao: ainda errando
-volta_em: 2026-12-25
+situacao: acertou depois
+volta_em: 2026-12-27
 erros_heading: 12
 ---
 # pedido de parcelamento, ainda que indeferido, interrompe a prescrição

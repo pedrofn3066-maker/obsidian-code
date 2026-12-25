@@ -8,6 +8,26 @@ tags:
 
 ## 💭 Dúvidas respondidas
 
+### 25/12
+
+> [!question]- 25/12/2026 · P1 - Contabilidade Geral · da variação do PL ao resultado abrangente: somar dividendos e tirar o aumento de capital (análise enxuta do lote R2 da /revisao)
+> **Explicação do Tutor:**
+> Resultado abrangente = variação do PL ==sem os sócios==.
+> Dividendo saiu do PL: some de volta.
+> Aumento de capital entrou no PL: tire.
+> Confira pelo outro lado: lucro + ORA dá o mesmo valor.
+>
+> > [!example]- 📊 Quadro de Confronto
+> > | Passo | Valor |
+> > | --- | --- |
+> > | Variação do PL | 210.000 |
+> > | + dividendos | 90.000 |
+> > | − aumento de capital | 150.000 |
+> > | = resultado abrangente | 150.000 |
+>
+> > [!info]- 🔗 Na matéria
+> > [[P1 - Contabilidade Geral#DRA]] — `MATERIAS/P1 - Contabilidade Geral.md:184` (fórmula) e a definição logo acima, no mesmo heading
+
 ### 24/12
 
 > [!question]- 24/12/2026 · P1 - Contabilidade Geral · ágio na emissão de ações não entra no resultado abrangente (análise enxuta do lote R4 da /revisao)

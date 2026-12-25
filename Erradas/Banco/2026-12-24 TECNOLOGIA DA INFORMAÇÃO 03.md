@@ -19,7 +19,7 @@ causa: "não sabia"
 nivel: "intermediário"
 lote: "P2"
 situacao: ainda errando
-volta_em: 2026-12-25
+volta_em: 2026-12-26
 erros_heading: 7
 ---
 # abordagem, cadência e fases são do domínio abordagem de desenvolvimento e ciclo de vida

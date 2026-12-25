@@ -19,7 +19,7 @@ causa: "chute"
 nivel: "intermediário"
 lote: "P3"
 situacao: ainda errando
-volta_em: 2026-12-25
+volta_em: 2026-12-26
 erros_heading: 7
 ---
 # preditivo/adaptativo/híbrido e cadência de entrega são do domínio Abordagem e ciclo de vida
