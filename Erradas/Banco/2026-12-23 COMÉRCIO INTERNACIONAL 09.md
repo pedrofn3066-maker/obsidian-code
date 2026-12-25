@@ -7,27 +7,27 @@ caderno: "[[ERRO COMÉRCIO INTERNACIONAL]]"
 origem: slot
 banca: ""
 id_tec: ""
-tema: "antidumping: aplicação discricionária e seletiva pela origem"
+tema: "dobrar o giro com vendas constantes = metade do estoque médio"
 marquei: "C"
-gab: "D"
-heading: "[[P2 - Comércio Internacional#Práticas desleais × medidas de defesa comercial: seletividade, facultatividade e vedação de dupla neutralização (GATT, art. VI; Decreto 10.839/2021, art. 2º, § 2º)]]"
+gab: "B"
+heading: "[[P2 - Comércio Internacional#Logística integrada: conceito, atividades primárias × de apoio (Ballou) e três dimensões logísticas (Martins e Alt)]]"
 nota: "P2 - Comércio Internacional"
-secao: "Práticas desleais × medidas de defesa comercial: seletividade, facultatividade e vedação de dupla neutralização (GATT, art. VI; Decreto 10.839/2021, art. 2º, § 2º)"
-conceito: "aplicar a medida de defesa comercial é facultativo (decisão discricionária), mesmo com os requisitos provados"
+secao: "Logística integrada: conceito, atividades primárias × de apoio (Ballou) e três dimensões logísticas (Martins e Alt)"
+conceito: "TGE: dobrar o giro com vendas constantes = reduzir o estoque médio à metade"
 conf: "?"
 causa: "chute"
 nivel: "intermediário"
 lote: "P1"
 situacao: ainda errando
 volta_em: 2026-12-24
-erros_heading: 1
+erros_heading: 3
 ---
-# antidumping: aplicação discricionária e seletiva pela origem
+# dobrar o giro com vendas constantes = metade do estoque médio
 
-Errei em 23/12/2026 às 23:24 · marquei C, gabarito D.
+Errei em 23/12/2026 às 23:24 · marquei C, gabarito B.
 
-Fonte: Treino de práticas desleais × defesa comercial pela /slot S3 (estilo FGV, item ilustrativo, sem lastro de prova)
+Fonte: Treino de logística integrada pela /slot S3 (estilo FGV, item ilustrativo, sem lastro de prova)
 
-Na matéria: [[P2 - Comércio Internacional#Práticas desleais × medidas de defesa comercial: seletividade, facultatividade e vedação de dupla neutralização (GATT, art. VI; Decreto 10.839/2021, art. 2º, § 2º)]]
+Na matéria: [[P2 - Comércio Internacional#Logística integrada: conceito, atividades primárias × de apoio (Ballou) e três dimensões logísticas (Martins e Alt)]]
 
 Entrada completa (enunciado e explicação): [[ERRO COMÉRCIO INTERNACIONAL]], bloco de 23/12/2026.

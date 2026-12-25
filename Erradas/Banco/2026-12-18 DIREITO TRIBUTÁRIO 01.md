@@ -1,33 +1,33 @@
 ---
 tipo: erro-banco
 data: 2026-12-18
-hora: "10:54"
+hora: ""
 materia: "DIREITO TRIBUTÁRIO"
 caderno: "[[ERRO DIREITO TRIBUTÁRIO]]"
-origem: revisao
-banca: ""
-id_tec: ""
-tema: "arrendamento mercantil está no rol; ações próprias, não"
-marquei: "D"
-gab: "B"
-heading: "[[P2 - Direito Tributário#Sigilo bancário e acesso do Fisco (LC 105/2001)]]"
+origem: tec
+banca: "FGV"
+id_tec: "3463212"
+tema: "restringir isenção de IPI: anterioridade contada da medida provisória"
+marquei: "B"
+gab: "D"
+heading: "[[P2 - Direito Tributário#Limitações ao Poder de Tributar;]]"
 nota: "P2 - Direito Tributário"
-secao: "Sigilo bancário e acesso do Fisco (LC 105/2001)"
-conceito: "operações financeiras do informe do art. 5º: aquisição de ações próprias por companhia aberta não está no rol"
+secao: "Limitações ao Poder de Tributar;"
+conceito: "Restringir isenção (ex.: teto de preço do veículo para PcD) é majoração indireta e segue a anterioridade; no IPI vale s…"
 conf: ""
-causa: ""
-nivel: "iniciante"
-lote: "R2"
-situacao: acertou depois
-volta_em: 2026-12-21
+causa: "não sabia"
+nivel: ""
+lote: "TEC2"
+situacao: ainda errando
+volta_em: 2026-12-19
 erros_heading: 7
 ---
-# arrendamento mercantil está no rol; ações próprias, não
+# restringir isenção de IPI: anterioridade contada da medida provisória
 
-Errei em 18/12/2026 às 10:54 · marquei D, gabarito B.
+Errei em 18/12/2026 · marquei B, gabarito D.
 
-Fonte: Treino de LC 105/2001 pela /revisao (estilo FGV, item ilustrativo, sem lastro de prova)
+Fonte: FGV (Juiz Federal (TRF 1ª Região), 2025, #3463212)
 
-Na matéria: [[P2 - Direito Tributário#Sigilo bancário e acesso do Fisco (LC 105/2001)]]
+Na matéria: [[P2 - Direito Tributário#Limitações ao Poder de Tributar;]]
 
 Entrada completa (enunciado e explicação): [[ERRO DIREITO TRIBUTÁRIO]], bloco de 18/12/2026.

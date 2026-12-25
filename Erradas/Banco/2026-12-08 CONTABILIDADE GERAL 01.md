@@ -1,33 +1,33 @@
 ---
 tipo: erro-banco
 data: 2026-12-08
-hora: "16:24"
+hora: ""
 materia: "CONTABILIDADE GERAL"
 caderno: "[[ERRO CONTABILIDADE GERAL]]"
-origem: slot
-banca: ""
-id_tec: ""
-tema: "depósito não creditado soma ao extrato"
-marquei: "C"
+origem: tec
+banca: "FGV"
+id_tec: "3257504"
+tema: "aumento de ativo só se compensa com queda de outro ativo"
+marquei: "D"
 gab: "A"
-heading: "[[P2 - Contabilidade Avançada e de Custos#- Balanço Patrimonial;]]"
+heading: "[[P2 - Contabilidade Avançada e de Custos#4. Componentes Patrimoniais e Equação Fundamental]]"
 nota: "P2 - Contabilidade Avançada e de Custos"
-secao: "- Balanço Patrimonial;"
-conceito: ""
+secao: "4. Componentes Patrimoniais e Equação Fundamental"
+conceito: "Equação A = P + PL: aumento de ativo se compensa com aumento de passivo ou PL, ou com diminuição de outro ativo (permut…"
 conf: ""
-causa: ""
+causa: "não sabia"
 nivel: ""
-lote: ""
-situacao: acertou o heading depois
-volta_em: 
+lote: "TEC1"
+situacao: ainda errando
+volta_em: 2026-12-09
 erros_heading: 3
 ---
-# depósito não creditado soma ao extrato
+# aumento de ativo só se compensa com queda de outro ativo
 
-Errei em 08/12/2026 às 16:24 · marquei C, gabarito A.
+Errei em 08/12/2026 · marquei D, gabarito A.
 
-Fonte: Treino de conciliação bancária pela /slot S3 (estilo FGV, item ilustrativo, sem lastro de prova)
+Fonte: FGV (Auditor de Controle Externo (TCE RR), 2025, #3257504)
 
-Na matéria: [[P2 - Contabilidade Avançada e de Custos#- Balanço Patrimonial;]]
+Na matéria: [[P2 - Contabilidade Avançada e de Custos#4. Componentes Patrimoniais e Equação Fundamental]]
 
 Entrada completa (enunciado e explicação): [[ERRO CONTABILIDADE GERAL]], bloco de 08/12/2026.

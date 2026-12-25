@@ -1,6 +1,6 @@
 # Erros · Direito Tributário
 
-Gerado por `python3 PY/learnkit-erros.py` em 24/12/2026: erros ainda errando, sem retreino do `Erradas/Banco`. **Não edite à mão**: regerar sobrescreve (as linhas de id do LearnKit são mantidas). As letras (A)–(E) são as da questão original, para a explicação fazer sentido mesmo com as alternativas embaralhadas.
+Gerado por `python3 PY/learnkit-erros.py` em 25/12/2026: erros ainda errando, sem retreino do `Erradas/Banco`. **Não edite à mão**: regerar sobrescreve (as linhas de id do LearnKit são mantidas). As letras (A)–(E) são as da questão original, para a explicação fazer sentido mesmo com as alternativas embaralhadas.
 
 ^learnkit-610781836
 T | 20/09 15:52 · Responsabilidade tributária |
@@ -261,6 +261,65 @@ O | (D) não incidem nem na exportação nem na importação. |
 O | (E) podem ser instituídas pelos Estados, quando destinadas à seguridade. |
 I | Você marcou D; gabarito C. A CF desonera a exportação e alcança a importação: as contribuições sociais e a CIDE não incidem sobre receitas de exportação e incidem também sobre a importação de produtos estrangeiros ou serviços. **(D)** acerta a exportação e erra a importação. Reincidência do tema de 22/09 (CIDE e art. 149, § 2º). Fonte: `MATERIAS/P2 - Direito Tributário.md:549` e `:574-576` · CF, art. 149, § 2º, I e II. [[P2 - Direito Tributário#Contribuições especiais na CF (arts. 149 e 195; art. 8º, IV)]] |
 
+T | 02/12 · cobrança do tributo e natureza jurídica (CTN, arts. 3º e 4º) |
+MCQ | Considere:
+I. Tributo consiste em toda prestação pecuniária compulsória, em moeda ou cujo valor nela se possa exprimir, que não constitua sanção de ato ilícito, instituída em lei, e cobrada mediante atividade administrativa vinculada ou discricionária.
+II. A natureza jurídica específica do tributo é determinada, dentre outras formas, pelo fato gerador da respectiva obrigação.
+III. É irrelevante para qualificar a natureza jurídica específica do tributo a destinação legal do produto da sua arrecadação.
+Segundo o Código Tributário Nacional, está correto o que consta em: |
+A | (D) III, apenas. |
+O | (A) I e II, apenas. |
+O | (B) I, II e III. |
+O | (C) I e III, apenas. |
+O | (E) II, apenas. |
+I | Você marcou E; gabarito D. Causa: não sabia. Só o **III**. O tributo é cobrado por atividade administrativa plenamente vinculada, então o **I** cai na palavra “discricionária”. No **II**, a natureza jurídica é dada **pelo fato gerador**, e não “dentre outras formas”. **(E)** aceita o II, que abriu uma lista onde o CTN deu um critério só. Fonte: cofre `MATERIAS/P2 - Direito Tributário.md:89` · internet https://www.planalto.gov.br/ccivil_03/leis/l5172compilado.htm (lido em 25/12/2026). [[P2 - Direito Tributário#Conceito de Tributo;]] |
+
+T | 14/12 · empréstimo compulsório para despesa extraordinária |
+MCQ | Em razão de uma grave crise na economia, o que gerou comprometimento na prestação de serviços de caráter essencial, prestados indiretamente pela União, mediante concessão, foram iniciados debates, no âmbito da Câmara dos Deputados, para a instituição de um empréstimo compulsório, cujas receitas seriam direcionadas ao referido serviço.
+Em relação à exigibilidade desse tributo, concluiu-se corretamente que |
+A | (B) não devem ser observados os princípios da anterioridade e da anterioridade nonagesimal, e o tributo deve ser instituído mediante lei complementar. |
+O | (A) devem ser observados os princípios da anterioridade e da anterioridade nonagesimal, e o tributo deve ser instituído mediante lei ordinária. |
+O | (C) deve ser observado o princípio da anterioridade, não o da anterioridade nonagesimal, e o tributo deve ser instituído mediante lei complementar. |
+O | (D) deve ser observado o princípio da anterioridade, não o da anterioridade nonagesimal, e o tributo pode ser instituído mediante lei ordinária ou lei complementar. |
+O | (E) somente não devem ser observados os princípios da anterioridade e da anterioridade nonagesimal se o tributo for instituído mediante emenda constitucional. |
+I | Você marcou C; gabarito B. Causa: não sabia. O caso foi tratado como **despesa extraordinária** (CF, art. 148, I): sempre lei complementar e **nenhuma** das duas anterioridades. **(C)** exige a anual, que só vale no inciso II (investimento público). **(A)** e **(D)** aceitam lei ordinária; **(E)** inventa emenda constitucional. Fonte: cofre `MATERIAS/P2 - Direito Tributário.md:1505` · internet https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm (lido em 25/12/2026). [[P2 - Direito Tributário#Prazo de recolhimento, MP e empréstimo compulsório]] |
+
+T | 14/12 · empréstimo compulsório: a hipótese do CTN que a CF não recebeu |
+MCQ | A natureza jurídica dos empréstimos compulsórios suscitou, no passado, forte controvérsia doutrinária e jurisprudencial que chegou a envolver mudanças de posicionamento por parte do próprio Supremo Tribunal Federal.
+À luz da visão constitucional atual sobre os empréstimos compulsórios, assinale a afirmativa correta. |
+A | (A) Os empréstimos compulsórios não podem ser instituídos com o fim de atender conjuntura que exija a absorção temporária de poder aquisitivo. |
+O | (B) No caso de investimento público de caráter urgente e de relevante interesse nacional, o Presidente da República poderá criar o empréstimo compulsório por meio de Medida Provisória. |
+O | (C) No caso de investimento público de caráter urgente e de relevante interesse nacional, um empréstimo compulsório criado por lei publicada em dezembro de 2022 poderá ser exigido a partir de 1º de janeiro de 2023. |
+O | (D) Os empréstimos compulsórios podem ser criados por lei ordinária. |
+O | (E) Os empréstimos compulsórios podem ser instituídos pela União, pelos Estados, pelo Distrito Federal e pelos Municípios. |
+I | Você marcou C; gabarito A. Causa: não sabia. A CF traz só duas hipóteses (art. 148, I e II). A absorção temporária de poder aquisitivo do CTN, art. 15, III, **não foi recepcionada**. **(C)** libera a cobrança em janeiro de tributo criado em dezembro: no investimento público valem a anual **e** a nonagesimal. **(B)** e **(D)** exigem outro instrumento: é lei complementar. **(E)** é só da União. Fonte: cofre `MATERIAS/P2 - Direito Tributário.md:1542` · internet https://www.planalto.gov.br/ccivil_03/leis/l5172compilado.htm, https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm (lido em 25/12/2026). [[P2 - Direito Tributário#Arts. 9º a 15 do CTN diante da CF/88]] |
+
+T | 14/12 · previdência fechada: sem lucro não quer dizer imune |
+MCQ | A entidade fechada de previdência privada ABC, cujo patrimônio é composto por valores provenientes de dotações próprias, contribuições de seus participantes e aportes do patrocinador, foi autuada pelo Fisco para a cobrança de Imposto de Renda Retido na Fonte (IRRF) e de Contribuição para o Financiamento da Seguridade Social (COFINS) sobre os rendimentos decorrentes de suas aplicações financeiras, assim como para a cobrança de Contribuição Social sobre o Lucro Líquido (CSLL) sobre os resultados do fundo fechado de previdência complementar.
+Irresignada, a entidade referida ajuizou ação anulatória visando à desconstituição dos lançamentos tributários realizados pelo Fisco.
+Tendo em vista o disposto na Constituição Federal de 1988 e o entendimento do Supremo Tribunal Federal sobre o tema, o juiz deverá julgar o pedido: |
+A | (E) improcedente, porquanto a ausência de finalidade lucrativa das entidades fechadas de previdência privada não inviabiliza a obtenção de acréscimos patrimoniais e de resultados positivos, sendo certo, ainda, que os rendimentos auferidos em aplicações financeiras se enquadram como atividades empresariais típicas das aludidas entidades, a justificar a legitimidade das exações impugnadas. |
+O | (A) procedente em parte, para anular o lançamento tributário relativo ao IRRF e à CSLL, haja vista que o regime contábil peculiar das entidades fechadas de previdência social privada inviabiliza que elas obtenham lucro, renda ou proventos de qualquer natureza, a evidenciar a ilegitimidade das mencionadas exações; |
+O | (B) procedente, uma vez que as entidades fechadas de previdência privada não possuem finalidade lucrativa e são restritas a um grupo determinado de pessoas, razão pela qual estão abarcadas pela imunidade tributária conferida às instituições de assistência social sem fins lucrativos, nos termos da Súmula 730 do Supremo Tribunal Federal; |
+O | (C) procedente, na medida em que as entidades fechadas de previdência social privada são proibidas por lei de obter lucro, submetendo-se a regime contábil particular, no qual se apuram superávits e déficits, motivo pelo qual não há que se falar em acréscimo patrimonial ou em faturamento, o que afasta a higidez das exações impugnadas; |
+O | (D) procedente em parte, para anular o lançamento tributário relativo à COFINS, haja vista que os rendimentos oriundos das aplicações financeiras realizadas pelas entidades fechadas de previdência complementar não se enquadram no conceito de faturamento previsto no Art. 195, inciso I, alínea “b”, da Constituição Federal de 1988, por não decorrerem de atividades empresariais típicas das referidas entidades; |
+I | Você marcou B; gabarito E. Causa: não sabia. Entidade fechada **com contribuição dos participantes** não é imune (Súmula 730). Não ter fim lucrativo não impede acréscimo patrimonial: IRRF e CSLL são devidos (STF, Tema 699), e a COFINS alcança as aplicações, que são atividade típica dela (Tema 1.280). **(B)** cita a súmula ao contrário: ela só dá imunidade quando **não há** contribuição dos beneficiários. **(A)**, **(C)** e **(D)** afastam ao menos um dos três tributos. Fonte: cofre `MATERIAS/P2 - Direito Tributário.md:1200` · internet https://portal.stf.jus.br/jurisprudenciaRepercussao/tema.asp?num=699, https://portal.stf.jus.br/jurisprudenciaRepercussao/tema.asp?num=1280 (lido em 25/12/2026). [[P2 - Direito Tributário#Limitações ao Poder de Tributar;]] |
+
+T | 14/12 · imposto indireto não é, por definição, regressivo |
+MCQ | Os impostos podem ser classificados de diferentes formas, conforme a natureza do fato gerador, os efeitos econômicos da incidência e a destinação das receitas. Sobre as classificações constitucionais e doutrinárias dos impostos no Sistema Tributário Nacional, analise as afirmativas a seguir:
+I. O Imposto de Importação (II) e o Imposto de Exportação (IE), de competência da União, são considerados impostos sobre o comércio exterior e possuem nítida função extrafiscal, podendo ser utilizados como instrumento de política econômica e cambial.
+II. O Imposto sobre a Propriedade Predial e Territorial Urbana (IPTU) e o Imposto sobre a Propriedade Territorial Rural (ITR) são exemplos de impostos diretos, incidentes sobre o patrimônio, cuja carga não é repassada a terceiros e que admitem, em certas hipóteses, progressividade em razão do valor do bem ou do cumprimento da função social da propriedade.
+III. O Imposto sobre Circulação de Mercadorias e Serviços (ICMS) e o Imposto sobre Produtos Industrializados (IPI) são impostos indiretos, incidentes sobre a produção e circulação, cuja carga tributária normalmente é transferida ao consumidor final, sendo, por isso, classificados como regressivos.
+IV. O Imposto de Renda (IR) é considerado imposto direto e progressivo, por recair sobre manifestações de riqueza individual e por adotar, em sua estrutura, alíquotas variáveis de acordo com a capacidade contributiva.
+V. O Imposto sobre Serviços de Qualquer Natureza (ISS) incide sobre serviços de comunicação, transporte intermunicipal e interestadual, e de natureza financeira, sendo considerado um imposto especial de caráter regulatório.
+Está correto o que se afirma em |
+A | (B) I, II e IV, apenas. |
+O | (A) I, II e III, apenas. |
+O | (C) I, III e V, apenas. |
+O | (D) II, IV e V, apenas. |
+O | (E) I, II, III e IV, apenas. |
+I | Você marcou E; gabarito B. Causa: não sabia. **I, II e IV**. No **III**, o erro está no “por isso”: indireto se define pela repercussão do encargo; regressivo é o **efeito** sobre a renda, que costuma acompanhar o indireto, mas não decorre da classificação. O **V** dá ao ISS o que é do ICMS (comunicação e transporte interestadual e intermunicipal). **(E)** inclui o III. Fonte: cofre `MATERIAS/P2 - Direito Tributário.md:234`. [[P2 - Direito Tributário#Classificações doutrinárias (o que a banca troca)]] |
+
 ^learnkit-272419554
 T | 16/12 16:29 · a incorporadora responde também pela multa punitiva anterior |
 MCQ | O alvará da empresa Delta foi desfeito pelo Município porque ela deixou de cumprir as condições de segurança exigidas para mantê-lo. Meses depois, Delta foi incorporada pela empresa Ômega. Antes da incorporação, Delta havia recebido multa punitiva de ISS, ainda não paga. A forma de extinção do alvará e a situação de Ômega quanto à multa são, respectivamente, |
@@ -351,6 +410,42 @@ O | (C) inconstitucional, pois a matéria é privativa da União. |
 O | (D) constitucional, podendo cobrir também o policiamento ostensivo. |
 I | Você marcou C; gabarito E. Causa: não sabia. Alvará e atestado são atos de poder de polícia voltados a um estabelecimento ou pessoa: há aproveitamento individual, e o Estado que exerce a fiscalização pode cobrar a taxa. Difere da Q6: ali era o policiamento do evento, que é de todos. **(C)** confunde legislar sobre armas (União) com fiscalizar e cobrar pela fiscalização. A D erra porque policiamento ostensivo não entra em taxa. Fonte: `MATERIAS/P2 - Direito Tributário.md:856` e `MATERIAS/P2 - Direito Tributário.md:511` · caderno 984771920, Q6. [[P2 - Direito Tributário#Taxas: serviço, polícia e base de cálculo (jurisprudência)]] |
 
+T | 18/12 · restringir isenção de IPI: anterioridade contada da medida provisória |
+MCQ | Suponha que determinada lei federal tenha instituído isenção do Imposto sobre Produtos Industrializados (IPI) incidente na aquisição de automóveis por pessoas com deficiência.
+No dia 01/06/2023, foi publicada medida provisória alterando a referida lei e estabelecendo que, até o final do ano de 2023, a aquisição com isenção somente se aplicaria a veículo novo cujo preço de venda ao consumidor não fosse superior a R$ 100.000,00.
+No dia 14/10/2023, a aludida medida provisória foi convertida em lei, a qual ampliou o referido limite de valor para até R$ 150.000,00.
+Considere que João, pessoa com deficiência, tenha formalizado, no dia 25/09/2023, a intenção de adquirir veículo novo no valor de R$ 170.000,00.
+Diante desse contexto, considerando o disposto na Constituição Federal de 1988 e a jurisprudência do Supremo Tribunal Federal acerca da matéria, é correto afirmar que a cobrança do IPI sobre a transação mencionada é: |
+A | (D) legítima, porquanto decorrido o prazo concernente à anterioridade nonagesimal, a qual se aplica ao caso vertente, já que a referida medida provisória, ao restringir a isenção do tributo concedida a pessoas com deficiência com base no preço de venda do veículo, alterou o benefício fiscal com reflexo no aumento da carga tributária; |
+O | (A) ilegítima, porquanto houve alteração substancial do texto da medida provisória, de modo que o termo inicial do prazo concernente à anterioridade nonagesimal, aplicável ao caso vertente, somente deverá ser contado a partir da data da conversão da medida provisória em lei; |
+O | (B) ilegítima, uma vez que a medida provisória que implique instituição ou majoração de imposto, ainda que de forma indireta, somente produzirá seus regulares efeitos no exercício financeiro seguinte, desde que tenha sido convertida em lei até o último dia do exercício em que foi editada; |
+O | (C) legítima, haja vista que a referida medida provisória, ao limitar o valor para aquisição do veículo por pessoas com deficiência, tão somente modificou as condições para a fruição do benefício fiscal, não implicando instituição ou majoração indireta de tributo, razão pela qual não se aplicam os princípios da anterioridade geral e nonagesimal; |
+O | (E) ilegítima, tendo em conta que a referida medida provisória, ao limitar o benefício fiscal de isenção do tributo concedido a pessoas com deficiência com base no preço de venda do veículo, gerou aumento indireto da carga tributária, motivo pelo qual se impõe a observância dos princípios da anterioridade geral e nonagesimal. |
+I | Você marcou B; gabarito D. Causa: não sabia. Limitar a isenção é majoração indireta e segue a anterioridade. No **IPI** vale só a **nonagesimal**, contada da MP: de 01/06 a 25/09/2023 já passaram 90 dias. A conversão **ampliou** o limite, então não reinicia o prazo. **(B)** aplica a regra da MP convertida até 31/12, da qual o IPI (art. 153, IV) está excluído. **(E)** exige também a anual; **(C)** nega a majoração indireta. Fonte: cofre `MATERIAS/P2 - Direito Tributário.md:1191` · internet https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm, https://portal.stf.jus.br/jurisprudenciaRepercussao/tema.asp?num=1383 (lido em 25/12/2026). [[P2 - Direito Tributário#Limitações ao Poder de Tributar;]] |
+
+T | 18/12 · princípios da EC 132: simplicidade, cooperação e meio ambiente |
+MCQ | Acerca dos princípios constitucionais tributários, inclusive aqueles introduzidos com a Reforma Tributária, avalie os itens a seguir.
+I. O princípio da simplicidade, introduzido no texto constitucional a partir da aprovação da reforma de 2023, é obrigatório apenas para os tributos relativos ao consumo, pois não há como aplicá-lo a todo o sistema tributário.
+II. Uma hipótese de aplicação do novo princípio da cooperação em matéria tributária é a criação do Comitê Gestor do IBS, que representará os interesses dos Estados, do Distrito Federal e dos Municípios.
+III. O princípio da defesa do meio ambiente em matéria tributária deve ser amplo, mas não admite a concessão de regimes fiscais favorecidos, em respeito aos princípios da igualdade e da livre concorrência.
+Está correto o que se afirma em |
+A | (A) II, apenas. |
+O | (B) I e II, apenas. |
+O | (C) I e III, apenas. |
+O | (D) II e III, apenas. |
+O | (E) I, II e III. |
+I | Você marcou E; gabarito A. Causa: não sabia. Só o **II**. Os cinco princípios valem para todo o Sistema Tributário Nacional, não só para o consumo (I errado). E a defesa do meio ambiente **admite** regime favorecido: a CF manda mantê-lo para biocombustíveis e hidrogênio de baixa emissão (III errado). **(E)** aceita dois itens que restringem o que a CF deixou amplo. Fonte: cofre `MATERIAS/P2 - Reforma Tributária.md:1110` · internet https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm (lido em 25/12/2026). [[P2 - Reforma Tributária#Biocombustíveis e hidrogênio de baixa emissão (CF art. 225, § 1º, VIII)]] |
+
+T | 18/12 · custas judiciais são taxa e pedem lei |
+MCQ | De acordo com a Constituição Federal de 1988, é vedado aos entes federativos exigir ou aumentar tributo sem lei que o estabeleça.
+Nesse sentido, de acordo com a legislação e jurisprudência sobre o assunto, ofende o princípio da legalidade tributária |
+A | (B) a majoração das custas judiciais por Resolução do Tribunal de Justiça. |
+O | (A) a atualização monetária dos tributos, com base em critérios legais, por meio de decreto. |
+O | (C) a definição de alíquotas interestadual do ICMS por Resolução do Senado. |
+O | (D) a fixação do vencimento da obrigação tributária por decreto. |
+O | (E) a instituição de tributo por meio de medida provisória. |
+I | Você marcou A; gabarito B. Causa: não sabia. Custas judiciais são taxa: majorar por resolução do Tribunal ofende a legalidade. **(A)** descreve o que o CTN permite: atualizar a base pelo índice **não é** majoração. **(C)** a alíquota interestadual do ICMS é do Senado; **(D)** vencimento não está na reserva de lei; **(E)** MP pode instituir tributo que não peça lei complementar. Fonte: cofre `MATERIAS/P2 - Direito Tributário.md:366` · internet https://www.planalto.gov.br/ccivil_03/leis/l5172compilado.htm (lido em 25/12/2026). [[P2 - Direito Tributário#Legalidade: exceções e atualização monetária]] |
+
 ^learnkit-599398332
 T | 20/12 13:49 · prazo dos embargos conta da garantia |
 MCQ | A União, representada pela PGFN, ajuizou execução fiscal contra a Empresa Ômega. O prazo para Ômega opor embargos à execução fiscal é de: |
@@ -360,6 +455,15 @@ O | (C) 15 dias, contados da citação. |
 O | (D) 10 dias, contados do depósito. |
 O | (E) 15 dias, contados da intimação da penhora. |
 I | Você marcou B; gabarito A. Causa: não sabia. Na execução fiscal, os embargos só vêm depois de garantido o juízo. Por isso o prazo de 30 dias conta da garantia: do depósito, da juntada da fiança ou seguro, ou da intimação da penhora. A citação abre outro prazo, o de 5 dias para pagar ou garantir. Você acertou os 30 dias e trocou o marco. Fonte: MATERIAS/P2 - Direito Tributário.md:10032 e 9725 (LEF, Lei 6.830/1980, art. 16, III). [[P2 - Direito Tributário#3. Embargos à Execução Fiscal]] |
+
+T | 21/12 · Partidos políticos e a EC 133/2024 |
+MCQ | No que se refere à imunidade dos partidos políticos e de suas fundações, assinale a afirmativa **correta**. |
+A | (C) A partir da Emenda Constitucional no 133/2024, os processos que discutem infrações tributárias, exceto as previdenciárias, devem ser extintos, independentemente da fase processual em que se encontrem. |
+O | (A) A imunidade dos partidos e de suas fundações estende-se a todas as sanções de natureza tributária. |
+O | (B) Os partidos políticos e suas fundações são imunes em relação a quaisquer tributos, por expressa determinação constitucional. |
+O | (D) Os partidos políticos, por serem entidades de direito público, não fazem jus a qualquer programa de recuperação fiscal. |
+O | (E) O benefício concedido pela imunidade dos partidos políticos não alcança os processos de prestação de contas eleitorais e anuais. |
+I | Você marcou E; gabarito C. Causa: não sabia. A **EC 133/2024, art. 4º, § 1º**, estende a imunidade dos partidos a todas as sanções tributárias, exceto as previdenciárias, e manda extinguir os processos em qualquer fase. **(E)** contraria o texto: o § 1º diz expressamente que alcança os valores **inclusive** dos processos de prestação de contas eleitorais e anuais. **(A)** esquece a ressalva previdenciária. **(B)** a imunidade é só de **impostos**. **(D)** partido é pessoa jurídica de direito privado. Fonte: cofre `MATERIAS/P2 - Direito Tributário.md:1112` · comentário do TEC (#3228223). [[P2 - Direito Tributário#Imunidades: recíproca, religiosa, assistencial, cultural e musical (jurisprudência)]] |
 
 T | 21/12 · Não afetação da receita de impostos |
 MCQ | Em regra geral, é vedada a vinculação de receita decorrente de impostos a órgão, fundo ou despesa, salvo no caso de repartição das receitas tributárias e nas hipóteses expressamente previstas pela Constituição. Acerca dessa matéria, avalie se as afirmativas a seguir são verdadeiras (V) ou falsas (F).
@@ -371,7 +475,16 @@ O | (A) F – V – V. |
 O | (B) F – F – V. |
 O | (C) V – V – F. |
 O | (D) F – V – F. |
-I | Você marcou B; gabarito E. A vinculação de receita de impostos é vedada (**CF, art. 167, IV**), ressalvadas a repartição (arts. 158 e 159), saúde, ensino e administração tributária e as garantias de ARO. **1ª (F):** saúde e ensino são justamente exceções expressas. **2ª (F):** o STF julgou **constitucionais** os fundos atípicos do RJ (FEEF e FOT), porque não vinculam receita a programa específico (ADI 5.635, pelo comentário do TEC). **3ª (F):** a cultura **não** é exceção do art. 167, IV; vincular parte do ICMS a programa de cultura foi julgado inconstitucional (pelo comentário do TEC). Você marcou V na 3ª. Fonte: cofre `MATERIAS/P2 - Direito Tributário.md:386` · comentário do TEC (#2849047). [[P2 - Direito Tributário#Imposto, competências especiais e a não afetação]] |
+I | Você marcou B; gabarito E. Causa: não sabia. A vinculação de receita de impostos é vedada (**CF, art. 167, IV**), ressalvadas a repartição (arts. 158 e 159), saúde, ensino e administração tributária e as garantias de ARO. **1ª (F):** saúde e ensino são justamente exceções expressas. **2ª (F):** o STF julgou **constitucionais** os fundos atípicos do RJ (FEEF e FOT), porque não vinculam receita a programa específico (ADI 5.635, pelo comentário do TEC). **3ª (F):** a cultura **não** é exceção do art. 167, IV; vincular parte do ICMS a programa de cultura foi julgado inconstitucional (pelo comentário do TEC). Você marcou V na 3ª. Fonte: cofre `MATERIAS/P2 - Direito Tributário.md:386` · comentário do TEC (#2849047). [[P2 - Direito Tributário#Imposto, competências especiais e a não afetação]] |
+
+T | 21/12 · Imunidade recíproca: estatal concorrencial e taxa |
+MCQ | Instituição financeira pública que atua em regime de livre concorrência, estruturada como empresa pública federal, foi surpreendida com a cobrança feita diretamente a ela, por parte do Município Alfa, de IPTU e de taxa de coleta domiciliar de lixo sobre imóvel de propriedade da União arrendado por tal empresa pública e onde se encontra sua sede nacional. Acerca desse cenário, assinale a afirmativa correta. |
+A | (E) A taxa de coleta de lixo domiciliar poderia ser cobrada diretamente da União, proprietária do imóvel. |
+O | (A) O IPTU não poderia ser cobrado diretamente de tal empresa, em razão da imunidade tributária recíproca de que gozam as empresas públicas federais. |
+O | (B) O IPTU não poderia ser cobrado diretamente de tal empresa, uma vez que a União, proprietária do imóvel, é ente federado que goza de imunidade tributária. |
+O | (C) O IPTU poderia ser cobrado diretamente de tal empresa, desde que mediante previsão no contrato de arrendamento celebrado entre a União e a empresa pública federal. |
+O | (D) A taxa de coleta de lixo domiciliar não poderia ser cobrada diretamente de tal empresa, por ser a União, proprietária do imóvel, ente federado que goza de imunidade tributária. |
+I | Você marcou B; gabarito E. Causa: não sabia. A imunidade recíproca não alcança taxas (**ADI 2.024; RE 364.202**): a União proprietária pode ser cobrada da taxa de lixo. **(B)** erra no IPTU: imóvel público cedido a quem explora atividade econômica **paga IPTU** (**Tema 437, RE 601.720**), e o banco público em livre concorrência não é imune. **(A)** e **(D)** estendem a imunidade a quem não tem ou a taxa. **(C)** a cobrança não depende do contrato. Fonte: cofre `MATERIAS/P2 - Direito Tributário.md:1010` e `:1079` (sem comentário do TEC nesta questão). [[P2 - Direito Tributário#Imunidades: recíproca, religiosa, assistencial, cultural e musical (jurisprudência)]] |
 
 T | 21/12 · Instrumentos da capacidade contributiva |
 MCQ | Considerando o espaço de tributação em que exista a capacidade contributiva, a gradação dos tributos deverá obedecer aos seguintes critérios: |
@@ -380,7 +493,7 @@ O | (B) Pessoalidade e Não Confisco. |
 O | (C) Isonomia e Proporcionalidade. |
 O | (D) Impessoalidade e Essencialidade. |
 O | (E) Necessidade e Igualdade. |
-I | Você marcou D; gabarito A. Os impostos serão graduados segundo a capacidade econômica do contribuinte, sempre que possível (**CF, art. 145, § 1º**). A gradação se faz pela **progressividade** (alíquota cresce com a base) e pela **seletividade** (alíquota varia com a essencialidade do bem). **(D)** junta "impessoalidade", que contraria o caráter pessoal pedido pelo § 1º, com "essencialidade", que é o critério da seletividade, não o nome do instrumento. Fonte: cofre `MATERIAS/P2 - Direito Tributário.md:917` · comentário do TEC (#2772272). [[P2 - Direito Tributário#Limitações ao Poder de Tributar;]] |
+I | Você marcou D; gabarito A. Causa: não sabia. Os impostos serão graduados segundo a capacidade econômica do contribuinte, sempre que possível (**CF, art. 145, § 1º**). A gradação se faz pela **progressividade** (alíquota cresce com a base) e pela **seletividade** (alíquota varia com a essencialidade do bem). **(D)** junta "impessoalidade", que contraria o caráter pessoal pedido pelo § 1º, com "essencialidade", que é o critério da seletividade, não o nome do instrumento. Fonte: cofre `MATERIAS/P2 - Direito Tributário.md:917` · comentário do TEC (#2772272). [[P2 - Direito Tributário#Limitações ao Poder de Tributar;]] |
 
 T | 21/12 · Alcance da capacidade contributiva |
 MCQ | O princípio da capacidade contributiva, em sua plenitude, é um instrumento essencial à justiça tributária e exige que o legislador atue de forma moderada, com o objetivo de permitir ajustes na carga tributária. Com base nessa premissa, analise os itens a seguir.
@@ -393,7 +506,55 @@ O | (A) I, apenas. |
 O | (B) I e II, apenas. |
 O | (C) I e III, apenas. |
 O | (D) II e III, apenas. |
-I | Você marcou C; gabarito E. Os três itens estão certos. O ponto que você deixou de fora é o **II**: o IR é imposto **pessoal**, e o § 1º do art. 145 manda graduá-lo pela capacidade econômica; tirar **todas** as deduções ignoraria a situação pessoal (filhos, saúde, educação) e, para a banca, ofenderia a capacidade contributiva. **III** é o RE 562.045: todos os impostos estão sujeitos à capacidade contributiva, especialmente os diretos. Fonte: cofre `MATERIAS/P2 - Direito Tributário.md:918` · comentário do TEC (#2849034). [[P2 - Direito Tributário#Limitações ao Poder de Tributar;]] |
+I | Você marcou C; gabarito E. Causa: não sabia. Os três itens estão certos. O ponto que você deixou de fora é o **II**: o IR é imposto **pessoal**, e o § 1º do art. 145 manda graduá-lo pela capacidade econômica; tirar **todas** as deduções ignoraria a situação pessoal (filhos, saúde, educação) e, para a banca, ofenderia a capacidade contributiva. **III** é o RE 562.045: todos os impostos estão sujeitos à capacidade contributiva, especialmente os diretos. Fonte: cofre `MATERIAS/P2 - Direito Tributário.md:918` · comentário do TEC (#2849034). [[P2 - Direito Tributário#Limitações ao Poder de Tributar;]] |
+
+T | 23/12 · conduta deixou de ser infração: retroage se não julgada |
+MCQ | Robson sofreu uma multa por infração aplicada pelo Município onde seu imóvel está situado, em julho de 2019, por não ter comunicado um acréscimo no seu imóvel que geraria efeitos no valor do seu IPTU. Impugnou administrativamente tal multa, alegando que tal acréscimo seria apenas uma proteção para as chuvas e não aumento de área edificada. Em fevereiro de 2022, nova lei municipal fez expressa ressalva de que tais acréscimos não seriam mais computados para efeitos de IPTU, deixando de considerar infração a ausência de comunicação de tais acréscimos. Considere também que a impugnação de Robson ainda não havia sido julgada.
+Com base no exposto, a nova lei, em relação a tal multa: |
+A | (D) será aplicada, pois se trata de ato não definitivamente julgado, e a nova lei deixou de defini-lo como infração; |
+O | (A) não será aplicada, pois a lei tributária não se aplica a fatos pretéritos; |
+O | (B) não será aplicada, por se tratar de infração na legislação anterior; |
+O | (C) será aplicada, pois se trata de lei meramente interpretativa; |
+O | (E) será aplicada a atos já julgados e ainda não julgados. |
+I | Você marcou C; gabarito D. Causa: desatenção. A multa ainda estava em discussão, e a lei nova deixou de tratar a conduta como infração: retroage, porque o ato não está definitivamente julgado. **(C)** acerta o efeito e erra o motivo: a lei não é interpretativa, ela **mudou** a regra. **(E)** estende a atos já julgados. Fonte: cofre `MATERIAS/P2 - Direito Tributário.md:1840` · internet https://www.planalto.gov.br/ccivil_03/leis/l5172compilado.htm (lido em 25/12/2026). [[P2 - Direito Tributário#VIGÊNCIA DA LEGISLAÇÃO TRIBUTÁRIA(arts. 101 a 106 do CTN);]] |
+
+T | 23/12 · legalidade: alíquota por decreto e obrigação acessória |
+MCQ | Assinale a alternativa correta. O princípio da estrita legalidade tributária, no Sistema Tributário Nacional, prescreve que: |
+A | (B) Alguns tributos de competência da União, por terem funções extrafiscais, podem ter suas alíquotas fixadas por decretos, mas dentro dos limites estabelecidos em lei. |
+O | (A) As obrigações acessórias, assim como as obrigações principais, devem ter seus critérios estabelecidos em lei. |
+O | (C) A sujeição passiva tributária, por ser uma decorrência necessária de quem praticou o fato gerador do tributo, pode ser previsto em ato normativo infralegal. |
+O | (D) As multas tributárias, por não serem tributos, podem ser instituídas por decretos. |
+O | (E) Os regulamentos dos tributos são atos normativos gerais e abstratas, buscando seus fundamentos diretamente na Constituição da República e não nas leis. |
+I | Você marcou A; gabarito B. Causa: desatenção. O Executivo pode alterar as alíquotas de II, IE, IPI e IOF, nos limites da lei. **(A)** põe a acessória na reserva de lei. Ela decorre da **legislação tributária**, que inclui decreto e norma complementar. **(C)** sujeito passivo e **(D)** penalidade são matéria de lei (CTN, art. 97, III e V); **(E)** o decreto se prende à lei. Fonte: cofre `MATERIAS/P2 - Direito Tributário.md:1456` · internet https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm, https://www.planalto.gov.br/ccivil_03/leis/l5172compilado.htm (lido em 25/12/2026). [[P2 - Direito Tributário#Legalidade: exceções e atualização monetária]] |
+
+T | 23/12 · art. 111: interpretação literal vai além da isenção |
+MCQ | Sobre as regras específicas do CTN acerca da interpretação da legislação tributária, assinale a alternativa correta: |
+A | (B) A interpretação literal das normas tributárias no art. 111 do CTN é obrigatória nos casos que tratam de benefícios fiscais, mesmo que não sejam isenções. |
+O | (A) A legislação tributária que dispõe sobre isenção deve ser interpretada de forma extensiva, com o objetivo de alcançar situações semelhantes não previstas expressamente, conforme o princípio da equidade. |
+O | (C) A interpretação literal das normas tributárias aplica-se apenas às disposições que tratam de criação de tributos, não abrangendo normas relativas à suspensão, isenção ou exclusão do crédito tributário. |
+O | (D) A legislação tributária que trata da responsabilidade por infrações deve ser interpretada de forma mais favorável ao contribuinte em caso de dúvida somente quanto à natureza da penalidade aplicável. |
+O | (E) A analogia é permitida para ampliar os casos de isenção tributária, desde que não haja prejuízo à arrecadação e que o benefício se justifique por razões de justiça fiscal. |
+I | Você marcou E; gabarito B. Causa: desatenção. O art. 111 manda interpretar literalmente suspensão ou exclusão do crédito, isenção e dispensa de acessória: não só a isenção. **(E)** usa analogia para ampliar isenção, o contrário da leitura literal. **(C)** nega o próprio art. 111; **(D)** reduz o art. 112, que alcança mais do que a natureza da penalidade. Fonte: cofre `MATERIAS/P2 - Direito Tributário.md:1966` · internet https://www.planalto.gov.br/ccivil_03/leis/l5172compilado.htm (lido em 25/12/2026). [[P2 - Direito Tributário#Interpretação e Integração da Legislação Tributária (arts. 107 a 112 do CTN);]] |
+
+T | 23/12 · vigência das práticas reiteradas |
+MCQ | No âmbito da legislação tributária, as práticas reiteradamente observadas pelas autoridades administrativas constituem norma complementar das leis, dos tratados e das convenções internacionais e dos decretos.
+A regra de vigência dessa modalidade normativa de caráter consuetudinário |
+A | (A) não está, como estão as demais normas complementares, positivada em texto de lei. |
+O | (B) observa a normativa disposta expressamente pelo Código Tributário Nacional. |
+O | (C) adota o prazo de 30 dias após a realização do ato para a produção de efeitos. |
+O | (D) obedece ao prazo previsto na Lei de Introdução às Normas do Direito brasileiro. |
+O | (E) cumpre o mesmo prazo previsto para os convênios que entre si celebrem as unidades da Federação Brasileira. |
+I | Você marcou B; gabarito A. Causa: desatenção. O CTN, art. 103, dá vigência aos atos (I), às decisões (II) e aos convênios (III). As práticas reiteradas (art. 100, III) ficaram sem regra escrita. **(B)** supõe que o CTN as inclui: o art. 103 salta do inciso II para o IV do art. 100. **(C)** 30 dias é das decisões; **(E)** a data prevista é dos convênios. Fonte: cofre `MATERIAS/P2 - Direito Tributário.md:1716` · internet https://www.planalto.gov.br/ccivil_03/leis/l5172compilado.htm (lido em 25/12/2026). [[P2 - Direito Tributário#Fontes da legislação tributária (arts. 96 a 100 do CTN)]] |
+
+T | 23/12 · APP fora do ITR sem ato do Ibama; lei benigna |
+MCQ | Contribuinte foi autuada por fato objetivo de ter excluído da base de cálculo do ITR área de preservação permanente, sem declaração específica do IBAMA neste sentido. Lei do ano da autuação havia excluído da base de cálculo do imposto as áreas de preservação permanente, sem exceções.
+Nesta hipótese, |
+A | (C) a contribuinte está correta ante o princípio da retroatividade da lex mitior (retroatividade da lei mais benéfica). |
+O | (A) a lei não se aplica ao caso vertente, já que o fato gerador já havia ocorrido quando a lei foi promulgada. |
+O | (B) há necessidade de ato administrativo regulamentar para a eficácia da lei isentiva. |
+O | (D) na dúvida, há que ser recolhido o imposto, já que a interpretação da lei tributária se dá restritivamente. |
+O | (E) o fato gerador do ITR se aperfeiçoa em 1º de janeiro de cada ano. A lei só se aplicará no exercício fiscal seguinte, sendo devida a cobrança. |
+I | Você marcou A; gabarito C. Causa: desatenção. A área de preservação permanente sai da área tributável do ITR sem ato específico do Ibama. Para a banca, a lei mais benéfica alcança a autuação ainda não julgada. **(A)** nega qualquer efeito a fato passado, e o CTN, art. 106, II, abre exceção para a **penalidade**. 🔁 Desde a prova: a Lei 14.932/2024 revogou o § 1º do art. 17-O da Lei 6.938/1981, que obrigava a usar o ADA para reduzir o ITR. O gabarito se mantém. Fonte: cofre `MATERIAS/P2 - Legislação Tributária Federal.md:8132` · internet https://www.planalto.gov.br/ccivil_03/leis/l9393.htm, https://www.planalto.gov.br/ccivil_03/leis/l5172compilado.htm (lido em 25/12/2026). [[P2 - Legislação Tributária Federal#ITR: apuração — VTN, área tributável, VTNt, GU e alíquotas (Lei 9.393/1996, arts. 10, § 1º a § 6º, e 11; Lei 12.651/2012, art. 29, § 5º)]] |
 
 T | 24/12 10:19 · pedido de parcelamento indeferido interrompe, não suspende |
 MCQ | Com um crédito tributário já definitivamente constituído e ainda não prescrito, a empresa Campo Belo pediu parcelamento. O pedido foi indeferido, por falta de um requisito legal. À luz da jurisprudência do STJ, esse pedido: |

@@ -20,7 +20,7 @@ nivel: "iniciante"
 lote: "F3"
 situacao: dominado
 volta_em: 2026-12-27
-erros_heading: 5
+erros_heading: 6
 ---
 # reserva de lucros não altera o total do PL (certeza e errou, reincidente do F2)
 

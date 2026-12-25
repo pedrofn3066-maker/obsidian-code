@@ -1,6 +1,6 @@
 # Erros · Contabilidade Geral
 
-Gerado por `python3 PY/learnkit-erros.py` em 24/12/2026: erros ainda errando, sem retreino do `Erradas/Banco`. **Não edite à mão**: regerar sobrescreve (as linhas de id do LearnKit são mantidas). As letras (A)–(E) são as da questão original, para a explicação fazer sentido mesmo com as alternativas embaralhadas.
+Gerado por `python3 PY/learnkit-erros.py` em 25/12/2026: erros ainda errando, sem retreino do `Erradas/Banco`. **Não edite à mão**: regerar sobrescreve (as linhas de id do LearnKit são mantidas). As letras (A)–(E) são as da questão original, para a explicação fazer sentido mesmo com as alternativas embaralhadas.
 
 ^learnkit-442471567
 T | 04/10 · Direito de recesso do acionista (Lei 6.404, art. 109, V) |
@@ -128,6 +128,129 @@ O | (C) em substituição ao regime de competência. |
 O | (E) em registros auxiliares, desde que modifiquem a escrituração mercantil. |
 I | Você marcou A; gabarito D. A escrituração oficial (mercantil) **não muda** por causa da lei tributária. O que a lei tributária ou uma lei especial exige de diferente vai exclusivamente em livros ou registros auxiliares, sem tocar na escrituração mercantil nem nas demonstrações da Lei. **(A)** e **(B)** misturam com outro instituto: a **nota explicativa** é para quando a própria companhia **muda** de método ou critério com efeito relevante (§ 1º), e não para a lei tributária. **(C)** o regime de competência continua valendo. **(E)** é o inverso: os registros auxiliares existem justamente para **não** modificar a escrituração mercantil. Fonte: Lei 6.404/76, art. 177, § 2º (pdf-md `Lei 6.404-1976 S.A. (Planalto, vigente).md`).. [[P2 - Contabilidade Avançada e de Custos#Escrituração (Lei 6.404/76)]] |
 
+T | 01/12 · materialidade fica do lado das fundamentais |
+MCQ | A Estrutura Conceitual para Relatório Financeiro (CPC 00, R2) estabelece as características qualitativas de informações financeiras úteis. No que diz respeito às características qualitativas fundamentais, as informações financeiras devem:
+I. Ser relevantes, ou seja, capazes de fazer diferença nas decisões tomadas pelos usuários, ainda que alguns usuários optem por não tirar vantagem delas.
+II. Representar de forma fidedigna a essência dos fenômenos, o que implica que a informação financeira seja completa, neutra e isenta de erros.
+III. Ter materialidade, o que significa que sua omissão, distorção ou obscuridade pode influenciar razoavelmente as decisões tomadas pelos principais usuários de relatórios financeiros com base neles.
+IV. Ter comparabilidade, isto é, permitir aos usuários identificar e compreender similaridades e diferenças entre itens.
+Está correto o que se afirma APENAS em |
+A | (A) I, II e III. |
+O | (B) I, III e IV. |
+O | (C) I e II. |
+O | (D) I e III. |
+O | (E) II e IV. |
+I | Você marcou E; gabarito A. Causa: não sabia. **I, II e III**. Fundamentais são relevância e representação fidedigna, e a materialidade é aspecto da relevância. Comparabilidade (IV) é de **melhoria**. **(E)** troca: põe a de melhoria e tira a relevância. Fonte: cofre `MATERIAS/P2 - Contabilidade Avançada e de Custos.md:365`. [[P2 - Contabilidade Avançada e de Custos#Estrutura conceitual, princípios e regimes (CPC 00);]] |
+
+T | 01/12 · entregar o terreno também é usar o benefício dele |
+MCQ | A empresa Ágil S.A. entregou um terreno ao banco para liquidação de um empréstimo. Pode-se afirmar que o evento evidencia |
+A | (A) a fruição de benefício econômico futuro. |
+O | (B) um aumento patrimonial, pela redução do passivo. |
+O | (C) uma redução na demonstração dos fluxos de caixa. |
+O | (D) uma perda do valor recuperável do ativo. |
+O | (E) uma operação de hedge accounting. |
+I | Você marcou E; gabarito A. Causa: não sabia. O ativo gera benefício ao extinguir um passivo por meio da sua transferência (CPC 00 R2, item 4.16). **(E)** hedge é proteção contra risco; não há nada disso no enunciado. **(B)** ativo e passivo caem juntos: em regra, fato permutativo. Fonte: cofre `MATERIAS/P2 - Contabilidade Avançada e de Custos.md:677`. [[P2 - Contabilidade Avançada e de Custos#Estrutura conceitual, princípios e regimes (CPC 00);]] |
+
+T | 08/12 · útil sem comparabilidade, nunca sem as fundamentais |
+MCQ | Em relação à aplicação das características qualitativas de informações financeiras úteis, é correto afirmar que, em determinas circunstâncias, pode ser útil uma informação que é |
+A | (C) relevante, mas não comparável. |
+O | (A) tempestiva, mas não neutra. |
+O | (B) verificável, mas não completa. |
+O | (D) material, mas não representação fidedigna. |
+O | (E) compreensível, mas não isenta de erros materiais. |
+I | Você marcou A; gabarito C. Causa: não sabia. A informação precisa ser relevante **e** representar com fidedignidade. A comparabilidade é de melhoria e pode faltar. **(A)** sem neutralidade não há representação fidedigna. **(B)**, **(D)** e **(E)** também tiram um pedaço da representação fidedigna. Fonte: cofre `MATERIAS/P2 - Contabilidade Avançada e de Custos.md:350`. [[P2 - Contabilidade Avançada e de Custos#Estrutura conceitual, princípios e regimes (CPC 00);]] |
+
+T | 08/12 · restrição de custo: a frase completa do item 2.40 |
+MCQ | De acordo com o Pronunciamento Técnico CPC 00 (R2)- Estrutura Conceitual para Relatório Financeiro, o custo é uma restrição generalizada sobre as informações que podem ser fornecidas pelo relatório financeiro.
+Em relação a essa restrição, avalie as afirmativas a seguir e assinale (V) para a verdadeira e (F) para a falsa.
+( ) O relatório de informações financeiras impõe custos, e é importante que esses custos sejam justificados pelos benefícios de apresentar essas informações.
+( ) Os fornecedores de informações financeiras gastam a maior parte dos esforços envolvidos na coleta, processamento, verificação e disseminação de informações financeiras, mas, em última instância, os usuários arcam com esses custos na forma de retornos reduzidos.
+( ) Os usuários de informações financeiras podem incorrer em custos de análise e interpretação das informações fornecidas. Se as informações necessárias não são fornecidas, os usuários incorrem em custos de realizar a análise incompleta, sem as devidas informações.
+As afirmativas são, respectivamente, |
+A | (B) V – V – F. |
+O | (A) V – V – V. |
+O | (C) V – F – V. |
+O | (D) F – V – V. |
+O | (E) V – F – F. |
+I | Você marcou C; gabarito B. Causa: não sabia. **V – V – F**. Na terceira, a banca trocou o final: sem a informação, o usuário gasta para obtê-la em outra fonte ou para estimá-la, e não “para realizar a análise incompleta”. **(C)** recusou a segunda, que é a letra do CPC: quem fornece tem o trabalho, mas o usuário paga com retorno menor. Fonte: cofre `MATERIAS/P2 - Contabilidade Avançada e de Custos.md:386` · CPC 00 (R2), item 2.40, citado no comentário do TEC (texto oficial não aberto). [[P2 - Contabilidade Avançada e de Custos#Estrutura conceitual, princípios e regimes (CPC 00);]] |
+
+T | 08/12 · aumento de ativo só se compensa com queda de outro ativo |
+MCQ | De acordo com a equação fundamental do patrimônio, um aumento em uma conta do ativo pode ter como contrapartida uma diminuição |
+A | (A) no ativo, apenas. |
+O | (B) no patrimônio líquido, apenas. |
+O | (C) no ativo e no passivo. |
+O | (D) no ativo e no patrimônio líquido. |
+O | (E) no passivo e no patrimônio líquido. |
+I | Você marcou D; gabarito A. Causa: não sabia. A = P + PL. Se o ativo sobe por **diminuição** de algo, só pode ser de outro ativo. Queda de passivo ou de PL derruba o lado direito e desequilibra. **(D)** inclui a queda do PL, que exigiria queda do ativo. Fonte: cofre `MATERIAS/P2 - Contabilidade Avançada e de Custos.md:133`. [[P2 - Contabilidade Avançada e de Custos#4. Componentes Patrimoniais e Equação Fundamental]] |
+
+T | 12/12 · clientes pelo líquido da PECLD |
+MCQ | No ano de 2024, uma sociedade empresária realizou R$ 900.000,00 em vendas. Do valor, 60% foi recebido no próprio ano, enquanto o restante tem prazo de recebimento em 2025. A sociedade empresária estima inadimplência de 2%.
+O saldo líquido da conta “Clientes” em 31/12/2024, apresentado no balanço patrimonial, foi de |
+A | (A) R$ 352.800,00. |
+O | (B) R$ 360.000,00. |
+O | (C) R$ 540.000,00. |
+O | (D) R$ 882.000,00. |
+O | (E) R$ 900.000,00. |
+I | Você marcou B; gabarito A. Causa: não sabia. A receber: 40% de 900.000 = 360.000. Perda de 2% = 7.200. 360.000 − 7.200 = 352.800. **(B)** parou antes de tirar a perda estimada, que é retificadora do ativo. **(D)** aplica os 2% sobre a venda toda. Fonte: cofre `MATERIAS/P2 - Contabilidade Avançada e de Custos.md:2542`. [[P2 - Contabilidade Avançada e de Custos#- Perda Estimada com Crédito de Liquidação Duvidosa (PECLD);]] |
+
+T | 12/12 · relatório para fins gerais e a administração |
+MCQ | De acordo com o Pronunciamento Técnico CPC 00 (R2) - Estrutura Conceitual para Relatório Financeiro, muitos investidores, credores por empréstimos e outros credores, existentes e potenciais, não podem exigir que as entidades forneçam informações diretamente a eles, sendo, portanto, os principais usuários aos quais se destinam relatórios financeiros para fins gerais.
+Nesse sentido, em relação aos relatórios financeiros para fins gerais, de acordo com o Pronunciamento, assinale a afirmativa correta. |
+A | (D) Incluem informações adicionais que são úteis a um subconjunto específico de principais usuários. |
+O | (A) Destinam-se a apresentar o valor da entidade que reportam. |
+O | (B) Baseiam -se em representações exatas e precisas do que se propõem a apresentar. |
+O | (C) São completos, de modo que os usuários não precisam considerar informações de outras fontes. |
+O | (E) Não são do interesse da administração da entidade que reporta, uma vez que esta obtém, internamente, as informações financeiras de que precisa. |
+I | Você marcou E; gabarito D. Causa: não sabia. O relatório pode trazer informação útil a um subconjunto dos principais usuários. **(E)** a administração **também se interessa** pela informação; ela só não depende desse relatório. **(A)** não mostra o valor da entidade; **(B)** usa estimativas; **(C)** não é completo. Fonte: cofre `MATERIAS/P2 - Contabilidade Avançada e de Custos.md:285`. [[P2 - Contabilidade Avançada e de Custos#Estrutura conceitual, princípios e regimes (CPC 00);]] |
+
+T | 12/12 · aplicação de longo prazo com juros incorporados |
+MCQ | Em 01/01/2025, uma sociedade empresária investiu R$90.000 em uma aplicação financeira de longo prazo. Os juros são reconhecidos mensalmente e adicionados ao principal, para resgate no final do período da aplicação.
+Ao analisar as movimentações nas demonstrações contábeis, o perito contábil constatou que, mensalmente, em 2025, houve |
+A | (B) reconhecimento de receita financeira e aumento no ativo realizável a longo prazo. |
+O | (A) reconhecimento de receita financeira e aumento no ativo circulante. |
+O | (C) reconhecimento de receita financeira e aumento em investimentos. |
+O | (D) reconhecimento de receita operacional e aumento no ativo realizável a longo prazo. |
+O | (E) reconhecimento de receita operacional e aumento em investimentos. |
+I | Você marcou C; gabarito B. Causa: não sabia. O direito só se realiza após o exercício seguinte: realizável a longo prazo. O juro do mês é receita **financeira** e aumenta esse mesmo ativo. **(C)** Investimentos é para participação **permanente**; aplicação para resgate não entra. **(D)** e **(E)** chamam de operacional uma receita financeira. Fonte: cofre `MATERIAS/P2 - Contabilidade Avançada e de Custos.md:8587` · internet https://www.planalto.gov.br/ccivil_03/leis/l6404compilada.htm (lido em 25/12/2026). [[P2 - Contabilidade Avançada e de Custos#Ativo Não Circulante (ANC) — Estrutura dos 4 Subgrupos (art. 178, § 1º, II)]] |
+
+T | 12/12 · caixa sem dívida e sem despesa |
+MCQ | Uma sociedade empresária precisa aumentar o seu saldo em caixa, para pagar as suas despesas operacionais. No entanto, a sociedade empresária não deseja aumentar as suas despesas, que já estão comprometidas, e nem o seu nível de endividamento.
+Assinale a opção que indica uma estratégia que atende aos objetivos da sociedade empresária. |
+A | (B) Aumento do capital social em dinheiro. |
+O | (A) Pagamento das despesas antecipadas. |
+O | (C) Desconto de duplicadas em instituição bancária. |
+O | (D) Solicitação de empréstimo bancário de curto prazo. |
+O | (E) Solicitação de empréstimo bancário de longo prazo. |
+I | Você marcou C; gabarito B. Causa: não sabia. Só o aumento de capital em dinheiro traz caixa sem criar passivo nem despesa. **(C)** o desconto de duplicatas gera **passivo** (o risco continua na empresa) e despesa de juros. **(D)** e **(E)** são dívida; **(A)** tira caixa. Fonte: cofre `MATERIAS/P2 - Contabilidade Avançada e de Custos.md:4255`. [[P2 - Contabilidade Avançada e de Custos#Ciclo Contábil Completo do Desconto de Duplicatas]] |
+
+T | 12/12 · juros do atraso são receita de dezembro; a venda foi em novembro |
+MCQ | Em 10/11/2024, uma loja vendeu uma joia por R$10.000 a um cliente, para recebimento em 30 dias. O cliente não pagou o montante na data acordada e teve que pagar R$11.000 em 20/12/2024.
+Na apuração do resultado mensal da loja, referente a dezembro, em 31/12/2024, deve-se reconhecer a receita |
+A | (A) financeira de R$1.000 |
+O | (B) de vendas de R$1.000 |
+O | (C) financeira de R$11.000 |
+O | (D) de vendas de R$11.000 |
+O | (E) de vendas de R$10.000 e a de juros de R$1.000 |
+I | Você marcou E; gabarito A. Causa: não sabia. A venda (R$ 10.000) é receita de **novembro**. Em dezembro só nasce a receita financeira de R$ 1.000. **(E)** leva a venda para o mês do recebimento, que é regime de caixa. Fonte: cofre `MATERIAS/P2 - Contabilidade Avançada e de Custos.md:772`. [[P2 - Contabilidade Avançada e de Custos#3. Confronto Sistemático: Regime de Competência × Regime de Caixa]] |
+
+T | 12/12 · o que muda o total do PL |
+MCQ | Uma conta que é apresentada na Demonstração das Mutações do Patrimônio Líquido e que afeta o total do patrimônio líquido: é o(a) |
+A | (C) reversão da reserva de lucros a realizar para a conta de dividendos a pagar. |
+O | (A) aumento de capital social com a utilização de reservas. |
+O | (B) reversão de reserva patrimonial para a conta de prejuízos acumulados. |
+O | (D) transferência de valores de outros resultados abrangentes para o resultado do exercício. |
+O | (E) apuração do lucro do período, antes do reconhecimento do imposto sobre a renda e contribuição social. |
+I | Você marcou D; gabarito C. Causa: não sabia. O total só muda se o valor sai do PL. Reserva de lucros a realizar → dividendos **a pagar** vai para o passivo. **(D)** tirar de outros resultados abrangentes e pôr no resultado é troca **dentro** do PL. **(A)** e **(B)** também só mudam de conta; **(E)** aparece na DRE. Fonte: cofre `MATERIAS/P1 - Contabilidade Geral.md:164`. [[P1 - Contabilidade Geral#DMPL]] |
+
+T | 12/12 · Estrutura Conceitual e eficiência econômica |
+MCQ | De acordo com o Pronunciamento Técnico CPC 00 (R2)- Estrutura Conceitual para Relatório Financeiro, a Estrutura Conceitual estabelece a base para pronunciamentos que contribuem para a eficiência econômica, ajudando os investidores a |
+A | (B) identificar oportunidades e riscos em todo o mundo, melhorando a alocação de capital. |
+O | (A) conhecer talentos globalmente, aprimorando a qualidade de mão de obra. |
+O | (C) aumentar o conhecimento em relação a seus investimentos, diminuindo o risco de oportunidade. |
+O | (D) receber informações e relatórios com maior velocidade, aumentando a agilidade em suas escolhas. |
+O | (E) melhorar a comunicação com as suas investidas, desenvolvendo um relacionamento mais vantajoso. |
+I | Você marcou C; gabarito B. Causa: não sabia. Frase da introdução do CPC 00: ajuda os investidores a identificar oportunidades e riscos em todo o mundo, melhorando a alocação de capital. **(C)** fala em “risco de oportunidade”, termo que não está no texto. Fonte: cofre `MATERIAS/P2 - Contabilidade Avançada e de Custos.md:319`. [[P2 - Contabilidade Avançada e de Custos#Estrutura conceitual, princípios e regimes (CPC 00);]] |
+
 ^learnkit-109156242
 T | 18/12 · custo inicial e origem do dinheiro |
 MCQ | Em 2025, uma sociedade empresária adquiriu três ativos, do seguinte modo:
@@ -140,7 +263,7 @@ O | (A) R$ 20.000; R$ 40.000; R$ 50.000. |
 O | (B) R$ 20.000; R$ 40.000; R$ 52.000. |
 O | (D) R$ 21.000; R$ 45.000; R$ 50.000. |
 O | (E) R$ 21.000; R$ 45.000; R$ 52.000. |
-I | Você marcou A; gabarito C. Gasto para obter o dinheiro fica fora do custo do bem, salvo o custo de empréstimo diretamente atribuído à aquisição, na linha do **CPC 20**. Computador: 20.000 (o resgate vai ao resultado). Automóvel: 40.000 + 5.000 = 45.000. Máquina: 50.000 (o gasto com aumento de capital é redutora do PL). **(A)** exclui também o custo do empréstimo, apesar de o enunciado dizer "atribuídos diretamente à aquisição". Fonte: comentário do TEC · cofre `MATERIAS/P2 - Contabilidade Avançada e de Custos.md:3263` (regra dos juros) e `:4889` (gasto com emissão de ações). [[P2 - Contabilidade Avançada e de Custos#- Imobilizado (CPC 27);]] |
+I | Você marcou A; gabarito C. Causa: não sabia. Gasto para obter o dinheiro fica fora do custo do bem, salvo o custo de empréstimo diretamente atribuído à aquisição, na linha do **CPC 20**. Computador: 20.000 (o resgate vai ao resultado). Automóvel: 40.000 + 5.000 = 45.000. Máquina: 50.000 (o gasto com aumento de capital é redutora do PL). **(A)** exclui também o custo do empréstimo, apesar de o enunciado dizer "atribuídos diretamente à aquisição". Fonte: comentário do TEC · cofre `MATERIAS/P2 - Contabilidade Avançada e de Custos.md:3263` (regra dos juros) e `:4889` (gasto com emissão de ações). [[P2 - Contabilidade Avançada e de Custos#- Imobilizado (CPC 27);]] |
 
 ^learnkit-283549543
 T | 18/12 · prédio alugado por empresa de locação |
@@ -150,7 +273,7 @@ O | (A) R$ 60.000 em ativo imobilizado e R$ 180.000 em propriedade para investim
 O | (B) R$ 200.000 em ativo imobilizado e R$ 600.000 em propriedade para investimentos. |
 O | (C) R$ 240.000 em propriedade para investimentos. |
 O | (E) R$ 800.000 em propriedade para investimentos. |
-I | Você marcou E; gabarito D. Para a banca, quando alugar imóveis é a atividade-fim da empresa, o prédio é imobilizado: o **CPC 27, item 6**, inclui o bem mantido "para aluguel a outros". **(E)** seria a resposta para quem aluga como renda à parte da atividade principal. **(A)**, **(B)** e **(C)** usam o uso dos andares pela escola ou o total dos aluguéis, que não decidem a classificação. Fonte: comentário do TEC · cofre `MATERIAS/P2 - Contabilidade Avançada e de Custos.md:9002` (questão) e `:5528` (regra em conflito). [[P2 - Contabilidade Avançada e de Custos#- Imobilizado (CPC 27);]] |
+I | Você marcou E; gabarito D. Causa: não sabia. Para a banca, quando alugar imóveis é a atividade-fim da empresa, o prédio é imobilizado: o **CPC 27, item 6**, inclui o bem mantido "para aluguel a outros". **(E)** seria a resposta para quem aluga como renda à parte da atividade principal. **(A)**, **(B)** e **(C)** usam o uso dos andares pela escola ou o total dos aluguéis, que não decidem a classificação. Fonte: comentário do TEC · cofre `MATERIAS/P2 - Contabilidade Avançada e de Custos.md:9002` (questão) e `:5528` (regra em conflito). [[P2 - Contabilidade Avançada e de Custos#- Imobilizado (CPC 27);]] |
 
 ^learnkit-294438926
 T | 18/12 · reversão da PECLD na DRE |
@@ -160,7 +283,7 @@ O | (A) o lucro bruto foi de R$ 30.000 para R$ 35.000; |
 O | (B) o lucro bruto foi de R$ 120.000 para R$ 125.000; |
 O | (C) as despesas operacionais foram de -R$ 90.000 para -R$ 95.000; |
 O | (E) não houve modificações. |
-I | Você marcou E; gabarito D. A perda estimada não se confirmou, então a PECLD é revertida e a reversão passa pelo resultado operacional, sem tocar no lucro bruto. Lançamento: D PECLD / C Reversão de PECLD, R$ 5.000. Lucro bruto: 200.000 − 80.000 = 120.000, antes e depois. Despesas operacionais líquidas: 90.000 − 5.000 = 85.000. **(E)** vale para o recebimento em si (D Caixa / C Clientes), que não mexe no resultado; a reversão mexe. **(A)** e **(B)** levam a reversão ao lucro bruto; **(C)** inverte o sinal. Fonte: comentário do TEC · cofre `MATERIAS/P2 - Contabilidade Avançada e de Custos.md:2628`. [[P2 - Contabilidade Avançada e de Custos#- Perda Estimada com Crédito de Liquidação Duvidosa (PECLD);]] |
+I | Você marcou E; gabarito D. Causa: não sabia. A perda estimada não se confirmou, então a PECLD é revertida e a reversão passa pelo resultado operacional, sem tocar no lucro bruto. Lançamento: D PECLD / C Reversão de PECLD, R$ 5.000. Lucro bruto: 200.000 − 80.000 = 120.000, antes e depois. Despesas operacionais líquidas: 90.000 − 5.000 = 85.000. **(E)** vale para o recebimento em si (D Caixa / C Clientes), que não mexe no resultado; a reversão mexe. **(A)** e **(B)** levam a reversão ao lucro bruto; **(C)** inverte o sinal. Fonte: comentário do TEC · cofre `MATERIAS/P2 - Contabilidade Avançada e de Custos.md:2628`. [[P2 - Contabilidade Avançada e de Custos#- Perda Estimada com Crédito de Liquidação Duvidosa (PECLD);]] |
 
 T | 24/12 10:27 · ágio na emissão de ações não entra no resultado abrangente |
 MCQ | A Cia. Ipê apresentou, em 2025, valores em reais e já líquidos de tributos: lucro líquido 900.000; dividendos distribuídos 200.000; perda na conversão de demonstrações de controlada no exterior 180.000; perda atuarial em plano de benefício definido 60.000; ganho em ativos a valor justo por meio de outros resultados abrangentes 140.000; ágio na emissão de ações 80.000. O resultado abrangente total do período foi de: |

@@ -1,33 +1,33 @@
 ---
 tipo: erro-banco
 data: 2026-12-16
-hora: "16:01"
+hora: ""
 materia: "RACIOCÍNIO LÓGICO"
 caderno: "[[ERRO RACIOCÍNIO LÓGICO]]"
-origem: slot
-banca: ""
-id_tec: ""
-tema: "negar \"Bruno não trabalhou\" é \"Bruno trabalhou\""
-marquei: "B"
-gab: "E"
-heading: "[[P1 - Raciocínio Lógico#Equivalências Lógicas]]"
+origem: tec
+banca: "FGV"
+id_tec: "3092814"
+tema: "condicional verdadeira com o fim falso"
+marquei: "D"
+gab: "C"
+heading: "[[P1 - Raciocínio Lógico#- Lógica de Proposição e Lógica de Argumentação.]]"
 nota: "P1 - Raciocínio Lógico"
-secao: "Equivalências Lógicas"
-conceito: "(p e q) → r equivale a p → (~q ou r)"
+secao: "- Lógica de Proposição e Lógica de Argumentação."
+conceito: "condicional verdadeira com consequente falso obriga o antecedente a ser falso"
 conf: ""
-causa: ""
-nivel: "intermediário"
-lote: "P5"
+causa: "não sabia"
+nivel: ""
+lote: "TEC2"
 situacao: ainda errando
 volta_em: 2026-12-17
-erros_heading: 2
+erros_heading: 1
 ---
-# negar "Bruno não trabalhou" é "Bruno trabalhou"
+# condicional verdadeira com o fim falso
 
-Errei em 16/12/2026 às 16:01 · marquei B, gabarito E.
+Errei em 16/12/2026 · marquei D, gabarito C.
 
-Fonte: Treino de Condicional verdadeira com "ou" no antecedente pela /slot S5 (estilo FGV, item ilustrativo, sem lastro de prova)
+Fonte: FGV (Analista Tributário do Tesouro Municipal (Pref Nova Iguaçu), 2024, #3092814)
 
-Na matéria: [[P1 - Raciocínio Lógico#Equivalências Lógicas]]
+Na matéria: [[P1 - Raciocínio Lógico#- Lógica de Proposição e Lógica de Argumentação.]]
 
 Entrada completa (enunciado e explicação): [[ERRO RACIOCÍNIO LÓGICO]], bloco de 16/12/2026.

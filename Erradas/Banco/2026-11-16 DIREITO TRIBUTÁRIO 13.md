@@ -20,7 +20,7 @@ nivel: "iniciante"
 lote: "P4"
 situacao: acertou depois
 volta_em: 2026-11-19
-erros_heading: 8
+erros_heading: 9
 ---
 # tratado modifica a lei interna sem emenda constitucional
 

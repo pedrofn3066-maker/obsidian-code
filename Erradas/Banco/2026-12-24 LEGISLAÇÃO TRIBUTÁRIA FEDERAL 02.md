@@ -13,13 +13,13 @@ gab: "D"
 heading: "[[P2 - Legislação Tributária Federal#IRPJ: imunidades (RIR/2018, arts. 178 a 182 e 505)]]"
 nota: "P2 - Legislação Tributária Federal"
 secao: "IRPJ: imunidades (RIR/2018, arts. 178 a 182 e 505)"
-conceito: ""
+conceito: "Imunidade, isenção ou não incidência da PJ não aproveita a quem recebe rendimentos dela"
 conf: ""
-causa: ""
+causa: "não sabia"
 nivel: ""
-lote: ""
-situacao: sem retreino
-volta_em: 
+lote: "TEC1"
+situacao: ainda errando
+volta_em: 2026-12-25
 erros_heading: 1
 ---
 # imunidade da PJ não aproveita a quem recebe dela

@@ -1,6 +1,6 @@
 # Erros · Comércio Internacional
 
-Gerado por `python3 PY/learnkit-erros.py` em 24/12/2026: erros ainda errando, sem retreino do `Erradas/Banco`. **Não edite à mão**: regerar sobrescreve (as linhas de id do LearnKit são mantidas). As letras (A)–(E) são as da questão original, para a explicação fazer sentido mesmo com as alternativas embaralhadas.
+Gerado por `python3 PY/learnkit-erros.py` em 25/12/2026: erros ainda errando, sem retreino do `Erradas/Banco`. **Não edite à mão**: regerar sobrescreve (as linhas de id do LearnKit são mantidas). As letras (A)–(E) são as da questão original, para a explicação fazer sentido mesmo com as alternativas embaralhadas.
 
 ^learnkit-746524850
 T | 11/12 17:49 · diferenças + economias de escala |
@@ -276,6 +276,35 @@ O | (D) na primeira venda, o banco só poderia entregar os documentos depois do 
 O | (E) em nenhuma das vendas há banco obrigado, pois bancos apenas intermedeiam documentos. |
 I | Você marcou D; gabarito B. Causa: não sabia. Na cobrança, o banco só cobra: segura os documentos e não garante o pagamento. Na carta de crédito, o banco emitente assume obrigação própria e paga contra documentos conformes, mesmo com briga sobre a mercadoria. **(D)** descreve a cobrança à vista: na cobrança a prazo, os documentos saem com o aceite da cambial, antes do pagamento. Fonte: `MATERIAS/P2 - Comércio Internacional.md:2371`, `:2373`, `:2392` e `:2393` (só pelo PDF). [[P2 - Comércio Internacional#Remessa sem saque e cobrança documentária: fluxo de documentos, risco e marco à vista × a prazo]] |
 
+T | 23/12 · cotas, câmbio múltiplo e discriminação: vedados pelo GATT |
+MCQ | O estabelecimento de cotas de importação pelos países, câmbios diferenciados por operação, tarifas aduaneiras protecionistas, tratamentos preferenciais a certos países em detrimento de outros e o tratamento tributário mais oneroso para produtos importados caracterizam |
+A | (B) barreiras ao comércio internacional, vedadas pelo GATT, por afrontarem o objetivo principal visado pelo acordo, qual seja, a liberdade nas transações comerciais, fundada na eliminação de obstáculos às trocas de mercadorias. |
+O | (A) barreiras ao comércio internacional admitidas pelo Acordo Geral sobre Tarifas Aduaneiras e Comércio (GATT), uma vez que são consideradas mecanismos de defesa em períodos de crise econômica no país importador. |
+O | (C) medidas protecionistas, sempre admitidas pelo Acordo, nos casos em que certos países, diante da concorrência internacional danosa, optarem por adotar temporariamente essas medidas, em lugar dos direitos antidumping. |
+O | (D) mecanismos de proteção do mercado interno, permitidos pelo GATT, adotados como alternativas ao lento e custoso processo de apuração da prática do dumping, sobretudo por países em visas de desenvolvimento. |
+O | (E) mecanismos protecionistas adotados por certos países, em detrimento da apuração, obrigatória segundo determina o GATT/94, em processos de apuração da prática do dumping ou da concessão de subsídios. |
+I | Você marcou D; gabarito B. Causa: não sabia. São barreiras vedadas: cota (art. XI), câmbio múltiplo (XV), tarifa acima do consolidado (II), preferência (I) e tributo maior para o importado (III). **(D)** trata a barreira como atalho para o antidumping, que é facultativo e não se troca por cota. **(A)** e **(C)** também dizem que o GATT admite. Fonte: cofre `MATERIAS/P2 - Comércio Internacional.md:638`. [[P2 - Comércio Internacional#Transparência, câmbio, subvenções e indústria nascente (GATT, arts. X, XV, XVI e XVIII)]] |
+
+T | 23/12 · salvaguarda só depois de investigação |
+MCQ | Regulamentadas pela Organização Mundial do Comércio (OMC), as medidas de salvaguarda no comércio internacional |
+A | (E) podem ser adotadas somente após investigação que comprove o aumento imprevisível das importações e prejuízo grave ou ameaça à indústria doméstica. |
+O | (A) são autorizadas exclusivamente pelo FMI. |
+O | (B) podem ser adotadas imediatamente por qualquer país quando houver aumento sazonal nas importações. |
+O | (C) são medidas permanentes e irreversíveis aplicadas ao comércio exterior. |
+O | (D) servem exclusivamente para combater subsídios praticados por outros países. |
+I | Você marcou B; gabarito E. Causa: não sabia. Exige investigação que comprove o surto das importações e o prejuízo grave, ou ameaça, à indústria doméstica. **(B)** “imediatamente” e “sazonal” derrubam: faltam a investigação e o prejuízo. **(D)** contra subsídio é medida compensatória; **(C)** salvaguarda é temporária. Fonte: cofre `MATERIAS/P2 - Comércio Internacional.md:1941` · internet https://www.planalto.gov.br/ccivil_03/decreto/1995/d1488.htm (lido em 25/12/2026). [[P2 - Comércio Internacional#Salvaguarda no GATT: surto de importações, evolução imprevista, prejuízo grave e investigação (GATT, art. XIX; Decreto 1.488/1995, arts. 1º, 3º, 6º e 7º)]] |
+
+T | 23/12 · status de economia de mercado é da CAMEX |
+MCQ | Sobre a aplicação de medidas
+antidumping, é
+incorreto afirmar que: |
+A | (B) caberá à Secretaria de Comércio Exterior conceder o status de economia de mercado para fins de defesa comercial. |
+O | (A) compete à Câmara de Comércio Exterior (Camex) homologar ou prorrogar compromissos de preços. |
+O | (C) a Camex tem competência para suspender a exigibilidade de direito antidumping definitivo aplicado, mediante a exigência de depósito em dinheiro ou fiança bancária. |
+O | (D) considera-se “produto similar” o produto idêntico, igual sob todos os aspectos ao produto objeto da investigação ou, na sua ausência, outro produto que, embora não exatamente igual sob todos os aspectos, apresente características muito próximas às do produto objeto da investigação. |
+O | (E) a margem de dumping constitui a diferença entre o valor normal e o preço de exportação. |
+I | Você marcou D; gabarito B. Causa: não sabia. A incorreta é a **B**: quem concede o status é a CAMEX. A SECEX inicia a investigação e a encerra sem medida. **(D)** é a letra do art. 9º: “produto similar” é o idêntico ou, na falta, o de características muito próximas. **(A)** e **(C)** são competências da CAMEX (art. 2º, II e VII); **(E)** é o art. 25. Fonte: cofre `MATERIAS/P2 - Comércio Internacional.md:1459` · internet https://www.planalto.gov.br/ccivil_03/_ato2011-2014/2013/decreto/d8058.htm (lido em 25/12/2026). [[P2 - Comércio Internacional#Quem faz o quê na defesa comercial: SECEX/DECOM, CAMEX e RFB; interesse público (Decreto 8.058/2013, arts. 2º a 6º)]] |
+
 T | 23/12 11:36 · na cobrança o banco não garante; na carta o emitente paga contra documentos |
 MCQ | Sobre as modalidades de pagamento internacional, assinale a afirmativa **correta**. |
 A | (D) Na carta de crédito, o banco emitente paga contra documentos conformes, sem inspecionar a mercadoria. |
@@ -303,6 +332,33 @@ O | (C) não pode ir diretamente ao TPR e precisa antes submeter o caso ao Grupo
 O | (D) não pode ir diretamente ao TPR nem acionar o Tribunal Arbitral Ad Hoc sem a concordância do Paraguai. |
 I | Você marcou A; gabarito E. Causa: desatenção. O acesso direto ao TPR pula o Tribunal Ad Hoc e suprime uma instância, por isso pede acordo expresso das partes. O Paraguai discordou, então o atalho está fechado. O que a Argentina faz **sozinha** é acionar o Tribunal Ad Hoc. **(A)** dá ao atalho a regra do TAH e do recurso de revisão, que são unilaterais. Fonte: `MATERIAS/P2 - Comércio Internacional.md:1207` · PDF p. 80–81 (Protocolo de Olivos). [[P2 - Comércio Internacional#Mercosul: solução de controvérsias — evolução, escolha de foro e fases do Protocolo de Olivos (negociações diretas, GMC, TAH e TPR)]] |
 
+T | 23/12 23:24 · alta da taxa no incerto = real desvalorizado, exportação mais competitiva |
+MCQ | A cotação no Brasil passou de US$ 1,00 = R$ 5,00 para US$ 1,00 = R$ 6,00. Mantidos os preços em reais, é correto afirmar que o real se |
+A | (D) desvalorizou, e as exportações ficaram mais competitivas. |
+O | (A) valorizou, e as importações ficaram mais baratas. |
+O | (B) desvalorizou, e as importações ficaram mais baratas. |
+O | (C) valorizou, e as exportações ficaram mais competitivas. |
+O | (E) desvalorizou, e as exportações ficaram menos competitivas. |
+I | Você marcou C; gabarito D. O Brasil usa a cotação do incerto: o número diz quantos reais custa 1 dólar. Se passou a custar mais reais, o real vale menos: desvalorizou. O produto em reais fica mais barato em dólares, e a exportação ganha competitividade. A C acertou o efeito na exportação e errou a causa. Fonte: cofre MATERIAS/P2 - Comércio Internacional.md:3368 e :3384. [[P2 - Comércio Internacional#Mercado de câmbio e taxas cambiais: agentes, cotação do certo × incerto, regimes, classificações e prazos]] |
+
+T | 23/12 23:24 · 3 fluxos (suprimentos, informações e capital) × 3 ciclos de Moura |
+MCQ | A logística integrada reúne três fluxos. São eles: |
+A | (B) suprimentos, informações e capital. |
+O | (A) suprimentos, desenvolvimento de produtos e capital. |
+O | (C) informações, transformação de produtos e distribuição. |
+O | (D) pedidos, estoques e transportes. |
+O | (E) aprovisionamento, apoio à produção e distribuição física. |
+I | Você marcou E; gabarito B. Causa: chute. Fluxo é o que corre pela cadeia: suprimentos, informações e capital. A E traz os 3 ciclos de Moura, que são etapas: abastecer, apoiar a produção e distribuir. A D traz as 3 atividades primárias de Ballou. Fonte: cofre MATERIAS/P2 - Comércio Internacional.md:2801 e :2803. [[P2 - Comércio Internacional#Logística integrada: conceito, atividades primárias × de apoio (Ballou) e três dimensões logísticas (Martins e Alt)]] |
+
+T | 23/12 23:24 · antidumping: aplicação discricionária e seletiva pela origem |
+MCQ | Uma investigação comprovou dumping, dano à indústria doméstica e nexo causal. Sobre o direito antidumping nesse caso, assinale a afirmativa correta. |
+A | (D) Sua aplicação continua a ser decisão discricionária. |
+O | (A) A indústria doméstica passa a ter direito subjetivo à sua aplicação. |
+O | (B) A autoridade competente fica obrigada a aplicá-lo. |
+O | (C) Ele alcança o produto similar de todas as origens. |
+O | (E) Ele tem natureza tributária, por incidir na importação. |
+I | Você marcou C; gabarito D. Causa: não sabia. Provar dumping, dano e nexo permite aplicar a medida, mas a aplicação continua facultativa: decisão discricionária da CAMEX. A e B dizem o mesmo por lados opostos (se a indústria tem direito, a autoridade é obrigada), e as duas caem juntas. A C é traço da salvaguarda: o antidumping só atinge a origem investigada. Fonte: cofre MATERIAS/P2 - Comércio Internacional.md:1400 e :1401. [[P2 - Comércio Internacional#Práticas desleais × medidas de defesa comercial: seletividade, facultatividade e vedação de dupla neutralização (GATT, art. VI; Decreto 10.839/2021, art. 2º, § 2º)]] |
+
 T | 23/12 23:24 · venda de moeda estrangeira pelo BACEN = taxa de cobertura, não repasse |
 MCQ | Para conter a alta do dólar, o Banco Central negocia moeda estrangeira com os bancos. A operação adequada e a taxa correspondente são |
 A | (A) venda de moeda estrangeira, taxa de cobertura. |
@@ -321,24 +377,6 @@ O | (D) manter o estoque médio e reduzir o número de pedidos. |
 O | (E) quadruplicar o estoque médio. |
 I | Você marcou C; gabarito B. Causa: chute. Giro é quantas vezes o estoque médio cabe nas vendas do período: TGE = consumido ÷ estoque médio. Com vendas constantes, giro e estoque médio são inversamente proporcionais: dobrou um, o outro cai à metade. A C (um quarto) só valeria se o giro quadruplicasse. Fonte: cofre MATERIAS/P2 - Comércio Internacional.md:2804. [[P2 - Comércio Internacional#Logística integrada: conceito, atividades primárias × de apoio (Ballou) e três dimensões logísticas (Martins e Alt)]] |
 
-T | 23/12 23:24 · 3 fluxos (suprimentos, informações e capital) × 3 ciclos de Moura |
-MCQ | A logística integrada reúne três fluxos. São eles: |
-A | (B) suprimentos, informações e capital. |
-O | (A) suprimentos, desenvolvimento de produtos e capital. |
-O | (C) informações, transformação de produtos e distribuição. |
-O | (D) pedidos, estoques e transportes. |
-O | (E) aprovisionamento, apoio à produção e distribuição física. |
-I | Você marcou E; gabarito B. Causa: chute. Fluxo é o que corre pela cadeia: suprimentos, informações e capital. A E traz os 3 ciclos de Moura, que são etapas: abastecer, apoiar a produção e distribuir. A D traz as 3 atividades primárias de Ballou. Fonte: cofre MATERIAS/P2 - Comércio Internacional.md:2801 e :2803. [[P2 - Comércio Internacional#Logística integrada: conceito, atividades primárias × de apoio (Ballou) e três dimensões logísticas (Martins e Alt)]] |
-
-T | 23/12 23:24 · antidumping: aplicação discricionária e seletiva pela origem |
-MCQ | Uma investigação comprovou dumping, dano à indústria doméstica e nexo causal. Sobre o direito antidumping nesse caso, assinale a afirmativa correta. |
-A | (D) Sua aplicação continua a ser decisão discricionária. |
-O | (A) A indústria doméstica passa a ter direito subjetivo à sua aplicação. |
-O | (B) A autoridade competente fica obrigada a aplicá-lo. |
-O | (C) Ele alcança o produto similar de todas as origens. |
-O | (E) Ele tem natureza tributária, por incidir na importação. |
-I | Você marcou C; gabarito D. Causa: chute. Provar dumping, dano e nexo permite aplicar a medida, mas a aplicação continua facultativa: decisão discricionária da CAMEX. A e B dizem o mesmo por lados opostos (se a indústria tem direito, a autoridade é obrigada), e as duas caem juntas. A C é traço da salvaguarda: o antidumping só atinge a origem investigada. Fonte: cofre MATERIAS/P2 - Comércio Internacional.md:1400 e :1401. [[P2 - Comércio Internacional#Práticas desleais × medidas de defesa comercial: seletividade, facultatividade e vedação de dupla neutralização (GATT, art. VI; Decreto 10.839/2021, art. 2º, § 2º)]] |
-
 T | 23/12 23:24 · laudo ex aequo et bono é obrigatório e não admite recurso de revisão ao TPR |
 MCQ | Por acordo das partes, um Tribunal Arbitral Ad Hoc do Mercosul decidiu uma controvérsia ex aequo et bono. Esse laudo |
 A | (E) é obrigatório e não admite recurso de revisão. |
@@ -356,15 +394,6 @@ O | (B) estável. |
 O | (C) flutuante. |
 O | (D) de flutuação suja. |
 I | Você marcou C; gabarito E. Causa: chute. A pergunta que separa é quem move a taxa. Na flexível (crawling peg), o governo a reajusta periodicamente, em pequenos intervalos. Na flutuante (C), quem move é a oferta e a procura; as duas variam, mas o motor é outro. Fonte: cofre MATERIAS/P2 - Comércio Internacional.md:3374. [[P2 - Comércio Internacional#Mercado de câmbio e taxas cambiais: agentes, cotação do certo × incerto, regimes, classificações e prazos]] |
-
-T | 23/12 23:24 · alta da taxa no incerto = real desvalorizado, exportação mais competitiva |
-MCQ | A cotação no Brasil passou de US$ 1,00 = R$ 5,00 para US$ 1,00 = R$ 6,00. Mantidos os preços em reais, é correto afirmar que o real se |
-A | (D) desvalorizou, e as exportações ficaram mais competitivas. |
-O | (A) valorizou, e as importações ficaram mais baratas. |
-O | (B) desvalorizou, e as importações ficaram mais baratas. |
-O | (C) valorizou, e as exportações ficaram mais competitivas. |
-O | (E) desvalorizou, e as exportações ficaram menos competitivas. |
-I | Você marcou C; gabarito D. O Brasil usa a cotação do incerto: o número diz quantos reais custa 1 dólar. Se passou a custar mais reais, o real vale menos: desvalorizou. O produto em reais fica mais barato em dólares, e a exportação ganha competitividade. A C acertou o efeito na exportação e errou a causa. Fonte: cofre MATERIAS/P2 - Comércio Internacional.md:3368 e :3384. [[P2 - Comércio Internacional#Mercado de câmbio e taxas cambiais: agentes, cotação do certo × incerto, regimes, classificações e prazos]] |
 
 T | 24/12 09:51 · repasse × cobertura, do lado do BACEN |
 MCQ | Sobre as operações de câmbio classificadas pela participação do Banco Central (BACEN), é correto afirmar que: |

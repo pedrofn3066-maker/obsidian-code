@@ -13,14 +13,14 @@ gab: "D"
 heading: "[[P2 - Contabilidade Avançada e de Custos#- Perda Estimada com Crédito de Liquidação Duvidosa (PECLD);]]"
 nota: "P2 - Contabilidade Avançada e de Custos"
 secao: "- Perda Estimada com Crédito de Liquidação Duvidosa (PECLD);"
-conceito: ""
+conceito: "Reversão da PECLD: o cliente pagou tudo, a reversão melhora o resultado operacional e não mexe no lucro bruto."
 conf: ""
-causa: ""
+causa: "não sabia"
 nivel: ""
-lote: ""
-situacao: sem retreino
-volta_em: 
-erros_heading: 4
+lote: "TEC1"
+situacao: ainda errando
+volta_em: 2026-12-19
+erros_heading: 5
 ---
 # reversão da PECLD na DRE
 

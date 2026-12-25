@@ -1,33 +1,33 @@
 ---
 tipo: erro-banco
 data: 2026-12-21
-hora: "18:15"
+hora: ""
 materia: "DIREITO ADMINISTRATIVO"
 caderno: "[[ERRO DIREITO ADMINISTRATIVO]]"
-origem: slot
-banca: ""
-id_tec: ""
-tema: "entrega imediata e integral sem obrigação futura dispensa o termo de contrato, qualquer que seja o valor"
-marquei: "B"
-gab: "A"
-heading: "[[P1 - Direito Administrativo#Formalização dos contratos (arts. 89 a 95)]]"
+origem: tec
+banca: "FGV"
+id_tec: "3118218"
+tema: "convalidação cabe em ato que já produziu efeitos"
+marquei: "E"
+gab: "C"
+heading: "[[P1 - Direito Administrativo#Revogação e convalidação]]"
 nota: "P1 - Direito Administrativo"
-secao: "Formalização dos contratos (arts. 89 a 95)"
-conceito: "instrumento de contrato: substituível na dispensa por valor e na entrega imediata e integral sem obrigação futura, qual…"
+secao: "Revogação e convalidação"
+conceito: "Só se convalida ato com defeito sanável, sem lesão ao interesse público nem prejuízo a terceiros; o ato pode já ter pro…"
 conf: ""
 causa: "não sabia"
-nivel: "iniciante"
-lote: "P5"
-situacao: acertou depois
-volta_em: 2026-12-26
-erros_heading: 10
+nivel: ""
+lote: "TEC2"
+situacao: ainda errando
+volta_em: 2026-12-22
+erros_heading: 3
 ---
-# entrega imediata e integral sem obrigação futura dispensa o termo de contrato, qualquer que seja o valor
+# convalidação cabe em ato que já produziu efeitos
 
-Errei em 21/12/2026 às 18:15 · marquei B, gabarito A.
+Errei em 21/12/2026 · marquei E, gabarito C.
 
-Fonte: Treino de art. 95: instrumento de contrato pela /slot S4 (estilo FGV, item ilustrativo, sem lastro de prova)
+Fonte: FGV (Técnico Judiciário (TRF 1ª Região), 2024, #3118218)
 
-Na matéria: [[P1 - Direito Administrativo#Formalização dos contratos (arts. 89 a 95)]]
+Na matéria: [[P1 - Direito Administrativo#Revogação e convalidação]]
 
 Entrada completa (enunciado e explicação): [[ERRO DIREITO ADMINISTRATIVO]], bloco de 21/12/2026.

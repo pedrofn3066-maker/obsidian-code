@@ -1,6 +1,6 @@
 # Erros · Direito Administrativo
 
-Gerado por `python3 PY/learnkit-erros.py` em 24/12/2026: erros ainda errando, sem retreino do `Erradas/Banco`. **Não edite à mão**: regerar sobrescreve (as linhas de id do LearnKit são mantidas). As letras (A)–(E) são as da questão original, para a explicação fazer sentido mesmo com as alternativas embaralhadas.
+Gerado por `python3 PY/learnkit-erros.py` em 25/12/2026: erros ainda errando, sem retreino do `Erradas/Banco`. **Não edite à mão**: regerar sobrescreve (as linhas de id do LearnKit são mantidas). As letras (A)–(E) são as da questão original, para a explicação fazer sentido mesmo com as alternativas embaralhadas.
 
 ^learnkit-671232335
 T | 21/09 19:14 · Aplicação da lei (art. 3º) |
@@ -302,6 +302,67 @@ O | (D) a divulgação no PNCP só dá publicidade e não interfere na eficácia
 O | (E) o emergencial vale desde a assinatura e deve ser divulgado em 20 dias úteis; o da concorrência, em 10 dias úteis. |
 I | Você marcou E; gabarito B. Divulgar no PNCP é condição de eficácia. Prazo maior para o procedimento maior: 20 dias úteis na licitação, 10 dias úteis na contratação direta. Na urgência, a eficácia começa na assinatura, mas a publicação segue os mesmos prazos, sob pena de nulidade. **(E)** acertou a urgência e inverteu 20 e 10. Fonte: `MATERIAS/P1 - Direito Administrativo.md:4839` · Lei 14.133/2021, art. 94, caput e § 1º (PDF p. 3). [[P1 - Direito Administrativo#Formalização dos contratos (arts. 89 a 95)]] |
 
+T | 14/12 · cassação × caducidade |
+MCQ | O ato administrativo que decorre do inadimplemento das condições fixadas das cláusulas condicionantes à eficácia e permanência do procedimento administrativo por parte do beneficiário, denomina-se |
+A | (B) cassação. |
+O | (A) anulação. |
+O | (C) revogação. |
+O | (D) caducidade. |
+O | (E) convalidação. |
+I | Você marcou D; gabarito B. Causa: não sabia. O beneficiário **descumpriu as condições**: cassação. **(D)** caducidade vem de fora: uma **lei nova** torna a situação incompatível. **(A)** anulação pede ilegalidade; **(C)** revogação, conveniência; **(E)** convalidação corrige, não extingue. Fonte: cofre `MATERIAS/P1 - Direito Administrativo.md:2251`. [[P1 - Direito Administrativo#Extinção: modalidades, autotutela e anulação]] |
+
+T | 14/12 · o que não se revoga |
+MCQ | No exercício de suas atribuições relacionadas ao controle interno, Mirela, servidora estável da Câmara dos Deputados, foi questionada acerca da eventual possibilidade de revogação nas seguintes hipóteses:
+I. deferimento de certo ato administrativo vinculado;
+II. ato precluso em determinado processo administrativo;
+III. ato administrativo cujo prazo já expirou.
+Nesse contexto, Mirela respondeu corretamente que são irrevogáveis as situações constantes em |
+A | (A) I, II e III. |
+O | (B) II e III, apenas. |
+O | (C) I, apenas. |
+O | (D) I e II, apenas. |
+O | (E) I e III, apenas. |
+I | Você marcou B; gabarito A. Causa: não sabia. Os três: não se revoga ato **vinculado**, **precluso** nem **exaurido**, porque não sobra conveniência a reavaliar. **(B)** deixou o vinculado de fora: nele não há mérito, só cabe anular ou cassar. Fonte: cofre `MATERIAS/P1 - Direito Administrativo.md:2310` · internet https://www.planalto.gov.br/ccivil_03/leis/l9784.htm (lido em 25/12/2026). [[P1 - Direito Administrativo#Revogação e convalidação]] |
+
+T | 14/12 · finalidade × motivo no ato de polícia |
+MCQ | Após o recebimento de diversas denúncias anônimas, agentes públicos compareceram à farmácia XYZ e verificaram a comercialização de medicamentos falsificados. Com efeito, os fiscais apreenderam os remédios oferecidos aos consumidores em inobservância aos regramentos legais aplicáveis à espécie, para proteger a saúde das pessoas, de forma a atender o interesse público primário.
+Nesse cenário, o atendimento do interesse público primário, consubstanciado na proteção da saúde das pessoas, caracteriza o seguinte elemento do ato administrativo de apreensão dos medicamentos falsificados: |
+A | (B) Finalidade. |
+O | (A) Competência. |
+O | (C) Motivo. |
+O | (D) Objeto. |
+O | (E) Forma. |
+I | Você marcou C; gabarito B. Causa: não sabia. Proteger a saúde das pessoas é o **resultado** que o ato busca: finalidade. **(C)** troca o porquê pelo para quê: o **motivo** é o fato que levou ao ato (o remédio falsificado à venda). **(D)** o objeto é o efeito imediato: a apreensão. Fonte: cofre `MATERIAS/P1 - Direito Administrativo.md:2007`. [[P1 - Direito Administrativo#Elementos: finalidade, forma, motivo e objeto]] |
+
+T | 14/12 · contraposição × revogação |
+MCQ | Ao estudar as hipóteses de extinção do ato administrativo, Júlia verificou que há uma modalidade em que isso ocorre em razão da incompatibilidade do ato administrativo com outro posterior, tal como ocorre com a nomeação do servidor, que é extinta com a sua exoneração.
+Tal modalidade de extinção corresponde a: |
+A | (E) contraposição. |
+O | (A) recusa; |
+O | (B) renúncia; |
+O | (C) anulação; |
+O | (D) revogação; |
+I | Você marcou D; gabarito E. Causa: não sabia. Novo ato com efeito oposto ao anterior (exoneração × nomeação): contraposição. **(D)** na revogação a Administração **reavalia o mesmo ato**; aqui um ato novo é que derruba o antigo. Fonte: cofre `MATERIAS/P1 - Direito Administrativo.md:2250`. [[P1 - Direito Administrativo#Extinção: modalidades, autotutela e anulação]] |
+
+T | 14/12 · ordem de serviço é ato ordinatório |
+MCQ | O juízo de direito titular da 1ª Vara Criminal da Comarca da Capital do Tribunal de Justiça do Estado do Rio de Janeiro editou uma ordem de serviço, encaminhando-a, em seguida, à Corregedoria Geral da Justiça para fins de homologação, com o objetivo de padronizar os procedimentos cartorários de processamento dos autos remetidos à serventia pela Vara das Garantias.
+Nesse cenário, considerando o entendimento doutrinário dominante, é correto afirmar que a ordem de serviço é um ato administrativo: |
+A | (D) ordinatório; |
+O | (A) enunciativo e negocial, ao mesmo tempo; |
+O | (B) ordinatório e negocial, ao mesmo tempo; |
+O | (C) enunciativo; |
+O | (E) negocial. |
+I | Você marcou B; gabarito D. Causa: não sabia. Ordem de serviço organiza o trabalho interno, com base na hierarquia: ato ordinatório. **(B)** soma “negocial”, mas não há particular pedindo nada à Administração. **(A)** e **(C)** enunciativo só atesta ou opina. Fonte: cofre `MATERIAS/P1 - Direito Administrativo.md:2168`. [[P1 - Direito Administrativo#Espécies: normativos, ordinatórios e enunciativos]] |
+
+T | 14/12 · licença é unilateral, mesmo com pedido |
+MCQ | A concessão de licença para dirigir veículos automotores caracteriza-se como |
+A | (B) ato administrativo unilateral e vinculado. |
+O | (A) ato administrativo unilateral e discricionário. |
+O | (C) ato administrativo bilateral e discricionário. |
+O | (D) ato administrativo bilateral e vinculado. |
+O | (E) ato administrativo composto e discricionário. |
+I | Você marcou D; gabarito B. Causa: não sabia. Licença é unilateral e vinculada: cumpridos os requisitos, a Administração tem de dar. **(D)** confunde o **pedido** do particular com acordo de vontades. Bilateral é contrato. **(A)** discricionária é a autorização. Fonte: cofre `MATERIAS/P1 - Direito Administrativo.md:2200`. [[P1 - Direito Administrativo#Espécies: negociais e punitivos]] |
+
 ^learnkit-764301057
 T | 14/12 19:44 · instrumento de contrato substituível na entrega imediata sem obrigações futuras, independentemente do valor; verbal só no pronto pagamento até o teto |
 MCQ | Duas contratações: (i) compra de pronto pagamento de R$ 8 mil, em regime de adiantamento, feita verbalmente; (ii) compra de R$ 500 mil com entrega imediata e integral, sem obrigações futuras, formalizada por nota de empenho. É correto afirmar que |
@@ -311,6 +372,69 @@ O | (C) só (ii) é válida, porque o contrato verbal é sempre nulo. |
 O | (D) nenhuma é válida, porque os contratos administrativos têm forma escrita obrigatória. |
 O | (E) (ii) só é válida se houver assistência técnica futura prevista na nota de empenho. |
 I | Você marcou B; gabarito A. Causa: chute. O art. 95 tem **duas** portas para dispensar o termo de contrato: a dispensa por valor **e** a compra com entrega imediata e integral sem obrigações futuras, independentemente do valor. **(B)** fecha a segunda porta. O verbal de R$ 8 mil em adiantamento está abaixo do teto (R$ 13.098,41), então (i) também vale. Fonte: `MATERIAS/P1 - Direito Administrativo.md:6798-6799` · Lei 14.133/2021, art. 95, I e II e § 2º. [[P1 - Direito Administrativo#Formalização dos contratos (arts. 89 a 95)]] |
+
+T | 21/12 · decreto que detalha a lei × punição do servidor |
+MCQ | A autoridade competente, no âmbito da Polícia Civil de Minas Gerais, editou um decreto, com o objetivo de esmiuçar determinada legislação aprovada pela Assembleia Legislativa e sancionada pelo Governador do Estado, aplicável à referida instituição policial.
+Registre-se que, após alguns meses, descobriu-se que João, policial civil, havia descumprido, dolosamente, diversas determinações existentes no decreto. Com efeito, após a observância do contraditório e da ampla defesa, o agente público foi punido na esfera administrativa.
+Nesse cenário, considerando os entendimentos doutrinário e jurisprudencial dominantes, é correto afirmar que o decreto editado pela autoridade competente, no âmbito da Polícia Civil de Minas Gerais, |
+A | (A) é uma manifestação do poder regulamentar. Por sua vez, a punição suportada por João é fruto do poder disciplinar. |
+O | (B) é uma manifestação do poder regulamentar. Por sua vez, a punição suportada por João é fruto do poder de polícia. |
+O | (C) é uma manifestação do poder hierárquico. Por sua vez, a punição suportada por João é fruto do poder de polícia. |
+O | (D) é uma manifestação do poder de polícia. Por sua vez, a punição suportada por João é fruto do poder disciplinar. |
+O | (E) e a punição suportada por João são manifestações do poder de polícia. |
+I | Você marcou D; gabarito A. Causa: não sabia. Decreto que detalha lei é poder regulamentar; punir o servidor é **poder disciplinar**. **(D)** viu “polícia” no nome do órgão. Poder de polícia limita **particulares**; o decreto só regulamentava a lei. Fonte: cofre `MATERIAS/P1 - Direito Administrativo.md:530` · internet https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm (lido em 25/12/2026). [[P1 - Direito Administrativo#Poder regulamentar (normativo)]] |
+
+T | 21/12 · vício de competência é sanável também em ato vinculado |
+MCQ | No exercício da autotutela, a autoridade competente verificou as seguintes situações:
+I. Vício de forma, que não é essencial ao ato administrativo;
+II. Vício de competência em ato vinculado;
+III. Ato editado sem qualquer vício, mas que não é mais conveniente e oportuno para o interesse público devidamente justificado.
+Considerando as situações descritas, assinale a afirmativa correta. |
+A | (A) Tanto na situação I quanto na II, o vício é sanável, de modo que os atos administrativos não devem ser invalidados. |
+O | (B) Considerando as peculiaridades de cada uma das situações, é pertinente a revogação de tais atos administrativos. |
+O | (C) O vício apresentado na situação II é considerado insanável, de modo que ele deve ser necessariamente anulado a qualquer tempo. |
+O | (D) A ausência de conveniência e oportunidade na situação III deve ensejar a anulação do ato administrativo. |
+O | (E) Todas as situações descritas devem levar necessariamente à anulação dos respectivos atos administrativos. |
+I | Você marcou C; gabarito A. Causa: não sabia. Forma não essencial (I) e competência não exclusiva (II) são vícios sanáveis. Ser vinculado não muda isso. O III é caso de revogação. **(C)** diz insanável e ainda “a qualquer tempo”; anular tem prazo de 5 anos, salvo má-fé (Lei 9.784, art. 54). **(D)** falta de conveniência leva à revogação, não à anulação. Fonte: cofre `MATERIAS/P1 - Direito Administrativo.md:2320` · internet https://www.planalto.gov.br/ccivil_03/leis/l9784.htm (lido em 25/12/2026). [[P1 - Direito Administrativo#Revogação e convalidação]] |
+
+T | 21/12 · convalidação cabe em ato que já produziu efeitos |
+MCQ | Diante de uma indagação acerca de em qual situação é possível a convalidação de um ato administrativo eivado de vício, Ribamar, regularmente investido no cargo de técnico judiciário do Tribunal Regional Federal da 1ª Região, respondeu corretamente que tal sanatória voluntária é cabível quando: |
+A | (C) o ato administrativo já começou a produzir os seus efeitos; |
+O | (A) há má-fé dos administrados; |
+O | (B) é verificada a existência de desvio de finalidade; |
+O | (D) é constatada lesão ao interesse público; |
+O | (E) for possível ocasionar prejuízo a terceiros. |
+I | Você marcou E; gabarito C. Causa: não sabia. Convalida-se ato com defeito sanável, sem lesão ao interesse público nem prejuízo a terceiros. Já ter produzido efeitos não impede: a correção retroage (*ex tunc*). **(E)** é justamente uma das vedações da lei. **(B)** desvio de finalidade é insanável; **(D)** lesão ao interesse público também veda. Fonte: cofre `MATERIAS/P1 - Direito Administrativo.md:2319` · internet https://www.planalto.gov.br/ccivil_03/leis/l9784.htm (lido em 25/12/2026). [[P1 - Direito Administrativo#Revogação e convalidação]] |
+
+T | 21/12 · punir servidor é disciplinar; por desafeto é desvio |
+MCQ | José, servidor público competente, determinou a abertura de investigação, na esfera administrativa, em detrimento de João, agente público, sob o fundamento de que João teria perpetrado ilícito administrativo. Contudo, José assim agiu para satisfazer interesse privado, desvinculado do interesse público, já que João é seu desafeto de longa data e não praticou qualquer ato antijurídico.
+Nesse cenário, considerando o entendimento doutrinário dominante, a prerrogativa reconhecida à administração para investigar e punir os agentes públicos, na hipótese de infração funcional, é uma manifestação do poder: |
+A | (C) disciplinar, mas José agiu com desvio de poder; |
+O | (A) regulamentar, mas José agiu com desvio de poder; |
+O | (B) hierárquico, mas José agiu com excesso de poder; |
+O | (D) de polícia, mas José agiu com excesso de poder; |
+O | (E) de polícia, mas José agiu com desvio de poder. |
+I | Você marcou E; gabarito C. Causa: não sabia. Investigar e punir agente público é poder disciplinar. Fazer isso por desavença pessoal é **desvio de poder**: tem competência, mas foge da finalidade. **(E)** acerta o desvio e erra o poder: polícia recai sobre o particular em geral. **(B)** e **(D)** excesso é ultrapassar a competência. Fonte: cofre `MATERIAS/P1 - Direito Administrativo.md:521`. [[P1 - Direito Administrativo#Poder disciplinar]] |
+
+T | 24/12 · desvio de poder × excesso de poder |
+MCQ | João, agente público, editou um ato administrativo, de natureza ilegal, com o objetivo precípuo de beneficiar os seus parentes, sem qualquer pretensão de satisfazer o interesse público primário.
+Nesse cenário, considerando o entendimento doutrinário e jurisprudencial dominante, é correto afirmar que a conduta de João é caracterizadora de |
+A | (E) desvio de poder, motivo pelo qual o ato administrativo deverá ser anulado. |
+O | (A) excesso de poder, motivo pelo qual o ato administrativo deverá ser revogado. |
+O | (B) desvio de finalidade, motivo pelo qual o ato administrativo deverá ser revogado. |
+O | (C) excesso de poder, motivo pelo qual o ato administrativo deverá ser anulado. |
+O | (D) desvio de poder, motivo pelo qual o ato administrativo deverá ser revogado. |
+I | Você marcou C; gabarito E. Causa: não sabia. Quem usa a competência para beneficiar parentes comete desvio de poder: o vício está na **finalidade**. Ato ilegal se **anula** (**Lei 9.784/1999, art. 53**). **(C)** excesso é sair dos limites da **competência**; o enunciado narra o fim, não a falta de competência. **(B)** e **(D)** revogação é para ato válido, por conveniência e oportunidade. Fonte: cofre `MATERIAS/P1 - Direito Administrativo.md:693, 694, 2266, 2271` · internet https://www.planalto.gov.br/ccivil_03/leis/l4717.htm (lido em 25/12/2026). [[P1 - Direito Administrativo#Uso e abuso de poder]] |
+
+T | 24/12 · delegação do poder de polícia a estatal (Tema 532) |
+MCQ | José, Secretário do Município Alfa, no Estado de Pernambuco, tinha audiência marcada com auditores externos do Tribunal de Contas estadual. Ao conduzir o seu veículo automotor até o local da reunião, José, em excesso de velocidade, acabou por ser multado por um radar devidamente sinalizado e em funcionamento.
+Nesse cenário, considerando o entendimento doutrinário dominante e a jurisprudência consolidada do Supremo Tribunal Federal, a multa de trânsito é uma manifestação do poder (de): |
+A | (E) polícia, sendo certo que o seu exercício pode ser delegado a pessoas jurídicas de direito privado integrantes da Administração Indireta. |
+O | (A) disciplinar, sendo certo que o seu exercício não pode ser delegado a pessoas jurídicas de direito privado integrantes da Administração Indireta. |
+O | (B) hierárquico, sendo certo que o seu exercício pode ser delegado a pessoas jurídicas de direito privado integrantes da Administração Indireta. |
+O | (C) disciplinar, sendo certo que o seu exercício pode ser delegado a pessoas jurídicas de direito privado integrantes da Administração Indireta. |
+O | (D) polícia, sendo certo que o seu exercício não pode ser delegado a pessoas jurídicas de direito privado integrantes da Administração Indireta. |
+I | Você marcou D; gabarito E. Causa: não sabia. Multa de trânsito é poder de **polícia**, e ele pode ser delegado por lei a pessoa jurídica de direito privado da Administração Indireta, de capital majoritariamente público, que preste só serviço público e não concorra no mercado (**STF, Tema 532**). **(D)** acerta o poder e erra a delegação. **(A)**, **(B)** e **(C)** disciplinar e hierárquico pedem vínculo específico com a Administração; o motorista tem só o vínculo geral. Fonte: cofre `MATERIAS/P1 - Direito Administrativo.md:427, 443, 650, 654` · internet https://portal.stf.jus.br/jurisprudenciaRepercussao/tema.asp?num=532 (lido em 25/12/2026). [[P1 - Direito Administrativo#Poder de polícia: originário, delegado e delegação]] |
 
 T | 24/12 21:11 · competição viável é dispensa, não inexigibilidade |
 MCQ | Em todas as situações abaixo há vários fornecedores e competição viável:

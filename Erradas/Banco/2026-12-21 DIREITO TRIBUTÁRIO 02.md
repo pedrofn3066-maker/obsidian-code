@@ -13,14 +13,14 @@ gab: "A"
 heading: "[[P2 - Direito Tributário#Limitações ao Poder de Tributar;]]"
 nota: "P2 - Direito Tributário"
 secao: "Limitações ao Poder de Tributar;"
-conceito: ""
+conceito: "A gradação pela capacidade contributiva (art. 145, § 1º) se faz por progressividade e seletividade"
 conf: ""
-causa: ""
+causa: "não sabia"
 nivel: ""
-lote: ""
-situacao: sem retreino
-volta_em: 
-erros_heading: 5
+lote: "TEC1"
+situacao: ainda errando
+volta_em: 2026-12-22
+erros_heading: 7
 ---
 # Instrumentos da capacidade contributiva
 

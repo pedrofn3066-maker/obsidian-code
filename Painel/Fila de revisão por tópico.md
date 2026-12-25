@@ -1,25 +1,29 @@
 ---
 tipo: painel
-gerado: 25/12/2026 00:58
+gerado: 25/12/2026 01:40
 ---
 
 # Fila de revisão por tópico
 
 <div class="botoes-painel"><a class="botao" href="obsidian://shell-commands/?vault=nexus&amp;execute=filarevisao01">🔁 Regerar a fila</a> <a class="botao" href="obsidian://shell-commands/?vault=nexus&amp;execute=planodia01">📅 Plano do dia</a> <a class="botao" href="obsidian://shell-commands/?vault=nexus&amp;execute=s1ontem01">🧠 S1 - Revisão de ontem</a></div>
 
-Gerado por `python3 PY/revisao-fila.py` em 25/12/2026 00:58. **Não edite à mão**: a skill `/revisao` roda o script no começo e lê este painel. Cada linha é um heading ou um conceito, não a matéria inteira.
+Gerado por `python3 PY/revisao-fila.py` em 25/12/2026 01:40. **Não edite à mão**: a skill `/revisao` roda o script no começo e lê este painel. Cada linha é um heading ou um conceito, não a matéria inteira.
 
 Dois olhares juntos: o **plano do dia** (`PY/plano-dia.py`: erro recente, agenda vencida, esquecimento pelo `dom`, com o remédio do `erro_tipo`) e a **fila da /aula** (`PY/aula-fila.py`: o que volta hoje, ilusão de saber, dominados que vencem). Só as notas de MATERIAS/; RS, Santos e Bahia ficam de fora.
 
-**Hoje (25/12/2026):** 6 tópico(s) travado(s) · 5 ilusão(ões) de saber · 16 tópico(s) para reler · 30 para refazer · 18 por esquecimento · 679 conceito(s) voltam hoje · 211 dominado(s) vencem.
+**Hoje (25/12/2026):** 10 tópico(s) travado(s) · 5 ilusão(ões) de saber · 16 tópico(s) para reler · 31 para refazer · 18 por esquecimento · 751 conceito(s) voltam hoje · 211 dominado(s) vencem.
 
 ## 🧱 Travados (3 erros nas últimas 6 respostas) — destravar antes de mais questão
 
 | Tópico | Por quê | Peso | Comece por |
 | --- | --- | --- | --- |
 | [[P2 - Comércio Internacional#Logística integrada: conceito, atividades primárias × de apoio (Ballou) e três dimensões logísticas (Martins e Alt)]] | 3 pontos diferentes do mesmo tópico: falta a base que liga um ao outro | 2 | a lógica |
+| [[P2 - Direito Tributário#Limitações ao Poder de Tributar;]] | os erros são de número, prazo ou limite | 2 | o bizu |
 | [[P2 - Legislação Aduaneira#Portos, aeroportos e pontos de fronteira alfandegados; alfandegamento (RA, arts. 8º, 13, 13-A e 14)]] | o mesmo ponto caiu 2 vezes (cidades fronteiriças: ponto de fronteira para tráfego local e exclusivo de veículos matriculados nelas) | 2 | o confronto |
 | [[P2 - Direito Tributário#Compensação de prejuízos fiscais (arts. 579 a 586)]] | 3 pontos diferentes do mesmo tópico: falta a base que liga um ao outro | 2 | a lógica |
+| [[P2 - Contabilidade Avançada e de Custos#- Perda Estimada com Crédito de Liquidação Duvidosa (PECLD);]] | 3 pontos diferentes do mesmo tópico: falta a base que liga um ao outro | 2 | a lógica |
+| [[P2 - Contabilidade Avançada e de Custos#Estrutura conceitual, princípios e regimes (CPC 00);]] | 3 pontos diferentes do mesmo tópico: falta a base que liga um ao outro | 2 | a lógica |
+| [[P1 - Direito Administrativo#Revogação e convalidação]] | 3 pontos diferentes do mesmo tópico: falta a base que liga um ao outro | 1 | a lógica |
 | [[P2 - Finanças Públicas#Federalismo fiscal e repartição de competências]] | o mesmo ponto caiu 2 vezes (transferências condicionadas corrigem spillovers; livres corrigem desequilíbrios verticais e horizontais) | 1 | o confronto |
 | [[P1 - Micro e Finanças Públicas#Custos]] | 3 pontos diferentes do mesmo tópico: falta a base que liga um ao outro | 1 | a lógica |
 | [[P1 - Língua Portuguesa#Regência com Pronomes Relativos]] | o mesmo ponto caiu 2 vezes (preposição exigida pelo verbo da adjetiva vem antes do pronome relativo) | 1 | o confronto |
@@ -67,6 +71,7 @@ Dois olhares juntos: o **plano do dia** (`PY/plano-dia.py`: erro recente, agenda
 | [[P2 - Contabilidade Avançada e de Custos#- Empréstimos;]] | errou em 22/12 (67%) · correção já escrita em 24/12 — refaça questões do tópico | 2.2% | 0 |
 | [[P2 - Legislação Aduaneira#Regimes aduaneiros especiais: conceito, despacho para admissão e prazos (RA, arts. 307 a 309)]] | errou em 24/12 (0%) · correção já escrita em 24/12 — refaça questões do tópico | 0.7% | — |
 | [[P2 - Comércio Internacional#Mercosul: solução de controvérsias — evolução, escolha de foro e fases do Protocolo de Olivos (negociações diretas, GMC, TAH e TPR)]] | errou em 23/12 (33%) · erro de desatenção — não releia o conteúdo, refaça as questões | 0.9% | — |
+| [[P2 - Legislação Tributária Federal#IRPJ: domicílio fiscal e intimação (RIR/2018, arts. 202 e 203; LC 214/2025, art. 59, § 5º)]] | errou em 24/12 (0%) · correção já escrita em 24/12 — refaça questões do tópico | 0.5% | — |
 | [[P2 - Legislação Tributária Federal#IRPJ: lucro real anual — estimativas mensais e balancetes de suspensão ou redução (RIR/2018, arts. 208, 218 a 222 e 227)]] | errou em 24/12 (0%) · correção já escrita em 24/12 — refaça questões do tópico | 0.5% | — |
 | [[P2 - Legislação Tributária Federal#ITR: convênio com Municípios e DF — capacidade ativa e totalidade da arrecadação (Lei 11.250/2005, art. 1º; Decreto 6.433/2008, arts. 10 a 13)]] | errou em 24/12 (0%) · correção já escrita em 24/12 — refaça questões do tópico | 0.5% | — |
 | [[P2 - Direito Previdenciário#SUS: financiamento mínimo, agentes comunitários, piso da enfermagem e competências (CF, arts. 198, §§ 2º a 15, e 200)]] | errou em 22/12 (67%) · correção já escrita em 24/12 — refaça questões do tópico | 1.4% | — |
@@ -83,8 +88,7 @@ Dois olhares juntos: o **plano do dia** (`PY/plano-dia.py`: erro recente, agenda
 | [[P2 - Legislação Tributária Federal#IPI: equiparados por lei: importação e encomenda (RIPI, art. 9º, I, II, IV, V e IX)]] | errou em 21/12 (50%) · correção já escrita em 24/12 — refaça questões do tópico | 0.5% | — |
 | [[P2 - Legislação Tributária Federal#IPI: equiparação por opção e desistência (RIPI, arts. 11 a 13)]] | errou em 24/12 (50%) · correção já escrita em 24/12 — refaça questões do tópico | 0.5% | — |
 | [[P2 - Legislação Tributária Federal#IOF-seguro: fato gerador, contribuinte, responsável, base e VGBL (RIOF, arts. 18 a 22 e 24)]] | errou em 24/12 (50%) · correção já escrita em 24/12 — refaça questões do tópico | 0.5% | — |
-| [[P2 - Legislação Aduaneira#Direito aduaneiro e fontes (CF, art. 22, VIII)]] | errou em 24/12 (67%) · correção já escrita em 24/12 — refaça questões do tópico | 0.7% | — |
-| _(+5 tópico(s); rode com `--max N`)_ | | | |
+| _(+6 tópico(s); rode com `--max N`)_ | | | |
 
 ## 3. Esquecimento ou agenda vencida
 
@@ -139,6 +143,13 @@ Dois olhares juntos: o **plano do dia** (`PY/plano-dia.py`: erro recente, agenda
 - conversão: ativos e passivos à taxa de fechamento, capital à histórica, diferença em ajuste acumulado de conversão — ✅ 15/11 (FCC, sequência) → ✅ 17/11 (FCC, comparação) → ❌ 26/11 (FCC, comparação) → ✅ 27/11 (FCC, caso prático) · ângulo sugerido: **definição**
 - _(+2 conceito(s) neste heading)_
 
+### [[P2 - Contabilidade Avançada e de Custos#Estrutura conceitual, princípios e regimes (CPC 00);]] (6)
+- Fundamentais × de melhoria: fundamentais = relevância e representação fidedigna; de melhoria = comparabilidade, verific… — ✅ 01/12 (FCC, questão do tec) → ❌ 01/12 (FCC, questão do tec) → ✅ 01/12 (FCC, questão do tec) → ✅ 01/12 (FCC, questão do tec) → ✅ 01/12 (FCC, questão do tec) → ✅ 01/12 (FCC, questão do tec) · ângulo sugerido: **definição**
+- Elementos (CPC 00 R2): passivo = obrigação presente de transferir recurso econômico, resultado de evento passado; ativo… — ✅ 01/12 (FCC, questão do tec) → ✅ 01/12 (FCC, questão do tec) → ✅ 01/12 (FCC, questão do tec) → ❌ 01/12 (FCC, questão do tec) · ângulo sugerido: **definição**
+- Restrição de custo: o custo da informação precisa ser justificado pelos benefícios. — ❌ 08/12 (FGV, questão do tec) · ângulo sugerido: **definição**
+- Fundamental × de melhoria: informação útil pode não ter uma característica de melhoria (ex.: não ser comparável), mas n… — ❌ 08/12 (FGV, questão do tec) · ângulo sugerido: **definição**
+- _(+2 conceito(s) neste heading)_
+
 ### [[P1 - Língua Inglesa#Cognatos verdadeiros, falsos cognatos (false friends) e vocabulário fiscal-econômico de base]] (6)
 - offensive é cognato verdadeiro; sensible = sensato, deception = fraude — ❌ 12/12 (FGV, comparação) → ✅ 12/12 (FGV, caso prático) · ângulo sugerido: **definição**
 - falsos amigos fora da nota: enroll inscrever-se, bond vínculo, diversion desvio — ❌ 12/12 (FGV, comparação) → ✅ 12/12 (FGV, caso prático) · ângulo sugerido: **definição**
@@ -174,6 +185,13 @@ Dois olhares juntos: o **plano do dia** (`PY/plano-dia.py`: erro recente, agenda
 - OA de Lucas: preços flexíveis, informação imperfeita sobre os demais preços — ❌ 11/11 (FCC, definição) → ✅ 11/11 (FCC, comparação) → ✅ 11/11 (FCC, caso prático) · ângulo sugerido: **exceção**
 - _(+1 conceito(s) neste heading)_
 
+### [[P2 - Contabilidade Avançada e de Custos#- Perda Estimada com Crédito de Liquidação Duvidosa (PECLD);]] (5)
+- Clientes no balanço pelo líquido: saldo a receber menos PECLD — ❌ 12/12 (FGV, caso prático) · ângulo sugerido: **definição**
+- Clientes no balanço pelo líquido: saldo a receber menos a PECLD (perda esperada), que é retificadora do ativo. — ❌ 12/12 (FGV, questão do tec) · ângulo sugerido: **definição**
+- constituição da PECLD: D despesa (resultado) / C PECLD, retificadora do ativo — ❌ 12/12 (FGV, definição) → ✅ 13/12 (FGV, caso prático) · ângulo sugerido: **exceção**
+- Reversão da PECLD: o cliente pagou tudo, a reversão melhora o resultado operacional e não mexe no lucro bruto. — ❌ 18/12 (FGV, questão do tec) · ângulo sugerido: **definição**
+- _(+1 conceito(s) neste heading)_
+
 ### [[P2 - Contabilidade Avançada e de Custos#Variações Cambiais em Moeda Estrangeira (CPC 02)]] (5)
 - compra a prazo em US$: estoque pela taxa do dia; queda do câmbio reduz a dívida e gera receita — ❌ 17/11 (FCC, caso prático) → ✅ 17/11 (FCC, comparação) → ❌ 18/11 (FCC, caso prático) → ✅ 19/11 (FCC, comparação) · ângulo sugerido: **definição**
 - fornecedor em moeda estrangeira: taxa do contrato na compra, fechamento no balanço; alta gera despesa — ⚠️ 26/11 (FCC, caso prático) · ângulo sugerido: **definição**
@@ -193,6 +211,20 @@ Dois olhares juntos: o **plano do dia** (`PY/plano-dia.py`: erro recente, agenda
 - contribuinte do II: toda pessoa que ingressa no país com mercadoria sujeita a tributo — ❌ 08/12 (FGV, definição) → ✅ 09/12 (FGV, comparação) · ângulo sugerido: **caso prático**
 - Encomenda: importador é contribuinte; encomendante predeterminado é solidário — ❌ 20/12 (FGV, caso prático) → ✅ 21/12 (FGV, definição) · ângulo sugerido: **exceção**
 - Conta e ordem: importadora contribuinte; adquirente solidário — ❌ 20/12 (FGV, comparação) → ✅ 21/12 (FGV, definição) · ângulo sugerido: **caso prático**
+- _(+1 conceito(s) neste heading)_
+
+### [[P1 - Auditoria#Normas Profissionais do Auditor Independente;]] (5)
+- só declara conformidade com as NBC TA quem cumpriu todas as relevantes para a auditoria — ❌ 16/12 (FGV, questão do tec) · ângulo sugerido: **definição**
+- integridade: ser direto e honesto nas relações profissionais e comerciais — ❌ 16/12 (FGV, questão do tec) · ângulo sugerido: **definição**
+- envolvimento pessoal com gestor da auditada fere a objetividade — ❌ 16/12 (FGV, questão do tec) · ângulo sugerido: **definição**
+- revisão de qualidade do trabalho: avaliação objetiva dos julgamentos significativos da equipe — ❌ 23/12 (FGV, questão do tec) · ângulo sugerido: **definição**
+- _(+1 conceito(s) neste heading)_
+
+### [[P2 - Direito Tributário#Limitações ao Poder de Tributar;]] (5)
+- Entidade fechada de previdência privada com contribuição dos participantes não é imune (Súmula STF 730); não ter finali… — ❌ 14/12 (FGV, questão do tec) · ângulo sugerido: **definição**
+- a capacidade contributiva alcança todos os impostos, inclusive os reais — ❌ 17/12 (FGV, definição) · ângulo sugerido: **caso prático**
+- Restringir isenção (ex.: teto de preço do veículo para PcD) é majoração indireta e segue a anterioridade; no IPI vale s… — ❌ 18/12 (FGV, questão do tec) · ângulo sugerido: **definição**
+- A gradação pela capacidade contributiva (art. 145, § 1º) se faz por progressividade e seletividade — ❌ 21/12 (FGV, questão do tec) · ângulo sugerido: **definição**
 - _(+1 conceito(s) neste heading)_
 
 ### [[P2 - Comércio Internacional#Estágios de integração regional: ZPT, ALC, União Aduaneira, Mercado Comum, União Econômica e Integração Total (Bela Balassa e GATT, art. XXIV)]] (5)
@@ -238,43 +270,19 @@ Dois olhares juntos: o **plano do dia** (`PY/plano-dia.py`: erro recente, agenda
 - deságio fica em redutora do passivo; despesa pela taxa efetiva maior que a nominal — ❌ 19/11 (FCC, definição) → ✅ 19/11 (FCC, comparação) → ✅ 22/11 (FCC, caso prático) · ângulo sugerido: **exceção**
 - custos de transação reduzem o passivo inicial e vão ao resultado pela taxa efetiva — ❌ 19/11 (FCC, caso prático) → ✅ 19/11 (FCC, sequência) → ✅ 19/11 (FCC, comparação) → ✅ 19/11 (FCC, definição) → ❌ 20/11 (FCC, comparação) → ✅ 22/11 (FCC, definição) · ângulo sugerido: **exceção**
 
+### [[P2 - Fluência de Dados BD#- Modelo Entidade-Relacionamento (MER)]] (4)
+- cardinalidade no pé-de-galinha: ler o mínimo e o máximo no lado de destino — ❌ 01/12 (FCC, questão do tec) · ângulo sugerido: **definição**
+- participação mínima de um e máxima de muitos é (1,n) — ❌ 01/12 (FCC, questão do tec) · ângulo sugerido: **definição**
+- multivalorado: elipse de borda dupla; derivado: pontilhada; chave: sublinhado — ❌ 04/12 (FCC, definição) → ✅ 04/12 (FCC, caso prático) → ✅ 05/12 (FCC, comparação) · ângulo sugerido: **exceção**
+- cardinalidade mínima 0 = participação parcial, opcional; 1 = total, obrigatória — ❌ 04/12 (FCC, definição) → ✅ 05/12 (FCC, comparação) · ângulo sugerido: **caso prático**
+
 ### [[P2 - Legislação Tributária Federal#IPI: equiparados por lei: importação e encomenda (RIPI, art. 9º, I, II, IV, V e IX)]] (4)
 - importação por conta e ordem ou encomenda gera três FGs: desembaraço, saída da importadora e saída do comerciante — ❌ 21/12 (FGV, caso prático) · ângulo sugerido: **definição**
 - filial, ainda que varejista, que recebe importado direto da repartição aduaneira é equiparada — ❌ 09/12 (FGV, caso prático) → ✅ 10/12 (FGV, exceção) · ângulo sugerido: **definição**
 - importação com recursos do adquirente presume conta e ordem; atacadista ou varejista adquirente é equiparado — ❌ 09/12 (FGV, caso prático) → ✅ 10/12 (FGV, exceção) · ângulo sugerido: **definição**
 - encomendante de bebidas do Capítulo 22 é equiparado sem remessa de insumos e com marca de qualquer um, inclusive do exe… — ❌ 09/12 (FGV, caso prático) → ❌ 16/12 (FGV, comparação) → ✅ 16/12 (FGV, caso prático) → ✅ 21/12 (FGV, caso prático) · ângulo sugerido: **definição**
 
-### [[P2 - Direito Tributário#Compensação de prejuízos fiscais (arts. 579 a 586)]] (4)
-- atividade rural: prejuízo compensa com lucro da mesma atividade sem a trava de 30% — ❌ 17/12 (FGV, caso prático) · ângulo sugerido: **definição**
-- cisão parcial: a cindida compensa na proporção do PL remanescente; a sucessora nunca compensa — ❌ 17/12 (FGV, caso prático) · ângulo sugerido: **definição**
-- saldo de prejuízo: os 30% incidem sobre o lucro ajustado de cada ano, não sobre o prejuízo — ❌ 17/12 (FGV, sequência) · ângulo sugerido: **definição**
-- vedação por mudança exige, cumulativamente, troca de controle societário e de ramo de atividade — ❌ 17/12 (FGV, caso prático) → ✅ 18/12 (FGV, exceção) · ângulo sugerido: **definição**
-
-### [[P2 - Comércio Internacional#Mercosul: solução de controvérsias — evolução, escolha de foro e fases do Protocolo de Olivos (negociações diretas, GMC, TAH e TPR)]] (4)
-- laudo ex aequo et bono não admite recurso ao TPR, que se limita a questões de direito — ❌ 18/12 (FGV, caso prático) → ✅ 19/12 (FGV, sequência) · ângulo sugerido: **definição**
-- Laudo ex aequo et bono não admite recurso de revisão ao TPR — ❌ 20/12 (FGV, exceção) → ❌ 21/12 (FGV, caso prático) → ❌ 23/12 (FGV, definição) · ângulo sugerido: **comparação**
-- Acesso direto ao TPR exige acordo expresso, após negociações diretas — ❌ 20/12 (FGV, sequência) → ❌ 21/12 (FGV, caso prático) → ❌ 23/12 (FGV, caso prático) · ângulo sugerido: **definição**
-- Olivos: GMC é facultativo; qualquer Estado aciona sozinho o Tribunal Ad Hoc — ❌ 18/12 (FGV, caso prático) → ❌ 19/12 (FGV, sequência) → ✅ 19/12 (FGV, comparação) → ✅ 20/12 (FGV, caso prático) · ângulo sugerido: **definição**
-
-### [[P2 - Direito Previdenciário#Contribuição patronal das empresas (20% / 22,5%), GILRAT/SAT (1%–3%), FAP (0,5000–2,0000) e adicional aposentadoria especial (12%/9%/6%) (Lei 8.212/1991, art. 22; RPS, art. 202-A)]] (4)
-- cooperativa de trabalho: adicional de 9, 7 ou 5 pontos a cargo da tomadora, sobre o valor bruto da nota fiscal ou fatura — ❌ 19/12 (FGV, caso prático) → ✅ 19/12 (FGV, comparação) → ❌ 24/12 (FGV, definição) · ângulo sugerido: **exceção**
-- RAT ajustado = RAT × FAP (FAP de 0,5000 a 2,0000) — ✅ 19/12 (FGV, caso prático) → ❌ 19/12 (FGV, caso prático) → ✅ 19/12 (FGV, definição) → ✅ 20/12 (FGV, caso prático) · ângulo sugerido: **exceção**
-- cálculo combinado: cota patronal de 22,5% sobre empregados e CI mais GILRAT só sobre empregados e avulsos — ❌ 19/12 (FGV, caso prático) → ❌ 19/12 (FGV, caso prático) → ✅ 20/12 (FGV, comparação) · ângulo sugerido: **definição**
-- adicional de 2,5% das instituições financeiras incide sobre empregados e contribuintes individuais (22,5%) — ❌ 19/12 (FGV, caso prático) → ✅ 19/12 (FGV, comparação) → ❌ 19/12 (FGV, caso prático) → ❌ 22/12 (FGV, definição) → ✅ 22/12 (FGV, caso prático) → ✅ 23/12 (FGV, caso prático) · ângulo sugerido: **exceção**
-
-### [[P2 - Comércio Internacional#Mercado de câmbio e taxas cambiais: agentes, cotação do certo × incerto, regimes, classificações e prazos]] (4)
-- cotação do incerto: alta da taxa = real desvalorizado e exportação mais competitiva — ❌ 23/12 (FGV, caso prático) · ângulo sugerido: **definição**
-- taxa flexível (crawling peg): reajuste periódico pelo governo em pequenos intervalos; flutuante segue oferta e procura — ❌ 23/12 (FGV, definição) · ângulo sugerido: **caso prático**
-- câmbio pronto até 2 dias úteis, futuro acima; taxa definida na contratação e IOF devido na liquidação — ❌ 21/12 (FGV, caso prático) → ✅ 23/12 (FGV, definição) → ❌ 24/12 (FGV, caso prático) → ✅ 24/12 (FGV, sequência) → ✅ 24/12 (FGV, caso prático) · ângulo sugerido: **exceção**
-- repasse = BACEN compra moeda estrangeira dos bancos; cobertura = BACEN vende — ❌ 23/12 (FGV, caso prático) → ❌ 24/12 (FGV, definição) → ✅ 24/12 (FGV, comparação) · ângulo sugerido: **exceção**
-
-### [[P2 - Legislação Aduaneira#Drawback: modalidades e competência (RA, arts. 383 e 397 a 399)]] (4)
-- drawback restituição: RFB devolve o tributo pago, por crédito fiscal em qualquer importação posterior — ❌ 24/12 (FGV, caso prático) → ✅ 24/12 (FGV, comparação) · ângulo sugerido: **definição**
-- drawback isenção: isenção do II e alíquota zero dos demais, combinável com compra interna — ❌ 24/12 (FGV, caso prático) → ✅ 24/12 (FGV, caso prático) · ângulo sugerido: **definição**
-- drawback isenção: mercadoria equivalente pode ser nacional ou estrangeira — ❌ 24/12 (FGV, comparação) · ângulo sugerido: **definição**
-- drawback suspensão e isenção dispensam o exame de similaridade — ❌ 24/12 (FGV, comparação) · ângulo sugerido: **definição**
-
-_(+378 heading(s); rode com `--max N`)_
+_(+412 heading(s); rode com `--max N`)_
 
 ## 5. Dominados que vencem hoje (manutenção, no máximo 1 item em cada 5)
 
@@ -307,10 +315,8 @@ _(+378 heading(s); rode com `--max N`)_
 ## 6. Reincidentes do caderno sem nenhum treino na /aula
 
 - [[P1 - Contabilidade Geral#Dividendos]] — 3 erros, o último em 26/10
-- [[P2 - Contabilidade Avançada e de Custos#- Imobilizado (CPC 27);]] — 2 erros, o último em 18/12
 - [[P2 - Reforma Tributária#Apuração e confissão de dívida (arts. 42 a 46)]] — 2 erros, o último em 06/11
 - [[P2 - Reforma Tributária#Não cumulatividade: dispensa da extinção, vedações e efeitos (arts. 48 a 52)]] — 2 erros, o último em 04/11
 - [[P2 - Fluência de Dados BD#NoSQL]] — 2 erros, o último em 03/11
-- [[P2 - Fluência de Dados BD#- Normalização]] — 2 erros, o último em 03/11
 - [[P1 - Macro Economia#Modelo Keynesiano.]] — 2 erros, o último em 28/10
 - [[P2 - Contabilidade Avançada e de Custos#Reserva de Incentivos Fiscais (RIF) e RPED]] — 2 erros, o último em 26/10

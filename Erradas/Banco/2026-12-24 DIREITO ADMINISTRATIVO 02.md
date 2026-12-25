@@ -13,13 +13,13 @@ gab: "E"
 heading: "[[P1 - Direito Administrativo#Uso e abuso de poder]]"
 nota: "P1 - Direito Administrativo"
 secao: "Uso e abuso de poder"
-conceito: ""
+conceito: "Agir dentro da competência com fim pessoal é desvio de poder (vício na finalidade); sair da competência é excesso; o at…"
 conf: ""
-causa: ""
+causa: "não sabia"
 nivel: ""
-lote: ""
-situacao: sem retreino
-volta_em: 
+lote: "TEC2"
+situacao: ainda errando
+volta_em: 2026-12-25
 erros_heading: 1
 ---
 # desvio de poder × excesso de poder

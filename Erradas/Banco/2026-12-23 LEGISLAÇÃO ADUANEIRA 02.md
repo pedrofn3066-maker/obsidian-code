@@ -13,13 +13,13 @@ gab: "B"
 heading: "[[P2 - Legislação Aduaneira#II: isenções, reduções e ex-tarifários]]"
 nota: "P2 - Legislação Aduaneira"
 secao: "II: isenções, reduções e ex-tarifários"
-conceito: ""
+conceito: "A importação feita pela União é isenta de II, inclusive a das Forças Armadas"
 conf: ""
-causa: ""
+causa: "não sabia"
 nivel: ""
-lote: ""
-situacao: sem retreino
-volta_em: 
+lote: "TEC5"
+situacao: ainda errando
+volta_em: 2026-12-24
 erros_heading: 1
 ---
 # Isenção do II para a União (Forças Armadas)

@@ -1,33 +1,33 @@
 ---
 tipo: erro-banco
 data: 2026-12-23
-hora: "23:24"
+hora: ""
 materia: "COMÉRCIO INTERNACIONAL"
 caderno: "[[ERRO COMÉRCIO INTERNACIONAL]]"
-origem: slot
-banca: ""
-id_tec: ""
-tema: "venda de moeda estrangeira pelo BACEN = taxa de cobertura, não repasse"
+origem: tec
+banca: "CEBRASPE"
+id_tec: "3385932"
+tema: "salvaguarda só depois de investigação"
 marquei: "B"
-gab: "A"
-heading: "[[P2 - Comércio Internacional#Mercado de câmbio e taxas cambiais: agentes, cotação do certo × incerto, regimes, classificações e prazos]]"
+gab: "E"
+heading: "[[P2 - Comércio Internacional#Salvaguarda no GATT: surto de importações, evolução imprevista, prejuízo grave e investigação (GATT, art. XIX; Decreto 1.488/1995, arts. 1º, 3º, 6º e 7º)]]"
 nota: "P2 - Comércio Internacional"
-secao: "Mercado de câmbio e taxas cambiais: agentes, cotação do certo × incerto, regimes, classificações e prazos"
-conceito: "repasse = BACEN compra moeda estrangeira dos bancos; cobertura = BACEN vende"
+secao: "Salvaguarda no GATT: surto de importações, evolução imprevista, prejuízo grave e investigação (GATT, art. XIX; Decreto 1.488/1995, arts. 1º, 3º, 6º e 7º)"
+conceito: "Salvaguarda exige investigação prévia, surto por evolução imprevista e prejuízo grave ou ameaça"
 conf: ""
-causa: ""
-nivel: "iniciante"
-lote: "P1"
+causa: "não sabia"
+nivel: ""
+lote: "TEC2"
 situacao: ainda errando
-volta_em: 2026-12-25
-erros_heading: 6
+volta_em: 2026-12-24
+erros_heading: 1
 ---
-# venda de moeda estrangeira pelo BACEN = taxa de cobertura, não repasse
+# salvaguarda só depois de investigação
 
-Errei em 23/12/2026 às 23:24 · marquei B, gabarito A.
+Errei em 23/12/2026 · marquei B, gabarito E.
 
-Fonte: Treino de mercado de câmbio pela /slot S3 (estilo FGV, item ilustrativo, sem lastro de prova)
+Fonte: CEBRASPE (Analista em Finanças Públicas (SEFAZ RJ), 2025, #3385932)
 
-Na matéria: [[P2 - Comércio Internacional#Mercado de câmbio e taxas cambiais: agentes, cotação do certo × incerto, regimes, classificações e prazos]]
+Na matéria: [[P2 - Comércio Internacional#Salvaguarda no GATT: surto de importações, evolução imprevista, prejuízo grave e investigação (GATT, art. XIX; Decreto 1.488/1995, arts. 1º, 3º, 6º e 7º)]]
 
 Entrada completa (enunciado e explicação): [[ERRO COMÉRCIO INTERNACIONAL]], bloco de 23/12/2026.

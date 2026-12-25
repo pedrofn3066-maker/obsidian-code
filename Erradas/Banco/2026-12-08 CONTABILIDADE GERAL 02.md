@@ -1,33 +1,33 @@
 ---
 tipo: erro-banco
 data: 2026-12-08
-hora: "16:24"
+hora: ""
 materia: "CONTABILIDADE GERAL"
 caderno: "[[ERRO CONTABILIDADE GERAL]]"
-origem: slot
-banca: ""
-id_tec: ""
-tema: "empréstimo a diretor fora do negócio usual é ARLP"
-marquei: "A"
-gab: "C"
-heading: "[[P2 - Contabilidade Avançada e de Custos#- Balanço Patrimonial;]]"
+origem: tec
+banca: "FGV"
+id_tec: "3440822"
+tema: "restrição de custo: a frase completa do item 2.40"
+marquei: "C"
+gab: "B"
+heading: "[[P2 - Contabilidade Avançada e de Custos#Estrutura conceitual, princípios e regimes (CPC 00);]]"
 nota: "P2 - Contabilidade Avançada e de Custos"
-secao: "- Balanço Patrimonial;"
-conceito: ""
-conf: ""
-causa: ""
+secao: "Estrutura conceitual, princípios e regimes (CPC 00);"
+conceito: "Restrição de custo: o custo da informação precisa ser justificado pelos benefícios."
+conf: "?"
+causa: "não sabia"
 nivel: ""
-lote: ""
-situacao: acertou o heading depois
-volta_em: 
-erros_heading: 3
+lote: "TEC1"
+situacao: ainda errando
+volta_em: 2026-12-09
+erros_heading: 9
 ---
-# empréstimo a diretor fora do negócio usual é ARLP
+# restrição de custo: a frase completa do item 2.40
 
-Errei em 08/12/2026 às 16:24 · marquei A, gabarito C.
+Errei em 08/12/2026 · marquei C, gabarito B.
 
-Fonte: Treino de classificação no ativo pela /slot S3 (estilo FGV, item ilustrativo, sem lastro de prova)
+Fonte: FGV (Analista da Defensoria Pública (DPE RO), 2025, #3440822)
 
-Na matéria: [[P2 - Contabilidade Avançada e de Custos#- Balanço Patrimonial;]]
+Na matéria: [[P2 - Contabilidade Avançada e de Custos#Estrutura conceitual, princípios e regimes (CPC 00);]]
 
 Entrada completa (enunciado e explicação): [[ERRO CONTABILIDADE GERAL]], bloco de 08/12/2026.

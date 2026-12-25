@@ -55,7 +55,7 @@ tags:
 
 ### 17/12
 
-> [!calendar]- 📅 17/12/2026 (5 dúvidas · clique para expandir)
+> [!calendar]- 📅 17/12/2026 (6 dúvidas · clique para expandir)
 > > [!question]- 17/12 11:22 · Finanças Públicas · Treino de transferências intergovernamentais pela /slot S4 (estilo FGV, item ilustrativo, sem lastro de prova) — benefício que vaza para o vizinho pede transferência condicionada
 > > A União avalia repassar recursos a Municípios por transferências livres, sem condições de uso. Assinale o objetivo para o qual esse instrumento não é o adequado.
 > >
@@ -175,6 +175,26 @@ tags:
 > > > [!info] 🔗 Na matéria
 > > > [[P1 - Micro e Finanças Públicas#Custos]]
 > > > **Fonte:** `MATERIAS/P1 - Micro e Finanças Públicas.md:885`
+>
+> > [!question]- 17/12 (mesma captura, sem hora registrada) · Micro e Finanças Públicas · FGV (Estagiário - Pós-Graduação (TCE RJ), 2024, #3175222) — vários mercados interligados: equilíbrio geral
+> > A Economia Brasileira atravessa um importante momento de implementação de um novo modelo tributário que exigirá mudanças cujos impostos precisarão ser avaliados cuidadosamente pois afetarão a economia como um todo. As interações entre diferentes mercados e setores deverão ser cautelosamente analisadas nesse processo. Para apoiar essas avaliações é preciso um profundo conhecimento da Teoria
+> >
+> > (A) de Estatística Inferencial.
+> > (B) de Estatística Descritiva.
+> > (C) <mark style="background:#affad1">Microeconômica de Equilíbrio Geral.</mark>
+> > (D) <mark style="background:rgba(163, 67, 31, 0.2)">Macroeconômica de Equilíbrio Parcial.</mark>
+> > (E) dos Jogos.
+> >
+> > **Marquei:** 🟥 D · **Gabarito:** 🟩 C
+> >
+> > > [!success] ✅ Resposta — C
+> > > Mudança que afeta muitos mercados ao mesmo tempo pede <mark style="background:#fff88f">equilíbrio geral</mark>, que é tema da **Microeconomia**.
+> > >
+> > > **(D)** o equilíbrio parcial isola **um** mercado, e também é da Micro, não da Macro.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P1 - Micro e Finanças Públicas#- Eficiência econômica;]] — já está na nota
+> > > **Fonte:** cofre `MATERIAS/P1 - Micro e Finanças Públicas.md:1415`
 
 ### 02/12
 

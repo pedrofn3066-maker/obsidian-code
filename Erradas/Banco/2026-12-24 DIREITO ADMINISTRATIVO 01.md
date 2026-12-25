@@ -13,13 +13,13 @@ gab: "E"
 heading: "[[P1 - Direito Administrativo#Poder de polícia: originário, delegado e delegação]]"
 nota: "P1 - Direito Administrativo"
 secao: "Poder de polícia: originário, delegado e delegação"
-conceito: ""
+conceito: "A lei pode delegar o poder de polícia, inclusive a sanção, a estatal não concorrencial, de capital majoritariamente púb…"
 conf: ""
-causa: ""
+causa: "não sabia"
 nivel: ""
-lote: ""
-situacao: sem retreino
-volta_em: 
+lote: "TEC2"
+situacao: ainda errando
+volta_em: 2026-12-25
 erros_heading: 1
 ---
 # delegação do poder de polícia a estatal (Tema 532)

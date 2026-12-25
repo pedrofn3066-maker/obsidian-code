@@ -20,7 +20,7 @@ nivel: "intermediário"
 lote: "R1"
 situacao: acertou depois
 volta_em: 2026-12-19
-erros_heading: 2
+erros_heading: 4
 ---
 # caducidade vem da lei nova; cassação vem da falta do beneficiário
 

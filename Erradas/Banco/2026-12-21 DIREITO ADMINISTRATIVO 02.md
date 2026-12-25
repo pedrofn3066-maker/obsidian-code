@@ -1,33 +1,33 @@
 ---
 tipo: erro-banco
 data: 2026-12-21
-hora: "18:15"
+hora: ""
 materia: "DIREITO ADMINISTRATIVO"
 caderno: "[[ERRO DIREITO ADMINISTRATIVO]]"
-origem: slot
-banca: ""
-id_tec: ""
-tema: "contrato verbal é nulo; a exceção tem limite próprio, menor que o da dispensa"
-marquei: "A"
-gab: "C"
-heading: "[[P1 - Direito Administrativo#Formalização dos contratos (arts. 89 a 95)]]"
+origem: tec
+banca: "FGV"
+id_tec: "3822085"
+tema: "vício de competência é sanável também em ato vinculado"
+marquei: "C"
+gab: "A"
+heading: "[[P1 - Direito Administrativo#Revogação e convalidação]]"
 nota: "P1 - Direito Administrativo"
-secao: "Formalização dos contratos (arts. 89 a 95)"
-conceito: "contrato verbal é nulo, salvo pequenas compras ou serviços de pronto pagamento até o valor do art. 95, § 2º"
+secao: "Revogação e convalidação"
+conceito: "Vício de competência (salvo exclusiva ou por matéria) e de forma (salvo a essencial) é sanável, também em ato vinculado"
 conf: ""
 causa: "não sabia"
-nivel: "iniciante"
-lote: "P5"
-situacao: acertou depois
-volta_em: 2026-12-26
-erros_heading: 10
+nivel: ""
+lote: "TEC2"
+situacao: ainda errando
+volta_em: 2026-12-22
+erros_heading: 3
 ---
-# contrato verbal é nulo; a exceção tem limite próprio, menor que o da dispensa
+# vício de competência é sanável também em ato vinculado
 
-Errei em 21/12/2026 às 18:15 · marquei A, gabarito C.
+Errei em 21/12/2026 · marquei C, gabarito A.
 
-Fonte: Treino de art. 95, § 2º: contrato verbal pela /slot S4 (estilo FGV, item ilustrativo, sem lastro de prova)
+Fonte: FGV (Especialista Legislativo (ALERJ), 2026, #3822085)
 
-Na matéria: [[P1 - Direito Administrativo#Formalização dos contratos (arts. 89 a 95)]]
+Na matéria: [[P1 - Direito Administrativo#Revogação e convalidação]]
 
 Entrada completa (enunciado e explicação): [[ERRO DIREITO ADMINISTRATIVO]], bloco de 21/12/2026.

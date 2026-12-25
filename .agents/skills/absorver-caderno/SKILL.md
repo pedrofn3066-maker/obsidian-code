@@ -6,12 +6,13 @@ disable-model-invocation: true
 
 # Absorver caderno (do caderno do TEC ao ponto cobrado)
 
-Paths relativos à raiz do cofre (`nexus/`). Um caderno rende quatro registros:
+Paths relativos à raiz do cofre (`nexus/`). Um caderno rende cinco registros:
 
 | Registro | Onde | Quem grava |
 | --- | --- | --- |
 | caderno inteiro (texto do TEC) | `Questoes/Cadernos/` | `PY/tec-caderno-nota.py`, sem pedir aprovação |
-| turno do QuestFlow | `Questoes/Diario/` | `PY/qf-diario.py`, depois do "sim" |
+| turno do QuestFlow (total do dia) | `Questoes/Diario/` | `PY/qf-diario.py`, depois do "sim" |
+| cada questão no heading dela (treino e fila) | `Questoes/Aula/` | `PY/tec-log.py`, depois do "sim" |
 | pontos cobrados e vigência | `Questoes/Pontos/` | a skill, depois do "sim" |
 | erros | `Erradas/ERRO <MATÉRIA>.md` | a skill, depois do "sim" |
 
@@ -121,12 +122,19 @@ Uma mensagem, um "sim" para tudo ou para as partes que ele escolher:
 
 3. **Erros:** nos `Erradas/ERRO <MATÉRIA>.md`, com o `PY/erros-dias.py` uma vez por caderno.
 4. **Diario:** o mesmo `qf-diario.py` da prévia, com `--gravar`.
-5. **Correções em `MATERIAS/`:** só as aprovadas, trocando só o trecho; depois `python3 PY/grifos.py "MATERIAS/<nota>.md"`.
-6. **Derivados:** `python3 PY/pontos-banco.py` e `python3 PY/erros-banco.py`; se houve ⛔ ou ❔, também `python3 PY/tec-caderno-nota.py <json> --materia "<matéria>"` (põe o aviso na questão) e `python3 PY/vigencia.py --fora`.
+5. **Log por heading**, depois dos pontos e dos erros, e **também quando o Diario já existia**:
+
+   ```bash
+   python3 PY/tec-log.py <json> "<exceções>" --questoes <turno> --data <data do turno> --mapa <mapa.json> --gravar
+   ```
+
+   Sem isto o heading fica como nunca treinado e o erro não volta na fila. O script pega heading e conceito na nota de pontos; o que ele pedir (certa sem ponto, errada em mais de um ponto) vai no `--mapa`, `{"3": ["Nota#Heading", "conceito"]}`, com o heading do Passo 2. Não soma de novo no Diario.
+6. **Correções em `MATERIAS/`:** só as aprovadas, trocando só o trecho; depois `python3 PY/grifos.py "MATERIAS/<nota>.md"`.
+7. **Derivados:** `python3 PY/pontos-banco.py` e `python3 PY/erros-banco.py`; se houve ⛔ ou ❔, também `python3 PY/tec-caderno-nota.py <json> --materia "<matéria>"` (põe o aviso na questão) e `python3 PY/vigencia.py --fora`.
 
 Jeito novo de a banca cobrar vai em `Detalhes/RFB/Inteligência FGV.md`.
 
-**Concluído** quando cada parte aprovada está no disco e toda ⛔ e ❔ aparece no `vigencia.py --fora`.
+**Concluído** quando cada parte aprovada está no disco, o `tec-log.py` rodado de novo diz que o turno inteiro já está no log, e toda ⛔ e ❔ aparece no `vigencia.py --fora`.
 
 ## Passo 7 — treinar
 

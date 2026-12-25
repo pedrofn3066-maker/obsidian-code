@@ -25,6 +25,7 @@ Regras:
     para as notas da /aula não entrarem no painel Lacunas.
   - Idempotente: regera a nota a partir do log. Preserva `slot`, `tempo_min` (quando o log não tem tempo),
     `erro_tipo` e `tec` se o Pedro já os tiver preenchido. Linhas repetidas (mesmo lote, heading e conceito) contam uma vez.
+  - Lote `TEC…` (PY/tec-log.py, turno de caderno do TEC) não entra na soma: conta pela nota do PY/qf-diario.py.
   - Nunca toca em notas do TEC (`origem: TEC (importado)`), só nas que terminam em ` (aula).md`.
 """
 import argparse
@@ -131,6 +132,8 @@ def gerar(dia, rows):
     """Devolve [(caminho, texto)] — uma nota por matéria do dia."""
     por_materia = OrderedDict()
     for r in rows:
+        if r.get("lote", "").startswith("TEC"):  # turno do TEC: já tem nota própria do qf-diario.py
+            continue
         m = RE_LINK.search(r.get("heading", ""))
         if not m:
             continue

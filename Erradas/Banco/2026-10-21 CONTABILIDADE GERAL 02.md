@@ -20,7 +20,7 @@ nivel: ""
 lote: ""
 situacao: acertou o heading depois
 volta_em: 
-erros_heading: 3
+erros_heading: 9
 ---
 # CPC 00: incerteza de mensuração
 

@@ -13,13 +13,13 @@ gab: "B"
 heading: "[[P2 - Fluência de Dados BD#CTE (WITH) e window functions]]"
 nota: "P2 - Fluência de Dados BD"
 secao: "CTE (WITH) e window functions"
-conceito: ""
+conceito: "A CTE isola uma lógica com nome antes da consulta principal e só existe enquanto ela roda"
 conf: ""
-causa: ""
+causa: "não sabia"
 nivel: ""
-lote: ""
-situacao: sem retreino
-volta_em: 
+lote: "TEC4"
+situacao: ainda errando
+volta_em: 2026-12-24
 erros_heading: 1
 ---
 # CTE × view: isolar uma lógica antes da consulta

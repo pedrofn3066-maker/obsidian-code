@@ -29,3 +29,8 @@ Extraídos do caderno 111743703 pela `/absorver-caderno` em 23/12/2026, no turno
 **Padrão da FGV neste caderno:** pede o nome exato do conceito e troca definições vizinhas.
 
 **Lacuna:** gestão da qualidade, princípios éticos e independência quase não estão na [[P1 - Auditoria]], e o edital cobra NBC TA e NBC PA (item 1.1). Candidatos a absorção pela fonte oficial (CFC): NBC TA 220 (R3), NBC PA 01, NBC PA 02, NBC PG 100 e NBC PA 400.
+
+## Vigência
+Conferida em 25/12/2026 só nas erradas: Q7 (NBC TA 200 (R1), itens 18 a 20), Q8 e Q9 (NBC PG 100 (R1)) e Q19 (NBC TA 220 (R3), item 12).
+- ⛔ #1878131 (FGV 2021): gabarito E (último item falso) contraria a norma → pela NBC TA 200 (R1), item 11, os objetivos são a segurança razoável e o relatório, então o item é verdadeiro e a resposta seria D, a que o Pedro marcou. O professor do TEC também defende D. Fonte: https://www1.cfc.org.br/sisweb/SRE/docs/NBCTA200(R1).pdf
+- 🔁 #2709695 (FGV 2023): redação do R112.1 da NBC PG 100 alterada pela Revisão NBC 24; gabarito mantido. Fonte: https://www1.cfc.org.br/sisweb/SRE/docs/NBCPG100(R1).pdf

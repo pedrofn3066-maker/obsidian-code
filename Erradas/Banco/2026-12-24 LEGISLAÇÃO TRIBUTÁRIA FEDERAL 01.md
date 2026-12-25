@@ -13,13 +13,13 @@ gab: "D"
 heading: "[[P2 - Legislação Tributária Federal#IRPJ: contribuintes, pessoas jurídicas e equiparadas (RIR/2018, arts. 158 a 167)]]"
 nota: "P2 - Legislação Tributária Federal"
 secao: "IRPJ: contribuintes, pessoas jurídicas e equiparadas (RIR/2018, arts. 158 a 167)"
-conceito: ""
+conceito: "A empresa individual é equiparada a PJ, então o IRPJ pode alcançar pessoa física"
 conf: ""
-causa: ""
+causa: "não sabia"
 nivel: ""
-lote: ""
-situacao: sem retreino
-volta_em: 
+lote: "TEC1"
+situacao: ainda errando
+volta_em: 2026-12-25
 erros_heading: 2
 ---
 # o IRPJ pode alcançar pessoa física

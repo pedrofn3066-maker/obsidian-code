@@ -167,9 +167,180 @@ tags:
 > > > **Prova resolvida:** [[FGV 2025 - CAGE-RS - Auditor do Estado (Tarde)#Q28]]
 > > > **Fonte:** comentário do TEC · cofre `MATERIAS/P2 - Contabilidade Avançada e de Custos.md:9002` (questão) e `:5528` (regra em conflito)
 
+### 12/12
+
+> [!calendar]- 📅 12/12/2026 (7 dúvidas · clique para expandir)
+> > [!question]- 12/12 (mesma captura, sem hora registrada) · Contabilidade Geral · FGV (Auditor de Controle Externo (TCE-GO), 2024, #2942825) — Estrutura Conceitual e eficiência econômica
+> > De acordo com o Pronunciamento Técnico CPC 00 (R2)- Estrutura Conceitual para Relatório Financeiro, a Estrutura Conceitual estabelece a base para pronunciamentos que contribuem para a eficiência econômica, ajudando os investidores a
+> >
+> > (A) conhecer talentos globalmente, aprimorando a qualidade de mão de obra.
+> > (B) <mark style="background:#affad1">identificar oportunidades e riscos em todo o mundo, melhorando a alocação de capital.</mark>
+> > (C) <mark style="background:rgba(163, 67, 31, 0.2)">aumentar o conhecimento em relação a seus investimentos, diminuindo o risco de oportunidade.</mark>
+> > (D) receber informações e relatórios com maior velocidade, aumentando a agilidade em suas escolhas.
+> > (E) melhorar a comunicação com as suas investidas, desenvolvendo um relacionamento mais vantajoso.
+> >
+> > **Marquei:** 🟥 C · **Gabarito:** 🟩 B
+> >
+> > > [!success] ✅ Resposta — B
+> > > Frase da introdução do CPC 00: ajuda os investidores a <mark style="background:#fff88f">identificar oportunidades e riscos em todo o mundo</mark>, melhorando a alocação de capital.
+> > >
+> > > **(C)** fala em “risco de oportunidade”, termo que não está no texto.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Contabilidade Avançada e de Custos#Estrutura conceitual, princípios e regimes (CPC 00);]] — já está na nota
+> > > **Fonte:** cofre `MATERIAS/P2 - Contabilidade Avançada e de Custos.md:319`
+>
+> > [!question]- 12/12 (mesma captura, sem hora registrada) · Contabilidade Geral · FGV (Auditor de Finanças e Controle do Tesouro Estadual (Sefaz AM), 2022, #1990587) — relatório para fins gerais e a administração
+> > De acordo com o Pronunciamento Técnico CPC 00 (R2) - Estrutura Conceitual para Relatório Financeiro, muitos investidores, credores por empréstimos e outros credores, existentes e potenciais, não podem exigir que as entidades forneçam informações diretamente a eles, sendo, portanto, os principais usuários aos quais se destinam relatórios financeiros para fins gerais.
+> >
+> > Nesse sentido, em relação aos relatórios financeiros para fins gerais, de acordo com o Pronunciamento, assinale a afirmativa correta.
+> >
+> > (A) Destinam-se a apresentar o valor da entidade que reportam.
+> > (B) Baseiam -se em representações exatas e precisas do que se propõem a apresentar.
+> > (C) São completos, de modo que os usuários não precisam considerar informações de outras fontes.
+> > (D) <mark style="background:#affad1">Incluem informações adicionais que são úteis a um subconjunto específico de principais usuários.</mark>
+> > (E) <mark style="background:rgba(163, 67, 31, 0.2)">Não são do interesse da administração da entidade que reporta, uma vez que esta obtém, internamente, as informações financeiras de que precisa.</mark>
+> >
+> > **Marquei:** 🟥 E · **Gabarito:** 🟩 D
+> >
+> > > [!success] ✅ Resposta — D
+> > > O relatório pode trazer informação útil a <mark style="background:#fff88f">um subconjunto dos principais usuários</mark>.
+> > >
+> > > **(E)** a administração **também se interessa** pela informação; ela só não depende desse relatório.
+> > >
+> > > **(A)** não mostra o valor da entidade; **(B)** usa estimativas; **(C)** não é completo.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Contabilidade Avançada e de Custos#Estrutura conceitual, princípios e regimes (CPC 00);]] — já está na nota
+> > > **Fonte:** cofre `MATERIAS/P2 - Contabilidade Avançada e de Custos.md:285`
+>
+> > [!question]- 12/12 (mesma captura, sem hora registrada) · Contabilidade Geral · FGV (Perito Oficial Criminal (PC PI), 2026, #3806431) — aplicação de longo prazo com juros incorporados
+> > Em 01/01/2025, uma sociedade empresária investiu R$90.000 em uma aplicação financeira de longo prazo. Os juros são reconhecidos mensalmente e adicionados ao principal, para resgate no final do período da aplicação.
+> >
+> > Ao analisar as movimentações nas demonstrações contábeis, o perito contábil constatou que, mensalmente, em 2025, houve
+> >
+> > (A) reconhecimento de receita financeira e aumento no ativo circulante.
+> > (B) <mark style="background:#affad1">reconhecimento de receita financeira e aumento no ativo realizável a longo prazo.</mark>
+> > (C) <mark style="background:rgba(163, 67, 31, 0.2)">reconhecimento de receita financeira e aumento em investimentos.</mark>
+> > (D) reconhecimento de receita operacional e aumento no ativo realizável a longo prazo.
+> > (E) reconhecimento de receita operacional e aumento em investimentos.
+> >
+> > **Marquei:** 🟥 C · **Gabarito:** 🟩 B
+> >
+> > > [!success] ✅ Resposta — B
+> > > O direito só se realiza após o exercício seguinte: <mark style="background:#fff88f">realizável a longo prazo</mark>. O juro do mês é receita **financeira** e aumenta esse mesmo ativo.
+> > >
+> > > **(C)** Investimentos é para participação **permanente**; aplicação para resgate não entra.
+> > >
+> > > **(D)** e **(E)** chamam de operacional uma receita financeira.
+> >
+> > > [!quote]- 📜 Texto literal — Lei 6.404/1976
+> > > II - no ativo realizável a longo prazo: os direitos realizáveis após o término do exercício seguinte, assim como os derivados de vendas, adiantamentos ou empréstimos a sociedades coligadas ou controladas (artigo 243), diretores, acionistas ou participantes no lucro da companhia, que não constituírem negócios usuais na exploração do objeto da companhia;
+> > >
+> > > III - em investimentos: as participações permanentes em outras sociedades e os direitos de qualquer natureza, não classificáveis no ativo circulante, e que não se destinem à manutenção da atividade da companhia ou da empresa;
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Contabilidade Avançada e de Custos#Ativo Não Circulante (ANC) — Estrutura dos 4 Subgrupos (art. 178, § 1º, II)]] — já está na nota
+> > > **Fonte:** cofre `MATERIAS/P2 - Contabilidade Avançada e de Custos.md:8587` · internet https://www.planalto.gov.br/ccivil_03/leis/l6404compilada.htm (lido em 25/12/2026)
+>
+> > [!question]- 12/12 (mesma captura, sem hora registrada) · Contabilidade Geral · FGV (Analista de Controle Interno (Pref Canaã Carajás), 2025, #3363524) — juros do atraso são receita de dezembro; a venda foi em novembro
+> > Em 10/11/2024, uma loja vendeu uma joia por R$10.000 a um cliente, para recebimento em 30 dias. O cliente não pagou o montante na data acordada e teve que pagar R$11.000 em 20/12/2024.
+> >
+> > Na apuração do resultado mensal da loja, referente a dezembro, em 31/12/2024, deve-se reconhecer a receita
+> >
+> > (A) <mark style="background:#affad1">financeira de R$1.000</mark>
+> > (B) de vendas de R$1.000
+> > (C) financeira de R$11.000
+> > (D) de vendas de R$11.000
+> > (E) <mark style="background:rgba(163, 67, 31, 0.2)">de vendas de R$10.000 e a de juros de R$1.000</mark>
+> >
+> > **Marquei:** 🟥 E · **Gabarito:** 🟩 A
+> >
+> > > [!success] ✅ Resposta — A
+> > > A venda (R$ 10.000) é receita de **novembro**. Em dezembro só nasce <mark style="background:#fff88f">a receita financeira de R$ 1.000</mark>.
+> > >
+> > > **(E)** leva a venda para o mês do recebimento, que é regime de caixa.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Contabilidade Avançada e de Custos#3. Confronto Sistemático: Regime de Competência × Regime de Caixa]] — já está na nota
+> > > **Fonte:** cofre `MATERIAS/P2 - Contabilidade Avançada e de Custos.md:772`
+>
+> > [!question]- 12/12 (mesma captura, sem hora registrada) · Contabilidade Geral · FGV (Analista da Defensoria Pública (DPE RO), 2025, #3442239) — o que muda o total do PL
+> > Uma conta que é apresentada na Demonstração das Mutações do Patrimônio Líquido e que afeta o total do patrimônio líquido: é o(a)
+> >
+> > (A) aumento de capital social com a utilização de reservas.
+> > (B) reversão de reserva patrimonial para a conta de prejuízos acumulados.
+> > (C) <mark style="background:#affad1">reversão da reserva de lucros a realizar para a conta de dividendos a pagar.</mark>
+> > (D) <mark style="background:rgba(163, 67, 31, 0.2)">transferência de valores de outros resultados abrangentes para o resultado do exercício.</mark>
+> > (E) apuração do lucro do período, antes do reconhecimento do imposto sobre a renda e contribuição social.
+> >
+> > **Marquei:** 🟥 D · **Gabarito:** 🟩 C
+> >
+> > > [!success] ✅ Resposta — C
+> > > O total só muda se o valor <mark style="background:#fff88f">sai do PL</mark>. Reserva de lucros a realizar → dividendos **a pagar** vai para o passivo.
+> > >
+> > > **(D)** tirar de outros resultados abrangentes e pôr no resultado é troca **dentro** do PL.
+> > >
+> > > **(A)** e **(B)** também só mudam de conta; **(E)** aparece na DRE.
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Aparecer na DMPL não basta: tem de mudar o total.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P1 - Contabilidade Geral#DMPL]] — já está na nota
+> > > **Fonte:** cofre `MATERIAS/P1 - Contabilidade Geral.md:164`
+>
+> > [!question]- 12/12 (mesma captura, sem hora registrada) · Contabilidade Geral · FGV (Analista em Gestão Municipal (Pref SJC), 2025, #3584445) — clientes pelo líquido da PECLD
+> > No ano de 2024, uma sociedade empresária realizou R$ 900.000,00 em vendas. Do valor, 60% foi recebido no próprio ano, enquanto o restante tem prazo de recebimento em 2025. A sociedade empresária estima inadimplência de 2%.
+> >
+> > O saldo líquido da conta “Clientes” em 31/12/2024, apresentado no balanço patrimonial, foi de
+> >
+> > (A) <mark style="background:#affad1">R$ 352.800,00.</mark>
+> > (B) <mark style="background:rgba(163, 67, 31, 0.2)">R$ 360.000,00.</mark>
+> > (C) R$ 540.000,00.
+> > (D) R$ 882.000,00.
+> > (E) R$ 900.000,00.
+> >
+> > **Marquei:** 🟥 B · **Gabarito:** 🟩 A
+> >
+> > > [!success] ✅ Resposta — A
+> > > A receber: 40% de 900.000 = 360.000. Perda de 2% = 7.200. <mark style="background:#fff88f">360.000 − 7.200 = 352.800</mark>.
+> > >
+> > > **(B)** parou antes de tirar a perda estimada, que é retificadora do ativo.
+> > >
+> > > **(D)** aplica os 2% sobre a venda toda.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Contabilidade Avançada e de Custos#- Perda Estimada com Crédito de Liquidação Duvidosa (PECLD);]] — já está na nota
+> > > **Fonte:** cofre `MATERIAS/P2 - Contabilidade Avançada e de Custos.md:2542`
+>
+> > [!question]- 12/12 (mesma captura, sem hora registrada) · Contabilidade Geral · FGV (Auditor de Controle Externo (TCE-PA), 2024, #3048177) — caixa sem dívida e sem despesa
+> > Uma sociedade empresária precisa aumentar o seu saldo em caixa, para pagar as suas despesas operacionais. No entanto, a sociedade empresária não deseja aumentar as suas despesas, que já estão comprometidas, e nem o seu nível de endividamento.
+> >
+> > Assinale a opção que indica uma estratégia que atende aos objetivos da sociedade empresária.
+> >
+> > (A) Pagamento das despesas antecipadas.
+> > (B) <mark style="background:#affad1">Aumento do capital social em dinheiro.</mark>
+> > (C) <mark style="background:rgba(163, 67, 31, 0.2)">Desconto de duplicadas em instituição bancária.</mark>
+> > (D) Solicitação de empréstimo bancário de curto prazo.
+> > (E) Solicitação de empréstimo bancário de longo prazo.
+> >
+> > **Marquei:** 🟥 C · **Gabarito:** 🟩 B
+> >
+> > > [!success] ✅ Resposta — B
+> > > Só o <mark style="background:#fff88f">aumento de capital em dinheiro</mark> traz caixa sem criar passivo nem despesa.
+> > >
+> > > **(C)** o desconto de duplicatas gera **passivo** (o risco continua na empresa) e despesa de juros.
+> > >
+> > > **(D)** e **(E)** são dívida; **(A)** tira caixa.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Contabilidade Avançada e de Custos#Ciclo Contábil Completo do Desconto de Duplicatas]] — já está na nota
+> > > **Fonte:** cofre `MATERIAS/P2 - Contabilidade Avançada e de Custos.md:4255`
+
 ### 08/12
 
-> [!calendar]- 📅 08/12/2026 (2 dúvidas · clique para expandir)
+> [!calendar]- 📅 08/12/2026 (5 dúvidas · clique para expandir)
 > > [!question]- 08/12 16:24 · Contabilidade Geral · Treino de conciliação bancária pela /slot S3 (estilo FGV, item ilustrativo, sem lastro de prova) — depósito não creditado soma ao extrato
 > > No Razão de uma loja, Bancos tem saldo de R$ 24.000, e o extrato mostra saldo credor de R$ 38.800. Pendências: cheques emitidos e não sacados, R$ 12.800; depósitos ainda não creditados pelo banco, R$ 5.000; cobrança de duplicatas creditada pelo banco e não lançada, R$ 7.200; tarifas debitadas e não lançadas, R$ 200. O saldo real de Bancos no Balanço é (ESAF · RFB 2002, reescrita em estilo FGV)
 > >
@@ -222,6 +393,133 @@ tags:
 > > > [!info] 🔗 Na matéria
 > > > [[P2 - Contabilidade Avançada e de Custos#- Balanço Patrimonial;]]
 > > > **Fonte:** `MATERIAS/P2 - Contabilidade Avançada e de Custos.md:6547` · Lei 6.404/1976, art. 179, II
+>
+> > [!question]- 08/12 (mesma captura, sem hora registrada) · Contabilidade Geral · FGV (Auditor de Controle Externo (TCE RR), 2025, #3257504) — aumento de ativo só se compensa com queda de outro ativo
+> > De acordo com a equação fundamental do patrimônio, um aumento em uma conta do ativo pode ter como contrapartida uma diminuição
+> >
+> > (A) <mark style="background:#affad1">no ativo, apenas.</mark>
+> > (B) no patrimônio líquido, apenas.
+> > (C) no ativo e no passivo.
+> > (D) <mark style="background:rgba(163, 67, 31, 0.2)">no ativo e no patrimônio líquido.</mark>
+> > (E) no passivo e no patrimônio líquido.
+> >
+> > **Marquei:** 🟥 D · **Gabarito:** 🟩 A
+> >
+> > > [!success] ✅ Resposta — A
+> > > A = P + PL. Se o ativo sobe por **diminuição** de algo, só pode ser <mark style="background:#fff88f">de outro ativo</mark>. Queda de passivo ou de PL derruba o lado direito e desequilibra.
+> > >
+> > > **(D)** inclui a queda do PL, que exigiria queda do ativo.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Contabilidade Avançada e de Custos#4. Componentes Patrimoniais e Equação Fundamental]] — já está na nota
+> > > **Fonte:** cofre `MATERIAS/P2 - Contabilidade Avançada e de Custos.md:133`
+>
+> > [!question]- 08/12 (mesma captura, sem hora registrada) · Contabilidade Geral · FGV (Analista da Defensoria Pública (DPE RO), 2025, #3440822) — restrição de custo: a frase completa do item 2.40
+> > De acordo com o Pronunciamento Técnico CPC 00 (R2)- Estrutura Conceitual para Relatório Financeiro, o custo é uma restrição generalizada sobre as informações que podem ser fornecidas pelo relatório financeiro.
+> >
+> > Em relação a essa restrição, avalie as afirmativas a seguir e assinale (V) para a verdadeira e (F) para a falsa.
+> >
+> > ( ) O relatório de informações financeiras impõe custos, e é importante que esses custos sejam justificados pelos benefícios de apresentar essas informações.
+> >
+> > ( ) Os fornecedores de informações financeiras gastam a maior parte dos esforços envolvidos na coleta, processamento, verificação e disseminação de informações financeiras, mas, em última instância, os usuários arcam com esses custos na forma de retornos reduzidos.
+> >
+> > ( ) Os usuários de informações financeiras podem incorrer em custos de análise e interpretação das informações fornecidas. Se as informações necessárias não são fornecidas, os usuários incorrem em custos de realizar a análise incompleta, sem as devidas informações.
+> >
+> > As afirmativas são, respectivamente,
+> >
+> > (A) V – V – V.
+> > (B) <mark style="background:#affad1">V – V – F.</mark>
+> > (C) <mark style="background:rgba(163, 67, 31, 0.2)">V – F – V.</mark>
+> > (D) F – V – V.
+> > (E) V – F – F.
+> >
+> > **Marquei:** 🟥 C · **Gabarito:** 🟩 B
+> >
+> > > [!success] ✅ Resposta — B
+> > > **V – V – F**. Na terceira, a banca trocou o final: sem a informação, o usuário <mark style="background:#fff88f">gasta para obtê-la em outra fonte ou para estimá-la</mark>, e não “para realizar a análise incompleta”.
+> > >
+> > > **(C)** recusou a segunda, que é a letra do CPC: quem fornece tem o trabalho, mas o usuário paga com retorno menor.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Contabilidade Avançada e de Custos#Estrutura conceitual, princípios e regimes (CPC 00);]] — a nota tem a regra geral, sem esta frase
+> > > **Fonte:** cofre `MATERIAS/P2 - Contabilidade Avançada e de Custos.md:386` · CPC 00 (R2), item 2.40, citado no comentário do TEC (texto oficial não aberto)
+>
+> > [!question]- 08/12 (mesma captura, sem hora registrada) · Contabilidade Geral · FGV (Analista em Geociências (CPRM), 2025, #3730348) — útil sem comparabilidade, nunca sem as fundamentais
+> > Em relação à aplicação das características qualitativas de informações financeiras úteis, é correto afirmar que, em determinas circunstâncias, pode ser útil uma informação que é
+> >
+> > (A) <mark style="background:rgba(163, 67, 31, 0.2)">tempestiva, mas não neutra.</mark>
+> > (B) verificável, mas não completa.
+> > (C) <mark style="background:#affad1">relevante, mas não comparável.</mark>
+> > (D) material, mas não representação fidedigna.
+> > (E) compreensível, mas não isenta de erros materiais.
+> >
+> > **Marquei:** 🟥 A · **Gabarito:** 🟩 C
+> >
+> > > [!success] ✅ Resposta — C
+> > > A informação precisa ser relevante **e** representar com fidedignidade. A <mark style="background:#fff88f">comparabilidade é de melhoria</mark> e pode faltar.
+> > >
+> > > **(A)** sem neutralidade não há representação fidedigna.
+> > >
+> > > **(B)**, **(D)** e **(E)** também tiram um pedaço da representação fidedigna.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Contabilidade Avançada e de Custos#Estrutura conceitual, princípios e regimes (CPC 00);]] — já está na nota
+> > > **Fonte:** cofre `MATERIAS/P2 - Contabilidade Avançada e de Custos.md:350`
+
+### 01/12
+
+> [!calendar]- 📅 01/12/2026 (2 dúvidas · clique para expandir)
+> > [!question]- 01/12 (mesma captura, sem hora registrada) · Contabilidade Geral · FCC (Analista Judiciário (TJ BA), 2023, #2823684) — materialidade fica do lado das fundamentais
+> > A Estrutura Conceitual para Relatório Financeiro (CPC 00, R2) estabelece as características qualitativas de informações financeiras úteis. No que diz respeito às características qualitativas fundamentais, as informações financeiras devem:
+> >
+> > I. Ser relevantes, ou seja, capazes de fazer diferença nas decisões tomadas pelos usuários, ainda que alguns usuários optem por não tirar vantagem delas.
+> >
+> > II. Representar de forma fidedigna a essência dos fenômenos, o que implica que a informação financeira seja completa, neutra e isenta de erros.
+> >
+> > III. Ter materialidade, o que significa que sua omissão, distorção ou obscuridade pode influenciar razoavelmente as decisões tomadas pelos principais usuários de relatórios financeiros com base neles.
+> >
+> > IV. Ter comparabilidade, isto é, permitir aos usuários identificar e compreender similaridades e diferenças entre itens.
+> >
+> > Está correto o que se afirma APENAS em
+> >
+> > (A) <mark style="background:#affad1">I, II e III.</mark>
+> > (B) I, III e IV.
+> > (C) I e II.
+> > (D) I e III.
+> > (E) <mark style="background:rgba(163, 67, 31, 0.2)">II e IV.</mark>
+> >
+> > **Marquei:** 🟥 E · **Gabarito:** 🟩 A
+> >
+> > > [!success] ✅ Resposta — A
+> > > **I, II e III**. Fundamentais são relevância e representação fidedigna, e a <mark style="background:#fff88f">materialidade é aspecto da relevância</mark>. Comparabilidade (IV) é de **melhoria**.
+> > >
+> > > **(E)** troca: põe a de melhoria e tira a relevância.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Contabilidade Avançada e de Custos#Estrutura conceitual, princípios e regimes (CPC 00);]] — já está na nota
+> > > **Fonte:** cofre `MATERIAS/P2 - Contabilidade Avançada e de Custos.md:365`
+>
+> > [!question]- 01/12 (mesma captura, sem hora registrada) · Contabilidade Geral · FCC (Analista de Fomento (AFAP), 2019, #789089) — entregar o terreno também é usar o benefício dele
+> > A empresa Ágil S.A. entregou um terreno ao banco para liquidação de um empréstimo. Pode-se afirmar que o evento evidencia
+> >
+> > (A) <mark style="background:#affad1">a fruição de benefício econômico futuro.</mark>
+> > (B) um aumento patrimonial, pela redução do passivo.
+> > (C) uma redução na demonstração dos fluxos de caixa.
+> > (D) uma perda do valor recuperável do ativo.
+> > (E) <mark style="background:rgba(163, 67, 31, 0.2)">uma operação de hedge accounting.</mark>
+> >
+> > **Marquei:** 🟥 E · **Gabarito:** 🟩 A
+> >
+> > > [!success] ✅ Resposta — A
+> > > O ativo gera benefício ao <mark style="background:#fff88f">extinguir um passivo</mark> por meio da sua transferência (CPC 00 R2, item 4.16).
+> > >
+> > > **(E)** hedge é proteção contra risco; não há nada disso no enunciado.
+> > >
+> > > **(B)** ativo e passivo caem juntos: em regra, fato permutativo.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Contabilidade Avançada e de Custos#Estrutura conceitual, princípios e regimes (CPC 00);]] — já está na nota
+> > > **Fonte:** cofre `MATERIAS/P2 - Contabilidade Avançada e de Custos.md:677`
 
 ### 10/11
 

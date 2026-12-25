@@ -18,9 +18,9 @@ conf: ""
 causa: ""
 nivel: "intermediário"
 lote: "P4"
-situacao: acertou depois
-volta_em: 2026-11-21
-erros_heading: 3
+situacao: dominado
+volta_em: 2026-12-30
+erros_heading: 4
 ---
 # nem lei complementar redefine doação para ampliar o ITCMD
 

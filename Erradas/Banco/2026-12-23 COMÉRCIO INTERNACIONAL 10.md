@@ -7,27 +7,27 @@ caderno: "[[ERRO COMÉRCIO INTERNACIONAL]]"
 origem: slot
 banca: ""
 id_tec: ""
-tema: "3 fluxos (suprimentos, informações e capital) × 3 ciclos de Moura"
-marquei: "E"
-gab: "B"
-heading: "[[P2 - Comércio Internacional#Logística integrada: conceito, atividades primárias × de apoio (Ballou) e três dimensões logísticas (Martins e Alt)]]"
+tema: "venda de moeda estrangeira pelo BACEN = taxa de cobertura, não repasse"
+marquei: "B"
+gab: "A"
+heading: "[[P2 - Comércio Internacional#Mercado de câmbio e taxas cambiais: agentes, cotação do certo × incerto, regimes, classificações e prazos]]"
 nota: "P2 - Comércio Internacional"
-secao: "Logística integrada: conceito, atividades primárias × de apoio (Ballou) e três dimensões logísticas (Martins e Alt)"
-conceito: "logística integrada: 3 fluxos = suprimentos, informações e capital"
-conf: "?"
-causa: "chute"
-nivel: "intermediário"
+secao: "Mercado de câmbio e taxas cambiais: agentes, cotação do certo × incerto, regimes, classificações e prazos"
+conceito: "repasse = BACEN compra moeda estrangeira dos bancos; cobertura = BACEN vende"
+conf: ""
+causa: ""
+nivel: "iniciante"
 lote: "P1"
 situacao: ainda errando
-volta_em: 2026-12-24
-erros_heading: 3
+volta_em: 2026-12-25
+erros_heading: 6
 ---
-# 3 fluxos (suprimentos, informações e capital) × 3 ciclos de Moura
+# venda de moeda estrangeira pelo BACEN = taxa de cobertura, não repasse
 
-Errei em 23/12/2026 às 23:24 · marquei E, gabarito B.
+Errei em 23/12/2026 às 23:24 · marquei B, gabarito A.
 
-Fonte: Treino de logística integrada pela /slot S3 (estilo FGV, item ilustrativo, sem lastro de prova)
+Fonte: Treino de mercado de câmbio pela /slot S3 (estilo FGV, item ilustrativo, sem lastro de prova)
 
-Na matéria: [[P2 - Comércio Internacional#Logística integrada: conceito, atividades primárias × de apoio (Ballou) e três dimensões logísticas (Martins e Alt)]]
+Na matéria: [[P2 - Comércio Internacional#Mercado de câmbio e taxas cambiais: agentes, cotação do certo × incerto, regimes, classificações e prazos]]
 
 Entrada completa (enunciado e explicação): [[ERRO COMÉRCIO INTERNACIONAL]], bloco de 23/12/2026.

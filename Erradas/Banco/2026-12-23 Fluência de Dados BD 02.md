@@ -13,13 +13,13 @@ gab: "D"
 heading: "[[P2 - Fluência de Dados BD#SQL: consulta, agregação, junção]]"
 nota: "P2 - Fluência de Dados BD"
 secao: "SQL: consulta, agregação, junção"
-conceito: ""
+conceito: "WHERE filtra linhas antes do GROUP BY; HAVING filtra grupos depois e aceita agregação"
 conf: ""
-causa: ""
+causa: "não sabia"
 nivel: ""
-lote: ""
-situacao: acertou o heading depois
-volta_em: 
+lote: "TEC4"
+situacao: acertou depois
+volta_em: 2026-12-26
 erros_heading: 2
 ---
 # WHERE × HAVING: condição sobre cada venda

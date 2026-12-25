@@ -20,7 +20,7 @@ nivel: "intermediário"
 lote: "CD2"
 situacao: ainda errando
 volta_em: 2026-12-18
-erros_heading: 2
+erros_heading: 3
 ---
 # só os do art. 148 cabem; exige lei complementar
 

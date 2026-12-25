@@ -20,7 +20,7 @@ nivel: "intermediário"
 lote: "P3"
 situacao: acertou depois
 volta_em: 2026-12-22
-erros_heading: 1
+erros_heading: 2
 ---
 # cotas, câmbio múltiplo, preferências e tributo maior são vedados
 

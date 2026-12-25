@@ -20,7 +20,7 @@ nivel: "iniciante"
 lote: "R1"
 situacao: dominado
 volta_em: 2026-12-27
-erros_heading: 5
+erros_heading: 6
 ---
 # reserva de lucros não altera o total do PL (4ª vez; marcou reserva de capital)
 

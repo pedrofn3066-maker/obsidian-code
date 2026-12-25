@@ -1,6 +1,6 @@
 # Erros · Fluência de Dados BD
 
-Gerado por `python3 PY/learnkit-erros.py` em 24/12/2026: erros ainda errando, sem retreino do `Erradas/Banco`. **Não edite à mão**: regerar sobrescreve (as linhas de id do LearnKit são mantidas). As letras (A)–(E) são as da questão original, para a explicação fazer sentido mesmo com as alternativas embaralhadas.
+Gerado por `python3 PY/learnkit-erros.py` em 25/12/2026: erros ainda errando, sem retreino do `Erradas/Banco`. **Não edite à mão**: regerar sobrescreve (as linhas de id do LearnKit são mantidas). As letras (A)–(E) são as da questão original, para a explicação fazer sentido mesmo com as alternativas embaralhadas.
 
 ^learnkit-301736010
 T | 22/10 · Recuperação: paginação de sombra |
@@ -39,18 +39,6 @@ O | (D) Two-phase commit; |
 O | (E) Three-phase commit. |
 I | Você marcou D; gabarito C. Exclusive lock (bloqueio de escrita): enquanto T1 altera o dado e não dá commit/rollback, nenhuma outra transação lê nem escreve nele. Sem ele, T2 leria dado não confirmado que T1 pode reverter (leitura suja). **(D)** 2PC e **(E)** 3PC são protocolos de **efetivação em sistemas distribuídos** (atomicidade: ou todos confirmam, ou todos cancelam), não de bloqueio. **(B)** shared lock permite que outros leiam, então não impede dirty read; está mais ligado à leitura não repetitiva. **(A)** trigger é gatilho por evento, sem relação com concorrência. Fonte: TEC #2792738 · comentário do TEC · cofre `MATERIAS/P2 - Fluência de Dados BD.md:452`. [[P2 - Fluência de Dados BD#Banco de dados relacional; modelo entidade-relacionamento; normalização]] |
 
-^learnkit-899807494
-T | 03/11 · Normalização: 3FN × FNBC × 4FN |
-MCQ | Leia o fragmento a seguir.
-"Uma tabela está na (1) se, e somente se, para cada (2), onde X e A são atributos simples ou compostos, uma das duas condições precisam ser mantidas: ou o atributo X é uma (3), ou o atributo A é uma chave candidata. Se o atributo A é membro de uma chave candidata."
-Assinale a opção cujos itens completam corretamente as lacunas do fragmento acima. |
-A | (D) terceira forma normal – dependência funcional não trivial X → A – superchave. |
-O | (A) forma normal boyce-codd – dependência multivalorada – chave primária. |
-O | (B) forma normal boyce-codd – dependência funcional não trivial X →→ A – chave primária. |
-O | (C) terceira forma normal – dependência funcional trivial X →→ A – chave candidata. |
-O | (E) quarta forma normal – dependência funcional trivial X →→ A – chave candidata. |
-I | Você marcou B; gabarito D. O fragmento é a definição da 3FN: para cada dependência funcional **não trivial** X → A, ou X é superchave, ou A é membro de uma chave candidata. A cláusula final "A é membro de chave candidata" é a que a FNBC **não tem** (a FNBC só aceita X superchave). **(B)** erra três vezes: →→ é dependência **multivalorada** (4FN), não funcional; e "chave primária" não é "superchave". **(A)** mistura FNBC com multivalorada. **(C)** e **(E)** usam dependência **trivial** e →→. Fonte: enunciado + comentário do TEC (Date; Machado). A distinção por cláusula sai do próprio enunciado; o comentário explica a 3FN por dependência transitiva.. [[P2 - Fluência de Dados BD#- Normalização]] |
-
 ^learnkit-309173251
 T | 03/11 · Índices clusterizados |
 MCQ | A respeito de índices clusterizados em tabelas de bancos de dados relacionais, analise as afirmativas a seguir.
@@ -74,6 +62,28 @@ O | (C) O sistema de banco de dados é apenas o PostgreSQL, ou seja, o conjunto 
 O | (D) O SGBD são os registros de contribuintes e notas, e o PostgreSQL é o sistema de banco de dados completo. |
 O | (E) O PostgreSQL é o SGBD, e o sistema de banco de dados é formado apenas pelos registros de contribuintes e notas. |
 I | Você marcou A; gabarito B. São três coisas diferentes. O SGBD é o conjunto de programas que cria e mantém o banco (PostgreSQL, Oracle, MySQL). O banco de dados são os dados em si (registros de contribuintes e notas). O sistema de banco de dados é os dois juntos. A alternativa A troca os papéis: põe os registros como se fossem o SGBD. Fonte: MATERIAS/P2 - Fluência de Dados BD.md:71; MATERIAS/P2 - Fluência de Dados BD.md:73. [[P2 - Fluência de Dados BD#- Conceitos Iniciais de Banco de Dados]] |
+
+T | 01/12 · Cardinalidade (mín., máx.): mudar só o mínimo |
+MCQ | Considere o seguinte diagrama hipotético de Entidade x Relacionamento:
+[imagem do diagrama no TEC: https://cdn.tecconcursos.com.br/figuras/5fa3c159-f8bc-4d8a-8c35-26580da8d754]
+Se um Processo puder ser analisado por, no mínimo, um ou por mais de um Juiz, então as cardinalidades, na respectiva ordem mínima e máxima, descritas como (1,1) |
+A | (D) passam a ser (1,n) e as (0,n) permanecem inalteradas. |
+O | (A) permanecem inalteradas e as (0,n) passam a ser (1,n). |
+O | (B) permanecem inalteradas e as (0,n) também permanecem inalteradas. |
+O | (C) passam a ser (n,1) e as (0,n) permanecem inalteradas. |
+O | (E) passam a ser (n,n) e as (0,n) passam a ser (1,n). |
+I | Você marcou E; gabarito D. Causa: não sabia. Na notação **(x, y)**, x é o mínimo e y é o máximo de ocorrências associadas: mínimo 1 = obrigatória; mínimo 0 = opcional. "Analisado por, no mínimo, um ou por mais de um Juiz" mantém o mínimo em 1 e só abre o máximo: **(1,1) → (1,n)**. O outro lado não foi mencionado, então o (0,n) fica como está. O TEC não publicou comentário; a leitura sai do enunciado e do gabarito. **(E)** põe "n" no mínimo, o que não existe (mínimo é 0 ou 1), e mexe no lado que o enunciado não alterou; **(A)** e **(B)** não abrem o máximo; **(C)** inverte a ordem (mín., máx.). Fonte: cofre `MATERIAS/P2 - Fluência de Dados BD.md:529`; gabarito do TEC, sem comentário. [[P2 - Fluência de Dados BD#- Modelo Entidade-Relacionamento (MER)]] |
+
+T | 01/12 · Pé de galinha: cardinalidade de A para B |
+MCQ | Considere o seguinte diagrama de relacionamento (notação pé-de-galinha) entre duas entidades projetadas para um banco de dados relacional:
+[imagem do diagrama no TEC: https://cdn.tecconcursos.com.br/figuras/dbebc58c-77f3-4f21-b6dd-75c263772196]
+As cardinalidades mínima e máxima representadas no Relacionamento no sentido A para B são, correta e respectivamente, |
+A | (C) um ou nenhum — um ou muitos. |
+O | (A) nenhum ou muitos — um ou muitos. |
+O | (B) um ou nenhum — um e somente um. |
+O | (D) um e somente um — nenhum ou muitos. |
+O | (E) um ou muitos — nenhum ou muitos. |
+I | Você marcou A; gabarito C. Causa: não sabia. No pé de galinha, o símbolo junto de cada entidade diz quantas ocorrências dela se ligam a uma ocorrência da outra, então se lê olhando o lado oposto. Pela legenda da nota: traço + círculo = zero ou um; "garra" + traço = um ou vários; "garra" + círculo = zero ou vários. O TEC não publicou comentário e o diagrama é imagem: o gabarito vem só da alternativa correta. **(A)** leu o círculo como "nenhum ou **muitos**": o círculo dá o mínimo zero, mas o máximo sai do outro traço (um), não da garra. Fonte: cofre `MATERIAS/P2 - Fluência de Dados BD.md:533` (legenda) e `:544` (lupa "ler a cardinalidade do lado oposto"); gabarito do TEC, sem comentário. [[P2 - Fluência de Dados BD#- Modelo Entidade-Relacionamento (MER)]] |
 
 ^learnkit-743039165
 T | 04/12 22:20 · quem recebe a FK é o lado N: Tabela1 1:n Tabela2 |
@@ -107,7 +117,7 @@ O | (A) I, apenas. |
 O | (C) I e II, apenas. |
 O | (D) II e III, apenas. |
 O | (E) I, II e III. |
-I | Você marcou D; gabarito B. Só a II, pelo gabarito. NULL só se testa com `IS NULL` ou `IS NOT NULL`. **I** é falsa: `COUNT(salario)` ignora os nulos; quem conta todos os registros é `COUNT(*)`. **III** é falsa: `nome <> NULL` dá UNKNOWN e não traz nenhuma linha. **Ressalva na II:** `NULLIF(comissao, 0)` devolve NULL se a comissão for zero, mas também se ela já for NULL. O "apenas" é impreciso; a banca deu como certa. Fonte: cofre `MATERIAS/P2 - Fluência de Dados BD.md:1427` · comentário do TEC · documentação do PostgreSQL (NULLIF). [[P2 - Fluência de Dados BD#NULL e lógica de três valores]] |
+I | Você marcou D; gabarito B. Causa: não sabia. Só a II, pelo gabarito. NULL só se testa com `IS NULL` ou `IS NOT NULL`. **I** é falsa: `COUNT(salario)` ignora os nulos; quem conta todos os registros é `COUNT(*)`. **III** é falsa: `nome <> NULL` dá UNKNOWN e não traz nenhuma linha. **Ressalva na II:** `NULLIF(comissao, 0)` devolve NULL se a comissão for zero, mas também se ela já for NULL. O "apenas" é impreciso; a banca deu como certa. Fonte: cofre `MATERIAS/P2 - Fluência de Dados BD.md:1427` · comentário do TEC · documentação do PostgreSQL (NULLIF). [[P2 - Fluência de Dados BD#NULL e lógica de três valores]] |
 
 T | 23/12 · Subconsulta correlacionada no HAVING |
 MCQ | Seja um banco de dados relacional especificado em SQL de uma empresa de correspondência entre clientes, instituições financeiras e empréstimos contratados por esses clientes nessas instituições, previamente implementado em um banco de dados como a seguir:
@@ -158,7 +168,7 @@ O | (A) `select avg(e.valor) from tb_financeira f2 where e.id_cliente = c.id_cli
 O | (B) `select avg(e2.valor) from tb_emprestimo e2 group by e2.ano` |
 O | (C) `select avg(e2.valor) from tb_emprestimo e2 where e.id_cliente = c.id_cliente and e.id_financeira = f.id_financeira and e.ano = e.ano group by f.id_financeira, e2.ano` |
 O | (E) `select avg(e2.valor) from tb_emprestimo where e2.id_cliente = c.id_cliente and e2.id_financeira = f.id_financeira group by f.id_financeira, e2.ano` |
-I | Você marcou B; gabarito D. A média do mês tem de ser comparada com a média anual do mesmo cliente, na mesma financeira e no mesmo ano. A (D) amarra os três a `e2`, a tabela de dentro. **(B)**, sem filtro, mistura todos os clientes e devolve uma média por ano, mas o `>=` só aceita um valor. **(A)** faz a média de `e`, a tabela de fora. **(C)** filtra `e`, não `e2`, e `e.ano = e.ano` não filtra nada. **(E)** não declara o apelido `e2` nem filtra o ano. Fonte: cofre `MATERIAS/P2 - Fluência de Dados BD.md:1492` · o TEC não publicou comentário. [[P2 - Fluência de Dados BD#Subconsultas: IN, EXISTS e anti-junção]] |
+I | Você marcou B; gabarito D. Causa: não sabia. A média do mês tem de ser comparada com a média anual do mesmo cliente, na mesma financeira e no mesmo ano. A (D) amarra os três a `e2`, a tabela de dentro. **(B)**, sem filtro, mistura todos os clientes e devolve uma média por ano, mas o `>=` só aceita um valor. **(A)** faz a média de `e`, a tabela de fora. **(C)** filtra `e`, não `e2`, e `e.ano = e.ano` não filtra nada. **(E)** não declara o apelido `e2` nem filtra o ano. Fonte: cofre `MATERIAS/P2 - Fluência de Dados BD.md:1492` · o TEC não publicou comentário. [[P2 - Fluência de Dados BD#Subconsultas: IN, EXISTS e anti-junção]] |
 
 T | 23/12 · = × ILIKE: maiúsculas e minúsculas |
 MCQ | Observe os registros incluídos na tabela Processo pelo seguinte script SQL:
@@ -177,7 +187,7 @@ O | (A) `descricao = 'trabalhista';` |
 O | (C) `'_trabalhista_' != descricao;` |
 O | (D) `'%trabalhista%' IN descricao;` |
 O | (E) `POSITION('trabalhista' IN descricao);` |
-I | Você marcou A; gabarito B. O valor gravado é 'Trabalhista', com T maiúsculo. O `ilike` compara sem distinguir maiúsculas de minúsculas; o `=` distingue. **(C)** pede o contrário (diferente). **(D)** o IN pede uma lista entre parênteses. **(E)** POSITION devolve a posição, não verdadeiro ou falso. **Ressalva:** o comentário do TEC diz que a (A) também traria o registro; isso contraria a nota. O ILIKE é do PostgreSQL, não do SQL padrão. Fonte: cofre `MATERIAS/P2 - Fluência de Dados BD.md:1408` · comentário do TEC. [[P2 - Fluência de Dados BD#Consultas (SELECT)]] |
+I | Você marcou A; gabarito B. Causa: não sabia. O valor gravado é 'Trabalhista', com T maiúsculo. O `ilike` compara sem distinguir maiúsculas de minúsculas; o `=` distingue. **(C)** pede o contrário (diferente). **(D)** o IN pede uma lista entre parênteses. **(E)** POSITION devolve a posição, não verdadeiro ou falso. **Ressalva:** o comentário do TEC diz que a (A) também traria o registro; isso contraria a nota. O ILIKE é do PostgreSQL, não do SQL padrão. Fonte: cofre `MATERIAS/P2 - Fluência de Dados BD.md:1408` · comentário do TEC. [[P2 - Fluência de Dados BD#Consultas (SELECT)]] |
 
 T | 23/12 · CTE × view: isolar uma lógica antes da consulta |
 MCQ | Um Auditor do TCE-SC está analisando uma base de dados de pagamentos governamentais para identificar possíveis duplicidades. Ele precisa criar uma consulta que retorne apenas os pagamentos cujo valor seja superior à média de pagamentos daquele mesmo órgão no mês correspondente.
@@ -187,7 +197,7 @@ O | (A) utilizar uma VIEW temporária indexada. |
 O | (C) aplicar um CROSS JOIN entre a tabela de pagamentos e a de órgãos. |
 O | (D) criar um CURSOR para iterar sobre cada linha da tabela. |
 O | (E) utilizar a função DATEDIFF dentro de um WHERE simples. |
-I | Você marcou A; gabarito B. A **CTE** (cláusula `WITH`) dá nome a um resultado temporário, definido antes da consulta principal e usado nela como tabela. **(A)** a view é objeto salvo no banco; a CTE só existe enquanto a consulta roda. **(C)** o CROSS JOIN combina todas as linhas e não calcula média. **(D)** o cursor percorre linha a linha. **(E)** DATEDIFF calcula diferença entre datas. Fonte: cofre `MATERIAS/P2 - Fluência de Dados BD.md:1593` · o TEC não publicou comentário. [[P2 - Fluência de Dados BD#CTE (WITH) e window functions]] |
+I | Você marcou A; gabarito B. Causa: não sabia. A **CTE** (cláusula `WITH`) dá nome a um resultado temporário, definido antes da consulta principal e usado nela como tabela. **(A)** a view é objeto salvo no banco; a CTE só existe enquanto a consulta roda. **(C)** o CROSS JOIN combina todas as linhas e não calcula média. **(D)** o cursor percorre linha a linha. **(E)** DATEDIFF calcula diferença entre datas. Fonte: cofre `MATERIAS/P2 - Fluência de Dados BD.md:1593` · o TEC não publicou comentário. [[P2 - Fluência de Dados BD#CTE (WITH) e window functions]] |
 
 T | 24/12 10:55 · coluna <> NULL não traz nenhuma linha |
 MCQ | A tabela servidores tem 10 linhas, e em 3 delas o campo salario é nulo. Considere:

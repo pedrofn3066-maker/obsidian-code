@@ -20,7 +20,7 @@ nivel: "avançado"
 lote: "F2"
 situacao: dominado
 volta_em: 2026-12-27
-erros_heading: 5
+erros_heading: 6
 ---
 # DMPL: reserva de capital altera o total do PL, reserva de lucros não
 

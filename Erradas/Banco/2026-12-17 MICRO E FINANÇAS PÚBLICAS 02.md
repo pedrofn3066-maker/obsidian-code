@@ -7,27 +7,27 @@ caderno: "[[ERRO MICRO E FINANÇAS PÚBLICAS]]"
 origem: slot
 banca: ""
 id_tec: ""
-tema: "custo fixo é constante; custo fixo médio só diminui"
+tema: "benefício que vaza para o vizinho pede transferência condicionada"
 marquei: "C"
-gab: "B"
-heading: "[[P1 - Micro e Finanças Públicas#Custos]]"
-nota: "P1 - Micro e Finanças Públicas"
-secao: "Custos"
-conceito: "CMg cruza CMe e CVMe nos mínimos; CFMe só diminui"
+gab: "E"
+heading: "[[P2 - Finanças Públicas#Federalismo fiscal e repartição de competências]]"
+nota: "P2 - Finanças Públicas"
+secao: "Federalismo fiscal e repartição de competências"
+conceito: "transferências condicionadas corrigem spillovers; livres corrigem desequilíbrios verticais e horizontais"
 conf: "?"
 causa: "não sabia"
 nivel: "intermediário"
 lote: "P4"
 situacao: acertou depois
-volta_em: 2026-12-20
+volta_em: 2026-12-21
 erros_heading: 4
 ---
-# custo fixo é constante; custo fixo médio só diminui
+# benefício que vaza para o vizinho pede transferência condicionada
 
-Errei em 17/12/2026 às 11:22 · marquei C, gabarito B.
+Errei em 17/12/2026 às 11:22 · marquei C, gabarito E.
 
-Fonte: Treino de custos de produção pela /slot S4 (estilo FGV, item ilustrativo, sem lastro de prova)
+Fonte: Treino de transferências intergovernamentais pela /slot S4 (estilo FGV, item ilustrativo, sem lastro de prova)
 
-Na matéria: [[P1 - Micro e Finanças Públicas#Custos]]
+Na matéria: [[P2 - Finanças Públicas#Federalismo fiscal e repartição de competências]]
 
 Entrada completa (enunciado e explicação): [[ERRO MICRO E FINANÇAS PÚBLICAS]], bloco de 17/12/2026.

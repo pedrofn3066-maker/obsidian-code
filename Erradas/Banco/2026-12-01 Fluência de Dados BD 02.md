@@ -13,13 +13,13 @@ gab: "D"
 heading: "[[P2 - Fluência de Dados BD#- Modelo Entidade-Relacionamento (MER)]]"
 nota: "P2 - Fluência de Dados BD"
 secao: "- Modelo Entidade-Relacionamento (MER)"
-conceito: ""
-conf: ""
-causa: ""
+conceito: "participação mínima de um e máxima de muitos é (1,n)"
+conf: "?"
+causa: "não sabia"
 nivel: ""
-lote: ""
-situacao: acertou o heading depois
-volta_em: 
+lote: "TEC2"
+situacao: ainda errando
+volta_em: 2026-12-02
 erros_heading: 7
 ---
 # Cardinalidade (mín., máx.): mudar só o mínimo

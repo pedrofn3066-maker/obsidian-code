@@ -13,13 +13,13 @@ gab: "C"
 heading: "[[P2 - Legislação Tributária Federal#IRPJ: contribuintes, pessoas jurídicas e equiparadas (RIR/2018, arts. 158 a 167)]]"
 nota: "P2 - Legislação Tributária Federal"
 secao: "IRPJ: contribuintes, pessoas jurídicas e equiparadas (RIR/2018, arts. 158 a 167)"
-conceito: ""
+conceito: "Cooperativa de consumo é tributada como as demais PJ"
 conf: ""
-causa: ""
+causa: "não sabia"
 nivel: ""
-lote: ""
-situacao: sem retreino
-volta_em: 
+lote: "TEC1"
+situacao: ainda errando
+volta_em: 2026-12-25
 erros_heading: 2
 ---
 # cooperativa de consumo é tributada (pedia a incorreta)

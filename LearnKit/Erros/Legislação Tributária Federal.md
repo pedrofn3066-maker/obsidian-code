@@ -1,6 +1,6 @@
 # Erros · Legislação Tributária Federal
 
-Gerado por `python3 PY/learnkit-erros.py` em 24/12/2026: erros ainda errando, sem retreino do `Erradas/Banco`. **Não edite à mão**: regerar sobrescreve (as linhas de id do LearnKit são mantidas). As letras (A)–(E) são as da questão original, para a explicação fazer sentido mesmo com as alternativas embaralhadas.
+Gerado por `python3 PY/learnkit-erros.py` em 25/12/2026: erros ainda errando, sem retreino do `Erradas/Banco`. **Não edite à mão**: regerar sobrescreve (as linhas de id do LearnKit são mantidas). As letras (A)–(E) são as da questão original, para a explicação fazer sentido mesmo com as alternativas embaralhadas.
 
 ^learnkit-481244953
 T | 07/12 11:28 · oficina = até 5 operários e até 5 kW; 60% é do inciso V |
@@ -257,14 +257,90 @@ O | (D) os encargos do empréstimo não se registram como receita financeira da 
 O | (E) a devolução do principal é receita da PJ. |
 I | Você marcou A; gabarito B. Causa: não sabia. O empregado devolve o valor com correção e juros: é empréstimo (mútuo feneratício), não salário. O mútuo de recursos entre PJ e PF é operação de crédito sujeita ao IOF (RIOF, art. 3º, § 3º; Lei 9.779/1999), mesmo sem instituição financeira (STF, Tema 104). **(A)** ignora o dever de devolver. Fonte: `MATERIAS/P2 - Legislação Tributária Federal.md:6678` · `MATERIAS/P2 - Legislação Tributária Federal.md:6679` · RIOF, art. 3º, § 3º; STF, Tema 104. [[P2 - Legislação Tributária Federal#IOF-crédito: fato gerador, mútuo, factoring, contribuinte e responsável (RIOF, arts. 3º a 5º)]] |
 
-T | 24/12 15:52 · vencimento em dia não útil antecipa |
-MCQ | Sobre o PIS/PASEP incidente sobre a folha de salários, assinale a afirmativa correta. |
-A | (B) A cooperativa que usa, no mês, as exclusões próprias da base sobre a receita recolhe também sobre a folha. |
-O | (A) A entidade beneficente de assistência social certificada recolhe a contribuição à alíquota de 1%. |
-O | (C) A Academia Brasileira de Letras recolhe a contribuição sobre a folha, e não sobre a receita. |
-O | (D) O vale-transporte integra a base de cálculo da contribuição. |
-O | (E) Se o vencimento cair em dia não útil, o pagamento passa para o primeiro dia útil seguinte. |
-I | Você marcou E; gabarito B. Causa: não sabia. A cooperativa que usa as exclusões no mês recolhe sobre a receita e também sobre a folha. O vencimento é o 25º dia do mês subsequente; se não for dia útil, o pagamento é antecipado, não adiado como diz a letra E. Fonte: P2 - Legislação Tributária Federal:6062-6064 (IN RFB 2.121/2022, arts. 301, § 1º, e 305, parágrafo único). [[P2 - Legislação Tributária Federal#PIS/PASEP sobre folha de salários: fato gerador, 10 entidades contribuintes, base (Lei 8.212), imunidade e prazo (MP 2.158-35/2001, art. 13; IN RFB 2.121/2022, arts. 8º e 300 a 305)]] |
+T | 24/12 · domicílio fiscal da PJ no IRPJ |
+MCQ | Quanto ao domicílio fiscal da pessoa jurídica, relativo ao Imposto sobre a Renda, assinale a opção correta. |
+A | (B) Quando existir um único estabelecimento, o domicílio será o lugar da situação deste. |
+O | (A) Quando houver pluralidade de estabelecimentos, a pessoa jurídica pode optar pelo lugar onde se achar a residência do sócio administrador ou a sede da empresa. |
+O | (C) O domicílio fiscal de residentes ou domiciliados no exterior é o lugar onde se achar a residência do procurador ou representante no país. |
+O | (D) Quando a empresa é fonte pagadora, o domicílio será no estabelecimento centralizador de suas operações, independentemente do lugar do estabelecimento que pagar, creditar, remeter ou empregar rendimento sujeito ao imposto no regime de tributação na fonte. |
+O | (E) No caso de eleição de domicílio que dificulte a arrecadação ou a fiscalização do tributo, a autoridade pode considerar como tal o lugar da residência do administrador. |
+I | Você marcou C; gabarito B. Causa: não sabia. Com um só estabelecimento, o domicílio é o lugar onde ele está (**RIR/2018, art. 202, I, a**). **(C)** para a PJ representante de residente no exterior, vale o seu estabelecimento ou a sede da representação no País, não a residência do procurador (§ 1º). **(A)** com vários estabelecimentos, a escolha é entre o centralizador e a sede. **(D)** na fonte pagadora, vale o estabelecimento **matriz**. A prova é anterior ao RIR/2018; a regra é a mesma do RIR/1999. Fonte: cofre `MATERIAS/P2 - Legislação Tributária Federal.md:2411, 2416` · internet https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/decreto/D9580.htm (lido em 25/12/2026). [[P2 - Legislação Tributária Federal#IRPJ: domicílio fiscal e intimação (RIR/2018, arts. 202 e 203; LC 214/2025, art. 59, § 5º)]] |
+
+T | 24/12 · o IRPJ pode alcançar pessoa física |
+MCQ | Assinale a opção correta a respeito do IRPJ. |
+A | (D) O imposto em questão pode incidir sobre pessoas físicas. |
+O | (A) O período de incidência do IRPJ é sempre anual, ainda que a apuração obedeça a outro período. |
+O | (B) O lucro presumido é o método de lançamento realizado pela autoridade fiscal. |
+O | (C) O lucro arbitrado consiste na aplicação de coeficientes definidos pelo legislador sobre a receita bruta anual. |
+O | (E) A cobrança do IRPJ deve ser feita no local onde a renda foi auferida. |
+I | Você marcou C; gabarito D. Causa: não sabia. A empresa individual é equiparada à pessoa jurídica, e entre as empresas individuais está a **pessoa física** que explora, em nome próprio e com habitualidade, atividade econômica com fim de lucro (**RIR/2018, art. 162, § 1º, II**). **(C)** o lucro arbitrado é trimestral, não anual, e tem parâmetros próprios quando a receita não é conhecida. **(A)** a regra é a apuração trimestral. **(B)** quem apura pelo presumido é o contribuinte. A prova é anterior ao RIR/2018; a regra é a mesma do RIR/1999. Fonte: cofre `MATERIAS/P2 - Legislação Tributária Federal.md:2234, 2262` · internet https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/decreto/D9580.htm (lido em 25/12/2026). [[P2 - Legislação Tributária Federal#IRPJ: contribuintes, pessoas jurídicas e equiparadas (RIR/2018, arts. 158 a 167)]] |
+
+T | 24/12 · quem recebe patrimônio na cisão responde (pedia a exceção) |
+MCQ | Respondem pelo Imposto de Renda devido pelas pessoas jurídicas, exceto |
+A | (E) a pessoa jurídica que adquirir unidade produtiva isolada. |
+O | (A) a pessoa física sócia da pessoa jurídica extinta mediante liquidação que continuar a exploração da atividade social. |
+O | (B) as sociedades que receberem parcelas do patrimônio da pessoa jurídica extinta por cisão. |
+O | (C) a pessoa jurídica que incorporar outra. |
+O | (D) a pessoa jurídica resultante da transformação de outra. |
+I | Você marcou B; gabarito E. Causa: não sabia. As sociedades que recebem parcelas do patrimônio da PJ extinta por **cisão** respondem solidariamente (**RIR/2018, art. 196, parágrafo único, I**). Quem adquire unidade produtiva isolada não está nessa lista. **(A)**, **(C)** e **(D)** também estão no art. 196. **Ressalva:** a compra de unidade produtiva isolada só afasta a sucessão na alienação judicial em recuperação judicial (art. 197, § 1º, II), e a questão não diz isso. A prova é anterior ao RIR/2018; a regra é a mesma do RIR/1999. Fonte: cofre `MATERIAS/P2 - Legislação Tributária Federal.md:2308, 2313, 2328` · internet https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/decreto/D9580.htm (lido em 25/12/2026). [[P2 - Legislação Tributária Federal#IRPJ: responsabilidade dos sucessores (RIR/2018, arts. 196 a 199)]] |
+
+T | 24/12 · cooperativa de consumo é tributada (pedia a incorreta) |
+MCQ | Tendo por base a legislação do Imposto de Renda obre Pessoa Jurídica (IRPJ), assinale a opção incorreta. |
+A | (C) As sociedades cooperativas de consumo, que tenham por objeto a compra e fornecimento de bens aos consumidores, não se sujeitam à incidência do Imposto de Renda das Pessoas Jurídicas (IRPJ). |
+O | (A) As filiais, sucursais, agências ou representações no País das pessoas jurídicas com sede no exterior sujeitam-se à incidência do Imposto de Renda sobre Pessoas Jurídicas (IRPJ). |
+O | (B) A prestação de serviços intelectuais, inclusive os de natureza científica, artística ou cultural, em caráter personalíssimo ou não, com ou sem designação de quaisquer obrigações a sócios ou empregados da sociedade prestadora de serviços, quando por esta realizada, sujeita-se à incidência do Imposto de Renda das Pessoas Jurídicas (IRPJ). |
+O | (D) O espólio não se sujeita à incidência do Imposto de Renda das Pessoas Jurídicas (IRPJ). |
+O | (E) As sociedades coligadas e controladas, com sede no exterior, que tenham as respectivas pessoas jurídicas controladoras residentes ou domiciliadas no Brasil, não são sujeitos passivos do Imposto de Renda sobre Pessoas Jurídicas (IRPJ). |
+I | Você marcou E; gabarito C. Causa: não sabia. A cooperativa **de consumo** que compra e fornece bens aos consumidores é tributada como as demais pessoas jurídicas (**RIR/2018, art. 158, § 4º**; Lei 9.532/1997, art. 69). A opção (C) diz o contrário, e por isso é a incorreta. **(E)** está de acordo com a lei: contribuinte aqui é a controladora domiciliada no Brasil, que computa os lucros do exterior. A prova é anterior ao RIR/2018; a regra é a mesma do RIR/1999. Fonte: cofre `MATERIAS/P2 - Legislação Tributária Federal.md:2232, 2253` · internet https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/decreto/D9580.htm (lido em 25/12/2026). [[P2 - Legislação Tributária Federal#IRPJ: contribuintes, pessoas jurídicas e equiparadas (RIR/2018, arts. 158 a 167)]] |
+
+T | 24/12 · período trimestral e estimativa mensal |
+MCQ | Acerca do regime de apuração do IRPJ, analise as afirmativas a seguir e assinale (V) para a verdadeira e (F) para a falsa.
+( ) O IRPJ será determinado com base no lucro real, presumido ou arbitrado, por períodos de apuração quadrimestrais.
+( ) A pessoa jurídica sujeita à tributação com base no lucro real poderá optar pelo pagamento do imposto sobre a renda e do adicional, em cada mês, determinados sobre a base de cálculo estimada.
+( ) A base de cálculo estimada do IRPJ, em cada mês, será determinada por meio da aplicação de percentual sobre a receita bruta auferida mensalmente, deduzida das devoluções, das vendas canceladas e dos descontos incondicionais concedidos.
+As afirmativas são, respectivamente, |
+A | (D) F, V e V. |
+O | (A) V, V e V. |
+O | (B) V, V e F. |
+O | (C) F, F e V. |
+O | (E) F, F e F. |
+I | Você marcou E; gabarito D. Causa: não sabia. O IRPJ é apurado por períodos trimestrais (**RIR/2018, art. 217**). No lucro real, a PJ pode optar por pagar por mês, sobre base estimada (art. 219), que parte da receita bruta menos devoluções, vendas canceladas e descontos incondicionais (art. 220). Por isso: F, V, V. Só a primeira é falsa, por dizer “quadrimestrais”. **(E)** nega também a opção pela estimativa e a base dela. Fonte: cofre `MATERIAS/P2 - Legislação Tributária Federal.md:2624, 2641, 3496, 3497` · internet https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/decreto/D9580.htm (lido em 25/12/2026). [[P2 - Legislação Tributária Federal#IRPJ: lucro real anual — estimativas mensais e balancetes de suspensão ou redução (RIR/2018, arts. 208, 218 a 222 e 227)]] |
+
+T | 24/12 · imunidade da PJ não aproveita a quem recebe dela |
+MCQ | Com relação ao Imposto de Renda das Pessoas Jurídicas, o Regulamento do Imposto de Renda (RIR) estabelece que |
+A | (D) a imunidade, isenção ou não incidência concedida às pessoas jurídicas não aproveita aos que delas percebam rendimentos sob qualquer título e forma. |
+O | (A) as sociedades de profissionais liberais de profissão regulamentada serão tributadas de acordo com as regras vigentes para a tributação dos profissionais liberais pessoas físicas. |
+O | (B) as empresas públicas, com capital majoritariamente estatal, estarão sujeitas à regime diferenciado de tributação. |
+O | (C) as firmas individuais são equiparadas às pessoas físicas para efeito de tributação pelo imposto de renda. |
+O | (E) as imunidades que beneficiam determinadas pessoas jurídicas devem ser previamente reconhecidas, através de procedimento próprio, pela Fazenda Nacional. |
+I | Você marcou E; gabarito D. Causa: não sabia. A imunidade, a isenção ou a não incidência é da pessoa jurídica: não aproveita a quem recebe rendimentos dela (**RIR/2018, art. 178, parágrafo único**). **(E)** o art. 178 não condiciona a imunidade a reconhecimento prévio. **(A)** e **(B)** sociedade de profissionais e empresa pública são tributadas como as demais PJ. **(C)** a firma individual se equipara à pessoa jurídica. A prova é anterior ao RIR/2018; a regra é a mesma do RIR/1999. Fonte: cofre `MATERIAS/P2 - Legislação Tributária Federal.md:2436, 2451` · internet https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/decreto/D9580.htm (lido em 25/12/2026). [[P2 - Legislação Tributária Federal#IRPJ: imunidades (RIR/2018, arts. 178 a 182 e 505)]] |
+
+T | 24/12 · obrigação já paga no passivo é omissão de receita |
+MCQ | O fato de o auditor-fiscal verificar que o contribuinte pessoa jurídica mantém em sua contabilidade o registro de obrigações já pagas ou cuja exigibilidade não seja comprovada caracteriza |
+A | (B) omissão no registro de receita. |
+O | (A) devedores duvidosos. |
+O | (C) ativo fictício. |
+O | (D) saldo credor de caixa. |
+O | (E) receita fictícia. |
+I | Você marcou D; gabarito B. Causa: não sabia. Manter no **passivo** obrigação já paga, ou sem exigibilidade comprovada, caracteriza omissão no registro de receita (**RIR/2018, art. 293, III**), ressalvada a prova em contrário do contribuinte. **(D)** saldo credor de caixa é outra hipótese da mesma presunção (inciso I), não o nome desta. **(C)** o que existe aqui é passivo fictício, não ativo. Fonte: cofre `MATERIAS/P2 - Legislação Tributária Federal.md:3936, 3944, 3947` · internet https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/decreto/D9580.htm (lido em 25/12/2026). [[P2 - Legislação Tributária Federal#IRPJ: omissão de receitas — presunções e tratamento (RIR/2018, arts. 293 a 300)]] |
+
+T | 24/12 · suspensão da estimativa de janeiro (pedia a incorreta) |
+MCQ | Assinale a opção incorreta quanto ao Imposto de Renda da Pessoa Jurídica. |
+A | (C) O pagamento do imposto de renda no mês de janeiro do ano-calendário fica dispensado se for demonstrado, por meio de balancetes mensais relativos ao ano anterior, que o valor já pago excedeu o valor devido no mês de dezembro. |
+O | (A) O sujeito passivo, demonstrando por meio de balanços ou balancetes mensais, que o valor acumulado já pago excede o valor do imposto devido no período calculado com base no lucro real, pode suspender ou reduzir o pagamento do imposto devido em cada mês. |
+O | (B) Ficam dispensadas do pagamento mensal as pessoas jurídicas que demonstrarem, por meio de balanços ou balancetes mensais, a existência de prejuízos fiscais apurados a partir do mês de janeiro do ano-calendário. |
+O | (D) A inobservância do regime de competência quanto a apuração de escrituração de receita, rendimento, custo ou dedução, somente constitui fundamento para lançamento de imposto ou de diferença de imposto se dela resultar a postergação de seu pagamento para período de apuração posterior ao que seria devido. |
+O | (E) A inobservância do regime de competência quanto a apuração de escrituração de receita, rendimento, custo ou dedução ou do reconhecimento de lucro, somente constitui fundamento para lançamento de imposto ou de diferença de imposto se dela resultar a redução indevida do lucro real em qualquer período de apuração. |
+I | Você marcou B; gabarito C. Causa: não sabia. A estimativa de janeiro pode ser ajustada com balancete do próprio período, não com balancetes do ano anterior (**RIR/2018, art. 227, § 3º**; Lei 8.981/1995, art. 35). A opção (C) usa o ano anterior, e por isso é a incorreta. **(B)** está de acordo com a lei: prejuízo fiscal apurado desde janeiro do ano-calendário dispensa o pagamento mensal (§ 2º). A prova é anterior ao RIR/2018; a regra é a mesma do RIR/1999. Fonte: cofre `MATERIAS/P2 - Legislação Tributária Federal.md:3504, 3565, 3566` · internet https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/decreto/D9580.htm (lido em 25/12/2026). [[P2 - Legislação Tributária Federal#IRPJ: lucro real anual — estimativas mensais e balancetes de suspensão ou redução (RIR/2018, arts. 208, 218 a 222 e 227)]] |
+
+T | 24/12 15:52 · mínimo de R$ 50 substitui, não soma |
+MCQ | Antônio pagou no prazo os R$ 800,00 de ITR devidos, mas entregou o DIAT, espontaneamente, com atraso de 3 meses e 10 dias. A multa pelo atraso na entrega é de |
+A | (B) R$ 50,00. |
+O | (A) R$ 24,00. |
+O | (C) R$ 32,00. |
+O | (D) R$ 82,00. |
+O | (E) zero, em razão da entrega espontânea. |
+I | Você marcou D; gabarito B. Causa: não sabia. A multa é de 1% ao mês ou fração: 3 meses e 10 dias contam como 4, logo 4% de R$ 800 = R$ 32. Como não pode ser inferior a R$ 50, cobra-se R$ 50. O mínimo substitui o valor calculado; a letra D somou os dois. Fonte: P2 - Legislação Tributária Federal:8093 (Lei 9.393/1996, arts. 7º e 9º). [[P2 - Legislação Tributária Federal#ITR: DIAC, DIAT, CAFIR, dispensa da declaração e multa por atraso (Lei 9.393/1996, arts. 6º a 9º)]] |
 
 T | 24/12 15:52 · condomínio paga só sobre a folha |
 MCQ | O Condomínio Residencial Solar tem oito empregados, arrecada cotas condominiais e aluga o salão de festas. Quanto ao PIS/PASEP, é correto afirmar que o condomínio |
@@ -274,6 +350,15 @@ O | (B) contribui sobre a folha de salários e, em razão do aluguel, também so
 O | (C) é isento, por não ter fins lucrativos. |
 O | (E) contribui sobre a folha de salários, com fato gerador no efetivo pagamento dos salários. |
 I | Você marcou B; gabarito D. Causa: não sabia. O condomínio está na lista das entidades que pagam PIS sobre a folha, a 1%, e essas entidades não são contribuintes do PIS sobre a receita. O aluguel do salão não muda isso. Pagar sobre as duas bases é a situação da cooperativa nos meses em que usa as exclusões. Fonte: P2 - Legislação Tributária Federal:6060-6061 (MP 2.158-35/2001, art. 13, IX; IN RFB 2.121/2022, art. 8º). [[P2 - Legislação Tributária Federal#PIS/PASEP sobre folha de salários: fato gerador, 10 entidades contribuintes, base (Lei 8.212), imunidade e prazo (MP 2.158-35/2001, art. 13; IN RFB 2.121/2022, arts. 8º e 300 a 305)]] |
+
+T | 24/12 15:52 · vencimento em dia não útil antecipa |
+MCQ | Sobre o PIS/PASEP incidente sobre a folha de salários, assinale a afirmativa correta. |
+A | (B) A cooperativa que usa, no mês, as exclusões próprias da base sobre a receita recolhe também sobre a folha. |
+O | (A) A entidade beneficente de assistência social certificada recolhe a contribuição à alíquota de 1%. |
+O | (C) A Academia Brasileira de Letras recolhe a contribuição sobre a folha, e não sobre a receita. |
+O | (D) O vale-transporte integra a base de cálculo da contribuição. |
+O | (E) Se o vencimento cair em dia não útil, o pagamento passa para o primeiro dia útil seguinte. |
+I | Você marcou E; gabarito B. Causa: não sabia. A cooperativa que usa as exclusões no mês recolhe sobre a receita e também sobre a folha. O vencimento é o 25º dia do mês subsequente; se não for dia útil, o pagamento é antecipado, não adiado como diz a letra E. Fonte: P2 - Legislação Tributária Federal:6062-6064 (IN RFB 2.121/2022, arts. 301, § 1º, e 305, parágrafo único). [[P2 - Legislação Tributária Federal#PIS/PASEP sobre folha de salários: fato gerador, 10 entidades contribuintes, base (Lei 8.212), imunidade e prazo (MP 2.158-35/2001, art. 13; IN RFB 2.121/2022, arts. 8º e 300 a 305)]] |
 
 T | 24/12 15:52 · denúncia a qualquer tempo, efeitos em 1º de janeiro |
 MCQ | O Município Alfa quer celebrar convênio com a União para fiscalizar, lançar de ofício e cobrar o ITR. Assinale a afirmativa correta. |
@@ -293,14 +378,14 @@ O | (D) R$ 25.000,00. |
 O | (E) R$ 175.000,00. |
 I | Você marcou B; gabarito C. Causa: não sabia. Somam-se todos os planos: R$ 700.000. O limite é R$ 600.000, e os 5% incidem só sobre o excedente: 5% de R$ 100.000 = R$ 5.000. A letra B aplicou 5% sobre o total. Fonte: P2 - Legislação Tributária Federal:7630 (RIOF, art. 22, § 1º, I, "e", e V). [[P2 - Legislação Tributária Federal#IOF-seguro: fato gerador, contribuinte, responsável, base e VGBL (RIOF, arts. 18 a 22 e 24)]] |
 
-T | 24/12 15:52 · mínimo de R$ 50 substitui, não soma |
-MCQ | Antônio pagou no prazo os R$ 800,00 de ITR devidos, mas entregou o DIAT, espontaneamente, com atraso de 3 meses e 10 dias. A multa pelo atraso na entrega é de |
-A | (B) R$ 50,00. |
-O | (A) R$ 24,00. |
-O | (C) R$ 32,00. |
-O | (D) R$ 82,00. |
-O | (E) zero, em razão da entrega espontânea. |
-I | Você marcou D; gabarito B. Causa: não sabia. A multa é de 1% ao mês ou fração: 3 meses e 10 dias contam como 4, logo 4% de R$ 800 = R$ 32. Como não pode ser inferior a R$ 50, cobra-se R$ 50. O mínimo substitui o valor calculado; a letra D somou os dois. Fonte: P2 - Legislação Tributária Federal:8093 (Lei 9.393/1996, arts. 7º e 9º). [[P2 - Legislação Tributária Federal#ITR: DIAC, DIAT, CAFIR, dispensa da declaração e multa por atraso (Lei 9.393/1996, arts. 6º a 9º)]] |
+T | 24/12 17:12 · a CIDE integra a receita bruta do vendedor |
+MCQ | Acerca da CIDE-Combustíveis, assinale a afirmativa **correta**. |
+A | (D) As alíquotas são fixadas por unidade de medida: metro cúbico ou tonelada. |
+O | (A) A venda de álcool etílico combustível no mercado interno não é fato gerador. |
+O | (B) O formulador de combustíveis pode ser pessoa física. |
+O | (C) A contribuição devida na venda não integra a receita bruta do vendedor. |
+O | (E) Na importação, o pagamento é feito na data da entrega da mercadoria. |
+I | Você marcou C; gabarito D. Causa: não sabia. A CIDE mede volume ou peso: a alíquota é em reais por m³ ou tonelada, não em percentual. A letra C nega a regra: a CIDE devida na venda integra a receita bruta do vendedor. Fonte: P2 - Legislação Tributária Federal:8510, 8571 e 8576 (Lei 10.336/2001, arts. 4º e 5º, § 7º). [[P2 - Legislação Tributária Federal#CIDE-Combustíveis: não cumulatividade, dedução de PIS/Cofins, pagamento e administração (Lei 10.336, arts. 5º, § 7º, 6º a 8º e 13)]] |
 
 T | 24/12 17:12 · imóvel imune ou isento é dispensado do DIAT |
 MCQ | Analise as afirmativas.
@@ -315,14 +400,14 @@ O | (D) I, apenas. |
 O | (E) I, II e III. |
 I | Você marcou E; gabarito A. Causa: não sabia. O DIAT serve para apurar o imposto. Imóvel imune ou isento não tem imposto a apurar, e a lei o dispensa do DIAT. A III inverte isso; I e II estão certas. Fonte: P2 - Legislação Tributária Federal:8090, 8092, 8111 e 8112 (Lei 9.393/1996, arts. 6º, § 1º, e 8º, §§ 2º e 3º). [[P2 - Legislação Tributária Federal#ITR: DIAC, DIAT, CAFIR, dispensa da declaração e multa por atraso (Lei 9.393/1996, arts. 6º a 9º)]] |
 
-T | 24/12 17:12 · a CSLL paga continua sendo parte do lucro |
-MCQ | A ABC Ltda., tributada pelo lucro real, vai a juízo para deduzir a CSLL da base de cálculo do IRPJ. À luz da jurisprudência do STF, a **vedação à dedução** é |
-A | (C) válida, pois o valor pago de CSLL não deixa de ser parte do lucro. |
-O | (A) inválida, pois a matéria exige lei complementar. |
-O | (B) inválida, pois ofende a capacidade contributiva. |
-O | (D) inválida, pois a CSLL é despesa necessária, e não renda. |
-O | (E) válida, pois não há lei que trate do assunto. |
-I | Você marcou D; gabarito C. Causa: não sabia. A CSLL incide sobre o lucro: primeiro a empresa lucra, depois paga. O valor é parte do lucro destinada a um tributo, e não gasto para obtê-lo. Por isso, o STF validou a vedação. A letra D é a tese do contribuinte, que foi rejeitada. Fonte: P2 - Legislação Tributária Federal:5400-5401 e 5407 (Lei 9.316/1996, art. 1º; RE 582.525). [[P2 - Legislação Tributária Federal#CSLL: indedutibilidade e regras comuns ao IRPJ (Lei 9.316/1996, art. 1º; RE 582.525; Lei 8.981/1995, art. 57; Lei 9.430/1996, art. 28)]] |
+T | 24/12 17:12 · Sistema S paga 1% sobre a folha; não ter lucro não dispensa |
+MCQ | Um serviço social autônomo, criado por lei, tem 200 empregados e cobra mensalidade em parte dos cursos. Quanto ao **PIS/PASEP**, a entidade |
+A | (E) contribui sobre a folha, e não sobre as mensalidades. |
+O | (A) contribui sobre as mensalidades, e não sobre a folha. |
+O | (B) contribui sobre a folha e também sobre as mensalidades. |
+O | (C) nada recolhe, por não ter fins lucrativos. |
+O | (D) escolhe, a cada ano, entre a folha e a receita. |
+I | Você marcou C; gabarito E. Causa: não sabia. Não ter fins lucrativos troca a base, não dispensa: o Sistema S paga 1% sobre a folha, e não sobre a receita. Quem fica sem pagar é a entidade beneficente de assistência social certificada, por imunidade. Fonte: P2 - Legislação Tributária Federal:6060-6063 e 6067-6068 (MP 2.158-35/2001, art. 13, VI; CF, art. 195, § 7º). [[P2 - Legislação Tributária Federal#PIS/PASEP sobre folha de salários: fato gerador, 10 entidades contribuintes, base (Lei 8.212), imunidade e prazo (MP 2.158-35/2001, art. 13; IN RFB 2.121/2022, arts. 8º e 300 a 305)]] |
 
 T | 24/12 17:12 · só quem vende bens de produção a indústria ou revendedor |
 MCQ | Cinco estabelecimentos não industriais querem se equiparar a industrial **por opção**. Pode fazê-lo |
@@ -333,14 +418,14 @@ O | (D) a distribuidora que vende chapas de aço apenas a consumidores finais. |
 O | (E) a transportadora que leva insumos de terceiros até as indústrias. |
 I | Você marcou A; gabarito B. Causa: não sabia. A opção serve para o comprador se creditar do IPI. Por isso, exige dois requisitos: bem de produção e venda a estabelecimento industrial ou revendedor. A loja da letra A falha nos dois: vende produto pronto, a consumidor final. Fonte: P2 - Legislação Tributária Federal:6968-6971 e 6975-6979 (RIPI, art. 11). [[P2 - Legislação Tributária Federal#IPI: equiparação por opção e desistência (RIPI, arts. 11 a 13)]] |
 
-T | 24/12 17:12 · a CIDE integra a receita bruta do vendedor |
-MCQ | Acerca da CIDE-Combustíveis, assinale a afirmativa **correta**. |
-A | (D) As alíquotas são fixadas por unidade de medida: metro cúbico ou tonelada. |
-O | (A) A venda de álcool etílico combustível no mercado interno não é fato gerador. |
-O | (B) O formulador de combustíveis pode ser pessoa física. |
-O | (C) A contribuição devida na venda não integra a receita bruta do vendedor. |
-O | (E) Na importação, o pagamento é feito na data da entrega da mercadoria. |
-I | Você marcou C; gabarito D. Causa: não sabia. A CIDE mede volume ou peso: a alíquota é em reais por m³ ou tonelada, não em percentual. A letra C nega a regra: a CIDE devida na venda integra a receita bruta do vendedor. Fonte: P2 - Legislação Tributária Federal:8510, 8571 e 8576 (Lei 10.336/2001, arts. 4º e 5º, § 7º). [[P2 - Legislação Tributária Federal#CIDE-Combustíveis: não cumulatividade, dedução de PIS/Cofins, pagamento e administração (Lei 10.336, arts. 5º, § 7º, 6º a 8º e 13)]] |
+T | 24/12 17:12 · a CSLL paga continua sendo parte do lucro |
+MCQ | A ABC Ltda., tributada pelo lucro real, vai a juízo para deduzir a CSLL da base de cálculo do IRPJ. À luz da jurisprudência do STF, a **vedação à dedução** é |
+A | (C) válida, pois o valor pago de CSLL não deixa de ser parte do lucro. |
+O | (A) inválida, pois a matéria exige lei complementar. |
+O | (B) inválida, pois ofende a capacidade contributiva. |
+O | (D) inválida, pois a CSLL é despesa necessária, e não renda. |
+O | (E) válida, pois não há lei que trate do assunto. |
+I | Você marcou D; gabarito C. Causa: não sabia. A CSLL incide sobre o lucro: primeiro a empresa lucra, depois paga. O valor é parte do lucro destinada a um tributo, e não gasto para obtê-lo. Por isso, o STF validou a vedação. A letra D é a tese do contribuinte, que foi rejeitada. Fonte: P2 - Legislação Tributária Federal:5400-5401 e 5407 (Lei 9.316/1996, art. 1º; RE 582.525). [[P2 - Legislação Tributária Federal#CSLL: indedutibilidade e regras comuns ao IRPJ (Lei 9.316/1996, art. 1º; RE 582.525; Lei 8.981/1995, art. 57; Lei 9.430/1996, art. 28)]] |
 
 T | 24/12 17:12 · a base estimada parte da receita bruta deduzida |
 MCQ | Julgue as afirmativas (V ou F).
@@ -353,25 +438,7 @@ O | (A) V, V e V. |
 O | (B) V, V e F. |
 O | (C) F, F e V. |
 O | (D) F, V e F. |
-I | Você marcou D; gabarito E. Causa: não sabia. A terceira é verdadeira. Na estimativa, aplica-se um percentual sobre a receita bruta do mês, deduzida de devoluções, vendas canceladas e descontos incondicionais. Só a primeira é falsa: a apuração é trimestral. Fonte: P2 - Legislação Tributária Federal:2624, 3497 e 3524 (RIR/2018, arts. 217, 219 e 220). [[P2 - Legislação Tributária Federal#IRPJ: lucro real anual — estimativas mensais e balancetes de suspensão ou redução (RIR/2018, arts. 208, 218 a 222 e 227)]] |
-
-T | 24/12 17:12 · Sistema S paga 1% sobre a folha; não ter lucro não dispensa |
-MCQ | Um serviço social autônomo, criado por lei, tem 200 empregados e cobra mensalidade em parte dos cursos. Quanto ao **PIS/PASEP**, a entidade |
-A | (E) contribui sobre a folha, e não sobre as mensalidades. |
-O | (A) contribui sobre as mensalidades, e não sobre a folha. |
-O | (B) contribui sobre a folha e também sobre as mensalidades. |
-O | (C) nada recolhe, por não ter fins lucrativos. |
-O | (D) escolhe, a cada ano, entre a folha e a receita. |
-I | Você marcou C; gabarito E. Causa: não sabia. Não ter fins lucrativos troca a base, não dispensa: o Sistema S paga 1% sobre a folha, e não sobre a receita. Quem fica sem pagar é a entidade beneficente de assistência social certificada, por imunidade. Fonte: P2 - Legislação Tributária Federal:6060-6063 e 6067-6068 (MP 2.158-35/2001, art. 13, VI; CF, art. 195, § 7º). [[P2 - Legislação Tributária Federal#PIS/PASEP sobre folha de salários: fato gerador, 10 entidades contribuintes, base (Lei 8.212), imunidade e prazo (MP 2.158-35/2001, art. 13; IN RFB 2.121/2022, arts. 8º e 300 a 305)]] |
-
-T | 24/12 17:17 · a revenda é tributada, com dedução da CIDE da importação |
-MCQ | A Gama Ltda. importou diesel em março e o revendeu no mercado interno em abril. Diante desse cenário, quanto à CIDE-Combustíveis, assinale a afirmativa **correta**. |
-A | (C) Do valor devido na revenda, a empresa pode deduzir o que pagou na importação. |
-O | (A) Na importação, o pagamento é devido na entrega da mercadoria. |
-O | (B) A revenda não é tributada, pois a contribuição já incidiu na importação. |
-O | (D) O valor devido na revenda é pago no próprio dia de cada venda. |
-O | (E) A cobrança da contribuição devida na revenda compete à ANP. |
-I | Você marcou B; gabarito C. A CIDE é plurifásica: incide na importação e também na comercialização no mercado interno. Para não pesar em cascata, deduz-se da CIDE da revenda a que foi paga na importação. A letra B troca a dedução por não incidência. Fonte: P2 - Legislação Tributária Federal:8568 e 8579-8581 (Lei 10.336/2001, arts. 3º e 7º, I); PDF 15. CIDE e CSLL, p. 6. [[P2 - Legislação Tributária Federal#CIDE-Combustíveis: não cumulatividade, dedução de PIS/Cofins, pagamento e administração (Lei 10.336, arts. 5º, § 7º, 6º a 8º e 13)]] |
+I | Você marcou D; gabarito E. A terceira é verdadeira. Na estimativa, aplica-se um percentual sobre a receita bruta do mês, deduzida de devoluções, vendas canceladas e descontos incondicionais. Só a primeira é falsa: a apuração é trimestral. Fonte: P2 - Legislação Tributária Federal:2624, 3497 e 3524 (RIR/2018, arts. 217, 219 e 220). [[P2 - Legislação Tributária Federal#IRPJ: lucro real anual — estimativas mensais e balancetes de suspensão ou redução (RIR/2018, arts. 208, 218 a 222 e 227)]] |
 
 T | 24/12 17:17 · preço maior não muda a CIDE, só a quantidade muda |
 MCQ | Em abril, a refinaria Beta vendeu 500 m³ de gasolina. Em maio, vendeu os mesmos 500 m³, mas com preço 20% maior. Mantida a legislação, a CIDE incidente sobre as vendas de maio, antes de qualquer dedução, será |
@@ -381,3 +448,12 @@ O | (C) 20% maior, pois a contribuição integra a receita bruta. |
 O | (D) menor, pois a alíquota cai quando o preço sobe. |
 O | (E) inexistente, pois só a importação é tributada. |
 I | Você marcou C; gabarito A. Causa: não sabia. A base da CIDE é a quantidade, em m³ ou tonelada. Mesmos 500 m³, mesma CIDE, seja qual for o preço. A letra C usa uma frase verdadeira (integra a receita bruta) como motivo de uma conclusão falsa: a CIDE entra na receita, mas a receita não entra no cálculo da CIDE. Fonte: P2 - Legislação Tributária Federal:8510 e 8518 (Lei 10.336/2001, art. 4º); PDF 15. CIDE e CSLL, p. 6. [[P2 - Legislação Tributária Federal#CIDE-Combustíveis: base de cálculo, alíquotas específicas, redução e restabelecimento (Lei 10.336, arts. 4º, 5º e 9º; Decreto 5.060/2004)]] |
+
+T | 24/12 17:17 · a revenda é tributada, com dedução da CIDE da importação |
+MCQ | A Gama Ltda. importou diesel em março e o revendeu no mercado interno em abril. Diante desse cenário, quanto à CIDE-Combustíveis, assinale a afirmativa **correta**. |
+A | (C) Do valor devido na revenda, a empresa pode deduzir o que pagou na importação. |
+O | (A) Na importação, o pagamento é devido na entrega da mercadoria. |
+O | (B) A revenda não é tributada, pois a contribuição já incidiu na importação. |
+O | (D) O valor devido na revenda é pago no próprio dia de cada venda. |
+O | (E) A cobrança da contribuição devida na revenda compete à ANP. |
+I | Você marcou B; gabarito C. A CIDE é plurifásica: incide na importação e também na comercialização no mercado interno. Para não pesar em cascata, deduz-se da CIDE da revenda a que foi paga na importação. A letra B troca a dedução por não incidência. Fonte: P2 - Legislação Tributária Federal:8568 e 8579-8581 (Lei 10.336/2001, arts. 3º e 7º, I); PDF 15. CIDE e CSLL, p. 6. [[P2 - Legislação Tributária Federal#CIDE-Combustíveis: não cumulatividade, dedução de PIS/Cofins, pagamento e administração (Lei 10.336, arts. 5º, § 7º, 6º a 8º e 13)]] |

@@ -20,7 +20,7 @@ nivel: "iniciante"
 lote: "CD2"
 situacao: ainda errando
 volta_em: 2026-12-14
-erros_heading: 4
+erros_heading: 5
 ---
 # constituição debita despesa; baixa debita PECLD
 

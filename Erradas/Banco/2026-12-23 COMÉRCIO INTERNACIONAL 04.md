@@ -1,33 +1,33 @@
 ---
 tipo: erro-banco
 data: 2026-12-23
-hora: "23:24"
+hora: ""
 materia: "COMÉRCIO INTERNACIONAL"
 caderno: "[[ERRO COMÉRCIO INTERNACIONAL]]"
-origem: slot
-banca: ""
-id_tec: ""
-tema: "dobrar o giro com vendas constantes = metade do estoque médio"
-marquei: "C"
+origem: tec
+banca: "ESAF"
+id_tec: "179593"
+tema: "status de economia de mercado é da CAMEX"
+marquei: "D"
 gab: "B"
-heading: "[[P2 - Comércio Internacional#Logística integrada: conceito, atividades primárias × de apoio (Ballou) e três dimensões logísticas (Martins e Alt)]]"
+heading: "[[P2 - Comércio Internacional#Quem faz o quê na defesa comercial: SECEX/DECOM, CAMEX e RFB; interesse público (Decreto 8.058/2013, arts. 2º a 6º)]]"
 nota: "P2 - Comércio Internacional"
-secao: "Logística integrada: conceito, atividades primárias × de apoio (Ballou) e três dimensões logísticas (Martins e Alt)"
-conceito: "TGE: dobrar o giro com vendas constantes = reduzir o estoque médio à metade"
-conf: "?"
-causa: "chute"
-nivel: "intermediário"
-lote: "P1"
+secao: "Quem faz o quê na defesa comercial: SECEX/DECOM, CAMEX e RFB; interesse público (Decreto 8.058/2013, arts. 2º a 6º)"
+conceito: "A CAMEX concede o status de economia de mercado; a SECEX abre a investigação e a encerra sem medida"
+conf: ""
+causa: "não sabia"
+nivel: ""
+lote: "TEC2"
 situacao: ainda errando
 volta_em: 2026-12-24
-erros_heading: 3
+erros_heading: 1
 ---
-# dobrar o giro com vendas constantes = metade do estoque médio
+# status de economia de mercado é da CAMEX
 
-Errei em 23/12/2026 às 23:24 · marquei C, gabarito B.
+Errei em 23/12/2026 · marquei D, gabarito B.
 
-Fonte: Treino de logística integrada pela /slot S3 (estilo FGV, item ilustrativo, sem lastro de prova)
+Fonte: ESAF (Auditor-Fiscal da Receita Federal do Brasil, 2014, #179593)
 
-Na matéria: [[P2 - Comércio Internacional#Logística integrada: conceito, atividades primárias × de apoio (Ballou) e três dimensões logísticas (Martins e Alt)]]
+Na matéria: [[P2 - Comércio Internacional#Quem faz o quê na defesa comercial: SECEX/DECOM, CAMEX e RFB; interesse público (Decreto 8.058/2013, arts. 2º a 6º)]]
 
 Entrada completa (enunciado e explicação): [[ERRO COMÉRCIO INTERNACIONAL]], bloco de 23/12/2026.

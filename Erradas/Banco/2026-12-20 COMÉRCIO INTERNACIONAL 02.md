@@ -20,7 +20,7 @@ nivel: "intermediário"
 lote: "SM5"
 situacao: acertou depois
 volta_em: 2026-12-25
-erros_heading: 3
+erros_heading: 4
 ---
 # dumping predatório
 

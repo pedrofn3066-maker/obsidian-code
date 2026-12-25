@@ -85,7 +85,7 @@ tags:
 
 ### 23/12
 
-> [!calendar]- 📅 23/12/2026 (10 dúvidas · clique para expandir)
+> [!calendar]- 📅 23/12/2026 (15 dúvidas · clique para expandir)
 > > [!question]- 23/12 11:36 · Comércio Internacional · Treino de cobrança documentária × carta de crédito pela /revisao S1 (estilo FGV, item ilustrativo, sem lastro de prova) — na cobrança o banco não garante; na carta o emitente paga contra documentos
 > > Sobre as modalidades de pagamento internacional, assinale a afirmativa **correta**.
 > >
@@ -336,6 +336,135 @@ tags:
 > > > [!info] 🔗 Na matéria
 > > > [[P2 - Comércio Internacional#Logística integrada: conceito, atividades primárias × de apoio (Ballou) e três dimensões logísticas (Martins e Alt)]]
 > > > **Fonte:** cofre MATERIAS/P2 - Comércio Internacional.md:2801 e :2803
+>
+> > [!question]- 23/12 (mesma captura, sem hora registrada) · Comércio Internacional · FGV (Auditor-Fiscal da Receita Federal do Brasil, 2023, #2347190) — cotas, câmbio múltiplo e discriminação: vedados pelo GATT
+> > O estabelecimento de cotas de importação pelos países, câmbios diferenciados por operação, tarifas aduaneiras protecionistas, tratamentos preferenciais a certos países em detrimento de outros e o tratamento tributário mais oneroso para produtos importados caracterizam
+> >
+> > (A) barreiras ao comércio internacional admitidas pelo Acordo Geral sobre Tarifas Aduaneiras e Comércio (GATT), uma vez que são consideradas mecanismos de defesa em períodos de crise econômica no país importador.
+> > (B) <mark style="background:#affad1">barreiras ao comércio internacional, vedadas pelo GATT, por afrontarem o objetivo principal visado pelo acordo, qual seja, a liberdade nas transações comerciais, fundada na eliminação de obstáculos às trocas de mercadorias.</mark>
+> > (C) medidas protecionistas, sempre admitidas pelo Acordo, nos casos em que certos países, diante da concorrência internacional danosa, optarem por adotar temporariamente essas medidas, em lugar dos direitos antidumping.
+> > (D) <mark style="background:rgba(163, 67, 31, 0.2)">mecanismos de proteção do mercado interno, permitidos pelo GATT, adotados como alternativas ao lento e custoso processo de apuração da prática do dumping, sobretudo por países em visas de desenvolvimento.</mark>
+> > (E) mecanismos protecionistas adotados por certos países, em detrimento da apuração, obrigatória segundo determina o GATT/94, em processos de apuração da prática do dumping ou da concessão de subsídios.
+> >
+> > **Marquei:** 🟥 D · **Gabarito:** 🟩 B
+> >
+> > > [!success] ✅ Resposta — B
+> > > São <mark style="background:#fff88f">barreiras vedadas</mark>: cota (art. XI), câmbio múltiplo (XV), tarifa acima do consolidado (II), preferência (I) e tributo maior para o importado (III).
+> > >
+> > > **(D)** trata a barreira como atalho para o antidumping, que é facultativo e não se troca por cota.
+> > >
+> > > **(A)** e **(C)** também dizem que o GATT admite.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Comércio Internacional#Transparência, câmbio, subvenções e indústria nascente (GATT, arts. X, XV, XVI e XVIII)]] — já está na nota
+> > > **Fonte:** cofre `MATERIAS/P2 - Comércio Internacional.md:638`
+>
+> > [!question]- 23/12 (mesma captura, sem hora registrada) · Comércio Internacional · CEBRASPE (Profissional Petrobras de Nível Superior (PETROBRAS), 2022, #1935500) — dumping: a régua é o valor normal
+> > Considerando as práticas internacionais sobre o comércio internacional e as principais contas de registros dessas transações por parte das economias, julgue o item a seguir.
+> >
+> > A prática de dumping se dá quando a exportação de um produto ocorre a um preço inferior ao praticado no seu mercado doméstico.
+> >
+> > (A) <mark style="background:rgba(163, 67, 31, 0.2)">Certo</mark>
+> > (B) <mark style="background:#affad1">Errado</mark>
+> >
+> > **Marquei:** 🟥 A · **Gabarito:** 🟩 B
+> >
+> > > [!success] ✅ Resposta — B
+> > > O gabarito foi **Errado**: a comparação é com o <mark style="background:#fff88f">valor normal</mark>, o preço em **operações comerciais normais**, e não com qualquer preço do mercado doméstico.
+> > >
+> > > **(A)** tomou a versão resumida como suficiente.
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Gabarito contestado: a professora do TEC, que recorreu, defende “Certo”. Vale como alerta: em CEBRASPE, falta da ressalva “operações normais” foi dada como erro.
+> >
+> > > [!quote]- 📜 Texto literal — Decreto 8.058/2013
+> > > Art. 7º Para os efeitos deste Decreto, considera-se prática de dumping a introdução de um produto no mercado doméstico brasileiro, inclusive sob as modalidades de drawback, a um preço de exportação inferior ao seu valor normal.
+> > >
+> > > Art. 8º Considera-se “valor normal” o preço do produto similar, em operações comerciais normais, destinado ao consumo no mercado interno do país exportador.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Comércio Internacional#Dumping: conceito, produto similar e espécies doutrinárias (Decreto 8.058/2013, arts. 7º a 9º)]] — já está na nota
+> > > **Fonte:** cofre `MATERIAS/P2 - Comércio Internacional.md:1488` · internet https://www.planalto.gov.br/ccivil_03/_ato2011-2014/2013/decreto/d8058.htm (lido em 25/12/2026)
+>
+> > [!question]- 23/12 (mesma captura, sem hora registrada) · Comércio Internacional · CEBRASPE (Profissional Petrobras de Nível Superior (PETROBRAS), 2022, #1935502) — medida compensatória é faculdade
+> > Considerando as práticas internacionais sobre o comércio internacional e as principais contas de registros dessas transações por parte das economias, julgue o item a seguir.
+> >
+> > Mesmo havendo a identificação de subsídio e de prática anticoncorrencial, não há obrigatoriedade de sua eliminação.
+> >
+> > (A) <mark style="background:#affad1">Certo</mark>
+> > (B) <mark style="background:rgba(163, 67, 31, 0.2)">Errado</mark>
+> >
+> > **Marquei:** 🟥 B · **Gabarito:** 🟩 A
+> >
+> > > [!success] ✅ Resposta — A
+> > > Mesmo com o subsídio identificado, as medidas <mark style="background:#fff88f">“poderão ser aplicadas”</mark>: não há dever de aplicar.
+> > >
+> > > **(B)** leu a defesa comercial como obrigação do país.
+> >
+> > > [!quote]- 📜 Texto literal — Decreto 10.839/2021
+> > > Art. 2º As medidas compensatórias poderão ser aplicadas quando a importação de produtos objeto de concessão direta ou indireta de subsídios causar dano à indústria doméstica.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Comércio Internacional#Práticas desleais × medidas de defesa comercial: seletividade, facultatividade e vedação de dupla neutralização (GATT, art. VI; Decreto 10.839/2021, art. 2º, § 2º)]] — já está na nota
+> > > **Fonte:** cofre `MATERIAS/P2 - Comércio Internacional.md:1394` · internet https://www.planalto.gov.br/ccivil_03/_ato2019-2022/2021/decreto/D10839.htm (lido em 25/12/2026)
+>
+> > [!question]- 23/12 (mesma captura, sem hora registrada) · Comércio Internacional · ESAF (Auditor-Fiscal da Receita Federal do Brasil, 2014, #179593) — status de economia de mercado é da CAMEX
+> > Sobre a aplicação de medidas
+> >
+> > antidumping, é
+> >
+> > incorreto afirmar que:
+> >
+> > (A) compete à Câmara de Comércio Exterior (Camex) homologar ou prorrogar compromissos de preços.
+> > (B) <mark style="background:#affad1">caberá à Secretaria de Comércio Exterior conceder o status de economia de mercado para fins de defesa comercial.</mark>
+> > (C) a Camex tem competência para suspender a exigibilidade de direito antidumping definitivo aplicado, mediante a exigência de depósito em dinheiro ou fiança bancária.
+> > (D) <mark style="background:rgba(163, 67, 31, 0.2)">considera-se “produto similar” o produto idêntico, igual sob todos os aspectos ao produto objeto da investigação ou, na sua ausência, outro produto que, embora não exatamente igual sob todos os aspectos, apresente características muito próximas às do produto objeto da investigação.</mark>
+> > (E) a margem de dumping constitui a diferença entre o valor normal e o preço de exportação.
+> >
+> > **Marquei:** 🟥 D · **Gabarito:** 🟩 B
+> >
+> > > [!success] ✅ Resposta — B
+> > > A incorreta é a **B**: quem concede o status é a <mark style="background:#fff88f">CAMEX</mark>. A SECEX inicia a investigação e a encerra sem medida.
+> > >
+> > > **(D)** é a letra do art. 9º: “produto similar” é o idêntico ou, na falta, o de características muito próximas.
+> > >
+> > > **(A)** e **(C)** são competências da CAMEX (art. 2º, II e VII); **(E)** é o art. 25.
+> >
+> > > [!quote]- 📜 Texto literal — Decreto 8.058/2013
+> > > Art. 4º Caberá à CAMEX conceder o status de economia de mercado para fins de defesa comercial.
+> > >
+> > > Art. 9º Para os fins deste Decreto, considera-se “produto similar” o produto idêntico, igual sob todos os aspectos ao produto objeto da investigação ou, na sua ausência, outro produto que, embora não exatamente igual sob todos os aspectos, apresente características muito próximas às do produto objeto da investigação.
+> > >
+> > > Art. 25. A margem de dumping constitui a diferença entre o valor normal e o preço de exportação.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Comércio Internacional#Quem faz o quê na defesa comercial: SECEX/DECOM, CAMEX e RFB; interesse público (Decreto 8.058/2013, arts. 2º a 6º)]] — já está na nota
+> > > **Fonte:** cofre `MATERIAS/P2 - Comércio Internacional.md:1459` · internet https://www.planalto.gov.br/ccivil_03/_ato2011-2014/2013/decreto/d8058.htm (lido em 25/12/2026)
+>
+> > [!question]- 23/12 (mesma captura, sem hora registrada) · Comércio Internacional · CEBRASPE (Analista em Finanças Públicas (SEFAZ RJ), 2025, #3385932) — salvaguarda só depois de investigação
+> > Regulamentadas pela Organização Mundial do Comércio (OMC), as medidas de salvaguarda no comércio internacional
+> >
+> > (A) são autorizadas exclusivamente pelo FMI.
+> > (B) <mark style="background:rgba(163, 67, 31, 0.2)">podem ser adotadas imediatamente por qualquer país quando houver aumento sazonal nas importações.</mark>
+> > (C) são medidas permanentes e irreversíveis aplicadas ao comércio exterior.
+> > (D) servem exclusivamente para combater subsídios praticados por outros países.
+> > (E) <mark style="background:#affad1">podem ser adotadas somente após investigação que comprove o aumento imprevisível das importações e prejuízo grave ou ameaça à indústria doméstica.</mark>
+> >
+> > **Marquei:** 🟥 B · **Gabarito:** 🟩 E
+> >
+> > > [!success] ✅ Resposta — E
+> > > Exige <mark style="background:#fff88f">investigação</mark> que comprove o surto das importações e o prejuízo grave, ou ameaça, à indústria doméstica.
+> > >
+> > > **(B)** “imediatamente” e “sazonal” derrubam: faltam a investigação e o prejuízo.
+> > >
+> > > **(D)** contra subsídio é medida compensatória; **(C)** salvaguarda é temporária.
+> >
+> > > [!quote]- 📜 Texto literal — Decreto 1.488/1995
+> > > Art. 1º Poderão ser aplicadas medidas de salvaguarda a um produto se de uma investigação resultar a constatação, de acordo com as disposições previstas neste regulamento, de que as importações desse produto aumentaram em tais quantidades e, em termos absolutos ou em relação à produção nacional, e em tais condições que causem ou ameacem causar prejuízo grave à indústria doméstica de bens similares ou diretamente concorrentes.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Comércio Internacional#Salvaguarda no GATT: surto de importações, evolução imprevista, prejuízo grave e investigação (GATT, art. XIX; Decreto 1.488/1995, arts. 1º, 3º, 6º e 7º)]] — já está na nota
+> > > **Fonte:** cofre `MATERIAS/P2 - Comércio Internacional.md:1941` · internet https://www.planalto.gov.br/ccivil_03/decreto/1995/d1488.htm (lido em 25/12/2026)
 
 ### 22/12
 

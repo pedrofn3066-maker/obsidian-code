@@ -1,15 +1,15 @@
 ---
 tipo: erro-banco
 data: 2026-12-23
-hora: "11:55"
+hora: ""
 materia: "COMÉRCIO INTERNACIONAL"
 caderno: "[[ERRO COMÉRCIO INTERNACIONAL]]"
-origem: revisao
-banca: ""
-id_tec: ""
-tema: "há dumping sem dano, mas sem dano não há direito antidumping"
-marquei: "B"
-gab: "E"
+origem: tec
+banca: "CEBRASPE"
+id_tec: "1935500"
+tema: "dumping: a régua é o valor normal"
+marquei: "A"
+gab: "B"
 heading: "[[P2 - Comércio Internacional#Dumping: conceito, produto similar e espécies doutrinárias (Decreto 8.058/2013, arts. 7º a 9º)]]"
 nota: "P2 - Comércio Internacional"
 secao: "Dumping: conceito, produto similar e espécies doutrinárias (Decreto 8.058/2013, arts. 7º a 9º)"
@@ -20,13 +20,13 @@ nivel: "intermediário"
 lote: "R2"
 situacao: ainda errando
 volta_em: 2026-12-24
-erros_heading: 3
+erros_heading: 4
 ---
-# há dumping sem dano, mas sem dano não há direito antidumping
+# dumping: a régua é o valor normal
 
-Errei em 23/12/2026 às 11:55 · marquei B, gabarito E.
+Errei em 23/12/2026 · marquei A, gabarito B.
 
-Fonte: Treino de dumping: conceito e direito antidumping pela /revisao (estilo FGV, item ilustrativo, sem lastro de prova)
+Fonte: CEBRASPE (Profissional Petrobras de Nível Superior (PETROBRAS), 2022, #1935500)
 
 Na matéria: [[P2 - Comércio Internacional#Dumping: conceito, produto similar e espécies doutrinárias (Decreto 8.058/2013, arts. 7º a 9º)]]
 

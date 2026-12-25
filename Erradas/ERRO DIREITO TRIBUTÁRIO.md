@@ -103,6 +103,177 @@ tags:
 > > > [[P2 - Direito Tributário#Jurisprudência em Matéria Tributária]]
 > > > **Fonte:** MATERIAS/P2 - Direito Tributário.md:11119, :3524 e :3924 · Súmula 653 do STJ
 
+### 23/12
+
+> [!calendar]- 📅 23/12/2026 (5 dúvidas · clique para expandir)
+> > [!question]- 23/12 (mesma captura, sem hora registrada) · Direito Tributário · FGV (Juiz Federal (TRF 3ª Região), 2025, #3248361) — legalidade: alíquota por decreto e obrigação acessória
+> > Assinale a alternativa correta. O princípio da estrita legalidade tributária, no Sistema Tributário Nacional, prescreve que:
+> >
+> > (A) <mark style="background:rgba(163, 67, 31, 0.2)">As obrigações acessórias, assim como as obrigações principais, devem ter seus critérios estabelecidos em lei.</mark>
+> > (B) <mark style="background:#affad1">Alguns tributos de competência da União, por terem funções extrafiscais, podem ter suas alíquotas fixadas por decretos, mas dentro dos limites estabelecidos em lei.</mark>
+> > (C) A sujeição passiva tributária, por ser uma decorrência necessária de quem praticou o fato gerador do tributo, pode ser previsto em ato normativo infralegal.
+> > (D) As multas tributárias, por não serem tributos, podem ser instituídas por decretos.
+> > (E) Os regulamentos dos tributos são atos normativos gerais e abstratas, buscando seus fundamentos diretamente na Constituição da República e não nas leis.
+> >
+> > **Marquei:** 🟥 A · **Gabarito:** 🟩 B
+> >
+> > > [!success] ✅ Resposta — B
+> > > O Executivo pode alterar as alíquotas de <mark style="background:#fff88f">II, IE, IPI e IOF</mark>, nos limites da lei.
+> > >
+> > > **(A)** põe a acessória na reserva de lei. Ela decorre da **legislação tributária**, que inclui decreto e norma complementar.
+> > >
+> > > **(C)** sujeito passivo e **(D)** penalidade são matéria de lei (CTN, art. 97, III e V); **(E)** o decreto se prende à lei.
+> >
+> > > [!quote]- 📜 Texto literal — CF, CTN
+> > > § 1º É facultado ao Poder Executivo, atendidas as condições e os limites estabelecidos em lei, alterar as alíquotas dos impostos enumerados nos incisos I, II, IV e V.
+> > >
+> > > § 2º A obrigação acessória decorre da legislação tributária e tem por objeto as prestações, positivas ou negativas, nela previstas no interêsse da arrecadação ou da fiscalização dos tributos.
+> > >
+> > > V - a cominação de penalidades para as ações ou omissões contrárias a seus dispositivos, ou para outras infrações nela definidas;
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Direito Tributário#Legalidade: exceções e atualização monetária]] — já está na nota
+> > > **Fonte:** cofre `MATERIAS/P2 - Direito Tributário.md:1456` · internet https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm, https://www.planalto.gov.br/ccivil_03/leis/l5172compilado.htm (lido em 25/12/2026)
+>
+> > [!question]- 23/12 (mesma captura, sem hora registrada) · Direito Tributário · FGV (Técnico Tributário (Pref SJC), 2024, #2773145) — vigência das práticas reiteradas
+> > No âmbito da legislação tributária, as práticas reiteradamente observadas pelas autoridades administrativas constituem norma complementar das leis, dos tratados e das convenções internacionais e dos decretos.
+> >
+> > A regra de vigência dessa modalidade normativa de caráter consuetudinário
+> >
+> > (A) <mark style="background:#affad1">não está, como estão as demais normas complementares, positivada em texto de lei.</mark>
+> > (B) <mark style="background:rgba(163, 67, 31, 0.2)">observa a normativa disposta expressamente pelo Código Tributário Nacional.</mark>
+> > (C) adota o prazo de 30 dias após a realização do ato para a produção de efeitos.
+> > (D) obedece ao prazo previsto na Lei de Introdução às Normas do Direito brasileiro.
+> > (E) cumpre o mesmo prazo previsto para os convênios que entre si celebrem as unidades da Federação Brasileira.
+> >
+> > **Marquei:** 🟥 B · **Gabarito:** 🟩 A
+> >
+> > > [!success] ✅ Resposta — A
+> > > O CTN, art. 103, dá vigência aos atos (I), às decisões (II) e aos convênios (III). As práticas reiteradas (art. 100, III) <mark style="background:#fff88f">ficaram sem regra escrita</mark>.
+> > >
+> > > **(B)** supõe que o CTN as inclui: o art. 103 salta do inciso II para o IV do art. 100.
+> > >
+> > > **(C)** 30 dias é das decisões; **(E)** a data prevista é dos convênios.
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > O art. 103 parece cobrir tudo; falta exatamente o inciso III do art. 100.
+> >
+> > > [!quote]- 📜 Texto literal — CTN
+> > > Art. 103. Salvo disposição em contrário, entram em vigor:
+> > >
+> > > I - os atos administrativos a que se refere o inciso I do art. 100, na data da sua publicação;
+> > >
+> > > II - as decisões a que se refere o inciso II do art. 100, quanto a seus efeitos normativos, 30 (trinta) dias após a data da sua publicação;
+> > >
+> > > III - os convênios a que se refere o inciso IV do art. 100, na data nêles prevista.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Direito Tributário#Fontes da legislação tributária (arts. 96 a 100 do CTN)]] — já está na nota
+> > > **Fonte:** cofre `MATERIAS/P2 - Direito Tributário.md:1716` · internet https://www.planalto.gov.br/ccivil_03/leis/l5172compilado.htm (lido em 25/12/2026)
+>
+> > [!question]- 23/12 (mesma captura, sem hora registrada) · Direito Tributário · FGV (Auditor do Estado (CGE SC), 2023, #2295728) — APP fora do ITR sem ato do Ibama; lei benigna
+> > Contribuinte foi autuada por fato objetivo de ter excluído da base de cálculo do ITR área de preservação permanente, sem declaração específica do IBAMA neste sentido. Lei do ano da autuação havia excluído da base de cálculo do imposto as áreas de preservação permanente, sem exceções.
+> >
+> > Nesta hipótese,
+> >
+> > (A) <mark style="background:rgba(163, 67, 31, 0.2)">a lei não se aplica ao caso vertente, já que o fato gerador já havia ocorrido quando a lei foi promulgada.</mark>
+> > (B) há necessidade de ato administrativo regulamentar para a eficácia da lei isentiva.
+> > (C) <mark style="background:#affad1">a contribuinte está correta ante o princípio da retroatividade da lex mitior (retroatividade da lei mais benéfica).</mark>
+> > (D) na dúvida, há que ser recolhido o imposto, já que a interpretação da lei tributária se dá restritivamente.
+> > (E) o fato gerador do ITR se aperfeiçoa em 1º de janeiro de cada ano. A lei só se aplicará no exercício fiscal seguinte, sendo devida a cobrança.
+> >
+> > **Marquei:** 🟥 A · **Gabarito:** 🟩 C
+> >
+> > > [!success] ✅ Resposta — C
+> > > A área de preservação permanente <mark style="background:#fff88f">sai da área tributável do ITR</mark> sem ato específico do Ibama. Para a banca, a lei mais benéfica alcança a autuação ainda não julgada.
+> > >
+> > > **(A)** nega qualquer efeito a fato passado, e o CTN, art. 106, II, abre exceção para a **penalidade**.
+> > >
+> > > 🔁 Desde a prova: a Lei 14.932/2024 revogou o § 1º do art. 17-O da Lei 6.938/1981, que obrigava a usar o ADA para reduzir o ITR. O gabarito se mantém.
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Questão mal redigida, segundo o próprio comentário do TEC. O que fica é a regra da APP.
+> >
+> > > [!quote]- 📜 Texto literal — Lei 9.393/1996, CTN
+> > > a) de preservação permanente e de reserva legal, previstas na Lei n o 12.651, de 25 de maio de 2012 ; (Redação dada pela Lei nº 12.844, de 2013) (Vide art. 25 da Lei nº 12.844, de 2013)
+> > >
+> > > Art. 106. A lei aplica-se a ato ou fato pretérito:
+> > >
+> > > II - tratando-se de ato não definitivamente julgado:
+> > >
+> > > a) quando deixe de defini-lo como infração;
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Legislação Tributária Federal#ITR: apuração — VTN, área tributável, VTNt, GU e alíquotas (Lei 9.393/1996, arts. 10, § 1º a § 6º, e 11; Lei 12.651/2012, art. 29, § 5º)]] — já está na nota
+> > > **Fonte:** cofre `MATERIAS/P2 - Legislação Tributária Federal.md:8132` · internet https://www.planalto.gov.br/ccivil_03/leis/l9393.htm, https://www.planalto.gov.br/ccivil_03/leis/l5172compilado.htm (lido em 25/12/2026)
+>
+> > [!question]- 23/12 (mesma captura, sem hora registrada) · Direito Tributário · FGV (Procurador (Pref Niterói), 2023, #2361998) — conduta deixou de ser infração: retroage se não julgada
+> > Robson sofreu uma multa por infração aplicada pelo Município onde seu imóvel está situado, em julho de 2019, por não ter comunicado um acréscimo no seu imóvel que geraria efeitos no valor do seu IPTU. Impugnou administrativamente tal multa, alegando que tal acréscimo seria apenas uma proteção para as chuvas e não aumento de área edificada. Em fevereiro de 2022, nova lei municipal fez expressa ressalva de que tais acréscimos não seriam mais computados para efeitos de IPTU, deixando de considerar infração a ausência de comunicação de tais acréscimos. Considere também que a impugnação de Robson ainda não havia sido julgada.
+> >
+> > Com base no exposto, a nova lei, em relação a tal multa:
+> >
+> > (A) não será aplicada, pois a lei tributária não se aplica a fatos pretéritos;
+> > (B) não será aplicada, por se tratar de infração na legislação anterior;
+> > (C) <mark style="background:rgba(163, 67, 31, 0.2)">será aplicada, pois se trata de lei meramente interpretativa;</mark>
+> > (D) <mark style="background:#affad1">será aplicada, pois se trata de ato não definitivamente julgado, e a nova lei deixou de defini-lo como infração;</mark>
+> > (E) será aplicada a atos já julgados e ainda não julgados.
+> >
+> > **Marquei:** 🟥 C · **Gabarito:** 🟩 D
+> >
+> > > [!success] ✅ Resposta — D
+> > > A multa ainda estava em discussão, e a lei nova deixou de tratar a conduta como infração: <mark style="background:#fff88f">retroage, porque o ato não está definitivamente julgado</mark>.
+> > >
+> > > **(C)** acerta o efeito e erra o motivo: a lei não é interpretativa, ela **mudou** a regra.
+> > >
+> > > **(E)** estende a atos já julgados.
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Duas alternativas dizem “será aplicada”: o que decide é o motivo.
+> >
+> > > [!quote]- 📜 Texto literal — CTN
+> > > Art. 106. A lei aplica-se a ato ou fato pretérito:
+> > >
+> > > I - em qualquer caso, quando seja expressamente interpretativa, excluída a aplicação de penalidade à infração dos dispositivos interpretados;
+> > >
+> > > II - tratando-se de ato não definitivamente julgado:
+> > >
+> > > a) quando deixe de defini-lo como infração;
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Direito Tributário#VIGÊNCIA DA LEGISLAÇÃO TRIBUTÁRIA(arts. 101 a 106 do CTN);]] — já está na nota
+> > > **Fonte:** cofre `MATERIAS/P2 - Direito Tributário.md:1840` · internet https://www.planalto.gov.br/ccivil_03/leis/l5172compilado.htm (lido em 25/12/2026)
+>
+> > [!question]- 23/12 (mesma captura, sem hora registrada) · Direito Tributário · FGV (Juiz Federal (TRF 3ª Região), 2025, #3248359) — art. 111: interpretação literal vai além da isenção
+> > Sobre as regras específicas do CTN acerca da interpretação da legislação tributária, assinale a alternativa correta:
+> >
+> > (A) A legislação tributária que dispõe sobre isenção deve ser interpretada de forma extensiva, com o objetivo de alcançar situações semelhantes não previstas expressamente, conforme o princípio da equidade.
+> > (B) <mark style="background:#affad1">A interpretação literal das normas tributárias no art. 111 do CTN é obrigatória nos casos que tratam de benefícios fiscais, mesmo que não sejam isenções.</mark>
+> > (C) A interpretação literal das normas tributárias aplica-se apenas às disposições que tratam de criação de tributos, não abrangendo normas relativas à suspensão, isenção ou exclusão do crédito tributário.
+> > (D) A legislação tributária que trata da responsabilidade por infrações deve ser interpretada de forma mais favorável ao contribuinte em caso de dúvida somente quanto à natureza da penalidade aplicável.
+> > (E) <mark style="background:rgba(163, 67, 31, 0.2)">A analogia é permitida para ampliar os casos de isenção tributária, desde que não haja prejuízo à arrecadação e que o benefício se justifique por razões de justiça fiscal.</mark>
+> >
+> > **Marquei:** 🟥 E · **Gabarito:** 🟩 B
+> >
+> > > [!success] ✅ Resposta — B
+> > > O art. 111 manda interpretar literalmente <mark style="background:#fff88f">suspensão ou exclusão do crédito, isenção e dispensa de acessória</mark>: não só a isenção.
+> > >
+> > > **(E)** usa analogia para ampliar isenção, o contrário da leitura literal.
+> > >
+> > > **(C)** nega o próprio art. 111; **(D)** reduz o art. 112, que alcança mais do que a natureza da penalidade.
+> >
+> > > [!quote]- 📜 Texto literal — CTN
+> > > Art. 111. Interpreta-se literalmente a legislação tributária que disponha sôbre:
+> > >
+> > > I - suspensão ou exclusão do crédito tributário;
+> > >
+> > > II - outorga de isenção;
+> > >
+> > > III - dispensa do cumprimento de obrigações tributárias acessórias.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Direito Tributário#Interpretação e Integração da Legislação Tributária (arts. 107 a 112 do CTN);]] — já está na nota
+> > > **Fonte:** cofre `MATERIAS/P2 - Direito Tributário.md:1966` · internet https://www.planalto.gov.br/ccivil_03/leis/l5172compilado.htm (lido em 25/12/2026)
+
 ### 21/12
 
 > [!calendar]- 📅 21/12/2026 (5 dúvidas · clique para expandir)
@@ -277,7 +448,7 @@ tags:
 
 ### 18/12
 
-> [!calendar]- 📅 18/12/2026 (2 dúvidas · clique para expandir)
+> [!calendar]- 📅 18/12/2026 (5 dúvidas · clique para expandir)
 > > [!question]- 18/12 10:54 · Direito Tributário · Treino de LC 105/2001 pela /revisao (estilo FGV, item ilustrativo, sem lastro de prova) — arrendamento mercantil está no rol; ações próprias, não
 > > Segundo a Lei Complementar nº 105/2001, que dispõe sobre o sigilo das operações de instituições financeiras, assinale a opção que não é considerada operação financeira. (FGV 2022 · SEFAZ-AM · AFTE · Q44, alternativas em outra ordem)
 > >
@@ -328,6 +499,105 @@ tags:
 > > > [!info] 🔗 Na matéria
 > > > [[P2 - Direito Tributário#Legalidade: exceções e atualização monetária]]
 > > > **Fonte:** MATERIAS/P2 - Direito Tributário.md:1155 (CF, art. 155, § 4º, IV)
+>
+> > [!question]- 18/12 (mesma captura, sem hora registrada) · Direito Tributário · FGV (Juiz Federal (TRF 1ª Região), 2025, #3463212) — restringir isenção de IPI: anterioridade contada da medida provisória
+> > Suponha que determinada lei federal tenha instituído isenção do Imposto sobre Produtos Industrializados (IPI) incidente na aquisição de automóveis por pessoas com deficiência.
+> >
+> > No dia 01/06/2023, foi publicada medida provisória alterando a referida lei e estabelecendo que, até o final do ano de 2023, a aquisição com isenção somente se aplicaria a veículo novo cujo preço de venda ao consumidor não fosse superior a R$ 100.000,00.
+> >
+> > No dia 14/10/2023, a aludida medida provisória foi convertida em lei, a qual ampliou o referido limite de valor para até R$ 150.000,00.
+> >
+> > Considere que João, pessoa com deficiência, tenha formalizado, no dia 25/09/2023, a intenção de adquirir veículo novo no valor de R$ 170.000,00.
+> >
+> > Diante desse contexto, considerando o disposto na Constituição Federal de 1988 e a jurisprudência do Supremo Tribunal Federal acerca da matéria, é correto afirmar que a cobrança do IPI sobre a transação mencionada é:
+> >
+> > (A) ilegítima, porquanto houve alteração substancial do texto da medida provisória, de modo que o termo inicial do prazo concernente à anterioridade nonagesimal, aplicável ao caso vertente, somente deverá ser contado a partir da data da conversão da medida provisória em lei;
+> > (B) <mark style="background:rgba(163, 67, 31, 0.2)">ilegítima, uma vez que a medida provisória que implique instituição ou majoração de imposto, ainda que de forma indireta, somente produzirá seus regulares efeitos no exercício financeiro seguinte, desde que tenha sido convertida em lei até o último dia do exercício em que foi editada;</mark>
+> > (C) legítima, haja vista que a referida medida provisória, ao limitar o valor para aquisição do veículo por pessoas com deficiência, tão somente modificou as condições para a fruição do benefício fiscal, não implicando instituição ou majoração indireta de tributo, razão pela qual não se aplicam os princípios da anterioridade geral e nonagesimal;
+> > (D) <mark style="background:#affad1">legítima, porquanto decorrido o prazo concernente à anterioridade nonagesimal, a qual se aplica ao caso vertente, já que a referida medida provisória, ao restringir a isenção do tributo concedida a pessoas com deficiência com base no preço de venda do veículo, alterou o benefício fiscal com reflexo no aumento da carga tributária;</mark>
+> > (E) ilegítima, tendo em conta que a referida medida provisória, ao limitar o benefício fiscal de isenção do tributo concedido a pessoas com deficiência com base no preço de venda do veículo, gerou aumento indireto da carga tributária, motivo pelo qual se impõe a observância dos princípios da anterioridade geral e nonagesimal.
+> >
+> > **Marquei:** 🟥 B · **Gabarito:** 🟩 D
+> >
+> > > [!success] ✅ Resposta — D
+> > > Limitar a isenção é <mark style="background:#fff88f">majoração indireta</mark> e segue a anterioridade. No **IPI** vale só a **nonagesimal**, contada da MP: de 01/06 a 25/09/2023 já passaram 90 dias. A conversão **ampliou** o limite, então não reinicia o prazo.
+> > >
+> > > **(B)** aplica a regra da MP convertida até 31/12, da qual o IPI (art. 153, IV) está excluído.
+> > >
+> > > **(E)** exige também a anual; **(C)** nega a majoração indireta.
+> >
+> > > [!quote]- 📜 Texto literal — CF
+> > > § 2º Medida provisória que implique instituição ou majoração de impostos, exceto os previstos nos arts. 153, I, II, IV, V, e 154, II, só produzirá efeitos no exercício financeiro seguinte se houver sido convertida em lei até o último dia daquele em que foi editada. (Incluído pela Emenda Constitucional nº 32, de 2001)
+> > >
+> > > § 1º A vedação do inciso III, b, não se aplica aos tributos previstos nos arts. 148, I, 153, I, II, IV e V; e 154, II; e a vedação do inciso III, c, não se aplica aos tributos previstos nos arts. 148, I, 153, I, II, III e V; e 154, II, nem à fixação da base de cálculo dos impostos previstos nos arts. 155, III, e 156, I. (Redação dada pela Emenda Constitucional nº 42, de 19.12.2003)
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Direito Tributário#Limitações ao Poder de Tributar;]] — já está na nota
+> > > **Fonte:** cofre `MATERIAS/P2 - Direito Tributário.md:1191` · internet https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm, https://portal.stf.jus.br/jurisprudenciaRepercussao/tema.asp?num=1383 (lido em 25/12/2026)
+>
+> > [!question]- 18/12 (mesma captura, sem hora registrada) · Direito Tributário · FGV (Auditor do Estado (CAGE RS), 2025, #3228221) — princípios da EC 132: simplicidade, cooperação e meio ambiente
+> > Acerca dos princípios constitucionais tributários, inclusive aqueles introduzidos com a Reforma Tributária, avalie os itens a seguir.
+> >
+> > I. O princípio da simplicidade, introduzido no texto constitucional a partir da aprovação da reforma de 2023, é obrigatório apenas para os tributos relativos ao consumo, pois não há como aplicá-lo a todo o sistema tributário.
+> >
+> > II. Uma hipótese de aplicação do novo princípio da cooperação em matéria tributária é a criação do Comitê Gestor do IBS, que representará os interesses dos Estados, do Distrito Federal e dos Municípios.
+> >
+> > III. O princípio da defesa do meio ambiente em matéria tributária deve ser amplo, mas não admite a concessão de regimes fiscais favorecidos, em respeito aos princípios da igualdade e da livre concorrência.
+> >
+> > Está correto o que se afirma em
+> >
+> > (A) <mark style="background:#affad1">II, apenas.</mark>
+> > (B) I e II, apenas.
+> > (C) I e III, apenas.
+> > (D) II e III, apenas.
+> > (E) <mark style="background:rgba(163, 67, 31, 0.2)">I, II e III.</mark>
+> >
+> > **Marquei:** 🟥 E · **Gabarito:** 🟩 A
+> >
+> > > [!success] ✅ Resposta — A
+> > > Só o **II**. Os cinco princípios valem para <mark style="background:#fff88f">todo o Sistema Tributário Nacional</mark>, não só para o consumo (I errado). E a defesa do meio ambiente **admite** regime favorecido: a CF manda mantê-lo para biocombustíveis e hidrogênio de baixa emissão (III errado).
+> > >
+> > > **(E)** aceita dois itens que restringem o que a CF deixou amplo.
+> >
+> > > [!quote]- 📜 Texto literal — CF
+> > > § 3º O Sistema Tributário Nacional deve observar os princípios da simplicidade, da transparência, da justiça tributária, da cooperação e da defesa do meio ambiente. (Incluído pela Emenda Constitucional nº 132, de 2023)
+> > >
+> > > VIII - manter regime fiscal favorecido para os biocombustíveis e para o hidrogênio de baixa emissão de carbono, na forma de lei complementar, a fim de assegurar-lhes tributação inferior à incidente sobre os combustíveis fósseis, capaz de garantir diferencial competitivo em relação a estes, especialmente em relação às contribuições de que tratam o art. 195, I, "b", IV e V, e o art. 239 e aos impostos a que se referem os arts. 155, II, e 156-A. (Redação dada pela Emenda Constitucional nº 132, de 2023)
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Reforma Tributária#Biocombustíveis e hidrogênio de baixa emissão (CF art. 225, § 1º, VIII)]] — já está na nota
+> > > **Fonte:** cofre `MATERIAS/P2 - Reforma Tributária.md:1110` · internet https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm (lido em 25/12/2026)
+>
+> > [!question]- 18/12 (mesma captura, sem hora registrada) · Direito Tributário · FGV (Analista Legislativo III (ALESC), 2024, #2887947) — custas judiciais são taxa e pedem lei
+> > De acordo com a Constituição Federal de 1988, é vedado aos entes federativos exigir ou aumentar tributo sem lei que o estabeleça.
+> >
+> > Nesse sentido, de acordo com a legislação e jurisprudência sobre o assunto, ofende o princípio da legalidade tributária
+> >
+> > (A) <mark style="background:rgba(163, 67, 31, 0.2)">a atualização monetária dos tributos, com base em critérios legais, por meio de decreto.</mark>
+> > (B) <mark style="background:#affad1">a majoração das custas judiciais por Resolução do Tribunal de Justiça.</mark>
+> > (C) a definição de alíquotas interestadual do ICMS por Resolução do Senado.
+> > (D) a fixação do vencimento da obrigação tributária por decreto.
+> > (E) a instituição de tributo por meio de medida provisória.
+> >
+> > **Marquei:** 🟥 A · **Gabarito:** 🟩 B
+> >
+> > > [!success] ✅ Resposta — B
+> > > Custas judiciais são <mark style="background:#fff88f">taxa</mark>: majorar por resolução do Tribunal ofende a legalidade.
+> > >
+> > > **(A)** descreve o que o CTN permite: atualizar a base pelo índice **não é** majoração.
+> > >
+> > > **(C)** a alíquota interestadual do ICMS é do Senado; **(D)** vencimento não está na reserva de lei; **(E)** MP pode instituir tributo que não peça lei complementar.
+> >
+> > > [!quote]- 📜 Texto literal — CTN
+> > > Art. 97. Sòmente a lei pode estabelecer:
+> > >
+> > > II - a majoração de tributos, ou sua redução, ressalvado o disposto nos arts. 21, 26, 39, 57 e 65;
+> > >
+> > > § 2º Não constitui majoração de tributo, para os fins do disposto no inciso II dêste artigo, a atualização do valor monetário da respectiva base de cálculo.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Direito Tributário#Legalidade: exceções e atualização monetária]] — já está na nota
+> > > **Fonte:** cofre `MATERIAS/P2 - Direito Tributário.md:366` · internet https://www.planalto.gov.br/ccivil_03/leis/l5172compilado.htm (lido em 25/12/2026)
 
 ### 17/12
 
@@ -726,7 +996,7 @@ tags:
 
 ### 14/12
 
-> [!calendar]- 📅 14/12/2026 (2 dúvidas · clique para expandir)
+> [!calendar]- 📅 14/12/2026 (6 dúvidas · clique para expandir)
 > > [!question]- 14/12 04:53 · Direito Tributário · Treino de ITCMD e IPVA (competência territorial) pela /revisao (estilo FGV, item ilustrativo, sem lastro de prova) — IPVA compete ao Estado do domicílio do proprietário (herdeira), não do falecido
 > > Marilda Ferraz é herdeira de seu pai, João Pedro, e lhe coube, após a partilha, uma casa no litoral da Bahia e o automóvel que estava neste local. O inventário extrajudicial tramitou em Belo Horizonte, onde Marilda é residente e domiciliada. Já seu pai morava em São Paulo, quando faleceu. Assinale a opção que indica os tributos devidos e em quais Estados.
 > >
@@ -780,6 +1050,131 @@ tags:
 > > > [!info] 🔗 Na matéria
 > > > [[P2 - Direito Tributário#Sigilo bancário e acesso do Fisco (LC 105/2001)]]
 > > > **Fonte:** `MATERIAS/P2 - Direito Tributário.md:4174` · LC 105/2001, art. 5º, § 1º · [[FGV 2022 - SEFAZ-AM - AFTE (Prova II)#Q44]]
+>
+> > [!question]- 14/12 (mesma captura, sem hora registrada) · Direito Tributário · FGV (Procurador (ALEAM), 2025, #3748121) — imposto indireto não é, por definição, regressivo
+> > Os impostos podem ser classificados de diferentes formas, conforme a natureza do fato gerador, os efeitos econômicos da incidência e a destinação das receitas. Sobre as classificações constitucionais e doutrinárias dos impostos no Sistema Tributário Nacional, analise as afirmativas a seguir:
+> >
+> > I. O Imposto de Importação (II) e o Imposto de Exportação (IE), de competência da União, são considerados impostos sobre o comércio exterior e possuem nítida função extrafiscal, podendo ser utilizados como instrumento de política econômica e cambial.
+> >
+> > II. O Imposto sobre a Propriedade Predial e Territorial Urbana (IPTU) e o Imposto sobre a Propriedade Territorial Rural (ITR) são exemplos de impostos diretos, incidentes sobre o patrimônio, cuja carga não é repassada a terceiros e que admitem, em certas hipóteses, progressividade em razão do valor do bem ou do cumprimento da função social da propriedade.
+> >
+> > III. O Imposto sobre Circulação de Mercadorias e Serviços (ICMS) e o Imposto sobre Produtos Industrializados (IPI) são impostos indiretos, incidentes sobre a produção e circulação, cuja carga tributária normalmente é transferida ao consumidor final, sendo, por isso, classificados como regressivos.
+> >
+> > IV. O Imposto de Renda (IR) é considerado imposto direto e progressivo, por recair sobre manifestações de riqueza individual e por adotar, em sua estrutura, alíquotas variáveis de acordo com a capacidade contributiva.
+> >
+> > V. O Imposto sobre Serviços de Qualquer Natureza (ISS) incide sobre serviços de comunicação, transporte intermunicipal e interestadual, e de natureza financeira, sendo considerado um imposto especial de caráter regulatório.
+> >
+> > Está correto o que se afirma em
+> >
+> > (A) I, II e III, apenas.
+> > (B) <mark style="background:#affad1">I, II e IV, apenas.</mark>
+> > (C) I, III e V, apenas.
+> > (D) II, IV e V, apenas.
+> > (E) <mark style="background:rgba(163, 67, 31, 0.2)">I, II, III e IV, apenas.</mark>
+> >
+> > **Marquei:** 🟥 E · **Gabarito:** 🟩 B
+> >
+> > > [!success] ✅ Resposta — B
+> > > **I, II e IV**. No **III**, o erro está no “por isso”: indireto se define pela <mark style="background:#fff88f">repercussão do encargo</mark>; regressivo é o **efeito** sobre a renda, que costuma acompanhar o indireto, mas não decorre da classificação. O **V** dá ao ISS o que é do ICMS (comunicação e transporte interestadual e intermunicipal).
+> > >
+> > > **(E)** inclui o III.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Direito Tributário#Classificações doutrinárias (o que a banca troca)]] — já está na nota
+> > > **Fonte:** cofre `MATERIAS/P2 - Direito Tributário.md:234`
+>
+> > [!question]- 14/12 (mesma captura, sem hora registrada) · Direito Tributário · FGV (Auditor de Controle Externo (TCE-PA), 2024, #3043341) — empréstimo compulsório para despesa extraordinária
+> > Em razão de uma grave crise na economia, o que gerou comprometimento na prestação de serviços de caráter essencial, prestados indiretamente pela União, mediante concessão, foram iniciados debates, no âmbito da Câmara dos Deputados, para a instituição de um empréstimo compulsório, cujas receitas seriam direcionadas ao referido serviço.
+> >
+> > Em relação à exigibilidade desse tributo, concluiu-se corretamente que
+> >
+> > (A) devem ser observados os princípios da anterioridade e da anterioridade nonagesimal, e o tributo deve ser instituído mediante lei ordinária.
+> > (B) <mark style="background:#affad1">não devem ser observados os princípios da anterioridade e da anterioridade nonagesimal, e o tributo deve ser instituído mediante lei complementar.</mark>
+> > (C) <mark style="background:rgba(163, 67, 31, 0.2)">deve ser observado o princípio da anterioridade, não o da anterioridade nonagesimal, e o tributo deve ser instituído mediante lei complementar.</mark>
+> > (D) deve ser observado o princípio da anterioridade, não o da anterioridade nonagesimal, e o tributo pode ser instituído mediante lei ordinária ou lei complementar.
+> > (E) somente não devem ser observados os princípios da anterioridade e da anterioridade nonagesimal se o tributo for instituído mediante emenda constitucional.
+> >
+> > **Marquei:** 🟥 C · **Gabarito:** 🟩 B
+> >
+> > > [!success] ✅ Resposta — B
+> > > O caso foi tratado como **despesa extraordinária** (CF, art. 148, I): sempre <mark style="background:#fff88f">lei complementar</mark> e **nenhuma** das duas anterioridades.
+> > >
+> > > **(C)** exige a anual, que só vale no inciso II (investimento público).
+> > >
+> > > **(A)** e **(D)** aceitam lei ordinária; **(E)** inventa emenda constitucional.
+> >
+> > > [!quote]- 📜 Texto literal — CF
+> > > Art. 148. A União, mediante lei complementar, poderá instituir empréstimos compulsórios:
+> > >
+> > > I - para atender a despesas extraordinárias, decorrentes de calamidade pública, de guerra externa ou sua iminência;
+> > >
+> > > II - no caso de investimento público de caráter urgente e de relevante interesse nacional, observado o disposto no art. 150, III, "b".
+> > >
+> > > § 1º A vedação do inciso III, b, não se aplica aos tributos previstos nos arts. 148, I, 153, I, II, IV e V; e 154, II; e a vedação do inciso III, c, não se aplica aos tributos previstos nos arts. 148, I, 153, I, II, III e V; e 154, II, nem à fixação da base de cálculo dos impostos previstos nos arts. 155, III, e 156, I. (Redação dada pela Emenda Constitucional nº 42, de 19.12.2003)
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Direito Tributário#Prazo de recolhimento, MP e empréstimo compulsório]] — já está na nota
+> > > **Fonte:** cofre `MATERIAS/P2 - Direito Tributário.md:1505` · internet https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm (lido em 25/12/2026)
+>
+> > [!question]- 14/12 (mesma captura, sem hora registrada) · Direito Tributário · FGV (Analista Tributário da Receita Federal do Brasil, 2023, #2346740) — empréstimo compulsório: a hipótese do CTN que a CF não recebeu
+> > A natureza jurídica dos empréstimos compulsórios suscitou, no passado, forte controvérsia doutrinária e jurisprudencial que chegou a envolver mudanças de posicionamento por parte do próprio Supremo Tribunal Federal.
+> >
+> > À luz da visão constitucional atual sobre os empréstimos compulsórios, assinale a afirmativa correta.
+> >
+> > (A) <mark style="background:#affad1">Os empréstimos compulsórios não podem ser instituídos com o fim de atender conjuntura que exija a absorção temporária de poder aquisitivo.</mark>
+> > (B) No caso de investimento público de caráter urgente e de relevante interesse nacional, o Presidente da República poderá criar o empréstimo compulsório por meio de Medida Provisória.
+> > (C) <mark style="background:rgba(163, 67, 31, 0.2)">No caso de investimento público de caráter urgente e de relevante interesse nacional, um empréstimo compulsório criado por lei publicada em dezembro de 2022 poderá ser exigido a partir de 1º de janeiro de 2023.</mark>
+> > (D) Os empréstimos compulsórios podem ser criados por lei ordinária.
+> > (E) Os empréstimos compulsórios podem ser instituídos pela União, pelos Estados, pelo Distrito Federal e pelos Municípios.
+> >
+> > **Marquei:** 🟥 C · **Gabarito:** 🟩 A
+> >
+> > > [!success] ✅ Resposta — A
+> > > A CF traz só duas hipóteses (art. 148, I e II). A <mark style="background:#fff88f">absorção temporária de poder aquisitivo</mark> do CTN, art. 15, III, **não foi recepcionada**.
+> > >
+> > > **(C)** libera a cobrança em janeiro de tributo criado em dezembro: no investimento público valem a anual **e** a nonagesimal.
+> > >
+> > > **(B)** e **(D)** exigem outro instrumento: é lei complementar. **(E)** é só da União.
+> >
+> > > [!quote]- 📜 Texto literal — CTN, CF
+> > > III - conjuntura que exija a absorção temporária de poder aquisitivo.
+> > >
+> > > Art. 148. A União, mediante lei complementar, poderá instituir empréstimos compulsórios:
+> > >
+> > > II - no caso de investimento público de caráter urgente e de relevante interesse nacional, observado o disposto no art. 150, III, "b".
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Direito Tributário#Arts. 9º a 15 do CTN diante da CF/88]] — já está na nota
+> > > **Fonte:** cofre `MATERIAS/P2 - Direito Tributário.md:1542` · internet https://www.planalto.gov.br/ccivil_03/leis/l5172compilado.htm, https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm (lido em 25/12/2026)
+>
+> > [!question]- 14/12 (mesma captura, sem hora registrada) · Direito Tributário · FGV (Juiz Federal (TRF 1ª Região), 2025, #3463218) — previdência fechada: sem lucro não quer dizer imune
+> > A entidade fechada de previdência privada ABC, cujo patrimônio é composto por valores provenientes de dotações próprias, contribuições de seus participantes e aportes do patrocinador, foi autuada pelo Fisco para a cobrança de Imposto de Renda Retido na Fonte (IRRF) e de Contribuição para o Financiamento da Seguridade Social (COFINS) sobre os rendimentos decorrentes de suas aplicações financeiras, assim como para a cobrança de Contribuição Social sobre o Lucro Líquido (CSLL) sobre os resultados do fundo fechado de previdência complementar.
+> >
+> > Irresignada, a entidade referida ajuizou ação anulatória visando à desconstituição dos lançamentos tributários realizados pelo Fisco.
+> >
+> > Tendo em vista o disposto na Constituição Federal de 1988 e o entendimento do Supremo Tribunal Federal sobre o tema, o juiz deverá julgar o pedido:
+> >
+> > (A) procedente em parte, para anular o lançamento tributário relativo ao IRRF e à CSLL, haja vista que o regime contábil peculiar das entidades fechadas de previdência social privada inviabiliza que elas obtenham lucro, renda ou proventos de qualquer natureza, a evidenciar a ilegitimidade das mencionadas exações;
+> > (B) <mark style="background:rgba(163, 67, 31, 0.2)">procedente, uma vez que as entidades fechadas de previdência privada não possuem finalidade lucrativa e são restritas a um grupo determinado de pessoas, razão pela qual estão abarcadas pela imunidade tributária conferida às instituições de assistência social sem fins lucrativos, nos termos da Súmula 730 do Supremo Tribunal Federal;</mark>
+> > (C) procedente, na medida em que as entidades fechadas de previdência social privada são proibidas por lei de obter lucro, submetendo-se a regime contábil particular, no qual se apuram superávits e déficits, motivo pelo qual não há que se falar em acréscimo patrimonial ou em faturamento, o que afasta a higidez das exações impugnadas;
+> > (D) procedente em parte, para anular o lançamento tributário relativo à COFINS, haja vista que os rendimentos oriundos das aplicações financeiras realizadas pelas entidades fechadas de previdência complementar não se enquadram no conceito de faturamento previsto no Art. 195, inciso I, alínea “b”, da Constituição Federal de 1988, por não decorrerem de atividades empresariais típicas das referidas entidades;
+> > (E) <mark style="background:#affad1">improcedente, porquanto a ausência de finalidade lucrativa das entidades fechadas de previdência privada não inviabiliza a obtenção de acréscimos patrimoniais e de resultados positivos, sendo certo, ainda, que os rendimentos auferidos em aplicações financeiras se enquadram como atividades empresariais típicas das aludidas entidades, a justificar a legitimidade das exações impugnadas.</mark>
+> >
+> > **Marquei:** 🟥 B · **Gabarito:** 🟩 E
+> >
+> > > [!success] ✅ Resposta — E
+> > > Entidade fechada **com contribuição dos participantes** <mark style="background:#fff88f">não é imune</mark> (Súmula 730). Não ter fim lucrativo não impede acréscimo patrimonial: IRRF e CSLL são devidos (STF, Tema 699), e a COFINS alcança as aplicações, que são atividade típica dela (Tema 1.280).
+> > >
+> > > **(B)** cita a súmula ao contrário: ela só dá imunidade quando **não há** contribuição dos beneficiários.
+> > >
+> > > **(A)**, **(C)** e **(D)** afastam ao menos um dos três tributos.
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > A súmula aparece com o número certo e o sentido trocado.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Direito Tributário#Limitações ao Poder de Tributar;]] — já está na nota
+> > > **Fonte:** cofre `MATERIAS/P2 - Direito Tributário.md:1200` · internet https://portal.stf.jus.br/jurisprudenciaRepercussao/tema.asp?num=699, https://portal.stf.jus.br/jurisprudenciaRepercussao/tema.asp?num=1280 (lido em 25/12/2026)
 
 ### 05/12
 
@@ -847,7 +1242,7 @@ tags:
 
 ### 02/12
 
-> [!calendar]- 📅 02/12/2026 (2 dúvidas · clique para expandir)
+> [!calendar]- 📅 02/12/2026 (3 dúvidas · clique para expandir)
 > > [!question]- 02/12 15:19 · Direito Tributário · Treino de sigilo bancário (LC 105/2001) pela /slot S3 (estilo FCC, item ilustrativo, sem lastro de prova) — quebra em qualquer fase; cadastro só a proteção ao crédito
 > > Julgue as afirmações sobre a LC 105/2001:
 > > I. Empresas de factoring obedecem às normas aplicáveis às instituições financeiras.
@@ -919,6 +1314,41 @@ tags:
 > > > **Fonte:** MATERIAS/P2 - Direito Tributário.md:2923 (art. 1º, § 1º, VI) e § 2º logo abaixo · LC 105/2001, Planalto
 > >
 > > **Prova anterior (07/12 · 24 provas absorvidas):** 🔶 Mesmo heading, outro ângulo — FGV 2022 SEFAZ-AM (Prova II) Q44 (gab. B, oficial), operações financeiras na LC 105 · [[FGV 2022 - SEFAZ-AM - AFTE (Prova II)#Q44]]
+>
+> > [!question]- 02/12 (mesma captura, sem hora registrada) · Direito Tributário · FCC (Analista Governamental (SEAD PI), 2024, #3233108) — cobrança do tributo e natureza jurídica (CTN, arts. 3º e 4º)
+> > Considere:
+> >
+> > I. Tributo consiste em toda prestação pecuniária compulsória, em moeda ou cujo valor nela se possa exprimir, que não constitua sanção de ato ilícito, instituída em lei, e cobrada mediante atividade administrativa vinculada ou discricionária.
+> >
+> > II. A natureza jurídica específica do tributo é determinada, dentre outras formas, pelo fato gerador da respectiva obrigação.
+> >
+> > III. É irrelevante para qualificar a natureza jurídica específica do tributo a destinação legal do produto da sua arrecadação.
+> >
+> > Segundo o Código Tributário Nacional, está correto o que consta em:
+> >
+> > (A) I e II, apenas.
+> > (B) I, II e III.
+> > (C) I e III, apenas.
+> > (D) <mark style="background:#affad1">III, apenas.</mark>
+> > (E) <mark style="background:rgba(163, 67, 31, 0.2)">II, apenas.</mark>
+> >
+> > **Marquei:** 🟥 E · **Gabarito:** 🟩 D
+> >
+> > > [!success] ✅ Resposta — D
+> > > Só o **III**. O tributo é cobrado por <mark style="background:#fff88f">atividade administrativa plenamente vinculada</mark>, então o **I** cai na palavra “discricionária”. No **II**, a natureza jurídica é dada **pelo fato gerador**, e não “dentre outras formas”.
+> > >
+> > > **(E)** aceita o II, que abriu uma lista onde o CTN deu um critério só.
+> >
+> > > [!quote]- 📜 Texto literal — CTN
+> > > Art. 3º Tributo é toda prestação pecuniária compulsória, em moeda ou cujo valor nela se possa exprimir, que não constitua sanção de ato ilícito, instituída em lei e cobrada mediante atividade administrativa plenamente vinculada.
+> > >
+> > > Art. 4º A natureza jurídica específica do tributo é determinada pelo fato gerador da respectiva obrigação, sendo irrelevantes para qualificá-la:
+> > >
+> > > II - a destinação legal do produto da sua arrecadação.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Direito Tributário#Conceito de Tributo;]] — já está na nota
+> > > **Fonte:** cofre `MATERIAS/P2 - Direito Tributário.md:89` · internet https://www.planalto.gov.br/ccivil_03/leis/l5172compilado.htm (lido em 25/12/2026)
 
 ### 29/11
 

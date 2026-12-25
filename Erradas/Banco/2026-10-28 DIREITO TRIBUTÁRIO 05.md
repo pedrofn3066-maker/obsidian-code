@@ -20,7 +20,7 @@ nivel: ""
 lote: ""
 situacao: acertou o heading depois
 volta_em: 
-erros_heading: 3
+erros_heading: 4
 ---
 # ITCMD: o Estado não pode chamar de doação a compra e venda inadimplida (art. 110 do CTN)
 

@@ -1,33 +1,33 @@
 ---
 tipo: erro-banco
 data: 2026-12-17
-hora: "11:22"
+hora: ""
 materia: "MICRO E FINANÇAS PÚBLICAS"
 caderno: "[[ERRO MICRO E FINANÇAS PÚBLICAS]]"
-origem: slot
-banca: ""
-id_tec: ""
-tema: "benefício que vaza para o vizinho pede transferência condicionada"
-marquei: "C"
-gab: "E"
-heading: "[[P2 - Finanças Públicas#Federalismo fiscal e repartição de competências]]"
-nota: "P2 - Finanças Públicas"
-secao: "Federalismo fiscal e repartição de competências"
-conceito: "transferências condicionadas corrigem spillovers; livres corrigem desequilíbrios verticais e horizontais"
-conf: "?"
+origem: tec
+banca: "FGV"
+id_tec: "3175222"
+tema: "vários mercados interligados: equilíbrio geral"
+marquei: "D"
+gab: "C"
+heading: "[[P1 - Micro e Finanças Públicas#- Eficiência econômica;]]"
+nota: "P1 - Micro e Finanças Públicas"
+secao: "- Eficiência econômica;"
+conceito: "Equilíbrio geral: medida que afeta vários mercados interligados se analisa pela teoria microeconômica do equilíbrio ger…"
+conf: ""
 causa: "não sabia"
-nivel: "intermediário"
-lote: "P4"
-situacao: acertou depois
-volta_em: 2026-12-21
-erros_heading: 4
+nivel: ""
+lote: "TEC2"
+situacao: ainda errando
+volta_em: 2026-12-18
+erros_heading: 1
 ---
-# benefício que vaza para o vizinho pede transferência condicionada
+# vários mercados interligados: equilíbrio geral
 
-Errei em 17/12/2026 às 11:22 · marquei C, gabarito E.
+Errei em 17/12/2026 · marquei D, gabarito C.
 
-Fonte: Treino de transferências intergovernamentais pela /slot S4 (estilo FGV, item ilustrativo, sem lastro de prova)
+Fonte: FGV (Estagiário - Pós-Graduação (TCE RJ), 2024, #3175222)
 
-Na matéria: [[P2 - Finanças Públicas#Federalismo fiscal e repartição de competências]]
+Na matéria: [[P1 - Micro e Finanças Públicas#- Eficiência econômica;]]
 
 Entrada completa (enunciado e explicação): [[ERRO MICRO E FINANÇAS PÚBLICAS]], bloco de 17/12/2026.

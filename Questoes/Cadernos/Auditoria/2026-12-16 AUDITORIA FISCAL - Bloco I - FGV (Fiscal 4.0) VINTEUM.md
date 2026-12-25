@@ -335,6 +335,9 @@ As afirmativas são, na ordem apresentada, respectivamente,
 
 Gabarito: **E**
 
+> [!warning] Vigência: fora do sorteio
+> ⛔ (FGV 2021): gabarito E (último item falso) contraria a norma → pela NBC TA 200 (R1), item 11, os objetivos são a segurança razoável e o relatório, então o item é verdadeiro e a resposta seria D, a que o Pedro marcou. O professor do TEC também defende D. Fonte: https://www1.cfc.org.br/sisweb/SRE/docs/NBCTA200(R1).pdf
+
 > [!quote]- Comentário do TEC
 > Questão exige do candidato conhecimento sobre a auditoria externa. Sendo assim, vamos analisar cada um dos itens com a finalidade de identificar se são verdadeiros ou falsos.
 >

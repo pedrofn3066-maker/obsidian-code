@@ -20,7 +20,7 @@ nivel: "avançado"
 lote: "P1"
 situacao: acertou depois
 volta_em: 2026-11-29
-erros_heading: 2
+erros_heading: 3
 ---
 # dividendos reduzem o PL mas nunca são despesa
 

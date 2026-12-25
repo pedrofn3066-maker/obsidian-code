@@ -13,13 +13,13 @@ gab: "B"
 heading: "[[P2 - Legislação Tributária Federal#IRPJ: fato gerador, período de apuração e eventos especiais (RIR/2018, arts. 209, 210, 217 e 232)]]"
 nota: "P2 - Legislação Tributária Federal"
 secao: "IRPJ: fato gerador, período de apuração e eventos especiais (RIR/2018, arts. 209, 210, 217 e 232)"
-conceito: ""
+conceito: "A apuração do IRPJ é trimestral nos três regimes; só o lucro real pode optar pela anual, com estimativa mensal sobre a…"
 conf: ""
-causa: ""
+causa: "não sabia"
 nivel: ""
-lote: ""
-situacao: sem retreino
-volta_em: 
+lote: "TEC1"
+situacao: ainda errando
+volta_em: 2026-12-25
 erros_heading: 1
 ---
 # lucro real pode ser trimestral ou anual

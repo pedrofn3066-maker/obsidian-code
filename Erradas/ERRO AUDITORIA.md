@@ -64,7 +64,7 @@ tags:
 
 ### 23/12
 
-> [!calendar]- 📅 23/12/2026 (1 dúvida · clique para expandir)
+> [!calendar]- 📅 23/12/2026 (2 dúvidas · clique para expandir)
 > > [!question]- 23/12 23:24 · Auditoria · Treino de Guia Prático da EFD pela /slot S3 (estilo FGV, item ilustrativo, sem lastro de prova) — 0150 lista só os participantes com documento escriturado, não todos os clientes e fornecedores
 > > Sobre a EFD-ICMS/IPI, analise as afirmativas a seguir.
 > > I. O Bloco H destina-se ao inventário físico.
@@ -89,6 +89,33 @@ tags:
 > > > [!info] 🔗 Na matéria
 > > > [[P1 - Auditoria#2.1 Guia Prático da EFD-ICMS/IPI — Estrutura de Blocos e Registros]]
 > > > **Fonte:** questão resolvida FCC 2026 SEFAZ-MT, Q52 (gabarito preliminar) · cofre MATERIAS/P1 - Auditoria.md:3219 (o Guia Prático não foi conferido)
+>
+> > [!question]- 23/12 (mesma captura, sem hora registrada) · Auditoria · FGV (Analista Legislativo (CAM DEP), 2024, #2849368) — nome certo: revisão de qualidade do trabalho
+> > Nos termos da NBCA TA 220 (R3), a avaliação objetiva dos julgamentos significativos feitos pela equipe de trabalho e das conclusões obtidas sobre eles, realizada pelo sócio, ou por outro indivíduo dentro da firma ou por indivíduo externo, é denominada
+> >
+> > (A) supervisão da auditoria.
+> > (B) <mark style="background:#affad1">revisão de qualidade de trabalho.</mark>
+> > (C) <mark style="background:rgba(163, 67, 31, 0.2)">avaliação da qualidade da auditoria.</mark>
+> > (D) controle de qualidade do trabalho de auditoria.
+> > (E) requisitos de qualidade do trabalho de auditoria.
+> >
+> > **Marquei:** 🟥 C · **Gabarito:** 🟩 B
+> >
+> > > [!success] ✅ Resposta — B
+> > > Avaliação objetiva dos julgamentos significativos da equipe e das conclusões: <mark style="background:#fff88f">revisão de qualidade do trabalho</mark>.
+> > >
+> > > **(C)** é um nome parecido que a norma não define.
+> > >
+> > > **(D)** “controle de qualidade” é a linguagem da versão anterior; a R3 fala em **gestão** de qualidade.
+> >
+> > > [!quote]- 📜 Texto literal — NBC TA 220 (R3)
+> > > (b) Revisão de qualidade do trabalho – Uma avaliação objetiva dos julgamentos significativos feitos pela equipe de trabalho e das conclusões obtidas sobre eles, realizada pelo revisor da qualidade do trabalho e concluída na data, ou antes da data, do relatório do trabalho.
+> > >
+> > > (c) Revisor da qualidade do trabalho – O sócio, outro indivíduo dentro da firma ou indivíduo externo, nomeado pela firma para realizar a revisão de qualidade do trabalho.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P1 - Auditoria#Normas Profissionais do Auditor Independente;]] — regra ainda não está escrita nesse heading
+> > > **Fonte:** internet https://www.ibet.com.br/wp-content/uploads/2022/03/NBCTA220-R3.pdf (lido em 25/12/2026)
 
 ### 22/12
 
@@ -765,7 +792,7 @@ tags:
 
 ### 16/12
 
-> [!calendar]- 📅 16/12/2026 (1 dúvida · clique para expandir)
+> [!calendar]- 📅 16/12/2026 (4 dúvidas · clique para expandir)
 > > [!question]- 16/12 14:20 · Auditoria · Treino de Auditoria Fiscal: recomposição do caixa pela /slot S4 (estilo FGV, item ilustrativo, sem lastro de prova) — omissão mínima é o maior saldo credor, não a soma
 > > Na recomposição do Caixa de uma empresa, o auditor fiscal apurou os seguintes saldos: dia 5, credor de R$ 4.000; dia 12, devedor de R$ 1.000; dia 20, credor de R$ 9.000. A receita omitida no período corresponde, no mínimo, a
 > >
@@ -797,6 +824,97 @@ tags:
 > > > [!info] 🔗 Na matéria
 > > > [[P1 - Auditoria#5. Recomposição do Fluxo de Caixa, Suprimentos sem Origem e LC 105/2001]]
 > > > **Fonte:** `MATERIAS/P1 - Auditoria.md:3322`
+>
+> > [!question]- 16/12 (mesma captura, sem hora registrada) · Auditoria · FGV (Auditor Fiscal Tributário (Pref Paulínia), 2021, #1916576) — o auditor lê a NBC TA inteira
+> > Com relação à condução da auditoria em conformidade com as normas Brasileiras de Contabilidade de Auditoria Independente de Informação Contábil (NBCs TA), analise as afirmativas a seguir e assinale (V) para a verdadeira e (F) para a falsa.
+> >
+> > ( ) O auditor deve observar todas as NBCs TA relevantes para a auditoria, ou seja, todas as NBCs TA que estão em vigor e onde as circunstâncias tratadas existem na situação específica.
+> >
+> > ( ) O auditor deve entender o texto inteiro de cada NBC TA, inclusive sua aplicação e outros materiais explicativos para entender os seus objetivos e aplicar as suas exigências adequadamente.
+> >
+> > ( ) O auditor não deve declarar conformidade com as normas de auditoria em seu relatório, a menos que ele tenha cumprido com as exigências de todas as NBCS TA relevantes para a auditoria.
+> >
+> > As afirmativas são, na ordem apresentada, respectivamente,
+> >
+> > (A) <mark style="background:#affad1">V – V – V.</mark>
+> > (B) V – V – F.
+> > (C) <mark style="background:rgba(163, 67, 31, 0.2)">V – F – V.</mark>
+> > (D) F – V – V.
+> > (E) V – F – F
+> >
+> > **Marquei:** 🟥 C · **Gabarito:** 🟩 A
+> >
+> > > [!success] ✅ Resposta — A
+> > > As três são verdadeiras. A segunda é o item 19: entender <mark style="background:#fff88f">o texto inteiro</mark>, inclusive o material explicativo.
+> > >
+> > > **(C)** achou exagero no “texto inteiro”, que é a letra da norma.
+> >
+> > > [!quote]- 📜 Texto literal — NBC TA 200 (R1)
+> > > 18. O auditor deve observar todas as NBCs TA relevantes para a auditoria. Uma NBC TA é relevante para a auditoria quando ela está em vigor e as circunstâncias tratadas nela existem na situação específica
+> > >
+> > > 19. O auditor deve entender o texto inteiro de cada NBC TA, inclusive sua aplicação e outros materiais explicativos para entender os seus objetivos e aplicar as suas exigências adequadamente.
+> > >
+> > > 20. O auditor não deve declarar conformidade com as normas de auditoria (brasileiras e internacionais) no seu relatório, a menos que ele tenha cumprido com as exigências desta Norma e de todas as demais NBCs TA relevantes para a auditoria.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P1 - Auditoria#Normas Profissionais do Auditor Independente;]] — regra ainda não está escrita nesse heading
+> > > **Fonte:** internet https://www1.cfc.org.br/sisweb/SRE/docs/NBCTA200(R1).pdf (lido em 25/12/2026)
+>
+> > [!question]- 16/12 (mesma captura, sem hora registrada) · Auditoria · FGV (Consultor Legislativo (CM Fortaleza), 2024, #2888313) — integridade × objetividade
+> > De acordo com a NBC TA Estrutura Conceitual - Estrutura Conceitual para Trabalhos de Asseguração, o controle de qualidade em firmas que executam trabalhos de asseguração, e a conformidade com os princípios éticos, é amplamente reconhecido como sendo de interesse público e parte integrante dos trabalhos de asseguração de alta qualidade.
+> >
+> > Deste modo, os membros da equipe e o revisor de controle de qualidade devem seguir, entre outros, o princípio ético da integridade, o qual requer que eles
+> >
+> > (A) ajam de forma diligente e de acordo com os padrões técnicos e profissionais aplicáveis.
+> > (B) <mark style="background:#affad1">sejam diretos e honestos em todos os relacionamentos profissionais e comerciais.</mark>
+> > (C) <mark style="background:rgba(163, 67, 31, 0.2)">não realizem uma atividade profissional se uma circunstância ou relação influenciar, de forma indevida, o seu julgamento com relação a essa atividade.</mark>
+> > (D) não comprometam seu julgamento profissional ou comercial devido a comportamento tendencioso, a conflito de interesses ou a influência indevida de outros.
+> > (E) mantenham conhecimento profissional e habilidade no nível necessário para assegurar que o cliente receba serviço profissional competente, com base em padrões técnicos e profissionais atuais e legislação relevante.
+> >
+> > **Marquei:** 🟥 C · **Gabarito:** 🟩 B
+> >
+> > > [!success] ✅ Resposta — B
+> > > Integridade é <mark style="background:#fff88f">ser direto e honesto</mark> em todos os relacionamentos profissionais e comerciais.
+> > >
+> > > **(C)** descreve a **objetividade**: recusar atividade quando algo influencia o julgamento.
+> > >
+> > > **(D)** também é objetividade; **(A)** e **(E)** são competência e zelo.
+> >
+> > > [!quote]- 📜 Texto literal — NBC PG 100 (R1)
+> > > R111.1 O profissional da contabilidade deve cumprir com o princípio da integridade que requer que ele seja direto e honesto em todos os relacionamentos profissionais e comerciais.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P1 - Auditoria#Normas Profissionais do Auditor Independente;]] — regra ainda não está escrita nesse heading
+> > > **Fonte:** internet https://www1.cfc.org.br/sisweb/SRE/docs/NBCPG100(R1).pdf (lido em 25/12/2026)
+>
+> > [!question]- 16/12 (mesma captura, sem hora registrada) · Auditoria · FGV (Analista Legislativo (CAM DEP), 2023, #2709695) — relação amorosa com gestor da auditada
+> > Durante a realização dos trabalhos de auditoria, o auditor independente José se apaixonou por Maria, que ocupava cargo de gestão na empresa auditada, e com ela iniciou um relacionamento amoroso.
+> >
+> > Para não prejudicar Maria em seu emprego, e por influência dela, José deixou de incluir evidências que poderiam subsidiar a emissão de opinião adversa.
+> >
+> > Considerando a situação hipotética narrada e os princípios fundamentais de ética profissional aplicáveis aos auditores independentes, é correto afirmar que José não observou o princípio da(o)
+> >
+> > (A) <mark style="background:#affad1">objetividade.</mark>
+> > (B) <mark style="background:rgba(163, 67, 31, 0.2)">integridade.</mark>
+> > (C) zelo profissional.
+> > (D) confidencialidade.
+> > (E) eficiência.
+> >
+> > **Marquei:** 🟥 B · **Gabarito:** 🟩 A
+> >
+> > > [!success] ✅ Resposta — A
+> > > O julgamento foi comprometido por <mark style="background:#fff88f">influência de outra pessoa e conflito de interesses</mark>: objetividade.
+> > >
+> > > **(B)** parece caber, porque houve omissão; mas o que o enunciado destaca é a **influência** sobre o julgamento.
+> > >
+> > > 🔁 Desde a prova: a Revisão NBC 24 mudou a redação do R112.1. O gabarito se mantém.
+> >
+> > > [!quote]- 📜 Texto literal — NBC PG 100 (R1)
+> > > R112.1 O profissional da contabilidade deve cumprir com o princípio da objetividade que requer que ele exerça seu julgamento profissional ou comercial sem estar comprometido por: (a) comportamento tendencioso; (b) conflito de interesses; ou (c) influência indevida ou confiança indevida, em pessoas, organizações, tecnologia ou outros fatores.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P1 - Auditoria#Normas Profissionais do Auditor Independente;]] — regra ainda não está escrita nesse heading
+> > > **Fonte:** internet https://www1.cfc.org.br/sisweb/SRE/docs/NBCPG100(R1).pdf (lido em 25/12/2026)
 
 ### 13/12
 

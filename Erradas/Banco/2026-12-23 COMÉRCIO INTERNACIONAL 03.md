@@ -1,33 +1,33 @@
 ---
 tipo: erro-banco
 data: 2026-12-23
-hora: "22:21"
+hora: ""
 materia: "COMÉRCIO INTERNACIONAL"
 caderno: "[[ERRO COMÉRCIO INTERNACIONAL]]"
-origem: revisao
-banca: ""
-id_tec: ""
-tema: "acesso direto ao TPR só por acordo expresso; sozinho, só o TAH"
-marquei: "A"
-gab: "E"
-heading: "[[P2 - Comércio Internacional#Mercosul: solução de controvérsias — evolução, escolha de foro e fases do Protocolo de Olivos (negociações diretas, GMC, TAH e TPR)]]"
+origem: tec
+banca: "CEBRASPE"
+id_tec: "1935502"
+tema: "medida compensatória é faculdade"
+marquei: "B"
+gab: "A"
+heading: "[[P2 - Comércio Internacional#Práticas desleais × medidas de defesa comercial: seletividade, facultatividade e vedação de dupla neutralização (GATT, art. VI; Decreto 10.839/2021, art. 2º, § 2º)]]"
 nota: "P2 - Comércio Internacional"
-secao: "Mercosul: solução de controvérsias — evolução, escolha de foro e fases do Protocolo de Olivos (negociações diretas, GMC, TAH e TPR)"
-conceito: "Acesso direto ao TPR exige acordo expresso, após negociações diretas"
-conf: ""
-causa: "desatenção"
-nivel: "iniciante"
-lote: "R3"
+secao: "Práticas desleais × medidas de defesa comercial: seletividade, facultatividade e vedação de dupla neutralização (GATT, art. VI; Decreto 10.839/2021, art. 2º, § 2º)"
+conceito: "aplicar a medida de defesa comercial é facultativo (decisão discricionária), mesmo com os requisitos provados"
+conf: "?"
+causa: "chute"
+nivel: "intermediário"
+lote: "P1"
 situacao: ainda errando
 volta_em: 2026-12-24
-erros_heading: 8
+erros_heading: 2
 ---
-# acesso direto ao TPR só por acordo expresso; sozinho, só o TAH
+# medida compensatória é faculdade
 
-Errei em 23/12/2026 às 22:21 · marquei A, gabarito E.
+Errei em 23/12/2026 · marquei B, gabarito A.
 
-Fonte: Treino de Protocolo de Olivos pela /revisao (estilo FGV, item ilustrativo, sem lastro de prova)
+Fonte: CEBRASPE (Profissional Petrobras de Nível Superior (PETROBRAS), 2022, #1935502)
 
-Na matéria: [[P2 - Comércio Internacional#Mercosul: solução de controvérsias — evolução, escolha de foro e fases do Protocolo de Olivos (negociações diretas, GMC, TAH e TPR)]]
+Na matéria: [[P2 - Comércio Internacional#Práticas desleais × medidas de defesa comercial: seletividade, facultatividade e vedação de dupla neutralização (GATT, art. VI; Decreto 10.839/2021, art. 2º, § 2º)]]
 
 Entrada completa (enunciado e explicação): [[ERRO COMÉRCIO INTERNACIONAL]], bloco de 23/12/2026.

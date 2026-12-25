@@ -20,7 +20,7 @@ nivel: "intermediário"
 lote: "R1"
 situacao: acertou depois
 volta_em: 2026-12-19
-erros_heading: 2
+erros_heading: 4
 ---
 # lei nova que proíbe a situação é caducidade, não revogação
 

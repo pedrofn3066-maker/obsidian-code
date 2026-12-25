@@ -1,6 +1,6 @@
 # Erros · Micro e Finanças Públicas
 
-Gerado por `python3 PY/learnkit-erros.py` em 24/12/2026: erros ainda errando, sem retreino do `Erradas/Banco`. **Não edite à mão**: regerar sobrescreve (as linhas de id do LearnKit são mantidas). As letras (A)–(E) são as da questão original, para a explicação fazer sentido mesmo com as alternativas embaralhadas.
+Gerado por `python3 PY/learnkit-erros.py` em 25/12/2026: erros ainda errando, sem retreino do `Erradas/Banco`. **Não edite à mão**: regerar sobrescreve (as linhas de id do LearnKit são mantidas). As letras (A)–(E) são as da questão original, para a explicação fazer sentido mesmo com as alternativas embaralhadas.
 
 T | 04/11 22:57 · categoria econômica avalia poupança, investimento e rigidez; participação na renda é o grau agregado |
 MCQ | A análise dos gastos por **categoria econômica** permite avaliar |
@@ -74,15 +74,14 @@ O | (D) a agregada, que mede a eficácia de cada gasto. |
 O | (E) por função, que separa despesas correntes e de capital. |
 I | Você marcou A; gabarito B. Causa: chute. Quem mostra **poupança, investimento e rigidez** é a classificação por categoria econômica, porque separa despesas **correntes** (custeio) das **de capital** (investimento, amortização). A **agregada** (A) dá a visão macro por esfera e a participação na renda, sem avaliar a eficácia do gasto; não mede capacidade de poupar. Fonte: `MATERIAS/P2 - Finanças Públicas.md:228`. [[P2 - Finanças Públicas#Despesa pública: classificação e estágios]] |
 
-^learnkit-643015377
-T | 17/12 11:22 · imóvel próprio custa o aluguel que se deixa de receber |
-MCQ | Uma empresa usa galpão próprio, que poderia alugar por R$ 8.000 mensais. No ano passado, gastou R$ 30.000 em uma reforma sem valor de revenda. Hoje, a operação no galpão gera receita de R$ 26.000 e custos explícitos de R$ 20.000 por mês. Do ponto de vista econômico, a empresa deve |
-A | (C) alugar o galpão, pois o lucro econômico da operação é de −R$ 2.000 mensais. |
-O | (A) manter a operação, pois o lucro econômico é de R$ 6.000 mensais. |
-O | (B) manter a operação até recuperar os R$ 30.000 da reforma. |
-O | (D) alugar o galpão, pois a reforma elevou o custo mensal da operação. |
-O | (E) manter a operação, pois o galpão próprio não representa custo. |
-I | Você marcou E; gabarito C. Causa: não sabia. Usar o galpão custa o aluguel de que a empresa abre mão: R$ 8.000. Lucro econômico: 26.000 − 20.000 − 8.000 = −2.000. Operando, sobram 6.000; alugando, entram 8.000. A reforma já foi gasta e não volta: fica fora da conta. **(E)** é a visão do contador, que só registra desembolso. Fonte: `MATERIAS/P1 - Micro e Finanças Públicas.md:885`. [[P1 - Micro e Finanças Públicas#Custos]] |
+T | 17/12 · vários mercados interligados: equilíbrio geral |
+MCQ | A Economia Brasileira atravessa um importante momento de implementação de um novo modelo tributário que exigirá mudanças cujos impostos precisarão ser avaliados cuidadosamente pois afetarão a economia como um todo. As interações entre diferentes mercados e setores deverão ser cautelosamente analisadas nesse processo. Para apoiar essas avaliações é preciso um profundo conhecimento da Teoria |
+A | (C) Microeconômica de Equilíbrio Geral. |
+O | (A) de Estatística Inferencial. |
+O | (B) de Estatística Descritiva. |
+O | (D) Macroeconômica de Equilíbrio Parcial. |
+O | (E) dos Jogos. |
+I | Você marcou D; gabarito C. Causa: não sabia. Mudança que afeta muitos mercados ao mesmo tempo pede equilíbrio geral, que é tema da **Microeconomia**. **(D)** o equilíbrio parcial isola **um** mercado, e também é da Micro, não da Macro. Fonte: cofre `MATERIAS/P1 - Micro e Finanças Públicas.md:1415`. [[P1 - Micro e Finanças Públicas#- Eficiência econômica;]] |
 
 ^learnkit-885479675
 T | 17/12 11:22 · o que cai é o custo médio, não o custo total |
@@ -103,3 +102,13 @@ O | (B) o bem seja financiado por transferências livres. |
 O | (C) haja economias de escala na provisão. |
 O | (E) os contribuintes não possam mudar de localidade. |
 I | Você marcou B; gabarito D. Causa: não sabia. O governo local ganha porque ajusta a oferta ao gosto local. Essa vantagem só é garantida se o central não tiver um trunfo: produzir mais barato em grande escala ou cuidar do benefício que vaza para o vizinho. **(B)** a forma de financiamento não é condição do teorema. Fonte: `MATERIAS/P2 - Finanças Públicas.md:220`. [[P2 - Finanças Públicas#Federalismo fiscal e repartição de competências]] |
+
+^learnkit-643015377
+T | 17/12 11:22 · imóvel próprio custa o aluguel que se deixa de receber |
+MCQ | Uma empresa usa galpão próprio, que poderia alugar por R$ 8.000 mensais. No ano passado, gastou R$ 30.000 em uma reforma sem valor de revenda. Hoje, a operação no galpão gera receita de R$ 26.000 e custos explícitos de R$ 20.000 por mês. Do ponto de vista econômico, a empresa deve |
+A | (C) alugar o galpão, pois o lucro econômico da operação é de −R$ 2.000 mensais. |
+O | (A) manter a operação, pois o lucro econômico é de R$ 6.000 mensais. |
+O | (B) manter a operação até recuperar os R$ 30.000 da reforma. |
+O | (D) alugar o galpão, pois a reforma elevou o custo mensal da operação. |
+O | (E) manter a operação, pois o galpão próprio não representa custo. |
+I | Você marcou E; gabarito C. Causa: não sabia. Usar o galpão custa o aluguel de que a empresa abre mão: R$ 8.000. Lucro econômico: 26.000 − 20.000 − 8.000 = −2.000. Operando, sobram 6.000; alugando, entram 8.000. A reforma já foi gasta e não volta: fica fora da conta. **(E)** é a visão do contador, que só registra desembolso. Fonte: `MATERIAS/P1 - Micro e Finanças Públicas.md:885`. [[P1 - Micro e Finanças Públicas#Custos]] |

@@ -20,7 +20,7 @@ nivel: "iniciante"
 lote: "1"
 situacao: acertou depois
 volta_em: 2026-11-19
-erros_heading: 1
+erros_heading: 2
 ---
 # arrecadação vinculada não é fato gerador vinculado
 

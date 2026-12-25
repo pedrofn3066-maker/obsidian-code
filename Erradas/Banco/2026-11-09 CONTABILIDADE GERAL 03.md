@@ -20,7 +20,7 @@ nivel: "iniciante"
 lote: "F4"
 situacao: dominado
 volta_em: 2026-12-27
-erros_heading: 5
+erros_heading: 6
 ---
 # transferir lucro para reserva estatutária não altera o total do PL (certeza e errou, 3ª vez hoje)
 

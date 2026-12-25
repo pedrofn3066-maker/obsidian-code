@@ -1,33 +1,33 @@
 ---
 tipo: erro-banco
 data: 2026-12-14
-hora: "16:09"
+hora: ""
 materia: "DIREITO TRIBUTÁRIO"
 caderno: "[[ERRO DIREITO TRIBUTÁRIO]]"
-origem: slot
-banca: ""
-id_tec: ""
-tema: "aquisição de ações próprias por companhia aberta não é operação financeira do art. 5º; arrendamento mercantil é"
-marquei: "A"
+origem: tec
+banca: "FGV"
+id_tec: "3043341"
+tema: "empréstimo compulsório para despesa extraordinária"
+marquei: "C"
 gab: "B"
-heading: "[[P2 - Direito Tributário#Sigilo bancário e acesso do Fisco (LC 105/2001)]]"
+heading: "[[P2 - Direito Tributário#Prazo de recolhimento, MP e empréstimo compulsório]]"
 nota: "P2 - Direito Tributário"
-secao: "Sigilo bancário e acesso do Fisco (LC 105/2001)"
-conceito: "operações financeiras do informe do art. 5º: aquisição de ações próprias por companhia aberta não está no rol"
-conf: "?"
-causa: "chute"
-nivel: "iniciante"
-lote: "P3"
-situacao: acertou depois
-volta_em: 2026-12-21
-erros_heading: 7
+secao: "Prazo de recolhimento, MP e empréstimo compulsório"
+conceito: "Empréstimo compulsório é sempre lei complementar da União; na despesa extraordinária (calamidade pública, guerra extern…"
+conf: ""
+causa: "não sabia"
+nivel: ""
+lote: "TEC1"
+situacao: ainda errando
+volta_em: 2026-12-15
+erros_heading: 1
 ---
-# aquisição de ações próprias por companhia aberta não é operação financeira do art. 5º; arrendamento mercantil é
+# empréstimo compulsório para despesa extraordinária
 
-Errei em 14/12/2026 às 16:09 · marquei A, gabarito B.
+Errei em 14/12/2026 · marquei C, gabarito B.
 
-Fonte: Treino de LC 105: operações financeiras do art. 5º pela /slot S3 (estilo FGV, item ilustrativo, sem lastro de prova)
+Fonte: FGV (Auditor de Controle Externo (TCE-PA), 2024, #3043341)
 
-Na matéria: [[P2 - Direito Tributário#Sigilo bancário e acesso do Fisco (LC 105/2001)]]
+Na matéria: [[P2 - Direito Tributário#Prazo de recolhimento, MP e empréstimo compulsório]]
 
 Entrada completa (enunciado e explicação): [[ERRO DIREITO TRIBUTÁRIO]], bloco de 14/12/2026.

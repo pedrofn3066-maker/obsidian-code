@@ -23,3 +23,7 @@ Extraídos do caderno 108123835 pela `/absorver-caderno` em 23/12/2026, no turno
 **Ressalva do ponto 5:** a FGV deu como certa a retroatividade da lei mais benéfica. Pela nota, o art. 106, II, alcança a penalidade, não o tributo (art. 144). Não generalize o gabarito para "lei mais benéfica reduz imposto".
 
 **Padrão da FGV neste caderno:** dá a um instituto o efeito do vizinho (lei interpretativa × benigna, imposto × multa) e cobra a lacuna da lei (vigência das práticas reiteradas).
+
+## Vigência
+Conferida em 25/12/2026 só nas erradas Q1, Q3, Q9, Q10 e Q14: CTN, arts. 97, 103, 106, 111 e 113; CF, art. 153, § 1º; Lei 9.393/1996, art. 10.
+- 🔁 #2295728 (FGV 2023): ADA obrigatório para reduzir o ITR (Lei 6.938/1981, art. 17-O, § 1º) → revogado pela Lei 14.932/2024; gabarito mantido. Fonte: https://www.planalto.gov.br/ccivil_03/leis/l6938.htm

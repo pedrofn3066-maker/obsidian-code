@@ -13,13 +13,13 @@ gab: "E"
 heading: "[[P2 - Direito Tributário#Imposto, competências especiais e a não afetação]]"
 nota: "P2 - Direito Tributário"
 secao: "Imposto, competências especiais e a não afetação"
-conceito: ""
+conceito: "É vedado vincular receita de impostos a órgão, fundo ou despesa (CF, art. 167, IV); exceções: repartição, saúde, ensino…"
 conf: ""
-causa: ""
+causa: "não sabia"
 nivel: ""
-lote: ""
-situacao: sem retreino
-volta_em: 
+lote: "TEC1"
+situacao: ainda errando
+volta_em: 2026-12-22
 erros_heading: 1
 ---
 # Não afetação da receita de impostos

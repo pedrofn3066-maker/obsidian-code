@@ -13,13 +13,13 @@ gab: "C"
 heading: "[[P2 - Legislação Tributária Federal#IRPJ: lucro real anual — estimativas mensais e balancetes de suspensão ou redução (RIR/2018, arts. 208, 218 a 222 e 227)]]"
 nota: "P2 - Legislação Tributária Federal"
 secao: "IRPJ: lucro real anual — estimativas mensais e balancetes de suspensão ou redução (RIR/2018, arts. 208, 218 a 222 e 227)"
-conceito: ""
+conceito: "A estimativa de janeiro pode ser suspensa ou reduzida com balancete do próprio período; prejuízo fiscal apurado desde j…"
 conf: ""
-causa: ""
+causa: "não sabia"
 nivel: ""
-lote: ""
-situacao: sem retreino
-volta_em: 
+lote: "TEC1"
+situacao: ainda errando
+volta_em: 2026-12-25
 erros_heading: 3
 ---
 # suspensão da estimativa de janeiro (pedia a incorreta)

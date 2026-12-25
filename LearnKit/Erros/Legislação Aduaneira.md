@@ -1,6 +1,6 @@
 # Erros · Legislação Aduaneira
 
-Gerado por `python3 PY/learnkit-erros.py` em 24/12/2026: erros ainda errando, sem retreino do `Erradas/Banco`. **Não edite à mão**: regerar sobrescreve (as linhas de id do LearnKit são mantidas). As letras (A)–(E) são as da questão original, para a explicação fazer sentido mesmo com as alternativas embaralhadas.
+Gerado por `python3 PY/learnkit-erros.py` em 25/12/2026: erros ainda errando, sem retreino do `Erradas/Banco`. **Não edite à mão**: regerar sobrescreve (as linhas de id do LearnKit são mantidas). As letras (A)–(E) são as da questão original, para a explicação fazer sentido mesmo com as alternativas embaralhadas.
 
 ^learnkit-738361756
 T | 08/12 10:25 · porto: terrestre ou aquática, contínua ou descontínua; aeroporto: só terrestre |
@@ -172,7 +172,7 @@ A | (D) mercadoria nova em substituição à mercadoria devolvida em razão de d
 O | (A) mercadoria estrangeira acidentalmente destruída em trânsito aduaneiro de passagem |
 O | (B) mercadoria estrangeira destruída sob o controle aduaneiro, sem ônus para a Fazenda Nacional, antes de desembaraçada |
 O | (C) mercadoria nova em substituição à mercadoria devolvida em razão de defeito que já se sujeitara ao pagamento do imposto na operação original |
-I | Você marcou A; gabarito D. A reposição de mercadoria defeituosa fica fora do II porque a original já pagou o imposto. Se a original não pagou, a nova paga. **(A)** mercadoria em trânsito de passagem acidentalmente destruída não paga (**RA, art. 71, VII**). **(B)** a destruída sob controle aduaneiro, sem ônus para a Fazenda e antes do desembaraço, também não (inciso VI). **(C)** é a reposição regular (inciso II). Fonte: cofre `MATERIAS/P2 - Legislação Aduaneira.md:2161` · comentário do TEC. [[P2 - Legislação Aduaneira#II: não ocorrência e não incidência]] |
+I | Você marcou A; gabarito D. Causa: desatenção. A reposição de mercadoria defeituosa fica fora do II porque a original já pagou o imposto. Se a original não pagou, a nova paga. **(A)** mercadoria em trânsito de passagem acidentalmente destruída não paga (**RA, art. 71, VII**). **(B)** a destruída sob controle aduaneiro, sem ônus para a Fazenda e antes do desembaraço, também não (inciso VI). **(C)** é a reposição regular (inciso II). Fonte: cofre `MATERIAS/P2 - Legislação Aduaneira.md:2161` · comentário do TEC. [[P2 - Legislação Aduaneira#II: não ocorrência e não incidência]] |
 
 T | 23/12 · Isenção do II para a União (Forças Armadas) |
 MCQ | Considerando a utilização do imposto de importação como instrumento tributário no comércio exterior, assinale a opção correta. |
@@ -180,7 +180,17 @@ A | (B) As importações de produtos finalísticos pelas forças armadas está i
 O | (A) Pode-se discriminar a aplicação do imposto em função da região geográfica. |
 O | (C) Alterações no imposto de importação só produzem efeitos no ano fiscal subsequente. |
 O | (D) Os produtos de baixo valor agregado (abaixo de US$ 50,00) enviados por pessoas jurídicas têm isenção do imposto de importação. |
-I | Você marcou A; gabarito B. São isentas as importações realizadas pela União (**RA, art. 136, I, "a"**), da qual as Forças Armadas fazem parte. **(A)** a União não pode instituir tributo que não seja uniforme no território nacional (CF, art. 151, I), salvo incentivos para o equilíbrio entre as regiões; se a região for a de origem da mercadoria, vale a nação mais favorecida. **(C)** o II é exceção à anterioridade. **(D)** o baixo valor, em remessa de pessoa jurídica, não dava isenção. Fonte: cofre `MATERIAS/P2 - Legislação Aduaneira.md:2506` · comentário do TEC · CF, art. 151, I. [[P2 - Legislação Aduaneira#II: isenções, reduções e ex-tarifários]] |
+I | Você marcou A; gabarito B. Causa: não sabia. São isentas as importações realizadas pela União (**RA, art. 136, I, "a"**), da qual as Forças Armadas fazem parte. **(A)** a União não pode instituir tributo que não seja uniforme no território nacional (CF, art. 151, I), salvo incentivos para o equilíbrio entre as regiões; se a região for a de origem da mercadoria, vale a nação mais favorecida. **(C)** o II é exceção à anterioridade. **(D)** o baixo valor, em remessa de pessoa jurídica, não dava isenção. Fonte: cofre `MATERIAS/P2 - Legislação Aduaneira.md:2506` · comentário do TEC · CF, art. 151, I. [[P2 - Legislação Aduaneira#II: isenções, reduções e ex-tarifários]] |
+
+T | 23/12 · Momento do fato gerador do II: registro da DI, não o desembaraço |
+MCQ | Nos termos do Art. 1º do Decreto-Lei nº 37/1966, o Imposto de Importação incide sobre mercadoria estrangeira e tem como fato gerador sua entrada no território nacional.
+Dada, porém, a dificuldade de se estabelecer o momento exato em que a mercadoria cruza a linha divisória do território nacional, para fins de lançamento considera-se ocorrido o fato gerador do imposto |
+A | (B) a data do registro da Declaração de Importação no Sistema integrado de Comércio Exterior (Siscomex). |
+O | (A) o momento em que o importador ingressa no Siscomex com o pedido de licenciamento para importar. |
+O | (C) a data do desembaraço Aduaneiro, visto que só nesse momento a mercadoria é disponibilizada ao importador. |
+O | (D) somente quando o importador recebe a mercadoria desembaraçada pelo Auditor-Fiscal da Receita Federal do Brasil. |
+O | (E) o momento em que é concedido o licenciamento da importação, quando também serão pagos os tributos devidos. |
+I | Você marcou C; gabarito B. Causa: desatenção. Para o cálculo, no despacho para consumo, o fato gerador do II ocorre na data do registro da DI (**RA, art. 73, I**). **(C)** o desembaraço é o fato gerador do IPI na importação (RA, art. 238). **(A)** e **(E)** o licenciamento é controle administrativo. **(D)** a entrega vem depois do desembaraço. Fonte: cofre `MATERIAS/P2 - Legislação Aduaneira.md:2057` · comentário do TEC. [[P2 - Legislação Aduaneira#II: fato gerador e seu momento]] |
 
 T | 23/12 11:55 · prazo conta do desembaraço; o registro só serve para calcular os tributos do descumprimento |
 MCQ | A Petrosul importou petróleo bruto sob o REPEX. A Agrosul emitiu documento fiscal eletrônico de exportação de grãos e, passados 200 dias, não comprovou a operação. Não há prazo maior previsto em regulamento. Assinale a afirmativa **correta**. |

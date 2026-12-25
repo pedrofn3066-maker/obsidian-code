@@ -13,13 +13,13 @@ gab: "B"
 heading: "[[P2 - Fluência de Dados BD#Consultas (SELECT)]]"
 nota: "P2 - Fluência de Dados BD"
 secao: "Consultas (SELECT)"
-conceito: ""
+conceito: "`ilike` compara sem distinguir maiúsculas de minúsculas"
 conf: ""
-causa: ""
+causa: "não sabia"
 nivel: ""
-lote: ""
-situacao: sem retreino
-volta_em: 
+lote: "TEC4"
+situacao: ainda errando
+volta_em: 2026-12-24
 erros_heading: 1
 ---
 # = × ILIKE: maiúsculas e minúsculas

@@ -13,13 +13,13 @@ gab: "C"
 heading: "[[P2 - Direito Tributário#Imunidades: recíproca, religiosa, assistencial, cultural e musical (jurisprudência)]]"
 nota: "P2 - Direito Tributário"
 secao: "Imunidades: recíproca, religiosa, assistencial, cultural e musical (jurisprudência)"
-conceito: ""
+conceito: "A EC 133/2024 estende a imunidade dos partidos a todas as sanções tributárias, exceto as previdenciárias, inclusive nas…"
 conf: ""
-causa: ""
+causa: "não sabia"
 nivel: ""
-lote: ""
-situacao: acertou o heading depois
-volta_em: 
+lote: "TEC1"
+situacao: ainda errando
+volta_em: 2026-12-22
 erros_heading: 3
 ---
 # Partidos políticos e a EC 133/2024

@@ -22,7 +22,7 @@ tags:
 
 ### 16/12
 
-> [!calendar]- 📅 16/12/2026 (2 dúvidas · clique para expandir)
+> [!calendar]- 📅 16/12/2026 (4 dúvidas · clique para expandir)
 > > [!question]- 16/12 16:01 · Raciocínio Lógico · Treino de Condicional verdadeira com "ou" no antecedente pela /slot S5 (estilo FGV, item ilustrativo, sem lastro de prova) — negar "Bruno não trabalhou" é "Bruno trabalhou"
 > > Considere verdadeira a proposição: "Se Ana viajou ou Bruno não trabalhou, então Carla foi promovida e Davi foi transferido". Sabe-se que Davi não foi transferido. É correto concluir que
 > >
@@ -86,6 +86,57 @@ tags:
 > > > [!info] 🔗 Na matéria
 > > > [[P1 - Raciocínio Lógico#Equivalências Lógicas]]
 > > > **Fonte:** `MATERIAS/P1 - Raciocínio Lógico.md:424`
+>
+> > [!question]- 16/12 (mesma captura, sem hora registrada) · Raciocínio Lógico · FGV (Analista Tributário do Tesouro Municipal (Pref Nova Iguaçu), 2024, #3092814) — condicional verdadeira com o fim falso
+> > A proposição lógica “se q ou t, então p e r e s” tem valor lógico verdadeiro.
+> >
+> > Dado que o valor lógico de s é falso, conclui-se corretamente que
+> >
+> > (A) p tem valor lógico falso e r tem valor lógico verdadeiro.
+> > (B) p tem valor lógico verdadeiro e r tem valor lógico falso.
+> > (C) <mark style="background:#affad1">q tem valor lógico falso e t tem valor lógico falso.</mark>
+> > (D) <mark style="background:rgba(163, 67, 31, 0.2)">q tem valor lógico falso e t tem valor lógico verdadeiro.</mark>
+> > (E) q tem valor lógico verdadeiro e t tem valor lógico falso.
+> >
+> > **Marquei:** 🟥 D · **Gabarito:** 🟩 C
+> >
+> > > [!success] ✅ Resposta — C
+> > > Se **s** é falso, “p e r e s” é falso. Para a condicional ser verdadeira, <mark style="background:#fff88f">o começo tem de ser falso</mark>. E “q ou t” só é falso com **q e t falsos**.
+> > >
+> > > **(D)** deixa t verdadeiro: “q ou t” seria verdadeiro, e a condicional daria V → F, que é falsa.
+> > >
+> > > **(A)** e **(B)** não se concluem: basta s falso.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P1 - Raciocínio Lógico#- Lógica de Proposição e Lógica de Argumentação.]] — já está na nota
+> > > **Fonte:** cofre `MATERIAS/P1 - Raciocínio Lógico.md:122`
+>
+> > [!question]- 16/12 (mesma captura, sem hora registrada) · Raciocínio Lógico · FGV (Consultor Legislativo (ALERO), 2026, #3903087) — (p e q) → r em outra forma
+> > Considere a sentença “Se a borracha é vermelha e o lápis é preto, então o caderno é azul”.
+> >
+> > Uma sentença logicamente equivalente a essa é
+> >
+> > (A) <mark style="background:#affad1">Se a borracha é vermelha, então o lápis não é preto ou o caderno é azul.</mark>
+> > (B) Se a borracha não é vermelha ou o lápis não é preto, então o caderno não é azul.
+> > (C) <mark style="background:rgba(163, 67, 31, 0.2)">Se o caderno não é azul, então a borracha não é vermelha e o lápis não é preto.</mark>
+> > (D) Se o caderno não é azul, então a borracha é vermelha ou o lápis é preto.
+> > (E) Se a borracha é vermelha, então o lápis é preto e o caderno é azul.
+> >
+> > **Marquei:** 🟥 C · **Gabarito:** 🟩 A
+> >
+> > > [!success] ✅ Resposta — A
+> > > “p e q leva a r” equivale a “<mark style="background:#fff88f">p leva a: não q ou r</mark>”. As duas só falham quando p e q são verdadeiros e r é falso.
+> > >
+> > > **(C)** na contrapositiva, negar “vermelha **e** preto” dá **ou**: não é vermelha **ou** não é preto.
+> > >
+> > > **(B)** é a inversa; **(D)** não nega o antecedente.
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > A negação do “e” dentro da contrapositiva.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P1 - Raciocínio Lógico#Equivalências Lógicas]] — já está na nota
+> > > **Fonte:** cofre `MATERIAS/P1 - Raciocínio Lógico.md:442`
 
 ### 01/10
 

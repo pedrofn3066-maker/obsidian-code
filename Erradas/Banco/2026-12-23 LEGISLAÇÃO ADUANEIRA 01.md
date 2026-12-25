@@ -13,13 +13,13 @@ gab: "B"
 heading: "[[P2 - Legislação Aduaneira#II: fato gerador e seu momento]]"
 nota: "P2 - Legislação Aduaneira"
 secao: "II: fato gerador e seu momento"
-conceito: ""
+conceito: "Para o cálculo do II, no despacho para consumo, o fato gerador ocorre na data do registro da DI"
 conf: ""
-causa: ""
+causa: "desatenção"
 nivel: ""
-lote: ""
-situacao: acertou o heading depois
-volta_em: 
+lote: "TEC5"
+situacao: ainda errando
+volta_em: 2026-12-24
 erros_heading: 4
 ---
 # Momento do fato gerador do II: registro da DI, não o desembaraço

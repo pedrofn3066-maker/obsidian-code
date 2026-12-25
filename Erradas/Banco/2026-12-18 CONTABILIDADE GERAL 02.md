@@ -13,13 +13,13 @@ gab: "C"
 heading: "[[P2 - Contabilidade Avançada e de Custos#- Imobilizado (CPC 27);]]"
 nota: "P2 - Contabilidade Avançada e de Custos"
 secao: "- Imobilizado (CPC 27);"
-conceito: ""
+conceito: "Origem do dinheiro da compra: gastos com resgate de investimento e com aumento de capital ficam fora do custo; custo de…"
 conf: ""
-causa: ""
+causa: "não sabia"
 nivel: ""
-lote: ""
-situacao: sem retreino
-volta_em: 
+lote: "TEC1"
+situacao: ainda errando
+volta_em: 2026-12-19
 erros_heading: 2
 ---
 # custo inicial e origem do dinheiro

@@ -1,33 +1,33 @@
 ---
 tipo: erro-banco
 data: 2026-12-02
-hora: "15:19"
+hora: ""
 materia: "DIREITO TRIBUTÁRIO"
 caderno: "[[ERRO DIREITO TRIBUTÁRIO]]"
-origem: slot
-banca: ""
-id_tec: ""
-tema: "quebra em qualquer fase; cadastro só a proteção ao crédito"
-marquei: "B"
-gab: "E"
-heading: "[[P2 - Direito Tributário#Sigilo bancário e acesso do Fisco (LC 105/2001)]]"
+origem: tec
+banca: "FCC"
+id_tec: "3233108"
+tema: "cobrança do tributo e natureza jurídica (CTN, arts. 3º e 4º)"
+marquei: "E"
+gab: "D"
+heading: "[[P2 - Direito Tributário#Conceito de Tributo;]]"
 nota: "P2 - Direito Tributário"
-secao: "Sigilo bancário e acesso do Fisco (LC 105/2001)"
-conceito: "LC 105: quebra para qualquer ilícito em qualquer fase; cadastro de inadimplentes só a proteção ao crédito"
-conf: "?"
-causa: "chute"
-nivel: "intermediário"
-lote: "P1"
-situacao: dominado
-volta_em: 2026-12-24
-erros_heading: 7
+secao: "Conceito de Tributo;"
+conceito: "Tributo é cobrado mediante atividade administrativa plenamente vinculada (CTN, art. 3º); a natureza jurídica específica…"
+conf: ""
+causa: "não sabia"
+nivel: ""
+lote: "TEC1"
+situacao: ainda errando
+volta_em: 2026-12-03
+erros_heading: 2
 ---
-# quebra em qualquer fase; cadastro só a proteção ao crédito
+# cobrança do tributo e natureza jurídica (CTN, arts. 3º e 4º)
 
-Errei em 02/12/2026 às 15:19 · marquei B, gabarito E.
+Errei em 02/12/2026 · marquei E, gabarito D.
 
-Fonte: Treino de sigilo bancário (LC 105/2001) pela /slot S3 (estilo FCC, item ilustrativo, sem lastro de prova)
+Fonte: FCC (Analista Governamental (SEAD PI), 2024, #3233108)
 
-Na matéria: [[P2 - Direito Tributário#Sigilo bancário e acesso do Fisco (LC 105/2001)]]
+Na matéria: [[P2 - Direito Tributário#Conceito de Tributo;]]
 
 Entrada completa (enunciado e explicação): [[ERRO DIREITO TRIBUTÁRIO]], bloco de 02/12/2026.

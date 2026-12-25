@@ -13,13 +13,13 @@ gab: "C"
 heading: "[[P2 - Fluência de Dados BD#- Modelo Entidade-Relacionamento (MER)]]"
 nota: "P2 - Fluência de Dados BD"
 secao: "- Modelo Entidade-Relacionamento (MER)"
-conceito: ""
+conceito: "cardinalidade no pé-de-galinha: ler o mínimo e o máximo no lado de destino"
 conf: ""
-causa: ""
+causa: "não sabia"
 nivel: ""
-lote: ""
-situacao: acertou o heading depois
-volta_em: 
+lote: "TEC2"
+situacao: ainda errando
+volta_em: 2026-12-02
 erros_heading: 7
 ---
 # Pé de galinha: cardinalidade de A para B

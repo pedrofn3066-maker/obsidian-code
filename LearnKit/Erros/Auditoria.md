@@ -1,6 +1,6 @@
 # Erros · Auditoria
 
-Gerado por `python3 PY/learnkit-erros.py` em 24/12/2026: erros ainda errando, sem retreino do `Erradas/Banco`. **Não edite à mão**: regerar sobrescreve (as linhas de id do LearnKit são mantidas). As letras (A)–(E) são as da questão original, para a explicação fazer sentido mesmo com as alternativas embaralhadas.
+Gerado por `python3 PY/learnkit-erros.py` em 25/12/2026: erros ainda errando, sem retreino do `Erradas/Banco`. **Não edite à mão**: regerar sobrescreve (as linhas de id do LearnKit são mantidas). As letras (A)–(E) são as da questão original, para a explicação fazer sentido mesmo com as alternativas embaralhadas.
 
 ^learnkit-951066126
 T | 29/09 · Continuidade: condição operacional × financeira (NBC TA 570) |
@@ -133,6 +133,40 @@ O | (D) A EFD só é individualizada se a apuração for descentralizada, e a mu
 O | (E) A EFD é individualizada por estabelecimento, e a multa é de 30 UPF-RS por período. |
 I | Você marcou A; gabarito C. A EFD é um arquivo por estabelecimento: centralizar a apuração do imposto ou a contabilidade na matriz não junta os arquivos. A A acertou a multa (120 UPF-RS por período, Lei 6.537/73) e errou só a forma do arquivo. O detalhe que a banca troca é o ainda que: a centralização não afasta a individualização. Fonte: MATERIAS/P1 - Auditoria.md:1476 (Ajuste SINIEF 2/2009); Detalhes/SEFAZ RS/P2 - Legislação Tributária Estadual (RS).md:7899 (Lei 6.537/73, inciso IV, alínea h, da tabela de multas). [[P1 - Auditoria#2. AJUSTE SINIEF Nº 02/2009 — EFD]] |
 
+T | 16/12 · integridade × objetividade |
+MCQ | De acordo com a NBC TA Estrutura Conceitual - Estrutura Conceitual para Trabalhos de Asseguração, o controle de qualidade em firmas que executam trabalhos de asseguração, e a conformidade com os princípios éticos, é amplamente reconhecido como sendo de interesse público e parte integrante dos trabalhos de asseguração de alta qualidade.
+Deste modo, os membros da equipe e o revisor de controle de qualidade devem seguir, entre outros, o princípio ético da integridade, o qual requer que eles |
+A | (B) sejam diretos e honestos em todos os relacionamentos profissionais e comerciais. |
+O | (A) ajam de forma diligente e de acordo com os padrões técnicos e profissionais aplicáveis. |
+O | (C) não realizem uma atividade profissional se uma circunstância ou relação influenciar, de forma indevida, o seu julgamento com relação a essa atividade. |
+O | (D) não comprometam seu julgamento profissional ou comercial devido a comportamento tendencioso, a conflito de interesses ou a influência indevida de outros. |
+O | (E) mantenham conhecimento profissional e habilidade no nível necessário para assegurar que o cliente receba serviço profissional competente, com base em padrões técnicos e profissionais atuais e legislação relevante. |
+I | Você marcou C; gabarito B. Causa: não sabia. Integridade é ser direto e honesto em todos os relacionamentos profissionais e comerciais. **(C)** descreve a **objetividade**: recusar atividade quando algo influencia o julgamento. **(D)** também é objetividade; **(A)** e **(E)** são competência e zelo. Fonte: internet https://www1.cfc.org.br/sisweb/SRE/docs/NBCPG100(R1).pdf (lido em 25/12/2026). [[P1 - Auditoria#Normas Profissionais do Auditor Independente;]] |
+
+T | 16/12 · relação amorosa com gestor da auditada |
+MCQ | Durante a realização dos trabalhos de auditoria, o auditor independente José se apaixonou por Maria, que ocupava cargo de gestão na empresa auditada, e com ela iniciou um relacionamento amoroso.
+Para não prejudicar Maria em seu emprego, e por influência dela, José deixou de incluir evidências que poderiam subsidiar a emissão de opinião adversa.
+Considerando a situação hipotética narrada e os princípios fundamentais de ética profissional aplicáveis aos auditores independentes, é correto afirmar que José não observou o princípio da(o) |
+A | (A) objetividade. |
+O | (B) integridade. |
+O | (C) zelo profissional. |
+O | (D) confidencialidade. |
+O | (E) eficiência. |
+I | Você marcou B; gabarito A. Causa: não sabia. O julgamento foi comprometido por influência de outra pessoa e conflito de interesses: objetividade. **(B)** parece caber, porque houve omissão; mas o que o enunciado destaca é a **influência** sobre o julgamento. 🔁 Desde a prova: a Revisão NBC 24 mudou a redação do R112.1. O gabarito se mantém. Fonte: internet https://www1.cfc.org.br/sisweb/SRE/docs/NBCPG100(R1).pdf (lido em 25/12/2026). [[P1 - Auditoria#Normas Profissionais do Auditor Independente;]] |
+
+T | 16/12 · o auditor lê a NBC TA inteira |
+MCQ | Com relação à condução da auditoria em conformidade com as normas Brasileiras de Contabilidade de Auditoria Independente de Informação Contábil (NBCs TA), analise as afirmativas a seguir e assinale (V) para a verdadeira e (F) para a falsa.
+( ) O auditor deve observar todas as NBCs TA relevantes para a auditoria, ou seja, todas as NBCs TA que estão em vigor e onde as circunstâncias tratadas existem na situação específica.
+( ) O auditor deve entender o texto inteiro de cada NBC TA, inclusive sua aplicação e outros materiais explicativos para entender os seus objetivos e aplicar as suas exigências adequadamente.
+( ) O auditor não deve declarar conformidade com as normas de auditoria em seu relatório, a menos que ele tenha cumprido com as exigências de todas as NBCS TA relevantes para a auditoria.
+As afirmativas são, na ordem apresentada, respectivamente, |
+A | (A) V – V – V. |
+O | (B) V – V – F. |
+O | (C) V – F – V. |
+O | (D) F – V – V. |
+O | (E) V – F – F |
+I | Você marcou C; gabarito A. Causa: não sabia. As três são verdadeiras. A segunda é o item 19: entender o texto inteiro, inclusive o material explicativo. **(C)** achou exagero no “texto inteiro”, que é a letra da norma. Fonte: internet https://www1.cfc.org.br/sisweb/SRE/docs/NBCTA200(R1).pdf (lido em 25/12/2026). [[P1 - Auditoria#Normas Profissionais do Auditor Independente;]] |
+
 T | 21/12 16:22 · empréstimo fictício gera juros inexistentes: despesa financeira superavaliada; passivo contingente não se reconhece |
 MCQ | Assinale a opção que indica, respectivamente, um erro que a auditoria do passivo pode constatar e o efeito que esse erro pode gerar: |
 A | (E) reconhecimento de empréstimo fictício / superavaliação das despesas financeiras. |
@@ -235,6 +269,15 @@ O | (C) III e IV. |
 O | (D) I, II e III. |
 O | (E) II, III e IV. |
 I | Você marcou D; gabarito B. Causa: não sabia. O registro 0000 abre o arquivo e identifica o contribuinte e o período. Por isso é obrigatório em toda EFD transmitida, inclusive sem movimentação. **(D)** aceita a I, que inventa uma dispensa nos meses sem movimento. Fonte: `MATERIAS/P1 - Auditoria.md:3206` e `:3208` · `FCC 2025 - SEFAZ-SP - Auditor Fiscal da Receita Estadual (Básicos)`, Q80 (gabarito oficial) · `FCC 2026 - SEFAZ-MT - Fiscal de Tributos Estaduais (Gerais e Básicos)`, Q52, item I. A obrigatoriedade sem movimento não está no texto da nota. [[P1 - Auditoria#2.1 Guia Prático da EFD-ICMS/IPI — Estrutura de Blocos e Registros]] |
+
+T | 23/12 · nome certo: revisão de qualidade do trabalho |
+MCQ | Nos termos da NBCA TA 220 (R3), a avaliação objetiva dos julgamentos significativos feitos pela equipe de trabalho e das conclusões obtidas sobre eles, realizada pelo sócio, ou por outro indivíduo dentro da firma ou por indivíduo externo, é denominada |
+A | (B) revisão de qualidade de trabalho. |
+O | (A) supervisão da auditoria. |
+O | (C) avaliação da qualidade da auditoria. |
+O | (D) controle de qualidade do trabalho de auditoria. |
+O | (E) requisitos de qualidade do trabalho de auditoria. |
+I | Você marcou C; gabarito B. Causa: não sabia. Avaliação objetiva dos julgamentos significativos da equipe e das conclusões: revisão de qualidade do trabalho. **(C)** é um nome parecido que a norma não define. **(D)** “controle de qualidade” é a linguagem da versão anterior; a R3 fala em **gestão** de qualidade. Fonte: internet https://www.ibet.com.br/wp-content/uploads/2022/03/NBCTA220-R3.pdf (lido em 25/12/2026). [[P1 - Auditoria#Normas Profissionais do Auditor Independente;]] |
 
 T | 23/12 23:24 · 0150 lista só os participantes com documento escriturado, não todos os clientes e fornecedores |
 MCQ | Sobre a EFD-ICMS/IPI, analise as afirmativas a seguir.

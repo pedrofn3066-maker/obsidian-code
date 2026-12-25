@@ -13,13 +13,13 @@ gab: "E"
 heading: "[[P2 - Legislação Tributária Federal#IRPJ: responsabilidade dos sucessores (RIR/2018, arts. 196 a 199)]]"
 nota: "P2 - Legislação Tributária Federal"
 secao: "IRPJ: responsabilidade dos sucessores (RIR/2018, arts. 196 a 199)"
-conceito: ""
+conceito: "Na cisão, as sociedades que recebem parcelas do patrimônio da extinta respondem solidariamente"
 conf: ""
-causa: ""
+causa: "não sabia"
 nivel: ""
-lote: ""
-situacao: sem retreino
-volta_em: 
+lote: "TEC1"
+situacao: ainda errando
+volta_em: 2026-12-25
 erros_heading: 1
 ---
 # quem recebe patrimônio na cisão responde (pedia a exceção)

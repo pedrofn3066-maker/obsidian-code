@@ -20,7 +20,7 @@ nivel: ""
 lote: ""
 situacao: acertou o heading depois
 volta_em: 
-erros_heading: 5
+erros_heading: 7
 ---
 # Imunidade recíproca: IPVA do ente na alienação fiduciária e estatal de serviço essencial
 

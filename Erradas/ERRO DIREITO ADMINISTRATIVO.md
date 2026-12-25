@@ -149,7 +149,7 @@ tags:
 
 ### 21/12
 
-> [!calendar]- 📅 21/12/2026 (2 dúvidas · clique para expandir)
+> [!calendar]- 📅 21/12/2026 (7 dúvidas · clique para expandir)
 > > [!question]- 21/12 18:15 · Direito Administrativo · Treino de art. 95: instrumento de contrato pela /slot S4 (estilo FGV, item ilustrativo, sem lastro de prova) — entrega imediata e integral sem obrigação futura dispensa o termo de contrato, qualquer que seja o valor
 > > Um órgão compra 200 notebooks por R$ 900 mil, com entrega imediata e integral e sem obrigação futura, nem de assistência técnica. Pela Lei 14.133/2021, art. 95, é **correto** afirmar que:
 > >
@@ -206,6 +206,149 @@ tags:
 > > > [!info] 🔗 Na matéria
 > > > [[P1 - Direito Administrativo#Formalização dos contratos (arts. 89 a 95)]]
 > > > **Fonte:** `MATERIAS/P1 - Direito Administrativo.md:7270` · Lei 14.133/2021, art. 95, § 2º
+>
+> > [!question]- 21/12 (mesma captura, sem hora registrada) · Direito Administrativo · FGV (Técnico Judiciário (TRF 1ª Região), 2024, #3118218) — convalidação cabe em ato que já produziu efeitos
+> > Diante de uma indagação acerca de em qual situação é possível a convalidação de um ato administrativo eivado de vício, Ribamar, regularmente investido no cargo de técnico judiciário do Tribunal Regional Federal da 1ª Região, respondeu corretamente que tal sanatória voluntária é cabível quando:
+> >
+> > (A) há má-fé dos administrados;
+> > (B) é verificada a existência de desvio de finalidade;
+> > (C) <mark style="background:#affad1">o ato administrativo já começou a produzir os seus efeitos;</mark>
+> > (D) é constatada lesão ao interesse público;
+> > (E) <mark style="background:rgba(163, 67, 31, 0.2)">for possível ocasionar prejuízo a terceiros.</mark>
+> >
+> > **Marquei:** 🟥 E · **Gabarito:** 🟩 C
+> >
+> > > [!success] ✅ Resposta — C
+> > > Convalida-se ato com defeito sanável, sem lesão ao interesse público nem prejuízo a terceiros. <mark style="background:#fff88f">Já ter produzido efeitos não impede</mark>: a correção retroage (*ex tunc*).
+> > >
+> > > **(E)** é justamente uma das vedações da lei.
+> > >
+> > > **(B)** desvio de finalidade é insanável; **(D)** lesão ao interesse público também veda.
+> >
+> > > [!quote]- 📜 Texto literal — Lei 9.784/1999
+> > > Art. 55. Em decisão na qual se evidencie não acarretarem lesão ao interesse público nem prejuízo a terceiros, os atos que apresentarem defeitos sanáveis poderão ser convalidados pela própria Administração.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P1 - Direito Administrativo#Revogação e convalidação]] — já está na nota
+> > > **Fonte:** cofre `MATERIAS/P1 - Direito Administrativo.md:2319` · internet https://www.planalto.gov.br/ccivil_03/leis/l9784.htm (lido em 25/12/2026)
+>
+> > [!question]- 21/12 (mesma captura, sem hora registrada) · Direito Administrativo · FGV (Especialista Legislativo (ALERJ), 2026, #3822085) — vício de competência é sanável também em ato vinculado
+> > No exercício da autotutela, a autoridade competente verificou as seguintes situações:
+> >
+> > I. Vício de forma, que não é essencial ao ato administrativo;
+> >
+> > II. Vício de competência em ato vinculado;
+> >
+> > III. Ato editado sem qualquer vício, mas que não é mais conveniente e oportuno para o interesse público devidamente justificado.
+> >
+> > Considerando as situações descritas, assinale a afirmativa correta.
+> >
+> > (A) <mark style="background:#affad1">Tanto na situação I quanto na II, o vício é sanável, de modo que os atos administrativos não devem ser invalidados.</mark>
+> > (B) Considerando as peculiaridades de cada uma das situações, é pertinente a revogação de tais atos administrativos.
+> > (C) <mark style="background:rgba(163, 67, 31, 0.2)">O vício apresentado na situação II é considerado insanável, de modo que ele deve ser necessariamente anulado a qualquer tempo.</mark>
+> > (D) A ausência de conveniência e oportunidade na situação III deve ensejar a anulação do ato administrativo.
+> > (E) Todas as situações descritas devem levar necessariamente à anulação dos respectivos atos administrativos.
+> >
+> > **Marquei:** 🟥 C · **Gabarito:** 🟩 A
+> >
+> > > [!success] ✅ Resposta — A
+> > > Forma não essencial (I) e competência não exclusiva (II) são <mark style="background:#fff88f">vícios sanáveis</mark>. Ser vinculado não muda isso. O III é caso de revogação.
+> > >
+> > > **(C)** diz insanável e ainda “a qualquer tempo”; anular tem prazo de 5 anos, salvo má-fé (Lei 9.784, art. 54).
+> > >
+> > > **(D)** falta de conveniência leva à revogação, não à anulação.
+> >
+> > > [!quote]- 📜 Texto literal — Lei 9.784/1999
+> > > Art. 55. Em decisão na qual se evidencie não acarretarem lesão ao interesse público nem prejuízo a terceiros, os atos que apresentarem defeitos sanáveis poderão ser convalidados pela própria Administração.
+> > >
+> > > Art. 54. O direito da Administração de anular os atos administrativos de que decorram efeitos favoráveis para os destinatários decai em cinco anos, contados da data em que foram praticados, salvo comprovada má-fé.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P1 - Direito Administrativo#Revogação e convalidação]] — já está na nota
+> > > **Fonte:** cofre `MATERIAS/P1 - Direito Administrativo.md:2320` · internet https://www.planalto.gov.br/ccivil_03/leis/l9784.htm (lido em 25/12/2026)
+>
+> > [!question]- 21/12 (mesma captura, sem hora registrada) · Direito Administrativo · FGV (Investigador de Polícia (PC MG), 2025, #3259766) — decreto que detalha a lei × punição do servidor
+> > A autoridade competente, no âmbito da Polícia Civil de Minas Gerais, editou um decreto, com o objetivo de esmiuçar determinada legislação aprovada pela Assembleia Legislativa e sancionada pelo Governador do Estado, aplicável à referida instituição policial.
+> >
+> > Registre-se que, após alguns meses, descobriu-se que João, policial civil, havia descumprido, dolosamente, diversas determinações existentes no decreto. Com efeito, após a observância do contraditório e da ampla defesa, o agente público foi punido na esfera administrativa.
+> >
+> > Nesse cenário, considerando os entendimentos doutrinário e jurisprudencial dominantes, é correto afirmar que o decreto editado pela autoridade competente, no âmbito da Polícia Civil de Minas Gerais,
+> >
+> > (A) <mark style="background:#affad1">é uma manifestação do poder regulamentar. Por sua vez, a punição suportada por João é fruto do poder disciplinar.</mark>
+> > (B) é uma manifestação do poder regulamentar. Por sua vez, a punição suportada por João é fruto do poder de polícia.
+> > (C) é uma manifestação do poder hierárquico. Por sua vez, a punição suportada por João é fruto do poder de polícia.
+> > (D) <mark style="background:rgba(163, 67, 31, 0.2)">é uma manifestação do poder de polícia. Por sua vez, a punição suportada por João é fruto do poder disciplinar.</mark>
+> > (E) e a punição suportada por João são manifestações do poder de polícia.
+> >
+> > **Marquei:** 🟥 D · **Gabarito:** 🟩 A
+> >
+> > > [!success] ✅ Resposta — A
+> > > Decreto que detalha lei é <mark style="background:#fff88f">poder regulamentar</mark>; punir o servidor é **poder disciplinar**.
+> > >
+> > > **(D)** viu “polícia” no nome do órgão. Poder de polícia limita **particulares**; o decreto só regulamentava a lei.
+> >
+> > > [!quote]- 📜 Texto literal — CF
+> > > IV - sancionar, promulgar e fazer publicar as leis, bem como expedir decretos e regulamentos para sua fiel execução;
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P1 - Direito Administrativo#Poder regulamentar (normativo)]] — já está na nota
+> > > **Fonte:** cofre `MATERIAS/P1 - Direito Administrativo.md:530` · internet https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm (lido em 25/12/2026)
+>
+> > [!question]- 21/12 (mesma captura, sem hora registrada) · Direito Administrativo · FGV (Analista Judiciário (TJ RJ), 2026, #3820191) — punir servidor é disciplinar; por desafeto é desvio
+> > José, servidor público competente, determinou a abertura de investigação, na esfera administrativa, em detrimento de João, agente público, sob o fundamento de que João teria perpetrado ilícito administrativo. Contudo, José assim agiu para satisfazer interesse privado, desvinculado do interesse público, já que João é seu desafeto de longa data e não praticou qualquer ato antijurídico.
+> >
+> > Nesse cenário, considerando o entendimento doutrinário dominante, a prerrogativa reconhecida à administração para investigar e punir os agentes públicos, na hipótese de infração funcional, é uma manifestação do poder:
+> >
+> > (A) regulamentar, mas José agiu com desvio de poder;
+> > (B) hierárquico, mas José agiu com excesso de poder;
+> > (C) <mark style="background:#affad1">disciplinar, mas José agiu com desvio de poder;</mark>
+> > (D) de polícia, mas José agiu com excesso de poder;
+> > (E) <mark style="background:rgba(163, 67, 31, 0.2)">de polícia, mas José agiu com desvio de poder.</mark>
+> >
+> > **Marquei:** 🟥 E · **Gabarito:** 🟩 C
+> >
+> > > [!success] ✅ Resposta — C
+> > > Investigar e punir agente público é <mark style="background:#fff88f">poder disciplinar</mark>. Fazer isso por desavença pessoal é **desvio de poder**: tem competência, mas foge da finalidade.
+> > >
+> > > **(E)** acerta o desvio e erra o poder: polícia recai sobre o particular em geral.
+> > >
+> > > **(B)** e **(D)** excesso é ultrapassar a competência.
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Duas trocas na mesma alternativa: o poder e o vício.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P1 - Direito Administrativo#Poder disciplinar]] — já está na nota
+> > > **Fonte:** cofre `MATERIAS/P1 - Direito Administrativo.md:521`
+>
+> > [!question]- 21/12 (mesma captura, sem hora registrada) · Direito Administrativo · FGV (Notário e Registrador (TJ MS), 2026, #3851196) — multa × embargo: qual é autoexecutório
+> > Diante do desabamento de uma construção não habitada que estava sendo realizada sem o devido licenciamento municipal, que resultou na morte de cinco pessoas, (dois trabalhadores e três transeuntes), as autoridades competentes da edilidade foram questionadas quanto a uma possível omissão diante da situação, dado o caráter flagrantemente irregular da obra.
+> >
+> > Ao prestar esclarecimentos acerca de tais fatos, as aludidas autoridades salientaram que o responsável pela obra já havia sido multado cinco vezes e que estava aguardando pronunciamento jurisdicional em demanda proposta para promover demolição da obra, com pedido liminar para a realização do embargo, ainda pendente de apreciação pelo juízo competente, de modo que já haviam esgotado todas as possibilidades atinentes ao exercício do poder de polícia na esfera administrativa.
+> >
+> > Considerando que a lei local previa a aplicação de multa, bem como a adoção das medidas de embargo e demolição da obra para as infrações cometidas em tais circunstâncias, é correto afirmar que:
+> >
+> > (A) <mark style="background:#affad1">apesar de a multa não ser dotada do atributo da autoexecutoriedade, a medida de embargo da obra apresenta tal característica, de modo que não era necessário que a Administração aguardasse a decisão liminar do Judiciário para fazer cumprir regular determinação em tal sentido;</mark>
+> > (B) tanto a multa quanto a medida de demolição são dotadas do atributo da autoexecutoriedade, de modo que a atuação jurisdicional era prescindível para que a Administração adotasse as condutas necessárias para ultimar o cumprimento de tais determinações;
+> > (C) <mark style="background:rgba(163, 67, 31, 0.2)">apenas a multa é dotada do atributo da autoexecutoriedade, razão pela qual o embargo e a demolição da obra na situação descrita, por não gozarem de tal característica, dependiam de pronunciamento jurisdicional para serem levados a efeito pela Administração;</mark>
+> > (D) considerando que o embargo e a demolição da obra são medidas previstas em lei, dotadas de autoexecutoriedade, a Administração não tinha o interesse de agir para o ajuizamento de demanda com vistas a exigir a sua implementação, ainda que o imóvel fosse habitado;
+> > (E) somente a demolição da obra, por não gozar do atributo da autoexecutoriedade, dependia do ajuizamento de demanda para ser efetuada pela Administração, de modo que, em relação à multa e à demolição, é vedado o ajuizamento de demanda com vistas a levar a efeito as providências pertinentes.
+> >
+> > **Marquei:** 🟥 C · **Gabarito:** 🟩 A
+> >
+> > > [!success] ✅ Resposta — A
+> > > A cobrança da multa **não** é autoexecutória; <mark style="background:#fff88f">o embargo da obra é</mark>, e dispensa a liminar.
+> > >
+> > > **(C)** inverte os dois.
+> > >
+> > > **(D)** nega o interesse de agir até em imóvel habitado; **(B)** inclui a multa.
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > A multa é exigível, mas a cobrança forçada precisa do Judiciário.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P1 - Direito Administrativo#Poder de polícia: atributos, meios de atuação e ciclo]] — já está na nota
+> > > **Fonte:** cofre `MATERIAS/P1 - Direito Administrativo.md:604`
 
 ### 17/12
 
@@ -315,7 +458,7 @@ tags:
 
 ### 14/12
 
-> [!calendar]- 📅 14/12/2026 (1 dúvida · clique para expandir)
+> [!calendar]- 📅 14/12/2026 (7 dúvidas · clique para expandir)
 > > [!question]- 14/12 19:44 · Direito Administrativo · Treino de Lei 14.133: formalização dos contratos (art. 95) pela /slot S4 (estilo FGV, item ilustrativo, sem lastro de prova) — instrumento de contrato substituível na entrega imediata sem obrigações futuras, independentemente do valor; verbal só no pronto pagamento até o teto
 > > Duas contratações: (i) compra de pronto pagamento de R$ 8 mil, em regime de adiantamento, feita verbalmente; (ii) compra de R$ 500 mil com entrega imediata e integral, sem obrigações futuras, formalizada por nota de empenho. É correto afirmar que
 > >
@@ -342,6 +485,151 @@ tags:
 > > > [!info] 🔗 Na matéria
 > > > [[P1 - Direito Administrativo#Formalização dos contratos (arts. 89 a 95)]]
 > > > **Fonte:** `MATERIAS/P1 - Direito Administrativo.md:6798-6799` · Lei 14.133/2021, art. 95, I e II e § 2º
+>
+> > [!question]- 14/12 (mesma captura, sem hora registrada) · Direito Administrativo · FGV (Fiscal Estadual Agropecuário (ADAB), 2024, #2921414) — finalidade × motivo no ato de polícia
+> > Após o recebimento de diversas denúncias anônimas, agentes públicos compareceram à farmácia XYZ e verificaram a comercialização de medicamentos falsificados. Com efeito, os fiscais apreenderam os remédios oferecidos aos consumidores em inobservância aos regramentos legais aplicáveis à espécie, para proteger a saúde das pessoas, de forma a atender o interesse público primário.
+> >
+> > Nesse cenário, o atendimento do interesse público primário, consubstanciado na proteção da saúde das pessoas, caracteriza o seguinte elemento do ato administrativo de apreensão dos medicamentos falsificados:
+> >
+> > (A) Competência.
+> > (B) <mark style="background:#affad1">Finalidade.</mark>
+> > (C) <mark style="background:rgba(163, 67, 31, 0.2)">Motivo.</mark>
+> > (D) Objeto.
+> > (E) Forma.
+> >
+> > **Marquei:** 🟥 C · **Gabarito:** 🟩 B
+> >
+> > > [!success] ✅ Resposta — B
+> > > Proteger a saúde das pessoas é o **resultado** que o ato busca: <mark style="background:#fff88f">finalidade</mark>.
+> > >
+> > > **(C)** troca o porquê pelo para quê: o **motivo** é o fato que levou ao ato (o remédio falsificado à venda).
+> > >
+> > > **(D)** o objeto é o efeito imediato: a apreensão.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P1 - Direito Administrativo#Elementos: finalidade, forma, motivo e objeto]] — já está na nota
+> > > **Fonte:** cofre `MATERIAS/P1 - Direito Administrativo.md:2007`
+>
+> > [!question]- 14/12 (mesma captura, sem hora registrada) · Direito Administrativo · FGV (Analista Judiciário (TJ RJ), 2026, #3820194) — ordem de serviço é ato ordinatório
+> > O juízo de direito titular da 1ª Vara Criminal da Comarca da Capital do Tribunal de Justiça do Estado do Rio de Janeiro editou uma ordem de serviço, encaminhando-a, em seguida, à Corregedoria Geral da Justiça para fins de homologação, com o objetivo de padronizar os procedimentos cartorários de processamento dos autos remetidos à serventia pela Vara das Garantias.
+> >
+> > Nesse cenário, considerando o entendimento doutrinário dominante, é correto afirmar que a ordem de serviço é um ato administrativo:
+> >
+> > (A) enunciativo e negocial, ao mesmo tempo;
+> > (B) <mark style="background:rgba(163, 67, 31, 0.2)">ordinatório e negocial, ao mesmo tempo;</mark>
+> > (C) enunciativo;
+> > (D) <mark style="background:#affad1">ordinatório;</mark>
+> > (E) negocial.
+> >
+> > **Marquei:** 🟥 B · **Gabarito:** 🟩 D
+> >
+> > > [!success] ✅ Resposta — D
+> > > Ordem de serviço organiza o trabalho interno, com base na hierarquia: <mark style="background:#fff88f">ato ordinatório</mark>.
+> > >
+> > > **(B)** soma “negocial”, mas não há particular pedindo nada à Administração.
+> > >
+> > > **(A)** e **(C)** enunciativo só atesta ou opina.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P1 - Direito Administrativo#Espécies: normativos, ordinatórios e enunciativos]] — já está na nota
+> > > **Fonte:** cofre `MATERIAS/P1 - Direito Administrativo.md:2168`
+>
+> > [!question]- 14/12 (mesma captura, sem hora registrada) · Direito Administrativo · FGV (Consultor Técnico Legislativo (CM SP), 2024, #2785274) — licença é unilateral, mesmo com pedido
+> > A concessão de licença para dirigir veículos automotores caracteriza-se como
+> >
+> > (A) ato administrativo unilateral e discricionário.
+> > (B) <mark style="background:#affad1">ato administrativo unilateral e vinculado.</mark>
+> > (C) ato administrativo bilateral e discricionário.
+> > (D) <mark style="background:rgba(163, 67, 31, 0.2)">ato administrativo bilateral e vinculado.</mark>
+> > (E) ato administrativo composto e discricionário.
+> >
+> > **Marquei:** 🟥 D · **Gabarito:** 🟩 B
+> >
+> > > [!success] ✅ Resposta — B
+> > > Licença é <mark style="background:#fff88f">unilateral e vinculada</mark>: cumpridos os requisitos, a Administração tem de dar.
+> > >
+> > > **(D)** confunde o **pedido** do particular com acordo de vontades. Bilateral é contrato.
+> > >
+> > > **(A)** discricionária é a autorização.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P1 - Direito Administrativo#Espécies: negociais e punitivos]] — já está na nota
+> > > **Fonte:** cofre `MATERIAS/P1 - Direito Administrativo.md:2200`
+>
+> > [!question]- 14/12 (mesma captura, sem hora registrada) · Direito Administrativo · FGV (Analista em Desenvolvimento de Tecnologia Nuclear e Defesa (AMAZUL), 2026, #3796947) — cassação × caducidade
+> > O ato administrativo que decorre do inadimplemento das condições fixadas das cláusulas condicionantes à eficácia e permanência do procedimento administrativo por parte do beneficiário, denomina-se
+> >
+> > (A) anulação.
+> > (B) <mark style="background:#affad1">cassação.</mark>
+> > (C) revogação.
+> > (D) <mark style="background:rgba(163, 67, 31, 0.2)">caducidade.</mark>
+> > (E) convalidação.
+> >
+> > **Marquei:** 🟥 D · **Gabarito:** 🟩 B
+> >
+> > > [!success] ✅ Resposta — B
+> > > O beneficiário **descumpriu as condições**: <mark style="background:#fff88f">cassação</mark>.
+> > >
+> > > **(D)** caducidade vem de fora: uma **lei nova** torna a situação incompatível.
+> > >
+> > > **(A)** anulação pede ilegalidade; **(C)** revogação, conveniência; **(E)** convalidação corrige, não extingue.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P1 - Direito Administrativo#Extinção: modalidades, autotutela e anulação]] — já está na nota
+> > > **Fonte:** cofre `MATERIAS/P1 - Direito Administrativo.md:2251`
+>
+> > [!question]- 14/12 (mesma captura, sem hora registrada) · Direito Administrativo · FGV (Analista Legislativo (CAM DEP), 2024, #2849173) — o que não se revoga
+> > No exercício de suas atribuições relacionadas ao controle interno, Mirela, servidora estável da Câmara dos Deputados, foi questionada acerca da eventual possibilidade de revogação nas seguintes hipóteses:
+> >
+> > I. deferimento de certo ato administrativo vinculado;
+> >
+> > II. ato precluso em determinado processo administrativo;
+> >
+> > III. ato administrativo cujo prazo já expirou.
+> >
+> > Nesse contexto, Mirela respondeu corretamente que são irrevogáveis as situações constantes em
+> >
+> > (A) <mark style="background:#affad1">I, II e III.</mark>
+> > (B) <mark style="background:rgba(163, 67, 31, 0.2)">II e III, apenas.</mark>
+> > (C) I, apenas.
+> > (D) I e II, apenas.
+> > (E) I e III, apenas.
+> >
+> > **Marquei:** 🟥 B · **Gabarito:** 🟩 A
+> >
+> > > [!success] ✅ Resposta — A
+> > > Os três: não se revoga ato **vinculado**, **precluso** nem **exaurido**, porque <mark style="background:#fff88f">não sobra conveniência a reavaliar</mark>.
+> > >
+> > > **(B)** deixou o vinculado de fora: nele não há mérito, só cabe anular ou cassar.
+> >
+> > > [!quote]- 📜 Texto literal — Lei 9.784/1999
+> > > Art. 53. A Administração deve anular seus próprios atos, quando eivados de vício de legalidade, e pode revogá-los por motivo de conveniência ou oportunidade, respeitados os direitos adquiridos.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P1 - Direito Administrativo#Revogação e convalidação]] — já está na nota
+> > > **Fonte:** cofre `MATERIAS/P1 - Direito Administrativo.md:2310` · internet https://www.planalto.gov.br/ccivil_03/leis/l9784.htm (lido em 25/12/2026)
+>
+> > [!question]- 14/12 (mesma captura, sem hora registrada) · Direito Administrativo · FGV (Analista Judiciário (TRF 1ª Região), 2024, #3112330) — contraposição × revogação
+> > Ao estudar as hipóteses de extinção do ato administrativo, Júlia verificou que há uma modalidade em que isso ocorre em razão da incompatibilidade do ato administrativo com outro posterior, tal como ocorre com a nomeação do servidor, que é extinta com a sua exoneração.
+> >
+> > Tal modalidade de extinção corresponde a:
+> >
+> > (A) recusa;
+> > (B) renúncia;
+> > (C) anulação;
+> > (D) <mark style="background:rgba(163, 67, 31, 0.2)">revogação;</mark>
+> > (E) <mark style="background:#affad1">contraposição.</mark>
+> >
+> > **Marquei:** 🟥 D · **Gabarito:** 🟩 E
+> >
+> > > [!success] ✅ Resposta — E
+> > > Novo ato com efeito oposto ao anterior (exoneração × nomeação): <mark style="background:#fff88f">contraposição</mark>.
+> > >
+> > > **(D)** na revogação a Administração **reavalia o mesmo ato**; aqui um ato novo é que derruba o antigo.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P1 - Direito Administrativo#Extinção: modalidades, autotutela e anulação]] — já está na nota
+> > > **Fonte:** cofre `MATERIAS/P1 - Direito Administrativo.md:2250`
 
 ### 13/12
 

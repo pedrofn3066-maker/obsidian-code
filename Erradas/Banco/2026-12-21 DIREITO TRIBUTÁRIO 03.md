@@ -13,14 +13,14 @@ gab: "E"
 heading: "[[P2 - Direito Tributário#Limitações ao Poder de Tributar;]]"
 nota: "P2 - Direito Tributário"
 secao: "Limitações ao Poder de Tributar;"
-conceito: ""
+conceito: "A capacidade contributiva vale para todos os impostos, especialmente os diretos (RE 562.045); extinguir todas as deduçõ…"
 conf: ""
-causa: ""
+causa: "não sabia"
 nivel: ""
-lote: ""
-situacao: sem retreino
-volta_em: 
-erros_heading: 5
+lote: "TEC1"
+situacao: ainda errando
+volta_em: 2026-12-22
+erros_heading: 7
 ---
 # Alcance da capacidade contributiva
 

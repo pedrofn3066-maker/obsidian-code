@@ -13,13 +13,13 @@ gab: "D"
 heading: "[[P2 - Fluência de Dados BD#Subconsultas: IN, EXISTS e anti-junção]]"
 nota: "P2 - Fluência de Dados BD"
 secao: "Subconsultas: IN, EXISTS e anti-junção"
-conceito: ""
-conf: ""
-causa: ""
+conceito: "A subconsulta correlacionada repete os filtros da externa (mesmo cliente, financeira e ano)"
+conf: "?"
+causa: "não sabia"
 nivel: ""
-lote: ""
-situacao: sem retreino
-volta_em: 
+lote: "TEC4"
+situacao: ainda errando
+volta_em: 2026-12-24
 erros_heading: 1
 ---
 # Subconsulta correlacionada no HAVING

@@ -13,13 +13,13 @@ gab: "B"
 heading: "[[P2 - Fluência de Dados BD#NULL e lógica de três valores]]"
 nota: "P2 - Fluência de Dados BD"
 secao: "NULL e lógica de três valores"
-conceito: ""
-conf: ""
-causa: ""
+conceito: "`COUNT(coluna)` ignora nulos; nulo só se testa com `IS NULL` / `IS NOT NULL`"
+conf: "?"
+causa: "não sabia"
 nivel: ""
-lote: ""
-situacao: sem retreino
-volta_em: 
+lote: "TEC4"
+situacao: ainda errando
+volta_em: 2026-12-24
 erros_heading: 2
 ---
 # COUNT(coluna), NULLIF e comparação com NULL

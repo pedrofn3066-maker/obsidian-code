@@ -1,32 +1,32 @@
 ---
 tipo: erro-banco
 data: 2026-12-16
-hora: "16:01"
+hora: ""
 materia: "RACIOCÍNIO LÓGICO"
 caderno: "[[ERRO RACIOCÍNIO LÓGICO]]"
-origem: slot
-banca: ""
-id_tec: ""
-tema: "uma condição fica no \"se\", a outra passa negada com \"ou\""
-marquei: "E"
-gab: "D"
+origem: tec
+banca: "FGV"
+id_tec: "3903087"
+tema: "(p e q) → r em outra forma"
+marquei: "C"
+gab: "A"
 heading: "[[P1 - Raciocínio Lógico#Equivalências Lógicas]]"
 nota: "P1 - Raciocínio Lógico"
 secao: "Equivalências Lógicas"
-conceito: "condicional verdadeira com consequente falso e antecedente em \"ou\": as duas partes são falsas, e negar a que tem \"não\"…"
-conf: "!"
-causa: "ilusão de saber"
-nivel: "iniciante"
+conceito: "(p e q) → r equivale a p → (~q ou r)"
+conf: ""
+causa: ""
+nivel: "intermediário"
 lote: "P5"
-situacao: acertou depois
-volta_em: 2026-12-22
-erros_heading: 2
+situacao: ainda errando
+volta_em: 2026-12-17
+erros_heading: 3
 ---
-# uma condição fica no "se", a outra passa negada com "ou"
+# (p e q) → r em outra forma
 
-Errei em 16/12/2026 às 16:01 · marquei E, gabarito D.
+Errei em 16/12/2026 · marquei C, gabarito A.
 
-Fonte: Treino de Equivalência com antecedente composto pela /slot S5 (estilo FGV, item ilustrativo, sem lastro de prova)
+Fonte: FGV (Consultor Legislativo (ALERO), 2026, #3903087)
 
 Na matéria: [[P1 - Raciocínio Lógico#Equivalências Lógicas]]
 

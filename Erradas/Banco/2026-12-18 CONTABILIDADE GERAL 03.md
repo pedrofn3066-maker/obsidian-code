@@ -13,13 +13,13 @@ gab: "D"
 heading: "[[P2 - Contabilidade Avançada e de Custos#- Imobilizado (CPC 27);]]"
 nota: "P2 - Contabilidade Avançada e de Custos"
 secao: "- Imobilizado (CPC 27);"
-conceito: ""
+conceito: "Bem alugado a terceiros como atividade-fim da empresa: a FGV classifica como imobilizado. ⚠️ Posição da banca, em confl…"
 conf: ""
-causa: ""
+causa: "não sabia"
 nivel: ""
-lote: ""
-situacao: sem retreino
-volta_em: 
+lote: "TEC1"
+situacao: ainda errando
+volta_em: 2026-12-19
 erros_heading: 2
 ---
 # prédio alugado por empresa de locação
