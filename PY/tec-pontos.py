@@ -5,7 +5,7 @@ tec-erradas-*.json, do 📥) em texto curto, agrupado por assunto, para a skill
 /absorver-caderno achar os "pontos cobrados" sem despejar o JSON no contexto.
 
     python3 PY/tec-pontos.py                       # o tec-caderno-*.json mais novo de ~/Downloads
-    python3 PY/tec-pontos.py <json> [--status errou,sem_resposta] [--tudo] [--max 220]
+    python3 PY/tec-pontos.py <json> [--status errou,sem_resposta] [--tudo] [--questoes 31-40] [--max 220]
 
 Padrão: só errou e sem_resposta (acertou limpo e anulada ficam de fora; --tudo traz
 todas). Marca [no ERRO] quando o idQuestao já está em Erradas/ERRO *.md, para não
@@ -19,6 +19,7 @@ from collections import Counter, defaultdict
 from pathlib import Path
 
 from tec_gabarito import gabarito
+from vigencia import faixa
 
 
 def achar_json():
@@ -59,12 +60,16 @@ def main():
     ap.add_argument("json", nargs="?")
     ap.add_argument("--status", default="errou,sem_resposta")
     ap.add_argument("--tudo", action="store_true")
+    ap.add_argument("--questoes", help="turno: só estas questões (31-40 ou 16-20,25)")
     ap.add_argument("--max", type=int, default=220)
     a = ap.parse_args()
 
     caminho = a.json or achar_json()
     nome, data, parcial, questoes = carregar(caminho)
     ja = ids_ja_no_erro()
+    turno = faixa(a.questoes)
+    if turno:
+        questoes = [q for q in questoes if int(q.get("numero") or 0) in turno]
     print(f"# {nome} ({data}) — {len(questoes)} questões" + (" — PARCIAL" if parcial else ""))
     print(f"arquivo: {caminho}")
     print("status:", ", ".join(f"{k} {v}" for k, v in Counter(q.get("status") for q in questoes).most_common()))
@@ -84,6 +89,7 @@ def main():
             marc = next((x for x in alts if x.get("marcada")), None)
             conc = q.get("concurso") or {}
             cab = f"- n{q.get('numero')} #{q.get('idQuestao')} {q.get('status')} · {q.get('banca')} {conc.get('cargo') or ''} {conc.get('ano') or ''}"
+            cab += f" · comentário {str((q.get('professor') or {}).get('data') or 'sem')[:7]}"
             if str(q.get("idQuestao")) in ja:
                 cab += " [no ERRO]"
             print(cab)

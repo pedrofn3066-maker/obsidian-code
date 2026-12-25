@@ -18,6 +18,8 @@ import sys
 from pathlib import Path
 
 VAULT = Path(__file__).resolve().parent.parent
+sys.path.insert(0, str(VAULT / "PY"))
+from vigencia import fora as fora_vigencia  # noqa: E402
 RE_ITEM = re.compile(r"^(\d+)\. (.+?)\n   \[\[(.+?)\]\]\n   (.+?):(\d+) ·", re.M)
 RE_FIM = re.compile(r"^#{2,3} ")
 RE_TAG = re.compile(r"</?mark[^>]*>")
@@ -60,6 +62,9 @@ def lastro(link, cabecalho, path):
         return [f"⚠ nota não encontrada: {nota}"]
     L = arq.read_text(encoding="utf-8").split("\n")
     res = []
+    m = re.search(r"#(\d{5,})", cabecalho)
+    if m and m.group(1) in fora_vigencia():
+        res.append(f"⚠ NÃO USE, vigência: {fora_vigencia()[m.group(1)]}")
     hl = next((k for k, l in enumerate(L, 1) if re.match(r"^#{1,6} ", l) and l.lstrip("#").strip() == head.strip()), None)
     res.append(f"heading: {arq.name}:{hl}" if hl else f"⚠ heading não achado: {head[:80]}")
     agulhas = []
@@ -193,6 +198,9 @@ def tem_lastro(nota, onde):
         return True  # sem como conferir: não exclui
     i = int(ln) - 1
     cab = L[i] if 0 <= i < len(L) else ""
+    m = re.search(r"#(\d{5,})", cab)
+    if m and m.group(1) in fora_vigencia():
+        return False  # gabarito superado ou não confirmado (seção Vigência de Questoes/Pontos/)
     texto, paginas = _indice_nota(nota)
     if not texto:
         return False

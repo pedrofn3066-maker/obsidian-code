@@ -35,3 +35,7 @@ Extraídos do caderno 112457155 pela `/absorver-caderno` em 25/12/2026, no turno
 **Fora da tabela:** #131116, #2347157, #2168620 e #2346769 (Q3, Q9, Q10 e Q15), acertadas e com ponto que aparece uma vez só.
 
 **Padrão do caderno:** a banca troca o período (trimestre, ano, ano anterior) e quem entra ou sai da regra. Três das erradas (Q5, Q6 e Q12) pediam a alternativa incorreta ou a exceção, e ele marcou uma que estava de acordo com a lei.
+
+## Vigência
+
+- ⛔ #179576 (ESAF 2014): itens III e IV usam os métodos e os testes de preços de transferência da Lei 9.430/1996, arts. 18 a 23 → desde 1º/1/2024 vale o princípio arm's length da Lei 14.596/2023, que revogou aqueles artigos. Fonte: Lei 14.596/2023, arts. 2º, 46 e 47, no texto literal de [[P2 - Legislação Tributária Federal#IRPJ: preços de transferência — arm's length, alcance e vigência (Lei 14.596/2023, arts. 1º, 2º, 45 a 47; Lei 9.430/1996, arts. 24 e 24-A)]]. O item I (distribuição disfarçada de lucros) não depende dessa mudança.

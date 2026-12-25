@@ -519,6 +519,9 @@ Julgue os itens abaixo e, em seguida, assinale a opção correta.
 
 Gabarito: **C**
 
+> [!warning] Vigência: fora do sorteio
+> ⛔ (ESAF 2014): itens III e IV usam os métodos e os testes de preços de transferência da Lei 9.430/1996, arts. 18 a 23 → desde 1º/1/2024 vale o princípio arm's length da Lei 14.596/2023, que revogou aqueles artigos. Fonte: Lei 14.596/2023, arts. 2º, 46 e 47, no texto literal de [[P2 - Legislação Tributária Federal#IRPJ: preços de transferência — arm's length, alcance e vigência (Lei 14.596/2023, arts. 1º, 2º, 45 a 47; Lei 9.430/1996, arts. 24 e 24-A)]]. O item I (distribuição disfarçada de lucros) não depende dessa mudança.
+
 > [!quote]- Comentário do TEC
 > **Gabarito: Letra C.**
 >

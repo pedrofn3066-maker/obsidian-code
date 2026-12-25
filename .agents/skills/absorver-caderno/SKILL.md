@@ -1,76 +1,139 @@
 ---
 name: absorver-caderno
-description: 'Guarda o caderno do TEC inteiro (JSON do favorito 📚), extrai os pontos cobrados e passa o treino para a /caderno. Digite /absorver-caderno.'
+description: 'Absorve um turno de caderno do TEC (JSON do favorito 📚): confere se a lei de cada questão ainda vale, extrai os pontos cobrados e registra os erros no caderno de erros. Digite /absorver-caderno.'
 disable-model-invocation: true
 ---
 
 # Absorver caderno (do caderno do TEC ao ponto cobrado)
 
-Paths relativos à raiz do cofre (`nexus/`). Duas notas por caderno: a **nota do caderno** (`Questoes/Cadernos/`, texto do TEC inteiro, gravada só por script, decisão do Pedro de 06/11/2026) é a **base** dos itens; a **nota de pontos** (`Questoes/Pontos/`) é o que a skill escreve de cabeça própria: o conceito e o detalhe que a banca explora, ligado ao heading da matéria. Dos dois sai o treino da `/caderno` (Passo 4).
+Paths relativos à raiz do cofre (`nexus/`). Um caderno rende quatro registros:
 
-**Palavra-guia: ponto cobrado.** Uma questão grande vira uma linha: *o que a banca testou* + *o detalhe que ela troca*. Cinco questões que testam o mesmo ponto são **um** ponto com contagem, e é essa repetição que mostra o que a banca gosta de cobrar.
+| Registro | Onde | Quem grava |
+| --- | --- | --- |
+| caderno inteiro (texto do TEC) | `Questoes/Cadernos/` | `PY/tec-caderno-nota.py`, sem pedir aprovação |
+| turno do QuestFlow | `Questoes/Diario/` | `PY/qf-diario.py`, depois do "sim" |
+| pontos cobrados e vigência | `Questoes/Pontos/` | a skill, depois do "sim" |
+| erros | `Erradas/ERRO <MATÉRIA>.md` | a skill, depois do "sim" |
 
-Banca-alvo FGV (regra 6 do `CLAUDE.md`); caderno FCC e de outra banca também rende ponto, com a banca na tabela. Lotes `T1`, `T2`… nos logs antigos são o treino que esta skill fazia até 09/11/2026.
+**Ponto cobrado:** uma questão grande vira uma linha, *o que a banca testou* + *o detalhe que ela troca*. Cinco questões do mesmo ponto são **um** ponto com contagem.
 
-## Passo 0 — fonte
+**Vigência:** gabarito e comentário do TEC são retratos da data deles. Nada entra no cofre como regra antes de o dispositivo ser lido **como vale hoje**.
 
-- **JSON do TEC (Mac):** o arquivo que ele apontar, ou o `tec-caderno-*.json` mais novo de `~/Downloads`. Leia só pelo resumo: `python3 PY/tec-pontos.py [<json>]`. Nunca abra o JSON inteiro.
-- **Notas já gravadas:** `Questoes/Pontos/<nota>.md` e a nota do caderno de mesmo nome em `Questoes/Cadernos/` (pelo `pontos:` do frontmatter). Pule para o Passo 4 (serve na nuvem, onde não há Downloads).
-- JSON `parcial` ou com `avisos`: diga o que faltou antes de seguir.
-- A matéria vem do **nome do caderno**, como no Passo 1 do `/tec-erros`; sem casamento confiável, pergunte (`AskUserQuestion`), não crie nada.
-- **Bloco do QuestFlow resolvido no TEC** (`<MATÉRIA> - Bloco <romano> - <BANCA> (Fiscal 4.0) VINTEUM`, desde 01/12/2026, ou do Sprint AFRFB, desde 23/12/2026, com "Bloco … - Extra" e "Suprassumo …"; se o nome não disser o curso, o `qf-diario.py` pede `--disciplina <id>`): o Diario é do `python3 PY/qf-diario.py <json> "<exceções>" --slot <slot>`, não desta skill. Se o Pedro mandou as exceções (`Q3 ?, Q7 d, Q12 !`), rode a prévia, mostre e grave com `--gravar` depois do "sim", antes do Passo 0b. Caderno já guardado sem resposta (os VINTEUM de 08/11): o Passo 0b regrava a nota com as respostas dele, e a nota de pontos que já existe só ganha as linhas novas (os erros dele), propostas no Passo 3.
+## Passo 1 — fonte e turno
 
-**Concluído** quando a fonte está lida pelo resumo e a matéria definida.
+- **JSON (Mac):** o arquivo que o Pedro apontar, ou o `tec-caderno-*.json` mais novo de `~/Downloads`. Leia pelos scripts, nunca o JSON inteiro. `parcial` ou com `avisos`: diga o que faltou.
+- **Só as notas já gravadas** (nuvem, sem Downloads): não há o que absorver; vá ao Passo 7.
+- **Matéria:** pelo **nome do caderno**, como no Passo 1 do `/tec-erros`. Sem casamento confiável, `AskUserQuestion`.
+- **Turno:** as questões que ele disser (`Q31 a 40`). Não disse: as respondidas que nenhuma nota do Diario com o mesmo `tec: <idCaderno>` cobre em `questoes:`. O turno vai em `--questoes` em todos os comandos.
 
-## Passo 0b — guardar o caderno inteiro
+Rode juntos:
 
-Sem pedir aprovação (é cópia, não redação): `python3 PY/tec-caderno-nota.py <json> --materia "<matéria>"`. Grava `Questoes/Cadernos/<Matéria>/AAAA-MM-DD <Caderno>.md` (subpasta por matéria desde 08/11/2026; o `nota_caderno:` da nota de pontos leva esse caminho completo) com **todas** as questões (também as acertadas e anuladas), por assunto: enunciado, alternativas, gabarito ✅, o que ele marcou e o comentário do TEC recolhido. Regerar sobrescreve; não edite a nota à mão. JSON `parcial`: grave mesmo assim e diga quantas faltaram.
+```bash
+python3 PY/tec-caderno-nota.py <json> --materia "<matéria>"
+python3 PY/tec-pontos.py <json> --questoes <turno>
+python3 PY/vigencia.py <json> --questoes <turno>
+python3 PY/qf-diario.py <json> "<exceções>" --slot <slot> --questoes <turno>
+```
 
-**Concluído** quando o script disse `gravado` e o número de questões bate com o `total` do JSON.
+O último só para **bloco do QuestFlow** (`<MATÉRIA> - Bloco … VINTEUM`, `Suprassumo …`), sem `--gravar`: é a prévia. Exceções são as do chat (`Q3 ?, Q7 d, Q12 !`); sem nenhuma, passe `""`. Se o nome não disser o curso, ele pede `--disciplina <id>`.
 
-## Passo 1 — escolher o que vira ponto
+**Concluído** quando o caderno disse `gravado` com o `total` do JSON, e matéria e turno estão definidos.
 
-O resumo já vem filtrado (`errou` e `sem_resposta`). Entram, nesta ordem:
-1. questão que ele **errou** e que ainda não está em `Erradas/ERRO *` (`[no ERRO]` marca as que o `/tec-erros` já gravou: para elas não se cria erro de novo, só ponto);
-2. questão **sem resposta**: a banca ensina mesmo sem ele ter feito;
-3. questão **acertada** só se o ponto aparece em 2 ou mais questões do caderno (`--tudo`).
+## Passo 2 — conferir a vigência
 
-`anulada` e sem gabarito confiável ficam de fora, com uma linha dizendo quantas.
+Vale para **todas** as questões do turno, também as certas (todas ficam no banco e podem ser sorteadas), e para as de fora do turno que o `vigencia.py` listar com sinal. Confira **por norma**, não por questão: o script já as agrupa.
 
-**Concluído** quando toda questão do resumo foi escolhida ou descartada com motivo.
+1. **Data de referência:** o ano da prova. A data do comentário não prova nada: o TEC corrige texto antigo sem mudar a data, e comentário de 2020 não conhece lei de 2023. Ausência de sinal também não prova.
+2. **Leia o dispositivo na nota** (`python3 PY/achar-heading.py "MATERIAS/<nota>.md" "<assunto>"`) e compare com o gabarito.
+3. **Leia também na fonte oficial**, no texto compilado (Planalto, Receita, STF, STJ), quando houver qualquer um destes:
+   - sinal do `vigencia.py`, ou gabarito que não bate com a nota;
+   - dispositivo que não está na nota;
+   - regra com valor, alíquota, percentual ou prazo;
+   - matéria que muda muito: legislação tributária e aduaneira, Reforma Tributária, Direito Tributário, Previdenciário, comércio exterior, e qualquer artigo da CF emendado.
 
-## Passo 2 — extrair o ponto cobrado
+   No compilado, procure `(Redação dada…)`, `(Incluído…)` e `(Revogado…)` com data **posterior à prova**. Em súmula ou tema, procure cancelamento, superação ou modulação.
+4. **Carimbe** cada questão:
 
-Para cada questão escolhida, de **cabeça própria, nunca copiando**:
-- **Conceito:** a regra que a alternativa correta afirma, em até ~25 palavras.
+| Carimbo | Quando | Efeito |
+| --- | --- | --- |
+| vigente | a regra de hoje dá o mesmo gabarito, pelo mesmo dispositivo | segue |
+| 🔁 | mudou o dispositivo ou o número do artigo, e o gabarito se mantém | segue, com o dispositivo **novo** |
+| ⛔ | pela regra de hoje o gabarito seria outro, ou nenhum | fora do sorteio; o ponto só entra se for escrito com a regra de hoje |
+| ❔ | há suspeita e a fonte oficial não abriu | fora do sorteio até confirmar |
+
+5. **A nota também pode estar velha.** Se a fonte oficial contradiz `MATERIAS/`, a linha vai para a tabela de correções do Passo 5.
+
+**Concluído** quando toda questão do turno e toda questão com sinal tem um carimbo, e cada 🔁 e ⛔ tem a fonte oficial lida agora, com o endereço.
+
+## Passo 3 — extrair o ponto cobrado
+
+Entram: a **errada**; a **sem resposta** do turno; a **certa** só se o ponto aparece em 2 ou mais questões do caderno. Ficam de fora anulada, sem gabarito confiável, ❔ e ⛔ sem regra de hoje para ensinar: diga quantas.
+
+Para cada uma, de **cabeça própria, nunca copiando o TEC**:
+- **Conceito:** a regra vigente, em até ~25 palavras.
 - **Detalhe trocado:** o que os distratores ou a marcada mexem (prazo, sujeito, abrangência, exceção, periodicidade).
-- **Heading:** `python3 PY/achar-heading.py "MATERIAS/<nota>.md" "<assunto>"`. Não achou: `não está no cofre` (candidato a `/triar-inbox` ou `/absorver-pdf`, não se resolve aqui).
-- **Lastro:** o fato vem da nota e do dispositivo, lidos agora (Passo 1 da `/aula`), não do comentário do TEC. Se o comentário contradiz o cofre, diga e pare naquele ponto: PDF ou lei oficial manda.
+- **Heading:** o achado no Passo 2, ou `não está no cofre` (candidato a `/triar-inbox` ou `/absorver-pdf`).
+- **Lastro:** linha da nota e dispositivo lidos no Passo 2, nunca o comentário do TEC.
 
-Agrupe pontos iguais num só, com a contagem de questões e o resultado dele (`errou 2 de 3`).
+Ponto que já está na nota de pontos do caderno: some as vezes e os IDs na linha existente, em vez de criar outra.
 
-**Concluído** quando todo ponto tem conceito, detalhe trocado, heading (ou `não está no cofre`) e linha de lastro lida.
+**Concluído** quando toda questão do turno virou ponto ou foi descartada com motivo.
 
-## Passo 3 — propor a tabela (sem gravar)
+## Passo 4 — preparar os erros
 
-Mostre no chat a tabela por heading, mais repetido primeiro:
+Uma entrada por **errada** do turno, menos as `[no ERRO]` do `tec-pontos.py`. Siga os Passos 2 a 5 e a conferência final do `.agents/skills/tec-erros/SKILL.md`, com duas trocas:
+- a **Resposta** e o **Texto literal** saem do dispositivo lido no Passo 2, não do `comentario`;
+- questão 🔁 cita o dispositivo novo e diz, em uma linha, o que mudou desde a prova.
 
-| Heading | Ponto cobrado | Detalhe trocado | Vezes | Pedro | Ref. TEC |
-| --- | --- | --- | --- | --- | --- |
+⛔ e ❔ **não viram erro**: ele pode ter acertado pela lei de hoje. Se foi o caso, diga na proposta.
 
-Mais 2 linhas de **padrão da banca do caderno** (FGV ou FCC) (ex.: "troca abrangência", "troca periodicidade"). Grave `Questoes/Pontos/AAAA-MM-DD <Caderno>.md` (frontmatter `tipo: pontos-tec`, `data`, `idCaderno`, `materia`, `nota_caderno: "[[Questoes/Cadernos/<mesmo nome>]]"`, a mesma tabela, `Ref. TEC` = `#idQuestao` sem texto da questão) **só depois do "sim"**. Padrão novo de cobrança da FCC vai onde a regra 6 do `CLAUDE.md` manda registrar.
+**Concluído** quando toda errada tem entrada preparada, `[no ERRO]` ou carimbo ⛔/❔.
 
-**Concluído** quando o Pedro aprovou (ou recusou) e a nota foi gravada com a tabela aprovada.
+## Passo 5 — propor tudo de uma vez (sem gravar)
 
-## Passo 4 — treinar o caderno
+Uma mensagem, um "sim" para tudo ou para as partes que ele escolher:
 
-Desde 09/11/2026 o treino do caderno incorporado é da `/caderno` (`.agents/skills/caderno/SKILL.md`): questões leves em lotes de 3 a 6, com leitura de cada lote e cobertura por questão (`PY/caderno-mapa.py`). Depois de gravar a nota de pontos, ofereça em uma linha seguir com a `/caderno` neste caderno, ou parar.
+1. **Turno:** placar e a prévia do Diario em uma linha.
+2. **Vigência:** `N conferidas, N vigentes`, e uma linha para cada 🔁, ⛔ e ❔: o que valia na prova → o que vale hoje, com a fonte.
+3. **Pontos**, mais repetido primeiro:
 
-**Concluído** quando o Pedro escolheu seguir com a `/caderno` ou parar.
+   | # | Heading | Ponto cobrado | Detalhe trocado | Vezes | Pedro | Ref. TEC | Lastro |
+   | --- | --- | --- | --- | --- | --- | --- | --- |
+
+4. **Erros:** questão, regra que faltou em uma linha e caderno de destino.
+5. **Correções na matéria**, só se houver: linha, antes, depois, fonte oficial.
+6. **Padrão da banca** neste turno, em até 2 linhas.
+
+**Concluído** quando ele respondeu sobre cada parte.
+
+## Passo 6 — gravar o aprovado
+
+1. **Pontos:** `Questoes/Pontos/<mesmo nome da nota do caderno>.md`, com frontmatter `tipo: pontos-tec`, `data`, `idCaderno`, `caderno`, `materia`, `banca`, `questoes`, `nota_caderno: "[[Questoes/Cadernos/<Matéria>/<nome>]]"`; a tabela, com `Ref. TEC` = `#idQuestao`; o padrão da banca. Turno seguinte **atualiza** a mesma nota.
+2. **Vigência**, na mesma nota, em **lista** (tabela seria lida como ponto). O sorteio lê estas linhas, então mantenha o começo exato `- ⛔ #<id>`:
+
+   ```
+   ## Vigência
+   Conferida em DD/MM/AAAA: Q1 a Q15, <normas lidas>.
+   - ⛔ #179576 (ESAF 2014): <regra da prova> → <regra de hoje>. Fonte: <dispositivo e endereço>
+   - ❔ #123456 (FGV 2021): <o que falta confirmar>
+   - 🔁 #234567 (FGV 2022): <dispositivo antigo> → <novo>; gabarito mantido. Fonte: …
+   ```
+
+3. **Erros:** nos `Erradas/ERRO <MATÉRIA>.md`, com o `PY/erros-dias.py` uma vez por caderno.
+4. **Diario:** o mesmo `qf-diario.py` da prévia, com `--gravar`.
+5. **Correções em `MATERIAS/`:** só as aprovadas, trocando só o trecho; depois `python3 PY/grifos.py "MATERIAS/<nota>.md"`.
+6. **Derivados:** `python3 PY/pontos-banco.py` e `python3 PY/erros-banco.py`; se houve ⛔ ou ❔, também `python3 PY/tec-caderno-nota.py <json> --materia "<matéria>"` (põe o aviso na questão) e `python3 PY/vigencia.py --fora`.
+
+Jeito novo de a banca cobrar vai em `Detalhes/RFB/Inteligência FGV.md`.
+
+**Concluído** quando cada parte aprovada está no disco e toda ⛔ e ❔ aparece no `vigencia.py --fora`.
+
+## Passo 7 — treinar
+
+Ofereça em uma linha seguir com a `/caderno` neste caderno, ou parar.
 
 ## Regras
 
-- O JSON fica em `~/Downloads`. Texto do TEC entra no cofre **só** pela nota do caderno, gravada pelo `PY/tec-caderno-nota.py`; nunca em `MATERIAS/`, na nota de pontos ou no caderno de erros. O lastro do item continua sendo a nota da matéria e a lei, não o comentário do TEC.
-- Não escreve em `MATERIAS/` além do grifo vermelho do registro, nem em `Questoes/Diario/` pela mão (só o `aula-diario.py` e, para bloco do QuestFlow, o `qf-diario.py`). Nunca edita as notas do TEC (`/tec-erros`, `/importar-tec`).
-- Nunca invente artigo, número, prazo ou exceção. Sem linha lida, sem item.
-- Português do Brasil, direto. Nunca commita nem apaga arquivo.
+- Texto do TEC entra no cofre só pela nota do caderno e pelo enunciado da errada no caderno de erros; nunca em `MATERIAS/` nem na nota de pontos.
+- Sem dispositivo lido, sem ponto e sem erro. Nunca invente artigo, número, prazo ou exceção.
+- Não edita as notas do Diario à mão. Nunca commita nem apaga arquivo.

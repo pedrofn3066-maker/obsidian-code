@@ -16,6 +16,7 @@ import argparse
 import importlib.util
 import re
 from tec_gabarito import gabarito
+from vigencia import fora as fora_vigencia
 import sys
 from collections import Counter, defaultdict
 from datetime import datetime
@@ -128,6 +129,8 @@ def questao(q):
         out.append(f"- {linha}")
     out.append("")
     out.append(f"Gabarito: **{certa}**" if certa else "Gabarito: sem gabarito confiável")
+    if str(q.get("idQuestao")) in fora_vigencia():
+        out += ["", "> [!warning] Vigência: fora do sorteio", citar(fora_vigencia()[str(q.get("idQuestao"))])]
     if q.get("comentario"):
         out += ["", "> [!quote]- Comentário do TEC", citar(q["comentario"])]
     if q.get("anotacao"):
