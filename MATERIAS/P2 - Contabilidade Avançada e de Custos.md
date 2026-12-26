@@ -3916,6 +3916,8 @@ Para ser reconhecido no Balanço Patrimonial como ativo intangível, o elemento 
 
 #### Software: Ativo Imobilizado vs Ativo Intangível (CPC 04, item 4)
 
+**Regra geral (item 4):** se o ativo tem partes tangíveis e intangíveis, a entidade avalia <mark style="background:#fff88f">**qual elemento é mais significativo**</mark> para classificá-lo como imobilizado ou intangível. O software abaixo é o exemplo da norma. *(CPC 04 (R1), rev 21)*
+
 A classificação contábil de um software depende de sua dependência em relação ao hardware:
 - **Ativo Imobilizado (CPC 27):** software que é <mark style="background:#fff88f">**parte integrante e essencial**</mark> para o funcionamento do hardware (ex.: sistema operacional de um computador, firmware embutido em máquina-ferramenta CNC). Sem esse software, o hardware não opera.
 - **Ativo Intangível (CPC 04):** software aplicativo <mark style="background:#fff88f">**autônomo e separável**</mark> (ex.: sistemas integrados de gestão ERP/SAP, programas de contabilidade, aplicativos de edição de vídeo ou texto).
@@ -3964,6 +3966,16 @@ PROJETO INTERNO
   4. Forma como o ativo gerará **benefícios econômicos futuros** (existência de mercado ou utilidade interna);
   5. **Disponibilidade de recursos** técnicos, financeiros e outros para concluir o desenvolvimento;
   6. Capacidade de **mensurar com segurança** os gastos atribuíveis.
+
+| Pesquisa → despesa (item 56) | Desenvolvimento → ativo, se cumprir os 6 requisitos (item 59) |
+| --- | --- |
+| obter novo conhecimento | projeto, construção e teste de **protótipos** e modelos pré-produção |
+| busca, avaliação e seleção final das aplicações dos resultados de pesquisa | ferramentas, gabaritos, moldes e matrizes com nova tecnologia |
+| busca de alternativas para materiais, produtos ou processos | fábrica-piloto, fora de escala comercial viável |
+| formulação, projeto, avaliação e **seleção final de alternativas possíveis** | projeto, construção e teste da **alternativa escolhida** |
+
+*(Exemplos do CPC 04 (R1), rev 21, itens 56 e 59.)*
+
 - ⚠️ **Regra da Indistinção (Item 53):** se a entidade não conseguir distinguir a fase de pesquisa da fase de desenvolvimento de um projeto interno, todo o projeto deve ser tratado como <mark style="background:#fff88f">**fase de pesquisa (despesa)**</mark>.
 - ⚠️ **Vedação à Reclassificação Subsequente (Item 71):** gastos com um item intangível reconhecidos inicialmente como despesa <mark style="background:rgba(255,0,0,0.25)">**jamais poderão ser reativados no futuro**</mark> como parte do custo do intangível.
 

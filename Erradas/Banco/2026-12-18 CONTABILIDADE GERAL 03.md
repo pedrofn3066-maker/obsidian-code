@@ -20,7 +20,7 @@ nivel: ""
 lote: "TEC1"
 situacao: ainda errando
 volta_em: 2026-12-19
-erros_heading: 2
+erros_heading: 3
 ---
 # prédio alugado por empresa de locação
 

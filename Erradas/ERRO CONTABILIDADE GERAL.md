@@ -36,12 +36,209 @@ tags:
   - **Histórico e cálculo das reservas de lucros (#3365913 e #3846744):** Em #3365913 achei que a reversão de contingência era inovação da Lei 11.638/2007 (já constava desde 1976 no art. 195, § 2º; a Lei 11.638 introduziu o **art. 195-A**, criando a Reserva de Incentivos Fiscais). Em #3846744 calculei os dividendos sem excluir a parcela retida na Reserva de Incentivos Fiscais, contrariando o art. 195-A c/c art. 202, I.
 - **MEP: o que passa pela DRE e o que só mexe no investimento (caderno C04 CTBGA Ninja - Guruja, 27/10/2026):** 2º erro seguido no mesmo ponto (antes #4122772, 09/10; agora #3846339, FCC). Marquei R$ 360.000 de equivalência (D), que é 60% × (800.000 − 200.000): pus o ajuste de conversão (ORA) dentro do resultado de equivalência. O **REP é só a parcela do lucro** (60% × 800.000 = 480.000); o ORA da investida altera o saldo do investimento, mas tem contrapartida em ORA/PL da investidora, **não passa pela DRE**; dividendos baixam o investimento e não são receita. Ordem de resolução: (1) investimento inicial = preço pago (ágio dentro do saldo, sem amortizar); (2) uma linha por mutação do PL da investida × %; (3) só então separar o que é REP. Distratores da FCC: (C) esquece os dividendos, (E) é a variação líquida do investimento, (A) é só 60% do valor justo, sem o goodwill. A ponte com o cofre existe em [[P2 - Contabilidade Avançada e de Custos#5. Aplicação do MEP]], mas falta o exemplo com ágio, ORA e dividendos juntos.
 - **Razão × Diário e lei tributária na escrituração (29/10, `/aula`, 2ª rodada depois de 12/10):** troquei de novo unidade de registro (conta × lançamento) e autenticação (Razão dispensa, Diário requer), e mandei a lei tributária para a escrituração mercantil com nota explicativa (ela vai **exclusivamente** em livros ou registros auxiliares). Fixe os pares: Razão = conta, sistemático, dispensa autenticação; Diário = lançamento, cronológico, requer. Voltou no lote 15, no item em que o livro vinha **descrito** e eu tinha de dar o nome (Diário = cada operação, na ordem do tempo; Razão = por conta, com saldo): parta da descrição, não do nome.
+- **Tirar do ativo um gasto que entra nele (Bloco III FGV, 26/12/2026):** 3 dos 6 erros do turno. Deixei fora o cadastramento (#3662338) e os protótipos (#3601430) e levei o filtro ambiental a despesa (#2046807); em 18/12, na #3869494, já tinha excluído o custo do empréstimo. Antes de cortar um gasto, perguntar: sem ele o ativo, ou os outros ativos, funcionam?
 
 ---
 
 ## 💭 Dúvidas respondidas
 
 *(Dúvidas tiradas com `/tirar-duvida`, com a questão e o apontamento. Uma por callout, agrupadas por dia: o dia mais novo fica no topo e cada dia é um bloco recolhível.)*
+
+### 26/12
+
+> [!calendar]- 📅 26/12/2026 (6 dúvidas · clique para expandir)
+> > [!question]- 26/12 (mesma captura, sem hora registrada) · Contabilidade Geral · FGV (Nittrans, Contador, 2025, #3662338) — custo inicial do imobilizado
+> > Um prédio residencial adquiriu equipamentos destinados ao reconhecimento facial dos moradores por R$ 5.000. A instalação do equipamento e o cadastramento dos moradores custaram ao prédio, respectivamente, R$ 500 e R$ 800.
+> >
+> > Além disso, foi estimado que o uso do equipamento traria uma economia mensal de R$ 1.000.
+> >
+> > Assinale a opção que indica o custo inicial do equipamento, adquirido no Balanço Patrimonial do prédio.
+> >
+> > (A) R$ 4.500
+> > (B) R$ 5.000
+> > (C) <mark style="background:rgba(163, 67, 31, 0.2)">R$ 5.500</mark>
+> > (D) R$ 5.800
+> > (E) <mark style="background:#affad1">R$ 6.300</mark>
+> >
+> > **Marquei:** 🟥 C · **Gabarito:** 🟩 E
+> >
+> > > [!success] ✅ Resposta — E
+> > > O custo soma o preço e <mark style="background:#fff88f">tudo o que é preciso para o bem funcionar como a administração pretende</mark> (**CPC 27, item 16, b**).
+> > >
+> > > 5.000 + 500 (instalação) + 800 (cadastramento) = <span class="g-num">R$ 6.300</span>. Sem os rostos cadastrados, o reconhecimento facial não funciona. A economia de R$ 1.000 por mês é benefício futuro, não custo.
+> > > **(C)** deixa o cadastramento de fora. O CPC 27 não cita "cadastramento": foi a banca que o tratou como custo diretamente atribuível.
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > O enunciado mistura um gasto que entra (cadastramento) com um dado que não decide nada (economia mensal).
+> >
+> > > [!quote]- 📜 Texto literal — CPC 27 (rev 22), item 16
+> > > 16. O custo de um item do ativo imobilizado compreende: (...) (b) quaisquer custos <mark>diretamente atribuíveis</mark> para colocar o ativo no local e condição necessárias para o mesmo ser capaz de funcionar da forma pretendida pela administração;
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Contabilidade Avançada e de Custos#O que entra e o que não entra no custo]] — não grifei agora
+> > > **Fonte:** cofre `MATERIAS/P2 - Contabilidade Avançada e de Custos.md:3567-3575` · CPC 27 rev 22, itens 16 e 17
+>
+> > [!question]- 26/12 (mesma captura, sem hora registrada) · Contabilidade Geral · FGV (Pref. São José dos Campos, Auditor Tributário, 2024, #2771907) — imobilizado em andamento
+> > Em uma sociedade empresária, são classificados(as) como “Ativo Imobilizado em Andamento”
+> >
+> > (A) <mark style="background:rgba(163, 67, 31, 0.2)">os melhoramentos e as obras integradas aos terrenos utilizados.</mark>
+> > (B) os bens incorpóreos destinados à manutenção das atividades.
+> > (C) as peças destinadas à substituição em máquinas e equipamentos.
+> > (D) os bens utilizados para deslocamento de pessoal ou transporte de mercadorias.
+> > (E) <mark style="background:#affad1">os bens em uso durante a fase pré-operacional, relativos ao desenvolvimento de um projeto.</mark>
+> >
+> > **Marquei:** 🟥 A · **Gabarito:** 🟩 E
+> >
+> > > [!success] ✅ Resposta — E
+> > > Imobilizado em andamento reúne o que ainda não entrou em operação, inclusive os <mark style="background:#fff88f">bens em uso na fase pré-operacional de um projeto</mark>.
+> > >
+> > > **(A)** o terreno já é utilizado, então as obras integradas a ele são bens em operação. **(B)** bens incorpóreos são intangível. **(C)** e **(D)** peças de substituição e veículos não são, por si, obra ou projeto em andamento.
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > "Bens em uso" parece bem em operação. O que decide é a fase do projeto: pré-operacional.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Contabilidade Avançada e de Custos#Reconhecimento e avaliação inicial]] — não grifei agora
+> > > **Fonte:** cofre `MATERIAS/P2 - Contabilidade Avançada e de Custos.md:3548 e 3717` · comentário do TEC (Manual de Contabilidade Societária); não é item do CPC 27
+>
+> > [!question]- 26/12 (mesma captura, sem hora registrada) · Contabilidade Geral · FGV (RFB, Analista-Tributário, 2023, #2346655) — divulgações do imobilizado
+> > De acordo com a NBC TG 27(R4) – Ativo Imobilizado, as demonstrações contábeis devem, obrigatoriamente, divulgar
+> >
+> > (A) o valor contábil do ativo imobilizado que esteja temporariamente ocioso.
+> > (B) <mark style="background:#affad1">o valor dos gastos reconhecidos no valor contábil de um item do ativo imobilizado durante a sua construção.</mark>
+> > (C) o valor contábil de ativos imobilizados retirados de uso ativo e não classificados como mantidos para venda.
+> > (D) o valor contábil bruto de qualquer ativo imobilizado totalmente depreciado que ainda esteja em operação.
+> > (E) <mark style="background:rgba(163, 67, 31, 0.2)">o valor justo do ativo imobilizado quando este for materialmente diferente do valor contábil apurado pelo método do custo.</mark>
+> >
+> > **Marquei:** 🟥 E · **Gabarito:** 🟩 B
+> >
+> > > [!success] ✅ Resposta — B
+> > > É obrigatório divulgar os <mark style="background:#fff88f">gastos reconhecidos no valor contábil do item durante a sua construção</mark> (**CPC 27, item 74, b**).
+> > >
+> > > **(A)**, **(C)**, **(D)** e **(E)** são as quatro informações que a entidade é só <span class="g-cond">encorajada</span> a divulgar (item 79): ocioso, retirado de uso, totalmente depreciado em operação e valor justo diferente do contábil.
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > A banca junta as quatro encorajadas do item 79 com uma única obrigatória do item 74.
+> >
+> > > [!tip] 💡 Macete
+> > > Ocioso, Totalmente depreciado, Retirado de uso, Valor justo (O-T-R-V): só encorajadas.
+> >
+> > > [!quote]- 📜 Texto literal — CPC 27 (rev 22), itens 74 e 79
+> > > 74. As demonstrações contábeis também devem divulgar: (...) (b) o valor dos gastos reconhecidos no valor contábil de um item do ativo imobilizado <mark>durante a sua construção</mark>; (...)
+> > > 79. (...) (d) o valor justo do ativo imobilizado quando este for materialmente diferente do valor contábil apurado pelo método do custo. Por isso, as entidades são <span class="g-cond">encorajadas</span> a divulgar esses valores.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Contabilidade Avançada e de Custos#Divulgações Obrigatórias (itens 74 e 74A) × Encorajadas (item 79) — CPC 27 (rev 22)]] — não grifei agora
+> > > **Fonte:** cofre `MATERIAS/P2 - Contabilidade Avançada e de Custos.md:3490-3519` · CPC 27 rev 22, itens 74 e 79
+>
+> > [!question]- 26/12 (mesma captura, sem hora registrada) · Contabilidade Geral · FGV (SEFAZ-BA, Agente de Tributos, 2022, #2046807) — item por exigência ambiental
+> > Uma fábrica instalou um filtro por exigência de uma entidade governamental de controle ambiental. O item comprado é fundamental para a continuidade da atividade da fábrica.
+> >
+> > Assinale a opção que indica a contabilização dos gastos com o filtro nas demonstrações contábeis da fábrica e o motivo para a contabilização.
+> >
+> > (A) Despesa operacional; não há aumento na vida útil da fábrica.
+> > (B) Despesa operacional; não há aumento direto na geração de benefícios econômicos futuros.
+> > (C) <mark style="background:rgba(163, 67, 31, 0.2)">Outras despesas operacionais; não há relação direta com o processo produtivo.</mark>
+> > (D) Ativo Imobilizado; há aumento direto na geração de benefícios econômicos futuros.
+> > (E) <mark style="background:#affad1">Ativo Imobilizado; há criação de condições para a obtenção de benefícios econômicos futuros por outros ativos.</mark>
+> >
+> > **Marquei:** 🟥 C · **Gabarito:** 🟩 E
+> >
+> > > [!success] ✅ Resposta — E
+> > > O filtro é imobilizado porque <mark style="background:#fff88f">permite obter os benefícios econômicos futuros dos outros ativos</mark> (**CPC 27, item 11**).
+> > >
+> > > Sem ele, a fábrica não continua a operar.
+> > > **(C)** e **(B)** exigem relação direta com a produção, que o item 11 dispensa. **(D)** acerta o grupo e erra o motivo: o aumento não é direto.
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Duas alternativas dizem "Ativo Imobilizado"; o que separa é o motivo, benefício direto × benefício dos outros ativos.
+> >
+> > > [!quote]- 📜 Texto literal — CPC 27 (rev 22), item 11
+> > > 11. Itens do ativo imobilizado podem ser adquiridos por razões de segurança ou ambientais. A aquisição de tal ativo imobilizado, <span class="g-cond">embora não aumentando diretamente</span> os futuros benefícios econômicos de qualquer item específico já existente do ativo imobilizado, pode ser necessária para que a entidade obtenha os <mark>benefícios econômicos futuros dos seus outros ativos</mark>. (...)
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Contabilidade Avançada e de Custos#- Imobilizado (CPC 27);]] — não grifei agora
+> > > **Fonte:** cofre `MATERIAS/P2 - Contabilidade Avançada e de Custos.md:3526` · CPC 27 rev 22, item 11
+>
+> > [!question]- 26/12 (mesma captura, sem hora registrada) · Contabilidade Geral · FGV (DPE-RO, Analista, 2025, #3442248) — ativo com parte tangível e intangível
+> > Uma sociedade empresarial adquiriu um ativo, com elementos tangíveis e intangíveis, para ser utilizado em sua atividade fim.
+> >
+> > De acordo com o Pronunciamento Técnico CPC 04 (R1)- Ativo Intangível, para determinar se o ativo deve ser tratado como ativo imobilizado ou como ativo intangível, a entidade deve avaliar o elemento que
+> >
+> > (A) apresenta maior vida útil.
+> > (B) apresenta maior valor residual.
+> > (C) apresenta maior valor monetário.
+> > (D) <mark style="background:#affad1">é mais significativo.</mark>
+> > (E) <mark style="background:rgba(163, 67, 31, 0.2)">será utilizado de forma inicial na atuação da empresa.</mark>
+> >
+> > **Marquei:** 🟥 E · **Gabarito:** 🟩 D
+> >
+> > > [!success] ✅ Resposta — D
+> > > Entre imobilizado e intangível, a entidade avalia <mark style="background:#fff88f">qual elemento é mais significativo</mark> (**CPC 04 (R1), item 4**).
+> > >
+> > > O software sem o qual a máquina não funciona segue a máquina (imobilizado); o que não é parte integrante do hardware é intangível.
+> > > **(A)**, **(B)**, **(C)** e **(E)** trocam o critério por vida útil, valor residual, valor monetário ou uso inicial, que a norma não menciona.
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Os distratores usam medidas objetivas; a norma pede julgamento sobre a importância do elemento.
+> >
+> > > [!quote]- 📜 Texto literal — CPC 04 (R1) (rev 21), item 4
+> > > 4. (...) Para saber se um ativo que contém elementos intangíveis e tangíveis deve ser tratado como ativo imobilizado (...) ou como ativo intangível, nos termos do presente Pronunciamento, a entidade avalia qual elemento é <mark>mais significativo</mark>. (...)
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Contabilidade Avançada e de Custos#Software: Ativo Imobilizado vs Ativo Intangível (CPC 04, item 4)]] — não grifei agora
+> > > **Fonte:** cofre `MATERIAS/P2 - Contabilidade Avançada e de Custos.md:3919` · CPC 04 (R1) rev 21, item 4
+>
+> > [!question]- 26/12 (mesma captura, sem hora registrada) · Contabilidade Geral · FGV (TCE-PE, Auditor de Controle Externo, 2025, #3601430) — amortização do intangível gerado internamente
+> > No primeiro semestre de 2024, uma sociedade empresária gerou internamente um ativo intangível. Os gastos associados com a formação do ativo, por ordem de valor, foram os seguintes:
+> >
+> > • Construção e teste de protótipos e modelos pré produção: R$ 4.000,00;
+> >
+> > • Atividades destinadas à obtenção de novo conhecimento: R$ 5.000,00;
+> >
+> > • Formulação, avaliação e seleção final de alternativas possíveis para materiais: R$ 6.000,00;
+> >
+> > • Projeto, construção e teste da alternativa escolhida de material: R$ 8.000,00.
+> >
+> > A empresa pode demonstrar com segurança, em relação aos gastos relacionados ao desenvolvimento, que todos os requisitos previstos na NBC TG 04 (R4) – Ativo Intangível para reconhecimento são devidamente cumpridos. O ativo estava disponível para uso em 01/07/2024. Na data da avaliação, a vida útil estimada foi fixada em quatro anos.
+> >
+> > Assinale a opção que indica a despesa com amortização do ativo, na Demonstração do Resultado, em 31/12/2024, considerando o uso do método da linha reta.
+> >
+> > (A) <mark style="background:rgba(163, 67, 31, 0.2)">R$ 1.000,00.</mark>
+> > (B) <mark style="background:#affad1">R$ 1.500,00.</mark>
+> > (C) R$ 2.125,00.
+> > (D) R$ 2.250,00.
+> > (E) R$ 2.850,00.
+> >
+> > **Marquei:** 🟥 A · **Gabarito:** 🟩 B
+> >
+> > > [!success] ✅ Resposta — B
+> > > Só a <mark style="background:#fff88f">fase de desenvolvimento</mark> vai para o ativo; pesquisa é despesa (**CPC 04 (R1), itens 54, 56, 57 e 59**).
+> > >
+> > > Desenvolvimento: 4.000 (protótipos) + 8.000 (alternativa escolhida) = 12.000. Amortização: 12.000 ÷ 4 anos = 3.000 por ano; de 01/07 a 31/12, <span class="g-num">6 meses</span>: <span class="g-num">R$ 1.500</span>.
+> > > **(A)** é o resultado de ativar só os 8.000 e deixar os protótipos de fora: 8.000 ÷ 4 × 6/12 = 1.000.
+> >
+> > > [!example]- 🧩 Quadro
+> > > | Gasto | Fase | Destino |
+> > > | --- | --- | --- |
+> > > | novo conhecimento, 5.000 | pesquisa | despesa |
+> > > | seleção final de alternativas, 6.000 | pesquisa | despesa |
+> > > | protótipos, 4.000 | desenvolvimento | ativo |
+> > > | alternativa escolhida, 8.000 | desenvolvimento | ativo |
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > "Seleção final de alternativas" é pesquisa; "projeto, construção e teste da alternativa escolhida" é desenvolvimento.
+> >
+> > > [!tip] 💡 Macete
+> > > Ainda está escolhendo: pesquisa. Já escolheu e está testando: desenvolvimento.
+> >
+> > > [!quote]- 📜 Texto literal — CPC 04 (R1) (rev 21), itens 56 e 59
+> > > 56. São exemplos de atividades de pesquisa: (a) atividades destinadas à obtenção de novo conhecimento; (...) (d) formulação, projeto, avaliação e <mark>seleção final de alternativas possíveis</mark> para materiais (...).
+> > > 59. São exemplos de atividades de desenvolvimento: (a) projeto, construção e teste de <mark>protótipos</mark> e modelos pré-produção ou pré-utilização; (...) (d) projeto, construção e teste da <mark>alternativa escolhida</mark> de materiais (...).
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Contabilidade Avançada e de Custos#Ativo Intangível Gerado Internamente: Pesquisa vs Desenvolvimento]] — não grifei agora
+> > > **Fonte:** cofre `MATERIAS/P2 - Contabilidade Avançada e de Custos.md:3961-3980` · CPC 04 (R1) rev 21, itens 54 a 59
 
 ### 25/12
 

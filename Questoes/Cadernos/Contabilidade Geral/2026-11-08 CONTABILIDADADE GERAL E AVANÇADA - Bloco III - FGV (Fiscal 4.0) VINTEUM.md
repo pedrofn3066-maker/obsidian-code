@@ -16,7 +16,7 @@ pontos: "[[Questoes/Pontos/2026-11-08 CONTABILIDADADE GERAL E AVANÇADA - Bloco 
 
 Texto do TEC, gravado por `PY/tec-caderno-nota.py` para a `/absorver-caderno` montar itens combinados. Não edite à mão: regerar sobrescreve. O ponto cobrado de cada questão fica na nota de [[Questoes/Pontos/2026-11-08 CONTABILIDADADE GERAL E AVANÇADA - Bloco III - FGV (Fiscal 4.0) VINTEUM|pontos]].
 
-Status: sem resposta 20, acertou 12, errou 3. Bancas: FGV 35.
+Status: acertou 21, errou 9, sem resposta 5. Bancas: FGV 35.
 
 ## Ativo Imobilizado (Conceito, Classificação, Mensuração Inicial, Reavaliação) (14)
 
@@ -455,7 +455,7 @@ Gabarito: **C**
 >
 > **Gabarito: Letra C**
 
-### Q16 · #3662338 · FGV Contador (Nittrans) 2025 · sem resposta
+### Q16 · #3662338 · FGV Contador (Nittrans) 2025 · errou
 
 Um prédio residencial adquiriu equipamentos destinados ao reconhecimento facial dos moradores por R$ 5.000. A instalação do equipamento e o cadastramento dos moradores custaram ao prédio, respectivamente, R$ 500 e R$ 800.
 
@@ -465,7 +465,7 @@ Assinale a opção que indica o custo inicial do equipamento, adquirido no Balan
 
 - **A)** R$ 4.500
 - **B)** R$ 5.000
-- **C)** R$ 5.500
+- **C)** R$ 5.500 ← marcou
 - **D)** R$ 5.800
 - **E)** R$ 6.300 ✅
 
@@ -504,13 +504,13 @@ Gabarito: **E**
 >
 > **Gabarito: Letra E**
 
-### Q17 · #3737510 · FGV Analista Legislativo (ALEAM) 2025 · sem resposta
+### Q17 · #3737510 · FGV Analista Legislativo (ALEAM) 2025 · acertou
 
 Uma empresa de auditoria obteve um financiamento de uma empresa imobiliária, para a compra de um imóvel, que será utilizado em sua prestação de serviços a terceiros. No Balanço Patrimonial da empresa de auditoria, o aumento no passivo teve como contrapartida um aumento no
 
 - **A)** investimento.
 - **B)** ativo circulante.
-- **C)** ativo imobilizado. ✅
+- **C)** ativo imobilizado. ✅ ← marcou
 - **D)** patrimônio líquido.
 - **E)** ativo realizável a longo prazo.
 
@@ -563,7 +563,7 @@ Gabarito: **C**
 >
 > **Gabarito: Letra C**
 
-### Q18 · #3737934 · FGV Analista Legislativo (ALEAM) 2025 · sem resposta
+### Q18 · #3737934 · FGV Analista Legislativo (ALEAM) 2025 · acertou
 
 Em junho de 2025, um escritório contábil adquiriu computadores nos Estados Unidos para serem utilizados em suas atividades operacionais no Brasil, por um valor equivalente a R$ 30.000, na data. Os impostos de importação foram de R$ 4.500. Se os mesmos computadores fossem adquiridos no Brasil, o preço seria de R$ 45.000.
 
@@ -571,7 +571,7 @@ Os computadores foram avaliados, na data da compra, por
 
 - **A)** R$ 25.500.
 - **B)** R$ 30.000.
-- **C)** R$ 34.500. ✅
+- **C)** R$ 34.500. ✅ ← marcou
 - **D)** R$ 40.500.
 - **E)** R$ 45.000.
 
@@ -602,11 +602,11 @@ Gabarito: **C**
 >
 > **Gabarito: Letra C**
 
-### Q19 · #2771907 · FGV Auditor Tributário Municipal (Pref SJC) 2024 · sem resposta
+### Q19 · #2771907 · FGV Auditor Tributário Municipal (Pref SJC) 2024 · errou
 
 Em uma sociedade empresária, são classificados(as) como “Ativo Imobilizado em Andamento”
 
-- **A)** os melhoramentos e as obras integradas aos terrenos utilizados.
+- **A)** os melhoramentos e as obras integradas aos terrenos utilizados. ← marcou
 - **B)** os bens incorpóreos destinados à manutenção das atividades.
 - **C)** as peças destinadas à substituição em máquinas e equipamentos.
 - **D)** os bens utilizados para deslocamento de pessoal ou transporte de mercadorias.
@@ -677,7 +677,7 @@ Gabarito: **E**
 >
 > **Gabarito: Letra E.**
 
-### Q20 · #3195209 · FGV Auditor Fiscal Tributário da Receita Municipal (Pref Cuiabá) 2024 · sem resposta
+### Q20 · #3195209 · FGV Auditor Fiscal Tributário da Receita Municipal (Pref Cuiabá) 2024 · acertou
 
 De acordo com a NBC TG 27 (R4) – Ativo Imobilizado, os usuários das demonstrações contábeis podem entender que algumas informações são relevantes para as suas necessidades, de modo que as entidades são encorajadas a divulgá-las. Avalie se tais informações relevantes incluem:
 
@@ -695,7 +695,7 @@ Está correto o que se afirma em:
 - **B)** **III e IV**, somente.
 - **C)** **I, II e III**, somente.
 - **D)** **II, III e IV**, somente.
-- **E)** **I, II, III e IV**. ✅
+- **E)** **I, II, III e IV**. ✅ ← marcou
 
 Gabarito: **E**
 
@@ -720,7 +720,7 @@ Gabarito: **E**
 >
 > **Gabarito: Letra E**
 
-### Q21 · #2346655 · FGV Analista-Tributário da Receita Federal do Brasil 2023 · sem resposta
+### Q21 · #2346655 · FGV Analista-Tributário da Receita Federal do Brasil 2023 · errou
 
 De acordo com a NBC TG 27(R4) – Ativo Imobilizado, as demonstrações contábeis devem, obrigatoriamente, divulgar
 
@@ -728,7 +728,7 @@ De acordo com a NBC TG 27(R4) – Ativo Imobilizado, as demonstrações contábe
 - **B)** o valor dos gastos reconhecidos no valor contábil de um item do ativo imobilizado durante a sua construção. ✅
 - **C)** o valor contábil de ativos imobilizados retirados de uso ativo e não classificados como mantidos para venda.
 - **D)** o valor contábil bruto de qualquer ativo imobilizado totalmente depreciado que ainda esteja em operação.
-- **E)** o valor justo do ativo imobilizado quando este for materialmente diferente do valor contábil apurado pelo método do custo.
+- **E)** o valor justo do ativo imobilizado quando este for materialmente diferente do valor contábil apurado pelo método do custo. ← marcou
 
 Gabarito: **B**
 
@@ -803,7 +803,7 @@ Gabarito: **B**
 >
 > **Gabarito: Letra B.**
 
-### Q22 · #2046807 · FGV Agente de Tributos Estaduais (SEFAZ BA) 2022 · sem resposta
+### Q22 · #2046807 · FGV Agente de Tributos Estaduais (SEFAZ BA) 2022 · errou
 
 Uma fábrica instalou um filtro por exigência de uma entidade governamental de controle ambiental. O item comprado é fundamental para a continuidade da atividade da fábrica.
 
@@ -811,15 +811,44 @@ Assinale a opção que indica a contabilização dos gastos com o filtro nas dem
 
 - **A)** Despesa operacional; não há aumento na vida útil da fábrica.
 - **B)** Despesa operacional; não há aumento direto na geração de benefícios econômicos futuros.
-- **C)** Outras despesas operacionais; não há relação direta com o processo produtivo.
+- **C)** Outras despesas operacionais; não há relação direta com o processo produtivo. ← marcou
 - **D)** Ativo Imobilizado; há aumento direto na geração de benefícios econômicos futuros.
-- **E)** Ativo Imobilizado; há criação de condições para a obtenção de benefícios econômicos futuros por outros ativos.
+- **E)** Ativo Imobilizado; há criação de condições para a obtenção de benefícios econômicos futuros por outros ativos. ✅
 
-Gabarito: sem gabarito confiável
+Gabarito: **E**
+
+> [!quote]- Comentário do TEC
+> **Gabarito: LETRA E**
+>
+> Trecho chave do enunciado:
+>
+> Uma fábrica instalou um filtro por **exigência de uma entidade governamental de controle ambiental.** **O item comprado é fundamental para a continuidade da atividade da fábrica. **
+>
+> De acordo com o CPC 27:
+>
+> **11. Itens do ativo imobilizado podem ser adquiridos por razões de segurança ou ambientais. **A aquisição de tal ativo imobilizado,** embora não aumentando diretamente os futuros benefícios econômicos de qualquer item específico já existente do ativo imobilizado, pode ser necessária para que a entidade obtenha os benefícios econômicos futuros dos seus outros ativos.** Esses itens do ativo imobilizado qualificam-se para o reconhecimento como ativo porque permitem à entidade obter benefícios econômicos futuros dos ativos relacionados acima dos benefícios que obteria caso não tivesse adquirido esses itens. Por exemplo, uma indústria química pode instalar novos processos químicos de manuseamento a fim de atender às exigências ambientais para a produção e armazenamento de produtos químicos perigosos; os melhoramentos e as benfeitorias nas instalações são reconhecidos como ativo porque, sem eles, a entidade não estaria em condições de fabricar e vender tais produtos químicos. Entretanto, o valor contábil resultante desse ativo e dos ativos relacionados deve ter a redução ao valor recuperável revisada de acordo com o Pronunciamento Técnico CPC 01 – Redução ao Valor Recuperável de Ativos.
+>
+> Gabarito: **LETRA E**
+>
+> Uma fábrica instalou um filtro por exigência de uma entidade governamental de controle ambiental. O item comprado é fundamental para a continuidade da atividade da fábrica.
+>
+> Assinale a opção que indica a contabilização dos gastos com o filtro nas demonstrações contábeis da fábrica e o motivo para a contabilização.
+>
+> ~~**a) **Despesa operacional; não há aumento na vida útil da fábrica.~~
+>
+> ~~**b) **Despesa operacional; não há aumento direto na geração de benefícios econômicos futuros.~~
+>
+> ~~**c) **Outras despesas operacionais; não há relação direta com o processo produtivo.~~
+>
+> **d) **Ativo Imobilizado; ~~há aumento direto na geração de benefícios econômicos futuros.~~
+>
+> **e) Ativo Imobilizado; há criação de condições para a obtenção de benefícios econômicos futuros por outros ativos.**
+>
+> Fonte: http://www.cpc.org.br/CPC/Documentos-Emitidos/Pronunciamentos/Pronunciamento?Id=58
 
 ## Ativos Intangíveis (CPC 04, Lei 6.404) (11)
 
-### Q24 · #3806438 · FGV Perito Oficial Criminal (PC PI) 2026 · sem resposta
+### Q24 · #3806438 · FGV Perito Oficial Criminal (PC PI) 2026 · acertou
 
 Em 31/12/2024, a Cia B apresentava os seguintes saldos em seu Balanço Patrimonial: Disponibilidades: R$40.000; Capital Social: R$40.000.
 
@@ -828,14 +857,43 @@ Em 01/01/2025, a Cia A adquiriu 100% de participação na Cia B por R$65.000. A 
 Ao analisar a situação, um perito contábil certificou que o valor da marca deve ser reconhecido no Balanço Patrimonial Consolidado na seguinte conta
 
 - **A)** Investimentos.
-- **B)** Ativo intangível.
+- **B)** Ativo intangível. ✅ ← marcou
 - **C)** Patrimônio Líquido.
 - **D)** Ativo Realizável a Longo Prazo.
 - **E)** Não deve haver reconhecimento.
 
-Gabarito: sem gabarito confiável
+Gabarito: **B**
 
-### Q25 · #3363521 · FGV Analista de Controle Interno (Pref Canaã Carajás) 2025 · sem resposta
+> [!quote]- Comentário do TEC
+> **Gabarito: Letra B**
+>
+> Galera, a Cia A pagou R$ 65.000 por uma empresa com PL contábil de R$ 40.000. Os R$ 25.000 a mais não ficaram sem explicação: o laudo atribuiu tudo à marca da Cia B. A pergunta é onde essa marca aparece no balanço consolidado.
+>
+> - Valor pago: R$ 65.000
+>
+> - (–) PL contábil da Cia B: R$ 40.000
+>
+> - (=) **Diferença atribuída à marca: R$ 25.000**
+>
+> Numa combinação de negócios, a adquirente reconhece os ativos identificáveis da adquirida pelo valor justo, inclusive os que a adquirida nunca registrou. A marca da Cia B foi construída internamente, por isso não estava no balanço dela. Com a aquisição, ela passa a ter um valor mensurado com confiabilidade (o laudo) e entra no consolidado. Como é um ativo não monetário, identificável e sem substância física, o lugar dela é o Ativo Intangível (CPC 04).
+>
+> No consolidado, o investimento da Cia A é eliminado contra o PL da Cia B, e os ativos aparecem pela natureza:
+>
+> - Disponibilidades: R$ 40.000
+>
+> - (+) Marca (Ativo Intangível): R$ 25.000
+>
+> - (=) **Total: R$ 65.000**
+>
+> Como a diferença foi toda alocada à marca, não sobra goodwill. Ele só surgiria se parte do valor pago não tivesse ligação com nenhum ativo ou passivo identificável.
+>
+> Cuidado com a letra A. No balanço individual da Cia A, esses R$ 25.000 ficam mesmo em Investimentos, como mais-valia de ativos líquidos. Só que a questão pergunta sobre o consolidado, onde o investimento desaparece na eliminação e a marca vai para o intangível.
+>
+> Espero ter ajudado! Se precisar, estou à disposição.
+>
+> **Gabarito: Letra B**
+
+### Q25 · #3363521 · FGV Analista de Controle Interno (Pref Canaã Carajás) 2025 · acertou
 
 Em 01/03/2023, uma entidade adquiriu os direitos autorais de um livro por R$18.000. Os direitos tinham vida útil de 10 anos e a entidade amortizava os seus ativos intangíveis de acordo com o método da linha reta.
 
@@ -846,26 +904,26 @@ Assinale a opção que indica o valor contábil dos direitos autorais no balanç
 - **A)** R$10.800
 - **B)** R$11.400
 - **C)** R$12.150
-- **D)** R$12.375
+- **D)** R$12.375 ✅ ← marcou
 - **E)** R$12.488
 
-Gabarito: sem gabarito confiável
+Gabarito: **D**
 
-### Q26 · #3442243 · FGV Analista da Defensoria Pública (DPE RO) 2025 · sem resposta
+### Q26 · #3442243 · FGV Analista da Defensoria Pública (DPE RO) 2025 · acertou
 
 De acordo com o Pronunciamento Técnico CPC 04- CPC 04 (R1)- Ativo Intangível, um ativo intangível pode ser ou não amortizado.
 
 A amortização depende de se o ativo reconhecido
 
-- **A)** tem vida útil definida ou indefinida.
+- **A)** tem vida útil definida ou indefinida. ✅ ← marcou
 - **B)** apresenta valor material ou imaterial.
 - **C)** foi adquirido à vista ou por meio de financiamento.
 - **D)** foi formado internamente ou adquirido de terceiros.
 - **E)** é utilizado na atividade operacional ou administrativa.
 
-Gabarito: sem gabarito confiável
+Gabarito: **A**
 
-### Q27 · #3442248 · FGV Analista da Defensoria Pública (DPE RO) 2025 · sem resposta
+### Q27 · #3442248 · FGV Analista da Defensoria Pública (DPE RO) 2025 · errou
 
 Uma sociedade empresarial adquiriu um ativo, com elementos tangíveis e intangíveis, para ser utilizado em sua atividade fim.
 
@@ -874,12 +932,12 @@ De acordo com o Pronunciamento Técnico CPC 04 (R1)- Ativo Intangível, para det
 - **A)** apresenta maior vida útil.
 - **B)** apresenta maior valor residual.
 - **C)** apresenta maior valor monetário.
-- **D)** é mais significativo.
-- **E)** será utilizado de forma inicial na atuação da empresa.
+- **D)** é mais significativo. ✅
+- **E)** será utilizado de forma inicial na atuação da empresa. ← marcou
 
-Gabarito: sem gabarito confiável
+Gabarito: **D**
 
-### Q28 · #3601430 · FGV Auditor de Controle Externo (TCE-PE) 2025 · sem resposta
+### Q28 · #3601430 · FGV Auditor de Controle Externo (TCE-PE) 2025 · errou
 
 No primeiro semestre de 2024, uma sociedade empresária gerou internamente um ativo intangível. Os gastos associados com a formação do ativo, por ordem de valor, foram os seguintes:
 
@@ -895,15 +953,15 @@ A empresa pode demonstrar com segurança, em relação aos gastos relacionados a
 
 Assinale a opção que indica a despesa com amortização do ativo, na Demonstração do Resultado, em 31/12/2024, considerando o uso do método da linha reta.
 
-- **A)** R$ 1.000,00.
-- **B)** R$ 1.500,00.
+- **A)** R$ 1.000,00. ← marcou
+- **B)** R$ 1.500,00. ✅
 - **C)** R$ 2.125,00.
 - **D)** R$ 2.250,00.
 - **E)** R$ 2.850,00.
 
-Gabarito: sem gabarito confiável
+Gabarito: **B**
 
-### Q29 · #3655260 · FGV Analista de Gestão (AgSUS) 2025 · sem resposta
+### Q29 · #3655260 · FGV Analista de Gestão (AgSUS) 2025 · acertou
 
 Uma empresa de perícia contábil, com grande prestígio no mercado, reconhece, entre os seus ativos intangíveis, a sua lista de clientes, que foi gerada internamente pelo departamento de marketing, por seu valor justo.
 
@@ -913,11 +971,11 @@ De acordo com o CPC 04 (R1)- Ativo Intangível, o posicionamento da empresa est�
 - **B)** correto, uma vez que a lista de clientes gera expectativa de benefícios econômicos futuros.
 - **C)** correto, desde que seja efetuado, no mínimo anualmente, teste de recuperabilidade para verificar a capacidade de recuperação do montante investido.
 - **D)** incorreto, uma vez que a lista deve ser mensurada pelo valor de formação, e não pelo valor justo.
-- **E)** incorreto, uma vez que os gastos incorridos não podem ser separados dos custos relacionados ao desenvolvimento do negócio como um todo.
+- **E)** incorreto, uma vez que os gastos incorridos não podem ser separados dos custos relacionados ao desenvolvimento do negócio como um todo. ✅ ← marcou
 
-Gabarito: sem gabarito confiável
+Gabarito: **E**
 
-### Q30 · #3655296 · FGV Analista de Gestão (AgSUS) 2025 · sem resposta
+### Q30 · #3655296 · FGV Analista de Gestão (AgSUS) 2025 · acertou
 
 Uma sociedade empresária deseja construir, internamente, uma máquina para utilizar em sua atividade-fim. Para isso, gastou R$ 20.000 com pesquisas.
 
@@ -927,9 +985,9 @@ Os gastos com as pesquisas devem ser reconhecidos como
 - **B)** ativo intangível.
 - **C)** ativo imobilizado.
 - **D)** despesas financeiras.
-- **E)** despesas operacionais.
+- **E)** despesas operacionais. ✅ ← marcou
 
-Gabarito: sem gabarito confiável
+Gabarito: **E**
 
 ### Q31 · #3730359 · FGV Analista em Geociências (CPRM) 2025 · sem resposta
 
@@ -1511,17 +1569,42 @@ Gabarito: **B**
 
 ## Escrituração: Normas, Livros Contábeis, Lançamentos, Método das Partidas Dobradas (1)
 
-### Q23 · #2046808 · FGV Agente de Tributos Estaduais (SEFAZ BA) 2022 · sem resposta
+### Q23 · #2046808 · FGV Agente de Tributos Estaduais (SEFAZ BA) 2022 · acertou
 
 Uma sociedade empresária adquiriu computadores para utilizar em seus negócios. Na data da aquisição, o preço dos computadores era de R$30.000, com pagamento em doze meses. Como a sociedade empresária realizou o pagamento à vista, pagou R$28.000. O pagamento do valor e o recebimento dos computadores foram feitos em 10/01/X0. Assinale a opção que indica o lançamento contábil realizado pela sociedade empresária nesta data, de acordo com o Pronunciamento Técnico CPC 27 - Ativo Imobilizado.
 
-- **A)** D - Computadores ............. R$28.000 C - Caixa ............................. R$28.000
+- **A)** D - Computadores ............. R$28.000 C - Caixa ............................. R$28.000 ✅ ← marcou
 - **B)** D - Computadores ............. R$28.000 D - Desconto obtido ........... R$2.000 C - Caixa ............................. R$28.000 C - Receita financeira ......... R$2.000
 - **C)** D - Computadores ............. R$30.000 C - Juros a incorrer ............. R$2.000 C - Caixa ............................. R$28.000
 - **D)** D - Computadores ............. R$30.000 C - Desconto obtido ........... R$2.000 C - Caixa ............................. R$28.000
 - **E)** D - Computadores ............. R$30.000 C - Receita financeira ......... R$2.000 C- Caixa ............................. R$28.000
 
-Gabarito: sem gabarito confiável
+Gabarito: **A**
+
+> [!quote]- Comentário do TEC
+> **Gabarito: Letra A**
+>
+> Pessoal, essa questão cobra uma ideia que aparece muito em prova: **por qual valor um bem do imobilizado entra no balanço**. A resposta é pelo **preço à vista**, ou seja, pelo valor que a empresa efetivamente paga para ter o bem na data da compra.
+>
+> Vamos olhar o cenário. O vendedor oferece os computadores de duas formas: R$ 30.000 parcelados em doze meses ou R$ 28.000 à vista. Repare que a diferença de R$ 2.000 não é um "presente" do vendedor. Ela representa os **juros embutidos** no parcelamento. Quem compra a prazo paga mais porque está usando o dinheiro do vendedor por um tempo.
+>
+> Aqui a empresa pagou à vista. Então ela não usou o dinheiro de ninguém, não ficou devendo nada e não tem juros a registrar. O preço dos computadores, para ela, sempre foi R$ 28.000.
+>
+> Muita gente cai na tentação de pensar assim: "o preço era R$ 30.000, paguei R$ 28.000, então ganhei R$ 2.000". Esse raciocínio leva a registrar o computador por R$ 30.000 e reconhecer uma receita de R$ 2.000. Só que a empresa não ganhou dinheiro nenhum. Ela apenas deixou de pagar juros que nunca contratou.
+>
+> Para enxergar melhor, pense no seguinte... Uma loja anuncia uma TV por R$ 5.000 em 24 parcelas, ou R$ 3.000 à vista. Se você paga à vista, faz sentido dizer que lucrou R$ 2.000? Claro que não. Você comprou uma TV de R$ 3.000. O valor maior só existiria se você escolhesse parcelar.
+>
+> Então o lançamento fica assim:
+>
+> - D: Computadores (Imobilizado): **R$ 28.000**
+>
+> - C: Caixa: **R$ 28.000**
+>
+> O ativo entra pelo valor que saiu do caixa, sem desconto, sem juros e sem receita. É exatamente o lançamento da alternativa A.
+>
+> Espero ter ajudado! Se precisar, estou à disposição.
+>
+> **Gabarito: Letra A**
 
 ## Operações com Duplicatas (1)
 
