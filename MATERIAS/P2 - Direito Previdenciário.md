@@ -369,7 +369,7 @@ cssclasses:
 > **Erro clássico** (PDF Const. 21, p. 22–23):
 > - "O Estado é obrigado a fornecer medicamento experimental."
 > - "Basta o registro no exterior": <mark style="background:rgba(255,0,0,0.25)">precisa também do pedido no Brasil</mark> e da falta de substituto.
-> - "Tema 1234 vale para todas as ações em curso": só para as ajuizadas depois de 2024.
+> - "Tema 1234 vale para todas as ações em curso": só para as ajuizadas depois da publicação do julgamento de mérito (setembro de 2024).
 
 > [!info]- Ponte
 > - [[P1 - Direito Constitucional#Direitos Individuais e Coletivos em Espécie: Doutrina, Esquemas e Teses do STF (art. 5º, I a XXXIII)]]: o Tema 1069 (transfusão e Testemunhas de Jeová) já está lá, pelo lado da liberdade religiosa.
@@ -2884,7 +2884,7 @@ cssclasses:
 > § 4o A não concessão ou a concessão parcial do intervalo intrajornada mínimo, para repouso e alimentação, a empregados urbanos e rurais, implica o pagamento, de <mark>natureza indenizatória</mark>, <span class="g-cond">apenas</span> do período suprimido, com acréscimo de <span class="g-num">50% (cinquenta por cento)</span> sobre o valor da remuneração da hora normal de trabalho. (Redação dada pela Lei nº 13.467, de 2017) (Vigência)
 
 > [!tip]- Lupa didática — lei × jurisprudência: o que a banca pergunta
-> **Ideia em uma frase:** em quatro verbas a resposta muda conforme o comando ("nos termos da lei" × "segundo o STJ"); veja <mark style="background:#fff88f">qual fonte o enunciado pede</mark>.
+> **Ideia em uma frase:** a resposta pode mudar conforme o comando ("nos termos da lei" × "segundo o STJ"); veja <mark style="background:#fff88f">qual fonte o enunciado pede</mark>.
 >
 > | Verba | Pela lei ou pela Receita (`só pelo PDF`) | Pela jurisprudência |
 > | --- | --- | --- |
@@ -3123,7 +3123,7 @@ cssclasses:
   4. **Contribuinte individual equiparado a empresa** e **pessoa física**.
   5. Serviços de **transporte de cargas**.
   6. **Cooperativa de trabalho** (não há retenção de 11% nem solidariedade).
-  7. **Órgãos públicos da administração direta, autarquias e fundações públicas** quando contratam **obra** de construção civil por **empreitada total**. Na cessão de mão de obra e na <mark>empreitada parcial</mark>, inclusive de construção civil, **devem reter 11%**. Em nenhum caso há solidariedade (`RPS, art. 221-A`).
+  7. **Órgãos públicos da administração direta, autarquias e fundações públicas** quando contratam **obra** de construção civil por **empreitada total**. Na cessão de mão de obra e na <mark>empreitada parcial</mark>, inclusive de construção civil, **devem reter 11%**. Pelo RPS, em nenhum caso há solidariedade (`RPS, art. 221-A`). ⚠️ **Exceção na Lei 14.133/2021, art. 121, § 2º:** em <span class="g-cond">serviço contínuo com dedicação exclusiva de mão de obra</span>, a Administração responde **solidariamente** pelos encargos previdenciários se comprovada **falha na fiscalização**.
 - **Procedimentos, deduções, acréscimos e regimes especiais (`só pelo PDF`):**
   - **Prestadora (contratada):** deve **destacar** o valor da retenção na NF/fatura/recibo, elaborar folha e GFIP distintas por obra/estabelecimento tomador, e <mark style="background:#fff88f">**compensar** o valor retido por **qualquer estabelecimento**</mark> da empresa no recolhimento de suas contribuições sobre a folha.
   - **Aposentadoria especial (adicional RAT na retenção):** o percentual de 11% é acrescido de <span class="g-num">**+4% (15 anos)**</span>, <span class="g-num">**+3% (20 anos)**</span> ou <span class="g-num">**+2% (25 anos)**</span> → retenção total de **15%, 14% ou 13%**.
@@ -3185,7 +3185,7 @@ cssclasses:
 | **Consórcio empresarial** (`Lei 6.404/76, arts. 278–279`; `RPS, art. 222-A`, redação do Decreto 10.410/2020) | **Regra: proporcional** / **Exceção: SIM** | Em regra respondem **na proporção da participação**; tornam-se **solidárias** se o consórcio (em nome próprio) ou a **empresa líder** contratar/reter/cumprir obrigações acessórias (abrange terceiros e multa acessória) |
 | **Operador portuário e OGMO** (só pelo PDF) | **SIM** | Solidários pelas contribuições e obrigações **inclusive acessórias**, sem benefício de ordem; exatidão das listas diárias é exclusiva do OGMO |
 | **Administradores de autarquias, fundações públicas, EP e SEM** em mora **> 30 dias** (`Lei 8.212/91, art. 42`; `RPS, art. 224`) | **SIM** | Responsabilidade **SOLIDÁRIA** (⚠️ pegadinha TRT-15: nunca *subsidiária*!), além das sanções do `DL 368/1968` |
-| **Administração Pública direta, autárquica e fundacional** (como contratante; `RPS, art. 221-A`) | **NÃO** | **Não** se aplica solidariedade (mesmo em obra civil), **mas** retém **11%** em serviços via cessão ou empreitada parcial |
+| **Administração Pública direta, autárquica e fundacional** (como contratante; `RPS, art. 221-A`) | **NÃO** | **Não** se aplica solidariedade (mesmo em obra civil), **mas** retém **11%** em serviços via cessão ou empreitada parcial. Exceção: Lei 14.133/2021, art. 121, § 2º (dedicação exclusiva de mão de obra + falha na fiscalização) |
 | **Cooperativa de trabalho** (`RPS, art. 224-A`: a seção de retenção e solidariedade não se aplica) | **NÃO** | Nem solidariedade com o tomador nem retenção de 11% |
 
 - **Aferição indireta na construção civil (`Lei 8.212/1991`, art. 33, § 4º, conferido no Planalto em 14/12/2026):** na falta de prova regular e formalizada pelo sujeito passivo, o montante dos salários pode ser obtido mediante **cálculo da mão de obra empregada proporcional à área construída**, de acordo com critérios estabelecidos pela <mark>RFB</mark>, cabendo ao proprietário, dono da obra, condômino ou empresa corresponsável o **ônus da prova em contrário**. O `RPS, art. 234`, ainda fala em área construída **e padrão de execução** e em critérios do **INSS** (redação anterior à transferência da arrecadação para a RFB).
@@ -3209,17 +3209,18 @@ cssclasses:
 > │    → retenção obrigatória de 11%
 > └─ Poder Público, adquirente na planta
 >    ou cooperativa
->      → sem solidariedade
+>      → sem solidariedade (Poder Público:
+>        ver a exceção no passo 2)
 > ```
 >
 > **Passo a passo:**
 > 1. Comprou apartamento no estande da **incorporadora / comercializadora**? <mark style="background:#fff88f">**Adquirente excluído**</mark>; solidários são incorporadora/comercializadora + construtor.
-> 2. **Órgão público** (direta, autarquia, fundação) contratou obra ou serviço? **Nunca há solidariedade**, mas há **retenção de 11%** em serviços por cessão/empreitada parcial.
+> 2. **Órgão público** (direta, autarquia, fundação) contratou obra ou serviço? Pelo RPS, **não há solidariedade**, mas há **retenção de 11%** em serviços por cessão/empreitada parcial. **Exceção** (Lei 14.133/2021, art. 121, § 2º): serviço contínuo com dedicação exclusiva de mão de obra, <span class="g-cond">se comprovada falha na fiscalização</span>, gera solidariedade previdenciária.
 > 3. **Administrador de autarquia/fundação/EP/SEM** em mora <span class="g-prazo">**> 30 dias**</span>? <mark style="background:rgba(255,0,0,0.25)">**Solidário** (não subsidiário)</mark>.
 > 4. **Consórcio empresarial**? **Proporcional** em regra; **solidário** <span class="g-cond">se o consórcio ou a empresa líder</span> contrata/retém.
 >
 > **Erro clássico:**
-> - Estender solidariedade à Administração Pública ou ao comprador de apartamento na planta.
+> - Estender solidariedade à Administração Pública (fora da exceção do passo 2) ou ao comprador de apartamento na planta.
 > - Chamar de *subsidiária* a responsabilidade do administrador em mora > 30 dias.
 
 - **Ponte:** [[P2 - Direito Tributário#Sujeito Passivo]] · [[P2 - Direito Previdenciário#Retenção de 11% (e 3,5% CPRB) na cessão de mão de obra e empreitada (Lei 8.212/1991, art. 31; RPS, art. 219; Súmula 425/STJ)]]

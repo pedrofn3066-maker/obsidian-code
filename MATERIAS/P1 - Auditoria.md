@@ -1454,7 +1454,7 @@ Na auditoria de demonstrações contábeis, o gabarito está correto porque **a
 ⚠️ A conciliação com os registros é procedimento **substantivo** (teste de detalhes), <mark style="background:rgba(255,0,0,0.25)">e não procedimento analítico</mark>, recálculo ou circularização. Marquei "revisão analítica" em 29/09 e "procedimentos analíticos" em 06/10 (#3952163).
 
 > [!tip]- Lupa: abordagem substantiva × combinada — quando o teste de detalhes é obrigatório?
-> **A ideia em uma frase:** testar o controle é sempre uma **escolha estratégica** do auditor, nunca uma obrigação isolada. Mas, se o risco for **significativo** e ele optar por não confiar nos controles, a norma fecha a porta do "só analítico".
+> **A ideia em uma frase:** testar o controle depende da estratégia do auditor, mas <span class="g-cond">é **obrigatório** se ele pretende confiar nos controles ou se os procedimentos substantivos sozinhos não bastam</span> (NBC TA 330, item 8). E, se o risco for **significativo** e ele optar por não confiar nos controles, a norma fecha a porta do "só analítico".
 >
 > ```text
 > Risco SIGNIFICATIVO
@@ -1468,7 +1468,7 @@ Na auditoria de demonstrações contábeis, o gabarito está correto porque **a
 >
 > **O erro clássico:**
 > - trocar, no risco significativo, <mark style="background:rgba(255,0,0,0.25)">"deve incluir testes de detalhes"</mark> por "deve incluir apenas procedimentos analíticos";
-> - afirmar que a abordagem combinada é **sempre** obrigatória (não é: é opção do auditor, pesando custo-benefício e confiança nos controles);
+> - afirmar que a abordagem combinada é **sempre** obrigatória (não é: só nas duas hipóteses do item 8; fora delas, é opção do auditor, pesando custo-benefício e confiança nos controles);
 > - esquecer que o item 18 exige procedimentos substantivos <mark style="background:#fff88f">**mesmo** quando os controles são efetivos</mark>.
 
 > [!tip]- Lupa: conciliar com os registros é procedimento substantivo

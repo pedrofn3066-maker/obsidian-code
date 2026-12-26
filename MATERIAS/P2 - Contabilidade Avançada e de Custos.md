@@ -171,7 +171,7 @@ O patrimônio decompõe-se estruturalmente em elementos positivos (ativo) e nega
 > = Passivo a Descoberto de R$ 40.000
 > ```
 >
-> 2. *Apresentação no BP (CPC 26, item 69 e Lei 6.404/76).* O saldo devedor do PL aparece <mark style="background:rgba(255,0,0,0.25)">no próprio grupo do Patrimônio Líquido, com sinal negativo</mark> (ou explicitado como "Passivo a Descoberto"). A identidade gráfica se mantém:
+> 2. *Apresentação no BP (Lei 6.404/76).* O saldo devedor do PL aparece <mark style="background:rgba(255,0,0,0.25)">no próprio grupo do Patrimônio Líquido, com sinal negativo</mark> (ou explicitado como "Passivo a Descoberto"). A identidade gráfica se mantém:
 >
 > ```text
 > Passivo                 R$ 140.000
@@ -3270,7 +3270,7 @@ Suponha uma aplicação de R$ 10.000 em títulos, com juros contratuais de R$ 60
   - Balanço Patrimonial = **R$ 10.500**. DRE = **+R$ 500** (600 − 100). AAP (PL) = **R$ 0**.
 
 > [!tip]- Lupa: O Passo a Passo de Cálculo da FCC / FGV em Instrumentos Financeiros
-> **A ideia em uma frase:** os juros contratuais são calculados sobre o saldo anterior e vão para a DRE nas 3 categorias; <mark style="background:#fff88f">a única diferença é onde vai parar o ajuste</mark> entre o Custo Amortizado e o Valor Justo.
+> **A ideia em uma frase:** os juros contratuais são calculados sobre o saldo anterior (no 1º período, o valor original) e vão para a DRE nas 3 categorias; <mark style="background:#fff88f">a única diferença é onde vai parar o ajuste</mark> entre o Custo Amortizado e o Valor Justo.
 >
 > **O passo a passo com a Tabela-Mestra:**
 > 1. **Passo 1 (Juros da Competência):** $J = \text{Valor Original} \times \text{taxa}$. Esse $J$ é **Receita Financeira na DRE** tanto no Custo Amortizado, quanto no VJORA, quanto no VJR!
@@ -6740,7 +6740,7 @@ Conta **híbrida** do Patrimônio Líquido (pode ter saldo **devedor** ou **cred
   - **Instrumentos patrimoniais eleitos irrevogavelmente para o VJORA (CPC 48):** dividendos vão para a DRE, mas a variação de valor justo acumulada no AAP <mark style="background:rgba(255,0,0,0.25)">**nunca** é transferida para a DRE</mark>; na baixa, transfere-se diretamente para Lucros/Prejuízos Acumulados.
 
 > [!tip]- Lupa: Ajuste de Avaliação Patrimonial e a Realização para a DRE
-> **A ideia:** se um ativo subiu de valor justo mas a empresa ainda não vendeu, registrar lucro na DRE inflaria o resultado e forçaria distribuição de dividendos sobre ganho meramente potencial. Por isso, <mark style="background:#fff88f">a contrapartida vai para o PL (AAP)</mark>. Quando o ativo é vendido ou depreciado, o ganho se concretiza e é "reciclado" para a DRE.
+> **A ideia:** se um ativo subiu de valor justo mas a empresa ainda não vendeu, registrar lucro na DRE inflaria o resultado e forçaria distribuição de dividendos sobre ganho meramente potencial. Por isso, <mark style="background:#fff88f">a contrapartida vai para o PL (AAP)</mark>. Quando o ativo é vendido, o ganho se concretiza e, se for item reciclável, é "reciclado" para a DRE. Na depreciação ou baixa de imobilizado com reavaliação ou custo atribuído, a realização vai <span class="g-cond">direto para lucros acumulados, sem passar pela DRE</span> (CPC 27, item 41).
 >
 > **Passo a passo com números:** título de dívida mensurado a VJORA.
 >
@@ -9630,7 +9630,7 @@ A entidade deve apresentar um terceiro Balanço Patrimonial — posicionado no i
   (c) deve ser liquidado no período de até doze meses após a data do balanço; ou
   (d) a entidade **não tem o direito** na data do balanço de diferir a liquidação do passivo por pelo menos doze meses após a referida data (a Revisão nº 23 tirou o "incondicional").
 - **Ciclo Operacional (item 68):** tempo entre a aquisição de ativos para processamento e sua realização em caixa ou equivalentes de caixa. Quando não for claramente identificável, <span class="g-prazo">**pressupõe-se que tenha a duração de 12 meses**</span>.
-- **Refinanciamento de Dívidas (*Roll-Over* de Longo Prazo — item 73):** se a entidade tiver a <mark style="background:#fff88f">faculdade contratual discricionária</mark> e a expectativa de refinanciar/rolar uma dívida de curto prazo por pelo menos doze meses sob linha contratada existente, classifica como **Passivo Não Circulante**. Se o refinanciamento não depender apenas da entidade (depender de novo acordo ou de aprovação do credor), é <mark style="background:#fff88f">**Passivo Circulante**</mark>.
+- **Refinanciamento de Dívidas (*Roll-Over* de Longo Prazo — item 73):** se a entidade tiver, na data do balanço, o <mark style="background:#fff88f">direito contratual</mark> de refinanciar/rolar uma dívida de curto prazo por pelo menos doze meses sob linha contratada existente, classifica como **Passivo Não Circulante**. A intenção ou a probabilidade de usar esse direito não conta (item 75A, Revisão nº 23). Se o refinanciamento não depender apenas da entidade (depender de novo acordo ou de aprovação do credor), é <mark style="background:#fff88f">**Passivo Circulante**</mark>.
 - **Descumprimento de Covenants e Waiver (itens 74 e 75):** se uma entidade descumprir uma cláusula contratual (*covenant*) de empréstimo de longo prazo antes ou na data do balanço, <mark style="background:#fff88f">tornando a obrigação exigível à vista</mark>:
   - O passivo é classificado como **Circulante**, mesmo que o credor tenha concordado, **<mark style="background:rgba(255,0,0,0.25)">após a data do balanço</mark>** mas antes da autorização para emissão, em não exigir o pagamento antecipado em razão da violação (item 74).
   - O passivo só se mantém no **Não Circulante** se o credor tiver concordado formalmente, <mark style="background:#fff88f">ATÉ a data do balanço (31/12)</mark>, em conceder dilação de prazo (*waiver*) que impeça a cobrança por <mark style="background:rgba(255,0,0,0.25)">pelo menos doze meses após a data de encerramento</mark> (item 75).
@@ -9691,7 +9691,7 @@ A entidade deve apresentar uma análise das despesas utilizando uma de duas clas
 >
 > ```text
 > 1. DRE POR NATUREZA
-> Receita Bruta                    500.000
+> Receita                          500.000
 > Variação estoques prod. acab.   (30.000)
 > Matérias-primas e consumíveis  (120.000)
 > Benefícios a empregados        (100.000)
@@ -9701,7 +9701,7 @@ A entidade deve apresentar uma análise das despesas utilizando uma de duas clas
 > Result. Oper. antes tributos     190.000
 >
 > 2. DRE POR FUNÇÃO (LSA 6.404)
-> Receita Líquida de Vendas        500.000
+> Receita                          500.000
 > CPV                            (210.000)
 > ────────────────────────────────────────
 > Lucro Bruto                      290.000
@@ -10115,7 +10115,7 @@ Alguns passivos circulantes, tais como **contas a pagar a fornecedores comerciai
 #### Refinanciamento e Rolagem de Dívidas (Roll-Over — CPC 26, item 73)
 
 Quando a entidade possui um empréstimo de curto prazo (vencimento em até 12 meses):
-- **Classifica-se no Passivo Não Circulante (PNC):** <span class="g-cond">SE, e SOMENTE SE</span>, a entidade tiver a expectativa **E** tiver o <mark style="background:#fff88f">**poder discricionário unilateral**</mark> para refinanciar ou rolar a obrigação por pelo menos 12 meses após a data do balanço, segundo dispositivo contratual de financiamento já existente.
+- **Classifica-se no Passivo Não Circulante (PNC):** <span class="g-cond">SE, e SOMENTE SE</span>, a entidade tiver, na data do balanço, o <mark style="background:#fff88f">**direito**</mark> de refinanciar ou rolar a obrigação por pelo menos 12 meses após a data do balanço, segundo dispositivo contratual de financiamento já existente. Desde a Revisão nº 23, a expectativa ou a intenção da administração não conta (item 75A).
 - **Classifica-se no Passivo Circulante (PC):** se o refinanciamento <span class="g-cond">NÃO depender somente da entidade</span> (ex.: depende de análise de crédito, aval, renegociação ou aceite do banco credor). O simples potencial ou intenção de refinanciar <mark style="background:rgba(255,0,0,0.25)">não autoriza a classificação como não circulante</mark>!
 
 #### Descumprimento de Cláusulas Contratuais (*Covenants*) e Perdão (*Waiver*) (CPC 26, itens 74 e 75)
@@ -10131,14 +10131,15 @@ Empréstimos de longo prazo costumam conter cláusulas restritivas (*covenants*,
 > [!quote]- Texto literal: Lei 6.404/1976, art. 180
 > Art. 180. As obrigações da companhia, inclusive financiamentos para aquisição de direitos do ativo não circulante, serão classificadas no passivo circulante, quando se <mark>vencerem no exercício seguinte</mark>, e no passivo não circulante, se tiverem vencimento <span class="g-prazo">em prazo maior</span>, observado o disposto no parágrafo único do art. 179 desta Lei.
 
-> [!quote]- Resumo (sem conferência literal): CPC 26 (R1), Itens 69, 73 e 74
+> [!quote]- Resumo (sem conferência literal): CPC 26 (R1), Itens 69, 73, 74 e 75A
 > 69. O passivo deve ser classificado como circulante quando satisfizer qualquer dos seguintes critérios:
 > (a) espera-se que seja liquidado durante o ciclo operacional normal da entidade;
 > (b) está mantido essencialmente para a <mark>finalidade de ser negociado</mark>;
 > (c) deve ser liquidado no período de <span class="g-prazo">até doze meses</span> após a data do balanço; ou
 > (d) a entidade <mark>não tem o direito na data do balanço</mark>, de diferir a liquidação do passivo por pelo menos doze meses após a referida data.
 > Todos os outros passivos devem ser classificados como não circulantes.
-> 73. Se a entidade tiver a expectativa, e tiver poder discricionário, para refinanciar ou substituir (roll over) uma obrigação por pelo menos doze meses após a data do balanço segundo dispositivo contratual do empréstimo existente, deve <mark>classificar a obrigação como não circulante</mark>, mesmo que de outra forma fosse devida dentro de período mais curto. Contudo, quando o refinanciamento ou a substituição (...) <span class="g-cond">não depender somente da entidade</span> (...), a obrigação é classificada como circulante.
+> 73. Se a entidade tiver o direito, na data do balanço, de refinanciar ou repactuar (roll over) uma obrigação por pelo menos doze meses após a data do balanço segundo dispositivo contratual do empréstimo existente, deve <mark>classificar a obrigação como não circulante</mark>, mesmo que de outra forma fosse devida dentro de período mais curto. Se a entidade <span class="g-cond">não tiver esse direito</span>, o simples potencial de refinanciamento não basta e a obrigação é classificada como circulante.
+> 75A. A classificação <span class="g-cond">não é afetada</span> pela probabilidade de a entidade exercer o direito de diferir a liquidação, mesmo que a administração pretenda ou espere liquidar o passivo dentro de doze meses.
 > 74. Quando a entidade descumprir um covenant de um empréstimo de longo prazo (...) ao término ou antes do término do período de reporte, tornando o passivo vencido e pagável à ordem do credor, o passivo deve ser <mark>classificado como circulante mesmo que</mark> o credor tenha concordado, <span class="g-prazo">após a data do balanço</span> e antes da data da autorização para emissão das demonstrações contábeis, em não exigir pagamento antecipado como consequência da quebra do covenant.
 
 > [!tip]- Lupa: Classificação do Passivo — Rolagem, Covenants e a Regra do 31/12
@@ -10148,7 +10149,7 @@ Empréstimos de longo prazo costumam conter cláusulas restritivas (*covenants*,
 >
 > | Caso | Situação | No balanço |
 > | --- | --- | --- |
-> | 1. Rolagem garantida por contrato prévio | Vence em 6 meses; cláusula unilateral dá à empresa o direito potestativo de estender por mais 36 meses, e ela pretende exercer | **Passivo Não Circulante** |
+> | 1. Rolagem garantida por contrato prévio | Vence em 6 meses; cláusula unilateral dá à empresa o direito potestativo de estender por mais 36 meses (a intenção de exercer não conta: item 75A) | **Passivo Não Circulante** |
 > | 2. Rolagem sujeita a aprovação do banco | Vence em 6 meses; a empresa pediu para rolar por 36 meses e o gerente verbalmente disse que aprovaria | **Passivo Circulante** (não é direito unilateral) |
 > | 3. Quebra de covenant com waiver posterior | Índice de endividamento violado em 31/12/X1; o banco perdoou em 20/01/X2 | **Passivo Circulante** |
 >

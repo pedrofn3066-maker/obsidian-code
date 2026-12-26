@@ -7434,7 +7434,7 @@ O **Livro II** da LC 227/2026 dispõe sobre o ITCMD, de competência dos <mark s
 - **Doação:** qualquer <mark style="background:#fff88f">ato jurídico **gratuito**</mark> pelo qual o doador transfere bens ou direitos, incluídos, entre outros, a transferência gratuita de bens incorpóreos (quotas e ações), a remissão de obrigação entre pessoas vinculadas, o excesso de meação ou quinhão, a transferência de frutos não usufruídos ao nu-proprietário, a reversão de trust sem relação com o falecimento e a transmissão onerosa <mark style="background:#fff88f">**declarada em simulação**</mark> a ato gratuito (p. 171).
 - <mark style="background:#fff88f">**Não é doação**</mark> a transmissão gratuita que decorre de: **dever jurídico** (alimentos familiares ou compensatórios, gastos ordinários com educação, saúde, sustento, defesa em processo, enxoval); **remuneração** de serviço prestado gratuitamente (doação remuneratória); **indenização**, repetição de indébito ou restituição de lucro indevido (alínea *g*, p. 171). Nada disso é fato gerador.
 - **Instituição sem fins lucrativos (relevância pública e social):** a que <span class="g-cond">**não efetua distribuição de lucro a qualquer título**</span> e se dedica à promoção dos direitos fundamentais e das políticas sociais e ambientais dos arts. 5º, 6º e Título VIII da CF (p. 171).
-- **Trust:** a figura contratual do art. 12 da Lei 14.754/2023 (p. 172). Institui relação jurídica entre três partes: *Settlor* (instituidor da liberalidade que transfere os bens), *Trustee* (administrador que recebe os bens com dever fiduciário) e *Beneficiary* (beneficiário indicado para receber a distribuição), regulada por *trust deed* (escritura) e *letter of wishes* (carta de desejos) (Aula 00 - LC 227/26, pp. 20–22). A entrega de bens ao trustee <mark style="background:#fff88f">presume-se onerosa</mark> (não incidência de ITCMD). A tributação <mark style="background:rgba(255,0,0,0.25)">só ocorre na *distribution*</mark> (distribuição/reversão) ao beneficiário: se o instituidor estiver vivo, é **doação**; se decorrer de falecimento, é **causa mortis**; <span class="g-cond">se o beneficiário for o próprio instituidor, não incide imposto</span> (art. 150, VI, "a").
+- **Trust:** a figura contratual do art. 12 da Lei 14.754/2023 (p. 172). Institui relação jurídica entre três partes: *Settlor* (instituidor da liberalidade que transfere os bens), *Trustee* (administrador que recebe os bens com dever fiduciário) e *Beneficiary* (beneficiário indicado para receber a distribuição), regulada por *trust deed* (escritura) e *letter of wishes* (carta de desejos) (Aula 00 - LC 227/26, pp. 20–22). A entrega de bens ao trustee <mark style="background:#fff88f">presume-se onerosa</mark> (não incidência de ITCMD). A tributação ocorre na *distribution* (distribuição/reversão) ao beneficiário ou no falecimento do instituidor, <mark style="background:rgba(255,0,0,0.25)">o que ocorrer primeiro</mark> (art. 151, § 1º): se o instituidor estiver vivo, é **doação**; se decorrer de falecimento, é **causa mortis**; <span class="g-cond">se o beneficiário for o próprio instituidor, não incide imposto</span> (art. 150, VI, "a").
 
 ⚠️ **Simulação presumida** (parágrafo único): presume-se onerosa em simulação a ato gratuito a transmissão a pessoa **que não comprove capacidade financeira** ou **vinculada ao real destinatário** da liberalidade (p. 173).
 
@@ -7530,7 +7530,7 @@ O **Livro II** da LC 227/2026 dispõe sobre o ITCMD, de competência dos <mark s
 > - confundir a competência do excesso: <mark style="background:rgba(255,0,0,0.25)">excesso gratuito é doação</mark> (ITCMD estadual); <mark style="background:rgba(255,0,0,0.25)">excesso oneroso é transmissão imobiliária onerosa</mark> (ITBI municipal).
 
 > [!tip]- Lupa: estrutura do Trust no exterior e momento da tributação
-> **A ideia em uma frase:** o trust é um contrato fiduciário em que o trustee apenas administra os bens sem se apropriar deles; o ITCMD só incide quando os bens saem do trust e passam para a <mark style="background:#fff88f">titularidade efetiva do beneficiário</mark>.
+> **A ideia em uma frase:** o trust é um contrato fiduciário em que o trustee apenas administra os bens sem se apropriar deles; o ITCMD só incide quando a titularidade passa ao beneficiário ou quando o instituidor morre, <mark style="background:#fff88f">o que ocorrer primeiro</mark> (art. 151, § 1º).
 >
 > **O passo a passo:**
 >
@@ -7542,7 +7542,9 @@ O **Livro II** da LC 227/2026 dispõe sobre o ITCMD, de competência dos <mark s
 >      ▼
 > TRUSTEE
 > administrador com dever fiduciário
->      │  distribuição (distribution)
+>      │  distribuição (distribution) OU
+>      │  falecimento do instituidor:
+>      │  o que ocorrer primeiro
 >      ▼
 > BENEFICIARY
 > quem receberá a riqueza
@@ -7553,7 +7555,7 @@ O **Livro II** da LC 227/2026 dispõe sobre o ITCMD, de competência dos <mark s
 >
 > **Fora do ITCMD** (art. 150, VI): o beneficiário é <span class="g-cond">o próprio instituidor</span>, ou a distribuição decorre de negócio oneroso prévio.
 >
-> **O erro clássico:** achar que a constituição do trust ou o envio dos recursos ao administrador (trustee) no exterior <mark style="background:rgba(255,0,0,0.25)">já gera ITCMD de imediato</mark>. A tributação só ocorre na distribuição efetiva ao beneficiário.
+> **O erro clássico:** achar que a constituição do trust ou o envio dos recursos ao administrador (trustee) no exterior <mark style="background:rgba(255,0,0,0.25)">já gera ITCMD de imediato</mark>. O outro erro é esperar a distribuição quando o instituidor já faleceu: o falecimento, se vier antes, já é o fato gerador. Exceção: o momento pode ser anterior se o instituidor abdicar, em caráter irrevogável, de direito sobre parcela do trust (art. 151, § 2º).
 
 > [!tip]- Lupa: o que é (e o que não é) doação para o ITCMD
 > **A ideia em uma frase:** o ITCMD alcança a transferência <mark style="background:#fff88f">**gratuita** que enriquece o donatário</mark> sem que exista dever, pagamento ou reparação por trás; o que tem causa obrigatória fica fora do conceito.
