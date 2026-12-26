@@ -1,13 +1,12 @@
 {
- "gerado": "2026-12-25",
+ "gerado": "2026-12-26",
  "cota": {
-  "falta": 186,
-  "cota": 41,
+  "falta": 172,
+  "cota": 39,
   "prazo": "2027-02-09",
-  "ritmo": 46,
+  "ritmo": 53,
   "atrasadas": [
    "Legislação Tributária",
-   "Direito Tributário",
    "Contabilidade Geral e Avançada",
    "Auditoria"
   ]
@@ -314,11 +313,6 @@
    2
   ],
   [
-   "P1 - Direito Administrativo",
-   "vicios do ato administrativo",
-   2
-  ],
-  [
    "P1 - Direito Constitucional",
    "competencias do stf, stj, justica federal e demais justicas (arts. 101 a 126)",
    3
@@ -485,11 +479,6 @@
   ],
   [
    "P1 - Raciocínio Lógico",
-   "geometria plana e espacial",
-   1
-  ],
-  [
-   "P1 - Raciocínio Lógico",
    "orientacao no plano/espaco/tempo",
    2
   ],
@@ -624,11 +613,6 @@
    1
   ],
   [
-   "P2 - Contabilidade Avançada e de Custos",
-   "operacoes com receitas e despesas antecipadas",
-   1
-  ],
-  [
    "P2 - Direito Previdenciário",
    "conselho nacional de previdencia social (cnps) e conselhos de previdencia social (cps): composicao, mandato, reunioes, competencias e estabilidade (lei 8.213/1991, arts. 3o a 6o; rps, arts. 295 a 302)",
    1
@@ -650,18 +634,8 @@
   ],
   [
    "P2 - Direito Previdenciário",
-   "financiamento constitucional da seguridade social: proibicoes, contribuicoes residuais, imunidade ebas, diferenciacoes, tempo minimo e cbs (cf, art. 195)",
-   3
-  ],
-  [
-   "P2 - Direito Previdenciário",
    "limites minimo e maximo, teto de 2026, reajustamento, proporcionalidade e salario-base extinto (lei 8.212/1991, art. 28, §§ 1o, 3o a 5o, e art. 29; rps, art. 214, §§ 1o, 3o e 5o)",
    3
-  ],
-  [
-   "P2 - Direito Previdenciário",
-   "origem e evolucao legislativa da seguridade social no brasil",
-   1
   ],
   [
    "P2 - Direito Previdenciário",
@@ -755,17 +729,7 @@
   ],
   [
    "P2 - Direito Tributário",
-   "domicilio tributario (art. 127)",
-   1
-  ],
-  [
-   "P2 - Direito Tributário",
    "exclusao do credito tributario",
-   2
-  ],
-  [
-   "P2 - Direito Tributário",
-   "fiscalizacao e divida ativa (lc 236/2026)",
    2
   ],
   [
@@ -777,11 +741,6 @@
    "P2 - Direito Tributário",
    "garantias e privilegios: fraude a execucao e ordem na falencia",
    1
-  ],
-  [
-   "P2 - Direito Tributário",
-   "obrigacao principal e acessoria: multas, fato gerador e capacidade",
-   2
   ],
   [
    "P2 - Direito Tributário",
@@ -985,11 +944,6 @@
   ],
   [
    "P2 - Legislação Aduaneira",
-   "ii: isencoes, reducoes e ex-tarifarios",
-   1
-  ],
-  [
-   "P2 - Legislação Aduaneira",
    "imposto seletivo na importacao (lc 214/2025, arts. 409, 412, 424, 434 e 435)",
    5
   ],
@@ -1170,11 +1124,6 @@
   ],
   [
    "P2 - Legislação Tributária Federal",
-   "irpj: contribuintes, pessoas juridicas e equiparadas (rir/2018, arts. 158 a 167)",
-   1
-  ],
-  [
-   "P2 - Legislação Tributária Federal",
    "irpj: custo dos bens e servicos e avaliacao de estoques (rir/2018, arts. 301 a 310)",
    1
   ],
@@ -1220,22 +1169,12 @@
   ],
   [
    "P2 - Legislação Tributária Federal",
-   "irpj: regime de competencia, excecoes e inexatidao (rir/2018, arts. 258, § 1o, 285, 407, 480, 484, 499 e 503)",
-   1
-  ],
-  [
-   "P2 - Legislação Tributária Federal",
    "irpj: reorganizacoes societarias - mais-valia, goodwill e compra vantajosa na incorporacao (rir/2018, arts. 431 a 435)",
    1
   ],
   [
    "P2 - Legislação Tributária Federal",
    "irrf de pessoas juridicas: escrituracao e aliquotas especificas (1%, 1,5% e orgaos federais) (rir/2018, arts. 284, 714, 716, 718 a 720 e 723)",
-   1
-  ],
-  [
-   "P2 - Legislação Tributária Federal",
-   "itr: apuracao - vtn, area tributavel, vtnt, gu e aliquotas (lei 9.393/1996, arts. 10, § 1o a § 6o, e 11; lei 12.651/2012, art. 29, § 5o)",
    1
   ],
   [
@@ -1802,6 +1741,30 @@
     "Legislação Tributária": 59,
     "Comércio Internacional": 26,
     "Legislação Aduaneira": 53
+   }
+  },
+  {
+   "data": "2026-12-26",
+   "estudado": 0.9994,
+   "testado": 0.6611,
+   "dominio": 0.1702,
+   "tempo": 0.1981,
+   "sem_teste": {
+    "Língua Portuguesa": 8,
+    "Língua Inglesa": 1,
+    "Raciocínio Lógico-Matemático e Estatística": 22,
+    "Direito Constitucional": 9,
+    "Direito Administrativo": 32,
+    "Economia e Finanças Públicas": 2,
+    "Administração Geral e Pública": 18,
+    "Fluência em Dados": 8,
+    "Contabilidade Geral e Avançada": 4,
+    "Auditoria": 4,
+    "Direito Tributário": 11,
+    "Direito Previdenciário": 19,
+    "Legislação Tributária": 56,
+    "Comércio Internacional": 26,
+    "Legislação Aduaneira": 52
    }
   }
  ]
