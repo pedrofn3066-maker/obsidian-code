@@ -78,14 +78,30 @@ cssclasses:
   5. Ignora **economias de escala** (retornos crescentes são causa independente tão fundamental quanto a vantagem comparativa).
 
 > [!tip]- Lupa — Como resolver qualquer questão numérica de Vantagem Absoluta × Comparativa (padrão FGV/CESGRANRIO)
-> - **Ideia em uma frase:** **vantagem absoluta** olha quem gasta menos tempo/produz mais por hora (**produtividade**); **vantagem comparativa** olha de quanto do *outro bem* cada país abre mão (**menor custo de oportunidade**).
-> - **Passo a passo (exemplo clássico Brasil × Inglaterra, p. 10–14):**
->   1. **Produtividade/hora:** Brasil = `1 sapato` ou `2 bolsas`; Inglaterra = `6 sapatos` ou `3 bolsas` → Inglaterra tem **vantagem absoluta em ambos**!
->   2. **Calcule o custo de oportunidade de cada bem (quanto de Y você deixa de fazer para fazer 1 de X):**
->      - **1 sapato:** Brasil abre mão de `2 bolsas` (`2/1`); Inglaterra abre mão de `0,5 bolsa` (`3/6`) → **menor custo = Inglaterra** → Inglaterra especializa em **sapatos**!
->      - **1 bolsa:** Brasil abre mão de `0,5 sapato` (`1/2`); Inglaterra abre mão de `2 sapatos` (`6/3`) → **menor custo = Brasil** → Brasil especializa em **bolsas**!
->   3. **Confira produtividade relativa × salário relativo (com preço = US$ 10):** salário Brasil = US$ 20/h, Inglaterra = US$ 60/h → salário relativo do Brasil = `1/3`; produtividade relativa do Brasil em bolsas = `2/3` (`2/3 > 1/3` → Brasil tem vantagem de custo em bolsas!).
-> - **Erro clássico (`FGV 2014`):** inverter os pares dizendo que vantagem absoluta vem do menor custo de oportunidade e comparativa da maior produtividade — é exatamente o **oposto**!
+> **Ideia em uma frase:** **vantagem absoluta** olha quem gasta menos tempo ou produz mais por hora (**produtividade**); **vantagem comparativa** olha de quanto do *outro bem* cada país abre mão (<mark style="background:#fff88f">**menor custo de oportunidade**</mark>).
+>
+> **Passo a passo (exemplo clássico Brasil × Inglaterra, p. 10–14):**
+>
+> ```text
+>                     Brasil    Inglaterra
+> 1. PRODUÇÃO POR HORA (um bem ou outro)
+>    sapatos               1             6
+>    bolsas                2             3
+>
+> 2. CUSTO DE OPORTUNIDADE
+>    1 sapato,
+>    em bolsas       2/1 = 2     3/6 = 0,5
+>    1 bolsa,
+>    em sapatos    1/2 = 0,5       6/3 = 2
+> ────────────────────────────────────────
+> especializa em      bolsas       sapatos
+> ```
+>
+> 1. **Produtividade/hora:** a Inglaterra tem **vantagem absoluta em ambos** os bens.
+> 2. **Custo de oportunidade** é quanto de Y você deixa de fazer para fazer 1 de X. O menor custo decide: Inglaterra em **sapatos**, Brasil em **bolsas**.
+> 3. **Produtividade relativa × salário relativo** (com preço = US$ 10): salário Brasil = US$ 20/h, Inglaterra = US$ 60/h → salário relativo do Brasil = `1/3`. Produtividade relativa do Brasil em bolsas = `2/3`. Como <span class="g-num">`2/3 > 1/3`</span>, o Brasil tem vantagem de custo em bolsas.
+>
+> **Erro clássico (`FGV 2014`):** inverter os pares, dizendo que vantagem absoluta vem do menor custo de oportunidade e comparativa da maior produtividade. É exatamente o **oposto**: <mark style="background:rgba(255,0,0,0.25)">absoluta = produtividade; comparativa = custo de oportunidade</mark>.
 
 **Acréscimo do PDF de Economia (cap. 11, p. 13–16): salários relativos e especialização com muitos bens.**
 
@@ -144,8 +160,20 @@ cssclasses:
 
 > [!tip]- Lupa: qual teorema é qual
 > **1. O que é.** São quatro ideias que partem do H-O. Cada uma responde a uma pergunta diferente: quem exporta o quê, o que acontece com o preço dos fatores, o que faz a barreira comercial e o que faz o aumento de um fator.
+>
 > **2. Por que a banca cobra.** Na ALEP 2024 e na ALESC 2024, quase idênticas, a FGV pôs uma teoria em cada alternativa e perguntou qual era o H-O.
-> **3. Como reconhecer.** Procure a palavra-chave do enunciado: "especialização pelo fator abundante" é **H-O**; "convergência ou equalização dos preços dos fatores" é **H-O-Samuelson**; "barreira para elevar o preço do fator não abundante" é **Stolper-Samuelson**; "progresso técnico ou aumento do estoque de fatores (imigração)" é **Rybczynski**; "especializar-se no que é absolutamente mais eficiente" é **Smith**; "subdesenvolvidos precisam exportar mais pela deterioração dos termos de troca" é **Prebisch/Cepal**. E o Leontief **contrariou** o H-O, não o confirmou.
+>
+> **3. Como reconhecer.** Procure a palavra-chave do enunciado:
+>
+> - "<mark style="background:#fff88f">especialização pelo fator abundante</mark>" → **H-O**
+> - "convergência ou equalização dos preços dos fatores" → **H-O-Samuelson**
+> - "barreira para elevar o preço do fator não abundante" → **Stolper-Samuelson**
+> - "progresso técnico ou aumento do estoque de fatores (imigração)" → **Rybczynski**
+> - "especializar-se no que é absolutamente mais eficiente" → **Smith**
+> - "subdesenvolvidos precisam exportar mais pela deterioração dos termos de troca" → **Prebisch/Cepal**
+>
+> E o Leontief <mark style="background:rgba(255,0,0,0.25)">**contrariou** o H-O</mark>, não o confirmou.
+>
 > Fonte: comentários da ALEP 2024 e da ALESC 2024, p. 25–26.
 
 > [!example]- Cobrado em prova — FGV (PDF de Economia, cap. 11)
@@ -175,17 +203,34 @@ cssclasses:
   - **Efeitos no comércio internacional:** combina diferenciação + especialização por modelos em países distintos para obter **economias de escala** → <mark>aumenta a diversidade de bens disponíveis e alimenta o comércio intraindústria</mark> (cada país exporta **e** importa manufaturados ao mesmo tempo; nenhum país produz todos os modelos).
 
 > [!tip]- Lupa — Quadro comparativo das 4 escolas (como nunca confundir autores e pressupostos)
-> - **Ideia em uma frase:** cada escola resolve o "furo" deixado pela anterior — de 1 fator absoluto → 1 fator relativo → vários fatores → países iguais com escala/demanda/marca.
-> - **Passo a passo (confronto direto):**
+> **Ideia em uma frase:** cada escola resolve o "furo" deixado pela anterior: 1 fator absoluto → 1 fator relativo → vários fatores → países iguais com escala/demanda/marca.
 >
-> | Escola / Autor | Motor do comércio | Fatores / Mercado | O que NÃO explica |
-> |---|---|---|---|
-> | **Vantagens Absolutas** (Adam Smith, 1776) | Menor custo absoluto / maior produtividade do trabalho | 1 fator (trabalho); concorrência perfeita | Comércio quando 1 país é melhor em tudo |
-> | **Vantagens Comparativas** (David Ricardo, 1817) | Menor **custo de oportunidade** relativo | 1 fator (trabalho); retornos constantes; concorrência perfeita | Origem das vantagens, dotações múltiplas e ganhos de escala |
-> | **Heckscher-Ohlin** (Neoclássica / Proporção dos Fatores) | **Abundância relativa** de fatores (terra, capital, trabalho) | Múltiplos fatores; **tecnologia constante** | Comércio intenso entre países semelhantes e diferenças tecnológicas |
-> | **Novas Teorias** (Krugman, Linder, Concorrência Monopolística) | **Economias de escala**, semelhança de **renda/demanda** (Linder — só manufaturados) e **diferenciação de produto** | Retornos crescentes; **concorrência imperfeita**; comércio **intraindústria** e **intrafirma** | Linder não explica bens primários/agrícolas (ficam com H-O) |
+> **Passo a passo (confronto direto):**
 >
-> - **Erro clássico:** atribuir "diferenças tecnológicas" ou "economias de escala" a Heckscher-Ohlin (H-O assume tecnologia constante e ignora escala!), ou dizer que Linder explica produtos agrícolas (só manufaturados!), ou que concorrência monopolística *reduz* variedade/comércio (ela **aumenta** ambos!).
+> **Vantagens Absolutas** (Adam Smith, 1776)
+> - Motor: menor custo absoluto / maior produtividade do trabalho.
+> - Mercado: 1 fator (trabalho); concorrência perfeita.
+> - NÃO explica: comércio quando 1 país é melhor em tudo.
+>
+> **Vantagens Comparativas** (David Ricardo, 1817)
+> - Motor: menor **custo de oportunidade** relativo.
+> - Mercado: 1 fator (trabalho); retornos constantes; concorrência perfeita.
+> - NÃO explica: origem das vantagens, dotações múltiplas e ganhos de escala.
+>
+> **Heckscher-Ohlin** (Neoclássica / Proporção dos Fatores)
+> - Motor: <mark style="background:#fff88f">**abundância relativa** de fatores</mark> (terra, capital, trabalho).
+> - Mercado: múltiplos fatores; **tecnologia constante**.
+> - NÃO explica: comércio intenso entre países semelhantes e diferenças tecnológicas.
+>
+> **Novas Teorias** (Krugman, Linder, Concorrência Monopolística)
+> - Motor: **economias de escala**, semelhança de **renda/demanda** (Linder, só manufaturados) e **diferenciação de produto**.
+> - Mercado: retornos crescentes; **concorrência imperfeita**; comércio **intraindústria** e **intrafirma**.
+> - NÃO explica: Linder não explica bens primários/agrícolas (ficam com H-O).
+>
+> **Erro clássico:**
+> - atribuir "diferenças tecnológicas" ou "economias de escala" a Heckscher-Ohlin (<mark style="background:rgba(255,0,0,0.25)">H-O assume tecnologia constante e ignora escala</mark>);
+> - dizer que Linder explica produtos agrícolas (<span class="g-cond">só manufaturados</span>);
+> - dizer que concorrência monopolística *reduz* variedade/comércio (ela **aumenta** ambos).
 
 > [!abstract] Pontes
 > - [[#Logística internacional]]: gestão global da cadeia de suprimentos (*supply chain*) viabilizando o comércio intrafirma.
@@ -221,16 +266,37 @@ cssclasses:
 
 > [!tip]- Lupa: trilema e instituições
 > **A ideia em uma frase:** o trilema diz do que o país abre mão; as instituições se separam pelo que cada uma financia ou regula.
-> **O passo a passo:** exemplo ilustrativo (sem lastro): o país fixa o câmbio e deixa o capital livre. Se baixar os juros, o capital sai e pressiona a moeda. Para segurar o câmbio, ele desiste dos juros que queria.
-> **O erro clássico:** marcar que os três objetivos cabem juntos, ou dar ao FMI o financiamento de obras, que é do Banco Mundial e do BID.
+>
+> **O passo a passo:** exemplo ilustrativo (sem lastro).
+>
+> ```text
+> câmbio fixo + capital livre
+>   ▼
+> baixa os juros
+>   ▼
+> o capital sai e pressiona a moeda
+>   ▼
+> para segurar o câmbio, o país desiste
+> dos juros que queria
+> ```
+>
+> **O erro clássico:**
+> - marcar que os três objetivos cabem juntos;
+> - dar ao FMI o financiamento de obras, que é do <mark style="background:rgba(255,0,0,0.25)">Banco Mundial e do BID</mark>.
 
 > [!info]- Ponte
 > - [[P1 - Macro Economia#- IS/LM BP;]]: o modelo de economia aberta com mobilidade de capitais.
 > - [[P1 - Macro Economia#Pós-estabilização, reformas FHC e Consenso de Washington (1994–2002)]]: as recomendações ligadas ao FMI e ao Banco Mundial.
 
 > [!tip]- Lupa: 1971 não é 1973
-> **A ideia em uma frase:** em 1971 caiu a ligação do dólar com o **ouro**; em 1973 caiu o **câmbio fixo**.
-> **O erro clássico:** dizer que Bretton Woods era câmbio fixo e imutável (era fixo, porém **ajustável**), que todas as moedas eram conversíveis em ouro (só o dólar, e as outras em dólar) ou que hoje o FMI impõe câmbio flutuante.
+> **A ideia em uma frase:**
+> - em 1971 caiu a ligação do dólar com o **ouro**;
+> - em 1973 caiu o <mark style="background:#fff88f">**câmbio fixo**</mark>.
+>
+> **O erro clássico:**
+> - dizer que Bretton Woods era câmbio fixo e imutável (era <mark style="background:rgba(255,0,0,0.25)">fixo, porém **ajustável**</mark>);
+> - dizer que todas as moedas eram conversíveis em ouro (<span class="g-cond">só o dólar</span>, e as outras em dólar);
+> - dizer que hoje o FMI impõe câmbio flutuante.
 
 > [!info] Fonte
 > Consultadas em 22/12/2026: FMI, [Convênio Constitutivo](https://www.imf.org/external/pubs/ft/aa/index.htm), art. IV, e página sobre o [DES](https://www.imf.org/en/About/Factsheets/Sheets/2023/special-drawing-rights-sdr); [Federal Reserve History](https://www.federalreservehistory.org/essays/bretton-woods-created); [Departamento de Estado dos EUA](https://history.state.gov/milestones/1969-1976/nixon-shock). O PDF do curso não traz este item.
@@ -297,12 +363,24 @@ cssclasses:
 > [!tip]- Lupa: a linha do tempo em quatro marcos
 > **A ideia em uma frase:** em 1944 se planejou uma organização (OIC), em 1947 só saiu um acordo (GATT), e a organização só veio em 1994 (OMC).
 >
-> | Ano | Fato | O que a banca troca |
-> | --- | --- | --- |
-> | 1944 | Bretton Woods: FMI, BIRD e OIC planejados | dizer que os três foram criados |
-> | 1947 | GATT 1947 (acordo) | chamar o GATT de organização |
-> | 1979 | Rodada Tóquio: Cláusula de Habilitação | pôr a cláusula na Rodada Uruguai |
-> | 1994 | Rodada Uruguai: Acordo de Marrakesh cria a OMC | dizer que o GATT foi extinto |
+> ```text
+> 1944  Bretton Woods
+>   │   FMI, BIRD e OIC planejados
+>   ▼
+> 1947  GATT 1947 (acordo)
+>   ▼
+> 1979  Rodada Tóquio
+>   │   Cláusula de Habilitação
+>   ▼
+> 1994  Rodada Uruguai
+>       Acordo de Marrakesh cria a OMC
+> ```
+>
+> **O que a banca troca em cada marco:**
+> - 1944: dizer que os três foram criados;
+> - 1947: chamar o GATT de organização (<mark style="background:rgba(255,0,0,0.25)">é acordo</mark>);
+> - 1979: pôr a cláusula na Rodada Uruguai (<mark style="background:#fff88f">é da Rodada Tóquio</mark>);
+> - 1994: dizer que o GATT foi extinto.
 >
 > **O erro clássico:** "o GATT foi o organismo internacional que precedeu a OMC" (AFRF 2002.1, errada).
 
@@ -412,12 +490,30 @@ cssclasses:
 > [!tip]- Lupa: o organograma em três andares
 > **A ideia em uma frase:** a Conferência Ministerial manda, o Conselho Geral a substitui no intervalo (e veste outros dois chapéus), e os três Conselhos cuidam de bens, serviços e TRIPS.
 >
-> | Andar | Órgão | Composição | O que a banca troca |
-> | --- | --- | --- | --- |
-> | 1 | Conferência Ministerial | todos os membros | dizer que o órgão máximo é o Conselho Geral; trocar "a cada dois anos" |
-> | 2 | Conselho Geral (= OSC e = órgão de exame de políticas) | todos os membros | dizer que o OSC é órgão separado, com outros membros |
-> | 3 | Conselhos de Bens, Serviços e TRIPS | abertos a todos | pôr o TRIPS sob o Conselho de Bens |
-> | — | Secretaria e Diretor-Geral | funcionários internacionais | dar poder decisório à Secretaria |
+> ```text
+> 1  CONFERÊNCIA MINISTERIAL
+>    │  todos os membros
+>    ▼
+> 2  CONSELHO GERAL
+>    │  todos os membros
+>    │  = OSC
+>    │  = órgão de exame de políticas
+>    ▼
+> 3  CONSELHOS (abertos a todos)
+>    ├─ Bens
+>    ├─ Serviços
+>    └─ TRIPS
+>
+> fora dos andares:
+> Secretaria e Diretor-Geral
+> (funcionários internacionais)
+> ```
+>
+> **O que a banca troca:**
+> - Andar 1: dizer que o órgão máximo é o Conselho Geral (<span class="g-comp">é a Conferência Ministerial</span>); trocar "<span class="g-prazo">a cada dois anos</span>".
+> - Andar 2: dizer que o OSC é órgão separado, com outros membros.
+> - Andar 3: pôr o TRIPS sob o Conselho de Bens.
+> - Secretaria: dar poder decisório a ela.
 >
 > **O erro clássico:** "o órgão de cúpula da OMC é o Conselho Geral, com reuniões a cada dois anos" (inédita do PDF, errada, p. 26–27).
 
@@ -449,9 +545,18 @@ Tudo neste `###` é só pelo PDF (p. 15–21).
 - **Algodão:** o Brasil venceu os EUA na OMC (subsídios ao algodão), e o caso terminou em 2014 com o compromisso americano de pagar cerca de US$ 300 milhões (p. 17).
 
 > [!tip]- Lupa: o que cada conferência "deu"
-> **A ideia em uma frase:** Singapura deu os temas, Doha deu a rodada, Bali deu o primeiro acordo (facilitação), Nairobi acabou com o subsídio à exportação agrícola, Genebra 2022 deu a pesca e Yaoundé derrubou a moratória digital.
+> **A ideia em uma frase:** guarde uma entrega por conferência.
 >
-> **O erro clássico:** dizer que Nairobi alcançou o **apoio interno** (inédita, errada, p. 24) ou que a MC12 não negociou nenhum acordo (inédita, errada, p. 22–23).
+> - **Singapura** deu os temas.
+> - **Doha** deu a rodada.
+> - **Bali** deu o <mark style="background:#fff88f">primeiro acordo (facilitação)</mark>.
+> - **Nairobi** acabou com o subsídio à exportação agrícola.
+> - **Genebra 2022** deu a pesca.
+> - **Yaoundé** derrubou a moratória digital.
+>
+> **O erro clássico:**
+> - dizer que Nairobi alcançou o **apoio interno** (inédita, errada, p. 24): ela acabou com o <mark style="background:rgba(255,0,0,0.25)">subsídio à exportação agrícola</mark>;
+> - dizer que a MC12 não negociou nenhum acordo (inédita, errada, p. 22–23).
 
 ### Os anexos do Acordo de Marrakesh, single undertaking e GATT 1994 × GATT 1947 (Acordo Constitutivo, arts. II e XVI)
 - [ ] status [dom:: 0] [peso:: 2]
@@ -486,16 +591,18 @@ Tudo neste `###` é só pelo PDF (p. 15–21).
 > No caso de conflito entre uma disposição do GATT 1994 e uma disposição de qualquer acordo incluído no Anexo 1A ao Acordo Constitutivo da OMC (...), a disposição <mark>deste último acordo prevalecerá</mark> no tocante ao conflito.
 
 > [!tip]- Lupa: 1-2-3 obrigam, 4 é opcional
-> **A ideia em uma frase:** tudo que está nos Anexos 1, 2 e 3 vem no pacote de quem entra; só o Anexo 4 é à la carte.
+> **A ideia em uma frase:** tudo que está nos Anexos 1, 2 e 3 vem no pacote de quem entra; <mark style="background:#fff88f">só o Anexo 4 é à la carte</mark>.
 >
 > | Anexo | Conteúdo | Obriga |
 > | --- | --- | --- |
 > | 1A / 1B / 1C | bens / serviços (GATS) / TRIPS | todos |
 > | 2 | solução de controvérsias | todos (jurisdição compulsória) |
 > | 3 | exame de políticas | todos |
-> | 4 | plurilaterais | só quem aceitou |
+> | 4 | plurilaterais | <mark style="background:rgba(255,0,0,0.25)">só quem aceitou</mark> |
 >
-> **O erro clássico:** "os acordos plurilaterais envolvem a totalidade dos membros" (AFRF 2002.2, errada) e "o GATT 1947 foi extinto com a OMC" (p. 27).
+> **O erro clássico:**
+> - "os acordos plurilaterais envolvem a totalidade dos membros" (AFRF 2002.2, errada);
+> - "o GATT 1947 foi extinto com a OMC" (p. 27).
 
 ### Princípios do GATT: gradualismo, flexibilidade, reciprocidade, transparência e não discriminação (GATT 1947, preâmbulo)
 - [ ] status [dom:: 0] [peso:: 2]
@@ -534,7 +641,7 @@ Tudo neste `###` é só pelo PDF (p. 15–21).
 > 2. As disposições do parágrafo primeiro do presente artigo <mark>não importarão na eliminação</mark> de quaisquer preferências com respeito a direitos aduaneiros ou encargos que <span class="g-cond">não ultrapassem</span> os limites fixados no § 4 deste artigo e que se enquadrem nas seguintes descrições: (...)
 
 > [!tip]- Lupa: NMF × tratamento nacional
-> **A ideia em uma frase:** a NMF compara **estrangeiro com estrangeiro**; o tratamento nacional compara **estrangeiro com nacional**.
+> **A ideia em uma frase:** a NMF compara <mark style="background:#fff88f">**estrangeiro com estrangeiro**</mark>; o tratamento nacional compara **estrangeiro com nacional**.
 >
 > | | Nação mais favorecida (art. I) | Tratamento nacional (art. III) |
 > | --- | --- | --- |
@@ -543,7 +650,7 @@ Tudo neste `###` é só pelo PDF (p. 15–21).
 > | Exemplo | II de 5% para o Japão vale para todos | ICMS de 15% no nacional vale no importado |
 > | Exceções | preferências históricas, art. XXIV, Cláusula de Habilitação | a tarifa de importação (única discriminação lícita) |
 >
-> **O erro clássico:** "uma preferência dada a país não membro não precisa ser estendida" (errado: precisa, p. 51).
+> **O erro clássico:** "uma preferência dada a país não membro não precisa ser estendida". Errado: <mark style="background:rgba(255,0,0,0.25)">precisa</mark> (p. 51).
 
 ### Listas de concessões: tarifa consolidada × tarifa aplicada (GATT, art. II)
 - [ ] status [dom:: 0] [peso:: 2]
@@ -585,11 +692,22 @@ Tudo neste `###` é só pelo PDF (p. 15–21).
 > Parágrafo 2: Uma taxa que satisfaça às prescrições da primeira frase do parágrafo 2 somente deve ser considerada como incompatível com as prescrições da Segunda frase nos casos em que haja concorrência entre de um lado, o produto taxado e de outro, um produto <mark>diretamente competidor ou que possa ser substituto direto</mark> e que não seja taxado igualmente.
 
 > [!tip]- Lupa: similar (2 requisitos) × diretamente concorrente (3 requisitos)
-> **A ideia em uma frase:** com produto **similar**, qualquer centavo a mais já viola; com produto **concorrente**, só viola se a diferença for para proteger a indústria nacional.
+> **A ideia em uma frase:** com produto **similar**, qualquer centavo a mais já viola; com produto **concorrente**, só viola se a diferença for para <mark style="background:#fff88f">proteger a indústria nacional</mark>.
 >
-> **Exemplo ilustrativo (sem lastro):** cachaça nacional e vodca importada. Se forem similares, a vodca não pode pagar nem um ponto a mais de imposto interno. Se forem só concorrentes, pode pagar mais, desde que a diferença não sirva para proteger a cachaça.
+> **Exemplo ilustrativo (sem lastro):** cachaça nacional e vodca importada.
 >
-> **O erro clássico:** tratar as duas frases do § 2º como se tivessem o mesmo teste, ou dizer que o tratamento nacional proíbe a tarifa de importação (não proíbe: ele só vale depois da entrada).
+> ```text
+> imposto interno maior sobre a vodca?
+> ├─ são similares
+> │    └─ não pode nem um ponto a mais
+> └─ são só concorrentes
+>      └─ pode, desde que a diferença não
+>         sirva para proteger a cachaça
+> ```
+>
+> **O erro clássico:**
+> - tratar as duas frases do § 2º como se tivessem o mesmo teste;
+> - dizer que o tratamento nacional proíbe a tarifa de importação (não proíbe: ele <mark style="background:rgba(255,0,0,0.25)">só vale depois da entrada</mark>).
 
 ### Restrições quantitativas: a proibição do art. XI e as exceções, inclusive balanço de pagamentos (GATT, arts. XI e XII)
 - [ ] status [dom:: 0] [peso:: 2]
@@ -645,17 +763,21 @@ Tudo neste `###` é só pelo PDF (p. 15–21).
 > 2. As Partes Contratantes reconhecem além disso que pode ser necessário para as Partes Contratantes previstas no parágrafo primeiro, com o objetivo de executar seus programas e suas políticas de desenvolvimento econômico orientados para a elevação do nível geral de vida de suas populações, tomar medidas de proteção ou outras medidas que afetem as importações e que tais medidas são justificadas <span class="g-cond">na medida em que</span> elas facilitem a obtenção dos objetivos deste Acordo. Elas estimam, em conseqüência, que estas Partes Contratantes deveriam usufruir facilidades adicionais que as possibilitem: (a) conservar na estrutura de suas tarifas aduaneiras <mark>suficiente flexibilidade</mark> para que elas possam fornecer a proteção tarifária necessária à criação de um ramo de produção determinado, e (b) instituir restrições quantitativas destinadas a proteger o equilíbrio de suas balanças de pagamento de uma maneira que leve plenamente em conta o nível elevado e permanente da procura de importação suscetível de ser criada pela realização de seus programas de desenvolvimento econômico.
 
 > [!tip]- Lupa: a Q47 da FGV, medida por medida
-> **A ideia em uma frase:** a FGV juntou cinco barreiras e cada uma bate num artigo diferente do GATT; todas são **vedadas**, porque o objetivo do acordo é eliminar obstáculos ao comércio.
+> **A ideia em uma frase:** a FGV juntou cinco barreiras e cada uma bate num artigo diferente do GATT; <mark style="background:#fff88f">todas são **vedadas**</mark>, porque o objetivo do acordo é eliminar obstáculos ao comércio.
 >
-> | Medida da questão | Artigo que veda | Onde está no cofre |
-> | --- | --- | --- |
-> | cotas de importação | XI (só direitos, impostos e taxas) | [[#Restrições quantitativas: a proibição do art. XI e as exceções, inclusive balanço de pagamentos (GATT, arts. XI e XII)]] |
-> | câmbio diferenciado por operação | XV, § 4º (taxas múltiplas) | este `###` |
-> | tarifas protecionistas | II (teto da lista consolidada) | [[#Listas de concessões: tarifa consolidada × tarifa aplicada (GATT, art. II)]] |
-> | preferência a certos países | I (nação mais favorecida) | [[#Cláusula da nação mais favorecida (GATT, art. I)]] |
-> | tributo interno maior para o importado | III (tratamento nacional) | [[#Tratamento nacional: produto similar, diretamente concorrente e regulamentos (GATT, art. III e nota interpretativa)]] |
+> **Medida da questão → artigo que veda → onde está no cofre:**
+> - **Cotas de importação** → XI (só direitos, impostos e taxas): [[#Restrições quantitativas: a proibição do art. XI e as exceções, inclusive balanço de pagamentos (GATT, arts. XI e XII)]]
+> - **Câmbio diferenciado por operação** → XV, § 4º (taxas múltiplas): este `###`
+> - **Tarifas protecionistas** → II (teto da lista consolidada): [[#Listas de concessões: tarifa consolidada × tarifa aplicada (GATT, art. II)]]
+> - **Preferência a certos países** → I (nação mais favorecida): [[#Cláusula da nação mais favorecida (GATT, art. I)]]
+> - **Tributo interno maior para o importado** → III (tratamento nacional): [[#Tratamento nacional: produto similar, diretamente concorrente e regulamentos (GATT, art. III e nota interpretativa)]]
 >
-> **Por que as erradas erram:** (A) e (D) dizem que o GATT **admite** essas medidas; (C) diz "**sempre** admitidas" no lugar do antidumping; (E) inventa que elas substituem a apuração obrigatória de dumping. O antidumping é **facultativo** e não se troca por cota (ver a Defesa comercial). → [[FGV 2023 - RFB - Auditor-Fiscal (Específicos)#Q47]]
+> **Por que as erradas erram:**
+> - (A) e (D) dizem que o GATT **admite** essas medidas;
+> - (C) diz "**sempre** admitidas" no lugar do antidumping;
+> - (E) inventa que elas substituem a apuração obrigatória de dumping. <mark style="background:rgba(255,0,0,0.25)">O antidumping é **facultativo**</mark> e não se troca por cota (ver a Defesa comercial).
+>
+> → [[FGV 2023 - RFB - Auditor-Fiscal (Específicos)#Q47]]
 
 ### Exceções gerais e de segurança (GATT, arts. XX e XXI)
 - [ ] status [dom:: 0] [peso:: 2]
@@ -723,14 +845,28 @@ Tudo neste `###` é só pelo PDF (p. 15–21).
 > [!tip]- Lupa: as três portas para fugir da NMF
 > **A ideia em uma frase:** a NMF manda estender tudo a todos, mas há três portas legais: blocos regionais, preferências a países em desenvolvimento e as preferências históricas de 1947.
 >
-> | Porta | Base | Quem dá a quem | Reciprocidade? |
-> | --- | --- | --- | --- |
-> | união aduaneira / zona de livre comércio | art. XXIV | membros do bloco entre si | sim |
-> | SGP | Cláusula de Habilitação | desenvolvido → em desenvolvimento | **não** (unilateral) |
-> | SGPC e blocos entre PEDs | Cláusula de Habilitação | em desenvolvimento ↔ em desenvolvimento | sim, com regras flexíveis |
-> | preferências históricas | art. I, § 2º | as listadas nos Anexos A a F | — |
+> ```text
+> NMF: estender tudo a todos, salvo
+> ├─ art. XXIV
+> │    união aduaneira / zona de livre
+> │    comércio: membros do bloco entre si
+> │    reciprocidade: sim
+> ├─ Cláusula de Habilitação
+> │    ├─ SGP
+> │    │    desenvolvido → em desenvolvimento
+> │    │    reciprocidade: NÃO (unilateral)
+> │    └─ SGPC e blocos entre PEDs
+> │         em desenvolvimento entre si
+> │         reciprocidade: sim, com
+> │         regras flexíveis
+> └─ art. I, § 2º
+>      preferências históricas:
+>      as listadas nos Anexos A a F
+> ```
 >
-> **O erro clássico:** pôr a Cláusula de Habilitação na Rodada Uruguai (é de **Tóquio, 1979**) ou dizer que o SGP exige reciprocidade.
+> **O erro clássico:**
+> - pôr a Cláusula de Habilitação na Rodada Uruguai (é de <mark style="background:rgba(255,0,0,0.25)">**Tóquio, 1979**</mark>);
+> - dizer que o SGP exige reciprocidade (<mark style="background:#fff88f">o SGP é unilateral</mark>).
 
 ### Acordo sobre Regras de Origem da OMC: alcance, disciplinas e harmonização (arts. 1º a 9º)
 - [ ] status [dom:: 0] [peso:: 2]
@@ -753,8 +889,13 @@ Tudo neste `###` é só pelo PDF (p. 15–21).
 > (b) no âmbito de suas regras de origem, o país a ser identificado como a origem de uma determinada mercadoria seja o país onde a mercadoria em questão tenha sido produzida em sua totalidade ou, quando mais de um país estiver envolvido na produção da mercadoria, o país onde a <mark>última transformação substancial</mark> tenha sido efetuada;
 
 > [!tip]- Lupa: preferencial × não preferencial
-> **A ideia em uma frase:** a preferencial serve para **pagar menos** imposto; a não preferencial serve para **aplicar uma medida** contra (ou sobre) o país certo.
-> **O erro clássico:** dizer que o Acordo da OMC regula a origem do Mercosul ou que ele já harmonizou as regras no mundo.
+> **A ideia em uma frase:**
+> - a **preferencial** serve para <mark style="background:#fff88f">**pagar menos** imposto</mark>;
+> - a **não preferencial** serve para <mark style="background:rgba(255,0,0,0.25)">**aplicar uma medida**</mark> contra (ou sobre) o país certo.
+>
+> **O erro clássico:**
+> - dizer que o Acordo da OMC regula a origem do Mercosul;
+> - dizer que ele já harmonizou as regras no mundo.
 
 > [!info] Fonte
 > [Acordo sobre Regras de Origem, texto em português, Siscomex](https://www.gov.br/siscomex/pt-br/arquivos-e-imagens/2021/05/omc_regras_origem.pdf), consultado em 22/12/2026.
@@ -778,9 +919,14 @@ Tudo neste `###` é só pelo PDF (p. 15–21).
 | **Retaliação** | suspensão de concessões <mark>autorizada pela OMC</mark>, de preferência no mesmo setor; admite-se a **cruzada**, em outro setor ou acordo | retaliação por conta própria ou só no mesmo setor |
 
 > [!tip]- Lupa: consenso negativo
-> **A ideia em uma frase:** nas decisões comuns, um membro que discorda trava; aqui, um membro que concorda destrava.
-> **O passo a passo:** exemplo ilustrativo (sem lastro): A vence B. Para derrubar o relatório, todos teriam de rejeitá-lo, inclusive A, que ganhou. Como A não faz isso, o relatório é adotado.
-> **O erro clássico:** ler "consenso" e marcar que todos precisam **aprovar** o relatório.
+> **A ideia em uma frase:** nas decisões comuns, um membro que discorda trava; aqui, <mark style="background:#fff88f">um membro que concorda destrava</mark>.
+>
+> **O passo a passo:** exemplo ilustrativo (sem lastro).
+> 1. A vence B.
+> 2. Para derrubar o relatório, todos teriam de rejeitá-lo, inclusive A, que ganhou.
+> 3. Como A não faz isso, o relatório é adotado.
+>
+> **O erro clássico:** ler "consenso" e marcar que todos precisam **aprovar** o relatório. O consenso exigido é para <mark style="background:rgba(255,0,0,0.25)">rejeitá-lo</mark>.
 
 > [!info]- Ponte
 > - [[#Desafios institucionais da OMC: Órgão de Apelação parado, MPIA e reforma]]: a fase de apelação está parada.
@@ -800,8 +946,12 @@ Tudo neste `###` é só pelo PDF (p. 15–21).
 - **Reforma:** na MC14 (Yaoundé, março de 2026) a declaração e o plano de trabalho sobre a reforma <mark>não foram aprovados</mark>; o texto voltou a Genebra. Temas iniciais: processo decisório, desenvolvimento e tratamento especial e diferenciado, e condições equitativas de concorrência.
 
 > [!tip]- Lupa: parou a apelação, não a OMC
-> **A ideia em uma frase:** o que travou foi a última etapa da solução de controvérsias.
-> **O erro clássico:** dizer que a OMC deixou de solucionar disputas, que os painéis pararam ou que a MPIA obriga todos os membros.
+> **A ideia em uma frase:** o que travou foi <mark style="background:#fff88f">a última etapa</mark> da solução de controvérsias.
+>
+> **O erro clássico:**
+> - dizer que a OMC deixou de solucionar disputas;
+> - dizer que os painéis pararam;
+> - dizer que a MPIA obriga <mark style="background:rgba(255,0,0,0.25)">todos os membros</mark>.
 
 > [!info] Fonte
 > OMC, consultada em 22/12/2026: [reunião do OSC de 17/12/2026](https://www.wto.org/english/news_e/news26_e/dsb_17dec26_587_e.htm), [nota sobre a reforma depois da MC14](https://www.wto.org/english/thewto_e/minist_e/mc14_e/briefing_notes_e/wtoreform_e.htm) e [encerramento da MC14](https://www.wto.org/english/news_e/news26_e/mc14_30mar26_354_e.htm). Assunto em movimento: confira perto da prova.
@@ -855,9 +1005,28 @@ Tudo neste `###` é só pelo PDF (p. 15–21).
 > 8. Para fins de aplicação do presente Acordo: (a) entende-se por união aduaneira, a substituição, por <mark>um só território aduaneiro</mark>, de dois ou mais territórios aduaneiros, de modo que : (i) os direitos aduaneiros e outras regulamentações restritivas das trocas comerciais (<span class="g-cond">com exceção</span>, na medida necessária, das restrições autorizadas nos termos dos artigos XI, XII, XIII, XIV, XV e XX) sejam eliminados para a <span class="g-num">maioria</span> das trocas comerciais entre os territórios constitutivos da união, ou ao menos para a maioria das trocas comerciais relativas aos produtos originários desses territórios; (ii) e, <span class="g-cond">à exceção</span> das disposições do parágrafo 9 os direitos aduaneiros e outras regulamentações idênticas em substância sejam aplicadas, por qualquer membro da união, no comércio com os territórios não compreendidos naqueles; (b) entende-se por zona de livre troca um grupo de dois ou mais territórios aduaneiros entre os quais os direitos aduaneiros e outras regulamentações restritivas das trocas comerciais (<span class="g-cond">com exceção</span>, na medida necessária, das restrições autorizadas nos termos dos artigos XI, XII, XIII, XIV, XV e XX) são eliminados para a <span class="g-num">maioria</span> das trocas comerciais relativas aos produtos originários dos territórios constitutivos da zona de livre troca.
 
 > [!tip]- Lupa: ZPT com/sem Bela Balassa e a escada dos estágios (Q43 AFRFB 2023)
-> **A ideia em uma frase:** cada degrau **soma uma camada** ao anterior: **ALC** (bens/serviços livres) → **+ TEC** = **UA** → **+ capital/trabalho** = **MC** → **+ coordenação macro/moeda** = **União Econômica** → **+ unificação total/supranacional** = **Integração Total**.
-> **O passo a passo:** (1) Se a questão **cita Bela Balassa**, são **5 estágios** começando pela **ALC** (ZPT fora); se **não cita autor**, inclua a **ZPT** como degrau inicial; (2) Na **Q43 (AFRFB 2023)**, o enunciado descreveu exclusivamente a eliminação de obstáculos à **circulação interna de bens** — sem TEC e sem fatores produtivos → resposta direta = **Área de Livre Comércio**; (3) Para a **União Europeia**, lembre: política monetária/cambial unificada na Zona do Euro, mas **política fiscal não unificada** (por isso a maioria classifica como **União Econômica e Monetária**, não Integração Total).
-> **O erro clássico:** colocar livre circulação de capital e mão de obra dentro de **União Aduaneira** (isso é **Mercado Comum**), ou dizer que a União Europeia já unificou sua **política fiscal**.
+> **A ideia em uma frase:** cada degrau <mark style="background:#fff88f">**soma uma camada** ao anterior</mark>.
+>
+> ```text
+> ALC   bens/serviços livres
+>  ▼ + TEC
+> UA    União Aduaneira
+>  ▼ + capital/trabalho
+> MC    Mercado Comum
+>  ▼ + coordenação macro/moeda
+> União Econômica
+>  ▼ + unificação total/supranacional
+> Integração Total
+> ```
+>
+> **O passo a passo:**
+> 1. A questão **cita Bela Balassa**? São **5 estágios** começando pela **ALC** (ZPT fora). **Não cita autor**? Inclua a **ZPT** como degrau inicial.
+> 2. Na **Q43 (AFRFB 2023)**, o enunciado descreveu exclusivamente a eliminação de obstáculos à **circulação interna de bens**, sem TEC e sem fatores produtivos → resposta direta = **Área de Livre Comércio**.
+> 3. **União Europeia:** política monetária/cambial unificada na Zona do Euro, mas <mark style="background:rgba(255,0,0,0.25)">**política fiscal não unificada**</mark>. Por isso a maioria classifica como **União Econômica e Monetária**, não Integração Total.
+>
+> **O erro clássico:**
+> - colocar livre circulação de capital e mão de obra dentro de **União Aduaneira** (isso é <mark style="background:rgba(255,0,0,0.25)">**Mercado Comum**</mark>);
+> - dizer que a União Europeia já unificou sua **política fiscal**.
 
 > [!info]- Ponte
 > - [[#Integração regional e Cláusula de Habilitação: as exceções à nação mais favorecida (GATT, art. XXIV; Decisão de 1979)]]: o encaixe jurídico dos blocos regionais como exceção à NMF na OMC.
@@ -874,9 +1043,27 @@ Tudo neste `###` é só pelo PDF (p. 15–21).
 - **Efeitos políticos — regionalismo × multilateralismo e regionalismo aberto (p. 15–16):** a proliferação de acordos regionais (art. XXIV) ameaça a NMF (art. I), fazendo Tatiana Prazeres alertar que a NMF estaria virando "cláusula da nação menos favorecida". A resposta da **CEPAL** é o <mark>regionalismo aberto</mark>: conciliar liberalização intrabloco com abertura a terceiros países, tratando regionalismo e multilateralismo como **complementares** (etapa preparatória ao multilateralismo).
 
 > [!tip]- Lupa: criação de comércio × desvio de comércio
-> **A ideia em uma frase:** olhe para onde vai o **custo de produção** — caiu o custo real = **criação** (bom); subiu o custo real porque a tarifa distorceu a escolha = **desvio** (ruim).
-> **O passo a passo:** (1) Antes do bloco, o país A comprava de produtor doméstico caro (protegido por tarifa); com o bloco, passa a comprar do parceiro B mais eficiente → custo caiu = **criação de comércio**; (2) Antes do bloco, A comprava do país B (mais barato, fora do bloco); após criar o bloco com C (mais caro), a tarifa zero faz A trocar B por C → custo real subiu = **desvio de comércio**.
-> **O erro clássico:** achar que todo bloco comercial gera automaticamente mais criação do que desvio de comércio (Viner mostra que o saldo pode ser negativo se prevalecer o desvio).
+> **A ideia em uma frase:** olhe para onde vai o <mark style="background:#fff88f">**custo de produção**</mark>. Caiu o custo real = **criação** (bom); subiu o custo real porque a tarifa distorceu a escolha = **desvio** (ruim).
+>
+> **O passo a passo:**
+>
+> ```text
+> CRIAÇÃO DE COMÉRCIO
+> antes:  A compra de produtor doméstico
+>         caro (protegido por tarifa)
+> depois: A compra do parceiro B,
+>         mais eficiente
+>         → custo caiu
+>
+> DESVIO DE COMÉRCIO
+> antes:  A compra de B
+>         (mais barato, fora do bloco)
+> depois: bloco com C (mais caro);
+>         a tarifa zero faz A trocar B por C
+>         → custo real subiu
+> ```
+>
+> **O erro clássico:** achar que todo bloco comercial gera automaticamente mais criação do que desvio de comércio. Viner mostra que <mark style="background:rgba(255,0,0,0.25)">o saldo pode ser negativo</mark> se prevalecer o desvio.
 
 > [!info]- Ponte
 > - [[#Cláusula da nação mais favorecida (GATT, art. I)]]: o pilar multilateral pressionado pela proliferação dos acordos regionais.
@@ -934,14 +1121,31 @@ Tudo neste `###` é só pelo PDF (p. 15–21).
 > **Artículo 43.-** Son atribuciones del Parlamento Andino: [...] e) Participar en la generación normativa del proceso <mark>mediante sugerencias</mark> a los órganos del Sistema de proyectos de normas sobre temas de interés común, para su incorporación en el ordenamiento jurídico de la Comunidad Andina; f) Promover la armonización de las legislaciones de los Países Miembros; [...]
 
 > [!tip]- Lupa: confronto rápido — Mercosul × ALADI × CAN
-> **A ideia em uma frase:** só o **Mercosul** é AAP da ALADI (ACE 18); só a **CAN** tem órgãos **supranacionais** (e acesso direto de particulares ao Tribunal); só a **ALADI** fica em **ZPT**.
-> **O passo a passo:**
-> - **Objetivo dos 3:** Mercado Comum.
-> - **Estágio atual:** ALADI = **ZPT**; Mercosul = **União Aduaneira imperfeita**; CAN = **ALC** hoje (TEC revogada; provas antigas dizem UA imperfeita).
-> - **Supranacionalidade:** Mercosul = **nenhum** órgão; ALADI = **nenhum**; CAN = **3 órgãos** (Secretaria Geral, Tribunal de Justiça e Parlamento Andino).
-> - **Acesso de particulares ao Tribunal:** Mercosul (Olivos) = **indireto** (Seção Nacional do GMC → Grupo de Especialistas); CAN = **acesso direto** ao Tribunal de Justiça.
-> - **Negociação externa em bloco:** Mercosul = sim (regra); ALADI = **não**; CAN = quebrada na prática (Peru/Colômbia negociam bilateralmente).
-> **O erro clássico:** dizer que a CAN é um Acordo de Alcance Parcial da ALADI, dar poder legislativo ao Parlamento Andino (não tem, art. 43), ou achar que o Tribunal de Justiça da CAN bloqueia particulares como o TPR do Mercosul.
+> **A ideia em uma frase:** só o **Mercosul** é AAP da ALADI (ACE 18); só a **CAN** tem órgãos <mark style="background:#fff88f">**supranacionais**</mark> (e acesso direto de particulares ao Tribunal); só a **ALADI** fica em **ZPT**.
+>
+> **O passo a passo:** o objetivo dos 3 é o mesmo, **Mercado Comum**. O resto separa:
+>
+> **Mercosul**
+> - Estágio atual: **União Aduaneira imperfeita**.
+> - Supranacionalidade: **nenhum** órgão.
+> - Particular ao Tribunal (Olivos): **indireto** (Seção Nacional do GMC → Grupo de Especialistas).
+> - Negociação externa em bloco: sim (regra).
+>
+> **ALADI**
+> - Estágio atual: **ZPT**.
+> - Supranacionalidade: **nenhum** órgão.
+> - Negociação externa em bloco: **não**.
+>
+> **CAN**
+> - Estágio atual: **ALC** hoje (TEC revogada; provas antigas dizem UA imperfeita).
+> - Supranacionalidade: **3 órgãos** (Secretaria Geral, Tribunal de Justiça e Parlamento Andino).
+> - Particular ao Tribunal de Justiça: <mark style="background:rgba(255,0,0,0.25)">**acesso direto**</mark>.
+> - Negociação externa em bloco: quebrada na prática (Peru/Colômbia negociam bilateralmente).
+>
+> **O erro clássico:**
+> - dizer que a CAN é um Acordo de Alcance Parcial da ALADI;
+> - dar poder legislativo ao Parlamento Andino (<span class="g-cond">não tem, art. 43</span>);
+> - achar que o Tribunal de Justiça da CAN bloqueia particulares como o TPR do Mercosul.
 
 > [!info]- Ponte
 > - [[#Mercosul: Tribunal Permanente de Revisão (TPR), opiniões consultivas e reclamações de particulares (Protocolo de Olivos)]]: contraste direto entre o acesso indireto de particulares no Protocolo de Olivos (Q45) e o acesso direto na CAN.
@@ -1054,9 +1258,29 @@ Tudo neste `###` é só pelo PDF (p. 15–21).
 > XIV. Homologar os Regimentos Internos da Comissão de Comércio e do Foro Consultivo Econômico-Social;
 
 > [!tip]- Lupa: quem cria, quem elege, quem homologa e qual ato vincula
-> **A ideia em uma frase:** escada hierárquica **CMC (político → Decisões) > GMC (executivo → Resoluções) > CCM (técnico/TEC → Diretrizes)**.
-> **O passo a passo:** (1) Diretor da Secretaria: o **GMC elege** (art. 14, XII) e o **CMC designa** (art. 8º, IX); (2) Regimentos Internos: o CMC homologa o do **GMC**; o GMC homologa os da **CCM** e do **FCES**; (3) órgãos auxiliares: CMC cria órgãos/reuniões de ministros; GMC cria **subgrupos de trabalho** e reuniões especializadas; CCM cria **comitês técnicos**; (4) na CCM, só as **Diretrizes** são obrigatórias (**Propostas** não vinculam).
-> **O erro clássico:** dizer que a CCM emite "propostas obrigatórias", dizer que o Protocolo de Ouro Preto criou CMC e GMC (foram criados em Assunção), ou inverter quem elege e quem designa o Diretor da SM.
+> **A ideia em uma frase:** a escada hierárquica é CMC > GMC > CCM, e cada degrau tem o seu ato.
+>
+> ```text
+> CMC  político     → Decisões
+>  │   cria órgãos/reuniões de ministros
+>  ▼
+> GMC  executivo    → Resoluções
+>  │   cria subgrupos de trabalho
+>  │   e reuniões especializadas
+>  ▼
+> CCM  técnico/TEC  → Diretrizes
+>      cria comitês técnicos
+> ```
+>
+> **O passo a passo:**
+> 1. **Diretor da Secretaria:** o <mark style="background:rgba(255,0,0,0.25)">**GMC elege** (art. 14, XII) e o **CMC designa** (art. 8º, IX)</mark>.
+> 2. **Regimentos Internos:** o CMC homologa o do **GMC**; o GMC homologa os da **CCM** e do **FCES**.
+> 3. **Na CCM**, só as <mark style="background:#fff88f">**Diretrizes** são obrigatórias</mark> (**Propostas** não vinculam).
+>
+> **O erro clássico:**
+> - dizer que a CCM emite "propostas obrigatórias";
+> - dizer que o Protocolo de Ouro Preto criou CMC e GMC (foram criados em Assunção);
+> - inverter quem elege e quem designa o Diretor da SM.
 
 > [!info]- Ponte
 > - [[#Mercosul: estrutura institucional, personalidade jurídica, intergovernamentalidade e fontes jurídicas (Protocolo de Ouro Preto)]]: as fontes jurídicas do art. 41.
@@ -1100,9 +1324,34 @@ Tudo neste `###` é só pelo PDF (p. 15–21).
 > a) os Estados Partes entendam, <span class="g-cond">conjuntamente</span>, que o conteúdo da norma trata de assuntos relacionados ao <mark>funcionamento interno do MERCOSUL</mark>. Este entendimento será explicitado no texto da norma com a seguinte frase: "Esta norma (Diretrizes, Resolução ou Decisão) não necessita ser incorporada ao ordenamento jurídico dos Estados Partes, por regulamentar aspectos da organização ou do funcionamento do MERCOSUL". Estas normas entrarão em vigor <span class="g-prazo">a partir de sua aprovação</span>.
 
 > [!tip]- Lupa: os prazos de internalização (90 / 45 / 180 dias × 30 dias)
-> **A ideia em uma frase:** no Mercosul, a regra é **internalização nacional + 30 dias** após o último país avisar a Secretaria; só norma de **funcionamento interno** vigora na aprovação.
-> **O passo a passo:** (1) antes da aprovação (se exigir lei nacional), o Parlasul tem **90 dias** para dar parecer; (2) aprovada de acordo com o parecer, o Executivo tem **45 dias** para mandar ao Parlamento nacional, que tem **180 dias corridos** no rito preferencial; (3) internalizada em **todos** os Estados Partes, cada um avisa a SM; (4) a SM notifica todos e, **30 dias depois**, a norma vigora simultaneamente.
-> **O erro clássico:** dizer que as normas do Mercosul têm **aplicação direta e imediata** (como regulamentos da UE), ou dizer que entram em vigor 30 dias após a **aprovação** no CMC (são 30 dias após a **comunicação da Secretaria** de que o último país internalizou).
+> **A ideia em uma frase:** no Mercosul, a regra é <mark style="background:#fff88f">**internalização nacional + 30 dias**</mark> após o último país avisar a Secretaria; só norma de **funcionamento interno** vigora na aprovação.
+>
+> **O passo a passo:**
+>
+> ```text
+> antes da aprovação
+> (se exigir lei nacional)
+>   │  Parlasul dá parecer: 90 dias
+>   ▼
+> aprovada de acordo com o parecer
+>   │  Executivo manda ao Parlamento
+>   │  nacional: 45 dias
+>   ▼
+> Parlamento nacional, rito preferencial
+>   │  180 dias corridos
+>   ▼
+> internalizada em TODOS os Estados Partes
+>   │  cada um avisa a SM
+>   ▼
+> SM notifica todos
+>   │  30 dias depois
+>   ▼
+> a norma vigora simultaneamente
+> ```
+>
+> **O erro clássico:**
+> - dizer que as normas do Mercosul têm **aplicação direta e imediata** (como regulamentos da UE);
+> - dizer que entram em vigor 30 dias após a **aprovação** no CMC. São <mark style="background:rgba(255,0,0,0.25)">30 dias após a **comunicação da Secretaria**</mark> de que o último país internalizou.
 
 > [!info]- Ponte
 > - [[#Mercosul: Parlamento do Mercosul (Parlasul), Foro Consultivo Econômico-Social (FCES) e Secretaria do Mercosul]]: o rito preferencial do art. 4º, item 12, do Parlasul e o papel de comunicação da SM.
@@ -1143,9 +1392,32 @@ Tudo neste `###` é só pelo PDF (p. 15–21).
   - **Capitais (incipiente):** **Decisão CMC 08/1993** (regulação mínima do mercado de capitais) e **Protocolo de Cooperação e Facilitação de Investimentos Intra-Mercosul** (2017; **Decreto 10.027/2019** — promove investimentos, mas não cria livre circulação de capitais).
 
 > [!tip]- Lupa: margem de preferência (OMC × ALADI) e defesa comercial intrabloco × extrabloco
-> **A ideia em uma frase:** na **ALADI** a preferência é **relativa** (multiplica a alíquota), na **OMC** é **absoluta** (subtrai direto); no Mercosul, **AD e MC cabem intrabloco**, mas **salvaguarda intrabloco só existe bilateralmente (MAC Brasil–Argentina)**.
-> **O passo a passo:** (1) Margem de preferência: se a alíquota é `t` e a preferência é `p`, na OMC paga-se `t - p`; na ALADI paga-se `t × (1 - p)` (assim, 100% na ALADI zera qualquer alíquota); (2) Defesa comercial: intrabloco há AD e MC (Decisões 13/2002 e 14/2002) e MAC bilateral (BR–AR); extrabloco, cada país aplica AD e MC isoladamente (salvaguarda unificada da Decisão 17/1996 não vigora).
-> **O erro clássico:** achar que o art. XXIV do GATT impede na prática a aplicação de antidumping entre Brasil e Argentina, ou chamar o **MAC** de salvaguarda multilateral de todo o Mercosul.
+> **A ideia em uma frase:** na **ALADI** a preferência é **relativa** (multiplica a alíquota), na **OMC** é **absoluta** (subtrai direto). No Mercosul, **AD e MC cabem intrabloco**, mas <mark style="background:#fff88f">**salvaguarda intrabloco só existe bilateralmente (MAC Brasil–Argentina)**</mark>.
+>
+> **O passo a passo:**
+>
+> ```text
+> MARGEM DE PREFERÊNCIA
+> (alíquota t, preferência p)
+> ├─ OMC   → paga t - p
+> └─ ALADI → paga t × (1 - p)
+>            100% zera qualquer alíquota
+>
+> DEFESA COMERCIAL
+> ├─ intrabloco
+> │    ├─ AD e MC (Decisões 13/2002
+> │    │  e 14/2002)
+> │    └─ MAC bilateral (BR–AR)
+> └─ extrabloco
+>      └─ cada país aplica AD e MC
+>         isoladamente
+> ```
+>
+> A salvaguarda unificada da Decisão 17/1996 <span class="g-cond">não vigora</span>.
+>
+> **O erro clássico:**
+> - achar que o art. XXIV do GATT impede na prática a aplicação de antidumping entre Brasil e Argentina;
+> - chamar o **MAC** de salvaguarda multilateral de todo o Mercosul (<mark style="background:rgba(255,0,0,0.25)">é bilateral</mark>).
 
 > [!info]- Ponte
 > - [[#Práticas desleais × medidas de defesa comercial: seletividade, facultatividade e vedação de dupla neutralização (GATT, art. VI; Decreto 10.839/2021, art. 2º, § 2º)]]: conceitos de antidumping, medidas compensatórias e salvaguardas.
@@ -1171,9 +1443,20 @@ Tudo neste `###` é só pelo PDF (p. 15–21).
 - ⚠️ **Vigência da LETEC — rodapés 12 e 13 do PDF (p. 92–93):** a **Decisão CMC 01/2025** (lista adicional temporária de +50 itens) **ainda não entrou em vigor** (apenas o Brasil comunicou internalização, via Resolução GECEX 752/2025); a norma vigente continua sendo a **Decisão CMC 11/2021**. Também **não vigora** a **Decisão CMC 12/2023** (que suspenderia o limite de troca de 20% a cada 6 meses até 31/12/2025; só Brasil e Paraguai internalizaram).
 
 > [!tip]- Lupa: direção da alíquota, tetos e vigência nas exceções à TEC
-> **A ideia em uma frase:** só a **LETEC** pode subir **ou** descer; **Desequilíbrios** e **Suspensão OMC** só **sobem**; **Desabastecimento**, **Ex-tarifários** (na prática) e **Perfurações** **reduzem**.
-> **O passo a passo:** (1) Lembre o tripé de tetos de 100 itens para o Brasil: **100** na LETEC (+50 temporária pela Decisão 01/2025, ainda não em vigor), **100** simultâneos em Desabastecimento, **100** extras em Desequilíbrios; (2) Troca semestral na LETEC é de **20%** (e não 40%); (3) Decisões **17/2009** (perfurações) e **18/2009** (suspensão OMC) não entraram em vigor formalmente por falta de internalização de todos, embora a 17/2009 seja aplicada na prática.
-> **O erro clássico:** confundir **LETEC** (sobe ou desce) com **Desequilíbrios comerciais** (só pode ser **acima** da TEC), ou afirmar que as **perfurações da TEC** provam hierarquia jurídica da OMC sobre o Mercosul.
+> **A ideia em uma frase:** só a **LETEC** pode <mark style="background:#fff88f">subir **ou** descer</mark>; as outras exceções têm direção única.
+>
+> - **Sobe ou desce:** LETEC.
+> - **Só sobem:** Desequilíbrios e Suspensão OMC.
+> - **Reduzem:** Desabastecimento, Ex-tarifários (na prática) e Perfurações.
+>
+> **O passo a passo:**
+> 1. **Tripé de tetos de 100 itens para o Brasil:** <span class="g-num">**100** na LETEC</span> (+50 temporária pela Decisão 01/2025, ainda não em vigor), **100** simultâneos em Desabastecimento, **100** extras em Desequilíbrios.
+> 2. **Troca semestral na LETEC:** é de <span class="g-num">**20%**</span> (e não 40%).
+> 3. **Decisões 17/2009** (perfurações) e **18/2009** (suspensão OMC): não entraram em vigor formalmente por falta de internalização de todos, embora a 17/2009 seja aplicada na prática.
+>
+> **O erro clássico:**
+> - confundir **LETEC** (sobe ou desce) com **Desequilíbrios comerciais** (<mark style="background:rgba(255,0,0,0.25)">só pode ser **acima** da TEC</mark>);
+> - afirmar que as **perfurações da TEC** provam hierarquia jurídica da OMC sobre o Mercosul.
 
 > [!info]- Ponte
 > - [[#Listas de concessões: tarifa consolidada × tarifa aplicada (GATT, art. II)]]: a tarifa consolidada na OMC que gera a perfuração da TEC.
@@ -1230,9 +1513,31 @@ Tudo neste `###` é só pelo PDF (p. 15–21).
 > A prova de origem tem um prazo de validade de <span class="g-prazo">doze (12) meses</span>, contados a partir da data de sua emissão.
 
 > [!tip]- Lupa: passo a passo da origem
-> **A ideia em uma frase:** siga a escada e pare no primeiro degrau que servir.
-> **Passo a passo:** (1) Tudo do bloco? Originário. (2) Tem material de fora? Veja se só houve operação mínima: se sim, não é originário. (3) Cumpre o requisito do Apêndice II? Originário. (4) Falhou só a mudança de classificação? Teste os 10% do FOB.
-> **O erro clássico:** achar que montar ou embalar no Brasil dá origem, e aplicar os 50% do FOB da Lei 12.546, que é regra **não preferencial**.
+> **A ideia em uma frase:** siga a escada e <mark style="background:#fff88f">pare no primeiro degrau que servir</mark>.
+>
+> **Passo a passo:**
+>
+> ```text
+> 1. Tudo do bloco?
+> ├─ sim → originário
+> └─ não: tem material de fora
+>      │
+>      2. Só houve operação mínima?
+>      ├─ sim → não é originário
+>      └─ não
+>           │
+>           3. Cumpre o requisito
+>              do Apêndice II?
+>           ├─ sim → originário
+>           └─ falhou só a mudança
+>              de classificação
+>                │
+>                4. Teste os 10% do FOB
+> ```
+>
+> **O erro clássico:**
+> - achar que montar ou embalar no Brasil dá origem;
+> - aplicar os 50% do FOB da Lei 12.546, que é regra <mark style="background:rgba(255,0,0,0.25)">**não preferencial**</mark>.
 
 > [!info]- Ponte
 > - [[#Mercosul: território aduaneiro único — dupla cobrança da TEC, CCPTC, defesa comercial extrabloco e Código Aduaneiro do Mercosul]]: o CCPTC em detalhe.
@@ -1252,9 +1557,33 @@ Tudo neste `###` é só pelo PDF (p. 15–21).
 - **Direito aplicável, *ex aequo et bono*, votação e sanções (p. 81):** julgam pelas fontes jurídicas do Mercosul + princípios/disposições de Direito Internacional aplicáveis. Por **acordo das partes**, podem julgar ***ex aequo et bono*** (equidade) — nesse caso, <mark>não cabe recurso de revisão ao TPR</mark> <mark style="background:rgba(255,0,0,0.25)">(pois não há questão de direito)</mark>. Decisões tomadas por **maioria**, em **votos confidenciais**, com laudos **obrigatórios**. Descumprido o laudo (**art. 31**), a outra parte pode aplicar **medidas compensatórias temporárias** (ex.: suspensão de concessões ou obrigações equivalentes).
 
 > [!tip]- Lupa: o que é obrigatório, o que pede consenso e o bloqueio do *ex aequo et bono*
-> **A ideia em uma frase:** só as **negociações diretas (15d)** são obrigatórias; **GMC** e **acesso direto ao TPR** pedem **acordo**; **TAH** e **recurso ao TPR** bastam por pedido **unilateral**.
-> **O passo a passo:** (1) Negociações diretas (15d) → (2) GMC facultativo por acordo ou 3º Estado (30d) → (3) TAH unilateral (3 árbitros; 60+30d) → (4) Recurso ao TPR unilateral (só direito) OU atalho direto ao TPR em instância única por acordo expresso (fatos + direito); (5) Se o TAH julgou *ex aequo et bono*, a porta do recurso ao TPR fecha.
-> **O erro clássico:** dizer que a intervenção do GMC é etapa **obrigatória** no Protocolo de Olivos (era no Protocolo de Brasília), dizer que o TPR só atua em grau recursal (pode atuar em instância única por acordo), ou admitir recurso ao TPR de laudo *ex aequo et bono*.
+> **A ideia em uma frase:** só as <mark style="background:#fff88f">**negociações diretas (15d)** são obrigatórias</mark>; **GMC** e **acesso direto ao TPR** pedem **acordo**; **TAH** e **recurso ao TPR** bastam por pedido **unilateral**.
+>
+> **O passo a passo:**
+>
+> ```text
+> 1. Negociações diretas (15d)
+>    ▼
+> 2. GMC, facultativo (30d)
+>    │  por acordo ou 3º Estado
+>    ▼
+> 3. TAH, unilateral
+>    │  3 árbitros; 60+30d
+>    ▼
+> 4. Recurso ao TPR, unilateral
+>       só direito
+>
+> OU atalho direto ao TPR
+>    por acordo expresso
+>    instância única: fatos + direito
+> ```
+>
+> 5. Se o TAH julgou *ex aequo et bono*, <mark style="background:rgba(255,0,0,0.25)">a porta do recurso ao TPR fecha</mark>.
+>
+> **O erro clássico:**
+> - dizer que a intervenção do GMC é etapa **obrigatória** no Protocolo de Olivos (era no Protocolo de Brasília);
+> - dizer que o TPR só atua em grau recursal (pode atuar em <span class="g-cond">instância única por acordo</span>);
+> - admitir recurso ao TPR de laudo *ex aequo et bono*.
 
 > [!info]- Ponte
 > - [[#Mercosul: estrutura institucional, personalidade jurídica, intergovernamentalidade e fontes jurídicas (Protocolo de Ouro Preto)]]: as fontes jurídicas do Mercosul que fundamentam os laudos do TAH e do TPR.
@@ -1284,9 +1613,35 @@ Tudo neste `###` é só pelo PDF (p. 15–21).
 > **Artigo 44** 1. (...) i) Se, em <span class="g-num">parecer unânime</span>, se verificar a procedência da reclamação formulada contra um Estado Parte, qualquer outro Estado Parte poderá requerer-lhe a adoção de medidas corretivas ou a anulação das medidas questionadas. Se o requerimento não prosperar num prazo de <span class="g-prazo">quinze (15) dias</span>, o Estado Parte que o efetuou poderá <mark>recorrer diretamente ao procedimento arbitral</mark>, nas condições estabelecidas no Capítulo VI do presente Protocolo. ii) Recebido um parecer que considere improcedente a reclamação por unanimidade, o Grupo Mercado Comum imediatamente dará por concluída a mesma no âmbito do presente Capítulo. iii) Caso o grupo de especialistas não alcance unanimidade para emitir um parecer, elevará suas distintas conclusões ao Grupo Mercado Comum que, imediatamente, dará por concluída a reclamação no âmbito do presente Capítulo. 2. A conclusão da reclamação por parte do Grupo Mercado Comum, nos termos das alíneas (ii) e (iii) do numeral anterior, <span class="g-cond">não impedirá</span> que o Estado Parte reclamante dê início aos procedimentos previstos nos Capítulos IV a VI do presente Protocolo.
 
 > [!tip]- Lupa: particular no Parlasul × particular no Protocolo de Olivos
-> **A ideia em uma frase:** no **Olivos**, o particular **não vai direto ao TAH nem ao TPR** — entra pela **Seção Nacional do GMC**, passa por um **Grupo de Especialistas (30d)** e só um **Estado** pode levar à arbitragem.
-> **O passo a passo:** (1) Reclamação no Olivos (contra medida de Estado Parte) → **Seção Nacional do GMC** → **Grupo de Especialistas** (30d) → parecer **unânime procedente** + 15d sem correção = Estado pula negociações diretas e vai à arbitragem; se **não houver unanimidade**, o GMC encerra a reclamação; (2) Petição no **Parlasul** (art. 4º, 10) → contra atos ou omissões de **órgãos do Mercosul** (o Parlasul recebe, examina e encaminha aos órgãos decisórios).
-> **O erro clássico:** afirmar que o particular apresenta sua reclamação diretamente ao **TPR**, ao **TAH** ou à **CCM**, ou que basta **maioria** do Grupo de Especialistas para habilitar o Estado a ir direto à arbitragem (exige **unanimidade**).
+> **A ideia em uma frase:** no **Olivos**, o particular <mark style="background:#fff88f">**não vai direto ao TAH nem ao TPR**</mark>. Entra pela **Seção Nacional do GMC**, passa por um **Grupo de Especialistas (30d)** e só um **Estado** pode levar à arbitragem.
+>
+> **O passo a passo:**
+>
+> ```text
+> RECLAMAÇÃO NO OLIVOS
+> contra medida de Estado Parte
+>   ▼
+> Seção Nacional do GMC
+>   ▼
+> Grupo de Especialistas (30d)
+> ├─ parecer unânime procedente
+> │  + 15d sem correção
+> │    └─ Estado pula negociações diretas
+> │       e vai à arbitragem
+> └─ sem unanimidade
+>      └─ GMC encerra a reclamação
+>
+> PETIÇÃO NO PARLASUL (art. 4º, 10)
+> contra atos ou omissões de órgãos
+> do Mercosul
+>   ▼
+> Parlasul recebe, examina e encaminha
+> aos órgãos decisórios
+> ```
+>
+> **O erro clássico:**
+> - afirmar que o particular apresenta sua reclamação diretamente ao **TPR**, ao **TAH** ou à **CCM**;
+> - afirmar que basta **maioria** do Grupo de Especialistas para habilitar o Estado a ir direto à arbitragem (<mark style="background:rgba(255,0,0,0.25)">exige **unanimidade**</mark>).
 
 > [!info]- Ponte
 > - [[#Mercosul: solução de controvérsias — evolução, escolha de foro e fases do Protocolo de Olivos (negociações diretas, GMC, TAH e TPR)]]: o rito arbitral completo que o Estado aciona se a reclamação não for corrigida em 15 dias.
@@ -1313,8 +1668,14 @@ Tudo neste `###` é só pelo PDF (p. 15–21).
 - A origem declarada é <mark>"Mercosul"</mark>, nunca "Brasil".
 
 > [!tip]- Lupa: o que já vale e o que não vale
-> **A ideia em uma frase:** ITA aplica-se já; EMPA ainda espera ratificação.
-> **O erro clássico:** dizer que o acordo de parceria inteiro está em vigor, que o Mercosul passou a formar união aduaneira com a UE ou que tudo foi a tarifa zero no primeiro dia.
+> **A ideia em uma frase:**
+> - **ITA:** <mark style="background:#fff88f">aplica-se já</mark>;
+> - **EMPA:** <mark style="background:rgba(255,0,0,0.25)">ainda espera ratificação</mark>.
+>
+> **O erro clássico:**
+> - dizer que o acordo de parceria inteiro está em vigor;
+> - dizer que o Mercosul passou a formar união aduaneira com a UE;
+> - dizer que tudo foi a tarifa zero no primeiro dia.
 
 > [!info] Fonte
 > Consultadas em 22/12/2026: [Siscomex, página do acordo](https://www.gov.br/siscomex/pt-br/acordos-comerciais/mercosul-uniao-europeia) e [manual de regras de origem do MDIC](https://www.gov.br/siscomex/pt-br/acordos-comerciais/arquivos/2026/acordo-mercosul-uniao-europeia/manual-de-regras-de-origem-defeso); [Comissão Europeia](https://trade.ec.europa.eu/access-to-markets/pt/news/aplicacao-do-acordo-comercial-provisorio-ue-mercosul-em-1-de-maio-de-2026). Promulgado pelo Decreto 12.953/2026 (28/4/2026). Assunto em movimento: confira perto da prova.
@@ -1401,12 +1762,38 @@ Tudo neste `###` é só pelo PDF (p. 15–21).
 > Art. 3º-B. Os custos incorridos pelo exportador com bens e serviços adquiridos <mark>no país do importador</mark> e as exportações realizadas a partir de países terceiros poderão ser financiados, conforme diretrizes e limites estabelecidos em regulamento do Poder Executivo federal, em consonância com as melhores práticas internacionais.
 
 > [!tip]- Lupa — ACC × ACE × BNDES-Exim × PROEX (as 3 trocas mais comuns em prova)
-> - **Ideia em uma frase:** **ACC** = antes do embarque; **ACE** = depois do embarque; **BNDES-Exim** = antes **e** depois; **PROEX Financiamento** = depois e, desde 2024, também antes; **PROEX Equalização** = depois (e só ela aceita empresa de **qualquer porte**!).
-> - **Passo a passo:**
->   1. Enunciado pede capital de giro para produzir **antes do embarque** → **ACC** (ou BNDES-Exim pré-embarque); nunca ACE! (O PROEX Financiamento admite pré-embarque desde 2024.)
->   2. Enunciado diz que "o BNDES-Exim só atua no pré-embarque e o PROEX no pós-embarque" → **ERRADO** (`CEBRASPE 2008 MDIC`): BNDES-Exim atua nos **dois**! (Regra atual: o PROEX Financiamento também.)
->   3. **PROEX Financiamento × Equalização:** Financiamento = dinheiro direto do Tesouro, faturamento **≤ R$ 1,3 bi**, **6 meses–15 anos**, até **85%** (**100%** só com prazo inferior a 2 anos), taxa **CIRR**; Equalização = subsídio de juros de empréstimo bancário, **qualquer porte**, **60d–15 anos**. Em ambos, agente exclusivo = **Banco do Brasil**; condições financeiras pelo **CMN**, elegibilidade e prazos pelo **Gecex/CAMEX**.
-> - **Erro clássico:** achar que ACC só pode ser antecipação *total* (`CEBRASPE 2003` — pode ser **parcial ou total**!), ou que no BNDES-Exim pós-embarque o dinheiro sai do Brasil em dólares (o desembolso ao exportador é **em reais no Brasil**!).
+> **Ideia em uma frase:** localize o **embarque** na linha do tempo e veja quem atua em cada lado.
+>
+> ```text
+>                     antes    depois
+>                     do embarque
+> ───────────────────────────────────
+> ACC                  sim       ─
+> ACE                   ─       sim
+> BNDES-Exim           sim      sim
+> PROEX Financiamento  sim*     sim
+> PROEX Equalização     ─       sim
+>
+> * desde 2024
+> ```
+>
+> **Passo a passo:**
+> 1. Enunciado pede capital de giro para produzir **antes do embarque** → **ACC** (ou BNDES-Exim pré-embarque); <mark style="background:rgba(255,0,0,0.25)">nunca ACE</mark>. O PROEX Financiamento admite pré-embarque desde 2024.
+> 2. Enunciado diz que "o BNDES-Exim só atua no pré-embarque e o PROEX no pós-embarque" → **ERRADO** (`CEBRASPE 2008 MDIC`): BNDES-Exim atua nos **dois**. Regra atual: o PROEX Financiamento também.
+> 3. **PROEX, as duas modalidades:**
+>
+> | | Financiamento | Equalização |
+> | --- | --- | --- |
+> | O que é | dinheiro direto do Tesouro | subsídio de juros de empréstimo bancário |
+> | Quem pode | faturamento <span class="g-num">**≤ R$ 1,3 bi**</span> | só ela aceita <mark style="background:#fff88f">**qualquer porte**</mark> |
+> | Prazo | **6 meses–15 anos** | **60d–15 anos** |
+> | Limite e taxa | até **85%** (**100%** só com prazo inferior a 2 anos); taxa **CIRR** | — |
+>
+> Em ambos, agente exclusivo = **Banco do Brasil**; condições financeiras pelo **CMN**, elegibilidade e prazos pelo **Gecex/CAMEX**.
+>
+> **Erro clássico:**
+> - achar que ACC só pode ser antecipação *total* (`CEBRASPE 2003`: pode ser **parcial ou total**);
+> - achar que no BNDES-Exim pós-embarque o dinheiro sai do Brasil em dólares (o desembolso ao exportador é <mark style="background:rgba(255,0,0,0.25)">**em reais no Brasil**</mark>).
 
 > [!abstract] Pontes
 > - [[#Operações cambiais: arbitragem (direta × indireta) e swap cambial (hedge, depósito, investimento e exportação)]]: o *swap* de exportação complementa os mecanismos privados de financiamento.
@@ -1454,17 +1841,28 @@ Tudo neste `###` é só pelo PDF (p. 15–21).
 - Por que há tão poucos compensatórios: eles miram **governos** estrangeiros, o que é diplomaticamente sensível; o antidumping mira **empresas** (p. 5).
 
 > [!tip]- Lupa: o quadro de três colunas
-> **A ideia em uma frase:** duas práticas desleais, três remédios, e só um deles (salvaguarda) não pressupõe deslealdade.
+> **A ideia em uma frase:** duas práticas desleais, três remédios, e só um deles (<mark style="background:#fff88f">salvaguarda</mark>) não pressupõe deslealdade.
 >
-> | | Antidumping | Compensatória | Salvaguarda |
-> | --- | --- | --- | --- |
-> | Contra | dumping (empresa) | subsídio (governo) | surto de importações |
-> | Prática desleal? | sim | sim | **não** |
-> | Seletiva pela origem? | sim | sim | **não** |
-> | Natureza | não tributária | não tributária | tributária (se adicional do II) |
-> | Cota? | não | não | **sim** (só a definitiva) |
+> ```text
+>               anti-     compen-   salva-
+>               dumping   satória   guarda
+> ────────────────────────────────────────
+> contra        dumping   subsídio  surto
+>               (empresa) (governo)
+> desleal?      sim       sim       NÃO
+> seletiva pela
+> origem?       sim       sim       NÃO
+> tributária?   não       não       sim¹
+> cota?         não       não       sim²
 >
-> **O erro clássico:** "as três medidas combatem práticas desleais" (inédita do PDF, errada, p. 15) e "antidumping respeita a não seletividade" (AFRF 2005 adaptada, errada, p. 14).
+> surto = surto de importações
+> ¹ se adicional do II
+> ² só a definitiva
+> ```
+>
+> **O erro clássico:**
+> - "as três medidas combatem práticas desleais" (inédita do PDF, errada, p. 15);
+> - "antidumping respeita a não seletividade" (AFRF 2005 adaptada, errada, p. 14): <mark style="background:rgba(255,0,0,0.25)">ele é seletivo pela origem</mark>.
 
 ### Quem faz o quê na defesa comercial: SECEX/DECOM, CAMEX e RFB; interesse público (Decreto 8.058/2013, arts. 2º a 6º)
 - [ ] status [dom:: 0] [peso:: 2]
@@ -1515,16 +1913,29 @@ Tudo neste `###` é só pelo PDF (p. 15–21).
 > [!tip]- Lupa: quem assina o quê
 > **A ideia em uma frase:** a SECEX abre e fecha **sem** medida; a CAMEX decide e fecha **com** medida; a RFB só cobra.
 >
-> | Ato | Quem | Instrumento |
-> | --- | --- | --- |
-> | Iniciar investigação | SECEX | Circular SECEX |
-> | Conduzir e recomendar | DECOM | parecer, nota técnica |
-> | Encerrar sem medida | SECEX | Circular SECEX |
-> | Aplicar provisório/definitivo, homologar compromisso | CAMEX | Resolução |
-> | Status de economia de mercado | **CAMEX** | — |
-> | Arrecadar e restituir | RFB | na DI |
+> ```text
+> SECEX   inicia a investigação
+>   │     (Circular SECEX)
+>   ▼
+> DECOM   conduz e recomenda
+>   │     (parecer, nota técnica)
+>   │
+>   ├─ sem medida
+>   │    └─ SECEX encerra
+>   │       (Circular SECEX)
+>   └─ com medida
+>        └─ CAMEX aplica provisório/
+>           definitivo e homologa
+>           compromisso (Resolução)
+>             └─ RFB arrecada e
+>                restitui (na DI)
+> ```
 >
-> **O erro clássico:** "a SECEX, órgão de cúpula, decide a aplicação" (inédita, errada, p. 15) e "a SECEX concede o status de economia de mercado" (ESAF, AFRFB 2014, errada).
+> Status de economia de mercado: quem concede é a <span class="g-comp">**CAMEX**</span>.
+>
+> **O erro clássico:**
+> - "a SECEX, órgão de cúpula, decide a aplicação" (inédita, errada, p. 15): <mark style="background:rgba(255,0,0,0.25)">quem decide é a CAMEX</mark>;
+> - "a SECEX concede o status de economia de mercado" (ESAF, AFRFB 2014, errada).
 
 ### Dumping: conceito, produto similar e espécies doutrinárias (Decreto 8.058/2013, arts. 7º a 9º)
 - [ ] status [dom:: 0] [peso:: 2]
@@ -1562,16 +1973,18 @@ Tudo neste `###` é só pelo PDF (p. 15–21).
 - **No GATT** (art. VI, § 1º), sem preço interno comparável, o valor normal sai do **maior preço de exportação a terceiro país** ou do **custo de produção mais despesas de venda e lucro**. O direito <mark>não pode passar da margem de dumping</mark> (§ 2º).
 
 > [!tip]- Lupa: dumping ≠ preço abaixo do custo
-> **A ideia em uma frase:** a régua do dumping é o **preço lá dentro** (valor normal), não o custo de produção.
+> **A ideia em uma frase:** a régua do dumping é o <mark style="background:#fff88f">**preço lá dentro** (valor normal)</mark>, não o custo de produção.
 >
 > **Passo a passo:**
 > 1. Ache o preço do produto similar no mercado interno do exportador, em operação comercial normal (valor normal).
 > 2. Compare com o preço de exportação para o Brasil.
-> 3. Exportação mais barata = dumping. Só vira caso de direito antidumping se houver dano e nexo.
->
-> **O erro clássico:** trocar "valor normal" por "preço de custo" (AFTN 1998, errada) ou dizer que dumping social é "subsídio a mão de obra intensiva" (AFTN 1996, errada: é preço baixo por desrespeito a padrões trabalhistas).
+> 3. Exportação mais barata = dumping. Só vira caso de direito antidumping <span class="g-cond">se houver dano e nexo</span>.
 >
 > **Exemplo do PDF (p. 17):** sapato chinês vendido a US$ 6 na China e exportado ao Brasil a US$ 4 → há dumping.
+>
+> **O erro clássico:**
+> - trocar "<mark style="background:rgba(255,0,0,0.25)">valor normal</mark>" por "preço de custo" (AFTN 1998, errada);
+> - dizer que dumping social é "subsídio a mão de obra intensiva" (AFTN 1996, errada: é preço baixo por desrespeito a padrões trabalhistas).
 
 ### Valor normal, preço de exportação e margem de dumping (Decreto 8.058/2013, arts. 8º, 14, 15, 31, § 1º, e 78)
 - [ ] status [dom:: 0] [peso:: 2]
@@ -1610,13 +2023,25 @@ Tudo neste `###` é só pelo PDF (p. 15–21).
 > § 2º O montante do direito antidumping <mark>não poderá exceder a margem de dumping</mark>.
 
 > [!tip]- Lupa: a conta da margem
-> **A ideia em uma frase:** margem absoluta é diferença; margem relativa é essa diferença sobre o **preço de exportação** (não sobre o valor normal).
+> **A ideia em uma frase:** margem absoluta é diferença; margem relativa é essa diferença sobre o <mark style="background:#fff88f">**preço de exportação**</mark> (não sobre o valor normal).
 >
-> **Exemplo do PDF (p. 22–23):** valor normal US$ 10, preço de exportação US$ 8 → Md = US$ 2; Mr = 2 ÷ 8 = **25%**.
+> **Exemplo do PDF (p. 22–23):**
 >
-> **Passo a passo:** direito específico usa a margem **absoluta**; direito ad valorem usa a **relativa** (p. 25). Mr abaixo de 2% → *de minimis*, sem direito.
+> ```text
+> valor normal                    US$ 10
+> - preço de exportação           US$  8
+> ──────────────────────────────────────
+> Md (margem absoluta)            US$  2
+> ÷ preço de exportação           US$  8
+> ──────────────────────────────────────
+> Mr (margem relativa)               25%
+> ```
 >
-> **O erro clássico:** "direito igual ou **superior** à margem" (inédita, errada, p. 45). O teto é a margem.
+> **Passo a passo:**
+> - direito específico usa a margem **absoluta**; direito ad valorem usa a **relativa** (p. 25);
+> - Mr <span class="g-num">abaixo de 2%</span> → *de minimis*, sem direito.
+>
+> **O erro clássico:** "direito igual ou **superior** à margem" (inédita, errada, p. 45). <mark style="background:rgba(255,0,0,0.25)">O teto é a margem.</mark>
 
 ### Dano, nexo causal e indústria doméstica no antidumping (Decreto 8.058/2013, arts. 29 a 35)
 - [ ] status [dom:: 0] [peso:: 2]
@@ -1650,15 +2075,20 @@ Tudo neste `###` é só pelo PDF (p. 15–21).
 > Parágrafo único. Quando não for possível reunir a totalidade dos produtores referidos no caput, e <span class="g-cond">desde que</span> devidamente justificado, o termo poderá ser definido como o conjunto de produtores cuja produção conjunta constitua <mark>proporção significativa da produção nacional</mark> total do produto similar doméstico.
 
 > [!tip]- Lupa: os números 2, 3 e 7
-> **A ideia em uma frase:** 2% é da **margem**; 3% e 7% são do **volume**.
+> **A ideia em uma frase:** <mark style="background:#fff88f">2% é da **margem**; 3% e 7% são do **volume**</mark>.
 >
-> | Número | De quê | Efeito |
-> | --- | --- | --- |
-> | < 2% | margem relativa | *de minimis*, sem direito |
-> | < 3% | importações de um país | insignificante |
-> | > 7% | soma dos países abaixo de 3% | deixa de ser insignificante |
+> ```text
+> margem relativa
+> └─ < 2% → de minimis, sem direito
 >
-> **Exemplo do PDF (p. 26):** China, Índia e Taiwan com 2,5% cada; somam 7,5% (> 7%) → nenhum é insignificante.
+> volume das importações
+> └─ um país com < 3% → insignificante
+>      └─ soma dos países abaixo de 3%
+>         passa de 7%
+>           → deixa de ser insignificante
+> ```
+>
+> **Exemplo do PDF (p. 26):** China, Índia e Taiwan com 2,5% cada; somam 7,5% (> 7%) → <mark style="background:rgba(255,0,0,0.25)">nenhum é insignificante</mark>.
 >
 > ⚠️ Nos **subsídios** e nas **salvaguardas** os números mudam.
 
@@ -1697,11 +2127,26 @@ Tudo neste `###` é só pelo PDF (p. 15–21).
 > Art. 72. As investigações serão concluídas no prazo de <span class="g-prazo">dez meses</span>, contado da data do início da investigação, <span class="g-cond">exceto</span> em circunstâncias excepcionais, quando o prazo poderá ser prorrogado para até <span class="g-prazo">dezoito meses</span>.
 
 > [!tip]- Lupa: o teste dos 50% e 25%
-> **A ideia em uma frase:** a maioria é contada entre **quem respondeu**; o piso de 25% é contado sobre **a produção nacional inteira**.
+> **A ideia em uma frase:** a maioria é contada entre **quem respondeu**; o piso de 25% é contado sobre <mark style="background:#fff88f">**a produção nacional inteira**</mark>.
 >
-> **Exemplo do PDF (p. 28):** A 40%, B 30%, C 15%, D 10%, E 3%, F 2%. D peticiona; só E e F respondem e apoiam. Entre os que se manifestaram o apoio é total (> 50%), mas D + E + F = **15%** da produção nacional (< 25%) → **indeferida**.
+> **Exemplo do PDF (p. 28):** A 40%, B 30%, C 15%, D 10%, E 3%, F 2%. D peticiona; só E e F respondem e apoiam.
 >
-> **O erro clássico:** confundir os prazos do antidumping com os do compensatório: 15/15 dias e 120 (60–200) dias aqui; 20/45 e 150 (60–210) lá.
+> ```text
+> ENTRE OS QUE SE MANIFESTARAM
+>   apoio total                      > 50%
+>
+> NA PRODUÇÃO NACIONAL INTEIRA
+>   D                                10%
+>   + E                               3%
+>   + F                               2%
+>   ────────────────────────────────────
+>   soma                             15%
+>   15% < 25%               → indeferida
+> ```
+>
+> **O erro clássico:** confundir os prazos do antidumping com os do compensatório:
+> - **aqui:** <span class="g-prazo">15/15 dias e 120 (60–200) dias</span>;
+> - **lá:** <mark style="background:rgba(255,0,0,0.25)">20/45 e 150 (60–210)</mark>.
 
 ### Direitos provisórios, compromisso de preços, retroatividade, vigência e revisões (Decreto 8.058/2013, arts. 66, 67, 85 a 89, 93, 101, 106 e 111)
 - [ ] status [dom:: 0] [peso:: 2]
@@ -1766,19 +2211,28 @@ Tudo neste `###` é só pelo PDF (p. 15–21).
 > Art. 111. A petição de revisão de final de período deverá ser protocolada, no mínimo, quatro meses antes da data do término do período de vigência do direito antidumping de que trata o art. 93, sob pena de a petição ser considerada intempestiva.
 
 > [!tip]- Lupa: o provisório sempre favorece o importador
-> **A ideia em uma frase:** no acerto entre provisório e definitivo, o importador **nunca paga a mais**: a diferença para cima não é cobrada e a diferença para baixo volta.
+> **A ideia em uma frase:** no acerto entre provisório e definitivo, o importador <mark style="background:#fff88f">**nunca paga a mais**</mark>: a diferença para cima não é cobrada e a diferença para baixo volta.
 >
-> | Resultado final | O que acontece com o provisório |
-> | --- | --- |
-> | Negativo (sem dumping, dano ou nexo) | devolve tudo |
-> | Só **ameaça** de dano | devolve tudo (art. 86, I) |
-> | Definitivo > provisório | diferença **não** é cobrada |
-> | Definitivo < provisório | devolve o excesso |
-> | Definitivo = provisório | fica como está |
+> ```text
+> Como terminou a investigação?
+> ├─ negativo (sem dumping, dano ou nexo)
+> │    └─ devolve tudo
+> ├─ só AMEAÇA de dano (art. 86, I)
+> │    └─ devolve tudo
+> └─ saiu o definitivo
+>      ├─ > provisório
+>      │    └─ diferença não é cobrada
+>      ├─ < provisório
+>      │    └─ devolve o excesso
+>      └─ = provisório
+>           └─ fica como está
+> ```
 >
-> **Exemplo do PDF (p. 32):** investigação aberta em 03/05/2023, provisório em 03/09/2023, definitivo em 03/05/2024 → o definitivo pode alcançar embarques desde 90 dias antes de 03/09/2023, mas nunca antes de 03/05/2023.
+> **Exemplo do PDF (p. 32):** investigação aberta em 03/05/2023, provisório em 03/09/2023, definitivo em 03/05/2024. O definitivo pode alcançar embarques desde <span class="g-prazo">90 dias antes de 03/09/2023</span>, mas nunca antes de 03/05/2023.
 >
-> **O erro clássico:** "a diferença a maior será exigida do importador" (inédita, errada, p. 44) e "direitos de até 3 anos" (MDIC 2009 adaptada, errada: **5**).
+> **O erro clássico:**
+> - "a diferença a maior será exigida do importador" (inédita, errada, p. 44): <mark style="background:rgba(255,0,0,0.25)">não é cobrada</mark>;
+> - "direitos de até 3 anos" (MDIC 2009 adaptada, errada: **5**).
 
 ### Subsídio: conceito, contribuição financeira e o que não conta (Decreto 10.839/2021, arts. 7º e 9º)
 - [ ] status [dom:: 0] [peso:: 2]
@@ -1817,12 +2271,25 @@ Tudo neste `###` é só pelo PDF (p. 15–21).
 > **A ideia em uma frase:** dinheiro (ou receita abandonada) de **governo**, que dá **vantagem**, a quem é **específico**.
 >
 > **Passo a passo:**
-> 1. Há contribuição financeira do governo ou sustentação de renda ou preço? (art. 9º)
-> 2. Ela confere benefício?
-> 3. É específica (o `###` seguinte)? Sem especificidade, não é acionável.
-> 4. Há dano e nexo? Só então cabe direito compensatório.
 >
-> **O erro clássico:** tratar a desoneração do tributo indireto na exportação como subsídio. Exportar sem ICMS ou IPI, até o valor devido, é a regra do comércio internacional, não subsídio.
+> ```text
+> 1. Contribuição financeira do governo
+>    ou sustentação de renda ou preço?
+>    (art. 9º)
+>    ▼
+> 2. Confere benefício?
+>    ▼
+> 3. É específica?
+>    ├─ não → não é acionável
+>    └─ sim
+>        ▼
+> 4. Há dano e nexo?
+>    └─ só então cabe direito compensatório
+> ```
+>
+> A especificidade é o assunto do `###` seguinte: <mark style="background:#fff88f">sem ela, não é acionável</mark>.
+>
+> **O erro clássico:** tratar a desoneração do tributo indireto na exportação como subsídio. Exportar sem ICMS ou IPI, <span class="g-cond">até o valor devido</span>, é a regra do comércio internacional, <mark style="background:rgba(255,0,0,0.25)">não subsídio</mark>.
 
 ### Especificidade e as classificações: proibido, recorrível, irrecorrível, acionável (Decreto 10.839/2021, arts. 10 a 14)
 - [ ] status [dom:: 0] [peso:: 2]
@@ -1875,14 +2342,29 @@ Tudo neste `###` é só pelo PDF (p. 15–21).
 > [!tip]- Lupa: duas classificações para dois foros
 > **A ideia em uma frase:** proibido / recorrível / irrecorrível é a régua da **OMC** (posso reclamar do Estado?); acionável / não acionável é a régua **brasileira** (posso abrir investigação e cobrar direito compensatório?).
 >
-> | Régua | Foro | Pergunta | Chave |
-> | --- | --- | --- | --- |
-> | Proibido, recorrível, irrecorrível | OMC (OSC) | dá para reclamar? | proibido: sem dano; recorrível: específico + dano; irrecorrível do art. 8.2: caducou em 31/12/1999 |
-> | Acionável, não acionável | Brasil (SECEX/CAMEX) | dá para aplicar compensatório? | específico (art. 14) + dano + nexo |
+> ```text
+> OMC (OSC): dá para reclamar?
+> ├─ proibido      → sem dano
+> ├─ recorrível    → específico + dano
+> └─ irrecorrível do art. 8.2
+>                  → caducou em 31/12/1999
 >
-> **Exemplos do PDF (p. 50):** o governo paga US$ 2 por par de sapatos **exportado** → proibido (desempenho exportador). Crédito barato só para quem usa **70% de insumo nacional** → proibido (conteúdo nacional).
+> BRASIL (SECEX/CAMEX):
+> dá para aplicar compensatório?
+> ├─ acionável     → específico (art. 14)
+> │                  + dano + nexo
+> └─ não acionável
+> ```
 >
-> **O erro clássico:** achar que subsídio a uma **região** escapa da especificidade (art. 11: é específico) ou que critério objetivo, como porte da empresa, a torna específica (art. 10, II: não torna). Diplomata 2018 (CESPE): "proibidos são **apenas** os vinculados a exportação e a conteúdo nacional" → **certa** (p. 59).
+> **Exemplos do PDF (p. 50):**
+> - o governo paga US$ 2 por par de sapatos **exportado** → proibido (desempenho exportador);
+> - crédito barato só para quem usa **70% de insumo nacional** → proibido (conteúdo nacional).
+>
+> **O erro clássico:**
+> - achar que subsídio a uma **região** escapa da especificidade (art. 11: <mark style="background:rgba(255,0,0,0.25)">é específico</mark>);
+> - achar que critério objetivo, como porte da empresa, a torna específica (art. 10, II: <mark style="background:rgba(255,0,0,0.25)">não torna</mark>).
+>
+> Diplomata 2018 (CESPE): "proibidos são **apenas** os vinculados a exportação e a conteúdo nacional" → **certa** (p. 59).
 
 ### Investigação compensatória e o direito compensatório: petição, consultas, prazos, provisória, compromisso e vigência (Decreto 10.839/2021, arts. 4º, 25, 31, 35, 36, 39, 61 a 63, 68, 70, 74, 86, 89, 98, 103 e 108)
 - [ ] status [dom:: 0] [peso:: 2]
@@ -1968,17 +2450,17 @@ Tudo neste `###` é só pelo PDF (p. 15–21).
 > | *De minimis* | margem < 2% | subsídio < **1%** ad valorem; PED até **2%** |
 > | Volume insignificante | < 3% (soma > 7% salva) | < 3% (> 7%); PED < **4%** (> **9%**) |
 > | Análise da petição + notificação | 15 + 15 dias | **20 + 45** dias |
-> | Consulta ao governo antes de abrir | não | **sim** (5 dias; consultas em 30) |
+> | Consulta ao governo antes de abrir | não | <mark style="background:#fff88f">**sim**</mark> (5 dias; consultas em 30) |
 > | Preliminar | 60 a 120 dias (até 200) | 60 a **150** dias (até **210**) |
-> | Conclusão | 10 meses (até 18) | **12** meses (+ até 6 = 18) |
+> | Conclusão | 10 meses (até 18) | <span class="g-prazo">**12** meses</span> (+ até 6 = 18) |
 > | Provisório | até 4 meses (6; ou 6 e 9) | **até 4 meses**, sem extensão |
-> | Compromisso de quem | produtor ou exportador | produtor, exportador **ou governo** |
+> | Compromisso de quem | produtor ou exportador | produtor, exportador <span class="g-comp">**ou governo**</span> |
 > | Direito abaixo do teto | **será** inferior se bastar | **poderá** ser inferior |
 > | Terceiro país pede? | sim (Acordo, pelo PDF) | **não** |
 > | Interesse público | suspensão até 1 ano, +1 | sem teto; vale o prazo do ato ou o resto da vigência |
 > | Vigência e revisões | 5 anos; 4 meses antes; 1 ano | **iguais** |
 >
-> ⚠️ **Diagrama do PDF (p. 56):** diz "10 meses, prorrogável para até 18" na investigação de subsídios. O art. 68 diz **12 meses, prorrogáveis por até 6**. O texto do PDF (p. 56–57) está certo; o diagrama copiou o antidumping.
+> ⚠️ **Diagrama do PDF (p. 56):** diz "10 meses, prorrogável para até 18" na investigação de subsídios. O art. 68 diz <mark style="background:rgba(255,0,0,0.25)">**12 meses, prorrogáveis por até 6**</mark>. O texto do PDF (p. 56–57) está certo; o diagrama copiou o antidumping.
 >
 > **O erro clássico:** usar os prazos do antidumping no compensatório. A inédita "concluída em até 12 meses, podendo chegar a 18" é **certa** (p. 65).
 
@@ -2032,15 +2514,27 @@ Tudo neste `###` é só pelo PDF (p. 15–21).
 >
 > **Quadros do PDF (p. 66–67), brinquedos:**
 >
-> | Ano | Importações (absoluto) | Produção | Importações (relativo) | Produção |
-> | --- | --- | --- | --- | --- |
-> | 2023 | 1.500.000 | 2.000.000 | 1.500.000 | 2.000.000 |
-> | 2024 | 1.700.000 | 2.250.000 | 1.700.000 | 2.250.000 |
-> | 2025 | **8.300.000** | 2.500.000 | 1.900.000 | **1.300.000** |
+> ```text
+> SURTO ABSOLUTO
+> ano     importações      produção
+> 2023      1.500.000     2.000.000
+> 2024      1.700.000     2.250.000
+> 2025    → 8.300.000     2.500.000
 >
-> **Passo a passo:** surto + prejuízo **grave** (não basta o "dano material" do antidumping) + nexo; o surto vem de evolução imprevista **e** dos compromissos do GATT.
+> SURTO RELATIVO
+> ano     importações      produção
+> 2023      1.500.000     2.000.000
+> 2024      1.700.000     2.250.000
+> 2025      1.900.000   → 1.300.000
+> ```
 >
-> **O erro clássico:** pôr dumping ou subsídio como pressuposto da salvaguarda (MDIC 2009 adaptada e AFRFB 2009 adaptada, erradas, p. 74–75) ou chamar de "antidumping" a medida contra surto (TRF 2005 adaptada, errada, p. 77).
+> **Passo a passo:**
+> - surto + prejuízo <mark style="background:#fff88f">**grave**</mark> (não basta o "dano material" do antidumping) + nexo;
+> - o surto vem de evolução imprevista <span class="g-cond">**e** dos compromissos do GATT</span>.
+>
+> **O erro clássico:**
+> - pôr <mark style="background:rgba(255,0,0,0.25)">dumping ou subsídio</mark> como pressuposto da salvaguarda (MDIC 2009 adaptada e AFRFB 2009 adaptada, erradas, p. 74–75);
+> - chamar de "antidumping" a medida contra surto (TRF 2005 adaptada, errada, p. 77).
 
 ### Aplicação da salvaguarda: não seletividade, cotas, liberalização e reaplicação (Decreto 1.488/1995, arts. 5º, 8º, §§ 1º a 4º, 9º, §§ 4º a 10, e 10)
 - [ ] status [dom:: 0] [peso:: 2]
@@ -2084,12 +2578,27 @@ Tudo neste `###` é só pelo PDF (p. 15–21).
 > **A ideia em uma frase:** temporária, decrescente e com quarentena depois.
 >
 > **Passo a passo:**
-> 1. Provisória de até 200 dias, que conta no prazo total.
-> 2. Definitiva de até 4 anos; passou de 1 ano, vai sendo **afrouxada**; passou de 3, avaliação na metade.
-> 3. Prorrogação com prova de ajuste, nunca mais dura que antes, com teto de **10 anos** no total.
-> 4. Acabou: **2 anos** de quarentena (ou metade da duração, se durou mais de 4), salvo a medida curta de **180 dias** do § 10.
 >
-> **O erro clássico:** "salvaguardas vigoram por mais de 10 anos, até 20 ou 30" (MDIC 2009 adaptada, errada, p. 73).
+> ```text
+> PROVISÓRIA: até 200 dias
+>   │  conta no prazo total
+>   ▼
+> DEFINITIVA: até 4 anos
+>   │  passou de 1 ano → vai afrouxando
+>   │  passou de 3 → avaliação na metade
+>   ▼
+> PRORROGAÇÃO, com prova de ajuste
+>   │  nunca mais dura que antes
+>   │  teto de 10 anos no total
+>   ▼
+> QUARENTENA: 2 anos
+>      (ou metade da duração,
+>       se durou mais de 4)
+> ```
+>
+> A quarentena vale <span class="g-cond">salvo a medida curta de **180 dias**</span> do § 10.
+>
+> **O erro clássico:** "salvaguardas vigoram por mais de 10 anos, até 20 ou 30" (MDIC 2009 adaptada, errada, p. 73). O teto é de <mark style="background:rgba(255,0,0,0.25)">**10 anos** no total</mark>.
 
 ### Compensação comercial, países em desenvolvimento e salvaguardas transitórias (Decreto 1.488/1995, arts. 11 a 13)
 - [ ] status [dom:: 0] [peso:: 2]
@@ -2126,11 +2635,11 @@ Tudo neste `###` é só pelo PDF (p. 15–21).
 >
 > | Medida | *De minimis* (margem ou subsídio) | Volume insignificante |
 > | --- | --- | --- |
-> | Antidumping (D. 8.058, art. 31) | < 2% | < 3%, salvo soma > 7% |
-> | Compensatório (D. 10.839, art. 25) | < 1%; PED até 2% | < 3% (soma > 7%); PED < 4% (soma > 9%) |
-> | Salvaguarda (D. 1.488, art. 12) | — | só para PED: até 3%, se a soma não passar de 9% |
+> | Antidumping (D. 8.058, art. 31) | <span class="g-num">< 2%</span> | < 3%, salvo soma > 7% |
+> | Compensatório (D. 10.839, art. 25) | <span class="g-num">< 1%; PED até 2%</span> | < 3% (soma > 7%); PED < 4% (soma > 9%) |
+> | Salvaguarda (D. 1.488, art. 12) | — | <span class="g-cond">só para PED</span>: até 3%, se a soma não passar de 9% |
 >
-> **O erro clássico:** achar que a salvaguarda, por ser não seletiva, nunca poupa ninguém. Ela poupa o país em desenvolvimento pequeno (art. 12) e, no passado, admitiu as transitórias seletivas (têxteis e China).
+> **O erro clássico:** achar que a salvaguarda, por ser não seletiva, nunca poupa ninguém. Ela <mark style="background:rgba(255,0,0,0.25)">poupa o país em desenvolvimento pequeno</mark> (art. 12) e, no passado, admitiu as transitórias seletivas (têxteis e China).
 
 ### Salvaguardas bilaterais: preferência tarifária, competências e forma da medida (Decreto 12.866/2026, arts. 1º a 5º, 10 a 16 e 32)
 - [ ] status [dom:: 0] [peso:: 2]
@@ -2159,14 +2668,14 @@ Tudo neste `###` é só pelo PDF (p. 15–21).
 > Art. 32. Na hipótese de divergência entre o disposto neste Decreto e as disposições específicas sobre procedimentos administrativos relativas à investigação e à aplicação de medidas de salvaguardas bilaterais constantes de acordos comerciais pertinentes, <mark>prevalecerão as últimas</mark>.
 
 > [!tip]- Lupa: global × bilateral
-> **A ideia em uma frase:** a global freia o surto de qualquer origem; a bilateral só recua na vantagem que o acordo deu.
+> **A ideia em uma frase:** a global freia o surto de <mark style="background:#fff88f">qualquer origem</mark>; a bilateral só recua na <mark style="background:rgba(255,0,0,0.25)">vantagem que o acordo deu</mark>.
 >
 > | | Global (D. 1.488/1995) | Bilateral (D. 12.866/2026) |
 > | --- | --- | --- |
 > | Alcança | produto de qualquer origem | produto importado com preferência de um acordo |
 > | Surto medido por | volume absoluto ou produção nacional | os mesmos e, se o acordo previr, consumo doméstico |
 > | Definitiva | adicional à TEC ou restrição quantitativa | suspender desgravação, reduzir preferência, cota ou outra do acordo |
-> | Quem pede | SECEX, órgãos federais, empresas ou associações | indústria doméstica; SECEX de ofício só em caso excepcional |
+> | Quem pede | SECEX, órgãos federais, empresas ou associações | indústria doméstica; SECEX de ofício <span class="g-cond">só em caso excepcional</span> |
 
 > [!info]- Ponte
 > - [[#Aplicação da salvaguarda: não seletividade, cotas, liberalização e reaplicação (Decreto 1.488/1995, arts. 5º, 8º, §§ 1º a 4º, 9º, §§ 4º a 10, e 10)]]: a salvaguarda global, não seletiva.
@@ -2236,9 +2745,32 @@ Tudo neste `###` é só pelo PDF (p. 15–21).
 > **3. Procedimentos de Avaliação de Conformidade:** Qualquer procedimento utilizado, <span class="g-cond">direta ou indiretamente</span>, para determinar que as prescrições pertinentes de regulamentos técnicos ou normas são cumpridos.
 
 > [!tip]- Lupa: Regulamento Técnico × Norma × SPS × Compras Governamentais
-> **A ideia em uma frase:** no TBT, **Regulamento Técnico é obrigatório** e **Norma é voluntária**; ambos cobrem **bens (industriais e agropecuários)**, mas deixam de fora **serviços, SPS e compras governamentais**.
-> **O passo a passo:** (1) Pergunte se o cumprimento é obrigatório (Regulamento Técnico → arts. 2º–3º) ou voluntário (Norma → art. 4º + Anexo 3); (2) Verifique se trata de pragas/doenças/aditivos alimentares (Acordo SPS → fora do TBT, art. 1.5) ou compras do governo para uso próprio (Compras Governamentais → fora do TBT, art. 1.4); (3) Lembre que ambos (regulamento e norma) podem tratar **exclusivamente** de embalagem, marcação ou rotulagem.
-> **O erro clássico:** achar que o TBT se aplica só a produtos industriais (abrange **agropecuários** também), confundir a obrigatoriedade de Regulamento Técnico com Norma, ou incluir medidas sanitárias/fitossanitárias dentro do TBT.
+> **A ideia em uma frase:** no TBT, <mark style="background:#fff88f">**Regulamento Técnico é obrigatório** e **Norma é voluntária**</mark>; ambos cobrem **bens (industriais e agropecuários)**, mas deixam de fora **serviços, SPS e compras governamentais**.
+>
+> **O passo a passo:**
+>
+> ```text
+> Do que a medida trata?
+> ├─ pragas/doenças/aditivos alimentares
+> │    └─ Acordo SPS: fora do TBT
+> │       (art. 1.5)
+> ├─ compras do governo para uso próprio
+> │    └─ Compras Governamentais:
+> │       fora do TBT (art. 1.4)
+> └─ está no TBT: o cumprimento é
+>      ├─ obrigatório
+>      │    └─ Regulamento Técnico
+>      │       (arts. 2º–3º)
+>      └─ voluntário
+>           └─ Norma (art. 4º + Anexo 3)
+> ```
+>
+> Regulamento e norma podem tratar **exclusivamente** de embalagem, marcação ou rotulagem.
+>
+> **O erro clássico:**
+> - achar que o TBT se aplica só a produtos industriais (<mark style="background:rgba(255,0,0,0.25)">abrange **agropecuários** também</mark>);
+> - confundir a obrigatoriedade de Regulamento Técnico com Norma;
+> - incluir medidas sanitárias/fitossanitárias dentro do TBT.
 
 > [!info]- Ponte
 > - [[#Exceções gerais e de segurança (GATT, arts. XX e XXI)]]: as exceções gerais de saúde, vida e segurança do GATT que dialogam com os objetivos legítimos do TBT.
@@ -2282,9 +2814,20 @@ Tudo neste `###` é só pelo PDF (p. 15–21).
   - **Sistemas internacionais e regionais (art. 9º):** adotá-los/participar sempre que possível, exigindo observância dos arts. 5º e 6º.
 
 > [!tip]- Lupa: espelho de deveres e prazos no TBT (Regulamento × Norma × Avaliação de Conformidade)
-> **A ideia em uma frase:** os 3 pilares do TBT seguem a mesma coluna vertebral (**NMF + TN + sem obstáculos desnecessários + base internacional + transparência**), mas mudam os **prazos** e **quem notifica**.
-> **O passo a passo:** (1) **Regulamentos técnicos (arts. 2º–3º)** e **Avaliação de conformidade (arts. 5º–8º)**: notificação via Secretariado da OMC; exige "prazo razoável" para comentários e "intervalo razoável" antes de vigorar; governos locais de nível imediatamente inferior notificam, mas **ONGs não notificam projetos**; (2) **Normas (Anexo 3)**: notificação ao **Centro de Informações da ISO/IEC em Genebra**; prazos numéricos explícitos = programa de trabalho **a cada 6 meses** e comentários por **pelo menos 60 dias**.
-> **O erro clássico:** trocar o prazo de **60 dias** das **normas** (Anexo 3, L) para regulamentos técnicos (art. 2.9 fala apenas em "prazo razoável"), ou exigir que instituições **não governamentais** notifiquem projetos de avaliação de conformidade (art. 8º excepciona expressamente).
+> **A ideia em uma frase:** os 3 pilares do TBT seguem a mesma coluna vertebral (**NMF + TN + sem obstáculos desnecessários + base internacional + transparência**), mas mudam os <mark style="background:#fff88f">**prazos** e **quem notifica**</mark>.
+>
+> **O passo a passo:**
+>
+> | | Regulamentos técnicos (arts. 2º–3º) e Avaliação de conformidade (arts. 5º–8º) | Normas (Anexo 3) |
+> | --- | --- | --- |
+> | Notificação | via Secretariado da OMC | ao **Centro de Informações da ISO/IEC em Genebra** |
+> | Prazos | "prazo razoável" para comentários e "intervalo razoável" antes de vigorar | programa de trabalho **a cada 6 meses**; comentários por <span class="g-prazo">**pelo menos 60 dias**</span> |
+>
+> Na coluna do meio, governos locais de nível imediatamente inferior notificam, mas <span class="g-cond">**ONGs não notificam projetos**</span>.
+>
+> **O erro clássico:**
+> - trocar o prazo de **60 dias** das **normas** (Anexo 3, L) para regulamentos técnicos (art. 2.9 fala <mark style="background:rgba(255,0,0,0.25)">apenas em "prazo razoável"</mark>);
+> - exigir que instituições **não governamentais** notifiquem projetos de avaliação de conformidade (art. 8º excepciona expressamente).
 
 > [!info]- Ponte
 > - [[#Acordo TBT: regulamentos técnicos — não discriminação, objetivos legítimos, normas internacionais, transparência e urgência (arts. 2º e 3º)]]: o regime espelho de transparência e urgência dos regulamentos técnicos.
@@ -2343,9 +2886,26 @@ Tudo neste `###` é só pelo PDF (p. 15–21).
   - **Conformidade interna (art. 9º):** legislações e regulamentos internos não podem contrariar o Acordo.
 
 > [!tip]- Lupa: prazos e dois níveis de controvérsia no PSI
-> **A ideia em uma frase:** no PSI, conflito **privado** (exportador × empresa de inspeção) vai ao **Exame Independente (2 dias → 8 dias úteis)**; conflito **entre Estados** vai ao **OSC da OMC**.
-> **O passo a passo:** decore os 4 números do PSI em sequência cronológica: (1) **5 dias úteis** → emissão do Relatório de Liberação (ou nota escrita) após inspeção e documentos finais; (2) **2 dias** → espera após a queixa interna para acionar o Exame Independente; (3) **8 dias úteis** → prazo para o painel de 3 membros (voto majoritário, vinculante) decidir; (4) **3 anos** → periodicidade do exame pela Conferência Ministerial.
-> **O erro clássico:** achar que o **Exame Independente** do art. 4º é conduzido pelo OSC da OMC (é entidade conjunta privada de exportadores e entidades de inspeção) ou que a decisão do painel é meramente consultiva (é **obrigatória** para as partes).
+> **A ideia em uma frase:** no PSI, conflito **privado** vai a um lugar e conflito **entre Estados** vai a outro.
+>
+> ```text
+> Quem está em conflito?
+> ├─ exportador × empresa de inspeção
+> │    └─ Exame Independente
+> │       (2 dias → 8 dias úteis)
+> └─ Estado × Estado
+>      └─ OSC da OMC
+> ```
+>
+> **O passo a passo:** decore os 4 números do PSI em sequência cronológica:
+> 1. <span class="g-prazo">**5 dias úteis**</span> → emissão do Relatório de Liberação (ou nota escrita) após inspeção e documentos finais.
+> 2. <span class="g-prazo">**2 dias**</span> → espera após a queixa interna para acionar o Exame Independente.
+> 3. <span class="g-prazo">**8 dias úteis**</span> → prazo para o painel de 3 membros (voto majoritário, vinculante) decidir.
+> 4. **3 anos** → periodicidade do exame pela Conferência Ministerial.
+>
+> **O erro clássico:**
+> - achar que o **Exame Independente** do art. 4º é conduzido pelo OSC da OMC (é entidade conjunta privada de exportadores e entidades de inspeção);
+> - achar que a decisão do painel é meramente consultiva (é <mark style="background:rgba(255,0,0,0.25)">**obrigatória** para as partes</mark>).
 
 > [!info]- Ponte
 > - [[#Acordo sobre Inspeção Pré-Embarque (PSI): conceito, obrigações dos Membros usuários e verificação de preços (arts. 1º e 2º)]]: o procedimento de queixa interna do art. 2.21 que antecede o exame independente.
@@ -2390,11 +2950,29 @@ Tudo neste `###` é só pelo PDF (p. 15–21).
   - **Reservas e legislação interna (art. 8º):** **vedadas reservas** sem consentimento dos demais Membros (8.1); harmonizar legislação interna até a entrada em vigor da OMC e informar mudanças ao Comitê (8.2).
 
 > [!tip]- Lupa: quadro-relâmpago de prazos dos 3 acordos da Rodada Uruguai (TBT × PSI × Licenciamento)
-> **A ideia em uma frase:** as bancas misturam os prazos de **exame periódico** e de **tramitação/notificação** entre os 3 acordos — decore os números em bloco.
+> **A ideia em uma frase:** as bancas misturam os prazos de **exame periódico** e de **tramitação/notificação** entre os 3 acordos. Decore os números em bloco.
+>
 > **O passo a passo:**
-> - **Exames periódicos:** **TBT** = anual + **trienal (3 anos)** pelo Comitê TBT; **PSI** = **a cada 3 anos** pela **Conferência Ministerial**; **Licenciamento** = **a cada 2 anos** pelo Comitê (com questionário **anual**).
-> - **Prazos operacionais:** **TBT (Normas, Anexo 3)** = programa a cada **6 meses**, comentários por **≥ 60 dias**; **PSI** = **5 dias úteis** (Relatório de Liberação), **2 dias** (abrir exame independente), **8 dias úteis** (decisão vinculante); **Licenciamento** = **21 dias** (publicação prévia e prazo mínimo de pedido), **1 a 3 órgãos**, **10 dias úteis** (automático), **30 dias / 60 dias** (não automático: chegada / simultâneo), **60 dias** (notificação ao Comitê).
-> **O erro clássico:** trocar **10 dias úteis** (licenciamento automático) por **30/60 dias** (não automático), achar que o exame do PSI é feito por um Comitê (é pela **Conferência Ministerial**), ou confundir o teto de **3 órgãos** do licenciamento.
+>
+> **TBT**
+> - Exame: anual + **trienal (3 anos)** pelo Comitê TBT.
+> - Normas (Anexo 3): programa a cada **6 meses**, comentários por **≥ 60 dias**.
+>
+> **PSI**
+> - Exame: **a cada 3 anos** pela **Conferência Ministerial**.
+> - Operação: **5 dias úteis** (Relatório de Liberação), **2 dias** (abrir exame independente), **8 dias úteis** (decisão vinculante).
+>
+> **Licenciamento**
+> - Exame: <span class="g-prazo">**a cada 2 anos**</span> pelo Comitê (com questionário **anual**).
+> - Pedido: **21 dias** (publicação prévia e prazo mínimo de pedido), **1 a 3 órgãos**.
+> - Automático: <span class="g-prazo">**10 dias úteis**</span>.
+> - Não automático: <span class="g-prazo">**30 dias / 60 dias**</span> (chegada / simultâneo).
+> - Notificação ao Comitê: **60 dias**.
+>
+> **O erro clássico:**
+> - trocar **10 dias úteis** (licenciamento automático) por **30/60 dias** (não automático);
+> - achar que o exame do PSI é feito por um Comitê (é pela <mark style="background:rgba(255,0,0,0.25)">**Conferência Ministerial**</mark>);
+> - confundir o teto de **3 órgãos** do licenciamento.
 
 > [!info]- Ponte
 > - [[#Restrições quantitativas: a proibição do art. XI e as exceções, inclusive balanço de pagamentos (GATT, arts. XI e XII)]]: o uso excepcional do licenciamento não automático para administrar quotas permitidas no GATT.
@@ -2439,9 +3017,30 @@ Tudo neste `###` é só pelo PDF (p. 15–21).
   9. **Bens perecíveis (7.9):** liberação no menor tempo possível (inclusive **fora do expediente** em casos excepcionais), prioridade em exames, armazenamento adequado (inclusive do importador aprovado) e comunicação escrita dos motivos em atraso significativo.
 
 > [!tip]- Lupa: o art. 7º do AFC e o DNA da Q48 (AFRFB 2023)
-> **A ideia em uma frase:** o AFC moderniza o despacho em 3 movimentos — **antes** (antecipado + solução antecipada), **na fronteira** (gestão de risco + OEA + separação da garantia + perecíveis) e **depois** (auditoria pós-despacho).
-> **O passo a passo:** associe cada expressão que a FGV usa em enunciado ao artigo certo: (1) "gerenciamento de riscos" → art. 7.4; (2) "coordenação entre órgãos de governo" → art. 8º; (3) "tecnologias e padrões internacionais / guichê único" → art. 10.3 e 10.4; (4) "operador autorizado" → art. 7.7 (mínimo **3 de 7** benefícios).
-> **O erro clássico:** achar que o limite *de minimis* das remessas expressas (art. 7.8.2.d) isenta também tributos internos como IVA/ICMS/IBS (o texto exclui expressamente tributos internos compatíveis com o art. III do GATT), ou exigir todos os 7 benefícios para o operador autorizado (basta pelo menos **3**).
+> **A ideia em uma frase:** o AFC moderniza o despacho em 3 movimentos.
+>
+> ```text
+> ANTES
+> │  antecipado + solução antecipada
+> ▼
+> NA FRONTEIRA
+> │  gestão de risco + OEA
+> │  + separação da garantia
+> │  + perecíveis
+> ▼
+> DEPOIS
+>    auditoria pós-despacho
+> ```
+>
+> **O passo a passo:** associe cada expressão que a FGV usa em enunciado ao artigo certo:
+> 1. "gerenciamento de riscos" → art. 7.4
+> 2. "coordenação entre órgãos de governo" → art. 8º
+> 3. "tecnologias e padrões internacionais / guichê único" → art. 10.3 e 10.4
+> 4. "operador autorizado" → art. 7.7 (<span class="g-num">mínimo **3 de 7** benefícios</span>)
+>
+> **O erro clássico:**
+> - achar que o limite *de minimis* das remessas expressas (art. 7.8.2.d) isenta também tributos internos como IVA/ICMS/IBS (o texto <mark style="background:rgba(255,0,0,0.25)">exclui expressamente tributos internos</mark> compatíveis com o art. III do GATT);
+> - exigir todos os 7 benefícios para o operador autorizado (basta pelo menos **3**).
 
 > [!info]- Ponte
 > - [[P2 - Legislação Aduaneira#Conferência aduaneira: finalidade, canais, locais e verificação (RA, arts. 564 a 569)]]: parametrização (canais verde/amarelo/vermelho/cinza) como expressão da gestão de risco do art. 7.4.
@@ -2463,9 +3062,17 @@ Tudo neste `###` é só pelo PDF (p. 15–21).
 - **Art. 12 — Cooperação aduaneira / troca de informações (p. 85–89):** troca a pedido escrito em casos concretos com **dúvida razoável** sobre veracidade/exatidão de declaração, **após verificação prévia** pelo solicitante; estrito **sigilo** (mesmo nível do solicitado; uso exclusivo para a finalidade declarada; sem autorização escrita não se divulga nem se usa em processo criminal/judicial se exigido compromisso); resposta na medida do possível em <mark>90 dias</mark> (12.6.1, e), abrangendo declaração + fatura comercial, romaneio, certificado de origem e conhecimento de carga. Possibilidade de adiamento/recusa (12.7), reciprocidade (12.8) e limitações (não obriga iniciar investigações, traduzir, mudar formato ou período de guarda, 12.10); violação de sigilo permite suspender cooperação (12.11).
 
 > [!tip]- Lupa: as 4 proibições literais dos arts. 10 e 11 do AFC
-> **A ideia em uma frase:** o AFC não é só "boas intenções" — nos arts. 10 e 11 há **4 proibições duras** que caem como pegadinha literal.
-> **O passo a passo:** (1) **Não exigir declaração de exportação** entregue ao país exportador como requisito para importar (10.2.3); (2) **Não exigir PSI para classificação tarifária e valoração aduaneira** (10.5.1 — note que o Acordo PSI de 1994 permitia, mas o AFC de 2017 baniu essas duas finalidades!); (3) **Não introduzir obrigatoriedade nova de despachante aduaneiro** (10.6.1 — cláusula de *standstill*); (4) **Não aplicar regulamentos técnicos nem avaliação de conformidade do TBT a bens em trânsito** (11.8).
-> **O erro clássico:** dizer que o AFC **extinguiu** o uso obrigatório de despachantes aduaneiros em todos os países (ele proíbe **introduzir** nova obrigatoriedade), ou dizer que o AFC baniu **toda** inspeção pré-embarque (baniu para **classificação tarifária e valoração aduaneira**).
+> **A ideia em uma frase:** o AFC não é só "boas intenções": nos arts. 10 e 11 há **4 proibições duras** que caem como pegadinha literal.
+>
+> **O passo a passo:**
+> 1. **Não exigir declaração de exportação** entregue ao país exportador como requisito para importar (10.2.3).
+> 2. **Não exigir PSI para <mark style="background:#fff88f">classificação tarifária e valoração aduaneira</mark>** (10.5.1). O Acordo PSI de 1994 permitia, mas o AFC de 2017 baniu essas duas finalidades.
+> 3. **Não introduzir obrigatoriedade nova de despachante aduaneiro** (10.6.1, cláusula de *standstill*).
+> 4. **Não aplicar regulamentos técnicos nem avaliação de conformidade do TBT a <span class="g-cond">bens em trânsito</span>** (11.8).
+>
+> **O erro clássico:**
+> - dizer que o AFC **extinguiu** o uso obrigatório de despachantes aduaneiros em todos os países (ele <mark style="background:rgba(255,0,0,0.25)">proíbe **introduzir** nova obrigatoriedade</mark>);
+> - dizer que o AFC baniu **toda** inspeção pré-embarque (baniu para **classificação tarifária e valoração aduaneira**).
 
 > [!info]- Ponte
 > - [[P2 - Legislação Aduaneira#Siscomex e Portal Único: conceito, gestão, anuentes e o Novo Processo de Importação (Decreto 660/1992, arts. 2º, 3º, 4º e 9º-A)]]: o Portal Único Siscomex como concretização do Guichê Único (art. 10.4).
@@ -2555,12 +3162,31 @@ Tudo neste `###` é só pelo PDF (p. 15–21).
 | **Pilar 3 (incluído em 2015)** | **Aduana–Outras Agências Governamentais (`C2G`)** | Integração da aduana com demais órgãos intervenientes (Anvisa, Mapa/Vigiagro, Inmetro etc.), **Gestão Coordenada de Fronteiras**, **Janela Única** (*Single Window* → Portal Único) e **OEA-Integrado** |
 
 > [!tip]- Lupa: Confronto rápido — CQR × Marco SAFE × AFC (OMA vs. OMC)
-> - **A ideia:** a banca mistura o órgão (OMA × OMC) e o foco principal (simplificação de regimes × segurança da cadeia/OEA × facilitação multilateral vinculada ao GATT).
-> - **Passo a passo para não trocar:**
->   1. **CQR (1999 / Decreto 10.276/2020) → OMA:** foco em **simplificação e harmonização de regimes aduaneiros**; tem Anexo Geral obrigatório (36/60 meses) e Anexos Específicos modulares.
->   2. **Marco SAFE (2005; Pilar 3 em 2015) → OMA:** foco em **segurança + facilitação da cadeia logística**; é o berço do **OEA** (Pilar 2) e do **OEA-Integrado** (Pilar 3).
->   3. **AFC (2013 / Decreto 9.326/2018) → OMC:** acordo multilateral da **OMC** (não da OMA!) que torna vinculantes medidas de transparência, soluções antecipadas, liberação rápida e cooperação aduaneira.
-> - **O erro clássico:** atribuir a CQR ou o Marco SAFE à **OMC**, ou dizer que o Marco SAFE tem apenas 2 pilares (eram 2 em 2005; desde **2015** são **3 pilares**, com a entrada do `C2G`).
+> **A ideia:** a banca mistura o órgão (OMA × OMC) e o foco principal (simplificação de regimes × segurança da cadeia/OEA × facilitação multilateral vinculada ao GATT).
+>
+> ```text
+> OMA
+> ├─ CQR (1999 / Decreto 10.276/2020)
+> │    foco: simplificação e harmonização
+> │          de regimes aduaneiros
+> │    ├─ Anexo Geral obrigatório
+> │    │  (36/60 meses)
+> │    └─ Anexos Específicos modulares
+> └─ Marco SAFE (2005)
+>      foco: segurança + facilitação
+>            da cadeia logística
+>      ├─ Pilar 2: berço do OEA
+>      └─ Pilar 3 (2015): OEA-Integrado
+>
+> OMC
+> └─ AFC (2013 / Decreto 9.326/2018)
+> ```
+>
+> O **AFC** é acordo multilateral da <mark style="background:#fff88f">**OMC** (não da OMA)</mark>. Torna vinculantes medidas de transparência, soluções antecipadas, liberação rápida e cooperação aduaneira.
+>
+> **O erro clássico:**
+> - atribuir a CQR ou o Marco SAFE à **OMC** (<mark style="background:rgba(255,0,0,0.25)">são da OMA</mark>);
+> - dizer que o Marco SAFE tem apenas 2 pilares (eram 2 em 2005; <span class="g-num">desde **2015** são **3 pilares**</span>, com a entrada do `C2G`).
 
 > [!abstract] Pontes
 > - [[P2 - Legislação Aduaneira#Simplificação do despacho: DSI, faixas, OEA e priorização (RA, arts. 578, 579 e 579-A)]]: disciplina interna do **OEA** no Brasil (RA, art. 814-A e LC 225/2026, arts. 33 a 39).
@@ -2633,15 +3259,45 @@ Tudo neste `###` é só pelo PDF (p. 15–21).
   - **Pareceres de Classificação do CSH (`IN RFB 2.171/2024`, art. 2º):** após tradução e aprovação pela RFB, <mark>vinculam a RFB e os demais intervenientes</mark> no comércio exterior e são elemento subsidiário fundamental para classificar mercadorias **semelhantes** às analisadas. Coletânea atualizada até junho/2023 (art. 1º).
 
 > [!tip]- Lupa — Árvore de decisão das 6 RGIs + tabela das 3 embalagens
-> - **Ideia em uma frase:** para a posição (4 dígitos), siga **`1 → 2 → 3a → 3b → 3c → 4`**; para embalagens use **`5`**; e para a subposição (5º/6º dígitos) reaplique tudo com a **`6`** (só comparando mesmo nível).
-> - **Passo a passo nas 3 pegadinhas mais cobradas:**
->   1. **RGI 1 × Títulos:** título de seção/capítulo **nunca** fundamenta classificação legal (é só GPS/indicativo) — o que vincula são **textos das posições + Notas de Seção/Capítulo**.
->   2. **RGI 3-a × 3-b × 3-c:** em mistura/sortido, se cada posição cita só **uma parte**, elas empatam na `3-a` (mesmo que uma seja mais detalhada!) → vai para `3-b` (**característica essencial**, nunca "maior valor") → empatou de novo (ex.: 50%/50%) → vai para `3-c` (**maior número** / último na ordem numérica).
->   3. **Embalagens (RGI 5 × RGC 2):**
->      - **Uso único** (lata): **com o produto** (`RGI 5-b`);
->      - **Uso prolongado** (estojo): **com o produto** se apresentado junto, **salvo** se conferir característica essencial (`RGI 5-a`);
->      - **Uso repetido** (botijão): facultativo no SH (`RGI 5-b`); no Mercosul (`RGC 2`), **autônoma SÓ em admissão/exportação temporária**, e **com o produto** nos demais casos!
-> - **Erro clássico:** dizer que a RGI 2 pode contrariar a RGI 1 (nunca pode!), ou que sortido se classifica *sempre* pela RGI 3-b (só se `3-a` não resolver e for possível achar característica essencial).
+> **Ideia em uma frase:** a posição segue uma fila de regras, a embalagem tem a sua e a subposição reaplica tudo.
+>
+> ```text
+> POSIÇÃO (4 dígitos)
+> 1 → 2 → 3a → 3b → 3c → 4
+>
+>   em mistura ou sortido:
+>   3a  cada posição cita só uma parte
+>   │   → empatam (mesmo que uma seja
+>   │     mais detalhada)
+>   ▼
+>   3b  característica essencial
+>   │   → empatou de novo (ex.: 50%/50%)
+>   ▼
+>   3c  maior número
+>       (último na ordem numérica)
+>
+> EMBALAGENS → 5
+>
+> SUBPOSIÇÃO (5º/6º dígitos) → 6
+>   reaplica tudo, só comparando
+>   mesmo nível
+> ```
+>
+> **Passo a passo nas 3 pegadinhas mais cobradas:**
+> 1. **RGI 1 × Títulos:** título de seção/capítulo **nunca** fundamenta classificação legal (é só GPS/indicativo). O que vincula são <mark style="background:#fff88f">**textos das posições + Notas de Seção/Capítulo**</mark>.
+> 2. **RGI 3-b:** o critério é **característica essencial**, <mark style="background:rgba(255,0,0,0.25)">nunca "maior valor"</mark>.
+> 3. **Embalagens (RGI 5 × RGC 2):**
+>
+> | Embalagem | Regra | Como classifica |
+> | --- | --- | --- |
+> | **Uso único** (lata) | `RGI 5-b` | **com o produto** |
+> | **Uso prolongado** (estojo) | `RGI 5-a` | **com o produto** se apresentado junto, **salvo** se conferir característica essencial |
+> | **Uso repetido** (botijão) | `RGI 5-b` no SH | facultativo |
+> | **Uso repetido** (botijão) | `RGC 2` no Mercosul | <span class="g-cond">**autônoma SÓ em admissão/exportação temporária**</span>; **com o produto** nos demais casos |
+>
+> **Erro clássico:**
+> - dizer que a RGI 2 pode contrariar a RGI 1 (nunca pode);
+> - dizer que sortido se classifica *sempre* pela RGI 3-b (só se `3-a` não resolver e for possível achar característica essencial).
 
 > [!abstract] Pontes
 > - [[#Defesa comercial: antidumping, subsídios e salvaguardas (Artigo VI do GATT)]]: a RGI 2-a (artigo desmontado = montado) impede burla de direitos antidumping via importação em partes.
@@ -2673,12 +3329,35 @@ Tudo neste `###` é só pelo PDF (p. 15–21).
   - **Exceção:** quando o próprio contêiner é a <mark style="background:#fff88f">**mercadoria importada**</mark> (ex.: contêiner importado para instalação hospitalar) → classifica-se normalmente (`8609.00.00`).
 
 > [!tip]- Lupa — Regra dos zeros (`1101.00.10`) + RGI 5-b × RGC 2 × Contêiner
-> - **Ideia em uma frase:** os pares `(5º, 6º)` e `(7º, 8º)` são blocos independentes; embalagem repetida só ganha código próprio em admissão/exportação temporária; e **contêiner nem embalagem é**.
-> - **Passo a passo:**
->   1. **Zeros na NCM:** `XXXX.00.10` é **válido** (`5º/6º` sem desdobramento no SH, mas `7º` desdobrado no Mercosul); `XXXX.01.00` ou `XXXX.10.01` são **impossíveis** (não existe 2º nível sem 1º nível, nem subitem sem item!).
->   2. **Qual regra citar na questão prática (`ADA 2018`):** posição = **RGI 1**; subposição (5º/6º) = **RGI 6**; item/subitem (7º/8º) = **RGC 1** (se termina em `.00`, **não** se aplica RGC 1!).
->   3. **Botijão de gás × Contêiner:** botijão em **exportação temporária** → classificação **própria** (`RGC 2`); botijão em importação definitiva → segue o gás (`RGC 2`); **contêiner** trazendo tecidos → **não se classifica** na DI da carga!
-> - **Erro clássico:** inverter a RGC 2 (dizer que embalagem repetida tem classificação autônoma *exceto* em admissão/exportação temporária — é exatamente o **contrário**!).
+> **Ideia em uma frase:** os pares `(5º, 6º)` e `(7º, 8º)` são blocos independentes; embalagem repetida só ganha código próprio em admissão/exportação temporária; e <mark style="background:#fff88f">**contêiner nem embalagem é**</mark>.
+>
+> **Passo a passo:**
+>
+> ```text
+> QUAL REGRA CITAR (ADA 2018)
+> XXXX . XX . XX
+>  │     │    │
+>  │     │    └─ item/subitem (7º/8º)
+>  │     │       RGC 1
+>  │     └─ subposição (5º/6º)
+>  │        RGI 6
+>  └─ posição
+>     RGI 1
+>
+> ZEROS NA NCM
+> XXXX.00.10 → válido
+> XXXX.01.00 → impossível
+> XXXX.10.01 → impossível
+> ```
+>
+> 1. **Por que os zeros funcionam assim:** em `XXXX.00.10`, o `5º/6º` não tem desdobramento no SH, mas o `7º` é desdobrado no Mercosul. Os outros dois são impossíveis porque não existe 2º nível sem 1º nível, nem subitem sem item.
+> 2. **Se termina em `.00`**, <span class="g-cond">**não** se aplica RGC 1</span>.
+> 3. **Botijão de gás × Contêiner:**
+>    - botijão em **exportação temporária** → classificação **própria** (`RGC 2`);
+>    - botijão em importação definitiva → segue o gás (`RGC 2`);
+>    - **contêiner** trazendo tecidos → **não se classifica** na DI da carga.
+>
+> **Erro clássico:** inverter a RGC 2, dizendo que embalagem repetida tem classificação autônoma *exceto* em admissão/exportação temporária. É exatamente o **contrário**: <mark style="background:rgba(255,0,0,0.25)">autônoma só nesses casos</mark>.
 
 > [!quote]- Texto literal: Decreto 435/1992, art. 1º; Decreto 1.343/1994, art. 1º; Decreto 1.767/1995, arts. 5º e 8º; Protocolo de Ouro Preto, art. 46 (Planalto, 14/12/2026)
 > **Decreto 435/1992**, Art. 1° São aprovadas as Notas Explicativas do Sistema Harmonizado de Designação e de Codificação de Mercadorias, do Conselho de Cooperação Aduaneira, com sede em Bruxelas, Bélgica, na versão luso-brasileira, efetuada pelo Grupo Binacional Brasil/Portugal, anexas a este Decreto. Parágrafo único. As Notas Explicativas do Sistema Harmonizado constituem <mark>elemento subsidiário de caráter fundamental</mark> para a correta interpretação do conteúdo das posições e subposições, bem como das Notas de Seção, Capítulo, posições e subposições da Nomenclatura do Sistema Harmonizado, anexas à Convenção Internacional de mesmo nome.
@@ -2775,12 +3454,26 @@ Tudo neste `###` é só pelo PDF (p. 15–21).
   - **`CIF` (*Cost, Insurance and Freight* — porto de destino | só aquaviário):** igual ao `CFR` + vendedor contrata **seguro internacional** — em 2020, <mark>cobertura restrita (Cláusulas C, 110% do valor)</mark>, podendo as partes pactuar cobertura mais ampla ou complementar.
 
 > [!tip]- Lupa — As 3 pegadinhas mais cobradas do Grupo C (CPT, CIP, CFR, CIF)
-> - **Ideia em uma frase:** no Grupo C, o vendedor **paga** o caminho até o destino, mas o **risco** já passou para o comprador na **origem**!
-> - **Passo a passo:**
->   1. **Risco × Custo:** em `CIF` e `CIP`, o fato de o vendedor pagar o seguro **não** mantém o risco com ele — ao contrário, o beneficiário da apólice é o **comprador** justamente porque o risco transferiu-se na origem (a bordo no `CIF`; ao transportador no `CIP`).
->   2. **Cobertura do seguro nos Incoterms 2020:** **`CIP` = Ampla (Cláusulas A)** × **`CIF` = Restrita (Cláusulas C)** — ambos por **110%** do valor da operação. *(Macete: **CIP** tem **P** de **P**lena/Ampla; **CIF** tem **F** de **F**echada/Restrita, ou Cláusula **C** de **C**IF!)*
->   3. **Local nomeado:** `FOB Santos` = Santos é o porto de **embarque** (exportação brasileira); `CFR Santos` ou `CIF Santos` = Santos é o porto de **destino** (importação brasileira).
-> - **Erro clássico:** marcar que no `CIF` o risco só se transfere no porto de destino, ou que no `FOB`/`CIF` 2020 a entrega ainda ocorre ao "cruzar a amurada do navio" (era da versão 2000!).
+> **Ideia em uma frase:** no Grupo C, o vendedor **paga** o caminho até o destino, mas <mark style="background:#fff88f">o **risco** já passou para o comprador na **origem**</mark>.
+>
+> ```text
+> ORIGEM ───────────────────── DESTINO
+>   │                             │
+>   risco passa ao comprador      │
+>   vendedor paga o caminho ──────┘
+>
+> CIF: risco passa a bordo
+> CIP: risco passa ao transportador
+> ```
+>
+> **Passo a passo:**
+> 1. **Risco × Custo:** em `CIF` e `CIP`, o fato de o vendedor pagar o seguro **não** mantém o risco com ele. Ao contrário: o beneficiário da apólice é o **comprador** justamente porque o risco transferiu-se na origem.
+> 2. **Cobertura do seguro nos Incoterms 2020:** <mark style="background:rgba(255,0,0,0.25)">**`CIP` = Ampla (Cláusulas A)** × **`CIF` = Restrita (Cláusulas C)**</mark>, ambos por <span class="g-num">**110%**</span> do valor da operação. *(Macete: **CIP** tem **P** de **P**lena/Ampla; **CIF** tem **F** de **F**echada/Restrita, ou Cláusula **C** de **C**IF.)*
+> 3. **Local nomeado:** `FOB Santos` = Santos é o porto de **embarque** (exportação brasileira); `CFR Santos` ou `CIF Santos` = Santos é o porto de **destino** (importação brasileira).
+>
+> **Erro clássico:**
+> - marcar que no `CIF` o risco só se transfere no porto de destino;
+> - marcar que no `FOB`/`CIF` 2020 a entrega ainda ocorre ao "cruzar a amurada do navio" (era da versão 2000).
 
 > [!abstract] Pontes
 > - [[#Logística internacional]]: escolha dos termos aquaviários × multimodais conforme a cadeia logística.
@@ -2810,13 +3503,33 @@ Tudo neste `###` é só pelo PDF (p. 15–21).
 | **D** | **DDP** | Qualquer *(meios próprios)* | Destino (embarcada + desembaraçada) | Destino (embarcada + impostos) | Não | Vendedor / **Vendedor** |
 
 > [!tip]- Lupa — 4 números-âncora para matar qualquer questão de Incoterms 2020 em 10 segundos
-> - **Ideia em uma frase:** memorize as exceções (`4` aquaviários, `2` seguros obrigatórios, `1` EXW / `1` DDP no desembaraço e `4` termos com meios próprios) e você deduz todo o resto sem decorar 11 textos.
-> - **Passo a passo:**
->   1. **Só aquaviários (4):** `FAS`, `FOB`, `CFR`, `CIF` — os outros **7** aceitam **qualquer modal (inclusive multimodal)**.
->   2. **Seguro obrigatório (2):** apenas **`CIF`** (Cláusula **C** — restrita) e **`CIP`** (Cláusula **A** — ampla); nos outros **9**, seguro é facultativo.
->   3. **Desembaraço (regra geral = Vendedor exporta / Comprador importa):** só **2 extremos** quebram a regra — **`EXW`** (comprador faz exportação) e **`DDP`** (vendedor faz importação).
->   4. **Novidades 2020:** **`DAT → DPU`** (descarregada em qualquer local, não só terminal) e **meios próprios** liberados nos **4** termos `FCA`, `DPU`, `DAP` e `DDP`.
-> - **Erro clássico:** achar que `DAT` ou `DDU` ainda existem nos Incoterms 2020 (`DDU/DAF/DES` saíram em **2010** → `DAP`; `DAT` saiu em **2020** → `DPU`), ou dizer que no `DDP` o vendedor também descarrega no destino (quem descarrega no destino é só o **`DPU`**!).
+> **Ideia em uma frase:** memorize as exceções e você deduz todo o resto sem decorar 11 textos.
+>
+> ```text
+> 4 SÓ AQUAVIÁRIOS
+>   FAS   FOB   CFR   CIF
+>
+> 2 COM SEGURO OBRIGATÓRIO
+>   CIF → Cláusula C (restrita)
+>   CIP → Cláusula A (ampla)
+>
+> 1 + 1 NO DESEMBARAÇO
+>   EXW → comprador faz exportação
+>   DDP → vendedor faz importação
+>
+> 4 COM MEIOS PRÓPRIOS
+>   FCA   DPU   DAP   DDP
+> ```
+>
+> **Passo a passo:**
+> 1. **Modal:** os outros **7** aceitam **qualquer modal (inclusive multimodal)**.
+> 2. **Seguro:** nos outros **9**, é <span class="g-cond">facultativo</span>.
+> 3. **Desembaraço:** a regra geral é <mark style="background:#fff88f">Vendedor exporta / Comprador importa</mark>; só os **2 extremos** quebram a regra.
+> 4. **Novidades 2020:** **`DAT → DPU`** (descarregada em qualquer local, não só terminal) e **meios próprios** liberados nos **4** termos.
+>
+> **Erro clássico:**
+> - achar que `DAT` ou `DDU` ainda existem nos Incoterms 2020 (`DDU/DAF/DES` saíram em **2010** → `DAP`; `DAT` saiu em **2020** → `DPU`);
+> - dizer que no `DDP` o vendedor também descarrega no destino (<mark style="background:rgba(255,0,0,0.25)">quem descarrega no destino é só o **`DPU`**</mark>).
 
 > [!abstract] Pontes
 > - [[#Logística internacional]]: interface entre transporte multimodal e os 7 Incoterms multimodais.
@@ -2889,9 +3602,29 @@ Tudo neste `###` é só pelo PDF (p. 15–21).
   - ***Trade-off* logístico (AOCP 2019, p. 63–64):** princípio das compensações (<mark style="background:#fff88f">aceitar perda localizada num componente</mark> para otimizar o sistema como um todo). ***Cross-docking* (p. 71):** operação de depósito <mark style="background:#fff88f">sem estocagem</mark> (recebe e redistribui imediatamente). **Efeito chicote (p. 138):** falta de integração na cadeia provoca <mark style="background:#fff88f">amplificação das oscilações de estoque</mark> entre elos.
 
 > [!tip]- Lupa: pegadinhas da FGV nas atividades de Ballou (FUNSAÚDE-CE 2021)
-> **A ideia em uma frase:** só há **3 atividades primárias** (T-M-P: **Transporte**, **Manutenção de Estoques**, **Processamento de Pedidos**); todo o resto (**armazenagem**, obtenção, informação, programação, manuseio, embalagem) é **de apoio**.
-> **O passo a passo:** (1) Na hora da prova, separe **Manutenção de Estoques** (primária) de **Armazenagem** (apoio — administração do espaço físico); (2) Separe **Processamento de Pedidos** (primária) de **Obtenção** (apoio); (3) Memorize os 3 pares do quadro de Ballou — na FGV/FUNSAÚDE 2021, a banca tentou jogar *Processamento de Pedidos* para apoio e juntar *Armazenagem* + *Manutenção de Informações* na mesma atividade primária (errado: Armazenagem apoia Processamento de Pedido e Manutenção de Informações apoia Manutenção de Estoque).
-> **O erro clássico:** achar que **Armazenagem** é atividade primária (primária é **Manutenção de Estoques**; armazenagem é de apoio).
+> **A ideia em uma frase:** só há <mark style="background:#fff88f">**3 atividades primárias**</mark> (T-M-P); todo o resto é **de apoio**.
+>
+> ```text
+> PRIMÁRIAS (T-M-P)
+> ├─ Transporte
+> ├─ Manutenção de Estoques
+> └─ Processamento de Pedidos
+>
+> DE APOIO
+> ├─ armazenagem
+> ├─ obtenção
+> ├─ informação
+> ├─ programação
+> ├─ manuseio
+> └─ embalagem
+> ```
+>
+> **O passo a passo:**
+> 1. Separe **Manutenção de Estoques** (primária) de **Armazenagem** (apoio: administração do espaço físico).
+> 2. Separe **Processamento de Pedidos** (primária) de **Obtenção** (apoio).
+> 3. Memorize os 3 pares do quadro de Ballou. Na FGV/FUNSAÚDE 2021, a banca tentou jogar *Processamento de Pedidos* para apoio e juntar *Armazenagem* + *Manutenção de Informações* na mesma atividade primária. Errado: Armazenagem apoia Processamento de Pedido e Manutenção de Informações apoia Manutenção de Estoque.
+>
+> **O erro clássico:** achar que **Armazenagem** é atividade primária. Primária é **Manutenção de Estoques**; <mark style="background:rgba(255,0,0,0.25)">armazenagem é de apoio</mark>.
 
 ### Supply Chain Management (SCM): visão integrada, objetivos e cadeias direta, reversa e de ciclo fechado
 - [ ] status [dom:: 0] [peso:: 2]
@@ -2982,9 +3715,20 @@ Tudo neste `###` é só pelo PDF (p. 15–21).
 ![[P2 - Legislação Aduaneira#^lei9611]]
 
 > [!tip]- Lupa: Intermodal × Multimodal e as pegadinhas da Q44 (AFRFB 2023)
-> **A ideia em uma frase:** **Multimodal** = ≥ 2 modais + **1 contrato único (CTMC)** + **1 responsável único (OTM)**, que pode assumir **tanto unitização/desunitização quanto consolidação/desconsolidação**.
-> **O passo a passo:** (1) Se o enunciado diz "documento para cada modal" ou "simples integração física" → **Intermodal**; (2) Se diz "único contrato", "responsabilidade única" ou cita o **OTM** → **Multimodal**; (3) Na Q44 da AFRFB 2023, a FGV testou a letra seca do **art. 3º** da Lei 9.611/1998: incluiu **os dois pares** (unitização/desunitização **E** consolidação/desconsolidação) na correta (C) e excluiu um dos pares nas erradas (A e B).
-> **O erro clássico:** achar que o OTM precisa obrigatoriamente ser transportador (o art. 5º, p. u., admite **não transportador**), que o OTM só responde até entregar a carga ao próximo transportador (responde **ponta a ponta**, art. 11), ou excluir a consolidação documental do art. 3º.
+> **A ideia em uma frase:** **Multimodal** = ≥ 2 modais + <mark style="background:#fff88f">**1 contrato único (CTMC)** + **1 responsável único (OTM)**</mark>, que pode assumir **tanto unitização/desunitização quanto consolidação/desconsolidação**.
+>
+> **O passo a passo:**
+> - o enunciado diz "documento para cada modal" ou "simples integração física" → **Intermodal**;
+> - diz "único contrato", "responsabilidade única" ou cita o **OTM** → **Multimodal**.
+>
+> **Na Q44 da AFRFB 2023**, a FGV testou a letra seca do **art. 3º** da Lei 9.611/1998:
+> - a correta (C) incluiu <mark style="background:rgba(255,0,0,0.25)">**os dois pares**</mark>: unitização/desunitização **E** consolidação/desconsolidação;
+> - as erradas (A e B) excluíram um dos pares.
+>
+> **O erro clássico:**
+> - achar que o OTM precisa obrigatoriamente ser transportador (o art. 5º, p. u., admite **não transportador**);
+> - achar que o OTM só responde até entregar a carga ao próximo transportador (responde <mark style="background:rgba(255,0,0,0.25)">**ponta a ponta**</mark>, art. 11);
+> - excluir a consolidação documental do art. 3º.
 
 > [!info]- Ponte
 > - [[P2 - Legislação Aduaneira#Operador de transporte multimodal, unitização e perícia (RA, arts. 811 a 814; Lei 9.611/1998)]]: os aspectos aduaneiros do OTM e da unitização no Regulamento Aduaneiro.
@@ -3116,12 +3860,28 @@ Tudo neste `###` é só pelo PDF (p. 15–21).
 > **Nota ao Artigo 1** (...) 3. O valor aduaneiro <span class="g-cond">não incluirá</span> os seguintes encargos ou custos, <span class="g-cond">desde que</span> estes sejam destacados do preço efetivamente pago ou a pagar pelas mercadorias importadas: (a) encargos relativos à construção, instalação, montagem, manutenção ou assistência técnica executados <mark>após a importação</mark>, relacionados com as mercadorias importadas, tais como instalações, máquinas ou equipamentos industriais; (b) o custo de transporte após a importação; (c) direitos aduaneiros e impostos incidentes no país de importação.
 
 > [!tip]- Lupa — Por que "pessoas vinculadas" e "dúvida da RFB" são duas pegadinhas campeãs
-> - **Ideia em uma frase:** nem a vinculação entre comprador e vendedor nem a simples suspeita do Auditor derrubam automaticamente o 1º método.
-> - **Passo a passo:**
->   1. **Vinculação:** confira o rol taxativo do art. 15, § 4º (guarde o número **5% ou mais** com direito a voto de *ambas*). Mesmo vinculadas, se o preço não foi influenciado pela vinculação, **mantém-se o 1º método**.
->   2. **Restrições ao comprador:** só derrubam o 1º método se impostas pelo vendedor *fora* das 3 exceções (lei/Administração, área geográfica, ou sem efeito substancial no valor).
->   3. **Dúvida da autoridade (`RA`, art. 82):** primeiro a RFB aponta motivos objetivos de dúvida → abre espaço para o importador apresentar explicações e provas complementares → só se persistir a dúvida é que afasta o 1º método em **parecer fundamentado**.
-> - **Erro clássico:** marcar que "havendo vinculação entre importador e exportador, afasta-se obrigatoriamente o 1º método" ou que "restrição de área geográfica de revenda impede o valor de transação". Ambos estão **errados**.
+> **Ideia em uma frase:** nem a vinculação entre comprador e vendedor nem a simples suspeita do Auditor derrubam <mark style="background:#fff88f">automaticamente</mark> o 1º método.
+>
+> **Passo a passo:**
+> 1. **Vinculação:** confira o rol taxativo do art. 15, § 4º (guarde o número <span class="g-num">**5% ou mais**</span> com direito a voto de *ambas*). Mesmo vinculadas, se o preço não foi influenciado pela vinculação, <mark style="background:rgba(255,0,0,0.25)">**mantém-se o 1º método**</mark>.
+> 2. **Restrições ao comprador:** só derrubam o 1º método se impostas pelo vendedor *fora* das 3 exceções (lei/Administração, área geográfica, ou sem efeito substancial no valor).
+> 3. **Dúvida da autoridade (`RA`, art. 82):**
+>
+> ```text
+> RFB aponta motivos objetivos de dúvida
+>   ▼
+> importador apresenta explicações
+> e provas complementares
+>   ▼
+> só se persistir a dúvida
+>   ▼
+> afasta o 1º método
+> em parecer fundamentado
+> ```
+>
+> **Erro clássico:** marcar uma destas, ambas **erradas**:
+> - "havendo vinculação entre importador e exportador, afasta-se obrigatoriamente o 1º método";
+> - "restrição de área geográfica de revenda impede o valor de transação".
 
 > [!quote]- Texto literal — RA (Decreto 6.759/2009), art. 82 (Planalto)
 > Art. 82. A autoridade aduaneira <span class="g-cond">poderá decidir</span>, com base em <mark>parecer fundamentado</mark>, pela impossibilidade da aplicação do método do valor de transação quando (Acordo de Valoração Aduaneira, Artigo 17, aprovado pelo Decreto Legislativo no 30, de 1994, e promulgado pelo Decreto nº 1.355, de 1994):
@@ -3169,14 +3929,36 @@ Tudo neste `###` é só pelo PDF (p. 15–21).
 - **Software / suporte físico (`RA`, art. 81 — Decisão 4.1 do CVA):** suporte físico contendo dados/instruções para processamento de dados é valorado <mark style="background:#fff88f">**apenas pelo custo do suporte físico**</mark>, <span class="g-cond">se destacado do valor dos dados/instruções</span> (`§ 1º`); <mark style="background:rgba(255,0,0,0.25)">**não** abrange circuitos integrados/semicondutores</mark> (`§ 2º`) nem gravações de som, cinema ou vídeo (`§ 3º`).
 
 > [!tip]- Lupa — Checklist rápido: entra ou fica fora do valor aduaneiro?
-> - **Ideia em uma frase:** tudo o que custa trazer e colocar a mercadoria na porta do Brasil (CIF) **entra**; o que acontece **depois** de entrar no território nacional (ou remunera agente do comprador / financiamento regular) **fica fora — mas só se vier destacado**.
-> - **Passo a passo na questão:**
->   1. **Comissão:** de **venda** (agente do exportador) → **ENTRA**; de **compra** (agente do importador) → **FORA**.
->   2. **Capatazia (descarga/manuseio no porto brasileiro):** pós-**07/06/2022** (`Decreto 11.090/2022`) → **FORA**, desde que **destacada** do frete. Se não destacada, entra!
->   3. **Montagem, instalação, manutenção, assistência técnica e frete/seguro internos:** **FORA**, desde que **destacados**.
->   4. **Descontos:** da própria operação → **ABATE**; de operações anteriores (fidelidade/condicional) → **NÃO ABATE**.
->   5. **Juros de financiamento:** **FORA** se atender aos **3 requisitos** (`destacado` + `contrato escrito` + `preço real e taxa usual`); faltou um → **ENTRA**.
-> - **Erro clássico:** confundir comissão de compra com comissão de venda, esquecer a exigência de **destaque documental** para excluir capatazia/montagem/juros, ou trocar o critério de rateio do art. 78 (**frete = peso líquido**; **seguro = valor no embarque**).
+> **Ideia em uma frase:** tudo o que custa trazer e colocar a mercadoria na porta do Brasil (CIF) **entra**; o que acontece **depois** de entrar no território nacional (ou remunera agente do comprador / financiamento regular) **fica fora**, mas <mark style="background:#fff88f">**só se vier destacado**</mark>.
+>
+> **Passo a passo na questão:**
+>
+> ```text
+> COMISSÃO
+> ├─ de venda (agente do exportador)
+> │    → ENTRA
+> └─ de compra (agente do importador)
+>      → FORA
+>
+> DESCONTOS
+> ├─ da própria operação → ABATE
+> └─ de operações anteriores
+>    (fidelidade/condicional)
+>      → NÃO ABATE
+>
+> JUROS DE FINANCIAMENTO
+> ├─ atende aos 3 requisitos → FORA
+> └─ faltou um → ENTRA
+> ```
+>
+> - **Os 3 requisitos dos juros:** `destacado` + `contrato escrito` + `preço real e taxa usual`.
+> - **Capatazia (descarga/manuseio no porto brasileiro):** pós-<span class="g-prazo">**07/06/2022**</span> (`Decreto 11.090/2022`) → **FORA**, desde que **destacada** do frete. Se não destacada, entra.
+> - **Montagem, instalação, manutenção, assistência técnica e frete/seguro internos:** **FORA**, <span class="g-cond">desde que **destacados**</span>.
+>
+> **Erro clássico:**
+> - confundir comissão de compra com comissão de venda;
+> - esquecer a exigência de **destaque documental** para excluir capatazia/montagem/juros;
+> - trocar o critério de rateio do art. 78 (<mark style="background:rgba(255,0,0,0.25)">**frete = peso líquido**; **seguro = valor no embarque**</mark>).
 
 > [!quote]- Texto literal — RA (Decreto 6.759/2009), arts. 77 a 81 (Planalto, com redação do Decreto 11.090/2022)
 > Art. 77. Integram o valor aduaneiro, <span class="g-cond">independentemente do método de valoração utilizado</span> (Acordo de Valoração Aduaneira, Artigo 8, parágrafos 1 e 2, aprovado pelo Decreto Legislativo no 30, de 1994, e promulgado pelo Decreto no 1.355, de 1994; e Norma de Aplicação sobre a Valoração Aduaneira de Mercadorias, Artigo 7o, aprovado pela Decisão CMC no 13, de 2007, internalizada pelo Decreto no 6.870, de 4 de junho de 2009): (Redação dada pelo Decreto nº 7.213, de 2010).
@@ -3239,15 +4021,31 @@ Tudo neste `###` é só pelo PDF (p. 15–21).
 | **6º — Critérios Razoáveis** (`AVA`, art. 7º) | **Flexibilização razoável** dos 5 métodos anteriores (Nota Interpretativa ao art. 7º — lista não exaustiva, p. 29) | Exemplos admitidos: aceitar prazo mais longo para idênticas/similares (2º/3º); aceitar mercadorias idênticas/similares produzidas em **terceiro país** distinto do país de exportação. |
 
 > [!tip]- Lupa — Como acertar cálculo de "maior quantidade agregada" (4º método) e as trocas clássicas entre os 6 métodos
-> - **Ideia em uma frase:** no 2º e 3º métodos, entre vários valores vence o **mais baixo**; no 4º método, vence o preço do **maior volume somado** (não o maior preço, nem o menor preço, nem a maior venda isolada!).
-> - **Passo a passo (exemplo do PDF, p. 28):**
->   1. Agrupe as vendas feitas a **pessoas não vinculadas** que tenham o **mesmo preço unitário**:
->      - Empresa A: 1.700 un. a R$ 50 → soma a R$ 50 = **1.700**;
->      - Empresa B: 1.500 un. a R$ 60 → soma a R$ 60 = **1.500**;
->      - Empresa C (1.000 un.) + Empresa D (800 un.) a R$ 70 → soma a R$ 70 = **1.800**.
->   2. Escolha o preço cuja **quantidade agregada** é maior: **1.800 > 1.700 > 1.500** → base = **R$ 70,00** (e depois abatem-se comissões/lucro/frete interno/tributos).
->   3. Confira a inversão 4º ↔ 5º: no AVA geral basta pedido do importador; **no Brasil** (`RA`, art. 83, I), exige **aquiescência da autoridade aduaneira**.
-> - **Erro clássico:** achar que o 2º/3º método usa o *maior* valor ou a *média* (é o **mais baixo**); achar que se escolhe o menor entre os 6 métodos (a ordem é **sucessiva e rígida**); ou achar que o 4º método pega a maior venda isolada (1.700 a R$ 50) em vez da soma agregada por preço (1.000 + 800 = 1.800 a R$ 70).
+> **Ideia em uma frase:** no 2º e 3º métodos, entre vários valores vence o **mais baixo**; no 4º método, vence o preço do <mark style="background:#fff88f">**maior volume somado**</mark> (não o maior preço, nem o menor preço, nem a maior venda isolada).
+>
+> **Passo a passo (exemplo do PDF, p. 28):**
+>
+> 1. Agrupe as vendas feitas a <span class="g-cond">**pessoas não vinculadas**</span> que tenham o **mesmo preço unitário**.
+> 2. Escolha o preço cuja **quantidade agregada** é maior.
+>
+> ```text
+> preço    vendas (un.)               soma
+> ────────────────────────────────────────
+> R$ 50    A 1.700                   1.700
+> R$ 60    B 1.500                   1.500
+> R$ 70    C 1.000 + D 800           1.800
+> ────────────────────────────────────────
+> 1.800 > 1.700 > 1.500  → base = R$ 70,00
+> ```
+>
+> Depois abatem-se comissões/lucro/frete interno/tributos.
+>
+> 3. Confira a inversão 4º ↔ 5º: no AVA geral basta pedido do importador; **no Brasil** (`RA`, art. 83, I), exige <span class="g-comp">**aquiescência da autoridade aduaneira**</span>.
+>
+> **Erro clássico:**
+> - achar que o 2º/3º método usa o *maior* valor ou a *média* (é o <mark style="background:rgba(255,0,0,0.25)">**mais baixo**</mark>);
+> - achar que se escolhe o menor entre os 6 métodos (a ordem é **sucessiva e rígida**);
+> - achar que o 4º método pega a maior venda isolada (1.700 a R$ 50) em vez da soma agregada por preço (1.000 + 800 = 1.800 a R$ 70).
 
 > [!quote]- Texto literal — RA (Decreto 6.759/2009), art. 83 (Planalto)
 > Art. 83. Na apuração do valor aduaneiro, serão observadas as seguintes reservas, feitas aos parágrafos 4 e 5 do Protocolo Adicional ao Acordo sobre a Implementação do Artigo VII do Acordo Geral sobre Tarifas Aduaneiras e Comércio, de 12 de abril de 1979 (Acordo sobre a Implementação do Artigo VII do Acordo Geral sobre Tarifas Aduaneiras e Comércio, aprovado pelo Decreto Legislativo no 9, de 8 de maio de 1981, e promulgado pelo Decreto no 92.930, de 16 de julho de 1986):
@@ -3397,11 +4195,34 @@ Tudo neste `###` é só pelo PDF (p. 15–21).
   - **abandono** (art. 10): a ciência da retenção <mark style="background:#fff88f">interrompe o prazo</mark>; ele é retomado na ciência da autuação por embaraço (intimação não respondida) ou quando afastados os indícios.
 
 > [!tip]- Lupa — Subfaturamento na importação: por que NÃO dá perdimento (mas dá multa pesada!)
-> - **Ideia em uma frase:** mentir **só no preço** (subfaturamento) gera **arbitramento + multa de 100% sobre a diferença**, mas **nunca perdimento nem retenção** da mercadoria.
-> - **Passo a passo na questão:**
->   1. **Falsidade material** (documento forjado/adulterado) ou **falsidade ideológica sobre outro elemento** (ex.: quantidade, natureza da mercadoria, interposição fraudulenta) → incide o `RA`, art. 689, VI → **PERDIMENTO**.
->   2. **Falsidade ideológica exclusivamente quanto ao preço (subfaturamento)** → exceção expressa do `RA`, art. 689, § 3º-A (`Decreto 10.550/2020`) → **SEM perdimento** e, por dedução, **SEM retenção** (`IN RFB 1.986/2020`, art. 6º) → aplica-se **arbitramento** (`RA`, art. 86, I) + **multa de 100%** sobre a diferença (`RA`, art. 703) + tributos + multa de ofício + juros.
-> - **Erro clássico:** marcar que o subfaturamento na fatura comercial acarreta pena de perdimento com base no art. 689, VI do RA (era a tese antiga da RFB, superada pelo STJ e pela redação de 2020 do `§ 3º-A`).
+> **Ideia em uma frase:** mentir **só no preço** (subfaturamento) gera **arbitramento + multa de 100% sobre a diferença**, mas <mark style="background:#fff88f">**nunca perdimento nem retenção**</mark> da mercadoria.
+>
+> **Passo a passo na questão:**
+>
+> ```text
+> Qual é a falsidade?
+> ├─ MATERIAL
+> │    documento forjado/adulterado
+> │    └─ PERDIMENTO (art. 689, VI)
+> └─ IDEOLÓGICA
+>      ├─ sobre outro elemento
+>      │    ex.: quantidade, natureza da
+>      │    mercadoria, interposição
+>      │    fraudulenta
+>      │    └─ PERDIMENTO (art. 689, VI)
+>      └─ exclusivamente quanto ao preço
+>           └─ SEM perdimento
+>              (art. 689, § 3º-A)
+> ```
+>
+> No subfaturamento, a exceção é expressa no `RA`, art. 689, § 3º-A (`Decreto 10.550/2020`). Por dedução, também é <span class="g-cond">**SEM retenção**</span> (`IN RFB 1.986/2020`, art. 6º).
+>
+> **O que se aplica então:**
+> - **arbitramento** (`RA`, art. 86, I);
+> - <span class="g-num">**multa de 100%**</span> sobre a diferença (`RA`, art. 703);
+> - tributos + multa de ofício + juros.
+>
+> **Erro clássico:** marcar que o subfaturamento na fatura comercial acarreta pena de perdimento com base no art. 689, VI do RA. Era a tese antiga da RFB, <mark style="background:rgba(255,0,0,0.25)">superada pelo STJ e pela redação de 2020</mark> do `§ 3º-A`.
 
 > [!quote]- Texto literal — RA (Decreto 6.759/2009), arts. 89, 689 (caput, VI e § 3º-A) e 703 (Planalto)
 > **Art. 89 (avaria):**
@@ -3463,12 +4284,34 @@ Tudo neste `###` é só pelo PDF (p. 15–21).
 | **VI. Comparação indireta** | **Taxas cruzadas** (*cross rates*) | Resultam da comparação das cotações de duas moedas em uma terceira moeda (ex.: R$/US$ e €/US$ → R$/€). |
 
 > [!tip]- Lupa — Cotação do incerto, repasse × cobertura e contratação × liquidação
-> - **Ideia em uma frase:** no Brasil (cotação do incerto), **taxa maior = real mais fraco = exportador feliz**; e a taxa é sempre travada na **contratação**, nunca na liquidação.
-> - **Passo a passo nas 3 pegadinhas clássicas:**
->   1. **Desvalorização cambial:** se o dólar vai de R$ 5 para R$ 6, um produto de R$ 2.000 cai de US$ 400 para US$ 333,33 → **aumenta exportações** (e encarece importações). Para conter a alta do dólar, o BACEN **vende** dólares.
->   2. **Repasse × cobertura (olhando do lado do BACEN):** **RE**passe = BACEN **RE**cebe/compra moeda estrangeira; **CO**bertura = BACEN **CO**bre a falta / **vende** moeda estrangeira ao mercado.
->   3. **Pronta × futura:** conta-se **2 dias úteis** da contratação — **≤ 2 dias úteis = pronta** (<mark style="background:rgba(255,0,0,0.25)">D+3 já é futura!</mark>); em ambas, <mark style="background:rgba(255,0,0,0.25)">a taxa é fixada na</mark> **contratação**, mas o **IOF-Câmbio** ocorre no ato da **liquidação** (`RIOF`, art. 11, parágrafo único).
-> - **Erro clássico:** achar que na operação futura a taxa só é definida na liquidação, ou confundir D+3 com operação pronta.
+> **Ideia em uma frase:** no Brasil (cotação do incerto), **taxa maior = real mais fraco = exportador feliz**; e a taxa é sempre travada na <mark style="background:#fff88f">**contratação**</mark>, nunca na liquidação.
+>
+> **Passo a passo nas 3 pegadinhas clássicas:**
+>
+> **Desvalorização cambial**
+>
+> ```text
+> produto de R$ 2.000
+> dólar a R$ 5            → US$ 400,00
+> dólar a R$ 6            → US$ 333,33
+> ────────────────────────────────────
+> aumenta exportações
+> encarece importações
+> ```
+>
+> Para conter a alta do dólar, o BACEN **vende** dólares.
+>
+> **Repasse × cobertura (olhando do lado do BACEN)**
+> - **RE**passe = BACEN **RE**cebe/compra moeda estrangeira.
+> - **CO**bertura = BACEN **CO**bre a falta / **vende** moeda estrangeira ao mercado.
+>
+> **Pronta × futura**
+> - Conta-se <span class="g-prazo">**2 dias úteis**</span> da contratação: **≤ 2 dias úteis = pronta** (<mark style="background:rgba(255,0,0,0.25)">D+3 já é futura</mark>).
+> - Em ambas, <mark style="background:rgba(255,0,0,0.25)">a taxa é fixada na **contratação**</mark>, mas o **IOF-Câmbio** ocorre no ato da **liquidação** (`RIOF`, art. 11, parágrafo único).
+>
+> **Erro clássico:**
+> - achar que na operação futura a taxa só é definida na liquidação;
+> - confundir D+3 com operação pronta.
 
 ![[P2 - Legislação Tributária Federal#^riof-11]]
 
@@ -3551,12 +4394,19 @@ Tudo neste `###` é só pelo PDF (p. 15–21).
     3. **Swap de exportação:** empresa compra dólares pronto para adquirir insumos externos de um bem a exportar e vende dólares futuro (liquidado após receber a receita da exportação) → funciona como **mecanismo de financiamento às exportações**.
 
 > [!tip]- Lupa — Arbitragem × Swap × Spread (a confusão nº 1 das provas de câmbio)
-> - **Ideia em uma frase:** **arbitragem** busca **lucro** na diferença de cotação entre praças; **swap** busca **proteção (*hedge*)** combinando dois contratos (compra + venda em datas distintas).
-> - **Passo a passo na questão:**
->   1. Enunciado fala em *"remeter moedas de uma praça para outra para lucrar com diferença temporária de taxas/preços"* → **ARBITRAGEM** (nunca *swap* nem *hedging*!).
->   2. Enunciado fala em *"proteger-se do risco de variação cambial (*hedge*)"* ou *"compra/venda pronta simultânea à venda/compra futura"* (ou financiamento de exportação com dois contratos) → **SWAP** (nunca arbitragem!).
->   3. Enunciado fala em *"diferença entre preço de compra e venda da moeda que representa o ganho do banco"* → isso é ***spread* bancário**, **NÃO** é swap (`TRF 2005`).
-> - **Erro clássico:** marcar que empresa que quer se proteger de oscilação cambial faz "arbitragem" (`ESAF 2005`, errada), ou que remessa entre praças para lucrar é "swap" (`AFRF 2003`, errada) ou "*hedging*" (`ACE 1997`, errada).
+> **Ideia em uma frase:** **arbitragem** busca <mark style="background:#fff88f">**lucro**</mark> na diferença de cotação entre praças; **swap** busca <mark style="background:rgba(255,0,0,0.25)">**proteção (*hedge*)**</mark> combinando dois contratos (compra + venda em datas distintas).
+>
+> **Passo a passo na questão:**
+>
+> | O enunciado fala em | É | Não é |
+> | --- | --- | --- |
+> | *"remeter moedas de uma praça para outra para lucrar com diferença temporária de taxas/preços"* | **ARBITRAGEM** | *swap* nem *hedging* |
+> | *"proteger-se do risco de variação cambial (hedge)"* ou *"compra/venda pronta simultânea à venda/compra futura"* (ou financiamento de exportação com dois contratos) | **SWAP** | arbitragem |
+> | *"diferença entre preço de compra e venda da moeda que representa o ganho do banco"* | ***spread* bancário** | swap (`TRF 2005`) |
+>
+> **Erro clássico:**
+> - marcar que empresa que quer se proteger de oscilação cambial faz "arbitragem" (`ESAF 2005`, errada);
+> - marcar que remessa entre praças para lucrar é "swap" (`AFRF 2003`, errada) ou "*hedging*" (`ACE 1997`, errada).
 
 > [!abstract] Pontes
 > - [[#Políticas de comércio exterior do Brasil e financiamento às exportações]]: o swap de exportação dialoga com os mecanismos de financiamento às exportações.
@@ -3599,13 +4449,30 @@ Tudo neste `###` é só pelo PDF (p. 15–21).
   - **IRRF e comissão de agentes:** não incide IR sobre a operação de câmbio em si, mas incide IRRF sobre remessas para cobertura de gastos pessoais de residentes no exterior; porém há <mark>alíquota zero de IRRF sobre comissões pagas por exportadores a seus agentes no exterior</mark> (`Lei 9.481/1997`, art. 1º, II, e `Decreto 6.761/2009`, art. 1º, III, conferidos no Planalto em 14/12/2026), mediante preenchimento de campo específico na **DU-E** (este último detalhe só pelo PDF).
 
 > [!tip]- Lupa — 4 confusões clássicas de câmbio operacional (revogação/cassação/cancelamento/baixa + trava/deságio/desconto)
-> - **Ideia em uma frase:** separe o **motivo** do fim da autorização no BCB, o **efeito contábil** da baixa e o **mercado** (oficial × marginal) de desconto × deságio.
-> - **Passo a passo:**
->   1. **Fim da autorização no BCB (`Res. BCB 277/2022`, art. 34):** só **cancelamento**, *a pedido* ou *de ofício* (falta de prática habitual ou descumprimento do plano de negócio, com notificação prévia). ⚠️ Revogação, cassação e os 180 dias eram da Res. CMN 3.568/2008, revogada.
->   2. **Cancelamento × Baixa do contrato de câmbio:** **cancelamento** exige **consenso** (desfaz o contrato); **baixa** ocorre **sem consenso** e é **só contábil** (o vínculo contratual continua vivo!) — e **ambos são proibidos em operações interbancárias**.
->   3. **ACC × Trava:** no **ACC** o exportador recebe dinheiro **agora** (empréstimo/capital de giro); na **trava** o exportador só trava a taxa futura **sem receber adiantamento**.
->   4. **Desconto × Deságio:** **desconto** = cobrança bancária no mercado **oficial** por antecipação; **deságio** = compra abaixo do valor nominal no mercado **marginal** (doleiros).
-> - **Erro clássico:** achar que operação entre dois bancos altera a posição cambial do SFN (não altera — só operação com o BCB altera!), ou que operação ≤ US$ 10 mil dispensa registro no Sistema Câmbio (nas questões antigas, dispensava *contrato formal*, mas **exigia registro**; hoje a forma é livre em qualquer valor).
+> **Ideia em uma frase:** separe o **motivo** do fim da autorização no BCB, o **efeito contábil** da baixa e o **mercado** (oficial × marginal) de desconto × deságio.
+>
+> **Passo a passo:**
+>
+> **Fim da autorização no BCB (`Res. BCB 277/2022`, art. 34)**
+> - Só **cancelamento**, *a pedido* ou *de ofício* (falta de prática habitual ou descumprimento do plano de negócio, com notificação prévia).
+> - ⚠️ Revogação, cassação e os 180 dias eram da Res. CMN 3.568/2008, revogada.
+>
+> **Cancelamento × Baixa do contrato de câmbio**
+> - **Cancelamento** exige <mark style="background:#fff88f">**consenso**</mark> (desfaz o contrato).
+> - **Baixa** ocorre **sem consenso** e é <mark style="background:rgba(255,0,0,0.25)">**só contábil**</mark> (o vínculo contratual continua vivo).
+> - **Ambos** são <span class="g-cond">**proibidos em operações interbancárias**</span>.
+>
+> **ACC × Trava**
+> - **ACC:** o exportador recebe dinheiro **agora** (empréstimo/capital de giro).
+> - **Trava:** o exportador só trava a taxa futura **sem receber adiantamento**.
+>
+> **Desconto × Deságio**
+> - **Desconto** = cobrança bancária no mercado **oficial** por antecipação.
+> - **Deságio** = compra abaixo do valor nominal no mercado **marginal** (doleiros).
+>
+> **Erro clássico:**
+> - achar que operação entre dois bancos altera a posição cambial do SFN (não altera: <mark style="background:rgba(255,0,0,0.25)">só operação com o BCB altera</mark>);
+> - achar que operação ≤ US$ 10 mil dispensa registro no Sistema Câmbio (nas questões antigas, dispensava *contrato formal*, mas **exigia registro**; hoje a forma é livre em qualquer valor).
 
 > [!abstract] Pontes
 > - [[#Câmbio, pagamentos e seguros no comércio internacional]]: fundamentos do mercado cambial, agentes, regimes, cotações e Q50 (FGV 2023).
@@ -3673,13 +4540,24 @@ Tudo neste `###` é só pelo PDF (p. 15–21).
   - **Risco × custo:** mais segura para o exportador do que a remessa sem saque, porém **mais arriscada que a carta de crédito** (<mark style="background:rgba(255,0,0,0.25)">os bancos atuam como meros cobradores</mark> — não garantem o pagamento se o importador desistir/inadimplir); em contrapartida, é **mais barata** que a carta de crédito.
 
 > [!tip]- Lupa — Quadro comparativo das 4 modalidades de pagamento (como nunca errar questão situacional)
-> - **Ideia em uma frase:** escolha a modalidade cruzando **quem corre o maior risco**, **quem é o cliente do banco** e o **equilíbrio custo × urgência de caixa**.
-> - **Passo a passo (tabela-resumo):**
->   - **Pagamento antecipado:** maior risco do **importador** | paga antes do embarque | baixo custo.
->   - **Remessa sem saque:** maior risco do **exportador** | documentos diretos sem banco | mais rápida e barata.
->   - **Cobrança documentária:** cliente do banco = **exportador** (banco "cobra" e retém documentos até pagamento ou aceite) | risco intermediário, custo moderado.
->   - **Carta de crédito (crédito documentário):** cliente do banco = **importador** (banco garante pagamento ao exportador contra documentos) | **mais segura para ambos**, **maior custo**.
-> - **Erro clássico (AFRF 2003):** partes tradicionais que querem **minimizar riscos E custos** com **urgência de caixa** do exportador → a resposta é **cobrança à vista** (descarta antecipado/sem saque pelo risco, carta de crédito pelo custo alto e cobrança a prazo pelo deságio ao descontar cambiais).
+> **Ideia em uma frase:** escolha a modalidade cruzando **quem corre o maior risco**, **quem é o cliente do banco** e o **equilíbrio custo × urgência de caixa**.
+>
+> **Passo a passo (tabela-resumo):**
+>
+> | Modalidade | Risco e cliente do banco | Custo e forma |
+> | --- | --- | --- |
+> | **Pagamento antecipado** | maior risco do **importador** | paga antes do embarque; baixo custo |
+> | **Remessa sem saque** | maior risco do **exportador** | documentos diretos sem banco; mais rápida e barata |
+> | **Cobrança documentária** | cliente = **exportador**; risco intermediário | custo moderado |
+> | **Carta de crédito** (crédito documentário) | cliente = **importador**; **mais segura para ambos** | **maior custo** |
+>
+> - Na **cobrança**, o banco "cobra" e retém documentos até pagamento ou aceite.
+> - Na **carta de crédito**, o banco <mark style="background:#fff88f">garante pagamento ao exportador</mark> contra documentos.
+>
+> **Erro clássico (AFRF 2003):** partes tradicionais que querem **minimizar riscos E custos** com **urgência de caixa** do exportador → a resposta é <mark style="background:rgba(255,0,0,0.25)">**cobrança à vista**</mark>. Ficam descartados:
+> - antecipado/sem saque, pelo risco;
+> - carta de crédito, pelo custo alto;
+> - cobrança a prazo, pelo deságio ao descontar cambiais.
 
 > [!abstract] Pontes
 > - [[P2 - Legislação Aduaneira#Licenciamento, declaração de importação e documentos instrutivos (RA, arts. 550 a 563)]]: sem os documentos originais (retidos pelo banco na cobrança), o importador não consegue concluir o despacho/desembaraço.
@@ -3707,14 +4585,37 @@ Tudo neste `###` é só pelo PDF (p. 15–21).
 - ***Red Clause* (cláusula vermelha — p. 18–19):** cláusula especial inserida na carta de crédito que permite <mark>pagamento antecipado total ou parcial ao exportador antes mesmo do embarque</mark> (sem apresentação de documentos), para fornecer capital/suporte financeiro à aquisição ou fabricação do produto a exportar. *(⚠️ Não é "50% no ato do embarque"!)*
 
 > [!tip]- Lupa — Quem É obrigado a pagar na carta de crédito? (e a armadilha do Banco Confirmador)
-> - **Ideia em uma frase:** dos 5 bancos possíveis na `UCP 600`, apenas **Emitente** (sempre) e **Confirmador** (quando existe) têm **obrigação jurídica de pagar** — e ambos respondem de forma **própria e independente**.
-> - **Passo a passo:**
->   1. **Emitente:** obrigado desde o nascimento da carta; o risco de calote do importador é **dele**.
->   2. **Avisador:** só confere autenticidade aparente e entrega o aviso → **zero obrigação de pagar**.
->   3. **Designado:** recebe **autorização** para conferir documentos e pagar → **não é obrigado** (a menos que confirme).
->   4. **Confirmador (opcional):** adiciona garantia própria → obrigação **independente, NÃO subsidiária** (o exportador pode cobrar dele direto com apresentação conforme, sem esperar calote do Emitente!).
->   5. **Reembolsador (opcional):** mero pagador operacional entre bancos; se falhar, o Emitente responde.
-> - **Erro clássico:** confundir carta de crédito (cliente = **importador**) com cobrança documentária (cliente = **exportador**), ou dizer que a liquidação da carta é responsabilidade do importador (`ACE 1997`, errada), ou que a `UCP 600` incide automaticamente sem menção expressa (`AFRF 2003`, errada).
+> **Ideia em uma frase:** dos 5 bancos possíveis na `UCP 600`, apenas <mark style="background:#fff88f">**Emitente** (sempre) e **Confirmador** (quando existe)</mark> têm **obrigação jurídica de pagar**, e ambos respondem de forma **própria e independente**.
+>
+> **Passo a passo:**
+>
+> ```text
+> OBRIGADOS A PAGAR
+> ├─ Emitente
+> │    desde o nascimento da carta
+> └─ Confirmador (opcional)
+>      adiciona garantia própria
+>
+> NÃO OBRIGADOS
+> ├─ Avisador
+> │    confere autenticidade aparente
+> │    e entrega o aviso
+> └─ Designado
+>      autorizado a conferir documentos
+>      e pagar (a menos que confirme)
+>
+> Reembolsador (opcional)
+>      mero pagador operacional
+>      entre bancos
+> ```
+>
+> - **Emitente:** o risco de calote do importador é **dele**. Se o Reembolsador falhar, o Emitente responde.
+> - **Confirmador:** obrigação <mark style="background:rgba(255,0,0,0.25)">**independente, NÃO subsidiária**</mark>. O exportador pode cobrar dele direto com apresentação conforme, sem esperar calote do Emitente.
+>
+> **Erro clássico:**
+> - confundir carta de crédito (cliente = **importador**) com cobrança documentária (cliente = **exportador**);
+> - dizer que a liquidação da carta é responsabilidade do importador (`ACE 1997`, errada);
+> - dizer que a `UCP 600` incide automaticamente <span class="g-cond">sem menção expressa</span> (`AFRF 2003`, errada).
 
 > [!abstract] Pontes
 > - [[#Remessa sem saque e cobrança documentária: fluxo de documentos, risco e marco à vista × a prazo]]: confronto direto entre cobrança documentária e crédito documentário.

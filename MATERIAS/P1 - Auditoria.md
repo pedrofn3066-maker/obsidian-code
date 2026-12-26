@@ -75,9 +75,15 @@ cssclasses:
 > **Lastro (Q75):** PDF p. 21 · [[FCC 2026 - SEFAZ-CE - Auditor Fiscal 1ª Classe (Gerais)#Q75]] · PDF p. 14 · [[FCC 2026 - SEFAZ-MT - Fiscal de Tributos Estaduais (Gerais e Básicos)#Q51]]
 
 > [!tip]- Lupa de prova: NBC TA 240 — quem responde pela fraude
-> **O padrão:** a banca troca o responsável primário pela prevenção e detecção de fraudes (heading em 2 provas e erro recente em AUD:127).
-> **A armadilha:** (A) "a principal responsabilidade… é do auditor independente" e (B) "a auditoria interna e o conselho fiscal assumem… a responsabilidade primária".
-> **Como resolver:** a nota traz o objetivo do auditor (segurança razoável de que não há distorção relevante, por fraude ou erro); a atribuição primária à administração não está na nota (sugestão: /absorver-pdf da NBC TA 240).
+> **O padrão:** a banca troca o <mark style="background:#fff88f">responsável primário pela prevenção e detecção de fraudes</mark> (heading em 2 provas e erro recente em AUD:127).
+>
+> **A armadilha:**
+> - (A) "a principal responsabilidade… é do <mark style="background:rgba(255,0,0,0.25)">auditor independente</mark>";
+> - (B) "a <mark style="background:rgba(255,0,0,0.25)">auditoria interna e o conselho fiscal</mark> assumem… a responsabilidade primária".
+>
+> **Como resolver:**
+> - A nota traz o objetivo do auditor: segurança razoável de que não há distorção relevante, por fraude ou erro.
+> - A atribuição primária à administração não está na nota (sugestão: /absorver-pdf da NBC TA 240).
 
 > [!example]- Prova anterior: FCC 2026 · ISS Manaus (Específicos) · Q41 (gab. B · preliminar)
 > **Trecho usado:** "NBC TA 200 (R1), item 11 — objetivos gerais do auditor independente: (i) obter segurança razoável de que as demonstrações contábeis como um todo estão…"
@@ -205,9 +211,23 @@ cssclasses:
 > 20. O auditor não deve declarar conformidade com as normas de auditoria (brasileiras e internacionais) no seu relatório, a menos que ele tenha cumprido com as exigências desta Norma e de todas as demais NBCs TA relevantes para a auditoria.
 
 > [!tip]- Lupa: ceticismo × julgamento
-> **A ideia:** o ceticismo é uma **atitude** (desconfiar e avaliar criticamente); o julgamento é uma **competência** (usar a bagagem técnica para decidir). Um olha a evidência; o outro escolhe o que fazer com ela.
-> **Passo a passo:** diante da afirmativa, procure o verbo. "Questionar", "estar alerta", "avaliar criticamente", "não se satisfazer com evidência fraca" → ceticismo. "Decidir", "determinar materialidade", "escolher natureza, época e extensão", "avaliar a razoabilidade da estimativa" → julgamento. Exemplo do PDF: confiar na honestidade passada da administração não dispensa o ceticismo (A24).
-> **O erro clássico:** a banca troca as definições ("ceticismo é a aplicação de treinamento e experiência na tomada de decisão") ou inverte o ceticismo ("presumir que os registros são autênticos e dispensar procedimentos adicionais", item falso da FCC MT Q51 acima). Outra troca: "o auditor deve presumir que os documentos são falsos". A norma diz o contrário: pode aceitá-los como genuínos, **salvo razão para crer no contrário** (A23).
+> **A ideia:** o ceticismo é uma **atitude** (desconfiar e avaliar criticamente); o julgamento é uma **competência** (usar a bagagem técnica para decidir). <mark style="background:#fff88f">Um olha a evidência; o outro escolhe o que fazer com ela.</mark>
+>
+> **Passo a passo:** diante da afirmativa, procure o verbo.
+>
+> | Ceticismo | Julgamento |
+> | --- | --- |
+> | "questionar" | "decidir" |
+> | "estar alerta" | "determinar materialidade" |
+> | "avaliar criticamente" | "escolher natureza, época e extensão" |
+> | "não se satisfazer com evidência fraca" | "avaliar a razoabilidade da estimativa" |
+>
+> Exemplo do PDF: confiar na honestidade passada da administração não dispensa o ceticismo (A24).
+>
+> **O erro clássico:**
+> - trocar as definições: "ceticismo é a aplicação de treinamento e experiência na tomada de decisão";
+> - inverter o ceticismo: "presumir que os registros são autênticos e dispensar procedimentos adicionais" (item falso da FCC MT Q51 acima);
+> - "o auditor deve presumir que os documentos são falsos". A norma diz o contrário: <mark style="background:rgba(255,0,0,0.25)">pode aceitá-los como genuínos</mark>, <span class="g-cond">**salvo razão para crer no contrário**</span> (A23).
 
 > [!info]- Ponte
 > - [[#- Fraude e Erro;]]: o ceticismo é a defesa do auditor contra a fraude; a lupa NBC TA 240, acima neste heading, trata de quem tem a responsabilidade primária.
@@ -261,8 +281,22 @@ O profissional cumpre **cada um** dos <span class="g-num">cinco</span> princípi
 
 > [!tip]- Lupa: integridade × objetividade
 > **A ideia:** integridade é sobre **dizer a verdade**; objetividade é sobre **julgar sem interferência**.
-> **Passo a passo:** procure o que está em risco. Se é a honestidade da informação ou da conduta → integridade. Se alguém ou algum interesse puxa o julgamento → objetividade. Exemplo ilustrativo (sem lastro): omitir do cliente um erro próprio fere a integridade; auditar a empresa dirigida pelo cônjuge ameaça a objetividade.
-> **O erro clássico:** a banca descreve conflito de interesses ou relação pessoal e oferece "integridade" como resposta. Relação que influencia o julgamento é **objetividade** (R112.1 e R112.2).
+>
+> **Passo a passo:** procure o que está em risco.
+>
+> ```text
+> O que está em risco?
+> ├─ a honestidade da informação
+> │  ou da conduta
+> │    └─ INTEGRIDADE
+> └─ o julgamento, puxado por alguém
+>    ou por algum interesse
+>      └─ OBJETIVIDADE
+> ```
+>
+> Exemplo ilustrativo (sem lastro): omitir do cliente um erro próprio fere a integridade; auditar a empresa dirigida pelo cônjuge ameaça a objetividade.
+>
+> **O erro clássico:** a banca descreve conflito de interesses ou relação pessoal e oferece "integridade" como resposta. <mark style="background:rgba(255,0,0,0.25)">Relação que influencia o julgamento é **objetividade**</mark> (R112.1 e R112.2).
 
 **Confidencialidade** (R114.1 a R114.4, p. 11–14)
 
@@ -350,9 +384,30 @@ O profissional cumpre **cada um** dos <span class="g-num">cinco</span> princípi
 > 120.10A2 As salvaguardas são ações isoladas ou combinadas que o profissional da contabilidade toma que, efetivamente, reduzem as ameaças ao cumprimento dos princípios fundamentais a um nível aceitável.
 
 > [!tip]- Lupa: qual é a ameaça?
-> **A ideia:** cada ameaça tem uma pergunta própria. Ache o que está pressionando o julgamento.
-> **Passo a passo:** ele ganha ou perde algo? → interesse próprio. Vai conferir o que ele ou a firma fez? → autorrevisão. Está advogando pelo cliente? → defesa de interesse. Está próximo demais? → familiaridade. Está com medo ou pressionado? → intimidação. Exemplos ilustrativos (sem lastro): ter ações da auditada é interesse próprio; auditar a contabilidade que a própria firma escriturou é autorrevisão; ouvir que perderá o contrato se ressalvar é intimidação.
-> **O erro clássico:** trocar familiaridade (relação longa ou próxima) por interesse próprio (ganho), ou chamar de defesa do cliente a simples proximidade com ele.
+> **A ideia:** cada ameaça tem uma pergunta própria. <mark style="background:#fff88f">Ache o que está pressionando o julgamento.</mark>
+>
+> **Passo a passo:**
+>
+> ```text
+> O auditor...
+> ├─ ganha ou perde algo?
+> │    └─ interesse próprio
+> ├─ vai conferir o que ele ou a firma fez?
+> │    └─ autorrevisão
+> ├─ está advogando pelo cliente?
+> │    └─ defesa de interesse
+> ├─ está próximo demais?
+> │    └─ familiaridade
+> └─ está com medo ou pressionado?
+>      └─ intimidação
+> ```
+>
+> Exemplos ilustrativos (sem lastro):
+> - ter ações da auditada é interesse próprio;
+> - auditar a contabilidade que a própria firma escriturou é autorrevisão;
+> - ouvir que perderá o contrato se ressalvar é intimidação.
+>
+> **O erro clássico:** trocar <mark style="background:rgba(255,0,0,0.25)">familiaridade (relação longa ou próxima)</mark> por interesse próprio (ganho), ou chamar de defesa do cliente a simples proximidade com ele.
 
 **Independência** (120.15A1, p. 24): ligada aos princípios de **objetividade e integridade**, compreende duas partes.
 
@@ -409,8 +464,12 @@ O profissional cumpre **cada um** dos <span class="g-num">cinco</span> princípi
 > (c) não datar o relatório do auditor até a solução de quaisquer diferenças de opinião.
 
 > [!tip]- Lupa: revisão de qualidade × supervisão e revisão do sócio
-> **A ideia:** a revisão de qualidade é um **segundo olhar** sobre as decisões mais importantes da equipe.
-> **Passo a passo:** leia o objeto. "Julgamentos significativos" e "conclusões" → revisão de qualidade do trabalho. Dirigir, acompanhar e revisar o trabalho dos membros → direção, supervisão e revisão, do sócio.
+> **A ideia:** a revisão de qualidade é um <mark style="background:#fff88f">**segundo olhar** sobre as decisões mais importantes</mark> da equipe.
+>
+> **Passo a passo:** leia o objeto.
+> - "Julgamentos significativos" e "conclusões" → revisão de qualidade do trabalho.
+> - Dirigir, acompanhar e revisar o trabalho dos membros → direção, supervisão e revisão, <span class="g-comp">do sócio</span>.
+>
 > **O erro clássico:** a banca dá a definição exata e oferece "supervisão", "controle" ou "avaliação da qualidade" como nome.
 
 **Responsabilidades do sócio do trabalho** (itens 9 e 13 a 40, p. 4–9)
@@ -596,9 +655,30 @@ O profissional cumpre **cada um** dos <span class="g-num">cinco</span> princípi
 > A12. O plano de auditoria é <mark>mais detalhado que a estratégia global</mark> de auditoria visto que inclui a natureza, a época e a extensão dos procedimentos de auditoria a serem realizados pelos membros da equipe de trabalho. O planejamento desses procedimentos de auditoria ocorre no decurso da auditoria, à medida que o plano de auditoria para o trabalho é desenvolvido.
 
 > [!tip]- Lupa: estratégia × plano
-> **A ideia:** a estratégia diz **para onde e quando** a auditoria vai e com quais recursos; o plano diz **quais procedimentos** cada um executa. Falou em procedimento (natureza, época e extensão), é plano.
-> **Passo a passo:** na afirmativa, ache o objeto. "Alcance, época e direção", "objetivos do relatório", "recursos", "fatores significativos" → estratégia. "Procedimentos de avaliação de risco", "procedimentos adicionais no nível de afirmação" → plano. Depois confira o verbo de mudança: os dois podem ser alterados, e a qualquer tempo.
-> **O erro clássico:** inverter os conteúdos ("o auditor deve estabelecer um plano que defina o alcance, a época e a direção, para orientar a estratégia": AOCP 2024, falso) ou travar um dos dois ("o plano pode ser alterado, mas a estratégia não": FUNDATEC 2024, falso). Também: "estratégia e plano são etapas sequenciais e isoladas", quando o A10 diz que não necessariamente.
+> **A ideia:** a estratégia diz **para onde e quando** a auditoria vai e com quais recursos; o plano diz **quais procedimentos** cada um executa. <mark style="background:#fff88f">Falou em procedimento (natureza, época e extensão), é plano.</mark>
+>
+> **Passo a passo:** na afirmativa, ache o objeto.
+>
+> ```text
+> Do que a frase fala?
+> ├─ ESTRATÉGIA
+> │    ├─ alcance, época e direção
+> │    ├─ objetivos do relatório
+> │    ├─ recursos
+> │    └─ fatores significativos
+> └─ PLANO
+>      ├─ procedimentos de avaliação
+>      │  de risco
+>      └─ procedimentos adicionais no
+>         nível de afirmação
+> ```
+>
+> Depois confira o verbo de mudança: <mark style="background:rgba(255,0,0,0.25)">os dois podem ser alterados</mark>, e a qualquer tempo.
+>
+> **O erro clássico:**
+> - inverter os conteúdos: "o auditor deve estabelecer um plano que defina o alcance, a época e a direção, para orientar a estratégia" (AOCP 2024, falso);
+> - travar um dos dois: "o plano pode ser alterado, mas a estratégia não" (FUNDATEC 2024, falso);
+> - "estratégia e plano são etapas sequenciais e isoladas", quando o A10 diz que não necessariamente.
 
 > [!info]- Ponte
 > - [[#- Materialidade, Relevância e Risco em Auditoria Independente;]]: os procedimentos de avaliação de risco (NBC TA 315) que o plano descreve no item 9(a).
@@ -623,9 +703,20 @@ O profissional cumpre **cada um** dos <span class="g-num">cinco</span> princípi
 > A17. Quando a auditoria é realizada <span class="g-cond">integralmente pelo sócio</span> do trabalho, <mark>não se colocam questões de direção e supervisão</mark> dos membros da equipe de trabalho e de revisão do seu trabalho. Nesses casos, o sócio do trabalho, tendo dirigido todos os aspectos do trabalho, estará ciente de todos os assuntos relevantes. A formação de uma visão objetiva da adequação dos julgamentos feitos no decurso da auditoria pode gerar problemas práticos quando a mesma pessoa também executa toda a auditoria. Quando existem assuntos particularmente complexos ou incomuns e a auditoria é realizada por um único profissional, <span class="g-cond">pode ser recomendável</span> a consulta a outros auditores com experiência adequada ou à entidade profissional dos auditores.
 
 > [!tip]- Lupa: os quatro fatores da supervisão (a Q61 da RFB de 2023)
-> **A ideia:** quanto mais difícil o cenário ou menos experiente a equipe, mais perto o responsável fica do trabalho.
-> **Passo a passo:** decore os quatro fatores, **P**orte, **Á**rea, **R**isco e **C**ompetência (mnemônico: **PARC**, exemplo ilustrativo (sem lastro)). Para cada alternativa, pergunte: ela nega um dos quatro? Ela inverte a relação com o risco? Ela fala do sócio sozinho?
-> **O erro clássico:** na Q61 da prova da RFB de 2023, as quatro erradas negam um fator ou trocam a regra: "deve ser considerado inclusive quando a auditoria é realizada integralmente pelo sócio" (o A17 diz que aí a questão nem se coloca); "indiferente ao porte e à complexidade"; "independe da área"; "extensão inversa ao nível de risco" (é direta). A certa é a (E), o fator (d) do A16.
+> **A ideia:** <mark style="background:#fff88f">quanto mais difícil o cenário ou menos experiente a equipe, mais perto</mark> o responsável fica do trabalho.
+>
+> **Passo a passo:** decore os quatro fatores, **P**orte, **Á**rea, **R**isco e **C**ompetência (mnemônico: **PARC**, exemplo ilustrativo (sem lastro)). Para cada alternativa, pergunte:
+> 1. Ela nega um dos quatro?
+> 2. Ela inverte a relação com o risco?
+> 3. Ela fala do sócio sozinho?
+>
+> **O erro clássico:** na Q61 da prova da RFB de 2023, as quatro erradas negam um fator ou trocam a regra:
+> - "deve ser considerado inclusive quando a auditoria é realizada integralmente pelo sócio" (o A17 diz que aí a questão nem se coloca);
+> - "indiferente ao porte e à complexidade";
+> - "independe da área";
+> - "extensão inversa ao nível de risco" (<mark style="background:rgba(255,0,0,0.25)">é direta</mark>).
+>
+> A certa é a (E), o fator (d) do A16.
 
 > [!info]- Ponte
 > - [[FGV 2023 - RFB - Auditor-Fiscal (Gerais)#Q61]]: a questão inteira saiu do A16 e do A17 (callout no início deste heading).
@@ -861,14 +952,37 @@ O profissional cumpre **cada um** dos <span class="g-num">cinco</span> princípi
 > O PDF dá os prazos e as regras de alteração em paráfrase, sem o texto da norma. Trazer o literal do CFC.
 
 > [!tip]- Lupa: a linha do tempo dos papéis de trabalho
-> **A ideia:** a data do relatório é o marco zero. Antes dela se audita; depois dela só se arruma e se guarda.
+> **A ideia:** <mark style="background:#fff88f">a data do relatório é o marco zero</mark>. Antes dela se audita; depois dela só se arruma e se guarda.
+>
 > **Passo a passo:**
-> 1. Até a data do relatório: procedimentos, evidências e conclusões.
-> 2. Da data do relatório até ~60 dias: **montagem**, processo administrativo, sem auditoria nova (pode descartar o que foi superado e pôr referências cruzadas).
-> 3. Montado o arquivo: começa a vida de **arquivo fechado**. Acrescentar ou modificar pode, documentando o porquê, quem e quando. Apagar ou descartar não pode.
-> 4. Guarda: no mínimo 5 anos, também **contados da data do relatório** (não da montagem).
+>
+> ```text
+> AUDITORIA
+> │  procedimentos, evidências, conclusões
+> ▼
+> DATA DO RELATÓRIO ── marco zero
+> │  MONTAGEM: até ~60 dias
+> │  processo administrativo
+> ▼
+> ARQUIVO FECHADO
+> │  acrescentar ou modificar: pode
+> │  apagar ou descartar: não pode
+> ▼
+> FIM DA GUARDA: no mínimo 5 anos,
+> contados da data do relatório
+> ```
+>
+> - Na montagem não há auditoria nova; pode descartar o que foi superado e pôr referências cruzadas.
+> - No arquivo fechado, quem acrescenta ou modifica documenta o porquê, quem e quando.
+> - A guarda também se conta <span class="g-prazo">da **data do relatório**</span> (não da montagem).
+>
 > Exemplo ilustrativo (sem lastro): relatório datado de 10/03 → montagem até cerca de 09/05 → guarda até pelo menos 10/03 de cinco anos depois.
-> **O erro clássico:** dizer que a montagem envolve **novos procedimentos e conclusões** (foi o seu erro de 04/10, #3930472). Procedimento novo depois do relatório é **exceção**, com documentação própria (heading acima), e não faz parte da montagem. Outras trocas: 3 anos no lugar de 5; contagem a partir da montagem; "vedado acrescentar".
+>
+> **O erro clássico:**
+> - dizer que a montagem envolve **novos procedimentos e conclusões** (foi o seu erro de 04/10, #3930472). Procedimento novo depois do relatório é **exceção**, com documentação própria (heading acima), e <mark style="background:rgba(255,0,0,0.25)">não faz parte da montagem</mark>;
+> - 3 anos no lugar de 5;
+> - contagem a partir da montagem;
+> - "vedado acrescentar".
 
 > [!info]- Ponte
 > - [[ERRO AUDITORIA]]: entrada de 04/10/2026 sobre montagem e retenção (#3930472).
@@ -957,9 +1071,23 @@ Na auditoria de demonstrações contábeis, o gabarito está correto porque **a
 > A14. A materialidade das demonstrações contábeis como um todo (...) <span class="g-cond">pode precisar ser revista</span> em decorrência de mudança nas circunstâncias que ocorreram durante a auditoria (...), novas informações, ou mudança no entendimento do auditor sobre a entidade e suas operações em decorrência da execução de procedimentos adicionais de auditoria.
 
 > [!tip]- Lupa: materialidade global × execução × revisão
-> **A ideia:** a materialidade global é o teto para as DCs como um todo; a de execução (desempenho) é uma margem de segurança **abaixo** dela para evitar que várias pequenas distorções somadas ultrapassem o teto (**risco de agregação**).
+> **A ideia:** a materialidade global é o teto para as DCs como um todo; a de execução (desempenho) é uma margem de segurança <mark style="background:#fff88f">**abaixo** dela</mark>, para evitar que várias pequenas distorções somadas ultrapassem o teto (**risco de agregação**).
+>
+> ```text
+> materialidade GLOBAL ─── teto das DCs
+>    ▲
+>    │  margem de segurança
+>    │  (risco de agregação)
+>    │
+> materialidade de EXECUÇÃO (desempenho)
+> ```
+>
 > **Relação com os testes:** quanto **maior** o risco/expectativa de distorções → **menor** a materialidade → **mais** testes substantivos.
-> **Erro clássico FGV:** dizer que materialidade é "apuração científica" ou "critério objetivo sem julgamento" (é julgamento profissional); dizer que "uma vez definida no planejamento não pode ser modificada" (deve ser revisada se mudarem as circunstâncias); ou que distorções relevantes são aquelas em que "é certo" que influenciarão decisões (a norma fala em **razoavelmente esperado**).
+>
+> **Erro clássico FGV:**
+> - dizer que materialidade é "apuração científica" ou "critério objetivo sem julgamento" (é julgamento profissional);
+> - dizer que "uma vez definida no planejamento não pode ser modificada" (deve ser revisada se mudarem as circunstâncias);
+> - dizer que distorções relevantes são aquelas em que "é certo" que influenciarão decisões (a norma fala em <mark style="background:rgba(255,0,0,0.25)">**razoavelmente esperado**</mark>).
 
 > [!example]- Cobrado pela FGV (5 questões — PDF Aud. 9)
 > - **FGV · CGU 2022** → o auditor deve **revisar a materialidade** caso ocorra mudança nas circunstâncias durante a execução; errado fixar materialidade superior se espera mais distorções ou buscar consenso com a administração (gab. B) (p. 17–18).
@@ -1019,9 +1147,24 @@ Na auditoria de demonstrações contábeis, o gabarito está correto porque **a
 - **Risco significativo (NBC TA 315 R2, item 4(l)):** risco identificado de distorção relevante (i) cuja avaliação do risco inerente está próxima ao <mark style="background:#fff88f">limite superior do **spectrum de risco inerente**</mark> (combinação de probabilidade e magnitude pelos fatores de risco inerente), ou (ii) que <mark style="background:#fff88f">deve ser tratado como significativo por outras normas</mark> (ex.: risco de burla de controles na NBC TA 240). Na NBC TA 315 (R1) — ainda cobrada em provas —, os fatores para julgar risco significativo incluíam: risco de fraude, eventos econômicos/contábeis recentes significativos, complexidade das transações, partes relacionadas significativas, alto grau de subjetividade/incerteza de mensuração e transações significativas fora do curso normal dos negócios.
 
 > [!tip]- Lupa: quem controla qual risco e a pegadinha do "sempre"
-> **A ideia:** $RA = RI \times RC \times RD$. Os dois primeiros ($RI$ e $RC$) compõem o **RDR** e pertencem à **entidade**; o auditor só mexe no **$RD$** (mais testes, mais persuasivos → menor $RD$).
-> **Exceção à regra do "sempre":** em auditoria, afirmações com "sempre" costumam ser falsas, mas a NBC TA 200 (A41 e A46) crava literalmente que **algum risco de controle sempre existe** e **sempre existe risco de detecção** — nunca são eliminados a zero.
-> **Erro clássico FGV:** dizer que controles internos eficazes *eliminam* o risco de controle (só reduzem), que procedimentos de auditoria reduzem o *risco inerente* (só reduzem o de detecção), ou confundir a definição de risco inerente ("antes de considerar controles") com risco de controle ("não prevenido/detectado pelo controle interno").
+> **A ideia:** $RA = RI \times RC \times RD$. Os dois primeiros ($RI$ e $RC$) compõem o **RDR** e pertencem à **entidade**; <mark style="background:#fff88f">o auditor só mexe no risco de detecção</mark>, o **$RD$**.
+>
+> ```text
+> RA
+> ├─ RDR: pertence à ENTIDADE
+> │    ├─ RI (inerente)
+> │    └─ RC (controle)
+> └─ RD (detecção): o AUDITOR mexe
+>      └─ mais testes, mais persuasivos
+>           └─ menor RD
+> ```
+>
+> **Exceção à regra do "sempre":** em auditoria, afirmações com "sempre" costumam ser falsas, mas a NBC TA 200 (A41 e A46) crava literalmente que **algum risco de controle sempre existe** e **sempre existe risco de detecção**: <span class="g-cond">nunca são eliminados a zero</span>.
+>
+> **Erro clássico FGV:**
+> - dizer que controles internos eficazes *eliminam* o risco de controle (<mark style="background:rgba(255,0,0,0.25)">só reduzem</mark>);
+> - dizer que procedimentos de auditoria reduzem o *risco inerente* (só reduzem o de detecção);
+> - confundir a definição de risco inerente ("antes de considerar controles") com risco de controle ("não prevenido/detectado pelo controle interno").
 
 > [!quote]- Texto literal: NBC TA 315 (R2), itens 4(j), 4(l), 13 e 14 (PDF Aud. 8, p. 9–10)
 > 4. (...) (j) Procedimentos de avaliação de riscos são procedimentos de auditoria planejados e realizados para <mark>identificar e avaliar os riscos de distorção relevante</mark> <span class="g-cond">independentemente</span> se causados por fraude ou erro nos níveis das demonstrações contábeis e da afirmação.
@@ -1087,9 +1230,39 @@ Na auditoria de demonstrações contábeis, o gabarito está correto porque **a
 > 14. O auditor deve solicitar <mark>representação formal</mark> da administração e, quando apropriado, dos responsáveis pela governança, sobre se acreditam que os efeitos de distorções não corrigidas são <span class="g-cond">não relevantes</span>, individualmente e em conjunto, para as demonstrações contábeis como um todo. O resumo desses itens (demonstrativo de ajustes não registrados) deve estar incluído na representação formal ou anexo a ela.
 
 > [!tip]- Lupa: o caminho da distorção e os três tipos
-> **A ideia:** o auditor não corrige nada; ele **acha, conta, pede a correção e pesa o que sobrou**.
-> **Passo a passo:** detecta → comunica **todas** à administração e **requer** a correção → corrigiu? procedimentos adicionais → recusou? entende as razões → pesa as não corrigidas **individualmente ou em conjunto** (magnitude, natureza, períodos anteriores) → comunica à governança → pede a **representação formal**, com o resumo anexo. Para classificar: sem dúvida = **factual**; escolha da administração = **de julgamento**; amostra extrapolada pelo auditor = **projetada**.
-> **Erro clássico:** "comunicar **apenas as principais**" (são todas), "o auditor **não deve requerer** a correção" (deve), "relevantes **individualmente**" sozinho (é individualmente **ou em conjunto**), "demonstrações **do período atual**" (é **como um todo**), "distorção de julgamento é a que não deixa dúvida" (essa é a factual).
+> **A ideia:** o auditor não corrige nada; ele <mark style="background:#fff88f">**acha, conta, pede a correção e pesa o que sobrou**</mark>.
+>
+> **Passo a passo:**
+>
+> ```text
+> detecta
+>    ▼
+> comunica TODAS à administração
+> e REQUER a correção
+> ├─ corrigiu → procedimentos adicionais
+> └─ recusou  → entende as razões
+>    ▼
+> pesa as não corrigidas, individualmente
+> ou em conjunto (magnitude, natureza,
+> períodos anteriores)
+>    ▼
+> comunica à governança
+>    ▼
+> pede a representação formal,
+> com o resumo anexo
+> ```
+>
+> **Para classificar:**
+> - sem dúvida = **factual**;
+> - escolha da administração = **de julgamento**;
+> - amostra extrapolada pelo auditor = **projetada**.
+>
+> **Erro clássico:**
+> - "comunicar **apenas as principais**" (<mark style="background:rgba(255,0,0,0.25)">são todas</mark>);
+> - "o auditor **não deve requerer** a correção" (deve);
+> - "relevantes **individualmente**" sozinho (é <mark style="background:rgba(255,0,0,0.25)">individualmente **ou em conjunto**</mark>);
+> - "demonstrações **do período atual**" (é **como um todo**);
+> - "distorção de julgamento é a que não deixa dúvida" (essa é a factual).
 
 > [!example]- Cobrado em prova (outras bancas, questões do PDF Aud. 16)
 > - CESPE, SEFAZ-CE 2021 → recusa em corrigir: entender as razões e considerá-las (certo); a administração corrigiu: procedimentos adicionais (certo) (p. 19–20).
@@ -1128,9 +1301,14 @@ Na auditoria de demonstrações contábeis, o gabarito está correto porque **a
 > O comentário do TEC reproduz só 3 dos indicadores do A7 (os "(...)" marcam o corte). Conferir a lista completa no texto do CFC.
 
 > [!tip]- Lupa: o que torna uma deficiência "significativa"
-> **A ideia em uma frase:** o critério é o risco de distorção (probabilidade e magnitude), por isso os indicadores do A7 misturam falha de supervisão, distorção que o controle deixou passar e reapresentação de demonstrações, e não só erros já encontrados.
-> **Passo a passo (da #2893655):** (I) administração incapaz de supervisionar a elaboração das demonstrações → indicador; (II) distorção que os procedimentos do auditor acharam e o controle não preveniu nem corrigiu → indicador; (III) reapresentação de demonstrações anteriores para corrigir distorção relevante por erro ou fraude → indicador. Os três valem, gabarito E.
-> **O erro clássico:** deixar de fora o item III por parecer consequência de um erro passado, e não sintoma de controle fraco. Foi o item que cortei duas vezes.
+> **A ideia em uma frase:** <mark style="background:#fff88f">o critério é o risco de distorção (probabilidade e magnitude)</mark>. Por isso os indicadores do A7 misturam falha de supervisão, distorção que o controle deixou passar e reapresentação de demonstrações, e não só erros já encontrados.
+>
+> **Passo a passo (da #2893655):** os três itens são indicadores, gabarito E.
+> - (I) administração incapaz de supervisionar a elaboração das demonstrações;
+> - (II) distorção que os procedimentos do auditor acharam e o controle não preveniu nem corrigiu;
+> - (III) reapresentação de demonstrações anteriores para corrigir distorção relevante por erro ou fraude.
+>
+> **O erro clássico:** <mark style="background:rgba(255,0,0,0.25)">deixar de fora o item III</mark> por parecer consequência de um erro passado, e não sintoma de controle fraco. Foi o item que cortei duas vezes.
 
 > [!info]- Ponte
 > - [[P1 - Auditoria#- Testes e Procedimentos em Auditoria;]]: a NBC TA 330, item 4, define teste de controle como o procedimento que avalia a efetividade operacional dos controles; aqui entra a NBC TA 265, que diz quando a deficiência desses controles é significativa.
@@ -1161,9 +1339,26 @@ Na auditoria de demonstrações contábeis, o gabarito está correto porque **a
 > (i) <mark>ambiente de controle</mark>; (ii) processo de avaliação de riscos da entidade; (iii) processo da entidade para monitorar o sistema de controles internos; (iv) sistema de informação e comunicação; e (v) atividades de controle.
 
 > [!tip]- Lupa: os 5 componentes e a relação inversa com os testes substantivos
-> **A ideia:** memorize os 5 componentes como **A-A-M-I-A** (Ambiente, Avaliação de riscos, Monitoramento, Informação/comunicação, Atividades de controle). O **Ambiente de controle** é o alicerce ("dá o tom") — deficiências nele enfraquecem todos os outros.
-> **Relação inversa:** melhor controle interno → menor risco de controle → **menor** extensão de testes substantivos — mas **nunca zero** (sempre há volume mínimo de procedimentos).
-> **Erro clássico FGV:** jogar "atividades de controle sobre TI" dentro do *ambiente de controle*; afirmar que controle interno bom elimina limitações ou zera os testes; ou inverter a relação dizendo que melhor controle exige *mais* testes substantivos.
+> **A ideia:** memorize os 5 componentes como **A-A-M-I-A**. O **Ambiente de controle** é o <mark style="background:#fff88f">alicerce ("dá o tom")</mark>: deficiências nele enfraquecem todos os outros.
+>
+> ```text
+> ┌──────────────────────────────┐
+> │ A  Avaliação de riscos       │
+> │ M  Monitoramento             │
+> │ I  Informação/comunicação    │
+> │ A  Atividades de controle    │
+> ├──────────────────────────────┤
+> │ A  AMBIENTE DE CONTROLE      │
+> │    (alicerce)                │
+> └──────────────────────────────┘
+> ```
+>
+> **Relação inversa:** melhor controle interno → menor risco de controle → **menor** extensão de testes substantivos, mas <span class="g-cond">**nunca zero**</span> (sempre há volume mínimo de procedimentos).
+>
+> **Erro clássico FGV:**
+> - jogar "atividades de controle sobre TI" dentro do *ambiente de controle*;
+> - afirmar que controle interno bom elimina limitações ou zera os testes;
+> - inverter a relação dizendo que melhor controle exige <mark style="background:rgba(255,0,0,0.25)">*mais* testes substantivos</mark>.
 
 > [!example]- Cobrado pela FGV (10 questões — PDF Aud. 11)
 > - **FGV · TCE-PI 2021** → princípio da **oposição de interesse** (= segregação de funções): a pessoa que realiza uma operação **não pode ser a mesma envolvida na função de registro** (gab. C) (p. 31).
@@ -1208,8 +1403,16 @@ Na auditoria de demonstrações contábeis, o gabarito está correto porque **a
 > • Evidência da incapacidade da administração de supervisionar a elaboração das demonstrações contábeis.
 
 > [!tip]- Lupa: A6 × A7 e a regra do "por escrito" na NBC TA 265
-> **A ideia:** **deficiência significativa** vai **tempestivamente e por escrito** à governança (item 9) e à administração (item 10a, salvo se inapropriado); **outras deficiências** vão só à administração (item 10b, sem exigir forma escrita).
-> **Pegadinha cirúrgica FGV (TCM-SP 2015):** a banca coloca um item do **A6** (*subjetividade na determinação de valores estimados, como valor de mercado*) no meio de 4 indicadores do **A7** e pede a exceção — A6 são *fatores de ponderação* (ter estimativa subjetiva não é defeito de controle), enquanto A7 são *sinais concretos de falha* (indicadores de deficiência significativa).
+> **A ideia:** o tipo de deficiência decide para quem vai e em que forma.
+>
+> | Deficiência | Para quem | Forma |
+> | --- | --- | --- |
+> | **Significativa** | governança (item 9) e administração (item 10a, <span class="g-cond">salvo se inapropriado</span>) | <mark style="background:#fff88f">**tempestivamente e por escrito**</mark> |
+> | **Outras** | só administração (item 10b) | sem exigir forma escrita |
+>
+> **Pegadinha cirúrgica FGV (TCM-SP 2015):** a banca coloca um item do **A6** (*subjetividade na determinação de valores estimados, como valor de mercado*) no meio de 4 indicadores do **A7** e pede a exceção.
+> - **A6** são *fatores de ponderação*: <mark style="background:rgba(255,0,0,0.25)">ter estimativa subjetiva não é defeito de controle</mark>.
+> - **A7** são *sinais concretos de falha*: indicadores de deficiência significativa.
 
 > [!example]- Cobrado pela FGV (2 questões — PDF Aud. 11)
 > - **FGV · CFC 2024** → ao constatar deficiências significativas de controle interno, o auditor deve **reportar por escrito as deficiências encontradas tempestivamente à administração** (e à governança) (gab. C) (p. 32).
@@ -1251,12 +1454,33 @@ Na auditoria de demonstrações contábeis, o gabarito está correto porque **a
 ⚠️ A conciliação com os registros é procedimento **substantivo** (teste de detalhes), <mark style="background:rgba(255,0,0,0.25)">e não procedimento analítico</mark>, recálculo ou circularização. Marquei "revisão analítica" em 29/09 e "procedimentos analíticos" em 06/10 (#3952163).
 
 > [!tip]- Lupa: abordagem substantiva × combinada — quando o teste de detalhes é obrigatório?
-> **A ideia em uma frase:** testar o controle é sempre uma **escolha estratégica** do auditor, nunca uma obrigação isolada — mas se o risco for **significativo** e o auditor optar por não confiar nos controles, a norma fecha a porta do "só analítico": exige teste de detalhes.
-> **O erro clássico:** a banca troca, no risco significativo, "deve incluir testes de detalhes" por "deve incluir apenas procedimentos analíticos"; ou afirma que a abordagem combinada é **sempre** obrigatória (não é — é opção do auditor, pesando custo-benefício e confiança nos controles); ou esquece que o item 18 exige procedimentos substantivos **mesmo** quando os controles são efetivos.
+> **A ideia em uma frase:** testar o controle é sempre uma **escolha estratégica** do auditor, nunca uma obrigação isolada. Mas, se o risco for **significativo** e ele optar por não confiar nos controles, a norma fecha a porta do "só analítico".
+>
+> ```text
+> Risco SIGNIFICATIVO
+>   + auditor optou por não confiar
+>     nos controles
+>         │
+>         ▼
+>   exige TESTE DE DETALHES
+>   ("só analítico" não serve)
+> ```
+>
+> **O erro clássico:**
+> - trocar, no risco significativo, <mark style="background:rgba(255,0,0,0.25)">"deve incluir testes de detalhes"</mark> por "deve incluir apenas procedimentos analíticos";
+> - afirmar que a abordagem combinada é **sempre** obrigatória (não é: é opção do auditor, pesando custo-benefício e confiança nos controles);
+> - esquecer que o item 18 exige procedimentos substantivos <mark style="background:#fff88f">**mesmo** quando os controles são efetivos</mark>.
 
 > [!tip]- Lupa: conciliar com os registros é procedimento substantivo
-> **A ideia em uma frase:** no fechamento, o auditor volta dos números das demonstrações para a escrituração que os originou, e essa volta é procedimento substantivo.
-> **Passo a passo:** (1) pegue uma cifra das demonstrações; (2) siga até os registros contábeis que a suportam; (3) confira se batem. Isso é "confrontar ou conciliar". Já o procedimento analítico, como a revisão analítica da NBC T 11 (alínea e, acima), olha o comportamento de valores para achar situações ou tendências atípicas.
+> **A ideia em uma frase:** no fechamento, o auditor volta dos números das demonstrações para a escrituração que os originou, e <mark style="background:#fff88f">essa volta é procedimento substantivo</mark>.
+>
+> **Passo a passo:** isto é "confrontar ou conciliar".
+> 1. Pegue uma cifra das demonstrações.
+> 2. Siga até os registros contábeis que a suportam.
+> 3. Confira se batem.
+>
+> Já o procedimento analítico, como a revisão analítica da NBC T 11 (alínea e, acima), olha o comportamento de valores para achar <mark style="background:rgba(255,0,0,0.25)">situações ou tendências atípicas</mark>.
+>
 > **O erro clássico:** a banca oferece "revisão analítica" e "procedimentos analíticos" ao lado de "recálculo" e "circularização". Nas duas tentativas marquei o analítico.
 
 > [!quote]- Texto literal: NBC TA 330, procedimentos relacionados ao encerramento (comentário do TEC, #3952163)
@@ -1268,9 +1492,13 @@ Na auditoria de demonstrações contábeis, o gabarito está correto porque **a
 > **Lastro:** PDF p. 9 · [[FGV 2022 - SEFAZ-AM - AFTE (Prova II)#Q40]]
 
 > [!tip]- Lupa de prova: Flutuação inesperada no procedimento analítico
-> **O padrão:** Procedimento analítico que encontrou variação relevante e pergunta como o auditor a investiga. (padrão de 1 prova FGV estadual, não confirmado)
-> **A armadilha:** Alternativas com outros procedimentos de auditoria (confirmação externa, reexecução, revisão do controle interno) que não são a resposta da NBC TA 520.
-> **Como resolver:** NBC TA 520, item 7: indagar a administração e obter evidência sobre as respostas; outros procedimentos só se necessário.
+> **O padrão:** procedimento analítico que encontrou variação relevante, e a banca pergunta como o auditor a investiga. (padrão de 1 prova FGV estadual, não confirmado)
+>
+> **A armadilha:** alternativas com outros procedimentos de auditoria (confirmação externa, reexecução, revisão do controle interno) que não são a resposta da NBC TA 520.
+>
+> **Como resolver:** NBC TA 520, item 7.
+> 1. <mark style="background:#fff88f">Indagar a administração</mark> e obter evidência sobre as respostas.
+> 2. Outros procedimentos <span class="g-cond">só se necessário</span>.
 
 > [!example]- Prova anterior: FCC 2026 · SEFAZ-GO (Específicos) · Q15 (gab. C · preliminar)
 > **Trecho usado:** "Abordagem combinada: o auditor executa testes de controle, conjugados com procedimentos substantivos — cabível quando espera que os controles sejam efetivos, ou quando só procedimentos…"
@@ -1308,9 +1536,30 @@ Na auditoria de demonstrações contábeis, o gabarito está correto porque **a
 > 6. O auditor deve planejar e executar <mark>procedimentos adicionais de auditoria</mark>, cuja natureza, época e extensão se baseiam e respondem aos riscos avaliados de distorção relevante <span class="g-cond">no nível de afirmações</span>.
 
 > [!tip]- Lupa: nível das demonstrações × nível das afirmações
-> **A ideia:** risco espalhado pede mudança de postura; risco localizado pede procedimento.
-> **Passo a passo:** o risco atinge as demonstrações como um todo (ambiente de controle fraco, pressão da administração)? → **resposta geral** (equipe, supervisão, imprevisibilidade, mais trabalho no fim do período). O risco está numa afirmação de uma conta? → **procedimentos adicionais** (teste de controle e/ou substantivo), dimensionados pelo risco: mais risco, evidência mais persuasiva.
-> **Erro clássico:** trocar "respostas gerais" por "procedimentos adicionais" no nível das demonstrações, ou acrescentar "executando-os **parcialmente**" ao item 6 (CESPE, SEFAZ-AL 2019, errado) (p. 25).
+> **A ideia:** <mark style="background:#fff88f">risco espalhado pede mudança de postura; risco localizado pede procedimento.</mark>
+>
+> **Passo a passo:**
+>
+> ```text
+> Onde está o risco?
+> ├─ nas demonstrações como um todo
+> │  (ambiente de controle fraco,
+> │   pressão da administração)
+> │    └─ RESPOSTA GERAL
+> │         equipe, supervisão,
+> │         imprevisibilidade, mais
+> │         trabalho no fim do período
+> └─ numa afirmação de uma conta
+>      └─ PROCEDIMENTOS ADICIONAIS
+>           teste de controle
+>           e/ou substantivo
+> ```
+>
+> Os procedimentos adicionais são dimensionados pelo risco: mais risco, evidência mais persuasiva.
+>
+> **Erro clássico:**
+> - trocar <mark style="background:rgba(255,0,0,0.25)">"respostas gerais"</mark> por "procedimentos adicionais" no nível das demonstrações;
+> - acrescentar "executando-os **parcialmente**" ao item 6 (CESPE, SEFAZ-AL 2019, errado) (p. 25).
 
 > [!example]- Cobrado em prova (outras bancas, questões do PDF Aud. 16)
 > - CESPE, SEFAZ-AL 2019 → respostas gerais para o risco no nível das demonstrações (certo); procedimentos adicionais "executando-os parcialmente" (errado); risco significativo pede substantivos que respondam especificamente a ele (certo) (p. 24–27).
@@ -1333,9 +1582,28 @@ Na auditoria de demonstrações contábeis, o gabarito está correto porque **a
 > 16. Ao avaliar a efetividade operacional dos controles relevantes, o auditor deve avaliar se as distorções que foram detectadas pelos procedimentos substantivos <span class="g-cond">indicam</span> que os controles não estão operando efetivamente. A ausência de detecção de distorções por procedimentos substantivos, entretanto, <mark>não fornece evidência de auditoria de que os controles</mark> relacionados com a afirmação que está sendo testada são efetivos
 
 > [!tip]- Lupa: quando posso reaproveitar o teste do ano passado
-> **A ideia:** evidência antiga de controle só vale se o controle não mudou, e nunca para risco significativo.
-> **Passo a passo:** o controle cobre risco significativo? → teste **este ano**. Não cobre: houve alteração desde a última auditoria (verificada por indagação + observação ou inspeção)? → teste **este ano**. Não houve: pode reaproveitar, mas teste **ao menos 1 vez a cada 3 auditorias**, espalhando alguns controles por todos os anos.
-> **Erro clássico:** "a cada **dois** anos" ou "a cada **cinco**"; "só a indagação basta"; "sem distorção nos substantivos, o controle está comprovado".
+> **A ideia:** evidência antiga de controle <mark style="background:#fff88f">só vale se o controle não mudou</mark>, e <span class="g-cond">nunca para risco significativo</span>.
+>
+> **Passo a passo:**
+>
+> ```text
+> Controle cobre risco significativo?
+> ├─ sim → teste ESTE ANO
+> └─ não → houve alteração desde a
+>      │   última auditoria?
+>      ├─ sim → teste ESTE ANO
+>      └─ não → pode reaproveitar,
+>               mas teste ao menos
+>               1 vez a cada 3 auditorias
+> ```
+>
+> - A alteração é verificada por <mark style="background:rgba(255,0,0,0.25)">indagação + observação ou inspeção</mark>.
+> - Ao reaproveitar, espalhe alguns controles por todos os anos.
+>
+> **Erro clássico:**
+> - "a cada **dois** anos" ou "a cada **cinco**";
+> - "só a indagação basta";
+> - "sem distorção nos substantivos, o controle está comprovado".
 
 > [!example]- Cobrado em prova (outras bancas, questões do PDF Aud. 16)
 > - CESPE, SEFAZ-AL 2019 → distorções achadas pelos substantivos podem indicar que os controles não operam (certo; o professor avisa que a leitura apressada leva ao "errado") (p. 26–27).
@@ -1405,14 +1673,30 @@ Na auditoria de demonstrações contábeis, o gabarito está correto porque **a
 > "A evidência de auditoria abrange informações que suportam e corroboram as afirmações da administração e <span class="g-cond">qualquer informação que contradiga</span> tais afirmações. Em alguns casos, a <mark>ausência de informações</mark> (por exemplo, a recusa da administração em fornecer uma representação solicitada) é utilizada pelo auditor e, portanto, também constitui evidência de auditoria." *(PDF 5, p. 7)*
 
 > [!tip]- Lupa: Hierarquia de confiabilidade (A31) × troca entre Observação, Inspeção e Reexecução
-> **A ideia em uma frase:** evidência **externa, direta, documental e original** vence interna, indireta, verbal e cópia — e a evidência interna ganha força quando os **controles relacionados são efetivos**.
+> **A ideia em uma frase:** evidência <mark style="background:#fff88f">**externa, direta, documental e original**</mark> vence interna, indireta, verbal e cópia. A evidência interna ganha força quando os **controles relacionados são efetivos**.
 >
 > **O passo a passo para não errar os 3 procedimentos que a FGV mais mistura:**
-> 1. **Acompanha funcionário fazendo** (ex.: contagem de estoque) → **Observação** (vale só para aquele instante).
-> 2. **O próprio auditor examina documento ou conta o ativo** → **Inspeção**.
-> 3. **O próprio auditor refaz um controle interno da empresa** → **Reexecução** (se só refaz a conta matemática → **Recálculo**).
 >
-> **O erro clássico:** confundir **observação** (outros fazem) com **reexecução** (auditor refaz controle) ou **inspeção** (auditor examina documento/ativo); ou afirmar que a ausência de informação não é evidência (ela **constitui evidência**, TJ-PI 2015!).
+> ```text
+> Quem faz o quê?
+> ├─ funcionário faz, auditor acompanha
+> │  (ex.: contagem de estoque)
+> │    └─ OBSERVAÇÃO
+> └─ o próprio auditor
+>      ├─ examina documento
+>      │  ou conta o ativo
+>      │    └─ INSPEÇÃO
+>      ├─ refaz um controle interno
+>      │    └─ REEXECUÇÃO
+>      └─ só refaz a conta matemática
+>           └─ RECÁLCULO
+> ```
+>
+> A observação <span class="g-cond">vale só para aquele instante</span>.
+>
+> **O erro clássico:**
+> - confundir **observação** (outros fazem) com **reexecução** (auditor refaz controle) ou **inspeção** (auditor examina documento/ativo);
+> - afirmar que a ausência de informação não é evidência (<mark style="background:rgba(255,0,0,0.25)">ela **constitui evidência**</mark>, TJ-PI 2015!).
 
 > [!info]- Ponte
 > - [[P1 - Auditoria#Tipos de evidências]]: complementa suficiência × adequação e a tabela terminologia clássica × NBC TA 500.
@@ -1453,14 +1737,28 @@ Na auditoria de demonstrações contábeis, o gabarito está correto porque **a
 > "Resposta não recebida é quando a parte que confirma <mark>não responde ou não responde de maneira completa</mark> a uma solicitação de confirmação <span class="g-cond">positiva</span>, ou a devolução de uma solicitação de confirmação não entregue (devolução pelo correio, por exemplo, para um destinatário não localizado)." *(SEFAZ-RJ 2011 / NBC TA 505, item 6)*
 
 > [!tip]- Lupa: Positiva × Negativa e "Em Preto" × "Em Branco" (circularização na FGV)
-> **A ideia em uma frase:** a **positiva** exige resposta sempre (concordando ou discordando); a **negativa** só pede resposta se discordar — e por isso só entra sozinha quando risco e taxa de exceção são **baixos** e há muitos saldos pequenos e homogêneos.
+> **A ideia em uma frase:** a **positiva** <mark style="background:#fff88f">exige resposta sempre</mark> (concordando ou discordando); a **negativa** só pede resposta se discordar. Por isso a negativa só entra sozinha quando <span class="g-cond">risco e taxa de exceção são **baixos**</span> e há muitos saldos pequenos e homogêneos.
 >
 > **O passo a passo:**
-> 1. **Positiva em preto (fechada):** leva o valor/saldo já preenchido para o terceiro confirmar ou contestar (PGE-RO 2015).
-> 2. **Positiva em branco (aberta):** não informa o valor — o terceiro preenche; mais forte contra omissão/subavaliação, mas tem menor taxa de resposta.
-> 3. **Não respondeu à positiva?** Não presume concordância! É **resposta não recebida** → aplicar **procedimentos alternativos**.
 >
-> **O erro clássico:** achar que o silêncio numa confirmação **positiva** equivale a concordância (só na negativa o silêncio é tratado como ausência de objeção — e ainda assim com força probatória bem menor!).
+> ```text
+> POSITIVA
+> ├─ em preto (fechada)
+> │    leva o valor/saldo preenchido;
+> │    o terceiro confirma ou contesta
+> ├─ em branco (aberta)
+> │    não informa o valor;
+> │    o terceiro preenche
+> └─ não respondeu?
+>      resposta não recebida
+>        └─ procedimentos alternativos
+> ```
+>
+> - **Em preto:** cobrada na PGE-RO 2015.
+> - **Em branco:** mais forte contra omissão/subavaliação, mas tem menor taxa de resposta.
+> - **Sem resposta à positiva:** <mark style="background:rgba(255,0,0,0.25)">não presume concordância!</mark>
+>
+> **O erro clássico:** achar que o silêncio numa confirmação **positiva** equivale a concordância. Só na negativa o silêncio é tratado como ausência de objeção, e ainda assim com força probatória bem menor!
 
 > [!info]- Ponte
 > - [[P1 - Auditoria#Tipos de evidências]]: traz a RFB 2023 Q57 (confirmação positiva para existência de contas a receber).
@@ -1498,7 +1796,11 @@ Item 6. _O auditor deve definir e executar procedimentos de auditoria que sejam
 
 > [!tip]- Lupa de prova: Existência de contas a receber: confirmação positiva
 > **O padrão:** a FGV cobrou por conceito (padrão de 1 prova FGV, não confirmado); o heading já tinha caído em 3 prova(s) de outras bancas e tem 1 entrada(s) suas no caderno de erros.
-> **A armadilha:** A confirmação positiva com o devedor dá evidência externa e direta da existência do saldo. As demais usam evidência interna ou procedimento analítico, mais fracos.
+>
+> **A armadilha:**
+> - A confirmação positiva com o devedor dá <mark style="background:#fff88f">evidência externa e direta da existência</mark> do saldo.
+> - As demais usam evidência interna ou procedimento analítico, mais fracos.
+>
 > **Como resolver:** volte ao trecho da nota: "Circularização (Confirmação) → Confirmação Externa".
 
 > [!example]- Prova anterior: FGV 2022 · SEFAZ-AM (Prova II) · Q38 (gab. D · oficial)
@@ -1518,14 +1820,36 @@ Item 6. _O auditor deve definir e executar procedimentos de auditoria que sejam
 > **Lastro:** Q16: PDF p. 4 · [[FCC 2026 - SEFAZ-GO - Auditor-Fiscal da Receita Estadual (Específicos)#Q16]] · Q145: PDF p. 19 · Q145
 
 > [!tip]- Lupa de prova: - Evidência em Auditoria
-> **O padrão:** o item II junta duas ideias (ceticismo e consistência entre fontes) e o item III troca "qualidade" por "quantidade"; é questão que você já errou (TEC #3975968, marcou C). (padrão de 1 prova, não confirmado)
-> **A armadilha:** (C) "I" e (E) "II e III": o III só erra pela palavra "exclusivamente" e por inverter adequação e suficiência.
-> **Como resolver:** suficiência = quantidade; adequação = qualidade (relevância e confiabilidade); I e II são literais da NBC TA 500.
+> **O padrão:** questão que você já errou (TEC #3975968, marcou C). (padrão de 1 prova, não confirmado)
+> - O item II junta duas ideias: ceticismo e consistência entre fontes.
+> - O item III troca "qualidade" por "quantidade".
+>
+> **A armadilha:** (C) "I" e (E) "II e III". O III só erra pela palavra <span class="g-cond">"exclusivamente"</span> e por inverter adequação e suficiência.
+>
+> **Como resolver:**
+>
+> ```text
+> SUFICIÊNCIA → quantidade
+> ADEQUAÇÃO   → qualidade
+>               ├─ relevância
+>               └─ confiabilidade
+> ```
+>
+> I e II são <mark style="background:#fff88f">literais da NBC TA 500</mark>.
 
 > [!tip]- Lupa de prova: Suficiência é quantidade, adequação é qualidade
-> **O padrão:** a banca decide a questão pelo par suficiência × adequação: suficiência mede a quantidade e adequação mede a qualidade (relevância e confiabilidade). Você já errou este par em [[ERRO AUDITORIA]] (FCC SEFAZ GO, 22/09). Padrão de 1 prova do IBAM, não confirmado.
-> **A armadilha:** o distrator faz uma medida compensar a outra: "A obtenção de grande quantidade de evidências elimina a necessidade de avaliar sua qualidade" (item III). Na FCC de 22/09 o termo trocado foi outro: "adequação se refere exclusivamente à quantidade de evidências".
-> **Como resolver:** pela nota, suficiência é a "mensuração da quantidade de evidências" e adequação é a "mensuração da qualidade da evidência", isto é, sua relevância e confiabilidade. A nota liga as duas (quanto melhor a qualidade, menos evidência será necessária), mas cada uma mede uma coisa: quantidade não supre qualidade.
+> **O padrão:** a banca decide a questão pelo par suficiência × adequação. Você já errou este par em [[ERRO AUDITORIA]] (FCC SEFAZ GO, 22/09). Padrão de 1 prova do IBAM, não confirmado.
+>
+> | | Mede | Na nota |
+> | --- | --- | --- |
+> | **Suficiência** | quantidade | "mensuração da quantidade de evidências" |
+> | **Adequação** | qualidade: relevância e confiabilidade | "mensuração da qualidade da evidência" |
+>
+> **A armadilha:**
+> - O distrator faz uma medida compensar a outra: "A obtenção de grande quantidade de evidências elimina a necessidade de avaliar sua qualidade" (item III).
+> - Na FCC de 22/09 o termo trocado foi outro: "adequação se refere <mark style="background:rgba(255,0,0,0.25)">exclusivamente à quantidade</mark> de evidências".
+>
+> **Como resolver:** a nota liga as duas (quanto melhor a qualidade, menos evidência será necessária), mas cada uma mede uma coisa: <mark style="background:#fff88f">quantidade não supre qualidade</mark>.
 
 > [!example]- Prova anterior: FCC 2026 · SEFAZ-GO (Específicos) · Q23 (gab. C · preliminar) e FCC 2026 · SEFAZ-MT (FTE, Gerais e Básicos) · Q60 (gab. D · preliminar)
 > **Trecho usado:** "Circularização (Confirmação) → Confirmação Externa"
@@ -1602,9 +1926,18 @@ _Representação_:
 > **Lastro:** PDF p. 16 · [[FGV 2021 - SEFAZ-ES - AFRE (Específicos)#Q60]]
 
 > [!tip]- Lupa: fraude × erro e administração × empregados (campeãs da FGV 2023–2024)
-> **A ideia:** a FGV repete à exaustão dois pares de comparação: (1) **fraude > erro** (motivo: ocultação sofisticada e conluio); (2) **administração > empregados** (motivo: capacidade de manipular registros e burlar controles).
-> **Pegadinha sutil (SJC 2024):** a banca mistura o *motivo* do item 6 ("esquemas sofisticados destinados a ocultá-la") na alternativa sobre fraude da *administração* (item 7) — para administração, o motivo literal é a capacidade de **manipular registros contábeis e burlar controles**.
-> **Separando os 2 tipos:** mexeu no **registro/reconhecimento** (omitir, antecipar, atrasar, estimativa enviesada) = **informação contábil fraudulenta**; mexeu no **bem/dinheiro** (furtar estoque, desviar recebimento, fornecedor fictício, uso pessoal) = **apropriação indevida de ativos**.
+> **A ideia:** a FGV repete à exaustão dois pares de comparação.
+>
+> | Maior | Menor | Motivo |
+> | --- | --- | --- |
+> | **fraude** | erro | ocultação sofisticada e conluio |
+> | **administração** | empregados | capacidade de manipular registros e burlar controles |
+>
+> **Pegadinha sutil (SJC 2024):** a banca põe o *motivo* do item 6 ("esquemas sofisticados destinados a ocultá-la") na alternativa sobre fraude da *administração* (item 7). Para administração, o motivo literal é a capacidade de <mark style="background:rgba(255,0,0,0.25)">**manipular registros contábeis e burlar controles**</mark>.
+>
+> **Separando os 2 tipos:**
+> - Mexeu no <mark style="background:#fff88f">**registro/reconhecimento**</mark> (omitir, antecipar, atrasar, estimativa enviesada) = **informação contábil fraudulenta**.
+> - Mexeu no **bem/dinheiro** (furtar estoque, desviar recebimento, fornecedor fictício, uso pessoal) = **apropriação indevida de ativos**.
 
 > [!example]- Cobrado pela FGV (13 questões — PDF Aud. 7)
 > - **FGV · Pref. São José dos Campos 2024** → principal responsabilidade pela prevenção e detecção de fraude: **responsáveis pela governança da entidade e sua administração** (gab. E) (p. 74–75).
@@ -1641,8 +1974,28 @@ _Representação_:
 > 44. Caso o auditor tenha identificado ou suspeite de fraude, ele deve determinar se leis, regulamentos ou requisitos éticos relevantes: (a) exigem que o auditor comunique à <mark>autoridade competente externa à entidade</mark>; (b) estabelecem responsabilidades segundo as quais a comunicação à autoridade competente externa à entidade <span class="g-cond">pode ser apropriada</span> nas circunstâncias.
 
 > [!tip]- Lupa: escada de comunicação na fraude (NBC TA 240)
-> **A ideia:** **Administração** (qualquer fraude/suspeita, ainda que pequena) → **Governança** (verbal ou escrito, se envolver administração, empregado-chave no controle ou gerar distorção relevante) → **Autoridade externa** (só quando lei/regulamento exigir — quebra lícita do sigilo).
-> **Pegadinha clássica:** confundir o formato da NBC TA 240 (comunicação à governança pode ser **verbal ou por escrito**) com a NBC TA 265 (deficiência significativa de controle interno à governança é **sempre por escrito**). E lembrar que na **retirada**, ela só ocorre em circunstâncias **excepcionais** e quando **permitida por lei/regulamento**.
+> **A ideia:** a comunicação sobe em degraus.
+>
+> ```text
+> AUTORIDADE EXTERNA
+> │  só quando lei/regulamento exigir
+> │  (quebra lícita do sigilo)
+> ▲
+> GOVERNANÇA (verbal ou escrito)
+> │  se envolver administração ou
+> │  empregado-chave no controle, ou
+> │  gerar distorção relevante
+> ▲
+> ADMINISTRAÇÃO
+>    qualquer fraude/suspeita,
+>    ainda que pequena
+> ```
+>
+> **Pegadinha clássica:** confundir o formato das duas normas.
+> - **NBC TA 240:** a comunicação à governança pode ser <mark style="background:rgba(255,0,0,0.25)">**verbal ou por escrito**</mark>.
+> - **NBC TA 265:** a deficiência significativa de controle interno à governança é <mark style="background:#fff88f">**sempre por escrito**</mark>.
+>
+> E a **retirada** só ocorre em circunstâncias <span class="g-cond">**excepcionais**</span> e quando **permitida por lei/regulamento**.
 
 > [!info]- Ponte
 > - [[P1 - Auditoria#- Representações Formais/Carta de Responsabilidade.]]: a representação formal do item 40 da NBC TA 240 soma-se às da NBC TA 580.
@@ -1704,9 +2057,30 @@ _Representação_:
 > A15. Como as representações formais são evidências de auditoria necessárias, a opinião do auditor não pode ser expressa e o relatório não pode ser datado, antes da data das representações formais. Além disso, como o auditor está interessado em eventos que ocorram até a data do seu relatório e que possam exigir ajuste ou divulgação nas demonstrações contábeis, as representações formais são datadas o mais próximo possível da data do seu relatório sobre as demonstrações contábeis, mas não após a data do relatório.
 
 > [!tip]- Lupa: a carta que não veio
-> **A ideia:** sem a palavra escrita da administração sobre as próprias responsabilidades, o auditor não tem base para opinar.
-> **Passo a passo:** pediu e não veio → **discute** com a administração → **reavalia a integridade** → era uma das 2 espécies obrigatórias (itens 10 e 11) ou a integridade ficou em dúvida? → **abstenção de opinião**. Data: o mais perto possível do relatório, **nunca depois**; o relatório não sai antes dela.
-> **Erro clássico:** "ressalva" ou "adversa" pela recusa (é abstenção); "rever a avaliação de riscos" como resposta à recusa (é reavaliar a integridade); carta "antes do início dos trabalhos" ou "na data de divulgação das demonstrações"; achar que a carta sozinha basta como evidência.
+> **A ideia:** sem a palavra escrita da administração sobre as próprias responsabilidades, <mark style="background:#fff88f">o auditor não tem base para opinar</mark>.
+>
+> **Passo a passo:**
+>
+> ```text
+> pediu a carta e ela não veio
+>         ▼
+> discute com a administração
+>         ▼
+> reavalia a INTEGRIDADE
+>         ▼
+> era uma das 2 espécies obrigatórias
+> (itens 10 e 11) OU a integridade
+> ficou em dúvida?
+> └─ sim → ABSTENÇÃO DE OPINIÃO
+> ```
+>
+> **Data:** o mais perto possível do relatório, <span class="g-prazo">**nunca depois**</span>; o relatório não sai antes dela.
+>
+> **Erro clássico:**
+> - "ressalva" ou "adversa" pela recusa (<mark style="background:rgba(255,0,0,0.25)">é abstenção</mark>);
+> - "rever a avaliação de riscos" como resposta à recusa (é reavaliar a integridade);
+> - carta "antes do início dos trabalhos" ou "na data de divulgação das demonstrações";
+> - achar que a carta sozinha basta como evidência.
 
 > [!example]- Cobrado em prova (outras bancas, questões do PDF Aud. 15)
 > - ESAF, RFB 2009 → carta emitida na data "de emissão do parecer dos auditores" (gab. D). ⚠️ Norma revogada; hoje: tão próxima quanto praticável, mas não posterior ao **relatório** (p. 9–10).
@@ -1751,9 +2125,17 @@ A tabela completa dos fatores está em [[P1 - Auditoria#Conceitos, Risco de Amos
 > **Lastro:** PDF p. 8 · [[FGV 2022 - SEFAZ-AM - AFTE (Prova II)#Q35]]
 
 > [!tip]- Lupa de prova: Risco de amostragem e tamanho da amostra
-> **O padrão:** Afirmativas sobre a NBC TA 530 em que só uma acerta a relação entre risco aceito e tamanho da amostra. (padrão de 1 prova FGV estadual, não confirmado)
-> **A armadilha:** 'eliminar o risco de amostragem', 'orçamento planejado' como critério e seleção que favorece as unidades 'mais representativas'.
-> **Como resolver:** Menor risco aceito = amostra maior; o risco de amostragem nunca é eliminado; toda unidade da população deve ter chance de ser selecionada.
+> **O padrão:** afirmativas sobre a NBC TA 530 em que só uma acerta a relação entre risco aceito e tamanho da amostra. (padrão de 1 prova FGV estadual, não confirmado)
+>
+> **A armadilha:**
+> - 'eliminar o risco de amostragem';
+> - 'orçamento planejado' como critério;
+> - seleção que favorece as unidades 'mais representativas'.
+>
+> **Como resolver:**
+> - <mark style="background:#fff88f">Menor risco aceito = amostra maior.</mark>
+> - O risco de amostragem <span class="g-cond">nunca é eliminado</span>.
+> - <mark style="background:rgba(255,0,0,0.25)">Toda unidade da população</mark> deve ter chance de ser selecionada.
 
 > [!example]- Prova anterior: IBAM 2026 · Guarulhos · Q154 (gab. C · preliminar)
 > **Trecho usado:** "Ao considerar as características de uma população, para testes de controles, o auditor faz uma avaliação da taxa esperada de desvio"
@@ -1798,9 +2180,23 @@ Resumo tec:
 - **Cálculo pelo fator de confiabilidade** *(Sprint AFRFB, P2, p. 63; cobrança rara)*: tamanho da amostra = <mark>fator da tabela ÷ taxa máxima de erro</mark>. Com 95% de confiança, um erro previsto e limite de 3%: 4,75 ÷ 0,03, cerca de **158 itens**.
 
 > [!tip]- Lupa: fator de confiabilidade
-> **A ideia em uma frase:** quanto menor o erro que o auditor tolera, maior a amostra.
-> **O passo a passo:** (1) ache na tabela o fator da confiança e do número de erros previstos; (2) passe a taxa para decimal, 3% = 0,03; (3) divida. Exemplo ilustrativo (sem lastro): com o mesmo fator e limite de 5%, 4,75 ÷ 0,05 = 95 itens.
-> **O erro clássico:** escolher a coluna errada da tabela ou multiplicar em vez de dividir.
+> **A ideia em uma frase:** <mark style="background:#fff88f">quanto menor o erro que o auditor tolera, maior a amostra.</mark>
+>
+> **O passo a passo:**
+> 1. Ache na tabela o fator da confiança e do número de erros previstos.
+> 2. Passe a taxa para decimal: 3% = 0,03.
+> 3. Divida.
+>
+> Exemplo ilustrativo (sem lastro), com o mesmo fator e limite de 5%:
+>
+> ```text
+> fator da tabela      4,75
+> ÷ taxa (5%)          0,05
+> ─────────────────────────
+> amostra          95 itens
+> ```
+>
+> **O erro clássico:** escolher a coluna errada da tabela ou <mark style="background:rgba(255,0,0,0.25)">multiplicar em vez de dividir</mark>.
 
 > [!info]- Ponte
 > - A tabela dos fatores, logo acima: taxa tolerável maior diminui a amostra.
@@ -1811,15 +2207,27 @@ Resumo tec:
 > "Distorção tolerável é um valor monetário <span class="g-comp">definido pelo auditor</span> para obter um nível apropriado de segurança de que esse valor monetário <mark>não seja excedido pela distorção real</mark> na população." (NBC TA 530, item 5, *i*)
 
 > [!tip]- Lupa: Macete da tabela do tamanho da amostra (NBC TA 530, Apêndices 2 e 3)
-> **A ideia em uma frase:** tudo o que deixa o auditor **mais desconfiado ou exigente** (maior risco, maior erro esperado, maior segurança desejada) **AUMENTA** a amostra; tudo o que deixa o auditor **mais folgado ou ajudado** (maior tolerância, mais outros testes, estratificação) **DIMINUI** a amostra; e o **tamanho da população** (em populações grandes) tem efeito **negligenciável**.
+> **A ideia em uma frase:** tudo o que deixa o auditor **mais desconfiado ou exigente** **AUMENTA** a amostra; tudo o que o deixa **mais folgado ou ajudado** **DIMINUI** a amostra.
 >
-> **O passo a passo para resolver em 10 segundos (padrão RFB 2023 Q55 e CVM 2024):**
-> 1. Pergunte: *"Isso me deixa mais alerta ou mais relaxado?"*
-> 2. **Mais alerta → aumenta amostra:** risco de distorção ↑, erro/desvio esperado ↑, segurança desejada ↑.
-> 3. **Mais relaxado → diminui amostra:** distorção/desvio **tolerável** ↑, risco de amostragem aceito ↑, outros testes substantivos na mesma afirmação ↑, estratificação.
-> 4. **Armadilha clássica:** número de itens da população ↑ → efeito **negligenciável** (SEFAZ-MG 2023!).
+> **O passo a passo para resolver em 10 segundos (padrão RFB 2023 Q55 e CVM 2024):** pergunte *"Isso me deixa mais alerta ou mais relaxado?"*
 >
-> **O erro clássico:** confundir **distorção esperada** (aumenta a amostra) com **distorção tolerável** (diminui a amostra — Pref. Nova Iguaçu 2024 e CVM 2024!).
+> ```text
+> MAIS ALERTA → amostra AUMENTA ▲
+> ├─ maior risco de distorção
+> ├─ maior erro/desvio ESPERADO
+> └─ maior segurança desejada
+>
+> MAIS RELAXADO → amostra DIMINUI ▼
+> ├─ maior distorção/desvio TOLERÁVEL
+> ├─ maior risco de amostragem aceito
+> ├─ mais outros testes substantivos
+> │  na mesma afirmação
+> └─ estratificação
+> ```
+>
+> **Armadilha clássica:** número de itens da população ↑ (em populações grandes) → efeito <mark style="background:#fff88f">**negligenciável**</mark> (SEFAZ-MG 2023!).
+>
+> **O erro clássico:** confundir **distorção esperada** (aumenta a amostra) com <mark style="background:rgba(255,0,0,0.25)">**distorção tolerável** (diminui a amostra)</mark> (Pref. Nova Iguaçu 2024 e CVM 2024!).
 
 > [!info]- Ponte
 > - [[P1 - Auditoria#Avaliação das distorções identificadas (NBC TA 450 R1)]]: conecta a distorção projetada da amostra com a avaliação global de distorções.
@@ -1864,13 +2272,23 @@ Resumo tec:
 > "A eficiência da auditoria pode ser melhorada se o auditor estratificar a população, dividindo-a em <mark>subpopulações distintas</mark> que tenham características de identificação (<span class="g-cond">homogêneas</span>)." *(PDF 6, pp. 38 e 112)*
 
 > [!tip]- Lupa: Projeção em Testes de Detalhes × Testes de Controles (e os 5 métodos da NBC TA 530)
-> **A ideia em uma frase:** em **testes de detalhes** o auditor **projeta** a distorção para a população (mas nunca projeta um estrato para outro estrato!); em **testes de controles**, a taxa de desvio da amostra já é a taxa projetada (não faz projeção separada).
+> **A ideia em uma frase:** em **testes de detalhes** o auditor <mark style="background:#fff88f">**projeta** a distorção para a população</mark> (mas nunca projeta um estrato para outro estrato!). Em **testes de controles**, a taxa de desvio da amostra já é a taxa projetada (não faz projeção separada).
 >
 > **O passo a passo dos 5 métodos (mnemônico *AS-UAB*):**
-> - **A**leatória · **S**istemática (intervalo fixo) · **U**nidade monetária · **A**o acaso (não serve p/ estatística) · **B**loco (em geral inadequada).
-> - ⚠️ **"Seleção por intervalo"** não é nome oficial na NBC TA 530 (CGE-MA 2013 — o nome correto é **seleção sistemática**!).
 >
-> **O erro clássico:** dizer que estratificação divide em grupos *heterogêneos* dentro do estrato (é **homogêneos** dentro do estrato!) ou projetar resultado de um estrato para toda a população (projeta-se para o **próprio estrato** e depois combinam-se as estimativas).
+> ```text
+> A  Aleatória
+> S  Sistemática → intervalo fixo
+> U  Unidade monetária
+> A  Ao acaso    → não serve p/ estatística
+> B  Bloco       → em geral inadequada
+> ```
+>
+> ⚠️ **"Seleção por intervalo"** não é nome oficial na NBC TA 530 (CGE-MA 2013: o nome correto é <mark style="background:rgba(255,0,0,0.25)">**seleção sistemática**</mark>!).
+>
+> **O erro clássico:**
+> - dizer que estratificação divide em grupos *heterogêneos* dentro do estrato (é <mark style="background:rgba(255,0,0,0.25)">**homogêneos** dentro do estrato</mark>!);
+> - projetar resultado de um estrato para toda a população (projeta-se para o **próprio estrato** e depois combinam-se as estimativas).
 
 > [!info]- Ponte
 > - [[P1 - Auditoria#Avaliação das distorções identificadas (NBC TA 450 R1)]]: distorções projetadas entram no quadro de distorções identificadas (reais, de julgamento e projetadas).
@@ -2076,28 +2494,61 @@ Quadro: título, frase-chave e o que muda no relatório, por tipo (itens 16 a 29
 > **A ideia em uma frase:** o tipo de modificação cruza duas perguntas: o auditor **obteve** evidência ou não? E os efeitos (ou possíveis efeitos) são **generalizados** ou não?
 >
 > **Passo a passo:**
-> 1. Pergunta 1: obteve evidência apropriada e suficiente? Se **sim** e há distorção, o assunto é distorção; se **não**, é limitação de alcance.
-> 2. Pergunta 2: os efeitos são relevantes, mas **não** generalizados? Nos dois casos da pergunta 1, a resposta é **ressalva**.
-> 3. Pergunta 2 com efeitos relevantes **e** generalizados: se havia evidência e distorção → **adversa**; se faltou evidência → **abstenção**.
-> 4. Generalizado = não restrito a itens específicos, ou parcela substancial das demonstrações, ou divulgação fundamental para o entendimento (p. 22).
 >
-> *Exemplo ilustrativo (sem lastro):* o auditor não consegue confirmar os saldos a receber de empresas no exterior, que são só uma parte das demonstrações: faltou evidência e o possível efeito é relevante, mas não generalizado → ressalva. Se a falta de evidência atingisse tudo, → abstenção; se tivesse evidência e achasse distorção em tudo, → adversa.
+> ```text
+> 1. Obteve evidência apropriada
+>    e suficiente?
+> 2. Os efeitos são generalizados?
 >
-> **O erro clássico:** marcar adversa sempre que a situação parece grave. A adversa exige evidência obtida e distorção generalizada; faltando evidência com efeitos generalizados é abstenção. Foi o erro de 27/09 (AMAZUL) e dos dois de 29/09.
+> 1 sim, e há DISTORÇÃO relevante
+> ├─ 2 não → RESSALVA
+> └─ 2 sim → ADVERSA
+>
+> 1 não: LIMITAÇÃO DE ALCANCE,
+> com possíveis efeitos relevantes
+> ├─ 2 não → RESSALVA
+> └─ 2 sim → ABSTENÇÃO
+> ```
+>
+> **Generalizado** = <mark style="background:#fff88f">não restrito a itens específicos</mark>, ou parcela substancial das demonstrações, ou divulgação fundamental para o entendimento (p. 22).
+>
+> *Exemplo ilustrativo (sem lastro):* o auditor não consegue confirmar os saldos a receber de empresas no exterior, que são só uma parte das demonstrações.
+> - Faltou evidência e o possível efeito é relevante, mas não generalizado → ressalva.
+> - Se a falta de evidência atingisse tudo → abstenção.
+> - Se tivesse evidência e achasse distorção em tudo → adversa.
+>
+> **O erro clássico:** marcar adversa sempre que a situação parece grave. <mark style="background:rgba(255,0,0,0.25)">A adversa exige evidência obtida</mark> e distorção generalizada; faltando evidência com efeitos generalizados é abstenção. Foi o erro de 27/09 (AMAZUL) e dos dois de 29/09.
 
 > [!tip]- Lupa: limitação imposta pela administração: a sequência dos itens 11 a 14
-> **A ideia em uma frase:** se a administração limita o alcance da auditoria, a norma manda tentar tirar a limitação antes de modificar a opinião, e prefere renunciar a abster-se.
+> **A ideia em uma frase:** se a administração limita o alcance da auditoria, a norma manda tentar tirar a limitação antes de modificar a opinião, e <mark style="background:#fff88f">prefere renunciar a abster-se</mark>.
 >
-> **Passo a passo:**
-> 1. Depois de aceitar o trabalho, o auditor percebe a limitação e pede que a administração a retire (item 11).
-> 2. Se a administração se recusa: comunica a governança (salvo se todos estão na administração) e vê se há procedimentos alternativos (item 12).
-> 3. Se mesmo assim falta evidência: efeitos relevantes, mas não generalizados → **ressalva** (13, a).
-> 4. Se os possíveis efeitos são relevantes e generalizados e a ressalva não comunicaria a gravidade → **renuncia**, quando praticável e possível (13, b, i); antes, comunica à governança as distorções identificadas (14).
-> 5. Se a renúncia antes do relatório não é viável ou possível → **abstém-se** (13, b, ii).
+> **Passo a passo:** o auditor percebe a limitação depois de aceitar o trabalho.
+>
+> ```text
+> pede que a administração a retire (11)
+>    │ recusou
+>    ▼
+> comunica a governança e vê se há
+> procedimentos alternativos (12)
+>    │ ainda falta evidência
+>    ▼
+> possíveis efeitos relevantes e...
+> ├─ não generalizados
+> │    └─ RESSALVA (13, a)
+> └─ generalizados
+>      ├─ renúncia praticável e possível
+>      │    └─ RENUNCIA (13, b, i)
+>      └─ renúncia antes do relatório
+>         não viável ou possível
+>           └─ ABSTÉM-SE (13, b, ii)
+> ```
+>
+> - A governança é comunicada, <span class="g-cond">salvo se todos estão na administração</span> (item 12).
+> - A renúncia supõe que a ressalva não comunicaria a gravidade. Antes de renunciar, o auditor comunica à governança as distorções identificadas (14).
 >
 > *Exemplo ilustrativo (sem lastro):* o auditor nomeado para uma entidade pública não consegue evidência; os possíveis efeitos são relevantes e generalizados; a lei o impede de renunciar antes do relatório: resta abster-se.
 >
-> **O erro clássico:** marcar adversa quando o enunciado diz que o auditor não conseguiu evidência e a renúncia é impossível; o caminho é a abstenção (item 13, b, ii). Foi o erro de 29/09 (#3976540 e #3395889).
+> **O erro clássico:** marcar adversa quando o enunciado diz que o auditor não conseguiu evidência e a renúncia é impossível; <mark style="background:rgba(255,0,0,0.25)">o caminho é a abstenção</mark> (item 13, b, ii). Foi o erro de 29/09 (#3976540 e #3395889).
 
 > [!quote]- Texto literal: NBC TA 705(R1), objetivo, tipos e conceito de generalizado (Resumo TEC) (pp. 20–21)
 > O objetivo do auditor é expressar claramente uma opinião modificada de forma apropriada sobre as demonstrações contábeis, que é necessária quando:
@@ -2199,17 +2650,31 @@ Quadro: parágrafo de ênfase × parágrafo de outros assuntos (NBC TA 706)
 - A **Demonstração do Valor Adicionado (DVA)** é obrigatória no Brasil pela legislação societária para companhias abertas, mas <mark style="background:rgba(255,0,0,0.25)">**não é obrigatória de acordo com as normas internacionais (IFRS)**</mark> (onde é tratada como informação suplementar). Por isso, o CTA 02 determina que a DVA seja tratada em <mark style="background:#fff88f">**parágrafo de Outros Assuntos**</mark> (após o parágrafo da opinião), e não na seção de Opinião.
 
 > [!tip]- Lupa: ênfase × outros assuntos: quem está nas demonstrações
-> **A ideia em uma frase:** o que separa os dois parágrafos é onde o assunto está: na ênfase, ele **já está** apresentado ou divulgado nas demonstrações; em outros assuntos, **não está**.
+> **A ideia em uma frase:** o que separa os dois parágrafos é onde o assunto está: na ênfase, ele <mark style="background:#fff88f">**já está** apresentado ou divulgado nas demonstrações</mark>; em outros assuntos, **não está**.
 >
 > **Passo a passo:**
-> 1. O assunto está divulgado nas demonstrações (nota explicativa)? Se sim, e é fundamental para o entendimento, é **ênfase**; o parágrafo remete à nota.
-> 2. O assunto não está nas demonstrações, mas importa para entender a auditoria, as responsabilidades do auditor ou o relatório? É **outros assuntos**.
-> 3. Confira se não é caso de modificar a opinião (aí a ênfase não serve: NBC TA 705) e se o assunto já não virou PAA.
-> 4. Título: a ênfase leva o termo "Ênfase"; o outro leva "Outros assuntos". A ênfase indica que a opinião não se modifica quanto ao assunto enfatizado.
+>
+> ```text
+> O assunto está divulgado nas
+> demonstrações (nota explicativa)?
+> ├─ sim, e é fundamental para o
+> │  entendimento
+> │    └─ ÊNFASE (remete à nota)
+> └─ não, mas importa para entender
+>    a auditoria, as responsabilidades
+>    do auditor ou o relatório
+>      └─ OUTROS ASSUNTOS
+> ```
+>
+> - **Antes de fechar:** confira se não é caso de modificar a opinião (aí a ênfase não serve: NBC TA 705) e se o assunto já não virou PAA.
+> - **Título:** a ênfase leva o termo "Ênfase"; o outro leva "Outros assuntos".
+> - A ênfase indica que <span class="g-cond">a opinião não se modifica</span> quanto ao assunto enfatizado.
 >
 > *Exemplo ilustrativo (sem lastro):* uma ação regulatória de resultado incerto, divulgada em nota explicativa e fundamental para entender as demonstrações, é assunto de ênfase; uma informação sobre o alcance da auditoria, que não está nas demonstrações, é assunto de outros assuntos.
 >
-> **O erro clássico:** usar a ênfase para "resolver" um problema que exige opinião modificada (o A7 diz que ela não substitui a modificada) e trocar o conceito (ênfase é o que **está** nas demonstrações). Foi o distrator "acrescentar uma ênfase" na questão #3976540 de 29/09.
+> **O erro clássico:**
+> - usar a ênfase para "resolver" um problema que exige opinião modificada (o A7 diz que <mark style="background:rgba(255,0,0,0.25)">ela não substitui a modificada</mark>). Foi o distrator "acrescentar uma ênfase" na questão #3976540 de 29/09;
+> - trocar o conceito (ênfase é o que **está** nas demonstrações).
 
 > [!quote]- Texto literal: NBC TA 706(R1), itens 7 a 12 (definições, ênfase, outros assuntos e governança) (pp. 37–40)
 > 7. Para fins das normas de auditoria, os termos a seguir possuem os significados a eles atribuídos: (a) Parágrafo de ênfase é o parágrafo incluído no relatório do auditor referente a um <span class="g-cond">assunto apropriadamente apresentado ou divulgado</span> nas demonstrações contábeis que, de acordo com o julgamento do auditor, é de tal importância que é fundamental para o entendimento pelos usuários das demonstrações contábeis. (b) Parágrafo de outros assuntos é o parágrafo incluído no relatório do auditor que se refere a um assunto <span class="g-cond">não apresentado ou não divulgado</span> nas demonstrações contábeis e que, de acordo com o julgamento do auditor, é relevante para os usuários entenderem a auditoria, as responsabilidades do auditor ou o seu relatório.
@@ -2363,14 +2828,55 @@ Em regra, <mark style="background:rgba(240, 200, 0, 0.2)">todas as contas são t
 - fatura de compra de matéria-prima não registrada, descoberta ao testar Fornecedores para sub: Fornecedores a pagar e Matéria-prima (Estoques, Ativo Circulante) <mark style="background:#fff88f">ficam **sub**</mark>.
 
 > [!tip]- Lupa: super × sub — de onde o teste parte
-> **A ideia em uma frase:** a palavra dá a direção do caminho. SUPER parte do maior (o saldo no razão) e desce até o documento; SUB parte do menor (o documento) e sobe até o razão.
-> **Passo a passo:** (1) veja se a conta é devedora (Ativo, Despesa) ou credora (Passivo, Receita); (2) devedora → teste principal é de superavaliação, razão → documento; credora → teste principal é de subavaliação, documento → razão; (3) o teste secundário é sempre o inverso. Exemplo do seu caderno: despesa ativada indevidamente no estoque faz o Ativo subir e a despesa sumir da DRE, então o lucro sobe. Efeito **super**, nunca sub (ver [[ERRO AUDITORIA]], 24/09).
-> **Leitura a partir do próprio Bizu** (confira antes de usar em prova): o caminho do SUB (documento → razão) é o mesmo do **rastreamento** (integridade), e o do SUPER (razão → documento) é o do **vouching** (existência), definidos logo abaixo.
+> **A ideia em uma frase:** <mark style="background:#fff88f">a palavra dá a direção do caminho</mark>. SUPER parte do maior e desce; SUB parte do menor e sobe.
+>
+> ```text
+>    RAZÃO (o maior: o saldo)
+>    │                   ▲
+>    │ SUPER         SUB │
+>    ▼                   │
+>    DOCUMENTO (o menor)
+>
+> Conta DEVEDORA (Ativo, Despesa)
+> └─ teste principal: SUPERavaliação
+> Conta CREDORA (Passivo, Receita)
+> └─ teste principal: SUBavaliação
+> ```
+>
+> O teste secundário é <mark style="background:rgba(255,0,0,0.25)">sempre o inverso</mark>.
+>
+> **Exemplo do seu caderno:** despesa ativada indevidamente no estoque faz o Ativo subir e a despesa sumir da DRE, então o lucro sobe. Efeito **super**, nunca sub (ver [[ERRO AUDITORIA]], 24/09).
+>
+> **Leitura a partir do próprio Bizu** (confira antes de usar em prova), com os termos definidos logo abaixo:
+> - o caminho do SUB (documento → razão) é o mesmo do **rastreamento** (integridade);
+> - o do SUPER (razão → documento) é o do **vouching** (existência).
+>
 > **Onde costuma escorregar:** inverter a direção (super partindo do documento) ou o grupo de contas (Passivo no teste de super). Foi o que aconteceu nas três questões seguidas de 24/09, em que o efeito saiu invertido.
 
 > [!tip]- Lupa: regra de ouro (Marcelo Cavalcanti Almeida) e teste principal × secundário
-> **Direção do teste:** **Superavaliação (*vouching*)** parte do **razão geral → registro final → registro intermediário → registro inicial → documento-suporte** (confere soma do registro inicial e compara parcela com o documento). **Subavaliação (rastreamento)** faz o caminho inverso: **documento → razão geral**.
-> **Principal × secundário:** pela prudência, o **teste principal** busca **superavaliação** em contas **devedoras** (ativo e despesa) e **subavaliação** em contas **credoras** (passivo e receita). Como toda operação tem contrapartida, o erro na conta testada revela o efeito na contrapartida (**teste secundário**) — ex.: notas de serviços provisionadas a maior superavaliam **tanto** despesa (principal) **quanto** passivo (secundário) (SEFAZ-MT 2023); compra a prazo não registrada subavalia passivo (principal) e estoque (secundário) (TCM-SP 2015).
+> **Direção do teste:** a **superavaliação (*vouching*)** desce do razão ao documento; a **subavaliação (rastreamento)** faz o <mark style="background:#fff88f">caminho inverso, **documento → razão geral**</mark>.
+>
+> ```text
+> SUPER (vouching)
+>   razão geral
+>     → registro final
+>       → registro intermediário
+>         → registro inicial
+>           → documento-suporte
+>
+> SUB (rastreamento)
+>   documento → razão geral
+> ```
+>
+> No vouching, confere-se a soma do registro inicial e compara-se a parcela com o documento.
+>
+> **Principal × secundário:** pela prudência, o **teste principal** busca:
+> - **superavaliação** em contas <mark style="background:rgba(255,0,0,0.25)">**devedoras** (ativo e despesa)</mark>;
+> - **subavaliação** em contas <mark style="background:rgba(255,0,0,0.25)">**credoras** (passivo e receita)</mark>.
+>
+> Como toda operação tem contrapartida, o erro na conta testada revela o efeito na contrapartida (**teste secundário**). Exemplos:
+> - notas de serviços provisionadas a maior superavaliam **tanto** despesa (principal) **quanto** passivo (secundário) (SEFAZ-MT 2023);
+> - compra a prazo não registrada subavalia passivo (principal) e estoque (secundário) (TCM-SP 2015).
 
 > [!example]- Prova anterior: FGV 2023 · RFB (Gerais) · Q56 (gab. B · oficial)
 > **Trecho usado:** "Testes secundários (dependem de todo o contexto; são o inverso dos principais)"
@@ -2379,7 +2885,11 @@ Em regra, <mark style="background:rgba(240, 200, 0, 0.2)">todas as contas são t
 
 > [!tip]- Lupa de prova: Testes principal e secundário: despesa
 > **O padrão:** a FGV cobrou por conceito (padrão de 1 prova FGV, não confirmado); o heading já tinha caído em 2 prova(s) de outras bancas e tem 1 entrada(s) suas no caderno de erros.
-> **A armadilha:** Para despesa, o teste principal é de superavaliação; o secundário, de subavaliação do ativo que deixou de ser registrado. As demais invertem principal e secundário ou a direção.
+>
+> **A armadilha:** as demais alternativas invertem principal e secundário ou a direção. Para despesa:
+> - o teste principal é de <mark style="background:#fff88f">superavaliação</mark>;
+> - o secundário é de <mark style="background:rgba(255,0,0,0.25)">subavaliação do ativo</mark> que deixou de ser registrado.
+>
 > **Como resolver:** volte ao trecho da nota: "Testes secundários (dependem de todo o contexto; são o inverso dos principais)".
 
 > [!example]- Prova anterior: FGV 2021 · SEFAZ-ES (Específicos) · Q57 (gab. A · oficial)
@@ -2435,9 +2945,34 @@ O PDF segue Crepaldi: cada conta recebe o teste cabível, e as do **Ativo** entr
 > - Permanente: o PDF diz "será pago o valor das contas do permanente", sem sentido contábil (provável erro de transcrição). O quadro guarda só a parte que se entende.
 
 > [!tip]- Lupa: que teste vai com qual conta
-> **A ideia em uma frase:** cada teste responde a uma pergunta diferente sobre a conta, e a banca costuma trocar o nome do teste por outro; o nome já dá a pergunta.
-> **Passo a passo:** contagem física: o numerário existe no caixa? Liquidação subsequente: o que estava em aberto foi quitado depois do balanço, na data prevista? Pró-rata: o rendimento foi apropriado no próprio mês? Cálculo global: o saldo bate com a base × taxa? Cut-off: o fato foi registrado no período certo? Exemplo do PDF (Impostos): pega-se o saldo da conta ou a receita a tributar, aplica-se a alíquota e verifica-se se foi provisionado ou pago conforme a lei. Exemplo ilustrativo (sem lastro): receita tributável de R$ 200.000 × alíquota de 5% = R$ 10.000; se o passivo mostra R$ 6.000, a conta está subavaliada.
-> **O erro clássico:** trocar os pares (contagem física em Clientes, liquidação subsequente em Caixa) ou aplicar teste de superavaliação a conta do Passivo. No PDF o Ativo é super e o Passivo é sub.
+> **A ideia em uma frase:** cada teste responde a uma pergunta diferente sobre a conta, e a banca costuma trocar o nome do teste por outro; <mark style="background:#fff88f">o nome já dá a pergunta</mark>.
+>
+> **Passo a passo:**
+>
+> | Teste | Pergunta que ele responde |
+> | --- | --- |
+> | **Contagem física** | o numerário existe no caixa? |
+> | **Liquidação subsequente** | o que estava em aberto foi quitado depois do balanço, na data prevista? |
+> | **Pró-rata** | o rendimento foi apropriado no próprio mês? |
+> | **Cálculo global** | o saldo bate com a base × taxa? |
+> | **Cut-off** | o fato foi registrado no período certo? |
+>
+> **Exemplo do PDF (Impostos):** pega-se o saldo da conta ou a receita a tributar, aplica-se a alíquota e verifica-se se foi provisionado ou pago conforme a lei.
+>
+> **Exemplo ilustrativo (sem lastro):**
+>
+> ```text
+> receita tributável      R$ 200.000
+> × alíquota                      5%
+> ──────────────────────────────────
+> imposto                 R$  10.000
+> passivo mostra          R$   6.000
+> → conta SUBAVALIADA
+> ```
+>
+> **O erro clássico:**
+> - trocar os pares (contagem física em Clientes, liquidação subsequente em Caixa);
+> - aplicar teste de superavaliação a conta do Passivo. No PDF <mark style="background:rgba(255,0,0,0.25)">o Ativo é super e o Passivo é sub</mark>.
 
 > [!info]- Ponte
 > - [[P1 - Auditoria#Testes de superavaliação e subavaliação]]: a regra de direção (razão → documento, documento → razão) de que esses testes dependem.
@@ -2565,9 +3100,42 @@ O PDF resume: um é contabilizado, mas não existe; o outro existe, mas não é 
 > Considera-se receita omitida o valor resultante da multiplicação das diferenças de quantidades de produtos ou de matérias-primas e produtos intermediários pelos respectivos <mark>preços médios de venda ou de compra</mark>, conforme o caso, em cada período de apuração abrangido pelo levantamento. O critério de apuração de receita omitida aplica-se, <span class="g-cond">também, às empresas comerciais</span>, relativamente às mercadorias adquiridas para revenda.
 
 > [!tip]- Lupa: levantamento quantitativo, lado A × lado B
-> **A ideia em uma frase:** conferir se tudo o que a empresa tinha ou produziu foi vendido ou ainda está no estoque; a sobra ou a falta indica receita ou compra fora dos livros.
-> **Passo a passo:** (1) some o lado A (o que havia e entrou no processo); (2) some o lado B (o que saiu vendido e o que sobrou); (3) A maior que B: o que "sumiu" foi vendido sem nota; A menor que B: há mais saída do que entrada, então houve compra paga com ingresso não escriturado; (4) multiplique a diferença de quantidade pelo preço médio. Exemplo ilustrativo (sem lastro): lado A = 1.000 unidades e lado B = 900 unidades dão diferença positiva de 100; com preço médio de R$ 50, a receita omitida presumida é de R$ 5.000.
-> **O erro clássico:** inverter o sinal (positiva = venda omitida; negativa = compra omitida) ou achar que a diferença já é a receita, esquecendo de multiplicar pelo preço médio. O PDF diz "de venda ou de compra, conforme o caso" sem amarrar cada preço a cada sinal; a associação venda-positiva e compra-negativa é leitura, não está escrita.
+> **A ideia em uma frase:** conferir se tudo o que a empresa tinha ou produziu foi vendido ou ainda está no estoque; <mark style="background:#fff88f">a sobra ou a falta indica receita ou compra fora dos livros</mark>.
+>
+> **Passo a passo:**
+>
+> ```text
+> LADO A               LADO B
+> o que havia e        o que saiu vendido
+> entrou no processo   e o que sobrou
+>
+> A maior que B
+> └─ o que "sumiu" foi vendido sem nota
+> A menor que B
+> └─ mais saída do que entrada: compra
+>    paga com ingresso não escriturado
+>
+> diferença × preço médio
+> ```
+>
+> **Exemplo ilustrativo (sem lastro):**
+>
+> ```text
+> lado A              1.000 unidades
+> − lado B              900 unidades
+> ──────────────────────────────────
+> diferença positiva    100 unidades
+> × preço médio             R$    50
+> ──────────────────────────────────
+> receita omitida
+> presumida                 R$ 5.000
+> ```
+>
+> **O erro clássico:**
+> - inverter o sinal (<mark style="background:rgba(255,0,0,0.25)">positiva = venda omitida; negativa = compra omitida</mark>);
+> - achar que a diferença já é a receita, esquecendo de multiplicar pelo preço médio.
+>
+> O PDF diz "de venda ou de compra, conforme o caso" sem amarrar cada preço a cada sinal; a associação venda-positiva e compra-negativa é leitura, não está escrita.
 
 **Depósitos bancários sem origem comprovada.** São presunção legal de omissão de receita os valores creditados em conta de depósito ou de investimento da pessoa jurídica cuja origem ela, **regularmente intimada**, não comprova com documentação hábil e idônea *(pp. 6–7)*. A regra não prejudica o sigilo bancário e serve para caracterizar e quantificar o ilícito a partir de informações obtidas de forma legítima, com ampla defesa do contribuinte.
 
@@ -2584,14 +3152,20 @@ O PDF resume: um é contabilizado, mas não existe; o outro existe, mas não é 
 > O "171" antes de "margem" é ruído do PDF, transcrito como veio.
 
 > [!tip]- Lupa: oculto × fictício
-> **A ideia em uma frase:** "oculto" e "fictício" se separam por duas perguntas, *está registrado?* e *existe?*, e valem igual para Ativo e Passivo.
+> **A ideia em uma frase:** "oculto" e "fictício" se separam por duas perguntas, <mark style="background:#fff88f">*está registrado?* e *existe?*</mark>, e valem igual para Ativo e Passivo.
+>
 > **Quadro:**
+>
 > | | Registrado? | Existe? |
 > | --- | --- | --- |
 > | **Oculto** (Ativo ou Passivo) | não | sim |
 > | **Fictício** (Ativo ou Passivo) | sim | não |
 >
-> **Onde costuma escorregar:** trocar as definições ("ativo fictício é o que existe e não foi registrado") ou achar que o termo vale só para um lado do balanço. Vale para os dois. O Bizu cita o saldo credor de caixa como possível origem tanto do ativo oculto quanto do passivo fictício.
+> **Onde costuma escorregar:**
+> - trocar as definições ("ativo fictício é o que <mark style="background:rgba(255,0,0,0.25)">existe e não foi registrado</mark>");
+> - achar que o termo vale só para um lado do balanço. Vale para os dois.
+>
+> O Bizu cita o saldo credor de caixa como possível origem tanto do ativo oculto quanto do passivo fictício.
 
 > [!example]- Prova anterior: FGV 2023 · RFB (Gerais) · Q58 (gab. C · oficial)
 > **Trecho usado:** "Passivos ocultos ou fictícios"
@@ -2600,7 +3174,11 @@ O PDF resume: um é contabilizado, mas não existe; o outro existe, mas não é 
 
 > [!tip]- Lupa de prova: Passivo fictício e omissão de receitas
 > **O padrão:** a FGV cobrou por conceito (padrão de 1 prova FGV, não confirmado); o heading já tinha caído em 1 prova(s) de outras bancas e tem 4 entrada(s) suas no caderno de erros.
-> **A armadilha:** Comparar o saldo de fornecedores com as <mark style="background:rgba(255,0,0,0.25)">duplicatas em aberto</mark> revela as já pagas que continuam no passivo. As demais são procedimentos genéricos que não miram o artifício.
+>
+> **A armadilha:**
+> - Comparar o saldo de fornecedores com as <mark style="background:rgba(255,0,0,0.25)">duplicatas em aberto</mark> revela as já pagas que continuam no passivo.
+> - As demais são procedimentos genéricos que não miram o artifício.
+>
 > **Como resolver:** volte ao trecho da nota: "Passivos ocultos ou fictícios".
 
 > [!example]- Cobrado pela FGV (3 questões novas — PDF Aud. 18; RFB 2023 Q58 já está acima)
@@ -2671,9 +3249,35 @@ O PDF resume: um é contabilizado, mas não existe; o outro existe, mas não é 
 > **Lastro:** PDF p. 15 · [[FGV 2021 - SEFAZ-ES - AFRE (Específicos)#Q55]]
 
 > [!tip]- Lupa: as 5 situações do estoque
-> **A ideia:** o auditor sempre busca **existência e condições**; o que muda é o caminho até a evidência.
-> **Passo a passo:** relevante → acompanha a contagem e testa os registros finais → contagem em outra data → testa as **variações** entre as datas → faltou por **imprevisto** → conta em data alternativa e testa o intervalo → **impraticável** → procedimento alternativo; não deu → opinião modificada → com **terceiros** e relevante → confirma e/ou inspeciona.
-> **Erro clássico:** ressalva por ausência na contagem (é data alternativa); abstenção ou modificação **antes** de tentar o procedimento alternativo; "inconveniência" como impraticável; inspeção provando **propriedade**; exigir evidência de estoque com terceiros **irrelevante**; contagem em outra data "vedada".
+> **A ideia:** o auditor sempre busca <mark style="background:#fff88f">**existência e condições**</mark>; o que muda é o caminho até a evidência.
+>
+> **Passo a passo:**
+>
+> ```text
+> Qual é a situação do estoque?
+> ├─ relevante
+> │    └─ acompanha a contagem e testa
+> │       os registros finais
+> ├─ contagem em outra data
+> │    └─ testa as VARIAÇÕES entre
+> │       as datas
+> ├─ faltou por IMPREVISTO
+> │    └─ conta em data alternativa e
+> │       testa o intervalo
+> ├─ IMPRATICÁVEL
+> │    └─ procedimento alternativo
+> │         └─ não deu → opinião modificada
+> └─ com TERCEIROS e relevante
+>      └─ confirma e/ou inspeciona
+> ```
+>
+> **Erro clássico:**
+> - ressalva por ausência na contagem (<mark style="background:rgba(255,0,0,0.25)">é data alternativa</mark>);
+> - abstenção ou modificação **antes** de tentar o procedimento alternativo;
+> - "inconveniência" como impraticável;
+> - inspeção provando **propriedade**;
+> - exigir evidência de estoque com terceiros **irrelevante**;
+> - contagem em outra data "vedada".
 
 > [!example]- Cobrado em prova (questões do PDF Aud. 19)
 > **FGV:**
@@ -2816,9 +3420,18 @@ Em todas as contas o PDF repete dois objetivos: **princípios de contabilidade a
 > A Lei das S.A. determina a classificação como realizável a longo prazo para os direitos <mark>após o término do exercício seguinte</mark>, assim como os derivados de vendas, adiantamentos ou empréstimos a sociedades coligadas ou controladas, diretores, acionistas ou participantes no lucro da companhia, que <span class="g-cond">não constituírem negócios usuais</span> na exploração do objeto da companhia.
 
 > [!tip]- Lupa: o que muda de uma conta para outra
-> **A ideia em uma frase:** todas as contas dividem o mesmo esqueleto (princípios contábeis uniformes, classificação e notas explicativas); a pergunta que muda é a específica de cada uma.
-> **Passo a passo:** (1) identifique a conta que o enunciado trata; (2) olhe na coluna do meio do quadro o objetivo dela; (3) descarte a alternativa que traz o objetivo de outra conta. Exemplo ilustrativo (sem lastro): o item fala em "ações adequadamente autorizadas e emitidas": é patrimônio líquido; se falasse em "existência física e permanência em uso", seria imobilizado.
-> **Onde costuma escorregar:** transplantar o objetivo de uma conta para outra. No rol do PDF, "existência" aparece em disponibilidades, contas a receber, estoques, investimentos e imobilizado; despesas antecipadas, passivos e patrimônio líquido têm objetivos próprios (gasto efetivo para o período seguinte, titularidade e garantias, autorização e emissão das ações).
+> **A ideia em uma frase:** todas as contas dividem o mesmo esqueleto (princípios contábeis uniformes, classificação e notas explicativas); <mark style="background:#fff88f">a pergunta que muda é a específica de cada uma</mark>.
+>
+> **Passo a passo:**
+> 1. Identifique a conta que o enunciado trata.
+> 2. Olhe na coluna do meio do quadro o objetivo dela.
+> 3. Descarte a alternativa que traz o objetivo de outra conta.
+>
+> **Exemplo ilustrativo (sem lastro):** o item fala em "ações adequadamente autorizadas e emitidas": é patrimônio líquido; se falasse em "existência física e permanência em uso", seria imobilizado.
+>
+> **Onde costuma escorregar:** transplantar o objetivo de uma conta para outra. No rol do PDF:
+> - **"existência"** aparece em disponibilidades, contas a receber, estoques, investimentos e imobilizado;
+> - <mark style="background:rgba(255,0,0,0.25)">despesas antecipadas, passivos e patrimônio líquido</mark> têm objetivos próprios (gasto efetivo para o período seguinte, titularidade e garantias, autorização e emissão das ações).
 
 > [!info]- Ponte
 > - [[P1 - Auditoria#Auditoria do imobilizado]] e [[P1 - Auditoria#Auditoria em investimentos]]: as duas contas do ativo que a nota já tinha, no mesmo formato de objetivos e procedimentos.
@@ -2902,8 +3515,16 @@ Em todas as contas o PDF repete dois objetivos: **princípios de contabilidade a
 > Art. 11. O servidor público que utilizar ou viabilizar a utilização de qualquer informação obtida em decorrência da quebra de sigilo de que trata esta Lei Complementar <mark>responde pessoal e diretamente</mark> pelos danos decorrentes, <span class="g-cond">sem prejuízo da responsabilidade objetiva da entidade pública</span>, quando comprovado que o servidor agiu de acordo com orientação oficial.
 
 > [!tip]- Lupa: requisitos do art. 6º (LC 105) e o maior saldo credor na recomposição
-> **Na recomposição do caixa:** nunca some os saldos credores de dias diferentes — o valor mínimo da receita omitida é o **maior saldo credor isolado** apurado no período. Nos suprimentos de caixa, o contribuinte precisa provar **duas coisas juntas**: **efetividade da entrega** + **origem dos recursos**.
-> **Na LC 105/2001:** diferencie **art. 5º** (informes globais mensais periódicos à RFB, **sem** origem nem natureza dos gastos) do **art. 6º** (exame de extratos/documentos pelo Fisco dos 4 entes, exigindo **processo administrativo instaurado ou procedimento fiscal em curso** + **indispensabilidade**).
+> **Na recomposição do caixa:** nunca some os saldos credores de dias diferentes. O valor mínimo da receita omitida é o <mark style="background:#fff88f">**maior saldo credor isolado**</mark> apurado no período.
+>
+> **Nos suprimentos de caixa:** o contribuinte precisa provar **duas coisas juntas**, a **efetividade da entrega** + a **origem dos recursos**.
+>
+> **Na LC 105/2001:** diferencie os dois artigos.
+>
+> | | Art. 5º | Art. 6º |
+> | --- | --- | --- |
+> | **O que é** | informes globais mensais periódicos à RFB | exame de extratos/documentos pelo Fisco dos 4 entes |
+> | **Limite ou requisito** | <mark style="background:rgba(255,0,0,0.25)">**sem** origem nem natureza dos gastos</mark> | <span class="g-cond">**processo administrativo instaurado ou procedimento fiscal em curso** + **indispensabilidade**</span> |
 
 - **Baixa fictícia de títulos não recebidos (`[externa]` — auditoria fiscal / `NBC TA 505`; item `2.2.5` do programa RFB):** ocorre quando a entidade registra a baixa de duplicatas/contas a receber (`D: Caixa/Bancos · C: Clientes`) <mark style="background:#fff88f">**sem ingresso efetivo de numerário**</mark>, ou baixa como perda sem respaldo documental. A fraude serve para **mascarar inadimplência** ou **injetar origem falsa no disponível** para evitar saldo credor ("estouro de caixa") e encobrir vendas omitidas.
   - **Procedimentos de detecção:** <mark>confirmação externa (circularização — `NBC TA 505`)</mark> junto aos clientes para checar se o título foi efetivamente quitado; **cotejamento** do Razão de Clientes com extratos bancários, NF-e/SPED e avisos de cobrança; verificação de trânsito de cheques próprios para simular liquidação. Constatada a fraude, aplica-se lançamento de ofício por **omissão de receitas**.
@@ -2912,9 +3533,27 @@ Em todas as contas o PDF repete dois objetivos: **princípios de contabilidade a
   - **Em contrapartida à liquidação de obrigações (`2.7.2`):** a PJ <mark style="background:#fff88f">quita dívidas particulares do sócio</mark> ou realiza compensações mútuas favorecidas registrando a saída como despesa operacional ou baixa de obrigação fictícia → o auditor rastreia a titularidade real do passivo liquidado e exige comprovação de interesse da empresa e condições comutativas.
 
 > [!tip]- Lupa: Baixa fictícia × Passivo fictício × Estouro de caixa
-> - **A ideia:** quando a empresa vende sem nota ("caixa dois") e usa o dinheiro para pagar despesas contabilizadas, o caixa contábil fica **credor (estouro de caixa)**. Para esconder o estouro, o fraudador cria entradas falsas de caixa: ou inventa um **passivo fictício** (empréstimo de sócio/fornecedor inexistente), ou faz uma **baixa fictícia de título** (finge que um cliente pagou duplicata ainda em aberto).
-> - **Como o auditor pega:** no passivo fictício, pede prova da efetiva entrega do recurso e circulariza fornecedores; na baixa fictícia, **circulariza clientes (`NBC TA 505`)** e cruza o Razão com o **extrato bancário** (não há crédito bancário correspondente à baixa).
-> - **O erro clássico:** achar que baixa fictícia afeta só o Balanço (Ativo) — na auditoria fiscal, ela é indício direto de **omissão de receitas** por encobrir a falta de caixa.
+> **A ideia:** quando a empresa vende sem nota ("caixa dois") e usa o dinheiro para pagar despesas contabilizadas, o caixa contábil fica **credor (estouro de caixa)**. Para esconder o estouro, o fraudador <mark style="background:#fff88f">cria entradas falsas de caixa</mark>.
+>
+> ```text
+> venda sem nota paga despesa contabilizada
+>         ▼
+> ESTOURO DE CAIXA (caixa credor)
+>         ▼
+> entrada falsa para esconder
+> ├─ PASSIVO FICTÍCIO
+> │    empréstimo de sócio/fornecedor
+> │    inexistente
+> └─ BAIXA FICTÍCIA DE TÍTULO
+>      finge que um cliente pagou
+>      duplicata ainda em aberto
+> ```
+>
+> **Como o auditor pega:**
+> - **Passivo fictício:** pede prova da efetiva entrega do recurso e circulariza fornecedores.
+> - **Baixa fictícia:** **circulariza clientes (`NBC TA 505`)** e cruza o Razão com o **extrato bancário** (não há crédito bancário correspondente à baixa).
+>
+> **O erro clássico:** achar que baixa fictícia afeta só o Balanço (Ativo). Na auditoria fiscal, ela é <mark style="background:rgba(255,0,0,0.25)">indício direto de **omissão de receitas**</mark> por encobrir a falta de caixa.
 
 > [!example]- Cobrado pela FGV — Recomposição de Caixa (1 questão nova — PDF Aud. 22; TCM-RJ 2008 já está em `Presunção de omissão de receitas`)
 > - **FGV · TCM-PA 2008** → causa do **"estouro de caixa"** (saldo credor da conta caixa): **prestação de serviços à vista (com entrada de recursos) não contabilizada** (entrada de mercadorias sem nota é *consequência*, não causa do saldo credor) (gab. A) (p. 20–21).
@@ -2970,9 +3609,29 @@ Em todas as contas o PDF repete dois objetivos: **princípios de contabilidade a
 > (e) ter relação de negócios significativa com qualquer pessoa mencionada em (c).
 
 > [!tip]- Lupa: quem é parte relacionada
-> **A ideia:** o fio é o **poder** de uma parte sobre a outra (controle ou influência significativa) ou um **dono em comum**; sem isso, não há parte relacionada.
-> **Passo a passo:** a estrutura de relatório define? use a dela → não define? procure controle ou influência significativa (nos dois sentidos) → procure controle comum (controlador, parentes próximos, administração-chave) → ente estatal em comum? só conta com transação ou recurso **significativo**.
-> **Erro clássico:** incluir acionista minoritário **sem** influência, fornecedor qualquer ou participação sem controle nem influência; dizer que "apenas controladas e coligadas" são partes relacionadas; tratar toda entidade do mesmo governo como parte relacionada.
+> **A ideia:** o fio é o <mark style="background:#fff88f">**poder** de uma parte sobre a outra</mark> (controle ou influência significativa) ou um **dono em comum**; sem isso, não há parte relacionada.
+>
+> **Passo a passo:**
+>
+> ```text
+> A estrutura de relatório define?
+> ├─ sim → use a dela
+> └─ não → procure:
+>      ├─ controle ou influência
+>      │  significativa (nos dois
+>      │  sentidos)
+>      └─ controle comum (controlador,
+>         parentes próximos,
+>         administração-chave)
+>           └─ ente estatal em comum?
+>              só conta com transação ou
+>              recurso SIGNIFICATIVO
+> ```
+>
+> **Erro clássico:**
+> - incluir acionista minoritário <span class="g-cond">**sem** influência</span>, fornecedor qualquer ou participação sem controle nem influência;
+> - dizer que <mark style="background:rgba(255,0,0,0.25)">"apenas controladas e coligadas"</mark> são partes relacionadas;
+> - tratar toda entidade do mesmo governo como parte relacionada.
 
 ### Procedimentos e conclusão do auditor (NBC TA 550)
 - [ ] status [dom:: 0] [peso:: 2]
@@ -3111,15 +3770,35 @@ A NBC TA 560(R1) trata da responsabilidade do auditor independente em relação 
 > A17. Caso a administração tenha divulgado as demonstrações contábeis <span class="g-cond">apesar da notificação</span> do auditor independente para não divulgar as demonstrações contábeis para terceiros, o auditor deve avaliar a adoção de medidas a serem tomadas em função de seus direitos e das suas obrigações legais. Consequentemente, o auditor independente pode considerar apropriado <mark>buscar assessoria legal</mark>.
 
 > [!tip]- Lupa: dupla data e os dois caminhos entre o relatório e a divulgação
-> **A ideia em uma frase:** a data do relatório diz até quando o auditor trabalhou; quando só uma nota é alterada depois, a dupla data mantém a data original e acrescenta uma segunda, restrita àquela alteração, para o leitor saber até onde foi o trabalho novo.
+> **A ideia em uma frase:** a data do relatório diz até quando o auditor trabalhou. Quando só uma nota é alterada depois, <mark style="background:#fff88f">a dupla data mantém a data original e acrescenta uma segunda</mark>, restrita àquela alteração, para o leitor saber até onde foi o trabalho novo.
 >
-> **Passo a passo:**
-> 1. O auditor toma conhecimento, depois da data do relatório, de um fato que poderia ter mudado o relatório (item 10). Ele discute, determina e indaga; **não** sai refazendo toda a auditoria.
-> 2. **A administração altera as demonstrações?** Se **sim**: o auditor aplica procedimentos para a alteração e emite novo relatório, com procedimentos estendidos até a data dele e data não anterior à aprovação (item 11), ou, na hipótese do item 12, altera o relatório com dupla data.
-> 3. Se **não** altera e o auditor entende que deveria: relatório ainda não entregue → modifica a opinião (NBC TA 705); já entregue → notifica para não divulgarem e, se divulgarem, age para evitar o uso por terceiros (item 13).
-> 4. *Exemplo ilustrativo (sem lastro):* relatório datado de 9 de março; em 15 de março a administração altera só a Nota 12 e o auditor limita os procedimentos a ela. O relatório passa a ter a forma que o A13 indica: "9 de março, exceto para a Nota 12, que é de 15 de março".
+> **Passo a passo:** depois da data do relatório, o auditor toma conhecimento de um fato que poderia ter mudado o relatório (item 10). Ele discute, determina e indaga; **não** sai refazendo toda a auditoria.
 >
-> **O erro clássico:** (i) achar que, se a administração altera, o auditor fica **dispensado** de procedimentos (a questão do `ERRO AUDITORIA` dava isso como errado: ele aplica os procedimentos necessários); (ii) substituir a data original pela nova na dupla data (a original **permanece**); (iii) confundir "não tem obrigação de executar procedimentos" com "não precisa fazer nada" (item 10: discutir, determinar e indagar continuam).
+> ```text
+> A administração altera as demonstrações?
+> ├─ sim → procedimentos p/ a alteração
+> │    ├─ novo relatório (item 11)
+> │    └─ ou, na hipótese do item 12,
+> │       relatório com DUPLA DATA
+> └─ não, e o auditor entende que deveria
+>    (item 13)
+>      ├─ relatório não entregue
+>      │    └─ modifica a opinião
+>      │       (NBC TA 705)
+>      └─ já entregue
+>           └─ notifica para não divulgarem
+>                └─ se divulgarem, age para
+>                   evitar o uso por terceiros
+> ```
+>
+> **No novo relatório (item 11):** procedimentos estendidos até a data dele e <span class="g-prazo">data não anterior à aprovação</span>.
+>
+> *Exemplo ilustrativo (sem lastro):* relatório datado de 9 de março; em 15 de março a administração altera só a Nota 12 e o auditor limita os procedimentos a ela. O relatório passa a ter a forma que o A13 indica: "9 de março, exceto para a Nota 12, que é de 15 de março".
+>
+> **O erro clássico:**
+> - achar que, se a administração altera, o auditor fica **dispensado** de procedimentos (a questão do `ERRO AUDITORIA` dava isso como errado: ele aplica os procedimentos necessários);
+> - substituir a data original pela nova na dupla data (<mark style="background:rgba(255,0,0,0.25)">a original **permanece**</mark>);
+> - confundir "não tem obrigação de executar procedimentos" com "não precisa fazer nada" (item 10: discutir, determinar e indagar continuam).
 
 > [!info]- Ponte
 > - [[P1 - Auditoria#- Opinião do Auditor Independente/Relatórios e Pareceres de Auditoria;]]: a NBC TA 705 (linha 507) é a norma do relatório "modificado" a que o item 13(a) manda recorrer; o parágrafo de ênfase (NBC TA 706, linha 642) aparece de novo no item 16, adiante.
@@ -3149,15 +3828,36 @@ A NBC TA 560(R1) trata da responsabilidade do auditor independente em relação 
 > A20. Caso o auditor independente acredite que a administração, ou os responsáveis pela governança, <span class="g-cond">não tomaram as medidas necessárias</span> para evitar o <mark>uso indevido do relatório</mark> do auditor independente sobre as demonstrações contábeis divulgadas anteriormente pela entidade apesar da notificação prévia do auditor independente de que ele tomará medidas para tentar evitar esse uso indevido, o auditor deve avaliar a adoção de medidas a serem tomadas em função de seus direitos e das suas obrigações legais. Consequentemente, o auditor independente pode considerar apropriado buscar assessoria legal.
 
 > [!tip]- Lupa: as três janelas e o que o auditor faz em cada uma
-> **A ideia em uma frase:** a banca descreve um caso concreto e pergunta a atitude do auditor; a resposta depende só de **quando** o fato surgiu em relação a duas datas, a do relatório e a de divulgação.
+> **A ideia em uma frase:** a banca descreve um caso concreto e pergunta a atitude do auditor; a resposta depende só de <mark style="background:#fff88f">**quando** o fato surgiu</mark> em relação a duas datas, a do relatório e a de divulgação.
 >
-> | Janela | Procedimentos | Se o fato mudaria o relatório | Se a administração altera | Se não altera |
-> | --- | --- | --- | --- | --- |
-> | Entre a data das demonstrações e a data do relatório | **Deve** executar (itens 6 e 7) e pedir **representação formal** (item 9) | Eventos que exigem ajuste ou divulgação: verificar se estão refletidos (item 8) | n/a (o relatório ainda não saiu) | n/a |
-> | Entre o relatório e a divulgação | **Sem obrigação** (item 10) | Discutir, determinar, indagar (item 10) | Procedimentos + novo relatório (data não anterior à aprovação) ou dupla data (itens 11 e 12) | Relatório não entregue: modifica (NBC TA 705). Já entregue: notifica para não divulgarem (item 13) |
-> | Após a divulgação | **Sem obrigação** (item 14) | Discutir, determinar, indagar (item 14) | Procedimentos, revisar a comunicação aos destinatários, novo relatório datado depois da aprovação, **Parágrafo de Ênfase** (itens 15 e 16) | Notificar que procurará evitar o uso e, se nada for feito, tomar medidas (item 17) |
+> ```text
+> data das demonstrações
+> │  procedimentos: DEVE executar
+> ▼
+> data do relatório
+> │  procedimentos: sem obrigação
+> ▼
+> divulgação
+> │  procedimentos: sem obrigação
+> ▼
+> ```
 >
-> **O erro clássico:** (i) dar como definição de evento subsequente "o que ocorre após o encerramento **e a publicação**" (o item do `ERRO AUDITORIA` dado como errado): a definição vai da data das demonstrações até a data do relatório **e** inclui fatos que chegam ao conhecimento do auditor depois dela; (ii) trocar as janelas: a obrigação de executar procedimentos existe **só até a data do relatório**; (iii) esquecer que, depois da divulgação, o novo relatório também leva **Parágrafo de Ênfase** (item 16).
+> **Entre a data das demonstrações e a data do relatório:**
+> - **Deve** executar procedimentos (itens 6 e 7) e pedir **representação formal** (item 9).
+> - Eventos que exigem ajuste ou divulgação: verificar se estão refletidos (item 8). O relatório ainda não saiu.
+>
+> **Entre o relatório e a divulgação:** sem obrigação de executar (item 10). Se o fato mudaria o relatório: discutir, determinar, indagar (item 10).
+> - A administração altera: procedimentos + novo relatório (data não anterior à aprovação) ou dupla data (itens 11 e 12).
+> - Não altera: relatório não entregue, modifica (NBC TA 705); já entregue, notifica para não divulgarem (item 13).
+>
+> **Após a divulgação:** sem obrigação de executar (item 14). Se o fato mudaria o relatório: discutir, determinar, indagar (item 14).
+> - A administração altera: procedimentos, revisar a comunicação aos destinatários, novo relatório datado depois da aprovação, **Parágrafo de Ênfase** (itens 15 e 16).
+> - Não altera: notificar que procurará evitar o uso e, se nada for feito, tomar medidas (item 17).
+>
+> **O erro clássico:**
+> - dar como definição de evento subsequente "o que ocorre após o encerramento **e a publicação**" (o item do `ERRO AUDITORIA` dado como errado): a definição vai da data das demonstrações até a data do relatório **e** inclui fatos que chegam ao conhecimento do auditor depois dela;
+> - trocar as janelas: a obrigação de executar procedimentos existe <mark style="background:rgba(255,0,0,0.25)">**só até a data do relatório**</mark>;
+> - esquecer que, depois da divulgação, o novo relatório também leva <span class="g-cond">**Parágrafo de Ênfase**</span> (item 16).
 
 > [!info]- Ponte
 > - [[ERRO AUDITORIA]]: o item do bloco CEBRASPE sobre a definição de evento subsequente (marcado errado).
@@ -3247,19 +3947,32 @@ A NBC TA 560(R1) trata da responsabilidade do auditor independente em relação 
 > [!tip]- Lupa: mapa visual (livros × notas)
 > ![[SPED - mapa visual (Gemini).jpg|600]]
 >
-> - **Livros = a empresa CONTA** (escritura): ECD, ECF, EFD-ICMS/IPI, EFD-Contribuições, EFD-Reinf.
+> - **Livros = <mark style="background:#fff88f">a empresa CONTA</mark>** (escritura): ECD, ECF, EFD-ICMS/IPI, EFD-Contribuições, EFD-Reinf.
 > - **Notas = a empresa EMITE**: NF-e (55), NFC-e (65), CT-e, MDF-e.
 > - ⚠️ A imagem escreve "NFC-e modelo" sem o número; o **modelo 65** está na tabela acima, e a NF-e é a **55**.
-> - **NFS-e** (nota de serviço, imposto municipal) não é módulo do SPED e não está no mapa; não confundir.
+> - **NFS-e** (nota de serviço, imposto municipal) <mark style="background:rgba(255,0,0,0.25)">não é módulo do SPED</mark> e não está no mapa; não confundir.
 > - Fonte: imagem gerada no Gemini como mnemônico, sem lastro próprio. Os fatos foram conferidos contra as tabelas acima e o Decreto 6.022/2007.
 
 > [!question]- Lupa: SPED × Ajuste SINIEF × Guia Prático — são sistemas diferentes?
-> **Não: é um sistema só, em camadas.**
-> 1. **Decreto 6.022/2007** cria o **SPED**: a infraestrutura comum (recepção, validação, armazenamento e autenticação). Não manda escriturar nada em particular.
-> 2. **Ajuste SINIEF 02/2009** institui e regula a **EFD-ICMS/IPI**, um módulo dentro do SPED: quem é obrigado, prazos, conteúdo e retificação.
-> 3. **Guia Prático da EFD-ICMS/IPI** (Ato COTEPE) dá o leiaute: blocos e registros do arquivo.
+> **Não: <mark style="background:#fff88f">é um sistema só, em camadas</mark>.**
+>
+> ```text
+> Decreto 6.022/2007
+> │  cria o SPED: infraestrutura comum
+> └─ Ajuste SINIEF 02/2009
+>    │  institui e regula a EFD-ICMS/IPI,
+>    │  um módulo dentro do SPED
+>    └─ Guia Prático da EFD-ICMS/IPI
+>       (Ato COTEPE)
+>          dá o leiaute do arquivo
+> ```
+>
+> - **Decreto:** recepção, validação, armazenamento e autenticação. <mark style="background:rgba(255,0,0,0.25)">Não manda escriturar nada em particular.</mark>
+> - **Ajuste:** quem é obrigado, prazos, conteúdo e retificação.
+> - **Guia Prático:** blocos e registros do arquivo.
 >
 > Cada módulo segue o mesmo padrão, com norma própria (NF-e: Ajuste SINIEF 07/2005; ECD e ECF: Instruções Normativas da RFB). Por isso a seção 2 se chama "EFD": o Ajuste só trata desse módulo.
+>
 > *Esquema didático derivado das pontes desta nota (sem fato novo).*
 
 > [!info]- Ponte
@@ -3338,17 +4051,28 @@ As alíneas b a f do inciso I valem para os industriais de empresa com faturamen
 - **CIAP:** a escrituração do documento CIAP é obrigatória a partir de <span class="g-prazo">**1º/1/2011**</span> (cl. 3ª, § 5º, p. 2). **Distrito Federal:** obrigatoriedade a partir de <span class="g-prazo">**1º/7/2019**</span>, facultada a adesão voluntária antes dessa data (cl. 3ª, § 11, p. 4). Para os contribuintes do **DF e de Pernambuco**, o ingresso fica condicionado à implementação, no sistema, dos documentos e livros fiscais, guias de informação e declarações em meio digital (cl. 18ª, § 2º, p. 7).
 
 > [!tip]- Lupa: escalonamento do Bloco K
-> **A ideia em uma frase:** o Bloco K (produção e estoque) foi imposto por etapas, do maior faturamento para o menor e de um setor da CNAE para outro, e cada etapa diz se o contribuinte informa **só os saldos** ou o Bloco **completo**.
+> **A ideia em uma frase:** o Bloco K (produção e estoque) foi imposto por etapas, do maior faturamento para o menor e de um setor da CNAE para outro, e cada etapa diz se o contribuinte informa <mark style="background:#fff88f">**só os saldos** ou o Bloco **completo**</mark>.
 >
 > **O passo a passo** para achar a obrigação de um estabelecimento:
 > 1. É industrial (ou atacadista/equiparado)? Veja a definição de **estabelecimento industrial** acima.
-> 2. Qual o **faturamento**? Conta a receita bruta de venda de mercadorias de **todos** os estabelecimentos da empresa no país, sem vendas canceladas, devoluções e descontos incondicionais, do **2º exercício anterior** ao início da obrigação (§ 9º).
-> 3. Pelo faturamento e pela CNAE, ache o inciso: **300 mi** (inciso I), **78 mi** (II) ou o resto (III).
+> 2. Qual o **faturamento**? Conta a receita bruta de venda de mercadorias de **todos** os estabelecimentos da empresa no país, sem vendas canceladas, devoluções e descontos incondicionais, do <span class="g-prazo">**2º exercício anterior**</span> ao início da obrigação (§ 9º).
+> 3. Pelo faturamento e pela CNAE, ache o inciso: <span class="g-num">**300 mi** (inciso I), **78 mi** (II)</span> ou o resto (III).
 > 4. Confira o **alcance**: saldos K200/K280 ou escrituração completa, e a data.
 >
-> _Exemplo ilustrativo (sem lastro):_ indústria da divisão **24** de empresa de R$ 400 milhões: informa só os **saldos** desde 1º/1/2017 (I, a) e passa à escrituração **completa** em 1º/1/2025 (I, f).
+> _Exemplo ilustrativo (sem lastro):_ indústria da divisão **24** de empresa de R$ 400 milhões.
 >
-> **O erro clássico:** a banca troca (a) **"saldos K200/K280"** por **"escrituração completa"** na mesma data; (b) **R$ 300 milhões** por **R$ 78 milhões**; (c) a divisão da CNAE de uma alínea pela de outra; (d) diz que a escrituração **simplificada** dispensa a guarda do Bloco completo (o § 13 diz que **implica a guarda**); (e) diz que qualquer escrituração do Bloco K desobriga o Livro modelo 3 (só a **completa** desobriga).
+> ```text
+> 1º/1/2017 ──────────── 1º/1/2025 ─────→
+>  │ só os SALDOS         │ escrituração
+>  │ (I, a)               │ COMPLETA (I, f)
+> ```
+>
+> **O erro clássico:** a banca:
+> - (a) troca **"saldos K200/K280"** por **"escrituração completa"** na mesma data;
+> - (b) troca **R$ 300 milhões** por **R$ 78 milhões**;
+> - (c) troca a divisão da CNAE de uma alínea pela de outra;
+> - (d) diz que a escrituração **simplificada** dispensa a guarda do Bloco completo (o § 13 diz que <mark style="background:rgba(255,0,0,0.25)">**implica a guarda**</mark>);
+> - (e) diz que qualquer escrituração do Bloco K desobriga o Livro modelo 3 (<span class="g-cond">só a **completa** desobriga</span>).
 
 > [!info]- Ponte
 > - Os conceitos de **estabelecimento industrial** e **faturamento** estão logo acima, nesta nota, e o Bloco K os usa como régua.
@@ -3438,16 +4162,33 @@ As alíneas b a f do inciso I valem para os industriais de empresa com faturamen
 - Cada período é entregue **uma única vez**, salvo a entrega com finalidade de **retificação**. (Ajuste SINIEF 02/2009, cl. 14ª, p. 6)
 
 > [!tip]- Lupa: retificação da EFD — três janelas
-> **A ideia em uma frase:** o arquivo entregue pode ser substituído por outro completo, e quanto mais tempo passa, mais o Fisco controla a troca.
+> **A ideia em uma frase:** o arquivo entregue pode ser substituído por outro completo, e <mark style="background:#fff88f">quanto mais tempo passa, mais o Fisco controla a troca</mark>.
 >
 > **O passo a passo** (janelas do inciso I, II e III da cl. 13ª, p. 5):
-> 1. Até o prazo de envio (cl. 12ª): retifica **sem autorização**.
-> 2. Até o **último dia do 3º mês subsequente** ao mês da apuração: retifica **sem autorização**, respeitados os casos em que a retificação não produz efeitos (§ 7º).
-> 3. Depois disso: só com **autorização** (Fazenda estadual no ICMS; RFB no IPI), com **prova inequívoca de erro de fato** e quando for impossível ou inconveniente corrigir por lançamentos corretivos.
 >
-> _Exemplo ilustrativo (sem lastro):_ apuração de **março**. Os três meses subsequentes são abril, maio e junho; a janela livre fecha em **30/06**. Retificar em 02/07 exigiria autorização.
+> ```text
+> I ── até o prazo de envio (cl. 12ª)
+> │    SEM autorização
+> ▼
+> II ─ até o último dia do 3º mês
+> │    subsequente ao mês da apuração
+> │    SEM autorização
+> ▼
+> III ─ depois disso
+>       só COM autorização
+>       ├─ ICMS: Fazenda estadual
+>       └─ IPI: RFB
+> ```
 >
-> **O erro clássico:** (a) tratar a janela do 3º mês como prorrogação do prazo de entrega, e o § 6º diz que **não é**; (b) achar que se manda arquivo **complementar** com só o que mudou, e o § 3º **proíbe**: a retificação **substitui integralmente** o arquivo; (c) esquecer que a notificação do Fisco afasta os incisos II e III (§ 4º).
+> - Na janela II, respeitam-se os casos em que a retificação não produz efeitos (§ 7º).
+> - Na janela III, a retificação só cabe com **prova inequívoca de erro de fato** e quando for impossível ou inconveniente corrigir por lançamentos corretivos.
+>
+> _Exemplo ilustrativo (sem lastro):_ apuração de **março**. Os três meses subsequentes são abril, maio e junho; a janela livre fecha em <span class="g-prazo">**30/06**</span>. Retificar em 02/07 exigiria autorização.
+>
+> **O erro clássico:**
+> - (a) tratar a janela do 3º mês como prorrogação do prazo de entrega, e o § 6º diz que **não é**;
+> - (b) achar que se manda arquivo **complementar** com só o que mudou, e o § 3º **proíbe**: a retificação <mark style="background:rgba(255,0,0,0.25)">**substitui integralmente** o arquivo</mark>;
+> - (c) esquecer que a notificação do Fisco afasta os incisos II e III (§ 4º).
 
 - **Recepção centralizada (Cap. V):** a recepção do arquivo é <mark style="background:#fff88f">**centralizada no ambiente nacional do SPED**</mark>, administrado pela **RFB**. O **recibo de entrega com número** só é gerado <span class="g-cond">**após o aceite**</span> do arquivo. Os arquivos recebidos são **imediatamente retransmitidos** à UF em que o estabelecimento está inscrito. As UFs podem receber direto em suas bases, com **imediata retransmissão** ao SPED, sem prejudicar a geração do recibo. (Ajuste SINIEF 02/2009, cl. 15ª, caput e §§ 1º a 4º, p. 6)
 - **Compartilhamento:** fica assegurado entre os usuários do SPED o compartilhamento das informações das **operações e prestações interestaduais** e da apuração de **ST interestadual**, qualquer que seja o local de recepção. Os novos arquivos gerados pelo SPED para as UFs são <mark style="background:#fff88f">**assinados digitalmente pelo remetente**</mark>. (cl. 16ª, caput e §§ 1º e 2º, p. 6)
@@ -3500,8 +4241,24 @@ As alíneas b a f do inciso I valem para os industriais de empresa com faturamen
 > **Lastro:** Q52: PDF p. 15 · [[FCC 2026 - SEFAZ-MT - Fiscal de Tributos Estaduais (Gerais e Básicos)#Q52]] · Q34: PDF p. 8 · [[FCC 2026 - SEFAZ-MT - Fiscal de Tributos Estaduais (Específicos)#Q34]]
 
 > [!tip]- Lupa: como não confundir os blocos
-> **A ideia em uma frase:** os blocos seguem o fluxo do negócio — **entra mercadoria (C)**, **presta serviço (D)**, **apura o imposto (E)**, **controla crédito de ativo (G)**, **confere estoque (H)**, **controla produção (K)** — com o **0** abrindo e o **9** fechando o arquivo.
-> **O erro clássico:** a banca troca o conteúdo do Bloco **G** (CIAP, crédito de ativo permanente) pelo do Bloco **K** (produção e estoque); ou diz que o Bloco **H** (inventário) é obrigatório mensalmente — em regra é **anual**, na data do inventário.
+> **A ideia em uma frase:** <mark style="background:#fff88f">os blocos seguem o fluxo do negócio</mark>, com o **0** abrindo e o **9** fechando o arquivo.
+>
+> ```text
+> 0  abre o arquivo
+> │
+> ├─ C  entra mercadoria
+> ├─ D  presta serviço
+> ├─ E  apura o imposto
+> ├─ G  controla crédito de ativo (CIAP)
+> ├─ H  confere estoque (inventário)
+> ├─ K  controla produção
+> │
+> 9  fecha o arquivo
+> ```
+>
+> **O erro clássico:**
+> - a banca troca o conteúdo do <mark style="background:rgba(255,0,0,0.25)">Bloco **G** (CIAP, crédito de ativo permanente)</mark> pelo do Bloco **K** (produção e estoque);
+> - ou diz que o Bloco **H** (inventário) é obrigatório mensalmente: em regra é <span class="g-prazo">**anual**</span>, na data do inventário.
 
 > [!info]- Ponte
 > - O escalonamento do **Bloco K** por faturamento e CNAE já está detalhado acima, no Ajuste SINIEF 02/2009.
@@ -3599,9 +4356,18 @@ As alíneas b a f do inciso I valem para os industriais de empresa com faturamen
 > **Lastro:** PDF p. 5 · [[FCC 2026 - SEFAZ-GO - Auditor-Fiscal da Receita Estadual (Específicos)#Q17]]
 
 > [!tip]- Lupa de prova: 3. AJUSTE SINIEF Nº 07/2005
-> **O padrão:** a pergunta pede a alternativa correta entre cinco afirmações sobre NF-e e NFC-e; quase todas trazem um conceito certo com um detalhe trocado. (padrão de 1 prova, não confirmado)
-> **A armadilha:** (A) "O DANFE é um tipo de nota fiscal impressa em papel"; (D) "validade jurídica garantida pela assinatura digital do Fisco Estadual"; (B) "pode ser substituído pela Nota Fiscal de Venda a Consumidor".
-> **Como resolver:** DANFE é documento auxiliar (não é a nota); quem assina é o emitente; a NFC-e é que substitui a nota modelo 2 e o cupom fiscal; NF-e emitida pelo sistema do Fisco é NFA-e.
+> **O padrão:** a pergunta pede a alternativa correta entre cinco afirmações sobre NF-e e NFC-e; quase todas trazem <mark style="background:#fff88f">um conceito certo com um detalhe trocado</mark>. (padrão de 1 prova, não confirmado)
+>
+> **A armadilha:**
+> - (A) "O DANFE é um tipo de nota fiscal impressa em papel";
+> - (D) "validade jurídica garantida pela assinatura digital do Fisco Estadual";
+> - (B) "pode ser substituído pela Nota Fiscal de Venda a Consumidor".
+>
+> **Como resolver:**
+> - DANFE é documento auxiliar (não é a nota).
+> - <mark style="background:rgba(255,0,0,0.25)">Quem assina é o emitente.</mark>
+> - A NFC-e é que substitui a nota modelo 2 e o cupom fiscal.
+> - NF-e emitida pelo sistema do Fisco é NFA-e.
 
 > [!example]- Prova anterior: FCC 2026 · SEFAZ-MT (FTE, Gerais e Básicos) · Q58 (gab. A · preliminar)
 > **Trecho usado:** "Ter seu uso autorizado por meio de Autorização de Uso da NF-e"
@@ -3628,7 +4394,10 @@ As alíneas b a f do inciso I valem para os industriais de empresa com faturamen
 - **Efeitos jurídicos** (arts. 6º, 7º e 9º): o **recibo de entrega da ECD** emitido pelo SPED **dispensa** <mark style="background:rgba(255,0,0,0.25)">a autenticação dos livros contábeis por outros órgãos</mark> (Junta Comercial, Registro Civil de Pessoas Jurídicas etc.). A apresentação da ECD **supre** a escrituração do <mark>Razão</mark> ou das fichas que o substituem e a transcrição, no Diário, do <mark>balancete ou balanço de suspensão ou redução</mark> do imposto (art. 9º, II e III).
 
 > [!tip]- Lupa: a dispensa da ECD pode virar exigência em outro regime
-> **A ideia em uma frase:** o Simples Nacional dispensa a ECD, mas a **falta de ECD** (ou de Livro Caixa regular) é, ela mesma, hipótese de **exclusão de ofício** do Simples quando a ME/EPP recebeu aporte de capital — a dispensa de um regime vira exigência no outro.
+> **A ideia em uma frase:** <mark style="background:#fff88f">a dispensa de um regime vira exigência no outro</mark>.
+> - O Simples Nacional dispensa a ECD.
+> - Mas a **falta de ECD** (ou de Livro Caixa regular) é, ela mesma, hipótese de <mark style="background:rgba(255,0,0,0.25)">**exclusão de ofício** do Simples</mark> <span class="g-cond">quando a ME/EPP recebeu aporte de capital</span>.
+>
 > **Ponte:** ver a tabela de hipóteses de exclusão de ofício em [[P2 - Direito Tributário#Simples Nacional;|Direito Tributário › Simples Nacional]] (condutas do inciso IV: "falta de ECD com aporte de capital, ou de Livro Caixa").
 
 - **ECF — Escrituração Contábil Fiscal:** Art. 1º A ECF será apresentada, a partir do ano-calendário de 2014, por todas as pessoas jurídicas, inclusive as equiparadas, de forma <mark style="background:#fff88f">centralizada pela matriz</mark>.
@@ -3679,9 +4448,20 @@ As alíneas b a f do inciso I valem para os industriais de empresa com faturamen
   - as medidas <mark style="background:rgba(255,0,0,0.25)">**não** são uniformes</mark>: dependem do tamanho, da natureza e da complexidade; organização **pequena** foca preventivo e detectivo nas áreas de **alto risco inerente** e usa <mark style="background:#fff88f">**medidas compensatórias**</mark> (autorizações relevantes submetidas à alta administração) quando não consegue segregar funções.
 
 > [!tip]- Lupa: custo-benefício dos controles antifraude
-> **A ideia:** controle antifraude é meio, não fim; ele não pode custar mais do que evita nem travar a entrega ao cidadão.
-> **Passo a passo:** estime as perdas → compare com o custo do controle → prefira o **preventivo**; se ele travar a política pública, use o **detectivo** e puna com tolerância zero → concentre recursos nas áreas de **maior** risco e maior impacto → ajuste ao tamanho da organização.
-> **Erro clássico:** "nem toda organização está sujeita à fraude" (toda está); "focar as áreas de **menor** risco" (é maior); "o detectivo significa tolerância à fraude" (não significa); "o controle deve ser uniforme em todas as organizações" (depende do tamanho, natureza e complexidade).
+> **A ideia:** controle antifraude é meio, não fim; ele <mark style="background:#fff88f">não pode custar mais do que evita</mark> nem travar a entrega ao cidadão.
+>
+> **Passo a passo:**
+> 1. Estime as perdas.
+> 2. Compare com o custo do controle.
+> 3. Prefira o **preventivo**; se ele travar a política pública, use o **detectivo** e puna com tolerância zero.
+> 4. Concentre recursos nas áreas de **maior** risco e maior impacto.
+> 5. Ajuste ao tamanho da organização.
+>
+> **Erro clássico:**
+> - "nem toda organização está sujeita à fraude" (<mark style="background:rgba(255,0,0,0.25)">toda está</mark>);
+> - "focar as áreas de **menor** risco" (<mark style="background:rgba(255,0,0,0.25)">é maior</mark>);
+> - "o detectivo significa tolerância à fraude" (não significa);
+> - "o controle deve ser uniforme em todas as organizações" (depende do tamanho, natureza e complexidade).
 
 > [!example]- Cobrado em prova (outras bancas, questão do PDF Aud. 20)
 > - CESPE, TCE-RO 2019 → certos só II (controles sempre possíveis, mas entregando resultados no menor tempo e custo) e IV (benefício maior que o custo); errados I ("nem toda organização está sujeita") e III (focar áreas de "menor" risco) (gab. D) (p. 18).
@@ -3707,11 +4487,22 @@ As alíneas b a f do inciso I valem para os industriais de empresa com faturamen
 > "Deve-se definir uma <mark>sistemática formal para divulgação de relatórios</mark> que tratam de assuntos sensíveis como a fraude e corrupção, com o objetivo de que as informações apuradas sejam adequadamente ajustadas e orientadas para os destinatários apropriados, como a polícia judiciária, o Ministério Público, os Tribunais de Contas e as Controladorias Gerais. As devidas cautelas devem ser adotadas na elaboração e encaminhamento desses relatórios, a fim de preservar a integridade das evidências obtidas, garantir a confidencialidade dos dados e evitar expor os auditores, investigadores e investigados a uma situação de fragilidade." (TCU, *Referencial de combate a fraude e corrupção*, 2ª ed., 2018, p. 76)
 
 > [!tip]- Lupa: relatório sigiloso é da auditoria interna
-> **A ideia em uma frase:** quem divulga o que foi apurado, com cautela, é a **auditoria interna** (D3.4), não o canal de denúncias nem os controles detectivos.
+> **A ideia em uma frase:** quem divulga o que foi apurado, com cautela, é a <span class="g-comp">**auditoria interna**</span> (D3.4), não o canal de denúncias nem os controles detectivos.
 >
-> **O passo a passo:** a denúncia **entra** pelo canal (D2); o controle reativo **reage** a um sinal (D1.1); a auditoria **apura e relata** aos destinatários apropriados, preservando evidências e sigilo (D3.4).
+> **O passo a passo:**
 >
-> **O erro clássico:** marcar "termo circunstanciado administrativo", que é da **correção** (C2.3, ilícitos administrativos), não da detecção.
+> ```text
+> CANAL (D2)
+>    a denúncia ENTRA
+> CONTROLE REATIVO (D1.1)
+>    REAGE a um sinal
+> AUDITORIA (D3.4)
+>    APURA e RELATA aos destinatários
+>    apropriados, preservando
+>    evidências e sigilo
+> ```
+>
+> **O erro clássico:** marcar "termo circunstanciado administrativo", que é da <mark style="background:rgba(255,0,0,0.25)">**correção** (C2.3, ilícitos administrativos)</mark>, não da detecção.
 
 > [!example]- Prova anterior: FGV 2023 · RFB (Gerais) · Q54 (gab. A · oficial)
 > **Trecho usado:** a Prática D3.4 acima.
@@ -3728,8 +4519,32 @@ As alíneas b a f do inciso I valem para os industriais de empresa com faturamen
 
 > [!tip]- Lupa: os 5 mecanismos numa linha
 > **A ideia:** antes, durante e depois da fraude.
-> **Passo a passo:** **prevenir** (ética, controles preventivos, transparência) → **detectar** (oculto; denúncia, auditoria) → **investigar** (sindicância sigilosa e não punitiva) → **corrigir** (sanção e reparação, pela gravidade) → **monitorar** (contínuo pelo gestor, geral e periódico pela organização).
-> **Erro clássico:** dizer que a detecção é aparente (é oculta), que a investigação exige contraditório (não exige), que o monitoramento geral é o do dia a dia (esse é o contínuo).
+>
+> **Passo a passo:**
+>
+> ```text
+> PREVENIR
+> │  ética, controles preventivos,
+> │  transparência
+> ▼
+> DETECTAR (oculto)
+> │  denúncia, auditoria
+> ▼
+> INVESTIGAR
+> │  sindicância sigilosa, não punitiva
+> ▼
+> CORRIGIR
+> │  sanção e reparação, pela gravidade
+> ▼
+> MONITORAR
+>    ├─ contínuo: pelo gestor
+>    └─ geral e periódico: organização
+> ```
+>
+> **Erro clássico:**
+> - dizer que a detecção é aparente (<mark style="background:rgba(255,0,0,0.25)">é oculta</mark>);
+> - dizer que a investigação exige contraditório (<span class="g-cond">não exige</span>);
+> - dizer que o monitoramento geral é o do dia a dia (<mark style="background:rgba(255,0,0,0.25)">esse é o contínuo</mark>).
 
 ### Compliance e auditoria de compliance
 - [ ] status [dom:: 0] [peso:: 2]
@@ -3850,9 +4665,23 @@ As alíneas b a f do inciso I valem para os industriais de empresa com faturamen
 > O comentário do TEC não traz o número do item da NBC TA 570 e termina a lista operacional sem indicar se há mais itens. Conferir no texto do CFC antes de tratar a lista como fechada.
 
 > [!tip]- Lupa: financeiro × operacional na NBC TA 570
-> **A ideia em uma frase:** a norma separa as condições pelo que elas descrevem, dinheiro e crédito de um lado, o negócio em si do outro, e a banca pergunta a que grupo um item pertence.
-> **Passo a passo:** (1) leia o item e pergunte se ele fala de caixa, dívida, credor, índice ou financiamento (financeiro) ou de decisão da administração, pessoas-chave, mercado, fornecedor, suprimento, mão de obra e concorrente (operacional); (2) o item que mistura os dois vocabulários vai pelo assunto principal: "mudança nas condições de pagamento a fornecedores" fala de pagamento, logo financeiro, apesar de citar fornecedor. Esse critério de leitura é meu, a norma só traz as listas.
-> **O erro clássico:** caiu a mesma questão em 29/09 (marquei "incapacidade de obter financiamento") e em 06/10 (marquei "retirada de suporte financeiro por credores"): nas duas vezes escolhi um item financeiro numa pergunta que pedia o operacional.
+> **A ideia em uma frase:** a norma separa as condições pelo que elas descrevem, <mark style="background:#fff88f">dinheiro e crédito de um lado, o negócio em si do outro</mark>, e a banca pergunta a que grupo um item pertence.
+>
+> **Passo a passo:** leia o item e veja do que ele fala.
+>
+> | Financeiro | Operacional |
+> | --- | --- |
+> | caixa | decisão da administração |
+> | dívida | pessoas-chave |
+> | credor | mercado e concorrente |
+> | índice | fornecedor e suprimento |
+> | financiamento | mão de obra |
+>
+> O item que mistura os dois vocabulários vai pelo assunto principal: "mudança nas condições de pagamento a fornecedores" fala de pagamento, <mark style="background:rgba(255,0,0,0.25)">logo financeiro, apesar de citar fornecedor</mark>. Esse critério de leitura é meu, a norma só traz as listas.
+>
+> **O erro clássico:** a mesma questão caiu duas vezes, e nas duas escolhi um item financeiro numa pergunta que pedia o operacional.
+> - Em 29/09, marquei "incapacidade de obter financiamento".
+> - Em 06/10, marquei "retirada de suporte financeiro por credores".
 
 > [!info]- Ponte
 > - [[P1 - Auditoria#- Opinião do Auditor Independente/Relatórios e Pareceres de Auditoria;]]: o relatório do auditor traz a seção de continuidade operacional "quando aplicável" (NBC TA 570, itens 21 a 23, citados no item 29 da NBC TA 700).
@@ -3891,8 +4720,25 @@ As alíneas b a f do inciso I valem para os industriais de empresa com faturamen
 > • Catástrofe <mark>não segurada</mark> ou segurada por valor inferior quando de sua ocorrência.
 
 > [!tip]- Lupa: a regra dos 3 desfechos na NBC TA 570
-> **A ideia:** pergunte primeiro se o uso da base de continuidade é **inapropriado** (entidade vai fechar/sem alternativa) → **opinião adversa** direto. Se o uso é **apropriado**, mas há incerteza relevante, tudo depende da **divulgação nas DCs**: **divulgou bem** = opinião **sem ressalva** + seção separada *"Incerteza relevante relacionada com a continuidade operacional"* (nunca ressalva!); **não divulgou bem** = **ressalva ou adversa**.
-> **Pegadinha clássica:** na lista A3, *descumprimento de exigências de capital/regulatórias* e *processos judiciais* são **Outros** (não Financeiro!), e *perda de fornecedor/licença/diretor* é **Operacional** (não Financeiro!).
+> **A ideia:** pergunte primeiro se o uso da base de continuidade é apropriado; se for e houver incerteza relevante, <mark style="background:#fff88f">tudo depende da **divulgação nas DCs**</mark>.
+>
+> ```text
+> Uso da base de continuidade
+> ├─ INAPROPRIADO (entidade vai
+> │  fechar/sem alternativa)
+> │    └─ OPINIÃO ADVERSA direto
+> └─ APROPRIADO, mas há incerteza
+>    relevante: divulgou bem nas DCs?
+>      ├─ sim → SEM RESSALVA
+>      │        + seção separada
+>      └─ não → RESSALVA ou ADVERSA
+> ```
+>
+> A seção separada se chama *"Incerteza relevante relacionada com a continuidade operacional"*. Com boa divulgação, <mark style="background:rgba(255,0,0,0.25)">nunca ressalva!</mark>
+>
+> **Pegadinha clássica:** na lista A3,
+> - *descumprimento de exigências de capital/regulatórias* e *processos judiciais* são **Outros** (não Financeiro!);
+> - *perda de fornecedor/licença/diretor* é <mark style="background:rgba(255,0,0,0.25)">**Operacional** (não Financeiro!)</mark>.
 
 > [!example]- Cobrado pela FGV — Continuidade Operacional (NBC TA 570 — PDF Aud. 12)
 > - **FGV · FUNSAÚDE-CE 2021** *(corresponde à #1806342 acima)* → condição **operacional** de dúvida sobre continuidade: **intenções da administração de liquidar a entidade** (as outras 4 — retirada de suporte por credores, FCO negativo, mudança de pagamento a fornecedores de prazo para à vista e incapacidade de financiar novos produtos — são **financeiras**) (gab. C) (p. 18–19).
@@ -3948,9 +4794,33 @@ As alíneas b a f do inciso I valem para os industriais de empresa com faturamen
 > ∙ em algumas circunstâncias, as auditorias ou revisões das informações financeiras das controladas que <span class="g-cond">não sejam componentes significativos</span> para o grupo (onde isso não conflita com os requisitos da NBC TA 600).
 
 > [!tip]- Lupa: os 3 critérios e os distratores da FGV
-> **A ideia:** antes de aproveitar a auditoria interna, o auditor externo faz três perguntas sobre a **função**, não sobre a conveniência dele.
-> **Passo a passo:** ela é **objetiva** (a posição hierárquica e as políticas a protegem)? É **competente**? Trabalha de forma **sistemática e disciplinada, com controle de qualidade**? Três "sim" → pode usar, nas áreas de **menor julgamento** (lista do A16). Um "não" → não usa.
-> **Erro clássico:** a FGV põe na lista do "EXCETO" um critério de bom senso que a norma não tem: **custo e tempo** (IMBEL 2021), **uso em auditorias anteriores** (TJ-PI 2015), **materialidade** da evidência (Recife 2014); no A16, troca por **"julgamento sobre processos de riscos judiciais"** (Cuiabá 2016) ou **"testes objetivos adequados às operações subjetivas"** (ALBA 2014). Julgamento é exatamente o que o externo não delega.
+> **A ideia:** antes de aproveitar a auditoria interna, o auditor externo faz três perguntas <mark style="background:#fff88f">sobre a **função**, não sobre a conveniência dele</mark>.
+>
+> **Passo a passo:**
+>
+> ```text
+> 1. É OBJETIVA? (a posição hierárquica
+>    e as políticas a protegem)
+> 2. É COMPETENTE?
+> 3. Trabalha de forma SISTEMÁTICA E
+>    DISCIPLINADA, com controle de
+>    qualidade?
+> ├─ três "sim" → pode usar, nas áreas
+> │               de MENOR JULGAMENTO
+> │               (lista do A16)
+> └─ um "não"   → não usa
+> ```
+>
+> **Erro clássico:** a FGV põe na lista do "EXCETO" um critério de bom senso que a norma não tem:
+> - <mark style="background:rgba(255,0,0,0.25)">**custo e tempo**</mark> (IMBEL 2021);
+> - **uso em auditorias anteriores** (TJ-PI 2015);
+> - **materialidade** da evidência (Recife 2014).
+>
+> No A16, troca por:
+> - **"julgamento sobre processos de riscos judiciais"** (Cuiabá 2016);
+> - **"testes objetivos adequados às operações subjetivas"** (ALBA 2014).
+>
+> <span class="g-cond">Julgamento é exatamente o que o externo não delega.</span>
 
 > [!example]- Cobrado em prova (FGV e outras bancas, questões do PDF Aud. 17)
 > - FGV, SEFAZ-AM 2022 → os três objetivos do item 13 (decidir se usa e onde; determinar a adequação; dirigir, supervisionar e revisar a assistência direta) estão corretos (gab. E: I, II e III) (p. 25–26).
@@ -3997,9 +4867,28 @@ As alíneas b a f do inciso I valem para os industriais de empresa com faturamen
 > (b) obter a concordância, também formal, dos auditores internos de que eles vão <mark>manter confidencialidade</mark> sobre os assuntos específicos, conforme instruído pelo auditor independente e que qualquer ameaça à objetividade será prontamente informada aos auditores independentes.
 
 > [!tip]- Lupa: o que fica com o auditor externo
-> **A ideia:** o auditor interno pode ser "mão de obra" na equipe externa, mas não "cabeça": ele não é independente da entidade.
-> **Passo a passo:** o procedimento exige julgamento significativo? Toca risco significativo com julgamento mais que limitado? É trabalho que o próprio interno já reporta à administração? É decisão sobre a auditoria interna? Qualquer "sim" → o externo faz. Os demais → o interno pode fazer, depois das **duas concordâncias formais** (entidade e auditores internos) e sob direção, supervisão e revisão.
-> **Erro clássico:** "o auditor interno em assistência direta passa a ser independente" (nunca é); "basta a concordância verbal" (é formal, e são duas); "a responsabilidade pela opinião é compartilhada" (é toda do externo).
+> **A ideia:** o auditor interno pode ser "mão de obra" na equipe externa, mas não "cabeça": <mark style="background:#fff88f">ele não é independente da entidade</mark>.
+>
+> **Passo a passo:**
+>
+> ```text
+> O procedimento...
+> • exige julgamento significativo?
+> • toca risco significativo com
+>   julgamento mais que limitado?
+> • é trabalho que o próprio interno já
+>   reporta à administração?
+> • é decisão sobre a auditoria interna?
+> ├─ qualquer "sim" → o EXTERNO faz
+> └─ os demais → o INTERNO pode fazer
+> ```
+>
+> O interno só entra depois das <span class="g-cond">**duas concordâncias formais**</span> (entidade e auditores internos) e sob direção, supervisão e revisão.
+>
+> **Erro clássico:**
+> - "o auditor interno em assistência direta passa a ser independente" (nunca é);
+> - "basta a concordância verbal" (é formal, e são duas);
+> - "a responsabilidade pela opinião é compartilhada" (<mark style="background:rgba(255,0,0,0.25)">é toda do externo</mark>).
 
 > [!example]- Cobrado em prova (outras bancas, questão do PDF Aud. 17)
 > - VUNESP, Itapevi 2018 → o julgamento a pesar no item 29 é o de **planejar e executar** procedimentos e o de **avaliar as evidências** obtidas (gab. E) (p. 30–31).
@@ -4036,9 +4925,25 @@ As alíneas b a f do inciso I valem para os industriais de empresa com faturamen
 > O auditor <span class="g-cond">não deve fazer referência</span> ao trabalho do especialista do auditor em seu relatório que contenha <mark>opinião não modificada</mark>. Se ele fizer referência ao trabalho de especialista do auditor em seu relatório, porque essa referência é relevante para o entendimento de ressalva ou outra modificação na sua opinião, o auditor deve indicar no relatório que essa referência <span class="g-cond">não reduz</span> a sua responsabilidade por essa opinião.
 
 > [!tip]- Lupa: competência, habilidade e objetividade
-> **A ideia:** competência é **o que** o especialista sabe; habilidade é **se consegue aplicar aqui e agora**; objetividade é **se está livre** para concluir.
-> **Passo a passo:** "nível de especialização" → competência. "Localização geográfica, tempo, recursos" → habilidade. "Conflito de interesse, tendenciosidade, influência de outros" → objetividade. Depois: de quem é o especialista? Contratado pelo auditor → especialista **do auditor** (interno ou externo); pela administração, para as demonstrações → especialista **da administração**.
-> **Erro clássico:** a FCC põe a **localização geográfica** na competência (é habilidade) e a "capacidade de transmitir conclusões" na objetividade (SEFAZ-BA 2019); a FGV diz que o especialista do auditor tem especialização em **contabilidade ou auditoria**, que **divide a responsabilidade** ou que **auxilia na elaboração** das demonstrações (IMBEL 2021), ou troca "demonstrações contábeis" por **"relatórios"** nas respostas gerais (Recife 2014).
+> **A ideia:** cada palavra responde a uma pergunta sobre o especialista.
+>
+> | Atributo | A pergunta | Pistas na questão |
+> | --- | --- | --- |
+> | **Competência** | **o que** ele sabe | "nível de especialização" |
+> | **Habilidade** | **se consegue aplicar aqui e agora** | <mark style="background:rgba(255,0,0,0.25)">"localização geográfica, tempo, recursos"</mark> |
+> | **Objetividade** | **se está livre** para concluir | "conflito de interesse, tendenciosidade, influência de outros" |
+>
+> **Depois, de quem é o especialista?**
+> - <span class="g-comp">Contratado pelo auditor</span> → especialista **do auditor** (interno ou externo).
+> - Contratado <span class="g-comp">pela administração</span>, para as demonstrações → especialista **da administração**.
+>
+> **Erro clássico da FCC (SEFAZ-BA 2019):**
+> - põe a **localização geográfica** na competência (é habilidade);
+> - põe a "capacidade de transmitir conclusões" na objetividade.
+>
+> **Erro clássico da FGV:**
+> - diz que o especialista do auditor tem especialização em **contabilidade ou auditoria**, que **divide a responsabilidade** ou que **auxilia na elaboração** das demonstrações (IMBEL 2021);
+> - troca "demonstrações contábeis" por **"relatórios"** nas respostas gerais (Recife 2014).
 
 > [!example]- Cobrado em prova (FGV e outras bancas, questões do PDF Aud. 17)
 > - FGV, IMBEL 2021 → o especialista do auditor **pode ser interno ou externo** (gab. C); errados: contratado pela administração, especialização em contabilidade ou auditoria, auxilia na elaboração das demonstrações, divide a responsabilidade (p. 38).
@@ -4127,9 +5032,27 @@ i) o conhecimento da missão e objetivos estratégicos da entidade.
 > 12.1.1.4 – A atividade da Auditoria Interna está estruturada em procedimentos, com enfoque <span class="g-cond">técnico, objetivo, sistemático e disciplinado</span>, e tem por finalidade <mark>agregar valor ao resultado da organização</mark>, apresentando subsídios para o aperfeiçoamento dos processos, da gestão e dos controles internos, por meio da recomendação de soluções para as não-conformidades apontadas nos relatórios.
 
 > [!tip]- Lupa: auditoria interna × auditoria independente × controle interno
-> **A ideia:** a interna trabalha **para a administração** (ajudar a gestão a funcionar); a independente trabalha **para os usuários das demonstrações** (dar confiança com uma opinião); o controle interno é o **sistema** que as duas avaliam.
-> **Passo a passo:** na afirmativa, pergunte "para quem e para quê". Melhorar processos, gestão e controles, agregar valor → interna. Segurança razoável e opinião sobre as demonstrações → independente. Processo da própria entidade para proteger ativos e gerar registros confiáveis → controle interno, que é o **gênero**; a auditoria interna é **espécie** dele, parte dos controles internos abrangentes (comentário de questão, aula 2, p. 41–42).
-> **O erro clássico:** "interna e externa cumprem a mesma função e respondem à administração" (TJ-SP 2018, letra C); "controle interno e auditoria interna são equivalentes" (p. 41, letra D); "independente não se confunde com externa" (são a mesma coisa, TJ-SP letra E).
+> **A ideia:** na afirmativa, pergunte <mark style="background:#fff88f">"para quem e para quê"</mark>.
+>
+> | | Para quem / o que é | Para quê |
+> | --- | --- | --- |
+> | **Auditoria interna** | **para a administração** (ajudar a gestão a funcionar) | melhorar processos, gestão e controles, agregar valor |
+> | **Auditoria independente** | **para os usuários das demonstrações** (dar confiança com uma opinião) | segurança razoável e opinião sobre as demonstrações |
+> | **Controle interno** | o **sistema** que as duas avaliam; processo da própria entidade | proteger ativos e gerar registros confiáveis |
+>
+> ```text
+> CONTROLE INTERNO (gênero)
+> └─ AUDITORIA INTERNA (espécie)
+>    parte dos controles internos
+>    abrangentes
+> ```
+>
+> Gênero e espécie: comentário de questão, aula 2, p. 41–42.
+>
+> **O erro clássico:**
+> - "interna e externa cumprem a mesma função e respondem à administração" (TJ-SP 2018, letra C);
+> - "controle interno e auditoria interna são equivalentes" (p. 41, letra D);
+> - "independente não se confunde com externa" (<mark style="background:rgba(255,0,0,0.25)">são a mesma coisa</mark>, TJ-SP letra E).
 
 > [!info]- Ponte
 > - [[#Normas Profissionais do Auditor Independente;]]: o objetivo da independente (aumentar a confiança dos usuários) e os objetivos gerais do auditor (item 11).
@@ -4244,9 +5167,31 @@ i) o conhecimento da missão e objetivos estratégicos da entidade.
 > 12.2.3.6 – O processo deve ser supervisionado para alcançar <mark>razoável segurança</mark> de que o objetivo do trabalho da Auditoria Interna está sendo atingido.
 
 > [!tip]- Lupa: observância × substantivo e os 4 atributos
-> **A ideia:** o teste de observância olha o **controle** (ele funciona?); o substantivo olha o **dado** (o número está certo?). Os 4 atributos dizem quanto a informação vale como prova.
-> **Passo a passo:** ① ache o objeto da frase: "controles em funcionamento" → observância; "suficiência, exatidão e validade dos dados" → substantivo. ② Para os atributos, ligue cada adjetivo à sua dupla fixa: suficiente–factual e convincente; adequada–melhor evidência; relevante–conclusões; útil–metas.
-> **O erro clássico:** a FGV troca os pares. "Os testes de observância visam à suficiência, exatidão e validade dos dados" (CM-SP, letra A, falso); "suficiente é a que propicia a melhor evidência" (letra B, falso); "adequada é a que dá suporte às conclusões" (letra C, falso) (aula 2, p. 30–31). A SEFAZ-AM 2022 (Q36 e Q37, nos callouts acima) cobrou os dois lados.
+> **A ideia:** o teste de observância olha o <mark style="background:#fff88f">**controle** (ele funciona?)</mark>; o substantivo olha o **dado** (o número está certo?). Os 4 atributos dizem quanto a informação vale como prova.
+>
+> **Passo a passo:** ① ache o objeto da frase; ② para os atributos, ligue cada adjetivo à sua dupla fixa.
+>
+> ```text
+> ① OBJETO DA FRASE
+> "controles em funcionamento"
+>    └─ OBSERVÂNCIA
+> "suficiência, exatidão e validade
+>  dos dados"
+>    └─ SUBSTANTIVO
+>
+> ② DUPLAS FIXAS
+> suficiente → factual e convincente
+> adequada   → melhor evidência
+> relevante  → conclusões
+> útil       → metas
+> ```
+>
+> **O erro clássico:** a FGV troca os pares.
+> - "Os testes de observância visam à <mark style="background:rgba(255,0,0,0.25)">suficiência, exatidão e validade dos dados</mark>" (CM-SP, letra A, falso);
+> - "suficiente é a que propicia a melhor evidência" (letra B, falso);
+> - "adequada é a que dá suporte às conclusões" (letra C, falso) (aula 2, p. 30–31).
+>
+> A SEFAZ-AM 2022 (Q36 e Q37, nos callouts acima) cobrou os dois lados.
 
 **Contingências e observância de normas (12.2.3.7 e 12.2.3.8)**
 

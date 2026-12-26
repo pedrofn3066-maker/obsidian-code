@@ -93,20 +93,62 @@ Facilitadores de leitura da lei seca: [[Resumo EC 132-2023 Reforma Tributaria (V
 > | Base fragmentada (IPI, ICMS, ISS, PIS/Cofins) | base ampla: bens materiais e imateriais, direitos e serviços |
 > | 27 leis de ICMS e milhares de ISS | legislação **única e uniforme** (art. 156-A, § 1º, IV) |
 > | Tributo opaco no preço | cálculo **por fora** (§ 1º, IX) |
-> | Cascata e verticalização | **não cumulatividade plena**, crédito financeiro (§ 1º, VIII) |
-> | Crédito de uso e consumo adiado | crédito de tudo, salvo **uso ou consumo pessoal** |
+> | Cascata e verticalização | <mark style="background:#fff88f">**não cumulatividade plena**</mark>, crédito financeiro (§ 1º, VIII) |
+> | Crédito de uso e consumo adiado | crédito de tudo, <span class="g-cond">salvo **uso ou consumo pessoal**</span> |
 > | Origem mista e guerra fiscal | **destino** (§ 1º, VII) e vedação de benefícios (§ 1º, X) |
 >
-> **Pegadinha:** "a reforma extinguiu o IPI" ou "trocou cinco tributos por três" é **falso**: o IPI fica para proteger a Zona Franca e nasceu a contribuição estadual do art. 136 do ADCT.
+> **Pegadinha:** "a reforma extinguiu o IPI" ou "trocou cinco tributos por três" é **falso**: <mark style="background:rgba(255,0,0,0.25)">o IPI fica para proteger a Zona Franca</mark> e nasceu a contribuição estadual do art. 136 do ADCT.
 
 > [!tip]- Lupa: neutralidade e verticalização (exemplo ilustrativo (sem lastro))
-> Tributo **neutro** não muda a decisão econômica. Numa cadeia insumo → indústria → atacado → varejo com tributo em **cascata** (sem crédito), cada etapa paga sobre o valor cheio; eliminar o atacadista reduz o total pago, e a empresa passa a fazer tudo dentro de casa, mesmo sendo menos eficiente. Com **não cumulatividade**, cada etapa abate o que a anterior pagou, e o total é o mesmo com 2 ou 4 etapas: ninguém ganha cortando elos. Nenhum tributo é 100% neutro (o PDF dá o exemplo de quem desiste de comprar por causa do imposto), mas o IVA chega perto.
+> Tributo **neutro** <mark style="background:#fff88f">não muda a decisão econômica</mark>. Compare os dois modelos na mesma cadeia:
+>
+> ```text
+> insumo → indústria → atacado → varejo
+>
+> CASCATA (sem crédito)
+> cada etapa paga sobre o valor cheio
+> └─ eliminar o atacadista reduz o total
+>      └─ a empresa faz tudo dentro de casa,
+>         mesmo sendo menos eficiente
+>
+> NÃO CUMULATIVIDADE
+> cada etapa abate o que a anterior pagou
+> └─ total igual com 2 ou 4 etapas
+>      └─ ninguém ganha cortando elos
+> ```
+>
+> **A ressalva:** <span class="g-cond">nenhum tributo é 100% neutro</span> (o PDF dá o exemplo de quem desiste de comprar por causa do imposto), mas o IVA chega perto.
 
 > [!tip]- Lupa: competência "compartilhada" (opinião do autor do PDF)
-> O PDF critica o termo: **competência** é o poder de **instituir** o tributo; **capacidade tributária ativa** é o poder de **cobrar e arrecadar**. No IBS, quem institui é a lei complementar nacional, e os entes só fixam a própria alíquota e arrecadam por meio do Comitê Gestor. Para o autor, o constituinte chamou de competência o que é capacidade. É **opinião doutrinária**: em prova, vale a letra do art. 156-A ("competência compartilhada entre Estados, Distrito Federal e Municípios").
+> O PDF critica o termo "competência compartilhada", porque separa dois poderes:
+>
+> | Poder | O que é | No IBS |
+> | --- | --- | --- |
+> | **Competência** | **instituir** o tributo | lei complementar nacional |
+> | **Capacidade tributária ativa** | **cobrar e arrecadar** | os entes, por meio do Comitê Gestor |
+>
+> Os entes <span class="g-cond">só fixam a própria alíquota</span> e arrecadam. Para o autor, o constituinte chamou de competência o que é capacidade.
+>
+> **Na prova:** isso é **opinião doutrinária**. <mark style="background:#fff88f">Vale a letra do art. 156-A</mark> ("competência compartilhada entre Estados, Distrito Federal e Municípios").
 
 > [!tip]- Lupa: crédito físico × financeiro (exemplo do PDF)
-> Um **barbeiro** quase não teria crédito no modelo físico, porque seu custo é mão de obra. No financeiro, credita a lâmina, a máquina, o barbeador, a energia e a comunicação. Por isso o modelo financeiro importa tanto para serviços. Na outra ponta, a regra da CF é que isenção e imunidade **anulam** o crédito das etapas anteriores (§ 7º), salvo exceção expressa (ex.: exportação).
+> O exemplo é um **barbeiro**, cujo custo é mão de obra:
+>
+> ```text
+> CRÉDITO FÍSICO
+> └─ quase nada
+>
+> CRÉDITO FINANCEIRO
+> ├─ lâmina
+> ├─ máquina
+> ├─ barbeador
+> ├─ energia
+> └─ comunicação
+> ```
+>
+> Por isso o <mark style="background:#fff88f">modelo financeiro importa tanto para serviços</mark>.
+>
+> **Na outra ponta:** a regra da CF é que isenção e imunidade <mark style="background:rgba(255,0,0,0.25)">**anulam** o crédito</mark> das etapas anteriores (§ 7º), salvo exceção expressa (ex.: exportação).
 
 > [!info]- Ponte
 > - [[P2 - Reforma Tributária#Art. 156-A: princípios e características do IBS]]: os incisos que respondem a cada defeito (neutralidade, destino, legislação única, crédito, base por fora).
@@ -263,13 +305,28 @@ O IBS é informado pelo <mark style="background:#fff88f">princípio da neutralid
 
 > [!tip]- Lupa de prova: Não cumulatividade: o uso e consumo pessoal é a única exceção
 > **O padrão:** as quatro erradas dizem que o uso e consumo entram no crédito; a certa é a literal do §1º, VIII. (padrão de 1 prova, não confirmado)
-> **A armadilha:** (B) "incluídos os de uso e consumo em se tratando de pessoa jurídica"; (D) "incluídos os de uso e consumo independentemente de ser pessoa física ou jurídica"; (E) "bens de uso e consumo" no lugar de "excetuadas exclusivamente as consideradas de uso ou consumo pessoal".
-> **Como resolver:** inciso VIII: compensa-se o devido com o cobrado nas operações em que seja adquirente, exceto uso ou consumo pessoal (definido em LC) e as hipóteses da Constituição.
+>
+> **A armadilha:**
+> - (B) "incluídos os de uso e consumo em se tratando de pessoa jurídica";
+> - (D) "incluídos os de uso e consumo independentemente de ser pessoa física ou jurídica";
+> - (E) "bens de uso e consumo" no lugar de "excetuadas exclusivamente as consideradas de uso ou consumo pessoal".
+>
+> **Como resolver (inciso VIII):** <mark style="background:#fff88f">compensa-se o devido com o cobrado</mark> nas operações em que seja adquirente, exceto:
+> - <mark style="background:rgba(255,0,0,0.25)">uso ou consumo **pessoal**</mark> (definido em LC);
+> - as hipóteses da Constituição.
 
 > [!tip]- Lupa de prova: Art. 156-A: a banca troca o alcance da regra
 > **O padrão:** a prova cobrou o art. 156-A em três questões (Q21, Q56, Q57), cada uma com um distrator que troca o alcance de uma regra do §1º ou do §3º. (padrão de 1 prova, não confirmado)
-> **A armadilha:** Q21: "apenas… sujeito passivo habitual, excluindo-se os residentes ou domiciliados no exterior" (o §3º alcança o residente no exterior); Q56: "autonomia municipal para definir as alíquotas… em seu território" (alíquota única por ente); Q57: "integrará a base… do IPI" (o rol do inciso IX não tem o IPI).
-> **Como resolver:** releia o inciso ou o parágrafo: o sujeito passivo vai além do habitual (§3º); a alíquota do ente é a mesma para todas as operações (§1º, VI); o IBS não integra a própria base nem a do IS, COFINS, PIS/COFINS-Importação, CBS e PIS (§1º, IX).
+>
+> **A armadilha e a regra certa:**
+>
+> | Questão | O que a banca escreveu | O que vale |
+> | --- | --- | --- |
+> | Q21 | "apenas… sujeito passivo habitual, excluindo-se os residentes ou domiciliados no exterior" | <mark style="background:rgba(255,0,0,0.25)">vai além do habitual</mark> e alcança o residente no exterior (§3º) |
+> | Q56 | "autonomia municipal para definir as alíquotas… em seu território" | alíquota única por ente: <mark style="background:#fff88f">a mesma para todas as operações</mark> (§1º, VI) |
+> | Q57 | "integrará a base… do IPI" | o rol do inciso IX <span class="g-cond">não tem o IPI</span> |
+>
+> **Como resolver:** releia o inciso ou o parágrafo. Pelo §1º, IX, o IBS não integra a própria base nem a do IS, COFINS, PIS/COFINS-Importação, CBS e PIS.
 
 > [!info]- Ponte
 > - [[P2 - Reforma Tributária#ADCT: alíquotas de referência e Teto de Referência (art. 130)]] — o § 1º já registra "sem observar a anterioridade nonagesimal".
@@ -626,8 +683,27 @@ Estados, DF e Municípios exercem, <mark style="background:#fff88f">de forma int
 
 > [!tip]- Lupa de prova: Art. 145, §§3º e 4º: o princípio e o verbo
 > **O padrão:** a EC 132 (art. 145, §§3º e 4º) foi cobrada em três provas do IBAM absorvidas (Arraial Q2, São Vicente Q59 e Guarulhos Q93 e Q121), com distratores que trocam o princípio, o verbo do §4º ou outras regras da CF (Q93). (padrão de 3 provas da mesma banca)
-> **A armadilha:** Arraial Q2: "capacidade contributiva", "anterioridade nonagesimal", "eficiência tributária" e "legalidade" no lugar de "cooperação e defesa do meio ambiente"; São Vicente Q59 (B): "priorizar a tributação sobre a renda e o patrimônio em detrimento do consumo" no lugar de "atenuar efeitos regressivos"; Guarulhos Q121: "justiça fiscal" no lugar de "justiça tributária" (B e C).
-> **Como resolver:** o §3º lista simplicidade, transparência, justiça tributária, cooperação e defesa do meio ambiente (a neutralidade é do IBS); o §4º manda atenuar efeitos regressivos, sem eleger renda e patrimônio.
+>
+> **A armadilha:**
+> - Arraial Q2: "capacidade contributiva", "anterioridade nonagesimal", "eficiência tributária" e "legalidade" no lugar de "cooperação e defesa do meio ambiente";
+> - São Vicente Q59 (B): "priorizar a tributação sobre a renda e o patrimônio em detrimento do consumo" no lugar de "atenuar efeitos regressivos";
+> - Guarulhos Q121: "justiça fiscal" no lugar de "<mark style="background:rgba(255,0,0,0.25)">justiça tributária</mark>" (B e C).
+>
+> **Como resolver:**
+>
+> ```text
+> Art. 145
+> ├─ § 3º, princípios
+> │    ├─ simplicidade
+> │    ├─ transparência
+> │    ├─ justiça tributária
+> │    ├─ cooperação
+> │    └─ defesa do meio ambiente
+> └─ § 4º, o verbo
+>      └─ atenuar efeitos regressivos
+> ```
+>
+> A neutralidade <span class="g-cond">é do IBS</span>, não do §3º. O §4º manda <mark style="background:#fff88f">atenuar efeitos regressivos</mark>, sem eleger renda e patrimônio.
 
 *Fonte: Resumo EC 132/2023 (VINTEUM Fiscal 4.0), pp. 5–6.*
 
@@ -675,13 +751,36 @@ Estados, DF e Municípios exercem, <mark style="background:#fff88f">de forma int
 
 > [!tip]- Lupa de prova: Contribuições e Administração Pública
 > **O padrão:** a pergunta pede o rol exato de regras comuns e cada alternativa mistura itens do art. 149-B com itens de fora. (2 provas já absorvidas na mesma regra)
-> **A armadilha:** (C) "regras de prazo de pagamento e de parcelamento do tributo", (D) "procedimento de fiscalização", (E) "julgamento no contencioso tributário".
-> **Como resolver:** art. 149-B: fatos geradores, bases, não incidência e sujeitos passivos; imunidades; regimes específicos; não cumulatividade e creditamento. Nada de prazo, fiscalização ou contencioso.
+>
+> **A armadilha e como resolver:**
+>
+> ```text
+> DENTRO do art. 149-B
+> ├─ fatos geradores, bases, não
+> │  incidência e sujeitos passivos
+> ├─ imunidades
+> ├─ regimes específicos
+> └─ não cumulatividade e creditamento
+>
+> FORA (o que as erradas põem)
+> ├─ (C) regras de prazo de pagamento e
+> │      de parcelamento do tributo
+> ├─ (D) procedimento de fiscalização
+> └─ (E) julgamento no contencioso
+>        tributário
+> ```
+>
+> **Regra de bolso:** <mark style="background:rgba(255,0,0,0.25)">nada de prazo, fiscalização ou contencioso</mark>.
 
 > [!tip]- Lupa de prova: CF 149-B: o "exceto" que a banca acrescenta
 > **O padrão:** cinco afirmativas sobre as regras comuns de IBS e CBS, com três acréscimos falsos. (padrão de 1 prova, não confirmado)
-> **A armadilha:** (I) imunidades "exceto nos casos de exportação"; (IV) "forma de aplicação" da isenção das entidades beneficentes; (V) "exceto… depósito fechado ou armazém geral".
-> **Como resolver:** a nota lista os incisos do art. 149-B sem essas exceções, e o parágrafo único afasta o art. 195, §7º; desconfie de qualquer "exceto" que a nota não traz.
+>
+> **A armadilha:**
+> - (I) imunidades "<mark style="background:rgba(255,0,0,0.25)">exceto</mark> nos casos de exportação";
+> - (IV) "forma de aplicação" da isenção das entidades beneficentes;
+> - (V) "<mark style="background:rgba(255,0,0,0.25)">exceto</mark>… depósito fechado ou armazém geral".
+>
+> **Como resolver:** a nota lista os incisos do art. 149-B sem essas exceções, e o parágrafo único <span class="g-cond">afasta o art. 195, §7º</span>. Desconfie de qualquer "exceto" que a nota não traz.
 
 > [!example]- Prova anterior: FCC 2026 · SEFAZ-GO (Específicos) · Q52 (gab. A · preliminar)
 > **Trecho usado:** "o produto de IBS e CBS sobre operações contratadas pela administração direta, autarquias e fundações públicas (inclusive importações) vai integralmente ao ente contratante, mediante redução…"
@@ -830,8 +929,14 @@ Art. 153, VIII: compete à União instituir imposto sobre <mark style="backgroun
 
 > [!tip]- Lupa de prova: IPVA na CF: três trocas clássicas
 > **O padrão:** cinco afirmativas sobre o §6º do art. 155, com três trocas no texto constitucional. (padrão de 1 prova, não confirmado)
-> **A armadilha:** (II) "exceto aéreos"; (III) alíquotas mínimas "fixadas pelo Congresso Nacional"; (IV) "deverá ter alíquotas diferenciadas em função da capacidade contributiva".
-> **Como resolver:** no quadro do §6º: mínimas pelo Senado, diferenciação facultativa ("pode") por tipo, valor, utilização e impacto ambiental, e incidência sobre veículos terrestres, aquáticos e aéreos, menos as exceções.
+>
+> **A armadilha e o quadro do §6º:**
+>
+> | Item | O que a banca escreveu | O que vale |
+> | --- | --- | --- |
+> | II | "exceto aéreos" | veículos terrestres, aquáticos <mark style="background:rgba(255,0,0,0.25)">e aéreos</mark>, menos as exceções |
+> | III | mínimas "fixadas pelo Congresso Nacional" | mínimas <span class="g-comp">pelo Senado</span> |
+> | IV | "deverá ter alíquotas diferenciadas em função da capacidade contributiva" | <mark style="background:#fff88f">"pode"</mark>: diferenciação facultativa, por tipo, valor, utilização e impacto ambiental |
 
 *Fonte: Resumo EC 132/2023 (VINTEUM Fiscal 4.0), pp. 9–11.*
 
@@ -926,8 +1031,26 @@ Sem prejuízo da progressividade no tempo (art. 182, § 4º, II), o IPTU pode:
 
 > [!tip]- Lupa de prova: Repartição das receitas tributárias
 > **O padrão:** a pergunta descreve o fundo e as alternativas inventam objetivos ou beneficiários. (3 provas já absorvidas no mesmo heading)
-> **A armadilha:** (C) "fomento das atividades produtivas, com elevado potencial de geração de lucros e ganhos"; (E) "financiar, diretamente, investidores e empresários".
-> **Como resolver:** FNDR: recursos da União a Estados e DF para estudos e obras de infraestrutura, fomento a atividades com potencial de emprego e renda e desenvolvimento científico e tecnológico; sem financiar investidores.
+>
+> **A armadilha:**
+> - (C) "fomento das atividades produtivas, com elevado potencial de geração de lucros e ganhos";
+> - (E) "financiar, diretamente, investidores e empresários".
+>
+> **Como resolver:**
+>
+> ```text
+> UNIÃO
+>   │  FNDR
+>   ▼
+> ESTADOS E DF
+>   ├─ estudos e obras de infraestrutura
+>   ├─ fomento a atividades com potencial
+>   │  de emprego e renda
+>   └─ desenvolvimento científico e
+>      tecnológico
+> ```
+>
+> O potencial que conta é de <mark style="background:#fff88f">emprego e renda</mark>, e o fundo vai <mark style="background:rgba(255,0,0,0.25)">sem financiar investidores</mark>.
 
 > [!example]- Prova anterior: IBAM 2025 · Arraial do Cabo · Q6 (gab. D · oficial)
 > **Trecho usado:** "IV | 25% (a) do ICMS; (b) do IBS distribuído aos Estados"
@@ -936,9 +1059,22 @@ Sem prejuízo da progressividade no tempo (art. 182, § 4º, II), o IPTU pode:
 > **Ponte:** [[ERRO DIREITO CONSTITUCIONAL]] guarda o seu erro de 25/09 (Saquarema 2023) sobre o mesmo art. 158.
 
 > [!tip]- Lupa de prova: Art. 158: os percentuais trocados entre tributos
-> **O padrão:** cobra o percentual de cada tributo que cabe ao Município; o heading já foi cobrado em 2 provas (Bragança Q30, Arraial Q6). (padrão de 2 provas da mesma banca) A FCC 2026 SEFAZ-CE Q4 cobrou o §2º, III (5% por indicadores ambientais) com os percentuais dos outros critérios trocados nas erradas.
-> **A armadilha:** a "(A)" põe o percentual do ICMS (25%) no IPVA, que é 50%; a "(B)" e a "(C)" inventam 50% do imposto seletivo e 35% do IBS.
-> **Como resolver:** o quadro do art. 158 na nota: ITR 50%, IPVA 50% (veículos licenciados no território), ICMS 25% e IBS 25% do que é distribuído aos Estados.
+> **O padrão:** cobra o percentual de cada tributo que cabe ao Município; o heading já foi cobrado em 2 provas (Bragança Q30, Arraial Q6). (padrão de 2 provas da mesma banca)
+>
+> A FCC 2026 SEFAZ-CE Q4 cobrou o §2º, III (<span class="g-num">5% por indicadores ambientais</span>) com os percentuais dos outros critérios trocados nas erradas.
+>
+> **A armadilha:** a "(A)" põe o percentual do ICMS (25%) no IPVA, que <mark style="background:rgba(255,0,0,0.25)">é 50%</mark>; a "(B)" e a "(C)" inventam 50% do imposto seletivo e 35% do IBS.
+>
+> **Como resolver, pelo quadro do art. 158 na nota:**
+>
+> ```text
+> ITR    50%
+> IPVA   50%  veículos licenciados
+>             no território
+> ICMS   25%
+> IBS    25%  do que é distribuído
+>             aos Estados
+> ```
 
 > [!example]- Prova anterior: IBAM 2026 · Bragança Paulista · Q30 (gab. A · oficial)
 > **Trecho usado:** "do produto de IR, IPI e Imposto Seletivo, 50% assim: a) 21,5% ao FPE; b) 22,5% ao FPM"
@@ -947,8 +1083,19 @@ Sem prejuízo da progressividade no tempo (art. 182, § 4º, II), o IPTU pode:
 
 > [!tip]- Lupa de prova: Imposto Seletivo: federal, mas repartido
 > **O padrão:** pede a sentença incorreta e esconde o erro numa expressão absoluta: "sem qualquer participação". (padrão de 1 prova, não confirmado)
+>
 > **A armadilha:** a competência do IS é da União (o que a "(A)" acerta), e isso puxa o candidato a aceitar o resto da frase.
-> **Como resolver:** competência e destino do produto são coisas separadas: a nota lista o Imposto Seletivo no produto que compõe FPE e FPM (art. 159, I) e no repasse de 10% aos Estados e ao DF (art. 159, II).
+>
+> **Como resolver:** <mark style="background:#fff88f">competência e destino do produto são coisas separadas</mark>.
+>
+> ```text
+> IMPOSTO SELETIVO
+> ├─ competência → União
+> └─ produto → repartido
+>      ├─ compõe FPE e FPM (art. 159, I)
+>      └─ repasse de 10% aos Estados
+>         e ao DF (art. 159, II)
+> ```
 
 > [!warning]- Pendência: figura da repartição
 > A página 26 do resumo ("ESQUEMA 1") é uma imagem e não foi extraída. Ler o esquema direto no PDF e, se agregar, incluí-lo aqui.
@@ -986,14 +1133,32 @@ Sem prejuízo da progressividade no tempo (art. 182, § 4º, II), o IPTU pode:
 ![[P2 - Direito Previdenciário#^cf195-par]]
 
 > [!tip]- Lupa de prova: CBS × IBS — o que fica de fora
-> **A ideia em uma frase:** a CBS segue quase tudo do IBS, mas as regras que dependem de "repartição entre entes" não se aplicam — porque a CBS é da União.
-> **O passo a passo:** se a alternativa aplicar à CBS algo que envolva Estado/Município (somatório de destino, competência estadual+municipal do DF, distribuição do produto, Comitê Gestor, PAF do IBS), é distrator.
-> **O erro clássico:** a banca lista uma regra do art. 156-A e pergunta se vale para a CBS; o que envolve ente subnacional é só do IBS.
+> **A ideia em uma frase:** a CBS segue quase tudo do IBS, mas as regras que dependem de "repartição entre entes" não se aplicam, porque <mark style="background:#fff88f">a CBS é da União</mark>.
+>
+> **O passo a passo:** é distrator a alternativa que aplicar à CBS algo que envolva Estado/Município:
+>
+> ```text
+> SÓ DO IBS (aplicado à CBS = distrator)
+> ├─ somatório de destino
+> ├─ competência estadual + municipal do DF
+> ├─ distribuição do produto
+> ├─ Comitê Gestor
+> └─ PAF do IBS
+> ```
+>
+> **O erro clássico:** a banca lista uma regra do art. 156-A e pergunta se vale para a CBS; o que envolve ente subnacional <mark style="background:rgba(255,0,0,0.25)">é só do IBS</mark>.
 
 > [!tip]- Lupa de prova: Cashback — LC (IBS) × lei ordinária (CBS)
-> **A ideia em uma frase:** a devolução a pessoas físicas existe nos dois tributos, mas o instrumento normativo é diferente.
-> **O passo a passo:** IBS → art. 156-A, § 5º, VIII (lei complementar); CBS → art. 195, § 18 (lei ordinária).
-> **O erro clássico:** a banca troca o instrumento — "cashback da CBS por lei complementar" (errado) ou "cashback do IBS por lei ordinária" (errado).
+> **A ideia em uma frase:** a devolução a pessoas físicas existe nos dois tributos, mas o <mark style="background:#fff88f">instrumento normativo é diferente</mark>.
+>
+> **O passo a passo:**
+>
+> | Tributo | Instrumento | Onde está |
+> | --- | --- | --- |
+> | **IBS** | <mark style="background:rgba(255,0,0,0.25)">lei complementar</mark> | art. 156-A, § 5º, VIII |
+> | **CBS** | <mark style="background:rgba(255,0,0,0.25)">lei ordinária</mark> | art. 195, § 18 |
+>
+> **O erro clássico:** a banca troca o instrumento: "cashback da CBS por lei complementar" (errado) ou "cashback do IBS por lei ordinária" (errado).
 
 > [!info]- Ponte
 > - [[P2 - Reforma Tributária#Art. 156-A: princípios e características do IBS]] — o inciso VII (somatório), o § 2º (DF) e o § 4º (Comitê Gestor) de onde saem as diferenças.
@@ -1206,8 +1371,27 @@ O inciso VIII do § 1º do art. 225 manda <mark style="background:#fff88f">mante
 
 > [!tip]- Lupa de prova: 2026: compensar ou ressarcir, sem "exclusivamente"
 > **O padrão:** a certa descreve a compensação do valor recolhido em 2026 (PIS e COFINS e, sem débitos, outro tributo federal); as erradas restringem quem recolhe ou fecham uma saída só. (padrão de 1 prova, não confirmado)
-> **A armadilha:** (B) "exclusivamente pela modalidade de ressarcimento"; (E) "não será objeto de ressarcimento ou compensação a favor do contribuinte em hipótese alguma"; (A) "somente as empresas optantes pelo simples nacional"; (C) "somente as empresas tributadas pelo regime do lucro real".
-> **Como resolver:** em 2026 o valor recolhido é compensado com COFINS, PIS/COFINS-Importação e PIS; sem débitos suficientes, compensa com qualquer outro tributo federal ou é ressarcido em até 60 dias, mediante requerimento (ADCT, art. 125, §§1º e 2º). "Exclusivamente", "somente" e "em hipótese alguma" não cabem nessa regra.
+>
+> **A armadilha:**
+> - (A) "somente as empresas optantes pelo simples nacional";
+> - (B) "exclusivamente pela modalidade de ressarcimento";
+> - (C) "somente as empresas tributadas pelo regime do lucro real";
+> - (E) "não será objeto de ressarcimento ou compensação a favor do contribuinte em hipótese alguma".
+>
+> **Como resolver (ADCT, art. 125, §§1º e 2º):**
+>
+> ```text
+> valor recolhido em 2026
+> ├─ compensa com COFINS,
+> │  PIS/COFINS-Importação e PIS
+> └─ sem débitos suficientes
+>      ├─ compensa com qualquer outro
+>      │  tributo federal
+>      └─ ou é ressarcido em até 60 dias,
+>         mediante requerimento
+> ```
+>
+> São <mark style="background:#fff88f">duas saídas: compensar ou ressarcir</mark>. "Exclusivamente", "somente" e "em hipótese alguma" <mark style="background:rgba(255,0,0,0.25)">não cabem nessa regra</mark>.
 
 *Fonte: Resumo EC 132/2023 (VINTEUM Fiscal 4.0), pp. 42–45.*
 
@@ -1244,8 +1428,28 @@ O inciso VIII do § 1º do art. 225 manda <mark style="background:#fff88f">mante
 | quantitativo | quanto? | base (valor da operação) × alíquota | [[P2 - Reforma Tributária#Base de cálculo: complementos (arts. 12 e 13)]] e [[P2 - Reforma Tributária#Alíquotas padrão (arts. 14 a 17)]] |
 
 > [!tip]- Lupa: adquirente × destinatário
-> **A ideia em uma frase:** quem paga é o adquirente, quem recebe é o destinatário, e o IBS segue, em regra, o **destinatário**; na CBS a distinção quase não importa, porque ela é toda da União (PDF 2, p. 10).
-> **Passo a passo (exemplos do PDF, p. 10–11), fornecedor em São Paulo:** (1) Dimulé, de Curitiba, compra um notebook e manda entregar à mãe em Niterói → adquirente Dimulé, destinatária a mãe, IBS para **Niterói e RJ**. (2) Dimulé compra outro para si → adquirente e destinatário Dimulé, IBS para **Curitiba e PR**. (3) A irmã reserva o notebook e Dimulé só faz o PIX → adquirente e destinatária a **irmã** (quem é obrigado a pagar, não quem transfere o dinheiro), IBS para Curitiba e PR.
+> **A ideia em uma frase:** quem paga é o adquirente, quem recebe é o destinatário, e o IBS segue, em regra, o <mark style="background:#fff88f">**destinatário**</mark>; na CBS a distinção quase não importa, porque ela é toda da União (PDF 2, p. 10).
+>
+> **Passo a passo (exemplos do PDF, p. 10–11), fornecedor em São Paulo:**
+>
+> ```text
+> 1. Dimulé, de Curitiba, compra um notebook
+>    e manda entregar à mãe em Niterói
+>    ├─ adquirente:   Dimulé
+>    ├─ destinatária: a mãe
+>    └─ IBS → Niterói e RJ
+>
+> 2. Dimulé compra outro para si
+>    ├─ adquirente e destinatário: Dimulé
+>    └─ IBS → Curitiba e PR
+>
+> 3. A irmã reserva, Dimulé só faz o PIX
+>    ├─ adquirente e destinatária: a irmã
+>    └─ IBS → Curitiba e PR
+> ```
+>
+> No terceiro caso, adquirente é <mark style="background:rgba(255,0,0,0.25)">quem é obrigado a pagar, não quem transfere o dinheiro</mark>.
+>
 > **O erro clássico:** chamar de adquirente quem fez o pagamento por outro, ou mandar o IBS para o domicílio de quem paga.
 
 > [!quote]- Texto literal: LC 214/2025, arts. 1º a 3º (Planalto, baixado em 05/12/2026; § 3º do art. 3º incluído pela LC 227/2026)
@@ -1439,9 +1643,13 @@ Será **tributada** com base no **valor de mercado** do bem ou serviço doado;
 > **Lastro:** PDF p. 12 · [[FCC 2026 - ISS Manaus - AFTM (Específicos)#Q36]]
 
 > [!tip]- Lupa de prova: doação só entra com contraprestação
-> **O padrão:** o art. 5º da LC 214 (fornecimentos não onerosos que entram) voltou em mais de uma prova
-> **A armadilha:** (E) "na renúncia pura e simples à herança, em favor do monte"
-> **Como resolver:** a doação sem contraprestação está fora; com contraprestação em benefício do doador, incide (art. 5º)
+> **O padrão:** o art. 5º da LC 214 (fornecimentos não onerosos que entram) voltou em mais de uma prova.
+>
+> **A armadilha:** (E) "na renúncia pura e simples à herança, em favor do monte".
+>
+> **Como resolver (art. 5º):**
+> - doação sem contraprestação: está fora;
+> - doação <mark style="background:#fff88f">com contraprestação em benefício do doador</mark>: incide.
 
 ## Não incidência: complementos (art. 6º)
 - [ ] status [dom:: 2] [peso:: 3]
@@ -1504,8 +1712,10 @@ O IBS e a CBS **não incidem** sobre:
 
 > [!tip]- Lupa de prova: Exportação: imune, não isenta
 > **O padrão:** a errada mais tentadora troca "imunes" por "isentas". (padrão de 1 prova, não confirmado)
+>
 > **A armadilha:** "(D) isentas em relação ao IBS e a CBS".
-> **Como resolver:** art. 8º: são imunes as exportações de bens e de serviços; o Capítulo V detalha o regime em [[P2 - Reforma Tributária#Exportações (arts. 79 a 83)]].
+>
+> **Como resolver:** art. 8º: <mark style="background:rgba(255,0,0,0.25)">são **imunes**</mark> as exportações de bens e de serviços. O Capítulo V detalha o regime em [[P2 - Reforma Tributária#Exportações (arts. 79 a 83)]].
 
 
 ## Momento de ocorrência do fato gerador (art. 10)
@@ -1532,8 +1742,14 @@ O IBS e a CBS **não incidem** sobre:
 
 > [!tip]- Lupa de prova: Momento de ocorrência do fato gerador
 > **O padrão:** as alternativas (A), (C) e (D) começam igual e só mudam o fecho. (2 provas já absorvidas no mesmo heading)
-> **A armadilha:** (A) "mas não no caso de execução fracionada" e (C) "exceto no caso de execução continuada ou fracionada".
-> **Como resolver:** art. 10: fornecimento, ainda que continuada ou fracionada; nas compras da administração direta o marco é o pagamento (§2º).
+>
+> **A armadilha:**
+> - (A) "mas não no caso de execução fracionada";
+> - (C) "exceto no caso de execução continuada ou fracionada".
+>
+> **Como resolver (art. 10):**
+> - regra: o fornecimento, <mark style="background:#fff88f">ainda que a execução seja continuada ou fracionada</mark>;
+> - compras da administração direta: o marco é <mark style="background:rgba(255,0,0,0.25)">o pagamento</mark> (§2º).
 
 > [!example]- Prova anterior: FCC 2025 · SEFAZ-SP (AFRE) · Q22 (Específicos)
 > **Q22 (Específicos, gab. D · oficial, definitivo)**
@@ -1548,8 +1764,19 @@ O IBS e a CBS **não incidem** sobre:
 
 > [!tip]- Lupa de prova: Transporte: início × término
 > **O padrão:** a errada troca o marco do fato gerador do transporte. (padrão de 1 prova, não confirmado) A FCC 2026 SEFAZ-CE Q15 repetiu a troca na alternativa (B), com "término do transporte" no serviço de transporte de pessoas.
+>
 > **A armadilha:** "no término do transporte" para o serviço de transporte iniciado no País.
-> **Como resolver:** início: transporte iniciado no País; término: transporte de carga iniciado no exterior (§1º, I e II).
+>
+> **Como resolver (§1º, I e II):**
+>
+> ```text
+> Onde o transporte começou?
+> ├─ no País → fato gerador no INÍCIO
+> └─ no exterior, transporte de carga
+>      → fato gerador no TÉRMINO
+> ```
+>
+> O término vale <span class="g-cond">só para carga vinda do exterior</span>; iniciado no País, o marco é <mark style="background:rgba(255,0,0,0.25)">o início</mark>.
 
 > [!example]- 🗺️ Mapa mental: Transporte: momento e local (ICMS × IBS/CBS)
 > ![[Mapa - Transporte, momento e local (ICMS × IBS-CBS).excalidraw]]
@@ -1690,8 +1917,21 @@ O IBS e a CBS **não incidem** sobre:
 
 > [!tip]- Lupa de prova: Local da operação (art. 11)
 > **O padrão:** o caso narra duas compras do mesmo comprador e a banca oferece alternativas que misturam o endereço da loja e o da residência, e os dois tributos. (2 provas já absorvidas no mesmo heading)
+>
 > **A armadilha:** (B) "para o IBS [...] para a CBS" e (C) "o IBS adota o princípio de destino, [...] a CBS, o da origem".
-> **Como resolver:** bem móvel material: local da entrega ou disponibilização ao destinatário; operação não presencial: o destino final indicado pelo adquirente; IBS e CBS seguem a mesma regra.
+>
+> **Como resolver:**
+>
+> ```text
+> Bem móvel material
+> ├─ local da entrega ou disponibilização
+> │  ao destinatário
+> └─ operação não presencial
+>      └─ destino final indicado pelo
+>         adquirente
+> ```
+>
+> IBS e CBS <mark style="background:rgba(255,0,0,0.25)">seguem a mesma regra</mark>.
 
 > [!example]- Prova anterior: FCC 2025 · SEFAZ-SP (AFRE) · Q38 (Básicos)
 > **Q38 (Básicos, gab. A · oficial, definitivo)**
@@ -1705,9 +1945,11 @@ O IBS e a CBS **não incidem** sobre:
 > **Lastro:** PDF p. 10 · [[FCC 2026 - ISS Manaus - AFTM (Específicos)#Q31]]
 
 > [!tip]- Lupa de prova: local da operação: imóvel em vários Municípios
-> **O padrão:** o art. 11 da LC 214 já caiu em mais de uma prova (mais de uma no heading)
-> **A armadilha:** (E) "cada um dos três Municípios, proporcionalmente à área"
-> **Como resolver:** art. 11, § 2º: imóvel em mais de um Município → maior parte da área; sem rateio
+> **O padrão:** o art. 11 da LC 214 já caiu em mais de uma prova (mais de uma no heading).
+>
+> **A armadilha:** (E) "cada um dos três Municípios, proporcionalmente à área".
+>
+> **Como resolver:** art. 11, § 2º: imóvel em mais de um Município → <mark style="background:#fff88f">maior parte da área</mark>; <mark style="background:rgba(255,0,0,0.25)">sem rateio</mark>.
 
 > O §3º (domicílio principal) está no fim deste tópico. Antes, os incisos e os demais parágrafos.
 
@@ -1811,8 +2053,24 @@ b) **para as pessoas jurídicas e entidades sem personalidade jurídica,** co
 
 > [!tip]- Lupa de prova: Base de cálculo: complementos
 > **O padrão:** o enunciado dá desconto de quantidade, tributos antigos embutidos e alíquotas "já incluídas"; quatro das cinco alternativas calculam duas bases diferentes. (2 provas já absorvidas no mesmo heading)
-> **A armadilha:** (A) e (D) dividem por alíquotas separadas; (B) "6.400,00" e (E) "8.640,00" somam ou subtraem sem tirar IBS e CBS.
-> **Como resolver:** de 2026 a 2032 ICMS e PIS/COFINS ficam fora da base, e o IBS e a CBS também (por fora): base = (valor − ICMS − PIS/COFINS) ÷ (1 + soma das alíquotas).
+>
+> **A armadilha:**
+> - (A) e (D) dividem por alíquotas separadas;
+> - (B) "6.400,00" e (E) "8.640,00" somam ou subtraem sem tirar IBS e CBS.
+>
+> **Como resolver:** <span class="g-prazo">de 2026 a 2032</span> ICMS e PIS/COFINS ficam fora da base, e o IBS e a CBS também (por fora).
+>
+> ```text
+>   valor
+> − ICMS
+> − PIS/COFINS
+> ────────────────────────────
+> ÷ (1 + soma das alíquotas)
+> ────────────────────────────
+> = base
+> ```
+>
+> O divisor usa <mark style="background:rgba(255,0,0,0.25)">a soma das alíquotas</mark>, não cada uma em separado.
 
 > [!example]- Prova anterior: IBAM 2026 · Guarulhos · Q124 (gab. C · preliminar)
 > **Trecho usado:** "o valor da operação compreende o valor integral cobrado pelo fornecedor a qualquer título, inclusive: acréscimos por ajuste do valor; juros, multas, acréscimos e encargos"
@@ -1826,8 +2084,29 @@ b) **para as pessoas jurídicas e entidades sem personalidade jurídica,** co
 
 > [!tip]- Lupa de prova: Base de cálculo: o que entra e o que sai
 > **O padrão:** as alternativas trocam a lista do que entra (§1º) e do que não entra (§2º) na base. (padrão de 1 prova, não confirmado)
-> **A armadilha:** (A) tributos e preços públicos "excluídos" (entram); (B) descontos incondicionais "integram" (não integram); (D) IBS, CBS e IPI "integram" (não integram).
-> **Como resolver:** entram: juros, multas, descontos condicionais, tributos e preços públicos (com as exceções do §2º); saem: IBS e CBS incidentes, IPI, descontos incondicionais, reembolsos de terceiros e a COSIP.
+>
+> **A armadilha:**
+> - (A) tributos e preços públicos "excluídos" (entram);
+> - (B) descontos incondicionais "integram" (<mark style="background:rgba(255,0,0,0.25)">não integram</mark>);
+> - (D) IBS, CBS e IPI "integram" (<mark style="background:rgba(255,0,0,0.25)">não integram</mark>).
+>
+> **Como resolver:**
+>
+> ```text
+> ENTRAM
+> ├─ juros
+> ├─ multas
+> ├─ descontos condicionais
+> └─ tributos e preços públicos
+>    (com as exceções do § 2º)
+>
+> SAEM
+> ├─ IBS e CBS incidentes
+> ├─ IPI
+> ├─ descontos incondicionais
+> ├─ reembolsos de terceiros
+> └─ COSIP
+> ```
 
 > A regra geral (art. 12, caput), parte do §1º, o §2º, IV e o parágrafo único do art. 13 estão no fim deste tópico. Antes, o restante.
 
@@ -1866,8 +2145,21 @@ b) **pelo valor fixado por órgão competente, pelo preço final a consumidor s
 
 > [!tip]- Lupa de prova: Alíquota padrão: o ente que fixa
 > **O padrão:** a alíquota padrão é o lado da questão em que a banca põe a Receita Federal e o Comitê Gestor no lugar dos entes. (padrão de 1 prova, não confirmado)
+>
 > **A armadilha:** "as alíquotas padrão serão fixadas pela Receita Federal, no caso da CBS e pelo Comitê Gestor do IBS, no caso do IBS" (B e D).
-> **Como resolver:** art. 14: lei específica de cada ente; a União fixa a da CBS, cada Estado e cada Município a do IBS, e o DF exerce as duas competências. A referência, por sua vez, é resolução do Senado (art. 18).
+>
+> **Como resolver:** quem fixa é a <mark style="background:#fff88f">lei específica de cada ente</mark> (art. 14).
+>
+> ```text
+> ALÍQUOTA PADRÃO (art. 14)
+> ├─ CBS → União
+> └─ IBS → cada Estado e cada Município
+>          (o DF exerce as duas
+>           competências)
+>
+> ALÍQUOTA DE REFERÊNCIA (art. 18)
+> └─ resolução do Senado
+> ```
 
 > [!info]- Conferido no Planalto (10/12/2026)
 > A redação vigente do parágrafo único do art. 16 é a da LC 227/2026, a do quadro verde do PDF: as reduções dos regimes diferenciados **e específicos** (Títulos IV e V) incidem sobre a alíquota de cada ente, **ressalvados os casos de aplicação de alíquota nacionalmente uniforme**. A outra redação do PDF (só o Título IV) é a original, substituída. Texto no literal abaixo.
@@ -1942,8 +2234,13 @@ b) **pelo valor fixado por órgão competente, pelo preço final a consumidor s
 
 > [!tip]- Lupa de prova: Alíquota de referência × alíquota padrão: quem fixa
 > **O padrão:** a mesma frase-base com cinco combinações de quem fixa cada alíquota. (padrão de 1 prova, não confirmado)
-> **A armadilha:** para a referência: "resolução do Comitê Gestor do IBS" e "resolução do Ministério da Fazenda"; para a padrão: "fixadas pela Receita Federal, no caso da CBS e pelo Comitê Gestor do IBS, no caso do IBS".
-> **Como resolver:** referência: resolução do Senado Federal (art. 18); padrão: lei específica de cada ente, a União na CBS e cada Estado e cada Município no IBS (art. 14).
+>
+> **A armadilha e como resolver:**
+>
+> | Alíquota | Quem fixa | O que a banca põe no lugar |
+> | --- | --- | --- |
+> | **Referência** (art. 18) | <span class="g-comp">resolução do Senado Federal</span> | "resolução do Comitê Gestor do IBS" e "resolução do Ministério da Fazenda" |
+> | **Padrão** (art. 14) | <span class="g-comp">lei específica de cada ente</span>: a União na CBS e cada Estado e cada Município no IBS | "fixadas pela Receita Federal, no caso da CBS e pelo Comitê Gestor do IBS, no caso do IBS" |
 
 > [!quote]- Texto literal: LC 214/2025, arts. 18 a 20 (Planalto, baixado em 05/12/2026; redação vigente, com a LC 227/2026)
 > Art. 18. As alíquotas de referência serão fixadas por <span class="g-comp">resolução do Senado Federal</span>:
@@ -2162,8 +2459,26 @@ b) **pelo valor fixado por órgão competente, pelo preço final a consumidor s
 
 > [!tip]- Lupa de prova: IBS: quem é contribuinte (art. 21)
 > **O padrão:** o heading de sujeição passiva já foi cobrado na São Vicente Q31 (art. 22, plataformas) e agora na FCC Q17 (art. 21, contribuinte). (padrão de 2 provas, bancas diferentes)
-> **A armadilha:** (B) "apenas" o importador pessoa jurídica que revende; (D) o adquirente de bem sem documento fiscal; (C) e (E) pessoas "previstas no Regulamento" ou "inscritas no Cadastro".
-> **Como resolver:** art. 21, I: fornecedor com atividade econômica, habitualidade ou volume, ou forma profissional; o adquirente só é contribuinte nas hipóteses do inciso II (bem apreendido ou abandonado em licitação ou leilão).
+>
+> **A armadilha:**
+> - (B) "apenas" o importador pessoa jurídica que revende;
+> - (D) o adquirente de bem sem documento fiscal;
+> - (C) e (E) pessoas "previstas no Regulamento" ou "inscritas no Cadastro".
+>
+> **Como resolver:**
+>
+> ```text
+> CONTRIBUINTE (art. 21)
+> ├─ fornecedor (inciso I) com
+> │    ├─ atividade econômica,
+> │    ├─ habitualidade ou volume, ou
+> │    └─ forma profissional
+> └─ adquirente (inciso II)
+>      └─ bem apreendido ou abandonado,
+>         em licitação ou leilão
+> ```
+>
+> O adquirente <mark style="background:rgba(255,0,0,0.25)">só é contribuinte nas hipóteses do inciso II</mark>.
 
 > [!example]- Prova anterior: IBAM 2026 · São Vicente · Q31 (gab. C · preliminar)
 > **Trecho usado:** "Art. 22 — a plataforma digital, ainda que no exterior, é responsável (I) solidariamente com o adquirente ou destinatário e em substituição ao fornecedor, se este for residente ou domiciliado no exterior"
@@ -2172,8 +2487,16 @@ b) **pelo valor fixado por órgão competente, pelo preço final a consumidor s
 
 > [!tip]- Lupa de prova: Plataforma digital: o §2º e o "somente"
 > **O padrão:** soma de sentenças sobre plataformas digitais em que uma sentença mistura o conceito do §2º. (padrão de 1 prova, não confirmado)
+>
 > **A armadilha:** o item (8): plataforma que "atua como intermediária em operações não presenciais e controla a cobrança ou o pagamento, mas… executa apenas serviços de publicidade, não é considerada plataforma digital".
-> **Como resolver:** só deixa de ser plataforma quem executa somente uma das atividades do §2º (acesso à internet, pagamentos, publicidade, busca ou comparação sem cobrar sobre as vendas); quem também controla cobrança ou pagamento continua sendo plataforma.
+>
+> **Como resolver:** só deixa de ser plataforma quem executa <span class="g-cond">**somente uma**</span> das atividades do §2º:
+> - acesso à internet;
+> - pagamentos;
+> - publicidade;
+> - busca ou comparação sem cobrar sobre as vendas.
+>
+> Quem também controla cobrança ou pagamento <mark style="background:rgba(255,0,0,0.25)">continua sendo plataforma</mark>.
 
 > O conceito de **plataforma digital** (art. 22, §1º) está no fim deste tópico. Antes, o restante.
 
@@ -2258,8 +2581,18 @@ II - **controla um ou mais dos seguintes elementos essenciais à operação**
 
 > [!tip]- Lupa de prova: Não contribuintes (art. 26)
 > **O padrão:** a pergunta lista cinco figuras que "parecem" não contribuintes e só uma pode optar. (padrão de 1 prova, não confirmado)
-> **A armadilha:** (E) "consórcio de venda de veículos, com ou sem sorteio" e (B) "transportador autônomo de pessoas, na modalidade táxi ou aplicativo".
-> **Como resolver:** art. 26, §1º: condomínio edilício, consórcio (Lei 6.404, art. 278), SCP, nanoempreendedor, produtor rural e transportador autônomo de carga.
+>
+> **A armadilha:**
+> - (B) "transportador autônomo de pessoas, na modalidade táxi ou aplicativo";
+> - (E) "consórcio de venda de veículos, com ou sem sorteio".
+>
+> **Como resolver, pelo rol do art. 26, §1º:**
+> - condomínio edilício;
+> - consórcio (<mark style="background:rgba(255,0,0,0.25)">Lei 6.404, art. 278</mark>);
+> - SCP;
+> - nanoempreendedor;
+> - produtor rural;
+> - transportador autônomo <mark style="background:rgba(255,0,0,0.25)">**de carga**</mark>.
 
 > [!example]- Prova anterior: FCC 2026 · SEFAZ-MT (FTE, Gerais e Básicos) · Q37 (gab. D · preliminar)
 > **Trecho usado:** "Art. 26 (IMPORTANTE) — não são contribuintes, ressalvado o art. 156-A, §1º, II, da CF"
@@ -2388,9 +2721,33 @@ II - **controla um ou mais dos seguintes elementos essenciais à operação**
 - **Art. 28 — energia elétrica (IMPORTANTE):** o recolhimento relativo a importação, geração, comercialização, distribuição e transmissão é feito <mark style="background:rgba(255,0,0,0.25)">**exclusivamente** (I) pela **distribuidora**</mark>, no ambiente de contratação regulada e na cobrança pelo uso dos sistemas de distribuição no ambiente livre; (II) <mark style="background:#fff88f">pelo **alienante**</mark>, na compra no ambiente livre para consumo ou quando o adquirente não é do regime regular; (III) na aquisição multilateral para consumo, pelo **comercializador varejista** (unidades representadas) ou pelo **estabelecimento consumidor**; (IV) <mark style="background:#fff88f">pela **transmissora**</mark>, na transmissão e conexão à rede básica. *(Resumo LC 214 Tít. I, p. 44)*
 
 > [!tip]- Lupa: split payment como modalidade de extinção — ineditismo frente à substituição tributária e à retenção na fonte
-> **A ideia em uma frase:** o split payment (art. 27, III) não cria mais uma hipótese de responsabilidade tributária de terceiro, como a substituição tributária do ICMS ou a retenção na fonte do ISS/IRRF — ele segrega, em tempo real, o valor do imposto já embutido no preço, no exato instante em que o dinheiro troca de mãos.
-> **O passo a passo:** (1) nas modalidades tradicionais — ICMS-ST, IRRF, ISS retido — a lei atribui a um terceiro (substituto/fonte pagadora) o dever de recolher tributo de outrem, tornando esse terceiro **responsável tributário**, com patrimônio próprio em risco; (2) no split payment, o prestador de serviço de pagamento eletrônico apenas **segrega e recolhe** o valor destacado no documento fiscal, mas o art. 34, V, afasta expressamente sua responsabilidade tributária — ele é um duto de arrecadação, não sujeito passivo; (3) quem continua respondendo pelo eventual saldo a recolher é o próprio contribuinte (art. 34, IV), o split apenas antecipa a extinção de parte da dívida; (4) tecnicamente, isso só é possível porque o valor do IBS/CBS é sempre "por fora" e destacado no DF-e — o sistema de pagamentos consegue isolar esse valor operação a operação, algo que a infraestrutura de meios de pagamento brasileira não permitia fazer em tempo real antes da Reforma.
-> **O erro clássico:** confundir "quem segrega e recolhe o valor" com "quem responde pelo tributo" — a lei separa as duas coisas de propósito (art. 34, V), justamente para não sobrecarregar o sistema financeiro com responsabilidade tributária.
+> **A ideia em uma frase:** o split payment (art. 27, III) <mark style="background:#fff88f">não cria mais uma hipótese de responsabilidade tributária de terceiro</mark>, como a substituição tributária do ICMS ou a retenção na fonte do ISS/IRRF. Ele segrega, em tempo real, o valor do imposto já embutido no preço, no exato instante em que o dinheiro troca de mãos.
+>
+> **O passo a passo:**
+>
+> ```text
+> MODALIDADES TRADICIONAIS
+> (ICMS-ST, IRRF, ISS retido)
+> a lei manda um terceiro (substituto ou
+> fonte pagadora) recolher tributo de outrem
+> └─ ele vira RESPONSÁVEL TRIBUTÁRIO,
+>    com patrimônio próprio em risco
+>
+> SPLIT PAYMENT
+> o prestador de serviço de pagamento
+> eletrônico só segrega e recolhe o valor
+> destacado no documento fiscal
+> ├─ prestador: sem responsabilidade
+> │  tributária (art. 34, V)
+> └─ contribuinte: responde pelo eventual
+>    saldo a recolher (art. 34, IV)
+> ```
+>
+> - O prestador é um duto de arrecadação, <mark style="background:rgba(255,0,0,0.25)">não sujeito passivo</mark>.
+> - O split apenas antecipa a extinção de parte da dívida.
+> - Tecnicamente, isso só é possível porque o valor do IBS/CBS é sempre "por fora" e destacado no DF-e. O sistema de pagamentos consegue isolar esse valor operação a operação, algo que a infraestrutura de meios de pagamento brasileira não permitia fazer em tempo real antes da Reforma.
+>
+> **O erro clássico:** confundir "quem segrega e recolhe o valor" com "quem responde pelo tributo". A lei separa as duas coisas de propósito (art. 34, V), justamente para não sobrecarregar o sistema financeiro com responsabilidade tributária.
 
 > [!quote]- Texto literal: LC 214/2025, arts. 27 e 28 (Planalto, baixado em 05/12/2026; redação vigente, com a LC 227/2026)
 > Art. 27. Os débitos do IBS e da CBS decorrentes da incidência sobre operações com bens ou com serviços serão <mark>extintos mediante as seguintes modalidades</mark>:
@@ -2647,8 +3004,20 @@ II - **controla um ou mais dos seguintes elementos essenciais à operação**
 
 > [!tip]- Lupa de prova: Split payment simplificado: quatro dispositivos numa questão
 > **O padrão:** uma única questão testa o mecanismo do split por inteiro: as quatro alternativas apontam para quatro dispositivos diferentes. (padrão de 1 prova, não confirmado)
-> **A armadilha:** cada errada nega um efeito que a lei prevê: "bloqueia a liquidação" em vez de "implica opção pelo simplificado"; "responsáveis solidários" em vez de "segregam e recolhem, sem serem responsáveis"; "sem consulta prévia" em vez de consulta ao sistema.
-> **Como resolver:** sem identificação dos valores, vale o simplificado (§2º-A); o simplificado não gera crédito ao adquirente (§7º, II); os prestadores segregam e recolhem, mas não são responsáveis tributários (art. 34, V); o padrão consulta o CGIBS e a RFB antes de liberar (art. 32).
+>
+> **A armadilha:** cada errada nega um efeito que a lei prevê:
+>
+> | A banca escreveu | A lei prevê |
+> | --- | --- |
+> | "bloqueia a liquidação" | "implica opção pelo simplificado" |
+> | "responsáveis solidários" | "segregam e recolhem, <mark style="background:rgba(255,0,0,0.25)">sem serem responsáveis</mark>" |
+> | "sem consulta prévia" | consulta ao sistema |
+>
+> **Como resolver:**
+> - Sem identificação dos valores, <mark style="background:#fff88f">vale o simplificado</mark> (§2º-A).
+> - O simplificado <span class="g-cond">não gera crédito ao adquirente</span> (§7º, II).
+> - Os prestadores segregam e recolhem, mas não são responsáveis tributários (art. 34, V).
+> - O padrão consulta o CGIBS e a RFB antes de liberar (art. 32).
 
 > [!example]- Prova anterior: IBAM 2026 · Guarulhos · Q116 (gab. D · preliminar)
 > **Trecho usado:** "(II) pagamento parcelado: de forma proporcional em todas as parcelas"
@@ -2657,8 +3026,12 @@ II - **controla um ou mais dos seguintes elementos essenciais à operação**
 
 > [!tip]- Lupa de prova: Split payment: primeira parcela × todas as parcelas
 > **O padrão:** questão "incorreto afirmar" com quatro alternativas que reproduzem o split e uma que troca o momento no pagamento parcelado. (padrão de 1 prova, não confirmado)
+>
 > **A armadilha:** (D) "a segregação e o recolhimento do IBS e da CBS deverão ser efetuados de forma antecipada na primeira parcela paga pelo adquirente" no lugar de "proporcional em todas as parcelas".
-> **Como resolver:** art. 34, II: no pagamento parcelado, a segregação e o recolhimento são proporcionais em todas as parcelas; art. 34, V: os prestadores segregam e recolhem, mas não são responsáveis tributários (por isso a alternativa E está correta).
+>
+> **Como resolver:**
+> - Art. 34, II: no pagamento parcelado, a segregação e o recolhimento são <mark style="background:rgba(255,0,0,0.25)">proporcionais em todas as parcelas</mark>.
+> - Art. 34, V: os prestadores segregam e recolhem, mas <span class="g-cond">não são responsáveis tributários</span> (por isso a alternativa E está correta).
 
 ⚠️ **Pegadinha de prova** (captura 20/09, ISS Guarulhos, Q116, "é incorreto afirmar"): o gabarito é a alternativa que manda segregar e recolher, no pagamento parcelado pelo fornecedor, <mark>antecipadamente na primeira parcela</mark>. A dúvida do Pedro era se a alternativa "prestadores de pagamento não serão responsáveis tributários" também estaria errada.
 
@@ -2848,9 +3221,25 @@ II - **controla um ou mais dos seguintes elementos essenciais à operação**
 > "Art. 46, § 4º Na ausência de manifestação do contribuinte sobre a apuração assistida no prazo (...), <mark>presume-se correto o saldo apurado</mark> e considera-se constituído o crédito tributário."
 
 > [!tip]- Lupa: apuração do IBS/CBS × apuração do ICMS — o que muda
-> **A ideia em uma frase:** a lógica de confrontar débitos e créditos do período é a mesma não cumulatividade "imposto contra imposto" do ICMS, mas a LC 214 positiva em lei duas coisas que no ICMS dependiam de jurisprudência ou nem existiam: a apuração como confissão de dívida automática e a apuração pré-pronta feita pelo próprio Fisco.
-> **O passo a passo:** (1) **igual ao ICMS** — apuração periódica (mensal, art. 43) por confronto entre débitos do período e créditos apropriados (art. 45), com saldo a recolher ou a recuperar; (2) **diferença 1, centralização** — o IBS/CBS consolida **todos** os estabelecimentos do contribuinte, com pagamento e ressarcimento centralizados em um único estabelecimento (art. 42, caput e § 1º); no ICMS, cada estabelecimento é **autônomo** por regra (LC 87/96, art. 11, § 3º, II), e compensar saldos entre estabelecimentos do mesmo contribuinte depende de autorização do Fisco estadual — entre Estados diferentes, é sempre vedado; (3) **diferença 2, confissão de dívida automática** — a LC 214 diz expressamente que a apuração "implica confissão de dívida e constitui o crédito tributário" (art. 45, § 4º); no ICMS esse efeito também existe na prática (Súmula 436/STJ: a entrega da declaração, como a GIA, já constitui o crédito, dispensado lançamento), mas foi construído pela jurisprudência, não pela letra da lei; (4) **diferença 3, apuração assistida** (art. 46) — CGIBS e RFB **podem** apresentar ao contribuinte uma apuração pré-pronta, montada a partir do DF-e e dos dados de extinção dos débitos (inclusive do split payment); se o contribuinte não se manifestar, presume-se correto o saldo e o crédito já está constituído (§ 4º) — isso só é viável porque o split payment e a nota fiscal eletrônica universal dão ao Fisco, em tempo quase real, os dados da operação; o ICMS não tem equivalente com esse nível de automação, apenas malha fiscal e cruzamento a posteriori.
-> **O erro clássico:** achar que a apuração assistida é obrigatória ou substitui a apuração do contribuinte — ela é uma faculdade do Fisco ("poderão", art. 46, caput); uma vez apresentada, o contribuinte só pode **ajustá-la**, não ignorá-la e apurar do zero (art. 46, § 2º).
+> **A ideia em uma frase:** a lógica de confrontar débitos e créditos do período é a mesma não cumulatividade "imposto contra imposto" do ICMS. Mas a LC 214 positiva em lei duas coisas que no ICMS dependiam de jurisprudência ou nem existiam: a apuração como <mark style="background:#fff88f">confissão de dívida automática</mark> e a apuração pré-pronta feita pelo próprio Fisco.
+>
+> **O que é igual:** apuração periódica (mensal, art. 43) por confronto entre débitos do período e créditos apropriados (art. 45), com saldo a recolher ou a recuperar.
+>
+> **O que muda:**
+>
+> | Ponto | IBS/CBS | ICMS |
+> | --- | --- | --- |
+> | **Centralização** | consolida **todos** os estabelecimentos; pagamento e ressarcimento em um único (art. 42, caput e § 1º) | cada estabelecimento é **autônomo** por regra (LC 87/96, art. 11, § 3º, II) |
+> | **Confissão de dívida** | expressa: a apuração "implica confissão de dívida e constitui o crédito tributário" (art. 45, § 4º) | existe na prática, pela jurisprudência (Súmula 436/STJ), não pela letra da lei |
+> | **Apuração assistida** | CGIBS e RFB **podem** apresentar apuração pré-pronta (art. 46) | sem equivalente com esse nível de automação: só malha fiscal e cruzamento a posteriori |
+>
+> **Os detalhes:**
+> - No ICMS, compensar saldos entre estabelecimentos do mesmo contribuinte depende de autorização do Fisco estadual; entre Estados diferentes, é sempre vedado.
+> - Súmula 436/STJ: a entrega da declaração, como a GIA, já constitui o crédito, dispensado lançamento.
+> - A apuração assistida é montada a partir do DF-e e dos dados de extinção dos débitos (inclusive do split payment). Se o contribuinte não se manifestar, <span class="g-cond">presume-se correto o saldo</span> e o crédito já está constituído (§ 4º).
+> - Isso só é viável porque o split payment e a nota fiscal eletrônica universal dão ao Fisco, em tempo quase real, os dados da operação.
+>
+> **O erro clássico:** achar que a apuração assistida é obrigatória ou substitui a apuração do contribuinte. Ela é <mark style="background:rgba(255,0,0,0.25)">uma faculdade do Fisco</mark> ("poderão", art. 46, caput). Uma vez apresentada, o contribuinte só pode **ajustá-la**, não ignorá-la e apurar do zero (art. 46, § 2º).
 
 > [!quote]- Texto literal: LC 214/2025, arts. 42 a 46 (Planalto, baixado em 05/12/2026; redação vigente, com a LC 227/2026)
 > Art. 42. A apuração relativa ao IBS e à CBS <mark>consolidará as operações realizadas por todos os estabelecimentos</mark> do contribuinte.
@@ -2923,9 +3312,36 @@ II - **controla um ou mais dos seguintes elementos essenciais à operação**
 > "O contribuinte sujeito ao regime regular poderá apropriar créditos do IBS e da CBS quando <mark>ocorrer a extinção</mark> por qualquer das modalidades previstas no art. 27 dos débitos relativos às operações em que seja adquirente, <span class="g-cond">excetuadas exclusivamente</span> aquelas consideradas de <mark>uso ou consumo pessoal</mark>, nos termos do art. 57 desta Lei Complementar, e as demais hipóteses previstas nesta Lei Complementar."
 
 > [!tip]- Lupa: não cumulatividade plena do IBS/CBS × não cumulatividade restrita do ICMS e do PIS/COFINS
-> **A ideia em uma frase:** o IBS e a CBS invertem a lógica de crédito conhecida no Brasil — em vez de a lei listar o que **dá direito** a crédito, ela credita **tudo** por padrão e lista, de forma fechada, só o que **não dá** (art. 57).
-> **O passo a passo:** (1) no **ICMS**, o crédito é historicamente restrito a bens que se integram fisicamente ao produto final ou a energia/comunicação em hipóteses específicas — o crédito sobre material de uso e consumo do próprio estabelecimento (ex.: material de escritório e limpeza) foi sistematicamente adiado por LC (LC 87/96, art. 33, I), nunca chegando a valer para a maioria dos contribuintes; (2) no **PIS/COFINS não cumulativos**, o crédito depende do conceito de "insumo", que gerou décadas de disputa até o STJ fixar o critério de essencialidade/relevância (REsp 1.221.170/PR) — outra lista aberta e controvertida, não uma regra objetiva; (3) a LC 214 inverte essa lógica: o art. 47 credita **qualquer aquisição** do contribuinte do regime regular cujo débito tenha sido extinto, sem perguntar se o bem "integra fisicamente" o produto ou se é "insumo" — a única exclusão é o **rol fechado** do art. 57 (uso ou consumo pessoal: joias, bebidas alcoólicas, armas, bens/serviços recreativos e estéticos, e o que for fornecido a sócios, administradores, empregados e familiares); (4) esse desenho — crédito amplo com exceção estreita — é o modelo de "IVA de base ampla" recomendado internacionalmente (OCDE) e nunca adotado no Brasil nessa extensão, o que justifica o ineditismo destacado no material do Guruja.
-> **O erro clássico:** tratar o art. 57 como lista **exemplificativa** (como o conceito aberto de "insumo" do PIS/COFINS) — é rol **fechado**, e a regra geral continua sendo o crédito amplo; também confundir "uso ou consumo **pessoal**" com "uso ou consumo **do estabelecimento**" — a vedação mira o consumo da pessoa física (sócio, empregado, família), não qualquer despesa que não se incorpore ao produto vendido, ao contrário da lógica restritiva do ICMS.
+> **A ideia em uma frase:** o IBS e a CBS invertem a lógica de crédito conhecida no Brasil. Em vez de a lei listar o que **dá direito** a crédito, ela <mark style="background:#fff88f">credita **tudo** por padrão</mark> e lista, de forma fechada, só o que **não dá** (art. 57).
+>
+> **O passo a passo:**
+>
+> ```text
+> ICMS
+> └─ crédito restrito: o que se integra
+>    fisicamente ao produto final, ou
+>    energia/comunicação em hipóteses
+>    específicas
+>
+> PIS/COFINS NÃO CUMULATIVOS
+> └─ depende do conceito de "insumo"
+>    (essencialidade/relevância)
+>
+> IBS/CBS (art. 47)
+> ├─ credita qualquer aquisição do
+> │  contribuinte do regime regular cujo
+> │  débito tenha sido extinto
+> └─ exclui só o rol fechado do art. 57
+> ```
+>
+> - **ICMS:** o crédito sobre material de uso e consumo do próprio estabelecimento (ex.: material de escritório e limpeza) foi sistematicamente adiado por LC (LC 87/96, art. 33, I), nunca chegando a valer para a maioria dos contribuintes.
+> - **PIS/COFINS:** o "insumo" gerou décadas de disputa até o STJ fixar o critério (REsp 1.221.170/PR). É outra lista aberta e controvertida, não uma regra objetiva.
+> - **LC 214:** não pergunta se o bem "integra fisicamente" o produto ou se é "insumo". O art. 57 exclui uso ou consumo pessoal: joias, bebidas alcoólicas, armas, bens/serviços recreativos e estéticos, e o que for fornecido a sócios, administradores, empregados e familiares.
+> - **Por que é inédito:** crédito amplo com exceção estreita é o modelo de "IVA de base ampla" recomendado internacionalmente (OCDE) e nunca adotado no Brasil nessa extensão, o que justifica o ineditismo destacado no material do Guruja.
+>
+> **O erro clássico:**
+> - Tratar o art. 57 como lista **exemplificativa** (como o conceito aberto de "insumo" do PIS/COFINS). <mark style="background:rgba(255,0,0,0.25)">É rol **fechado**</mark>, e a regra geral continua sendo o crédito amplo.
+> - Confundir "uso ou consumo **pessoal**" com "uso ou consumo **do estabelecimento**". A vedação <span class="g-cond">mira o consumo da pessoa física</span> (sócio, empregado, família), não qualquer despesa que não se incorpore ao produto vendido, ao contrário da lógica restritiva do ICMS.
 - §1º: apropriação **segregada** para IBS e CBS, <mark>vedada a compensação cruzada</mark> (crédito de IBS com débito de CBS e vice-versa); condicionada à comprovação por **DF-e idôneo**. §2º: o crédito corresponde aos débitos destacados no documento de aquisição e extintos, ou ao **crédito presumido**. **§3º (IMPORTANTE):** vale também nas aquisições de fornecedor **optante do Simples**. *(Resumo LC 214 Tít. I, p. 58–59)*
 - §§4º e 5º: na aquisição de **combustíveis** do regime específico, <span class="g-cond">dispensa-se a comprovação da extinção</span>; o crédito é o valor do IBS e da CBS registrado no DF-e. §6º: **estorno** do crédito se o bem perecer, deteriorar-se ou for objeto de roubo, furto ou extravio; §7º: no roubo ou furto de **ativo imobilizado**, o estorno é <mark style="background:#fff88f">proporcional à vida útil e às taxas de depreciação</mark>. §8º: na devolução ou cancelamento com adquirente **não contribuinte**, o fornecedor credita ou estorna débitos. *(Resumo LC 214 Tít. I, p. 59)*
 
@@ -3263,8 +3679,27 @@ II - **controla um ou mais dos seguintes elementos essenciais à operação**
 
 > [!tip]- Lupa de prova: Importações: incidência e bens imateriais
 > **O padrão:** a pergunta pede a regra de importação de serviço e as erradas mexem no fato gerador, no contribuinte e na base de cálculo. É um tema em que você já errou o critério de "consumo no País" (LC 227). (padrão de 1 prova, não confirmado)
-> **A armadilha:** (A) "no momento do pagamento da compra"; (B) "será o fornecedor no exterior"; (D) base com "excluídos [...] Imposto de Importação, Imposto Seletivo".
-> **Como resolver:** art. 64: fornecimento por residente no exterior com consumo no País; o adquirente é o contribuinte (§5º); a base inclui II e IS e exclui IPI, ICMS e ISS.
+>
+> **A armadilha:**
+> - (A) "no momento do pagamento da compra";
+> - (B) "será o fornecedor no exterior";
+> - (D) base com "excluídos [...] Imposto de Importação, Imposto Seletivo".
+>
+> **Como resolver (art. 64):**
+>
+> ```text
+> IMPORTAÇÃO DE SERVIÇO
+> ├─ fato gerador
+> │    fornecimento por residente no
+> │    exterior com consumo no País
+> ├─ contribuinte
+> │    o adquirente (§ 5º)
+> └─ base de cálculo
+>      ├─ inclui II e IS
+>      └─ exclui IPI, ICMS e ISS
+> ```
+>
+> O critério é <mark style="background:#fff88f">o consumo no País</mark>, e o contribuinte é <mark style="background:rgba(255,0,0,0.25)">o adquirente, não o fornecedor</mark>.
 
 > [!quote]- Texto literal: LC 214/2025, arts. 63 e 64 (Planalto, baixado em 05/12/2026; redação vigente, com a LC 227/2026)
 > Art. 63. O IBS e a CBS incidem sobre a importação de bens ou de serviços do exterior realizada por pessoa física ou jurídica ou entidade sem personalidade jurídica, <mark>ainda que não inscrita ou obrigada a se inscrever</mark> no regime regular do IBS e da CBS, qualquer que seja a sua finalidade.
@@ -3515,13 +3950,24 @@ II - **controla um ou mais dos seguintes elementos essenciais à operação**
 
 > [!tip]- Lupa de prova: Exportações (arts. 79 a 83)
 > **O padrão:** as alternativas trocam o regime (imunidade, suspensão) e o alcance (parcela × todo). (2 provas já absorvidas no mesmo heading)
-> **A armadilha:** (C) "não incide o IBS e a CBS, pois tal operação se encontra albergada pela imunidade constitucional" e (E) "o fornecimento, como um todo, será considerado exportação".
-> **Como resolver:** art. 80: residente no exterior e consumo no exterior; art. 82: suspensão na venda com fim específico de exportação a comercial exportadora; no fornecimento simultâneo só a parcela do exterior é exportação (§5º).
+>
+> **A armadilha:**
+> - (C) "não incide o IBS e a CBS, pois tal operação se encontra albergada pela imunidade constitucional";
+> - (E) "o fornecimento, como um todo, será considerado exportação".
+>
+> **Como resolver:**
+> - Art. 80: residente no exterior **e** consumo no exterior.
+> - Art. 82: <mark style="background:rgba(255,0,0,0.25)">**suspensão**</mark> na venda com fim específico de exportação a comercial exportadora.
+> - Fornecimento simultâneo: <span class="g-cond">só a parcela do exterior</span> é exportação (§5º).
 
 > [!tip]- Lupa de prova: Exportação: imune, não isenta
 > **O padrão:** a errada mais tentadora troca "imunes" por "isentas". (padrão de 1 prova, não confirmado)
+>
 > **A armadilha:** "(D) isentas em relação ao IBS e a CBS".
-> **Como resolver:** art. 79 (e art. 8º): as exportações de bens e serviços são imunes, com os créditos do exportador assegurados; a CF diz que o IBS "não incide" sobre exportações (art. 156-A, §1º, III).
+>
+> **Como resolver:**
+> - Art. 79 (e art. 8º): as exportações de bens e serviços <mark style="background:rgba(255,0,0,0.25)">são **imunes**</mark>, com os créditos do exportador assegurados.
+> - A CF diz que o IBS "não incide" sobre exportações (art. 156-A, §1º, III).
 
 > [!quote]- Texto literal: LC 214/2025, arts. 79 a 83 (Planalto, baixado em 05/12/2026; redação vigente, com a LC 227/2026)
 > Art. 79. <mark>São imunes</mark> ao IBS e à CBS as exportações de bens e de serviços para o exterior, nos termos do art. 8º desta Lei Complementar, <mark>asseguradas ao exportador a apropriação e a utilização dos créditos</mark> relativos às operações nas quais seja adquirente de bem ou de serviço, observadas as vedações ao creditamento previstas nos arts. 49 e 51, as demais disposições dos arts. 47 e 52 a 57 desta Lei Complementar e o disposto neste Capítulo.
@@ -3919,9 +4365,29 @@ LC nº 214/2025, arts. 412 e 415; EC nº 132/2023.
 > Parágrafo único. Para fins do disposto no caput, consideram-se partes relacionadas aquelas definidas no §§ 2º a 5º do art. 5º desta Lei Complementar.
 
 > [!tip]- Lupa: referência, contábil ou mercado
-> **A ideia em uma frase:** quando não há preço de venda confiável, a lei escolhe um substituto, e cada fato gerador tem o seu.
-> **Passo a passo:** (1) houve venda? valor de venda, salvo fumígeno (valor de referência pelo varejo). (2) leilão? arremate. (3) o fabricante doou ou consumiu? valor de **referência**; incorporou ao próprio ativo? valor **contábil**. (4) extraiu? referência. (5) nenhum caso? valor de mercado. **Piso entre partes relacionadas** (exemplo do PDF, p. 13): A vende a B, do mesmo grupo, por R$ 40 o que vale R$ 100 entre independentes; com 20% *ad valorem* e sem valor de referência, o IS é de **pelo menos R$ 20** (20% × R$ 100), não R$ 8.
-> **O erro clássico:** dar ao **consumo** o valor contábil e ao **ativo** o valor de referência (é o contrário), ou aplicar o piso de mercado quando **há** valor de referência.
+> **A ideia em uma frase:** quando não há preço de venda confiável, a lei escolhe um substituto, e <mark style="background:#fff88f">cada fato gerador tem o seu</mark>.
+>
+> **Passo a passo:**
+>
+> ```text
+> O que aconteceu com o bem?
+> ├─ venda → valor de venda
+> │    └─ salvo fumígeno → valor de
+> │       referência pelo varejo
+> ├─ leilão → arremate
+> ├─ fabricante doou ou consumiu
+> │    → valor de REFERÊNCIA
+> ├─ incorporou ao próprio ativo
+> │    → valor CONTÁBIL
+> ├─ extração → referência
+> └─ nenhum caso → valor de mercado
+> ```
+>
+> **Piso entre partes relacionadas** (exemplo do PDF, p. 13): A vende a B, do mesmo grupo, por R$ 40 o que vale R$ 100 entre independentes, com 20% *ad valorem* e sem valor de referência. O IS é de <span class="g-num">**pelo menos R$ 20**</span> (20% × R$ 100), não R$ 8.
+>
+> **O erro clássico:**
+> - dar ao **consumo** o valor contábil e ao **ativo** o valor de referência (<mark style="background:rgba(255,0,0,0.25)">é o contrário</mark>);
+> - aplicar o piso de mercado quando **há** valor de referência.
 
 > [!info]- Ponte
 > - [[P2 - Reforma Tributária#Imposto Seletivo: incidência única, fato gerador e base de cálculo]] — a lista do art. 415 do que entra na base da comercialização *ad valorem*.
@@ -4025,9 +4491,36 @@ LC nº 214/2025, arts. 412 e 415; EC nº 132/2023.
 > II - <mark>contribuinte, para o importador</mark>.
 
 > [!tip]- Lupa: a alíquota híbrida e a escadinha de 2029 a 2033
-> **A ideia em uma frase:** no álcool e no cigarro o IS cobra duas vezes o mesmo produto: pelo preço e pela dose de substância nociva.
-> **Passo a passo (exemplos do PDF, p. 22–24):** cachaça de 2 L, 40% de teor, R$ 25; *ad valorem* 10% e específica R$ 0,50 por grau por litro → R$ 2,50 + (2 × 40 × 0,50 = R$ 40,00) = **R$ 42,50**. Escadinha: ICMS modal de 20% e do cigarro de 35% (diferencial de 15 pontos); em 2029 o ICMS cai a 90% → 18% e 31,5% (diferencial de 13,5) → o 1,5 ponto que sumiu do ICMS é **somado** à alíquota do IS (de 20% iria a 21,5%, ilustrativo do PDF).
-> **O erro clássico:** dizer que todo fumígeno tem alíquota híbrida obrigatória (só a posição 24.02), que o teto dos minerais é 1% (é o da CF; a LC fixou 0,25%), que as açucaradas ficam fora do escalonamento (entraram pela LC 227) ou que a escadinha garante a carga atual (o § 6º, II, diz que não).
+> **A ideia em uma frase:** no álcool e no cigarro o IS cobra duas vezes o mesmo produto: <mark style="background:#fff88f">pelo preço e pela dose de substância nociva</mark>.
+>
+> **Alíquota híbrida (exemplos do PDF, p. 22–24):** cachaça de 2 L, 40% de teor, R$ 25; *ad valorem* 10% e específica R$ 0,50 por grau por litro.
+>
+> ```text
+> pelo preço  10% × 25         R$  2,50
+> pela dose   2 × 40 × 0,50  + R$ 40,00
+> ─────────────────────────────────────
+> IS                           R$ 42,50
+> ```
+>
+> **Escadinha de 2029:** o ICMS cai a 90%, e o que some do diferencial entra no IS.
+>
+> ```text
+>               antes     2029
+> ICMS cigarro  35%       31,5%
+> ICMS modal    20%       18%
+> ─────────────────────────────
+> diferencial   15        13,5
+> └─ sumiu 1,5 ponto do ICMS
+>    → SOMADO à alíquota do IS
+>    (de 20% iria a 21,5%,
+>     ilustrativo do PDF)
+> ```
+>
+> **O erro clássico:**
+> - dizer que todo fumígeno tem alíquota híbrida obrigatória (<span class="g-cond">só a posição 24.02</span>);
+> - dizer que o teto dos minerais é 1% (é o da CF; <mark style="background:rgba(255,0,0,0.25)">a LC fixou 0,25%</mark>);
+> - dizer que as açucaradas ficam fora do escalonamento (entraram pela LC 227);
+> - dizer que a escadinha garante a carga atual (o § 6º, II, diz que não).
 
 > [!info]- Ponte
 > - [[P2 - Reforma Tributária#Imposto Seletivo (art. 153, VIII e § 6º)]] — os incisos VI (lei ordinária, específica ou *ad valorem*) e VII (1% na extração).
@@ -4084,11 +4577,25 @@ LC nº 214/2025, arts. 412 e 415; EC nº 132/2023.
 > [!tip]- Lupa: quem faz o quê no Imposto Seletivo
 > **A ideia em uma frase:** são três degraus, e a banca troca um pelo outro.
 >
-> 1. **Constituição:** dá a competência e o teto de 1% na extração.
-> 2. **Lei complementar (LC 214):** define os bens, o fato gerador, a base e o teto de 0,25% dos minerais.
-> 3. **Lei ordinária (Lei 15.588):** fixa as **alíquotas**.
+> ```text
+> 1. CONSTITUIÇÃO
+>    dá a competência e o teto de 1%
+>    na extração
+>      │
+>      ▼
+> 2. LEI COMPLEMENTAR (LC 214)
+>    define os bens, o fato gerador, a base
+>    e o teto de 0,25% dos minerais
+>      │
+>      ▼
+> 3. LEI ORDINÁRIA (Lei 15.588)
+>    fixa as ALÍQUOTAS
+> ```
 >
-> **O erro clássico:** dizer que as alíquotas vêm de lei complementar, que o IS alcança caminhão ou que os minerais já pagam 0,25% em 2027 (0,25% é o **teto**; a alíquota está em zero).
+> **O erro clássico:**
+> - dizer que as alíquotas vêm de lei complementar (<mark style="background:#fff88f">quem fixa é a lei ordinária</mark>);
+> - dizer que o IS alcança caminhão;
+> - dizer que os minerais já pagam 0,25% em 2027 (0,25% é o **teto**; <mark style="background:rgba(255,0,0,0.25)">a alíquota está em zero</mark>).
 
 > [!quote]- Texto literal: Lei 15.588/2026, arts. 19 (caput), 20 a 23, 31, 32 e 40 (Planalto, lido em 22/12/2026; trechos)
 > Art. 19. As alíquotas do IS aplicáveis aos veículos, às aeronaves, às embarcações, aos produtos fumígenos, às bebidas alcoólicas e às bebidas açucaradas relacionados no Anexo XVII à Lei Complementar nº 214, de 16 de janeiro de 2025, serão apuradas mediante a <mark>multiplicação das respectivas alíquotas iniciais</mark>, definidas nos termos do disposto no § 1º, pelos <mark>fatores de conversão</mark> constantes dos Anexos IV e V a esta Lei.
@@ -4312,8 +4819,18 @@ Exceção: comercialização permitida entre estabelecimentos que exerçam ativi
 ^lc214-434
 
 > [!tip]- Lupa: IS × IBS/CBS na importação
-> **A ideia em uma frase:** o IS copia do IBS/CBS o "quando" e o "quem" da importação, mas não o "quanto" nem o "até quando pagar".
-> **Passo a passo:** fato gerador, momento e sujeição passiva → os mesmos do IBS/CBS (arts. 65, 67, 72 a 74). Base → valor aduaneiro + II (fumígeno: o maior entre isso e o valor de referência). Pagamento → no **registro da DI**, enquanto o IBS e a CBS vão até a **entrega** (art. 76). Bagagem e remessa → no IBS/CBS a isenção pede bagagem ou remessa entre pessoas físicas sem plataforma (art. 94); no IS, basta estar no RTE ou no RTS (art. 435).
+> **A ideia em uma frase:** o IS copia do IBS/CBS o "quando" e o "quem" da importação, mas <mark style="background:#fff88f">não o "quanto" nem o "até quando pagar"</mark>.
+>
+> **Passo a passo:**
+>
+> | Ponto | IS | IBS/CBS |
+> | --- | --- | --- |
+> | Fato gerador, momento e sujeição passiva | os mesmos do IBS/CBS | arts. 65, 67, 72 a 74 |
+> | Pagamento | <mark style="background:rgba(255,0,0,0.25)">no **registro da DI**</mark> | até a **entrega** (art. 76) |
+> | Bagagem e remessa | basta estar no RTE ou no RTS (art. 435) | isenção pede bagagem ou remessa entre pessoas físicas sem plataforma (art. 94) |
+>
+> **Base do IS:** valor aduaneiro + II. No fumígeno, <span class="g-cond">o maior entre isso e o valor de referência</span>.
+>
 > **O erro clássico:** pôr o pagamento do IS "até a entrega" ou dar ao fumígeno importado só o valor aduaneiro + II.
 
 > [!info]- Ponte
@@ -4386,8 +4903,30 @@ XIII - receita líquida inferior ao custo dos produtos/mercadorias vendidos ou d
 
 > [!tip]- Lupa de prova: Passivo fictício: presunção, com ônus do contribuinte
 > **O padrão:** a prova cobrou quatro questões de auditoria sobre as presunções de omissão de receita do art. 335, todas pedindo o procedimento adicional, não a conclusão automática. (padrão de 1 prova, não confirmado)
-> **A armadilha:** (Q141) "reserva de lucros subavaliada", "ajuste obrigatório de avaliação patrimonial", "despesa antecipada" e "aumento regular de capital social" no lugar de passivo fictício.
-> **Como resolver:** inciso III: manter no passivo obrigações já pagas ou sem exigibilidade comprovada caracteriza omissão de receita; § 2º: o ônus de desconstituir a presunção é do sujeito passivo.
+>
+> **A armadilha:** (Q141), no lugar de passivo fictício:
+> - "reserva de lucros subavaliada";
+> - "ajuste obrigatório de avaliação patrimonial";
+> - "despesa antecipada";
+> - "aumento regular de capital social".
+>
+> **Como resolver:**
+>
+> ```text
+> Obrigação mantida no passivo
+> ├─ já paga, ou
+> └─ sem exigibilidade comprovada
+>      │
+>      ▼
+> caracteriza OMISSÃO DE RECEITA
+> (inciso III)
+>      │
+>      ▼
+> desconstituir a presunção:
+> ônus do sujeito passivo (§ 2º)
+> ```
+>
+> É <mark style="background:#fff88f">presunção</mark>, e o ônus de derrubá-la é <mark style="background:rgba(255,0,0,0.25)">do sujeito passivo</mark>.
 
 LC nº 214/2025, art. 335.
 
@@ -4465,9 +5004,30 @@ LC nº 214/2025, art. 335.
 > II - haverá a incidência do IBS e da CBS <mark>no pagamento das contraprestações</mark> pelo arrendamento mercantil de acordo com o disposto no regime específico de serviços financeiros para importações.
 
 > [!tip]- Lupa: o cálculo dos 0,033% ao dia
-> **A ideia em uma frase:** quem usa o bem estrangeiro para ganhar dinheiro aqui paga um "aluguel tributário" proporcional ao prazo concedido; o resto fica suspenso e cai se o bem voltar.
-> **Passo a passo (exemplo do PDF, p. 11):** IBS + CBS de uma importação definitiva = R$ 500.000; prazo concedido = 300 dias → 0,033% × 300 = 9,9% → paga **R$ 49.500**. Devolvida a máquina no prazo, os **R$ 450.500** suspensos não são cobrados. Se a empresa ficar com a máquina, faz o despacho para consumo e paga o **saldo**, descontando os R$ 49.500.
-> **O erro clássico:** contar os dias de **uso efetivo** (a lei fala em "cada dia compreendido no **prazo de concessão** do regime") ou aplicar o percentual sobre o **valor aduaneiro** (incide sobre o **montante do IBS e da CBS** originalmente devidos). Outro: achar que petróleo/GNL e ZFM pagam proporcional; o § 3º afasta o caput, e a suspensão é total.
+> **A ideia em uma frase:** quem usa o bem estrangeiro para ganhar dinheiro aqui paga um "aluguel tributário" <mark style="background:#fff88f">proporcional ao prazo concedido</mark>; o resto fica suspenso e cai se o bem voltar.
+>
+> **Passo a passo (exemplo do PDF, p. 11):**
+>
+> ```text
+> IBS + CBS da importação
+> definitiva                 R$ 500.000
+> × (0,033% × 300 dias)            9,9%
+> ─────────────────────────────────────
+> paga                       R$  49.500
+> fica suspenso              R$ 450.500
+>
+> DEPOIS
+> ├─ devolveu a máquina no prazo
+> │    → os 450.500 não são cobrados
+> └─ ficou com a máquina
+>      → despacho para consumo e paga o
+>        saldo, descontando os 49.500
+> ```
+>
+> **O erro clássico:**
+> - Contar os dias de **uso efetivo**: a lei fala em "cada dia compreendido no <span class="g-prazo">**prazo de concessão** do regime</span>".
+> - Aplicar o percentual sobre o **valor aduaneiro**: incide sobre o <mark style="background:rgba(255,0,0,0.25)">**montante do IBS e da CBS**</mark> originalmente devidos.
+> - Achar que petróleo/GNL e ZFM pagam proporcional: o § 3º afasta o caput, e <span class="g-cond">a suspensão é total</span>.
 
 > [!info]- Ponte
 > - [[P2 - Legislação Aduaneira#Admissão temporária para utilização econômica (RA, arts. 373 a 378)]] — o regime no RA; lá os 0,033% estão só "segundo o PDF", aqui com o literal.
@@ -4515,9 +5075,32 @@ LC nº 214/2025, art. 335.
 > Parágrafo único. O regulamento poderá estabelecer outras operações de industrialização a que se aplicará o disposto no caput deste artigo.
 
 > [!tip]- Lupa: as duas bases do aperfeiçoamento passivo
-> **A ideia em uma frase:** no retorno, só se tributa o que o exterior **acrescentou** ao bem brasileiro, nunca o bem inteiro.
-> **Passo a passo (exemplos do PDF, p. 14–15):** (I) transformador de R$ 500 mil beneficiado na Alemanha volta valendo R$ 650 mil; IBS/CBS sobre o beneficiado = R$ 130 mil; sobre o original, se importado naquela data = R$ 100 mil → paga **R$ 30 mil** (diferença de **tributos**, não de valores). (II) ressonância magnética consertada no exterior com R$ 20 mil de peças e serviços → IBS e CBS sobre **R$ 20 mil**.
-> **O erro clássico:** trocar as bases entre si (diferença para o conserto, valor do serviço para a transformação) ou calcular a diferença sobre os **valores aduaneiros** (R$ 150 mil) em vez de sobre os **tributos**.
+> **A ideia em uma frase:** no retorno, só se tributa <mark style="background:#fff88f">o que o exterior **acrescentou**</mark> ao bem brasileiro, nunca o bem inteiro.
+>
+> **Passo a passo (exemplos do PDF, p. 14–15):**
+>
+> ```text
+> I. TRANSFORMAÇÃO
+> transformador de R$ 500 mil, beneficiado
+> na Alemanha, volta valendo R$ 650 mil
+>   IBS/CBS sobre o beneficiado  R$ 130 mil
+> − IBS/CBS sobre o original,
+>   se importado naquela data    R$ 100 mil
+> ─────────────────────────────────────────
+>   paga                         R$  30 mil
+>
+> II. CONSERTO
+> ressonância magnética consertada no
+> exterior
+>   peças e serviços             R$  20 mil
+>   └─ IBS e CBS sobre esse valor
+> ```
+>
+> No primeiro caso, a diferença é <mark style="background:rgba(255,0,0,0.25)">de **tributos**, não de valores</mark>.
+>
+> **O erro clássico:**
+> - trocar as bases entre si (diferença para o conserto, valor do serviço para a transformação);
+> - calcular a diferença sobre os **valores aduaneiros** (R$ 150 mil) em vez de sobre os **tributos**.
 
 > [!info]- Ponte
 > - [[P2 - Legislação Aduaneira#Drawback: modalidades e competência (RA, arts. 383 e 397 a 399)]] — as três modalidades no II e no IPI; no IBS/CBS sobra só a suspensão.
@@ -4793,21 +5376,25 @@ LC nº 214/2025, art. 335.
 > Art. 111. Para fins desta Seção, também serão considerados bens incorporados ao ativo imobilizado aqueles com a mesma natureza e que, em decorrência das normas contábeis aplicáveis, forem contabilizados por concessionárias de serviços públicos como <mark>ativo de contrato, intangível ou financeiro</mark>.
 
 > [!tip]- Lupa: quando a suspensão vira alíquota zero (e quem pode entrar)
-> **A ideia em uma frase:** em todos os regimes do bloco a suspensão nunca vira isenção no IBS/CBS; vira **alíquota zero**, e o que muda é o gatilho, que a banca troca entre os regimes.
+> **A ideia em uma frase:** em todos os regimes do bloco a suspensão nunca vira isenção no IBS/CBS; <mark style="background:#fff88f">vira **alíquota zero**</mark>, e o que muda é o gatilho, que a banca troca entre os regimes.
 >
 > | Regime | Gatilho da alíquota zero | Prazo ou trava |
 > | --- | --- | --- |
 > | Destruição (art. 98-B) | destruição sob controle aduaneiro e às expensas do interessado | — |
 > | Repetro-Permanente (art. 93) | 5 anos do registro da DI | destinação em 3 anos; até 2040 |
 > | Repetro-Industrialização / Nacional | fornecimento / destinação do produto final | Nacional: 3 anos da aquisição |
-> | ZPE, bens de capital (art. 99) | 2 anos do fato gerador | sem desvio nem revenda |
+> | ZPE, bens de capital (art. 99) | <span class="g-prazo">2 anos do fato gerador</span> | sem desvio nem revenda |
 > | ZPE, insumos (art. 100) | exportação do produto ou do serviço | — |
-> | Reporto (art. 105) | 5 anos do fato gerador | até 31/12/2028; sem Simples |
+> | Reporto (art. 105) | <span class="g-prazo">5 anos do fato gerador</span> | até 31/12/2028; sem Simples |
 > | Reidi (art. 106) | utilização ou incorporação na obra | 5 anos da habilitação; sem Simples |
 > | Renaval (art. 107) | 12 meses (embarcação), 5 anos (máquinas), consumo (insumos) | só regime regular |
-> | Bens de capital (art. 109) | incorporação ao imobilizado | Simples no regime regular **entra** |
+> | Bens de capital (art. 109) | incorporação ao imobilizado | Simples no regime regular <mark style="background:rgba(255,0,0,0.25)">**entra**</mark> |
 >
-> **O erro clássico:** dar à ZPE os 5 anos do Reporto (ou o contrário), dizer que o Simples pode aderir ao Reporto ou ao Reidi (não pode) ou que não entra no art. 109 (entra, se inscrito no regime regular), e trocar "alíquota zero" por "isenção".
+> **O erro clássico:**
+> - dar à ZPE os 5 anos do Reporto (ou o contrário);
+> - dizer que o Simples pode aderir ao Reporto ou ao Reidi (não pode);
+> - dizer que o Simples não entra no art. 109 (entra, <span class="g-cond">se inscrito no regime regular</span>);
+> - trocar "alíquota zero" por "isenção".
 
 > [!info]- Ponte
 > - [[P2 - Reforma Tributária#Art. 156-A, § 5º: reservas de lei complementar]] — a CF manda a lei complementar dispor sobre a desoneração dos bens de capital.
@@ -4870,8 +5457,27 @@ LC nº 214/2025, art. 335.
 
 > [!tip]- Lupa de prova: Regimes diferenciados: 30% e 60% trocados
 > **O padrão:** as cinco alternativas misturam o percentual das profissões intelectuais (30%) com o dos grupos do § 1º (60%). (padrão de 1 prova, não confirmado)
-> **A armadilha:** (A) "em 40% as operações com insumos agropecuários e agrícolas"; (D) "em 70%, as operações com alimentação para humanos e produtos de higiene pessoal".
-> **Como resolver:** § 12: 30% para serviços de profissão intelectual sob conselho profissional; § 1º: 60% para saúde, educação, alimentos, higiene pessoal e insumos agropecuários (itens 1, 2, 8, 9 e 11 da tabela).
+>
+> **A armadilha:**
+> - (A) "em 40% as operações com insumos agropecuários e agrícolas";
+> - (D) "em 70%, as operações com alimentação para humanos e produtos de higiene pessoal".
+>
+> **Como resolver:**
+>
+> ```text
+> 30%  (§ 12)
+> └─ serviços de profissão intelectual
+>    sob conselho profissional
+>
+> 60%  (§ 1º)
+> ├─ saúde
+> ├─ educação
+> ├─ alimentos
+> ├─ higiene pessoal
+> └─ insumos agropecuários
+> ```
+>
+> Os grupos de <span class="g-num">60%</span> são os itens 1, 2, 8, 9 e 11 da tabela; os <span class="g-num">30%</span> ficam <mark style="background:rgba(255,0,0,0.25)">só para profissão intelectual</mark>.
 
 *Fonte: Resumo EC 132/2023 (VINTEUM Fiscal 4.0), pp. 30–34.*
 
@@ -5359,9 +5965,31 @@ Entre os demais parágrafos: § 3º — controle centralizado das inscrições e
 ⚠️ Pegadinha de banca: só as 3 competências do caput (I-III) — mais a do § 8º, isolada — são rotuladas "exclusivas" e exercidas "só por meio do CGIBS"; as 24 do § 1º não repetem essa ressalva.
 
 > [!tip]- Lupa: competência exclusiva × competência do § 1º
-> **A ideia em uma frase:** o art. 2º tem dois "andares" de competência — um núcleo duro e exclusivo (caput + § 8º) e uma lista ampla de atribuições operacionais (§ 1º) que não carrega o mesmo rótulo.
-> **O passo a passo:** (1) o caput fixa 3 competências como exclusivas dos entes exercidas só via CGIBS — regulamento único/uniformização, arrecadação/compensação/retenção/distribuição, contencioso administrativo; (2) o § 8º isola uma quarta exclusividade, a criação de obrigações acessórias; (3) o § 1º lista mais 24 atribuições (harmonização, cessão de servidores, Escola Nacional de Tributação, avaliação quinquenal etc.) sem repetir a palavra "exclusivamente".
-> **O erro clássico:** afirmar que qualquer competência do § 1º é "exclusiva do CGIBS" nos mesmos termos do caput — a lei reserva esse rótulo só para I-III do caput e para o § 8º.
+> **A ideia em uma frase:** o art. 2º tem dois "andares" de competência: um núcleo duro e exclusivo (caput + § 8º) e uma lista ampla de atribuições operacionais (§ 1º) que não carrega o mesmo rótulo.
+>
+> **O passo a passo:**
+>
+> ```text
+> Art. 2º
+> ├─ EXCLUSIVAS
+> │   ├─ caput, I-III: 3 competências dos
+> │   │   entes, exercidas só via CGIBS
+> │   │   ├─ regulamento único e
+> │   │   │  uniformização
+> │   │   ├─ arrecadação, compensação,
+> │   │   │  retenção e distribuição
+> │   │   └─ contencioso administrativo
+> │   └─ § 8º
+> │       └─ criar obrigações acessórias
+> └─ SEM O RÓTULO "exclusivamente"
+>     └─ § 1º: mais 24 atribuições
+>         (harmonização, cessão de
+>         servidores, Escola Nacional de
+>         Tributação, avaliação
+>         quinquenal etc.)
+> ```
+>
+> **O erro clássico:** afirmar que qualquer competência do § 1º é "exclusiva do CGIBS" nos mesmos termos do caput. A lei reserva esse rótulo <mark style="background:rgba(255,0,0,0.25)">só para I-III do caput e para o § 8º</mark>.
 
 > [!quote]- Texto literal — Art. 2º, § 4º e § 8º (p.14)
 > "§ 4º O regulamento único do IBS definirá o prazo máximo para a realização das atividades de cobrança administrativa, desde que não superior a <span class="g-prazo">12 (doze) meses</span>, contado da <mark>constituição definitiva</mark> do crédito tributário." (...) "§ 8º Cabe <span class="g-cond">exclusivamente</span> ao CGIBS a criação de obrigações acessórias relativas ao IBS."
@@ -5402,9 +6030,31 @@ Art. 6º: as regras dos arts. 3º a 5º aplicam-se também aos créditos do IBS 
 ⚠️ Pegadinha de banca: a regra geral é 1 titular + 1 cotitular de esferas **diversas**; só na exceção (DF, ou ausência de interessado de esfera diversa) é que titular e cotitular podem ser da **mesma** esfera.
 
 > [!tip]- Lupa: titular, cotitular e participante na fiscalização compartilhada
-> **A ideia em uma frase:** quando mais de um ente quer fiscalizar o mesmo sujeito passivo pelos mesmos fatos, a lei elege só 2 "donos" do procedimento e trata o resto como coadjuvante.
-> **O passo a passo:** (1) regra geral — 1 administração titular + 1 cotitular, de esferas diferentes; (2) exceção — se for o DF, ou não houver interessado de esfera diversa, titular e cotitular podem ser da mesma esfera; (3) quem mais se habilitar vira "participante", sem status de titular/cotitular; (4) quem não se habilitar tem delegação presumida aos titular/cotitular, salvo manifestação expressa em contrário; (5) o lançamento final soma as alíquotas do Município e do Estado de destino, com créditos individualizados por ente.
-> **O erro clássico:** achar que "participante" também lança tributo — só titular e cotitular lançam; os demais, se não se habilitarem, são só considerados como tendo delegado a competência.
+> **A ideia em uma frase:** quando mais de um ente quer fiscalizar o mesmo sujeito passivo pelos mesmos fatos, a lei elege <mark style="background:#fff88f">só 2 "donos" do procedimento</mark> e trata o resto como coadjuvante.
+>
+> **O passo a passo:**
+>
+> ```text
+> QUEM LANÇA
+> └─ 1 titular + 1 cotitular
+>      ├─ regra: esferas diferentes
+>      └─ exceção: podem ser da mesma esfera
+>           ├─ se for o DF, ou
+>           └─ sem interessado de esfera
+>              diversa
+>
+> OS DEMAIS ENTES
+> ├─ habilitou-se → "participante", sem
+> │    status de titular/cotitular
+> └─ não se habilitou → delegação presumida
+>      ao titular/cotitular
+>      └─ salvo manifestação expressa em
+>         contrário
+> ```
+>
+> O lançamento final soma as alíquotas do Município e do Estado de destino, com créditos individualizados por ente.
+>
+> **O erro clássico:** achar que "participante" também lança tributo. <mark style="background:rgba(255,0,0,0.25)">Só titular e cotitular lançam</mark>; os demais, se não se habilitarem, são só considerados como tendo delegado a competência.
 
 > [!quote]- Texto literal — Art. 4º, § 3º, I (p.21)
 > "em relação a cada procedimento fiscalizatório, haverá <mark>somente uma administração tributária titular</mark> e uma cotitular, de esferas federativas diversas, <span class="g-cond">exceto</span> quando se tratar do Distrito Federal ou não houver administrações tributárias de esferas diversas interessadas em participar do procedimento."
@@ -5427,34 +6077,41 @@ LC nº 227/2026, Título I, Capítulo II, Seção II (Das Diretrizes para a Fisc
 Art. 7º define os <mark>7 órgãos da estrutura básica</mark> do CGIBS: Conselho Superior; Presidência e Vice-Presidência; Diretoria Executiva e suas diretorias; Secretaria-Geral; Assessoria de Relações Institucionais e Interfederativas; Corregedoria; e Auditoria Interna. §§ 1º-2º: sigilo fiscal obrigatório a membros, empregados e servidores do CGIBS, inclusive <mark>após o desligamento</mark>, sob pena de responsabilização civil, administrativa, tributária e penal.
 
 > [!tip]- Lupa: mapa dos órgãos e quem dirige cada um
-> **A ideia em uma frase:** o Conselho Superior está no topo e todos os outros órgãos lhe são subordinados (arts. 18, 19, 21, 23 e 25); as 9 diretorias integram a Diretoria Executiva (art. 30).
+> **A ideia em uma frase:** o <mark style="background:#fff88f">Conselho Superior está no topo</mark> e todos os outros órgãos lhe são subordinados (arts. 18, 19, 21, 23 e 25); as 9 diretorias integram a Diretoria Executiva (art. 30).
 >
-> ```mermaid
-> flowchart TD
->     CS["🏛️ CONSELHO SUPERIOR<br/>54 membros (27 Estados+DF / 27 Municípios+DF)<br/>preside: o Presidente"]
->     CS --> PRES["👤 Presidência<br/>Presidente + 2 Vices (eleitos entre os membros, 2 anos)"]
->     CS --> SG["Secretaria-Geral<br/>dirigida pelo 2º Vice (mesma esfera do Presidente)"]
->     CS --> ARI["Assessoria de Relações Institucionais e Interfederativas<br/>dirigida pelo 1º Vice (esfera diversa)"]
->     CS --> COR["Corregedoria<br/>Corregedor-Geral"]
->     CS --> AUD["Auditoria Interna<br/>Auditor Interno-Geral"]
->     CS --> DE["⚙️ DIRETORIA EXECUTIVA<br/>Diretor-Executivo (eleito pelo CS, alterna a cada 2 anos)"]
->     DE --> D["9 diretorias (arts. 31 a 39)"]
->     TCs["🔍 Controle EXTERNO (art. 40): Tribunais de Contas"] -.fiscaliza.-> CS
+> ```text
+> Tribunais de Contas
+> (controle EXTERNO, art. 40)
+>   │ fiscalizam
+>   ▼
+> CONSELHO SUPERIOR: 54 membros
+> (27 Estados+DF / 27 Municípios+DF)
+> ├─ Presidência: Presidente + 2 Vices
+> │    (eleitos entre os membros, 2 anos)
+> ├─ Secretaria-Geral
+> ├─ Assessoria de Relações Institucionais
+> │    e Interfederativas (ARI)
+> ├─ Corregedoria
+> ├─ Auditoria Interna
+> └─ Diretoria Executiva
+>      └─ 9 diretorias (arts. 31 a 39)
 > ```
 >
 > | Órgão | Quem dirige | Competência-síntese |
 > | --- | --- | --- |
 > | Conselho Superior | Presidente | elege/destitui diretores, corregedor e auditor (art. 11, I); avoca competências da Diretoria Executiva (XXI) |
-> | Presidência | Presidente | preside sessões, <mark>dá posse</mark>, representa o CGIBS (art. 12) |
-> | Secretaria-Geral | <mark>2º Vice</mark> | apoio técnico-administrativo ao Conselho (art. 18) |
-> | Assessoria (ARI) | <mark>1º Vice</mark> | ouvidoria e interlocução institucional (arts. 19 e 20) |
+> | Presidência | Presidente | preside sessões, dá posse, representa o CGIBS (art. 12) |
+> | Secretaria-Geral | <span class="g-comp">2º Vice</span> (mesma esfera do Presidente) | apoio técnico-administrativo ao Conselho (art. 18) |
+> | Assessoria (ARI) | <span class="g-comp">1º Vice</span> (esfera diversa) | ouvidoria e interlocução institucional (arts. 19 e 20) |
 > | Corregedoria | Corregedor-Geral | sindicância e PAD (art. 22) |
 > | Auditoria Interna | Auditor Interno-Geral | controle interno (art. 23) |
-> | Diretoria Executiva | Diretor-Executivo | órgão técnico e executivo (art. 25) |
+> | Diretoria Executiva | Diretor-Executivo (eleito pelo Conselho Superior, alterna a cada 2 anos) | órgão técnico e executivo (art. 25) |
 >
-> **O erro clássico:** quem elege e destitui os diretores é o <mark>Conselho Superior</mark> (art. 11, I); o Presidente só <mark>dá posse</mark> (art. 12, VI).
+> **O erro clássico:** quem elege e destitui os diretores é o <mark style="background:rgba(255,0,0,0.25)">Conselho Superior</mark> (art. 11, I); o Presidente <span class="g-cond">só dá posse</span> (art. 12, VI).
 >
-> **Mnemônico** (`exemplo ilustrativo (sem lastro)`): o 1º Vice (esfera **diversa**) dirige a Assessoria, que olha para **fora** (Interfederativas); o 2º Vice (**mesma** esfera) dirige a Secretaria-Geral, que cuida da **casa**.
+> **Mnemônico** (`exemplo ilustrativo (sem lastro)`):
+> - o 1º Vice (esfera **diversa**) dirige a Assessoria, que olha para **fora** (Interfederativas);
+> - o 2º Vice (**mesma** esfera) dirige a Secretaria-Geral, que cuida da **casa**.
 
 Os §§ 3º a 6º tratam de <mark>conflito de interesses</mark> em dois blocos temporais distintos.
 
@@ -5468,8 +6125,28 @@ Os §§ 3º a 6º tratam de <mark>conflito de interesses</mark> em dois blocos t
 
 > [!tip]- Lupa: conflito de interesses — durante × após o exercício
 > **A ideia em uma frase:** a lei protege o CGIBS tanto de quem já está lá quanto de quem acabou de sair, com regras e prazos diferentes para cada momento.
-> **O passo a passo:** (1) durante o cargo, § 3º, 7 vedações amplas; (2) ao sair, só a vedação de usar informação privilegiada "sobrevive" sem prazo (§ 5º, I — a qualquer tempo); (3) as demais 3 hipóteses do § 5º valem só nos 6 meses seguintes à saída (prestar serviço a quem teve relação relevante, assumir cargo/vínculo em área relacionada, contratar ou intervir perante quem teve relação relevante); (4) ambos os blocos ressalvam a docência.
-> **O erro clássico:** aplicar o prazo de 6 meses do § 5º também à vedação de divulgar informação privilegiada — essa é vedada a qualquer tempo, sem prazo.
+>
+> **O passo a passo:**
+>
+> ```text
+> DURANTE O CARGO (§ 3º)
+> └─ 7 vedações amplas
+>
+> DEPOIS DE SAIR (§ 5º)
+> ├─ a qualquer tempo (inciso I)
+> │    └─ usar informação privilegiada
+> └─ só nos 6 meses seguintes à saída
+>      ├─ prestar serviço a quem teve
+>      │  relação relevante
+>      ├─ assumir cargo/vínculo em área
+>      │  relacionada
+>      └─ contratar ou intervir perante
+>         quem teve relação relevante
+> ```
+>
+> Os dois blocos <span class="g-cond">ressalvam a docência</span>.
+>
+> **O erro clássico:** aplicar o prazo de <span class="g-prazo">6 meses</span> do § 5º também à vedação de divulgar informação privilegiada. Essa é vedada <mark style="background:rgba(255,0,0,0.25)">a qualquer tempo, sem prazo</mark>.
 
 > [!quote]- Texto literal — Art. 7º, §§ 1º e 2º (sigilo, p.24)
 > "§ 1º Os membros dos órgãos indicados no caput deste artigo, os empregados contratados e os servidores em exercício no CGIBS deverão <mark>resguardar o sigilo fiscal</mark> e adotar medidas de segurança adequadas para proteger as informações fiscais sob sua responsabilidade (...). § 2º O disposto no § 1º deste artigo aplica-se, inclusive, <mark>após o desligamento</mark> das pessoas nele indicadas do CGIBS, sob pena de responsabilização <mark>civil, administrativa, tributária e penal</mark>."
@@ -5496,9 +6173,20 @@ Mecânica eleitoral (§§ 2º a 11): eleições distintas e eletrônicas (só o 
 Art. 9º: membros escolhidos entre cidadãos de reputação ilibada e notório conhecimento em administração tributária. Estados/DF: quem ocupa, na indicação, o cargo de Secretário de Fazenda/Finanças/Tributação (ou similar, autoridade máxima da administração tributária do ente). Municípios/DF: vínculo de subordinação hierárquica ao ente + ao menos 1 de 3 requisitos — Secretário/cargo similar; ou <mark>10 anos</mark> em cargo efetivo de autoridade fiscal; ou <mark>4 anos</mark> em cargos de direção/chefia/assessoramento superior. § 1º: cumulativamente, formação superior compatível + não inelegibilidade (LC 64/1990, art. 1º, I). § 2º: mandato de <mark>2 anos</mark>; perda do cargo só por renúncia, condenação transitada em julgado (pena privativa de liberdade ou improbidade administrativa), pena demissória em PAD no ente de origem, sanção disciplinar no CGIBS (conflito de interesses do art. 7º ou falta grave tipificada em resolução) ou perda de vínculo com a esfera representada.
 
 > [!tip]- Lupa: fluxo eleitoral dos representantes municipais (CNM × FNP)
-> **A ideia em uma frase:** os 27 assentos municipais se dividem em duas eleições paralelas, cada uma com sua associação organizadora e seu critério de voto.
-> **O passo a passo:** (1) CNM organiza a eleição dos 14 membros por voto igual (1 Município = 1 voto); (2) FNP organiza a eleição dos 13 membros por voto ponderado pela população; (3) em cada eleição, chapas (mín. 2) disputam mais de 50% dos votos válidos, com 2º turno se ninguém atingir esse percentual; (4) se a chapa vencedora não atingir o piso de representatividade, reabre-se a eleição para a outra associação também apresentar chapa.
-> **O erro clássico:** trocar o critério do piso entre as duas eleições — <mark>30% dos Municípios</mark> é o piso da eleição da CNM (voto igual); <mark>30% da população</mark> é o piso da eleição da FNP (voto ponderado) — não são intercambiáveis.
+> **A ideia em uma frase:** os 27 assentos municipais se dividem em <mark style="background:#fff88f">duas eleições paralelas</mark>, cada uma com sua associação organizadora e seu critério de voto.
+>
+> | Ponto | CNM | FNP |
+> | --- | --- | --- |
+> | Membros eleitos | 14 | 13 |
+> | Voto | igual (1 Município = 1 voto) | ponderado pela população |
+> | Piso | <mark style="background:rgba(255,0,0,0.25)">30% dos Municípios</mark> | <mark style="background:rgba(255,0,0,0.25)">30% da população</mark> |
+>
+> **O passo a passo, em cada eleição:**
+> 1. Chapas (mín. 2) disputam <span class="g-num">mais de 50% dos votos válidos</span>.
+> 2. Ninguém atingiu esse percentual? Há 2º turno.
+> 3. A chapa vencedora não atingiu o piso de representatividade? Reabre-se a eleição para a outra associação também apresentar chapa.
+>
+> **O erro clássico:** trocar o critério do piso entre as duas eleições. Eles não são intercambiáveis.
 
 > [!quote]- Texto literal — Art. 8º, caput, e § 7º (composição e quórum eleitoral, p.29-31)
 > "I - <span class="g-num">27 (vinte e sete)</span> membros e respectivos suplentes, representantes de cada Estado e do Distrito Federal; e II - 27 (vinte e sete) membros e respectivos suplentes, representantes do conjunto dos Municípios e do Distrito Federal." (...) "§ 7º Na hipótese de a chapa mais bem votada nas eleições de que tratam os §§ 5º e 6º deste artigo não angariar votos correspondentes a pelo menos <span class="g-num">30% (trinta por cento)</span> do total de Municípios do País ou <span class="g-num">30% (trinta por cento)</span> da população do País, respectivamente, será reaberto o prazo e <mark>facultada a apresentação de uma chapa</mark> também pela outra associação, procedendo-se a nova eleição."
@@ -5550,9 +6238,27 @@ Art. 17: alternância assegurada para a Presidência entre o conjunto Estados+DF
 ⚠️ Pegadinha de banca: 1º Vice = esfera **diversa** do Presidente; 2º Vice = **mesma** esfera do Presidente — fácil de trocar.
 
 > [!tip]- Lupa: perda do cargo do Presidente/Vices — automática × por deliberação
-> **A ideia em uma frase:** nem toda causa de perda do mandato do art. 9º, § 2º opera do mesmo jeito para o Presidente e os Vices — a lei separa o que é automático do que depende de voto do Conselho.
-> **O passo a passo:** (1) renúncia e condenação transitada em julgado (privativa de liberdade ou improbidade) → perda automática; (2) pena demissória em PAD, sanção disciplinar do CGIBS (conflito de interesses ou falta grave) e perda de vínculo com o ente → só operam mediante decisão da maioria absoluta do Conselho Superior.
-> **O erro clássico:** achar que qualquer sanção disciplinar do CGIBS já derruba automaticamente o Presidente — essa hipótese depende da manifestação do Conselho.
+> **A ideia em uma frase:** nem toda causa de perda do mandato do art. 9º, § 2º opera do mesmo jeito para o Presidente e os Vices: a lei separa <mark style="background:#fff88f">o que é automático do que depende de voto do Conselho</mark>.
+>
+> **O passo a passo:**
+>
+> ```text
+> PERDA AUTOMÁTICA
+> ├─ renúncia
+> └─ condenação transitada em julgado
+>    (privativa de liberdade ou
+>     improbidade)
+>
+> SÓ POR DECISÃO DA MAIORIA ABSOLUTA
+> DO CONSELHO SUPERIOR
+> ├─ pena demissória em PAD
+> ├─ sanção disciplinar do CGIBS
+> │  (conflito de interesses ou
+> │   falta grave)
+> └─ perda de vínculo com o ente
+> ```
+>
+> **O erro clássico:** achar que qualquer sanção disciplinar do CGIBS já derruba automaticamente o Presidente. Essa hipótese <mark style="background:rgba(255,0,0,0.25)">depende da manifestação do Conselho</mark>.
 
 > [!quote]- Texto literal — Art. 16, § 2º (p.40-41)
 > "É <span class="g-cond">vedada</span> a reeleição para o mesmo cargo na eleição imediatamente subsequente, <span class="g-cond">ressalvada</span> a hipótese de a eleição anterior ter ocorrido para o exercício de mandato com período igual ou inferior a <span class="g-prazo">12 (doze) meses</span>."
@@ -5680,8 +6386,31 @@ Art. 30 lista as <mark>9 diretorias</mark> que integram a Diretoria Executiva. �
 
 > [!tip]- Lupa: quem faz o quê nas 9 diretorias
 > **A ideia em uma frase:** a Diretoria Executiva se divide por função (arrecadar, fiscalizar, tributar, litigar, gerir), e a banca gosta de trocar competências entre diretorias de nome parecido.
-> **O passo a passo:** separe pela fase do crédito — antes de existir (Tributação normatiza, Fiscalização apura), na cobrança (Arrecadação e Cobrança faz a fase **administrativa**; Procuradorias faz a **judicial e extrajudicial**), depois de contestado (Revisão do Crédito Tributário cuida do contencioso), e o dinheiro em si (Tesouraria guarda e distribui; Informações Econômico-Fiscais e TIC dão suporte de dados/sistemas).
-> **O erro clássico:** atribuir a cobrança judicial à Diretoria de Arrecadação e Cobrança — ela só cuida da fase administrativa; a judicial e extrajudicial é da Diretoria de Procuradorias.
+>
+> **O passo a passo:** <mark style="background:#fff88f">separe pela fase do crédito</mark>.
+>
+> ```text
+> ANTES DE EXISTIR
+> ├─ Tributação → normatiza
+> └─ Fiscalização → apura
+>
+> NA COBRANÇA
+> ├─ Arrecadação e Cobrança
+> │    → fase administrativa
+> └─ Procuradorias
+>      → fase judicial e extrajudicial
+>
+> DEPOIS DE CONTESTADO
+> └─ Revisão do Crédito Tributário
+>      → contencioso
+>
+> O DINHEIRO EM SI
+> ├─ Tesouraria → guarda e distribui
+> └─ Informações Econômico-Fiscais e TIC
+>      → suporte de dados/sistemas
+> ```
+>
+> **O erro clássico:** atribuir a cobrança judicial à Diretoria de Arrecadação e Cobrança. Ela <span class="g-cond">só cuida da fase administrativa</span>; a judicial e extrajudicial é da <mark style="background:rgba(255,0,0,0.25)">Diretoria de Procuradorias</mark>.
 
 > [!quote]- Texto literal — Art. 30 (p.53, extraído do PDF da LC 227/2026)
 > "Art. 30. Integram a Diretoria Executiva:
@@ -5736,9 +6465,16 @@ Art. 43: <mark>relatórios mensais</mark>, com no mínimo: recursos efetivamente
 Art. 44: <mark>demonstrativos anuais</mark> — balanço patrimonial, demonstração das variações patrimoniais (DVP), demonstração dos fluxos de caixa (DFC), balanço orçamentário e balanço financeiro. Parágrafo único: prestação de contas anual até <mark>30 de abril</mark>, disponibilizada no sítio eletrônico do CGIBS.
 
 > [!tip]- Lupa: RREO × RGF × relatórios mensais × demonstrativos anuais — periodicidade
-> **A ideia em uma frase:** o CGIBS presta contas em 4 cadências diferentes, cada uma com seu prazo e conteúdo — a banca gosta de trocar o prazo de um instrumento pelo de outro.
-> **O passo a passo:** <mark>bimestral</mark> → RREO (art. 41), publicado em até 30 dias; <mark>quadrimestral</mark> → RGF (art. 42), publicado em até 30 dias; <mark>mensal</mark> → relatório de arrecadação/distribuição (art. 43), sem prazo de publicação fixado na lei; <mark>anual</mark> → demonstrativos contábeis + prestação de contas (art. 44), até 30/04.
-> **O erro clássico:** aplicar o prazo de "30 dias" do RREO/RGF ao relatório mensal (art. 43) — este só tem periodicidade mensal de conteúdo, sem prazo de publicação fixado no texto.
+> **A ideia em uma frase:** o CGIBS presta contas em 4 cadências diferentes, cada uma com seu prazo e conteúdo, e a banca gosta de trocar o prazo de um instrumento pelo de outro.
+>
+> | Cadência | Instrumento | Prazo |
+> | --- | --- | --- |
+> | <span class="g-prazo">bimestral</span> | RREO (art. 41) | publicado em até 30 dias |
+> | <span class="g-prazo">quadrimestral</span> | RGF (art. 42) | publicado em até 30 dias |
+> | <span class="g-prazo">mensal</span> | relatório de arrecadação/distribuição (art. 43) | sem prazo de publicação fixado na lei |
+> | <span class="g-prazo">anual</span> | demonstrativos contábeis + prestação de contas (art. 44) | até 30/04 |
+>
+> **O erro clássico:** aplicar o prazo de "30 dias" do RREO/RGF ao relatório mensal (art. 43). Este só tem periodicidade mensal de conteúdo, <mark style="background:rgba(255,0,0,0.25)">sem prazo de publicação</mark> fixado no texto.
 
 > [!quote]- Texto literal — Art. 41, II, "a" (p.61)
 > "demonstrativos da execução das: a) receitas, por categoria econômica e fonte, especificando a previsão inicial, a <mark>previsão atualizada para o exercício</mark>, a receita realizada no bimestre, a receita realizada no exercício e a previsão da receita a realizar;"
@@ -5788,9 +6524,27 @@ Art. 53: na instituição do órgão, a <mark>Presidência do Conselho Superior 
 ⚠️ Pegadinha de banca: o escalonamento do art. 51 não é linear — cai de "até 100%" para "até 50%" e só depois vira um teto fixo por ano (2%→1%→0,67%→0,5%), convergindo para o teto definitivo de 0,2% do art. 47 a partir de 2033.
 
 > [!tip]- Lupa: escalonamento do financiamento do CGIBS (2026-2032)
-> **A ideia em uma frase:** o teto de 0,2% do art. 47 só vale em regime de cruzeiro (a partir de 2033) — até lá, a lei dá uma rampa maior para o CGIBS se instalar e depois convergir.
-> **O passo a passo:** 2026 → até 100% do orçamento aprovado; 2027-2028 → até 50%; 2029 → no máximo 2%; 2030 → no máximo 1%; 2031 → no máximo 0,67%; 2032 → no máximo 0,5%; 2033 em diante → teto definitivo de 0,2% (art. 47, I).
-> **O erro clássico:** aplicar o teto de 0,2% (art. 47) já em 2026 — no período de instalação, os limites são os, bem mais altos, do art. 51.
+> **A ideia em uma frase:** o teto de 0,2% do art. 47 <mark style="background:#fff88f">só vale em regime de cruzeiro (a partir de 2033)</mark>. Até lá, a lei dá uma rampa maior para o CGIBS se instalar e depois convergir.
+>
+> **O passo a passo:**
+>
+> ```text
+> 2026        até 100% do orçamento
+>             aprovado
+> 2027-2028   até 50%
+>    │
+> 2029        no máximo 2%
+> 2030        no máximo 1%
+> 2031        no máximo 0,67%
+> 2032        no máximo 0,5%
+>    │
+>    ▼
+> 2033 em diante
+>             teto definitivo de 0,2%
+>             (art. 47, I)
+> ```
+>
+> **O erro clássico:** aplicar o teto de 0,2% (art. 47) já em 2026. No período de instalação, <mark style="background:rgba(255,0,0,0.25)">os limites são os do art. 51</mark>, bem mais altos.
 
 > [!quote]- Texto literal — Art. 53 (p.74)
 > "Na instituição do órgão, o cargo de Presidente do Conselho Superior do CGIBS caberá a representante do <mark>conjunto dos Estados e do Distrito Federal</mark>. Parágrafo único. <span class="g-cond">Independentemente de cessão</span>, o CGIBS poderá solicitar a disponibilização imediata de servidores das carreiras de que trata o inciso XVI do § 1º do art. 2º desta Lei Complementar para atuarem provisoriamente na entidade até 30 de junho de 2026, permanecendo o servidor, para todos os efeitos funcionais, vinculado ao ente de origem, inclusive no que tange ao ônus remuneratório e demais encargos legais."
@@ -5933,8 +6687,17 @@ Art. 97 A representação e a defesa jurídica da Fazenda Pública perante as C�
 
 > [!tip]- Lupa de prova: PAT do IBS: o art. 57 é a certa, os arts. 58 a 63 são as erradas
 > **O padrão:** duas provas usam o art. 57 (sistema eletrônico do CGIBS): a FCC Q19 como a certa e a Guarulhos Q122 como distrator (e-CAC). As erradas são fabricadas sobre os arts. 58 a 63. (padrão de 2 provas, bancas diferentes)
-> **A armadilha:** (A) "presunção de autoria, de veracidade, de integridade" (o art. 58 só dá valor de original); (B) "áudio visual" e "pré-gravada"; (C) "dias corridos"; (D) "recibo de juntada".
-> **Como resolver:** o texto genérico "sistema eletrônico" é o art. 57; prazo é em dias úteis; o ato eletrônico vale no dia e na hora do envio, comprovado por protocolo (registro de 21/09 em [[ERRO REFORMA TRIBUTÁRIA]]).
+>
+> **A armadilha:**
+> - (A) "presunção de autoria, de veracidade, de integridade" (o art. 58 <span class="g-cond">só dá valor de original</span>);
+> - (B) "áudio visual" e "pré-gravada";
+> - (C) "dias corridos";
+> - (D) "recibo de juntada".
+>
+> **Como resolver:**
+> - O texto genérico "sistema eletrônico" é <mark style="background:#fff88f">o art. 57</mark>.
+> - Prazo é <mark style="background:rgba(255,0,0,0.25)">em dias úteis</mark>.
+> - O ato eletrônico vale no dia e na hora do envio, comprovado <mark style="background:rgba(255,0,0,0.25)">por protocolo</mark> (registro de 21/09 em [[ERRO REFORMA TRIBUTÁRIA]]).
 
 > [!example]- Prova anterior: IBAM 2026 · Guarulhos · Q122 (gab. E · preliminar)
 > **Trecho usado:** "Princípios que o processo administrativo tributário do IBS observa, segundo o gabarito: simplicidade, verdade material, ampla defesa, contraditório, publicidade, transparência, lealdade e boa-fé"
@@ -5945,8 +6708,16 @@ Art. 97 A representação e a defesa jurídica da Fazenda Pública perante as C�
 
 > [!tip]- Lupa de prova: PAT do IBS: cinco alternativas, cinco artigos
 > **O padrão:** cada alternativa aponta para um ponto diferente do PAT (princípios do art. 55, sistema eletrônico, intervenção, prazos, intimação); a certa é a dos princípios. (padrão de 1 prova, não confirmado)
-> **A armadilha:** (A) "e-cac, disponibilizado pela Receita Federal do Brasil" no lugar do sistema do CGIBS; (C) "dias corridos" no lugar de dias úteis; (D) "15 (quinze) dias" no lugar de 10.
-> **Como resolver:** art. 57: sistema eletrônico implementado e gerido pelo CGIBS; art. 62: só dias úteis; LC 214, art. 333, § 2º: intimado após 10 dias; art. 55: o rol dos princípios.
+>
+> **A armadilha e a regra certa:**
+>
+> | Item | A banca escreveu | O que vale |
+> | --- | --- | --- |
+> | (A) | "e-cac, disponibilizado pela Receita Federal do Brasil" | sistema eletrônico <span class="g-comp">implementado e gerido pelo CGIBS</span> (art. 57) |
+> | (C) | "dias corridos" | <mark style="background:rgba(255,0,0,0.25)">só dias úteis</mark> (art. 62) |
+> | (D) | "15 (quinze) dias" | intimado <span class="g-prazo">após 10 dias</span> (LC 214, art. 333, § 2º) |
+>
+> **Como resolver:** a certa traz o rol dos princípios, que está no art. 55.
 
 *Fonte: captura de questão (ISS Guarulhos, Q122, 20/09/2026) e caderno de Reforma de 21/09/2026 (Inéditas AFRFB e FCC SEFAZ CE).*
 
@@ -5979,8 +6750,15 @@ O próprio material organiza os 16 em <mark>4 grupos de 4</mark> — útil para 
 
 > [!tip]- Lupa de prova: PAT do IBS: a certa pelos princípios, as erradas pelos detalhes
 > **O padrão:** a certa lista princípios do art. 55; as quatro erradas vão para outros artigos do PAT (sistema, intervenção, prazos, intimação). (padrão de 1 prova, não confirmado)
-> **A armadilha:** (A) "sistema eletrônico e-cac, disponibilizado pela Receita Federal do Brasil"; (C) "dias corridos"; (D) intimado "após 15 (quinze) dias".
-> **Como resolver:** reconheça o rol do art. 55 (16 princípios, entre eles simplicidade, verdade material, ampla defesa, contraditório, publicidade, lealdade e boa-fé); as regras de sistema, prazo e intimação estão em [[P2 - Reforma Tributária#Processo administrativo tributário do IBS (LC 227/26)]] (sistema do CGIBS, dias úteis, 10 dias).
+>
+> **A armadilha:**
+> - (A) "sistema eletrônico e-cac, disponibilizado pela Receita Federal do Brasil";
+> - (C) "dias corridos";
+> - (D) intimado "após 15 (quinze) dias".
+>
+> **Como resolver:**
+> 1. <mark style="background:#fff88f">Reconheça o rol do art. 55</mark>: 16 princípios, entre eles simplicidade, verdade material, ampla defesa, contraditório, publicidade, lealdade e boa-fé.
+> 2. As regras de sistema, prazo e intimação estão em [[P2 - Reforma Tributária#Processo administrativo tributário do IBS (LC 227/26)]]: <mark style="background:rgba(255,0,0,0.25)">sistema do CGIBS, dias úteis, 10 dias</mark>.
 
 > [!info]- Ponte
 > - [[P2 - Reforma Tributária#Processo administrativo tributário do IBS (LC 227/26)]] — a questão do ISS Guarulhos (Q122) já testou 8 desses 16 princípios (simplicidade, verdade material, ampla defesa, contraditório, publicidade, transparência, lealdade e boa-fé) como gabarito.
@@ -6041,9 +6819,29 @@ Regras gerais de nulidade: § 2º o comparecimento do interessado supre falta/ir
 <mark>Impedimento do julgador</mark> (§ 9º, complementa o inciso I): considera-se impedido quem foi autuante, autor da manifestação fiscal ou responsável pelo controle de qualidade da autuação — ou teve essas funções exercidas por cônjuge/parente até o 3º grau (I); participou de diligência (II); subscreveu resposta a consulta do sujeito passivo sobre a mesma matéria (III); tem interesse econômico/financeiro, próprio ou de cônjuge/parente até 3º grau (IV); foi ou é contabilista/advogado/consultor/empregado do sujeito passivo (V); tem vínculo societário/empregatício com escritório/empresa de assessoria vinculada ao mandatário da parte (VI); ou tem vínculo como sócio/conselheiro/diretor de PJ parte no processo (VII). § 10: o julgador apresenta lista de empresas com as quais teve relação, a cada novo mandato. § 11: o impedimento pode ser declarado durante a sessão, e o processo é redistribuído a outra Câmara/Turma.
 
 > [!tip]- Lupa: nulidade × irregularidade sanável
-> **A ideia em uma frase:** nem todo defeito do processo é nulidade — só os do rol do art. 66; o resto é irregularidade, corrigível.
-> **O passo a passo:** (1) checar se o defeito está no rol taxativo do art. 66 (incompetência/impedimento, preterição de defesa, decisão não fundamentada, erro de identificação do SP, intimação irregular); (2) se estiver, é nulidade, mas só contamina os atos posteriores diretamente dependentes; (3) se não estiver no rol, é mera irregularidade — só é sanada (corrigida) se prejudicar o SP, e nem isso se ele mesmo deu causa ou se não influir no resultado do litígio.
-> **O erro clássico:** tratar qualquer defeito processual como nulidade automática — a lei reserva esse efeito para o rol do art. 66 e ainda impõe limites (comparecimento supre falta de intimação, quem deu causa não pode arguir, mérito favorável ao SP dispensa a declaração).
+> **A ideia em uma frase:** nem todo defeito do processo é nulidade: <mark style="background:#fff88f">só os do rol do art. 66</mark>; o resto é irregularidade, corrigível.
+>
+> **O passo a passo:**
+>
+> ```text
+> O defeito está no rol TAXATIVO do art. 66?
+> ├─ sim → NULIDADE
+> │    └─ só contamina os atos posteriores
+> │       diretamente dependentes
+> └─ não → mera IRREGULARIDADE
+>      └─ só é sanada se prejudicar o SP
+>           └─ e nem isso se
+>                ├─ ele mesmo deu causa, ou
+>                └─ não influir no resultado
+>                   do litígio
+> ```
+>
+> **O rol do art. 66:** incompetência/impedimento, preterição de defesa, decisão não fundamentada, erro de identificação do SP, intimação irregular.
+>
+> **O erro clássico:** tratar qualquer defeito processual como nulidade automática. A lei reserva esse efeito para o rol do art. 66 e ainda impõe limites:
+> - <span class="g-cond">comparecimento supre falta de intimação</span>;
+> - <mark style="background:rgba(255,0,0,0.25)">quem deu causa não pode arguir</mark>;
+> - mérito favorável ao SP dispensa a declaração.
 
 > [!quote]- Texto literal — Art. 66, § 13 (p.84)
 > "Na hipótese de ocorrer erro na identificação do sujeito passivo em lançamento de ofício que contenha múltiplos autuados, <span class="g-cond">não será declarada a nulidade</span> da exigência fiscal se <mark>pelo menos um deles</mark> estiver corretamente identificado, excluindo-se do polo passivo aquele erroneamente qualificado."
@@ -6131,9 +6929,20 @@ Duas subespécies, com requisitos e efeitos distintos:
 ⚠️ Pegadinha de banca: as duas subespécies têm legitimados e efeitos opostos sobre a exigibilidade do crédito — troca comum da banca é inverter "suspende"/"não suspende" entre elas.
 
 > [!tip]- Lupa: as duas portas do incidente de uniformização
-> **A ideia em uma frase:** o incidente de uniformização serve tanto para consolidar jurisprudência repetida quanto para forçar o cumprimento de uma tese já vinculante que uma Câmara ignorou — e a lei trata cada situação de um jeito.
-> **O passo a passo:** (1) matérias repetitivas — precisa de um "volume" de decisões no mesmo sentido (5 de 2ª instância ou 3 da Câmara Superior) para provar que a questão já se repete; suscitada só pela Fazenda ou pelos Presidentes das Câmaras; não trava a cobrança; (2) inobservância de provimento vinculante — não precisa de volume nenhum, só apontar que uma decisão ignorou uma tese já vinculante; suscitada pela Fazenda ou pelo próprio sujeito passivo; trava a cobrança (suspende a exigibilidade), porque a decisão contestada já deveria ter seguido a tese.
-> **O erro clássico:** achar que o sujeito passivo pode suscitar o incidente por matérias repetitivas — só a Fazenda e os Presidentes das Câmaras podem; o SP só entra na segunda modalidade (inobservância de provimento vinculante).
+> **A ideia em uma frase:** o incidente de uniformização serve tanto para consolidar jurisprudência repetida quanto para forçar o cumprimento de uma tese já vinculante que uma Câmara ignorou, e <mark style="background:#fff88f">a lei trata cada situação de um jeito</mark>.
+>
+> **O passo a passo:**
+>
+> | Ponto | Matérias repetitivas | Inobservância de provimento vinculante |
+> | --- | --- | --- |
+> | O que precisa | <span class="g-num">5 decisões de 2ª instância ou 3 da Câmara Superior</span> no mesmo sentido | nenhum volume: só apontar que uma decisão ignorou uma tese já vinculante |
+> | Quem suscita | só a Fazenda ou os Presidentes das Câmaras | a Fazenda ou o próprio sujeito passivo |
+> | Cobrança | não trava | trava (suspende a exigibilidade) |
+>
+> - O volume serve para provar que a questão já se repete.
+> - A cobrança trava na segunda porque a decisão contestada já deveria ter seguido a tese.
+>
+> **O erro clássico:** achar que o sujeito passivo pode suscitar o incidente por matérias repetitivas. Só a Fazenda e os Presidentes das Câmaras podem; o SP <mark style="background:rgba(255,0,0,0.25)">só entra na segunda modalidade</mark> (inobservância de provimento vinculante).
 
 > [!quote]- Texto literal — Art. 83 e Art. 87, parágrafo único (p.101-102)
 > "A suscitação do incidente de uniformização previsto nesta Subseção deverá estar acompanhada de <span class="g-num">5 (cinco)</span> decisões definitivas proferidas por Câmara de Julgamento de segunda instância ou por <span class="g-num">3 (três)</span> decisões proferidas pela Câmara Superior do IBS, por, no mínimo, maioria de votos, em sessões de julgamento distintas, <span class="g-cond">sob pena de não conhecimento</span>." (...) "O incidente de uniformização previsto nesta Subseção <mark>suspenderá a exigibilidade</mark> do crédito tributário."
@@ -6166,9 +6975,29 @@ Competências: 1ª instância julga o lançamento impugnado e o pedido de retifi
 ⚠️ Pegadinha de banca: só a 2ª instância e a Câmara Superior têm <mark>representantes dos contribuintes</mark> na composição (4 e 8, respectivamente) — a 1ª instância é <mark>exclusivamente de servidores</mark> de carreira dos Estados/Municípios/DF.
 
 > [!tip]- Lupa: a escada de composição das Câmaras (2+2 → 2+2+4 → 4+4+8)
-> **A ideia em uma frase:** cada instância dobra de tamanho e ganha um novo tipo de integrante — a estrutura cresce à medida que o processo sobe.
-> **O passo a passo:** (1) 1ª instância — 2 servidores do Estado + 2 dos Municípios (ou 4 do DF sozinho, já que ele soma as duas bases), só servidores; (2) 2ª instância — os mesmos 2+2 (ou 4 do DF) de servidores, mas soma 4 representantes dos contribuintes; (3) Câmara Superior — dobra os servidores para 4+4 (Estados+DF e Municípios+DF) e dobra os contribuintes para 8; (4) em todas, o Presidente só vota para desempatar.
-> **O erro clássico:** dar direito a voto a representante de contribuinte na 1ª instância — ela é toda de servidores; contribuintes só entram a partir da 2ª instância.
+> **A ideia em uma frase:** cada instância dobra de tamanho e ganha um novo tipo de integrante: a estrutura cresce à medida que o processo sobe.
+>
+> **O passo a passo:**
+>
+> ```text
+> CÂMARA SUPERIOR
+> ├─ servidores: 4 + 4
+> │  (Estados+DF e Municípios+DF)
+> └─ contribuintes: 8
+>      ▲
+> 2ª INSTÂNCIA
+> ├─ servidores: 2 + 2 (ou 4 do DF)
+> └─ contribuintes: 4
+>      ▲
+> 1ª INSTÂNCIA
+> └─ só servidores: 2 do Estado + 2 dos
+>    Municípios (ou 4 do DF sozinho)
+> ```
+>
+> - O DF entra sozinho porque ele soma as duas bases.
+> - Em todas, o Presidente <span class="g-cond">só vota para desempatar</span>.
+>
+> **O erro clássico:** dar direito a voto a representante de contribuinte na 1ª instância. Ela é toda de servidores; contribuintes <mark style="background:rgba(255,0,0,0.25)">só entram a partir da 2ª instância</mark>.
 
 > [!quote]- Texto literal — Art. 92, caput, e Art. 96, § 1º (p.104 e 107)
 > "A primeira instância de julgamento será composta de <span class="g-num">27 (vinte e sete)</span> Câmaras de Julgamento virtuais, integradas, de forma colegiada e paritária, <mark>exclusivamente por servidores de carreira</mark> dos Estados e dos respectivos Municípios, ou do Distrito Federal, com competência para a realização do lançamento tributário ou julgamento tributário." (...) "§1º A Câmara Superior do IBS será integrada (...): I - por <span class="g-num">4 (quatro)</span> servidores indicados pelas administrações tributárias dos Estados e do Distrito Federal; II - por <span class="g-num">4 (quatro)</span> servidores indicados pelas administrações tributárias dos Municípios e do Distrito Federal; III - por <span class="g-num">8 (oito)</span> representantes dos contribuintes; e IV - pelo Presidente, que <mark>votará apenas em caso de empate</mark>."
@@ -6277,9 +7106,36 @@ Art. 113 detalha, para cada regime específico, como se apura o IBS extinto que 
 §1º: para todos esses regimes (exceto combustíveis), a distribuição é sempre com base no montante de IBS extinto nas operações de cada sujeito passivo. §2º: a regra "k" (previdência) não se aplica a planos fechados, e a regra do III não se aplica a autogestão em saúde — nesses dois casos o valor vai pelo rateio residual do art. 112, §2º.
 
 > [!tip]- Lupa: o pipeline Receita Inicial → Receita-Base
-> **A ideia em uma frase:** antes de mandar dinheiro pro ente, o CGIBS precisa "normalizar" o valor bruto arrecadado (que varia conforme a alíquota que cada ente escolheu) para poder calcular benefícios e retenções sobre uma base comparável — só no fim do processo ele devolve o valor real que o ente tem direito.
-> **O passo a passo:** (1) Receita Inicial (art. 106) — o dinheiro bruto que entrou, já na alíquota real de cada ente; (2) art. 107 — ajusta pelo cashback e por alíquota (gera uma base "padronizada" pela alíquota de referência); (3) art. 108 — sobre essa base padronizada, desconta créditos presumidos e soma multas/juros; (4) arts. 109-110 — retém percentuais (80-90%→0 e depois +5%→0) pra financiar os capítulos de transição (114 e 117); (5) art. 111 — Receita-Base final, já devolvendo o ajuste de alíquota real do ente (deixa de ser "padronizada" e volta a ser o valor que o ente efetivamente recebe).
-> **O erro clássico:** achar que a Receita-Base (art. 111) é só a Receita Inicial menos retenções — ela também reincorpora o ajuste de alíquota do art. 107, II, que tinha sido usado só para padronizar o cálculo dos arts. 107-108, não para reduzir de fato o que o ente recebe.
+> **A ideia em uma frase:** antes de mandar dinheiro pro ente, o CGIBS precisa "normalizar" o valor bruto arrecadado (que varia conforme a alíquota que cada ente escolheu) para poder calcular benefícios e retenções sobre uma base comparável. <mark style="background:#fff88f">Só no fim do processo ele devolve o valor real</mark> que o ente tem direito.
+>
+> **O passo a passo:**
+>
+> ```text
+> RECEITA INICIAL (art. 106)
+> dinheiro bruto, na alíquota real do ente
+>      │
+>      ▼
+> art. 107: ajusta pelo cashback e por
+> alíquota → base "padronizada" pela
+> alíquota de referência
+>      │
+>      ▼
+> art. 108: desconta créditos presumidos
+> e soma multas/juros
+>      │
+>      ▼
+> arts. 109-110: retém percentuais
+> (80-90%→0 e depois +5%→0)
+>      │
+>      ▼
+> RECEITA-BASE (art. 111)
+> devolve o ajuste de alíquota real
+> ```
+>
+> - As retenções dos arts. 109-110 financiam os capítulos de transição (114 e 117).
+> - No art. 111, a base deixa de ser "padronizada" e volta a ser o valor que o ente efetivamente recebe.
+>
+> **O erro clássico:** achar que a Receita-Base (art. 111) é só a Receita Inicial menos retenções. Ela <mark style="background:rgba(255,0,0,0.25)">também reincorpora o ajuste de alíquota do art. 107, II</mark>, que tinha sido usado só para padronizar o cálculo dos arts. 107-108, não para reduzir de fato o que o ente recebe.
 
 > [!quote]- Texto literal — Retenções dos arts. 109 e 110 (p.125-126)
 > Art. 109, caput: "**<span class="g-prazo">de 2029 a 2032</span>, <span class="g-num">80%</span>** (...); **em 2033, <span class="g-num">90%</span>** (...); **<span class="g-prazo">de 2034 a 2077</span>**, percentual correspondente ao aplicado em 2033, **reduzido à razão de <span class="g-num">1/45</span> (...) por ano**."
@@ -6303,9 +7159,26 @@ Art. 116 — o CGIBS calcula e divulga o coeficiente de participação de cada e
 ⚠️ Pegadinha de banca: dizer que cabe recurso da resposta do CGIBS à contestação do coeficiente — **não cabe** (art. 116, §8º, I, fecha a via administrativa nesse ponto).
 
 > [!tip]- Lupa: coeficiente de participação
-> **A ideia em uma frase:** quem arrecadava mais no passado (pelo ICMS/ISSQN histórico) recebe uma fatia maior do valor retido para a transição.
-> **O passo a passo:** coeficiente do ente = receita média de referência do ente (2019-2026, corrigida) ÷ receita média de referência de todos os entes somados; o valor retido pelo art. 109 é rateado exatamente nessa proporção.
-> **O erro clássico:** confundir a receita média de referência (histórico, base do art. 115) com a Receita-Base do período corrente (art. 111) — são grandezas diferentes usadas em momentos diferentes do sistema.
+> **A ideia em uma frase:** <mark style="background:#fff88f">quem arrecadava mais no passado</mark> (pelo ICMS/ISSQN histórico) recebe uma fatia maior do valor retido para a transição.
+>
+> **O passo a passo:**
+>
+> ```text
+> receita média de referência do ente
+> (2019-2026, corrigida)
+> ÷ receita média de referência de todos
+>   os entes somados
+> ────────────────────────────────────────
+> = coeficiente do ente
+>      │
+>      ▼
+> o valor retido pelo art. 109 é rateado
+> exatamente nessa proporção
+> ```
+>
+> **O erro clássico:** confundir duas grandezas diferentes, usadas em momentos diferentes do sistema:
+> - receita média de referência: <mark style="background:rgba(255,0,0,0.25)">histórico, base do art. 115</mark>;
+> - Receita-Base: período corrente (art. 111).
 
 > [!quote]- Texto literal — Art. 116, §§ 7º-8º (p.142-143)
 > "os Estados, o Distrito Federal ou os Municípios poderão apresentar contestação (...) no prazo de **<span class="g-prazo">30 (trinta) dias</span>** (...). Se houver contestação (...), o CGIBS deverá, no prazo de **<span class="g-prazo">90 (noventa) dias</span>** (...): I - divulgar as respostas fundamentadas a todas as contestações apresentadas, **<span class="g-cond">não cabendo</span> nova contestação ou recurso administrativo**."
@@ -6327,9 +7200,26 @@ Art. 117: de 2029 a 2096, o valor retido pelo art. 110 é distribuído **mensalm
 §§3º-6º: <mark>receita média de referência ajustada</mark> = **o menor valor** entre (i) a receita média de referência do ente (art. 115) e (ii) um **teto populacional** — 3 vezes o produto entre a receita média de referência per capita do conjunto (Estados, Municípios ou DF conforme o caso) e a população do próprio ente (médias do IBGE, 2019-2026). Mesma regra para Estado, Município e DF, mudando só a base de cálculo (DF soma as duas bases, estadual e municipal). §8º: revisão de estimativa populacional não retroage sobre valores já distribuídos.
 
 > [!tip]- Lupa: o mecanismo do "menor valor" e da "menor razão"
-> **A ideia em uma frase:** o Capítulo IV é um seguro contra perdas muito grandes na transição — quem está mais "atrás" da sua própria média histórica é atendido primeiro, mas com um teto para não distorcer o sistema.
-> **O passo a passo:** (1) calcula-se a razão "receita atual ÷ receita histórica ajustada" de cada ente; (2) quem tem a menor razão (maior perda relativa) recebe primeiro; (3) a distribuição continua, sequencialmente, até equalizar essa razão entre os entes atendidos; (4) a "receita histórica ajustada" nunca pode passar de um teto populacional (3x a média per capita nacional × a população do ente) — isso evita que um ente pequeno ou com receita histórica atípica capture a maior parte do fundo.
-> **O erro clássico:** achar que o teto populacional **substitui** a receita histórica real — ele só entra se for **menor** que ela (é um limitador, não um valor automático).
+> **A ideia em uma frase:** o Capítulo IV é um seguro contra perdas muito grandes na transição: <mark style="background:#fff88f">quem está mais "atrás" da sua própria média histórica é atendido primeiro</mark>, mas com um teto para não distorcer o sistema.
+>
+> **O passo a passo:**
+> 1. Calcula-se a razão "receita atual ÷ receita histórica ajustada" de cada ente.
+> 2. Quem tem a **menor razão** (maior perda relativa) recebe primeiro.
+> 3. A distribuição continua, sequencialmente, até equalizar essa razão entre os entes atendidos.
+>
+> **O teto da "receita histórica ajustada":**
+>
+> ```text
+>   média per capita nacional
+> × população do ente
+> × 3
+> ────────────────────────────
+> = teto populacional
+> ```
+>
+> Ela nunca pode passar desse teto. Isso evita que um ente pequeno ou com receita histórica atípica capture a maior parte do fundo.
+>
+> **O erro clássico:** achar que o teto populacional **substitui** a receita histórica real. Ele <mark style="background:rgba(255,0,0,0.25)">só entra se for **menor** que ela</mark> (é um limitador, não um valor automático).
 
 > [!quote]- Texto literal — Art. 117, caput (p.143-144)
 > "<span class="g-prazo">De 1º de janeiro de 2029 a 31 de dezembro de 2096</span>, o valor retido nos termos do art. 110 desta Lei Complementar será **distribuído mensalmente** aos Estados, ao Distrito Federal ou aos Municípios com as **<mark>menores razões</mark>** entre: I - a média, nos 12 (doze) meses anteriores, da receita mensal do IBS (...); e II - a receita média de referência ajustada (...)."
@@ -6372,17 +7262,48 @@ Art. 131 — o CGIBS envia aos entes as informações de classificação dos cr�
 
 > [!tip]- Lupa: a ordem das deduções em cascata
 > **A ideia em uma frase:** antes de o dinheiro chegar ao caixa livre do ente, a lei resolve primeiro as compensações da transição do ICMS e as prioridades constitucionais (educação/combate à pobreza), nessa ordem.
-> **O passo a passo:** (1) Receita-Base (Seção I) ou receita segregada por componente (Seção II); (2) soma multas/juros de fiscalização própria (Seção I); (3) desconta, na Seção I, a devolução específica de IBS a pessoas físicas (os três entes) e, só para Estado e DF, o saldo credor de ICMS e o estoque de ST; (4) deduz o Fundo de Combate à Pobreza do ente (Seção I: do montante apurado; Seção II: da receita do componente, caput dos arts. 122 a 127); (5) deduz o Fundeb e o financiamento do CGIBS **do montante apurado e também do valor do Fundo** (Seção I: arts. 118, § 4º, 119, § 3º e 120, § 3º; Seção II: § 1º dos arts. 122 a 127). Ou seja, a base de Fundeb e CGIBS é o montante líquido do Fundo **somado** ao valor do Fundo, e não só o que sobrou depois dele. Particularidades da Seção I: o Estado separa antes a parcela dos Municípios (art. 118, § 3º, que vai para o art. 128); o Município só deduz o CGIBS, sem Fundeb (art. 119, § 3º); no DF, o Fundeb só incide na parcela estadual, a do ICMS (art. 120, § 4º).
-> **O erro clássico:** tratar o Fundo de Combate à Pobreza como intocável, calculando Fundeb ou CGIBS só sobre o que sobrou depois dele. O § 1º manda deduzir também sobre o valor do Fundo. E generalizar o Fundeb: só incide nos componentes de ICMS (tabela abaixo).
 >
-> | Ente | Componente | Dedução (além do Fundo de Combate à Pobreza) | Artigo |
-> | --- | --- | --- | --- |
-> | Estado | (a) ICMS | Fundeb e CGIBS | 122 |
-> | Estado | (b) contribuições a fundos estaduais | só CGIBS | 123 |
-> | DF | (a) ICMS | Fundeb e CGIBS | 124 |
-> | DF | (b) ISSQN | só CGIBS | 125 |
-> | Município | (a) ISSQN | só CGIBS | 126 |
-> | Município | (b) ICMS entregue pelo Estado | Fundeb e CGIBS | 127 |
+> **O passo a passo:**
+>
+> ```text
+> 1. Receita-Base (Seção I) ou receita
+>    segregada por componente (Seção II)
+>      ▼
+> 2. + multas/juros de fiscalização
+>    própria (Seção I)
+>      ▼
+> 3. − na Seção I:
+>    ├─ devolução específica de IBS a
+>    │  pessoas físicas (os três entes)
+>    └─ só Estado e DF: saldo credor de
+>       ICMS e estoque de ST
+>      ▼
+> 4. − Fundo de Combate à Pobreza do ente
+>      ▼
+> 5. − Fundeb e financiamento do CGIBS
+> ```
+>
+> **De onde sai cada dedução:**
+> - **Fundo de Combate à Pobreza:** na Seção I, do montante apurado; na Seção II, da receita do componente (caput dos arts. 122 a 127).
+> - **Fundeb e CGIBS:** saem do montante apurado <mark style="background:#fff88f">**e também do valor do Fundo**</mark> (Seção I: arts. 118, § 4º, 119, § 3º e 120, § 3º; Seção II: § 1º dos arts. 122 a 127). Ou seja, a base é o montante líquido do Fundo **somado** ao valor do Fundo, e não só o que sobrou depois dele.
+>
+> **Particularidades da Seção I:**
+> - o Estado separa antes a parcela dos Municípios (art. 118, § 3º, que vai para o art. 128);
+> - o Município <span class="g-cond">só deduz o CGIBS, sem Fundeb</span> (art. 119, § 3º);
+> - no DF, o Fundeb só incide na parcela estadual, a do ICMS (art. 120, § 4º).
+>
+> **O erro clássico:**
+> - Tratar o Fundo de Combate à Pobreza como intocável, calculando Fundeb ou CGIBS só sobre o que sobrou depois dele. O § 1º manda deduzir também sobre o valor do Fundo.
+> - Generalizar o Fundeb: <mark style="background:rgba(255,0,0,0.25)">só incide nos componentes de ICMS</mark> (tabela abaixo).
+>
+> | Ente e componente | Dedução (além do Fundo de Combate à Pobreza) | Artigo |
+> | --- | --- | --- |
+> | Estado, (a) ICMS | Fundeb e CGIBS | 122 |
+> | Estado, (b) contribuições a fundos estaduais | só CGIBS | 123 |
+> | DF, (a) ICMS | Fundeb e CGIBS | 124 |
+> | DF, (b) ISSQN | só CGIBS | 125 |
+> | Município, (a) ISSQN | só CGIBS | 126 |
+> | Município, (b) ICMS entregue pelo Estado | Fundeb e CGIBS | 127 |
 >
 > *Conferido no PDF da LC 227/2026 (`MATERIAL/Reforma Tributária/LC_227-2026_1col_6a83c7.pdf`): Seção I nas p.147-151 e Seção II (tabela) nas p.153-156.*
 
@@ -6422,9 +7343,19 @@ Art. 134: regime de homologação — regra geral: o contribuinte protocola o pe
 ⚠️ Pegadinha de banca: não confundir os três prazos — <mark>5 anos</mark> é o prazo do contribuinte para pedir (regra geral); <mark>24 meses</mark> é o prazo do Estado/DF para responder (regra geral); <mark>60 dias</mark> (prorrogável 1x) é o prazo do Estado/DF só no regime especial do ativo permanente, cujo pedido não segue o prazo de 5 anos — segue o próprio período de apuração do início do aproveitamento.
 
 > [!tip]- Lupa: os dois regimes de homologação do saldo credor
-> **A ideia em uma frase:** o saldo credor "comum" segue um relógio de anos; o saldo do ativo permanente, que já tinha seu próprio cronograma de apropriação na Lei Kandir (1/48 avos), segue um relógio mais curto e amarrado a esse cronograma.
-> **O passo a passo:** (1) regime geral — pedido em até 5 anos (a partir de 1/1/2033), resposta do Estado em até 24 meses; (2) regime do ativo permanente — só vale para bens que entraram no estabelecimento a partir de 1/1/2029; o pedido é protocolado já no período em que começa o aproveitamento do crédito (não espera os 5 anos), e a resposta do Estado é rápida, 60 dias, prorrogável 1 vez se houver fiscalização em curso; (3) em ambos, silêncio do Estado dentro do prazo = homologação tácita, que não impede fiscalização posterior enquanto não decair o direito da Fazenda.
-> **O erro clássico:** aplicar o prazo de 5 anos também ao pedido de crédito de ativo permanente — esse pedido é atrelado ao período de apuração do início do aproveitamento, não a um prazo fixo de anos.
+> **A ideia em uma frase:** o saldo credor "comum" segue um relógio de anos. O saldo do ativo permanente, que já tinha seu próprio cronograma de apropriação na Lei Kandir (1/48 avos), segue <mark style="background:#fff88f">um relógio mais curto e amarrado a esse cronograma</mark>.
+>
+> **O passo a passo:**
+>
+> | Ponto | Regime geral | Ativo permanente |
+> | --- | --- | --- |
+> | Alcance | saldo credor "comum" | <span class="g-cond">só bens que entraram no estabelecimento a partir de 1/1/2029</span> |
+> | Pedido | em até 5 anos (a partir de 1/1/2033) | já no período em que começa o aproveitamento do crédito (não espera os 5 anos) |
+> | Resposta do Estado | <span class="g-prazo">até 24 meses</span> | <span class="g-prazo">60 dias</span>, prorrogável 1 vez se houver fiscalização em curso |
+>
+> **Nos dois regimes:** silêncio do Estado dentro do prazo = homologação tácita, que não impede fiscalização posterior enquanto não decair o direito da Fazenda.
+>
+> **O erro clássico:** aplicar o prazo de 5 anos também ao pedido de crédito de ativo permanente. Esse pedido é atrelado <mark style="background:rgba(255,0,0,0.25)">ao período de apuração do início do aproveitamento</mark>, não a um prazo fixo de anos.
 
 > [!quote]- Texto literal — Art. 134, caput, I e II (p.161)
 > "Para efeito de homologação dos saldos credores a que se refere o art. 132 desta Lei Complementar, ressalvado o disposto no § 1º deste artigo, será observado o seguinte: I - o interessado deverá protocolar o pedido no prazo máximo de <span class="g-prazo">5 (cinco) anos</span>, contado do dia <mark>1º de janeiro de 2033</mark>; e II - o Estado ou o Distrito Federal deverá pronunciar-se no prazo máximo de <span class="g-prazo">24 (vinte e quatro) meses</span>, contado da data do <mark>respectivo protocolo</mark>."
@@ -6572,19 +7503,87 @@ O **Livro II** da LC 227/2026 dispõe sobre o ITCMD, de competência dos <mark s
 > IV - beneficiário (beneficiary): uma ou mais pessoas indicadas para receber do trustee os bens e direitos objeto do trust (...).
 
 > [!tip]- Lupa: cálculo e tributação do excesso de meação/quinhão na partilha
-> **A ideia em uma frase:** a meação pré-existente (50%) pertence por direito ao cônjuge/companheiro e nunca é tributada; só o excedente que enriquece um dos lados paga imposto (ITCMD se gratuito, ITBI se oneroso).
-> **O passo a passo:** (1) Some todo o patrimônio comum do casal e divida por 2 = meação ideal de cada um (exemplo do professor: casal em divórcio com patrimônio comum de R$ 800 mil; meação ideal de cada um é R$ 400 mil). (2) Verifique o quinhão atribuído a cada um na partilha (ex.: ex-marido fica com imóvel de R$ 500 mil e ex-esposa com imóvel de R$ 300 mil). (3) Apure o excesso: o ex-marido recebeu R$ 100 mil acima da sua meação ideal (= excesso de meação). (4) Houve torna ou reposição financeira em dinheiro? Se sim, ITBI municipal sobre R$ 100 mil. Se não (pura liberalidade), ITCMD estadual sobre R$ 100 mil, rateado proporcionalmente entre os entes federativos conforme a localização de cada bem (art. 159, § 1º).
-> **O erro clássico:** tributar o patrimônio total partilhado (ignorando a meação de 50%), ou confundir a competência do excesso: excesso gratuito é doação (ITCMD estadual); excesso oneroso é transmissão imobiliária onerosa (ITBI municipal).
+> **A ideia em uma frase:** a meação pré-existente (50%) pertence por direito ao cônjuge/companheiro e nunca é tributada; <mark style="background:#fff88f">só o excedente que enriquece um dos lados paga imposto</mark> (ITCMD se gratuito, ITBI se oneroso).
+>
+> **O passo a passo** (exemplo do professor: casal em divórcio, ex-marido fica com imóvel de R$ 500 mil e ex-esposa com imóvel de R$ 300 mil):
+>
+> ```text
+> patrimônio comum             R$ 800 mil
+> ÷ 2 = meação ideal de cada   R$ 400 mil
+>
+> quinhão do ex-marido         R$ 500 mil
+> − meação ideal               R$ 400 mil
+> ───────────────────────────────────────
+> excesso de meação            R$ 100 mil
+>
+> Houve torna ou reposição em dinheiro?
+> ├─ sim → ITBI municipal
+> │        sobre R$ 100 mil
+> └─ não (pura liberalidade)
+>      → ITCMD estadual sobre R$ 100 mil
+> ```
+>
+> No ITCMD, o valor é rateado proporcionalmente entre os entes federativos conforme a localização de cada bem (art. 159, § 1º).
+>
+> **O erro clássico:**
+> - tributar o patrimônio total partilhado (ignorando a meação de 50%);
+> - confundir a competência do excesso: <mark style="background:rgba(255,0,0,0.25)">excesso gratuito é doação</mark> (ITCMD estadual); <mark style="background:rgba(255,0,0,0.25)">excesso oneroso é transmissão imobiliária onerosa</mark> (ITBI municipal).
 
 > [!tip]- Lupa: estrutura do Trust no exterior e momento da tributação
-> **A ideia em uma frase:** o trust é um contrato fiduciário em que o trustee apenas administra os bens sem se apropriar deles; o ITCMD só incide quando os bens saem do trust e passam para a titularidade efetiva do beneficiário.
-> **O passo a passo:** (1) Identifique os três papéis: Settlor (quem transfere o patrimônio), Trustee (administrador com dever fiduciário) e Beneficiary (quem receberá a riqueza). (2) Na remessa/entrega de bens do instituidor ao Trustee: há presunção legal de onerosidade, logo **não incide ITCMD**. (3) Na distribuição (*distribution*) ao Beneficiary: se o instituidor estiver vivo = fato gerador **doação**; se decorrer da morte do instituidor = fato gerador **causa mortis**. (4) Se o beneficiário for o próprio instituidor ou decorrer de negócio oneroso prévio, não incide ITCMD (art. 150, VI).
-> **O erro clássico:** achar que a constituição do trust ou o envio dos recursos ao administrador (trustee) no exterior já gera ITCMD de imediato; a tributação só ocorre na distribuição efetiva ao beneficiário.
+> **A ideia em uma frase:** o trust é um contrato fiduciário em que o trustee apenas administra os bens sem se apropriar deles; o ITCMD só incide quando os bens saem do trust e passam para a <mark style="background:#fff88f">titularidade efetiva do beneficiário</mark>.
+>
+> **O passo a passo:**
+>
+> ```text
+> SETTLOR (instituidor)
+> transfere o patrimônio
+>      │  remessa/entrega: presunção legal
+>      │  de onerosidade → NÃO incide ITCMD
+>      ▼
+> TRUSTEE
+> administrador com dever fiduciário
+>      │  distribuição (distribution)
+>      ▼
+> BENEFICIARY
+> quem receberá a riqueza
+> ├─ instituidor vivo → DOAÇÃO
+> └─ decorre da morte do instituidor
+>      → CAUSA MORTIS
+> ```
+>
+> **Fora do ITCMD** (art. 150, VI): o beneficiário é <span class="g-cond">o próprio instituidor</span>, ou a distribuição decorre de negócio oneroso prévio.
+>
+> **O erro clássico:** achar que a constituição do trust ou o envio dos recursos ao administrador (trustee) no exterior <mark style="background:rgba(255,0,0,0.25)">já gera ITCMD de imediato</mark>. A tributação só ocorre na distribuição efetiva ao beneficiário.
 
 > [!tip]- Lupa: o que é (e o que não é) doação para o ITCMD
-> **A ideia em uma frase:** o ITCMD alcança a transferência **gratuita** que enriquece o donatário sem que exista dever, pagamento ou reparação por trás; o que tem causa obrigatória fica fora do conceito.
-> **O passo a passo:** (1) a transferência é gratuita? Se não, nem entra. (2) Decorre de **dever jurídico** (alimentos, gastos ordinários com educação, saúde, sustento)? Não é doação. (3) **Remunera** um serviço prestado de graça (doação remuneratória)? Não é doação. (4) É **indenização**, repetição de indébito ou restituição de lucro indevido? Não é doação. (5) Passou por todos os filtros? É doação e é fato gerador. Exemplo do próprio art. 147: gastos ordinários com a saúde de um familiar ficam fora; o excesso de meação em divórcio entra (VI, *c*).
-> **O erro clássico:** tratar como doação tudo o que é gratuito, esquecendo as três exceções da alínea *g*; e, na instituição sem fins lucrativos, aceitar "distribuição parcial" de lucro: o texto fala em **qualquer título**, sem exceção (inciso VII).
+> **A ideia em uma frase:** o ITCMD alcança a transferência <mark style="background:#fff88f">**gratuita** que enriquece o donatário</mark> sem que exista dever, pagamento ou reparação por trás; o que tem causa obrigatória fica fora do conceito.
+>
+> **O passo a passo:**
+>
+> ```text
+> A transferência é gratuita?
+> ├─ não → nem entra
+> └─ sim → passa por três filtros
+>      ├─ decorre de DEVER JURÍDICO?
+>      │  (alimentos, gastos ordinários com
+>      │  educação, saúde, sustento)
+>      │    → não é doação
+>      ├─ REMUNERA serviço prestado de
+>      │  graça? (doação remuneratória)
+>      │    → não é doação
+>      ├─ é INDENIZAÇÃO, repetição de
+>      │  indébito ou restituição de lucro
+>      │  indevido?
+>      │    → não é doação
+>      └─ passou por todos os filtros
+>           → é doação e é fato gerador
+> ```
+>
+> **Exemplo do próprio art. 147:** gastos ordinários com a saúde de um familiar ficam fora; o excesso de meação em divórcio entra (VI, *c*).
+>
+> **O erro clássico:**
+> - Tratar como doação tudo o que é gratuito, esquecendo <span class="g-cond">as três exceções da alínea *g*</span>.
+> - Na instituição sem fins lucrativos, aceitar "distribuição parcial" de lucro: o texto fala em <mark style="background:rgba(255,0,0,0.25)">**qualquer título**, sem exceção</mark> (inciso VII).
 
 > [!info]- Ponte
 > - [[ERRO REFORMA TRIBUTÁRIA]] — 28/09, ITCMD: vedação de distribuição de lucro da instituição sem fins lucrativos (art. 147, VII); o Livro todo foi 6 de 6 erros no caderno C04.
@@ -6733,19 +7732,93 @@ O Livro separa duas coisas que a banca troca: a **imunidade** (art. 149, vem da 
 > VII - sobre a transmissão causa mortis em decorrência do falecimento de funcionário de missão diplomática ou de repartição consular de carreira, e de seus respectivos dependentes que com ele vivam, desde que o funcionário falecido <span class="g-cond">não seja brasileiro</span> ou estrangeiro com residência permanente no Brasil, nos termos do item 4 do art. 39 do Decreto nº 56.435, de 8 de junho de 1965, que promulga a Convenção de Viena sobre Relações Diplomáticas, e da alínea "b" do art. 51 e do item 4 do art. 70 do Decreto nº 61.078, de 26 de julho de 1967, que promulga a Convenção de Viena sobre Relações Consulares.
 
 > [!tip]- Lupa: Renúncia pura (abdicativa) × Renúncia em favor de herdeiro (translativa)
-> **A ideia em uma frase:** quem abre mão de tudo sem escolher para quem vai não recebe nada e não paga imposto; quem "renuncia em favor de alguém" na verdade aceitou a herança e a doou a essa pessoa, gerando dois tributos.
-> **O passo a passo:** (1) O herdeiro declarou que abre mão da herança em benefício do monte partível, sem indicar ninguém? É **renúncia pura/abdicativa** = **não incidência** (art. 150, I c/c CC art. 1.804). O quinhão volta para o monte e divide-se entre os demais herdeiros. (2) O herdeiro declarou que renuncia "em favor do irmão fulano"? Isso juridicamente é **renúncia translativa**: primeiro ele aceita o seu quinhão (ocorre o 1º fato gerador: causa mortis, sendo o renunciante o contribuinte), e em seguida transfere o quinhão ao irmão (ocorre o 2º fato gerador: doação, sendo o irmão/donatário o contribuinte).
-> **O erro clássico:** achar que toda renúncia é isenta/não tributada; se a questão trouxer "renunciou a favor do irmão X", ocorreu um fato gerador causa mortis para o renunciante e outro de doação para o favorecido.
+> **A ideia em uma frase:** quem abre mão de tudo sem escolher para quem vai não recebe nada e não paga imposto; quem "renuncia em favor de alguém" na verdade <mark style="background:#fff88f">aceitou a herança e a doou</mark> a essa pessoa, gerando dois tributos.
+>
+> **O passo a passo:**
+>
+> ```text
+> O herdeiro indicou quem fica com a parte?
+> ├─ não, abriu mão em benefício do monte
+> │    → renúncia PURA/ABDICATIVA
+> │       └─ NÃO INCIDÊNCIA
+> └─ sim, "em favor do irmão fulano"
+>      → renúncia TRANSLATIVA
+>         ├─ 1º fato gerador: causa mortis
+>         │    contribuinte: o renunciante
+>         │    (aceita o seu quinhão)
+>         └─ 2º fato gerador: doação
+>              contribuinte: o irmão,
+>              donatário (recebe o quinhão)
+> ```
+>
+> **Na renúncia pura** (art. 150, I c/c CC art. 1.804), o quinhão volta para o monte e divide-se entre os demais herdeiros.
+>
+> **O erro clássico:** achar que toda renúncia é isenta/não tributada. Se a questão trouxer "renunciou a favor do irmão X", ocorreu <mark style="background:rgba(255,0,0,0.25)">um fato gerador causa mortis para o renunciante e outro de doação</mark> para o favorecido.
 
 > [!tip]- Lupa: Usufruto — instituição × extinção e quem paga o imposto
-> **A ideia em uma frase:** criar o usufruto transfere direito real e paga ITCMD; desfazer o usufruto devolvendo a propriedade ao instituidor original apenas restaura o estado anterior e não incide imposto.
-> **O passo a passo:** (1) **Instituição de usufruto a terceiro:** proprietário doa o usufruto de um imóvel a outrem mantendo a nua-propriedade. Há fato gerador de doação (art. 151, II, "c"); contribuinte é o usufrutuário (donatário, art. 157, II). (2) **Extinção do usufruto com consolidação no instituidor:** terminou o prazo do usufruto e o direito retorna ao instituidor original. Aplica-se expressamente o art. 150, II: **não incidência** de ITCMD. (3) **Extinção por morte em nua-propriedade doada:** proprietário doou a nua-propriedade ao filho e reservou usufruto para si. Quando o pai falece, o usufruto se extingue e o filho consolida a propriedade plena. Se o Estado tributou a propriedade plena na instituição, não há novo imposto; a não incidência literal da LC 227/26 protege a consolidação no *instituidor*.
-> **O erro clássico:** inverter a sujeição passiva na instituição (o contribuinte é o usufrutuário/donatário, e não o instituidor) e tributar a extinção que consolida a propriedade no instituidor original.
+> **A ideia em uma frase:** criar o usufruto transfere direito real e paga ITCMD; desfazer o usufruto <mark style="background:#fff88f">devolvendo a propriedade ao instituidor original</mark> apenas restaura o estado anterior e não incide imposto.
+>
+> **O passo a passo:**
+>
+> ```text
+> INSTITUIÇÃO A TERCEIRO
+> doa o usufruto e mantém a nua-propriedade
+> └─ fato gerador de DOAÇÃO
+>    contribuinte: o usufrutuário
+>
+> EXTINÇÃO, VOLTA AO INSTITUIDOR
+> terminou o prazo do usufruto
+> └─ NÃO INCIDÊNCIA (art. 150, II)
+>
+> EXTINÇÃO POR MORTE
+> pai doou a nua-propriedade ao filho e
+> reservou o usufruto; o pai falece e o
+> filho consolida a propriedade plena
+> └─ se o Estado tributou a propriedade
+>    plena na instituição, não há novo
+>    imposto
+> ```
+>
+> - **Instituição a terceiro:** o fato gerador está no art. 151, II, "c"; o usufrutuário é contribuinte por ser donatário (art. 157, II).
+> - **Extinção por morte:** a não incidência literal da LC 227/26 <span class="g-cond">protege a consolidação no *instituidor*</span>.
+>
+> **O erro clássico:**
+> - inverter a sujeição passiva na instituição (o contribuinte é <mark style="background:rgba(255,0,0,0.25)">o usufrutuário/donatário, e não o instituidor</mark>);
+> - tributar a extinção que consolida a propriedade no instituidor original.
 
 > [!tip]- Lupa: imunidade × não incidência
-> **A ideia em uma frase:** na imunidade o imposto existiria, mas a Constituição ou a lei protege **quem recebe** ou **o que se transmite**; na não incidência, o fato gerador **nem se configura**, e por isso o art. 150 lista situações, e não pessoas.
-> **O passo a passo:** (1) olhe **quem recebe**: é ente federativo, autarquia, templo, partido, sindicato ou instituição sem fins lucrativos? Então confira o art. 149 e **o que o beneficiário exige** (finalidade essencial; requisitos do art. 14 do CTN; protocolo da declaração). (2) Olhe **o objeto**: livros, jornais e papel, fonogramas brasileiros. (3) Nenhum dos dois? Veja se a situação está no art. 150 (renúncia pura, usufruto que se extingue, previdência complementar e seguro, fideicomisso, trust, diplomata). Exemplo do texto: extinção de **fideicomisso** é sempre **não incidência**, mesmo que a propriedade passe ao fiduciário ou ao fideicomissário.
-> **O erro clássico:** dar à instituição sem fins lucrativos uma imunidade **automática**: ela vale só para o que se liga à finalidade essencial, só a partir do **protocolo da declaração** e pode ser **cassada de ofício** a qualquer tempo; e marcar "incide" para a extinção do fideicomisso porque a propriedade foi parar em alguém.
+> **A ideia em uma frase:** na imunidade o imposto existiria, mas a Constituição ou a lei protege **quem recebe** ou **o que se transmite**; na não incidência, <mark style="background:#fff88f">o fato gerador **nem se configura**</mark>, e por isso o art. 150 lista situações, e não pessoas.
+>
+> **O passo a passo:**
+>
+> ```text
+> 1. Olhe QUEM RECEBE
+>    ente federativo, autarquia, templo,
+>    partido, sindicato ou instituição
+>    sem fins lucrativos?
+>    └─ confira o art. 149 e o que o
+>       beneficiário exige
+>
+> 2. Olhe O OBJETO
+>    livros, jornais e papel, fonogramas
+>    brasileiros
+>
+> 3. Nenhum dos dois? Veja o art. 150
+>    ├─ renúncia pura
+>    ├─ usufruto que se extingue
+>    ├─ previdência complementar e seguro
+>    ├─ fideicomisso
+>    ├─ trust
+>    └─ diplomata
+> ```
+>
+> **O que o beneficiário exige:** finalidade essencial; requisitos do art. 14 do CTN; protocolo da declaração.
+>
+> **Exemplo do texto:** extinção de **fideicomisso** é sempre <mark style="background:rgba(255,0,0,0.25)">**não incidência**</mark>, mesmo que a propriedade passe ao fiduciário ou ao fideicomissário.
+>
+> **O erro clássico:**
+> - Dar à instituição sem fins lucrativos uma imunidade **automática**. Ela vale só para o que se liga à finalidade essencial, <span class="g-cond">só a partir do **protocolo da declaração**</span> e pode ser **cassada de ofício** a qualquer tempo.
+> - Marcar "incide" para a extinção do fideicomisso porque a propriedade foi parar em alguém.
 
 > [!info]- Ponte
 > - [[ERRO REFORMA TRIBUTÁRIA]] — 28/09, ITCMD: fideicomisso (art. 150, IV) e instituição sem fins lucrativos (art. 147, VII), dentro do bloco de 6 erros em 6 questões.
@@ -6808,9 +7881,40 @@ O art. 151 diz **em que data** nasce o fato gerador. A regra muda conforme a tra
 > § 3º O disposto nos §§ 1º e 2º deste artigo aplica-se aos demais contratos no exterior com <mark>características similares às do trust</mark>, bem como aos contratos de fidúcia no País que vierem a ser instituídos com características similares às do trust.
 
 > [!tip]- Lupa: qual é a data do fato gerador
-> **A ideia em uma frase:** o fato gerador não é "a transmissão" em abstrato, é um **marco documental** escolhido pela lei: o óbito, no causa mortis, e o ato que formaliza a doação, que muda de documento para documento.
-> **O passo a passo:** (1) é causa mortis? Em regra, o **óbito**; se a morte é só presumida, vale a **data provável do óbito** indicada na sentença (sem ausência) ou a da **sucessão definitiva** (com ausência). (2) É doação? Pergunte **como foi formalizada**: contrato; escritura pública de imóvel; usufruto; renúncia em favor de alguém; partilha (homologação) ou escritura extrajudicial; registro da quota na junta, no cartório de pessoas jurídicas ou em órgão público. (3) É trust no exterior? O que ocorrer **primeiro**: mudança de titularidade ou morte do instituidor. Exemplo do texto: no divórcio, o **excedente** de meação vira doação na **homologação** da partilha (ou na escritura pública, se for extrajudicial).
-> **O erro clássico:** usar a data do **contrato** ou a do **óbito** para tudo; e esquecer que, nas quotas de sociedade, o marco é o **registro** (junta comercial para as mercantis, cartório de pessoas jurídicas para as não mercantis).
+> **A ideia em uma frase:** o fato gerador não é "a transmissão" em abstrato, é <mark style="background:#fff88f">um **marco documental** escolhido pela lei</mark>: o óbito, no causa mortis, e o ato que formaliza a doação, que muda de documento para documento.
+>
+> **O passo a passo:**
+>
+> ```text
+> CAUSA MORTIS
+> ├─ em regra → óbito
+> └─ morte só presumida
+>      ├─ sem ausência → data provável do
+>      │    óbito indicada na sentença
+>      └─ com ausência → data da sucessão
+>           definitiva
+>
+> DOAÇÃO: como foi formalizada?
+> ├─ contrato
+> ├─ escritura pública de imóvel
+> ├─ usufruto
+> ├─ renúncia em favor de alguém
+> ├─ partilha (homologação) ou escritura
+> │  extrajudicial
+> └─ registro da quota
+>
+> TRUST NO EXTERIOR: o que ocorrer primeiro
+> ├─ mudança de titularidade
+> └─ morte do instituidor
+> ```
+>
+> O registro da quota é na junta, no cartório de pessoas jurídicas ou em órgão público.
+>
+> **Exemplo do texto:** no divórcio, o **excedente** de meação vira doação na <mark style="background:rgba(255,0,0,0.25)">**homologação** da partilha</mark> (ou na escritura pública, se for extrajudicial).
+>
+> **O erro clássico:**
+> - usar a data do **contrato** ou a do **óbito** para tudo;
+> - esquecer que, nas quotas de sociedade, <mark style="background:rgba(255,0,0,0.25)">o marco é o **registro**</mark> (junta comercial para as mercantis, cartório de pessoas jurídicas para as não mercantis).
 
 > [!info]- Ponte
 > - [[ERRO REFORMA TRIBUTÁRIA]] — 28/09, momento do fato gerador (art. 151) entre os 6 erros do caderno C04.
@@ -6855,14 +7959,52 @@ A base de cálculo é o <mark style="background:#fff88f">valor de mercado</mark>
 > III - o valor a recolher será o valor do ITCMD devido, nos termos do inciso II deste artigo, <mark>deduzidos os valores de ITCMD anteriormente recolhidos</mark>, observada a progressividade da alíquota prevista na legislação estadual ou distrital com base no valor total das doações no período.
 
 > [!tip]- Lupa: Doações sucessivas — como a lei neutraliza o fracionamento
-> **A ideia em uma frase:** picar uma grande doação em vários pedaços menores não reduz o imposto; o Fisco soma tudo o que foi doado no período, calcula a alíquota da soma e cobra a diferença.
-> **O passo a passo:** (1) O mesmo doador faz nova doação ao mesmo donatário dentro do período estipulado na lei estadual (ex.: ano civil). (2) Some o valor da nova doação a todas as doações anteriores do período = **base de cálculo acumulada**. (3) Aplique as faixas da tabela de alíquotas progressivas sobre essa base global = **ITCMD total devido**. (4) Deduza todo o ITCMD que já foi recolhido nas doações anteriores = **valor a recolher nesta nova doação**. (Exemplo da aula: doação de R$ 50 mil em janeiro com alíquota de 3%; nova doação de R$ 100 mil em junho eleva a base acumulada para R$ 150 mil, atingindo faixa de 5%; calcula-se 5% sobre a base total pelas faixas e abate-se o imposto pago em janeiro).
-> **O erro clássico:** tributar cada doação isoladamente pela sua própria faixa de valor, o que permitiria burlar a progressividade obrigatória do ITCMD.
+> **A ideia em uma frase:** picar uma grande doação em vários pedaços menores não reduz o imposto; o Fisco <mark style="background:#fff88f">soma tudo o que foi doado no período</mark>, calcula a alíquota da soma e cobra a diferença.
+>
+> **O passo a passo:** o mesmo doador faz nova doação ao mesmo donatário <span class="g-prazo">dentro do período estipulado na lei estadual</span> (ex.: ano civil).
+>
+> ```text
+>   nova doação
+> + doações anteriores do período
+> ──────────────────────────────────
+> = base de cálculo acumulada
+>      │  × faixas da tabela de
+>      │    alíquotas progressivas
+>      ▼
+>   ITCMD total devido
+> − ITCMD já recolhido nas anteriores
+> ──────────────────────────────────
+> = valor a recolher nesta nova doação
+> ```
+>
+> **Exemplo da aula:**
+> 1. Janeiro: doação de R$ 50 mil, com alíquota de 3%.
+> 2. Junho: nova doação de R$ 100 mil eleva a base acumulada para R$ 150 mil, atingindo faixa de 5%.
+> 3. Calcula-se 5% sobre a base total pelas faixas e abate-se o imposto pago em janeiro.
+>
+> **O erro clássico:** <mark style="background:rgba(255,0,0,0.25)">tributar cada doação isoladamente</mark> pela sua própria faixa de valor, o que permitiria burlar a progressividade obrigatória do ITCMD.
 
 > [!tip]- Lupa: base de cálculo de bem financiado ou de consórcio
-> **A ideia em uma frase:** o herdeiro ou donatário só recebe de verdade o que **sobra depois da dívida**, a menos que um seguro prestamista quite o saldo; por isso a base muda conforme exista ou não esse seguro.
-> **O passo a passo:** (1) o bem é financiado ou de consórcio? (2) Há **seguro prestamista** cobrindo o bem? Então a base é o **valor do bem acobertado**. (3) Não há? Base = **valor de mercado − valor presente do saldo devedor**. Exemplo ilustrativo (sem lastro): bem avaliado a R$ 500 mil, saldo devedor a valor presente de R$ 200 mil. Com seguro prestamista, a base é R$ 500 mil; sem ele, R$ 300 mil.
-> **O erro clássico:** inverter os dois casos (deduzir a dívida quando há seguro, ou ignorar a dívida quando não há), e esquecer o **valor presente** do saldo (não o saldo nominal).
+> **A ideia em uma frase:** o herdeiro ou donatário só recebe de verdade o que **sobra depois da dívida**, <mark style="background:#fff88f">a menos que um seguro prestamista quite o saldo</mark>; por isso a base muda conforme exista ou não esse seguro.
+>
+> **O passo a passo:**
+>
+> ```text
+> Bem financiado ou de consórcio:
+> há seguro prestamista cobrindo o bem?
+> ├─ sim → valor do bem acobertado
+> └─ não → valor de mercado
+>          − valor presente do saldo
+>            devedor
+> ```
+>
+> **Exemplo ilustrativo (sem lastro):** bem avaliado a R$ 500 mil, saldo devedor a valor presente de R$ 200 mil.
+> - Com seguro prestamista, a base é <span class="g-num">R$ 500 mil</span>.
+> - Sem ele, <span class="g-num">R$ 300 mil</span>.
+>
+> **O erro clássico:**
+> - inverter os dois casos (deduzir a dívida quando há seguro, ou ignorar a dívida quando não há);
+> - esquecer <mark style="background:rgba(255,0,0,0.25)">o **valor presente** do saldo</mark> (não o saldo nominal).
 
 > [!info]- Ponte
 > - [[ERRO REFORMA TRIBUTÁRIA]] — 28/09, base de cálculo em bem financiado ou de consórcio, com e sem seguro prestamista (art. 153).
@@ -6970,14 +8112,59 @@ Quem tem competência para exigir o imposto depende **do tipo de bem** e de onde
 > § 2º Presumir-se-á como domicílio o informado na declaração de rendimentos de que trata o caput do art. 7º da Lei nº 9.250, de 26 de dezembro de 1995, no caso de as pessoas mencionadas nos incisos do caput deste artigo possuírem mais de um domicílio.
 
 > [!tip]- Lupa: Sujeição ativa no ITCMD — armadilhas de registro, inventário e bens móveis
-> **A ideia em uma frase:** para imóvel vale onde ele está fincado na terra; para bens móveis em herança vale estritamente onde o falecido morava, sem importar o Detran, o banco ou o tribunal.
-> **O passo a passo:** (1) **Imóvel no Brasil:** sempre o Estado da situação do bem, mesmo que herdeiro, de cujus ou inventário estejam em outro Estado ou no exterior. (2) **Bem móvel causa mortis (veículos, dinheiro em conta, ações, joias):** olhe **exclusivamente** para o domicílio do falecido (*de cujus*). Exemplo da aula (p. 50): falecida domiciliada no DF deixa carro licenciado no Amazonas, usado por herdeiro no Ceará e com inventário correndo no Mato Grosso. O ITCMD do carro compete ao **Distrito Federal** (domicílio do de cujus). (3) **Pluralidade de domicílios:** vale o endereço informado na declaração de IRPF. (4) **Bens no exterior:** se o falecido morava no Brasil, Estado do de cujus; se morava fora, Estado do domicílio do herdeiro.
-> **O erro clássico:** marcar o Estado onde o carro foi emplacado (Detran), onde a agência bancária tem sede ou onde foi aberto o inventário. Desde a EC 132/23 e LC 227/26, inventário e registro não definem competência de bem móvel.
+> **A ideia em uma frase:** para imóvel vale onde ele está fincado na terra; para bens móveis em herança vale <mark style="background:#fff88f">estritamente onde o falecido morava</mark>, sem importar o Detran, o banco ou o tribunal.
+>
+> **O passo a passo:**
+>
+> ```text
+> IMÓVEL NO BRASIL
+> └─ sempre o Estado da situação do bem
+>
+> BEM MÓVEL CAUSA MORTIS
+> (veículos, dinheiro em conta, ações,
+> joias)
+> └─ exclusivamente o domicílio do falecido
+>
+> BENS NO EXTERIOR
+> ├─ falecido morava no Brasil
+> │    → Estado do de cujus
+> └─ falecido morava fora
+>      → Estado do domicílio do herdeiro
+> ```
+>
+> - A regra do imóvel vale mesmo que herdeiro, de cujus ou inventário estejam em outro Estado ou no exterior.
+> - Pluralidade de domicílios: vale o endereço informado na <span class="g-cond">declaração de IRPF</span>.
+>
+> **Exemplo da aula (p. 50):** falecida domiciliada no DF deixa carro licenciado no Amazonas, usado por herdeiro no Ceará e com inventário correndo no Mato Grosso. O ITCMD do carro compete ao <span class="g-comp">**Distrito Federal**</span> (domicílio do *de cujus*).
+>
+> **O erro clássico:** marcar o Estado onde o carro foi emplacado (Detran), onde a agência bancária tem sede ou onde foi aberto o inventário. Desde a EC 132/23 e LC 227/26, inventário e registro <mark style="background:rgba(255,0,0,0.25)">não definem competência de bem móvel</mark>.
 
 > [!tip]- Lupa: de quem é o imposto, imóvel ou móvel
 > **A ideia em uma frase:** o **imóvel** pertence ao território onde está (por isso o Estado da situação), e o **móvel** acompanha a pessoa (por isso o Estado do domicílio); o exterior só desloca a regra quando a ligação com o Brasil some.
-> **O passo a passo:** (1) é **imóvel** ou **móvel**? (2) Imóvel no Brasil: **Estado da situação**, sem exceção, mesmo com o de cujus no exterior. (3) Imóvel no exterior ou bem móvel: veja **onde mora quem transmite**: se no Brasil, o Estado do **seu** domicílio; se no exterior, o Estado do domicílio de **quem recebe**. (4) Os dois no exterior e bem móvel? O Estado **onde os bens estão**, no Brasil. Exemplo ilustrativo (sem lastro): quotas de uma sociedade, transmitidas por doação, por doador domiciliado no exterior, a donatário que mora em um Estado brasileiro: ITCMD ao Estado do **donatário**.
-> **O erro clássico:** usar o domicílio do de cujus para um **imóvel no Brasil** (o certo é a situação do bem) e trocar doador por donatário quando um deles mora fora (o domicílio que vale é o da parte domiciliada **no Brasil**).
+>
+> **O passo a passo:**
+>
+> ```text
+> Imóvel no Brasil?
+> ├─ sim → Estado da situação, sem exceção
+> │        (mesmo com o de cujus no
+> │        exterior)
+> └─ não: imóvel no exterior ou bem móvel
+>      onde mora QUEM TRANSMITE?
+>      ├─ no Brasil → Estado do seu
+>      │    domicílio
+>      └─ no exterior → Estado do domicílio
+>           de QUEM RECEBE
+>           └─ os dois no exterior e bem
+>              móvel → Estado onde os bens
+>              estão, no Brasil
+> ```
+>
+> **Exemplo ilustrativo (sem lastro):** quotas de uma sociedade, transmitidas por doação, por doador domiciliado no exterior, a donatário que mora em um Estado brasileiro: ITCMD ao Estado do <span class="g-comp">**donatário**</span>.
+>
+> **O erro clássico:**
+> - usar o domicílio do de cujus para um **imóvel no Brasil** (o certo é <mark style="background:#fff88f">a situação do bem</mark>);
+> - trocar doador por donatário quando um deles mora fora (o domicílio que vale é <mark style="background:rgba(255,0,0,0.25)">o da parte domiciliada **no Brasil**</mark>).
 
 > [!info]- Ponte
 > - [[ERRO REFORMA TRIBUTÁRIA]] — 28/09, competência sobre bens móveis por domicílio, inclusive com pluralidade de domicílios (art. 159).

@@ -157,11 +157,30 @@ O patrimônio decompõe-se estruturalmente em elementos positivos (ativo) e nega
 | **5. Ativo = 0 e Passivo > 0** | $\text{PL} = -\text{Passivo}$ | **Insolvência Absoluta** | Perda integral de todos os bens e direitos, remanescendo apenas dívidas a pagar com credores. | Lado Esquerdo: $\text{Passivo a Descoberto}$<br>Lado Direito: $\text{Passivo Exigível}$ |
 
 > [!tip]- Lupa: Passivo a Descoberto no Balanço Patrimonial
-> **A ideia em uma frase:** Quando a empresa acumula prejuízos maiores que o capital social, o PL fica negativo e vira "Passivo a Descoberto", significando que os credores estão financiando o buraco da empresa.
+> **A ideia em uma frase:** Quando a empresa acumula prejuízos maiores que o capital social, <mark style="background:#fff88f">o PL fica negativo</mark> e vira "Passivo a Descoberto": os credores estão financiando o buraco da empresa.
+>
 > **Como cai em prova:**
-> 1. *Identificação:* A banca dá: Ativo = R$ 100.000 e Passivo Exigível = R$ 140.000. O PL é negativo em R$ 40.000 ($\text{Passivo a Descoberto} = \text{R\$\ 40.000}$).
-> 2. *Apresentação no BP (CPC 26, item 69 e Lei 6.404/76):* O saldo devedor do PL é apresentado no próprio grupo do Patrimônio Líquido com sinal negativo (ou explicitado como "Passivo a Descoberto"), mantendo a identidade gráfica: $\text{Ativo} (100.000) = \text{Passivo} (140.000) - \text{Passivo a Descoberto} (40.000) = \text{R\$\ 100.000}$.
-> 3. *Pegadinha clássica:* Afirmar que uma empresa com situação líquida negativa não possui passivo exigível (falso: o passivo exigível é maior do que o ativo, gerando a situação deficitária).
+>
+> 1. *Identificação.* A banca dá o Ativo e o Passivo Exigível:
+>
+> ```text
+> Ativo                    R$ 100.000
+> − Passivo Exigível       R$ 140.000
+> ───────────────────────────────────
+> PL (negativo)          − R$  40.000
+> = Passivo a Descoberto de R$ 40.000
+> ```
+>
+> 2. *Apresentação no BP (CPC 26, item 69 e Lei 6.404/76).* O saldo devedor do PL aparece <mark style="background:rgba(255,0,0,0.25)">no próprio grupo do Patrimônio Líquido, com sinal negativo</mark> (ou explicitado como "Passivo a Descoberto"). A identidade gráfica se mantém:
+>
+> ```text
+> Passivo                 R$ 140.000
+> − Passivo a Descoberto  R$  40.000
+> ──────────────────────────────────
+> = Ativo                 R$ 100.000
+> ```
+>
+> 3. *Pegadinha clássica.* Afirmar que uma empresa com situação líquida negativa não possui passivo exigível. Falso: <mark style="background:rgba(255,0,0,0.25)">o passivo exigível é maior do que o ativo</mark>, e é isso que gera a situação deficitária.
 
 **Variações no Patrimônio Líquido e o Conceito de Rédito:**
 As modificações na riqueza própria (PL) da entidade originam-se de duas fontes estritamente distintas (NBC TG Estrutura Conceitual, itens 4.68 a 4.72):
@@ -211,16 +230,31 @@ A aplicação prática da ciência contábil realiza-se por meio de quatro técn
 > "Art. 177, § 3º As demonstrações financeiras das companhias abertas observarão, ainda, as normas expedidas pela <span class="g-comp">Comissão de Valores Mobiliários</span> e serão obrigatoriamente submetidas a <mark>auditoria por auditores independentes</mark> nela registrados."
 
 > [!tip]- Lupa: Objeto × Campo de Aplicação × Funções × Técnicas Contábeis
-> **A ideia em uma frase:** A Contabilidade estuda o **Patrimônio** (objeto) dentro das **Aziendas** (campo de aplicação), exercendo as funções de **controlar** (administrativa) e **apurar o lucro** (econômica), operacionalizadas pelas quatro **técnicas** (escriturar, demonstrar, auditar e analisar).
-> **Passo a passo com os 4 pilares:**
-> 1. *Objeto:* É a **matéria-prima** sobre a qual a contabilidade atua $\to$ o **Patrimônio**.
-> 2. *Campo de aplicação:* É o **lugar / espaço institucional** onde o patrimônio existe organizado $\to$ a **Azienda** (Patrimônio + Gestão).
-> 3. *Funções essenciais:* Dividem-se em duas $\to$ **Administrativa** (controle do patrimônio) e **Econômica** (apuração do resultado/lucro líquido).
-> 4. *Técnicas contábeis:* São os **meios executivos** de aplicação $\to$ Escrituração $\to$ Demonstrações $\to$ Auditoria $\to$ Análise.
+> **A ideia em uma frase:** A Contabilidade estuda o **Patrimônio** (objeto) dentro das **Aziendas** (campo de aplicação), exerce as funções de **controlar** (administrativa) e **apurar o lucro** (econômica) e se operacionaliza por quatro **técnicas** (escriturar, demonstrar, auditar e analisar).
+>
+> **Os 4 pilares:**
+>
+> ```text
+> Contabilidade
+> ├─ OBJETO (a matéria-prima)
+> │    └─ Patrimônio
+> ├─ CAMPO DE APLICAÇÃO (o lugar / espaço
+> │  institucional do patrimônio organizado)
+> │    └─ Azienda = Patrimônio + Gestão
+> ├─ FUNÇÕES ESSENCIAIS
+> │    ├─ Administrativa: controle
+> │    │  do patrimônio
+> │    └─ Econômica: apuração do
+> │       resultado/lucro líquido
+> └─ TÉCNICAS (os meios executivos)
+>      Escrituração → Demonstrações
+>      → Auditoria → Análise
+> ```
+>
 > **Onde todo mundo erra (e como a banca cobra):**
-> - A banca afirma que o objeto da contabilidade é a "empresa" ou a "entidade" (falso: a entidade é o campo de aplicação; o patrimônio é o objeto).
-> - A banca inverte as funções: diz que a função administrativa é apurar o lucro e a econômica é controlar o patrimônio (falso: controle = administrativa; lucro/resultado = econômica).
-> - A banca afirma que a Contabilidade é uma ciência exata (falso: é ciência social aplicada).
+> - Diz que o objeto da contabilidade é a "empresa" ou a "entidade". Falso: a entidade é o campo de aplicação; <mark style="background:#fff88f">o patrimônio é o objeto</mark>.
+> - Inverte as funções: a administrativa apuraria o lucro e a econômica controlaria o patrimônio. Falso: <mark style="background:rgba(255,0,0,0.25)">controle = administrativa; lucro/resultado = econômica</mark>.
+> - Diz que a Contabilidade é uma ciência exata. Falso: é <mark style="background:rgba(255,0,0,0.25)">ciência social aplicada</mark>.
 
 ---
 
@@ -388,12 +422,21 @@ As características qualitativas dividem-se em dois grupos hierárquicos:
 > [!tip]- Lupa: comparabilidade × consistência × uniformidade
 > **A ideia em uma frase:** comparabilidade é o **objetivo** (poder comparar itens); consistência é um **meio** (usar os mesmos métodos para os mesmos itens); uniformidade **não** é o objetivo.
 >
-> **O passo a passo:**
-> 1. Se a questão descreve "os mesmos métodos para os mesmos itens", de período a período ou entre entidades, a característica é **consistência**, não comparabilidade (TEC · CPC 00, p. 28–29).
-> 2. Se a questão fala em "identificar e compreender similaridades e diferenças entre itens", é **comparabilidade** (p. 26).
-> 3. Exemplo do PDF: se a empresa muda toda hora o critério de avaliação dos estoques, fica difícil comparar os resultados entre exercícios (p. 29). Já tratar coisas diferentes como iguais, só para parecer padronizado, **não** aumenta a comparabilidade (p. 30).
+> **O que a questão descreve?**
 >
-> **O erro clássico:** a banca troca "consistência" por "comparabilidade" na definição dos mesmos métodos para os mesmos itens, diz que as duas são a mesma coisa, ou que comparabilidade exige uniformidade. O PDF registra que os conceitos são cobrados quase na redação literal do pronunciamento (p. 31).
+> | Texto da questão | Característica |
+> | --- | --- |
+> | "os mesmos métodos para os mesmos itens", de período a período ou entre entidades | **consistência**, não comparabilidade (TEC · CPC 00, p. 28–29) |
+> | "identificar e compreender similaridades e diferenças entre itens" | **comparabilidade** (p. 26) |
+>
+> **Exemplo do PDF:** se a empresa muda toda hora o critério de avaliação dos estoques, fica difícil comparar os resultados entre exercícios (p. 29). Já tratar coisas diferentes como iguais, só para parecer padronizado, <mark style="background:rgba(255,0,0,0.25)">**não** aumenta a comparabilidade</mark> (p. 30).
+>
+> **O erro clássico:**
+> - trocar "consistência" por "comparabilidade" na definição dos <mark style="background:#fff88f">mesmos métodos para os mesmos itens</mark>;
+> - dizer que as duas são a mesma coisa;
+> - dizer que comparabilidade exige uniformidade.
+>
+> O PDF registra que os conceitos são cobrados quase na redação literal do pronunciamento (p. 31).
 
 > [!example]- Prova anterior: FGV 2021 · SEFAZ-ES (Gerais) · Q43 (gab. D · oficial)
 > **Trecho usado:** "Comparabilidade (itens 2.24 a 2.29): permite aos usuários identificar similaridades e diferenças entre itens; exige no mínimo dois itens (entre entidades diferentes ou entre períodos…"
@@ -404,11 +447,29 @@ As características qualitativas dividem-se em dois grupos hierárquicos:
 > **A ideia em uma frase:** as fundamentais (relevância e representação fidedigna) decidem **se** a informação entra no relatório; as de melhoria decidem **o quanto** ela fica mais útil.
 >
 > **O passo a passo:**
-> 1. Pergunta-se se a informação é relevante e se tem representação fidedigna. Se faltar uma das duas, **não deve ser divulgada** (TEC · CPC 00, p. 25, 39).
-> 2. Só depois se maximizam comparabilidade, compreensibilidade, tempestividade e verificabilidade (p. 39).
-> 3. Exemplo do PDF: o balanço informa estoque de R$ 1.000.000, mas o estoque verdadeiro é R$ 100.000. A informação pode ser relevante, mas não é fidedigna, então perde a utilidade (p. 19–20, 23).
 >
-> **O erro clássico:** a banca troca as listas: põe compreensibilidade entre as fundamentais, ou troca um dos quatro nomes de melhoria por outro termo (ex.: "materialidade" no lugar de compreensibilidade), ou diz que as de melhoria "tornam útil" uma informação irrelevante ou não fidedigna (não tornam: p. 39). O mnemônico do PDF é "RE RE" para as fundamentais e "COCO TV" para as de melhoria (p. 43–44).
+> ```text
+> É relevante E tem representação fidedigna?
+> ├─ falta uma das duas
+> │    └─ NÃO deve ser divulgada
+> └─ tem as duas
+>      └─ só depois, maximizar:
+>           comparabilidade
+>           compreensibilidade
+>           tempestividade
+>           verificabilidade
+> ```
+>
+> <mark style="background:#fff88f">Se faltar uma das duas, **não deve ser divulgada**</mark> (TEC · CPC 00, p. 25, 39). A etapa de maximizar as de melhoria está na p. 39.
+>
+> **Exemplo do PDF:** o balanço informa estoque de R$ 1.000.000, mas o estoque verdadeiro é R$ 100.000. A informação pode ser relevante, mas não é fidedigna, então perde a utilidade (p. 19–20, 23).
+>
+> **O erro clássico:**
+> - trocar as listas, pondo compreensibilidade entre as fundamentais;
+> - trocar um dos quatro nomes de melhoria por outro termo (ex.: "materialidade" no lugar de compreensibilidade);
+> - dizer que as de melhoria "tornam útil" uma informação irrelevante ou não fidedigna (<mark style="background:rgba(255,0,0,0.25)">não tornam</mark>: p. 39).
+>
+> **Mnemônico do PDF:** "RE RE" para as fundamentais e "COCO TV" para as de melhoria (p. 43–44).
 
 > [!example]- Cobrado em prova (FGV, questões do PDF Estratégia, CPC 00, características qualitativas)
 > - FGV, CFC 2024 (Bacharel) → o investidor só recebeu as demonstrações de 31/12/2023, sem as anteriores: falta **comparabilidade** (gab. C, PDF 16 p. 74).
@@ -506,10 +567,23 @@ Os elementos dividem-se em patrimoniais (Balanço Patrimonial) e de desempenho (
 > [!tip]- Lupa: Ativo e Passivo no CPC 00 (R2)
 > **A ideia em uma frase:** no R2, o ativo é o *direito que tem o potencial* de gerar benefícios econômicos (não exige certeza), e o passivo é o *dever presente sem capacidade prática de evitar*.
 >
-> **O passo a passo:**
-> 1. Para Ativo: verifique se há (a) recurso econômico (direito com potencial), (b) sob controle presente, (c) decorrente de evento passado. O gasto não é pré-requisito (doação é ativo) e a expectativa futura de compra não é ativo. Ações em tesouraria não são ativo (são do próprio emissor).
-> 2. Para Passivo: verifique se há (a) dever que a entidade não tem como evitar na prática, (b) com potencial de transferir recurso, (c) gerado por fato passado já ocorrido. Gastos futuros com manutenção preventiva não são passivos presentes.
-> 3. Emprova de auditor/fiscal, a banca adora afirmar que "para ser ativo é indispensável que a entrada de recursos seja provável ou certa" (FALSO no R2: basta o potencial de gerar benefícios) ou que "o passivo exige termo futuro certo" (FALSO: pode ser de valor ou prazo incerto).
+> **O passo a passo:** confira os três requisitos de cada um.
+>
+> | Ativo | Passivo |
+> | --- | --- |
+> | (a) recurso econômico (direito com potencial) | (a) dever que a entidade não tem como evitar na prática |
+> | (b) sob controle presente | (b) com potencial de transferir recurso |
+> | (c) decorrente de evento passado | (c) gerado por fato passado já ocorrido |
+>
+> **O que confunde:**
+> - O gasto não é pré-requisito: doação é ativo.
+> - Expectativa futura de compra não é ativo.
+> - Ações em tesouraria não são ativo (são do próprio emissor).
+> - Gastos futuros com manutenção preventiva não são passivos presentes.
+>
+> **Em prova de auditor/fiscal, a banca adora afirmar:**
+> - "para ser ativo é indispensável que a entrada de recursos seja provável ou certa". FALSO no R2: <mark style="background:#fff88f">basta o potencial de gerar benefícios</mark>.
+> - "o passivo exige termo futuro certo". FALSO: <mark style="background:rgba(255,0,0,0.25)">pode ser de valor ou prazo incerto</mark>.
 
 > [!quote]- Texto literal: CPC 00 (R2), item 4.6, formas dos direitos (reproduzido no PDF 16 p. 73, 93)
 > Direitos que têm o potencial de produzir benefícios econômicos assumem muitas formas, incluindo:
@@ -567,16 +641,20 @@ Os elementos patrimoniais são quantificados em unidades monetárias. O CPC 00 (
 > [!tip]- Lupa: As 4 Bases de Mensuração do CPC 00 (R2)
 > **A ideia em uma frase:** Custo Histórico olha pro **passado** (entrada); Custo Corrente olha pro **presente na entrada**; Valor Justo olha pro **mercado na saída**; e Valor em Uso/Cumprimento olha pra **entidade na saída**.
 >
-> **O passo a passo de prova:**
-> 1. *Perspectiva:* Valor Justo reflete premissas de **participantes do mercado**; Valor em Uso reflete premissas **específicas da própria entidade**.
-> 2. *Fluxo:* Custo Histórico e Custo Corrente são valores de **entrada** (*entry values*); Valor Justo e Valor em Uso/Cumprimento são valores de **saída** (*exit values*).
-> 3. *Custos de Transação:*
->    - Custo Histórico: soma no ativo e subtrai no passivo.
->    - Custo Corrente: soma no ativo e subtrai no passivo (como se ocorresse hoje).
->    - Valor Justo: **não soma e não subtrai** custos de transação (é preço puro de mercado).
->    - Valor em Uso: não inclui custos de compra original, mas **considera custos futuros de alienação**.
-> 
-> **O erro clássico:** a banca afirma que o Valor Justo é ajustado pelos custos de transação incorridos na aquisição (FALSO: é valor líquido sem custos de transação, CPC 46) ou confunde Valor em Uso com Valor Justo.
+> **O confronto de prova:**
+>
+> | Base | Fluxo | Custos de transação |
+> | --- | --- | --- |
+> | Custo Histórico | entrada (*entry value*) | soma no ativo e subtrai no passivo |
+> | Custo Corrente | entrada (*entry value*) | soma no ativo e subtrai no passivo (como se ocorresse hoje) |
+> | Valor Justo | saída (*exit value*) | **não soma e não subtrai** (é preço puro de mercado) |
+> | Valor em Uso/Cumprimento | saída (*exit value*) | Valor em Uso: não inclui custos de compra original, mas **considera custos futuros de alienação** |
+>
+> **De quem são as premissas:** no Valor Justo, dos <mark style="background:#fff88f">**participantes do mercado**</mark>; no Valor em Uso, são <mark style="background:rgba(255,0,0,0.25)">**específicas da própria entidade**</mark>.
+>
+> **O erro clássico:**
+> - afirmar que o Valor Justo é ajustado pelos custos de transação incorridos na aquisição (FALSO: é valor líquido <mark style="background:rgba(255,0,0,0.25)">sem custos de transação</mark>, CPC 46);
+> - confundir Valor em Uso com Valor Justo.
 
 **Atualização do custo histórico (CPC 00 R2, via PDF 16 p. 38).** O custo histórico do **ativo** é atualizado por consumo (depreciação ou amortização), recebimentos que o extinguem, perda do valor recuperável e juros do componente de financiamento. O do **passivo**, por cumprimento da obrigação, por evento que o torne oneroso e por juros. A variação do poder aquisitivo da moeda **não** está na lista.
 
@@ -640,23 +718,39 @@ A entidade deve selecionar o conceito de capital com base nas necessidades infor
 > [!tip]- Lupa: Manutenção de Capital Financeiro × Físico
 > **A ideia em uma frase:** no capital financeiro, o lucro é medido em dinheiro; no capital físico, o aumento do custo para repor o estoque come o lucro e vira ajuste no PL.
 >
-> **O passo a passo com números (Exemplo do PDF, p. 80–82):**
-> - Empresa constituída com Capital Social de R$ 10.000 em dinheiro.
-> - Compra 1 televisor por R$ 4.000 à vista (Caixa: R$ 6.000; Estoque: R$ 4.000).
-> - Vende o televisor por R$ 5.000 à vista (Caixa: R$ 11.000).
-> - Na data da reposição, o preço do mesmo televisor subiu para R$ 5.800.
-> 
-> **Comparativo dos resultados:**
-> 1. *Capital Financeiro:*
->    - Ativo final (R$ 11.000) − Ativo inicial (R$ 10.000) = **Lucro de R$ 1.000** (DRE: Receita 5.000 − CMV 4.000 = Lucro 1.000).
-> 2. *Capital Físico:*
->    - Para repor o televisor e manter a capacidade física produtiva idêntica (1 aparelho), a empresa gasta R$ 5.800.
->    - Caixa final restante: R$ 11.000 − R$ 5.800 = R$ 5.200.
->    - Situação física no fim: 1 televisor + R$ 5.200 em caixa.
->    - Comparação com o início (1 televisor + R$ 6.000 em caixa): a empresa perdeu R$ 800 de liquidez para manter a mesma capacidade física!
->    - Resultado sob capital físico: **Prejuízo operacional de R$ 800** (Receita 5.000 − Custo Corrente de Reposição 5.800 = −800). O acréscimo de R$ 1.800 no custo do bem é lançado como Ajuste de Manutenção de Capital no PL `(p. 81–82)`.
+> **A história (exemplo do PDF, p. 80–82):**
 >
-> **O erro clássico:** a banca afirma que o conceito físico de manutenção de capital pressupõe a manutenção dos montantes financeiros em dinheiro dos ativos líquidos (FALSO: esse é o conceito financeiro; o físico pressupõe manutenção da capacidade operacional, FCC TJ-ES).
+> ```text
+> Capital Social em dinheiro  R$ 10.000
+> Compra 1 televisor à vista  R$  4.000
+>   Caixa                     R$  6.000
+>   Estoque                   R$  4.000
+> Vende o televisor à vista   R$  5.000
+>   Caixa                     R$ 11.000
+> Preço do mesmo televisor
+> na data da reposição        R$  5.800
+> ```
+>
+> **O mesmo fato, dois resultados:**
+>
+> ```text
+> CAPITAL FINANCEIRO
+> Ativo final                    R$ 11.000
+> − Ativo inicial                R$ 10.000
+> = Lucro                        R$  1.000
+> (DRE: Receita 5.000 − CMV 4.000)
+>
+> CAPITAL FÍSICO
+> Receita                        R$  5.000
+> − Custo Corrente de Reposição  R$  5.800
+> = Prejuízo operacional       − R$    800
+> ```
+>
+> **Por que −800 no físico:** para manter a capacidade física idêntica (1 aparelho), a empresa gasta R$ 5.800 e fica com 11.000 − 5.800 = R$ 5.200 em caixa. Antes tinha 1 televisor + R$ 6.000; agora, 1 televisor + R$ 5.200. Perdeu R$ 800 de liquidez.
+>
+> O acréscimo de R$ 1.800 no custo do bem é lançado como <mark style="background:#fff88f">Ajuste de Manutenção de Capital no PL</mark> `(p. 81–82)`.
+>
+> **O erro clássico:** a banca afirma que o conceito físico pressupõe a manutenção dos montantes financeiros em dinheiro dos ativos líquidos. FALSO: esse é o conceito financeiro; <mark style="background:rgba(255,0,0,0.25)">o físico pressupõe manutenção da capacidade operacional</mark> (FCC TJ-ES).
 
 > [!example]- Cobrado em prova (FGV, questões do PDF Estratégia, CPC 00, capital)
 > - FGV, CFC 2024 (Bacharel) → o conceito de capital se escolhe **pelas necessidades dos usuários** das demonstrações (gab. D, PDF 16 p. 73).
@@ -758,14 +852,21 @@ A evolução dos princípios fundamentais no Brasil divide-se em três marcos cr
 
 > [!tip]- Lupa: Os 6 Princípios Tradicionais vs Estrutura Conceitual do CPC 00 (R2)
 > **A ideia em uma frase:** O que a Resolução 750/93 chamava de "princípio", o CPC 00 internacional desdobrou em pressuposto básico (continuidade), regime de escrituração (competência), características qualitativas (prudência e oportunidade) e bases de mensuração (valor original e suas derivações).
+>
 > **O quadro de equivalências:**
-> 1. *Entidade:* no CPC 00, reflete o conceito de "entidade que reporta" (*reporting entity*) e o limite dos relatórios contábeis de propósito geral.
-> 2. *Continuidade:* no CPC 00, é a **única premissa subjacente** (*going concern assumption*) para a elaboração de demonstrações contábeis normais.
-> 3. *Oportunidade:* desdobrou-se em duas qualidades: a **integridade** (componente da Representação Fidedigna, exigindo informação completa) e a **tempestividade** (característica qualitativa de melhoria).
-> 4. *Registro pelo Valor Original:* desdobrou-se nas bases de mensuração do Capítulo 6 do CPC 00: Custo Histórico versus Bases Correntes (Valor Justo, Valor em Uso/Cumprimento e Custo Corrente).
-> 5. *Competência:* no CPC 00, é o regime basilar de reconhecimento que reflete reivindicações e recursos econômicos nos períodos em que os efeitos ocorrem, independentemente de caixa.
-> 6. *Prudência:* no CPC 00 (R2), integra o conceito de **neutralidade** na representação fidedigna: é o exercício de cautela em julgamentos sob incerteza, sem permitir superavaliação ou subavaliação deliberada.
-> **O erro clássico:** A banca afirmar que a Atualização Monetária continua sendo um princípio de contabilidade autônomo (falso: foi revogada pela Resolução 1.282/10); ou afirmar que a Prudência autoriza subestimar propositalmente ativos para pagar menos imposto (falso: a prudência exige cautela neutra, vedando a criação de reservas ocultas).
+>
+> | Princípio | No CPC 00 |
+> | --- | --- |
+> | *Entidade* | "entidade que reporta" (*reporting entity*) e o limite dos relatórios contábeis de propósito geral |
+> | *Continuidade* | a **única premissa subjacente** (*going concern assumption*) para demonstrações contábeis normais |
+> | *Oportunidade* | duas qualidades: **integridade** (componente da Representação Fidedigna, exige informação completa) e **tempestividade** (característica qualitativa de melhoria) |
+> | *Registro pelo Valor Original* | bases de mensuração do Capítulo 6: Custo Histórico versus Bases Correntes (Valor Justo, Valor em Uso/Cumprimento e Custo Corrente) |
+> | *Competência* | regime basilar de reconhecimento: reflete reivindicações e recursos econômicos nos períodos em que os efeitos ocorrem, independentemente de caixa |
+> | *Prudência* | no R2, integra a **neutralidade** na representação fidedigna: cautela em julgamentos sob incerteza, sem superavaliação ou subavaliação deliberada |
+>
+> **O erro clássico:**
+> - Afirmar que a Atualização Monetária continua sendo um princípio autônomo. Falso: <mark style="background:rgba(255,0,0,0.25)">foi revogada pela Resolução 1.282/10</mark>.
+> - Afirmar que a Prudência autoriza subestimar propositalmente ativos para pagar menos imposto. Falso: <mark style="background:#fff88f">a prudência exige cautela neutra</mark>, vedando a criação de reservas ocultas.
 
 ---
 
@@ -782,21 +883,30 @@ O Princípio da Competência exige que as receitas sejam reconhecidas quando gan
 | **Uso Fiscal** | Padrão geral para pessoas jurídicas no Lucro Real. | Permitido por opção para optantes do Simples Nacional e Lucro Presumido. |
 
 > [!tip]- Lupa: Competência vs Caixa e a Simultaneidade das Despesas Correlatas
-> **A ideia em uma frase:** Competência mede a riqueza gerada pelo esforço econômico do período; Caixa mede apenas o fluxo de tesouraria de entradas e saídas monetárias.
-> **Passo a passo com exercício prático:**
-> Uma empresa em seu primeiro exercício social realiza os seguintes eventos:
-> 1. Vende mercadorias no valor de R$ 1.000.000, recebendo R$ 100.000 em dinheiro, R$ 200.000 em cheques compensados e o restante (R$ 700.000) a prazo para o próximo ano;
-> 2. O custo dessas mercadorias vendidas (CMV) é de R$ 700.000, mas a empresa pagou apenas 20% aos fornecedores (R$ 140.000) e deve os outros 80%;
-> 3. Consumiu despesas de energia e salários de R$ 100.000 referentes a dezembro, mas só pagará em janeiro do ano seguinte.
-> - **Apuração pelo Regime de Caixa:**
->   - Receitas recebidas = 100.000 + 200.000 = **R$ 300.000**
->   - Despesas pagas = 140.000 (aos fornecedores) + 0 (energia/salários) = **R$ 140.000**
->   - **Resultado pelo Regime de Caixa = R$ 160.000 de superávit financeiro**
-> - **Apuração pelo Regime de Competência:**
->   - Receitas realizadas = **R$ 1.000.000** (total vendido)
->   - Despesas incorridas = 700.000 (CMV consumido) + 100.000 (salários/energia) = **R$ 800.000**
->   - **Resultado pelo Regime de Competência = R$ 200.000 de lucro líquido**
-> **O erro clássico:** A banca pede o lucro do exercício sob a ótica da Lei 6.404/76 e o candidato confunde despesas pagas com despesas incorridas, ou apropria receitas de serviços apenas quando o cliente liquida a fatura bancária.
+> **A ideia em uma frase:** <mark style="background:#fff88f">Competência mede a riqueza gerada pelo esforço econômico do período</mark>; Caixa mede apenas o fluxo de tesouraria de entradas e saídas monetárias.
+>
+> **Exercício prático:** uma empresa, em seu primeiro exercício social:
+> 1. Vende mercadorias por R$ 1.000.000: R$ 100.000 em dinheiro, R$ 200.000 em cheques compensados e o restante (R$ 700.000) a prazo para o próximo ano.
+> 2. O custo dessas mercadorias (CMV) é de R$ 700.000, mas pagou apenas 20% aos fornecedores (R$ 140.000) e deve os outros 80%.
+> 3. Consumiu energia e salários de R$ 100.000 referentes a dezembro, mas só pagará em janeiro do ano seguinte.
+>
+> ```text
+> REGIME DE CAIXA
+> Recebido (100.000 + 200.000)  300.000
+> − Pago a fornecedores         140.000
+> − Pago de energia/salários          0
+> = Superávit financeiro     R$ 160.000
+>
+> REGIME DE COMPETÊNCIA
+> Total vendido               1.000.000
+> − CMV consumido               700.000
+> − Salários/energia            100.000
+> = Lucro líquido            R$ 200.000
+> ```
+>
+> As despesas incorridas somam R$ 800.000.
+>
+> **O erro clássico:** a banca pede o lucro do exercício sob a ótica da Lei 6.404/76 e o candidato confunde <mark style="background:rgba(255,0,0,0.25)">despesas pagas com despesas incorridas</mark>, ou apropria receitas de serviços apenas quando o cliente liquida a fatura bancária.
 
 ---
 
@@ -894,14 +1004,35 @@ A norma contábil admite três formas de retificação (estorno, transferência 
 
 > [!tip]- Lupa: Escolha do Método de Retificação em Prova
 > **A ideia em uma frase:** Se a conta está errada, usa transferência; se o valor está errado, usa complementação; se tudo está errado, estorna; se só o texto errou, faz ressalva.
-> **Exemplos práticos de aplicação:**
-> 1. *Caso 1 (Conta errada):* Compra de Veículo de R$ 50.000 à vista foi lançada como `D Móveis 50.000 / C Caixa 50.000`. O Caixa está certo, só a conta do débito errou.
->    - *Solução rápida:* Transferência $\to$ `D Veículos 50.000 / C Móveis 50.000`.
-> 2. *Caso 2 (Valor lançado a menor):* Pagamento de R$ 1.000 foi registrado por R$ 100 (`D Fornecedores 100 / C Caixa 100`).
->    - *Solução:* Complementação suplementativa de R$ 900 $\to$ `D Fornecedores 900 / C Caixa 900`.
-> 3. *Caso 3 (Valor lançado a maior):* Pagamento de R$ 100 foi registrado por R$ 1.000 (`D Fornecedores 1.000 / C Caixa 1.000`).
->    - *Solução:* Complementação redutora (estorno parcial) de R$ 900 $\to$ `D Caixa 900 / C Fornecedores 900`.
-> **O erro clássico:** A banca diz que a única forma de corrigir lançamento com valor a maior é estornar o lançamento inteiro e refazer tudo (falso: a complementação por estorno parcial é perfeitamente autorizada e preferível).
+>
+> **Caso 1, conta errada:** compra de Veículo de R$ 50.000 à vista. O Caixa está certo, só a conta do débito errou. Solução rápida: **transferência**.
+>
+> ```text
+> Lançado:  D Móveis    50.000
+>           C Caixa     50.000
+> Correção: D Veículos  50.000
+>           C Móveis    50.000
+> ```
+>
+> **Caso 2, valor a menor:** pagamento de R$ 1.000 registrado por R$ 100. Solução: **complementação suplementativa** de R$ 900.
+>
+> ```text
+> Lançado:  D Fornecedores  100
+>           C Caixa         100
+> Correção: D Fornecedores  900
+>           C Caixa         900
+> ```
+>
+> **Caso 3, valor a maior:** pagamento de R$ 100 registrado por R$ 1.000. Solução: **complementação redutora** (estorno parcial) de R$ 900.
+>
+> ```text
+> Lançado:  D Fornecedores  1.000
+>           C Caixa         1.000
+> Correção: D Caixa           900
+>           C Fornecedores    900
+> ```
+>
+> **O erro clássico:** a banca diz que a única forma de corrigir lançamento com valor a maior é estornar o lançamento inteiro e refazer tudo. Falso: <mark style="background:rgba(255,0,0,0.25)">a complementação por estorno parcial é perfeitamente autorizada</mark> e preferível.
 
 > [!example]- Prova anterior: FCC 2017 · CM Maringá · Assessor Contábil (gab. B)
 > **Enunciado:** Com base nas normas contábeis vigentes (ITG 2000 R1), a escrituração contábil deve ser executada observando-se os seguintes requisitos, EXCETO:
@@ -975,11 +1106,27 @@ Formalidades **extrínsecas** dos livros: encadernação, **numeração sequenci
 Sobre o Razão, o PDF diz que a regra geral é facultativo, com exceção na legislação fiscal para certas empresas do lucro real, e que "para fins de prova" ele é classificado como facultativo (p. 21).
 
 > [!tip]- Lupa: os rótulos dos livros (obrigatório, principal, sistemático)
-> **A ideia em uma frase:** cada livro tem **três rótulos independentes**: obrigatoriedade, quais fatos registra e como se organiza por dentro.
+> **A ideia em uma frase:** cada livro tem <mark style="background:#fff88f">**três rótulos independentes**</mark>: obrigatoriedade, quais fatos registra e como se organiza por dentro.
 >
-> **O passo a passo:** exemplo do PDF, uma venda a prazo. O **Diário** registra (registra todos os fatos). O **Caixa** não registra (não houve entrada de dinheiro). O **Registro de Duplicatas** registra só se a empresa emitiu duplicata (p. 9, 22–23). Uma compra à vista sem duplicata não aparece no Registro de Duplicatas (p. 9).
+> **O passo a passo:** exemplo do PDF, uma venda a prazo (p. 9, 22–23).
 >
-> **O erro clássico:** a banca mistura os eixos: chama o Razão de "auxiliar" (ele é facultativo **e principal**), diz que o Diário é sistemático (é cronológico), que o Caixa é principal, ou que o Razão é obrigatório para todas as empresas.
+> ```text
+> Venda a prazo: quem registra?
+> ├─ Diário → registra
+> │    (registra todos os fatos)
+> ├─ Caixa → não registra
+> │    (não houve entrada de dinheiro)
+> └─ Registro de Duplicatas
+>      └─ só se a empresa emitiu duplicata
+> ```
+>
+> Uma compra à vista sem duplicata não aparece no Registro de Duplicatas (p. 9).
+>
+> **O erro clássico:** a banca mistura os eixos.
+> - Chama o Razão de "auxiliar" (ele é <mark style="background:rgba(255,0,0,0.25)">facultativo **e principal**</mark>).
+> - Diz que o Diário é sistemático (<mark style="background:rgba(255,0,0,0.25)">é cronológico</mark>).
+> - Diz que o Caixa é principal.
+> - Diz que o Razão é obrigatório para todas as empresas.
 
 **Livro Diário** *(p. 12–20)*: único livro contábil obrigatório para todas as empresas; é obrigatório, principal e cronológico. Registra **todos** os fatos, em ordem cronológica.
 
@@ -998,9 +1145,19 @@ Sobre o Razão, o PDF diz que a regra geral é facultativo, com exceção na leg
 > [!tip]- Lupa: formalidades intrínsecas × extrínsecas
 > **A ideia em uma frase:** intrínseca é o que vale **dentro** de cada lançamento; extrínseca é o que torna o **livro** regular como documento.
 >
-> **O passo a passo:** pergunte onde está a exigência. "Sem rasuras", "em português", "ordem cronológica" e "sem espaços em branco" estão **dentro** do lançamento: intrínsecas. "Autenticação na Junta Comercial" e "termos de abertura e de encerramento" são do **livro**: extrínsecas (TEC · Escrituração, p. 14, 18–20, 57–58).
+> **O passo a passo:** pergunte onde está a exigência (TEC · Escrituração, p. 14, 18–20, 57–58).
 >
-> **O erro clássico:** a banca troca as listas entre os dois grupos, diz que o erro se corrige com rasura ou corretivo (é por novo lançamento), ou que o Diário vale como prova mesmo sem cumprir as formalidades (perde o valor probatório).
+> | Intrínsecas (dentro do lançamento) | Extrínsecas (do livro) |
+> | --- | --- |
+> | "Sem rasuras" | "Autenticação na Junta Comercial" |
+> | "em português" | "termos de abertura e de encerramento" |
+> | "ordem cronológica" | |
+> | "sem espaços em branco" | |
+>
+> **O erro clássico:**
+> - trocar as listas entre os dois grupos;
+> - dizer que o erro se corrige com rasura ou corretivo (<mark style="background:rgba(255,0,0,0.25)">é por novo lançamento</mark>);
+> - dizer que o Diário vale como prova mesmo sem cumprir as formalidades (<mark style="background:rgba(255,0,0,0.25)">perde o valor probatório</mark>).
 
 ##### Livros Societários Obrigatórios para Sociedades por Ações (Lei 6.404/76, art. 100)
 
@@ -1080,11 +1237,29 @@ Histórico: compra de mercadorias à vista do fornecedor Tem de Tudo, conforme N
 No macete, o **primeiro número é de débitos** e o **segundo de créditos**; o "2" significa **duas ou mais** contas, e o maior risco de erro é entre a 2ª e a 3ª (p. 35–36).
 
 > [!tip]- Lupa: 2ª × 3ª fórmula
-> **A ideia em uma frase:** a fórmula só conta **quantas contas** há em cada lado: débito primeiro, crédito depois.
+> **A ideia em uma frase:** a fórmula só conta **quantas contas** há em cada lado: <mark style="background:#fff88f">débito primeiro, crédito depois</mark>.
 >
-> **O passo a passo:** exemplos do PDF. Aquisição de veículo: D Veículos 120.000 / C Caixa 24.000 / C Financiamentos 96.000. Há **1** conta no débito e **2** no crédito: macete **12**, segunda fórmula (p. 49–50). Quitação de fornecedor com juros: D Fornecedores 10.000 / D Juros Passivos 1.000 / C Caixa 11.000. Há **2** no débito e **1** no crédito: macete **21**, terceira fórmula (p. 39).
+> **O passo a passo:** exemplos do PDF.
 >
-> **O erro clássico:** inverter 2ª e 3ª (lembrar o macete na ordem errada: o primeiro número é de **débitos**), ou ler o "2" como "exatamente duas contas" (é "duas ou mais").
+> ```text
+> 2ª FÓRMULA: aquisição de veículo
+> D Veículos               120.000
+> C Caixa                   24.000
+> C Financiamentos          96.000
+> 1 débito, 2 créditos → macete 12
+>
+> 3ª FÓRMULA: fornecedor com juros
+> D Fornecedores            10.000
+> D Juros Passivos           1.000
+> C Caixa                   11.000
+> 2 débitos, 1 crédito → macete 21
+> ```
+>
+> A aquisição do veículo está nas p. 49–50; a quitação de fornecedor com juros, na p. 39.
+>
+> **O erro clássico:**
+> - inverter 2ª e 3ª, por lembrar o macete na ordem errada: <mark style="background:rgba(255,0,0,0.25)">o primeiro número é de **débitos**</mark>;
+> - ler o "2" como "exatamente duas contas" (é <mark style="background:rgba(255,0,0,0.25)">"duas ou mais"</mark>).
 
 **Notação alternativa** *(p. 36–41, 59–60)*: mais antiga, mas pode aparecer em prova.
 
@@ -1114,11 +1289,26 @@ Diversos a Diversos
 ```
 
 > [!tip]- Lupa: ler a notação com "a" e "Diversos"
-> **A ideia em uma frase:** a preposição "a" marca o **crédito**; tudo o que vem sem "a" é **débito**.
+> **A ideia em uma frase:** <mark style="background:#fff88f">a preposição "a" marca o **crédito**</mark>; tudo o que vem sem "a" é **débito**.
 >
-> **O passo a passo:** em `Mercadorias a Diversos / a Fornecedores 8.000 / a Caixa 2.000`, Mercadorias não tem "a" (débito) e as duas contas com "a" são crédito; como o total dos créditos é 10.000, o débito em Mercadorias também é 10.000 (TEC · Escrituração, p. 38–39). Em `Diversos a Caixa`, o "Diversos" vem antes do "a": são **vários débitos** (Fornecedores e Juros Passivos) e Caixa é a única conta creditada (p. 40).
+> **O passo a passo:**
 >
-> **O erro clássico:** ler "Diversos" como sempre do lado do crédito (depende da posição em relação ao "a"), ou esquecer que a regra do equilíbrio continua valendo na notação alternativa (p. 39).
+> ```text
+> Mercadorias a Diversos
+> a Fornecedores            8.000
+> a Caixa                   2.000
+> ───────────────────────────────
+> D Mercadorias (sem "a")  10.000
+> C Fornecedores            8.000
+> C Caixa                   2.000
+> ```
+>
+> 1. O total dos créditos é 10.000, então o débito em Mercadorias também é 10.000 (TEC · Escrituração, p. 38–39).
+> 2. Em `Diversos a Caixa`, o "Diversos" vem antes do "a": são **vários débitos** (Fornecedores e Juros Passivos) e Caixa é a única conta creditada (p. 40).
+>
+> **O erro clássico:**
+> - ler "Diversos" como sempre do lado do crédito (<mark style="background:rgba(255,0,0,0.25)">depende da posição em relação ao "a"</mark>);
+> - esquecer que a regra do equilíbrio continua valendo na notação alternativa (p. 39).
 
 #### Classificação e Estrutura das Contas Contábeis
 
@@ -1157,8 +1347,13 @@ A correta classificação contábil das operações de adiantamento financeiro �
 | **Adiantamento de Clientes** | **OBRIGAÇÃO** da empresa perante o cliente | O cliente antecipa o pagamento à empresa por mercadorias que ela ainda produzirá ou entregará. | <mark style="background:#fff88f">PASSIVO CIRCULANTE</mark> (ou PNC). Natureza **credora**. Não representa receita imediata! | `D Bancos Conta Movimento (Ativo)`<br>`C Adiantamento de Clientes (Passivo)` | Na entrega da mercadoria: baixa a obrigação e reconhece a receita de vendas (`D Adiantamento de Clientes / C Receita de Vendas`). |
 
 > [!tip]- Lupa: O Sentido da Preposição nos Adiantamentos ("A" vs "DE")
-> **A ideia em uma frase:** Adiantamento **A** fornecedor é dinheiro que a empresa mandou (tem direito de receber); Adiantamento **DE** cliente é dinheiro que a empresa recebeu adiantado (tem obrigação de entregar).
-> **O erro clássico:** A banca lança o adiantamento recebido de cliente diretamente como "Receita de Vendas" no momento da entrada do dinheiro (falso: pelo regime de competência e CPC 47, enquanto a obrigação de desempenho não for satisfeita mediante a entrega do bem, o valor recebido antecipadamente é estritamente **Passivo — Adiantamento de Clientes**).
+> **A ideia em uma frase:** a preposição mostra para que lado foi o dinheiro.
+> - Adiantamento **A** fornecedor: a empresa mandou o dinheiro e <mark style="background:#fff88f">tem direito de receber</mark>.
+> - Adiantamento **DE** cliente: a empresa recebeu adiantado e <mark style="background:#fff88f">tem obrigação de entregar</mark>.
+>
+> **O erro clássico:** a banca lança o adiantamento recebido de cliente diretamente como "Receita de Vendas" no momento da entrada do dinheiro.
+>
+> Falso: pelo regime de competência e CPC 47, enquanto a obrigação de desempenho não for satisfeita mediante a entrega do bem, o valor recebido antecipadamente é <mark style="background:rgba(255,0,0,0.25)">estritamente **Passivo — Adiantamento de Clientes**</mark>.
 
 ---
 
@@ -1203,11 +1398,22 @@ As **contas retificadoras (ou redutoras)** figuram no mesmo grupo contábil do e
 <mark>Juros Ativos</mark> = juros recebidos, **receita** financeira, credora. <mark>Juros Passivos</mark> = juros pagos, **despesa** financeira, devedora (p. 51, 54). <mark>Desconto condicional concedido</mark> = despesa financeira (a empresa recebe menos); <mark>obtido</mark> = receita financeira (a empresa paga menos); é o desconto dado em razão do prazo, normalmente pagamento antecipado (p. 52–55, 60–61).
 
 > [!tip]- Lupa: juros e descontos condicionais, receita ou despesa
-> **A ideia em uma frase:** juros e descontos seguem o sentido do dinheiro: o que a empresa **ganha** é receita financeira; o que **perde** ou **paga a mais** é despesa financeira.
+> **A ideia em uma frase:** juros e descontos seguem o sentido do dinheiro: <mark style="background:#fff88f">o que a empresa **ganha** é receita financeira</mark>; o que **perde** ou **paga a mais** é despesa financeira.
 >
-> **O passo a passo:** cliente paga R$ 1.100 de uma dívida de R$ 1.000: o que sobra (R$ 100) é **Juros Ativos**, receita. Cliente paga R$ 1.900 de um título de R$ 2.000: o que a empresa abre mão (R$ 100) é **Descontos Condicionais Concedidos**, despesa. Do lado do fornecedor se inverte: desconto de R$ 1.000 sobre uma dívida de R$ 10.000 é **Descontos Condicionais Obtidos**, receita; juros de R$ 500 sobre R$ 12.000 é **Juros Passivos**, despesa (TEC · Escrituração, p. 50–55).
+> **O passo a passo** (TEC · Escrituração, p. 50–55):
 >
-> **O erro clássico:** trocar "concedidos" por "obtidos", ou "ativos" por "passivos", ou classificar o desconto concedido como receita (é despesa). A banca costuma pôr essas contas como distratores.
+> | Situação | Conta | Natureza |
+> | --- | --- | --- |
+> | Cliente paga R$ 1.100 de uma dívida de R$ 1.000: sobram R$ 100 | **Juros Ativos** | receita |
+> | Cliente paga R$ 1.900 de um título de R$ 2.000: a empresa abre mão de R$ 100 | **Descontos Condicionais Concedidos** | despesa |
+> | Do lado do fornecedor: desconto de R$ 1.000 sobre dívida de R$ 10.000 | **Descontos Condicionais Obtidos** | receita |
+> | Do lado do fornecedor: juros de R$ 500 sobre R$ 12.000 | **Juros Passivos** | despesa |
+>
+> **O erro clássico:**
+> - trocar "concedidos" por "obtidos", ou "ativos" por "passivos";
+> - classificar o desconto concedido como receita (<mark style="background:rgba(255,0,0,0.25)">é despesa</mark>).
+>
+> A banca costuma pôr essas contas como distratores.
 
 > [!info]- Ponte
 > - [[P2 - Contabilidade Avançada e de Custos#Balancete de Verificação (Modelos e Limitações Probatórias)|Balancete de verificação]]: é a igualdade entre débitos e créditos das partidas dobradas que ele testa.
@@ -1235,17 +1441,37 @@ Antes do encerramento das contas, a escrituração deve ser ajustada para que o 
 | **Receitas Ganhas e Ainda Não Recebidas (Receitas a Receber)** | O serviço foi prestado ou o rendimento financeiro fluiu no período, mas o recebimento financeiro ocorrerá em data futura (ex.: juros ativos auferidos). | Inexistente em data anterior à apropriação. | Reconhecimento do direito no período de fruição:<br>`D Juros a Receber (Ativo Circulante)`<br>`C Receitas Financeiras (DRE)` | O crédito a receber figura no **Ativo Circulante**. |
 
 > [!tip]- Lupa: Apropriação de Seguros *Pro Rata Tempore* entre Exercícios
-> **A ideia em uma frase:** O prêmio de seguro pago à vista não é despesa no ato do pagamento; ele vira despesa dia a dia à medida que o tempo passa, dividindo-se entre o ano corrente e o ano seguinte.
-> **Passo a passo com números de prova (FCC SEFAZ-SC):**
-> 1. Em **01/09/X1**, uma empresa contrata e paga à vista uma apólice de seguro contra incêndio no valor de **R$ 36.000,00**, com vigência de **12 meses** (de 01/09/X1 a 31/08/X2).
-> 2. *Registro inicial em 01/09/X1:* `D Seguros a Vencer (Ativo Circulante) R$ 36.000 / C Bancos R$ 36.000` (fato permutativo).
-> 3. *Valor mensal da cobertura:* $\text{R\$\ 36.000} \div 12 \text{ meses} = \mathbf{\text{R\$\ 3.000,00/mês}}$.
-> 4. *Apropriação no encerramento em 31/12/X1 (4 meses transcorridos: set, out, nov e dez):*
->    $$\text{Despesa de Seguros incorrida em X1} = 4 \text{ meses} \times \text{R\$\ 3.000} = \mathbf{\text{R\$\ 12.000,00}}$$
->    - *Lançamento de apropriação:* `D Despesa de Seguros (DRE) R$ 12.000 / C Seguros a Vencer R$ 12.000`.
-> 5. *Saldo remanescente no Balanço Patrimonial em 31/12/X1:*
->    - $\text{Saldo em Seguros a Vencer (Ativo Circulante)} = 36.000 - 12.000 = \mathbf{\text{R\$\ 24.000,00}}$ (referente aos 8 meses que vigorarão em X2).
-> **O erro clássico:** A banca lança os R$ 36.000 integrais como despesa do ano X1 porque o pagamento foi à vista (violando frontalmente o Princípio da Competência).
+> **A ideia em uma frase:** O prêmio de seguro pago à vista não é despesa no ato do pagamento; <mark style="background:#fff88f">ele vira despesa dia a dia, à medida que o tempo passa</mark>, dividindo-se entre o ano corrente e o ano seguinte.
+>
+> **Números de prova (FCC SEFAZ-SC):** em **01/09/X1**, a empresa contrata e paga à vista um seguro contra incêndio de **R$ 36.000,00**, com vigência de <span class="g-prazo">**12 meses**</span> (de 01/09/X1 a 31/08/X2).
+>
+> ```text
+> 01/09/X1 ────── 31/12/X1 ────── 31/08/X2
+>     │   4 meses    │    8 meses    │
+>     │   DRE de X1  │    Ativo      │
+>
+> R$ 36.000 ÷ 12 meses  = R$ 3.000,00/mês
+> 4 meses × R$ 3.000    = R$ 12.000,00
+> 36.000 − 12.000       = R$ 24.000,00
+> ```
+>
+> **Registro inicial em 01/09/X1** (fato permutativo):
+>
+> ```text
+> D Seguros a Vencer (AC)  R$ 36.000
+> C Bancos                 R$ 36.000
+> ```
+>
+> **Apropriação em 31/12/X1** (4 meses transcorridos: set, out, nov e dez):
+>
+> ```text
+> D Despesa de Seguros (DRE)  R$ 12.000
+> C Seguros a Vencer          R$ 12.000
+> ```
+>
+> **No Balanço de 31/12/X1:** Seguros a Vencer (Ativo Circulante) fica com <span class="g-num">**R$ 24.000,00**</span>, referentes aos 8 meses que vigorarão em X2.
+>
+> **O erro clássico:** a banca lança os R$ 36.000 integrais como despesa do ano X1 porque o pagamento foi à vista (violando frontalmente o Princípio da Competência).
 
 ---
 
@@ -1313,15 +1539,25 @@ $$\text{Lucro Base Inicial} = \text{Resultado do Exercício antes das Participa�
 5. **P** — Fundos de Assistência e **Previdência** dos empregados.
 
 > [!tip]- Lupa: O Cálculo em Cascata das Participações nos Lucros
-> **A ideia em uma frase:** Cada participação estatutária come um pedaço do bolo antes da participação seguinte; nenhuma incide sobre o valor bruto original, mas sempre sobre o **lucro remanescente**.
-> **Passo a passo com números:**
-> - Suponha que o Lucro após IRPJ e após absorção de prejuízos seja de **R$ 100.000,00**. O estatuto fixa participação de 10% para Debêntures e 10% para Administradores.
-> 1. *1ª Dedução — Debêntures (10%):* $10\% \text{ de } 100.000 = \mathbf{\text{R\$\ 10.000}}$.
->    - *Lucro Remanescente:* $100.000 - 10.000 = \mathbf{\text{R\$\ 90.000}}$.
-> 2. *2ª Dedução — Administradores (10%):* Incide sobre os R$ 90.000 restantes, e **NÃO** sobre os R$ 100.000 iniciais!
->    - *Participação dos Administradores:* $10\% \text{ de } 90.000 = \mathbf{\text{R\$\ 9.000}}$.
->    - *Lucro Líquido Final do Exercício:* $90.000 - 9.000 = \mathbf{\text{R\$\ 81.000}}$.
-> **O erro clássico de prova:** O examinador calcula todas as participações diretamente sobre os R$ 100.000 iniciais (dizendo que administradores levariam R$ 10.000). Isso viola o art. 190 da Lei 6.404/76!
+> **A ideia em uma frase:** Cada participação estatutária come um pedaço do bolo antes da participação seguinte; nenhuma incide sobre o valor bruto original, mas <mark style="background:#fff88f">sempre sobre o **lucro remanescente**</mark>.
+>
+> **Passo a passo com números:** Lucro após IRPJ e após absorção de prejuízos de **R$ 100.000,00**. O estatuto fixa 10% para Debêntures e 10% para Administradores.
+>
+> ```text
+> Lucro de partida     R$ 100.000
+> − 1ª dedução: Debêntures
+>   10% de 100.000     R$  10.000
+> ───────────────────────────────
+> Lucro remanescente   R$  90.000
+> − 2ª dedução: Administradores
+>   10% de 90.000      R$   9.000
+> ───────────────────────────────
+> Lucro Líquido Final  R$  81.000
+> ```
+>
+> A 2ª dedução incide <mark style="background:rgba(255,0,0,0.25)">sobre os R$ 90.000 restantes</mark>, e **NÃO** sobre os R$ 100.000 iniciais.
+>
+> **O erro clássico de prova:** o examinador calcula todas as participações diretamente sobre os R$ 100.000 iniciais (dizendo que administradores levariam R$ 10.000). Isso viola o art. 190 da Lei 6.404/76!
 
 ---
 
@@ -1409,13 +1645,31 @@ O fato de o balancete de verificação apresentar igualdade absoluta entre a som
 > ⚠️ Corrigido na auditoria de 27/11: saiu o "38. O balancete de verificação deve ser levantado, no mínimo, mensalmente", que não tem lastro. A aula 05 diz que o balancete não é obrigatório e que se recomenda fazê-lo todo mês. Falta a ITG 2000 (R1) oficial.
 
 > [!tip]- Lupa: Os Quatro Erros Ocultos ao Balancete de Verificação
-> **A ideia em uma frase:** O balancete é apenas uma calculadora de igualdade matemática; se o erro preservou o equilíbrio entre débitos e créditos, o balancete é completamente cego a ele.
-> **Passo a passo com o quarteto cego:**
-> 1. *Omissão:* `Nada lançado` $\implies \text{Débito} = 0 \text{ e } \text{Crédito} = 0$ (o balancete bate).
-> 2. *Duplicidade:* `Lançou 2 vezes` $\implies \text{Débito} = 2 \times V \text{ e } \text{Crédito} = 2 \times V$ (o balancete bate).
-> 3. *Conta Errada (Imputação):* `D Veículo 1.000` em vez de `D Máquina 1.000` $\implies \text{Débito} = 1.000$ (o balancete bate).
-> 4. *Compensação:* Errou R$ 100 para mais no débito da conta A e errou R$ 100 para mais no crédito da conta B $\implies$ os erros se anulam (o balancete bate).
-> **O erro clássico:** A questão afirma que "o fechamento do balancete de verificação assegura que todas as transações da entidade foram escrituradas e que os saldos do patrimônio líquido estão perfeitamente corretos" (falso: não assegura a inexistência de omissões, duplicidades ou classificações errôneas).
+> **A ideia em uma frase:** O balancete é apenas uma calculadora de igualdade matemática; <mark style="background:#fff88f">se o erro preservou o equilíbrio entre débitos e créditos</mark>, o balancete é completamente cego a ele.
+>
+> **O quarteto cego (em todos, o balancete bate):**
+>
+> ```text
+> 1. OMISSÃO: nada lançado
+>    Débito = 0 e Crédito = 0
+>
+> 2. DUPLICIDADE: lançou 2 vezes
+>    Débito = 2 × V e Crédito = 2 × V
+>
+> 3. CONTA ERRADA (imputação)
+>    D Veículo 1.000
+>    em vez de D Máquina 1.000
+>    Débito = 1.000
+>
+> 4. COMPENSAÇÃO
+>    R$ 100 a mais no débito da conta A
+>    R$ 100 a mais no crédito da conta B
+>    os erros se anulam
+> ```
+>
+> **O erro clássico:** a questão afirma que "o fechamento do balancete de verificação assegura que todas as transações da entidade foram escrituradas e que os saldos do patrimônio líquido estão perfeitamente corretos".
+>
+> Falso: <mark style="background:rgba(255,0,0,0.25)">não assegura a inexistência de omissões</mark>, duplicidades ou classificações errôneas.
 
 ---
 
@@ -1525,17 +1779,28 @@ As variações patrimoniais ativas e passivas decorrentes de eventos extraordin�
 | **Insubsistência Passiva** | **DESPESA** (Variação Passiva) | **Desaparecimento extraordinário de um Ativo** (perecimento de bens ou direitos). Um bem ou direito existente deixa de existir sem contraprestação. | • Morte involuntária de gado/rebanho na atividade pecuária.<br>• Destruição de estoques ou imobilizado por sinistro (incêndio/enchente) sem cobertura de seguros.<br>• Furto ou roubo de dinheiro em espécie do caixa da empresa.<br>• Perda definitiva de duplicatas a receber por falência fraudulenta do sacado. | Reduz o Ativo e **reduz o PL** via Despesa Extraordinária |
 
 > [!tip]- Lupa: O Macete dos Prefixos (Super = Surge / In = Some)
-> **A ideia em uma frase:** "Super" é o que surge de novo; "In" é o que se torna insubsistente (deixa de existir). Se o efeito final beneficia a empresa (gera receita), é **Ativa**; se prejudica a empresa (gera despesa), é **Passiva**.
-> **Roteiro em 2 perguntas:**
-> 1. *O que aconteceu com o elemento?*
->    - Surgiu do nada? $\to$ **Superveniência**.
->    - Sumiu / morreu / prescreveu? $\to$ **Insubsistência**.
-> 2. *Quem é o elemento afetado (Ativo ou Passivo)?*
->    - Surgiu Ativo (bom) $\to$ **Superveniência Ativa** (Receita).
->    - Surgiu Passivo / Dívida (ruim) $\to$ **Superveniência Passiva** (Despesa).
->    - Sumiu Passivo / Dívida foi perdoada (bom) $\to$ **Insubsistência Ativa** (Receita).
->    - Sumiu Ativo / Estoque queimou (ruim) $\to$ **Insubsistência Passiva** (Despesa).
-> **O erro clássico de prova:** A banca diz que a "morte de gado é uma superveniência passiva" (falso: a morte é a perda de um ativo existente, logo é **insubsistência passiva**) ou que "prescrição de dívida é superveniência ativa" (falso: a dívida deixou de existir, logo é **insubsistência ativa**).
+> **A ideia em uma frase:** "Super" é o que surge de novo; "In" é o que se torna insubsistente (deixa de existir). Se o efeito final beneficia a empresa (gera receita), é **Ativa**; se prejudica (gera despesa), é **Passiva**.
+>
+> **Roteiro em 2 perguntas:** o que aconteceu com o elemento e quem é ele (Ativo ou Passivo)?
+>
+> ```text
+> Surgiu do nada → SUPERVENIÊNCIA
+> ├─ surgiu Ativo (bom)
+> │    └─ Superveniência Ativa (Receita)
+> └─ surgiu Passivo / Dívida (ruim)
+>      └─ Superveniência Passiva (Despesa)
+>
+> Sumiu, morreu, prescreveu
+> → INSUBSISTÊNCIA
+> ├─ sumiu Passivo / Dívida perdoada (bom)
+> │    └─ Insubsistência Ativa (Receita)
+> └─ sumiu Ativo / Estoque queimou (ruim)
+>      └─ Insubsistência Passiva (Despesa)
+> ```
+>
+> **O erro clássico de prova:**
+> - "Morte de gado é uma superveniência passiva". Falso: a morte é a perda de um ativo existente, logo é <mark style="background:rgba(255,0,0,0.25)">**insubsistência passiva**</mark>.
+> - "Prescrição de dívida é superveniência ativa". Falso: a dívida deixou de existir, logo é <mark style="background:rgba(255,0,0,0.25)">**insubsistência ativa**</mark>.
 
 ---
 
@@ -1554,15 +1819,30 @@ As variações patrimoniais ativas e passivas decorrentes de eventos extraordin�
 > "Art. 178. No balanço, as contas serão classificadas <mark>segundo os elementos do patrimônio que registrem</mark>, e agrupadas de modo a facilitar o conhecimento e a análise da situação financeira da companhia."
 
 > [!tip]- Lupa: O Teste Infalível do PL para Classificação de Fatos Contábeis
-> **A ideia em uma frase:** Descubra se o fato é permutativo, modificativo ou misto fazendo apenas duas perguntas: (1) O PL mudou de valor? (2) Houve troca entre ativos ou passivos?
+> **A ideia em uma frase:** Para saber se o fato é permutativo, modificativo ou misto, bastam duas perguntas: (1) O PL mudou de valor? (2) Houve troca entre ativos ou passivos?
+>
 > **O roteiro prático em 2 passos:**
-> 1. *Passo 1 (O PL mudou?):*
->    - Se o total do PL **NÃO mudou** $\to$ **FATO PERMUTATIVO** (mesmo que envolva contas internas do PL, como aumento de capital com reservas).
->    - Se o PL **mudou de valor** $\to$ vá para o Passo 2.
-> 2. *Passo 2 (Houve permuta de elementos patrimoniais junto com a mudança do PL?):*
->    - Se **NÃO houve permuta** (apenas uma conta de ativo/passivo contra receita ou despesa) $\to$ **FATO MODIFICATIVO** (Aumentativo se gerou receita/ganho; Diminutivo se gerou despesa/perda).
->    - Se **HOUVE permuta** entre contas de Ativo/Passivo acompanhada de receita ou despesa (ex.: recebeu duplicata de 1.000 por 1.100; pagou conta de 500 por 450) $\to$ **FATO MISTO** (Aumentativo se houve lucro/juros recebidos/desconto obtido; Diminutivo se houve prejuízo/juros pagos/desconto concedido).
-> **O erro clássico de prova:** Chamar diminuição simultânea de Ativo, Passivo e PL de "fato permutativo modificativo diminutivo". Esse nome não existe na doutrina contábil: quando há permuta e modificação juntas, o nome técnico correto e único é **FATO MISTO DIMINUTIVO**.
+>
+> ```text
+> PASSO 1: o total do PL mudou?
+> ├─ NÃO → FATO PERMUTATIVO
+> └─ SIM → PASSO 2: houve permuta de
+>      │    elementos patrimoniais junto?
+>      ├─ NÃO → FATO MODIFICATIVO
+>      │    ├─ receita/ganho → Aumentativo
+>      │    └─ despesa/perda → Diminutivo
+>      └─ SIM → FATO MISTO
+>           ├─ lucro, juros recebidos,
+>           │  desconto obtido → Aumentativo
+>           └─ prejuízo, juros pagos,
+>              desconto concedido → Diminutivo
+> ```
+>
+> - **Permutativo:** <mark style="background:#fff88f">o total do PL não muda</mark>, mesmo que o fato envolva contas internas do PL, como aumento de capital com reservas.
+> - **Modificativo:** apenas uma conta de ativo/passivo contra receita ou despesa.
+> - **Misto:** permuta entre contas de Ativo/Passivo acompanhada de receita ou despesa (ex.: recebeu duplicata de 1.000 por 1.100; pagou conta de 500 por 450).
+>
+> **O erro clássico de prova:** chamar diminuição simultânea de Ativo, Passivo e PL de "fato permutativo modificativo diminutivo". Esse nome não existe na doutrina contábil: quando há permuta e modificação juntas, o nome técnico correto e único é <mark style="background:rgba(255,0,0,0.25)">**FATO MISTO DIMINUTIVO**</mark>.
 
 ---
 
@@ -1614,12 +1894,26 @@ A doutrina contábil desenvolveu diferentes correntes teóricas para explicar o 
 
 > [!tip]- Lupa: Confronto Direto entre as Três Teorias das Contas
 > **A ideia em uma frase:** Na Personalista as contas são pessoas; na Materialista o PL é a diferença entre bens e dívidas; na Patrimonialista (atual) o PL fica separado no balanço e as receitas/despesas vão para a DRE.
+>
 > **Quadro de equivalência imediata:**
 > - $\text{Agentes Consignatários (Bens)} + \text{Agentes Correspondentes (Direitos e Obrigações)} = \text{Contas Integrais (Ativo e Passivo)}$.
 > - $\text{Proprietários (PL, Receitas e Despesas)} = \text{Contas Diferenciais (PL e Resultado)}$.
-> - **O pulo do gato para a prova:**
->   - Na teoria **Materialista** e na **Personalista**, as contas de *Receitas e Despesas* ficam agrupadas na **mesma categoria do Patrimônio Líquido** (junto com os proprietários / diferenciais).
->   - **Apenas na teoria Patrimonialista** o Patrimônio Líquido e o Resultado (Receitas/Despesas) formam **duas categorias completamente separadas e independentes**!
+>
+> **O pulo do gato para a prova:** onde ficam as *Receitas e Despesas*?
+>
+> ```text
+> Personalista e Materialista
+> └─ na MESMA categoria do PL
+>    (com os proprietários / diferenciais)
+>
+> Patrimonialista
+> ├─ Patrimônio Líquido
+> └─ Resultado (Receitas/Despesas)
+>    duas categorias separadas
+>    e independentes
+> ```
+>
+> <mark style="background:#fff88f">**Apenas na teoria Patrimonialista**</mark> PL e Resultado formam duas categorias completamente separadas.
 
 ---
 
@@ -1730,13 +2024,17 @@ As vendas e compras a prazo trazem embutidos em seu valor nominal juros e encarg
 > ⚠️ Auditoria de 27/11: esses dois trechos vinham numerados como itens 2 e 26, mas o item 2 transcrito na aula 31 é outro. Falta o CPC 12 oficial.
 
 > [!tip]- Lupa: Taxa de Desconto Bruta vs Líquida e a Prevalência da Taxa de Mercado
-> **A ideia em uma frase:** O valor do dinheiro no tempo é um fenômeno de mercado independente do regime tributário individual da empresa, e condições subsidiadas a parceiros não autorizam a contabilidade a registrar receita artificialmente inflada.
+> **A ideia em uma frase:** O valor do dinheiro no tempo é um fenômeno de mercado, independente do regime tributário individual da empresa; e condições subsidiadas a parceiros não autorizam a contabilidade a registrar receita artificialmente inflada.
+>
 > **Passo a passo com números:**
-> 1. *Taxa bruta (antes dos impostos):* Numa transação com taxa de mercado de 10% a.a. antes dos impostos e alíquota de IRPJ/CSLL de 34% (que daria taxa líquida de 6,6%), a taxa a ser inserida no cálculo do AVP é rigorosamente **10% a.a.** A banca afirma na alternativa errada que "o cálculo do AVP deve empregar taxa de juros líquida dos efeitos do imposto sobre a renda".
-> 2. *Venda a partes relacionadas com juros subsidiados:* Uma empresa vende mercadorias para uma subsidiária a receber em 24 meses por R$ 100.000, cobrando juros nominais contratuais de 0,5% a.m. No entanto, a taxa de mercado para operações similares de risco comparável é de 1,2% a.m.
->    - *Cálculo correto:* A empresa deve trazer os R$ 100.000 a valor presente descontando pela **taxa de mercado de 1,2% a.m.** (e não por 0,5%).
->    - *Efeito contábil:* A receita bruta de vendas ingressará na DRE pelo valor justo real à vista do bem; a diferença constituirá receita financeira apropriada pela taxa efetiva de mercado ao longo dos 24 meses.
-> **O erro clássico:** A banca afirma que a taxa adotada pela entidade deve ser a taxa nominal do contrato, ainda que subsidiada (falso: usa-se a taxa de mercado); ou afirma que a taxa deve ser líquida de tributos (falso: é taxa antes dos impostos).
+> 1. *Taxa bruta (antes dos impostos).* Taxa de mercado de 10% a.a. antes dos impostos, com IRPJ/CSLL de 34% (que daria taxa líquida de 6,6%). A taxa do cálculo do AVP é rigorosamente <span class="g-num">**10% a.a.**</span>
+> 2. *Venda a partes relacionadas com juros subsidiados.* Uma empresa vende mercadorias para uma subsidiária por R$ 100.000, a receber em 24 meses. O contrato cobra 0,5% a.m.; o mercado, em operações similares de risco comparável, 1,2% a.m.
+>    - *Cálculo correto:* trazer os R$ 100.000 a valor presente pela **taxa de mercado de 1,2% a.m.** (e não por 0,5%).
+>    - *Efeito contábil:* a receita bruta de vendas ingressa na DRE pelo valor justo real à vista do bem; a diferença é receita financeira, apropriada pela taxa efetiva de mercado ao longo dos 24 meses.
+>
+> **O erro clássico:**
+> - a taxa seria a nominal do contrato, ainda que subsidiada (falso: <mark style="background:#fff88f">usa-se a taxa de mercado</mark>);
+> - "o cálculo do AVP deve empregar taxa de juros líquida dos efeitos do imposto sobre a renda" (falso: <mark style="background:rgba(255,0,0,0.25)">é taxa antes dos impostos</mark>).
 
 ---
 
@@ -1772,8 +2070,14 @@ O valor nominal da dívida é lançado no passivo e o <mark class="prova" style=
 
 > [!tip]- Lupa de prova: AVP no imobilizado a prazo separa depreciação de juros
 > **O padrão:** o AVP é recorrente: o heading tem 8 provas. A compra a prazo com juros embutidos aparece, por exemplo, em SEFAZ-MG 2023 Q67, SEFAZ-GO 2026 Q25 (imóvel) e ATRFB 2023 Q38.
-> **A armadilha:** Calcular a depreciação sobre o valor nominal a prazo (50.000 / 5 = 10.000) ou esquecer de apropriar os juros como despesa financeira.
-> **Como resolver:** Ative o bem pelo preço à vista (base de depreciação) e aproprie a diferença como despesa financeira pro rata temporis.
+>
+> **A armadilha:**
+> - calcular a depreciação sobre o valor nominal a prazo (50.000 / 5 = 10.000);
+> - esquecer de apropriar os juros como despesa financeira.
+>
+> **Como resolver:**
+> 1. Ative o bem <mark style="background:#fff88f">pelo preço à vista (base de depreciação)</mark>.
+> 2. Aproprie a diferença como <mark style="background:rgba(255,0,0,0.25)">despesa financeira pro rata temporis</mark>.
 
 > [!example]- Prova anterior: FGV 2025 · CAGE-RS (Tarde) · Q32 (gab. B · oficial, definitivo)
 > **Trecho usado:** "O valor nominal da dívida é lançado no passivo e o ativo adquirido ingressa pelo seu valor presente à vista:"
@@ -1796,14 +2100,37 @@ Se a venda tiver uma entrada em dinheiro e o saldo parcelado:
   - `C — Receita Bruta de Vendas (DRE)` ............................ **R$ 1.300.000** (500.000 + 800.000)
 
 > [!tip]- Lupa: Venda Mista (À Vista + a Prazo) e a Formação do Estoque sem Juros
-> **A ideia em uma frase:** O AVP só incide onde existe tempo futuro; o dinheiro recebido na hora não tem desconto temporal, e a compra a prazo não pode mascarar juros como custo de estoque.
-> **Passo a passo com números:**
-> 1. *Caso da compra com frete e tributos:* Compra de mercadoria por R$ 2.890.800 a pagar em 19 meses (taxa composta de 10% no período). Frete à vista de R$ 30.000. Tributos recuperáveis de R$ 138.000 e não recuperáveis de R$ 96.000 (já embutidos na nota).
->    - *Passo 1 (VP da compra):* R$ 2.890.800 / 1,10 = **R$ 2.628.000**.
->    - *Passo 2 (Custo do Estoque):* 2.628.000 (VP) + 30.000 (frete) − 138.000 (tributos recuperáveis) = **R$ 2.520.000**.
->    - *Passo 3 (Passivo inicial):* Fornecedores = R$ 2.890.800 (-) Encargos Financeiros a Transcorrer = R$ (262.800) $\to$ Saldo Líquido no PNC = R$ 2.628.000.
->    - *Passo 4 (Após 1 mês a juros de 0,5% a.m.):* Juros = 2.628.000 × 0,5% = R$ 13.140. Lança-se: `D Despesa Financeira 13.140 / C Encargos a Transcorrer 13.140`. Novo saldo contábil no passivo = R$ 2.641.140. O estoque permanece em R$ 2.520.000.
-> **O erro clássico:** A banca soma os tributos ou calcula o custo do estoque sobre o valor nominal futuro de R$ 2.890.800, ou calcula juros sobre o valor à vista de vendas mistas.
+> **A ideia em uma frase:** <mark style="background:#fff88f">O AVP só incide onde existe tempo futuro</mark>; o dinheiro recebido na hora não tem desconto temporal, e a compra a prazo não pode mascarar juros como custo de estoque.
+>
+> **Compra com frete e tributos:** mercadoria por R$ 2.890.800 a pagar em 19 meses (taxa composta de 10% no período). Frete à vista de R$ 30.000. Tributos recuperáveis de R$ 138.000 e não recuperáveis de R$ 96.000 (já embutidos na nota).
+>
+> ```text
+> PASSO 1: VP DA COMPRA
+> 2.890.800 / 1,10            2.628.000
+>
+> PASSO 2: CUSTO DO ESTOQUE
+> VP                          2.628.000
+> + frete                        30.000
+> − tributos recuperáveis       138.000
+> = Estoque                R$ 2.520.000
+>
+> PASSO 3: PASSIVO INICIAL
+> Fornecedores                2.890.800
+> (-) Encargos a Transcorrer  (262.800)
+> = Saldo líquido no PNC   R$ 2.628.000
+>
+> PASSO 4: APÓS 1 MÊS (0,5% a.m.)
+> 2.628.000 × 0,5%               13.140
+> D Despesa Financeira           13.140
+> C Encargos a Transcorrer       13.140
+> = Novo saldo no passivo  R$ 2.641.140
+> ```
+>
+> No passo 4, só o passivo muda: <mark style="background:rgba(255,0,0,0.25)">o estoque permanece em R$ 2.520.000</mark>.
+>
+> **O erro clássico:**
+> - somar os tributos ou calcular o custo do estoque sobre o valor nominal futuro de R$ 2.890.800;
+> - calcular juros sobre o valor à vista de vendas mistas.
 
 ---
 
@@ -1858,8 +2185,14 @@ Venda de mercadorias por R$ 100.000 em duas parcelas: 5% a receber em 60 dias (c
 
 > [!tip]- Lupa de prova: Ajuste a Valor Presente em Aquisição de Imobilizado
 > **O padrão:** o enunciado informa parcelas futuras de longo prazo com taxa implícita e gastos adicionais de registro e reforma pagos à vista.
-> **A armadilha:** somar as parcelas nominais sem desconto temporal (superavaliando o imobilizado) ou esquecer de adicionar os gastos preparatórios necessários para colocar o bem em operação.
-> **Como resolver:** Custo do Ativo = Valor Presente das parcelas a prazo (descontadas à taxa efetiva) + Gastos de registro e reforma pagos à vista (CPC 27).
+>
+> **A armadilha:**
+> - somar as parcelas nominais sem desconto temporal (<mark style="background:rgba(255,0,0,0.25)">superavaliando o imobilizado</mark>);
+> - esquecer de adicionar os gastos preparatórios necessários para colocar o bem em operação.
+>
+> **Como resolver** (CPC 27): Custo do Ativo é a soma de:
+> 1. <mark style="background:#fff88f">Valor Presente das parcelas a prazo</mark> (descontadas à taxa efetiva);
+> 2. gastos de registro e reforma pagos à vista.
 
 > [!example]- Prova anterior: FCC 2025 · SEFAZ-SP (AFRE) · Q63 (Básicos), Q57 (Específicos)
 > **Q63 (Básicos, gab. A · oficial, definitivo):** cálculo — a certa diz: "Receita de vendas no valor de R$ 850.000 e Custo dos produtos vendidos no valor de R$ 320.000, na data da venda."
@@ -1953,14 +2286,29 @@ $$\text{Valor Justo} = \text{Preço de Mercado} - \text{Custo de Transporte}$$
 >   *(O custo de transação de R$ 1 NÃO é deduzido do valor justo; é despesa na DRE).*
 
 > [!tip]- Lupa: Mercado Principal × Mais Vantajoso e Custos de Transação
-> **A ideia em uma frase:** custos de transação servem apenas para escolher o mercado mais vantajoso, mas na hora de registrar o valor justo final, só o frete (transporte) é deduzido.
+> **A ideia em uma frase:** custos de transação servem apenas para escolher o mercado mais vantajoso; na hora de registrar o valor justo final, <mark style="background:#fff88f">só o frete (transporte) é deduzido</mark>.
 >
 > **O passo a passo:**
-> 1. Verifique se o enunciado indicou o **mercado principal** (maior volume e liquidez). Se indicou, adote o preço dele diretamente e **ignore** se outro mercado paga mais!
-> 2. Se não houver mercado principal, calcule o retorno líquido de cada mercado para achar o **mais vantajoso**: $\text{Preço} - \text{Transporte} - \text{Transação}$.
-> 3. Escolhido o mercado, apure o **Valor Justo**: $\text{Preço} - \text{Transporte}$.
 >
-> **O erro clássico:** a banca deduz os custos de transação do valor justo (ex.: marcar R$ 24 em vez de R$ 25 no exemplo acima) ou opta pelo mercado mais vantajoso quando o enunciado já havia definido expressamente a existência de um mercado principal.
+> ```text
+> O enunciado indicou o MERCADO PRINCIPAL?
+> (maior volume e liquidez)
+> ├─ sim → adote o preço dele e ignore
+> │        se outro mercado paga mais
+> └─ não → calcule o retorno líquido de
+>          cada um e ache o
+>          MAIS VANTAJOSO
+>               │
+>               ▼
+> Escolhido o mercado → VALOR JUSTO
+> ```
+>
+> - Para achar o mais vantajoso: $\text{Preço} - \text{Transporte} - \text{Transação}$.
+> - Para apurar o **Valor Justo**: $\text{Preço} - \text{Transporte}$.
+>
+> **O erro clássico:**
+> - a banca deduz os custos de transação do valor justo (ex.: marcar R$ 24 em vez de <mark style="background:rgba(255,0,0,0.25)">R$ 25</mark> no exemplo acima);
+> - opta pelo mercado mais vantajoso quando o enunciado já havia definido expressamente a existência de um mercado principal.
 
 ---
 
@@ -1987,9 +2335,17 @@ O CPC 46 estabelece uma hierarquia de 3 níveis para os **dados de entrada (*inp
 | **Nível 3** *(Menor Prioridade)* | Dados de entrada **NÃO observáveis** para o ativo ou passivo `(item 86)`. | Estimativas internas da própria entidade, projeções de fluxo de caixa futuro da administração, premissas internas de risco e taxa de desconto estimada quando não há dados de mercado disponíveis. | **Mínima** (utilizado apenas na ausência de dados observáveis; exige divulgações extensas em notas explicativas). |
 
 > [!tip]- Lupa: A Fronteira entre os Níveis 1, 2 e 3
-> **A ideia em uma frase:** Nível 1 exige ativo **idêntico** em mercado **ativo**; se o ativo for apenas **similar** ou o mercado for **não ativo**, vira Nível 2; se a fonte for **interna** (projeção própria), cai no Nível 3.
+> **A ideia em uma frase:** o nível depende de o ativo ser idêntico, de o mercado ser ativo e de a fonte ser interna ou não.
 >
-> **O erro clássico:** a banca classifica ações cotadas em bolsa com pequena liquidez ou ativos semelhantes (carros usados, imóveis avaliados por múltiplos de bairro) como Nível 1 (são Nível 2!). Outra armadilha é dizer que a hierarquia classifica a "técnica de avaliação" (falso: a hierarquia classifica os **dados de entrada** utilizados na técnica).
+> | Nível | O que caracteriza |
+> | --- | --- |
+> | **1** | ativo **idêntico** em mercado **ativo** |
+> | **2** | ativo apenas **similar** ou mercado **não ativo** |
+> | **3** | fonte **interna** (projeção própria) |
+>
+> **O erro clássico:**
+> - Classificar ações cotadas em bolsa com pequena liquidez ou ativos semelhantes (carros usados, imóveis avaliados por múltiplos de bairro) como Nível 1. <mark style="background:rgba(255,0,0,0.25)">São Nível 2!</mark>
+> - Dizer que a hierarquia classifica a "técnica de avaliação". Falso: <mark style="background:#fff88f">a hierarquia classifica os **dados de entrada**</mark> utilizados na técnica.
 
 ---
 
@@ -2177,8 +2533,18 @@ Quando for impraticável determinar o efeito em períodos anteriores, aplica-se 
 
 > [!tip]- Lupa de prova: Mudança de política e erro vão para a DMPL
 > **O padrão:** A FGV junta numa questão uma mudança de critério de estoque e uma correção de erro e pergunta onde cada efeito é registrado. (padrão de 1 prova FGV estadual, não confirmado)
-> **A armadilha:** Mandar um dos efeitos para a DRE, que é o tratamento da mudança de estimativa.
-> **Como resolver:** Política e erro: retrospectivos, ajuste em lucros acumulados (DMPL); estimativa: prospectiva, no resultado.
+>
+> **A armadilha:** Mandar um dos efeitos para a DRE, que é o tratamento da <mark style="background:rgba(255,0,0,0.25)">mudança de estimativa</mark>.
+>
+> **Como resolver:**
+>
+> | O que mudou | Aplicação | Onde vai o efeito |
+> | --- | --- | --- |
+> | Política | retrospectiva | lucros acumulados (DMPL) |
+> | Erro | retrospectiva | lucros acumulados (DMPL) |
+> | Estimativa | prospectiva | resultado |
+>
+> Política e erro: <mark style="background:#fff88f">ajuste em lucros acumulados (DMPL)</mark>.
 
 > [!example]- Prova anterior: FGV 2018 · SEFIN-RO · Q53 (gab. C · oficial, definitivo)
 > **Trecho usado:** "Estimativa contábil — montantes monetários nas demonstrações contábeis sujeitos a incerteza de mensuração (definição dada pela Revisão CPC 20; CPC 23, p. 2). A estimativa…"
@@ -2216,9 +2582,20 @@ Quando for impraticável determinar o efeito em períodos anteriores, aplica-se 
 > **Lastro:** PDF p. 21 · [[FCC 2026 - ISS Manaus - AFTM (Gerais)#Q76]]
 
 > [!tip]- Lupa de prova: CPC 23: imaterial e não intencional não corrige
-> **O padrão:** a pegadinha é a materialidade combinada com a intenção: só o erro imaterial **não intencional** fica sem retificação (conferir com o ERRO de 03/11)
+> **O padrão:** a pegadinha é a materialidade combinada com a intenção: <mark style="background:#fff88f">só o erro imaterial **não intencional** fica sem retificação</mark> (conferir com o ERRO de 03/11)
+>
 > **A armadilha:** (E) "a retificação do erro é obrigatória e deve ser realizada por uma correção retrospectiva"
-> **Como resolver:** material (intencional ou não) → retrospectiva; imaterial intencional → retrospectiva; imaterial não intencional → sem aplicação
+>
+> **Como resolver:**
+>
+> ```text
+> O erro é material?
+> ├─ sim (intencional ou não)
+> │    └─ retrospectiva
+> └─ não (imaterial)
+>      ├─ intencional → retrospectiva
+>      └─ não intencional → sem aplicação
+> ```
 
 > [!example]- Prova anterior: FCC 2025 · SEFAZ-SP (AFRE) · Q64 (Específicos)
 > **Q64 (Específicos, gab. A · oficial, definitivo)**
@@ -2328,14 +2705,30 @@ Deve atender a **dois requisitos cumulativos:**
 > [!tip]- Lupa Didática: Obrigações de Desempenho Distintas — Venda de Bens com Serviços Acessórios
 > **1. A ideia central:**
 > A empresa vende um pacote com vários itens (ex.: software + instalação sob medida + suporte técnico por 2 anos, ou carro + 3 anos de revisões gratuitas). O examinador pergunta se há uma única receita ou várias.
-> Se os itens forem distintos e puderem ser usufruídos separadamente, há **múltiplas obrigações de desempenho**, e a receita de cada uma deve ser reconhecida em momentos diferentes.
+>
+> <mark style="background:#fff88f">Se os itens forem distintos e puderem ser usufruídos separadamente</mark>, há **múltiplas obrigações de desempenho**, e a receita de cada uma deve ser reconhecida em momentos diferentes.
 >
 > **2. Passo a passo comparativo:**
-> - **Cenário A (Obrigações Distintas):** Venda de carro por R$ 100.000 com direito a 3 anos de revisões periódicas gratuitas.
->   - Existem **duas obrigações de desempenho distintas**: (1) Entrega do veículo físico; (2) Prestação contínua de serviço de manutenção preventiva.
->   - A receita do veículo é reconhecida na entrega da chave. A receita da manutenção é diferida (Passivo de Contrato) e reconhecida ao longo dos 3 anos à medida que os serviços forem prestados.
-> - **Cenário B (Obrigação Única Integrada):** Fabricação de um software sob medida para automação hospitalar em que a instalação e o desenvolvimento de interfaces personalizadas modificam substancialmente o código.
->   - O software e a integração formam uma **obrigação de desempenho única**, pois não são separáveis no contexto do contrato.
+>
+> ```text
+> CENÁRIO A: obrigações distintas
+> Carro por R$ 100.000 + 3 anos de revisões
+> periódicas gratuitas
+> ├─ (1) entrega do veículo físico
+> │    └─ receita na entrega da chave
+> └─ (2) manutenção preventiva contínua
+>      └─ receita diferida (Passivo de
+>         Contrato), reconhecida ao longo
+>         dos 3 anos
+>
+> CENÁRIO B: obrigação única integrada
+> Software sob medida p/ automação hospitalar
+> └─ software + integração = uma só
+>    obrigação de desempenho
+> ```
+>
+> - **No A**, a receita da manutenção entra <span class="g-cond">à medida que os serviços forem prestados</span>.
+> - **No B**, a instalação e o desenvolvimento de interfaces personalizadas modificam substancialmente o código: os itens <mark style="background:rgba(255,0,0,0.25)">não são separáveis no contexto do contrato</mark>.
 >
 > **3. Onde o candidato erra e como a banca cobra:**
 > Lançar toda a receita de uma vez na assinatura do contrato ou na entrega do primeiro bem, ignorando os serviços futuros embutidos no pacote.
@@ -2376,25 +2769,35 @@ O preço da transação é influenciado por quatro fatores essenciais:
 
 > [!tip]- Lupa Didática: Alocação do Preço da Transação com Desconto Global (Item 73)
 > **1. A ideia central:**
-> Quando a empresa vende um pacote com desconto (ex.: vende celular + fone de ouvido + seguro por um valor menor que a soma dos preços individuais), o preço total contratado tem que ser fatiado proporcionalmente ao valor que cada item custaria se vendido separadamente.
+> Quando a empresa vende um pacote com desconto (ex.: celular + fone de ouvido + seguro por um valor menor que a soma dos preços individuais), o preço total contratado é fatiado <mark style="background:#fff88f">proporcionalmente ao valor que cada item custaria se vendido separadamente</mark>.
 >
 > **2. Passo a passo com números práticos:**
-> A Loja vende isoladamente:
-> - Notebook = R$ 4.000 (Preço individual, 50% do total)
-> - Monitor Externo = R$ 2.400 (Preço individual, 30% do total)
-> - Teclado Mecânico = R$ 1.600 (Preço individual, 20% do total)
-> - **Soma dos Preços Individuais = R$ 8.000**.
-> Na promoção "Combo Home Office", o cliente compra os três itens por **R$ 6.000** (desconto global de R$ 2.000).
-> - **Alocação proporcional do Preço da Transação (R$ 6.000):**
->   - *Notebook:* 50% de R$ 6.000 = **R$ 3.000**.
->   - *Monitor:* 30% de R$ 6.000 = **R$ 1.800**.
->   - *Teclado:* 20% de R$ 6.000 = **R$ 1.200**.
-> - Se em janeiro a empresa entregar apenas o Notebook e o Monitor:
->   - **Receita reconhecida em janeiro:** R$ 3.000 + R$ 1.800 = **R$ 4.800**.
->   - O valor restante (R$ 1.200) fica registrado como Passivo de Contrato até a entrega do Teclado.
+> A Loja vende isoladamente os três itens. No "Combo Home Office", o cliente leva tudo por **R$ 6.000** (desconto global de R$ 2.000).
+>
+> ```text
+> PREÇO INDIVIDUAL
+> Notebook (50%)             R$ 4.000
+> Monitor Externo (30%)      R$ 2.400
+> Teclado Mecânico (20%)     R$ 1.600
+> = Soma                     R$ 8.000
+>
+> ALOCAÇÃO DOS R$ 6.000
+> Notebook (50%)             R$ 3.000
+> Monitor (30%)              R$ 1.800
+> Teclado (20%)              R$ 1.200
+>
+> JANEIRO: entrega Notebook e Monitor
+> Receita (3.000 + 1.800)    R$ 4.800
+> Passivo de Contrato        R$ 1.200
+> ```
+>
+> O R$ 1.200 fica como Passivo de Contrato <span class="g-cond">até a entrega do Teclado</span>.
 >
 > **3. Onde o candidato erra e como a banca cobra:**
-> O candidato calcula o desconto subtraindo R$ 2.000 do primeiro item entregue (Notebook) ou reconhecendo o valor nominal do produto. A regra expressa do CPC 47 exige a proporção dos preços de venda individuais.
+> - subtrair os R$ 2.000 de desconto do primeiro item entregue (Notebook);
+> - reconhecer o valor nominal do produto.
+>
+> A regra expressa do CPC 47 exige a <mark style="background:rgba(255,0,0,0.25)">proporção dos preços de venda individuais</mark>.
 
 #### 4. Passo 5: Reconhecimento da Receita e Transferência do Controle
 
@@ -2454,20 +2857,28 @@ A distinção entre Principal e Agente determina se a entidade registra sua rece
 > [!tip]- Lupa Didática: Principal vs Agente — Receita Bruta vs Receita Líquida em Plataformas
 > **1. A ideia central:**
 > Plataformas digitais, e-commerces e empresas de intermediação (Uber, Mercado Livre, iFood, agências de viagens): a receita é a corrida/produto inteiro ou só a taxa de intermediação?
-> O teste determinante é o **controle do bem/serviço antes de repassar ao consumidor final**.
+>
+> O teste determinante é o <mark style="background:#fff88f">**controle do bem/serviço antes de repassar ao consumidor final**</mark>.
 >
 > **2. Passo a passo com números práticos:**
-> Um marketplace vende uma TV de terceiro por R$ 2.000 no seu portal.
-> O fabricante parceiro entrega a TV diretamente na casa do comprador e assume toda a garantia. O marketplace retém 10% de comissão (R$ 200) e repassa R$ 1.800 ao fabricante.
-> - Como o marketplace **não controla a TV, não tem risco de estoque e não dá a garantia**, ele atua como **Agente**.
-> - **Contabilização no Marketplace:**
->   - `D – Caixa / Clientes = R$ 2.000`
->   - `C – Fornecedor Parceiro a Pagar (Passivo) = R$ 1.800`
->   - `C – Receita de Prestação de Serviços de Intermediação (DRE) = R$ 200`.
->   - *Repare:* A Receita Bruta é de **R$ 200**, e não de R$ 2.000!
+> Um marketplace vende uma TV de terceiro por R$ 2.000 no seu portal. O fabricante parceiro entrega a TV diretamente na casa do comprador e assume toda a garantia. O marketplace retém 10% de comissão (R$ 200) e repassa R$ 1.800 ao fabricante.
+>
+> Como o marketplace **não controla a TV, não tem risco de estoque e não dá a garantia**, ele atua como **Agente**.
+>
+> **Contabilização no Marketplace:**
+>
+> ```text
+> D Caixa / Clientes        R$ 2.000
+> C Fornecedor Parceiro a Pagar
+>   (Passivo)               R$ 1.800
+> C Receita de Prestação de Serviços
+>   de Intermediação (DRE)  R$   200
+> ```
+>
+> *Repare:* a Receita Bruta é de <span class="g-num">**R$ 200**</span>, e não de R$ 2.000!
 >
 > **3. Onde o candidato erra e como a banca cobra:**
-> Achar que pelo fato de o marketplace emitir a cobrança ou intermediar o pagamento a receita bruta seria de R$ 2.000 com despesa de R$ 1.800. Se a empresa não controla o ativo, inflar a receita bruta viola frontalmente o item B36 do CPC 47.
+> Achar que, por emitir a cobrança ou intermediar o pagamento, o marketplace teria receita bruta de R$ 2.000 com despesa de R$ 1.800. <mark style="background:rgba(255,0,0,0.25)">Se a empresa não controla o ativo</mark>, inflar a receita bruta viola frontalmente o item B36 do CPC 47.
 
 #### 6. Ativo de Contrato, Passivo de Contrato e Custos Contratuais
 
@@ -2579,11 +2990,28 @@ Reversão do saldo       D PECLD (saldo não utilizado) / C Outras Receitas Oper
 - **Nomenclatura:** antes, "Provisão para Devedores Duvidosos" (**PDD**) e "Provisão para Créditos de Liquidação Duvidosa" (**PCLD**). Com o **CPC 25**, "provisão" passou a ser só para obrigações do **Passivo** com incerteza de valor ou prazo; a antiga PCLD, que era do Ativo, virou **PECLD**. As três siglas podem aparecer em prova, mas a atual é PECLD. <mark>Não existem mais provisões no Ativo.</mark>
 
 > [!tip]- Lupa: provisão × PECLD
-> **A ideia em uma frase:** "provisão" hoje é **passivo**; a perda estimada com clientes é **retificadora do ativo**, por isso mudou de nome.
+> **A ideia em uma frase:** "provisão" hoje é **passivo**; <mark style="background:#fff88f">a perda estimada com clientes é **retificadora do ativo**</mark>, por isso mudou de nome.
 >
-> **O passo a passo:** a PDD/PCLD era lançada no Ativo; depois do CPC 25, o termo "provisão" ficou reservado ao passivo com incerteza de valor ou prazo, então a conta do ativo passou a se chamar PECLD (TEC · PCLD, p. 9, 23). Ela **reduz** o saldo líquido de Clientes (R$ 100.000 − R$ 4.000 = R$ 96.000) sem eliminar o crédito (p. 10).
+> **O passo a passo:**
+> 1. A PDD/PCLD era lançada no Ativo.
+> 2. Depois do CPC 25, o termo "provisão" ficou reservado ao passivo com incerteza de valor ou prazo.
+> 3. Então a conta do ativo passou a se chamar PECLD (TEC · PCLD, p. 9, 23).
 >
-> **O erro clássico:** a banca trata a PECLD como obrigação do passivo ("aumenta o passivo exigível"), ou diz que ela elimina o crédito de Clientes, ou usa PDD/PCLD como se fossem a nomenclatura atual. A alternativa A da questão FUNDATEC 2025 do PDF é exatamente "aumento do passivo" (p. 21).
+> Ela **reduz** o saldo líquido de Clientes sem eliminar o crédito (p. 10):
+>
+> ```text
+> Clientes       R$ 100.000
+> − PECLD        R$   4.000
+> ─────────────────────────
+> Saldo líquido  R$  96.000
+> ```
+>
+> **O erro clássico:**
+> - tratar a PECLD como obrigação do passivo ("aumenta o passivo exigível");
+> - dizer que ela elimina o crédito de Clientes (<mark style="background:rgba(255,0,0,0.25)">só reduz o saldo líquido</mark>);
+> - usar PDD/PCLD como se fossem a nomenclatura atual.
+>
+> A alternativa A da questão FUNDATEC 2025 do PDF é exatamente "aumento do passivo" (p. 21).
 
 **Critérios para determinar a PECLD** *(p. 10–15, 24)*
 
@@ -2606,9 +3034,18 @@ A empresa tem R$ 400.000 em Clientes e espera recuperar R$ 390.000. As regras le
 > [!tip]- Lupa: perdas esperadas × perdas efetivas
 > **A ideia em uma frase:** o critério das esperadas é o **contábil** (reconhece antes, pelo histórico); o das efetivas é o **fiscal** (só deduz o que a lei reconhece como perda).
 >
-> **O passo a passo:** (1) a empresa classifica os clientes por risco e aplica o percentual de cada grupo: 1.000 + 4.000 + 5.000 = R$ 10.000 (TEC · PCLD, p. 13). (2) Para deduzir a despesa da PECLD no IRPJ e na CSLL, só o critério das efetivas vale; créditos vencidos e não pagos, em cobrança pelo período exigido ou de falidos (p. 14).
+> | | Perdas esperadas | Perdas efetivas |
+> | --- | --- | --- |
+> | Critério | contábil | fiscal |
+> | Como funciona | classifica os clientes por risco e aplica o percentual de cada grupo | créditos vencidos e não pagos, em cobrança pelo período exigido ou de falidos (p. 14) |
+> | No PDF | 1.000 + 4.000 + 5.000 = R$ 10.000 de perda estimada (TEC · PCLD, p. 13) | deduzir a despesa da PECLD no IRPJ e na CSLL (p. 14) |
 >
-> **O erro clássico:** a banca diz que o critério das perdas esperadas é **proibido** (é só não aceito para o IR do lucro real), troca os dois critérios entre contábil e fiscal, ou diz que a simples expectativa de inadimplência basta para a dedução fiscal (p. 15).
+> Para a dedução no IRPJ e na CSLL, <mark style="background:#fff88f">só o critério das efetivas vale</mark>.
+>
+> **O erro clássico:**
+> - dizer que o critério das perdas esperadas é **proibido** (<mark style="background:rgba(255,0,0,0.25)">é só não aceito para o IR do lucro real</mark>);
+> - trocar os dois critérios entre contábil e fiscal;
+> - dizer que a simples expectativa de inadimplência basta para a dedução fiscal (p. 15).
 
 **Lançamentos da PECLD** *(p. 15–20, 24–25)*
 
@@ -2632,12 +3069,34 @@ A empresa tem R$ 400.000 em Clientes e espera recuperar R$ 390.000. As regras le
 > [!tip]- Lupa: constituição × realização × reforço × reversão
 > **A ideia em uma frase:** só a **constituição** (e o reforço) mexem na despesa; a **realização** usa a PECLD para baixar o cliente; a **reversão** devolve o excesso como receita.
 >
-> **O passo a passo** (números do PDF):
-> 1. Clientes R$ 100.000, risco de 4%: **D Despesa com PECLD 4.000 / C PECLD 4.000** (líquido R$ 96.000).
-> 2. Uma duplicata de R$ 1.000 vira incobrável: **D PECLD 1.000 / C Clientes 1.000**; a PECLD cai para R$ 3.000 e não há nova despesa (TEC · PCLD, p. 15–18).
-> 3. No fim do exercício, a nova estimativa é R$ 5.000: **reforço de R$ 2.000** (D Despesa / C PECLD). Se fosse R$ 2.000: **reversão de R$ 1.000** (D PECLD / C Receita com Reversão de Perdas) (p. 19–20).
+> **O passo a passo** (números do PDF): Clientes R$ 100.000, risco de 4%.
 >
-> **O erro clássico:** creditar **Clientes** ao constituir a PECLD (o crédito vai na própria PECLD; só a **baixa** credita Clientes), lançar despesa nova na baixa quando há PECLD com saldo, ou dizer que a reversão estorna a despesa. O PDF reforça que a constituição não é a mesma coisa que a realização (p. 17).
+> ```text
+> 1. CONSTITUIÇÃO (líquido R$ 96.000)
+> D Despesa com PECLD            4.000
+> C PECLD                        4.000
+>
+> 2. REALIZAÇÃO: duplicata incobrável
+> D PECLD                        1.000
+> C Clientes                     1.000
+> PECLD cai para                 3.000
+>
+> 3. FIM DO EXERCÍCIO: nova estimativa
+> ├─ R$ 5.000 → REFORÇO de R$ 2.000
+> │    D Despesa / C PECLD
+> └─ R$ 2.000 → REVERSÃO de R$ 1.000
+>      D PECLD / C Receita com
+>      Reversão de Perdas
+> ```
+>
+> Na realização <mark style="background:#fff88f">não há nova despesa</mark> (TEC · PCLD, p. 15–18). Reforço e reversão: p. 19–20.
+>
+> **O erro clássico:**
+> - creditar **Clientes** ao constituir a PECLD (o crédito vai na própria PECLD; <mark style="background:rgba(255,0,0,0.25)">só a **baixa** credita Clientes</mark>);
+> - lançar despesa nova na baixa quando há PECLD com saldo;
+> - dizer que a reversão estorna a despesa.
+>
+> O PDF reforça que a constituição não é a mesma coisa que a realização (p. 17).
 
 > [!info]- Ponte
 > - [[ERRO CONTABILIDADE GERAL]]: a entrada de 21/10 (FCC, CGM-SP, #3365979) errou o lado da constituição da PECLD, e a de 04/10 (#400604) errou um balancete por não ver a EPCLD como credora.
@@ -2675,14 +3134,30 @@ O **Ativo Realizável a Longo Prazo (ARLP)** compreende duas ordens de direitos 
 > "56. Quando uma entidade apresentar ativos e passivos circulantes e não circulantes como classificações separadas no balanço patrimonial, ela <span class="g-cond">não deve</span> classificar ativos (passivos) fiscais diferidos como <mark>ativos (passivos) circulantes</mark>."
 
 > [!tip]- Lupa: A Pegadinha de Partes Relacionadas no ARLP (Negócio Usual × Fora do Negócio Usual)
-> **A ideia em uma frase:** Direitos contra coligadas, controladas, diretores, acionistas e sócios só vão para o Circulante se decorrerem das operações normais do negócio; empréstimos, mútuos ou vendas extraordinárias vão **obrigatoriamente para o ARLP**, mesmo que o vencimento seja em curto prazo.
-> **Passo a passo com exemplo:**
-> 1. *Passo 1 (Identifique o devedor):* Verifique se o devedor é coligada, controlada, diretor, acionista ou participante nos lucros. Se for cliente ou fornecedor comum (terceiro), a regra imperativa NÃO se aplica (usa-se o prazo ordinário de vencimento).
-> 2. *Passo 2 (Analise a natureza da transação):*
->    - *Negócio usual:* Exemplo: Indústria farmacêutica vende medicamentos a prazo de 60 dias para sua subsidiária/controlada revender no varejo (mesmo produto e condições habituais de mercado). $\rightarrow$ **Ativo Circulante (Clientes)**.
->    - *Fora do negócio usual:* Exemplo: Empresa industrial concede mútuo em dinheiro (empréstimo financeiro) de R$ 500.000 a um diretor ou a uma coligada, para quitação em 90 dias. $\rightarrow$ **Ativo Realizável a Longo Prazo (ARLP)**.
-> 3. *Passo 3 (Aplicação no balanço):* O vencimento de 90 dias é irrelevante. O art. 179, II impõe a classificação no ARLP para dar transparência contábil e evitar desvio de capital de giro em favor de controladores e administradores.
-> **Onde todo mundo erra (e como a banca cobra):** A banca diz: "A Cia. Alfa emprestou R$ 100.000 ao seu diretor-presidente com promessa de devolução em 4 meses. Classifique no balanço." O candidato desatento calcula 4 meses $\le$ 12 meses e marca "Ativo Circulante". **Gabarito FCC/FGV: Ativo Realizável a Longo Prazo (ARLP)**, por força expressa do art. 179, II, 2ª parte da Lei 6.404/76.
+> **A ideia em uma frase:** Direitos contra coligadas, controladas, diretores, acionistas e sócios só vão para o Circulante se decorrerem das operações normais do negócio; empréstimos, mútuos ou vendas extraordinárias vão <mark style="background:#fff88f">**obrigatoriamente para o ARLP**</mark>, mesmo que o vencimento seja em curto prazo.
+>
+> **Passo a passo:**
+>
+> ```text
+> PASSO 1: o devedor é coligada,
+> controlada, diretor, acionista ou
+> participante nos lucros?
+> ├─ não (cliente ou fornecedor comum)
+> │    └─ prazo ordinário de vencimento
+> └─ sim → PASSO 2: é negócio usual?
+>      ├─ sim → ATIVO CIRCULANTE (Clientes)
+>      └─ não → ARLP
+> ```
+>
+> **Exemplos:**
+> - *Negócio usual:* indústria farmacêutica vende medicamentos a prazo de 60 dias para sua subsidiária/controlada revender no varejo (mesmo produto e condições habituais de mercado).
+> - *Fora do negócio usual:* empresa industrial concede mútuo em dinheiro (empréstimo financeiro) de R$ 500.000 a um diretor ou a uma coligada, para quitação em 90 dias.
+>
+> Passo 3 (no balanço): o vencimento de 90 dias é irrelevante. O art. 179, II impõe o ARLP para dar transparência contábil e evitar desvio de capital de giro em favor de controladores e administradores.
+>
+> **Onde todo mundo erra (e como a banca cobra):** "A Cia. Alfa emprestou R$ 100.000 ao seu diretor-presidente com promessa de devolução em 4 meses. Classifique no balanço." O desatento calcula 4 meses ≤ 12 meses e marca "Ativo Circulante".
+>
+> **Gabarito FCC/FGV: <mark style="background:rgba(255,0,0,0.25)">Ativo Realizável a Longo Prazo (ARLP)</mark>**, por força expressa do art. 179, II, 2ª parte da Lei 6.404/76.
 
 > [!info]- Ponte
 > - [[#- Balanço Patrimonial;|Balanço Patrimonial]]: a estrutura geral dos grupos do Ativo Circulante e Não Circulante.
@@ -2703,8 +3178,12 @@ O **CPC 48 (NBC TG 48 / IFRS 9)** estabelece os princípios para a classificaç�
 
 > [!tip]- Lupa de prova: Valor justo na Lei 6.404
 > **O padrão:** A FGV cobra as definições de valor justo do art. 183, § 1º. (padrão de 1 prova FGV estadual, não confirmado)
+>
 > **A armadilha:** As outras definições do mesmo parágrafo (reposição, valor líquido de realização).
-> **Como resolver:** Para instrumento financeiro: mercado ativo, transação não compulsória entre partes independentes.
+>
+> **Como resolver:** Para instrumento financeiro, procure as duas marcas:
+> - <mark style="background:#fff88f">mercado ativo</mark>;
+> - transação <mark style="background:rgba(255,0,0,0.25)">não compulsória entre partes independentes</mark>.
 
 > [!example]- Prova anterior: FGV 2022 · SEFAZ-AM (Prova II) · Q7 (gab. A · oficial)
 > **Trecho usado:** — (a nota não traz o ponto decisivo; ver a prova resolvida)
@@ -2791,20 +3270,24 @@ Suponha uma aplicação de R$ 10.000 em títulos, com juros contratuais de R$ 60
   - Balanço Patrimonial = **R$ 10.500**. DRE = **+R$ 500** (600 − 100). AAP (PL) = **R$ 0**.
 
 > [!tip]- Lupa: O Passo a Passo de Cálculo da FCC / FGV em Instrumentos Financeiros
-> **A ideia em uma frase:** os juros contratuais são calculados sobre o saldo anterior e vão para a DRE nas 3 categorias; a única diferença é onde vai parar o ajuste entre o Custo Amortizado e o Valor Justo.
+> **A ideia em uma frase:** os juros contratuais são calculados sobre o saldo anterior e vão para a DRE nas 3 categorias; <mark style="background:#fff88f">a única diferença é onde vai parar o ajuste</mark> entre o Custo Amortizado e o Valor Justo.
 >
 > **O passo a passo com a Tabela-Mestra:**
-> 1. **Passo 1 (Juros da Competência):** Calcule os juros do período: $J = \text{Valor Original} \times \text{taxa}$. Esse valor $J$ é **Receita Financeira na DRE** tanto no Custo Amortizado, quanto no VJORA, quanto no VJR!
-> 2. **Passo 2 (Custo Amortizado):** Some o valor original com os juros: $CA = \text{Valor Original} + J$.
-> 3. **Passo 3 (Posição no Balanço):**
->    - Se o título for **Custo Amortizado**: Balanço = $CA$. Desconsidere completamente o valor de mercado (é distrator da banca!).
->    - Se o título for **VJORA** ou **VJR**: Balanço = $VJ$ (Valor Justo informado no enunciado).
-> 4. **Passo 4 (Impacto no Resultado e no PL):**
->    - Se **Custo Amortizado**: DRE = $J$; AAP = $0$.
->    - Se **VJORA**: DRE = $J$; $\text{AAP (PL)} = VJ - CA$.
->    - Se **VJR**: DRE = $J + (VJ - CA) = VJ - \text{Valor Original}$; AAP = $0$.
+> 1. **Passo 1 (Juros da Competência):** $J = \text{Valor Original} \times \text{taxa}$. Esse $J$ é **Receita Financeira na DRE** tanto no Custo Amortizado, quanto no VJORA, quanto no VJR!
+> 2. **Passo 2 (Custo Amortizado):** $CA = \text{Valor Original} + J$.
+> 3. **Passos 3 e 4 (Balanço, Resultado e PL):** dependem da categoria:
 >
-> **O erro clássico:** a banca tenta misturar o ganho de mercado no resultado do VJORA (o ganho de mercado vai para o PL/AAP, nunca direto para o resultado!) ou tenta aplicar marcação a mercado no Custo Amortizado.
+> | Categoria | Balanço | DRE e AAP (PL) |
+> | --- | --- | --- |
+> | **Custo Amortizado** | $CA$ | DRE = $J$; AAP = $0$ |
+> | **VJORA** | $VJ$ | DRE = $J$; $\text{AAP (PL)} = VJ - CA$ |
+> | **VJR** | $VJ$ | DRE = $J + (VJ - CA) = VJ - \text{Valor Original}$; AAP = $0$ |
+>
+> $VJ$ é o Valor Justo informado no enunciado. No Custo Amortizado, desconsidere completamente o valor de mercado (é distrator da banca!).
+>
+> **O erro clássico:**
+> - misturar o ganho de mercado no resultado do VJORA (<mark style="background:rgba(255,0,0,0.25)">o ganho de mercado vai para o PL/AAP</mark>, nunca direto para o resultado!);
+> - aplicar marcação a mercado no Custo Amortizado.
 
 ---
 
@@ -2879,14 +3362,26 @@ O CPC 48 permite duas faculdades excepcionais na data de aquisição inicial:
 > *(No item 42, mantida só a remissão dada pela Revisão CPC 12 (CPC 48, item 3.2.22); a anterior, ao CPC 38, foi omitida.)*
 
 > [!tip]- Lupa: separar a debênture conversível
-> **A ideia:** a debênture conversível é duas coisas num papel só: uma dívida e uma opção de virar sócio. A dívida é medida primeiro, porque tem valor de mercado comparável; o que sobra é patrimônio.
+> **A ideia:** a debênture conversível é duas coisas num papel só: uma dívida e uma opção de virar sócio. <mark style="background:#fff88f">A dívida é medida primeiro</mark>, porque tem valor de mercado comparável; o que sobra é patrimônio.
 >
 > **Passo a passo** (exemplo ilustrativo (sem lastro)): emissão de debêntures conversíveis por R$ 1.000.000; uma dívida igual, sem conversão, valeria R$ 920.000.
-> 1. Passivo = valor justo da dívida similar = 920.000.
-> 2. PL = 1.000.000 − 920.000 = 80.000 (opção de conversão).
-> 3. `D Caixa 1.000.000 / C Debêntures a pagar 920.000 / C PL – opção de conversão 80.000`.
 >
-> **O erro clássico:** medir primeiro o componente de PL; registrar tudo como passivo; ou tratar ação preferencial resgatável obrigatoriamente como PL porque "é ação".
+> ```text
+> Emissão                 1.000.000
+> − Passivo (valor justo da
+>   dívida similar)         920.000
+> ─────────────────────────────────
+> PL (opção de conversão)    80.000
+>
+> D Caixa                 1.000.000
+> C Debêntures a pagar      920.000
+> C PL – opção de conversão  80.000
+> ```
+>
+> **O erro clássico:**
+> - medir primeiro o componente de PL (<mark style="background:rgba(255,0,0,0.25)">ele é o que sobra</mark>);
+> - registrar tudo como passivo;
+> - tratar ação preferencial resgatável obrigatoriamente como PL porque "é ação".
 
 > [!info]- Ponte
 > - [[#- Debêntures]]: a nota trata das debêntures pelo lado da dívida; a conversível tem um pedaço no PL.
@@ -3002,8 +3497,17 @@ A FGV testa com frequência a fronteira entre o que as demonstrações **devem**
 
 > [!tip]- Lupa: Obrigatórias (74/74A) × Encorajadas (79) na FGV
 > **A ideia:** o item **74/74A** protege compromissos, restrições, obras em andamento e indenizações que alteram risco/resultado (obrigatório); o item **79** traz informações gerenciais complementares sobre uso/ociosidade/valor justo (apenas encorajado).
-> **O passo a passo:** associe as 4 encorajadas do item 79 à sigla **O-T-R-V** (*Ocioso, Totalmente depreciado em operação, Retirado de uso sem CPC 31, Valor justo ≠ custo*). Tudo que for **garantia/restrição, construção, compromisso contratual ou indenização de terceiros** é obrigatório (74/74A).
-> **O erro clássico:** a FGV mistura 4 alíneas literais do item 79 com 1 alínea do item 74 (ATRFB 2023 Q41: 74b; ALEGO 2026: 74d/74A-a — erro registrado em `ERRO CONTABILIDADE AVANÇADA.md`).
+>
+> **O passo a passo:** associe as 4 encorajadas do item 79 à sigla **O-T-R-V**.
+>
+> | <mark style="background:#fff88f">Encorajadas (item 79)</mark> | Obrigatórias (74/74A) |
+> | --- | --- |
+> | **O** · *Ocioso* | garantia/restrição |
+> | **T** · *Totalmente depreciado em operação* | construção |
+> | **R** · *Retirado de uso sem CPC 31* | compromisso contratual |
+> | **V** · *Valor justo ≠ custo* | indenização de terceiros |
+>
+> **O erro clássico:** a FGV mistura <mark style="background:rgba(255,0,0,0.25)">4 alíneas literais do item 79 com 1 alínea do item 74</mark> (ATRFB 2023 Q41: 74b; ALEGO 2026: 74d/74A-a — erro registrado em `ERRO CONTABILIDADE AVANÇADA.md`).
 
 > [!quote]- Texto literal: CPC 27 (rev 22), itens 74, 74A e 79 (CPC, pp. 16–18, baixado 2026-12-17)
 > **74.** As demonstrações contábeis também devem divulgar:
@@ -3119,25 +3623,51 @@ A contabilidade distingue com rigor **manutenção de rotina** versus **substitu
 
 > [!tip]- Lupa Didática: Imobilizado — Peça de Reposição, Parada Programada e a Baixa da Peça Antiga
 > **1. A ideia central:**
-> Quando uma empresa gasta dinheiro com um imobilizado já em uso, a banca tenta induzir que "todo gasto vira despesa" ou "todo gasto grande vira imobilizado sem mexer no passado". O CPC 27 exige a mecânica do **desreconhecimento concomitante**: ao ativar um novo componente substancial (ex.: turbina, revestimento de alto-forno), o valor contábil líquido da peça antiga que está sendo retirada do equipamento **tem que ser baixado contra a DRE**.
+> Quando uma empresa gasta com um imobilizado já em uso, a banca tenta induzir que "todo gasto vira despesa" ou "todo gasto grande vira imobilizado sem mexer no passado".
+>
+> O CPC 27 exige o **desreconhecimento concomitante**: ao ativar um novo componente substancial (ex.: turbina, revestimento de alto-forno), o valor contábil líquido da peça antiga retirada <mark style="background:#fff88f">**tem que ser baixado contra a DRE**</mark>.
 >
 > **2. Passo a passo com números práticos:**
-> Imagine que a Cia. Aérea possui um avião registrado por R$ 50.000.000, com depreciação acumulada de R$ 20.000.000 (Valor Contábil Líquido = R$ 30.000.000).
-> No início do ano 5, substitui uma das turbinas por uma nova turbina mais moderna adquirida à vista por R$ 8.000.000.
-> O histórico contábil aponta que a turbina antiga havia custado R$ 5.000.000 e sua depreciação acumulada individual era de R$ 2.000.000 (portanto, valor residual contábil da turbina velha = R$ 3.000.000).
-> - **Passo 1 (Ativação da peça nova):**
->   `D – Imobilizado (Nova Turbina) = R$ 8.000.000`
->   `C – Caixa/Bancos = R$ 8.000.000`
-> - **Passo 2 (Baixa obrigatória da peça antiga substituída):**
->   `D – Depreciação Acumulada da Turbina Antiga = R$ 2.000.000`
->   `D – Despesa com Baixa de Imobilizado (DRE) = R$ 3.000.000`
->   `C – Imobilizado (Turbina Antiga) = R$ 5.000.000`
-> - **Passo 3 (Novo Valor Contábil Líquido do Avião):**
->   Valor anterior (R$ 30.000.000) + Nova Turbina (R$ 8.000.000) − Baixa Contábil da Turbina Velha (R$ 3.000.000) = **R$ 35.000.000**.
+> Uma Cia. Aérea possui um avião e, no início do ano 5, troca uma das turbinas por outra mais moderna, à vista, por R$ 8.000.000.
+>
+> ```text
+> AVIÃO
+> Registrado por            50.000.000
+> − Depreciação acumulada   20.000.000
+> = Valor Contábil Líquido  30.000.000
+>
+> TURBINA ANTIGA
+> Custo                      5.000.000
+> − Depreciação individual   2.000.000
+> = Residual contábil        3.000.000
+> ```
+>
+> **Passo 1 (ativação da nova) e Passo 2 (baixa obrigatória da antiga):**
+>
+> ```text
+> D Imobilizado (Nova Turbina)    8.000.000
+> C Caixa/Bancos                  8.000.000
+>
+> D Depreciação Acumulada da
+>   Turbina Antiga                2.000.000
+> D Despesa com Baixa de
+>   Imobilizado (DRE)             3.000.000
+> C Imobilizado (Turbina Antiga)  5.000.000
+> ```
+>
+> **Passo 3 (novo Valor Contábil Líquido do avião):**
+>
+> ```text
+> Valor anterior            R$ 30.000.000
+> + Nova Turbina            R$  8.000.000
+> − Baixa da Turbina Velha  R$  3.000.000
+> ───────────────────────────────────────
+> Novo valor                R$ 35.000.000
+> ```
 >
 > **3. Onde o candidato erra e como a banca cobra:**
-> - **Erro 1:** Achar que manutenção periódica ou preventiva comum ativa imobilizado. Troca de óleo, revisão rotineira de freios e manutenção de eletricistas são despesas da DRE imediatas.
-> - **Erro 2:** Achar que ao colocar a turbina nova de 8 milhões o avião passa a valer 30 + 8 = 38 milhões, esquecendo de deduzir os 3 milhões residuais da peça substituída. A questão da FCC cobra explicitamente o efeito líquido no imobilizado ou o impacto no resultado (despesa de baixa de 3 milhões).
+> - **Erro 1:** Achar que manutenção periódica ou preventiva comum ativa imobilizado. Troca de óleo, revisão rotineira de freios e manutenção de eletricistas são <mark style="background:rgba(255,0,0,0.25)">despesas da DRE imediatas</mark>.
+> - **Erro 2:** Achar que com a turbina nova de 8 milhões o avião passa a valer 30 + 8 = 38 milhões, esquecendo de deduzir os 3 milhões residuais da peça substituída. A questão da FCC cobra explicitamente o efeito líquido no imobilizado ou o impacto no resultado (despesa de baixa de 3 milhões).
 
 #### Custo Atribuído (*Deemed Cost* - ICPC 10) e Reavaliação
 
@@ -3284,31 +3814,45 @@ Quota de Exaustão = Custo Contábil da Jazida/Reserva × Taxa de Exaustão
 > [!tip]- Lupa Didática: Depreciação — Valor Residual $\ge$ Valor Contábil e a Mecânica da Exaustão de Jazidas
 > **1. A ideia central:**
 > Duas situações extremas costumam derrubar candidatos:
-> - Na depreciação: achar que valor de mercado valorizado interrompe depreciação (falso) ou esquecer que se o *residual estimado* passar o contábil a quota anual vira **R$ 0,00** (CPC 27, item 54).
-> - Na exaustão: confundir com depreciação linear. A exaustão é fundamentalmente proporcional à extração física (análoga a unidades produzidas).
+> - **Na depreciação:** achar que valor de mercado valorizado interrompe depreciação (falso), ou esquecer que, se o *residual estimado* passar o contábil, <mark style="background:#fff88f">a quota anual vira **R$ 0,00**</mark> (CPC 27, item 54).
+> - **Na exaustão:** confundir com depreciação linear. A exaustão é fundamentalmente proporcional à extração física (análoga a unidades produzidas).
 >
 > **2. Passo a passo com números práticos:**
-> **Cenário A (Suspensão de Depreciação):**
-> Máquina comprada por R$ 100.000, vida útil 10 anos, valor residual inicial R$ 20.000.
-> Depreciação anual = (100.000 − 20.000) / 10 = R$ 8.000/ano.
-> No fim do 3º ano: Depreciação Acumulada = R$ 24.000 $\rightarrow$ Valor Contábil = R$ 76.000.
-> Na revisão anual de estimativas (CPC 23), por escassez mundial de peças, o valor residual de venda da máquina no fim da vida útil é reavaliado para **R$ 80.000**.
-> - Como o Valor Residual (R$ 80.000) é **superior** ao Valor Contábil (R$ 76.000), o valor depreciável é negativo/nulo:
-> - **Quota de depreciação do 4º ano = R$ 0,00**!
 >
-> **Cenário B (Exaustão Mineral):**
-> Mineradora compra direito de lavra de uma mina de minério de ferro por R$ 20.000.000.
-> Estudo geológico comprova reserva lavrável de 5.000.000 de toneladas.
-> Custo unitário de exaustão = R$ 20.000.000 / 5.000.000 ton = R$ 4,00 por tonelada.
-> No ano 1 extrai 600.000 toneladas.
-> - Quota de exaustão do ano 1 = 600.000 ton × R$ 4,00 = **R$ 2.400.000**.
-> - Lançamento contábil:
->   `D – Custo de Produção do Minério (Estoques via CPC 16) = R$ 2.400.000`
->   `C – Exaustão Acumulada (Retificadora do Imobilizado) = R$ 2.400.000`
+> **Cenário A (Suspensão de Depreciação):** máquina de R$ 100.000, vida útil 10 anos, valor residual inicial R$ 20.000. Na revisão anual de estimativas (CPC 23), por escassez mundial de peças, o valor residual no fim da vida útil é reavaliado para **R$ 80.000**.
+>
+> ```text
+> Quota: (100.000 − 20.000) / 10
+>        = R$ 8.000/ano
+>
+> Fim do 3º ano
+> Custo                    R$ 100.000
+> − Depreciação Acumulada  R$  24.000
+> = Valor Contábil         R$  76.000
+> Novo Valor Residual      R$  80.000
+>
+> 80.000 é superior a 76.000
+> → valor depreciável negativo/nulo
+> → quota do 4º ano = R$ 0,00
+> ```
+>
+> **Cenário B (Exaustão Mineral):** direito de lavra de uma mina de minério de ferro por R$ 20.000.000; estudo geológico comprova reserva lavrável de 5.000.000 de toneladas; no ano 1 extrai 600.000 toneladas.
+>
+> ```text
+> 20.000.000 / 5.000.000 ton
+>   = R$ 4,00 por tonelada
+> 600.000 ton × R$ 4,00
+>   = R$ 2.400.000 (quota do ano 1)
+>
+> D Custo de Produção do Minério
+>   (Estoques via CPC 16)  2.400.000
+> C Exaustão Acumulada (Retif.
+>   do Imobilizado)        2.400.000
+> ```
 >
 > **3. Onde o candidato erra e como a banca cobra:**
-> - Confundir "Valor Justo de Mercado aumentou" com "Valor Residual aumentou": se o examinador disser "o valor justo da máquina subiu para R$ 120.000 no mercado de usados", a depreciação **continua normalmente** sobre o custo original. Somente a elevação do valor residual esperado ao final da vida útil zera a depreciação.
-> - Lançar exaustão diretamente como despesa do exercício: se a empresa extraiu minério e guardou no pátio para venda futura, a exaustão compõe o **custo dos estoques** produzidos, só transitando para a DRE quando o minério for vendido (CPV).
+> - **Confundir "Valor Justo de Mercado aumentou" com "Valor Residual aumentou".** Se "o valor justo da máquina subiu para R$ 120.000 no mercado de usados", a depreciação **continua normalmente** sobre o custo original. <mark style="background:rgba(255,0,0,0.25)">Somente a elevação do valor residual esperado</mark> ao final da vida útil zera a depreciação.
+> - **Lançar exaustão diretamente como despesa do exercício.** Se a empresa extraiu minério e guardou no pátio para venda futura, a exaustão compõe o <mark style="background:rgba(255,0,0,0.25)">**custo dos estoques**</mark> produzidos, só transitando para a DRE quando o minério for vendido (CPV).
 
 
 > [!example]- Cobrado em prova (FGV, questões do PDF Estratégia, depreciação)
@@ -3331,8 +3875,10 @@ Ativo **não monetário identificável e sem substância física**, mantido para
 
 > [!tip]- Lupa de prova: Intangível na Lei 6.404
 > **O padrão:** A FGV pede a definição legal do intangível (art. 179, VI). (padrão de 1 prova FGV estadual, não confirmado)
+>
 > **A armadilha:** As definições do antigo ativo diferido e do imobilizado, quase iguais à certa.
-> **Como resolver:** Intangível = bens incorpóreos destinados à manutenção da companhia, inclusive o fundo de comércio adquirido.
+>
+> **Como resolver:** Intangível = <mark style="background:#fff88f">bens incorpóreos destinados à manutenção da companhia</mark>, inclusive o <mark style="background:rgba(255,0,0,0.25)">fundo de comércio adquirido</mark>.
 
 > [!example]- Prova anterior: FGV 2024 · SMF-Cuiabá (Manhã) · Q69 (gab. A · oficial, definitivo)
 > **Trecho usado:** — (sem frase decisiva destacada; ver a prova resolvida)
@@ -3459,25 +4005,30 @@ A entidade avalia se a vida útil do ativo intangível é definida ou indefinida
 
 > [!tip]- Lupa: Ativo Intangível — As 4 Linhas Vermelhas em Provas de Fisco
 > **A ideia:** as bancas adoram trocar palavras e explorar as proibições absolutas de ativação do CPC 04. Guarde as 4 proibições:
-> 1. **Goodwill e Marcas Internas:** empresa NÃO pode ativar o valor da sua própria marca, nem do seu próprio goodwill. Só ativa se comprar de terceiros em combinação de negócios.
-> 2. **Pesquisa é sempre Despesa:** gastou para estudar alternativas ou inventar fórmulas? DRE direto! Só desenvolvimento ativa, e só a partir do momento em que os 6 testes foram comprovados.
-> 3. **Treinamento de Funcionários é Despesa:** mesmo que o curso ensine a operar um software milionário, o treinamento é despesa do exercício (a empresa não é dona dos funcionários).
+> 1. **Goodwill e Marcas Internas:** empresa NÃO pode ativar o valor da sua própria marca, nem do seu próprio goodwill. <span class="g-cond">Só ativa se comprar de terceiros</span> em combinação de negócios.
+> 2. **Pesquisa é sempre Despesa:** gastou para estudar alternativas ou inventar fórmulas? DRE direto! <mark style="background:#fff88f">Só desenvolvimento ativa</mark>, e só a partir do momento em que os 6 testes foram comprovados.
+> 3. **Treinamento de Funcionários é Despesa:** mesmo que o curso ensine a operar um software milionário (a empresa não é dona dos funcionários).
 > 4. **Vida Útil Indefinida:** nunca se amortiza, mas tem teste anual obrigatório de impairment.
 >
-> **Passo a passo com números:**
-> - Uma empresa despende R$ 100.000 em um projeto interno:
->   - R$ 30.000 na fase de pesquisa (estudo inicial);
->   - R$ 50.000 na fase de desenvolvimento (cumpridos os 6 critérios de viabilidade);
->   - R$ 10.000 com treinamento da equipe de TI para operar o sistema;
->   - R$ 10.000 com propaganda de lançamento.
-> - **Contabilização correta:**
->   - `Ativo Intangível (Balanço Patrimonial) ........ R$ 50.000` (somente desenvolvimento comprovado)
->   - `Despesas Operacionais na DRE ................. R$ 50.000` (pesquisa R$ 30k + treinamento R$ 10k + propaganda R$ 10k)
+> **Passo a passo com números:** a empresa despende R$ 100.000 em um projeto interno.
+>
+> ```text
+> ATIVO INTANGÍVEL (Balanço)
+> Desenvolvimento (cumpridos
+> os 6 critérios)                R$ 50.000
+>
+> DESPESAS OPERACIONAIS (DRE)
+> Pesquisa (estudo inicial)      R$ 30.000
+> + Treinamento da equipe de TI  R$ 10.000
+> + Propaganda de lançamento     R$ 10.000
+> = Total na DRE
+>   (30k + 10k + 10k)            R$ 50.000
+> ```
 >
 > **Onde erra / como a banca cobra:**
-> 1. A banca diz que a amortização começa quando a empresa *começa a usar* o ativo. **ERRADO: começa quando está disponível para uso!**
-> 2. A banca afirma que gastos com pesquisa podem ser capitalizados se o projeto for bem-sucedido. **ERRADO: pesquisa é 100% despesa!**
-> 3. A banca diz que o ativo intangível é um ativo monetário. **ERRADO: é ativo NÃO monetário.**
+> 1. A amortização começaria quando a empresa *começa a usar* o ativo. **ERRADO: começa quando está <mark style="background:rgba(255,0,0,0.25)">disponível para uso</mark>!**
+> 2. Gastos com pesquisa poderiam ser capitalizados se o projeto for bem-sucedido. **ERRADO: pesquisa é 100% despesa!**
+> 3. O ativo intangível seria um ativo monetário. **ERRADO: é <mark style="background:rgba(255,0,0,0.25)">ativo NÃO monetário</mark>.**
 
 > [!info]- Ponte: [[P2 - Contabilidade Avançada e de Custos#- Imobilizado (CPC 27);|Imobilizado (CPC 27)]] — distinção entre software integrado (hardware) e software autônomo (intangível); [[P2 - Contabilidade Avançada e de Custos#- Redução ao Valor Recuperável (CPC 01);|Impairment (CPC 01)]] — teste anual obrigatório para intangíveis com vida útil indefinida e goodwill; [[P2 - Contabilidade Avançada e de Custos#- Combinação de Negócios (CPC 15);|CPC 15]] — ágio por rentabilidade futura (goodwill).
 
@@ -3600,9 +4151,16 @@ Sequência que evita comparar grandezas incompatíveis:
 > **Lastro:** PDF p. 9 · [[FGV 2021 - SEFAZ-ES - AFRE (Específicos)#Q32]]
 
 > [!tip]- Lupa de prova: Reversão de impairment com teto
-> **O padrão:** o teto da reversão caiu em 5 concursos: SEFAZ-ES 2021 Q32, ATRFB 2023 Q37, SEFAZ-SP 2025 (Q62 e Q67), SEFAZ-GO 2026 Q70 e SEFAZ-CE 2026 Q66.
+> **O padrão:** o teto da reversão caiu em 5 concursos:
+> - SEFAZ-ES 2021 Q32
+> - ATRFB 2023 Q37
+> - SEFAZ-SP 2025 (Q62 e Q67)
+> - SEFAZ-GO 2026 Q70
+> - SEFAZ-CE 2026 Q66
+>
 > **A armadilha:** levar o ativo ao recuperável de 210.000, sem olhar o teto.
-> **Como resolver:** calcule quanto o ativo valeria sem a perda: a reversão para ali.
+>
+> **Como resolver:** calcule <mark style="background:#fff88f">quanto o ativo valeria sem a perda</mark>: a reversão para ali.
 
 > [!example]- Prova anterior: FGV 2023 · RFB Analista (Gerais) · Q37 (gab. A · oficial)
 > **Trecho usado:** "Lançamento da reversão: `D Perdas Acumuladas (Retificadora do Ativo) / C Reversão de Perda por Redução ao Valor Recuperável (Receita)`"
@@ -3611,8 +4169,14 @@ Sequência que evita comparar grandezas incompatíveis:
 
 > [!tip]- Lupa de prova: Reversão de impairment — teto e nomenclatura na DRE (CPC 01)
 > **O padrão:** o teto da reversão caiu em 5 concursos: SEFAZ-ES 2021 Q32, ATRFB 2023 Q37, SEFAZ-SP 2025 (Q62 e Q67), SEFAZ-GO 2026 Q70 e SEFAZ-CE 2026 Q66.
-> **A armadilha:** Ultrapassar o valor contábil sem perda (Q37 B/E: levar terreno a 120k) ou marcar 'Reversão de Despesa' (Q37 C) em vez de 'Receita'.
-> **Como resolver:** Trave no menor entre Valor Recuperável e valor contábil sem a perda (terreno não deprecia); lance o crédito como Receita na DRE.
+>
+> **A armadilha:**
+> - ultrapassar o valor contábil sem perda (Q37 B/E: levar terreno a 120k);
+> - marcar 'Reversão de Despesa' (Q37 C) em vez de 'Receita'.
+>
+> **Como resolver:**
+> 1. Trave no <mark style="background:#fff88f">menor entre Valor Recuperável e valor contábil sem a perda</mark> (terreno não deprecia).
+> 2. Lance o crédito como <mark style="background:rgba(255,0,0,0.25)">Receita na DRE</mark>.
 
 > [!example]- Prova anterior: FCC 2026 · SEFAZ-GO (Básicos) · Q70 (gab. E · preliminar)
 > **Trecho usado:** "após perda ou reversão, recalcula a depreciação/amortização/exaustão futura pelo valor contábil revisado, líquido do residual, ao longo da vida útil remanescente."
@@ -3625,9 +4189,17 @@ Sequência que evita comparar grandezas incompatíveis:
 > **Lastro:** PDF p. 18 · [[FCC 2026 - SEFAZ-CE - Auditor Fiscal 1ª Classe (Gerais)#Q66]]
 
 > [!tip]- Lupa de prova: Impairment — duas etapas
-> **O padrão:** a conta tem dois degraus: amortizar sobre o saldo já reduzido e só depois comparar com o valor recuperável (padrão de 1 prova, não confirmado).
-> **A armadilha:** (A) e (B) amortizam R$ 400.000 (custo original ÷ 20) e (C) reverte os R$ 288.000 da perda anterior inteira.
-> **Como resolver:** a nota diz que, após perda ou reversão, a amortização futura é recalculada pelo valor contábil revisado (CAC:694) e que o valor recuperável é o maior entre valor em uso e valor justo líquido (CAC:647).
+> **O padrão:** a conta tem dois degraus (padrão de 1 prova, não confirmado):
+> - amortizar sobre o saldo já reduzido;
+> - <span class="g-cond">só depois</span> comparar com o valor recuperável.
+>
+> **A armadilha:**
+> - (A) e (B) amortizam R$ 400.000 (custo original ÷ 20);
+> - (C) reverte os R$ 288.000 da perda anterior inteira.
+>
+> **Como resolver:** a nota diz que:
+> - após perda ou reversão, a amortização futura é recalculada <mark style="background:#fff88f">pelo valor contábil revisado</mark> (CAC:694);
+> - o valor recuperável é o <mark style="background:rgba(255,0,0,0.25)">maior entre valor em uso e valor justo líquido</mark> (CAC:647).
 
 > [!example]- Prova anterior: FCC 2025 · SEFAZ-SP (AFRE) · Q62 (Básicos)
 > **Q62 (Básicos, gab. D · oficial, definitivo)**
@@ -3660,19 +4232,33 @@ O **Valor em Uso** é o valor presente dos fluxos de caixa futuros estimados que
   - Deve ser uma taxa <mark style="background:rgba(255,0,0,0.25)">**antes dos tributos**</mark> que reflita as avaliações atuais de mercado do valor do dinheiro no tempo e dos riscos específicos do ativo (não se utiliza taxa líquida de impostos).
 
 > [!tip]- Lupa: Fluxos de Caixa no Valor em Uso — O que Entra e as Pegadinhas de Financiamento/Tributos
-> **A ideia em uma frase:** O fluxo de caixa do Valor em Uso é estritamente operacional e antes dos impostos: juros de empréstimos, IRPJ/CSLL futuros e investimentos em melhorias futuras são terminantemente excluídos da conta.
-> **Passo a passo com exemplo:**
-> 1. *Cenário:* Uma máquina industrial tem vida remanescente de 3 anos. A empresa estima: receitas operacionais de R$ 500k/ano; custos operacionais e manutenção de R$ 200k/ano; juros de R$ 30k/ano do financiamento da máquina; IRPJ estimado de R$ 50k/ano; e um projeto de reforma futura de R$ 80k para aumentar a velocidade em 20%.
-> 2. *Passo 1 (Filtrar as entradas/saídas válidas):*
->    - Entradas operacionais: (+) R$ 500k.
->    - Custos operacionais e manutenção: (−) R$ 200k.
->    - Fluxo anual líquido válido: R$ 500k − R$ 200k = **R$ 300k/ano**.
-> 3. *Passo 2 (Expurgar as pegadinhas):*
->    - Juros do empréstimo (R$ 30k) $\rightarrow$ **Exclui!** (Atividade de financiamento).
->    - IRPJ estimado (R$ 50k) $\rightarrow$ **Exclui!** (O CPC 01 exige fluxo e taxa antes dos tributos).
->    - Reforma de melhoria futura (R$ 80k) $\rightarrow$ **Exclui!** (Só entram gastos para manter a capacidade atual).
-> 4. *Passo 3 (Calcular o Valor em Uso):* Aplica-se a taxa de desconto antes dos tributos sobre o fluxo operacional de R$ 300k/ano.
-> **Onde todo mundo erra (e como a banca cobra):** A FCC coloca uma tabela com receitas operacionais, custos de produção, juros de dívida, IRPJ e despesas de melhoria do equipamento. A armadilha é deduzir juros e impostos para achar um "fluxo líquido". **Erro fatal!** Pelo CPC 01, o fluxo do valor em uso desconsidera fluxo financeiro e tributos sobre o lucro.
+> **A ideia em uma frase:** O fluxo de caixa do Valor em Uso é <mark style="background:#fff88f">estritamente operacional e antes dos impostos</mark>: juros de empréstimos, IRPJ/CSLL futuros e investimentos em melhorias futuras são terminantemente excluídos da conta.
+>
+> **Exemplo:** máquina industrial com vida remanescente de 3 anos.
+>
+> ```text
+> PASSO 1: ENTRA NO FLUXO (por ano)
+> Receitas operacionais        R$ 500k
+> − Custos operacionais
+>   e manutenção               R$ 200k
+> ────────────────────────────────────
+> Fluxo líquido válido         R$ 300k
+>
+> PASSO 2: FICA FORA
+> Juros do financiamento    R$ 30k/ano
+>   └─ atividade de financiamento
+> IRPJ estimado             R$ 50k/ano
+>   └─ fluxo e taxa antes dos tributos
+> Reforma de melhoria futura    R$ 80k
+>   └─ só entram gastos para manter
+>      a capacidade atual
+> ```
+>
+> A reforma futura aumentaria a velocidade em 20%: é melhoria, não manutenção.
+>
+> **Passo 3, calcular o Valor em Uso:** aplica-se a <mark style="background:rgba(255,0,0,0.25)">taxa de desconto antes dos tributos</mark> sobre o fluxo operacional de R$ 300k/ano.
+>
+> **Onde todo mundo erra (e como a banca cobra):** a FCC coloca uma tabela com receitas operacionais, custos de produção, juros de dívida, IRPJ e despesas de melhoria do equipamento. A armadilha é deduzir juros e impostos para achar um "fluxo líquido". **Erro fatal!** Pelo CPC 01, o fluxo do valor em uso desconsidera fluxo financeiro e tributos sobre o lucro.
 
 ---
 
@@ -3701,15 +4287,33 @@ Quando não for possível estimar o valor recuperável para um ativo individualm
 - **Demais ativos:** para qualquer outro ativo (imobilizado, outros intangíveis ou ativos da UGCX), a perda por desvalorização <mark style="background:#fff88f">pode ser revertida</mark> se houver alteração favorável nas estimativas, <span class="g-cond">respeitado o teto</span> normativo do valor contábil depreciado histórico.
 
 > [!tip]- Lupa: Alocação de Perda em UGCX e a Vedação Absoluta de Reversão de Goodwill
-> **A ideia em uma frase:** Numa UGCX, a perda por impairment queima primeiro todo o Goodwill e só depois atinge os outros ativos pro rata; e se a situação melhorar no futuro, os outros ativos podem ter sua perda revertida, mas o Goodwill **nunca** pode ser revertido.
-> **Passo a passo com exemplo:**
-> 1. *Cenário de Perda:* Uma UGCX tem Valor Contábil de R$ 1.000.000, composto por: Goodwill R$ 200.000; Máquinas R$ 500.000; e Edificações R$ 300.000. Teste de recuperabilidade aponta Valor Recuperável de R$ 700.000 $\rightarrow$ Perda total de R$ 300.000.
-> 2. *Passo 1 (Alocar no Goodwill):* Os primeiros R$ 200.000 de perda reduzem o Goodwill a **zero** (`D Despesa de Impairment / C Goodwill 200.000`).
-> 3. *Passo 2 (Alocar o saldo pro rata):* Restam R$ 100.000 de perda a distribuir entre Máquinas (R$ 500k = 62,5%) e Edificações (R$ 300k = 37,5%):
->    - Máquinas absorve: R$ 62.500 $\rightarrow$ novo saldo R$ 437.500.
->    - Edificações absorve: R$ 37.500 $\rightarrow$ novo saldo R$ 262.500.
-> 4. *Cenário Futuro (Recuperação):* Dois anos depois, o mercado aquece e o valor recuperável da UGCX dispara para R$ 1.200.000. A empresa pode reverter a perda de Máquinas e Edificações (respeitando a depreciação acumulada que teriam sem a perda). **E o Goodwill de R$ 200.000? Continua ZERO! Não reverte nem R$ 1!**
-> **Onde todo mundo erra (e como a banca cobra):** A FCC pergunta: "O valor recuperável de uma UGCX aumentou substancialmente após anos de crise; assinale o ativo cuja reversão da perda por impairment é vedada pelas normas contábeis." **Gabarito: Ágio por expectativa de rentabilidade futura (Goodwill)**, por força taxativa do item 124 do CPC 01.
+> **A ideia em uma frase:** Numa UGCX, a perda por impairment queima primeiro todo o Goodwill e só depois atinge os outros ativos pro rata. Se a situação melhorar, os outros ativos podem ter sua perda revertida, mas <mark style="background:#fff88f">o Goodwill **nunca** pode ser revertido</mark>.
+>
+> **Passo a passo com exemplo:** Valor Contábil de R$ 1.000.000 e Valor Recuperável de R$ 700.000: perda total de R$ 300.000.
+>
+> ```text
+> Perda total                       300.000
+> − PASSO 1: Goodwill (vai a ZERO)  200.000
+> = PASSO 2: saldo pro rata         100.000
+>
+> MÁQUINAS (R$ 500k = 62,5%)
+> Saldo                             500.000
+> − perda                            62.500
+> = novo saldo                      437.500
+>
+> EDIFICAÇÕES (R$ 300k = 37,5%)
+> Saldo                             300.000
+> − perda                            37.500
+> = novo saldo                      262.500
+> ```
+>
+> Lançamento do 1º passo: `D Despesa de Impairment / C Goodwill 200.000`.
+>
+> **Recuperação:** dois anos depois, o valor recuperável da UGCX dispara para R$ 1.200.000. A empresa pode reverter a perda de Máquinas e Edificações (<span class="g-cond">respeitando a depreciação acumulada que teriam sem a perda</span>). **E o Goodwill de R$ 200.000? Continua ZERO! Não reverte nem R$ 1!**
+>
+> **Onde todo mundo erra (e como a banca cobra):** a FCC pergunta: "O valor recuperável de uma UGCX aumentou substancialmente após anos de crise; assinale o ativo cuja reversão da perda por impairment é vedada pelas normas contábeis."
+>
+> **Gabarito: <mark style="background:rgba(255,0,0,0.25)">Ágio por expectativa de rentabilidade futura (Goodwill)</mark>**, por força taxativa do item 124 do CPC 01.
 
 > [!quote]- Resumo (sem conferência literal): CPC 01 (R1), itens 33, 44 e 50 (Fluxos de Caixa e Taxa no Valor em Uso)
 > "33. A estimativa do valor em uso de um ativo envolve os seguintes passos:
@@ -3860,29 +4464,43 @@ A correta contabilização desses eventos exige confronto sistemático:
 > [!tip]- Lupa Didática: Operações Comerciais — Descontos Comerciais vs Financeiros e Devoluções com Tributos
 > **1. A ideia central:**
 > O candidato perde questões fáceis por misturar **desconto comercial (incondicional)** com **desconto financeiro (condicional)**:
-> - Se o desconto está na nota fiscal e foi concedido no fechamento do negócio (ex.: "10% por comprar 1.000 peças"): é comercial $\rightarrow$ reduz o faturamento bruto, reduz o custo do estoque e reduz a base dos tributos.
-> - Se o desconto depende de pagar antes do vencimento (ex.: "5% se pagar em 10 dias"): é financeiro $\rightarrow$ não mexe no estoque, não mexe na receita líquida, não altera os tributos da venda. É despesa financeira (vendedor) ou receita financeira (comprador).
+>
+> | | Comercial | Financeiro |
+> | --- | --- | --- |
+> | Quando nasce | está na nota fiscal, concedido no fechamento do negócio (ex.: "10% por comprar 1.000 peças") | depende de pagar antes do vencimento (ex.: "5% se pagar em 10 dias") |
+> | Faturamento / receita | reduz o faturamento bruto | não mexe na receita líquida |
+> | Estoque | reduz o custo | não mexe |
+> | Tributos | reduz a base | não altera os da venda |
+>
+> O financeiro é <mark style="background:#fff88f">despesa financeira (vendedor) ou receita financeira (comprador)</mark>.
 >
 > **2. Passo a passo com números práticos:**
-> Venda de R$ 100.000 a prazo com 10% de desconto comercial destacado na NF e ICMS de 18%. Prevê-se desconto adicional de 5% se o cliente pagar em 10 dias. O cliente paga no 8º dia.
-> - **Na emissão da Nota Fiscal (Faturamento):**
->   - Faturamento Bruto da Mercadoria = R$ 100.000
->   - Desconto Comercial (Incondicional) = (−) R$ 10.000
->   - Valor da Operação / Nota Fiscal = **R$ 90.000**
->   - Base de Cálculo do ICMS = R$ 90.000 $\rightarrow$ ICMS (18%) = **R$ 16.200**
->   - Receita Líquida na DRE = R$ 90.000 − R$ 16.200 = **R$ 73.800**.
-> - **No recebimento antecipado (8º dia):**
->   - Desconto Financeiro de 5% sobre R$ 90.000 = **R$ 4.500**
->   - Valor recebido em conta corrente = R$ 90.000 − R$ 4.500 = **R$ 85.500**
->   - Lançamento contábil no vendedor:
->     `D – Banco Conta Movimento = R$ 85.500`
->     `D – Despesa Financeira com Descontos Concedidos (DRE) = R$ 4.500`
->     `C – Clientes (Ativo) = R$ 90.000`
->   - *Repare:* o desconto de R$ 4.500 **não alterou a Receita Líquida nem o ICMS**!
+> Venda de R$ 100.000 a prazo com 10% de desconto comercial destacado na NF e ICMS de 18%. Desconto adicional de 5% se pagar em 10 dias. O cliente paga no 8º dia.
+>
+> ```text
+> NA EMISSÃO DA NOTA FISCAL
+> Faturamento Bruto             R$ 100.000
+> − Desconto Comercial          R$  10.000
+> = Valor da Nota Fiscal        R$  90.000
+> − ICMS (18% de 90.000)        R$  16.200
+> = Receita Líquida (DRE)       R$  73.800
+>
+> NO RECEBIMENTO (8º dia)
+> Valor da Nota Fiscal          R$  90.000
+> − Desconto Financeiro (5%)    R$   4.500
+> = Recebido em conta           R$  85.500
+>
+> D Banco Conta Movimento       R$  85.500
+> D Despesa Financeira com
+>   Descontos Concedidos (DRE)  R$   4.500
+> C Clientes (Ativo)            R$  90.000
+> ```
+>
+> *Repare:* o desconto de R$ 4.500 <mark style="background:rgba(255,0,0,0.25)">**não alterou a Receita Líquida nem o ICMS**</mark>!
 >
 > **3. Onde o candidato erra e como a banca cobra:**
 > - Deduzir o desconto financeiro da base de cálculo do ICMS ou da receita bruta de vendas (a banca tenta somar os dois descontos no início da DRE).
-> - Na devolução de vendas: esquecer que deve haver estorno proporcional do ICMS sobre vendas (`D – ICMS a Recolher / C – Despesa de ICMS`) e reversão do CMV contra o estoque (`D – Estoque / C – CMV`).
+> - Na devolução de vendas, esquecer o <mark style="background:rgba(255,0,0,0.25)">estorno proporcional do ICMS sobre vendas</mark> (`D – ICMS a Recolher / C – Despesa de ICMS`) e a reversão do CMV contra o estoque (`D – Estoque / C – CMV`).
 
 > [!example]- Cobrado em prova (FGV, questões do PDF Estratégia, operações com mercadorias)
 > - FGV, SEFAZ-AM 2022 (Técnico) → compra à vista de R$ 50.000 com ICMS de 18%: **D Estoque R$ 41.000, D ICMS a recuperar R$ 9.000, C Caixa R$ 50.000** (gab. D, PDF 19 p. 43).
@@ -3928,8 +4546,15 @@ Os estoques integram o **Ativo Circulante**, pois destinam-se à realização de
 
 > [!tip]- Lupa de prova: Custo do estoque e valor realizável
 > **O padrão:** Conta longa de lucro bruto com desconto, frete, armazenagem e quedas de preço ao longo do ano. (padrão de 1 prova FGV estadual, não confirmado)
-> **A armadilha:** Incluir a armazenagem no custo e misturar a perda por valor realizável no CMV (a FGV a deixou fora do lucro bruto).
-> **Como resolver:** Custo = compra líquida de desconto + frete; armazenagem é despesa; trate a perda e a reversão à parte.
+>
+> **A armadilha:**
+> - incluir a armazenagem no custo;
+> - misturar a perda por valor realizável no CMV (a FGV a deixou <mark style="background:rgba(255,0,0,0.25)">fora do lucro bruto</mark>).
+>
+> **Como resolver:**
+> 1. Custo = <mark style="background:#fff88f">compra líquida de desconto + frete</mark>.
+> 2. Armazenagem é despesa.
+> 3. Trate a perda e a reversão à parte.
 
 #### Mensuração Inicial e Subsequente: Regra de Ouro (Custo × VRL)
 
@@ -4006,24 +4631,32 @@ Na fabricação própria, os custos de transformação englobam insumos diretos 
 
 > [!tip]- Lupa Didática: Capacidade Normal de Produção — Ociosidade vs Superprodução (CPC 16, Item 13)
 > **1. A ideia central:**
-> A empresa incorre em custos fixos de fábrica (ex.: aluguel fabril de R$ 100.000). A banca tenta induzir o candidato a dividir os R$ 100.000 pela produção real, qualquer que seja o volume. Isso é **erro fatal**: na ociosidade, o custo fixo unitário padrão é travado pela capacidade normal, e a sobra vai para a DRE como despesa. Na superprodução, divide-se pelo volume real para não superfaturar o estoque.
+> A empresa incorre em custos fixos de fábrica (ex.: aluguel fabril de R$ 100.000). A banca tenta induzir o candidato a dividir os R$ 100.000 pela produção real, qualquer que seja o volume. Isso é **erro fatal**:
+> - **Na ociosidade**, o custo fixo unitário padrão é <mark style="background:#fff88f">travado pela capacidade normal</mark>, e a sobra vai para a DRE como despesa.
+> - **Na superprodução**, divide-se pelo volume real para não superfaturar o estoque.
 >
 > **2. Passo a passo com números práticos:**
 > Capacidade Normal = 100.000 unidades/mês. Custos Fixos Fabris = R$ 100.000/mês (Custo Fixo Normal = R$ 1,00/unidade).
-> - **Cenário A — Queda de Produção (Ociosidade):**
->   A fábrica produz apenas 20.000 unidades no mês.
->   - Custo fixo ativado nos estoques = 20.000 un × R$ 1,00 = **R$ 20.000**.
->   - Ociosidade da fábrica = 80.000 un × R$ 1,00 = **R$ 80.000 $\rightarrow$ Despesa imediata na DRE** ("Custos Indiretos Fixos Não Alocados / Ociosidade").
->   - O custo unitário do produto continua sendo R$ 1,00 (não sobe para R$ 5,00).
-> - **Cenário B — Superprodução:**
->   A fábrica opera em turno extra e produz 200.000 unidades.
->   - O custo fixo unitário diminui = R$ 100.000 ÷ 200.000 un = **R$ 0,50/unidade**.
->   - Custo total ativado no estoque = 200.000 un × R$ 0,50 = **R$ 100.000**.
->   - Nenhum valor é reconhecido na DRE como despesa de ociosidade.
+>
+> ```text
+> CENÁRIO A: OCIOSIDADE (20.000 un)
+> Estoque: 20.000 × R$ 1,00   R$  20.000
+> DRE: 80.000 × R$ 1,00       R$  80.000
+> ──────────────────────────────────────
+> Custos fixos                R$ 100.000
+>
+> CENÁRIO B: SUPERPRODUÇÃO (200.000 un)
+> R$ 100.000 ÷ 200.000 = R$ 0,50/unidade
+> Estoque: 200.000 × R$ 0,50  R$ 100.000
+> DRE (ociosidade)          nenhum valor
+> ```
+>
+> - **No A**, a parte da DRE é despesa imediata ("Custos Indiretos Fixos Não Alocados / Ociosidade"). O custo unitário <mark style="background:rgba(255,0,0,0.25)">continua sendo R$ 1,00</mark> (não sobe para R$ 5,00).
+> - **No B**, a fábrica opera em turno extra e o custo fixo unitário diminui.
 >
 > **3. Onde o candidato erra e como a banca cobra:**
 > - Dividir o custo fixo total pela produção reduzida (achar que produzir 20.000 un gera custo fixo de R$ 5,00/un ativado no estoque). A regra do CPC 16 impede que a ociosidade infle o ativo circulante.
-> - Se a questão disser que a fábrica operou com 30% de capacidade ociosa, 30% do custo fixo vai imediatamente para despesa na DRE, e 70% compõe o estoque.
+> - Se a questão disser que a fábrica operou com 30% de capacidade ociosa, <span class="g-num">30% do custo fixo vai imediatamente para despesa</span> na DRE, e 70% compõe o estoque.
 
 #### Regra Especial de Avaliação de Matérias-Primas e Commodities Fungíveis
 
@@ -4041,21 +4674,32 @@ Na fabricação própria, os custos de transformação englobam insumos diretos 
 
 > [!tip]- Lupa Didática: Avaliação de Matérias-Primas quando o Preço do Produto Acabado Varia (CPC 16, Item 32)
 > **1. A ideia central:**
-> A matéria-prima não tem vida própria: ela existe para gerar um produto acabado. Mesmo que o preço de mercado da matéria-prima despenque, a empresa **não reconhece perda contábil** se o produto final mantiver margem positiva de venda.
+> A matéria-prima não tem vida própria: ela existe para gerar um produto acabado. Mesmo que o preço de mercado dela despenque, a empresa <mark style="background:#fff88f">**não reconhece perda contábil** se o produto final mantiver margem positiva</mark> de venda.
 >
 > **2. Passo a passo com números práticos:**
-> A Indústria Alfa possui em estoque couro adquirido por R$ 50/unidade para fabricar sapatos.
-> O custo de fabricação do sapato é: R$ 50 (couro) + R$ 30 (mão de obra e outros) = R$ 80 total.
-> No fim do ano, o preço de mercado do couro cai para R$ 35/unidade (custo de reposição).
-> - **Hipótese 1 (Sapato continua lucrativo):**
->   O par de sapatos é vendido por R$ 110 (acima do custo total de R$ 80).
->   - **Tratamento:** O couro permanece registrado pelo custo original de **R$ 50/unidade**. Nenhuma perda é lançada!
-> - **Hipótese 2 (Sapato entra em prejuízo):**
->   O preço de venda do sapato cai no mercado para R$ 70 (abaixo do custo de R$ 80).
->   - **Tratamento:** A matéria-prima agora deve ser reduzida ao VRL (custo de reposição de R$ 35). Reconhece-se perda de R$ 15/unidade na DRE.
+> A Indústria Alfa tem em estoque couro adquirido por R$ 50/unidade para fabricar sapatos. No fim do ano, o preço de mercado do couro cai para R$ 35/unidade (custo de reposição).
+>
+> ```text
+> Custo do sapato:
+> R$ 50 (couro) + R$ 30 (mão de obra
+> e outros) = R$ 80
+>
+> Por quanto o sapato é vendido?
+> ├─ Hipótese 1: R$ 110
+> │  (acima do custo de R$ 80)
+> │    └─ couro fica em R$ 50/unidade
+> │       nenhuma perda
+> └─ Hipótese 2: R$ 70
+>    (abaixo do custo de R$ 80)
+>      └─ couro reduzido ao VRL: R$ 35
+>         (custo de reposição)
+>         perda de R$ 15/unidade na DRE
+> ```
 >
 > **3. Onde o candidato erra e como a banca cobra:**
-> O examinador dá o custo da matéria-prima (R$ 50) e o custo de reposição dela no mercado (R$ 35) e pergunta o valor do estoque no Balanço. O candidato apressado compara R$ 50 com R$ 35 e reduz para R$ 35. Mas se o enunciado disser que "o produto acabado será vendido com lucro", a resposta certa é manter os **R$ 50 originais**!
+> O examinador dá o custo da matéria-prima (R$ 50) e o custo de reposição dela (R$ 35) e pergunta o valor do estoque no Balanço. O candidato apressado compara os dois e reduz para R$ 35.
+>
+> Mas se o enunciado disser que "o produto acabado será vendido com lucro", a resposta certa é <mark style="background:rgba(255,0,0,0.25)">manter os **R$ 50 originais**</mark>!
 
 #### Provisão para Redução ao VRL e Reversão Limitada (CPC 16, itens 33 e 34)
 
@@ -4194,13 +4838,32 @@ Variação monetária passiva   D Variação Monetária Passiva (despesa finance
 > ⚠️ Conferido só com o PDF: o cofre não tem o CPC 08 oficial.
 
 > [!tip]- Lupa: por que a taxa de 6% virou 9%
-> **A ideia em uma frase:** o custo da captação reduz o que entrou, e por isso a taxa efetiva fica acima da contratada.
-> **Passo a passo (exemplo do PDF 36, p. 25–27):**
-> 1. Captação de R$ 1.000.000,00 a 6% a.a., com custos de transação de R$ 108.695,18: entram **R$ 891.304,82**.
-> 2. Oito parcelas de R$ 161.035,94: a taxa efetiva sobe para **9% a.a.**
-> 3. Encargos em 8 anos: 397 mil = **288 mil de juros + 109 mil de custos de transação**.
-> 4. No ano 1, a DRE recebe 9% × 891 mil = **80 mil** (60 de juros + 20 de amortização dos custos).
-> **O erro clássico:** aplicar a taxa contratada, ou tratar "encargos" e "despesas financeiras" como sinônimos.
+> **A ideia em uma frase:** o custo da captação reduz o que entrou, e por isso <mark style="background:#fff88f">a taxa efetiva fica acima da contratada</mark>.
+>
+> **Passo a passo (exemplo do PDF 36, p. 25–27):** captação a 6% a.a., a pagar em oito parcelas de R$ 161.035,94.
+>
+> ```text
+> Captação               R$ 1.000.000,00
+> − Custos de transação  R$   108.695,18
+> ──────────────────────────────────────
+> Entram                 R$   891.304,82
+>
+> Taxa: 6% a.a. → efetiva de 9% a.a.
+>
+> ENCARGOS EM 8 ANOS
+> Juros                          288 mil
+> + Custos de transação          109 mil
+> = Total                        397 mil
+>
+> DRE DO ANO 1 (9% × 891 mil)
+> Juros                           60 mil
+> + Amortização dos custos        20 mil
+> = Total                         80 mil
+> ```
+>
+> **O erro clássico:**
+> - aplicar a taxa contratada (a DRE usa a <mark style="background:rgba(255,0,0,0.25)">efetiva, de 9% a.a.</mark>);
+> - tratar "encargos" e "despesas financeiras" como sinônimos.
 
 > [!example]- Cobrado em prova: CESPE 2013 · TRT-17 (gab. Certo) (PDF 36, p. 23–24)
 > O conceito de encargos financeiros é mais amplo que o de despesas financeiras, porque soma também custos de transação, prêmios, descontos e ágios.
@@ -4242,18 +4905,31 @@ As transações e dívidas contratadas em moeda estrangeira (dólar, euro) são 
 > ⚠️ Auditoria de 27/11: o cofre não tem o CPC 08 oficial; a substância confere com as aulas 14 e 17.
 
 > [!tip]- Lupa: Captação Líquida e Custos de Transação pela Taxa Efetiva
-> **A ideia em uma frase:** Os custos pagos ao banco para obter um empréstimo não são despesa imediata; eles diminuem o dinheiro que entrou no caixa e encarecem a taxa efetiva de juros ao longo do contrato.
-> **Passo a passo com números:**
-> 1. Uma empresa contrata empréstimo de R$ 10.000.000 para pagar em parcela única após 1 ano por R$ 11.000.000 (taxa contratual de 10% a.a.). Incorre em custos de transação de R$ 300.000 retidos na liberação.
-> 2. *Captação Líquida (VCL):* R$ 10.000.000 − R$ 300.000 = **R$ 9.700.000**.
-> 3. *Taxa Efetiva da Operação:* $9.700.000 \times (1 + i) = 11.000.000 \implies i = 13,402\%$ a.a. (taxa efetiva superior aos 10% nominais).
-> 4. *Lançamento Inicial:*
->    - `D — Bancos Conta Movimento (Ativo Circulante) .............. R$ 9.700.000`
->    - `D — (-) Encargos Financeiros a Transcorrer (Redutora do P) .. R$ 1.300.000`
->    - `C — Financiamentos a Pagar (Passivo) ....................... R$ 11.000.000`
->    - *Saldo Líquido Inicial no Passivo:* R$ 11.000.000 − R$ 1.300.000 = **R$ 9.700.000**.
-> 5. *No encerramento do exercício:* Apropriação integral dos juros pela taxa efetiva: Despesa Financeira = R$ 1.300.000 (`D Despesa Financeira / C Encargos a Transcorrer`).
-> **O erro clássico:** A banca lança os R$ 300.000 de custos de transação diretamente como despesa do período da contratação na DRE (falso: são deduzidos do passivo inicial e apropriados via taxa efetiva).
+> **A ideia em uma frase:** Os custos pagos ao banco para obter um empréstimo <mark style="background:#fff88f">não são despesa imediata</mark>; eles diminuem o dinheiro que entrou no caixa e encarecem a taxa efetiva de juros ao longo do contrato.
+>
+> **Passo a passo com números:** empréstimo de R$ 10.000.000, para pagar em parcela única após 1 ano por R$ 11.000.000 (taxa contratual de 10% a.a.). Custos de transação de R$ 300.000 retidos na liberação.
+>
+> ```text
+> CAPTAÇÃO LÍQUIDA (VCL)
+> Empréstimo                     10.000.000
+> − Custos de transação             300.000
+> = Entrou no caixa               9.700.000
+>
+> TAXA EFETIVA
+> 9.700.000 × (1 + i) = 11.000.000
+> i = 13,402% a.a. (acima dos 10% nominais)
+>
+> LANÇAMENTO INICIAL
+> D Bancos Conta Movimento (AC)   9.700.000
+> D (-) Encargos Financeiros a
+>   Transcorrer (Redutora do P)   1.300.000
+> C Financiamentos a Pagar (P)   11.000.000
+> ```
+>
+> - **Saldo líquido inicial no Passivo:** R$ 11.000.000 − R$ 1.300.000 = **R$ 9.700.000**.
+> - **No encerramento do exercício:** apropriação integral dos juros pela taxa efetiva. Despesa Financeira = <span class="g-num">R$ 1.300.000</span> (`D Despesa Financeira / C Encargos a Transcorrer`).
+>
+> **O erro clássico:** a banca lança os R$ 300.000 de custos de transação diretamente como despesa do período da contratação na DRE. Falso: são <mark style="background:rgba(255,0,0,0.25)">deduzidos do passivo inicial e apropriados via taxa efetiva</mark>.
 
 > [!example]- Prova anterior: FCC 2025 · SEFAZ-SP (AFRE) · Q66 (Específicos) (gab. C · oficial)
 > **Trecho usado:** "Saldo Líquido do Empréstimo no BP = VCL + Encargos do Período"
@@ -4314,16 +4990,17 @@ Como a empresa mantém substancialmente todos os riscos de inadimplência dos re
 
 > [!tip]- Lupa: Desconto de Duplicatas vs Risco Sacado (Forfait)
 > **A ideia em uma frase:** No desconto de duplicatas, o vendedor pede dinheiro ao banco garantido pelo que tem a receber; no risco sacado, o comprador chama o banco para pagar o fornecedor e assume a dívida com juros.
+>
 > **Quadro de confronto direto:**
 >
 > | Critério | Desconto de Duplicatas | Risco Sacado (*Forfait*) |
 > | --- | --- | --- |
 > | **Quem aciona o banco** | A empresa **vendedora / credora** dos recebíveis. | A empresa **compradora / devedora** das mercadorias. |
 > | **Garantia / Risco de Inadimplência** | Com **direito de regresso**: se o sacado não pagar, o banco cobra da empresa cedente. | Sem direito de regresso contra o fornecedor: o banco assume o risco ou cobra do comprador. |
-> | **Classificação no Balanço** | Duplicatas Descontadas no **Passivo Circulante** (ativo intacto). | Baixa de Fornecedores e criação de **Financiamentos Bancários (Passivo)**. |
+> | **Classificação no Balanço** | Duplicatas Descontadas no <mark style="background:#fff88f">**Passivo Circulante**</mark> (ativo intacto). | Baixa de Fornecedores e criação de **Financiamentos Bancários (Passivo)**. |
 > | **Impacto no Endividamento** | Aumenta o Passivo Circulante Financeiro. | Troca dívida de fornecedor (operacional) por dívida bancária (onerosa). |
 >
-> **O erro clássico:** A banca afirma que o desconto de duplicatas é uma redução do ativo porque o banco passou a ser o dono do crédito (falso: com direito de regresso, o risco permanece na empresa e o registro é no passivo).
+> **O erro clássico:** a banca afirma que o desconto de duplicatas é uma redução do ativo porque o banco passou a ser o dono do crédito. Falso: com direito de regresso, <mark style="background:rgba(255,0,0,0.25)">o risco permanece na empresa e o registro é no passivo</mark>.
 
 > [!example]- Prova anterior: CESPE 2013 · SUFRAMA · Técnico em Contabilidade · Q60852965 (gab. Errado)
 > **Enunciado:** O desconto de uma duplicata em banco, além de gerar um débito em caixa ou equivalentes de caixa e um crédito em duplicatas descontadas, gera um débito em despesas do período na demonstração do resultado do exercício (DRE) relativo aos juros pagos na data da liberação do crédito.
@@ -4375,18 +5052,30 @@ Historicamente, o ágio na emissão de debêntures era creditado diretamente no 
 > **Lastro:** [[FGV 2023 - RFB - Auditor-Fiscal (Gerais)#Q64]] · CPC 08 (R1), itens 12 e 14.
 
 > [!tip]- Lupa: Prêmio na Emissão de Debêntures no Passivo vs Reserva de Capital Histórica
-> **A ideia em uma frase:** Quando os investidores pagam mais caro pela debênture do que o valor nominal dela, eles estão adiantando juros que aceitam receber a menos no futuro; logo, o ágio é um ajuste da taxa de captação que reduz o custo da dívida no passivo, e não um presente de capital dos sócios.
-> **Passo a passo com números:**
-> 1. Uma companhia emite debêntures com valor de resgate futuro de R$ 10.000.000, com cupom de juros de 12% a.a. Pela alta procura, os investidores pagam R$ 10.500.000 (prêmio de R$ 500.000). Custos de colocação pagos a bancos = R$ 100.000.
-> 2. *Captação Líquida:* 10.500.000 − 100.000 = **R$ 10.400.000**.
-> 3. *Contabilização Inicial:*
->    - `D — Bancos (Ativo Circulante) .............................. R$ 10.400.000`
->    - `C — Debêntures a Pagar (Passivo Não Circulante) ............ R$ 10.000.000`
->    - `C — Prêmio na Emissão a Apropriar (Passivo / Credora) ...... R$    500.000`
->    - `D — (-) Custos de Transação a Apropriar (Passivo / Devedora) R$    100.000`
->    - *Passivo Contábil Líquido Inicial:* 10.000.000 + 500.000 − 100.000 = **R$ 10.400.000**.
-> 4. *Apropriação no Resultado:* A taxa efetiva de juros calculada sobre R$ 10.400.000 será menor que os 12% nominais. Ao final do ano, a amortização do prêmio entra como crédito reduzindo a despesa financeira na DRE.
-> **O erro clássico:** A banca afirma que o prêmio recebido na emissão de debêntures é lançado a crédito de "Reserva de Capital no PL" (falso: regra antiga extinta pela Lei 11.638/07 e CPC 08).
+> **A ideia em uma frase:** Quando os investidores pagam pela debênture mais do que o valor nominal dela, estão adiantando juros que aceitam receber a menos no futuro. Logo, o ágio é um <mark style="background:#fff88f">ajuste da taxa de captação que reduz o custo da dívida no passivo</mark>, e não um presente de capital dos sócios.
+>
+> **Passo a passo com números:** debêntures com valor de resgate futuro de R$ 10.000.000 e cupom de juros de 12% a.a. Pela alta procura, os investidores pagam R$ 10.500.000 (prêmio de R$ 500.000). Custos de colocação pagos a bancos: R$ 100.000.
+>
+> ```text
+> CAPTAÇÃO LÍQUIDA
+> Pago pelos investidores      10.500.000
+> − Custos de colocação           100.000
+> = Captação líquida           10.400.000
+>
+> CONTABILIZAÇÃO INICIAL
+> D Bancos (AC)                10.400.000
+> D (-) Custos de Transação a
+>   Apropriar (Passivo/Devedora)  100.000
+> C Debêntures a Pagar (PNC)   10.000.000
+> C Prêmio na Emissão a
+>   Apropriar (Passivo/Credora)   500.000
+> ```
+>
+> **Passivo contábil líquido inicial:** 10.000.000 + 500.000 − 100.000 = **R$ 10.400.000**.
+>
+> **Apropriação no resultado:** a taxa efetiva, calculada sobre R$ 10.400.000, será <span class="g-num">menor que os 12% nominais</span>. Ao final do ano, a amortização do prêmio entra como crédito, reduzindo a despesa financeira na DRE.
+>
+> **O erro clássico:** a banca afirma que o prêmio recebido na emissão de debêntures é lançado a crédito de "Reserva de Capital no PL". Falso: <mark style="background:rgba(255,0,0,0.25)">regra antiga extinta pela Lei 11.638/07 e CPC 08</mark>.
 
 > [!example]- Prova anterior: FCC 2026 · SEFAZ-GO (Específicos) · Q26 (gab. E · preliminar)
 > **Trecho usado:** "Registro inicial — o montante captado é registrado líquido de juros e custos de transação; não há despesa no momento da captação, e juros e…"
@@ -4450,8 +5139,13 @@ Se o efeito do valor do dinheiro no tempo for material, a provisão é o **valor
 
 > [!tip]- Lupa de prova: - Provisões, Passivos e Ativos Contingentes
 > **O padrão:** o enunciado traz provisão anterior e a nova probabilidade de cada processo; é preciso comparar o saldo final com o inicial. (3 provas já absorvidas na mesma regra)
-> **A armadilha:** (A) e (B) usam o saldo de 2.940.000, que soma processos possíveis.
-> **Como resolver:** só perda provável vira provisão (possível só se divulga); o resultado é a diferença entre o saldo final e o inicial, e a redução é ganho por reversão.
+>
+> **A armadilha:** (A) e (B) usam o saldo de 2.940.000, que <mark style="background:rgba(255,0,0,0.25)">soma processos possíveis</mark>.
+>
+> **Como resolver:**
+> 1. <mark style="background:#fff88f">Só perda provável vira provisão</mark> (possível só se divulga).
+> 2. O resultado é a diferença entre o saldo final e o inicial.
+> 3. A redução é ganho por reversão.
 
 > [!example]- Prova anterior: IBAM 2026 · Guarulhos · Q126 e Q128 (gab. E e D · preliminar)
 > **Trecho usado:** "Três condições, todas exigidas ao mesmo tempo, para registrar uma provisão"
@@ -4518,9 +5212,18 @@ Isso vale tanto para o lado do **passivo** (provisão × passivo contingente) qu
 > **Lastro:** PDF p. 16 · Q128
 
 > [!tip]- Lupa de prova: passivo contingente: divulgar ou reconhecer
-> **O padrão:** a prova dá três afirmações sobre provisão e passivo contingente; a certa junta a definição de provisão (passivo de prazo ou valor incertos) e a de passivo contingente (obrigação possível, confirmada só por eventos futuros incertos, definição que a nota ainda não traz), e o item errado troca o que se faz com o passivo contingente. (padrão de 1 prova, não confirmado)
-> **A armadilha:** item III: "Todo passivo contingente deve ser reconhecido no balanço patrimonial pelo seu valor máximo estimado." — troca "divulgar" por "reconhecer" e põe "todo" e "valor máximo" onde a regra depende da probabilidade.
-> **Como resolver:** use a tabela de probabilidade da nota: só o provável tem registro contábil; o possível não se registra e é divulgado em notas explicativas; o remoto nem isso. Passivo contingente possível nunca entra no balanço.
+> **O padrão:** a prova dá três afirmações sobre provisão e passivo contingente. (padrão de 1 prova, não confirmado)
+> - A certa junta a definição de provisão (passivo de prazo ou valor incertos) e a de passivo contingente (obrigação possível, confirmada só por eventos futuros incertos, definição que a nota ainda não traz).
+> - O item errado troca o que se faz com o passivo contingente.
+>
+> **A armadilha:** item III: "Todo passivo contingente deve ser reconhecido no balanço patrimonial pelo seu valor máximo estimado." Ele troca "divulgar" por "reconhecer" e põe "todo" e "valor máximo" onde <mark style="background:rgba(255,0,0,0.25)">a regra depende da probabilidade</mark>.
+>
+> **Como resolver:** use a tabela de probabilidade da nota.
+> - **Provável:** só ele tem registro contábil.
+> - **Possível:** não se registra e é divulgado em notas explicativas.
+> - **Remoto:** nem isso.
+>
+> <mark style="background:#fff88f">Passivo contingente possível nunca entra no balanço.</mark>
 
 > [!example]- Prova anterior: FCC 2025 · SEFAZ-SP (AFRE) · Q69 (Básicos)
 > **Q69 (Básicos, gab. E · oficial, definitivo)**
@@ -4573,9 +5276,30 @@ O valor reconhecido como provisão deve ser a **melhor estimativa** do desembols
 > 60. Quando for utilizado o desconto a valor presente, o valor contábil da provisão aumenta a cada período para refletir a passagem do tempo. Esse aumento deve ser <mark>reconhecido como despesa financeira</mark>.
 
 > [!tip]- Lupa: a provisão descontada "cresce" sozinha
-> **A ideia em uma frase:** a provisão a valor presente é como uma dívida que vence lá na frente; a cada ano ela se aproxima do valor cheio, e essa aproximação é juro, logo despesa financeira.
-> **Passo a passo (números do PDF, p. 42–45):** (1) constituição: `D Despesa com provisão / C Provisão 620.000.000` (valor presente); (2) fim do ano 1: 620.000.000 × 10% = 62.000.000, lançado como `D Despesa financeira / C Provisão`; (3) o saldo passa a 682.000.000, base do ano seguinte.
-> **O erro clássico:** a banca oferece 68.200.000 (juro do ano 2 aplicado já no ano 1), débito em custo dos serviços ou despesa operacional, crédito em "passivo financeiro", ou "manter 620 milhões sem efeito no resultado". Todas erradas: é o saldo inicial × taxa, em despesa financeira, contra a própria provisão.
+> **A ideia em uma frase:** a provisão a valor presente é como uma dívida que vence lá na frente; a cada ano ela se aproxima do valor cheio, e <mark style="background:#fff88f">essa aproximação é juro, logo despesa financeira</mark>.
+>
+> **Passo a passo (números do PDF, p. 42–45):**
+>
+> ```text
+> (1) CONSTITUIÇÃO (valor presente)
+> D Despesa com provisão   620.000.000
+> C Provisão               620.000.000
+>
+> (2) FIM DO ANO 1 (620.000.000 × 10%)
+> D Despesa financeira      62.000.000
+> C Provisão                62.000.000
+>
+> (3) NOVO SALDO
+> Base do ano seguinte     682.000.000
+> ```
+>
+> **O erro clássico:** a banca oferece:
+> - 68.200.000 (juro do ano 2 aplicado já no ano 1);
+> - débito em custo dos serviços ou despesa operacional;
+> - crédito em "passivo financeiro";
+> - "manter 620 milhões sem efeito no resultado".
+>
+> Todas erradas: é o <mark style="background:rgba(255,0,0,0.25)">saldo inicial × taxa, em despesa financeira</mark>, contra a própria provisão.
 
 > [!example]- Cobrado em prova (FGV, questões do PDF Estratégia, CPC 25)
 > - FGV, TJ-RJ 2026 (Analista Judiciário, Contador) → provisão de 620 milhões a valor presente, 10% a.a.: no 1º ano, **D Despesa financeira / C Provisão para contingências 62 milhões** (gab. A, p. 42 e 44).
@@ -4599,14 +5323,34 @@ Quando se espera que parte ou a totalidade do desembolso necessário para liquid
   - Diferentemente do balanço, <mark>na DRE a despesa com a provisão PODE ser apresentada LÍQUIDA do reembolso</mark>.
 
 > [!tip]- Lupa: Reembolso de Provisão por Seguradora (Ativo Separado × Compensação Líquida na DRE)
-> **A ideia em uma frase:** O seguro a receber por um sinistro provisionado entra no Ativo como conta separada (e só se for praticamente certo); nunca compense no Passivo, mas na DRE é permitido compensar a despesa.
-> **Passo a passo com exemplo:**
-> 1. *Passo 1 (No Passivo):* A empresa causa danos ambientais de R$ 1.000.000 (perda provável). Ela reconhece a **Provisão integral no Passivo**: `D Despesa com Provisão (Resultado) 1.000.000 / C Provisão para Danos Ambientais (Passivo) 1.000.000`.
-> 2. *Passo 2 (No Ativo — se praticamente certo):* A empresa aciona a seguradora, que formalmente confirma a cobertura de R$ 800.000. Como o recebimento é praticamente certo: `D Contas a Receber / Indenizações de Seguros (Ativo) 800.000 / C Receita de Reembolso (Resultado) 800.000`.
-> 3. *Passo 3 (Apresentação comparada):*
->    - *No Balanço:* Passivo = Provisão de R$ 1.000.000; Ativo = Seguro a Receber de R$ 800.000 (NÃO mostre Passivo líquido de R$ 200.000).
->    - *Na DRE:* A entidade pode apresentar Despesa Líquida de Provisão de R$ 200.000 (R$ 1.000.000 − R$ 800.000).
-> **Onde todo mundo erra (e como a banca cobra):** A banca afirma: "A empresa deve registrar no Passivo uma Provisão líquida de R$ 200.000 deduzida da indenização da seguradora." **Errado!** O reembolso é um ativo separado; deduzir no balanço viola o item 53 do CPC 25. Além disso, a banca diz que o ativo de seguro pode ser de R$ 1.200.000: errado, o ativo de reembolso é limitado ao valor da provisão reconhecida (R$ 1.000.000).
+> **A ideia em uma frase:** O seguro a receber por um sinistro provisionado entra no Ativo como conta separada (<span class="g-cond">e só se for praticamente certo</span>); <mark style="background:#fff88f">nunca compense no Passivo</mark>, mas na DRE é permitido compensar a despesa.
+>
+> **Passo a passo com exemplo:** danos ambientais de R$ 1.000.000 (perda provável); a seguradora confirma formalmente a cobertura de R$ 800.000.
+>
+> ```text
+> PASSO 1: PASSIVO (provisão integral)
+> D Despesa com Provisão
+>   (Resultado)                1.000.000
+> C Provisão para Danos
+>   Ambientais (Passivo)       1.000.000
+>
+> PASSO 2: ATIVO (se praticamente certo)
+> D Contas a Receber / Indenizações
+>   de Seguros (Ativo)           800.000
+> C Receita de Reembolso
+>   (Resultado)                  800.000
+>
+> PASSO 3: APRESENTAÇÃO
+> Balanço: Passivo             1.000.000
+> Balanço: Ativo                 800.000
+> DRE: Despesa Líquida (pode)    200.000
+> ```
+>
+> No Balanço, NÃO mostre Passivo líquido de R$ 200.000.
+>
+> **Onde todo mundo erra (e como a banca cobra):**
+> - "A empresa deve registrar no Passivo uma Provisão líquida de R$ 200.000 deduzida da indenização da seguradora." **Errado!** O reembolso é um ativo separado; deduzir no balanço viola o item 53 do CPC 25.
+> - O ativo de seguro poderia ser de R$ 1.200.000. **Errado:** o ativo de reembolso é <mark style="background:rgba(255,0,0,0.25)">limitado ao valor da provisão reconhecida</mark> (R$ 1.000.000).
 
 ---
 
@@ -4705,13 +5449,26 @@ O Apêndice C do CPC 25 elenca situações práticas que são cobradas de forma 
 > Exemplo 11B: Custo de Reforma - Com Requisito Legal. Uma companhia aérea é requerida por lei a vistoriar as suas aeronaves a cada três anos. Não há obrigação presente. <mark>Nenhuma provisão é reconhecida</mark>. Mesmo o requisito legal (...) não torna os custos de vistoria um passivo, porque nenhuma obrigação existe para vistoriar a aeronave <span class="g-cond">independentemente das ações futuras</span> da entidade (...)."
 
 > [!tip]- Lupa: As 4 Pegadinhas Clássicas do CPC 25 (Reforma de Aeronave, Treinamento, Reestruturação e Garantia)
-> **A ideia em uma frase:** Só existe provisão se houver evento passado que gere obrigação presente inescapável; se o gasto futuro puder ser evitado vendendo o bem ou cancelando a decisão interna, **não há provisão**.
-> **Passo a passo com exemplo:**
-> 1. *Pegadinha 1 (Revisão Periódica Legal de Aeronaves/Fornos):* A lei exige vistoria de aviões a cada 3 anos a um custo de R$ 3.000.000. A empresa deve provisionar R$ 1.000.000 por ano? **NÃO!** A empresa não tem obrigação no balanço porque pode vender a aeronave antes do terceiro ano. O tratamento é a **depreciação por componentes** separada (CPC 27).
-> 2. *Pegadinha 2 (Treinamento Obrigatório de Empregados):* Banco obrigado por nova norma do BACEN a treinar todos os gerentes no ano seguinte. Provisiona no balanço atual? **NÃO!** O treinamento ainda não ocorreu e beneficia o período futuro; não há evento passado.
-> 3. *Pegadinha 3 (Reestruturação em Reunião de Diretoria):* A diretoria aprovou em ata em 15/12 o fechamento de uma fábrica, mas guardou segredo e não avisou ninguém até janeiro. Provisiona em 31/12? **NÃO!** Mera decisão interna não comunicada não cria expectativa válida em terceiros; a empresa poderia revogar a decisão. Só provisiona se houver comunicação aos clientes/empregados ou execução iniciada antes de 31/12.
-> 4. *Pegadinha 4 (Garantias a Clientes):* Loja vende 10.000 computadores com garantia de 1 ano. Individualmente, é incerto qual computador falhará. Provisiona? **SIM!** Pelo método do **Valor Esperado**, considera-se a população como um todo; o evento passado foi a venda.
-> **Onde todo mundo erra (e como a banca cobra):** A FCC coloca uma questão com 4 itens perguntando quais eventos exigem reconhecimento de provisão. As opções trazem: (I) revisão obrigatória de aeronave por lei; (II) treinamento de funcionários por nova norma fiscal; (III) reestruturação decidida internamente sem comunicação; (IV) garantia de produtos vendidos. O candidato desavisado marca que todas exigem provisão por haver "lei" ou "decisão". **Gabarito FCC: Apenas o item IV (Garantias) é provisão!** Os itens I, II e III NÃO geram provisão.
+> **A ideia em uma frase:** Só existe provisão se houver <mark style="background:#fff88f">evento passado que gere obrigação presente inescapável</mark>; se o gasto futuro puder ser evitado vendendo o bem ou cancelando a decisão interna, **não há provisão**.
+>
+> **As 4 pegadinhas:**
+>
+> | Situação | Provisiona? | Por quê |
+> | --- | --- | --- |
+> | 1. *Revisão periódica legal (aeronaves/fornos)*: vistoria a cada 3 anos, custo de R$ 3.000.000. R$ 1.000.000 por ano? | **NÃO** | pode vender a aeronave antes do terceiro ano; o tratamento é a **depreciação por componentes** separada (CPC 27) |
+> | 2. *Treinamento obrigatório*: norma do BACEN obriga o banco a treinar todos os gerentes no ano seguinte | **NÃO** | o treinamento ainda não ocorreu e beneficia o período futuro; não há evento passado |
+> | 3. *Reestruturação*: diretoria aprovou em ata, em 15/12, fechar uma fábrica, mas guardou segredo até janeiro. Em 31/12? | **NÃO** | mera decisão interna não comunicada não cria expectativa válida em terceiros; a empresa poderia revogá-la |
+> | 4. *Garantias a clientes*: 10.000 computadores vendidos com garantia de 1 ano | **SIM** | o evento passado foi a venda; pelo **Valor Esperado**, considera-se a população como um todo, ainda que seja incerto qual computador falhará |
+>
+> Na reestruturação, só provisiona se houver <span class="g-cond">comunicação aos clientes/empregados ou execução iniciada</span> antes de 31/12.
+>
+> **Onde todo mundo erra (e como a banca cobra):** a FCC pergunta quais eventos exigem provisão:
+> - (I) revisão obrigatória de aeronave por lei;
+> - (II) treinamento de funcionários por nova norma fiscal;
+> - (III) reestruturação decidida internamente sem comunicação;
+> - (IV) garantia de produtos vendidos.
+>
+> O desavisado marca todas por haver "lei" ou "decisão". **Gabarito FCC: <mark style="background:rgba(255,0,0,0.25)">Apenas o item IV (Garantias) é provisão!</mark>** Os itens I, II e III NÃO geram provisão.
 
 > [!info]- Ponte
 > - [[#- Imobilizado (CPC 27);|Imobilizado (CPC 27)]]: depreciação de componentes significativos que substitui provisões em reformas periódicas de navios e aviões.
@@ -4834,13 +5591,45 @@ Casos do PDF:
 >
 > **O passo a passo:**
 > 1. Ache a base fiscal do item (o que o fisco ainda deixa deduzir, ou o que já tributou).
-> 2. Compare com o valor contábil. Ativo contábil maior que a base → no futuro o lucro tributável será maior → **passivo**. Passivo contábil cuja liquidação o fisco só deduz depois (base zero) → no futuro o lucro tributável será menor → **ativo**.
+> 2. Compare com o valor contábil:
+>
+> ```text
+> Ativo contábil MAIOR que a base
+> └─ lucro tributável futuro será maior
+>      └─ PASSIVO fiscal diferido
+>
+> Passivo contábil que o fisco só deduz
+> depois, na liquidação (base zero)
+> └─ lucro tributável futuro será menor
+>      └─ ATIVO fiscal diferido
+> ```
+>
 > 3. Multiplique a diferença pela alíquota.
-> 4. No ativo, confira se o lucro tributável futuro é provável; sem isso, não reconhece.
+> 4. No ativo, confira se o lucro tributável futuro é provável; <span class="g-cond">sem isso, não reconhece</span>.
 >
-> Exemplos do PDF: máquina com custo de $ 150, valor contábil de $ 100 e depreciação fiscal acumulada de $ 90 → base fiscal de $ 60 → diferença tributável de $ 40 × 25% = **passivo de $ 10** (item 16, p. 7). Provisão de garantia de $ 100 com base fiscal zero → diferença dedutível de $ 100 × 25% = **ativo de $ 25**, se for provável lucro suficiente (item 25, p. 12).
+> **Exemplos do PDF** (máquina: item 16, p. 7; garantia: item 25, p. 12):
 >
-> **O erro clássico:** olhar só para "despesa" e "provisão" e concluir passivo. A provisão já é um passivo contábil, mas o tributo que ela gera é um **ativo**: o fisco vai deixar deduzir depois. Depreciação acelerada é o contrário: o fisco deduziu antes, e o tributo vem depois, então é **passivo**. O exemplo de LAIR no topo deste heading mostra a provisão adicionada hoje e o ativo diferido de 3.400.
+> ```text
+> MÁQUINA (custo de $ 150)
+> Valor contábil           $ 100
+> − Base fiscal (150 − 90 de
+>   depreciação fiscal)    $  60
+> = Diferença tributável   $  40
+> × 25% = PASSIVO          $  10
+>
+> PROVISÃO DE GARANTIA
+> Valor contábil           $ 100
+> − Base fiscal             zero
+> = Diferença dedutível    $ 100
+> × 25% = ATIVO            $  25
+> (se provável lucro suficiente)
+> ```
+>
+> **O erro clássico:** olhar só para "despesa" e "provisão" e concluir passivo.
+> - A provisão já é um passivo contábil, mas <mark style="background:#fff88f">o tributo que ela gera é um **ativo**</mark>: o fisco vai deixar deduzir depois.
+> - Depreciação acelerada é o contrário: o fisco deduziu antes, e o tributo vem depois, então <mark style="background:rgba(255,0,0,0.25)">é **passivo**</mark>.
+>
+> O exemplo de LAIR no topo deste heading mostra a provisão adicionada hoje e o ativo diferido de 3.400.
 
 **Reconhecimento do ativo fiscal diferido e prejuízos fiscais**
 
@@ -4913,8 +5702,12 @@ Casos do PDF:
 
 > [!tip]- Lupa de prova: Ativo fiscal diferido em dois anos
 > **O padrão:** a banca soma prejuízo fiscal e provisões no 1º ano e cobra a compensação no 2º. (padrão de 1 prova, não confirmado)
-> **A armadilha:** "R$ 13.600" considera só as provisões e esquece o prejuízo fiscal.
-> **Como resolver:** some as duas origens do ativo fiscal diferido; no ano seguinte, baixe a provisão resolvida e compense o prejuízo dentro do limite.
+>
+> **A armadilha:** "R$ 13.600" considera só as provisões e <mark style="background:rgba(255,0,0,0.25)">esquece o prejuízo fiscal</mark>.
+>
+> **Como resolver:**
+> - **1º ano:** <mark style="background:#fff88f">some as duas origens</mark> do ativo fiscal diferido.
+> - **2º ano:** baixe a provisão resolvida e compense o prejuízo <span class="g-cond">dentro do limite</span>.
 
 > [!example]- Prova anterior: FGV 2018 · SEFIN-RO · Q52 (gab. A · oficial, definitivo)
 > **Trecho usado:** "Tributo corrente: tributo devido (recuperável) sobre o lucro tributável (prejuízo fiscal) do período. Passivo fiscal diferido: tributo devido em período futuro sobre diferenças temporárias tributáveis.…"
@@ -4996,17 +5789,35 @@ Percentuais do quadro da perg. 015 (p. 15–16, conferido na imagem da página):
 - ⚠️ Desde 1º/1/2026 (Lei 15.270/2025), lucros acima de R$ 50.000,00 no mês, da mesma PJ à mesma PF residente, sofrem IRRF de 10%. Regra do P&R 2019: lucro distribuído sem IR (e sem retenção) até o <mark>lucro presumido diminuído de todos os tributos</mark> (IRPJ com adicional, CSLL, Cofins, PIS/Pasep); acima disso, até o lucro contábil, se a escrituração demonstrar que ele é maior. *(perg. 029, p. 28)*
 
 > [!tip]- Lupa: cálculo do Lucro Presumido
-> **A ideia em uma frase:** o fisco não usa o lucro contábil; presume o lucro como uma fração da receita de cada atividade e tributa essa fração.
+> **A ideia em uma frase:** o fisco não usa o lucro contábil; <mark style="background:#fff88f">presume o lucro como uma fração da receita</mark> de cada atividade e tributa essa fração.
 >
-> **O passo a passo** — exemplo ilustrativo (sem lastro): construtora com R$ 1.000.000 de receita no trimestre, em empreitada só de mão de obra.
+> **O passo a passo** (exemplo ilustrativo (sem lastro)): construtora com R$ 1.000.000 de receita no trimestre, em empreitada só de mão de obra.
 > 1. Separe a receita bruta do trimestre por atividade, já sem devoluções e descontos incondicionais (o ICMS fica dentro).
-> 2. Aplique o percentual de cada atividade: 32% × 1.000.000 = **320.000**.
+> 2. Aplique o percentual de cada atividade.
 > 3. Some ganhos de capital e demais receitas pelo valor integral (aqui, nenhum).
-> 4. IRPJ: 15% × 320.000 = **48.000**.
-> 5. Adicional: o limite do trimestre é 20.000 × 3 = 60.000; 10% × (320.000 − 60.000) = **26.000**. Total de IRPJ: 74.000.
-> Na empreitada com todos os materiais incorporados, a base seria 8% × 1.000.000 = 80.000; IRPJ 12.000; adicional 10% × 20.000 = 2.000.
+> 4. Calcule o IRPJ de 15%.
+> 5. Calcule o adicional de 10% sobre o que passar do <span class="g-num">limite do trimestre: 20.000 × 3 = 60.000</span>.
 >
-> **O erro clássico:** usar 8% na construção só de mão de obra (ou 32% na empreitada total), aplicar 16% a profissão regulamentada, esquecer o adicional, usar R$ 20 mil como limite do trimestre ou deduzir o ICMS da receita.
+> ```text
+> SÓ MÃO DE OBRA
+> Base: 32% × 1.000.000       320.000
+> IRPJ: 15% × 320.000          48.000
+> Adicional:
+> 10% × (320.000 − 60.000)     26.000
+> = Total de IRPJ              74.000
+>
+> COM TODOS OS MATERIAIS INCORPORADOS
+> Base: 8% × 1.000.000         80.000
+> IRPJ                         12.000
+> Adicional: 10% × 20.000       2.000
+> ```
+>
+> **O erro clássico:**
+> - usar 8% na construção só de mão de obra (ou 32% na empreitada total);
+> - aplicar 16% a profissão regulamentada;
+> - esquecer o adicional;
+> - usar R$ 20 mil como limite do trimestre;
+> - deduzir o ICMS da receita (<mark style="background:rgba(255,0,0,0.25)">ele fica dentro</mark>).
 
 > [!quote]- Texto literal: Perguntas e Respostas IRPJ 2019, cap. XIII, pergs. 002 a 004 e 008 a 010 (p. 2–9)
 > O imposto de renda com base no lucro presumido é determinado por períodos de apuração <span class="g-prazo">trimestrais</span>, encerrados em <span class="g-prazo">31 de março, 30 de junho, 30 de setembro e 31 de dezembro</span> de cada ano-calendário.
@@ -5094,15 +5905,31 @@ Percentuais do quadro da perg. 015 (p. 15–16, conferido na imagem da página):
 - **Telefone**: retenção sobre o valor total; quem deduz é a companhia emissora da fatura. *(art. 14, p. 13)*
 
 > [!tip]- Lupa: o que fazer com o valor retido (art. 9º)
-> **A ideia em uma frase:** a retenção é um adiantamento, e a IN trata o IR de um jeito e as três contribuições de outro.
+> **A ideia em uma frase:** a retenção é um adiantamento, e <mark style="background:#fff88f">a IN trata o IR de um jeito e as três contribuições de outro</mark>.
 >
-> **O passo a passo:**
-> 1. Some o retido no mês, separando IR, CSLL, PIS/Pasep e Cofins.
-> 2. IR: abata do IR apurado no mesmo mês; se sobrar, leve para o imposto mensal dos meses seguintes.
-> 3. Cada contribuição: abata só da mesma contribuição no mês; se sobrar, peça restituição (a partir do mês seguinte) ou compense com outro tributo da RFB.
-> 4. Quem calcula o valor a deduzir é o contribuinte, sobre o documento fiscal.
+> **O passo a passo:** some o retido no mês, separando IR, CSLL, PIS/Pasep e Cofins.
 >
-> **O erro clássico:** atribuir a apuração à Receita Federal, dizer que o excesso de IR compensa com contribuições (o inciso II fala só no imposto dos meses seguintes), trocar "no próprio mês" pela redação antiga ("a partir do mês") ou dar a dedução do seguro à corretora.
+> ```text
+> Valor retido no mês
+> ├─ IR
+> │    ├─ abata do IR apurado no mesmo mês
+> │    └─ sobrou → imposto mensal dos
+> │       meses seguintes
+> └─ CSLL, PIS/Pasep, Cofins (cada uma)
+>      ├─ abata só da mesma contribuição
+>      │  no mês
+>      └─ sobrou → restituição (a partir
+>         do mês seguinte) ou compensação
+>         com outro tributo da RFB
+> ```
+>
+> Quem calcula o valor a deduzir é <span class="g-comp">o contribuinte</span>, sobre o documento fiscal.
+>
+> **O erro clássico:**
+> - atribuir a apuração à Receita Federal;
+> - dizer que o excesso de IR compensa com contribuições (o inciso II fala <mark style="background:rgba(255,0,0,0.25)">só no imposto dos meses seguintes</mark>);
+> - trocar "no próprio mês" pela redação antiga ("a partir do mês");
+> - dar a dedução do seguro à corretora.
 
 > [!quote]- Texto literal: IN RFB 1.234/2012, arts. 2º e 3º (p. 1–3)
 > Art. 2º Ficam obrigados a efetuar as retenções na fonte do Imposto sobre a Renda (IR), da Contribuição Social sobre o Lucro Líquido (CSLL), da Contribuição para o Financiamento da Seguridade Social (Cofins) e da Contribuição para o PIS/Pasep sobre os pagamentos que efetuarem às pessoas jurídicas, pelo fornecimento de bens ou prestação de serviços em geral, inclusive obras, os seguintes órgãos e entidades da administração pública federal: I - os órgãos da administração pública federal direta; II - as autarquias; III -as fundações federais; IV - as empresas públicas; V - as sociedades de economia mista; e VI - as demais entidades em que a União, direta ou indiretamente detenha a <mark>maioria do capital social sujeito a voto</mark>, e que recebam recursos do Tesouro Nacional e estejam obrigadas a registrar sua execução orçamentária e financeira no Sistema Integrado de Administração Financeira do Governo Federal (Siafi). § 1º A retenção efetuada na forma deste artigo <span class="g-cond">dispensa</span>, em relação aos pagamentos efetuados, as demais retenções previstas na legislação do IR. § 2º As retenções serão efetuadas sobre qualquer forma de pagamento, inclusive os pagamentos antecipados por conta de fornecimento de bens ou de prestação de serviços, para entrega futura.
@@ -5196,11 +6023,31 @@ CESPE, MP-TO 2006 (gab. Errado): no adiantamento **não** se debita despesa, por
 **Vale-transporte** *(p. 18–20)*: a empresa paga o transporte e desconta <mark>6% do salário</mark> do empregado; a **despesa** é a diferença. FUNDATEC, SEFAZ-RS 2013: salário 1.600 → desconto de **R$ 96,00** (gab. A); vale total de 2,85 × 4 × 22 = 250,80 → despesa de 154,80 (o PDF escreve "258,80 − 96,00", erro de digitação; a conta fecha com 250,80).
 
 > [!tip]- Lupa: despesa, retenção ou crédito?
-> **A ideia:** antes de lançar, pergunte de quem é o ônus. Ônus da empresa é despesa; ônus do empregado retido pela empresa é só passivo a repassar; ônus da Previdência adiantado pela empresa é crédito que abate o INSS a recolher.
+> **A ideia:** antes de lançar, <mark style="background:#fff88f">pergunte de quem é o ônus</mark>.
 >
-> **O passo a passo:** (1) salários e horas extras → despesa; (2) INSS patronal e FGTS sobre (salários + horas extras) → despesa de encargos; (3) INSS do empregado e IRRF → saem do líquido, sem despesa; (4) salário-família e maternidade → débito no INSS a recolher; (5) férias e 13º → 1/12 por mês, com encargos.
+> ```text
+> De quem é o ônus?
+> ├─ da EMPRESA → despesa
+> │    ├─ salários e horas extras
+> │    └─ INSS patronal e FGTS sobre
+> │       (salários + horas extras)
+> ├─ do EMPREGADO, retido pela empresa
+> │  → só passivo a repassar
+> │    └─ INSS do empregado e IRRF
+> │       (saem do líquido, sem despesa)
+> └─ da PREVIDÊNCIA, adiantado pela empresa
+>    → crédito que abate o INSS a recolher
+>      └─ salário-família e maternidade
+>         (débito no INSS a recolher)
+> ```
 >
-> **O erro clássico:** lançar o INSS do empregado como despesa; dizer que a conta INSS a Recolher recebe só a cota patronal; debitar despesa no adiantamento; chamar férias e 13º de provisão no sentido do CPC 25.
+> **Férias e 13º:** <span class="g-num">1/12 por mês</span>, com encargos.
+>
+> **O erro clássico:**
+> - lançar o INSS do empregado como despesa (<mark style="background:rgba(255,0,0,0.25)">é só passivo a repassar</mark>);
+> - dizer que a conta INSS a Recolher recebe só a cota patronal;
+> - debitar despesa no adiantamento;
+> - chamar férias e 13º de provisão no sentido do CPC 25.
 
 > [!info]- Ponte
 > - [[P2 - Direito Previdenciário#Contribuição patronal das empresas (20% / 22,5%), GILRAT/SAT (1%–3%), FAP (0,5000–2,0000) e adicional aposentadoria especial (12%/9%/6%) (Lei 8.212/1991, art. 22; RPS, art. 202-A)|Previdenciário › Contribuição patronal das empresas]]: as alíquotas da cota patronal.
@@ -5257,14 +6104,41 @@ CESPE, MP-TO 2006 (gab. Errado): no adiantamento **não** se debita despesa, por
 > *(No item 120(a), mantida só a redação dada pela Revisão CPC 13; a anterior, que o PDF compilado ainda mostra, foi omitida.)*
 
 > [!tip]- Lupa: contribuição definida × benefício definido
-> **A ideia:** a pergunta é **quem fica com o risco** se o dinheiro do fundo não bastar. No CD fica com o empregado e a empresa só registra o que deve pagar no mês; no BD fica com a empresa, que precisa estimar a obrigação com cálculo atuarial.
+> **A ideia:** a pergunta é <mark style="background:#fff88f">**quem fica com o risco**</mark> se o dinheiro do fundo não bastar.
+>
+> ```text
+> Quem fica com o risco?
+> ├─ o EMPREGADO → CD
+> │    └─ a empresa só registra o que
+> │       deve pagar no mês
+> └─ a EMPRESA → BD
+>      └─ precisa estimar a obrigação
+>         com cálculo atuarial
+> ```
 >
 > **Passo a passo** (exemplo ilustrativo (sem lastro)):
-> 1. CD: contribuição do mês de 2.000. `D Despesa com previdência privada 2.000 / C Contribuições a recolher 2.000`. Fim.
-> 2. BD: obrigação a valor presente 900.000, ativos do plano a valor justo 700.000 → passivo líquido de 200.000 no BP.
-> 3. No ano: custo do serviço e juros líquidos vão à DRE. Se a taxa de desconto cair e a obrigação subir 50.000, essa perda atuarial vai para **ORA** e nunca volta à DRE.
 >
-> **O erro clássico:** pôr ganho ou perda atuarial no resultado; dizer que remensuração em ORA é reciclada depois; descontar a valor presente o benefício de curto prazo; ou atribuir ao empregado o risco do plano BD.
+> ```text
+> CD: contribuição do mês
+> D Despesa com previdência
+>   privada                          2.000
+> C Contribuições a recolher         2.000
+>
+> BD: balanço
+> Obrigação a valor presente       900.000
+> − Ativos do plano a valor justo  700.000
+> = Passivo líquido no BP          200.000
+> ```
+>
+> No BD, durante o ano:
+> - custo do serviço e juros líquidos vão à DRE;
+> - se a taxa de desconto cair e a obrigação subir 50.000, essa perda atuarial vai para <mark style="background:rgba(255,0,0,0.25)">**ORA** e nunca volta à DRE</mark>.
+>
+> **O erro clássico:**
+> - pôr ganho ou perda atuarial no resultado;
+> - dizer que remensuração em ORA é reciclada depois;
+> - descontar a valor presente o benefício de curto prazo;
+> - atribuir ao empregado o risco do plano BD.
 
 > [!info]- Ponte
 > - [[#- Demonstração do Resultado Abrangente (DRA); e]]: remensurações do BD são o exemplo clássico de ORA não reciclável.
@@ -5432,10 +6306,27 @@ Formalização do aumento       D Adiantamento para Aumento de Capital (Passivo)
 > Fonte secundária (Portal de Contabilidade, `[externa]`: https://www.portaldecontabilidade.com.br/guia/adtofutaumcap.htm) atribui a mesma regra ao item 69 da CTG 2000 (Resolução CFC 1.159/2009), com o valor devolvível no **passivo não circulante**. O texto oficial não foi localizado.
 
 > [!tip]- Lupa: a pergunta que resolve a questão
-> **A ideia em uma frase:** o nome "capital" na conta não decide nada; decide saber se o dinheiro pode voltar para o sócio.
-> **Passo a passo:** (1) Pode ser devolvido? → passivo. (2) Não pode, em nenhuma hipótese? → PL. (3) Aumento formalizado → sai o adiantamento e entra Capital Social.
-> **Efeito no PL:** na regra, o PL só cresce na **formalização**; na exceção, cresce já no **recebimento**, e a formalização apenas troca de conta dentro do PL.
-> **O erro clássico:** lançar direto em Capital Social no recebimento, ou tratar todo adiantamento de sócio como PL.
+> **A ideia em uma frase:** o nome "capital" na conta não decide nada; decide saber <mark style="background:#fff88f">se o dinheiro pode voltar para o sócio</mark>.
+>
+> **Passo a passo:**
+>
+> ```text
+> O adiantamento pode ser devolvido?
+> ├─ pode → PASSIVO
+> │    └─ o PL só cresce na formalização
+> └─ não pode, em nenhuma hipótese → PL
+>      └─ o PL cresce já no recebimento
+>
+> Aumento formalizado
+> └─ sai o adiantamento e entra
+>    Capital Social
+> ```
+>
+> **Efeito no PL:** o passivo é a regra; o PL é a exceção. Na exceção, <mark style="background:rgba(255,0,0,0.25)">a formalização apenas troca de conta</mark> dentro do PL.
+>
+> **O erro clássico:**
+> - lançar direto em Capital Social no recebimento;
+> - tratar todo adiantamento de sócio como PL.
 
 > [!info]- Ponte
 > - [[P2 - Contabilidade Avançada e de Custos#8. Passivo financeiro × instrumento patrimonial (CPC 39)]]: é a mesma lógica do item 16(a), com texto literal lá: só é instrumento patrimonial se não houver obrigação de entregar caixa.
@@ -5533,8 +6424,13 @@ Lucro Líquido do Exercício (LLE) ......... 100.000
 
 > [!tip]- Lupa de prova: Reserva Legal
 > **O padrão:** o enunciado diz que a reserva legal segue a Lei 6.404 e dá o saldo anterior (2.100.000) e o capital (12.000.000); a conta só fecha se o teto de 20% for verificado. (2 provas já absorvidas na mesma regra)
+>
 > **A armadilha:** (A), (B) e (E) vêm de ignorar a reserva legal ou o dividendo sobre a base ajustada.
-> **Como resolver:** reserva legal = 5% do lucro, limitada a 20% do capital (saldo anterior + nova); dividendo e estatutária incidem sobre o lucro após a reserva legal; só o dividendo sai do PL.
+>
+> **Como resolver:**
+> 1. Reserva legal = <mark style="background:#fff88f">5% do lucro, limitada a 20% do capital</mark> (saldo anterior + nova).
+> 2. Dividendo e estatutária incidem sobre o lucro <mark style="background:rgba(255,0,0,0.25)">após a reserva legal</mark>.
+> 3. Só o dividendo sai do PL.
 
 > [!warning]- Gabarito × nota
 > **Gabarito:** E (14.800.000), que só fecha com o teto de 20% calculado sobre o capital de 8 mi, anterior ao aumento. **A nota:** "20% do CS Realizado" (l.1059). **Pendência:** com o capital de 9 mi de 31/12/2025 a reserva legal cabe inteira (250.000), o dividendo é 1.187.500 e a resposta seria C (14.812.500). Conferir o recurso ou o gabarito definitivo.
@@ -5617,11 +6513,31 @@ Só pode ser usada para o **pagamento do dividendo obrigatório** (art. 197, § 
 **Pelo art. 197** (p. 4): quando o dividendo obrigatório ultrapassa a **parcela realizada** do lucro líquido, a assembleia pode destinar o **excesso** à reserva de lucros a realizar. É realizada a parcela que <span class="g-cond">exceder a soma</span> de (I) o resultado líquido positivo da equivalência patrimonial e (II) o lucro, rendimento ou ganho líquidos em operações ou contabilização de ativo e passivo pelo valor de mercado <span class="g-prazo">cuja realização financeira ocorra após o término do exercício social seguinte</span>.
 
 > [!tip]- Lupa: a parcela realizada e o excesso
-> **A ideia:** não pagar dividendo com lucro que ainda não virou dinheiro; o que passar da parte realizada fica guardado.
+> **A ideia:** <mark style="background:#fff88f">não pagar dividendo com lucro que ainda não virou dinheiro</mark>; o que passar da parte realizada fica guardado.
 >
-> **Passo a passo** (exemplo ilustrativo (sem lastro)): lucro líquido 1.000; equivalência positiva 300; ganho a valor de mercado a realizar só depois do exercício seguinte 100. Parcela realizada = 1.000 − (300 + 100) = **600**. Dividendo obrigatório de 500: cabe na parcela realizada, **não** constitui reserva. Dividendo obrigatório de 700: excesso de 700 − 600 = **100** vai para a reserva de lucros a realizar.
+> **Passo a passo** (exemplo ilustrativo (sem lastro)):
 >
-> **O erro clássico:** (a) somar à equivalência todo "ganho de longo prazo" e esquecer o critério do art. 197, § 1º, II (valor de mercado, realização após o fim do exercício seguinte); (b) usar a reserva para absorver prejuízo, quando o § 2º limita ao dividendo obrigatório; (c) esquecer que, realizado o lucro, ele entra no primeiro dividendo (art. 202, III).
+> ```text
+> Lucro líquido                  1.000
+> − Equivalência positiva          300
+> − Ganho a valor de mercado, a
+>   realizar só depois do
+>   exercício seguinte             100
+> ────────────────────────────────────
+> Parcela realizada                600
+>
+> Dividendo obrigatório de 500
+> └─ cabe na parcela realizada
+>      └─ NÃO constitui reserva
+> Dividendo obrigatório de 700
+> └─ excesso de 700 − 600 = 100
+>      └─ reserva de lucros a realizar
+> ```
+>
+> **O erro clássico:**
+> - (a) somar à equivalência todo "ganho de longo prazo" e esquecer o critério do art. 197, § 1º, II (<mark style="background:rgba(255,0,0,0.25)">valor de mercado, realização após o fim do exercício seguinte</mark>);
+> - (b) usar a reserva para absorver prejuízo, quando o § 2º limita ao dividendo obrigatório;
+> - (c) esquecer que, realizado o lucro, ele entra no <span class="g-prazo">primeiro dividendo</span> (art. 202, III).
 
 > [!warning]- Correção pelo PDF: lucro realizado e uso da reserva (art. 197)
 > A nota somava à equivalência "Receitas a Longo Prazo" e dizia que a reserva serve a dividendo **ou** a absorção de prejuízo. O art. 197, § 1º, II, fala em ganhos a **valor de mercado** com realização após o fim do exercício seguinte, e o § 2º limita o uso ao **pagamento do dividendo obrigatório**. Troquei as duas passagens. O art. 189, parágrafo único, manda absorver prejuízo pelas "reservas de lucros" em geral, mas o § 2º do 197 é a regra específica desta reserva.
@@ -5756,21 +6672,30 @@ Os gastos diretamente atribuíveis à emissão de novas ações (comissões banc
 > ⚠️ Auditoria de 27/11: número do item e redação exata pendentes do CPC 08 oficial. O antigo "item 6 (a)/(b)" (custos debitados na reserva de capital quando há ágio) saiu: não aparece em nenhuma fonte do cofre e contradiz a regra acima. Ver Auditoria Contabilidade Avançada 11-11 (proposta).
 
 > [!tip]- Lupa: Custos de Transação na Emissão de Ações (CPC 08)
-> **A ideia:** captar capital dos sócios não gera despesa no resultado da empresa. O dinheiro gasto para emitir as ações apenas diminui o valor líquido que ingressa no PL.
+> **A ideia:** <mark style="background:#fff88f">captar capital dos sócios não gera despesa no resultado</mark> da empresa. O dinheiro gasto para emitir as ações apenas diminui o valor líquido que ingressa no PL.
 >
-> **Passo a passo com números:**
-> - Emissão de 100.000 ações ao valor nominal de R$ 1,00 por ação, vendidas a R$ 1,50. Total captado = R$ 150.000. Custos com bancos e assessoria = R$ 20.000.
-> - **Lançamento** (exemplo ilustrativo, sem lastro):
->   - `D – Caixa / Bancos ........................ R$ 130.000` (líquido captado)
->   - `D – (−) Gastos com Emissão de Ações ....... R$  20.000` (redutora do PL, destacada)
->   - `C – Capital Social Subscrito .............. R$ 100.000` (100.000 × R$ 1,00)
->   - `C – Reserva de Capital (Ágio) ............. R$  50.000` (ágio pelo valor bruto)
-> - O PL aumenta R$ 130.000 (100.000 + 50.000 − 20.000). Se os custos fossem de R$ 60.000, o raciocínio seria o mesmo: ágio de R$ 50.000 na reserva e R$ 60.000 na redutora.
-> - ⚠️ Auditoria de 27/11: a versão de 11/11 descontava os custos do ágio (reserva de R$ 30.000); a regra do cofre é a conta redutora destacada.
+> **Passo a passo com números:** emissão de 100.000 ações ao valor nominal de R$ 1,00 por ação, vendidas a R$ 1,50. Total captado = R$ 150.000. Custos com bancos e assessoria = R$ 20.000.
+>
+> **Lançamento** (exemplo ilustrativo, sem lastro):
+>
+> ```text
+> D Caixa / Bancos
+>   (líquido captado)            R$ 130.000
+> D (−) Gastos com Emissão de Ações
+>   (redutora do PL, destacada)  R$  20.000
+> C Capital Social Subscrito
+>   (100.000 × R$ 1,00)          R$ 100.000
+> C Reserva de Capital (Ágio)
+>   (ágio pelo valor bruto)      R$  50.000
+> ```
+>
+> - O PL aumenta R$ 130.000 (100.000 + 50.000 − 20.000).
+> - Se os custos fossem de R$ 60.000, o raciocínio seria o mesmo: ágio de R$ 50.000 na reserva e R$ 60.000 na redutora.
+> - ⚠️ Auditoria de 27/11: a versão de 11/11 descontava os custos do ágio (reserva de R$ 30.000); a regra do cofre é a <mark style="background:rgba(255,0,0,0.25)">conta redutora destacada</mark>.
 >
 > **Onde erra / como a banca cobra:**
-> 1. A banca afirma que "os gastos com publicidade, auditoria e corretagem para oferta pública de ações devem ser lançados como despesas financeiras ou administrativas na DRE" — **ERRADO**, não vão para a DRE!
-> 2. Afirma que são lançados no ativo diferido ou intangível — **ERRADO**, reduzem o PL.
+> 1. "Os gastos com publicidade, auditoria e corretagem para oferta pública de ações devem ser lançados como despesas financeiras ou administrativas na DRE". **ERRADO**, não vão para a DRE!
+> 2. Seriam lançados no ativo diferido ou intangível. **ERRADO**, <mark style="background:rgba(255,0,0,0.25)">reduzem o PL</mark>.
 
 #### LVAT — Lucro na Venda de Ações em Tesouraria
 
@@ -5815,26 +6740,35 @@ Conta **híbrida** do Patrimônio Líquido (pode ter saldo **devedor** ou **cred
   - **Instrumentos patrimoniais eleitos irrevogavelmente para o VJORA (CPC 48):** dividendos vão para a DRE, mas a variação de valor justo acumulada no AAP <mark style="background:rgba(255,0,0,0.25)">**nunca** é transferida para a DRE</mark>; na baixa, transfere-se diretamente para Lucros/Prejuízos Acumulados.
 
 > [!tip]- Lupa: Ajuste de Avaliação Patrimonial e a Realização para a DRE
-> **A ideia:** se um ativo subiu de valor justo mas a empresa ainda não vendeu, registrar lucro na DRE inflaria o resultado e forçaria distribuição de dividendos sobre ganho meramente potencial. Por isso, a contrapartida vai para o PL (AAP). Quando o ativo é vendido ou depreciado, o ganho se concretiza e é "reciclado" para a DRE.
+> **A ideia:** se um ativo subiu de valor justo mas a empresa ainda não vendeu, registrar lucro na DRE inflaria o resultado e forçaria distribuição de dividendos sobre ganho meramente potencial. Por isso, <mark style="background:#fff88f">a contrapartida vai para o PL (AAP)</mark>. Quando o ativo é vendido ou depreciado, o ganho se concretiza e é "reciclado" para a DRE.
 >
-> **Passo a passo com números:**
-> 1. Empresa adquire título de dívida mensurado a VJORA por R$ 100.000:
->    - `D – Títulos e Valores Mobiliários (Ativo) ..... R$ 100.000`
->    - `C – Caixa ................................... R$ 100.000`
-> 2. No encerramento, o valor justo sobe para R$ 115.000:
->    - `D – Títulos e Valores Mobiliários ............ R$  15.000`
->    - `C – Ajuste de Avaliação Patrimonial (PL) ..... R$  15.000` (não vai para DRE!)
-> 3. No ano seguinte, vende o título por R$ 120.000:
->    - `D – Caixa ................................... R$ 120.000`
->    - `C – Títulos e Valores Mobiliários ............ R$ 115.000`
->    - `C – Ganho na Venda de TVM (Receita na DRE) .. R$   5.000` (ganho do ano)
->    - `D – Ajuste de Avaliação Patrimonial (PL) ..... R$  15.000` (reciclagem)
->    - `C – Receita Financeira / Reciclagem (DRE) ... R$  15.000`
->    - *Resultado total da operação na DRE no ano da alienação: R$ 20.000 (R$ 5.000 + R$ 15.000).*
+> **Passo a passo com números:** título de dívida mensurado a VJORA.
+>
+> ```text
+> 1. COMPRA
+> D Títulos e Valores Mob.       R$ 100.000
+> C Caixa                        R$ 100.000
+>
+> 2. ENCERRAMENTO: valor justo R$ 115.000
+> D Títulos e Valores Mob.       R$  15.000
+> C AAP (PL), não vai p/ DRE     R$  15.000
+>
+> 3. ANO SEGUINTE: venda por R$ 120.000
+> D Caixa                        R$ 120.000
+> C Títulos e Valores Mob.       R$ 115.000
+> C Ganho na Venda de TVM (DRE)  R$   5.000
+>
+>    RECICLAGEM
+> D AAP (PL)                     R$  15.000
+> C Receita Financeira /
+>   Reciclagem (DRE)             R$  15.000
+> ```
+>
+> *Resultado total da operação na DRE no ano da alienação:* <span class="g-num">R$ 20.000</span> (R$ 5.000 + R$ 15.000).
 >
 > **Onde erra / como a banca cobra:**
-> - Afirmar que AAP tem natureza exclusivamente credora. **Errado**, desvalorizações geram saldo devedor (retificador).
-> - Afirmar que a contrapartida da variação de valor justo de propriedade para investimento vai para o AAP. **Errado**: Propriedade para Investimento avaliada a VJ tem variação reconhecida diretamente no **resultado** (CPC 28), nunca em AAP!
+> - AAP teria natureza exclusivamente credora. **Errado**, desvalorizações geram saldo devedor (retificador).
+> - A variação de valor justo de propriedade para investimento iria para o AAP. **Errado**: Propriedade para Investimento avaliada a VJ tem variação reconhecida <mark style="background:rgba(255,0,0,0.25)">diretamente no **resultado**</mark> (CPC 28), nunca em AAP!
 > - Confundir itens que se reciclam para a DRE (títulos da dívida VJORA, hedge de fluxo de caixa, câmbio do exterior) com itens não recicláveis (instrumentos de capital no VJORA e ganhos atuariais CPC 33).
 
 > [!quote]- Texto literal: Lei 6.404/1976, art. 182, § 3º
@@ -5882,28 +6816,41 @@ Conta **retificadora** do Patrimônio Líquido (apresenta saldo **devedor**), qu
   - A contrapartida credita `(−) Ações em Tesouraria` (pelo custo). Se o custo de aquisição for superior ao valor nominal cancelado, a diferença é <mark style="background:#fff88f">debitada em Reservas de Capital ou de Lucros</mark>; se for inferior, a diferença é creditada em Reserva de Capital.
 
 > [!tip]- Lupa: Alienação de Ações em Tesouraria com Lucro e com Prejuízo
-> **A ideia:** as operações com ações próprias são transações de capital com os próprios proprietários da entidade. Pelo princípio da entidade e pelo CPC 39/CPC 26, uma empresa não pode gerar lucro ou prejuízo transacionando consigo mesma. Logo, **nenhum centavo transita pelo resultado**.
+> **A ideia:** as operações com ações próprias são transações de capital com os próprios proprietários da entidade. Pelo princípio da entidade e pelo CPC 39/CPC 26, uma empresa não pode gerar lucro ou prejuízo transacionando consigo mesma. Logo, <mark style="background:#fff88f">**nenhum centavo transita pelo resultado**</mark>.
 >
-> **Passo a passo com números:**
-> - Uma empresa comprou 1.000 ações próprias por R$ 10 cada (Custo = R$ 10.000). Saldo em tesouraria: (−) R$ 10.000.
-> - **Cenário A: Vende 500 ações por R$ 14 cada (Total = R$ 7.000).**
->   - Custo das ações vendidas = 500 × R$ 10 = R$ 5.000.
->   - Ganho = R$ 7.000 − R$ 5.000 = R$ 2.000.
->   - Lançamento:
->     - `D – Caixa ................................. R$ 7.000`
->     - `C – (−) Ações em Tesouraria (PL) ......... R$ 5.000`
->     - `C – Reserva de Capital LVAT (PL) .......... R$ 2.000`
-> - **Cenário B: Em seguida, vende as 500 ações restantes por R$ 5 cada (Total = R$ 2.500).**
->   - Custo das ações vendidas = 500 × R$ 10 = R$ 5.000.
->   - Prejuízo = R$ 2.500 − R$ 5.000 = R$ 2.500.
->   - Como já havia R$ 2.000 na Reserva LVAT (do Cenário A), essa reserva absorve R$ 2.000 e o restante (R$ 500) vai para Reservas de Lucros:
->     - `D – Caixa ................................. R$ 2.500`
->     - `D – Reserva de Capital LVAT (PL) .......... R$ 2.000` (esgota o saldo)
->     - `D – Reserva Estatutária / Lucros (PL) ..... R$   500` (excesso da perda)
->     - `C – (−) Ações em Tesouraria (PL) ......... R$ 5.000`
+> **Passo a passo com números:** a empresa comprou 1.000 ações próprias por R$ 10 cada (custo = R$ 10.000). Saldo em tesouraria: (−) R$ 10.000.
+>
+> **Cenário A: vende 500 ações por R$ 14 cada.**
+>
+> ```text
+> venda  500 × R$ 14              R$ 7.000
+> − custo 500 × R$ 10             R$ 5.000
+> ────────────────────────────────────────
+> ganho                           R$ 2.000
+>
+> D Caixa                         R$ 7.000
+> C (−) Ações em Tesouraria (PL)  R$ 5.000
+> C Reserva de Capital LVAT (PL)  R$ 2.000
+> ```
+>
+> **Cenário B: em seguida, vende as 500 restantes por R$ 5 cada.**
+>
+> ```text
+> venda  500 × R$ 5                  R$ 2.500
+> − custo 500 × R$ 10                R$ 5.000
+> ───────────────────────────────────────────
+> prejuízo                           R$ 2.500
+>
+> D Caixa                            R$ 2.500
+> D Reserva de Capital LVAT (PL)     R$ 2.000
+> D Reserva Estatutária / Lucros (PL)  R$ 500
+> C (−) Ações em Tesouraria (PL)     R$ 5.000
+> ```
+>
+> A Reserva LVAT já tinha R$ 2.000 do Cenário A: ela absorve a perda <span class="g-cond">até esgotar o saldo</span>, e o excesso (R$ 500) vai para Reservas de Lucros.
 >
 > **Onde erra / como a banca cobra:**
-> 1. A banca inclui o lucro da venda de ações em tesouraria como "Outras Receitas Operacionais" na DRE para testar o candidato. **ERRADO: nunca vai para a DRE!**
+> 1. A banca inclui o lucro da venda de ações em tesouraria como "Outras Receitas Operacionais" na DRE para testar o candidato. **ERRADO:** <mark style="background:rgba(255,0,0,0.25)">**nunca vai para a DRE!**</mark>
 > 2. Afirma que ações em tesouraria geram direito a dividendos que a própria empresa recebe. **ERRADO: direitos políticos e patrimoniais ficam suspensos.**
 
 **O que o CPC 39 diz sobre ações em tesouraria e custos de transação**
@@ -5912,11 +6859,21 @@ Conta **retificadora** do Patrimônio Líquido (apresenta saldo **devedor**), qu
 - **Custos de transação** de uma operação com o próprio capital (registro, taxas, advogados, consultores, impressão) são <mark style="background:#fff88f">dedução do PL, líquidos do benefício fiscal</mark>, se incrementais e diretamente atribuíveis; se a operação for abandonada, viram despesa (itens 35 e 37, p. 21–22).
 
 > [!tip]- Lupa: compra de ações em tesouraria com custos de transação
-> **A ideia:** comprar as próprias ações é transação com os sócios, não com terceiros. Por isso nada passa pela DRE, nem o custo pago para fazer a operação.
+> **A ideia:** comprar as próprias ações é transação com os sócios, não com terceiros. Por isso <mark style="background:#fff88f">nada passa pela DRE</mark>, nem o custo pago para fazer a operação.
 >
-> **Passo a passo** (dados da FGV 2022, SEFAZ-AM, Q8): ações recompradas por R$ 100.000, com R$ 15.000 de custos de transação.
-> 1. Os custos são incrementais e diretamente atribuíveis à operação → vão para o PL junto com a ação (item 37).
-> 2. `D (−) Ações em tesouraria 115.000 / C Caixa 115.000` (gabarito B).
+> **Passo a passo** (dados da FGV 2022, SEFAZ-AM, Q8):
+>
+> ```text
+> ações recompradas       R$ 100.000
+> + custos de transação    R$ 15.000
+> ──────────────────────────────────
+> ações em tesouraria     R$ 115.000
+>
+> D (−) Ações em tesouraria  115.000
+> C Caixa                    115.000
+> ```
+>
+> Gabarito B. Os custos são incrementais e diretamente atribuíveis à operação, por isso <mark style="background:rgba(255,0,0,0.25)">vão para o PL junto com a ação</mark> (item 37).
 >
 > **O erro clássico:** mandar os R$ 15.000 para despesa (alternativas D e E) ou debitar o capital social na compra (alternativa A).
 
@@ -5978,11 +6935,26 @@ Nível P2: em que ordem o resultado é reduzido até o lucro líquido e quem abs
 | 4º | Reservas de capital, só o que passar | art. 200, I |
 
 > [!tip]- Lupa: ordem de absorção do prejuízo
-> **A ideia:** o prejuízo gasta primeiro o lucro que ainda não tem destino e deixa por último a reserva que protege o capital.
+> **A ideia:** o prejuízo gasta primeiro o lucro que ainda não tem destino e <mark style="background:#fff88f">deixa por último a reserva que protege o capital</mark>.
 >
-> **Passo a passo** (exemplo ilustrativo (sem lastro)): prejuízo de 100; lucros acumulados 20, reservas de lucros 30, reserva legal 40, reserva de capital 50. 1º) 20 saem dos lucros acumulados, restam 80; 2º) 30 das reservas de lucros, restam 50; 3º) 40 da reserva legal, restam 10; 4º) os 10 finais saem da reserva de capital (art. 200, I).
+> **Passo a passo** (exemplo ilustrativo (sem lastro)), prejuízo de 100:
 >
-> **O erro clássico:** (a) pular a ordem, usando a reserva legal antes das outras reservas de lucros ou a reserva de capital antes de esgotar lucros acumulados e reservas de lucros; (b) abater o prejuízo acumulado **duas vezes**, uma ao chegar ao lucro líquido do art. 191 e outra na base da reserva legal. A nota usa "LLE" como o resultado da DRE e abate o prejuízo acumulado uma vez; releia o enunciado para ver se o "lucro líquido" dado já é o do art. 191.
+> ```text
+> de onde sai        tinha   usa   falta
+> ──────────────────────────────────────
+> 1º lucros acumul.     20    20      80
+> 2º res. de lucros     30    30      50
+> 3º reserva legal      40    40      10
+> 4º res. de capital    50    10       —
+> ```
+>
+> O 4º passo, a reserva de capital, tem base no art. 200, I.
+>
+> **O erro clássico:**
+> - (a) Pular a ordem: usar a reserva legal antes das outras reservas de lucros, ou a reserva de capital <span class="g-cond">antes de esgotar</span> lucros acumulados e reservas de lucros.
+> - (b) Abater o prejuízo acumulado **duas vezes**: uma ao chegar ao lucro líquido do art. 191 e outra na base da reserva legal.
+>
+> A nota usa "LLE" como o resultado da DRE e <mark style="background:rgba(255,0,0,0.25)">abate o prejuízo acumulado uma vez</mark>. Releia o enunciado para ver se o "lucro líquido" dado já é o do art. 191.
 
 > [!quote]- Texto literal: Lei 6.404/1976, arts. 189 a 192 (p. 4)
 > Art. 189. Do resultado do exercício <mark style="background:#fff88f">serão deduzidos, antes de qualquer participação, os prejuízos acumulados e a provisão para o Imposto sobre a Renda</mark>.
@@ -6072,16 +7044,19 @@ A banca cobra a linha limítrofe entre Investimento, Imobilizado e Estoque:
 
 > [!tip]- Lupa Didática: Imóvel Alugado — Propriedade para Investimento (CPC 28) vs Imobilizado (CPC 27)
 > **1. A ideia central:**
-> A FGV e a FCC adoram cobrar enunciados em que a empresa "aluga apartamentos para seus empregados" ou "constrói vila residencial para operários da hidrelétrica". O candidato lê "alugado" e marca PPI (CPC 28). **Erro grave**: se os ocupantes são funcionários ou o imóvel viabiliza a operação da fábrica/mina, o imóvel é **Ativo Imobilizado (CPC 27)**.
+> A FGV e a FCC adoram enunciados em que a empresa "aluga apartamentos para seus empregados" ou "constrói vila residencial para operários da hidrelétrica". O candidato lê "alugado" e marca PPI (CPC 28). **Erro grave**: se os ocupantes são funcionários ou o imóvel viabiliza a operação da fábrica/mina, <mark style="background:#fff88f">o imóvel é **Ativo Imobilizado (CPC 27)**</mark>.
 >
-> **2. Passo a passo comparativo:**
-> - **Cenário A (Ativo Imobilizado):** Construtora adquire prédio ao lado da sua usina e aluga os 20 apartamentos exclusivamente para os engenheiros operacionais da planta.
->   - *Classificação:* **ANC — Imobilizado**. O imóvel não gera renda autônoma; sua função é garantir mão de obra no local da produção.
-> - **Cenário B (Propriedade para Investimento):** A mesma construtora adquire um prédio comercial em outra cidade e aluga as salas comerciais para consultórios médicos e agências de turismo.
->   - *Classificação:* **ANC — Investimentos (PPI)**. O imóvel é mantido exclusivamente para geração autônoma de renda locatícia e valorização imobiliária.
+> **2. Passo a passo comparativo** (a mesma construtora nos dois cenários):
+>
+> | | Cenário A | Cenário B |
+> | --- | --- | --- |
+> | Imóvel | prédio ao lado da sua usina | prédio comercial em outra cidade |
+> | Aluga para | engenheiros operacionais da planta, exclusivamente (20 apartamentos) | consultórios médicos e agências de turismo (salas comerciais) |
+> | Função | garantir mão de obra no local da produção; não gera renda autônoma | exclusivamente geração autônoma de renda locatícia e valorização imobiliária |
+> | Classificação | **ANC — Imobilizado** | **ANC — Investimentos (PPI)** |
 >
 > **3. Onde o candidato erra e como a banca cobra:**
-> A banca afirma que "mesmo os funcionários pagando aluguel a valor de mercado, o imóvel vira PPI". Falso! O CPC 28 (item 9c) é categórico: propriedade ocupada por empregados (paguem ou não aluguéis a taxas de mercado) é propriedade ocupada pelo proprietário $\rightarrow$ **Imobilizado**.
+> A banca afirma que "mesmo os funcionários pagando aluguel a valor de mercado, o imóvel vira PPI". Falso! O CPC 28 (item 9c) é categórico: propriedade ocupada por empregados (<span class="g-cond">paguem ou não aluguéis a taxas de mercado</span>) é <mark style="background:rgba(255,0,0,0.25)">propriedade ocupada pelo proprietário</mark> → **Imobilizado**.
 
 #### 3. Mensuração Inicial e Aquisição a Prazo (CPC 28, itens 20 a 24)
 
@@ -6119,22 +7094,33 @@ Após o reconhecimento inicial, a entidade deve adotar, como sua **política con
 
 > [!tip]- Lupa Didática: Valor Justo na PPI (DRE) vs Reavaliação no Imobilizado (AAP no PL)
 > **1. A ideia central:**
-> Esta é uma das distinções teóricas mais cobradas pela FCC e FGV:
-> - No **Ativo Imobilizado (CPC 27)**, a valorização por reavaliação (onde permitida) vai para o Patrimônio Líquido em **Ajuste de Avaliação Patrimonial (AAP)** e transita pela DRA (Outros Resultados Abrangentes), sem impactar o lucro líquido da DRE.
-> - Na **Propriedade para Investimento (CPC 28)**, o ganho por valor justo **VAI DIRETO PARA A DRE COMO RECEITA OPERACIONAL**, afetando diretamente o lucro líquido do exercício e a base de dividendos!
+> Uma das distinções teóricas mais cobradas pela FCC e FGV:
+> - **Ativo Imobilizado (CPC 27):** a valorização por reavaliação (onde permitida) vai para o Patrimônio Líquido em **Ajuste de Avaliação Patrimonial (AAP)** e transita pela DRA (Outros Resultados Abrangentes), sem impactar o lucro líquido da DRE.
+> - **Propriedade para Investimento (CPC 28):** o ganho por valor justo <mark style="background:#fff88f">**VAI DIRETO PARA A DRE COMO RECEITA OPERACIONAL**</mark>, afetando diretamente o lucro líquido do exercício e a base de dividendos!
 >
 > **2. Passo a passo numérico:**
-> A empresa adota o método do valor justo para suas propriedades para investimento.
-> Compra um terreno por R$ 500.000 em X1. Em 31/12/X1, laudo técnico comprova valor justo de R$ 620.000.
-> - Lançamento em 31/12/X1:
->   `D – Propriedade para Investimento (Ativo Não Circulante) = R$ 120.000`
->   `C – Ganho por Variação a Valor Justo de PPI (Receita Operacional na DRE) = R$ 120.000`
-> - Em 31/12/X2, o mercado imobiliário recua e o valor justo cai para R$ 580.000:
->   `D – Perda por Desvalorização a Valor Justo de PPI (Despesa Operacional na DRE) = R$ 40.000`
->   `C – Propriedade para Investimento (Ativo Não Circulante) = R$ 40.000`
+> A empresa adota o método do valor justo para suas propriedades para investimento e compra um terreno em X1.
+>
+> ```text
+> compra em X1                  R$ 500.000
+> valor justo em 31/12/X1       R$ 620.000
+> valor justo em 31/12/X2       R$ 580.000
+>
+> 31/12/X1: laudo aponta alta
+> D Propriedade para Investimento  120.000
+> C Ganho por Variação a Valor
+>   Justo de PPI (DRE)             120.000
+>
+> 31/12/X2: mercado recua
+> D Perda por Desvalorização a
+>   Valor Justo de PPI (DRE)        40.000
+> C Propriedade para Investimento   40.000
+> ```
+>
+> A PPI fica no Ativo Não Circulante. O ganho é Receita Operacional; a perda, Despesa Operacional.
 >
 > **3. Onde o candidato erra e como a banca cobra:**
-> O examinador afirma que a valorização do terreno mantido para renda foi creditada em "Ajuste de Avaliação Patrimonial no PL". O candidato que lembra da regra do imobilizado cai na armadilha. Em PPI avaliada a valor justo, o lançamento no PL é **ERRADO**: tem que passar pela **DRE**!
+> O examinador afirma que a valorização do terreno mantido para renda foi creditada em "Ajuste de Avaliação Patrimonial no PL". O candidato que lembra da regra do imobilizado cai na armadilha. Em PPI avaliada a valor justo, o lançamento no PL é **ERRADO**: <mark style="background:rgba(255,0,0,0.25)">tem que passar pela **DRE**</mark>!
 
 #### 5. Transferências e Mudança de Uso (CPC 28, itens 57 a 65)
 
@@ -6159,19 +7145,29 @@ A transferência de ou para a categoria de Propriedade para Investimento só dev
 
 > [!tip]- Lupa Didática: A Mecânica das Transferências para Propriedades para Investimento
 > **1. A ideia central:**
-> A banca testa a assimetria:
-> - Terreno que estava no **Imobilizado** e vai para PPI a valor justo: a valorização vai para o **PL (AAP)**, porque enquanto estava no imobilizado o ativo pertencia ao regime do CPC 27 (que veda ganho na DRE).
-> - Terreno que estava no **Estoque** e vai para PPI a valor justo: a valorização vai para a **DRE (Receita)**, porque a empresa abriu mão da venda operacional para virar rentista, realizando o ganho na transição.
+> A banca testa a assimetria na valorização de um terreno que vai para PPI a valor justo:
+> - Estava no **Imobilizado**: a valorização vai para o <mark style="background:#fff88f">**PL (AAP)**</mark>, porque enquanto estava no imobilizado o ativo pertencia ao regime do CPC 27 (que veda ganho na DRE).
+> - Estava no **Estoque**: a valorização vai para a <mark style="background:rgba(255,0,0,0.25)">**DRE (Receita)**</mark>, porque a empresa abriu mão da venda operacional para virar rentista, realizando o ganho na transição.
 >
 > **2. Passo a passo prático com a questão clássica da FGV:**
 > Uma empresa possui 3 terrenos que são transferidos para PPI a valor justo:
-> - **Terreno 1 (era Estoque):** Custo R$ 200.000 $\rightarrow$ Valor Justo R$ 250.000.
->   - Ganho de R$ 50.000 vai para: **Resultado do Período (DRE)**.
-> - **Terreno 2 (era Imobilizado):** Custo R$ 100.000 $\rightarrow$ Valor Justo R$ 200.000.
->   - Ganho de R$ 100.000 vai para: **Ajuste de Avaliação Patrimonial no PL**.
-> - **Terreno 3 (era Imobilizado):** Custo R$ 400.000 $\rightarrow$ Valor Justo R$ 300.000.
->   - Perda de R$ 100.000 vai para: **Resultado do Período (DRE)**.
-> - **Resumo do gabarito:** Terreno 1 na DRE; Terreno 2 no PL (AAP); Terreno 3 na DRE.
+>
+> ```text
+> De onde veio o terreno?
+> ├─ ESTOQUE
+> │   └─ Terreno 1
+> │      custo 200.000 → VJ 250.000
+> │      ganho  50.000 → DRE
+> └─ IMOBILIZADO
+>     ├─ Terreno 2
+>     │  custo 100.000 → VJ 200.000
+>     │  ganho 100.000 → PL (AAP)
+>     └─ Terreno 3
+>        custo 400.000 → VJ 300.000
+>        perda 100.000 → DRE
+> ```
+>
+> **Resumo do gabarito:** Terreno 1 na DRE (Resultado do Período); Terreno 2 no PL (Ajuste de Avaliação Patrimonial); Terreno 3 na DRE.
 
 > [!example]- Prova anterior: FGV 2023 · RFB Analista (Gerais) · Q36 (gab. A · oficial)
 > **Trecho usado:** "Qualquer diferença (positiva ou negativa) entre o valor justo na data da transferência e o custo anterior do estoque é reconhecida INTEGRALMENTE NA DRE!"
@@ -6179,9 +7175,15 @@ A transferência de ou para a categoria de Propriedade para Investimento só dev
 > **Lastro:** PDF p. 9 · [[FGV 2023 - RFB - Analista-Tributário (Gerais)#Q36]]
 
 > [!tip]- Lupa de prova: Transferência Estoque → PPI × Imobilizado → PPI (CPC 28)
-> **O padrão:** ATRFB 2023 Q36, transferência de estoque para PPI a valor justo; esta regra só apareceu aqui até agora (padrão de 1 prova, não confirmado). A Q42 da mesma prova cobrou o rol do item 8; as outras provas do heading, o método uniforme (ISS Manaus 2026 Q78) e o terreno para valorização (SEFAZ-AM 2022, Prova II, Q3).
-> **A armadilha:** Aplicar ao Estoque a regra assimétrica do Imobilizado → PPI (mandar o ganho para PL/AAP — erro recorrente no caderno).
-> **Como resolver:** Estoque → PPI vai 100% à DRE (ganho e perda); só Imobilizado → PPI usa AAP no aumento.
+> **O padrão:** ATRFB 2023 Q36, transferência de estoque para PPI a valor justo; esta regra só apareceu aqui até agora (padrão de 1 prova, não confirmado). O resto cobrou outra coisa:
+> - a Q42 da mesma prova cobrou o rol do item 8;
+> - as outras provas do heading, o método uniforme (ISS Manaus 2026 Q78) e o terreno para valorização (SEFAZ-AM 2022, Prova II, Q3).
+>
+> **A armadilha:** aplicar ao Estoque a regra assimétrica do Imobilizado → PPI (mandar o ganho para PL/AAP — erro recorrente no caderno).
+>
+> **Como resolver:**
+> - Estoque → PPI: <mark style="background:#fff88f">vai 100% à DRE</mark> (ganho e perda).
+> - Imobilizado → PPI: <span class="g-cond">só ele usa AAP no aumento</span>.
 
 #### 6. Confronto Direto Integrado: Propriedade para Investimento × Imobilizado × Estoques
 
@@ -6280,16 +7282,35 @@ Ativo p/ distribuição  = menor (Valor Contábil ; Valor Justo − Despesas de 
 - **Perda e reversão limitada** (p. 13-14): a redução ao valor justo menos despesas de venda é perda por redução ao valor recuperável, reconhecida no resultado (CPC 01). Se o valor justo líquido aumentar depois, o **ganho** é reconhecido, mas <mark style="background:#fff88f">limitado à perda acumulada</mark> anteriormente reconhecida, pelo CPC 31 ou antes pelo CPC 01. Exemplo do PDF: ativo reduzido de R$ 100.000 para R$ 90.000 (perda de R$ 10.000); o valor justo líquido sobe para R$ 96.000 → ganho de R$ 6.000; se subisse para R$ 105.000, o ganho não passaria da perda acumulada.
 
 > [!tip]- Lupa: mensuração do ANCMV e a reversão limitada
-> **A ideia em uma frase:** o ANCMV só pode ser **rebaixado** de imediato (compara-se valor contábil com valor justo líquido e fica o menor), e só pode **voltar a subir** até o ponto em que já caiu.
+> **A ideia em uma frase:** o ANCMV só pode ser **rebaixado** de imediato (compara-se valor contábil com valor justo líquido e <mark style="background:#fff88f">fica o menor</mark>), e só pode **voltar a subir** até o ponto em que já caiu.
 >
 > **O passo a passo:**
 > 1. Atualize o ativo pelo pronunciamento normal (depreciação, impairment) **antes** da classificação.
 > 2. Calcule o valor justo líquido: valor justo − despesas de venda.
 > 3. Compare com o valor contábil e fique com o **menor**. Se o líquido for menor, reconheça a perda (CPC 01); se for maior, **não** reconheça ganho: o valor contábil permanece.
-> 4. Depois da classificação, o ativo não é mais depreciado. Se o valor justo líquido sobe, reconhece-se ganho só até a perda acumulada.
-> Exemplo do PDF: 100.000 → 90.000 (perda de 10.000) → valor justo líquido de 96.000: ganho de 6.000, e o ativo vai a 96.000; com 105.000, o ganho não passaria da perda acumulada de 10.000.
+> 4. Depois da classificação, o ativo não é mais depreciado. Se o valor justo líquido sobe, reconhece-se ganho <span class="g-cond">só até a perda acumulada</span>.
 >
-> **O erro clássico:** elevar o ativo ao valor justo líquido quando ele é maior que o contábil; reconhecer ganho acima da perda acumulada; esquecer de mensurar antes pelo pronunciamento normal; usar valor justo sem deduzir as despesas de venda.
+> **Exemplo do PDF:**
+>
+> ```text
+> valor contábil          100.000
+>         │ perda de 10.000
+>         ▼
+> ANCMV                    90.000
+>         │
+>         ├─ VJ líquido sobe a 96.000
+>         │    ganho de 6.000
+>         │    ativo vai a 96.000
+>         └─ VJ líquido sobe a 105.000
+>              ganho não passa de 10.000
+>              (a perda acumulada)
+> ```
+>
+> **O erro clássico:**
+> - elevar o ativo ao valor justo líquido quando ele é maior que o contábil;
+> - reconhecer ganho acima da perda acumulada;
+> - esquecer de mensurar antes pelo pronunciamento normal;
+> - usar valor justo sem deduzir as despesas de venda.
 
 **Sem depreciação (item 25)** (Cap. TEC CPC 31, p. 14-15): enquanto o ativo estiver classificado como mantido para venda, ou fizer parte de grupo assim classificado, ele **não é depreciado nem amortizado**: o valor passa a ser recuperado principalmente pela venda, e a mensuração já é controlada pela comparação com o valor justo líquido. ⚠️ <mark style="background:#fff88f">Os juros e outros gastos atribuíveis aos passivos do grupo continuam a ser reconhecidos</mark>. A prova pode opor as duas regras: depreciação e amortização do ativo cessam; juros e gastos dos passivos associados continuam.
 
@@ -6324,15 +7345,28 @@ Novo valor = menor (Valor Contábil Ajustado ; Montante Recuperável)
 ⚠️ **Distinção essencial** (p. 23, 28): <mark style="background:#fff88f">ativo mantido para venda e operação descontinuada não são sinônimos</mark>. Um ativo isolado pode estar mantido para venda sem representar operação descontinuada; o resultado só é separado das operações em continuidade quando o componente satisfaz a definição do item 32.
 
 > [!tip]- Lupa: o que faz uma controlada ser operação descontinuada
-> **A ideia em uma frase:** o item 32 lista três portas para uma operação descontinuada, e a terceira é a única que olha para a **intenção de quem comprou**: controlada adquirida só para revender.
+> **A ideia em uma frase:** o item 32 lista três portas para uma operação descontinuada, e a terceira é a única que olha para a **intenção de quem comprou**: <mark style="background:#fff88f">controlada adquirida só para revender</mark>.
 >
 > **O passo a passo:**
-> 1. O componente já foi baixado ou está classificado como mantido para venda? Sem isso, não há operação descontinuada.
-> 2. Se sim, ele se encaixa em uma das três portas: (a) importante linha de negócios ou área geográfica; (b) parte de plano único para vender (a); (c) controlada comprada exclusivamente para revenda.
-> 3. Na questão #3869497, a premissa é "controlada tratada como operação descontinuada", e a pergunta pede como ela foi adquirida: só cabe a (c).
+>
+> ```text
+> Componente já baixado ou classificado
+> como mantido para venda?
+> ├─ não → não há operação descontinuada
+> └─ sim → encaixa em uma das portas?
+>      ├─ (a) importante linha de negócios
+>      │      ou área geográfica
+>      ├─ (b) parte de plano único para
+>      │      vender (a)
+>      └─ (c) controlada comprada
+>             exclusivamente para revenda
+> ```
+>
+> Na questão #3869497, a premissa é "controlada tratada como operação descontinuada", e a pergunta pede como ela foi adquirida: <mark style="background:rgba(255,0,0,0.25)">só cabe a (c)</mark>.
+>
 > *(exemplo ilustrativo, sem lastro: a Cia Laranja compra uma controlada já com um comprador em vista e a classifica como mantida para venda; é a porta (c).)*
 >
-> **O erro clássico:** responder com termos de combinação de negócios (deságio, compra vantajosa), que apareceram como distratores (A) e (E). Eles não estão no item 32. A porta (c) exige o objetivo **exclusivo** de revenda.
+> **O erro clássico:** responder com termos de combinação de negócios (deságio, compra vantajosa), que apareceram como distratores (A) e (E). Eles não estão no item 32. A porta (c) exige o objetivo <span class="g-cond">**exclusivo** de revenda</span>.
 
 **Divulgações em notas explicativas (item 41)** (Cap. TEC CPC 31, p. 21-22): no período em que o ativo é classificado como mantido para venda ou vendido, a entidade divulga: (a) **descrição** do ativo ou grupo; (b) **fatos e circunstâncias** da venda ou da alienação esperada, e a **forma e o cronograma** esperados; (c) **ganho ou perda** reconhecido e, se não for apresentado separadamente na DRE, a linha que o contém; (d) se aplicável, o **segmento** em que o ativo ou grupo está apresentado (CPC 22). Se o plano de venda é alterado, divulgam-se os fatos e circunstâncias da decisão e seu efeito nos resultados do período e, quando aplicável, de períodos anteriores apresentados.
 
@@ -6544,13 +7578,27 @@ Para fins de prova, as definições do item 5 e a separação em quatro categori
 > 5C. Produto em desenvolvimento de planta portadora <mark>é ativo biológico</mark>.
 
 > [!tip]- Lupa: Planta Portadora vs Ativo Biológico vs Produto Agrícola vs Produto Processado
-> **A ideia em uma frase:** A contabilidade separa a infraestrutura biológica produtiva duradoura (fábrica viva no imobilizado), o ser vivo temporário/em gestação (ativo biológico a valor justo), o produto bruto destacado no corte (estoque a valor justo) e a manufatura subsequente (custo industrial).
+> **A ideia em uma frase:** a contabilidade separa a infraestrutura biológica produtiva duradoura (fábrica viva no imobilizado), o ser vivo temporário/em gestação (ativo biológico a valor justo), o produto bruto destacado no corte (estoque a valor justo) e a manufatura subsequente (custo industrial).
+>
 > **O passo a passo com exemplo:**
-> 1. *Cultura permanente (laranjal, cafezal ou parreiral):* As árvores são cultivadas para dar frutos por múltiplos exercícios (ex.: 15 a 20 anos) e não serão cortadas para venda como madeira $\to$ são **Plantas Portadoras**, classificadas no **Ativo Não Circulante Imobilizado (CPC 27)** ao custo de formação e depreciadas ao longo da sua vida útil de colheitas. A posterior venda dos troncos velhos como lenha/sucata é residual (item 5B) e não retira a condição de planta portadora.
-> 2. *Fruto no pé (laranja na árvore, café no galho, uva no cacho):* Enquanto ainda preso à planta portadora em processo de maturação, o fruto é **Ativo Biológico (CPC 29, item 5C)** $\to$ mensurado pelo Valor Justo Líquido de Despesas de Venda (VJ - DV) contra a DRE a cada fechamento.
-> 3. *Ponto de colheita (fruta colhida, látex extraído, uva apanhada):* No instante em que é colhido ou ordenhado, encerra-se o CPC 29 $\to$ o produto é mensurado obrigatoriamente a **VJ - DV no momento da colheita**, valor que ingressa como custo inicial do **Estoque (CPC 16)**.
-> 4. *Processamento agroindustrial (suco pasteurizado, vinho, queijo, biodiesel):* Qualquer transformação posterior à colheita é tratada pelo **CPC 16 (Estoques)** $\to$ avaliado pelo custo histórico de produção ou valor realizável líquido, dos dois o menor (ou pelo valor de mercado se for commodity fungível nos termos do art. 183, § 4º da Lei 6.404/76).
-> **O erro clássico:** A banca afirma que a laranjeira ou a videira é ativo biológico mensurado a valor justo (falso: são plantas portadoras do CPC 27 avaliadas ao custo menos depreciação); ou diz que o fruto em desenvolvimento nos galhos integra o imobilizado (falso: é ativo biológico CPC 29); ou afirma que o produto agrícola na colheita é avaliado pelo custo histórico de adubação/mão de obra (falso: é obrigatoriamente a VJ - DV).
+>
+> | Etapa | O que é | Quanto vale |
+> | --- | --- | --- |
+> | Cultura permanente (laranjal, cafezal ou parreiral) | **Planta Portadora**: ANC Imobilizado (CPC 27) | custo de formação, menos depreciação pela vida útil de colheitas |
+> | Fruto no pé (laranja, café, uva no cacho) | **Ativo Biológico** (CPC 29, item 5C) | VJ - DV contra a DRE, a cada fechamento |
+> | Colheita (fruta colhida, látex extraído, uva apanhada) | produto que ingressa no **Estoque (CPC 16)** | VJ - DV no momento da colheita = custo inicial |
+> | Processamento (suco pasteurizado, vinho, queijo, biodiesel) | **Estoques (CPC 16)** | custo histórico de produção ou valor realizável líquido, dos dois o menor |
+>
+> VJ - DV é o Valor Justo Líquido de Despesas de Venda. Os detalhes, na mesma ordem:
+> 1. As árvores dão frutos por múltiplos exercícios (ex.: 15 a 20 anos) e não serão cortadas para venda como madeira. A posterior venda dos troncos velhos como lenha/sucata é residual (item 5B) e <span class="g-cond">não retira a condição de planta portadora</span>.
+> 2. O fruto é ativo biológico enquanto ainda preso à planta portadora, em maturação.
+> 3. No instante em que é colhido ou ordenhado, <mark style="background:#fff88f">encerra-se o CPC 29</mark>.
+> 4. Vale para qualquer transformação posterior à colheita. Se for commodity fungível, pode ser pelo valor de mercado, nos termos do art. 183, § 4º da Lei 6.404/76.
+>
+> **O erro clássico:**
+> - "A laranjeira ou a videira é ativo biológico mensurado a valor justo": falso, são <mark style="background:rgba(255,0,0,0.25)">plantas portadoras do CPC 27</mark>, avaliadas ao custo menos depreciação.
+> - "O fruto em desenvolvimento nos galhos integra o imobilizado": falso, é ativo biológico CPC 29.
+> - "O produto agrícola na colheita é avaliado pelo custo histórico de adubação/mão de obra": falso, é obrigatoriamente a VJ - DV.
 
 ---
 
@@ -6589,17 +7637,35 @@ Quando os ativos biológicos estiverem fisicamente agregados ao solo (ex.: flore
 > ⚠️ Auditoria de 27/11: os itens 10, 12, 13 e 25 conferem com a aula 33. O 30 não está transcrito lá: a regra aparece em comentário do professor, que diz "continuará a mensurá-lo assim até a sua **venda**" (aqui está "baixa"). Falta o CPC 29 oficial.
 
 > [!tip]- Lupa: Mensuração e Destinação dos Ganhos e Perdas (DRE vs Estoque)
-> **A ideia em uma frase:** Todo ganho ou perda por nascimento, crescimento ou cotação do ativo biológico vai direto para a DRE sem transitar pelo PL, e no ponto de corte o valor justo encerra o CPC 29 e vira o custo de entrada do estoque.
-> **O passo a passo com números:**
-> 1. *Nascimento:* Uma fazenda leiteira registra o nascimento de 250 bezerros destinados à venda futura. VJ de mercado de cada bezerro recém-nascido = R$ 850; despesa unitária estimada de venda = R$ 300. VJ - DV unitário = R$ 550. Total = 250 × R$ 550 = R$ 137.500:
->    - `D — Estoque de Ativos Biológicos (Bezerros)` (Ativo Circulante) ........ R$ 137.500
->    - `C — Receita com Variação de Ativos Biológicos` (DRE / Resultado) ....... R$ 137.500
-> 2. *Crescimento / Transformação Biológica ao final do período:* No encerramento do exercício, os animais ganharam peso e o VJ - DV passou a R$ 900 cada (aumento de R$ 350 por bezerro = R$ 87.500):
->    - `D — Ativo Biológico (Bezerros)` ....................................... R$ 87.500
->    - `C — Variação Positiva de Valor Justo de Ativos Biológicos` (DRE) ....... R$ 87.500
-> 3. *Ponto de abate / colheita:* No abate, o valor justo líquido de despesas de venda da carcaça é apurado em R$ 1.500 por animal. Registra-se a variação final do ativo biológico na DRE e transfere-se o montante integral para Estoque de Produtos Agrícolas (CPC 16), cessando o CPC 29.
-> 4. *Exceção do Custo (item 30):* Somente se aplica no momento do reconhecimento inicial caso não existam preços cotados nem mensurações confiáveis. O ativo é reconhecido ao custo e sofre depreciação/impairment sistemáticos. No instante em que o valor justo se tornar mensurável, reverte-se imediatamente para VJ - DV com ajuste na DRE.
-> **O erro clássico:** A banca contabiliza o ganho inicial ou a valorização do ativo biológico em conta de Patrimônio Líquido ("Ajuste de Avaliação Patrimonial - AAP" ou "Reserva de Lucros a Realizar"), quando a norma exige reconhecimento estrito no **Resultado do Exercício (DRE)**; ou aplica a regra do menor entre custo e valor realizável líquido ao ativo biológico em formação (que é prerrogativa do CPC 16 para produtos processados, não do CPC 29).
+> **A ideia em uma frase:** todo ganho ou perda por nascimento, crescimento ou cotação do ativo biológico <mark style="background:#fff88f">vai direto para a DRE</mark> sem transitar pelo PL, e no ponto de corte o valor justo encerra o CPC 29 e vira o custo de entrada do estoque.
+>
+> **O passo a passo com números:** uma fazenda leiteira registra o nascimento de 250 bezerros destinados à venda futura.
+>
+> ```text
+> 1. NASCIMENTO
+> VJ de mercado por bezerro     R$ 850
+> − despesa estimada de venda   R$ 300
+> VJ - DV unitário              R$ 550
+> × 250 bezerros            R$ 137.500
+>
+> D Estoque de Ativos Biológicos
+>   (Bezerros), AC             137.500
+> C Receita com Variação de
+>   Ativos Biológicos (DRE)    137.500
+>
+> 2. CRESCIMENTO (fim do período)
+> VJ - DV passa a R$ 900: + R$ 350 cada
+> D Ativo Biológico (Bezerros)  87.500
+> C Variação Positiva de Valor Justo
+>   de Ativos Biológicos (DRE)  87.500
+> ```
+>
+> 3. *Ponto de abate / colheita:* no abate, o valor justo líquido de despesas de venda da carcaça é apurado em R$ 1.500 por animal. Registra-se a variação final do ativo biológico na DRE e transfere-se o montante integral para Estoque de Produtos Agrícolas (CPC 16), cessando o CPC 29.
+> 4. *Exceção do Custo (item 30):* <span class="g-cond">somente se aplica no momento do reconhecimento inicial</span>, caso não existam preços cotados nem mensurações confiáveis. O ativo é reconhecido ao custo e sofre depreciação/impairment sistemáticos. No instante em que o valor justo se tornar mensurável, reverte-se imediatamente para VJ - DV com ajuste na DRE.
+>
+> **O erro clássico:**
+> - Contabilizar o ganho inicial ou a valorização do ativo biológico em conta de Patrimônio Líquido ("Ajuste de Avaliação Patrimonial - AAP" ou "Reserva de Lucros a Realizar"): a norma exige reconhecimento estrito no <mark style="background:rgba(255,0,0,0.25)">**Resultado do Exercício (DRE)**</mark>.
+> - Aplicar a regra do menor entre custo e valor realizável líquido ao ativo biológico em formação: ela é prerrogativa do CPC 16 para produtos processados, não do CPC 29.
 
 ---
 
@@ -6669,17 +7735,38 @@ Quando os ativos biológicos estiverem fisicamente agregados ao solo (ex.: flore
 > B3. <span class="g-cond">Exceto</span> conforme especificado no item B7, este pronunciamento permite que o arrendatário aplique o item 6 para contabilizar arrendamentos para os quais o ativo subjacente é de baixo valor. O arrendatário deve avaliar o valor do ativo subjacente com base no valor do ativo quando este é novo, <span class="g-cond">independentemente da idade</span> do ativo que está sendo arrendado. B4. A avaliação sobre se o ativo subjacente é de baixo valor deve ser realizada em <mark>base absoluta</mark>. Os arrendamentos de ativos de baixo valor qualificam-se para o tratamento contábil descrito no item 6, independentemente de se esses arrendamentos são materiais para o arrendatário. A avaliação <span class="g-cond">não é afetada</span> pelo porte, natureza ou circunstâncias do arrendatário. Consequentemente, espera-se que diferentes arrendatários cheguem às mesmas conclusões sobre se o ativo subjacente específico é de baixo valor. B5. O ativo subjacente pode ser de baixo valor <span class="g-cond">somente se</span>: (a) o arrendatário puder beneficiar-se do uso do ativo subjacente por si só ou juntamente com outros recursos que estiverem imediatamente disponíveis ao arrendatário; e (b) o ativo subjacente não for altamente dependente de outros ativos ou não estiver altamente inter-relacionado a outros ativos. B6. O arrendamento do ativo subjacente <span class="g-cond">não se qualifica</span> como arrendamento de baixo valor se a natureza do ativo é tal que, quando novo, o ativo não é normalmente de baixo valor. Por exemplo, arrendamentos de veículos não se qualificariam como arrendamentos de ativos de baixo valor porque o veículo novo normalmente não seria de baixo valor. B7. Se o arrendatário subarrenda o ativo, ou espera subarrendar o ativo, o arrendamento principal não se qualifica como arredamento de ativo de baixo valor. B8. Exemplos de ativos subjacentes de baixo valor podem incluir computadores pessoais, tablets, pequenos itens de mobiliário de escritório e telefones. (p. 21)
 
 > [!tip]- Lupa: quando o arrendatário pode lançar direto em despesa
-> **A ideia:** o CPC 06 põe quase todo arrendamento no balanço do arrendatário; as duas isenções existem para poupar trabalho em contratos curtos ou bens baratos, e são **opção**, não obrigação.
+> **A ideia:** o CPC 06 põe quase todo arrendamento no balanço do arrendatário; as duas isenções existem para poupar trabalho em contratos curtos ou bens baratos, e são <mark style="background:#fff88f">**opção**, não obrigação</mark>.
 >
 > **Passo a passo:**
-> 1. O contrato tem opção de compra? Se sim, **não** é curto prazo, mesmo que dure 6 meses.
-> 2. Prazo do arrendamento (com as prorrogações razoavelmente certas, item 18) ≤ 12 meses na data de início? É curto prazo.
-> 3. O bem, **novo**, é de baixo valor em termos absolutos (computador, telefone)? É baixo valor, ainda que a empresa seja pequena e o contrato seja relevante para ela.
-> 4. Usou a isenção: `D Despesa de arrendamento / C Caixa`, linear no prazo. Não nasce ativo de direito de uso nem passivo de arrendamento.
+>
+> ```text
+> CURTO PRAZO
+> tem opção de compra?
+> ├─ sim → não é curto prazo,
+> │        mesmo que dure 6 meses
+> └─ não → prazo ≤ 12 meses na data
+>          de início? → é curto prazo
+>
+> BAIXO VALOR
+> o bem, novo, é de baixo valor em
+> termos absolutos (computador,
+> telefone)? → é baixo valor
+>
+> USOU A ISENÇÃO (linear no prazo)
+> D Despesa de arrendamento
+> C Caixa
+> ```
+>
+> - No prazo entram as prorrogações razoavelmente certas (item 18).
+> - O baixo valor vale <span class="g-cond">ainda que a empresa seja pequena</span> e o contrato seja relevante para ela.
+> - Com a isenção, não nasce ativo de direito de uso nem passivo de arrendamento.
 >
 > Na FGV 2022 (SEFAZ-AM, Q14), o contrato de sete meses era de curto prazo e a resposta certa foi "despesa, com base no prazo de duração do contrato".
 >
-> **O erro clássico:** tratar a isenção como obrigatória ("deve reconhecer como despesa"), aplicar baixo valor a veículo, ou medir o "baixo valor" pelo bem usado ou pelo porte da empresa.
+> **O erro clássico:**
+> - tratar a isenção como obrigatória ("deve reconhecer como despesa");
+> - aplicar baixo valor a veículo;
+> - medir o "baixo valor" pelo bem usado ou pelo porte da empresa.
 
 > [!info]- Ponte
 > - [[FGV 2022 - SEFAZ-AM - AFTE (Prova II)#Q14]]: a FGV cobrou exatamente a isenção de curto prazo (despesa pelo prazo do contrato).
@@ -6720,15 +7807,32 @@ Quando os ativos biológicos estiverem fisicamente agregados ao solo (ex.: flore
 > 27. Na data de início, os pagamentos do arrendamento incluídos na mensuração do passivo de arrendamento compreendem os seguintes pagamentos, para o direito de utilizar o ativo subjacente durante o prazo do arrendamento, os quais não são efetuados na data de início: (a) pagamentos fixos (incluindo pagamentos fixos na essência, conforme descrito no item B42), <span class="g-cond">menos quaisquer incentivos</span> de arrendamento a receber; (b) pagamentos variáveis de arrendamento, que <mark>dependem de índice ou de taxa</mark>, inicialmente mensurados utilizando o índice ou a taxa da data de início (conforme descrito no item 28); (c) valores que se espera que sejam pagos pelo arrendatário, de acordo com as garantias de valor residual; (d) o preço de exercício da opção de compra se o arrendatário estiver razoavelmente certo de exercer essa opção (avaliado considerando os fatores descritos nos itens B37 a B40); e (e) pagamentos de multas por rescisão do arrendamento, se o prazo do arrendamento refletir o arrendatário exercendo a opção de rescindir o arrendamento. (p. 5–6)
 
 > [!tip]- Lupa: o lançamento inicial do arrendatário
-> **A ideia:** o arrendatário passa a mostrar no BP o que de fato tem: o direito de usar o bem (ativo) e a dívida dos aluguéis futuros a valor presente (passivo).
+> **A ideia:** o arrendatário passa a mostrar no BP o que de fato tem: o direito de usar o bem (ativo) e <mark style="background:#fff88f">a dívida dos aluguéis futuros a valor presente</mark> (passivo).
 >
 > **Passo a passo** (exemplo ilustrativo (sem lastro)): 3 parcelas anuais postecipadas de 10.000, taxa incremental de 10% a.a., custo direto inicial de 500 pago à vista.
-> 1. Passivo = 10.000/1,1 + 10.000/1,1² + 10.000/1,1³ ≈ 24.869.
-> 2. Ativo de direito de uso = 24.869 + 500 (custo direto) = 25.369.
-> 3. `D Ativo de direito de uso 25.369 / C Passivo de arrendamento 24.869 / C Caixa 500`.
-> 4. Se houvesse obrigação de desmontar o bem ao final, o valor presente dessa estimativa entraria a débito no ativo e a crédito numa provisão (CPC 25).
 >
-> **O erro clássico:** pôr no passivo a soma nominal das parcelas (30.000), somar o custo direto inicial ao **passivo** em vez do ativo, ou incluir pagamento variável por % de vendas no passivo.
+> ```text
+> PASSIVO
+> 10.000/1,1 + 10.000/1,1² + 10.000/1,1³
+> valor presente           ≈ 24.869
+>
+> ATIVO
+> passivo                    24.869
+> + custo direto inicial        500
+> ─────────────────────────────────
+> ativo de direito de uso    25.369
+>
+> D Ativo de direito de uso  25.369
+> C Passivo de arrendamento  24.869
+> C Caixa                       500
+> ```
+>
+> Se houvesse obrigação de desmontar o bem ao final, o valor presente dessa estimativa entraria a débito no ativo e a crédito numa provisão (CPC 25).
+>
+> **O erro clássico:**
+> - pôr no passivo a soma nominal das parcelas (30.000);
+> - somar o custo direto inicial ao **passivo** <mark style="background:rgba(255,0,0,0.25)">em vez do ativo</mark>;
+> - incluir pagamento variável por % de vendas no passivo.
 
 > [!info]- Ponte
 > - [[#- Ajuste a Valor Presente (CPC 12); e]]: o passivo de arrendamento é um caso de valor presente de fluxo futuro.
@@ -6758,15 +7862,37 @@ Quando os ativos biológicos estiverem fisicamente agregados ao solo (ex.: flore
 > 38. Após a data de início, o arrendatário deve <mark>reconhecer no resultado</mark>, <span class="g-cond">salvo</span> se os custos forem incluídos no valor contábil de outro ativo mediante utilização de outros pronunciamentos aplicáveis: (a) juros sobre o passivo de arrendamento; e (b) pagamentos variáveis de arrendamento não incluídos na mensuração do passivo de arrendamento no período em que ocorre o evento ou a condição que gera esses pagamentos. (p. 7)
 
 > [!tip]- Lupa: depreciação do direito de uso e juros do passivo
-> **A ideia:** depois do lançamento inicial, o ativo e o passivo seguem caminhos separados. O ativo se deprecia como imobilizado; o passivo se comporta como um empréstimo.
+> **A ideia:** depois do lançamento inicial, o ativo e o passivo seguem caminhos separados. <mark style="background:#fff88f">O ativo se deprecia como imobilizado; o passivo se comporta como um empréstimo.</mark>
 >
 > **Passo a passo** (continua o exemplo ilustrativo (sem lastro) da lupa anterior: ativo 25.369, passivo 24.869, 3 anos, 10%; sem opção de compra; vida útil do bem 8 anos):
-> 1. Prazo da depreciação: não há transferência nem opção de compra → menor entre 3 anos (prazo) e 8 anos (vida útil) = 3 anos. Depreciação anual = 25.369/3 ≈ 8.456.
-> 2. Ano 1, juros = 24.869 × 10% ≈ 2.487. `D Despesa financeira 2.487 / C Passivo de arrendamento 2.487`.
-> 3. Pagamento: `D Passivo de arrendamento 10.000 / C Caixa 10.000`. Saldo ≈ 24.869 + 2.487 − 10.000 = 17.356.
-> 4. Na DRE do ano 1: depreciação 8.456 + juros 2.487 = 10.943, mais que o aluguel de 10.000. A despesa total é **maior no início** e cai com os juros.
 >
-> **O erro clássico:** depreciar pela vida útil do bem quando não há opção de compra nem transferência; lançar o pagamento inteiro como despesa; ou achar que a despesa total é linear como o aluguel antigo.
+> ```text
+> ATIVO
+> depreciação anual 25.369/3  ≈ 8.456
+>
+> PASSIVO, ano 1
+> saldo inicial                24.869
+> + juros 24.869 × 10%          2.487
+> − pagamento                  10.000
+> ───────────────────────────────────
+> saldo                      ≈ 17.356
+>
+> DRE, ano 1
+> depreciação                   8.456
+> + juros                       2.487
+> ───────────────────────────────────
+> despesa total                10.943
+> ```
+>
+> 1. Prazo da depreciação: não há transferência nem opção de compra → <span class="g-cond">menor entre 3 anos (prazo) e 8 anos (vida útil)</span> = 3 anos.
+> 2. Juros: `D Despesa financeira 2.487 / C Passivo de arrendamento 2.487`.
+> 3. Pagamento: `D Passivo de arrendamento 10.000 / C Caixa 10.000`.
+> 4. Os 10.943 do ano 1 são mais que o aluguel de 10.000: a despesa total é <mark style="background:rgba(255,0,0,0.25)">**maior no início**</mark> e cai com os juros.
+>
+> **O erro clássico:**
+> - depreciar pela vida útil do bem quando não há opção de compra nem transferência;
+> - lançar o pagamento inteiro como despesa;
+> - achar que a despesa total é linear como o aluguel antigo.
 
 > [!info]- Ponte
 > - [[#- Imobilizado (CPC 27);]]: a depreciação do direito de uso segue o CPC 27.
@@ -6851,14 +7977,22 @@ Quando os ativos biológicos estiverem fisicamente agregados ao solo (ex.: flore
 > 86. O arrendador fabricante ou revendedor <span class="g-cond">não deve reconhecer</span> nenhum <mark>ganho na venda</mark> na celebração de arrendamento operacional, pois essa operação não é equivalente a uma venda. (p. 15)
 
 > [!tip]- Lupa: a assimetria arrendatário × arrendador
-> **A ideia:** o CPC 06 (R2) mudou só um lado. O arrendatário tem modelo único (tudo no BP, salvo as isenções); o arrendador manteve a divisão antiga entre financeiro e operacional.
+> **A ideia:** o CPC 06 (R2) mudou só um lado. O arrendatário tem <mark style="background:#fff88f">modelo único</mark> (tudo no BP, <span class="g-cond">salvo as isenções</span>); o arrendador manteve a divisão antiga entre financeiro e operacional.
 >
 > **Passo a passo para classificar no arrendador:**
 > 1. Procure os sinais do item 63: transferência da propriedade, opção de compra barata, prazo ≈ vida econômica, VP ≈ valor justo, bem especializado.
-> 2. Algum deles, na essência, transfere riscos e benefícios? Financeiro: sai o bem e entra o recebível (investimento líquido); a receita é financeira, pela taxa constante.
-> 3. Nenhum transfere? Operacional: o bem continua no ativo do arrendador e é depreciado; o aluguel é receita linear.
+> 2. Veja se algum deles, na essência, <mark style="background:rgba(255,0,0,0.25)">transfere riscos e benefícios</mark>:
 >
-> **O erro clássico:** dizer que o arrendatário classifica o contrato como operacional e lança aluguel em despesa (só cabe nas isenções); dizer que o arrendador também usa modelo único; ou reclassificar por mudança de estimativa.
+> | | Financeiro | Operacional |
+> | --- | --- | --- |
+> | Transfere? | sim, algum | nenhum |
+> | O bem | sai; entra o recebível (investimento líquido) | continua no ativo do arrendador e é depreciado |
+> | A receita | financeira, pela taxa constante | aluguel, receita linear |
+>
+> **O erro clássico:**
+> - dizer que o arrendatário classifica o contrato como operacional e lança aluguel em despesa (só cabe nas isenções);
+> - dizer que o arrendador também usa modelo único;
+> - reclassificar por mudança de estimativa.
 
 > [!info]- Ponte
 > - [[#- Receita com Contrato com Cliente (CPC 47)]]: fabricante ou revendedor reconhece o resultado na venda pela mesma política das vendas diretas (item 71(c)).
@@ -7146,13 +8280,27 @@ O investimento é reconhecido inicialmente pelo custo e ajustado periodicamente 
 > 10. Pelo método da equivalência patrimonial, o investimento em coligada ou em empreendimento controlado em conjunto deve ser <mark style="background:rgba(255,0,0,0.25)">inicialmente reconhecido pelo custo</mark> e o seu valor contábil será aumentado ou diminuído pelo reconhecimento da participação do investidor nos lucros ou prejuízos do período, gerados pela investida após a aquisição. A participação do investidor no lucro ou prejuízo do período da investida deve ser <span class="g-cond">reconhecida no resultado do investidor</span>. As <span class="g-cond">distribuições recebidas da investida reduzem</span> o valor contábil do investimento. Ajustes no valor contábil do investimento também são necessários pelo reconhecimento da participação proporcional do investidor nas variações de saldo dos componentes dos outros resultados abrangentes da investida. Tais variações incluem aquelas decorrentes da reavaliação de ativos imobilizados, e das diferenças de conversão em moeda estrangeira, quando aplicável. A participação do investidor nessas mudanças deve ser <span class="g-cond">reconhecida em outros resultados abrangentes do investidor</span>.
 
 > [!tip]- Lupa: Segregação Reflexa no MEP (DRE × PL/ORA × Ativo)
-> **A ideia em uma frase:** O MEP espelha na investidora a exata natureza contábil da mutação na investida: <mark style="background:rgba(255,0,0,0.25)">o que foi resultado passa pela DRE</mark>; o que foi mutação direta de PL vai para ORA no PL; e dividendo é mera conversão interna do ativo que baixa o investimento sem gerar receita.
-> **O passo a passo com exemplo:** Cia Alfa adquire 50% da Cia Beta por R$ 100.000. No exercício, Beta apura: Lucro Líquido de R$ 40.000, destina R$ 10.000 para dividendos a pagar e reconhece R$ 5.000 em Ajuste de Avaliação Patrimonial / ORA credor (PL final = R$ 235.000) `(CPC 18, p. 51–55)`.
-> 1. *DRE (REP):* `R$ 40.000 × 50% = R$ 20.000` → `D Investimento 20.000 / C Receita com Equivalência Patrimonial (DRE) 20.000`.
-> 2. *PL da Investidora (ORA reflexo):* `R$ 5.000 × 50% = R$ 2.500` → `D Investimento 2.500 / C Outros Resultados Abrangentes (PL de Alfa) 2.500`. NÃO passa pela DRE!
-> 3. *Ativo (Dividendos):* `R$ 10.000 × 50% = R$ 5.000` → `D Dividendos a Receber (AC) 5.000 / C Investimento (ANC) 5.000`. Baixa o ativo; ZERO impacto no resultado.
-> - *Saldo final do Investimento:* 100.000 + 20.000 (REP) + 2.500 (ORA) − 5.000 (Dividendos) = **R$ 117.500** (= exatamente 50% do PL final de R$ 235.000).
-> **O erro clássico:** A banca soma a fatia de ORA (ou Ajuste de Conversão Cambial do CPC 02) dentro da "Receita com Equivalência Patrimonial" na DRE, quando ela deve transitar exclusivamente pelo patrimônio líquido via DRA; ou contabiliza dividendos recebidos no MEP como "Receita de Dividendos" (o que tributaria e duplicaria indevidamente o lucro já reconhecido pelo MEP).
+> **A ideia em uma frase:** o MEP espelha na investidora a exata natureza contábil da mutação na investida: <mark style="background:rgba(255,0,0,0.25)">o que foi resultado passa pela DRE</mark>; o que foi mutação direta de PL vai para ORA no PL; e dividendo é mera conversão interna do ativo que baixa o investimento sem gerar receita.
+>
+> **O passo a passo com exemplo:** Cia Alfa adquire 50% da Cia Beta por R$ 100.000. No exercício, Beta apura Lucro Líquido de R$ 40.000, destina R$ 10.000 para dividendos a pagar e reconhece R$ 5.000 em Ajuste de Avaliação Patrimonial / ORA credor (PL final = R$ 235.000) `(CPC 18, p. 51–55)`.
+>
+> ```text
+> INVESTIMENTO EM BETA
+> compra de 50%           100.000
+> + REP   (40.000 × 50%)   20.000
+> + ORA   ( 5.000 × 50%)    2.500
+> − divid.(10.000 × 50%)    5.000
+> ───────────────────────────────
+> saldo = 50% de 235.000  117.500
+> ```
+>
+> 1. *DRE (REP):* `D Investimento 20.000 / C Receita com Equivalência Patrimonial (DRE) 20.000`.
+> 2. *PL da Investidora (ORA reflexo):* `D Investimento 2.500 / C Outros Resultados Abrangentes (PL de Alfa) 2.500`. <span class="g-cond">NÃO passa pela DRE!</span>
+> 3. *Ativo (Dividendos):* `D Dividendos a Receber (AC) 5.000 / C Investimento (ANC) 5.000`. Baixa o ativo; ZERO impacto no resultado.
+>
+> **O erro clássico:**
+> - Somar a fatia de ORA (ou Ajuste de Conversão Cambial do CPC 02) dentro da "Receita com Equivalência Patrimonial" na DRE, quando ela deve transitar exclusivamente pelo patrimônio líquido via DRA.
+> - Contabilizar dividendos recebidos no MEP como "Receita de Dividendos" (o que tributaria e duplicaria indevidamente o lucro já reconhecido pelo MEP).
 
 > [!info]- Ponte: [[P2 - Contabilidade Avançada e de Custos#- Ajustes de Conversão de Câmbio (CPC 02);|Ajustes de Conversão de Câmbio (CPC 02)]] — AAC compõe ORA e altera investimento sem transitar pela DRE; errou em 09/10 e 27/10.
 
@@ -7208,15 +8356,36 @@ A entidade deve descontinuar o uso do MEP <mark style="background:rgba(255,0,0,0
 
 > [!tip]- Lupa de prova: Prejuízo além do investimento
 > **O padrão:** prejuízo maior que o saldo, com a informação de que a investidora não responde pelos passivos. (padrão de 1 prova, não confirmado)
-> **A armadilha:** "Provisão para passivo a descoberto", que só cabe quando há obrigação assumida.
-> **Como resolver:** sem obrigação, a perda para no zero do investimento.
+>
+> **A armadilha:** "Provisão para passivo a descoberto", que <span class="g-cond">só cabe quando há obrigação assumida</span>.
+>
+> **Como resolver:** sem obrigação, <mark style="background:#fff88f">a perda para no zero do investimento</mark>.
 
 > [!tip]- Lupa: Prejuízos Acumulados da Investida Além do Investimento (Coligada × Controlada)
-> **A ideia em uma frase:** O sócio de coligada tem responsabilidade limitada e cessa perdas no zero para não registrar passivo que não deve; já a controladora responde integralmente pelo grupo e provisiona passivo a descoberto no individual para espelhar o consolidado.
-> **O passo a passo com exemplo:** Cia Investidora detém participação com valor contábil de R$ 80.000. No período, a investida apura prejuízo gigantesco, e a cota-parte proporcional da investidora é de R$ 120.000 (excesso de R$ 40.000) `(CPC 18, p. 87–91)`.
-> 1. *Se for Coligada:* reconhece perda de MEP limitada a R$ 80.000 (`D Perda com MEP (Resultado) 80.000 / C Investimento 80.000`). O investimento fica com saldo ZERO. Os R$ 40.000 excedentes são anotados em notas explicativas/memória; nenhum passivo é lançado (salvo se houver garantia/aval formalizado). Se no ano seguinte a coligada lucrar R$ 50.000 (cota-parte R$ 20.000), a investidora não reconhece nada, restando R$ 20.000 de perdas a compensar.
-> 2. *Se for Controlada:* reconhece os R$ 120.000 de prejuízo integralmente (`D Perda com MEP (Resultado) 120.000 / C Investimento 80.000 / C Provisão para Perdas em Controladas (Passivo) 40.000`). O balanço individual assume o passivo a descoberto para que o seu PL individual coincida perfeitamente com o PL do balanço consolidado.
-> **O erro clássico:** A banca generaliza dizendo que "em qualquer aplicação do MEP o reconhecimento de perdas é limitado ao valor contábil do investimento". Falso: isso é regra de coligada e joint venture; para controladas, o reconhecimento de perdas é ilimitado e gera provisão passiva no balanço individual.
+> **A ideia em uma frase:** o sócio de coligada tem responsabilidade limitada e <mark style="background:#fff88f">cessa perdas no zero</mark> para não registrar passivo que não deve; já a controladora responde integralmente pelo grupo e provisiona passivo a descoberto no individual para espelhar o consolidado.
+>
+> **O passo a passo com exemplo:** a investida apura prejuízo gigantesco no período `(CPC 18, p. 87–91)`.
+>
+> ```text
+> cota-parte no prejuízo      R$ 120.000
+> valor contábil do investim.  R$ 80.000
+> excesso                      R$ 40.000
+>
+> SE FOR COLIGADA: perda limitada
+> D Perda com MEP (Resultado)     80.000
+> C Investimento                  80.000
+>
+> SE FOR CONTROLADA: perda integral
+> D Perda com MEP (Resultado)    120.000
+> C Investimento                  80.000
+> C Provisão para Perdas em
+>   Controladas (Passivo)         40.000
+> ```
+>
+> - *Coligada:* o investimento fica com saldo ZERO. Os R$ 40.000 excedentes são anotados em notas explicativas/memória; nenhum passivo é lançado (<span class="g-cond">salvo se houver garantia/aval formalizado</span>). Se no ano seguinte a coligada lucrar R$ 50.000 (cota-parte R$ 20.000), a investidora não reconhece nada, restando R$ 20.000 de perdas a compensar.
+> - *Controlada:* o balanço individual assume o passivo a descoberto para que o seu PL individual coincida perfeitamente com o PL do balanço consolidado.
+>
+> **O erro clássico:** a banca generaliza dizendo que "em qualquer aplicação do MEP o reconhecimento de perdas é limitado ao valor contábil do investimento". Falso: isso é regra de coligada e joint venture; <mark style="background:rgba(255,0,0,0.25)">para controladas, o reconhecimento de perdas é ilimitado</mark> e gera provisão passiva no balanço individual.
 
 > [!info]- Ponte: [[P2 - Contabilidade Avançada e de Custos#- Provisões (CPC 25);|Provisões (CPC 25)]] — provisão para perdas e passivo a descoberto por garantias e avais assumidos.
 
@@ -7301,14 +8470,27 @@ LÑR = (Lucro da Operação Intragrupo) × (% de Mercadorias em Estoque)
 > CPC 18, item 37: Se a investida tiver ações preferenciais com direito a <mark>dividendo cumulativo</mark> em circulação que estiverem em poder de outras partes que não o investidor (...) o investidor deve calcular sua participação nos resultados do período da investida após ajustá-lo pela dedução dos dividendos pertinentes a essas ações, <span class="g-cond">independentemente de</span> eles terem sido declarados ou não.
 
 > [!tip]- Lupa: Cálculo do REP com Tributos e Transações Upstream/Downstream
-> **A ideia em uma frase:** Transação entre empresas do grupo não gera lucro para a entidade econômica enquanto o bem não sair para terceiros, mas o fisco já tributa o vendedor no momento da nota fiscal, gerando crédito tributário diferido que reduz o lucro a expurgar.
-> **O passo a passo com exemplo:** Cia Alfa possui 40% da Cia Beta (coligada). Beta teve lucro líquido de R$ 500.000. Durante o ano, Beta vendeu estoques para Alfa por R$ 100.000 com margem de lucro de 50% (lucro da venda = R$ 50.000). A mercadoria permaneceu 100% no estoque de Alfa ao final do exercício. Alíquota de IR/CSLL = 34% `(CPC 18, p. 74–76)`.
-> 1. *Lucro da operação intragrupo:* R$ 50.000.
-> 2. *Lucro não realizado líquido dos tributos:* $\text{R\$} 50.000 \times (1 - 0,34) = \text{R\$} 33.000$.
-> 3. *Lucro da investida ajustado para o MEP:* $\text{R\$} 500.000 - \text{R\$} 33.000 = \text{R\$} 467.000$.
-> 4. *Resultado da Equivalência Patrimonial (DRE de Alfa):* $\text{R\$} 467.000 \times 40\% = \mathbf{\text{R\$} 186.800}$.
-> *(Cálculo alternativo equivalente: $(500.000 \times 40\%) - (33.000 \times 40\%) = 200.000 - 13.200 = \text{R\$} 186.800$)*.
-> **O erro clássico:** Deduzir o lucro não realizado bruto (sem descontar os 34% de IR/CSLL), encontrando erradamente $\text{R\$} 500.000 - 50.000 = 450.000 \times 40\% = \text{R\$} 180.000$ (alternativa com pegadinha da FCC/FGV), ou eliminar 100% do lucro em coligadas em vez de eliminar apenas a parcela proporcional à participação detida.
+> **A ideia em uma frase:** transação entre empresas do grupo não gera lucro para a entidade econômica <mark style="background:#fff88f">enquanto o bem não sair para terceiros</mark>, mas o fisco já tributa o vendedor no momento da nota fiscal, gerando crédito tributário diferido que reduz o lucro a expurgar.
+>
+> **O passo a passo com exemplo:** Cia Alfa possui 40% da Cia Beta (coligada). Durante o ano, Beta vendeu estoques para Alfa por R$ 100.000 com margem de lucro de 50%. A mercadoria permaneceu 100% no estoque de Alfa ao final do exercício. Alíquota de IR/CSLL = 34% `(CPC 18, p. 74–76)`.
+>
+> ```text
+> lucro da operação intragrupo   R$ 50.000
+> × (1 − 0,34)
+> lucro não realizado líquido    R$ 33.000
+>
+> lucro líquido de Beta         R$ 500.000
+> − lucro não realizado líquido  R$ 33.000
+> ────────────────────────────────────────
+> lucro ajustado para o MEP     R$ 467.000
+> × 40% = REP (DRE de Alfa)     R$ 186.800
+> ```
+>
+> *(Cálculo alternativo equivalente: (500.000 × 40%) − (33.000 × 40%) = 200.000 − 13.200 = R$ 186.800.)*
+>
+> **O erro clássico:**
+> - Deduzir o lucro não realizado bruto (<span class="g-num">sem descontar os 34% de IR/CSLL</span>), encontrando erradamente 500.000 − 50.000 = 450.000, × 40% = R$ 180.000 (alternativa com pegadinha da FCC/FGV).
+> - Eliminar 100% do lucro em coligadas em vez de <mark style="background:rgba(255,0,0,0.25)">apenas a parcela proporcional à participação detida</mark>.
 
 > [!info]- Ponte: [[P2 - Contabilidade Avançada e de Custos#- Tributos sobre Lucro (CPC 32); e|Tributos sobre Lucro (CPC 32)]] — tributos incidentes sobre lucros não realizados constituem ativos fiscais diferidos.
 
@@ -7437,22 +8619,29 @@ Regra geral: os ativos identificáveis adquiridos e os passivos assumidos são m
 
 > [!tip]- Lupa Didática: CPC 15 — O Reconhecimento Extraordinário de Passivos Contingentes (Item 23)
 > **1. A ideia central:**
-> Esta é uma das pegadinhas mais recorrentes e sofisticadas em provas fiscais (FCC e FGV). O examinador pergunta se um passivo trabalhista da adquirida classificado como "possível" deve figurar no balanço pós-aquisição. Se a pergunta for sobre CPC 25 puro, a resposta é "apenas nota explicativa". Mas se a pergunta for no contexto do **CPC 15 (Combinação de Negócios)**, o passivo contingente **TEM QUE SER RECONHECIDO NO PASSIVO PELO VALOR JUSTO**.
+> Uma das pegadinhas mais recorrentes e sofisticadas em provas fiscais (FCC e FGV). O examinador pergunta se um passivo trabalhista da adquirida classificado como "possível" deve figurar no balanço pós-aquisição.
+> - Pergunta sobre CPC 25 puro: "apenas nota explicativa".
+> - Pergunta no contexto do **CPC 15 (Combinação de Negócios)**: o passivo contingente <mark style="background:#fff88f">**TEM QUE SER RECONHECIDO NO PASSIVO PELO VALOR JUSTO**</mark>.
 >
 > **2. Passo a passo com números práticos:**
-> A adquirente Alfa compra 100% da Cia. Beta. O balanço patrimonial contábil de Beta indica PL de R$ 1.000.
-> A avaliação a valor justo dos ativos identificáveis de Beta atinge R$ 1.400.
-> Beta responde a processo judicial avaliado em R$ 200 cujos advogados classificam o risco de perda como **possível (não provável)**, razão pela qual Beta nada registrava em seu passivo. O valor justo desse risco foi avaliado em R$ 150.
-> - **Cálculo dos Ativos Líquidos a Valor Justo na Data da Compra:**
->   Ativos a Valor Justo = R$ 1.400.
->   Passivos Assumidos (incluindo o passivo contingente obrigatório) = R$ 150.
->   **Valor Justo dos Ativos Líquidos Identificáveis = R$ 1.400 − R$ 150 = R$ 1.250**.
-> - Se a Alfa pagou R$ 1.500 pela compra:
->   Goodwill = R$ 1.500 − R$ 1.250 = **R$ 250**.
-> - *Repare:* se o examinador não tivesse reconhecido o passivo contingente, o ativo líquido seria R$ 1.400 e o goodwill cairia para R$ 100, distorcendo a contabilidade.
+> A adquirente Alfa compra 100% da Cia. Beta, cujo balanço contábil indica PL de R$ 1.000. Beta responde a processo judicial avaliado em R$ 200, com risco de perda **possível (não provável)** segundo os advogados, razão pela qual nada registrava em seu passivo. O valor justo desse risco foi avaliado em R$ 150.
+>
+> ```text
+> ativos identificáveis a VJ  R$ 1.400
+> − passivo contingente a VJ    R$ 150
+> ────────────────────────────────────
+> ativos líquidos a VJ        R$ 1.250
+>
+> preço pago por Alfa         R$ 1.500
+> − ativos líquidos a VJ      R$ 1.250
+> ────────────────────────────────────
+> goodwill                      R$ 250
+> ```
+>
+> *Repare:* se o examinador não tivesse reconhecido o passivo contingente, o ativo líquido seria R$ 1.400 e o goodwill cairia para R$ 100, distorcendo a contabilidade.
 >
 > **3. Onde o candidato erra e como a banca cobra:**
-> Achar que passivo contingente nunca entra no balanço. Na combinação de negócios, a exigência de probabilidade de saída de recursos é afastada para passivos contingentes assumidos que sejam obrigações presentes com valor justo mensurável.
+> Achar que passivo contingente nunca entra no balanço. Na combinação de negócios, <mark style="background:rgba(255,0,0,0.25)">a exigência de probabilidade de saída de recursos é afastada</mark> para passivos contingentes assumidos que sejam <span class="g-cond">obrigações presentes com valor justo mensurável</span>.
 
 #### 4. Goodwill (*Ágio por Rentabilidade Futura*) e a Mensuração da PNC
 
@@ -7496,23 +8685,25 @@ A norma confere à adquirente a opção de mensurar a Participação dos Não Co
 
 > [!tip]- Lupa Didática: Goodwill Parcial vs Goodwill Pleno e a Mensuração dos Minoritários (Item 19)
 > **1. A ideia central:**
-> A diferença entre o Goodwill Parcial e o Pleno decorre unicamente de como a banca manda calcular a PNC. Se a questão mandar avaliar a PNC pela fatia dos ativos líquidos, o Goodwill é Parcial (menor). Se mandar avaliar a PNC pelo valor de mercado das ações dos minoritários, o Goodwill é Pleno (maior).
+> A diferença entre o Goodwill Parcial e o Pleno decorre unicamente de <mark style="background:#fff88f">como a banca manda calcular a PNC</mark>: pela fatia dos ativos líquidos, o Goodwill é Parcial (menor); pelo valor de mercado das ações dos minoritários, é Pleno (maior).
 >
 > **2. Passo a passo com números práticos:**
-> Cia. Alfa adquire 80% da Cia. Beta por R$ 800.000.
-> O Valor Justo dos Ativos Líquidos Identificáveis de Beta é R$ 700.000.
-> Os 20% restantes das ações pertencem a acionistas minoritários (PNC), cujo valor justo de mercado é R$ 180.000.
-> - **Cálculo do Goodwill Parcial (PNC pela fatia dos Ativos Líquidos):**
->   - PNC = 20% × R$ 700.000 = R$ 140.000.
->   - $\text{Goodwill Parcial} = (\text{Pago } 800.000 + \text{PNC } 140.000) − 700.000 = \mathbf{R\$\ 240.000}$.
->   - *Repare:* R$ 240.000 = R$ 800.000 − (80% × R$ 700.000) $\rightarrow$ ágio puramente de Alfa.
-> - **Cálculo do Goodwill Pleno (PNC pelo Valor Justo de Mercado):**
->   - PNC = R$ 180.000.
->   - $\text{Goodwill Pleno} = (\text{Pago } 800.000 + \text{PNC } 180.000) − 700.000 = \mathbf{R\$\ 280.000}$.
->   - *Repare:* o Goodwill cresceu em R$ 40.000 (R$ 180.000 − R$ 140.000), correspondente ao ágio atribuído aos minoritários.
+> Cia. Alfa adquire 80% da Cia. Beta por R$ 800.000. O Valor Justo dos Ativos Líquidos Identificáveis de Beta é R$ 700.000. Os 20% restantes das ações pertencem a acionistas minoritários (PNC), cujo valor justo de mercado é R$ 180.000.
+>
+> | | Goodwill Parcial | Goodwill Pleno |
+> | --- | --- | --- |
+> | PNC medida por | fatia dos ativos líquidos | valor justo de mercado |
+> | PNC | 20% × 700.000 = 140.000 | 180.000 |
+> | Pago + PNC | 800.000 + 140.000 | 800.000 + 180.000 |
+> | − Ativos líquidos | 700.000 | 700.000 |
+> | **Goodwill** | **R$ 240.000** | **R$ 280.000** |
+>
+> *Repare:*
+> - No Parcial, R$ 240.000 = R$ 800.000 − (80% × R$ 700.000) → ágio puramente de Alfa.
+> - No Pleno, o Goodwill cresceu em R$ 40.000 (R$ 180.000 − R$ 140.000), correspondente ao ágio atribuído aos minoritários.
 >
 > **3. Onde o candidato erra e como a banca cobra:**
-> Errar a leitura do enunciado: a FCC avisa expressamente se a adquirente optou por mensurar a participação dos não controladores pela proporção dos ativos líquidos ou pelo valor justo. Na dúvida ou na omissão, as bancas costumam adotar a proporção dos ativos líquidos (Goodwill parcial).
+> Errar a leitura do enunciado: a FCC avisa expressamente se a adquirente optou por mensurar a participação dos não controladores pela proporção dos ativos líquidos ou pelo valor justo. Na dúvida ou na omissão, as bancas costumam adotar a <mark style="background:rgba(255,0,0,0.25)">proporção dos ativos líquidos (Goodwill parcial)</mark>.
 
 #### 5. Compra Vantajosa (*Bargain Purchase* — Itens 34 a 36)
 
@@ -7541,25 +8732,33 @@ Ocorre quando o investidor já possuía uma participação societária pré-exis
 
 > [!tip]- Lupa Didática: Aquisição em Estágios — A Remensuração da Participação Pré-existente na DRE
 > **1. A ideia central:**
-> A obtenção do controle é tratada pela IFRS como um "evento econômico significativo": encerra-se o investimento antigo e inicia-se uma nova relação de controle. Por isso, a fatia antiga é "zerada" a valor justo contra a DRE antes de se apurar o Goodwill.
+> A obtenção do controle é tratada pela IFRS como um "evento econômico significativo": encerra-se o investimento antigo e inicia-se uma nova relação de controle. Por isso, a fatia antiga é <mark style="background:#fff88f">"zerada" a valor justo contra a DRE</mark> <span class="g-cond">antes de se apurar o Goodwill</span>.
 >
 > **2. Passo a passo com números práticos:**
-> A Cia. Gama detinha 20% da Cia. Delta, registrada no balanço de Gama por R$ 200.000 (custo/MEP).
-> Em 01/10 adquire mais 50% de Delta por R$ 700.000 à vista, assumindo o controle (70%).
-> Na data do negócio, os peritos avaliam:
-> - Valor Justo da participação anterior de 20% = **R$ 280.000**;
-> - Valor Justo dos Ativos Líquidos Identificáveis de Delta = **R$ 1.100.000**;
-> - PNC avaliada pela fatia dos ativos líquidos (30% × 1.100.000) = **R$ 330.000**.
-> - **Passo 1 (Remensuração da Participação Antiga na DRE):**
->   - Ganho na remensuração = R$ 280.000 (VJ) − R$ 200.000 (Contábil) = **R$ 80.000**.
->   - Lançamento: `D – Investimentos = R$ 80.000 / C – Ganho com Remensuração de Participação Societária (DRE) = R$ 80.000`.
-> - **Passo 2 (Apuração do Goodwill):**
->   - Custo total da combinação = Contraprestação Nova (R$ 700.000) + VJ da Participação Antiga (R$ 280.000) + PNC (R$ 330.000) = R$ 1.310.000.
->   - Menos Ativos Líquidos a Valor Justo = (−) R$ 1.100.000.
->   - **Goodwill Consolidado = R$ 210.000**.
+> A Cia. Gama detinha 20% da Cia. Delta, registrada por R$ 200.000 (custo/MEP). Em 01/10 adquire mais 50% de Delta por R$ 700.000 à vista, assumindo o controle (70%). A PNC é avaliada pela fatia dos ativos líquidos (30% × 1.100.000).
+>
+> ```text
+> PASSO 1: remensurar os 20% antigos
+> VJ da participação antiga  R$ 280.000
+> − valor contábil           R$ 200.000
+> ─────────────────────────────────────
+> ganho na DRE                R$ 80.000
+>
+> PASSO 2: apurar o goodwill
+> contraprestação nova       R$ 700.000
+> + VJ da particip. antiga   R$ 280.000
+> + PNC                      R$ 330.000
+> ─────────────────────────────────────
+> custo total              R$ 1.310.000
+> − ativos líquidos a VJ   R$ 1.100.000
+> ─────────────────────────────────────
+> goodwill consolidado       R$ 210.000
+> ```
+>
+> Lançamento do Passo 1: `D – Investimentos = R$ 80.000 / C – Ganho com Remensuração de Participação Societária (DRE) = R$ 80.000`.
 >
 > **3. Onde o candidato erra e como a banca cobra:**
-> A banca cobra o impacto no resultado do período da transação: muitos candidatos calculam apenas o Goodwill e esquecem que a remensuração da participação prévia gerou um **ganho de R$ 80.000 na DRE**!
+> A banca cobra o impacto no resultado do período da transação: muitos candidatos calculam apenas o Goodwill e esquecem que a remensuração da participação prévia gerou um <mark style="background:rgba(255,0,0,0.25)">**ganho de R$ 80.000 na DRE**</mark>!
 
 > [!example]- Prova anterior: FGV 2018 · SEFIN-RO · Q58 (gab. A · oficial, definitivo)
 > **Trecho usado:** "Ocorre quando o investidor já possuía uma participação societária pré-existente (sem controle, avaliada a custo, valor justo ou equivalência patrimonial) e adquire uma fatia adicional…"
@@ -7664,9 +8863,16 @@ Uma controladora **não precisa** apresentar demonstrações consolidadas se, e 
 > **Lastro:** PDF p. 17 · Q136
 
 > [!tip]- Lupa de prova: controle × influência significativa
-> **O padrão:** a prova descreve os três atributos de controle (poder, retornos variáveis, capacidade de usar o poder para afetá-los) e pede a classificação das duas sociedades; a certa é controladora e controlada. (padrão de 1 prova, não confirmado)
+> **O padrão:** a prova descreve os três atributos de controle e pede a classificação das duas sociedades; a certa é controladora e controlada. (padrão de 1 prova, não confirmado) Os atributos:
+> - poder;
+> - retornos variáveis;
+> - capacidade de usar o poder para afetá-los.
+>
 > **A armadilha:** as erradas trocam a relação: "(A) controlada e coligada" e "(B) coligada e investidora sem influência significativa"; coligada é a que só tem influência significativa.
-> **Como resolver:** confira os três atributos da lista acima: com todos eles há controle (controladora e controlada); só o poder de participar nas decisões financeiras e operacionais, presumido a partir de 20% dos votos, é influência significativa e faz a coligada (ver 2. Definições).
+>
+> **Como resolver:** confira os três atributos da lista acima:
+> - <mark style="background:#fff88f">com todos eles há controle</mark> (controladora e controlada);
+> - só o poder de participar nas decisões financeiras e operacionais, <span class="g-num">presumido a partir de 20% dos votos</span>, é influência significativa e faz a coligada (ver 2. Definições).
 
 #### 3. Procedimentos de Consolidação e Eliminações Básicas (Papel de Trabalho)
 
@@ -7696,20 +8902,29 @@ Consolidado = Saldo Controladora + Saldo Controladas + Débitos de Ajuste − Cr
 > A consolidação nunca duplica o patrimônio nem cria faturamento fictício entre membros da mesma família corporativa. Se a Controladora A tem R$ 600 de investimento na Controlada B e o PL de B é R$ 600, somar simplesmente os dois balanços geraria R$ 1.200 de patrimônio ilusório. O investimento de A e o PL de B são extintos na consolidação.
 >
 > **2. Passo a passo com números práticos:**
-> A Cia. Alfa detém 80% da Cia. Beta. O balanço patrimonial antes da consolidação apresenta:
-> - **Cia. Alfa:** Caixa = R$ 200; Clientes = R$ 500; Investimento em Beta (80%) = R$ 800; Imobilizado = R$ 1.500; Passivo = R$ 1.000; PL = R$ 2.000.
-> - **Cia. Beta:** Caixa = R$ 100; Clientes = R$ 300 (sendo R$ 100 a receber de Alfa); Imobilizado = R$ 1.100; Fornecedores = R$ 500 (sendo R$ 100 a pagar a Alfa); PL = R$ 1.000 (Capital = R$ 800; Reservas = R$ 200).
-> - **Montagem da Planilha de Consolidação:**
->   - *Caixa Consolidado:* 200 + 100 = **R$ 300**.
->   - *Clientes Consolidado:* 500 + 300 − 100 (eliminação do crédito intercompanhia) = **R$ 700**.
->   - *Investimento em Beta:* R$ 800 − R$ 800 (crédito de ajuste eliminando 100%) = **R$ 0,00**.
->   - *Imobilizado Consolidado:* 1.500 + 1.100 = **R$ 2.600**.
->   - **Total do Ativo Consolidado:** 300 + 700 + 0 + 2.600 = **R$ 3.600**.
->   - *Passivo Consolidado:* 1.000 + 500 − 100 (débito de ajuste eliminando dívida com Alfa) = **R$ 1.400**.
->   - *PL da Controladora:* **R$ 2.000** (mantido integralmente).
->   - *Participação de Não Controladores (PNC):* 20% do PL de Beta (R$ 1.000 × 20%) = **R$ 200** (linha destacada no PL).
->   - *Eliminação do PL de Beta:* R$ 1.000 (R$ 800 cancelados contra o investimento + R$ 200 alocados a PNC).
->   - **Total do Passivo + PL Consolidado:** 1.400 + 2.000 + 200 = **R$ 3.600** (Balanço fechado perfeitamente!).
+> A Cia. Alfa detém 80% da Cia. Beta. Montagem da Planilha de Consolidação (em R$):
+>
+> ```text
+>                Alfa   Beta  ajuste consol.
+> Caixa           200    100             300
+> Clientes        500    300    −100     700
+> Invest. Beta    800           −800       0
+> Imobilizado   1.500  1.100           2.600
+> ───────────────────────────────────────────
+> TOTAL ATIVO                          3.600
+>
+> Passivo       1.000    500    −100   1.400
+> PL de Alfa    2.000                  2.000
+> PL de Beta           1.000  −1.000       0
+> PNC                           +200     200
+> ───────────────────────────────────────────
+> TOTAL PASSIVO + PL                   3.600
+> ```
+>
+> - *Clientes e Passivo:* dos R$ 300 de Clientes de Beta, R$ 100 são a receber de Alfa; dos R$ 500 de Fornecedores de Beta, R$ 100 são a pagar a Alfa. Saldo intercompanhia sai dos dois lados.
+> - *PL de Beta:* R$ 1.000 (Capital = R$ 800; Reservas = R$ 200). Na eliminação, R$ 800 são cancelados contra o investimento e R$ 200 alocados a PNC.
+> - *Participação de Não Controladores (PNC):* 20% do PL de Beta (R$ 1.000 × 20%) = **R$ 200**, linha destacada no PL.
+> - *PL da Controladora:* mantido integralmente.
 >
 > **3. Onde o candidato erra e como a banca cobra:**
 > - Achar que o PL Consolidado é a soma simples dos PLs das duas empresas. <mark style="background:#fff88f">**O PL Consolidado é SEMPRE IGUAL ao PL da Controladora acrescido da linha da Participação de Não Controladores (PNC)**</mark>!
@@ -7736,22 +8951,29 @@ $$\text{Lucro Não Realizado (LNR)} = \text{Lucro Bruto da Operação Intercompa
 
 > [!tip]- Lupa Didática: Lucros Não Realizados — Vendas Downstream vs Upstream e o Impacto na PNC
 > **1. A ideia central:**
-> A consolidação enxerga o grupo como uma empresa única com várias filiais. O lucro só existe quando a mercadoria sai para um cliente de fora. Se ficou dentro do grupo, o estoque no ativo está inflado pelo lucro interno e precisa ser desinflado. A pegadinha clássica da FCC é perguntar o Lucro Líquido Consolidado da Controladora ou a Participação de Não Controladores após uma venda upstream.
+> A consolidação enxerga o grupo como uma empresa única com várias filiais. <mark style="background:#fff88f">O lucro só existe quando a mercadoria sai para um cliente de fora.</mark> Se ficou dentro do grupo, o estoque no ativo está inflado pelo lucro interno e precisa ser desinflado. A pegadinha clássica da FCC é perguntar o Lucro Líquido Consolidado da Controladora ou a Participação de Não Controladores após uma venda upstream.
 >
 > **2. Passo a passo com números práticos:**
-> Cia. Controladora detém 75% da Cia. Controlada (PNC = 25%).
-> A Controlada vende mercadorias que lhe custaram R$ 60.000 para a Controladora por R$ 100.000 (Lucro da operação = R$ 40.000). Venda *upstream*!
-> No encerramento do exercício, a Controladora vendeu 40% dessas mercadorias para terceiros e **60% permaneceu em seu estoque final**.
-> - **Cálculo do Lucro Não Realizado (LNR):**
->   LNR = R$ 40.000 × 60% = **R$ 24.000**.
-> - **Ajuste no Ativo:**
->   O estoque consolidado é reduzido em R$ 24.000 (`C – Estoques = R$ 24.000`), voltando ao custo original de fabricação.
-> - **Ajuste no Resultado e no PL (pelo fato de ser Upstream):**
->   Como o lucro foi reconhecido pela Controlada, os R$ 24.000 não realizados pertencem tanto à controladora quanto aos minoritários:
->   - Redução no Resultado da Controladora = 75% × R$ 24.000 = **R$ 18.000**.
->   - Redução na Participação dos Não Controladores (PNC) = 25% × R$ 24.000 = **R$ 6.000**.
-> - **Se a venda fosse Downstream (Controladora para Controlada):**
->   Os R$ 24.000 seriam deduzidos **100% do resultado da Controladora**, sem afetar em nenhum centavo a PNC!
+> Cia. Controladora detém 75% da Cia. Controlada (PNC = 25%). A Controlada vende para a Controladora (venda *upstream*!). No encerramento do exercício, a Controladora vendeu 40% dessas mercadorias para terceiros e **60% permaneceu em seu estoque final**.
+>
+> ```text
+> venda dentro do grupo  R$ 100.000
+> − custo da mercadoria   R$ 60.000
+> ─────────────────────────────────
+> lucro da operação       R$ 40.000
+> × 60% em estoque = LNR  R$ 24.000
+>
+> Quem perde os R$ 24.000 de LNR?
+> ├─ UPSTREAM (controlada vendeu)
+> │    ├─ controladora 75% → R$ 18.000
+> │    └─ PNC          25% → R$  6.000
+> └─ DOWNSTREAM (controladora vendeu)
+>      └─ 100% no resultado da
+>         controladora; PNC não muda
+> ```
+>
+> - **Ajuste no Ativo:** o estoque consolidado é reduzido em R$ 24.000 (`C – Estoques = R$ 24.000`), voltando ao custo original de fabricação.
+> - **Por que dividir no Upstream:** o lucro foi reconhecido pela Controlada, então os R$ 24.000 não realizados <mark style="background:rgba(255,0,0,0.25)">pertencem tanto à controladora quanto aos minoritários</mark>.
 >
 > **3. Onde o candidato erra e como a banca cobra:**
 > - Erro 1: Eliminar o lucro total da venda (R$ 40.000), esquecendo que os 40% vendidos a terceiros já foram realizados e geraram lucro legítimo para o grupo.
@@ -7773,8 +8995,10 @@ $$\text{Lucro Não Realizado (LNR)} = \text{Lucro Bruto da Operação Intercompa
 
 > [!tip]- Lupa de prova: Lucro bruto com venda dentro do grupo
 > **O padrão:** venda interna seguida de revenda parcial a terceiros. (padrão de 1 prova, não confirmado)
+>
 > **A armadilha:** CMV de 18.000, calculado pelo preço interno.
-> **Como resolver:** some só a venda externa e use o custo original do grupo.
+>
+> **Como resolver:** some só a venda externa e use <mark style="background:#fff88f">o custo original do grupo</mark>.
 
 > [!example]- Prova anterior: FGV 2018 · SEFIN-RO · Q57 (gab. D · oficial, definitivo)
 > **Trecho usado:** — (sem frase decisiva destacada; ver a prova resolvida)
@@ -7870,16 +9094,32 @@ $$\text{Lucro Não Realizado (LNR)} = \text{Lucro Bruto da Operação Intercompa
 > B16. O negócio em conjunto que <span class="g-cond">não é estruturado por meio de veículo separado</span> <mark>é uma operação em conjunto</mark>. Nesses casos, o acordo contratual estabelece os direitos das partes integrantes sobre os ativos e as obrigações pelos passivos relacionados ao negócio e os direitos das partes integrantes sobre as respectivas receitas e as obrigações pelas respectivas despesas. (p. 10)
 
 > [!tip]- Lupa: operação em conjunto × joint venture
-> **A ideia:** o que decide é a que a parte tem direito. Se tem direito aos bens e responde pelas dívidas, registra a sua parte de cada item, linha a linha. Se só tem direito ao resultado líquido de uma sociedade, registra um investimento.
+> **A ideia:** o que decide é a que a parte tem direito. Se tem direito aos bens e responde pelas dívidas, registra a sua parte de cada item, linha a linha. Se <mark style="background:#fff88f">só tem direito ao resultado líquido</mark> de uma sociedade, registra um investimento.
 >
 > **Passo a passo:**
-> 1. Há controle conjunto (decisões relevantes por unanimidade)? Se não, não é CPC 19 (pode ser coligada, controlada ou instrumento financeiro).
-> 2. Existe veículo separado (uma sociedade)? Se não, é operação em conjunto.
-> 3. Se existe, a forma legal, o contrato e as circunstâncias dão às partes direitos sobre os ativos e obrigações pelos passivos? Operação em conjunto. Só sobre os ativos líquidos? *Joint venture* → MEP.
+>
+> ```text
+> Controle conjunto? (decisões relevantes
+> por unanimidade)
+> ├─ não → não é CPC 19
+> └─ sim → há veículo separado
+>          (uma sociedade)?
+>      ├─ não → OPERAÇÃO EM CONJUNTO
+>      └─ sim → as partes têm direitos
+>               sobre o quê?
+>          ├─ ativos, e obrigações
+>          │  pelos passivos
+>          │  → OPERAÇÃO EM CONJUNTO
+>          └─ só os ativos líquidos
+>             → JOINT VENTURE → MEP
+> ```
+>
+> - Fora do CPC 19, pode ser coligada, controlada ou instrumento financeiro.
+> - Com veículo separado, quem responde é <span class="g-cond">a forma legal, o contrato e as circunstâncias</span>.
 >
 > Exemplo ilustrativo (sem lastro): duas empresas dividem meio a meio um oleoduto sem criar sociedade → cada uma registra 50% do oleoduto, das dívidas e dos custos.
 >
-> **O erro clássico:** consolidar proporcionalmente uma *joint venture* (o CPC 19 manda MEP) ou aplicar MEP a uma operação em conjunto.
+> **O erro clássico:** consolidar proporcionalmente uma *joint venture* (<mark style="background:rgba(255,0,0,0.25)">o CPC 19 manda MEP</mark>) ou aplicar MEP a uma operação em conjunto.
 
 > [!info]- Ponte
 > - [[#- Investimentos MEP (CPC 18);]]: a *joint venture* é avaliada pelo MEP do CPC 18.
@@ -7947,15 +9187,30 @@ Uma entidade mantém atividades em moeda estrangeira de duas formas: **transaç�
 > *(No item 23(c), mantida só a redação dada pela Revisão CPC 03; a anterior, que o PDF ainda mostra, foi omitida.)*
 
 > [!tip]- Lupa: item monetário × não monetário no fechamento
-> **A ideia:** só o que vai virar uma quantia fixa de moeda estrangeira (receber ou pagar) é reavaliado pelo câmbio do fechamento; o bem comprado fica pelo câmbio do dia da compra.
+> **A ideia:** só o que vai virar <mark style="background:#fff88f">uma quantia fixa de moeda estrangeira</mark> (receber ou pagar) é reavaliado pelo câmbio do fechamento; o bem comprado fica pelo câmbio do dia da compra.
 >
-> **Passo a passo** (exemplo ilustrativo (sem lastro)): empresa com moeda funcional real compra estoque por US$ 10.000 a prazo, em 01/11, com dólar a R$ 5,00. Em 31/12 o dólar está a R$ 5,20.
+> **Passo a passo** (exemplo ilustrativo (sem lastro)): empresa com moeda funcional real compra estoque por US$ 10.000 a prazo.
+>
+> ```text
+>                   01/11       31/12
+> dólar           R$ 5,00     R$ 5,20
+> ───────────────────────────────────
+> Estoque          50.000      50.000
+> (não monetário)    taxa histórica
+>
+> Fornecedores     50.000      52.000
+> (monetário)       variação de 2.000
+> ```
+>
 > 1. Na compra: `D Estoque 50.000 / C Fornecedores estrangeiros 50.000` (taxa à vista, item 21).
-> 2. Em 31/12, o estoque (não monetário, a custo) **continua 50.000**: taxa histórica.
+> 2. Em 31/12, o estoque (não monetário, a custo) <mark style="background:rgba(255,0,0,0.25)">**continua 50.000**</mark>.
 > 3. O fornecedor (monetário) vai a 10.000 × 5,20 = 52.000: `D Despesa de variação cambial 2.000 / C Fornecedores estrangeiros 2.000`, no resultado (item 28).
-> 4. Se a subsidiária no exterior for convertida para reais, a diferença de conversão vai para ORA (item 39) e só passa ao resultado na baixa do investimento (item 48).
+> 4. Se a subsidiária no exterior for convertida para reais, a diferença de conversão vai para ORA (item 39) e <span class="g-cond">só passa ao resultado na baixa do investimento</span> (item 48).
 >
-> **O erro clássico:** atualizar o estoque ou o imobilizado pelo câmbio de fechamento; mandar a variação de fornecedor ou empréstimo para ORA; ou dizer que o ajuste acumulado de conversão nunca volta ao resultado.
+> **O erro clássico:**
+> - atualizar o estoque ou o imobilizado pelo câmbio de fechamento;
+> - mandar a variação de fornecedor ou empréstimo para ORA;
+> - dizer que o ajuste acumulado de conversão nunca volta ao resultado.
 
 > [!info]- Ponte
 > - [[#Variações Cambiais em Moeda Estrangeira (CPC 02)]]: a Lei 6.404 (art. 184, II) manda converter as obrigações em moeda estrangeira pela taxa da data do balanço, o mesmo resultado do item 23(a).
@@ -8033,11 +9288,26 @@ O pagamento pode se limitar à parcela do lucro líquido já **realizada**, desd
 Distribuir em desacordo gera responsabilidade **solidária** de administradores e fiscais, que devem repor o valor à caixa social. ⚠️ Os acionistas **não** são obrigados a restituir dividendos recebidos de **boa-fé**; presume-se má-fé quando distribuídos sem levantamento do balanço ou em desacordo com ele.
 
 > [!tip]- Lupa: do lucro líquido ao dividendo obrigatório
-> **A ideia:** o mínimo é metade do lucro que sobra depois de separar as reservas obrigatórias **do ano**, e só então se calcula o percentual.
+> **A ideia:** o mínimo é metade do lucro que sobra <mark style="background:#fff88f">depois de separar as reservas obrigatórias **do ano**</mark>, e só então se calcula o percentual.
 >
-> **Passo a passo** (exemplo ilustrativo (sem lastro)): lucro líquido 1.000; reserva legal do ano 50; reserva para contingências do ano 100; sem reversão. Lucro líquido ajustado = 1.000 − 50 − 100 = 850. Estatuto omisso: dividendo = 850 ÷ 2 = **425**. Se houvesse reversão de 40 de contingência de anos anteriores, o ajustado seria 890 e o dividendo, 445.
+> **Passo a passo** (exemplo ilustrativo (sem lastro)), sem reversão e com estatuto omisso:
 >
-> **O erro clássico:** (a) abater reserva de anos anteriores em vez da constituída no ano; (b) esquecer de **somar** a reversão da contingência; (c) aplicar 25% quando o estatuto é omisso (os 25% são o piso se a assembleia **alterar** o estatuto omisso, § 2º); (d) tratar o dividendo como devido mesmo quando a administração informou a incompatibilidade com a situação financeira (§ 4º).
+> ```text
+> lucro líquido              1.000
+> − reserva legal do ano        50
+> − res. contingências do ano  100
+> ────────────────────────────────
+> lucro líquido ajustado       850
+> ÷ 2 = dividendo              425
+> ```
+>
+> Se houvesse reversão de 40 de contingência de anos anteriores, o ajustado seria 890 e o dividendo, 445.
+>
+> **O erro clássico:**
+> - (a) abater reserva de anos anteriores em vez da constituída no ano;
+> - (b) esquecer de **somar** a reversão da contingência;
+> - (c) aplicar 25% quando o estatuto é omisso (<mark style="background:rgba(255,0,0,0.25)">os 25% são o piso se a assembleia **alterar** o estatuto omisso</mark>, § 2º);
+> - (d) tratar o dividendo como devido mesmo quando a administração informou a <span class="g-cond">incompatibilidade com a situação financeira</span> (§ 4º).
 
 > [!quote]- Texto literal: Lei 6.404/1976, art. 201 (p. 4)
 > <mark style="background:#fff88f">Art. 201. A companhia <span class="g-cond">somente</span> pode pagar dividendos</mark> à conta de lucro líquido do exercício, de <mark>lucros acumulados e de reserva de lucros</mark>; e à conta de reserva de capital, no caso das ações preferenciais de que trata o § 5º do artigo 17.
@@ -8129,24 +9399,44 @@ O montante dos JCP dedutível na apuração do Lucro Real e da base da CSLL não
 > § 7º O valor dos juros pagos ou creditados pela pessoa jurídica, a título de remuneração do capital próprio, poderá ser <mark>imputado ao valor do dividendo obrigatório</mark> de que trata o art. 202 da Lei nº 6.404, de 15 de dezembro de 1976.
 
 > [!tip]- Lupa: Juros sobre o Capital Próprio (JCP) e os Limites de Dedutibilidade
-> **A ideia:** o JCP foi criado para incentivar as empresas a se financiarem com capital próprio (dos acionistas) em vez de dívida bancária, dando benefício fiscal idêntico ao dos juros de empréstimos (despesa dedutível).
+> **A ideia:** o JCP foi criado para incentivar as empresas a se financiarem com capital próprio (dos acionistas) em vez de dívida bancária, dando benefício fiscal idêntico ao dos juros de empréstimos (<mark style="background:#fff88f">despesa dedutível</mark>).
 >
 > **Passo a passo com números:**
-> - PL elegível: Capital Social (R$ 500.000) + Reservas de Lucros (R$ 200.000) − Ações em Tesouraria (R$ 50.000) = Base R$ 650.000.
-> - TJLP do período: 4% ao semestre. Teto pela TJLP = 650.000 × 4% = **R$ 26.000**.
-> - Lucro do período antes do JCP e do IRPJ = R$ 40.000. Teto do lucro: 50% de 40.000 = **R$ 20.000**.
-> - Saldo de reservas de lucros e lucros acumulados = R$ 200.000. Teto das reservas: 50% de 200.000 = **R$ 100.000**.
-> - Maior limite entre lucro e reservas: R$ 100.000.
-> - Logo, o limite que restringe é a TJLP (R$ 26.000), pois R$ 26.000 ≤ R$ 100.000.
-> - JCP aprovado = R$ 26.000. IRRF retido (17,5%) = R$ 4.550. Valor líquido ao acionista = R$ 21.450.
-> - **Lançamento societário (CPC 26):**
->   - `D – Lucros Acumulados (PL) ................... R$ 26.000`
->   - `C – IRRF a Recolher (Passivo Circulante) ..... R$  4.550`
->   - `C – JCP a Pagar (Passivo Circulante) ......... R$ 21.450`
+>
+> ```text
+> 1. BASE (PL elegível)
+> Capital Social           R$ 500.000
+> + Reservas de Lucros     R$ 200.000
+> − Ações em Tesouraria     R$ 50.000
+> ───────────────────────────────────
+> base                     R$ 650.000
+>
+> 2. TETOS
+> TJLP: 4% × 650.000        R$ 26.000
+> lucro: 50% × 40.000       R$ 20.000
+> reservas: 50% × 200.000  R$ 100.000
+>
+> 3. PAGAMENTO
+> JCP aprovado              R$ 26.000
+> − IRRF retido (17,5%)      R$ 4.550
+> ───────────────────────────────────
+> líquido ao acionista      R$ 21.450
+> ```
+>
+> - A TJLP é de 4% ao semestre. O lucro do período é antes do JCP e do IRPJ. O teto das reservas usa o saldo de reservas de lucros e lucros acumulados.
+> - Entre lucro e reservas vale o <span class="g-cond">maior limite</span>: R$ 100.000. Logo, o que restringe é a TJLP, pois R$ 26.000 ≤ R$ 100.000.
+>
+> **Lançamento societário (CPC 26):**
+>
+> ```text
+> D Lucros Acumulados (PL)  R$ 26.000
+> C IRRF a Recolher (PC)     R$ 4.550
+> C JCP a Pagar (PC)        R$ 21.450
+> ```
 >
 > **Onde erra / como a banca cobra:**
 > 1. A banca pergunta se JCP reduz o PL: **SIM**, reduz o PL diretamente (debita Lucros Acumulados).
-> 2. A banca afirma que o JCP é despesa financeira na DRE segundo as normas do CPC/IFRS: **ERRADO**, societariamente é distribuição de resultado.
+> 2. A banca afirma que o JCP é despesa financeira na DRE segundo as normas do CPC/IFRS: **ERRADO**, <mark style="background:rgba(255,0,0,0.25)">societariamente é distribuição de resultado</mark>.
 > 3. A banca diz que a base inclui ações em tesouraria: **ERRADO**, ações em tesouraria e prejuízos acumulados deduzem a base.
 
 > [!info]- Ponte: [[P2 - Contabilidade Avançada e de Custos#- Demonstração de Fluxo de Caixa (CPC 03)|DFC]] — classificação do JCP pago no fluxo das atividades operacionais ou de financiamento; [[P2 - Contabilidade Avançada e de Custos#- Demonstração do Resultado do Exercício;|DRE]] — conciliação fiscal e IRPJ/CSLL diferido.
@@ -8180,9 +9470,13 @@ O montante dos JCP dedutível na apuração do Lucro Real e da base da CSLL não
 > **Lastro:** PDF p. 17 · [[FGV 2023 - SEFAZ-MG - AFRE Tributação (Gerais)#Q69]]
 
 > [!tip]- Lupa de prova: CPC 26: materialidade e notas explicativas
-> **O padrão:** A FGV cobra a letra do CPC 26 (NBC TG 26) em duas questões curtas: item não material e ordenação das notas. (padrão de 1 prova FGV estadual, não confirmado)
-> **A armadilha:** Soluções inventadas para o item não material (baixar, excluir, mostrar só na DFC).
-> **Como resolver:** Item não material se agrega a outros; as notas seguem uma ordem sistemática, com os exemplos do próprio pronunciamento.
+> **O padrão:** a FGV cobra a letra do CPC 26 (NBC TG 26) em duas questões curtas: item não material e ordenação das notas. (padrão de 1 prova FGV estadual, não confirmado)
+>
+> **A armadilha:** soluções inventadas para o item não material (baixar, excluir, mostrar só na DFC).
+>
+> **Como resolver:**
+> - Item não material <mark style="background:#fff88f">se agrega a outros</mark>.
+> - As notas seguem <mark style="background:rgba(255,0,0,0.25)">uma ordem sistemática</mark>, com os exemplos do próprio pronunciamento.
 
 > [!example]- Prova anterior: FGV 2024 · SMF-Cuiabá (Manhã) · Q62 (gab. D · oficial, definitivo)
 > **Trecho usado:** "O CPC 26 (R1) / NBC TG 26 estabelece a estrutura conceitual e operacional para a apresentação das demonstrações contábeis de propósito geral, assegurando comparabilidade…"
@@ -8290,12 +9584,30 @@ A entidade deve apresentar um terceiro Balanço Patrimonial — posicionado no i
 > ⚠️ Auditoria de 27/11: a aula 23 não transcreve esses itens com número (o 15 foi ajustado à redação dela: "representar… posição financeira e patrimonial"). Falta o CPC 26 oficial.
 
 > [!tip]- Lupa: Não Compensação vs Contas Retificadoras e o 3º Balanço Patrimonial
-> **A ideia em uma frase:** O usuário precisa enxergar o tamanho bruto do ativo e o volume do risco incorrido, e por isso contas de amortecimento contábil são deduzidas no próprio grupo sem violar a regra que impede abater obrigações com terceiros de direitos próprios.
+> **A ideia em uma frase:** o usuário precisa enxergar o tamanho bruto do ativo e o volume do risco incorrido, e por isso contas de amortecimento contábil são deduzidas no próprio grupo sem violar a regra que <mark style="background:#fff88f">impede abater obrigações com terceiros de direitos próprios</mark>.
+>
 > **Passo a passo com exemplos:**
-> 1. *Contas a receber e PECLD:* A empresa possui R$ 1.000.000 a receber de clientes e estima perda de R$ 50.000 em insolvências. No Balanço, apresenta `Clientes: R$ 1.000.000 (-) PECLD: (R$ 50.000) = Saldo Líquido R$ 950.000`. Isso **não é compensação vedada**, pois PECLD é conta retificadora de mensuração do próprio ativo (item 33).
-> 2. *O que seria compensação vedada:* A empresa tem R$ 1.000.000 a receber de clientes e deve R$ 300.000 a fornecedores. Ela lançar apenas `Clientes Líquidos de R$ 700.000` omitindo o passivo de fornecedores. Isso é estritamente proibido!
-> 3. *O 3º Balanço:* Em 2026, a entidade descobre que errou a depreciação de maquinários industriais desde 2023. Ao publicar as DC's de 31/12/2026, ela apresenta três balanços: 31/12/2026, 31/12/2025 e **01/01/2025** (que é o saldo final corrigido de 31/12/2024), permitindo ao investidor verificar o impacto na abertura do período comparativo.
-> **O erro clássico:** A banca formula questão afirmando que "a apresentação de clientes deduzida da provisão para créditos de liquidação duvidosa caracteriza compensação indevida de itens patrimoniais", ou que o 3º balanço patrimonial é facultativo a critério da auditoria externa.
+>
+> ```text
+> 1. PODE: retificadora do próprio ativo
+> Clientes            R$ 1.000.000
+> (−) PECLD            (R$ 50.000)
+> ────────────────────────────────
+> Saldo Líquido         R$ 950.000
+>
+> 2. VEDADO: abater o passivo
+> Clientes a receber  R$ 1.000.000
+> deve a fornecedores   R$ 300.000
+> "Clientes Líquidos"   R$ 700.000
+> ```
+>
+> 1. *Contas a receber e PECLD:* a empresa estima perda de R$ 50.000 em insolvências. Isso **não é compensação vedada**, pois <mark style="background:rgba(255,0,0,0.25)">PECLD é conta retificadora de mensuração do próprio ativo</mark> (item 33).
+> 2. *O que seria compensação vedada:* lançar apenas os R$ 700.000, omitindo o passivo de fornecedores. Isso é estritamente proibido!
+> 3. *O 3º Balanço:* em 2026, a entidade descobre que errou a depreciação de maquinários industriais desde 2023. Ao publicar as DC's de 31/12/2026, ela apresenta <span class="g-num">três balanços</span>: 31/12/2026, 31/12/2025 e **01/01/2025** (que é o saldo final corrigido de 31/12/2024), permitindo ao investidor verificar o impacto na abertura do período comparativo.
+>
+> **O erro clássico:** a banca afirma que:
+> - "a apresentação de clientes deduzida da provisão para créditos de liquidação duvidosa caracteriza compensação indevida de itens patrimoniais";
+> - o 3º balanço patrimonial é facultativo a critério da auditoria externa.
 
 ---
 
@@ -8373,26 +9685,39 @@ A entidade deve apresentar uma análise das despesas utilizando uma de duas clas
 > ⚠️ Auditoria de 27/11: a aula 17 dá a regra sem número de item ("quer na demonstração do resultado abrangente, quer na demonstração do resultado do período, quer nas notas explicativas"). Falta o CPC 26 oficial.
 
 > [!tip]- Lupa: Método da Natureza vs da Função e a Proibição de Itens Extraordinários
-> **A ideia em uma frase:** Enquanto a natureza mostra "o que foi comprado" (salário, energia, chapa de aço) sem rateio, a função mostra "onde foi gasto" (fábrica, vendas, diretoria), e quem escolhe a função tem o ônus de abrir a natureza das contas em nota explicativa.
+> **A ideia em uma frase:** enquanto a natureza mostra "o que foi comprado" (salário, energia, chapa de aço) sem rateio, a função mostra "onde foi gasto" (fábrica, vendas, diretoria), e <mark style="background:#fff88f">quem escolhe a função tem o ônus de abrir a natureza</mark> das contas em nota explicativa.
+>
 > **Passo a passo comparativo:**
-> 1. *DRE por Natureza:*
->    - Receita Bruta: R$ 500.000
->    - Variação nos estoques de produtos acabados: R$ (30.000)
->    - Matérias-primas e consumíveis utilizados: R$ (120.000)
->    - Despesas com benefícios a empregados (salários): R$ (100.000)
->    - Despesas de depreciação e amortização: R$ (40.000)
->    - Outras despesas operacionais: R$ (20.000)
->    - Resultado Operacional antes dos tributos: R$ 190.000
-> 2. *DRE por Função (padrão LSA 6.404):*
->    - Receita Líquida de Vendas: R$ 500.000
->    - Custo das Mercadorias/Produtos Vendidos (CPV): R$ (210.000) [inclui parte dos salários fabris, insumos e depreciação das máquinas]
->    - Lucro Bruto: R$ 290.000
->    - Despesas de Vendas e Distribuição: R$ (50.000)
->    - Despesas Administrativas e Gerais: R$ (50.000)
->    - Resultado Operacional: R$ 190.000
->    - *Obrigação anexa:* Nota explicativa abrindo que dos R$ 40.000 de depreciação total, R$ 30.000 foram parar no CPV e R$ 10.000 nas despesas administrativas.
-> 3. *Itens extraordinários:* Uma enchente sem precedentes destruiu um armazém da empresa, gerando perda de R$ 80.000. Lança-se como "Outras Despesas Operacionais" na DRE do período, vedado terminantemente criar a linha "Perda Extraordinária". A excepcionalidade do evento é explicada em Nota Explicativa.
-> **O erro clássico:** A banca diz que a classificação por função dispensa qualquer abertura de despesas com pessoal ou depreciação (falso: exige nota obrigatória); ou afirma que catástrofes naturais imprevisíveis são lançadas na linha de itens extraordinários fora da DRE operacional (falso: proibido pelo item 87).
+>
+> ```text
+> 1. DRE POR NATUREZA
+> Receita Bruta                    500.000
+> Variação estoques prod. acab.   (30.000)
+> Matérias-primas e consumíveis  (120.000)
+> Benefícios a empregados        (100.000)
+> Depreciação e amortização       (40.000)
+> Outras desp. operacionais       (20.000)
+> ────────────────────────────────────────
+> Result. Oper. antes tributos     190.000
+>
+> 2. DRE POR FUNÇÃO (LSA 6.404)
+> Receita Líquida de Vendas        500.000
+> CPV                            (210.000)
+> ────────────────────────────────────────
+> Lucro Bruto                      290.000
+> Vendas e Distribuição           (50.000)
+> Administrativas e Gerais        (50.000)
+> ────────────────────────────────────────
+> Resultado Operacional            190.000
+> ```
+>
+> - *Dentro do CPV* há parte dos salários fabris, insumos e depreciação das máquinas.
+> - *Obrigação anexa da função:* nota explicativa abrindo que, dos R$ 40.000 de depreciação total, R$ 30.000 foram parar no CPV e R$ 10.000 nas despesas administrativas.
+> - *Itens extraordinários:* uma enchente sem precedentes destruiu um armazém da empresa, gerando perda de R$ 80.000. Lança-se como "Outras Despesas Operacionais" na DRE do período, <span class="g-cond">vedado terminantemente criar a linha "Perda Extraordinária"</span>. A excepcionalidade do evento é explicada em Nota Explicativa.
+>
+> **O erro clássico:**
+> - "A classificação por função dispensa qualquer abertura de despesas com pessoal ou depreciação": falso, <mark style="background:rgba(255,0,0,0.25)">exige nota obrigatória</mark>.
+> - "Catástrofes naturais imprevisíveis são lançadas na linha de itens extraordinários fora da DRE operacional": falso, proibido pelo item 87.
 
 ---
 
@@ -8415,11 +9740,20 @@ A entidade deve apresentar uma análise das despesas utilizando uma de duas clas
 | Variações na Reserva de Reavaliação (quando permitida) | CPC 27 / CPC 04 | **NÃO (Não reciclável)** | Transferido para Lucros Acumulados à medida da depreciação ou alienação |
 
 > [!tip]- Lupa: ORA com Reciclagem vs sem Reciclagem e a Autonomia da DRA no Brasil
-> **A ideia em uma frase:** Reciclar significa devolver para a DRE no momento da saída aquilo que ficou estacionado no PL para não poluir o resultado operacional enquanto a transação não terminava; mas ações a VJORA e ganhos atuariais nunca mais podem visitar a DRE.
+> **A ideia em uma frase:** reciclar significa <mark style="background:#fff88f">devolver para a DRE no momento da saída</mark> aquilo que ficou estacionado no PL para não poluir o resultado operacional enquanto a transação não terminava; mas ações a VJORA e ganhos atuariais nunca mais podem visitar a DRE.
+>
 > **Passo a passo com exemplo:**
-> 1. *Título de dívida (debênture) a VJORA:* Ganho de R$ 10.000 no valor justo vai para AAP (PL) via DRA. Na venda do título, o ganho de R$ 10.000 é "reciclado" (estorna do AAP e entra como Receita Financeira na DRE).
-> 2. *Ações de outra empresa a VJORA (opção irrevogável do CPC 48):* Valorização de R$ 15.000 vai para AAP (PL) via DRA. Na venda dessas ações com lucro, os R$ 15.000 vão direto para Lucros Acumulados no PL: **é proibido transitar pela DRE**.
-> 3. *Autonomia no Brasil:* Se a questão de prova citar que a empresa apresentou a DRA apenas como coluna adicional dentro da DMPL, aponte a infração: a CVM e o CPC 26 exigem documento autônomo com cabeçalho próprio.
+>
+> | | Título de dívida (debênture) a VJORA | Ações de outra empresa a VJORA |
+> | --- | --- | --- |
+> | Ganho no valor justo | R$ 10.000 | R$ 15.000 |
+> | Vai para | AAP (PL) via DRA | AAP (PL) via DRA |
+> | Na venda | "reciclado": estorna do AAP e entra como Receita Financeira na DRE | direto para Lucros Acumulados no PL |
+> | Passa pela DRE? | sim | **não, é proibido** |
+>
+> As ações estão a VJORA pela opção irrevogável do CPC 48. Mesmo vendidas com lucro, <mark style="background:rgba(255,0,0,0.25)">**é proibido transitar pela DRE**</mark>.
+>
+> **Autonomia no Brasil:** se a questão de prova citar que a empresa apresentou a DRA apenas como coluna adicional dentro da DMPL, aponte a infração: a CVM e o CPC 26 exigem <span class="g-cond">documento autônomo com cabeçalho próprio</span>.
 
 ---
 
@@ -8477,8 +9811,12 @@ A entidade deve divulgar nas notas explicativas o montante dos dividendos propos
 
 > [!tip]- Lupa de prova: Apresentação das Demonstrações Contábeis e Ciclo Operacional
 > **O padrão:** o enunciado dá um ciclo operacional maior que 12 meses (ex.: 20 meses) e uma venda a prazo a receber em 14 meses.
+>
 > **A armadilha:** classificar a venda a receber como não circulante pela regra geral de 12 meses.
-> **Como resolver:** o circulante adota o ciclo operacional quando este for maior que o exercício de 12 meses: a venda a receber em 14 meses é circulante; já máquinas e patentes industriais duradouras continuam no não circulante.
+>
+> **Como resolver:** o circulante <mark style="background:#fff88f">adota o ciclo operacional</mark> quando este for <span class="g-cond">maior que o exercício de 12 meses</span>.
+> - A venda a receber em 14 meses é circulante.
+> - Já máquinas e patentes industriais duradouras continuam no não circulante.
 
 > [!example]- Prova anterior: IBAM 2025 · Mauá · Q36 (gab. B · preliminar)
 > **Trecho usado:** "Notas Explicativas devem: apresentar a base de elaboração das DC's e as políticas contábeis específicas usadas"
@@ -8554,15 +9892,34 @@ O Ativo Circulante é composto por três grupos fundamentais:
    - Aplicam o **regime de competência**: o valor pago é registrado no Ativo Circulante (natureza devedora) e apropriado como <mark style="background:#fff88f">**despesa no Resultado *pro rata tempore***</mark> à medida que o tempo transcorre ou o serviço é fruído. Não representam dinheiro em caixa nem direito a receber em dinheiro, mas sim direito a receber serviços/coberturas já pagas.
 
 > [!tip]- Lupa: Critério Temporal do Ativo Circulante (Término do Exercício Seguinte × Ciclo Operacional)
-> **A ideia em uma frase:** O Circulante não se mede por "12 meses a partir do balanço", mas sim por tudo realizável até o último dia do **exercício social subsequente** — salvo se o ciclo operacional for mais longo, caso em que o ciclo estende a fronteira do circulante.
+> **A ideia em uma frase:** o Circulante não se mede por "12 meses a partir do balanço", mas sim por tudo realizável até o último dia do <mark style="background:#fff88f">**exercício social subsequente**</mark> — <span class="g-cond">salvo se o ciclo operacional for mais longo</span>, caso em que o ciclo estende a fronteira do circulante.
+>
 > **Passo a passo com exemplo:**
-> 1. *Passo 1 (Corte temporal ordinário pelo exercício subsequente):* Veja a data do balanço e a data de encerramento do exercício seguinte fixada no estatuto.
->    - Balanço em 31/12/X1: o exercício seguinte termina em 31/12/X2. Todo direito vencendo até 31/12/X2 é **Ativo Circulante**; vencendo em 01/01/X3 em diante é **ARLP**.
->    - Balanço em data diferente de 31/12 (exemplo clássico FCC): estatuto encerra em 31/03. Balanço levantado em 31/03/X1: o exercício social subsequente vai de 01/04/X1 até 31/03/X2. Um direito que vence em 28/02/X2 é **AC**; um direito que vence em 15/04/X2 é **ARLP**.
-> 2. *Passo 2 (Ciclo operacional superior a 1 ano):* Exemplo: Cia. de aviação leva 20 meses entre comprar peças, fabricar e receber dos clientes.
->    - Uma venda de aeronave para receber em 16 meses: como está dentro do ciclo operacional de 20 meses, classifica-se no **Ativo Circulante**, embora ultrapasse 1 ano!
-> 3. *Passo 3 (Ciclo operacional normal ou não identificável):* Se não for claramente identificável, presume-se com duração de **12 meses** (CPC 26 item 68).
-> **Onde todo mundo erra (e como a banca cobra):** A banca diz: "A empresa tem ciclo operacional de 18 meses e faturou duplicata para 14 meses. A duplicata é ARLP porque ultrapassa 12 meses." **Errado!** Aplica-se a regra do art. 179, parágrafo único: se o ciclo é maior que o exercício, a régua do Circulante estende-se até o fim do ciclo (18 meses), logo a duplicata de 14 meses é **Ativo Circulante**.
+>
+> *Passo 1 (corte ordinário pelo exercício subsequente):* veja a data do balanço e a data de encerramento do exercício seguinte fixada no estatuto.
+>
+> ```text
+> Estatuto encerra em 31/12
+> 31/12/X1             31/12/X2
+> balanço               corte
+>    ├──────── AC ────────┤── ARLP ──→
+>                          01/01/X3 em diante
+>
+> Estatuto encerra em 31/03 (clássico FCC)
+> 31/03/X1             31/03/X2
+> balanço               corte
+>    ├──────── AC ────────┤── ARLP ──→
+>           vence          vence
+>         28/02/X2        15/04/X2
+> ```
+>
+> No segundo caso, o exercício social subsequente vai de 01/04/X1 até 31/03/X2.
+>
+> *Passo 2 (ciclo operacional superior a 1 ano):* uma Cia. de aviação leva 20 meses entre comprar peças, fabricar e receber dos clientes. Uma venda de aeronave para receber em 16 meses está dentro do ciclo de 20 meses: classifica-se no **Ativo Circulante**, embora ultrapasse 1 ano!
+>
+> *Passo 3 (ciclo não claramente identificável):* presume-se com duração de <span class="g-num">**12 meses**</span> (CPC 26 item 68).
+>
+> **Onde todo mundo erra (e como a banca cobra):** a banca diz: "A empresa tem ciclo operacional de 18 meses e faturou duplicata para 14 meses. A duplicata é ARLP porque ultrapassa 12 meses." **Errado!** Pelo art. 179, parágrafo único, se o ciclo é maior que o exercício, a régua do Circulante <mark style="background:rgba(255,0,0,0.25)">estende-se até o fim do ciclo</mark> (18 meses), logo a duplicata de 14 meses é **Ativo Circulante**.
 
 ---
 
@@ -8589,19 +9946,34 @@ $$\text{Saldo Ajustado (Real)} = \text{Saldo do Razão} + \text{Créditos Bancá
 - 🚨 **Proibição Absoluta de Compensação ([[#- Provisões, Passivos e Ativos Contingentes (CPC 25, Lei 6.404)|CPC 25, item 53]]):** os depósitos judiciais vinculados a litígios <mark style="background:#fff88f">NÃO DEVEM ser compensados com o passivo de provisão</mark> para contingências judiciais. A obrigação é apresentada integralmente no Passivo (Provisões para Litígios) e o depósito em garantia é evidenciado no Ativo (Depósitos Judiciais), assegurando a transparência do risco total da entidade.
 
 > [!tip]- Lupa: Mecânica Prática da Conciliação Bancária: Razão vs Extrato
-> **A ideia em uma frase:** O que a empresa sabe e o banco ainda não sabe ajusta o extrato; o que o banco fez e a empresa ainda não lançou exige escrituração imediata no livro razão.
-> **Passo a passo com números:**
-> Em 31/08, a conta Bancos c/ Movimento no Razão contábil apresenta saldo devedor de R$ 24.000, enquanto o Extrato Bancário indica saldo credor de R$ 38.800. Informações levantadas:
-> 1. Cheques emitidos pela empresa a fornecedores e não apresentados ao banco: R$ 13.000.
-> 2. Depósitos efetuados em 31/08 em dinheiro e não creditados pelo banco: R$ 5.000.
-> 3. Cobrança de duplicata recebida pelo banco e creditada no extrato sem aviso: R$ 7.000.
-> 4. Tarifas bancárias e despesas de cobrança debitadas no extrato sem aviso: R$ 200.
-> - *Ajuste a partir do Extrato:*
->   $$\text{Saldo do Extrato: } 38.800 + 5.000 \text{ (depósitos pendentes)} - 13.000 \text{ (cheques em trânsito)} = \mathbf{R\$\ 30.800}$$
-> - *Ajuste a partir do Razão Contábil:*
->   $$\text{Saldo do Razão: } 24.000 + 7.000 \text{ (duplicata recebida)} - 200 \text{ (tarifas debitadas)} = \mathbf{R\$\ 30.800}$$
-> - Ambos os saldos ajustados convergem perfeitamente para **R$ 30.800**, que é o saldo real de disponibilidades a figurar no Balanço Patrimonial.
-> **O erro clássico:** A banca tenta somar os cheques em trânsito ao extrato (quando devem ser deduzidos) ou esquecer de fazer os lançamentos contábeis das tarifas e cobranças bancárias no livro razão.
+> **A ideia em uma frase:** o que a empresa sabe e o banco ainda não sabe <mark style="background:#fff88f">ajusta o extrato</mark>; o que o banco fez e a empresa ainda não lançou <mark style="background:rgba(255,0,0,0.25)">exige escrituração imediata no livro razão</mark>.
+>
+> **Passo a passo com números:** em 31/08, a conta Bancos c/ Movimento tem saldo devedor de R$ 24.000 no Razão contábil, e o Extrato Bancário indica saldo credor de R$ 38.800.
+>
+> ```text
+> A PARTIR DO EXTRATO
+> saldo do extrato       38.800
+> + depósitos pendentes   5.000
+> − cheques em trânsito  13.000
+> ─────────────────────────────
+> saldo ajustado         30.800
+>
+> A PARTIR DO RAZÃO
+> saldo do razão         24.000
+> + duplicata recebida    7.000
+> − tarifas debitadas       200
+> ─────────────────────────────
+> saldo ajustado         30.800
+> ```
+>
+> 1. *Cheques em trânsito:* emitidos pela empresa a fornecedores e não apresentados ao banco.
+> 2. *Depósitos pendentes:* efetuados em 31/08 em dinheiro e não creditados pelo banco.
+> 3. *Duplicata:* cobrança recebida pelo banco e creditada no extrato sem aviso.
+> 4. *Tarifas* bancárias e despesas de cobrança: debitadas no extrato sem aviso.
+>
+> Ambos os saldos ajustados convergem para <span class="g-num">**R$ 30.800**</span>, que é o saldo real de disponibilidades a figurar no Balanço Patrimonial.
+>
+> **O erro clássico:** a banca tenta somar os cheques em trânsito ao extrato (quando devem ser deduzidos) ou esquecer de fazer os lançamentos contábeis das tarifas e cobranças bancárias no livro razão.
 
 > [!example]- Prova anterior: ESAF 2002 · Receita Federal do Brasil · Técnico da Receita Federal · Q2379500497 (gab. C)
 > **Enunciado:** O Mercado de Artesanato mantém conta no Banco da Terra. Em 31 de agosto, recebeu extrato bancário com saldo credor de R$ 38.800, enquanto o Livro Razão indicava saldo de R$ 24.000. Conciliação apurou: cheques emitidos e não sacados de R$ 12.800; depósitos não creditados pelo banco de R$ 5.000; cobrança de duplicatas pelo banco de R$ 7.200 e despesas bancárias de R$ 200 não registradas na empresa. O saldo real disponível da conta bancária após a conciliação é:
@@ -8649,12 +10021,32 @@ A classificação de um imóvel (terreno ou edificação) no balanço depende ex
 | **Aluguel como meio operacional:** imóveis alugados a funcionários, gerentes ou fornecedores para viabilizar atividade-fim | **ANC — Imobilizado** | **CPC 27 c/c ICPC 10 (itens 46-47)** |
 
 > [!tip]- Lupa: Imóvel Mantido para Aluguel (Investimento × Imobilizado pelo critério da finalidade)
-> **A ideia em uma frase:** Se o imóvel é alugado como um investimento autônomo para obter renda direta, é **Propriedade para Investimento (Investimentos)**; se o aluguel for mero instrumento operacional para dar suporte aos empregados ou à atividade-fim, é **Ativo Imobilizado**.
+> **A ideia em uma frase:** se o imóvel é alugado como um investimento autônomo para obter renda direta, é **Propriedade para Investimento (Investimentos)**; se o aluguel for <mark style="background:#fff88f">mero instrumento operacional</mark> para dar suporte aos empregados ou à atividade-fim, é **Ativo Imobilizado**.
+>
 > **Passo a passo com exemplo:**
-> 1. *Caso 1 (Investimento puro — CPC 28):* Empresa de consultoria adquire prédio na praia para alugar a turistas e auferir aluguéis mensais. O fluxo de caixa é autônomo e não tem relação com o serviço de consultoria. $\rightarrow$ **ANC — Investimentos (Propriedade para Investimento)**.
-> 2. *Caso 2 (Aluguel como meio operacional — ICPC 10):* A mesma empresa de consultoria abre filial em Salvador e compra apartamentos ao lado do escritório para alugar aos seus gerentes transferidos. O aluguel não busca lucro imobiliário; é um acessório indispensável para acomodar o pessoal e fazer a filial funcionar. $\rightarrow$ **ANC — Imobilizado** (CPC 27).
-> 3. *Caso 3 (Terreno com projeto indefinido):* A empresa comprou terreno vago ao lado da sede porque a região estava valorizando, sem projeto de expansão ou destinação aprovada pela diretoria. $\rightarrow$ **ANC — Investimentos** (art. 179, III).
-> **Onde todo mundo erra (e como a banca cobra):** A banca apresenta: "Empresa transferiu empregados para filial e alugou-lhes apartamentos que possui na mesma rua; como classificar os apartamentos?" O candidato vê "alugou apartamentos" e marca de imediato "Propriedade para Investimento". **Gabarito FGV/FCC: Ativo Imobilizado!** Pelo ICPC 10 (itens 46 e 47), quando a locação serve de suporte logístico à atividade principal, o bem integra o Imobilizado.
+>
+> ```text
+> Para que a empresa tem o imóvel?
+> ├─ renda autônoma (CPC 28)
+> │    Caso 1: prédio na praia
+> │    alugado a turistas
+> │    → ANC Investimentos (PPI)
+> ├─ suporte à operação (ICPC 10)
+> │    Caso 2: apartamentos alugados
+> │    aos gerentes transferidos
+> │    → ANC Imobilizado (CPC 27)
+> └─ projeto indefinido
+>      Caso 3: terreno vago ao lado da
+>      sede, em região que valoriza
+>      → ANC Investimentos
+>        (art. 179, III)
+> ```
+>
+> - *Caso 1:* a empresa é de consultoria; o fluxo de caixa dos aluguéis mensais é autônomo e não tem relação com o serviço de consultoria.
+> - *Caso 2:* a mesma empresa abre filial em Salvador e compra os apartamentos ao lado do escritório. O aluguel não busca lucro imobiliário; é um acessório indispensável para acomodar o pessoal e fazer a filial funcionar.
+> - *Caso 3:* <span class="g-cond">sem projeto de expansão ou destinação aprovada</span> pela diretoria.
+>
+> **Onde todo mundo erra (e como a banca cobra):** "Empresa transferiu empregados para filial e alugou-lhes apartamentos que possui na mesma rua; como classificar os apartamentos?" O candidato vê "alugou apartamentos" e marca de imediato "Propriedade para Investimento". **Gabarito FGV/FCC: Ativo Imobilizado!** Pelo ICPC 10 (itens 46 e 47), quando a locação serve de <mark style="background:rgba(255,0,0,0.25)">suporte logístico à atividade principal</mark>, o bem integra o Imobilizado.
 
 > [!quote]- Texto literal: Art. 178 e Art. 179 da Lei 6.404/76 (LDI Contabilidade Aula 07, p. 21-59)
 > "Art. 178. No balanço, as contas serão classificadas <mark>segundo os elementos do patrimônio</mark> que registrem, e agrupadas de modo a facilitar o conhecimento e a análise da situação financeira da companhia.
@@ -8750,15 +10142,20 @@ Empréstimos de longo prazo costumam conter cláusulas restritivas (*covenants*,
 > 74. Quando a entidade descumprir um covenant de um empréstimo de longo prazo (...) ao término ou antes do término do período de reporte, tornando o passivo vencido e pagável à ordem do credor, o passivo deve ser <mark>classificado como circulante mesmo que</mark> o credor tenha concordado, <span class="g-prazo">após a data do balanço</span> e antes da data da autorização para emissão das demonstrações contábeis, em não exigir pagamento antecipado como consequência da quebra do covenant.
 
 > [!tip]- Lupa: Classificação do Passivo — Rolagem, Covenants e a Regra do 31/12
-> **A ideia em uma frase:** Em passivo financeiro, o que manda é a situação jurídica na data exata do balanço (31/12). Perdão ou promessa posterior do banco em janeiro não conserta balanço de dezembro.
+> **A ideia em uma frase:** em passivo financeiro, o que manda é <mark style="background:#fff88f">a situação jurídica na data exata do balanço</mark> (31/12). Perdão ou promessa posterior do banco em janeiro não conserta balanço de dezembro.
 >
 > **Passo a passo com exemplos de prova:**
-> 1. *Caso 1 (Rolagem garantida por contrato prévio):* Empréstimo vence em 6 meses, mas o contrato prevê cláusula unilateral dando à empresa o direito potestativo de estender por mais 36 meses, e a empresa pretende exercer. → **Passivo Não Circulante**.
-> 2. *Caso 2 (Rolagem sujeita a aprovação do banco):* Empréstimo vence em 6 meses; a empresa pediu ao banco para rolar por 36 meses e o gerente verbalmente disse que aprovaria. → **Passivo Circulante** (não é direito unilateral).
-> 3. *Caso 3 (Quebra de covenant com waiver posterior):* Em 31/12/X1 a empresa violou o índice de endividamento de um financiamento de 10 anos, gerando cláusula de vencimento imediato. Em 20/01/X2, o banco emitiu carta de renúncia (*waiver*) perdoando a quebra e mantendo o cronograma original. → No Balanço de 31/12/X1, a dívida é **Passivo Circulante**! O perdão só é relatado em Notas Explicativas.
+>
+> | Caso | Situação | No balanço |
+> | --- | --- | --- |
+> | 1. Rolagem garantida por contrato prévio | Vence em 6 meses; cláusula unilateral dá à empresa o direito potestativo de estender por mais 36 meses, e ela pretende exercer | **Passivo Não Circulante** |
+> | 2. Rolagem sujeita a aprovação do banco | Vence em 6 meses; a empresa pediu para rolar por 36 meses e o gerente verbalmente disse que aprovaria | **Passivo Circulante** (não é direito unilateral) |
+> | 3. Quebra de covenant com waiver posterior | Índice de endividamento violado em 31/12/X1; o banco perdoou em 20/01/X2 | **Passivo Circulante** |
+>
+> No *Caso 3*, o financiamento era de 10 anos e a violação gerou cláusula de vencimento imediato. A carta de renúncia (*waiver*) perdoou a quebra e manteve o cronograma original, mas no Balanço de 31/12/X1 a dívida é circulante: <span class="g-cond">o perdão só é relatado em Notas Explicativas</span>.
 >
 > **Onde erra / como a banca cobra:**
-> - A banca afirma que, se o credor concordou em não cobrar a dívida antes da publicação do balanço, o passivo pode continuar no Não Circulante. **ERRADO: CPC 26 item 74 proíbe expressamente! Fica no Circulante.**
+> - A banca afirma que, se o credor concordou em não cobrar a dívida antes da publicação do balanço, o passivo pode continuar no Não Circulante. **ERRADO: CPC 26 item 74 proíbe expressamente!** <mark style="background:rgba(255,0,0,0.25)">**Fica no Circulante.**</mark>
 > - A banca diz que contas a pagar de fornecedores de 14 meses em empresa com ciclo de 18 meses é PNC. **ERRADO: é Passivo Circulante por ser passivo operacional do ciclo.**
 
 > [!info]- Ponte: [[P2 - Contabilidade Avançada e de Custos#- Apresentação das Demonstrações Contábeis (CPC 26);|Apresentação das DC's (CPC 26)]] — ciclo operacional e conjunto completo; [[P2 - Contabilidade Avançada e de Custos#- Ajuste a Valor Presente (CPC 12); e|AVP (CPC 12)]] — desconto a valor presente de obrigações de longo prazo.
@@ -8886,19 +10283,36 @@ Cada linha de dedução possui regras estritas reiteradamente exploradas em prov
    - Nas vendas a prazo com juros embutidos (financiamento pela vendedora), o montante relativo aos juros futuros <mark style="background:#fff88f">deduz a receita bruta no momento da contratação</mark>. À medida que o prazo transcorre, essa dedução é apropriada como **Receita Financeira**.
 
 > [!tip]- Lupa: Faturamento Bruto × Receita Bruta × Receita Líquida (Pegadinhas de Frete, Tributos e Descontos)
-> **A ideia em uma frase:** Só deduz da Receita Bruta o que diminui o valor da venda na origem (devoluções do ano, abatimentos, descontos incondicionais na nota, tributos sobre vendas e AVP); frete CIF é despesa de vendas e desconto por pontualidade é despesa financeira.
-> **Passo a passo com exemplo:**
-> 1. *Dados da venda:* Indústria fatura mercadorias por R$ 115.000 (sendo R$ 15.000 de IPI). Concede R$ 5.000 de desconto comercial no ato da emissão da nota fiscal. O ICMS destacado é R$ 18.000 e PIS/COFINS R$ 7.000. Durante o ano, o cliente devolve R$ 10.000 de compras. A indústria pagou R$ 4.000 de frete CIF à transportadora e concedeu R$ 2.000 de desconto financeiro porque o cliente pagou antes do prazo.
-> 2. *Passo 1 (Achar a Receita Bruta):*
->    $$\text{Receita Bruta} = \text{Faturamento} (115.000) - \text{IPI} (15.000) = \text{R\$ } 100.000$$
-> 3. *Passo 2 (Calcular as Deduções da Receita Bruta):*
->    $$\text{Deduções} = \text{Desc. Incondicional} (5.000) + \text{Devoluções} (10.000) + \text{ICMS} (18.000) + \text{PIS/COFINS} (7.000) = \text{R\$ } 40.000$$
-> 4. *Passo 3 (Receita Líquida):*
->    $$\text{Receita Líquida} = 100.000 - 40.000 = \text{R\$ } 60.000$$
-> 5. *Passo 4 (Onde entram os outros gastos):*
->    - O frete CIF de R$ 4.000 entra abaixo do Lucro Bruto como **Despesa com Vendas**.
->    - O desconto por pontualidade de R$ 2.000 entra no Resultado Financeiro como **Despesa Financeira**.
-> **Onde todo mundo erra (e como a banca cobra):** A banca apresenta uma lista com 10 contas e pede o "Lucro Bruto". A armadilha é deduzir o frete CIF e o desconto financeiro da receita bruta. Se você deduzir, erra a Receita Líquida e o Lucro Bruto. Lembre-se: frete sobre vendas é despesa comercial; desconto condicional é despesa financeira.
+> **A ideia em uma frase:** só deduz da Receita Bruta <mark style="background:#fff88f">o que diminui o valor da venda na origem</mark> (devoluções do ano, abatimentos, descontos incondicionais na nota, tributos sobre vendas e AVP); frete CIF é despesa de vendas e desconto por pontualidade é despesa financeira.
+>
+> **Passo a passo com exemplo:** uma indústria fatura mercadorias por R$ 115.000 (sendo R$ 15.000 de IPI).
+>
+> ```text
+> PASSO 1: RECEITA BRUTA
+> Faturamento           115.000
+> − IPI                  15.000
+> ─────────────────────────────
+> Receita Bruta         100.000
+>
+> PASSO 2: DEDUÇÕES
+> Desconto incondicional  5.000
+> + Devoluções           10.000
+> + ICMS                 18.000
+> + PIS/COFINS            7.000
+> ─────────────────────────────
+> Deduções               40.000
+>
+> PASSO 3: RECEITA LÍQUIDA
+> 100.000 − 40.000       60.000
+> ```
+>
+> O desconto de R$ 5.000 é comercial, no ato da emissão da nota fiscal; as devoluções são de compras do cliente durante o ano.
+>
+> *Passo 4 (onde entram os outros gastos):*
+> - O frete CIF de R$ 4.000, pago à transportadora, entra abaixo do Lucro Bruto como <mark style="background:rgba(255,0,0,0.25)">**Despesa com Vendas**</mark>.
+> - O desconto por pontualidade de R$ 2.000 (o cliente pagou antes do prazo) entra no Resultado Financeiro como <mark style="background:rgba(255,0,0,0.25)">**Despesa Financeira**</mark>.
+>
+> **Onde todo mundo erra (e como a banca cobra):** a banca apresenta uma lista com 10 contas e pede o "Lucro Bruto". A armadilha é deduzir o frete CIF e o desconto financeiro da receita bruta. Se você deduzir, erra a Receita Líquida e o Lucro Bruto. Lembre-se: frete sobre vendas é despesa comercial; desconto condicional é despesa financeira.
 
 ---
 
@@ -8931,24 +10345,36 @@ O CPC 26 concede à entidade a faculdade de classificar suas despesas operaciona
    - ⚠️ **Regra mandatória do item 104:** a entidade que escolher classificar as despesas pela função **<mark style="background:rgba(255,0,0,0.25)">É OBRIGADA a divulgar informação adicional sobre a natureza das despesas</mark>** (incluindo despesas de depreciação, amortização e gastos com benefícios a empregados) em Notas Explicativas.
 
 > [!tip]- Lupa: Método da Função × Método da Natureza da Despesa (CPC 26)
-> **A ideia em uma frase:** Se a DRE agrupa as despesas por sua função (CMV, Vendas, Administrativas), a empresa é obrigada a abrir a natureza dos gastos (salários, depreciações) em notas explicativas; se agrupar por natureza na própria DRE, essa nota não é exigida.
+> **A ideia em uma frase:** se a DRE agrupa as despesas por sua função (CMV, Vendas, Administrativas), a empresa <mark style="background:#fff88f">é obrigada a abrir a natureza dos gastos</mark> (salários, depreciações) em notas explicativas; se agrupar por natureza na própria DRE, essa nota não é exigida.
+>
 > **Passo a passo com exemplo:**
-> 1. *DRE pelo Método da Função (o modelo comum no Brasil):*
->    - Receita Líquida: R$ 500.000
->    - (−) Custo das Mercadorias Vendidas: (R$ 200.000)
->    - (=) Lucro Bruto: R$ 300.000
->    - (−) Despesas com Vendas: (R$ 80.000)
->    - (−) Despesas Administrativas: (R$ 120.000)
->    - (=) Lucro Operacional: R$ 100.000
-> 2. *Exigência de Nota Explicativa (item 104):* A empresa que publicou o balanço acima DEVE incluir nota explicativa dizendo: "Nas rubricas de custo e despesas acima, R$ 110.000 correspondem a salários e encargos, R$ 40.000 a depreciação de imobilizado e R$ 25.000 a fretes".
-> 3. *DRE pelo Método da Natureza:*
->    - Receita Líquida: R$ 500.000
->    - (−) Matérias-primas e mercadorias consumidas: (R$ 160.000)
->    - (−) Gastos com Pessoal / Salários: (R$ 110.000)
->    - (−) Depreciação e Amortização: (R$ 40.000)
->    - (−) Outras despesas operacionais: (R$ 90.000)
->    - (=) Lucro Operacional: R$ 100.000
-> **Onde todo mundo erra (e como a banca cobra):** A banca afirma que "o CPC 26 proíbe a apresentação da DRE pelo método da natureza", ou que "a divulgação da natureza em notas explicativas é facultativa quando se usa o método da função". **Ambas as afirmações são falsas!** Ambos os métodos são admitidos, mas quem opta pela função tem dever imperativo de divulgar a natureza em notas explicativas.
+>
+> ```text
+> FUNÇÃO (o modelo comum no Brasil)
+> Receita Líquida                  500.000
+> (−) Custo das Merc. Vendidas   (200.000)
+> ────────────────────────────────────────
+> (=) Lucro Bruto                  300.000
+> (−) Despesas com Vendas         (80.000)
+> (−) Despesas Administrativas   (120.000)
+> ────────────────────────────────────────
+> (=) Lucro Operacional            100.000
+>
+> NATUREZA
+> Receita Líquida                  500.000
+> (−) Mat.-primas e merc. cons.  (160.000)
+> (−) Pessoal / Salários         (110.000)
+> (−) Depreciação e Amortização   (40.000)
+> (−) Outras desp. operacionais   (90.000)
+> ────────────────────────────────────────
+> (=) Lucro Operacional            100.000
+> ```
+>
+> *Exigência de Nota Explicativa (item 104):* a empresa que publicou o balanço por função <span class="g-cond">DEVE</span> incluir nota explicativa dizendo: "Nas rubricas de custo e despesas acima, R$ 110.000 correspondem a salários e encargos, R$ 40.000 a depreciação de imobilizado e R$ 25.000 a fretes".
+>
+> **Onde todo mundo erra (e como a banca cobra):** duas afirmações, **ambas falsas!**
+> - "O CPC 26 proíbe a apresentação da DRE pelo método da natureza": ambos os métodos são admitidos.
+> - "A divulgação da natureza em notas explicativas é facultativa quando se usa o método da função": quem opta pela função tem <mark style="background:rgba(255,0,0,0.25)">dever imperativo de divulgar a natureza</mark> em notas explicativas.
 
 > [!example]- 🗺️ Mapa mental: Despesa por função
 > ![[Mapa de erros - Reincidentes da revisão (27-11).excalidraw#^frame=fre905ce79a3|700]]
@@ -9118,22 +10544,25 @@ O CPC 26 classifica os ORA em dois grupos com base na possibilidade de futura tr
 > [!tip]- Lupa: Cálculo do Resultado Abrangente Total e os Intrusos de Prova
 > **A ideia:** a banca dá uma tabela misturando contas da DRE, transações de capital com sócios e contas patrimoniais do Balanço, pedindo o "Resultado Abrangente Total" ou o valor dos "Outros Resultados Abrangentes".
 >
-> **Passo a passo com números:**
-> - Uma sociedade apresenta no ano de 2025:
->   - Lucro Líquido do Exercício: R$ 200.000;
->   - Aumento de Capital em dinheiro: R$ 50.000 *(sócio na condição de sócio → NUNCA entra na DRA!)*;
->   - Ganho na venda de Imobilizado: R$ 30.000 *(já está dentro do Lucro Líquido → NÃO somar de novo!)*;
->   - Ganho na mensuração de TVM classificado como VJORA: + R$ 40.000 *(entra em ORA)*;
->   - Perda cambial em conversão de investida no exterior: − R$ 15.000 *(entra em ORA)*;
->   - Efeito fiscal sobre os ORA: − R$ 8.500 *(deduz do ORA)*;
->   - Dividendos propostos pela administração: R$ 45.000 *(transação com sócios → NUNCA entra na DRA!)*.
-> - **Cálculos:**
->   - $\text{ORA Líquido} = + 40.000 - 15.000 - 8.500 = + \mathbf{R\$ 16.500}$.
->   - $\text{Resultado Abrangente Total} = 200.000 (\text{LLE}) + 16.500 (\text{ORA}) = + \mathbf{R\$ 216.500}$.
+> **Passo a passo com números** (uma sociedade, ano de 2025):
+>
+> | Item | Valor (R$) | Entra na DRA? |
+> | --- | --- | --- |
+> | Lucro Líquido do Exercício | 200.000 | sim, ponto de partida |
+> | Aumento de Capital em dinheiro | 50.000 | **NUNCA**: sócio na condição de sócio |
+> | Ganho na venda de Imobilizado | 30.000 | já está no Lucro Líquido: NÃO somar de novo! |
+> | Ganho em TVM classificado como VJORA | + 40.000 | entra em ORA |
+> | Perda cambial em conversão de investida no exterior | − 15.000 | entra em ORA |
+> | Efeito fiscal sobre os ORA | − 8.500 | deduz do ORA |
+> | Dividendos propostos pela administração | 45.000 | **NUNCA**: transação com sócios |
+>
+> **Cálculos:**
+> - ORA Líquido = 40.000 − 15.000 − 8.500 = <span class="g-num">**+ R$ 16.500**</span>.
+> - Resultado Abrangente Total = 200.000 (LLE) + 16.500 (ORA) = <span class="g-num">**+ R$ 216.500**</span>.
 >
 > **Onde erra / como a banca cobra:**
-> 1. A banca inclui Capital Social, Ações em Tesouraria ou Dividendos na DRA. **ERRADO: transações com os donos na condição de donos estão expressamente excluídas do resultado abrangente!**
-> 2. A banca diz que a DRA substitui a DRE. **ERRADO: a DRE continua obrigatória e a DRA começa pelo lucro líquido apurado na DRE.**
+> 1. A banca inclui Capital Social, Ações em Tesouraria ou Dividendos na DRA. **ERRADO: transações com os donos na condição de donos estão** <mark style="background:#fff88f">**expressamente excluídas do resultado abrangente!**</mark>
+> 2. A banca diz que a DRA substitui a DRE. **ERRADO: a DRE continua obrigatória e** <mark style="background:rgba(255,0,0,0.25)">**a DRA começa pelo lucro líquido**</mark> **apurado na DRE.**
 > 3. A banca afirma que no Brasil a empresa pode optar por juntar DRE e DRA numa demonstração única. **ERRADO: no Brasil a apresentação separada é obrigatória por força da Lei 6.404.**
 
 ![[Pasted image 20260827164840.png|941]]
@@ -9215,24 +10644,33 @@ Demonstração matricial que evidencia todas as alterações ocorridas no Patrim
 > 109. As alterações no patrimônio líquido da entidade entre o início e o fim do período contábil refletem o aumento ou a redução nos seus ativos líquidos durante o período. <span class="g-cond">Com exceção</span> das alterações resultantes de <mark>transações com os proprietários na qualidade de proprietários</mark> (tais como contribuições de capital, recompra de instrumentos patrimoniais próprios da entidade e dividendos) e dos custos de transação diretamente relacionados com essas transações, a alteração global no patrimônio líquido durante o período representa o montante total de receitas e despesas, incluindo ganhos e perdas, geradas pelas atividades da entidade durante o período.
 
 > [!tip]- Lupa: DMPL — Variação Total do PL vs Mutações Permutativas
-> **A ideia:** para saber a variação total do PL em questões da FCC/FGV/Cespe, não perca tempo somando coluna por coluna. Ignore tudo o que for troca interna entre contas do PL e compute apenas o que entra ou sai da entidade (transações com sócios ou resultado).
+> **A ideia:** para saber a variação total do PL em questões da FCC/FGV/Cespe, não perca tempo somando coluna por coluna. Ignore tudo o que for troca interna entre contas do PL e <mark style="background:#fff88f">compute apenas o que entra ou sai da entidade</mark> (transações com sócios ou resultado).
 >
 > **Passo a passo com números:**
-> - Uma empresa possui PL inicial de R$ 100.000 e realiza os seguintes eventos no ano:
->   1. Aumento de capital em dinheiro: + R$ 20.000 *(entra caixa, aumenta PL)*;
->   2. Aumento de capital com incorporação de Reserva Estatutária: R$ 10.000 *(troca interna, efeito ZERO no PL)*;
->   3. Lucro Líquido do Exercício: + R$ 30.000 *(aumenta PL)*;
->   4. Constituição de Reserva Legal: R$ 1.500 *(sai de lucros para reserva legal, efeito ZERO no PL)*;
->   5. Reversão de Reserva para Contingências: R$ 5.000 *(sai de reserva para lucros, efeito ZERO no PL)*;
->   6. Proposta de Dividendos Obrigatórios: − R$ 10.000 *(sai do PL para o Passivo, reduz PL)*;
->   7. Aquisição de ações próprias para tesouraria: − R$ 4.000 *(sai caixa, reduz PL)*.
-> - **Cálculo direto da variação do PL:**
->   - $\Delta \text{PL} = + 20.000 + 30.000 - 10.000 - 4.000 = + \mathbf{R\$ 36.000}$.
->   - PL Final = R$ 100.000 + R$ 36.000 = **R$ 136.000**.
+>
+> ```text
+> MUDA O PL
+> aumento de capital em dinheiro  + 20.000
+> Lucro Líquido do Exercício      + 30.000
+> dividendos obrigat. propostos   − 10.000
+> compra de ações próprias        −  4.000
+> ────────────────────────────────────────
+> variação do PL                  + 36.000
+> PL inicial                       100.000
+> PL final                         136.000
+>
+> TROCA INTERNA (efeito ZERO)
+> capital com Res. Estatutária      10.000
+> constituição de Reserva Legal      1.500
+> reversão Res. Contingências        5.000
+> ```
+>
+> - *Mudam o PL:* no aumento em dinheiro entra caixa; os dividendos saem do PL para o Passivo; na compra de ações próprias para tesouraria sai caixa.
+> - *Não mudam:* a Reserva Legal sai de lucros para reserva; a reversão sai de reserva para lucros.
 >
 > **Onde erra / como a banca cobra:**
-> 1. A banca dá uma lista com reversão de reservas e retenção de lucros para tentar induzir o candidato a somá-las na variação total do PL. **ERRADO: reservas são permutações internas**.
-> 2. A banca afirma que "o aumento de capital sempre aumenta o PL total". **ERRADO: se for com aproveitamento de lucros ou reservas, o PL total permanece rigorosamente idêntico**.
+> 1. A banca dá uma lista com reversão de reservas e retenção de lucros para tentar induzir o candidato a somá-las na variação total do PL. **ERRADO:** <mark style="background:rgba(255,0,0,0.25)">**reservas são permutações internas**</mark>.
+> 2. A banca afirma que "o aumento de capital sempre aumenta o PL total". **ERRADO:** <span class="g-cond">**se for com aproveitamento de lucros ou reservas**</span>**, o PL total permanece rigorosamente idêntico**.
 
 > [!info]- Ponte: [[P2 - Contabilidade Avançada e de Custos#- Demonstração de Lucro e Prejuízo Acumulado (DLPA);|DLPA]] — detalhamento da coluna de Lucros Acumulados; [[P2 - Contabilidade Avançada e de Custos#- Ações em Tesouraria|Ações em Tesouraria]] — reflexo retificador na coluna correspondente.
 
@@ -9290,28 +10728,31 @@ Demonstração contábil que evidencia a evolução e a destinação da conta **
 > § 2º A demonstração de lucros ou prejuízos acumulados deverá indicar o montante do <mark>dividendo por ação</mark> do capital social e <span class="g-cond">poderá</span> ser incluída na demonstração das mutações do patrimônio líquido, se elaborada e publicada pela companhia.
 
 > [!tip]- Lupa: DLPA — A Reconciliação do Lucro e a Armadilha da Estimativa
-> **A ideia:** a DLPA é a ponte entre a DRE e o Balanço Patrimonial: pega o lucro apurado na DRE, soma com o que sobrou de exercícios passados ou reversões de reservas, e mostra para onde foi cada centavo desse lucro.
+> **A ideia:** a DLPA é a ponte entre a DRE e o Balanço Patrimonial: pega o lucro apurado na DRE, soma com o que sobrou de exercícios passados ou reversões de reservas, e <mark style="background:#fff88f">mostra para onde foi cada centavo desse lucro</mark>.
 >
-> **Passo a passo com números:**
-> - A Cia. Gama apura em 31/12/2025:
->   - Saldo inicial de Lucros Acumulados: R$ 0;
->   - Lucro Líquido do Exercício (da DRE): R$ 500.000;
->   - Reversão de Reserva para Contingências: R$ 40.000;
->   - Erro material descoberto: despesa do ano de 2024 omitida no valor líquido de R$ 30.000;
->   - Revisão da vida útil de máquinas (depreciação do ano corrente aumentou em R$ 15.000).
-> - **Como estruturar na DLPA:**
->   - `Saldo Inicial ............................. R$       0`
->   - `(−) Ajuste de Exercício Anterior (Erro) ... (R$  30.000)`
->   - `(+) Reversão de Reservas .................. R$  40.000`
->   - `(+) Lucro Líquido do Exercício ............ R$ 500.000` *(a maior depreciação de R$ 15.000 já reduziu o lucro na DRE de 2025!)*
->   - `(=) Saldo Disponível para Destinação ...... R$ 510.000`
->   - `(−) Reserva Legal (5% de 500.000) ......... (R$  25.000)`
->   - `(−) Dividendos Propostos .................. (R$ 150.000)`
->   - `(−) Reserva Estatutária (saldo restante) .. (R$ 335.000)`
->   - `(=) Saldo Final ........................... R$       0`
+> **Passo a passo com números** (Cia. Gama, 31/12/2025):
+>
+> ```text
+> Saldo Inicial                      0
+> (−) Ajuste Exerc. Anterior  (30.000)
+> (+) Reversão de Reservas      40.000
+> (+) Lucro Líquido do Exerc.  500.000
+> ────────────────────────────────────
+> (=) Saldo p/ Destinação      510.000
+> (−) Reserva Legal (5%)      (25.000)
+> (−) Dividendos Propostos   (150.000)
+> (−) Reserva Estatutária    (335.000)
+> ────────────────────────────────────
+> (=) Saldo Final                    0
+> ```
+>
+> - *Ajuste:* erro material descoberto, despesa do ano de 2024 omitida no valor líquido de R$ 30.000.
+> - *Reversão:* é da Reserva para Contingências.
+> - *Lucro da DRE:* a revisão da vida útil de máquinas aumentou a depreciação do ano corrente em R$ 15.000, e isso <span class="g-cond">já reduziu o lucro na DRE de 2025</span>!
+> - *Reserva Legal:* 5% de 500.000. A *Reserva Estatutária* fica com o saldo restante.
 >
 > **Onde erra / como a banca cobra:**
-> 1. A banca coloca "mudança na taxa de depreciação de veículos" como item de Ajuste de Exercícios Anteriores na DLPA. **ERRADO: é mudança de estimativa contábil (CPC 23) com efeito prospectivo na DRE!**
+> 1. A banca coloca "mudança na taxa de depreciação de veículos" como item de Ajuste de Exercícios Anteriores na DLPA. **ERRADO:** <mark style="background:rgba(255,0,0,0.25)">**é mudança de estimativa contábil (CPC 23)**</mark> **com efeito prospectivo na DRE!**
 > 2. A banca diz que a DLPA indica o lucro por ação. **ERRADO: a DLPA indica o dividendo por ação; quem indica o lucro por ação é a DRE.**
 
 > [!info]- Ponte: [[P2 - Contabilidade Avançada e de Custos#- Políticas, erros e estimativas contábeis (CPC 23);|CPC 23]] — critérios de retrospectividade vs prospectividade; [[P2 - Contabilidade Avançada e de Custos#- Dividendos e Juros sobre Capital Próprio; e|Dividendos]] — apuração da base de cálculo.
@@ -9492,13 +10933,22 @@ FC = FCO + FCI + FCF
 
 > [!tip]- Lupa: Classificação das Três Atividades (Pegadinhas de Banca)
 > **A ideia em uma frase:** FCO abrange a rotação do negócio operacional e suas contas acessórias; FCI reflete aplicações em ativos de longo prazo para geração de benefícios futuros; FCF congrega o suprimento e amortização de capital próprio e alheio oneroso.
+>
 > **O passo a passo com exemplo:**
-> 1. *Compra de veículo à vista por R$ 60.000:* **FCI** (ativo não circulante imobilizado).
-> 2. *Venda de veículo com valor contábil de R$ 40.000 por R$ 55.000 à vista (ganho de capital de R$ 15.000):* no **FCI** entra o valor total do caixa recebido (**R$ 55.000 positivo**); o ganho contábil de R$ 15.000 é expurgado do lucro líquido no FCO indireto (para não duplicar).
-> 3. *Pagamento de parcela de arrendamento mercantil de R$ 12.000 (sendo R$ 10.000 de amortização do principal e R$ 2.000 de juros):* **FCF** absorve a amortização de **R$ 10.000**; juros de R$ 2.000 vão para FCO (ou FCF).
-> 4. *Aquisição de imóvel para aluguel que será vendido em seguida (CPC 27 item 68A):* **FCO** tanto na compra quanto na venda e nos aluguéis (exceção expressa do CPC 03 item 14).
-> 5. *Desconto de duplicatas recebendo R$ 19.000:* **FCO** na data da liberação do recurso.
-> **O erro clássico:** A banca classifica o pagamento do principal de arrendamento mercantil no investimento (porque financiou um ativo fixo), contrariando frontalmente o item 17(e); ou lança a receita total de venda de imobilizado no operacional em vez de lançar no investimento e expurgar o ganho de capital do resultado.
+>
+> | Operação | Fluxo | Por quê |
+> | --- | --- | --- |
+> | Compra de veículo à vista por R$ 60.000 | **FCI** | ativo não circulante imobilizado |
+> | Venda de veículo por R$ 55.000 à vista | **FCI**: R$ 55.000 positivo | entra o valor total do caixa recebido |
+> | Parcela de arrendamento mercantil de R$ 12.000 | **FCF**: R$ 10.000; juros de R$ 2.000 no FCO (ou FCF) | R$ 10.000 são amortização do principal |
+> | Imóvel para aluguel que será vendido em seguida (CPC 27 item 68A) | **FCO** na compra, na venda e nos aluguéis | exceção expressa do CPC 03 item 14 |
+> | Desconto de duplicatas recebendo R$ 19.000 | **FCO** | na data da liberação do recurso |
+>
+> Na venda do veículo, o valor contábil era R$ 40.000. O ganho de capital de R$ 15.000 é <mark style="background:#fff88f">expurgado do lucro líquido no FCO indireto</mark> (para não duplicar).
+>
+> **O erro clássico:**
+> - Classificar o pagamento do principal de arrendamento mercantil no investimento (porque financiou um ativo fixo): contraria frontalmente o item 17(e).
+> - Lançar a receita total de venda de imobilizado no operacional, em vez de <mark style="background:rgba(255,0,0,0.25)">lançar no investimento e expurgar o ganho de capital</mark> do resultado.
 
 > [!quote]- Resumo (sem conferência literal): Itens 12, 14, 16 e 17 do CPC 03 (R2) - As Três Atividades (CPC 03, p. 22, 25, 26)
 > 12. Uma única transação pode incluir fluxos de caixa classificados em mais de uma atividade. Por exemplo, quando o desembolso de caixa para pagamento de empréstimo inclui tanto os juros como o principal, a parte dos juros <span class="g-cond">pode</span> ser classificada como atividade operacional, mas a parte do principal deve ser classificada como <mark>atividade de financiamento</mark>.
@@ -9528,9 +10978,13 @@ FC = FCO + FCI + FCF
 > **Lastro:** PDF p. 14 · [[FCC 2026 - SEFAZ-CE - Auditor Fiscal 1ª Classe (Específicos)#Q47]]
 
 > [!tip]- Lupa de prova: DFC: o que não é caixa no financiamento
-> **O padrão:** o enunciado traz duas frases que tiram valores da conta: juros não pagos (viram dívida) e aumento de capital parte em dinheiro e parte por reservas. (padrão de 1 prova, não confirmado)
+> **O padrão:** o enunciado traz duas frases que tiram valores da conta (padrão de 1 prova, não confirmado):
+> - juros não pagos (viram dívida);
+> - aumento de capital parte em dinheiro e parte por reservas.
+>
 > **A armadilha:** somar a variação do capital (60.000) e a dos empréstimos (216.000) sem excluir a incorporação de reservas e os juros capitalizados.
-> **Como resolver:** só entram no FCF a integralização em dinheiro e o dividendo efetivamente pago (trecho acima); o dividendo declarado não é caixa até ser pago.
+>
+> **Como resolver:** só entram no FCF <mark style="background:#fff88f">a integralização em dinheiro e o dividendo efetivamente pago</mark> (trecho acima); o dividendo declarado <span class="g-cond">não é caixa até ser pago</span>.
 
 > [!example]- Prova anterior: FCC 2025 · SEFAZ-SP (AFRE) · Q60 (Específicos), Q61 (Específicos)
 > **Q60 (Específicos, gab. D · oficial, definitivo)**
@@ -9601,18 +11055,41 @@ ETAPA 3: VARIAÇÃO DO CAPITAL DE GIRO OPERACIONAL (Ativo e Passivo Circulante)
 ```
 
 > [!tip]- Lupa: Método Indireto do FCO (Roteiro em 3 Etapas e Armadilhas de DRE/Giro)
-> **A ideia em uma frase:** O método indireto é uma ponte matemática que parte do lucro contábil e anula tudo o que não foi dinheiro ou pertence a investimento/financiamento, somando ou subtraindo as oscilações de capital de giro.
-> **O passo a passo com exemplo:** Cia Exemplo apura Lucro Líquido de R$ 2.500. Na DRE: Depreciação de R$ 900; Despesas Financeiras de R$ 3.000 não pagas (juros incorporados ao saldo devedor do empréstimo de LP). No Balanço: Duplicatas a Receber subiu R$ 16.000; Estoques caiu R$ 500; Fornecedores subiu R$ 9.000; Salários a Pagar subiu R$ 300; Impostos a Recolher caiu R$ 1.200 `(CPC 03, p. 41–44)`.
-> 1. *Etapa 1 — Ponto de Partida:* Lucro Líquido = R$ 2.500.
-> 2. *Etapa 2 — Ajustes DRE:* (+) Depreciação R$ 900 + (+) Juros provisionados não pagos R$ 3.000 = **Lucro Ajustado R$ 6.400**.
-> 3. *Etapa 3 — Oscilações do Capital de Giro:*
->    - Duplicatas a Receber aumentou R$ 16.000 $\rightarrow$ **(−) R$ 16.000** (vendas da DRE não recebidas em caixa).
->    - Estoques diminuiu R$ 500 $\rightarrow$ **(+) R$ 500** (estoque consumido no CMV sem nova compra de caixa).
->    - Fornecedores aumentou R$ 9.000 $\rightarrow$ **(+) R$ 9.000** (compras financiadas sem desembolso).
->    - Salários a Pagar aumentou R$ 300 $\rightarrow$ **(+) R$ 300** (despesa incorrida sem desembolso).
->    - Impostos a Recolher diminuiu R$ 1.200 $\rightarrow$ **(−) R$ 1.200** (saída de caixa para quitar impostos passados).
->    - *Total do FCO:* $\text{R\$} 6.400 - 16.000 + 500 + 9.000 + 300 - 1.200 = \mathbf{- \text{R\$} 1.000}$ (Consumo operacional de caixa de R$ 1.000).
-> **O erro clássico:** Inverter sinais nas variações de capital de giro (tratar aumento de clientes como entrada de caixa em vez de dedução, ou tratar aumento de fornecedores como consumo em vez de geração); esquecer de somar despesas financeiras não pagas; ou não expurgar do lucro o ganho de capital de imobilizado vendido (que pertence integralmente ao FCI).
+> **A ideia em uma frase:** o método indireto é uma ponte matemática que <mark style="background:#fff88f">parte do lucro contábil e anula tudo o que não foi dinheiro</mark> ou pertence a investimento/financiamento, somando ou subtraindo as oscilações de capital de giro.
+>
+> **O passo a passo com exemplo** (Cia Exemplo) `(CPC 03, p. 41–44)`:
+>
+> ```text
+> ETAPA 1: PONTO DE PARTIDA
+> Lucro Líquido                  2.500
+>
+> ETAPA 2: AJUSTES DA DRE
+> + Depreciação                    900
+> + Juros não pagos              3.000
+> ────────────────────────────────────
+> Lucro Ajustado                 6.400
+>
+> ETAPA 3: CAPITAL DE GIRO
+> Duplicatas a Receber subiu  − 16.000
+> Estoques caiu                  + 500
+> Fornecedores subiu           + 9.000
+> Salários a Pagar subiu         + 300
+> Impostos a Recolher caiu     − 1.200
+> ────────────────────────────────────
+> FCO                          − 1.000
+> ```
+>
+> Os juros são Despesas Financeiras incorporadas ao saldo devedor do empréstimo de LP. O resultado é consumo operacional de caixa de R$ 1.000. A razão de cada sinal do giro:
+> - *Duplicatas a Receber:* vendas da DRE não recebidas em caixa.
+> - *Estoques:* estoque consumido no CMV sem nova compra de caixa.
+> - *Fornecedores:* compras financiadas sem desembolso.
+> - *Salários a Pagar:* despesa incorrida sem desembolso.
+> - *Impostos a Recolher:* saída de caixa para quitar impostos passados.
+>
+> **O erro clássico:**
+> - Inverter sinais do giro: tratar aumento de clientes como entrada de caixa <mark style="background:rgba(255,0,0,0.25)">em vez de dedução</mark>, ou aumento de fornecedores como consumo <mark style="background:rgba(255,0,0,0.25)">em vez de geração</mark>.
+> - Esquecer de somar despesas financeiras não pagas.
+> - Não expurgar do lucro o ganho de capital de imobilizado vendido (que pertence integralmente ao FCI).
 
 > [!quote]- Resumo (sem conferência literal): Itens 18, 19 e 20 do CPC 03 (R2) - Métodos Direto e Indireto (CPC 03, p. 12, 18)
 > 18. A entidade deve apresentar os fluxos de caixa das atividades operacionais usando:
@@ -9631,8 +11108,13 @@ ETAPA 3: VARIAÇÃO DO CAPITAL DE GIRO OPERACIONAL (Ativo e Passivo Circulante)
 
 > [!tip]- Lupa de prova: DFC método indireto — sinais do capital de giro operacional
 > **O padrão:** a reconciliação do lucro ao FCO (método indireto) caiu em 2 provas (SEFAZ-GO 2026 Q32 e ATRFB 2023 Q40); o ISS Manaus 2026 Q83 cobrou o método direto.
-> **A armadilha:** Inverter os sinais de ativos operacionais (afirmativa II subtrai redução de estoques e soma aumento de clientes) ou esquecer ajuste de PECLD.
-> **Como resolver:** Aumento de Ativo operacional subtrai; redução de Ativo e aumento de Passivo operacional somam; confira batendo com a variação real do Caixa.
+>
+> **A armadilha:** inverter os sinais de ativos operacionais (afirmativa II subtrai redução de estoques e soma aumento de clientes) ou esquecer ajuste de PECLD.
+>
+> **Como resolver:**
+> - Aumento de Ativo operacional <mark style="background:rgba(255,0,0,0.25)">subtrai</mark>.
+> - Redução de Ativo e aumento de Passivo operacional <mark style="background:#fff88f">somam</mark>.
+> - Confira batendo com a variação real do Caixa.
 
 > [!example]- Cobrado em prova (FGV, questões do PDF Estratégia, DFC)
 > - FGV, TJDFT 2022 (Analista) → há circunstâncias em que **saldos bancários a descoberto entram em caixa e equivalentes** (gab. B, PDF 13 p. 29).
@@ -9658,9 +11140,18 @@ ETAPA 3: VARIAÇÃO DO CAPITAL DE GIRO OPERACIONAL (Ativo e Passivo Circulante)
 > **Lastro:** PDF p. 9 · [[FCC 2026 - SEFAZ-GO - Auditor-Fiscal da Receita Estadual (Específicos)#Q32]]
 
 > [!tip]- Lupa de prova: Método direto × indireto
-> **O padrão:** o enunciado traz DRE, dois balanços e informações adicionais (nenhum pagamento de juros, nenhuma venda de veículos), e a conta exige separar o que é operacional. (3 provas já absorvidas na mesma regra)
-> **A armadilha:** (D) "2.217.600 (positivo)" esquece as variações do giro; (C) "1.731.600 (positivo)" trata a despesa financeira como operacional.
-> **Como resolver:** parta do lucro líquido; some depreciação, provisões e perdas; retire equivalência e lucro na venda de terrenos (investimento) e some de volta as despesas financeiras não pagas (financiamento); desconte as variações do giro.
+> **O padrão:** o enunciado traz DRE, dois balanços e informações adicionais (nenhum pagamento de juros, nenhuma venda de veículos), e a conta exige <mark style="background:#fff88f">separar o que é operacional</mark>. (3 provas já absorvidas na mesma regra)
+>
+> **A armadilha:**
+> - (D) "2.217.600 (positivo)" esquece as variações do giro.
+> - (C) "1.731.600 (positivo)" trata a despesa financeira como operacional.
+>
+> **Como resolver:**
+> 1. Parta do lucro líquido.
+> 2. Some depreciação, provisões e perdas.
+> 3. Retire equivalência e lucro na venda de terrenos (investimento).
+> 4. <mark style="background:rgba(255,0,0,0.25)">Some de volta as despesas financeiras não pagas</mark> (financiamento).
+> 5. Desconte as variações do giro.
 
 > [!example]- Prova anterior: FCC 2026 · SEFAZ-CE · Q46 (gab. B · preliminar)
 > **Trecho usado:** "Indireto (reconciliação) — parte do Resultado Líquido do Exercício e ajusta"
@@ -9802,32 +11293,38 @@ A soma da distribuição (item 8) precisa **fechar** com o valor adicionado tota
 > **A ideia:** a DVA é o espelho da riqueza da empresa. Na primeira parte calcula-se quanto sobrou após pagar terceiros (`Vendas Brutas − Insumos Brutos − Depreciação + Transferências = Valor a Distribuir`). Na segunda parte, verifica-se para quem foi cada centavo.
 >
 > **Passo a passo com números:**
-> - Uma empresa vendeu mercadorias por R$ 1.500 bruto (com ICMS de 20% = R$ 300).
-> - Comprou mercadorias por R$ 1.000 bruto (com ICMS recuperável de 20% = R$ 200). Todas foram vendidas (CMV líquido na DRE = R$ 800).
-> - Despesas operacionais: Salários brutos de R$ 100 (com R$ 11 retido de INSS do funcionário); INSS patronal de R$ 20; Despesa de juros de R$ 30; Depreciação de R$ 50.
-> - **Montagem da DVA:**
->   - `1. Receita Bruta de Vendas ............... R$ 1.500`
->   - `2. (−) Insumos de Terceiros (CMV Bruto) ... (R$ 1.000)` *(CMV líquido 800 + ICMS 200)*
->   - `3. (=) Valor Adicionado Bruto ............. R$   500`
->   - `4. (−) Depreciação ........................ (R$    50)`
->   - `5. (=) Valor Adicionado Líquido ........... R$   450`
->   - `6. (+) Recebidos em Transferência ......... R$     0`
->   - `7. (=) Valor Adicionado a Distribuir ...... R$   450`
-> - **Distribuição da Riqueza (Item 8):**
->   - `8.1 Pessoal (Salário Bruto integral) ...... R$   100` *(o INSS do empregado de R$ 11 fica aqui!)*
->   - `8.2 Governo:`
->     - `ICMS devido (300 − 200) ................. R$   100`
->     - `INSS patronal ........................... R$    20`
->     - `Total Governo ........................... R$   120`
->   - `8.3 Capitais de Terceiros (Juros) ........ R$    30`
->   - `8.4 Capitais Próprios (Lucro Líquido) ..... R$   200` *(LLE = 1.200 RL − 800 CMV − 100 Sal − 20 INSS − 30 Jur − 50 Dep = 200)*
->   - `Total Distribuído: 100 + 120 + 30 + 200 = R$ 450` *(bate 100% com o item 7!)*
+>
+> ```text
+> 1ª PARTE: RIQUEZA GERADA
+> 1 Receita Bruta de Vendas    1.500
+> 2 (−) Insumos (CMV Bruto)  (1.000)
+> 3 (=) Valor Adic. Bruto        500
+> 4 (−) Depreciação             (50)
+> 5 (=) Valor Adic. Líquido      450
+> 6 (+) Receb. em Transferência    0
+> 7 (=) V. A. a Distribuir       450
+>
+> 2ª PARTE: DISTRIBUIÇÃO (item 8)
+> 8.1 Pessoal (Salário Bruto)    100
+> 8.2 Governo                    120
+> 8.3 Cap. de Terceiros (Juros)   30
+> 8.4 Cap. Próprios (Lucro)      200
+> ──────────────────────────────────
+> Total Distribuído              450
+> ```
+>
+> - *Linha 1:* venda bruta com ICMS de 20% = R$ 300.
+> - *Linha 2:* CMV líquido na DRE de R$ 800 + ICMS recuperável de R$ 200 (20% da compra bruta de R$ 1.000). Todas as mercadorias foram vendidas.
+> - *8.1:* o INSS retido do empregado, de R$ 11, <span class="g-cond">fica aqui</span>!
+> - *8.2:* ICMS devido (300 − 200) = R$ 100, mais INSS patronal de R$ 20.
+> - *8.4:* LLE = 1.200 RL − 800 CMV − 100 Sal − 20 INSS − 30 Jur − 50 Dep = 200.
+> - O total distribuído <mark style="background:#fff88f">bate 100% com o item 7</mark>!
 >
 > **Onde erra / como a banca cobra:**
-> 1. A banca coloca o INSS retido do funcionário como tributo em "Governo". **ERRADO: o INSS retido faz parte da remuneração direta do trabalhador (Pessoal)! Apenas a cota patronal vai para Governo.**
-> 2. A banca manda deduzir o ICMS das receitas na linha 1 da DVA. **ERRADO: as receitas entram pelo valor bruto de faturamento.**
+> 1. A banca coloca o INSS retido do funcionário como tributo em "Governo". **ERRADO: o INSS retido faz parte da remuneração direta do trabalhador (Pessoal)!** <mark style="background:rgba(255,0,0,0.25)">**Apenas a cota patronal vai para Governo.**</mark>
+> 2. A banca manda deduzir o ICMS das receitas na linha 1 da DVA. **ERRADO: as receitas entram pelo** <mark style="background:rgba(255,0,0,0.25)">**valor bruto de faturamento**</mark>**.**
 > 3. A banca pergunta se prejuízo do exercício entra na DVA: **SIM, entra no item 8.4 (Capitais Próprios) com sinal negativo.**
-> 4. A banca diz que S.A. de capital fechado é obrigada a publicar DVA. **ERRADO: a Lei 6.404 só obriga companhias abertas.**
+> 4. A banca diz que S.A. de capital fechado é obrigada a publicar DVA. **ERRADO: a Lei 6.404** <span class="g-cond">**só obriga companhias abertas**</span>**.**
 
 > [!quote]- Texto literal: Lei 6.404/1976, art. 188, II
 > Art. 188. As demonstrações referidas nos incisos IV e V do caput do art. 176 desta Lei indicarão, no mínimo:
@@ -9883,8 +11380,15 @@ A soma da distribuição (item 8) precisa **fechar** com o valor adicionado tota
 
 > [!tip]- Lupa de prova: - Demonstração do Valor Adicionado (CPC 09)
 > **O padrão:** o enunciado dá a DRE e um dado extra (tributos recuperáveis do CMV) e pede dois valores; o INSS patronal aparece junto de salários e FGTS. (padrão de 1 prova, não confirmado)
-> **A armadilha:** (B) e (D) param no valor adicionado bruto (606.000); (A) e (D) tiram o FGTS do pessoal.
-> **Como resolver:** insumos = CMV + tributos recuperáveis; menos depreciação dá o valor adicionado líquido; na distribuição, pessoal = remuneração direta e FGTS, e o INSS patronal vai para impostos e contribuições.
+>
+> **A armadilha:**
+> - (B) e (D) param no valor adicionado bruto (606.000).
+> - (A) e (D) tiram o FGTS do pessoal.
+>
+> **Como resolver:**
+> 1. Insumos = <mark style="background:#fff88f">CMV + tributos recuperáveis</mark>.
+> 2. Menos depreciação dá o valor adicionado líquido.
+> 3. Na distribuição, pessoal = remuneração direta e FGTS, e <mark style="background:rgba(255,0,0,0.25)">o INSS patronal vai para impostos e contribuições</mark>.
 
 > [!info]- Ponte: [[P2 - Contabilidade Avançada e de Custos#- Demonstração do Resultado do Exercício;|DRE]] — confronto entre o modelo bruto da DVA e o líquido da DRE; [[P2 - Contabilidade Avançada e de Custos#- Imobilizado (CPC 27);|Ativo Imobilizado]] — construção de ativos próprios (CPC 09, item 19); [[P2 - Contabilidade Avançada e de Custos#- Investimentos MEP (CPC 18);|MEP]] — receita recebida em transferência.
 
@@ -9922,13 +11426,26 @@ A soma da distribuição (item 8) precisa **fechar** com o valor adicionado tota
 > *(No item 11(b), mantida só a redação dada pela Revisão CPC 03; a anterior, que o PDF compilado ainda mostra, foi omitida.)*
 
 > [!tip]- Lupa: é ou não é parte relacionada?
-> **A ideia:** a norma quer mostrar ao usuário quem pode fazer a entidade negociar fora de condições de mercado. Por isso o critério é poder (controle, controle conjunto, influência significativa, gestão), não o volume de negócios.
+> **A ideia:** a norma quer mostrar ao usuário quem pode fazer a entidade negociar fora de condições de mercado. Por isso <mark style="background:#fff88f">o critério é poder</mark> (controle, controle conjunto, influência significativa, gestão), não o volume de negócios.
 >
 > **Passo a passo:**
-> 1. Há controle, controle conjunto ou influência significativa, direta ou por familiar próximo? Parte relacionada.
-> 2. A pessoa é do pessoal-chave da administração da entidade ou da controladora? Parte relacionada.
-> 3. A ligação é só comercial ou financeira (banco, grande cliente, fornecedor exclusivo, sindicato) ou só um administrador em comum? **Não** é, pelo item 11.
-> 4. É controladora × controlada? Divulga o relacionamento mesmo sem nenhuma transação.
+>
+> ```text
+> Qual é a ligação com a entidade?
+> ├─ controle, controle conjunto ou
+> │  influência significativa, direta
+> │  ou por familiar próximo
+> │  → PARTE RELACIONADA
+> ├─ pessoal-chave da administração da
+> │  entidade ou da controladora
+> │  → PARTE RELACIONADA
+> └─ só comercial ou financeira, ou só
+>    um administrador em comum
+>    → NÃO É (item 11)
+> ```
+>
+> - *Só comercial ou financeira:* banco, grande cliente, fornecedor exclusivo, sindicato.
+> - *Controladora × controlada:* divulga o relacionamento <span class="g-cond">mesmo sem nenhuma transação</span>.
 >
 > **O erro clássico:** tratar o cliente de quem a entidade depende economicamente como parte relacionada, ou achar que sem preço cobrado não há transação a divulgar.
 
@@ -10091,11 +11608,30 @@ ___
 > Todo produto vendido e todo serviço ou utilidade transferidos provocam despesa. Costumamos chamá-lo Custo do Produto Vendido e assim fazemo-lo aparecer na Demonstração de Resultados; o significado mais correto seria: <mark>Despesa que é o somatório</mark> dos itens que compuseram o custo de fabricação do produto ora vendido.
 
 > [!tip]- Lupa: o fluxo gasto → investimento → custo → despesa
-> **A ideia em uma frase:** o mesmo dinheiro muda de nome conforme o que acontece com o bem: comprou = gasto; guardou no ativo = investimento; usou para fabricar = custo; vendeu o produto = despesa.
+> **A ideia em uma frase:** <mark style="background:#fff88f">o mesmo dinheiro muda de nome</mark> conforme o que acontece com o bem: comprou = gasto; guardou no ativo = investimento; usou para fabricar = custo; vendeu o produto = despesa.
 >
-> **Passo a passo (exemplo do PDF, p.1–5):** compra de 100 un. a R$ 1,00 → gasto de R$ 100 (e só há desembolso quando paga). Entra no estoque → investimento. Usa 30 un. → R$ 30 viram custo e R$ 70 continuam investimento. O produto acabado volta ao estoque → investimento. Vende → os R$ 30 viram despesa.
+> **Passo a passo (exemplo do PDF, p.1–5):**
 >
-> **O erro clássico:** (1) achar que sem pagamento não há gasto (a prazo também é gasto; o pagamento é o desembolso); (2) tratar "Custo dos Produtos Vendidos" como custo, quando na venda é despesa.
+> ```text
+> compra 100 un. a R$ 1,00
+>      │  GASTO de R$ 100
+>      ▼
+> entra no estoque
+>      │  INVESTIMENTO
+>      ▼
+> usa 30 un.
+>      ├─ R$ 70 continuam INVESTIMENTO
+>      │  R$ 30 viram CUSTO
+>      ▼
+> produto acabado volta ao estoque
+>      │  INVESTIMENTO
+>      ▼
+> vende → os R$ 30 viram DESPESA
+> ```
+>
+> Só há desembolso <span class="g-cond">quando paga</span>.
+>
+> **O erro clássico:** (1) achar que sem pagamento não há gasto (a prazo também é gasto; o pagamento é o desembolso); (2) tratar "Custo dos Produtos Vendidos" como custo, quando <mark style="background:rgba(255,0,0,0.25)">na venda é despesa</mark>.
 
 **4. Exemplos de classificação** (p.6)
 
@@ -10123,11 +11659,16 @@ ___
 O PDF avisa que essa distinção é cobrada algumas vezes em concursos.
 
 > [!tip]- Lupa: como decidir entre custo e despesa
-> **A ideia em uma frase:** a linha divisória é o produto estar **pronto**: o que se gasta antes é custo, o que se gasta depois é despesa.
+> **A ideia em uma frase:** a linha divisória é <mark style="background:#fff88f">o produto estar **pronto**</mark>: o que se gasta antes é custo, o que se gasta depois é despesa.
 >
-> **Passo a passo:** pergunte "sem esse gasto o produto estaria pronto para ser vendido?". Leite longa vida sem a caixa não é vendido → embalagem é custo. Embalagem de presente é opcional, vem depois → despesa. O mesmo vale para a indústria: tudo da fábrica é custo; escritório administrativo é despesa.
+> **Passo a passo:** pergunte "sem esse gasto o produto estaria pronto para ser vendido?".
+> - Leite longa vida sem a caixa não é vendido → embalagem é **custo**.
+> - Embalagem de presente é opcional, vem depois → **despesa**.
+> - O mesmo vale para a indústria: tudo da fábrica é custo; escritório administrativo é despesa.
 >
-> **O erro clássico:** tratar toda embalagem como despesa (ou toda como custo) sem olhar se o produto só é considerado pronto embalado; e esquecer que aluguel, energia e depreciação **da fábrica** são custo, não despesa.
+> **O erro clássico:**
+> - tratar toda embalagem como despesa (ou toda como custo) sem olhar se o produto só é considerado pronto embalado;
+> - esquecer que aluguel, energia e depreciação <mark style="background:rgba(255,0,0,0.25)">**da fábrica** são custo, não despesa</mark>.
 
 **6. Perda** (p.7–8)
 
@@ -10145,11 +11686,13 @@ O PDF avisa que essa distinção é cobrada algumas vezes em concursos.
 > **Perda**: gasto <mark>anormal</mark> e involuntário.
 
 > [!tip]- Lupa: perda normal × anormal
-> **A ideia em uma frase:** o que decide é se a perda era esperada (faz parte do processo → custo) ou não (surpresa → despesa).
+> **A ideia em uma frase:** o que decide é <mark style="background:#fff88f">se a perda era esperada</mark> (faz parte do processo → custo) ou não (surpresa → despesa).
 >
-> **Passo a passo (exemplos do PDF):** enchente que estraga a matéria-prima: ninguém esperava → perda anormal → despesa. Sobra de chapa: sempre sobra um pouco → perda normal (no sentido amplo) → custo do produto.
+> **Passo a passo (exemplos do PDF):**
+> - Enchente que estraga a matéria-prima: ninguém esperava → perda anormal → **despesa**.
+> - Sobra de chapa: sempre sobra um pouco → perda normal (no sentido amplo) → **custo do produto**.
 >
-> **O erro clássico:** deixar o nome enganar. A sobra de chapa é chamada de "perda" no dia a dia, mas no sentido estrito não é perda, e vai para custo; já a enchente é a perda de verdade e vai para despesa. A banca embaralha os dois destinos.
+> **O erro clássico:** deixar o nome enganar. A sobra de chapa é chamada de "perda" no dia a dia, mas no sentido estrito não é perda, e <mark style="background:rgba(255,0,0,0.25)">vai para custo</mark>; já a enchente é a perda de verdade e vai para despesa. A banca embaralha os dois destinos.
 
 **7. Efeito no resultado** (p.8)
 
@@ -10345,15 +11888,18 @@ A contabilidade de custos serve, portanto, para apurar o lucro (DRE) e valorar o
 ⚠️ **Desvantagem do método** (p. 6): o **grau de arbitrariedade** na alocação dos indiretos. O PDF pergunta o que o aluguel tem a ver com a matéria-prima consumida, para que o produto que mais consumiu MP pague mais aluguel.
 
 > [!tip]- Lupa: os três passos e o que cada um responde
-> **A ideia em uma frase:** só o que é custo vai para o produto, e o que não dá para medir produto a produto (indireto) precisa de um critério de rateio escolhido caso a caso.
+> **A ideia em uma frase:** <mark style="background:#fff88f">só o que é custo vai para o produto</mark>, e o que não dá para medir produto a produto (indireto) precisa de um critério de rateio escolhido caso a caso.
 >
 > **Passo a passo (exemplo do PDF, fevereiro):**
-> 1. Passo 1 pergunta "isto é custo ou despesa?". Aluguel e energia são mistos; o enunciado (ou o contexto) dá o critério: área (90/10) ou "consumo do escritório irrelevante".
-> 2. Passo 2 pergunta "dá para medir quanto cada produto consumiu?". MP e MDO sim (apontamento): entram direto, e isso gera as **porcentagens 55/30/15**.
-> 3. Passo 3 pergunta "como divido o resto?". Aqui, aplicando 55/30/15 a cada indireto. Soma tudo por produto e divide pela quantidade **produzida** para achar o custo unitário.
+> 1. Passo 1: **"isto é custo ou despesa?"** Aluguel e energia são mistos; o enunciado (ou o contexto) dá o critério: área (90/10) ou "consumo do escritório irrelevante".
+> 2. Passo 2: **"dá para medir quanto cada produto consumiu?"** MP e MDO sim (apontamento): entram direto, e isso gera as **porcentagens 55/30/15**.
+> 3. Passo 3: **"como divido o resto?"** Aqui, aplicando 55/30/15 a cada indireto. Soma tudo por produto e divide pela quantidade **produzida** para achar o custo unitário.
 > 4. Só então vem o resultado: **CPV = unidades vendidas × custo unitário**, e o estoque final = unidades que sobraram × custo unitário.
 >
-> **O erro clássico:** (a) usar a quantidade **vendida** para achar o custo unitário (é a **produzida**); (b) lançar no CPV o total de custos (R$ 118.440) em vez de só as unidades vendidas: o PDF chega a R$ 90.183,60 de CPV e deixa R$ 28.256,40 no estoque; (c) tratar o critério de rateio como regra fixa. O PDF avisa que não existe regra única (poderia ser só a MDO, ou horas-máquina se a depreciação predomina).
+> **O erro clássico:**
+> - (a) Usar a quantidade **vendida** para achar o custo unitário (<mark style="background:rgba(255,0,0,0.25)">é a **produzida**</mark>).
+> - (b) Lançar no CPV o total de custos (R$ 118.440) em vez de <span class="g-cond">só as unidades vendidas</span>: o PDF chega a R$ 90.183,60 de CPV e deixa R$ 28.256,40 no estoque.
+> - (c) Tratar o critério de rateio como regra fixa. O PDF avisa que não existe regra única (poderia ser só a MDO, ou horas-máquina se a depreciação predomina).
 
 **Custos fixos indiretos e capacidade normal** (p. 8–11). O PDF marca este tópico como menos cobrado. Custos fixos indiretos são **fixos** (não dependem do volume) e **indiretos** (precisam de rateio). Se a produção cai muito, o custo fixo não muda e, rateado entre poucas unidades, faria o custo unitário disparar. O CPC 16 (R1) manda reconhecer **perda (despesa)**, não aumento de custo.
 
@@ -10371,15 +11917,28 @@ Exemplo do PDF (p. 9–11): custo fixo indireto de R$ 1.000, capacidade normal d
 | **Aumento expressivo** | 400 A + 400 B | **cai** para 1,50 / 1,00 (R$ 600 ÷ 400 e R$ 400 ÷ 400) | usa-se o **volume real**; a capacidade normal geraria estoque de R$ 2.000 (1.200 + 800) para R$ 1.000 rateados |
 
 > [!tip]- Lupa: capacidade normal, para cima e para baixo
-> **A ideia em uma frase:** a fábrica ociosa não pode encarecer o estoque, e, quando a produção sobe muito, o estoque não pode somar mais do que o custo fixo realmente gasto.
+> **A ideia em uma frase:** <mark style="background:#fff88f">a fábrica ociosa não pode encarecer o estoque</mark>, e, quando a produção sobe muito, o estoque não pode somar mais do que o custo fixo realmente gasto.
 >
 > **Passo a passo (exemplo do PDF):**
-> 1. Calcule o custo fixo por unidade **na capacidade normal**: R$ 3,00 (A) e R$ 2,00 (B).
-> 2. Produção **bem abaixo** do normal (10 + 10): o produto continua recebendo R$ 3,00 e R$ 2,00. O que sobra do custo fixo vira **despesa do período**.
-> 3. Produção **bem acima** do normal (400 + 400): rateia-se o custo fixo real pelo volume real (R$ 1,50 e R$ 1,00). Se usasse R$ 3,00 e R$ 2,00, os estoques somariam R$ 2.000, mais do que o R$ 1.000 gasto.
+>
+> ```text
+> custo fixo por unidade     A        B
+> ─────────────────────────────────────
+> capacidade normal    R$ 3,00  R$ 2,00
+> bem abaixo (10+10)   R$ 3,00  R$ 2,00
+> bem acima (400+400)  R$ 1,50  R$ 1,00
+> ```
+>
+> 1. Calcule o custo fixo por unidade **na capacidade normal**.
+> 2. Produção **bem abaixo** do normal: o produto continua recebendo o mesmo valor. O que sobra do custo fixo vira **despesa do período**.
+> 3. Produção **bem acima** do normal: rateia-se o custo fixo real pelo volume real. Se usasse R$ 3,00 e R$ 2,00, os estoques somariam R$ 2.000, mais do que o R$ 1.000 gasto.
 > 4. Conta a partir dos dados do PDF, `exemplo ilustrativo (sem lastro)`: na queda, a despesa total seria (600 − 10 × 3) + (400 − 10 × 2) = 570 + 380 = R$ 950. O R$ 50 restante (10 × 3 + 10 × 2) fica no estoque.
 >
-> **O erro clássico:** aplicar a mesma regra nos dois sentidos. Na **queda**, o custo unitário **não sobe** (excedente = despesa). Na **alta**, o custo unitário **desce**. Quem usa o volume real na queda infla o estoque e subestima o resultado do período.
+> **O erro clássico:** aplicar a mesma regra nos dois sentidos.
+> - Na **queda**, o custo unitário <mark style="background:rgba(255,0,0,0.25)">**não sobe** (excedente = despesa)</mark>.
+> - Na **alta**, o custo unitário **desce**.
+>
+> Quem usa o volume real na queda infla o estoque e subestima o resultado do período.
 
 > [!example]- Prova anterior: FGV 2022 · SEFAZ-AM (Prova II) · Q19 (gab. E · oficial)
 > **Trecho usado:** "Conceito (Cap. TEC Custeio, p. 1). No custeio por absorção, todos os custos são alocados aos produtos, sejam fixos ou variáveis, diretos ou indiretos. Esses…"
@@ -10419,14 +11978,20 @@ Durante março: (i) terminaram-se os 10 em elaboração (custo adicional de R$ 1
 ⚠️ O CPV é **despesa**, apesar do nome (p. 18): o custo estava ativado no produto e só vira despesa na venda.
 
 > [!tip]- Lupa: CPP, CPA e CPV como três perguntas de data
-> **A ideia em uma frase:** as três siglas medem o mesmo custo por três "fotos" diferentes: o que foi **gasto** no mês (CPP), o que foi **terminado** no mês (CPA) e o que foi **vendido** no mês (CPV).
+> **A ideia em uma frase:** as três siglas medem o mesmo custo por três "fotos" diferentes: <mark style="background:#fff88f">o que foi **gasto** no mês (CPP), o que foi **terminado** no mês (CPA) e o que foi **vendido** no mês (CPV)</mark>.
 >
 > **Passo a passo (exemplo de março do PDF):**
-> 1. CPP: some só o que se gastou em março: R$ 10 (terminar os 10) + R$ 16 (8 completas) + R$ 4 (4 pela metade) = **R$ 30**.
-> 2. CPA: conte as unidades **concluídas** em março: 10 (iniciadas em fevereiro) + 8 = 18 × R$ 2,00 = **R$ 36**. Os R$ 10 de fevereiro entram, porque a unidade terminou em março.
-> 3. CPV: conte as unidades **vendidas**: 22 × R$ 2,00 = **R$ 44**, misturando estoque de fevereiro e produção de março.
 >
-> **O erro clássico:** o PDF avisa (p. 23, "Fique ligado") que muita gente confunde CPV com CPP. Na questão da CEPERJ abaixo, a resposta de CPP (R$ 62.800) é exatamente a alternativa a, enquanto o CPV certo é R$ 62.000.
+> | Sigla | O que contar | Conta |
+> | --- | --- | --- |
+> | CPP | só o que se gastou em março | R$ 10 (terminar os 10) + R$ 16 (8 completas) + R$ 4 (4 pela metade) = **R$ 30** |
+> | CPA | unidades **concluídas** em março | 10 (iniciadas em fevereiro) + 8 = 18 × R$ 2,00 = **R$ 36** |
+> | CPV | unidades **vendidas** | 22 × R$ 2,00 = **R$ 44** |
+>
+> - No CPA, os R$ 10 de fevereiro entram, <span class="g-cond">porque a unidade terminou em março</span>.
+> - O CPV mistura estoque de fevereiro e produção de março.
+>
+> **O erro clássico:** o PDF avisa (p. 23, "Fique ligado") que muita gente confunde CPV com CPP. Na questão da CEPERJ abaixo, a resposta de CPP (R$ 62.800) é exatamente a alternativa a, enquanto <mark style="background:rgba(255,0,0,0.25)">o CPV certo é R$ 62.000</mark>.
 
 **Princípio de todo o capítulo** (p. 14): *inicial + entradas − saídas = final*. Logo, *saídas = inicial + entradas − final*.
 
@@ -10466,15 +12031,32 @@ O PDF destaca nos razonetes (p. 17–18): as entradas em "produtos em elaboraç�
 - **CPV** = Estoque inicial de produção acabada + CPA − Estoque final de produção acabada
 
 > [!tip]- Lupa: o fluxo MD → produtos em elaboração → produção acabada
-> **A ideia em uma frase:** as três contas de ativo funcionam como três caixas em fila: a **saída** de uma é a **entrada** da seguinte, e o custo só vira despesa quando sai da última (venda).
+> **A ideia em uma frase:** as três contas de ativo funcionam como três caixas em fila: <mark style="background:#fff88f">a **saída** de uma é a **entrada** da seguinte</mark>, e o custo só vira despesa quando sai da última (venda).
 >
 > **Passo a passo (exemplo do PDF, p. 15–20):**
-> 1. Material direto: 250 + 50 (compra) − 100 (saída para a produção) = 200.
-> 2. Produtos em elaboração: recebe a saída do MD (100) mais MDO (500) mais CIF (280) = **CPP 880**. Saem 400 (**CPA**) para a produção acabada. Fecha em 780.
-> 3. Produção acabada: recebe 400, e sai 200 (**CPV**). Fecha em 400.
-> 4. O CPV (200) é a despesa que vai à DRE junto com as despesas do período (323).
 >
-> **O erro clássico:** (a) dar saldo inicial/final a CIF ou MDO: são custos, **não estocam**; (b) esquecer que a **saída** do material direto é a **entrada** de produtos em elaboração (por isso se calcula o MD consumido antes do CPP); (c) usar CPP onde a questão pede CPV.
+> ```text
+> MATERIAL DIRETO
+> 250 + 50 (compra) − 100 = 200
+>      │ saem 100
+>      ▼
+> PRODUTOS EM ELABORAÇÃO
+> MD 100 + MDO 500 + CIF 280 = CPP 880
+> fecha em 780
+>      │ saem 400 (CPA)
+>      ▼
+> PRODUÇÃO ACABADA
+> recebe 400, fecha em 400
+>      │ saem 200 (CPV)
+>      ▼
+> DRE: despesa de 200, junto com as
+> despesas do período (323)
+> ```
+>
+> **O erro clássico:**
+> - (a) Dar saldo inicial/final a CIF ou MDO: são custos, <mark style="background:rgba(255,0,0,0.25)">**não estocam**</mark>.
+> - (b) Esquecer que a **saída** do material direto é a **entrada** de produtos em elaboração (por isso se calcula o MD consumido <span class="g-cond">antes do CPP</span>).
+> - (c) Usar CPP onde a questão pede CPV.
 
 **Questão do PDF** (p. 21–24). O PDF recomenda montar o fluxo (as três "caixas") com as fórmulas e achar um método de que se goste (fluxo, tabela, fórmula).
 
@@ -10613,14 +12195,32 @@ Cada produto recebe, em cada setor, hh × custo do hh. Somando os custos diretos
 **Resumo do PDF** (p. 6): a departamentalização busca tornar mais preciso o critério de rateio dos custos; cada departamento é dividido em 1 ou mais centros de custos; os custos indiretos são acumulados no departamento e depois distribuídos aos produtos.
 
 > [!tip]- Lupa: as três etapas do rateio por departamento
-> **A ideia em uma frase:** em vez de ratear o custo indireto direto para o produto, ele passa por duas escalas: primeiro o setor onde nasceu, depois os produtos que passaram por ele, e isso permite um critério diferente para cada tipo de custo.
+> **A ideia em uma frase:** em vez de ratear o custo indireto direto para o produto, ele passa por duas escalas: <mark style="background:#fff88f">primeiro o setor onde nasceu, depois os produtos que passaram por ele</mark>, e isso permite um critério diferente para cada tipo de custo.
 >
-> **Passo a passo (exemplo do PDF):**
-> 1. Cada indireto vai para o setor pelo critério que combina com ele (aluguel por área, depreciação pelo valor das máquinas, energia por potência e tempo). A soma de cada coluna é o **custo primário** (manutenção R$ 2.416,00; corte R$ 4.076,00; acabamento R$ 6.188,00; montagem R$ 5.760,00).
-> 2. A manutenção não mexe nos produtos, então seus R$ 2.416,00 são transferidos aos setores de produção por hh (40/30/30). Cada setor passa a ter custo primário + **secundário**: R$ 5.042,40, R$ 6.912,80, R$ 6.484,80.
-> 3. Em cada setor de produção, divide-se o custo total pelo total de hh (R$ 25,212; R$ 21,6025; R$ 16,212) e multiplica-se pelas hh de cada produto. Somados aos diretos, dão o custo total e o unitário.
+> **Passo a passo (exemplo do PDF, em R$):**
 >
-> **O erro clássico:** (a) parar na etapa 1 e tentar ratear aos produtos também o custo da manutenção, que não atua neles, ou deixá-lo fora; (b) tratar o custo transferido como primário (o primário é só o que nasceu no setor); (c) dividir o custo do hh pelo total de hh de **todos** os setores, em vez do total do próprio departamento.
+> ```text
+>              corte    acabam.   montagem
+> ────────────────────────────────────────
+> 1. custo
+> primário  4.076,00   6.188,00   5.760,00
+>
+> 2. rateio da manutenção (2.416,00)
+> total do
+> setor     5.042,40   6.912,80   6.484,80
+>
+> 3. total do setor ÷ total de hh
+> custo/hh    25,212    21,6025     16,212
+> ```
+>
+> 1. Cada indireto vai para o setor pelo critério que combina com ele (aluguel por área, depreciação pelo valor das máquinas, energia por potência e tempo). A soma de cada coluna é o **custo primário**.
+> 2. A manutenção não mexe nos produtos, então seu custo primário é transferido aos setores de produção por hh (40/30/30). Cada setor passa a ter custo primário + **secundário**.
+> 3. O custo do hh de cada setor multiplica as hh de cada produto. Somados aos diretos, dão o custo total e o unitário.
+>
+> **O erro clássico:**
+> - (a) Parar na etapa 1 e tentar ratear aos produtos também o custo da manutenção, que não atua neles, ou deixá-lo fora.
+> - (b) Tratar o custo transferido como primário (<span class="g-cond">o primário é só o que nasceu no setor</span>).
+> - (c) Dividir o custo do hh pelo total de hh de **todos** os setores, em vez do <mark style="background:rgba(255,0,0,0.25)">total do próprio departamento</mark>.
 
 > [!warning]- Divergência no PDF (p. 5): célula do corte do produto B
 > A célula do corte do produto B vem impressa como R$ 1.764,80, mas 70 hh × R$ 25,212 = R$ 1.764,84, e só com esse valor o total de B fecha em R$ 5.762,72 (também impresso no PDF). Usei R$ 1.764,84.
@@ -10675,14 +12275,25 @@ Exemplo do PDF (p. 1): custo fixo R$ 300,00, custo variável R$ 2,00 por unidade
 ⚠️ Quando o ponto de equilíbrio contábil resulta em valor fracionário (ex.: 7,5 dias) mas a unidade de medida do enunciado só admite valores inteiros (ex.: aluguel cobrado por diária integral), **arredonda-se para cima** — não é possível "empatar o jogo" com fração de diária, então o ponto de equilíbrio real passa a ser 8,0 dias.
 
 > [!tip]- Lupa: ponto de equilíbrio em três passos
-> **A ideia em uma frase:** cada unidade vendida "paga" a sua MCu contra os fixos; o PE é o número de unidades que paga o fixo inteiro.
+> **A ideia em uma frase:** cada unidade vendida "paga" a sua MCu contra os fixos; o PE é <mark style="background:#fff88f">o número de unidades que paga o fixo inteiro</mark>.
 >
 > **Passo a passo (exemplo do PDF):**
-> 1. Ache a MCu: preço − custo variável unitário (− despesa variável unitária, quando houver): 6 − 2 = 4.
-> 2. Monte o numerador conforme o PE pedido: contábil, só os fixos (300); econômico, fixos + custo de oportunidade (300 + 20 = 320); financeiro, fixos − depreciação (300 − 100 = 200).
-> 3. Divida pela MCu. Cálculo meu, a partir dos dados do PDF (que monta as frações sem escrever o resultado): PEC = 75, PEE = 80, PEF = 50, e a ordem PEE ≥ PEC ≥ PEF se confirma.
+> 1. Ache a MCu: preço − custo variável unitário (− despesa variável unitária, <span class="g-cond">quando houver</span>): 6 − 2 = 4.
+> 2. Monte o numerador conforme o PE pedido.
+> 3. Divida pela MCu.
 >
-> **O erro clássico:** (a) mexer no denominador: custo de oportunidade e depreciação mudam **só o numerador**; (b) esquecer as despesas fixas no numerador ou a despesa variável (comissão, imposto sobre a venda) na MCu, como nas provas da FCC abaixo; (c) inverter a ordem e achar que o financeiro é o maior (ele tira a depreciação, então é o menor).
+> | PE | Numerador | ÷ MCu de 4 |
+> | --- | --- | --- |
+> | Econômico (PEE) | fixos + custo de oportunidade: 300 + 20 = 320 | 80 |
+> | Contábil (PEC) | só os fixos: 300 | 75 |
+> | Financeiro (PEF) | fixos − depreciação: 300 − 100 = 200 | 50 |
+>
+> A última coluna é cálculo meu, a partir dos dados do PDF (que monta as frações sem escrever o resultado): a ordem PEE ≥ PEC ≥ PEF se confirma.
+>
+> **O erro clássico:**
+> - (a) Mexer no denominador: custo de oportunidade e depreciação <mark style="background:rgba(255,0,0,0.25)">mudam **só o numerador**</mark>.
+> - (b) Esquecer as despesas fixas no numerador ou a despesa variável (comissão, imposto sobre a venda) na MCu, como nas provas da FCC abaixo.
+> - (c) Inverter a ordem e achar que o financeiro é o maior (ele tira a depreciação, então é o menor).
 
 > [!example]- Prova anterior: FGV 2022 · SEFAZ-AM (Prova II) · Q20 (gab. C · oficial)
 > **Trecho usado:** "| Financeiro (PEF) | receita total = custo total − depreciação | (CF − depreciação) ÷ MCu | depreciação de R$ 100,00 nos fixos →…"
@@ -10701,8 +12312,13 @@ Exemplo do PDF (p. 1): custo fixo R$ 300,00, custo variável R$ 2,00 por unidade
 
 > [!tip]- Lupa de prova: Ponto de equilíbrio econômico com imposto
 > **O padrão:** o lucro desejado vem líquido e por mês, e o resto do problema é anual. (padrão de 1 prova, não confirmado)
+>
 > **A armadilha:** usar 10.000 direto, ou esquecer de dividir por (1 − alíquota).
-> **Como resolver:** passe o lucro para o ano e para antes do imposto; tire a comissão da margem; então divida.
+>
+> **Como resolver:**
+> 1. Passe o lucro <mark style="background:#fff88f">para o ano e para antes do imposto</mark>.
+> 2. Tire a comissão da margem.
+> 3. Então divida.
 
 > [!info]- Ponte
 > - [[#Margem de Contribuição]]: a fórmula da MCu (preço − custo variável − despesa variável unitária) que vai no denominador; ali está a SEFAZ-CE 2026 Q57 (576.000 ÷ 64 = 9.000).
@@ -10813,8 +12429,14 @@ Sequência mais cobrada em prova: Direcionador de Recurso → Atividade, depois 
 
 > [!tip]- Lupa de prova: Custeio Baseado em Atividades (ABC)
 > **O padrão:** as duas questões usam a mesma tabela de direcionadores (percentuais por serviço) e pedem custo total e lucro bruto. (2 questões da mesma prova)
-> **A armadilha:** (B) "272.000" esquece os custos diretos; (C) "1.632.000" e (D) "1.102.000" erram o rateio dos indiretos.
-> **Como resolver:** multiplique cada atividade pelo percentual do direcionador de cada serviço e some os diretos (quantidade × custo unitário).
+>
+> **A armadilha:**
+> - (B) "272.000" esquece os custos diretos.
+> - (C) "1.632.000" e (D) "1.102.000" erram o rateio dos indiretos.
+>
+> **Como resolver:**
+> 1. Multiplique cada atividade pelo <mark style="background:#fff88f">percentual do direcionador de cada serviço</mark>.
+> 2. <mark style="background:rgba(255,0,0,0.25)">Some os diretos</mark> (quantidade × custo unitário).
 
 > [!example]- Prova anterior: FCC 2026 · SEFAZ-CE · Q59 (gab. E · preliminar)
 > **Trecho usado:** "O método ABC reduz as distorções do rateio de custos indiretos de fabricação"

@@ -398,8 +398,22 @@ Medem de onde vem o capital (próprio × terceiros) e o perfil da dívida.
 
 > [!tip]- Lupa de prova: Índices de Endividamento (Estrutura de Capital)
 > **O padrão:** limite de empréstimo por um teto de endividamento geral (FGV 2018 SEFIN-RO Q63).
-> **A armadilha:** aplicar o percentual sobre o PL em vez do ativo total (pegadinha da própria questão).
-> **Como resolver:** EG = (PC + PNC) / Ativo Total (tabela acima): teto do passivo = 70% × 650.000 = 455.000; limite = 455.000 − 250.000 = 205.000 (gab. C).
+>
+> **A armadilha:** aplicar o percentual sobre o PL em vez do <mark style="background:rgba(255,0,0,0.25)">**ativo total**</mark> (pegadinha da própria questão).
+>
+> **Como resolver:** <mark style="background:#fff88f">EG = (PC + PNC) / Ativo Total</mark> (tabela acima).
+>
+> ```text
+> ativo total              650.000
+> × 70%
+> ────────────────────────────────
+> teto do passivo          455.000
+> −                        250.000
+> ────────────────────────────────
+> limite                   205.000
+> ```
+>
+> Gabarito: <span class="g-num">205.000</span> (gab. C).
 
 > [!example]- Prova anterior: FCC 2026 · SEFAZ-MT (FTE, Específicos) · Q63 (gab. C · preliminar)
 > **Trecho usado:** "Participação de Capital de Terceiros (PCT) (PC + PNC) / PL"

@@ -43,11 +43,32 @@ cssclasses:
     - O modelo original da Lei Eloy Chaves era voltado aos trabalhadores das **empresas de estradas de ferro (ferroviários)**, e <mark style="background:rgba(255,0,0,0.25)">**não** à indústria têxtil</mark> (item III — **ERRADO**).
 
 > [!tip]- Lupa didática — pegadinhas FGV na evolução histórica (`CAP × IAP × LOPS × INPS × SINPAS × INSS`)
-> - **CAPs (1923, Lei Eloy Chaves)** = <mark>privadas, por empresa</mark> (ferroviários — **não** foi o primeiro diploma de amparo, mas é o marco histórico da Previdência).
-> - **IAPs (1933, IAPM)** = <mark>autarquias federais, por categoria profissional</mark>.
-> - **LOPS (1960)** = unificou só a **legislação**, <mark style="background:rgba(255,0,0,0.25)">não</mark> os institutos! Quem unificou os IAPs numa autarquia foi o **INPS (DL 72/1966, vigência 1967)**.
-> - **INSS (1990)** = fusão de **INPS + IAPAS** (não de todos os órgãos do SINPAS; a **DATAPREV** continua existindo até hoje).
-> - **Constituições:** `1891` aposentadoria · `1934` custeio tripartite · `1937` seguro social · `1946` Previdência Social · `1988` Seguridade Social.
+> **A ideia em uma frase:** a LOPS unificou só a **legislação**; quem unificou os institutos foi o **INPS**.
+>
+> ```text
+> 1923  CAPs (Lei Eloy Chaves)
+>  │    privadas, por empresa
+> 1933  IAPs (IAPM)
+>  │    autarquias federais, por
+>  │    categoria profissional
+> 1960  LOPS
+>  │    unificou só a legislação
+> 1967  INPS (vigência)
+>  │    unificou os IAPs numa autarquia
+> 1990  INSS
+>       fusão de INPS + IAPAS
+> ```
+>
+> - **CAPs** (ferroviários): **não** foi o primeiro diploma de amparo, mas é o marco histórico da Previdência.
+> - **LOPS:** <mark style="background:rgba(255,0,0,0.25)">**não** unificou os institutos</mark>. Isso veio com o INPS (**DL 72/1966**, vigência 1967).
+> - **INSS:** <mark style="background:#fff88f">fusão de **INPS + IAPAS**</mark>, não de todos os órgãos do SINPAS. A **DATAPREV** continua existindo até hoje.
+>
+> **Constituições:**
+> - `1891` aposentadoria
+> - `1934` custeio tripartite
+> - `1937` seguro social
+> - `1946` Previdência Social
+> - `1988` Seguridade Social
 
 ### Seguridade Social: conceito constitucional, tripé e organização (CF, arts. 194 e 195)
 - [ ] status [dom:: 0] [peso:: 2]
@@ -111,14 +132,24 @@ cssclasses:
     - **Regras correlatas do art. 195:** transferência de recursos de saúde/assistência com <mark style="background:#fff88f">**contrapartida**</mark> (§ 10); **vedação** de moratória e parcelamento superior a <span class="g-prazo">**60 meses**</span>, e de remissão/anistia (na forma de LC) das contribuições da folha e do trabalhador — art. 195, I, "a", e II (§ 11); reconhecimento de competência como tempo de contribuição exige contribuição <span class="g-cond">**igual ou superior à mínima mensal**</span> da categoria, assegurado o **agrupamento** (§ 14).
 
 > [!tip]- Lupa didática — Equilíbrio financeiro × Equilíbrio atuarial (Q19 RFB 2023 FGV)
-> **Ideia em uma frase:** **equilíbrio financeiro** olha o caixa do **exercício atual** (curto prazo); **equilíbrio atuarial** olha a solvência do **fluxo futuro trazido a valor presente** (longo prazo).
+> **Ideia em uma frase:** o **equilíbrio financeiro** olha o caixa do **exercício atual**; o **equilíbrio atuarial** olha a solvência do **fluxo futuro trazido a valor presente**.
 >
-> **Passo a passo para não confundir:**
-> 1. **Equilíbrio financeiro:** equivalência entre **receitas auferidas** e **obrigações (despesas)** do regime em **cada exercício financeiro** (anual / fluxo de caixa corrente).
-> 2. **Equilíbrio atuarial:** equivalência, **a valor presente**, entre o fluxo de **receitas estimadas** e **obrigações projetadas**, apuradas no **longo prazo** (considera demografia, expectativa de sobrevida, taxa de juros, massa de segurados).
-> 3. **Na prova:** os dois são **cumulativos** no caput do art. 201 da CF/88 ("equilíbrio financeiro **e** atuarial").
+> Os dois são equivalência entre receitas e obrigações do regime. Muda o resto:
 >
-> **Erro clássico:** inverter o horizonte temporal — chamar "equivalência no exercício financeiro" de *atuarial* ou chamar "fluxo projetado a longo prazo a valor presente" de *financeiro* (exatamente o eixo da Q19 de Direito Previdenciário na AFRFB 2023 FGV).
+> | | Financeiro | Atuarial |
+> | --- | --- | --- |
+> | Horizonte | <span class="g-prazo">**cada exercício financeiro**</span> (curto prazo) | <span class="g-prazo">**longo prazo**</span> |
+> | Receitas | auferidas | estimadas |
+> | Obrigações | despesas do exercício | projetadas |
+> | Como mede | anual, fluxo de caixa corrente | fluxo futuro, **a valor presente** |
+>
+> O atuarial considera demografia, expectativa de sobrevida, taxa de juros e massa de segurados.
+>
+> **Na prova:** os dois são <mark style="background:#fff88f">**cumulativos**</mark> no caput do art. 201 da CF/88 ("equilíbrio financeiro **e** atuarial").
+>
+> **Erro clássico:** inverter o horizonte temporal. É exatamente o eixo da Q19 de Direito Previdenciário na AFRFB 2023 FGV.
+> - Chamar "equivalência no exercício financeiro" de *atuarial*.
+> - Chamar "fluxo projetado a longo prazo a valor presente" de *financeiro*.
 
 - **Ponte:** [[P2 - Direito Tributário#Contribuições especiais: seguridade, gerais, CIDE, corporativas e CPPS]] · [[P1 - Direito Constitucional#- Ordem Social (art. 193 a 232);]]
 
@@ -269,8 +300,30 @@ cssclasses:
 
 > [!tip]- Lupa: os números dos agentes comunitários e do SUS
 > **A ideia:** a EC 120/2022 e a EC 140/2026 tiraram o ACS e o ACE da precariedade: cargo efetivo, piso pago pela União e aposentadoria própria.
-> **Passo a passo:** (1) **entrada**: processo seletivo público pelo gestor local, nunca temporário ou terceirizado (salvo emergência em saúde pública); (2) **vínculo**: regime de cargo efetivo; (3) **dinheiro**: vencimento ≥ **2 salários mínimos**, pago pela **União**, fora do limite de pessoal; (4) **aposentadoria**: **57/60** anos com **25** de contribuição e exercício. No financiamento: União **15% da RCL**; os demais entes pelos percentuais da **LC 141/2012**. No piso da enfermagem: assistência da União a quem atende **60%** pelo SUS.
-> **Erro clássico:** "o vencimento dos agentes cabe aos Municípios" (é da União), "o repasse entra no limite de despesa com pessoal" (não entra), "direção única no Ministério da Saúde" (é única **em cada esfera**, AGU 2023) (PDF Const. 21, p. 24–25 e 27–28).
+>
+> ```text
+> ACS e ACE
+> ├─ entrada
+> │    processo seletivo público,
+> │    pelo gestor local
+> ├─ vínculo
+> │    regime de cargo efetivo
+> ├─ dinheiro
+> │    vencimento ≥ 2 salários mínimos,
+> │    pago pela União
+> └─ aposentadoria
+>      57/60 anos, com 25 de
+>      contribuição e exercício
+> ```
+>
+> - **Entrada:** nunca temporário ou terceirizado (<span class="g-cond">salvo emergência em saúde pública</span>).
+> - **Financiamento do SUS:** União, <span class="g-num">**15% da RCL**</span>; os demais entes, pelos percentuais da **LC 141/2012**.
+> - **Piso da enfermagem:** assistência da União a quem atende **60%** pelo SUS.
+>
+> **Erro clássico** (PDF Const. 21, p. 24–25 e 27–28):
+> - "O vencimento dos agentes cabe aos Municípios": <mark style="background:#fff88f">é da **União**</mark>.
+> - "O repasse entra no limite de despesa com pessoal": <mark style="background:rgba(255,0,0,0.25)">não entra</mark>.
+> - "Direção única no Ministério da Saúde": é única **em cada esfera** (AGU 2023).
 
 > [!info]- Ponte
 > - [[P2 - Direito Previdenciário#Tripé da Seguridade: Saúde, Assistência Social e Previdência Social (CF, arts. 196 a 204)]]: o caput e os incisos do art. 198, o art. 199 e o art. 201, § 8º-A já estão lá, com texto literal.
@@ -297,9 +350,26 @@ cssclasses:
 > **RE 659.424 (p. 94):** "É <span class="g-cond">inconstitucional</span>, por transgressão ao princípio da isonomia entre homens e mulheres (CF, art. 5º, I), a exigência de <mark>requisitos legais diferenciados</mark> para efeito de outorga de pensão por morte de ex-servidores públicos em relação a seus respectivos cônjuges ou companheiros/companheiras (CF, art. 201, V)".
 
 > [!tip]- Lupa: o caminho do pedido judicial de medicamento
-> **A ideia:** o STF separa o medicamento **sem registro** (exceção estreita, contra a União) do medicamento **registrado mas fora do SUS** (competência pelo custo).
-> **Passo a passo:** (1) tem registro na ANVISA? **Não** → só com mora irrazoável da ANVISA e os três requisitos, e a ação vai **contra a União**; (2) **sim**, mas não está incorporado ao SUS → custo anual ≥ **210 salários mínimos**: Justiça Federal, União paga tudo; abaixo: Justiça Estadual. Experimental: nunca.
-> **Erro clássico:** "o Estado é obrigado a fornecer medicamento experimental", "basta o registro no exterior" (precisa também do pedido no Brasil e da falta de substituto) ou "Tema 1234 vale para todas as ações em curso" (só as ajuizadas depois de 2024) (PDF Const. 21, p. 22–23).
+> **A ideia:** o STF separa o medicamento **sem registro** (exceção estreita, contra a União) do medicamento **registrado mas fora do SUS** (<mark style="background:#fff88f">competência pelo custo</mark>).
+>
+> ```text
+> Tem registro na ANVISA?
+> ├─ não → só com mora irrazoável da
+> │    ANVISA e os três requisitos
+> │      └─ ação contra a União
+> └─ sim, mas não incorporado ao SUS
+>      custo anual em salários mínimos?
+>      ├─ 210 ou mais → Justiça Federal,
+>      │    União paga tudo
+>      └─ abaixo → Justiça Estadual
+> ```
+>
+> Medicamento experimental: <span class="g-cond">nunca</span>.
+>
+> **Erro clássico** (PDF Const. 21, p. 22–23):
+> - "O Estado é obrigado a fornecer medicamento experimental."
+> - "Basta o registro no exterior": <mark style="background:rgba(255,0,0,0.25)">precisa também do pedido no Brasil</mark> e da falta de substituto.
+> - "Tema 1234 vale para todas as ações em curso": só para as ajuizadas depois de 2024.
 
 > [!info]- Ponte
 > - [[P1 - Direito Constitucional#Direitos Individuais e Coletivos em Espécie: Doutrina, Esquemas e Teses do STF (art. 5º, I a XXXIII)]]: o Tema 1069 (transfusão e Testemunhas de Jeová) já está lá, pelo lado da liberdade religiosa.
@@ -325,15 +395,30 @@ cssclasses:
   - ⚠️ **Pegadinha clássica:** bancas invertem os termos (chamam de *distributividade* a escolha prévia das prestações pelo legislador) ou trocam "na prestação dos benefícios e serviços" por "no custeio" (<mark style="background:rgba(255,0,0,0.25)">no custeio o princípio é a **equidade**</mark>, inciso V).
 
 > [!tip]- Lupa didática — Universalidade (cobertura × atendimento) e Seletividade × Distributividade
-> **Ideia em uma frase:** **universalidade** expande o guarda-chuva (**cobertura** = quais chuvas/riscos; **atendimento** = quais pessoas); **seletividade e distributividade** administram o cobertor curto (**seletividade** = o que cobrir; **distributividade** = a quem entregar primeiro).
+> **Ideia em uma frase:** a **universalidade** expande o guarda-chuva; a **seletividade e distributividade** administram o cobertor curto.
 >
-> **Passo a passo para responder sem cair em troca de palavras:**
-> 1. A questão fala de **riscos/contingências** protegidos? → **Universalidade da cobertura** (objetiva).
-> 2. A questão fala de **sujeitos/pessoas** alcançadas? → **Universalidade do atendimento** (subjetiva).
-> 3. A questão fala do **legislador escolhendo** prestações porque o recurso é finito? → **Seletividade**.
-> 4. A questão fala de **redistribuir renda / priorizar baixa renda** (salário-família, auxílio-reclusão)? → **Distributividade**.
+> ```text
+> A questão fala de...
+> ├─ riscos/contingências protegidos
+> │    → universalidade da cobertura
+> │      (objetiva)
+> ├─ sujeitos/pessoas alcançadas
+> │    → universalidade do atendimento
+> │      (subjetiva)
+> ├─ legislador escolhendo prestações,
+> │  porque o recurso é finito
+> │    → seletividade
+> └─ redistribuir renda ou priorizar
+>    baixa renda
+>      → distributividade
+> ```
 >
-> **Erro clássico:** achar que **seletividade** anula a **universalidade** ou confundir **cobertura** (eventos) com **atendimento** (pessoas). Na prova, os princípios se harmonizam: a seguridade busca proteger todos os riscos e pessoas, mas dentro da seleção orçamentária e com foco distributivo.
+> - **Guarda-chuva:** cobertura = quais chuvas (riscos); atendimento = quais pessoas.
+> - **Cobertor curto:** seletividade = <mark style="background:#fff88f">**o que** cobrir</mark>; distributividade = **a quem** entregar primeiro (salário-família, auxílio-reclusão).
+>
+> **Erro clássico:**
+> - Achar que a **seletividade** anula a **universalidade**. Na prova, <mark style="background:rgba(255,0,0,0.25)">os princípios se harmonizam</mark>: a seguridade busca proteger todos os riscos e pessoas, mas dentro da seleção orçamentária e com foco distributivo.
+> - Confundir **cobertura** (eventos) com **atendimento** (pessoas).
 
 - **Ponte:** [[P2 - Direito Previdenciário#Seguridade Social: conceito constitucional, tripé e organização (CF, arts. 194 e 195)]]
 
@@ -358,13 +443,25 @@ cssclasses:
 > [!tip]- Lupa didática — Valor nominal × Valor real × Deflação
 > **Ideia em uma frase:** o **art. 194, IV** trava o número no papel (**valor nominal**, para toda a Seguridade); o **art. 201, § 4º** trava o poder de compra (**valor real**, só para a Previdência, segundo a lei).
 >
-> **Passo a passo para responder sem cair em pegadinha:**
-> 1. A questão inseriu **"e serviços"** em "irredutibilidade do valor dos benefícios"? → **ERRADO** na hora.
-> 2. A questão perguntou pelo **art. 194, IV / STF** (ou sobre Seguridade/Assistência/Saúde)? → **só valor nominal**.
-> 3. A questão perguntou por **benefício previdenciário** (art. 201, § 4º)? → **nominal + valor real**, mas **sempre** conforme critérios definidos em **lei** (se disser "independentemente de lei", está **ERRADO**).
-> 4. Houve **deflação** no acumulado do ano? → o benefício **não diminui** (piso no valor nominal).
+> ```text
+> O que a questão perguntou?
+> ├─ art. 194, IV / STF, ou Seguridade,
+> │  Assistência, Saúde
+> │    → só valor nominal
+> ├─ benefício previdenciário
+> │  (art. 201, § 4º)
+> │    → nominal + valor real, sempre
+> │      conforme critérios da lei
+> └─ deflação no acumulado do ano
+>      → o benefício não diminui
+>        (piso no valor nominal)
+> ```
 >
-> **Erro clássico:** responder que o art. 194, parágrafo único, IV garante o valor real de todos os benefícios da Seguridade Social segundo o STF (questão recorrente em CESPE e FGV).
+> **ERRADO na hora:**
+> - "Irredutibilidade do valor dos benefícios **e serviços**".
+> - Valor real "**independentemente de lei**": são <span class="g-cond">critérios definidos em **lei**</span>.
+>
+> **Erro clássico:** responder que o art. 194, parágrafo único, IV garante o valor real de todos os benefícios da Seguridade Social segundo o STF. Ali é <mark style="background:rgba(255,0,0,0.25)">só valor nominal</mark> (questão recorrente em CESPE e FGV).
 
 - **Ponte:** [[P2 - Direito Previdenciário#Tripé da Seguridade: Saúde, Assistência Social e Previdência Social (CF, arts. 196 a 204)]] *(literais da CF, arts. 194, parágrafo único, IV, e 201, § 4º já recolhidos acima)*
 
@@ -394,14 +491,24 @@ cssclasses:
   - **Exemplo prático:** trabalhador sofre acidente no 1º dia de emprego <mark style="background:#fff88f">sem nenhuma contribuição recolhida ainda</mark> e faz jus à aposentadoria por incapacidade permanente — reflexo da solidariedade coletiva.
 
 > [!tip]- Lupa didática — Gestão quadripartite × Solidariedade (pegadinhas de prova)
-> **Ideia em uma frase:** **quadripartite** = **TEAG** (**T**rabalhadores, **E**mpregadores, **A**posentados e **G**overno — nunca os 4 entes federativos); **solidariedade** = **repartição coletiva** (paga-se pelo sistema, nunca só para si).
+> **Ideia em uma frase:** **quadripartite** = <mark style="background:#fff88f">**TEAG**</mark>, quatro segmentos, nunca os 4 entes federativos; **solidariedade** = **repartição coletiva** (paga-se pelo sistema, nunca só para si).
+>
+> ```text
+> FINANCIAM          GESTÃO QUADRIPARTITE
+> (art. 195, caput)  (art. 194, VII)
+> ───────────────────────────────────────
+> União              T  Trabalhadores
+> Estados            E  Empregadores
+> DF                 A  Aposentados
+> Municípios         G  Governo
+> ```
 >
 > **Passo a passo:**
-> 1. A questão listou **União, Estados, DF e Municípios** como os 4 participantes da gestão quadripartite? → **ERRADO** (troca clássica de segmentos sociais por entes federativos).
-> 2. A questão omitiu **aposentados** e chamou a gestão de **tripartite**? → **ERRADO** (desde a EC 20/1998 é **quadripartite**).
-> 3. A questão perguntou por que o **aposentado que volta a trabalhar** continua contribuindo mesmo sem gerar nova aposentadoria? → **Princípio da Solidariedade** (regime de repartição).
+> 1. A questão listou **União, Estados, DF e Municípios** como os 4 participantes da gestão? **ERRADO**: trocou segmentos sociais por entes federativos.
+> 2. Omitiu os **aposentados** e chamou a gestão de **tripartite**? **ERRADO**: <span class="g-prazo">desde a EC 20/1998</span> é **quadripartite**.
+> 3. Perguntou por que o **aposentado que volta a trabalhar** continua contribuindo mesmo sem gerar nova aposentadoria? **Princípio da Solidariedade** (regime de repartição).
 >
-> **Erro clássico:** confundir os 4 entes federativos que *financiam* a seguridade (art. 195, caput) com os 4 segmentos que compõem a *gestão quadripartite* (art. 194, parágrafo único, VII).
+> **Erro clássico:** confundir os 4 entes que *financiam* a seguridade com os <mark style="background:rgba(255,0,0,0.25)">4 segmentos que compõem a *gestão*</mark> (art. 194, parágrafo único, VII).
 
 - **Ponte:** [[P2 - Direito Tributário#Contribuições especiais: seguridade, gerais, CIDE, corporativas e CPPS]] · [[P2 - Direito Previdenciário#Regime Geral de Previdência Social]]
 
@@ -512,11 +619,20 @@ cssclasses:
   - Cespe, Câmara 2014: "ramo do direito privado, com autonomia didática" é **errado**, porque é direito público ou social.
 
 > [!tip]- Lupa didática — "inova ou não inova?"
-> Pergunte se o ato pode **criar obrigação nova**.
-> - **Pode:** é fonte primária. Lei, LC e MP.
-> - **Não pode, só detalha a lei:** é fonte secundária. Decreto, portaria e IN.
+> **A ideia:** pergunte se o ato pode <mark style="background:#fff88f">**criar obrigação nova**</mark>.
 >
-> **Armadilha:** o **RPS** tem o nome de "Regulamento da Previdência Social" e é enorme, mas é **decreto** e, portanto, **fonte secundária**. Já a **MP**, embora venha do Executivo, tem **força de lei** e é **primária**.
+> ```text
+> O ato pode criar obrigação nova?
+> ├─ pode → fonte primária
+> │    Lei, LC e MP
+> └─ não pode, só detalha a lei
+>      → fonte secundária
+>        Decreto, portaria e IN
+> ```
+>
+> **Armadilha:**
+> - O **RPS** tem o nome de "Regulamento da Previdência Social" e é enorme, mas é **decreto** e, portanto, <mark style="background:rgba(255,0,0,0.25)">**fonte secundária**</mark>.
+> - A **MP**, embora venha do Executivo, tem **força de lei** e é **primária**.
 >
 > Exemplo ilustrativo (sem lastro): uma IN que criasse uma nova hipótese de contribuição seria ilegal, porque fonte secundária não inova.
 
@@ -557,12 +673,28 @@ cssclasses:
 - **Pontes:** a noventena e a Q20 em [[P2 - Direito Previdenciário#Anterioridade nonagesimal, evolução histórica (Q20 RFB) e mapa de cobrança (FGV 2023 + 123 questões do PDF 1)]]; a vigência no CTN, com regras próprias para os atos administrativos (art. 103), em [[P2 - Direito Tributário#VIGÊNCIA DA LEGISLAÇÃO TRIBUTÁRIA(arts. 101 a 106 do CTN);]].
 
 > [!tip]- Lupa didática — de onde contam os 90 dias
-> Linha do tempo do exemplo do PDF:
-> 1. **Publicação em 15/8:** a lei existe e é válida. Os **90 dias começam a contar daqui**.
-> 2. **Vigência em 1º/9:** a lei está em vigor, mas a contribuição maior ainda não pode ser cobrada.
-> 3. **Cerca de 13/11 (publicação + 90 dias):** a lei fica eficaz e a contribuição de 14% passa a ser exigível.
+> **A ideia:** os <span class="g-prazo">90 dias</span> contam da <mark style="background:#fff88f">**publicação**</mark>, não da vigência.
 >
-> **Pegadinha:** "os 90 dias contam do início da vigência" está **errado**, porque o art. 195, § 6º, fala em "data da publicação". Também está errado "a lei previdenciária respeita a anterioridade de exercício": o § 6º afasta o art. 150, III, "b".
+> Linha do tempo do exemplo do PDF:
+>
+> ```text
+> 15/8   PUBLICAÇÃO
+>  │     a lei existe e é válida;
+>  │     os 90 dias começam aqui
+>  │
+> 1º/9   VIGÊNCIA
+>  │     em vigor, mas a contribuição
+>  │     maior ainda não pode ser cobrada
+>  │
+> cerca de
+> 13/11  EFICÁCIA (publicação + 90 dias)
+>        a contribuição de 14% passa
+>        a ser exigível
+> ```
+>
+> **Pegadinhas:**
+> - "Os 90 dias contam do início da vigência" está **errado**: o art. 195, § 6º, fala em <mark style="background:rgba(255,0,0,0.25)">"data da publicação"</mark>.
+> - "A lei previdenciária respeita a anterioridade de exercício" também está **errado**: o § 6º afasta o art. 150, III, "b".
 
 > [!quote]- Texto literal: LINDB (Decreto-Lei 4.657/1942), arts. 1º e 2º; CF/1988, art. 195, § 6º (Planalto, vigente)
 > **LINDB (Decreto-Lei 4.657/1942)**
@@ -633,15 +765,29 @@ cssclasses:
 - **Ponte:** a mesma regra no Direito Tributário, com a interpretação literal do art. 111, em [[P2 - Direito Tributário#Interpretação e Integração da Legislação Tributária (arts. 107 a 112 do CTN);]].
 
 > [!tip]- Lupa didática — "TEleológica = TElos (fim); SIStemática = SIStema"
-> - Pergunta pelo **objetivo** da lei? É a **teleológica**.
-> - Pergunta pela lei **em conjunto com as outras**? É a **sistemática**.
-> - Pergunta pelo **contexto da época**? É a **histórica**.
-> - **Quem** interpretou? O legislador faz a interpretação **autêntica**; o juiz, a **judicial**; a administração, a **administrativa**; o professor, a **doutrinária**.
+> **A ideia:** veja o que a pergunta quer saber e você acha o método.
 >
-> **Ordem do CTN, art. 108, em mnemônico:** <mark>A-T-P-E</mark>, ou seja, **A**nalogia, princípios **T**ributários, princípios de direito **P**úblico e **E**quidade.
+> ```text
+> A pergunta é sobre...
+> ├─ o objetivo da lei → teleológica
+> ├─ a lei em conjunto com as outras
+> │    → sistemática
+> ├─ o contexto da época → histórica
+> └─ quem interpretou
+>      ├─ legislador    → autêntica
+>      ├─ juiz          → judicial
+>      ├─ administração → administrativa
+>      └─ professor     → doutrinária
+> ```
+>
+> **Ordem do CTN, art. 108, em mnemônico:** <mark style="background:#fff88f">**A-T-P-E**</mark>
+> 1. **A**nalogia
+> 2. princípios **T**ributários
+> 3. princípios de direito **P**úblico
+> 4. **E**quidade
 >
 > **Pegadinhas:**
-> - "Os costumes integram a legislação tributária pelo art. 108" está **errado**: costume está na LINDB, não no CTN.
+> - "Os costumes integram a legislação tributária pelo art. 108" está **errado**: <mark style="background:rgba(255,0,0,0.25)">costume está na LINDB</mark>, não no CTN.
 > - "A equidade pode dispensar contribuição devida" está **errado** (§ 2º).
 
 > [!quote]- Texto literal: LINDB (Decreto-Lei 4.657/1942), arts. 4º e 5º; CTN (Lei 5.172/1966), art. 108 (Planalto, vigente)
@@ -689,14 +835,14 @@ cssclasses:
 > [!tip]- Lupa didática — seguridade (22) × previdência (24)
 > | Palavra no enunciado | Artigo | Competência |
 > | --- | --- | --- |
-> | "**seguridade** social" | 22, XXIII | **privativa** da União (com delegação por LC) |
-> | "**previdência** social" | 24, XII | **concorrente** (União, Estados e DF) |
+> | "**seguridade** social" | 22, XXIII | <span class="g-comp">**privativa** da União</span> (com delegação por LC) |
+> | "**previdência** social" | 24, XII | <span class="g-comp">**concorrente**</span> (União, Estados e DF) |
 >
-> **Por que a diferença faz sentido:** os Estados têm **RPPS** próprios e precisam legislar sobre a previdência dos seus servidores, dentro das normas gerais da União.
+> **Por que a diferença faz sentido:** os Estados têm **RPPS** próprios. Precisam legislar sobre a previdência dos seus servidores, dentro das normas gerais da União.
 >
 > **Pegadinhas:**
-> - "A lei federal superveniente **revoga** a lei estadual" está **errado**: ela **suspende a eficácia** no que for contrária (art. 24, § 4º).
-> - "O tratado previdenciário equivale a lei geral" está **errado**: equivale a **lei especial** (art. 85-A).
+> - "A lei federal superveniente **revoga** a lei estadual" está **errado**: ela <mark style="background:rgba(255,0,0,0.25)">**suspende a eficácia**</mark> no que for contrária (art. 24, § 4º).
+> - "O tratado previdenciário equivale a lei geral" está **errado**: equivale a <mark style="background:#fff88f">**lei especial**</mark> (art. 85-A).
 
 > [!quote]- Texto literal: CF/1988, arts. 5º, § 3º, 22, XXIII e parágrafo único, 24, XII e §§ 1º a 4º, e 84, IV; Lei 8.212/1991, art. 85-A (Planalto, vigente)
 > **CF/1988**
@@ -802,11 +948,13 @@ cssclasses:
 - **Pontes:** eventos cobertos e equilíbrio financeiro e atuarial (Q19 FGV 2023) em [[P2 - Direito Previdenciário#Tripé da Seguridade: Saúde, Assistência Social e Previdência Social (CF, arts. 196 a 204)]]; dependentes em [[P2 - Direito Previdenciário#Dependentes do RGPS: as três classes, equiparados a filho, dependência econômica e prova (Lei 8.213/1991, art. 16)]]; servidor com RPPS em [[P2 - Direito Previdenciário#Situações especiais e trabalhadores excluídos do RGPS: dirigente sindical, aposentado que volta, várias atividades, reenquadramento pela fiscalização, cônjuges e servidor com RPPS (Lei 8.212/1991, art. 12, §§ 2º, 4º e 5º; Lei 8.213/1991, art. 12; RPS, arts. 9º, § 27, 10 e 229, § 2º)]].
 
 > [!tip]- Lupa didática — "obrigatório nos dois, facultativo em nenhum"
-> 1. Servidor efetivo com RPPS que **trabalha** também na iniciativa privada: <mark>obrigatório</mark> no RGPS por essa atividade (Lei 8.213, art. 12, § 1º).
-> 2. Servidor efetivo com RPPS que **não trabalha** fora e quer contribuir ao RGPS por conta própria: **não pode**, porque é vedado o facultativo participante de RPPS (CF, art. 201, § 5º).
-> 3. Quer complementar a aposentadoria? Previdência **complementar**, que é facultativa e não substitui o regime básico.
+> **O que o servidor efetivo com RPPS pode fazer:**
 >
-> **Pegadinha:** "o servidor vinculado a RPPS pode filiar-se ao RGPS como facultativo para somar tempo" está **errado**.
+> 1. **Trabalha** também na iniciativa privada: <mark style="background:#fff88f">**obrigatório** no RGPS</mark> por essa atividade (Lei 8.213, art. 12, § 1º).
+> 2. **Não trabalha** fora e quer contribuir ao RGPS por conta própria: <span class="g-cond">**não pode**</span>. É vedado o facultativo participante de RPPS (CF, art. 201, § 5º).
+> 3. Quer complementar a aposentadoria: previdência **complementar**, que é facultativa e não substitui o regime básico.
+>
+> **Pegadinha:** "o servidor vinculado a RPPS pode filiar-se ao RGPS <mark style="background:rgba(255,0,0,0.25)">como facultativo</mark> para somar tempo" está **errado**.
 
 > [!quote]- Texto literal: CF/1988, arts. 40, caput, §§ 6º, 13, 14 a 16 e 22, 149, § 1º, e 202, caput; Lei 8.213/1991, arts. 1º, 2º, 12 e 124, II; LC 108/2001, art. 1º; LC 109/2001, arts. 1º e 2º; Lei 11.457/2007, arts. 1º e 2º, caput e § 2º (Planalto, vigente)
 > **CF/1988**
@@ -912,13 +1060,17 @@ cssclasses:
 > | | CNPS | CPS |
 > | --- | --- | --- |
 > | Membros | **15** = 6 governo + 9 sociedade (3/3/3) | **10** = 4 governo + 6 sociedade (2/2/2) |
-> | Quem nomeia | **Presidente da República** | **Gerente-Executivo** do INSS |
+> | Quem nomeia | <span class="g-comp">**Presidente da República**</span> | <span class="g-comp">**Gerente-Executivo** do INSS</span> |
 > | Reunião | **mensal** | mensal **ou** bimensal, aberta ao público |
 > | Natureza | **deliberativo** (órgão superior) | **consultivo** e de assessoramento |
 >
-> **Regra de bolso:** no CNPS, o governo é minoria (6 de 15); no CPS, também (4 de 10). A sociedade tem sempre três bancadas iguais.
+> **Regra de bolso:** <mark style="background:#fff88f">o governo é minoria nos dois</mark> (6 de 15 no CNPS; 4 de 10 no CPS). A sociedade tem sempre três bancadas iguais.
 >
-> **Pegadinhas:** "mandato de 2 anos, com reconduções ilimitadas" (é **uma única**); "estabilidade dos representantes dos empregadores" (é só dos **trabalhadores em atividade**); "estabilidade até 2 anos após o mandato" (é **1 ano**); "CPS deliberativo" (é **consultivo**).
+> **Pegadinhas:**
+> - "Mandato de 2 anos, com reconduções ilimitadas": é **uma única**.
+> - "Estabilidade dos representantes dos empregadores": é só dos <mark style="background:rgba(255,0,0,0.25)">**trabalhadores em atividade**</mark>.
+> - "Estabilidade até 2 anos após o mandato": é <span class="g-prazo">**1 ano**</span>.
+> - "CPS deliberativo": é **consultivo**.
 
 > [!quote]- Texto literal: Lei 8.213/1991, arts. 3º a 6º; RPS (Decreto 3.048/1999), arts. 296, X e XI, 296-A, §§ 1º, 3º a 6º, 298 e 299 (Planalto, vigente)
 > **Lei 8.213/1991**
@@ -1013,16 +1165,27 @@ cssclasses:
 > Art. 13. É segurado facultativo o maior de <span class="g-prazo">14 (quatorze) anos</span> que se filiar ao Regime Geral de Previdência Social, mediante contribuição, desde que não incluído nas disposições do art. 11.
 
 > [!tip]- Lupa didática — a ordem dos atos se inverte
-> **Ideia em uma frase:** no **obrigatório**, primeiro vem a **filiação** (trabalhou, filiou) e depois a **inscrição** (cadastro que a formaliza); no **facultativo**, primeiro a **inscrição** e só depois, com o **1º pagamento**, a **filiação**.
+> **Ideia em uma frase:** a ordem dos atos se inverte. No obrigatório, <mark style="background:#fff88f">trabalhou, filiou</mark>; no facultativo, primeiro o cadastro.
+>
+> ```text
+> OBRIGATÓRIO
+> exercício de atividade remunerada
+>   → filiação
+>       → inscrição (cadastro que a
+>         formaliza)
+>
+> FACULTATIVO
+> inscrição
+>   → 1º recolhimento
+>       → filiação
+> ```
 >
 > | | Obrigatório | Facultativo |
 > | --- | --- | --- |
-> | Gatilho da filiação | exercício de atividade remunerada | inscrição + 1º recolhimento |
-> | Ordem | filiação → inscrição | inscrição → filiação |
-> | Retroage? | o vínculo existe desde o início da atividade | **não** (só a partir da inscrição) |
+> | Retroage? | o vínculo existe desde o início da atividade | <span class="g-cond">**não**</span> (só a partir da inscrição) |
 > | Idade mínima | 16 (14 aprendiz; 18 noturno/perigoso/insalubre) | 16 pelo RPS × 14 pela lei |
 >
-> **Erro clássico (CESPE INSS 2022, PDF p. 5):** dizer que a filiação do **obrigatório** se concretiza com o pagamento da 1ª contribuição. Essa é a regra do **facultativo**.
+> **Erro clássico (CESPE INSS 2022, PDF p. 5):** dizer que a filiação do **obrigatório** se concretiza com o pagamento da 1ª contribuição. Essa é a <mark style="background:rgba(255,0,0,0.25)">regra do **facultativo**</mark>.
 
 - **Ponte:** a vedação do facultativo participante de RPPS já está no Tripé, em [[P2 - Direito Previdenciário#Tripé da Seguridade: Saúde, Assistência Social e Previdência Social (CF, arts. 196 a 204)]] · as alíquotas do facultativo (11% × 20% × 5%) em [[P2 - Direito Previdenciário#Contribuição previdenciária dos segurados: tabela progressiva, contribuinte individual (11% × 20% × 5%), facultativo, segurado especial e cláusula de arrependimento (Lei 8.212/1991, arts. 20, 21 e 25; EC 103/2019)]].
 
@@ -1065,12 +1228,21 @@ cssclasses:
 - ⚠️ **Divergência do PDF (p. 11):** o comentário da questão CESPE 4001711117 atribui a vedação da inscrição post mortem ao "art. 5º-B do Decreto 3.048/99". O dispositivo certo é o <mark style="background:rgba(255,0,0,0.25)">**art. 18, § 5º-B** do RPS</mark>, e a regra também está na lei (`Lei 8.213, art. 17, § 7º`).
 
 > [!tip]- Lupa didática — inscrição post mortem
-> **Ideia em uma frase:** depois da morte, só se inscreve quem **não dependia de recolher por conta própria** para estar filiado: o **segurado especial**, cuja filiação nasce do trabalho rural ou da pesca artesanal.
+> **Ideia em uma frase:** depois da morte, só se inscreve quem <mark style="background:#fff88f">**não dependia de recolher por conta própria**</mark> para estar filiado.
 >
-> - **Contribuinte individual** e **facultativo** recolhem por iniciativa própria; permitir a inscrição depois da morte abriria espaço para "comprar" pensão com recolhimentos feitos pela família. Por isso a vedação expressa (RPS e Lei 8.213).
-> - **Segurado especial:** inscrição post mortem **admitida**, desde que provados os pressupostos da filiação (atividade rural ou pesqueira, individual ou em economia familiar).
+> ```text
+> Inscrição post mortem: quem morreu?
+> ├─ contribuinte individual → vedada
+> ├─ facultativo             → vedada
+> └─ segurado especial       → admitida
+>      desde que provados os
+>      pressupostos da filiação
+> ```
 >
-> **Erro clássico (CESPE INSS 2022, PDF p. 11):** inverter, admitindo a do contribuinte individual e do facultativo e negando a do segurado especial.
+> - **Contribuinte individual e facultativo** recolhem por iniciativa própria. Permitir a inscrição depois da morte abriria espaço para "comprar" pensão com recolhimentos feitos pela família. Por isso a <span class="g-cond">vedação expressa</span> (RPS e Lei 8.213).
+> - **Segurado especial:** a filiação nasce do trabalho rural ou da pesca artesanal. Prova-se a atividade rural ou pesqueira, individual ou em economia familiar.
+>
+> **Erro clássico (CESPE INSS 2022, PDF p. 11):** inverter, admitindo a do contribuinte individual e do facultativo e <mark style="background:rgba(255,0,0,0.25)">negando a do segurado especial</mark>.
 
 - **Ponte:** o empregado e o avulso com registro no eSocial e no OGMO voltam em [[P2 - Direito Previdenciário#Arrecadação e recolhimento: trabalhador avulso (OGMO × tomadora), inadimplente × sonegador e mapa de cobrança (Q22 FGV 2023 + 64 questões do PDF 7)]].
 
@@ -1152,13 +1324,26 @@ cssclasses:
 > § 6º Aplica-se o disposto na alínea g do inciso I do caput ao ocupante de cargo de Ministro de Estado, de Secretário Estadual, Distrital ou Municipal, <mark>sem vínculo efetivo</mark> com a União, Estados, Distrito Federal e Municípios, suas autarquias, ainda que em regime especial, e fundações. (Incluído pela Lei nº 9.876, de 1999).
 
 > [!tip]- Lupa didática — servidor: RGPS ou RPPS?
-> **Ideia em uma frase:** o RPPS é do **cargo efetivo**; tudo que é **precário** (comissão pura, temporário, mandato, emprego público) vai para o **RGPS**, **a menos que** a pessoa já carregue um cargo efetivo com RPPS.
+> **Ideia em uma frase:** o RPPS é do <mark style="background:#fff88f">**cargo efetivo**</mark>; tudo que é **precário** (comissão pura, temporário, mandato, emprego público) vai para o **RGPS**, **a menos que** a pessoa já carregue um cargo efetivo com RPPS.
 >
-> **Teste em 2 perguntas:**
-> 1. A pessoa tem **cargo efetivo com RPPS**? → fica no **RPPS de origem**, ainda que nomeada para comissão em outra esfera (erro da CESPE INSS 2022: servidor do Judiciário em comissão numa fundação federal **não** vira segurado do RGPS).
-> 2. Não tem? → **RGPS**, como **empregado** (comissionado puro, secretário sem vínculo, temporário, celetista, eleito).
+> **Teste em 2 perguntas** (tem? não tem?):
 >
-> **Erro clássico (CESPE SEEDF 2016):** dizer que o professor de escola particular nomeado **secretário de educação** passa ao RPPS do Estado. Sem cargo efetivo, continua no **RGPS**.
+> ```text
+> A pessoa tem cargo efetivo com RPPS?
+> ├─ sim → fica no RPPS de origem
+> │    (ainda que nomeada para comissão
+> │     em outra esfera)
+> └─ não → RGPS, como empregado
+>      ├─ comissionado puro
+>      ├─ secretário sem vínculo
+>      ├─ temporário
+>      ├─ celetista
+>      └─ eleito
+> ```
+>
+> **Erros clássicos:**
+> - **CESPE INSS 2022:** servidor do Judiciário em comissão numa fundação federal <mark style="background:rgba(255,0,0,0.25)">**não** vira segurado do RGPS</mark>.
+> - **CESPE SEEDF 2016:** dizer que o professor de escola particular nomeado **secretário de educação** passa ao RPPS do Estado. <span class="g-cond">Sem cargo efetivo</span>, continua no **RGPS**.
 
 ### Empregado doméstico: requisitos, mais de 2 dias por semana e diarista (LC 150/2015, art. 1º; Lei 8.212/1991, art. 12, II; RPS, art. 9º, II e § 15, VI)
 - [ ] status [dom:: 0] [peso:: 2]
@@ -1167,7 +1352,7 @@ cssclasses:
 - **Requisitos que a banca troca:**
   - **Continuidade ≠ não eventualidade:** continuidade é <mark style="background:#fff88f">**ausência de interrupção**</mark> (requisito do doméstico, medido pelos <span class="g-num">**mais de 2 dias**</span>); não eventualidade é a ligação com a <mark style="background:#fff88f">**atividade normal da empresa**</mark> (requisito do empregado).
   - **Âmbito residencial em sentido amplo:** vale pelo **<mark style="background:rgba(255,0,0,0.25)">interesse pessoal ou familiar</mark>** atendido, não pelo local; inclui a **casa de campo ou de praia** e o **<mark style="background:rgba(255,0,0,0.25)">motorista, enfermeiro ou babá</mark>** que saem da casa no exercício da função (PDF, p. 44–45).
-  - **Sem fins lucrativos:** <mark style="background:rgba(255,0,0,0.25)">a restrição é sobre a **atividade**</mark> (não pode gerar lucro ao empregador), não sobre o salário. Se o doméstico passa a trabalhar em atividade lucrativa, <mark style="background:#fff88f">vira **segurado empregado**</mark> (PDF, p. 45; ver o caseiro de fazenda comercial em [[P2 - Direito Previdenciário#Conceito previdenciário de Empresa, Equiparados a Empresa e Empregador Doméstico (Lei 8.212/1991, art. 15; RPS, art. 12)]]).
+  - **Sem fins lucrativos:** <mark style="background:rgba(255,0,0,0.25)">a restrição é sobre a **atividade**</mark> (não pode gerar <mark style="background:rgba(255,0,0,0.25)">lucro ao empregador</mark>), <mark style="background:rgba(255,0,0,0.25)">não sobre o salário</mark>. Se o doméstico passa a trabalhar em atividade lucrativa, <mark style="background:#fff88f">vira **segurado empregado**</mark> (PDF, p. 45; ver o caseiro de fazenda comercial em [[P2 - Direito Previdenciário#Conceito previdenciário de Empresa, Equiparados a Empresa e Empregador Doméstico (Lei 8.212/1991, art. 15; RPS, art. 12)]]).
 - **Diarista (`RPS, art. 9º, § 15, VI`):** quem presta serviço de natureza **não contínua**, por conta própria, a pessoa ou família, no âmbito residencial, sem fins lucrativos, <mark>até 2 dias por semana</mark>, é **<mark style="background:rgba(255,0,0,0.25)">contribuinte individual</mark>**, não doméstico.
 - ⚠️ **Lei × LC 150 × RPS:** o art. 12, II da **Lei 8.212** ainda fala só em "natureza contínua" (sem os "mais de 2 dias"). O critério numérico <mark style="background:#fff88f">veio da **LC 150/2015**</mark> e entrou no RPS pelo Decreto 10.410/2020. Antes da LC 150 não havia número exato de dias (PDF, p. 43).
 
@@ -1185,16 +1370,26 @@ cssclasses:
 > § 15, VI - aquele que presta serviço de natureza <mark>não contínua</mark>, por conta própria, a pessoa ou família, no âmbito residencial desta, em atividade sem fins lucrativos, <span class="g-prazo">até dois dias por semana</span>;
 
 > [!tip]- Lupa didática — empregado × doméstico × diarista
-> **Ideia em uma frase:** olhe **para quem** e **quantos dias**: empresa (ou atividade com lucro) → **empregado**; pessoa ou família, sem lucro, **3 dias ou mais** → **doméstico**; pessoa ou família, sem lucro, **até 2 dias** → **diarista = contribuinte individual**.
+> **Ideia em uma frase:** olhe <mark style="background:#fff88f">**para quem** e **quantos dias**</mark>.
 >
-> | | Tomador | Lucro na atividade | Frequência | Categoria |
-> | --- | --- | --- | --- | --- |
-> | Cozinheira de restaurante | empresa | sim | qualquer | empregado |
-> | Cozinheira da família | pessoa/família | não | mais de 2 dias/semana | **doméstico** |
-> | Faxineira 2 vezes por semana | pessoa/família | não | até 2 dias | **contribuinte individual** |
-> | Caseiro de fazenda que vende leite e gado | produtor | sim | qualquer | empregado (não doméstico) |
+> ```text
+> Quem é o tomador?
+> ├─ empresa, ou atividade com lucro
+> │    → empregado (qualquer frequência)
+> └─ pessoa ou família, sem lucro
+>      quantos dias por semana?
+>      ├─ 3 ou mais → doméstico
+>      └─ até 2     → diarista =
+>           contribuinte individual
+> ```
 >
-> **Erro clássico (CESPE, PDF p. 46):** chamar de contribuinte individual quem presta serviço **contínuo** à família. Contínuo é **doméstico**; o CI é o **não contínuo**.
+> **Exemplos:**
+> - Cozinheira de restaurante: empregado.
+> - Cozinheira da família, <span class="g-num">mais de 2 dias/semana</span>: **doméstico**.
+> - Faxineira 2 vezes por semana, para pessoa/família: **contribuinte individual**.
+> - Caseiro de fazenda que vende leite e gado: empregado (não doméstico), porque o tomador é produtor, com lucro.
+>
+> **Erro clássico (CESPE, PDF p. 46):** chamar de contribuinte individual quem presta serviço **contínuo** à família. <mark style="background:rgba(255,0,0,0.25)">Contínuo é **doméstico**</mark>; o CI é o **não contínuo**.
 
 - **Ponte:** o empregador doméstico <mark style="background:rgba(255,0,0,0.25)">**não** é segurado obrigatório por contratar</mark> (Q23, distrator B) em [[FGV 2023 - RFB - Auditor-Fiscal (Específicos)#Q23]] · a alíquota de 8,8% do empregador doméstico em [[P2 - Direito Previdenciário#MEI, Simples Nacional (CPP e Anexo IV), Entidades Beneficentes (EBAS) e Empregador Doméstico (LC 123/2006; LC 150/2015; Lei 8.212/1991, art. 24)]].
 
@@ -1258,13 +1453,30 @@ cssclasses:
 > h) a pessoa física que exerce, <mark>por conta própria</mark>, atividade econômica de natureza urbana, com fins lucrativos ou não; (Incluído pela Lei nº 9.876, de 1999).
 
 > [!tip]- Lupa didática — empregado × avulso × contribuinte individual em 3 perguntas
-> **Ideia em uma frase:** **subordinação** puxa para **empregado**; **intermediação obrigatória** (OGMO/sindicato) puxa para **avulso**; **conta própria ou eventualidade** puxa para **contribuinte individual**.
+> **Ideia em uma frase:** <mark style="background:#fff88f">**subordinação**</mark> puxa para **empregado**; **intermediação obrigatória** puxa para **avulso**; **conta própria ou eventualidade** puxa para **contribuinte individual** (CI).
 >
-> 1. Há **subordinação**, não eventualidade e remuneração com uma empresa? → **empregado** (mesmo que seja médico, garimpeiro ou diretor).
-> 2. Não há vínculo, mas o trabalho a várias empresas passa **obrigatoriamente** pelo **OGMO ou sindicato**? → **avulso**.
-> 3. Trabalha **por conta própria**, **eventualmente**, ou é **empresário/sócio remunerado**? → **contribuinte individual**.
+> ```text
+> Como é o trabalho?
+> ├─ subordinação, não eventualidade e
+> │  remuneração com uma empresa
+> │    → empregado
+> ├─ sem vínculo, a várias empresas,
+> │  passando obrigatoriamente pelo
+> │  OGMO ou sindicato
+> │    → avulso
+> └─ por conta própria, eventual, ou
+>    empresário/sócio remunerado
+>      → contribuinte individual
+> ```
 >
-> **Pares que a banca inverte:** diretor **empregado** (empregado) × diretor **não empregado** (CI); brasileiro civil **para a União** no organismo (empregado) × **para o organismo** (CI); escrevente de cartório (empregado) × **notário titular** (CI); síndico **remunerado** (CI) × **não remunerado** (facultativo); cozinheira **3 dias** (doméstica) × **2 dias** (CI).
+> Com subordinação, é empregado mesmo que seja médico, garimpeiro ou diretor.
+>
+> **Pares que a banca inverte:**
+> - Diretor **empregado** (empregado) × diretor <mark style="background:rgba(255,0,0,0.25)">**não empregado**</mark> (CI).
+> - Brasileiro civil **para a União** no organismo (empregado) × **para o organismo** (CI).
+> - Escrevente de cartório (empregado) × **notário titular** (CI).
+> - Síndico **remunerado** (CI) × **não remunerado** (facultativo).
+> - Cozinheira <span class="g-num">**3 dias**</span> (doméstica) × <span class="g-num">**2 dias**</span> (CI).
 
 - **Ponte:** a alíquota do CI (20% × 11% × 5%) em [[P2 - Direito Previdenciário#Contribuição previdenciária dos segurados: tabela progressiva, contribuinte individual (11% × 20% × 5%), facultativo, segurado especial e cláusula de arrependimento (Lei 8.212/1991, arts. 20, 21 e 25; EC 103/2019)]] · o diretor empregado em [[P2 - Direito Previdenciário#Segurado empregado: conceito e hipóteses típicas (Lei 8.212/1991, art. 12, I; RPS, art. 9º, I e § 2º)]].
 
@@ -1333,9 +1545,13 @@ cssclasses:
 > **Lastro:** PDF p. 11 · [[FGV 2023 - RFB - Analista-Tributário (Específicos)#Q37]]
 
 > [!tip]- Lupa de prova: Segurado especial ≠ todo trabalhador rural (dom 0 + 3 erros recentes)
-> **O padrão:** Cobrado na ATRFB 2023 Q37 (padrão de 1 prova): enquadramento dos segurados obrigatórios do RGPS.
-> **A armadilha:** Confundir trabalhador rural empregado ou grande produtor com segurado especial, ou limitar avulso apenas ao portuário.
-> **Como resolver:** Segurado especial é espécie de segurado obrigatório restrita ao regime de economia familiar (até 4 módulos fiscais) e pescador artesanal.
+> **O padrão:** enquadramento dos segurados obrigatórios do RGPS, cobrado na ATRFB 2023 Q37 (padrão de 1 prova).
+>
+> **A armadilha:**
+> - Confundir trabalhador rural empregado ou grande produtor com segurado especial.
+> - Limitar avulso <mark style="background:rgba(255,0,0,0.25)">apenas ao portuário</mark>.
+>
+> **Como resolver:** segurado especial é espécie de segurado **obrigatório**, restrita ao <mark style="background:#fff88f">**regime de economia familiar**</mark> (até <span class="g-num">4 módulos fiscais</span>) e pescador artesanal.
 
 ### Segurado especial: o que não descaracteriza, rendas permitidas, exclusão e comprovação pelo CNIS (Lei 8.212/1991, art. 12, §§ 9º a 11, 13 e 14; Lei 8.213/1991, arts. 38-A e 38-B)
 - [ ] status [dom:: 0] [peso:: 2]
@@ -1405,7 +1621,7 @@ cssclasses:
 > § 2º Para o período anterior a 1º de janeiro de 2023, o segurado especial comprovará o tempo de exercício da atividade rural por meio de <mark>autodeclaração ratificada</mark> por entidades públicas credenciadas, nos termos do art. 13 da Lei nº 12.188, de 11 de janeiro de 2010, e por outros órgãos públicos, na forma prevista no regulamento. (Incluído pela Lei nº 13.846, de 2019)
 
 > [!tip]- Lupa didática — os números do segurado especial
-> **Ideia em uma frase:** a família trabalha a terra (ou pesca) por conta própria, **pequena** e **sem empregados permanentes**; quase todo limite da lei é **4**, **16**, **50%** ou **120**.
+> **Ideia em uma frase:** a família trabalha a terra (ou pesca) por conta própria, **pequena** e <mark style="background:#fff88f">**sem empregados permanentes**</mark>; quase todo limite da lei é **4**, **16**, **50%** ou **120**.
 >
 > | Número | Regra |
 > | --- | --- |
@@ -1416,9 +1632,16 @@ cssclasses:
 > | **120 dias** | turismo com hospedagem, por ano |
 > | **120 dias** | atividade remunerada fora, no ano civil |
 > | **menor benefício** | teto da pensão/auxílio, do artesanato e da arte que não excluem |
-> | **1º dia do mês × mês seguinte** | perde os requisitos → mês do fato; passa de um dos **120** → mês **seguinte** |
 >
-> **Erros clássicos:** exigir limite de área do **seringueiro** ou extrativista; admitir **empregado permanente**; contar os 120 em ano **corrido** (é ano **civil**); achar que o **garimpeiro** pode ser segurado especial (nunca; é CI).
+> **Quando deixa de ser segurado especial** (1º dia do mês × mês seguinte):
+> - Perdeu os requisitos: <span class="g-prazo">mês do fato</span>.
+> - Passou de um dos **120**: <span class="g-prazo">mês **seguinte**</span>.
+>
+> **Erros clássicos:**
+> - Exigir limite de área do **seringueiro** ou extrativista.
+> - Admitir **empregado permanente**.
+> - Contar os 120 em ano **corrido**: é <mark style="background:rgba(255,0,0,0.25)">ano **civil**</mark>.
+> - Achar que o **garimpeiro** pode ser segurado especial: nunca, é CI.
 
 - **Ponte:** quem sai do segurado especial vira **contribuinte individual rural** em [[P2 - Direito Previdenciário#Contribuinte individual: rural, garimpeiro, religioso, empresários e sócios, eventual, autônomo, cooperados e lista exemplificativa (Lei 8.212/1991, art. 12, V; RPS, art. 9º, V e § 15)]] · a contribuição sobre a comercialização (1,2% + 0,1%) em [[P2 - Direito Previdenciário#Contribuições patronais substitutivas e diferenciadas: Produtor Rural (PF e PJ), Agroindústria, Futebol Profissional e CPRB (Lei 8.212/1991, arts. 22, § 6º, 22-A e 25; Lei 8.870/1994; Lei 12.546/2011)]] · a inscrição post mortem só do segurado especial em [[P2 - Direito Previdenciário#Inscrição no RGPS: quem inscreve cada segurado, CNIS, inscrição post mortem e dependente (RPS, arts. 18, 19 e 22; Lei 8.213/1991, art. 17)]].
 
@@ -1494,7 +1717,10 @@ cssclasses:
 > Art. 229, § 2º Se o Auditor Fiscal da Previdência Social constatar que o segurado contratado como contribuinte individual, trabalhador avulso, ou sob qualquer outra denominação, preenche as condições referidas no inciso I do caput do art. 9º, deverá <mark>desconsiderar o vínculo pactuado</mark> e efetuar o enquadramento como segurado empregado. (Redação dada pelo Decreto nº 3.265, de 1999)
 
 > [!tip]- Lupa didática — obrigatório, facultativo ou excluído?
-> **Ideia em uma frase:** **trabalho remunerado** abrangido pelo RGPS → **obrigatório**; **sem trabalho** (ou com trabalho que a lei manda tratar assim, como o do preso) e sem outro regime → pode ser **facultativo**; **cargo efetivo ou militar com RPPS** → **excluído**, salvo na atividade extra.
+> **Ideia em uma frase:** separe em três caixas.
+> - <mark style="background:#fff88f">**Trabalho remunerado**</mark> abrangido pelo RGPS → **obrigatório**.
+> - **Sem trabalho** (ou com trabalho que a lei manda tratar assim, como o do preso) e sem outro regime → pode ser **facultativo**.
+> - **Cargo efetivo ou militar com RPPS** → **excluído**, <span class="g-cond">salvo na atividade extra</span>.
 >
 > | Pessoa | Categoria |
 > | --- | --- |
@@ -1506,7 +1732,7 @@ cssclasses:
 > | Servidor efetivo com RPPS que dá aula em faculdade privada | excluído pelo cargo; **obrigatório** pela aula |
 > | Servidor efetivo com RPPS sem outra atividade | **não pode** ser facultativo (salvo afastamento sem vencimento sem contribuição ao RPPS) |
 >
-> **Erro clássico:** achar que o servidor com RPPS **nunca** pode estar no RGPS. Pode, como **obrigatório**, pela atividade privada que exercer ao mesmo tempo.
+> **Erro clássico:** achar que o servidor com RPPS **nunca** pode estar no RGPS. Pode, <mark style="background:rgba(255,0,0,0.25)">como **obrigatório**</mark>, pela atividade privada que exercer ao mesmo tempo.
 
 ### Período de carência: prazos, isenções, contagem e perda da qualidade (Lei 8.213/1991, arts. 24 a 27-A)
 - [ ] status [dom:: 0] [peso:: 2]
@@ -1554,12 +1780,13 @@ cssclasses:
 > Art. 27-A Na hipótese de perda da qualidade de segurado, para fins da concessão dos benefícios de auxílio-doença, de aposentadoria por invalidez, de salário-maternidade e de auxílio-reclusão, o segurado deverá contar, <mark>a partir da data da nova filiação</mark> à Previdência Social, com <span class="g-num">metade dos períodos</span> previstos nos incisos I, III e IV do caput do art. 25 desta Lei. (Redação dada pela Lei nº 13.846, de 2019)
 
 > [!tip]- Lupa didática — 4 pegadinhas certas de carência na FGV
-> - **A ideia:** carência é o mínimo de **contribuições mensais** (não se confunde com tempo de contribuição em dias), e a banca troca quem é isento, quem exige 24 meses e a fração da recomposição.
-> - **Checklist rápido:**
->   1. **Auxílio-reclusão × Pensão por morte:** pensão = **0** (isenta); auxílio-reclusão = **24 meses** (`Lei 13.846/2019`).
->   2. **Empregado doméstico (`art. 27, I`):** conta a carência a partir da **filiação** (igual ao empregado comum desde a LC 150/2015 — pegadinha antiga colocava doméstico no inciso II!).
->   3. **Recomposição após perda (`art. 27-A`):** é **metade (1/2)** dos prazos do `art. 25, I, III e IV` — **não** é mais 1/3 e **não** exige o período integral!
->   4. **Acidente / doença grave (`art. 26, II`):** dispensa carência para incapacidade, mas a doença da lista precisa ter sido acometida **após** a filiação ao RGPS (lista atualizada a cada **3 anos**).
+> **A ideia:** carência é o mínimo de <mark style="background:#fff88f">**contribuições mensais**</mark> (não se confunde com tempo de contribuição em dias). A banca troca quem é isento, quem exige 24 meses e a fração da recomposição.
+>
+> **Checklist rápido:**
+> 1. **Pensão por morte × auxílio-reclusão:** pensão = **0** (isenta); auxílio-reclusão = <span class="g-prazo">**24 meses**</span> (`Lei 13.846/2019`).
+> 2. **Empregado doméstico (`art. 27, I`):** conta a carência a partir da <mark style="background:rgba(255,0,0,0.25)">**filiação**</mark>, igual ao empregado comum desde a LC 150/2015. A pegadinha antiga colocava o doméstico no inciso II.
+> 3. **Recomposição após perda (`art. 27-A`):** é <span class="g-num">**metade (1/2)**</span> dos prazos do `art. 25, I, III e IV`. **Não** é mais 1/3 e **não** exige o período integral.
+> 4. **Acidente / doença grave (`art. 26, II`):** dispensa carência para incapacidade, mas a doença da lista precisa ter sido acometida <span class="g-cond">**após** a filiação</span> ao RGPS. A lista é atualizada a cada **3 anos**.
 
 - **Ponte:** [[#Filiação ao RGPS: automática × volitiva, idade mínima e atividade gratuita (RPS, arts. 11 e 20; Lei 8.212/1991, art. 14; Lei 8.213/1991, art. 13)]] · [[#Qualidade de segurado e período de graça: prazos, prorrogações e data da perda (Lei 8.213/1991, art. 15)]]
 
@@ -1594,10 +1821,25 @@ cssclasses:
 > § 4º A perda da qualidade de segurado ocorrerá <mark>no dia seguinte ao do término do prazo</mark> fixado no Plano de Custeio da Seguridade Social para recolhimento da contribuição referente ao mês imediatamente posterior ao do final dos prazos fixados neste artigo e seus parágrafos.
 
 > [!tip]- Lupa didática — escada 12 → 24 → 36 meses e a data da perda
-> - **A ideia:** só o **inciso II** (obrigatório que parou de trabalhar) sobe a escada de prorrogação: **12 meses** base → **24 meses** (se tiver **mais de 120** contribuições sem perda) → **+12 meses** (desemprego comprovado) = **36 meses** no máximo.
-> - **Exemplo ilustrativo (sem lastro):** segurado obrigatório com 130 contribuições (sem perda) é demitido e comprova desemprego: `12 → 24 (§ 1º) + 12 (§ 2º) = 36 meses` de graça; a perda só ocorre no **dia seguinte ao vencimento** da competência do mês seguinte ao 36º mês (`§ 4º`).
-> - **O erro clássico:** dizer que quem recebe **auxílio-acidente** mantém a qualidade sem limite de prazo (a Lei 13.846/2019 excluiu expressamente o auxílio-acidente!), ou somar a prorrogação de 120 contribuições ao **facultativo** (que fica nos 6 meses do inciso VI).
-> - **Jurisprudência (`Súmula 27/TNU` — `Passo Estratégico 11. Manutenção da Qualidade`):** a ausência de registro em órgão do Ministério do Trabalho **não impede** a comprovação do desemprego involuntário (`art. 15, § 2º`) por **outros meios admitidos em Direito**.
+> **A ideia:** só o <mark style="background:#fff88f">**inciso II**</mark> (obrigatório que parou de trabalhar) sobe a escada de prorrogação.
+>
+> ```text
+> base                         12 meses
+> mais de 120 contribuições
+>   sem perda (§ 1º)         → 24 meses
+> desemprego comprovado (§ 2º)
+>                            + 12 meses
+> ─────────────────────────────────────
+> máximo                       36 meses
+> ```
+>
+> **Exemplo ilustrativo (sem lastro):** segurado obrigatório com 130 contribuições (sem perda) é demitido e comprova desemprego: `12 → 24 (§ 1º) + 12 (§ 2º) = 36 meses` de graça. A perda só ocorre no <span class="g-prazo">**dia seguinte ao vencimento**</span> da competência do mês seguinte ao 36º mês (`§ 4º`).
+>
+> **O erro clássico:**
+> - Dizer que quem recebe **auxílio-acidente** mantém a qualidade sem limite de prazo: <mark style="background:rgba(255,0,0,0.25)">a Lei 13.846/2019 excluiu expressamente</mark> o auxílio-acidente.
+> - Somar a prorrogação de 120 contribuições ao **facultativo**, que fica nos 6 meses do inciso VI.
+>
+> **Jurisprudência (`Súmula 27/TNU` — `Passo Estratégico 11. Manutenção da Qualidade`):** a ausência de registro em órgão do Ministério do Trabalho **não impede** a comprovação do desemprego involuntário (`art. 15, § 2º`) por **outros meios admitidos em Direito**.
 
 - **Ponte:** [[#Período de carência: prazos, isenções, contagem e perda da qualidade (Lei 8.213/1991, arts. 24 a 27-A)]] · [[#Segurado facultativo: quem pode filiar-se, vedação do participante de RPPS e contribuição no afastamento (RPS, art. 11, §§ 1º, 2º e 5º)]]
 
@@ -1680,15 +1922,35 @@ cssclasses:
   - ⚠️ **Pegadinha clássica (CESPE INSS 2022):** caseiro/gestor contratado para fazenda de produção de leite e gado de corte para comércio local <mark style="background:rgba(255,0,0,0.25)">**NÃO** caracteriza empregador doméstico</mark> (há finalidade lucrativa!).
 
 > [!tip]- Lupa didática — Empresa × Equiparado a Empresa × Empregador Doméstico (Q23 RFB 2023)
-> **Ideia em uma frase:** **Órgão público** é **Empresa** (nunca equiparado); **PF que contrata segurado como CI ou dono de obra** + **cooperativa/associação/missão diplomática/OGMO** são **Equiparados**; **PF/família sem fim lucrativo no lar (> 2 dias/sem)** é **Empregador Doméstico**.
+> **Ideia em uma frase:** <mark style="background:#fff88f">**órgão público é empresa**</mark> (nunca equiparado); PF que contrata segurado como CI ou dono de obra é **equiparado**; PF/família sem fim lucrativo no lar é **empregador doméstico**.
 >
-> **Passo a passo (4 testes rápidos):**
-> 1. É órgão da União/Estado/Município, autarquia ou fundação? → **Empresa** (art. 15, I).
-> 2. É PF reformando a própria casa com pedreiros ou médico/advogado contratando secretária? → **Equiparado a empresa** (art. 15, parágrafo único — eixo da **Q23 FGV 2023**).
-> 3. É cooperativa, associação, sindicato, missão diplomática ou OGMO? → **Equiparado a empresa**.
-> 4. É PF/família contratando trabalho residencial **sem lucro** por > 2 dias/semana? → **Empregador doméstico** (contribuições distintas da empresa e **não** é segurado obrigatório por isso).
+> **4 testes rápidos:**
 >
-> **Erro clássico:** classificar órgão público como *equiparado*, exigir *finalidade lucrativa* no conceito de empresa, ou enquadrar caseiro de sítio/fazenda comercial como empregado doméstico.
+> ```text
+> Quem contrata?
+> ├─ órgão da União/Estado/Município,
+> │  autarquia ou fundação
+> │    → empresa
+> ├─ PF reformando a própria casa com
+> │  pedreiros, ou médico/advogado com
+> │  secretária
+> │    → equiparado a empresa
+> ├─ cooperativa, associação, sindicato,
+> │  missão diplomática ou OGMO
+> │    → equiparado a empresa
+> └─ PF/família, trabalho residencial sem
+>    lucro, > 2 dias/semana
+>      → empregador doméstico
+> ```
+>
+> - **Empresa:** art. 15, I.
+> - **Equiparado:** art. 15, parágrafo único. A PF que reforma ou contrata secretária é o eixo da **Q23 FGV 2023**.
+> - **Empregador doméstico:** contribuições distintas da empresa, e <span class="g-cond">**não** é segurado obrigatório</span> por isso.
+>
+> **Erro clássico:**
+> - Classificar órgão público como *equiparado*.
+> - Exigir <mark style="background:rgba(255,0,0,0.25)">*finalidade lucrativa*</mark> no conceito de empresa.
+> - Enquadrar caseiro de sítio/fazenda comercial como empregado doméstico.
 
 - **Ponte:** [[FGV 2023 - RFB - Auditor-Fiscal (Específicos)#Q23]] · [[P2 - Direito Previdenciário#Arrecadação e recolhimento: obrigações das empresas, sub-rogação rural e demais contribuintes (Lei 8.212/1991, art. 30; RPS, art. 216)]]
 
@@ -1730,14 +1992,20 @@ cssclasses:
   - **RPV e precatório (`§ 25`):** a expedição observa os §§ 20 a 24.
 
 > [!tip]- Lupa didática — Contribuições Residuais (§ 4º) × Diferenciadas (§ 9º) × Tempo Mínimo (§ 14)
-> **Ideia em uma frase:** **residuais** não podem copiar outra *contribuição social* (mas podem copiar *imposto*); **base de cálculo diferenciada** só vale em *receita/faturamento e lucro* (nunca folha); **agrupamento/complementação** só vale dentro do *mesmo ano civil*.
+> **Ideia em uma frase:** a banca troca o que cada parágrafo deixa e o que ele proíbe.
 >
-> **Passo a passo para não cair em pegadinha:**
-> 1. Contribuição residual (`§ 4º`) com mesmo fato gerador do IPTU/IR? → **PODE** (imposto ≠ contribuição social).
-> 2. Base de cálculo diferenciada (`§ 9º`) sobre a **folha de salários**? → **ERRADO** (na folha só cabe alíquota diferenciada; BC diferenciada só em receita/faturamento e lucro).
-> 3. Agrupar competência de **dezembro/2025** com **janeiro/2026** (`§ 14`)? → **ERRADO** (só dentro do **mesmo ano civil**).
+> | Instituto | Pode | Não pode |
+> | --- | --- | --- |
+> | **Residuais** (`§ 4º`) | copiar *imposto*: mesmo fato gerador do IPTU/IR | copiar outra *contribuição social* |
+> | **Base de cálculo diferenciada** (`§ 9º`) | só em *receita/faturamento e lucro* | sobre a **folha de salários** |
+> | **Agrupamento/complementação** (`§ 14`) | dentro do <span class="g-prazo">**mesmo ano civil**</span> | juntar **dezembro/2025** com **janeiro/2026** |
 >
-> **Erro clássico:** dizer que a contribuição residual não pode repetir fato gerador de imposto, ou que a EC 103/2019 liberou base de cálculo diferenciada sobre a folha.
+> - **Por que a residual pode:** <mark style="background:#fff88f">imposto ≠ contribuição social</mark>.
+> - **Na folha** <span class="g-cond">só cabe alíquota diferenciada</span>.
+>
+> **Erro clássico:**
+> - Dizer que a contribuição residual não pode repetir fato gerador de imposto.
+> - Dizer que a EC 103/2019 liberou base de cálculo diferenciada <mark style="background:rgba(255,0,0,0.25)">sobre a folha</mark>.
 
 - **Ponte:** [[P2 - Direito Tributário#Contribuições especiais: seguridade, gerais, CIDE, corporativas e CPPS]] · [[P2 - Direito Previdenciário#Princípios constitucionais da Seguridade Social (V a VII) e solidariedade: equidade, diversidade da base de financiamento e gestão quadripartite (CF, arts. 194, parágrafo único, V a VII, 195 e 3º, I)]]
 
@@ -1823,15 +2091,26 @@ cssclasses:
 > **Lei 8.213, art. 38-A, § 4º** A atualização anual de que trata o § 1º deste artigo será feita até <span class="g-prazo">30 de junho do ano subsequente</span>. **§ 5º** É <span class="g-cond">vedada</span> a atualização de que trata o § 1º deste artigo após o prazo de <span class="g-prazo">5 (cinco) anos</span>, contado da data estabelecida no § 4º deste artigo. **§ 6º** Decorrido o prazo de 5 (cinco) anos de que trata o § 5º deste artigo, o segurado especial só poderá computar o período de trabalho rural se efetuados em época própria a comercialização da produção e o recolhimento da contribuição prevista no art. 25 da Lei nº 8.212, de 24 de julho de 1991.
 
 > [!tip]- Lupa didática — Alíquotas do Contribuinte Individual (11% × 20% × 5% × 20% de 20%)
-> **Ideia em uma frase:** o CI paga **20%** quando ninguém paga patronal por ele (conta própria, **empresa imune**, cooperativa de trabalho) e **11%** quando há empresa/cooperativa de produção recolhendo patronal (ou no plano simplificado sobre 1 SM).
+> **Ideia em uma frase:** o CI paga **20%** quando <mark style="background:#fff88f">**ninguém paga patronal por ele**</mark> e **11%** quando há empresa/cooperativa de produção recolhendo patronal (ou no plano simplificado sobre 1 SM).
 >
-> **Passo a passo:**
-> 1. Prestou serviço a **empresa comum**? → empresa desconta **11%** (dedução de 45% da patronal, limite 9%).
-> 2. Prestou serviço a **empresa IMUNE (EBAS)**? → empresa imune desconta **20%** (sem dedução porque não há patronal!).
-> 3. **MEI**? → **5%** sobre 1 SM.
-> 4. **Freteiro autônomo** (`art. 28, § 11`)? → remuneração presumida = **20% do frete bruto**, e sobre ela incide a alíquota (por conta própria: 20% de 20%).
+> ```text
+> Como o CI trabalha?
+> ├─ conta própria            → 20%
+> ├─ para empresa imune       → 20%
+> ├─ cooperativa de trabalho  → 20%
+> ├─ para empresa comum       → 11%
+> ├─ cooperativa de produção  → 11%
+> ├─ plano simplificado, 1 SM → 11%
+> └─ MEI, 1 SM                →  5%
+> ```
 >
-> **Erro clássico:** aplicar 11% quando o CI presta serviço a **entidade beneficente imune**, ou achar que o segurado especial que paga 20% facultativo fica dispensado do 1,3% sobre a produção.
+> - **Empresa comum** desconta <span class="g-num">**11%**</span>: dedução de 45% da patronal, limite 9%.
+> - **Empresa IMUNE (EBAS)** desconta <span class="g-num">**20%**</span>: sem dedução, porque não há patronal.
+> - **Freteiro autônomo** (`art. 28, § 11`): a remuneração presumida é **20% do frete bruto**, e sobre ela incide a alíquota (por conta própria: 20% de 20%).
+>
+> **Erro clássico:**
+> - Aplicar 11% quando o CI presta serviço a <mark style="background:rgba(255,0,0,0.25)">**entidade beneficente imune**</mark>.
+> - Achar que o segurado especial que paga 20% facultativo fica dispensado do 1,3% sobre a produção.
 
 - **Ponte:** [[P2 - Direito Previdenciário#Salário de contribuição]] · [[P2 - Direito Previdenciário#Receitas da Seguridade Social, cobertura de déficit pela União, espécies de contribuições e bases de cálculo (Lei 8.212/1991, arts. 11 e 16; RPS, art. 214)]]
 
@@ -1874,15 +2153,33 @@ cssclasses:
 > **RPS, art. 202-A, § 1º** O FAP consiste em multiplicador variável em um intervalo contínuo de <span class="g-num">cinco décimos a dois inteiros</span> aplicado à respectiva alíquota, considerado o critério de truncamento na quarta casa decimal. **§ 2º** Para fins da redução ou da majoração a que se refere o caput, o desempenho da empresa, individualizada pelo seu CNPJ será discriminado em relação à sua atividade econômica, a partir da criação de índice composto pelos índices de <mark>gravidade, de frequência e de custo</mark> que pondera os respectivos percentis.
 
 > [!tip]- Lupa didática — GILRAT/SAT × FAP × Adicional Especial (Q18 e Q24 AFRFB 2023 FGV)
-> **Ideia em uma frase:** **GILRAT (1/2/3%)** olha a **CNAE preponderante por estabelecimento** só sobre **empregados e avulsos**; **FAP (0,5–2,0)** calibra o RAT pelo desempenho da empresa; **Adicional (12/9/6%)** incide **só** sobre a remuneração do trabalhador exposto.
+> **Ideia em uma frase:** cada peça olha uma coisa.
+> - **GILRAT (1/2/3%):** a **CNAE preponderante** <mark style="background:#fff88f">**por estabelecimento**</mark>, só sobre empregados e avulsos.
+> - **FAP (0,5–2,0):** calibra o RAT pelo desempenho da empresa.
+> - **Adicional (12/9/6%):** incide <span class="g-cond">**só**</span> sobre a remuneração do trabalhador exposto.
 >
-> **Passo a passo (blindagem total contra Q18 e Q24 FGV 2023):**
-> 1. **Quem entra na base do GILRAT?** **Empregados e avulsos** — nunca contribuinte individual!
-> 2. **Como apura o grau de risco?** Pela atividade com mais empregados/avulsos **em cada estabelecimento** (`Súmula 351/STJ` — empate → maior risco), conforme **CNAE (Anexo V do RPS)**.
-> 3. **Quem autua e lança erro de enquadramento?** **RFB** (não INSS, não Fiscalização do Trabalho), sem exigir vistoria física prévia nem restringir a atividades insalubres.
-> 4. **Pesos do FAP:** **G-F-C = 50% – 35% – 15%** (e dentro de Gravidade: morte 50%, permanente 30%, temporária 10%, auxílio-acidente 10%).
+> **Passo a passo (Q18 e Q24 FGV 2023):**
+> 1. **Quem entra na base do GILRAT?** Empregados e avulsos, <mark style="background:rgba(255,0,0,0.25)">**nunca contribuinte individual**</mark>.
+> 2. **Como apura o grau de risco?** Pela atividade com mais empregados/avulsos **em cada estabelecimento** (`Súmula 351/STJ`; empate → maior risco), conforme **CNAE (Anexo V do RPS)**.
+> 3. **Quem autua e lança erro de enquadramento?** <span class="g-comp">**RFB**</span> (não INSS, não Fiscalização do Trabalho), sem exigir vistoria física prévia nem restringir a atividades insalubres.
+> 4. **Pesos do FAP (G-F-C):**
 >
-> **Erro clássico:** somar todos os estabelecimentos da empresa para apurar risco preponderante, incluir contribuinte individual na base do RAT, ou dizer que o regulamento do RAT viola a legalidade tributária.
+> ```text
+> FAP
+> ├─ G (Gravidade)          50%
+> │    dentro da Gravidade:
+> │    ├─ morte             50%
+> │    ├─ permanente        30%
+> │    ├─ temporária        10%
+> │    └─ auxílio-acidente  10%
+> ├─ F                      35%
+> └─ C                      15%
+> ```
+>
+> **Erro clássico:**
+> - Somar todos os estabelecimentos da empresa para apurar risco preponderante.
+> - Incluir contribuinte individual na base do RAT.
+> - Dizer que o regulamento do RAT viola a legalidade tributária.
 
 - **Ponte:** [[FGV 2023 - RFB - Auditor-Fiscal (Específicos)#Q18]] · [[FGV 2023 - RFB - Auditor-Fiscal (Específicos)#Q24]] · [[P2 - Direito Previdenciário#Retenção de 11% (e 3,5% CPRB) na cessão de mão de obra e empreitada (Lei 8.212/1991, art. 31; RPS, art. 219; Súmula 425/STJ)]]
 
@@ -1892,9 +2189,15 @@ cssclasses:
 > **Lastro:** PDF p. 12 · [[FGV 2023 - RFB - Analista-Tributário (Específicos)#Q41]]
 
 > [!tip]- Lupa de prova: GILRAT/SAT por estabelecimento/CNPJ — Súmula 351/STJ
-> **O padrão:** ATRFB 2023 Q41, alíquota de 1%, 2% ou 3% aferida por estabelecimento (Súmula 351/STJ); esta regra só apareceu aqui até agora (padrão de 1 prova, não confirmado). A AFRFB 2023 Q18 cobrou o enquadramento pela CNAE.
-> **A armadilha:** Aferir o grau de risco de forma única para toda a empresa (matriz + filiais) ou achar inconstitucional o enquadramento por decreto.
-> **Como resolver:** Súmula 351/STJ: grau de risco da atividade preponderante em cada estabelecimento individualizado pelo CNPJ; enquadramento em regulamento é constitucional.
+> **O padrão:** alíquota de <span class="g-num">1%, 2% ou 3%</span> aferida por estabelecimento (Súmula 351/STJ), na ATRFB 2023 Q41. Esta regra só apareceu aqui até agora (padrão de 1 prova, não confirmado). A AFRFB 2023 Q18 cobrou o enquadramento pela CNAE.
+>
+> **A armadilha:**
+> - Aferir o grau de risco <mark style="background:rgba(255,0,0,0.25)">de forma única para toda a empresa</mark> (matriz + filiais).
+> - Achar inconstitucional o enquadramento por decreto.
+>
+> **Como resolver:**
+> - Súmula 351/STJ: grau de risco da atividade preponderante em <mark style="background:#fff88f">**cada estabelecimento** individualizado pelo CNPJ</mark>.
+> - Enquadramento em regulamento é **constitucional**.
 
 ### Contribuições patronais substitutivas e diferenciadas: Produtor Rural (PF e PJ), Agroindústria, Futebol Profissional e CPRB (Lei 8.212/1991, arts. 22, § 6º, 22-A e 25; Lei 8.870/1994; Lei 12.546/2011)
 - [ ] status [dom:: 0] [peso:: 2]
@@ -1933,15 +2236,31 @@ cssclasses:
 > (...) II – de 1º de janeiro até 31 de dezembro de 2026: a) 60% (sessenta por cento) das alíquotas previstas nos arts. 7º-A e 8º-A desta Lei; e b) 50% (cinquenta por cento) das alíquotas previstas nos incisos I e III do caput do art. 22 da Lei nº 8.212, de 24 de julho de 1991;
 
 > [!tip]- Lupa didática — o que cada regime substitui (e o que sobra)
-> **Ideia em uma frase:** rural, agroindústria e futebol trocam **I + II** (folha de empregados e o RAT); a CPRB troca **I + III** (folha de empregados e de contribuintes individuais) e deixa o RAT.
+> **Ideia em uma frase:** rural, agroindústria e futebol trocam **I + II**; a CPRB troca **I + III** e <mark style="background:#fff88f">**deixa o RAT**</mark>.
 >
-> **Passo a passo:**
-> 1. O contribuinte é rural PF, rural PJ, agroindústria ou clube com futebol profissional? Então paga sobre a receita e **ainda deve os 20% sobre CI** (inciso III).
-> 2. É empresa na CPRB? Então os 20% de empregados e de CI viram receita, mas o **RAT (1/2/3% × FAP)** e os **terceiros** continuam sobre a folha.
-> 3. Quem contrata cessão de mão de obra de empresa na CPRB retém **3,5%**, não 11%.
-> 4. Em 2026 a CPRB é **híbrida**: 60% da alíquota sobre a receita + metade dos 20% sobre a folha.
+> ```text
+> RURAL PF/PJ, AGROINDÚSTRIA, FUTEBOL
+> ├─ troca por receita: I + II
+> │    folha de empregados e RAT
+> └─ sobra: III
+>      20% sobre CI
 >
-> **Erro clássico:** dizer que a CPRB substitui o RAT, ou que o clube de futebol não paga nada sobre os autônomos que contrata. *Exemplo ilustrativo (sem lastro):* um clube com futebol profissional que paga R$ 10 mil a um fisioterapeuta autônomo deve R$ 2 mil (20%) sobre essa remuneração, além dos 5% sobre a renda dos jogos.
+> CPRB
+> ├─ troca por receita: I + III
+> │    folha de empregados e de CI
+> └─ sobra: RAT (1/2/3% × FAP)
+>      e terceiros, sobre a folha
+> ```
+>
+> - **Futebol** aqui é o clube com futebol profissional.
+> - **Cessão de mão de obra:** quem contrata empresa na CPRB retém <span class="g-num">**3,5%**</span>, não 11%.
+> - **Em 2026** a CPRB é **híbrida**: 60% da alíquota sobre a receita + metade dos 20% sobre a folha.
+>
+> **Erro clássico:**
+> - Dizer que a CPRB <mark style="background:rgba(255,0,0,0.25)">substitui o RAT</mark>.
+> - Dizer que o clube de futebol não paga nada sobre os autônomos que contrata.
+>
+> *Exemplo ilustrativo (sem lastro):* um clube com futebol profissional que paga R$ 10 mil a um fisioterapeuta autônomo deve R$ 2 mil (20%) sobre essa remuneração, além dos 5% sobre a renda dos jogos.
 
 - **Ponte:** [[P2 - Direito Previdenciário#Contribuição patronal das empresas (20% / 22,5%), GILRAT/SAT (1%–3%), FAP (0,5000–2,0000) e adicional aposentadoria especial (12%/9%/6%) (Lei 8.212/1991, art. 22; RPS, art. 202-A)]] (os incisos I, II e III substituídos) · [[P2 - Direito Previdenciário#Retenção de 11% (e 3,5% CPRB) na cessão de mão de obra e empreitada (Lei 8.212/1991, art. 31; RPS, art. 219; Súmula 425/STJ)]] (a retenção de 3,5%) · [[P2 - Direito Previdenciário#Arrecadação e recolhimento: obrigações das empresas, sub-rogação rural e demais contribuintes (Lei 8.212/1991, art. 30; RPS, art. 216)]] (quem recolhe a contribuição rural: sub-rogação do adquirente)
 
@@ -1983,15 +2302,30 @@ cssclasses:
 > **CF, art. 179.** A União, os Estados, o Distrito Federal e os Municípios dispensarão às microempresas e às empresas de pequeno porte, assim definidas em lei, <mark>tratamento jurídico diferenciado</mark>, visando a incentivá-las pela simplificação de suas obrigações administrativas, tributárias, previdenciárias e creditícias, ou pela eliminação ou redução destas por meio de lei.
 
 > [!tip]- Lupa didática — Anexo IV × Súmula 425/STJ e a base do doméstico
-> **Ideia em uma frase:** a lista do Anexo IV decide **onde** a CPP é paga (fora do DAS); ela não decide se há **retenção de 11%**.
+> **Ideia em uma frase:** a lista do Anexo IV decide <mark style="background:#fff88f">**onde** a CPP é paga</mark> (fora do DAS); ela não decide se há **retenção de 11%**.
 >
-> **Passo a passo:**
-> 1. Empresa do Simples em atividade do **Anexo IV** (obra, vigilância, limpeza, conservação, **advocacia**) → paga a CPP sobre a folha, fora do DAS.
-> 2. Retenção de 11% na cessão de mão de obra: pela Súmula 425/STJ, a optante do Simples **em regra não sofre** a retenção; a exceção são as atividades do Anexo IV prestadas por **cessão de mão de obra ou empreitada** (construção, vigilância, limpeza e conservação). A **advocacia** está no Anexo IV, mas não é cessão de mão de obra: paga a CPP pela folha e **não** sofre retenção.
-> 3. Doméstico: 8,8% sobre o **salário de contribuição** (com teto), nunca sobre a remuneração cheia.
-> 4. MEI com empregado: **3%** patronal, não 20%.
+> ```text
+> Simples em atividade do Anexo IV
+> CPP: sobre a folha, fora do DAS
 >
-> **Erro clássico:** dizer que toda optante do Simples está livre da CPP, que o doméstico paga 8,8% sobre a remuneração total, ou que o prazo do doméstico ainda é o dia 7.
+> E a retenção de 11%?
+> ├─ construção, vigilância, limpeza e
+> │  conservação, por cessão de mão de
+> │  obra ou empreitada
+> │    → sofre
+> └─ advocacia (não é cessão de
+>    mão de obra)
+>      → não sofre
+> ```
+>
+> - **Súmula 425/STJ:** a optante do Simples **em regra não sofre** a retenção. <span class="g-cond">A exceção</span> são as atividades do Anexo IV do desenho.
+> - **Doméstico:** <span class="g-num">8,8%</span> sobre o <mark style="background:rgba(255,0,0,0.25)">**salário de contribuição** (com teto)</mark>, nunca sobre a remuneração cheia.
+> - **MEI com empregado:** <span class="g-num">**3%**</span> patronal, não 20%.
+>
+> **Erro clássico:**
+> - Dizer que toda optante do Simples está livre da CPP.
+> - Dizer que o doméstico paga 8,8% sobre a remuneração total.
+> - Dizer que o prazo do doméstico ainda é o dia 7.
 
 - **Ponte:** [[P2 - Direito Tributário#Dos Tributos e Contribuições (arts. 12 a 41 da LC nº 123/2006)]] (a CPP dentro do Simples) · [[P2 - Direito Tributário#Do MEI na LC 123 (arts. 18-A a 18-F da LC nº 123/2006)]] · [[P2 - Direito Previdenciário#Retenção de 11% (e 3,5% CPRB) na cessão de mão de obra e empreitada (Lei 8.212/1991, art. 31; RPS, art. 219; Súmula 425/STJ)]] · [[P2 - Direito Previdenciário#Financiamento constitucional da Seguridade Social: proibições, contribuições residuais, imunidade EBAS, diferenciações, tempo mínimo e CBS (CF, art. 195)]] (a imunidade das EBAS no art. 195, § 7º) · [[P2 - Direito Previdenciário#Prazos de recolhimento, antecipação × prorrogação, recolhimento trimestral e valor mínimo (Lei 8.212/1991, art. 30; Lei 14.438/2022)]] (o dia 20 do doméstico)
 
@@ -2097,7 +2431,7 @@ cssclasses:
 > VI - para o segurado facultativo: o <mark>valor por ele declarado</mark>, observados os limites a que se referem os §§ 3 e 5; (Incluído pelo Decreto nº 3.265, de 1999)
 
 > [!tip]- Lupa didática — as palavras que a banca troca no inciso I
-> **Ideia em uma frase:** o inciso I é cobrado pela literalidade, e a banca troca uma palavra por vez.
+> **Ideia em uma frase:** o inciso I é cobrado pela literalidade, e a banca troca <mark style="background:#fff88f">uma palavra por vez</mark>.
 >
 > | Texto da lei | Troca que torna o item errado |
 > | --- | --- |
@@ -2108,7 +2442,9 @@ cssclasses:
 > | ganhos **habituais** em utilidades | "ganhos eventuais" |
 > | serviço prestado **ou tempo à disposição** | só o serviço efetivamente prestado |
 >
-> Todas essas trocas aparecem numa mesma questão (FCC, Juiz do Trabalho TRT-6 2013, `só pelo PDF`, p. 4–6). A Q21 da AFRFB 2023 usou a mesma lógica no conceito: "rendimentos do trabalho **ou do capital**, como no imposto de renda" é errado.
+> **Onde caiu:**
+> - Todas essas trocas aparecem numa mesma questão (FCC, Juiz do Trabalho TRT-6 2013, `só pelo PDF`, p. 4–6).
+> - A Q21 da AFRFB 2023 usou a mesma lógica no conceito: "rendimentos do trabalho <mark style="background:rgba(255,0,0,0.25)">**ou do capital**</mark>, como no imposto de renda" é errado.
 
 - **Ponte:** [[FGV 2023 - RFB - Auditor-Fiscal (Específicos)#Q21]] · alíquotas que incidem sobre essa base em [[P2 - Direito Previdenciário#Contribuição previdenciária dos segurados: tabela progressiva, contribuinte individual (11% × 20% × 5%), facultativo, segurado especial e cláusula de arrependimento (Lei 8.212/1991, arts. 20, 21 e 25; EC 103/2019)]] · o enquadramento do dirigente sindical em [[P2 - Direito Previdenciário#Situações especiais e trabalhadores excluídos do RGPS: dirigente sindical, aposentado que volta, várias atividades, reenquadramento pela fiscalização, cônjuges e servidor com RPPS (Lei 8.212/1991, art. 12, §§ 2º, 4º e 5º; Lei 8.213/1991, art. 12; RPS, arts. 9º, § 27, 10 e 229, § 2º)]].
 
@@ -2147,16 +2483,16 @@ cssclasses:
 > § 5 O valor do limite máximo do salário-de-contribuição será publicado mediante portaria do Ministério da Previdência e Assistência Social, sempre que ocorrer alteração do valor dos benefícios.
 
 > [!tip]- Lupa didática — piso de quem tem patrão × piso de quem não tem
-> **Ideia em uma frase:** quem tem **patrão** (empregado, doméstico, avulso) tem piso **flexível** (piso da categoria, ou salário mínimo mensal, diário ou horário); quem **não tem** (contribuinte individual e facultativo) tem piso **rígido**: um salário mínimo mensal.
+> **Ideia em uma frase:** quem tem **patrão** tem piso **flexível**; quem **não tem** tem piso **rígido**: <mark style="background:#fff88f">um salário mínimo mensal</mark>.
 >
 > | | Empregado, doméstico e avulso | Contribuinte individual e facultativo |
 > | --- | --- | --- |
 > | Piso | piso da categoria; sem ele, salário mínimo | salário mínimo |
-> | Medida do salário mínimo | mensal, diário ou horário | só mensal |
+> | Medida do salário mínimo | mensal, diário ou horário | <span class="g-cond">só mensal</span> |
 > | Proporcional aos dias? | sim (admissão, dispensa, afastamento, falta) | não |
-> | Teto | o mesmo para todos (R$ 8.475,55 em 2026) | o mesmo |
+> | Teto | o mesmo para todos (<span class="g-num">R$ 8.475,55 em 2026</span>) | o mesmo |
 >
-> **Erro clássico (adaptada de Cespe PGE-PI 2014, `só pelo PDF`):** categoria com piso de R$ 1.800 fixado em acordo coletivo tem salário de contribuição mínimo de **R$ 1.800**, não de um salário mínimo.
+> **Erro clássico (adaptada de Cespe PGE-PI 2014, `só pelo PDF`):** categoria com piso de R$ 1.800 fixado em acordo coletivo tem salário de contribuição mínimo de <mark style="background:rgba(255,0,0,0.25)">**R$ 1.800**</mark>, não de um salário mínimo.
 
 - **Ponte:** a tabela progressiva de 2026 (7,5% a 14%) já está em [[P2 - Direito Previdenciário#Contribuição previdenciária dos segurados: tabela progressiva, contribuinte individual (11% × 20% × 5%), facultativo, segurado especial e cláusula de arrependimento (Lei 8.212/1991, arts. 20, 21 e 25; EC 103/2019)]] · o 8,8% do empregador doméstico sobre o salário de contribuição, com piso e teto, em [[P2 - Direito Previdenciário#MEI, Simples Nacional (CPP e Anexo IV), Entidades Beneficentes (EBAS) e Empregador Doméstico (LC 123/2006; LC 150/2015; Lei 8.212/1991, art. 24)]].
 
@@ -2196,15 +2532,26 @@ cssclasses:
 > § 4º O aposentado pelo Regime Geral de Previdência Social-RGPS que estiver exercendo ou que voltar a exercer atividade abrangida por este Regime é <mark>segurado obrigatório em relação a essa atividade</mark>, ficando sujeito às contribuições de que trata esta Lei, para fins de custeio da Seguridade Social. (Incluído pela Lei nº 9.032, de 28.4.95).
 
 > [!tip]- Lupa didática — o teste das duas perguntas
-> **Ideia em uma frase:** antes de decorar a lista, faça duas perguntas à verba: ela **retribui o trabalho**? Ela está no **rol do § 9º**?
+> **Ideia em uma frase:** antes de decorar a lista, faça duas perguntas à verba: ela <mark style="background:#fff88f">**retribui o trabalho**</mark>? Ela está no **rol do § 9º**?
 >
-> | Retribui o trabalho? | Está no § 9º? | Resultado | Exemplos |
-> | --- | --- | --- | --- |
-> | sim | não | **integra** | salário, comissão, gorjeta, hora extra, adicionais, quebra de caixa, auxílio-moradia |
-> | sim | sim, com condição | integra **se** a condição falhar | PLR fora da lei, utilidade dada pelo trabalho |
-> | não (indeniza, ressarce, dá condição de trabalhar) | em regra, sim | **não integra** | férias indenizadas, ajuda de custo da mudança, diárias, vale-transporte |
+> ```text
+> Retribui o trabalho?
+> ├─ sim → está no § 9º?
+> │    ├─ não → integra
+> │    └─ sim, com condição
+> │         → integra se a condição falhar
+> └─ não (indeniza, ressarce, dá condição
+>    de trabalhar)
+>      em regra, está no § 9º
+>        → não integra
+> ```
 >
-> **Por que a Q21 da AFRFB 2023 cobrou isso:** a FGV perguntou se só integra o que o empregador "**denomina**" salário (alternativa D, errada). O nome dado à rubrica não importa; importa a natureza da verba e o rol da lei.
+> **Exemplos:**
+> - **Integra:** salário, comissão, gorjeta, hora extra, adicionais, quebra de caixa, auxílio-moradia.
+> - **Integra <span class="g-cond">se a condição falhar</span>:** PLR fora da lei, utilidade dada pelo trabalho.
+> - **Não integra:** férias indenizadas, ajuda de custo da mudança, diárias, vale-transporte.
+>
+> **Por que a Q21 da AFRFB 2023 cobrou isso:** a FGV perguntou se só integra o que o empregador "**denomina**" salário (alternativa D, errada). O nome dado à rubrica não importa; importa <mark style="background:rgba(255,0,0,0.25)">a natureza da verba e o rol da lei</mark>.
 
 - **Ponte:** [[FGV 2023 - RFB - Auditor-Fiscal (Específicos)#Q21]] · o conceito de remuneração do inciso I e o critério "pelo trabalho × para o trabalho" em [[P2 - Direito Previdenciário#Salário de contribuição: conceito, diferença para a remuneração e base de cada segurado (Lei 8.212/1991, art. 28, I a IV e § 10; RPS, art. 214, I a VI)]] · o aposentado que volta em [[P2 - Direito Previdenciário#Situações especiais e trabalhadores excluídos do RGPS: dirigente sindical, aposentado que volta, várias atividades, reenquadramento pela fiscalização, cônjuges e servidor com RPPS (Lei 8.212/1991, art. 12, §§ 2º, 4º e 5º; Lei 8.213/1991, art. 12; RPS, arts. 9º, § 27, 10 e 229, § 2º)]].
 
@@ -2248,17 +2595,22 @@ cssclasses:
 > Art. 11. O PSE extingue-se em 31 de dezembro de 2018. (Redação dada pela Lei nº 13.456, de 2017)
 
 > [!tip]- Lupa didática — os pares que a banca troca
-> **Ideia em uma frase:** quase toda pegadinha aqui é um **par**: a versão **gozada, trabalhada ou do segurado** integra; a versão **indenizada ou patronal** costuma não integrar.
+> **Ideia em uma frase:** quase toda pegadinha aqui é um **par**: a versão <mark style="background:#fff88f">**gozada, trabalhada ou do segurado** integra</mark>; a versão **indenizada ou patronal** costuma não integrar.
 >
 > | Integra | Não integra |
 > | --- | --- |
 > | férias **gozadas** e o terço delas (Tema 985) | férias **indenizadas** e o terço delas (§ 9º, "d") |
-> | aviso prévio **trabalhado** | aviso prévio **indenizado** (STJ; "nos termos da lei", o PDF manda marcar que incide) |
-> | salário-**paternidade** (ônus do empregador até 31/12/2026; benefício previdenciário desde 1º/1/2027, Lei 15.371/2026) | salário-maternidade, na cota **patronal** (Tema 72); a cota da segurada continua, pelo PDF |
+> | aviso prévio **trabalhado** | aviso prévio **indenizado** (STJ) |
+> | salário-**paternidade** | salário-maternidade, na cota **patronal** (Tema 72) |
 > | 13º, em separado e sobre o bruto | 13º **no cálculo do benefício** |
 > | remuneração do aposentado que volta | a **aposentadoria** |
 >
-> **Erro clássico (`só pelo PDF`):** dizer que, sem prestação de trabalho, não há contribuição. Repouso semanal, feriado, licença-casamento, serviço eleitoral e férias gozadas não têm trabalho e **integram**.
+> **Ressalvas da tabela:**
+> - **Aviso prévio indenizado:** se o comando for "nos termos da lei", o PDF manda marcar que incide.
+> - **Salário-paternidade:** ônus do empregador <span class="g-prazo">até 31/12/2026</span>; benefício previdenciário <span class="g-prazo">desde 1º/1/2027</span> (Lei 15.371/2026).
+> - **Salário-maternidade:** a cota da segurada continua, pelo PDF.
+>
+> **Erro clássico (`só pelo PDF`):** dizer que, sem prestação de trabalho, não há contribuição. Repouso semanal, feriado, licença-casamento, serviço eleitoral e férias gozadas <mark style="background:rgba(255,0,0,0.25)">não têm trabalho e **integram**</mark>.
 
 - **Ponte:** os benefícios que não integram (§ 9º, "a") e as férias indenizadas (§ 9º, "d") estão nos tópicos *Parcelas que não integram* · a contribuição patronal sobre a remuneração em [[P2 - Direito Previdenciário#Contribuição patronal das empresas (20% / 22,5%), GILRAT/SAT (1%–3%), FAP (0,5000–2,0000) e adicional aposentadoria especial (12%/9%/6%) (Lei 8.212/1991, art. 22; RPS, art. 202-A)]].
 
@@ -2305,19 +2657,31 @@ cssclasses:
 > 9. recebidas a título da indenização de que trata o art. 9 da Lei n 7.238, de 29 de outubro de 1984; (Incluído pela Lei nº 9.711, de 1998).
 
 > [!tip]- Lupa didática — "indenizada" é a palavra que salva
-> **Ideia em uma frase:** nas férias e na licença-prêmio, o adjetivo decide. **Gozada** integra; **indenizada** não.
+> **Ideia em uma frase:** nas férias e na licença-prêmio, o adjetivo decide. <mark style="background:#fff88f">**Gozada** integra; **indenizada** não.</mark>
 >
-> | Verba | Integra? |
-> | --- | --- |
-> | férias gozadas e o terço delas | sim (Tema 985) |
-> | férias indenizadas, o terço delas e a dobra | **não** ("d") |
-> | abono de férias (venda de 1/3) | **não** ("e", 6) |
-> | licença-prêmio gozada | sim (é remuneração do afastamento) |
-> | licença-prêmio indenizada | **não** ("e", 8) |
-> | alimentação in natura (PAT) | **não** ("c") |
-> | auxílio-alimentação em dinheiro | **sim** (TNU 67; STJ, Tema 1.164) |
+> ```text
+> A verba integra?
 >
-> **Erro clássico (`só pelo PDF`, p. 41–42):** "integram o salário de contribuição as férias, **ainda que indenizadas**". O "ainda que indenizadas" torna o item errado.
+> FÉRIAS
+> ├─ gozadas e o terço → sim (Tema 985)
+> ├─ indenizadas, o terço delas
+> │  e a dobra         → não ("d")
+> └─ abono de férias
+>    (venda de 1/3)    → não ("e", 6)
+>
+> LICENÇA-PRÊMIO
+> ├─ gozada            → sim
+> └─ indenizada        → não ("e", 8)
+>
+> ALIMENTAÇÃO
+> ├─ in natura (PAT)   → não ("c")
+> └─ em dinheiro       → sim
+> ```
+>
+> - **Licença-prêmio gozada** integra porque é remuneração do afastamento.
+> - **Auxílio-alimentação em dinheiro** integra: TNU 67; STJ, Tema 1.164.
+>
+> **Erro clássico (`só pelo PDF`, p. 41–42):** "integram o salário de contribuição as férias, **ainda que indenizadas**". O <mark style="background:rgba(255,0,0,0.25)">"ainda que indenizadas"</mark> torna o item errado.
 
 - **Ponte:** a outra metade dos pares (férias gozadas, terço, aviso prévio) em [[P2 - Direito Previdenciário#Afastamentos e verbas pagas sem trabalho: férias gozadas e terço, 13º, salário-maternidade e paternidade, repouso, licenças e aviso prévio (Lei 8.212/1991, art. 28, §§ 2º e 7º; RPS, art. 214, §§ 4º, 6º e 7º; Súmula 688/STF; Temas 72 e 985/STF)]].
 
@@ -2374,17 +2738,17 @@ cssclasses:
 > § 2o É vedado o pagamento de qualquer antecipação ou distribuição de valores a título de participação nos lucros ou resultados da empresa em mais de <span class="g-num">2 (duas) vezes</span> no mesmo ano civil e em periodicidade inferior a <span class="g-prazo">1 (um) trimestre civil</span>. (Redação dada pela Lei nº 12.832, de 2013) (Produção de efeito)
 
 > [!tip]- Lupa didática — a condição que a banca tira do enunciado
-> **Ideia em uma frase:** quase toda alínea daqui vem com uma **condição**; a banca a remove ou a troca, e o item fica errado.
+> **Ideia em uma frase:** quase toda alínea daqui vem com uma <mark style="background:#fff88f">**condição**</mark>; a banca a remove ou a troca, e o item fica errado.
 >
 > | Alínea | Condição da lei | Troca que a banca faz |
 > | --- | --- | --- |
 > | "f" vale-transporte | na forma da legislação própria | "pago em dinheiro integra" (errado, pela jurisprudência) |
-> | "g" ajuda de custo | **parcela única** e **exclusivamente** pela mudança | "mensal", "em parcelas" |
+> | "g" ajuda de custo | <span class="g-cond">**parcela única** e **exclusivamente**</span> pela mudança | "mensal", "em parcelas" |
 > | "h" diárias | nenhuma, desde 2017 | "até 50% da remuneração" (regra antiga) |
 > | "i" bolsa de estágio | estágio **nos termos da lei** | estágio irregular continua fora (errado: vira empregado) |
 > | "j" PLR | **de acordo com a lei específica** | "PLR nunca integra"; "mensal"; "só para avulsos" |
 >
-> **Ligação com a AFRFB 2023 (Q21):** a alternativa E dizia que a lei "não permite a exclusão dos pagamentos de lucros e resultados, salvo para trabalhadores avulsos". Errado: a PLR paga conforme a Lei 10.101 fica fora para todos.
+> **Ligação com a AFRFB 2023 (Q21):** a alternativa E dizia que a lei "não permite a exclusão dos pagamentos de lucros e resultados, salvo para trabalhadores avulsos". Errado: a PLR paga conforme a Lei 10.101 <mark style="background:rgba(255,0,0,0.25)">fica fora para todos</mark>.
 
 - **Ponte:** [[FGV 2023 - RFB - Auditor-Fiscal (Específicos)#Q21]] · o adicional de transferência, que integra, em [[P2 - Direito Previdenciário#Parcelas que integram: regra geral, salário, utilidades, gorjetas, comissões, gratificações e adicionais (Lei 8.212/1991, art. 28, I, e art. 12, § 4º; CLT, arts. 457, 458 e 469, § 3º)]] · o estagiário como facultativo em [[P2 - Direito Previdenciário#Segurado facultativo: quem pode filiar-se, vedação do participante de RPPS e contribuição no afastamento (RPS, art. 11, §§ 1º, 2º e 5º)]].
 
@@ -2452,16 +2816,26 @@ cssclasses:
 > IV - não configuram rendimento tributável da empregada ou do empregado.
 
 > [!tip]- Lupa didática — "para todos" ou "para qualquer um"
-> **Ideia em uma frase:** três benefícios só ficam fora se forem para **todos**; a saúde fica fora **sempre**, desde 2017.
+> **Ideia em uma frase:** três benefícios só ficam fora se forem para <mark style="background:#fff88f">**todos**</mark>; a saúde fica fora **sempre**, desde 2017.
 >
-> | Benefício | Precisa ser para todos? | Exigência extra |
-> | --- | --- | --- |
-> | complementação do auxílio por incapacidade temporária ("n") | sim, todos os **empregados** | — |
-> | previdência complementar ("p") | sim, todos os **empregados e dirigentes** | — |
-> | seguro de vida em grupo (RPS, XXV) | sim, todos os **empregados e dirigentes** | previsto em **acordo ou convenção coletiva** |
-> | assistência médica e odontológica ("q") | **não** (caiu em 2017) | — |
+> ```text
+> Precisa ser para todos?
+> ├─ sim, todos os empregados
+> │    └─ complementação do auxílio por
+> │       incapacidade temporária ("n")
+> ├─ sim, todos os empregados
+> │  e dirigentes
+> │    ├─ previdência complementar ("p")
+> │    └─ seguro de vida em grupo
+> │       (RPS, XXV)
+> └─ não (caiu em 2017)
+>      └─ assistência médica
+>         e odontológica ("q")
+> ```
 >
-> **Erro clássico (FCC, TRT-15 2013 e TRT-1 2013, `só pelo PDF`):** a complementação do auxílio ou a previdência complementar **não extensivas a todos** são justamente as que **integram**.
+> **Exigência extra:** só o seguro de vida em grupo tem. Ele precisa estar previsto em <span class="g-cond">**acordo ou convenção coletiva**</span>.
+>
+> **Erro clássico (FCC, TRT-15 2013 e TRT-1 2013, `só pelo PDF`):** a complementação do auxílio ou a previdência complementar <mark style="background:rgba(255,0,0,0.25)">**não extensivas a todos**</mark> são justamente as que **integram**.
 
 - **Ponte:** [[FGV 2023 - RFB - Auditor-Fiscal (Específicos)#Q21]] · a primeira metade do rol em [[P2 - Direito Previdenciário#Parcelas que não integram (II): vale-transporte, ajuda de custo da mudança, diárias, bolsa de estágio, PLR e abono do PIS/PASEP (Lei 8.212/1991, art. 28, § 9º, "f" a "l"; Leis 7.418/1985 e 10.101/2000)]] · o salário-utilidade, que integra, em [[P2 - Direito Previdenciário#Parcelas que integram: regra geral, salário, utilidades, gorjetas, comissões, gratificações e adicionais (Lei 8.212/1991, art. 28, I, e art. 12, § 4º; CLT, arts. 457, 458 e 469, § 3º)]].
 
@@ -2510,12 +2884,12 @@ cssclasses:
 > § 4o A não concessão ou a concessão parcial do intervalo intrajornada mínimo, para repouso e alimentação, a empregados urbanos e rurais, implica o pagamento, de <mark>natureza indenizatória</mark>, <span class="g-cond">apenas</span> do período suprimido, com acréscimo de <span class="g-num">50% (cinquenta por cento)</span> sobre o valor da remuneração da hora normal de trabalho. (Redação dada pela Lei nº 13.467, de 2017) (Vigência)
 
 > [!tip]- Lupa didática — lei × jurisprudência: o que a banca pergunta
-> **Ideia em uma frase:** em quatro verbas a resposta muda conforme o comando ("nos termos da lei" × "segundo o STJ"); veja qual fonte o enunciado pede.
+> **Ideia em uma frase:** em quatro verbas a resposta muda conforme o comando ("nos termos da lei" × "segundo o STJ"); veja <mark style="background:#fff88f">qual fonte o enunciado pede</mark>.
 >
 > | Verba | Pela lei ou pela Receita (`só pelo PDF`) | Pela jurisprudência |
 > | --- | --- | --- |
-> | aviso prévio indenizado | incide | **não incide** (STJ; PGFN dispensa) |
-> | primeiros 15 dias de afastamento | incide | **não incide** (STJ; PGFN dispensa) |
+> | aviso prévio indenizado | incide | <mark style="background:rgba(255,0,0,0.25)">**não incide**</mark> (STJ; PGFN dispensa) |
+> | primeiros 15 dias de afastamento | incide | <mark style="background:rgba(255,0,0,0.25)">**não incide**</mark> (STJ; PGFN dispensa) |
 > | vale-transporte em dinheiro | hoje o RPS diz que **não integra** | **não incide** |
 > | hora repouso alimentação | indenizatória desde 2017 (CLT, art. 71, § 4º) | antes de 2017 incidia; depois, **não** |
 > | terço de férias gozadas | integra (RPS) | **incide** (STF, Tema 985) |
@@ -2578,13 +2952,38 @@ cssclasses:
   - **Segurado facultativo:** recolhe por iniciativa própria até o dia 15.
 
 > [!tip]- Lupa didática — Quem recolhe pelo Contribuinte Individual e pelo Produtor Rural/Segurado Especial?
-> **Ideia em uma frase:** se do outro lado está uma **empresa/cooperativa no Brasil**, ela retém e recolhe até o **dia 20**; se não há empresa obrigada (PF, exterior, missão diplomática), o **próprio segurado** recolhe.
+> **Ideia em uma frase:** se do outro lado está uma <mark style="background:#fff88f">**empresa/cooperativa no Brasil**</mark>, ela retém e recolhe até o **dia 20**; se não há empresa obrigada (PF, exterior, missão diplomática), o **próprio segurado** recolhe.
 >
-> **Passo a passo para não errar em caso prático:**
-> 1. **Contribuinte Individual:** prestou serviço a **empresa** (mesmo Simples ou imune)? → **Empresa desconta e recolhe até dia 20**. Trabalhou por conta própria ou para PF / outro CI / PRPF / **missão diplomática** / organismo internacional no exterior? → **Próprio CI recolhe até dia 15**.
-> 2. **Produtor Rural PF / Segurado Especial:** vendeu para **PJ**, **cooperativa** ou **PF feirante** (direto ou via intermediário PF)? → **Sub-rogação do adquirente (dia 20)**. Vendeu para o **exterior**, no **varejo a consumidor PF**, para **outro PRPF** ou **outro segurado especial**? → **Próprio produtor recolhe (dia 20, desde a Lei 11.933/2009; a Lei 14.438/2022 levou ao dia 20 o doméstico e o segurado especial que contrata trabalhador)**.
+> **Contribuinte individual:**
 >
-> **Erro clássico:** exigir que a **missão diplomática** desconte do CI (ela é excluída!) ou restringir a sub-rogação rural apenas a operações *diretas* sem intermediário PF.
+> ```text
+> Prestou serviço a quem?
+> ├─ empresa (mesmo Simples ou imune)
+> │    → a empresa desconta e recolhe
+> │      até dia 20
+> └─ conta própria, PF, outro CI, PRPF,
+>    missão diplomática ou organismo
+>    internacional no exterior
+>      → o próprio CI recolhe até dia 15
+> ```
+>
+> **Produtor rural PF / segurado especial:**
+>
+> ```text
+> Vendeu para quem?
+> ├─ PJ, cooperativa ou PF feirante
+> │  (direto ou via intermediário PF)
+> │    → sub-rogação do adquirente, dia 20
+> └─ exterior, varejo a consumidor PF,
+>    outro PRPF, outro segurado especial
+>      → o próprio produtor, dia 20
+> ```
+>
+> O <span class="g-prazo">dia 20 do próprio produtor</span> vale desde a Lei 11.933/2009. A Lei 14.438/2022 levou ao dia 20 o doméstico e o segurado especial que contrata trabalhador.
+>
+> **Erro clássico:**
+> - Exigir que a **missão diplomática** desconte do CI: <mark style="background:rgba(255,0,0,0.25)">ela é excluída</mark>.
+> - Restringir a sub-rogação rural apenas a operações *diretas*, sem intermediário PF.
 
 - **Ponte:** [[P2 - Direito Previdenciário#Segurados obrigatórios, filiação e inscrição]] · [[P2 - Direito Previdenciário#Empresa e empregador doméstico]] · [[P2 - Direito Tributário#Art. 151 atualizado (LC 236/2026), parcelamento e depósito]]
 
@@ -2607,14 +3006,27 @@ cssclasses:
 - **Valor mínimo para recolhimento (`só pelo PDF` — citado no PDF pela `IN RFB 971/2009, art. 398`, hoje substituída pela `IN RFB 2.110/2022`):** vedado recolher documento de arrecadação com valor inferior a <span class="g-num">**R$ 10,00**</span>; o saldo deve ser <mark style="background:#fff88f">acumulado nas competências seguintes</mark> até atingir o mínimo, sujeitando-se aos acréscimos legais a partir da competência em que for alcançado.
 
 > [!tip]- Lupa didática — Antecipação × Prorrogação nos prazos previdenciários
-> **Ideia em uma frase:** **dia 15 PRORROGA** (só facultativo e CI por conta própria); **dia 20 ANTECIPA** (todo o resto, inclusive doméstico, segurado especial e 13º).
+> **Ideia em uma frase:** <mark style="background:#fff88f">**dia 15 PRORROGA; dia 20 ANTECIPA**</mark>.
 >
-> **Passo a passo para responder sem cair em pegadinha:**
-> 1. Perguntou se a regra geral para dia sem expediente bancário é "dia útil posterior"? → **ERRADO** (ESAF ATRFB 2009): só prorroga para o **dia 15**; no **dia 20**, **antecipa**!
-> 2. Perguntou prazo do **empregador doméstico** ou do **segurado especial que contrata trabalhador**? → após a **`Lei 14.438/2022`**, passou do dia 7 para o **dia 20** (e **antecipa**). O segurado especial que recolhe sobre a própria produção já era dia 20.
-> 3. Perguntou quando incide o desconto do **13º salário**? → somente na **última parcela** (nunca "a cada parcela"), calculado em separado, com vencimento em **20/dez** (ou dia 20 do mês seguinte na rescisão).
+> ```text
+> O dia caiu sem expediente bancário?
+> ├─ dia 15 → prorroga
+> │    só facultativo e CI por
+> │    conta própria
+> └─ dia 20 → antecipa
+>      todo o resto, inclusive
+>      doméstico, segurado especial
+>      e 13º
+> ```
 >
-> **Erro clássico:** achar que o contribuinte individual que presta serviço a empresa recolhe até o dia 15 (quem recolhe é a **empresa**, até o **dia 20**, com antecipação!) ou ainda marcar **dia 7** para empregador doméstico em prova pós-2022.
+> **Passo a passo:**
+> 1. A regra geral para dia sem expediente é "dia útil posterior"? **ERRADO** (ESAF ATRFB 2009): só prorroga o <span class="g-cond">**dia 15**</span>.
+> 2. Prazo do **empregador doméstico** ou do **segurado especial que contrata trabalhador**? Após a **`Lei 14.438/2022`**, passou do dia 7 para o <span class="g-prazo">**dia 20**</span> (e **antecipa**). O segurado especial que recolhe sobre a própria produção já era dia 20.
+> 3. Desconto do **13º salário**? Somente na **última parcela** (nunca "a cada parcela"), calculado em separado, com vencimento em <span class="g-prazo">**20/dez**</span> (ou dia 20 do mês seguinte na rescisão).
+>
+> **Erro clássico:**
+> - Achar que o contribuinte individual que presta serviço a empresa recolhe até o dia 15: <mark style="background:rgba(255,0,0,0.25)">quem recolhe é a **empresa**</mark>, até o **dia 20**, com antecipação.
+> - Ainda marcar **dia 7** para empregador doméstico em prova pós-2022.
 
 - **Ponte:** [[P2 - Direito Previdenciário#Arrecadação e recolhimento: obrigações das empresas, sub-rogação rural e demais contribuintes (Lei 8.212/1991, art. 30; RPS, art. 216)]]
 
@@ -2720,14 +3132,32 @@ cssclasses:
   - **Empresas na CPRB (desoneração da folha):** a retenção cai de 11% para <mark>3,5%</mark> do valor bruto da NF/fatura, recolhida pela contratante em nome da prestadora.
 
 > [!tip]- Lupa didática — Retenção de 11%: Cessão × Empreitada, Simples Nacional e Alíquotas
-> **Ideia em uma frase:** retenção = **11% sobre o bruto, em nome da prestadora, até dia 20** — mas muda para **3,5%** na CPRB, sobe para **15%/14%/13%** em atividade especial e só pega o **Simples** em 3 setores.
+> **Ideia em uma frase:** retenção = <mark style="background:#fff88f">**11% sobre o bruto, em nome da prestadora, até dia 20**</mark>. A alíquota muda na CPRB e em atividade especial, e o **Simples** só entra em 3 setores.
 >
-> **Passo a passo:**
-> 1. **Local do serviço:** prestado nas dependências da *própria contratada*? → não pode ser cessão de mão de obra (só empreitada).
-> 2. **Simples Nacional (`Súmula 425/STJ`):** não retém, **exceto** **C-V-L** (**C**onstrução civil, **V**igilância, **L**impeza e conservação).
-> 3. **Alíquota:** normal **11%** · especial (+4/+3/+2) **15% / 14% / 13%** · CPRB **3,5%**.
+> ```text
+> 1. Serviço nas dependências da
+>    própria contratada?
+>    └─ sim → não é cessão de mão de obra
+>         (só pode ser empreitada)
 >
-> **Erro clássico:** mandar reter sobre *valor líquido*, recolher em nome da *tomadora*, aplicar retenção em *monitoramento eletrônico*, *transporte de cargas* ou *cooperativa de trabalho*, ou esquecer as 3 exceções da Súmula 425/STJ.
+> 2. Prestadora no Simples?
+>    ├─ regra → não retém
+>    └─ exceção: C-V-L → retém
+>
+> 3. Alíquota
+>    ├─ normal    11%
+>    ├─ especial  15% / 14% / 13%
+>    │            (+4/+3/+2)
+>    └─ CPRB      3,5%
+> ```
+>
+> **C-V-L** (`Súmula 425/STJ`): <span class="g-cond">**C**onstrução civil, **V**igilância, **L**impeza e conservação</span>.
+>
+> **Erro clássico:**
+> - Mandar reter sobre <mark style="background:rgba(255,0,0,0.25)">*valor líquido*</mark>.
+> - Recolher em nome da *tomadora*.
+> - Aplicar retenção em *monitoramento eletrônico*, *transporte de cargas* ou *cooperativa de trabalho*.
+> - Esquecer as 3 exceções da Súmula 425/STJ.
 
 - **Ponte:** [[P2 - Direito Previdenciário#Arrecadação e recolhimento: obrigações das empresas, sub-rogação rural e demais contribuintes (Lei 8.212/1991, art. 30; RPS, art. 216)]]
 
@@ -2767,15 +3197,30 @@ cssclasses:
 > **Art. 222-A.** As empresas integrantes de consórcio constituído nos termos do disposto nos art. 278 e art. 279 da Lei nº 6.404, de 15 de dezembro de 1976, respondem pelas contribuições devidas, em relação às operações praticadas pelo consórcio, na proporção de sua participação no empreendimento. § 1º O consórcio que realizar a contratação, em nome próprio, de pessoas jurídicas e físicas, com ou sem vínculo empregatício, poderá efetuar a retenção das contribuições e cumprir as respectivas obrigações acessórias, hipótese em que as empresas consorciadas <mark>serão solidariamente responsáveis</mark>. § 2º Na hipótese de a retenção das contribuições ou o cumprimento das obrigações acessórias relativas ao consórcio ser realizado por sua empresa líder, as empresas consorciadas também serão solidariamente responsáveis.
 
 > [!tip]- Lupa didática — Solidariedade × Exclusão × Retenção de 11%
-> **Ideia em uma frase:** **Empreitada total (obra privada) = solidariedade** (elisão por contabilidade, aferição ou 11% opcional); **Cessão / Empreitada parcial = retenção obrigatória de 11%**; **Poder Público / Adquirente na planta / Cooperativa = sem solidariedade**.
+> **Ideia em uma frase:** o tipo de contrato e quem contrata decidem entre solidariedade e retenção.
+>
+> ```text
+> Qual é o caso?
+> ├─ empreitada total (obra privada)
+> │    → solidariedade
+> │      elisão por contabilidade,
+> │      aferição ou 11% opcional
+> ├─ cessão / empreitada parcial
+> │    → retenção obrigatória de 11%
+> └─ Poder Público, adquirente na planta
+>    ou cooperativa
+>      → sem solidariedade
+> ```
 >
 > **Passo a passo:**
-> 1. Comprou apartamento no estande da **incorporadora / comercializadora**? → **Adquirente excluído**; solidários são incorporadora/comercializadora + construtor.
-> 2. **Órgão público** (direta, autarquia, fundação) contratou obra ou serviço? → **Nunca há solidariedade**, mas há **retenção de 11%** em serviços por cessão/empreitada parcial.
-> 3. **Administrador de autarquia/fundação/EP/SEM** em mora **> 30 dias**? → **Solidário** (não subsidiário!).
-> 4. **Consórcio empresarial**? → **Proporcional** em regra; **solidário** se o consórcio ou a empresa líder contrata/retém.
+> 1. Comprou apartamento no estande da **incorporadora / comercializadora**? <mark style="background:#fff88f">**Adquirente excluído**</mark>; solidários são incorporadora/comercializadora + construtor.
+> 2. **Órgão público** (direta, autarquia, fundação) contratou obra ou serviço? **Nunca há solidariedade**, mas há **retenção de 11%** em serviços por cessão/empreitada parcial.
+> 3. **Administrador de autarquia/fundação/EP/SEM** em mora <span class="g-prazo">**> 30 dias**</span>? <mark style="background:rgba(255,0,0,0.25)">**Solidário** (não subsidiário)</mark>.
+> 4. **Consórcio empresarial**? **Proporcional** em regra; **solidário** <span class="g-cond">se o consórcio ou a empresa líder</span> contrata/retém.
 >
-> **Erro clássico:** estender solidariedade à Administração Pública ou ao comprador de apartamento na planta, ou chamar de *subsidiária* a responsabilidade do administrador em mora > 30 dias.
+> **Erro clássico:**
+> - Estender solidariedade à Administração Pública ou ao comprador de apartamento na planta.
+> - Chamar de *subsidiária* a responsabilidade do administrador em mora > 30 dias.
 
 - **Ponte:** [[P2 - Direito Tributário#Sujeito Passivo]] · [[P2 - Direito Previdenciário#Retenção de 11% (e 3,5% CPRB) na cessão de mão de obra e empreitada (Lei 8.212/1991, art. 31; RPS, art. 219; Súmula 425/STJ)]]
 
@@ -2822,8 +3267,11 @@ cssclasses:
 > Art. 174. A ação para a cobrança do crédito tributário prescreve em <span class="g-prazo">cinco anos</span>, contados da data da sua constituição definitiva.
 
 > [!tip]- Lupa: custeio × benefício
-> **A ideia em uma frase:** os prazos deste heading são os da **contribuição** (custeio), que é tributo.
-> **O erro clássico:** marcar os 10 anos dos antigos arts. 45 e 46, ou misturar com os prazos para rever ou cobrar **benefício**, que seguem a Lei 8.213, não o CTN.
+> **A ideia em uma frase:** os prazos deste heading são os da <mark style="background:#fff88f">**contribuição** (custeio), que é tributo</mark>.
+>
+> **O erro clássico:**
+> - Marcar os <span class="g-prazo">10 anos</span> dos antigos arts. 45 e 46.
+> - Misturar com os prazos para rever ou cobrar **benefício**, que <mark style="background:rgba(255,0,0,0.25)">seguem a Lei 8.213, não o CTN</mark>.
 
 > [!info]- Ponte
 > - [[P2 - Direito Tributário#Decadência e prescrição (arts. 173 e 174)]]: o assunto completo, com interrupção, suspensão e questões.
@@ -2880,15 +3328,20 @@ cssclasses:
 | **Devedor contumaz (`LC 225/2026`)** | Veda a extinção do § 2º (`§§ 5º–6º`) | Veda a extinção do § 1º (`§§ 5º–6º`) |
 
 > [!tip]- Lupa didática — 168-A × 337-A × LC 225/2026
-> **Ideia em uma frase:** no **168-A**, a empresa descontou/recolheu e "embolsou" (para extinguir antes da ação fiscal tem que **pagar**); no **337-A**, a empresa escondeu a base (para extinguir antes da ação fiscal basta **declarar e confessar**, sem pagar) — mas **nenhum dos dois extingue** para o **devedor contumaz** no Cadin (`LC 225/2026`).
+> **Ideia em uma frase:** no **168-A**, a empresa descontou/recolheu e "embolsou"; no **337-A**, a empresa escondeu a base.
 >
-> **Passo a passo para não cair em pegadinha:**
-> 1. Descontou do salário e não repassou? → **168-A**. Deixou empregado fora da folha/GFIP ou omitiu faturamento? → **337-A**.
-> 2. Antes da ação fiscal: **168-A** exige **pagamento**; **337-A** **dispensa** pagamento.
-> 3. Perdão judicial por pagamento entre a ação fiscal e a denúncia: existe no **168-A, § 3º, I**, mas foi **VETADO** no **337-A, § 2º, I**.
-> 4. Pequeno empregador PF (redução de 1/3 a 1/2 ou só multa): **exclusivo do 337-A, § 3º**.
+> | | 168-A | 337-A |
+> | --- | --- | --- |
+> | Conduta | descontou do salário e não repassou | deixou empregado fora da folha/GFIP ou omitiu faturamento |
+> | Extinguir antes da ação fiscal | tem que **pagar** | <mark style="background:#fff88f">**declarar e confessar**</mark>, sem pagar |
+> | Perdão judicial por pagamento entre a ação fiscal e a denúncia | existe (§ 3º, I) | **VETADO** (§ 2º, I) |
+> | Pequeno empregador PF: redução de 1/3 a 1/2 ou só multa | não se aplica | **exclusivo** daqui (§ 3º) |
 >
-> **Erro clássico:** exigir pagamento para a extinção do `art. 337-A, § 1º`, ou aplicar a redução do pequeno empregador PF ao `art. 168-A`.
+> **Devedor contumaz no Cadin** (`LC 225/2026`): <span class="g-cond">**nenhum dos dois extingue**</span>.
+>
+> **Erro clássico:**
+> - <mark style="background:rgba(255,0,0,0.25)">Exigir pagamento</mark> para a extinção do `art. 337-A, § 1º`.
+> - Aplicar a redução do pequeno empregador PF ao `art. 168-A`.
 
 - **Ponte:** [[P1 - Penal#Crimes previdenciários (arts. 168-A e 337-A do CP)]] · [[P2 - Direito Previdenciário#Obrigações acessórias previdenciárias: folha, GFIP/eSocial, contabilidade, CAT, LTCAT/PPP, Municípios e Cartórios (Lei 8.212/1991, arts. 32 e 33; RPS, arts. 225 e 232)]]
 
@@ -2934,13 +3387,32 @@ cssclasses:
   - **Destinação da prestação pecuniária (`Orientação 2 da 2ª CCR/MPF`, PGR 2017 `citada no PDF`):** orienta aplicar prestações pecuniárias de `art. 171, § 3º` e `art. 337-A` na <mark style="background:#fff88f">melhoria do atendimento da agência</mark> da Previdência Social lesada.
 
 > [!tip]- Lupa didática — Prescrição no Estelionato Previdenciário (STJ) e Corte `313-A × 313-B`
-> **Ideia em uma frase:** no estelionato previdenciário, quem recebe para **si** comete crime **permanente** (prescrição no **último** saque); quem frauda para **terceiro** comete crime **instantâneo** (prescrição na **1ª** parcela); e sacar após o **óbito** gera **continuidade delitiva**.
+> **Ideia em uma frase:** no estelionato previdenciário, a prescrição depende de <mark style="background:#fff88f">**quem recebe**</mark>.
 >
-> **Passo a passo:**
-> 1. **Estelionato contra o INSS:** aumento fixo de **+1/3** (`art. 171, § 3º` + `Súmula 24/STJ`); **sem insignificância** (`Súmula 599/STJ`); devolver o dinheiro antes da denúncia **não extingue** o crime (só `art. 16`).
-> 2. **Sistemas:** alterou **DADOS** sendo funcionário **autorizado** com fim de vantagem/dano? → **313-A** (reclusão 2–12 anos). Alterou o **SISTEMA/PROGRAMA** **sem autorização** (sem fim especial)? → **313-B** (detenção 3 meses–2 anos; +1/3 a 1/2 se dano).
+> ```text
+> Estelionato previdenciário
+> ├─ recebe para si
+> │    → crime permanente
+> │      prescrição no último saque
+> ├─ frauda para terceiro
+> │    → crime instantâneo
+> │      prescrição na 1ª parcela
+> └─ saca após o óbito
+>      → continuidade delitiva
+> ```
 >
-> **Erro clássico:** achar que o `art. 171, § 3º` aumenta "de 1/3 até 1/2 se resultar dano" (erro do PDF 8!), ou dizer que a devolução antes da denúncia extingue a punibilidade do estelionato previdenciário.
+> **Estelionato contra o INSS:**
+> - Aumento fixo de <span class="g-num">**+1/3**</span> (`art. 171, § 3º` + `Súmula 24/STJ`).
+> - **Sem insignificância** (`Súmula 599/STJ`).
+> - Devolver o dinheiro antes da denúncia <mark style="background:rgba(255,0,0,0.25)">**não extingue** o crime</mark> (só `art. 16`).
+>
+> **Sistemas:**
+> - **313-A:** alterou **DADOS**, sendo funcionário <span class="g-cond">**autorizado**</span>, com fim de vantagem/dano. Reclusão 2–12 anos.
+> - **313-B:** alterou o **SISTEMA/PROGRAMA** <span class="g-cond">**sem autorização**</span> (sem fim especial). Detenção 3 meses–2 anos; +1/3 a 1/2 se dano.
+>
+> **Erro clássico:**
+> - Achar que o `art. 171, § 3º` aumenta "de 1/3 até 1/2 se resultar dano" (erro do PDF 8!).
+> - Dizer que a devolução antes da denúncia extingue a punibilidade do estelionato previdenciário.
 
 - **Ponte:** [[P1 - Penal#Inserção de dados falsos, extravio e emprego irregular de verbas (arts. 313-A a 315 do CP)]] · [[P1 - Penal#Prescrição da Pretensão Punitiva (arts. 109 a 119 do CP)]]
 
