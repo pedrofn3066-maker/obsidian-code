@@ -71,8 +71,14 @@ Não constava do edital baiano de 2019. Cobertura preventiva com recorte fiscal 
 > **Lastro:** PDF p. 9 · [[FGV 2023 - RFB - Auditor-Fiscal (Específicos)#Q31]]
 
 > [!tip]- Lupa de prova: Crimes contra a ordem tributária (incorreta)
-> **O padrão:** a FGV cobrou por jurisprudência (padrão de 1 prova FGV, não confirmado); o heading já tinha caído em 2 prova(s) de outras bancas e tem 5 entrada(s) suas no caderno de erros.
-> **A armadilha:** **(A)** traz o limite de R$ 20 mil do STJ; **(B)** o art. 1º, III, é material; **(D)** é o crime funcional do art. 3º, III; **(E)** é a SV 24.
+> **O padrão:** a FGV cobrou por jurisprudência (padrão de 1 prova FGV, não confirmado). O heading já tinha caído em 2 prova(s) de outras bancas e tem 5 entrada(s) suas no caderno de erros.
+>
+> **A armadilha, letra por letra:**
+> - **(A)** traz o limite de <span class="g-num">R$ 20 mil</span> do STJ;
+> - **(B)** o art. 1º, III, <mark style="background:rgba(255,0,0,0.25)">é material</mark>;
+> - **(D)** é o crime funcional do art. 3º, III;
+> - **(E)** é a SV 24.
+>
 > **Como resolver:** volte ao trecho da nota: "Não se tipifica crime material contra a ordem tributária".
 
 > [!example]- Prova anterior: FCC 2026 · ISS Manaus (Gerais) · Q50 (gab. B · preliminar)
@@ -94,13 +100,41 @@ Não constava do edital baiano de 2019. Cobertura preventiva com recorte fiscal 
 | V | Negar ou deixar de fornecer nota fiscal obrigatória, ou fornecê-la em desacordo (**crime formal**) | Utilizar ou divulgar programa que permita ter informação contábil diversa da fornecida à Fazenda ("caixa dois") |
 
 > [!tip]- Lupa: crime material × crime formal e o momento da consumação
-> **A ideia em uma frase:** só exige lançamento definitivo o crime cujo resultado é a efetiva supressão do tributo (art. 1º, I a IV); as condutas formais (art. 1º, V e todo o art. 2º) consumam-se com a prática do ato fraudulento.
+> **A ideia em uma frase:** só exige lançamento definitivo o crime cujo resultado é a <mark style="background:#fff88f">efetiva supressão do tributo</mark> (art. 1º, I a IV). As condutas formais consumam-se com a prática do ato fraudulento.
 >
-> **O passo a passo:** (1) examine o tipo: incisos I a IV do art. 1º exigem supressão/redução → crime material, aplicação estrita da SV 24; (2) o marco consumativo na SV 24 é a **decisão administrativa final definitiva**, e não a lavratura do auto de infração, a notificação ou a posterior inscrição em dívida ativa; (3) se a conduta for negar nota (art. 1º, V) ou qualquer conduta do art. 2º, o crime é formal e independe de qualquer lançamento; (4) verifique causas de aumento do art. 12 (1/3 a 1/2), inclusive a novel hipótese de bens imunes (LC 224/2025).
+> ```text
+> Qual é a conduta?
+> ├─ art. 1º, I a IV
+> │    exige supressão ou redução
+> │      └─ crime MATERIAL
+> │           └─ aplicação estrita da SV 24
+> └─ art. 1º, V (negar nota)
+>    ou qualquer conduta do art. 2º
+>        └─ crime FORMAL
+>             └─ independe de lançamento
+> ```
 >
-> *Exemplo ilustrativo (sem lastro):* fiscal lavra auto de infração em 10/03; contribuinte impugna administrativamente; processo administrativo se encerra definitivamente em 15/10 mantendo o crédito. A tipificação do crime material (art. 1º, I a IV) ocorre em 15/10 (SV 24), e não em 10/03.
+> **O marco na SV 24:** é a <mark style="background:rgba(255,0,0,0.25)">**decisão administrativa final definitiva**</mark>, e não a lavratura do auto de infração, a notificação ou a posterior inscrição em dívida ativa.
 >
-> **O erro clássico:** achar que todo o art. 1º depende de lançamento (o inciso V é formal) ou confundir a data do auto de infração com a data da decisão administrativa definitiva.
+> **Por último:** verifique as causas de aumento do art. 12 (<span class="g-num">1/3 a 1/2</span>), inclusive a novel hipótese de bens imunes (LC 224/2025).
+>
+> *Exemplo ilustrativo (sem lastro):* crime material do art. 1º, I a IV.
+>
+> ```text
+> 10/03   fiscal lavra o auto de infração
+>   │
+>   │     contribuinte impugna
+>   │     administrativamente
+>   ▼
+> 15/10   processo se encerra em definitivo,
+>         mantendo o crédito
+>         → tipificação AQUI (SV 24),
+>           e não em 10/03
+> ```
+>
+> **O erro clássico:**
+> - achar que todo o art. 1º depende de lançamento (o inciso V é formal);
+> - confundir a data do auto de infração com a data da decisão administrativa definitiva.
 
 > [!example]- Prova anterior: FCC 2026 · SEFAZ-GO (AFRE, Específicos) · Q44 (gab. A · preliminar)
 > **Diagnóstico:** a questão traz linha do tempo com lavratura do auto, notificação, impugnação, decisão administrativa definitiva e inscrição em dívida ativa, pedindo o momento da tipificação do crime material contra a ordem tributária. O gabarito aplica a SV 24 do STF: tipifica-se na data da **decisão administrativa definitiva** que encerra a discussão. As demais datas funcionam como distratores.
@@ -118,9 +152,15 @@ Não constava do edital baiano de 2019. Cobertura preventiva com recorte fiscal 
 > **Lastro:** PDF p. 17 · [[FGV 2022 - SEFAZ-AM - AFTE (Prova I)#Q64]]
 
 > [!tip]- Lupa de prova: Dolo e lançamento definitivo
-> **O padrão:** A FGV cobra o elemento subjetivo (dolo direto ou eventual, sem forma culposa) e o momento da denúncia (SV 24). (padrão de 1 prova FGV estadual, não confirmado)
-> **A armadilha:** 'só se quiser o resultado' (exclui o dolo eventual) e 'pode ser denunciado a qualquer tempo' com recurso administrativo pendente.
-> **Como resolver:** Dolo = quis ou assumiu o risco (art. 18, I, do CP); crime material do art. 1º só depois do lançamento definitivo (SV 24).
+> **O padrão:** a FGV cobra o elemento subjetivo (dolo direto ou eventual, sem forma culposa) e o momento da denúncia (SV 24). (padrão de 1 prova FGV estadual, não confirmado)
+>
+> **A armadilha:**
+> - "só se quiser o resultado": exclui o dolo eventual;
+> - "pode ser denunciado a qualquer tempo": com recurso administrativo pendente.
+>
+> **Como resolver:**
+> - Dolo = <mark style="background:#fff88f">quis ou assumiu o risco</mark> (art. 18, I, do CP).
+> - Crime material do art. 1º: só <span class="g-prazo">depois do lançamento definitivo</span> (SV 24).
 
 > [!warning]- Pendência: jurisprudência fora do cofre
 > - ✅ **STJ HC 399.109/SC** (conferido em 13/12/2026 no PDF 24 de Direito Tributário do Estratégia RFB, p. 5): "A conduta de não recolher ICMS em operações próprias ou em substituição tributária enquadra-se formalmente no tipo previsto no art. 2º, II, da Lei n. 8.137/1990 (apropriação indébita tributária), desde que comprovado o dolo." (3ª Seção, rel. Min. Rogerio Schietti Cruz, j. 22/08/2018).
@@ -268,11 +308,33 @@ Não constava do edital baiano de 2019. Cobertura preventiva com recorte fiscal 
 | Lei 10.522/2002 | Art. 2º, VI e § 10; LC 225, art. 48 | Prevê a inclusão no Cadin dos enquadrados como devedores contumazes (texto parcial; o caput está fora do cofre) |
 
 > [!tip]- Lupa: a linha do tempo da extinção
-> **A ideia em uma frase:** nos crimes tributários e previdenciários materiais o Estado prefere receber a punir, por isso pagar apaga o crime; no descaminho nenhuma dessas normas se aplica.
+> **A ideia em uma frase:** nos crimes tributários e previdenciários materiais o Estado prefere receber a punir, por isso <mark style="background:#fff88f">pagar apaga o crime</mark>. No descaminho nenhuma dessas normas se aplica.
 >
-> **O passo a passo:** (1) identifique o crime; (2) veja o momento: antes do início da ação fiscal, o art. 168-A exige declarar, confessar e pagar, e o art. 337-A se contenta em declarar e confessar; depois disso, vale a Lei 10.684 (parcelou, com pedido antes do recebimento da denúncia → suspende; pagou tudo → extingue); (3) verifique se o agente foi declarado devedor contumaz e inscrito no Cadin: se foi, não há extinção, mesmo que depois deixe de sê-lo. *Exemplo ilustrativo (sem lastro):* a empresa pede o parcelamento do ICMS sonegado antes do recebimento da denúncia → o processo fica suspenso enquanto ela paga; quitado, extingue-se a punibilidade; se ela fosse devedora contumaz declarada, não haveria extinção.
+> **O passo a passo:** identifique o crime e depois veja o momento.
 >
-> **O erro clássico:** dizer que o art. 337-A, § 1º, exige pagamento (basta declarar e confessar antes da ação fiscal) e estender a extinção pelo pagamento ao descaminho.
+> ```text
+> ANTES do início da ação fiscal
+> ├─ art. 168-A → declarar, confessar
+> │               e pagar
+> └─ art. 337-A → declarar e confessar
+>         │
+>         ▼
+> DEPOIS disso: Lei 10.684
+> ├─ parcelou, com pedido antes do
+> │  recebimento da denúncia → suspende
+> └─ pagou tudo              → extingue
+> ```
+>
+> **A trava final:** verifique se o agente foi declarado devedor contumaz e inscrito no Cadin. Se foi, <span class="g-cond">não há extinção</span>, mesmo que depois deixe de sê-lo.
+>
+> *Exemplo ilustrativo (sem lastro):* a empresa pede o parcelamento do ICMS sonegado antes do recebimento da denúncia.
+> - Enquanto ela paga, o processo fica suspenso.
+> - Quitado, extingue-se a punibilidade.
+> - Se ela fosse devedora contumaz declarada, não haveria extinção.
+>
+> **O erro clássico:**
+> - dizer que o art. 337-A, § 1º, exige pagamento (<mark style="background:rgba(255,0,0,0.25)">basta declarar e confessar</mark> antes da ação fiscal);
+> - estender a extinção pelo pagamento ao descaminho.
 
 > [!warning]- Pendência: leis e jurisprudência fora do cofre
 > - **Prazo-limite do pagamento:** o § 2º do art. 9º da Lei 10.684 não fixa limite. A versão anterior registrava duas leituras do STJ: pagamento até o trânsito em julgado (tese 10 da ed. 87 da Jurisprudência em Teses) e pagamento até mesmo depois (HC 362.478). Os dois itens não estão no cofre; conferir antes de usar em prova.
@@ -343,13 +405,24 @@ Não constava do edital baiano de 2019. Cobertura preventiva com recorte fiscal 
 | Devedor contumaz | §§ 5º e 6º | §§ 5º e 6º |
 
 > [!tip]- Lupa: 168-A × 337-A × extinção
-> **A ideia em uma frase:** no art. 168-A o dinheiro já foi descontado ou recolhido e não chegou à previdência; no art. 337-A a contribuição foi reduzida ou suprimida porque se omitiu segurado, lançamento ou receita.
+> **A ideia em uma frase:** no art. 168-A o dinheiro <mark style="background:#fff88f">já foi descontado ou recolhido</mark> e não chegou à previdência; no art. 337-A a contribuição foi reduzida ou suprimida porque se omitiu segurado, lançamento ou receita.
 >
-> **O passo a passo:** (1) o valor já tinha sido descontado dos segurados ou recolhido do público e não foi repassado? → art. 168-A. (2) A base da contribuição foi escondida (segurado fora da folha, lançamento não feito, receita omitida)? → art. 337-A. (3) Momento: antes da ação fiscal, o art. 168-A exige declarar, confessar e **pagar**, e o art. 337-A se contenta em declarar e confessar. (4) Perdão judicial ou só multa: primário, bons antecedentes e valor até o mínimo da execução fiscal. (5) Em qualquer extinção, veja antes se o agente foi declarado devedor contumaz e está no Cadin: se sim, não há extinção.
+> | Ponto | Art. 168-A | Art. 337-A |
+> |---|---|---|
+> | O que houve | valor já descontado dos segurados ou recolhido do público, e não repassado | base da contribuição escondida: segurado fora da folha, lançamento não feito, receita omitida |
+> | Antes da ação fiscal, exige | declarar, confessar e **pagar** | declarar e confessar |
 >
-> *Exemplo ilustrativo (sem lastro):* uma empresa desconta a contribuição do salário dos empregados e não a repassa → art. 168-A. Outra deixa um empregado fora da folha de pagamento para não recolher sobre o salário dele → art. 337-A.
+> **Depois de identificar o artigo:**
+> 1. Perdão judicial ou só multa: primário, bons antecedentes e valor até o mínimo da execução fiscal.
+> 2. Em qualquer extinção, veja antes se o agente foi declarado devedor contumaz e está no Cadin: se sim, <span class="g-cond">não há extinção</span>.
 >
-> **O erro clássico:** dizer que o § 1º do art. 337-A exige pagamento (basta declarar e confessar antes da ação fiscal) e misturar o perdão judicial do § 3º do art. 168-A (um benefício do juiz, sobre a pena) com a extinção da punibilidade do § 2º (que apaga o crime).
+> *Exemplo ilustrativo (sem lastro):*
+> - uma empresa desconta a contribuição do salário dos empregados e não a repassa → art. 168-A;
+> - outra deixa um empregado fora da folha de pagamento para não recolher sobre o salário dele → art. 337-A.
+>
+> **O erro clássico:**
+> - dizer que o § 1º do art. 337-A exige pagamento (<mark style="background:rgba(255,0,0,0.25)">basta declarar e confessar</mark> antes da ação fiscal);
+> - misturar o perdão judicial do § 3º do art. 168-A (um benefício do juiz, sobre a pena) com a extinção da punibilidade do § 2º (que apaga o crime).
 
 > [!warning]- Pendência: jurisprudência fora do cofre
 > - **Consumação e natureza:** a versão anterior registrava o Tema 1166 do STJ, que estende ao art. 168-A a lógica da SV 24 (crime material, com lançamento definitivo), e as teses 8 e 11 da Jurisprudência em Teses (ed. 87 e 81). Sem texto no cofre.
@@ -515,7 +588,7 @@ Não constava do edital baiano de 2019. Cobertura preventiva com recorte fiscal 
 - ⚠️ Erros do PDF 25 (p. 3–5): chama a lei de "Lei nº 4.769/1965"; diz multa "de duas **e** cinco vezes" (a lei diz "de duas **a** cinco"); omite o inciso V do art. 1º e o art. 2º.
 
 > [!tip]- Lupa: Lei 4.729 × Lei 8.137, art. 2º
-> **A ideia em uma frase:** as duas punem a declaração falsa e a fraude em livro ou documento com detenção de 6 meses a 2 anos, mas a Lei 4.729 mede a multa pelo valor do tributo e tem regras próprias para primário e servidor.
+> **A ideia em uma frase:** as duas punem a declaração falsa e a fraude em livro ou documento com detenção de 6 meses a 2 anos. Mas a Lei 4.729 <mark style="background:#fff88f">mede a multa pelo valor do tributo</mark> e tem regras próprias para primário e servidor.
 >
 > | Ponto | Lei 4.729/1965, art. 1º | Lei 8.137/1990, art. 2º |
 > |---|---|---|
@@ -525,9 +598,13 @@ Não constava do edital baiano de 2019. Cobertura preventiva com recorte fiscal 
 > | Servidor | +1/6 se se prevalece do cargo; +1/3 se é do fisco e concorre (§§ 2º e 3º) | +1/3 até a metade se cometido por servidor no exercício das funções (art. 12, II) |
 > | Pagamento | extingue antes do início da ação fiscal (art. 2º) | regime da Lei 10.684 e da Lei 9.249 (heading de extinção da punibilidade) |
 >
-> **O passo a passo:** se a questão citar "sonegação fiscal" com multa em múltiplos do tributo, primário punido só com multa ou aumento de 1/6, é a Lei 4.729. Se falar em dias-multa, aumento de 1/3 até a metade ou SV 24, é a Lei 8.137.
+> **O passo a passo:** procure a pista no enunciado.
+> - "Sonegação fiscal" com multa em múltiplos do tributo, primário punido só com multa ou aumento de <span class="g-num">1/6</span> → Lei 4.729.
+> - Dias-multa, aumento de <span class="g-num">1/3 até a metade</span> ou SV 24 → Lei 8.137.
 >
-> **O erro clássico:** trocar o aumento do § 2º (1/6, cargo público em geral) pelo do § 3º (1/3, servidor do fisco que concorre) e esquecer que o primário fica **só** com a multa.
+> **O erro clássico:**
+> - trocar o aumento do § 2º (1/6, cargo público em geral) pelo do § 3º (1/3, servidor do fisco que concorre);
+> - esquecer que o primário fica <span class="g-cond">**só** com a multa</span>.
 
 > [!info]- Ponte
 > - [[P1 - Penal#Crimes dos particulares (arts. 1º e 2º da Lei 8.137 de 1990)]]: os tipos que, segundo a doutrina citada no PDF, absorveram a sonegação da Lei 4.729.
@@ -603,9 +680,17 @@ A sucessão de leis penais no tempo é regida pelos postulados fundamentais da *
 | **Continuidade típico-normativa** *(doutrina, sem lastro em lei)* | Revogação formal do tipo penal, havendo a transferência substancial da conduta delituosa para outro dispositivo da legislação criminal. | **Não configura *abolitio criminis***. O desvalor ético-social e a persecução penal persistem ininterruptos (o fato continua sendo punível). |
 
 > [!tip]- Lupa: vacatio legis, competência e vedação de combinação de leis
-> - **Período de *vacatio legis*:** Durante o intervalo entre a publicação e a entrada em vigor, a nova lei não produz efeitos jurídicos materiais nem revoga o diploma preexistente. Fatos praticados na pendência da vacatio submetem-se à legislação anterior, ainda que a novel redação seja mais benéfica.
-> - **Vedação de combinação de leis (*lex tertia*):** É vedado ao julgador pinçar preceitos benéficos de leis sucessivas para constituir um terceiro diploma híbrido não concebido pelo legislador (doutrina da ponderação unitária; Súmula 501 do STJ). Cumpre ao julgador examinar, em concreto, qual das legislações, ponderada em sua inteireza, é mais vantajosa ao réu.
-> - **Juízo competente:** Conforme a Súmula 611 do STF, com o trânsito em julgado compete privativamente ao Juízo das Execuções aplicar a lei mais benigna, cabendo revisão criminal quando houver necessidade de reexame de matéria fática probatória controvertida.
+> **Período de *vacatio legis*:** é o intervalo entre a publicação e a entrada em vigor.
+> - A nova lei não produz efeitos jurídicos materiais nem revoga o diploma preexistente.
+> - Fatos praticados na pendência da vacatio submetem-se à <mark style="background:rgba(255,0,0,0.25)">legislação anterior</mark>, ainda que a novel redação seja mais benéfica.
+>
+> **Vedação de combinação de leis (*lex tertia*):**
+> - É <span class="g-cond">vedado ao julgador</span> pinçar preceitos benéficos de leis sucessivas para constituir um terceiro diploma híbrido não concebido pelo legislador (doutrina da ponderação unitária; Súmula 501 do STJ).
+> - Cumpre ao julgador examinar, em concreto, qual das legislações, <mark style="background:#fff88f">ponderada em sua inteireza</mark>, é mais vantajosa ao réu.
+>
+> **Juízo competente (Súmula 611 do STF):**
+> - Com o trânsito em julgado, compete privativamente ao <span class="g-comp">Juízo das Execuções</span> aplicar a lei mais benigna.
+> - Cabe revisão criminal quando houver necessidade de reexame de matéria fática probatória controvertida.
 
 > [!quote]- Texto literal: Arts. 1º e 2º do CP; CF art. 5º, XL; Súmula 611 do STF; Súmula 501 do STJ
 > Art. 1º - Não há crime sem lei anterior que o defina. Não há pena sem prévia cominação legal.
@@ -640,8 +725,9 @@ O Código Penal disciplina no art. 3º as normas de vigência temporária ou tra
 > **Lastro:** PDF p. 12 · [[FGV 2021 - SEFAZ-ES - AFRE (Gerais)#Q38]]
 
 > [!tip]- Lupa: ultra-atividade gravosa autorizada por lei vs abolitio superveniente
-> - A ultra-atividade da lei excepcional ou temporária é expressamente autorizada pelo art. 3º do CP como exceção legal à regra geral da retroatividade da norma revogadora.
-> - O término de vigência pelo implemento da condição temporal não equivale a descriminalização; os atos perpetrados sob sua vigência permanecem plenamente puníveis.
+> - **De onde vem:** a ultra-atividade da lei excepcional ou temporária é <mark style="background:#fff88f">expressamente autorizada pelo art. 3º do CP</mark>, como exceção legal à regra geral da retroatividade da norma revogadora.
+> - **Por que não é *abolitio*:** o término de vigência pelo implemento da condição temporal <mark style="background:rgba(255,0,0,0.25)">não equivale a descriminalização</mark>.
+> - **Resultado:** os atos perpetrados sob sua vigência permanecem plenamente puníveis.
 
 > [!quote]- Texto literal: Art. 3º do CP
 > Art. 3º - A lei excepcional ou temporária, embora decorrido o período de sua duração ou cessadas as circunstâncias que a determinaram, <mark>aplica-se ao fato praticado durante sua vigência</mark>.
@@ -664,8 +750,19 @@ Para a determinação do momento da consumação temporal da infração, o Códi
 > **Lastro:** PDF p. 12 · [[FGV 2021 - SEFAZ-ES - AFRE (Gerais)#Q38]]
 
 > [!tip]- Lupa: confronto Tempo (Atividade) x Lugar (Ubiquidade) e Súmula 711 do STF
-> - **Critério de fixação:** No tempo, adota-se a conduta (*ação ou omissão*); o resultado posterior não desloca o marco temporal de vigência da lei.
-> - **Crime continuado e permanente:** A incidência da norma penal mais severa sobre o crime que perdura não configura retroatividade vedada; a lei já estava em vigor enquanto a conduta subsistia (Súmula 711 do STF).
+> **Critério de fixação:** no tempo, adota-se a <mark style="background:#fff88f">conduta (*ação ou omissão*)</mark>. O resultado posterior não desloca o marco temporal de vigência da lei.
+>
+> **Crime continuado e permanente (Súmula 711 do STF):** a norma mais severa alcança o crime que perdura.
+>
+> ```text
+> lei mais branda ────┬──── lei mais severa
+>                     │
+> conduta ────────────┼──────────→ subsiste
+>                     │
+>                     └─ incide a mais severa
+> ```
+>
+> Isso <mark style="background:rgba(255,0,0,0.25)">não configura retroatividade vedada</mark>: a lei já estava em vigor enquanto a conduta subsistia.
 
 > [!quote]- Texto literal: Art. 4º do CP; Súmula 711 do STF
 > Art. 4º - Considera-se praticado o crime no momento da ação ou omissão, <mark style="background:rgba(255,0,0,0.25)">ainda que outro seja o momento do resultado</mark>.
@@ -691,8 +788,13 @@ A disciplina dos prazos e frações no Código Penal possui regras próprias vol
   - **Pena de multa:** Desprezam-se as frações da moeda corrente nacional (centavos).
 
 > [!tip]- Lupa: confronto do prazo penal material (art. 10 do CP) x prazo processual penal (art. 798 do CPP)
-> - **Prazo de direito penal (art. 10 do CP):** Inclui o dia do início e encerra-se com o término do último dia; não admite prorrogação por motivo de feriado ou recesso forense. Exemplo: prazos de prescrição, decadência e cumprimento de pena.
-> - **Prazo processual penal (art. 798, § 1º, do CPP):** Não se computa no prazo o dia do começo, incluindo-se o do vencimento; prorroga-se para o primeiro dia útil seguinte se o termo inicial ou final recair em domingo ou feriado.
+> | Ponto | Prazo penal (art. 10 do CP) | Prazo processual penal (art. 798, § 1º, do CPP) |
+> |---|---|---|
+> | Dia do começo | **inclui** | não se computa |
+> | Fim | encerra-se com o término do último dia | inclui o dia do vencimento |
+> | Feriado | não prorroga por feriado ou recesso forense | prorroga para o primeiro dia útil seguinte se o termo inicial ou final recair em domingo ou feriado |
+>
+> **Onde se usa o prazo penal:** por exemplo, <mark style="background:#fff88f">prescrição, decadência e cumprimento de pena</mark>. Nele o dia do início entra na conta e <span class="g-cond">não se admite prorrogação</span>.
 
 > [!quote]- Texto literal: Arts. 10 e 11 do CP
 > Art. 10 - <mark style="background:rgba(255,0,0,0.25)">O dia do começo inclui-se</mark> no cômputo do prazo. Contam-se os dias, os meses e os anos pelo calendário comum.
@@ -723,10 +825,10 @@ O Código Penal disciplina no art. 12 o postulado de **supletividade e subsidiar
 | **Princípio da Alternatividade** | Aplica-se aos crimes de ação múltipla ou de conteúdo variado (tipos mistos alternativos com múltiplos núcleos verbais). | A prática de diversas condutas nucleares em um mesmo contexto fático contra idêntico objeto consubstancia crime único. |
 
 > [!tip]- Lupa: quadro esquemático dos critérios de solução do conflito aparente
-> - **Especialidade:** Confronto em abstrato entre tipos penais que tutelam a mesma conduta com requisitos adicionais.
-> - **Subsidiariedade:** Norma subsidiária funciona como elemento de garantia, incidindo quando o delito mais gravoso não se aperfeiçoar.
-> - **Consunção:** Nexo instrumental concreto de meio para fim (Súmula 17 do STJ: crime-meio que exaure sua potencialidade lesiva no crime-fim fica absorvido).
-> - **Alternatividade:** Multiplicidade de verbos no mesmo tipo penal executados na mesma empreitada fática.
+> - **Especialidade:** confronto <mark style="background:#fff88f">em abstrato</mark> entre tipos penais que tutelam a mesma conduta com requisitos adicionais.
+> - **Subsidiariedade:** a norma subsidiária funciona como elemento de garantia. Incide <span class="g-cond">quando o delito mais gravoso não se aperfeiçoar</span>.
+> - **Consunção:** nexo instrumental <mark style="background:rgba(255,0,0,0.25)">concreto de meio para fim</mark>. Súmula 17 do STJ: crime-meio que exaure sua potencialidade lesiva no crime-fim fica absorvido.
+> - **Alternatividade:** multiplicidade de verbos no mesmo tipo penal, executados na mesma empreitada fática.
 
 > [!quote]- Texto literal: Art. 12 do CP; Súmula 17 do STJ
 > Art. 12 - As regras gerais deste Código aplicam-se aos fatos incriminados por lei especial, <span class="g-cond">se esta não dispuser de modo diverso</span>.
@@ -749,9 +851,14 @@ Para a delimitação da soberania penal em relação ao território internaciona
   - *Distinção crucial (doutrina, sem lastro em lei):* A regra do art. 6º do CP restringe-se a infrações internacionais. <mark style="background:rgba(255,0,0,0.25)">Não se aplica para a definição da competência interna</mark> entre comarcas ou estados da federação brasileira (crimes plurilocais internos); a competência de direito processual penal rege-se pelo <mark style="background:#fff88f">**lugar da consumação**</mark> (teoria do resultado, art. 70 do Código de Processo Penal: "A competência será, de regra, determinada pelo lugar em que se consumar a infração").
 
 > [!tip]- Lupa: confronto de teorias do lugar do crime e competência processual
-> - **Lugar do crime internacional (art. 6º do CP):** Adota a **Ubiquidade** (conduta ou resultado); basta que qualquer das etapas tenha ocorrido no território nacional para incidir a lei penal brasileira.
-> - **Tempo do crime (art. 4º do CP):** Adota a **Atividade** (momento da ação ou omissão, irrelevante a data do resultado).
-> - **Competência territorial interna (art. 70 do CPP):** Adota o **Resultado** (local onde se consumou a infração ou onde foi praticado o último ato de execução na tentativa).
+> | Pergunta | Teoria | O que conta |
+> |---|---|---|
+> | Lugar do crime internacional (art. 6º do CP) | **Ubiquidade** | conduta ou resultado |
+> | Tempo do crime (art. 4º do CP) | **Atividade** | momento da ação ou omissão |
+> | Competência territorial interna (art. 70 do CPP) | **Resultado** | local onde se consumou a infração ou, na tentativa, onde foi praticado o último ato de execução |
+>
+> - **No lugar:** <mark style="background:#fff88f">basta que qualquer das etapas</mark> tenha ocorrido no território nacional para incidir a lei penal brasileira.
+> - **No tempo:** é <mark style="background:rgba(255,0,0,0.25)">irrelevante a data do resultado</mark>.
 
 > [!quote]- Texto literal: Art. 6º do CP
 > Art. 6º - Considera-se praticado o crime no lugar em que ocorreu a ação ou omissão, no todo ou em parte, bem como <mark>onde se produziu ou deveria produzir-se o resultado</mark>.
@@ -774,9 +881,20 @@ O Código Penal adota como postulado basilar o **Princípio da Territorialidade 
 - *Natureza jurídica das sedes diplomáticas (doutrina, sem lastro em lei):* Embaixadas e consulados de governos estrangeiros situados no Brasil <mark style="background:rgba(255,0,0,0.25)">**constituem território brasileiro**</mark>. O que lhes confere proteção não é ficção de extraterritorialidade física, mas sim prerrogativa de <mark style="background:#fff88f">**inviolabilidade pessoal e predial**</mark> decorrente da Convenção de Viena.
 
 > [!tip]- Lupa: embarcações e aeronaves públicas x privadas e embaixadas
-> - **Nave pública brasileira:** Sempre território brasileiro por extensão, em qualquer quadrante geográfico do planeta.
-> - **Nave privada brasileira:** Só é extensão do território se estiver em alto-mar ou no espaço aéreo neutro; aportada em porto estrangeiro, rege-se pela soberania estrangeira local.
-> - **Embaixada estrangeira no Brasil:** É solo e território brasileiro; crimes ali praticados são julgados pela jurisdição penal brasileira, salvo se o autor ou vítima forem acobertados por imunidade diplomática pessoal.
+> ```text
+> Nave brasileira
+> ├─ PÚBLICA → sempre território brasileiro
+> │            por extensão
+> └─ PRIVADA → onde está?
+>      ├─ alto-mar ou espaço aéreo neutro
+>      │    └─ extensão do território
+>      └─ aportada em porto estrangeiro
+>           └─ soberania estrangeira local
+> ```
+>
+> - **Nave pública:** vale em qualquer quadrante geográfico do planeta.
+> - **Nave privada:** <span class="g-cond">só é extensão</span> do território em alto-mar ou no espaço aéreo neutro.
+> - **Embaixada estrangeira no Brasil:** <mark style="background:rgba(255,0,0,0.25)">é solo e território brasileiro</mark>. Crimes ali praticados são julgados pela jurisdição penal brasileira, <span class="g-cond">salvo</span> se o autor ou vítima forem acobertados por imunidade diplomática pessoal.
 
 > [!quote]- Texto literal: Art. 5º do CP
 > Art. 5º - Aplica-se a lei brasileira, <span class="g-cond">sem prejuízo de convenções, tratados</span> e regras de direito internacional, ao crime cometido no território nacional.
@@ -795,9 +913,26 @@ A extraterritorialidade penal disciplina as situações em que a lei brasileira 
 | **Extraterritorialidade Hipercondicionada** (art. 7º, § 3º) | Crime cometido por cidadão **estrangeiro contra cidadão brasileiro**, fora do Brasil. | **Princípio da Personalidade Passiva** (tutela penal do nacional no estrangeiro). | Exige cumulativamente **as 5 condições do § 2º**, acrescidas de **duas condições específicas**:<br>1. Não ter sido pedida ou ter sido negada a extradição do agente;<br>2. Haver expressa requisição do Ministro da Justiça. |
 
 > [!tip]- Lupa: escala e gradação das condições do art. 7º do CP
-> - **Incondicionada (inciso I):** Bem jurídico vital do Estado brasileiro (vida do Presidente, patrimônio público, administração em serviço). Aplica-se a lei nacional irrestritamente, mesmo que o agente já tenha sido julgado e absolvido no exterior.
-> - **Condicionada (inciso II):** Interesse mediato brasileiro ou compromisso multinacional. Exige a presença concomitante dos cinco requisitos do § 2º (se absolvido ou perdoado lá fora, não responde aqui).
-> - **Hipercondicionada (§ 3º):** Estrangeiro praticando delito contra brasileiro no estrangeiro. Exige todas as cinco condições do § 2º mais a ausência de extradição e requisição ministerial formal.
+> A escala, da mais livre à mais exigente:
+>
+> ```text
+> INCONDICIONADA (inciso I)
+>   aplica-se irrestritamente
+>         │
+>         ▼
+> CONDICIONADA (inciso II)
+>   os cinco requisitos do § 2º
+>         │
+>         ▼
+> HIPERCONDICIONADA (§ 3º)
+>   os cinco do § 2º
+>   + ausência de extradição
+>   + requisição ministerial formal
+> ```
+>
+> - **Incondicionada:** bem jurídico vital do Estado brasileiro (vida do Presidente, patrimônio público, administração em serviço). Aplica-se a lei nacional irrestritamente, <mark style="background:rgba(255,0,0,0.25)">mesmo que o agente já tenha sido julgado e absolvido no exterior</mark>.
+> - **Condicionada:** interesse mediato brasileiro ou compromisso multinacional. A presença dos requisitos é <span class="g-cond">concomitante</span> (se absolvido ou perdoado lá fora, não responde aqui).
+> - **Hipercondicionada:** <mark style="background:#fff88f">estrangeiro praticando delito contra brasileiro</mark> no estrangeiro.
 
 > [!quote]- Texto literal: Art. 7º do CP
 > Art. 7º - Ficam sujeitos à lei brasileira, embora cometidos <mark>no estrangeiro</mark>:
@@ -831,8 +966,18 @@ A fim de evitar a dupla punição material pelo mesmo delito e homenagear o prin
 - *Aplicação na extraterritorialidade incondicionada:* Como o art. 7º, § 1º, autoriza o julgamento no Brasil mesmo havendo condenação no exterior, é o cômputo do art. 8º que <mark style="background:#fff88f">impede o cumprimento cumulativo</mark> e desproporcional de duas penas integrais.
 
 > [!tip]- Lupa: compensação integral (penas idênticas) x atenuação judicial (penas diversas)
-> - Se o agente cumpriu 2 anos de reclusão no estrangeiro e foi condenado a 5 anos de reclusão no Brasil pelo mesmo crime: cumpre no Brasil apenas o saldo remanescente de 3 anos (cômputo de penas homogêneas).
-> - Se cumpriu pena de multa ou restritiva no estrangeiro e é condenado a reclusão no Brasil: o magistrado atenua a sanção corporal imposta na sentença.
+> **Penas idênticas: desconta.** O agente cumpriu 2 anos de reclusão no estrangeiro e foi condenado a 5 anos de reclusão no Brasil pelo mesmo crime.
+>
+> ```text
+> condenação no Brasil      5 anos
+> − cumprido no estrangeiro 2 anos
+> ────────────────────────────────
+> saldo a cumprir no Brasil 3 anos
+> ```
+>
+> Cumpre aqui <mark style="background:#fff88f">apenas o saldo remanescente</mark> (cômputo de penas homogêneas).
+>
+> **Penas diversas: atenua.** Cumpriu pena de multa ou restritiva no estrangeiro e é condenado a reclusão no Brasil: o <span class="g-comp">magistrado</span> <mark style="background:rgba(255,0,0,0.25)">atenua a sanção corporal</mark> imposta na sentença.
 
 > [!quote]- Texto literal: Art. 8º do CP
 > Art. 8º - A pena cumprida no estrangeiro <mark style="background:rgba(255,0,0,0.25)">atenua a pena imposta no Brasil</mark> pelo mesmo crime, quando diversas, ou nela é computada, quando idênticas.
@@ -850,8 +995,13 @@ A validação de decisões judiciais proferidas por juízos estrangeiros para pr
 - **Produção de efeitos penais secundários sem necessidade de homologação:** Para gerar **reincidência** (art. 63 do CP) ou impedir a concessão de suspensão condicional da pena (*sursis*), a condenação penal estrangeira <mark style="background:rgba(255,0,0,0.25)">**não necessita de homologação perante o STJ**</mark>; basta a prova documental válida do trânsito em julgado da condenação externa.
 
 > [!tip]- Lupa: rol taxativo do art. 9º x reincidência sem homologação
-> - **Homologação pelo STJ (art. 9º do CP):** Cabível apenas para efeitos civis (reparação do dano a pedido do interessado) e medidas de segurança (tratado ou requisição do MJ). Para cumprir pena privativa de liberdade, a via não é o art. 9º do CP, e sim a transferência de execução da pena (Lei 13.445/2017, arts. 100 a 102), também homologada pelo STJ.
-> - **Reincidência (art. 63 do CP):** Independe de qualquer procedimento de homologação pelo STJ; comprova-se documentalmente no processo ordinário.
+> **Homologação pelo STJ (art. 9º do CP):** cabível <span class="g-cond">apenas para</span>
+> - efeitos civis: reparação do dano, a pedido do interessado;
+> - medidas de segurança: tratado ou requisição do MJ.
+>
+> **Cumprir pena privativa de liberdade:** <mark style="background:rgba(255,0,0,0.25)">a via não é o art. 9º do CP</mark>, e sim a transferência de execução da pena (Lei 13.445/2017, arts. 100 a 102), também homologada pelo <span class="g-comp">STJ</span>.
+>
+> **Reincidência (art. 63 do CP):** <mark style="background:#fff88f">independe de qualquer procedimento de homologação</mark> pelo STJ; comprova-se documentalmente no processo ordinário.
 
 > [!quote]- Texto literal: Art. 9º do CP; Súmula 420 do STF
 > Art. 9º - A sentença estrangeira, quando a aplicação da lei brasileira <span class="g-cond">produz na espécie as mesmas consequências</span>, pode ser homologada no Brasil para:
@@ -885,8 +1035,14 @@ O princípio da igualdade perante a lei (art. 5º, *caput*, da CF) estabelece a 
     - *Sustação da ação penal:* Recebida a denúncia por crime praticado após a diplomação, o Plenário da Casa respectiva pode, por iniciativa de partido político com representação nela e voto da <span class="g-num">maioria absoluta</span>, <mark style="background:#fff88f">sustar a tramitação da ação penal</mark>, o que suspende a prescrição enquanto durar o mandato (CF, art. 53, § 5º).
 
 > [!tip]- Lupa: imunidade material x imunidade formal de parlamentares e vereadores
-> - **Imunidade material (inviolabilidade):** Protege palavras, votos e opiniões vinculadas ao mandato; afasta o crime (atipicidade). Vereador só tem essa, restrita ao Município e ao mandato.
-> - **Imunidade formal (processual):** Protege contra prisão arbitrária (só flagrante de crime inafiançável) e autoriza a Casa a sustar o andamento da ação penal para crimes pós-diplomação. Exclusiva de deputados e senadores (federais e estaduais); vereador não possui imunidade formal.
+> | Ponto | Material (inviolabilidade) | Formal (processual) |
+> |---|---|---|
+> | Protege | palavras, votos e opiniões vinculadas ao mandato | contra prisão arbitrária (só flagrante de crime inafiançável) |
+> | Efeito | afasta o crime (atipicidade) | autoriza a Casa a sustar o andamento da ação penal para crimes pós-diplomação |
+> | Vereador | tem | não possui |
+>
+> - **Vereador:** só tem a material, <span class="g-cond">restrita ao Município e ao mandato</span>.
+> - **Formal:** <mark style="background:rgba(255,0,0,0.25)">exclusiva de deputados e senadores</mark> (federais e estaduais).
 
 > [!quote]- Texto literal: Art. 53, caput e §§ 2º e 3º; Art. 29, VIII, da CF
 > Art. 53. Os Deputados e Senadores são <mark>invioláveis, civil e penalmente</mark>, por quaisquer de suas opiniões, palavras e votos.
@@ -925,8 +1081,20 @@ A hermenêutica penal rege os métodos e limites jurídicos para a apreensão do
     - **Admissibilidade da analogia favorável (*in bonam partem*):** Admitida pelo ordenamento jurídico <span class="g-cond">quando visa beneficiar o agente</span>, estendendo causas excludentes de ilicitude, culpabilidade ou causas de extinção da punibilidade.
 
 > [!tip]- Lupa: interpretação analógica (permitida) x analogia in malam partem (vedada)
-> - **Interpretação analógica:** Há norma legal expressa com fórmula exemplificativa e cláusula genérica. Pode ser favorável ou desfavorável, pois é autêntica interpretação do texto legal.
-> - **Analogia:** Não há norma; existe lacuna legal involuntária. Nunca pode ser utilizada para prejudicar o acusado (*in malam partem*), sendo admitida exclusivamente para beneficiá-lo (*in bonam partem*).
+> ```text
+> Existe norma legal expressa?
+> ├─ há, com fórmula exemplificativa
+> │  e cláusula genérica
+> │    └─ INTERPRETAÇÃO ANALÓGICA
+> │         favorável ou desfavorável
+> └─ não há: lacuna legal involuntária
+>      └─ ANALOGIA
+>           ├─ in bonam partem → admitida
+>           └─ in malam partem → nunca
+> ```
+>
+> - **Interpretação analógica:** <mark style="background:rgba(255,0,0,0.25)">pode ser desfavorável</mark>, pois é autêntica interpretação do texto legal.
+> - **Analogia:** nunca pode ser utilizada para prejudicar o acusado (*in malam partem*); é admitida <mark style="background:#fff88f">exclusivamente para beneficiá-lo</mark> (*in bonam partem*).
 
 > [!quote]- Texto literal: Art. 1º do CP; CF art. 5º, XXXIX
 > Art. 1º - Não há crime <mark>sem lei anterior</mark> que o defina. Não há pena sem prévia cominação legal.
@@ -1025,16 +1193,33 @@ O art. 13 resolve três perguntas: o que é causa, quando uma causa nova interro
 | Exemplo | Art. 135, omissão de socorro | Exemplo ilustrativo (sem lastro): quem tem o dever legal de vigilância sobre uma criança e deixa de impedir o resultado que podia evitar |
 
 > [!tip]- Lupa: concausas, quando o resultado ainda é do agente
-> **A ideia em uma frase:** concausa é a causa que corre ao lado da conduta; o que importa é se ela é independente da conduta e em que momento aparece.
+> **A ideia em uma frase:** concausa é a causa que corre ao lado da conduta. O que importa é se ela é <mark style="background:#fff88f">independente da conduta e em que momento aparece</mark>.
 >
-> **O passo a passo:**
-> 1. A outra causa depende da conduta do agente para produzir o resultado? Se **não** depende, é absolutamente independente e rompe o nexo: o agente responde pelo que praticou, não pelo resultado.
-> 2. Se depende (relativamente independente), olhe o momento. **Preexistente** ou **concomitante**: não rompe, e o agente responde pelo resultado.
-> 3. **Superveniente**: só rompe se produziu o resultado **por si só** (art. 13, § 1º). Se foi desdobramento da própria conduta, não rompe.
+> ```text
+> A outra causa depende da conduta
+> para produzir o resultado?
+> ├─ NÃO → absolutamente independente
+> │    └─ rompe o nexo: responde pelo que
+> │       praticou, não pelo resultado
+> └─ SIM → relativamente independente
+>      ├─ preexistente ou concomitante
+>      │    └─ não rompe: responde
+>      │       pelo resultado
+>      └─ superveniente
+>           ├─ produziu por si só → rompe
+>           └─ desdobramento da própria
+>              conduta → não rompe
+> ```
 >
-> *Exemplo ilustrativo (sem lastro):* A fere B com faca e B morre. Se B morre de infecção do próprio ferimento, a causa é superveniente, mas não produziu o resultado por si só: A responde pela morte. Se B morre no incêndio da ambulância que o levava, a causa nova produziu a morte por si só: A responde pelos fatos anteriores (a lesão), não pela morte.
+> A regra da superveniente está no art. 13, § 1º.
 >
-> **O erro clássico:** trocar "relativamente" por "absolutamente", ou afirmar que a causa preexistente sempre afasta a imputação. A lei só prevê a exclusão para a causa **superveniente** que **por si só** produz o resultado.
+> *Exemplo ilustrativo (sem lastro):* A fere B com faca e B morre.
+> - **De infecção do próprio ferimento:** a causa é superveniente, mas não produziu o resultado por si só. A responde pela morte.
+> - **No incêndio da ambulância que o levava:** a causa nova produziu a morte por si só. A responde pelos fatos anteriores (a lesão), não pela morte.
+>
+> **O erro clássico:**
+> - trocar "relativamente" por "absolutamente";
+> - afirmar que a causa preexistente sempre afasta a imputação. A lei só prevê a exclusão para a causa <mark style="background:rgba(255,0,0,0.25)">**superveniente** que **por si só**</mark> produz o resultado.
 
 > [!quote]- Texto literal: Art. 13 do CP, caput, § 1º e § 2º (Planalto, compilado, inbox L149-L163)
 > Art. 13 - O resultado, de que depende a existência do crime, <mark>somente é imputável a quem lhe deu causa</mark>. Considera-se causa a ação ou omissão sem a qual o resultado não teria ocorrido.
@@ -1088,16 +1273,20 @@ O art. 18 define as duas formas de elemento subjetivo, e o parágrafo único dá
 **Elementos do crime culposo** (doutrina, sem lastro em lei): conduta voluntária; violação de dever objetivo de cuidado; resultado involuntário; nexo causal; tipicidade; previsibilidade objetiva do resultado. Quanto à previsão do resultado, a culpa é **consciente** (o agente prevê o resultado, mas confia que não ocorrerá) ou **inconsciente** (nem prevê). Há ainda a chamada culpa imprópria (doutrina), ligada ao erro sobre situação de fato que justificaria a ação: o art. 20, § 1º, segunda parte, diz que não há isenção de pena quando o erro deriva de culpa e o fato é punível como crime culposo (ver [[P1 - Penal#Erros de tipo e de proibição]]).
 
 > [!tip]- Lupa: dolo eventual × culpa consciente
-> **A ideia em uma frase:** nos dois o agente previu o resultado; muda a atitude diante dele. No dolo eventual ele **assume o risco**; na culpa consciente ele **acredita que não vai acontecer**.
+> **A ideia em uma frase:** nos dois o agente previu o resultado; muda a <mark style="background:#fff88f">atitude diante dele</mark>.
 >
-> **O passo a passo:**
-> 1. O agente chegou a prever o resultado? Se não previu, é culpa inconsciente (ou fato sem culpa, se não era previsível).
-> 2. Previu. Ele aceitou que o resultado ocorresse (art. 18, I, "assumiu o risco") ou contou, de boa-fé, que o evitaria?
-> 3. Aceitou: dolo eventual. Contou que evitaria: culpa consciente.
+> | Ponto | Dolo eventual | Culpa consciente |
+> |---|---|---|
+> | Previu o resultado? | sim | sim |
+> | Atitude | **assume o risco**: aceitou que o resultado ocorresse (art. 18, I, "assumiu o risco") | **acredita que não vai acontecer**: contou, de boa-fé, que o evitaria |
 >
-> *Exemplo ilustrativo (sem lastro):* o motorista que corta um semáforo fechado em via movimentada, ciente de que pode atropelar alguém e indiferente a isso, age com dolo eventual. O que cruza o mesmo cruzamento confiando na sua habilidade para frear a tempo, com a convicção de que ninguém será atingido, age com culpa consciente.
+> **Se não previu:** é culpa inconsciente (ou fato sem culpa, se não era previsível).
 >
-> **O erro clássico:** a banca descreve que o agente "previu o resultado" e pergunta qual a modalidade; quem para na previsão responde culpa consciente por reflexo. O critério que decide é a atitude (assumiu o risco ou confiou em evitá-lo).
+> *Exemplo ilustrativo (sem lastro):* dois motoristas no mesmo cruzamento.
+> - **Dolo eventual:** corta um semáforo fechado em via movimentada, ciente de que pode atropelar alguém e indiferente a isso.
+> - **Culpa consciente:** cruza confiando na sua habilidade para frear a tempo, com a convicção de que ninguém será atingido.
+>
+> **O erro clássico:** a banca descreve que o agente "previu o resultado" e pergunta qual a modalidade; quem para na previsão responde culpa consciente por reflexo. O critério que decide é a atitude: <mark style="background:rgba(255,0,0,0.25)">assumiu o risco ou confiou em evitá-lo</mark>.
 
 **Preterdolo (art. 19).** Pelo resultado que agrava especialmente a pena, só responde quem o causou **ao menos culposamente**. A lei afasta, assim, a responsabilidade objetiva pelo resultado mais grave. No crime preterdoloso (nome doutrinário) há dolo na conduta antecedente e culpa no resultado agravador. Exemplo na lei: art. 129, § 3º, lesão corporal seguida de morte, em que as circunstâncias "evidenciam que o agente não quis o resultado, nem assumiu o risco de produzi-lo".
 
@@ -1160,16 +1349,32 @@ O *iter criminis* é o caminho que o crime percorre do pensamento à consumaçã
 | Consumação | Reúnem-se todos os elementos da definição legal (art. 14, I) | Sim |
 
 > [!tip]- Lupa: onde termina a preparação e começa a execução
-> **A ideia em uma frase:** a tentativa só existe a partir do início da execução; antes disso, o fato é atípico, a menos que um tipo próprio puna a preparação.
+> **A ideia em uma frase:** a tentativa só existe <mark style="background:#fff88f">a partir do início da execução</mark>; antes disso, o fato é atípico, a menos que um tipo próprio puna a preparação.
 >
-> **O passo a passo:**
-> 1. O ato já ataca o bem jurídico protegido, isto é, já realiza o verbo do tipo ou algo que o liga de modo imediato? Então é execução.
-> 2. O ato só prepara o terreno (obter instrumento, estudar a vítima)? Então é preparação e, em regra, não é punível. A exceção é o tipo autônomo, como o art. 291 (petrechos para falsificação de moeda).
-> 3. Houve execução e o crime não se consumou? Pergunte por quê: se foi por causa alheia à vontade do agente, é tentativa; se foi ele quem desistiu ou impediu o resultado, aplica-se o art. 15 (ver [[P1 - Penal#4 - DESISTÊNCIA VOLUNTÁRIA E ARREPENDIMENTO EFICAZ]]).
+> ```text
+> O que o ato faz?
+> ├─ só prepara o terreno (obter
+> │  instrumento, estudar a vítima)
+> │    └─ PREPARAÇÃO: em regra,
+> │       não é punível
+> └─ já ataca o bem jurídico: realiza o
+>    verbo do tipo ou algo que o liga
+>    de modo imediato
+>      └─ EXECUÇÃO. Não se consumou?
+>           ├─ causa alheia à vontade
+>           │  do agente → tentativa
+>           └─ ele desistiu ou impediu
+>              o resultado → art. 15
+> ```
+>
+> - **Exceção na preparação:** o <span class="g-cond">tipo autônomo</span>, como o art. 291 (petrechos para falsificação de moeda).
+> - **Art. 15:** ver [[P1 - Penal#4 - DESISTÊNCIA VOLUNTÁRIA E ARREPENDIMENTO EFICAZ]].
 >
 > *Exemplo ilustrativo (sem lastro):* comprar a ferramenta para arrombar uma porta é preparação. Forçar a fechadura da casa, com o objetivo de subtrair, já é início de execução do furto.
 >
-> **O erro clássico:** tratar a preparação como tentativa (quem comprou a arma não tentou o homicídio), ou chamar de tentativa o caso em que o próprio agente desistiu da execução.
+> **O erro clássico:**
+> - tratar a preparação como tentativa (<mark style="background:rgba(255,0,0,0.25)">quem comprou a arma não tentou o homicídio</mark>);
+> - chamar de tentativa o caso em que o próprio agente desistiu da execução.
 
 > [!info]- Ponte
 > - [[P1 - Penal#Moeda falsa (arts. 289 a 292 do CP)]]: o art. 291 é, na própria nota, "ato preparatório que a lei pune como crime autônomo".
@@ -1228,13 +1433,27 @@ As espécies vêm da doutrina (sem lastro em lei) e respondem a duas perguntas i
 Cada resposta de uma pergunta combina com qualquer resposta da outra (perfeita e branca, imperfeita e vermelha, e assim por diante). Duas respostas da mesma pergunta nunca coexistem.
 
 > [!tip]- Lupa: duas classificações que a banca cruza
-> **A ideia em uma frase:** perfeita e imperfeita falam do que o agente fez com os meios; branca e vermelha falam do que aconteceu ao alvo.
+> **A ideia em uma frase:** perfeita e imperfeita falam do <mark style="background:#fff88f">que o agente fez com os meios</mark>; branca e vermelha falam do que aconteceu ao alvo.
 >
-> **O passo a passo:** (1) o agente usou tudo o que tinha ou foi barrado antes? (2) o alvo foi atingido? Cada resposta dá um rótulo, e o enunciado pede os dois.
+> **O passo a passo:** cada resposta dá um rótulo, e o enunciado pede os dois.
 >
-> *Exemplo ilustrativo (sem lastro):* quem dispara todos os projéteis e erra todos pratica tentativa perfeita e branca. Quem dispara uma vez, atinge de raspão e é detido antes de continuar, pratica tentativa imperfeita e vermelha.
+> ```text
+> 1. O que o agente fez com os meios?
+>    ├─ usou tudo o que tinha → perfeita
+>    └─ foi barrado antes     → imperfeita
 >
-> **O erro clássico:** tratar "perfeita" como sinônimo de "vermelha" ou afirmar que a mesma tentativa pode ser, ao mesmo tempo, perfeita e imperfeita.
+> 2. O alvo foi atingido?
+>    ├─ não → branca
+>    └─ sim → vermelha
+> ```
+>
+> *Exemplo ilustrativo (sem lastro):*
+> - dispara todos os projéteis e erra todos → tentativa perfeita e branca;
+> - dispara uma vez, atinge de raspão e é detido antes de continuar → tentativa imperfeita e vermelha.
+>
+> **O erro clássico:**
+> - tratar <mark style="background:rgba(255,0,0,0.25)">"perfeita" como sinônimo de "vermelha"</mark>;
+> - afirmar que a mesma tentativa pode ser, ao mesmo tempo, perfeita e imperfeita.
 
 #### Crimes que não admitem tentativa
 - [ ] status [dom:: 3] [peso:: 2]
@@ -1273,13 +1492,21 @@ A lei exige impossibilidade **absoluta**. A doutrina sintetiza assim (teoria obj
 | Objeto | O alvo não existe ou não pode sofrer o resultado | O alvo existia e podia sofrê-lo, mas escapou |
 
 > [!tip]- Lupa: absoluta × relativa
-> **A ideia em uma frase:** só é crime impossível quando a falha está no meio ou no objeto em si, de modo que em nenhuma circunstância haveria consumação.
+> **A ideia em uma frase:** só é crime impossível quando a falha está no meio ou no objeto em si, de modo que <mark style="background:#fff88f">em nenhuma circunstância haveria consumação</mark>.
 >
-> **O passo a passo:** (1) o que falhou, o meio ou o objeto? (2) a falha seria a mesma em qualquer circunstância (absoluta) ou foi do caso concreto (relativa)? (3) absoluta: art. 17; relativa: tentativa, art. 14, II.
+> **O passo a passo:**
+> 1. O que falhou, o meio ou o objeto?
+> 2. A falha seria a mesma em qualquer circunstância (absoluta) ou foi do caso concreto (relativa)?
+> 3. Absoluta: <mark style="background:rgba(255,0,0,0.25)">art. 17</mark>. Relativa: tentativa, art. 14, II.
 >
-> *Exemplo ilustrativo (sem lastro):* usar como veneno uma substância inofensiva é ineficácia absoluta do meio. Atirar contra quem já estava morto é impropriedade absoluta do objeto. Já a arma que falha por um defeito eventual no disparo, ou a vítima que se desvia, são relativas: tentativa.
+> *Exemplo ilustrativo (sem lastro):*
+> - **Ineficácia absoluta do meio:** usar como veneno uma substância inofensiva.
+> - **Impropriedade absoluta do objeto:** atirar contra quem já estava morto.
+> - **Relativas, portanto tentativa:** a arma que falha por um defeito eventual no disparo, ou a vítima que se desvia.
 >
-> **O erro clássico:** trocar o termo da lei ("ineficácia" por "ineficiência", ou "absoluta" por "relativa") ou escolher tentativa, desistência ou arrependimento quando o enunciado descreve um meio que nunca funcionaria.
+> **O erro clássico:**
+> - trocar o termo da lei ("ineficácia" por "ineficiência", ou "absoluta" por "relativa");
+> - escolher tentativa, desistência ou arrependimento quando o enunciado descreve um meio que nunca funcionaria.
 
 > [!example]- Prova anterior: IBAM 2026 · Guarulhos · Q72 (gab. A · preliminar)
 > **Diagnóstico:** o enunciado descreve um meio que jamais produziria o resultado (uma substância inofensiva tomada por veneno). A questão testa se o candidato aponta o requisito certo do art. 17 (o meio, e não o objeto) e se evita as saídas por institutos que não cabem, como tentativa, desistência e arrependimento.
@@ -1317,13 +1544,26 @@ Os requisitos são os da tentativa, com uma troca (doutrina, sem lastro em lei):
 **Natureza jurídica.** A doutrina diverge: ora se vê exclusão da tipicidade da tentativa, ora causa pessoal de isenção de punibilidade. O cofre não tem fonte que diga qual prevalece; a versão anterior da nota afirmava "doutrina majoritária" sem citação, e isso foi retirado até confirmar.
 
 > [!tip]- Lupa: desistência × arrependimento eficaz
-> **A ideia em uma frase:** a pergunta que separa os dois é se o agente já esgotou os meios.
+> **A ideia em uma frase:** a pergunta que separa os dois é se o agente <mark style="background:#fff88f">já esgotou os meios</mark>.
 >
-> **O passo a passo:** (1) ainda tinha meios e parou: desistência. (2) esgotou os meios e agiu para evitar o resultado: arrependimento eficaz, se evitou. (3) esgotou os meios e nada fez, ou o resultado ocorreu mesmo assim: não é o art. 15.
+> ```text
+> O agente já esgotou os meios?
+> ├─ ainda tinha meios e parou
+> │    └─ DESISTÊNCIA
+> └─ esgotou os meios
+>      ├─ agiu para evitar o resultado
+>      │  e evitou
+>      │    └─ ARREPENDIMENTO EFICAZ
+>      └─ nada fez, ou o resultado
+>         ocorreu mesmo assim
+>           └─ não é o art. 15
+> ```
 >
-> *Exemplo ilustrativo (sem lastro):* o ladrão que, já dentro da casa, desiste e vai embora sem levar nada pratica desistência voluntária. Quem coloca veneno na bebida e, antes que o efeito se instale, dá o antídoto à vítima pratica arrependimento eficaz.
+> *Exemplo ilustrativo (sem lastro):*
+> - **Desistência voluntária:** o ladrão que, já dentro da casa, desiste e vai embora sem levar nada.
+> - **Arrependimento eficaz:** quem coloca veneno na bebida e, antes que o efeito se instale, dá o antídoto à vítima.
 >
-> **O erro clássico:** a alternativa descreve a mesma conduta com o nome do outro instituto. Na Q72 do IBAM, a desistência e o arrependimento eficaz apareciam como distratores, e o certo era o crime impossível.
+> **O erro clássico:** a alternativa descreve a mesma conduta com o nome do outro instituto. Na Q72 do IBAM, a desistência e o arrependimento eficaz apareciam como distratores, e <mark style="background:rgba(255,0,0,0.25)">o certo era o crime impossível</mark>.
 
 > [!info]- Ponte
 > - [[#Tentativa: requisitos e pena]]: o terceiro requisito da tentativa (circunstância alheia à vontade do agente) é o contraste direto com o art. 15.
@@ -1364,11 +1604,30 @@ No arrependimento posterior o crime **já se consumou**. O art. 16 não elimina 
 | Arrependimento posterior (art. 16) | Sim | Reparação voluntária até o recebimento da denúncia ou da queixa | Pena reduzida de 1/3 a 2/3 |
 
 > [!tip]- Lupa: qual instituto o caso descreve
-> **A ideia em uma frase:** quatro perguntas, nesta ordem, resolvem os quatro institutos.
+> **A ideia em uma frase:** quatro perguntas, <mark style="background:#fff88f">nesta ordem</mark>, resolvem os quatro institutos.
 >
-> **O passo a passo:** (1) o crime já se consumou? Se sim, só o art. 16 pode ajudar. (2) O meio ou o objeto jamais permitiria a consumação? Art. 17. (3) A não consumação veio da vontade do agente, que parou ou agiu para evitar? Art. 15. (4) Veio de circunstância alheia a ele? Tentativa.
+> ```text
+> 1. O crime já se consumou?
+>    ├─ sim → só o art. 16 pode ajudar
+>    └─ não
+>       ▼
+> 2. O meio ou o objeto jamais permitiria
+>    a consumação?
+>    ├─ sim → art. 17
+>    └─ não
+>       ▼
+> 3. A não consumação veio da vontade do
+>    agente, que parou ou agiu para evitar?
+>    ├─ sim → art. 15
+>    └─ não
+>       ▼
+> 4. Veio de circunstância alheia a ele
+>    └─ tentativa
+> ```
 >
-> **O erro clássico:** chamar de "arrependimento posterior" o caso em que o agente impediu a consumação (é o eficaz), ou de tentativa o caso em que ele desistiu por conta própria.
+> **O erro clássico:**
+> - chamar de "arrependimento posterior" o caso em que o agente <mark style="background:rgba(255,0,0,0.25)">impediu a consumação (é o eficaz)</mark>;
+> - chamar de tentativa o caso em que ele desistiu por conta própria.
 
 > [!info]- Ponte
 > - [[#Iter criminis]]: a fase em que o agente está (preparação, execução, consumação) define qual das quatro figuras ainda é possível.
@@ -1388,13 +1647,27 @@ Os dois erros recaem em elementos diferentes do crime e produzem efeitos diferen
 ⚠️ O art. 21 diz que **o desconhecimento da lei é inescusável**. Não confundir com o erro sobre a ilicitude do fato: ignorar que existe uma lei não é, por si só, erro de proibição que isente.
 
 > [!tip]- Lupa: erro de tipo × erro de proibição
-> **A ideia em uma frase:** no erro de tipo o agente se engana sobre o que está fazendo; no erro de proibição, ele sabe o que faz, mas acredita que pode.
+> **A ideia em uma frase:** no erro de tipo o agente se engana sobre <mark style="background:#fff88f">o que está fazendo</mark>; no erro de proibição, ele sabe o que faz, mas acredita que pode.
 >
-> **O passo a passo:** (1) o agente sabia que estava, por exemplo, subtraindo coisa alheia ou ferindo uma pessoa? Se não, é erro de tipo (art. 20). (2) Se sabia o que fazia, acreditava que a conduta era permitida? Então é erro de proibição (art. 21). (3) Só então pergunte se era inevitável ou evitável, porque a consequência de cada erro muda.
+> ```text
+> Sabia o que estava fazendo?
+> (ex.: subtraindo coisa alheia ou
+> ferindo uma pessoa)
+> ├─ não → ERRO DE TIPO (art. 20)
+> └─ sim, mas acreditava que a conduta
+>    era permitida
+>      └─ ERRO DE PROIBIÇÃO (art. 21)
+> ```
 >
-> *Exemplo ilustrativo (sem lastro):* quem leva do restaurante o guarda-chuva de outro, achando que é o seu, erra sobre o elemento "alheia": erro de tipo. Quem sabe que o objeto é alheio, mas acredita que algum costume o autoriza a levá-lo, erra sobre a ilicitude: erro de proibição.
+> **Só então** pergunte se era inevitável ou evitável, porque a consequência de cada erro muda.
 >
-> **O erro clássico:** a alternativa troca o efeito: diz que o erro de tipo evitável "diminui a pena de um sexto a um terço" (isso é do art. 21), ou que o erro de proibição "exclui o dolo" (isso é do art. 20).
+> *Exemplo ilustrativo (sem lastro):*
+> - **Erro de tipo:** quem leva do restaurante o guarda-chuva de outro, achando que é o seu, erra sobre o elemento "alheia".
+> - **Erro de proibição:** quem sabe que o objeto é alheio, mas acredita que algum costume o autoriza a levá-lo, erra sobre a ilicitude.
+>
+> **O erro clássico:** a alternativa troca o efeito.
+> - Diz que o erro de tipo evitável "diminui a pena de um sexto a um terço" (<mark style="background:rgba(255,0,0,0.25)">isso é do art. 21</mark>).
+> - Diz que o erro de proibição "exclui o dolo" (<mark style="background:rgba(255,0,0,0.25)">isso é do art. 20</mark>).
 
 **Erro de tipo acidental** (doutrina, sem lastro em lei, salvo onde houver artigo):
 
@@ -1470,13 +1743,21 @@ A doutrina trata também do erro sobre o objeto e do erro sobre o nexo causal (*
 A distinção reflete a **teoria limitada da culpabilidade**, que a doutrina entende adotada pelo Código; a Exposição de Motivos da Lei 7.209/1984 não está no cofre, e essa atribuição fica a confirmar.
 
 > [!tip]- Lupa: fato × existência ou limites da justificante
-> **A ideia em uma frase:** a pergunta é sobre o que o agente erra, a situação de fato ou o alcance da permissão legal.
+> **A ideia em uma frase:** a pergunta é sobre o que o agente erra, <mark style="background:#fff88f">a situação de fato ou o alcance da permissão legal</mark>.
 >
-> **O passo a passo:** (1) o agente viu uma situação que não existia, como uma agressão que não ia ocorrer? Art. 20, § 1º. (2) A situação existia, mas ele acreditava que a lei lhe permitia aquela reação, ou que ia além do que permite? Art. 21. (3) Em qualquer dos dois, o erro era inevitável (isenção) ou evitável (culpa, no § 1º; redução, no art. 21)?
+> | Ponto | Art. 20, § 1º | Art. 21 |
+> |---|---|---|
+> | O que ele errou | viu uma situação que não existia, como uma agressão que não ia ocorrer | a situação existia, mas ele acreditava que a lei lhe permitia aquela reação, ou que ia além do que permite |
+> | Erro inevitável | isenção | isenção |
+> | Erro evitável | culpa | redução |
 >
-> *Exemplo ilustrativo (sem lastro):* A vê B levar a mão ao bolso e reage, supondo que vai sacar uma arma; era um celular. É erro sobre a situação de fato. Já C que revida uma ofensa verbal com agressão, acreditando que a lei lhe permite revidar ofensas, erra sobre a existência da justificante.
+> *Exemplo ilustrativo (sem lastro):*
+> - **Situação de fato:** A vê B levar a mão ao bolso e reage, supondo que vai sacar uma arma; era um celular.
+> - **Existência da justificante:** C revida uma ofensa verbal com agressão, acreditando que a lei lhe permite revidar ofensas.
 >
-> **O erro clássico:** tratar os dois como erro de proibição, ou afirmar que o erro de tipo permissivo evitável isenta de pena; no § 1º, a culpa afasta a isenção.
+> **O erro clássico:**
+> - tratar os dois como erro de proibição;
+> - afirmar que o erro de tipo permissivo evitável isenta de pena; no § 1º, <mark style="background:rgba(255,0,0,0.25)">a culpa afasta a isenção</mark>.
 
 **Delito putativo** (doutrina, sem lastro em lei): o agente acredita praticar um crime, mas o fato não é típico. É o oposto das descriminantes: lá se imagina uma permissão que não existe; aqui, uma proibição que não existe. Não há crime, pois não há lei que o defina (ver [[P1 - Penal#Conflitos de Leis Penais no Tempo (arts. 1º e 2º do CP)]]).
 
@@ -1546,13 +1827,20 @@ O sentido de cada requisito é explicação doutrinária (sem lastro em lei); a 
 Espécies (doutrina, sem lastro em lei): **agressivo**, quando se sacrifica bem de terceiro inocente, e **defensivo**, quando se sacrifica bem de quem causou o perigo; **real**, quando a situação existe, e **putativo**, quando é imaginada (ver [[#2 - DESCRIMINANTES PUTATIVAS E DELITO PUTATIVO]]). A doutrina admite a reciprocidade entre dois necessitados, desde que nenhum tenha criado o perigo. A doutrina entende adotada a teoria unitária: só o sacrifício de bem de valor igual ou menor exclui a ilicitude; sacrificar bem de valor maior cai no § 2º.
 
 > [!tip]- Lupa: estado de necessidade × legítima defesa
-> **A ideia em uma frase:** a legítima defesa reage a uma agressão humana injusta; o estado de necessidade salva um bem de um perigo, e para isso sacrifica outro.
+> **A ideia em uma frase:** a legítima defesa reage a uma <mark style="background:#fff88f">agressão humana injusta</mark>; o estado de necessidade salva um bem de um perigo, e para isso sacrifica outro.
 >
-> **O passo a passo:** (1) o mal vem de agressão humana injusta e a reação atinge o agressor? Legítima defesa (art. 25). (2) O mal vem de coisa, animal, fenômeno natural, ou a reação atinge terceiro inocente? Estado de necessidade (art. 24). (3) Confira o requisito de tempo: a legítima defesa aceita agressão **atual ou iminente**; o estado de necessidade exige perigo **atual**.
+> | Ponto | Legítima defesa (art. 25) | Estado de necessidade (art. 24) |
+> |---|---|---|
+> | Quando é | o mal vem de agressão humana injusta **e** a reação atinge o agressor | o mal vem de coisa, animal, fenômeno natural, **ou** a reação atinge terceiro inocente |
+> | Tempo | agressão **atual ou iminente** | perigo **atual** |
 >
-> *Exemplo ilustrativo (sem lastro):* quem fere o cão que o ataca sozinho age em estado de necessidade; se o cão foi açulado pelo dono, a reação contra o dono é legítima defesa (doutrina).
+> *Exemplo ilustrativo (sem lastro):*
+> - quem fere o cão que o ataca sozinho age em estado de necessidade;
+> - se o cão foi açulado pelo dono, a reação contra o dono é legítima defesa (doutrina).
 >
-> **O erro clássico:** a banca troca "atual" por "iminente" no estado de necessidade, ou descreve perigo de origem natural e oferece legítima defesa como resposta.
+> **O erro clássico:**
+> - a banca troca "atual" por "iminente" no estado de necessidade, que <mark style="background:rgba(255,0,0,0.25)">exige perigo **atual**</mark>;
+> - descreve perigo de origem natural e oferece legítima defesa como resposta.
 
 > [!warning]- Pendência: miserabilidade
 > A versão anterior da nota registrava uma posição do STJ sobre a alegação de miséria como estado de necessidade. Não há texto no cofre; confirmar no site do STJ antes de citar.
@@ -1679,13 +1967,30 @@ Critérios para reconhecer a inimputabilidade (doutrina, sem lastro em lei): **b
 Para a embriaguez voluntária ou culposa, a doutrina invoca a *actio libera in causa*: o agente responde porque era livre quando decidiu beber (doutrina, sem lastro em lei).
 
 > [!tip]- Lupa: embriaguez em dois passos
-> **A ideia em uma frase:** a embriaguez só afasta a imputabilidade quando é acidental e completa; qualquer outra não afasta, e a preordenada ainda agrava.
+> **A ideia em uma frase:** a embriaguez só afasta a imputabilidade quando é <mark style="background:#fff88f">acidental e completa</mark>; qualquer outra não afasta, e a preordenada ainda agrava.
 >
-> **O passo a passo:** (1) a origem: se foi voluntária ou culposa, não exclui; se foi preordenada, não exclui e agrava a pena (art. 61, II, "l"). (2) Se foi acidental (caso fortuito ou força maior), olhe o grau: completa isenta; incompleta permite reduzir de um a dois terços. (3) Se é doença do alcoolismo, aplique o art. 26.
+> **Primeiro a origem; se for acidental, olhe também o grau:**
 >
-> *Exemplo ilustrativo (sem lastro):* quem bebe em uma festa por vontade própria e comete um crime responde por ele. Quem é forçado a ingerir bebida alcoólica por terceiros, fica completamente incapaz de entender o fato e comete o crime nesse estado, é isento de pena.
+> ```text
+> De onde veio a embriaguez?
+> ├─ voluntária ou culposa → não exclui
+> ├─ preordenada → não exclui e agrava a pena
+> │    (art. 61, II, "l")
+> ├─ acidental: caso fortuito ou força maior
+> │    ├─ completa → isenta
+> │    └─ incompleta → permite reduzir
+> │         de um a dois terços
+> └─ doença do alcoolismo → art. 26
+> ```
 >
-> **O erro clássico:** a alternativa diz que a embriaguez voluntária completa isenta, ou que a acidental incompleta isenta (ela só permite redução), ou troca "pode ser reduzida" por "deve ser reduzida".
+> *Exemplo ilustrativo (sem lastro):*
+> - Quem bebe em uma festa por vontade própria e comete um crime responde por ele.
+> - Quem é forçado a ingerir bebida alcoólica por terceiros, fica completamente incapaz de entender o fato e comete o crime nesse estado, é isento de pena.
+>
+> **O erro clássico:** a alternativa
+> - diz que a embriaguez voluntária completa isenta;
+> - diz que a acidental incompleta isenta (<mark style="background:rgba(255,0,0,0.25)">ela só permite redução</mark>);
+> - troca <span class="g-cond">"pode ser reduzida"</span> por "deve ser reduzida".
 
 > [!warning]- Pendência: CF art. 228 e Súmula 74 do STJ
 > A versão anterior da nota citava a Súmula 74 do STJ (a menoridade exige prova por documento hábil) e, implicitamente, o art. 228 da CF. Nenhum dos dois textos está no cofre; confirmar nos sites oficiais antes de citar.
@@ -1777,10 +2082,19 @@ O Código Penal disciplina nos arts. 29 a 31 a atuação conjunta de agentes na 
 - **Casos de impunibilidade da participação prévia (art. 31 do CP):** O ajuste preparatório, a determinação ou instigação e o auxílio material, ressalvada disposição legal expressa em contrário (como no delito autônomo de associação criminosa do art. 288), <mark style="background:#fff88f">**não são puníveis se o crime não chega, pelo menos, a ser tentado**</mark>.
 
 > [!tip]- Lupa: coautoria x participação, desvio subjetivo e comunicabilidade de elementares
-> - **Autoria e Coautoria:** Realizam o verbo típico ou dominam funcionalmente o fato criminoso.
-> - **Participação:** Não realizam o núcleo verbal; prestam auxílio moral (instigação/induzimento) ou material. A participação inexpressiva autoriza redução de 1/6 a 1/3 (art. 29, § 1º).
-> - **Desvio subjetivo de conduta:** O partícipe responde pelo crime que anuiu; se o comparsa comete delito diverso imprevisto, o partícipe responde apenas pelo dolo inicial (acrescido de aumento até metade se o excesso era previsível).
-> - **Comunicabilidade (art. 30 do CP):** A qualidade de funcionário público é elementar nos crimes funcionais próprios; conhecendo o particular tal qualidade, ambos respondem como coautores pelo mesmo crime contra a administração pública.
+> **Quem faz o quê**
+> - **Autoria e coautoria:** <mark style="background:#fff88f">realizam o verbo típico</mark> ou dominam funcionalmente o fato criminoso.
+> - **Participação:** não realiza o núcleo verbal; presta auxílio moral (instigação/induzimento) ou material.
+> - **Participação inexpressiva:** autoriza redução de <span class="g-num">1/6 a 1/3</span> (art. 29, § 1º).
+>
+> **Desvio subjetivo de conduta**
+> - O partícipe responde pelo crime a que anuiu.
+> - Se o comparsa comete delito diverso imprevisto, o partícipe responde <mark style="background:rgba(255,0,0,0.25)">apenas pelo dolo inicial</mark>.
+> - Se o excesso era previsível, essa pena é acrescida de aumento <span class="g-num">até metade</span>.
+>
+> **Comunicabilidade (art. 30 do CP)**
+> - A qualidade de funcionário público é elementar nos crimes funcionais próprios.
+> - Conhecendo o particular tal qualidade, ambos respondem como coautores pelo mesmo crime contra a administração pública.
 
 > [!quote]- Texto literal: Arts. 29, 30 e 31 do CP
 > Art. 29 - Quem, de qualquer modo, concorre para o crime incide nas penas a este cominadas, <mark>na medida de sua culpabilidade</mark>.
@@ -1812,11 +2126,14 @@ O Código Penal disciplina nos arts. 69 a 72 três modelos normativos de fixaç�
 - **Multas no concurso de crimes (art. 72 do CP):** No concurso de crimes, as penas de multa são aplicadas <mark style="background:rgba(255,0,0,0.25)">**distinta e integralmente**</mark> (somam-se todas as multas de maneira autônoma, inexistindo exasperação para a sanção pecuniária).
 
 > [!tip]- Lupa: quadro esquemático comparativo dos três concursos de crimes
-> - **Material (art. 69):** Várias condutas → vários crimes → **Cúmulo Material** (soma pura; reclusão antes da detenção).
-> - **Formal Próprio (art. 70):** Uma conduta → vários crimes sem desígnios autônomos → **Exasperação** (aumento de 1/6 a 1/2).
-> - **Formal Impróprio (art. 70):** Uma conduta → vários crimes com desígnios autônomos → **Cúmulo Material** (soma pura).
-> - **Crime Continuado (art. 71):** Várias condutas homogêneas → ficção jurídica de unidade → **Exasperação** (aumento de 1/6 a 2/3 no comum; até o triplo no específico).
-> - **Multas (art. 72):** Somam-se sempre (cúmulo material de multas).
+> | Concurso | Condutas e crimes | Pena |
+> | --- | --- | --- |
+> | **Material** (art. 69) | Várias condutas, vários crimes | **Cúmulo material**: soma pura; reclusão antes da detenção |
+> | **Formal próprio** (art. 70) | Uma conduta, vários crimes, <span class="g-cond">sem desígnios autônomos</span> | **Exasperação**: aumento de 1/6 a 1/2 |
+> | **Formal impróprio** (art. 70) | Uma conduta, vários crimes, <mark style="background:rgba(255,0,0,0.25)">com desígnios autônomos</mark> | **Cúmulo material**: soma pura |
+> | **Crime continuado** (art. 71) | Várias condutas homogêneas; ficção jurídica de unidade | **Exasperação**: aumento de <span class="g-num">1/6 a 2/3</span> no comum; até o triplo no específico |
+>
+> **Multas (art. 72):** <mark style="background:#fff88f">somam-se sempre</mark> (cúmulo material de multas).
 
 > [!quote]- Texto literal: Arts. 69, 70, 71 e 72 do CP
 > Art. 69 - Quando o agente, mediante mais de uma ação ou omissão, pratica dois ou mais crimes, idênticos ou não, aplicam-se cumulativamente as penas privativas de liberdade em que haja incorrido. No caso de aplicação cumulativa de penas de reclusão e de detenção, executa-se primeiro aquela.
@@ -1888,11 +2205,20 @@ A prescrição penal desdobra-se em prescrição da pretensão punitiva (PPP - a
   - VI - Pela reincidência.
 
 > [!tip]- Lupa: Anistia x Graça x Indulto, tabela do art. 109 e interrupções do art. 117
-> - **Anistia:** Competência do Congresso Nacional por lei; apaga a infração e todos os efeitos penais.
-> - **Graça (individual) e Indulto (coletivo):** Decreto presidencial; extinguem apenas o cumprimento da pena, permanecendo a reincidência.
-> - **Perdão Judicial:** Sentença declaratória; não gera reincidência (Súmula 18 do STJ e art. 120 do CP).
-> - **Prazos do art. 109 do CP:** Degraus de 20, 16, 12, 8, 4 e 3 anos balizados pelo teto da pena abstrata.
-> - **Interrupções do art. 117 do CP:** Recebimento da peça acusatória, pronúncia e publicação da sentença condenatória reiniciam a contagem do zero.
+> **Quem concede e o que sobra**
+>
+> | Instituto | De onde vem | Efeito |
+> | --- | --- | --- |
+> | **Anistia** | <span class="g-comp">Congresso Nacional</span>, por lei | Apaga a infração e todos os efeitos penais |
+> | **Graça** (individual) e **indulto** (coletivo) | Decreto presidencial | Extinguem apenas o cumprimento da pena; <mark style="background:rgba(255,0,0,0.25)">permanece a reincidência</mark> |
+> | **Perdão judicial** | Sentença declaratória | Não gera reincidência (Súmula 18 do STJ e art. 120 do CP) |
+>
+> **Prazos do art. 109 do CP:** degraus de <span class="g-prazo">20, 16, 12, 8, 4 e 3 anos</span>, balizados pelo teto da pena abstrata.
+>
+> **Interrupções do art. 117 do CP:** <mark style="background:#fff88f">reiniciam a contagem do zero</mark>
+> - o recebimento da peça acusatória;
+> - a pronúncia;
+> - a publicação da sentença condenatória.
 
 > [!quote]- Texto literal: Arts. 107, 109, 115 e 117 do CP; Súmula 18 do STJ
 > Art. 107 - Extingue-se a punibilidade:
@@ -1968,13 +2294,40 @@ A prescrição penal desdobra-se em prescrição da pretensão punitiva (PPP - a
 | Art. 292 | Emitir título ao portador sem permissão legal; parágrafo único: receber ou utilizar como dinheiro | Detenção de 1 a 6 meses, ou multa; parágrafo único: detenção de 15 dias a 3 meses, ou multa |
 
 > [!tip]- Lupa: qual crime de moeda é
-> **A ideia em uma frase:** o que o agente fez com a moeda, ou com o instrumento, define o dispositivo.
+> **A ideia em uma frase:** <mark style="background:#fff88f">o que o agente fez com a moeda</mark>, ou com o instrumento, define o dispositivo.
 >
-> **O passo a passo:** (1) fabricou ou alterou moeda de curso legal: art. 289, caput. (2) Não fabricou, mas importou, vendeu, guardou ou introduziu na circulação: § 1º. (3) Recebeu de boa-fé, como verdadeira, e repassou depois de saber da falsidade: § 2º, com pena bem menor. (4) É funcionário ou dirigente de banco de emissão e emitiu moeda irregular: § 3º. (5) Montou cédula com fragmentos, ou devolveu à circulação cédula recolhida: art. 290. (6) Só tinha o aparelho especialmente destinado à falsificação: art. 291. (7) Emitiu título ao portador sem permissão: art. 292.
+> ```text
+> O que o agente fez?
+> ├─ fabricou ou alterou moeda de curso
+> │    legal → 289, caput
+> ├─ não fabricou, mas importou, vendeu,
+> │    guardou ou introduziu na circulação
+> │    → 289, § 1º
+> ├─ recebeu de boa-fé, como verdadeira, e
+> │    repassou já sabendo → 289, § 2º
+> ├─ funcionário ou dirigente de banco de
+> │    emissão, emitiu moeda irregular
+> │    → 289, § 3º
+> ├─ montou cédula com fragmentos, ou
+> │    devolveu a recolhida → 290
+> ├─ só tinha o aparelho especialmente
+> │    destinado à falsificação → 291
+> └─ emitiu título ao portador sem
+>      permissão → 292
+> ```
 >
-> *Exemplo ilustrativo (sem lastro):* quem imprime cédulas falsas comete o art. 289, caput; quem as compra para revender comete o § 1º; quem recebe uma nota falsa de boa-fé e a usa no troco depois de perceber comete o § 2º; quem compra a máquina que só serve para esse fim, sem ainda imprimir nada, comete o art. 291.
+> A pena do § 2º é bem menor.
 >
-> **O erro clássico:** trocar o caput pelo § 1º (fabricar × circular), aplicar o § 2º a quem recebeu já sabendo da falsidade, ou esquecer que o art. 291 pune a preparação por ser tipo autônomo.
+> *Exemplo ilustrativo (sem lastro):*
+> - Imprime cédulas falsas: art. 289, caput.
+> - Compra as cédulas para revender: § 1º.
+> - Recebe uma nota falsa de boa-fé e a usa no troco depois de perceber: § 2º.
+> - Compra a máquina que só serve para esse fim, sem ainda imprimir nada: art. 291.
+>
+> **O erro clássico:**
+> - trocar o caput pelo § 1º (<mark style="background:rgba(255,0,0,0.25)">fabricar × circular</mark>);
+> - aplicar o § 2º a quem recebeu já sabendo da falsidade;
+> - esquecer que o art. 291 <span class="g-cond">pune a preparação</span> por ser tipo autônomo.
 
 > [!warning]- Pendência: súmula, jurisprudência e lei fora do cofre
 > - **Súmula 73 do STJ:** a versão anterior a registrava (papel-moeda grosseiramente falsificado configura, em tese, estelionato, de competência da justiça estadual). O texto oficial não está no cofre; confirmar no site do STJ.
@@ -2050,13 +2403,23 @@ A prescrição penal desdobra-se em prescrição da pretensão punitiva (PPP - a
 | Art. 295 | Funcionário que se prevalece do cargo | Aumento de sexta parte |
 
 > [!tip]- Lupa: a natureza do crime do art. 293
-> **A ideia em uma frase:** o tipo pune a falsificação do papel, por fabricação ou por alteração; as características que a banca acrescenta (culpa, mão própria, crime material, exigência de circulação) não estão no texto.
+> **A ideia em uma frase:** o tipo pune a falsificação do papel, <mark style="background:#fff88f">por fabricação ou por alteração</mark>; as características que a banca acrescenta (culpa, mão própria, crime material, exigência de circulação) não estão no texto.
 >
-> **O passo a passo:** (1) **conduta:** o caput diz "fabricando-os ou alterando-os", isto é, vale tanto criar o papel falso quanto modificar o autêntico. (2) **Elemento subjetivo:** só o fato doloso é punido, porque o tipo não prevê a forma culposa (art. 18, parágrafo único). (3) **Sujeito:** o tipo não exige atribuição funcional, logo não é crime de mão própria nem próprio (doutrina). (4) **Consumação:** com a falsificação, sem exigir circulação nem proveito (crime formal, doutrina), o que torna possível a tentativa (doutrina).
+> | Ponto | Como é | Por quê |
+> | --- | --- | --- |
+> | **Conduta** | Criar o papel falso ou modificar o autêntico | O caput diz "fabricando-os ou alterando-os" |
+> | **Elemento subjetivo** | <span class="g-cond">Só o fato doloso</span> é punido | O tipo não prevê a forma culposa (art. 18, parágrafo único) |
+> | **Sujeito** | Não é crime de mão própria nem próprio (doutrina) | O tipo não exige atribuição funcional |
+> | **Consumação** | Com a falsificação, sem exigir circulação nem proveito | Crime formal (doutrina) |
+> | **Tentativa** | <mark style="background:rgba(255,0,0,0.25)">É possível</mark> (doutrina) | Decorre do ponto anterior |
 >
 > *Exemplo ilustrativo (sem lastro):* quem imprime uma guia de recolhimento falsa fabrica o papel; quem altera o valor de uma guia autêntica o altera. As duas condutas são a mesma do caput, no inciso V.
 >
-> **O erro clássico:** a Q72 da FCC MT trocou a natureza do crime quatro vezes: culposo, "não admite tentativa", mão própria e material. Nenhuma está no tipo.
+> **O erro clássico:** a Q72 da FCC MT trocou a natureza do crime quatro vezes. Nenhuma está no tipo:
+> - culposo;
+> - "não admite tentativa";
+> - mão própria;
+> - material.
 
 > [!example]- Prova anterior: FCC 2026 · SEFAZ-MT (FTE) · Q72 (gab. D · preliminar)
 > **Diagnóstico:** a questão pede a natureza do crime de falsificação de selo ou papel de arrecadação (art. 293, I). A alternativa certa afirma que a falsificação pode ser por fabricação integral ou por alteração de papel autêntico, que é o que o caput diz. As quatro erradas atribuem ao tipo características que ele não traz: forma culposa, impossibilidade de tentativa, crime de mão própria e crime material.
@@ -2144,13 +2507,29 @@ A prescrição penal desdobra-se em prescrição da pretensão punitiva (PPP - a
 | Art. 305 | Documento verdadeiro de que não podia dispor | Destruir, suprimir ou ocultar | Reclusão de 2 a 6 anos e multa (público); de 1 a 5 anos e multa (particular) |
 
 > [!tip]- Lupa: material, ideológica, uso e falsa identidade
-> **A ideia em uma frase:** pergunte primeiro se o papel é autêntico. Se foi feito ou mexido por quem não podia, a falsidade é material; se saiu de quem devia emiti-lo, mas mente ou omite, é ideológica.
+> **A ideia em uma frase:** pergunte primeiro se o papel é autêntico. Se foi feito ou mexido por quem não podia, a falsidade é material; se saiu de quem devia emiti-lo, <mark style="background:#fff88f">mas mente ou omite, é ideológica</mark>.
 >
-> **O passo a passo:** (1) alguém fabricou ou adulterou o documento? Art. 297 (público ou equiparado do § 2º) ou art. 298 (particular, inclusive cartão). (2) O documento é autêntico, mas recebeu declaração falsa ou omitiu a devida, com o fim de prejudicar direito, criar obrigação ou alterar a verdade? Art. 299. (3) Quem apresenta o papel falso feito por outro: art. 304, com a pena da falsificação usada. (4) Quem só se diz outra pessoa, sem documento: art. 307 (ver [[#Outras falsidades (arts. 306 a 311 do CP)]]); se usa documento falso para isso, art. 304.
+> ```text
+> O documento é autêntico?
+> ├─ não: alguém fabricou ou adulterou
+> │    ├─ público ou equiparado do § 2º
+> │    │    → art. 297
+> │    └─ particular, inclusive cartão
+> │         → art. 298
+> └─ sim, mas recebeu declaração falsa
+>      ou omitiu a devida → art. 299
+> ```
 >
-> *Exemplo ilustrativo (sem lastro):* o servidor que altera a data de um alvará já emitido comete falsidade material (art. 297). O que, ao emitir o alvará, insere dado que sabe falso comete falsidade ideológica (art. 299), com aumento de sexta parte por ser funcionário. O particular que apresenta um alvará falsificado por outro comete o art. 304.
+> - **O art. 299 pede um fim:** <span class="g-cond">prejudicar direito, criar obrigação</span> ou alterar a verdade.
+> - **Apresentou o papel falso feito por outro:** art. 304, com a pena da falsificação usada.
+> - **Só se diz outra pessoa, sem documento:** art. 307 (ver [[#Outras falsidades (arts. 306 a 311 do CP)]]). Se usa documento falso para isso, art. 304.
 >
-> **O erro clássico:** chamar a falsa identidade de "falsidade ideológica" (é o art. 307) e esquecer que os §§ 3º e 4º do art. 297, embora de natureza ideológica, são punidos como falsificação de documento público.
+> *Exemplo ilustrativo (sem lastro):*
+> - O servidor altera a data de um alvará já emitido: falsidade material (art. 297).
+> - O servidor, ao emitir o alvará, insere dado que sabe falso: falsidade ideológica (art. 299), com aumento de sexta parte por ser funcionário.
+> - O particular apresenta um alvará falsificado por outro: art. 304.
+>
+> **O erro clássico:** chamar a falsa identidade de "falsidade ideológica" (é o art. 307) e esquecer que os §§ 3º e 4º do art. 297, embora de natureza ideológica, são <mark style="background:rgba(255,0,0,0.25)">punidos como falsificação de documento público</mark>.
 
 > [!example]- Prova anterior: FCC 2025 · SEFAZ-SP (AFRE) · Q24 (gab. D · oficial)
 > **Diagnóstico:** a alternativa correta afirma que a ordem manifestamente ilegal não exclui a culpabilidade e que a conduta, a inserção de informações que o servidor sabe falsas em certidão fiscal, configura **crime de falsidade documental**. Para este heading, a lição é reconhecer a inserção de declaração falsa em documento da Administração como crime documental, e não como conduta amparada pela obediência hierárquica.
@@ -2274,13 +2653,33 @@ A prescrição penal desdobra-se em prescrição da pretensão punitiva (PPP - a
 | Arts. 297, 298, 299 | Documento | Falsificar ou alterar; inserir ou omitir declaração | Não | Ver [[#Falsidade documental (arts. 296 a 305 do CP)]] |
 
 > [!tip]- Lupa: falsa identidade
-> **A ideia em uma frase:** a falsa identidade é crime subsidiário; o que a separa dos crimes de documento é se o agente usou documento e de que tipo.
+> **A ideia em uma frase:** a falsa identidade é crime subsidiário; o que a separa dos crimes de documento é <mark style="background:#fff88f">se o agente usou documento</mark> e de que tipo.
 >
-> **O passo a passo:** (1) só se atribuiu falsa identidade, sem documento, para obter vantagem ou causar dano: art. 307. (2) Usou como próprio documento de identidade **alheio**, ou cedeu o seu ou o de terceiro: art. 308. (3) Usou documento **falsificado ou alterado**: art. 304, com a pena da falsificação. (4) Fabricou ou alterou o documento, ou inseriu declaração falsa nele: arts. 297, 298 ou 299 (ver [[#Falsidade documental (arts. 296 a 305 do CP)]]).
+> ```text
+> Qual foi a conduta?
+> ├─ só se atribuiu falsa identidade, sem
+> │    documento, para obter vantagem ou
+> │    causar dano → art. 307
+> ├─ usou como próprio documento de
+> │    identidade alheio, ou cedeu o seu
+> │    ou o de terceiro → art. 308
+> ├─ usou documento falsificado ou alterado
+> │    → art. 304, com a pena da falsificação
+> └─ fabricou ou alterou o documento, ou
+>      inseriu declaração falsa nele
+>      → arts. 297, 298 ou 299
+> ```
 >
-> *Exemplo ilustrativo (sem lastro):* quem diz à autoridade, de viva voz, que é outra pessoa, para escapar de uma multa, comete o art. 307. Quem apresenta a carteira de identidade do irmão, verdadeira, como se fosse a sua, comete o art. 308. Quem apresenta uma carteira que ele mesmo adulterou comete o art. 304, com a pena da falsificação.
+> Sobre o último ramo, ver [[#Falsidade documental (arts. 296 a 305 do CP)]].
 >
-> **O erro clássico:** chamar a falsa identidade de "falsidade ideológica" (o art. 299 exige documento e declaração nele inserida) ou aplicar o art. 307 a quem usou documento falso, que é o art. 304.
+> *Exemplo ilustrativo (sem lastro):*
+> - Diz à autoridade, de viva voz, que é outra pessoa, para escapar de uma multa: art. 307.
+> - Apresenta a carteira de identidade do irmão, verdadeira, como se fosse a sua: art. 308.
+> - Apresenta uma carteira que ele mesmo adulterou: art. 304, com a pena da falsificação.
+>
+> **O erro clássico:**
+> - chamar a falsa identidade de "falsidade ideológica" (o art. 299 <span class="g-cond">exige documento</span> e declaração nele inserida);
+> - aplicar o art. 307 a <mark style="background:rgba(255,0,0,0.25)">quem usou documento falso, que é o art. 304</mark>.
 
 > [!warning]- Pendência: súmula, jurisprudência e lei fora do cofre
 > - **Súmula 522 do STJ:** a versão anterior a registrava (é típica a falsa identidade perante autoridade policial, ainda que em alegada autodefesa). O texto oficial não está no cofre; confirmar no site do STJ.
@@ -2442,13 +2841,35 @@ Os crimes funcionais (CP, Título XI, Capítulo I, até o art. 327) são, em reg
 | Mediante erro de outrem | Recebeu por erro | Apropriar-se do que recebeu por erro | Art. 313 |
 
 > [!tip]- Lupa: qual peculato é
-> **A ideia em uma frase:** o peculato muda de forma conforme a relação que o servidor tinha com o bem antes do crime.
+> **A ideia em uma frase:** o peculato muda de forma conforme <mark style="background:#fff88f">a relação que o servidor tinha com o bem</mark> antes do crime.
 >
-> **O passo a passo:** (1) já tinha a posse em razão do cargo e ficou com o bem ou lhe deu outro destino: art. 312, caput. (2) Não tinha a posse, mas usou a facilidade do cargo para subtrair: § 1º. (3) Não quis o crime, mas o descuido dele permitiu que outro o cometesse: § 2º, a única forma em que a reparação extingue a punibilidade (antes da sentença irrecorrível) ou reduz a pena de metade (depois). (4) Recebeu o bem por engano de quem o entregou e resolveu ficar com ele: art. 313.
+> ```text
+> Qual era a relação com o bem?
+> ├─ já tinha a posse em razão do cargo
+> │    └─ ficou com ele ou lhe deu outro
+> │         destino → art. 312, caput
+> ├─ não tinha a posse
+> │    └─ usou a facilidade do cargo para
+> │         subtrair → § 1º
+> ├─ não quis o crime, mas seu descuido
+> │    permitiu que outro o cometesse → § 2º
+> └─ recebeu por engano de quem entregou
+>      └─ resolveu ficar com ele → art. 313
+> ```
 >
-> *Exemplo ilustrativo (sem lastro):* o servidor do almoxarifado que passa a vender o material sob sua guarda comete o art. 312, caput. O servidor de outro setor que usa o crachá para retirar um equipamento do depósito, sem ter a posse, comete o § 1º. Se o do almoxarifado deixa a chave na porta por descuido e um colega leva o equipamento, o primeiro responde pelo § 2º e o colega, pelo § 1º.
+> **Reparação:** o § 2º é a única forma em que ela tem estes efeitos:
+> - <span class="g-prazo">antes da sentença irrecorrível</span>, extingue a punibilidade;
+> - depois, reduz a pena <mark style="background:rgba(255,0,0,0.25)">de metade</mark>.
 >
-> **O erro clássico:** estender a extinção pela reparação ao peculato doloso, trocar "de metade" por "até a metade" ou descrever o art. 313 como se fosse o peculato culposo.
+> *Exemplo ilustrativo (sem lastro):*
+> - O servidor do almoxarifado passa a vender o material sob sua guarda: art. 312, caput.
+> - O servidor de outro setor usa o crachá para retirar um equipamento do depósito, sem ter a posse: § 1º.
+> - O do almoxarifado deixa a chave na porta por descuido e um colega leva o equipamento: o primeiro responde pelo § 2º e o colega, pelo § 1º.
+>
+> **O erro clássico:**
+> - estender a extinção pela reparação ao peculato doloso;
+> - trocar "de metade" por "até a metade";
+> - descrever o art. 313 como se fosse o peculato culposo.
 
 > [!example]- Prova anterior: IBAM 2026 · Guarulhos · Q77 (gab. A · preliminar)
 > **Diagnóstico:** a questão reúne afirmativas sobre vários crimes contra a Administração. Duas atingem este heading: uma descreve o peculato mediante erro de outrem como se fosse o peculato culposo, e outra aplica à corrupção passiva a regra da reparação do dano, que o art. 312, § 3º, reserva ao peculato culposo. A alternativa correta trata de outro crime (a condescendência criminosa, art. 320).
@@ -2506,11 +2927,22 @@ Os crimes funcionais (CP, Título XI, Capítulo I, até o art. 327) são, em reg
 > [!tip]- Lupa: 313-A × 313-B
 > **A ideia em uma frase:** o art. 313-A pune quem, autorizado, mexe nos **dados** com um fim; o art. 313-B pune quem mexe no **sistema** sem autorização.
 >
-> **O passo a passo:** (1) o funcionário tinha autorização para operar o sistema? Se sim, e inseriu dado falso ou alterou dado correto com o fim de vantagem ou dano, é o 313-A. (2) Mexeu no sistema ou no programa, sem autorização ou solicitação? É o 313-B. (3) Houve dano? No 313-B, a pena aumenta de um terço até a metade (parágrafo único).
+> | Pergunta | 313-A | 313-B |
+> | --- | --- | --- |
+> | Tinha autorização? | <mark style="background:#fff88f">Sim, para operar o sistema</mark> | <mark style="background:rgba(255,0,0,0.25)">Não: sem autorização ou solicitação</mark> |
+> | Mexeu em quê? | Inseriu dado falso ou alterou dado correto | No sistema ou no programa |
+> | Exige fim especial? | Sim: vantagem ou dano | Não |
 >
-> *Exemplo ilustrativo (sem lastro):* o servidor com acesso ao cadastro que apaga um débito para beneficiar um contribuinte comete o 313-A. O servidor que altera o programa de cálculo sem pedido da autoridade competente comete o 313-B.
+> **Houve dano?** No 313-B, a pena aumenta <span class="g-num">de um terço até a metade</span> (parágrafo único).
 >
-> **O erro clássico:** exigir "funcionário autorizado" no 313-B (é o contrário: o 313-B pune a modificação **sem** autorização) ou exigir fim especial nele. É também confundir o sujeito do crime, o funcionário que age, com o sujeito passivo, que é o Estado.
+> *Exemplo ilustrativo (sem lastro):*
+> - O servidor com acesso ao cadastro apaga um débito para beneficiar um contribuinte: 313-A.
+> - O servidor altera o programa de cálculo sem pedido da autoridade competente: 313-B.
+>
+> **O erro clássico:**
+> - exigir "funcionário autorizado" no 313-B (é o contrário: ele pune a modificação **sem** autorização);
+> - exigir fim especial no 313-B;
+> - confundir o sujeito do crime, o funcionário que age, com o sujeito passivo, que é o Estado.
 
 > [!example]- Prova anterior: IBAM 2026 · Guarulhos · Q77 (gab. A · preliminar)
 > **Diagnóstico:** uma das alternativas descreve o art. 313-B exigindo funcionário "autorizado", o que inverte o tipo: a figura que exige autorização é a do art. 313-A, e o 313-B pune a alteração sem autorização. A questão testa, portanto, o sujeito ativo de cada artigo.
@@ -2565,8 +2997,12 @@ Os crimes funcionais (CP, Título XI, Capítulo I, até o art. 327) são, em reg
 
 > [!tip]- Lupa de prova: Oferta, pedido e nenhum pagamento
 > **O padrão:** negociação que não se conclui, com autuação feita no fim. (padrão de 1 prova, não confirmado)
+>
 > **A armadilha:** "modalidade tentada" ou "nenhum crime", porque não houve pagamento.
-> **Como resolver:** oferecer e solicitar já consumam; concussão exigiria o verbo exigir.
+>
+> **Como resolver:**
+> - <mark style="background:#fff88f">oferecer e solicitar já consumam</mark>;
+> - concussão exigiria o verbo <mark style="background:rgba(255,0,0,0.25)">exigir</mark>.
 
 | Crime | Verbo | O que o funcionário faz com a vantagem ou o tributo | Consumação (doutrina) | Pena |
 | --- | --- | --- | --- | --- |
@@ -2577,13 +3013,29 @@ Os crimes funcionais (CP, Título XI, Capítulo I, até o art. 327) são, em reg
 | Privilegiada (art. 317, § 2º) | Praticar, deixar de praticar ou retardar ato de ofício | Cedendo a pedido ou influência de outrem | Material | Detenção de 3 meses a 1 ano, ou multa |
 
 > [!tip]- Lupa: o verbo e o objeto decidem o crime
-> **A ideia em uma frase:** quando o servidor quer vantagem, o verbo (exigir ou pedir) e o que ele quer (vantagem qualquer ou tributo) definem o tipo.
+> **A ideia em uma frase:** quando o servidor quer vantagem, <mark style="background:#fff88f">o verbo (exigir ou pedir) e o que ele quer</mark> (vantagem qualquer ou tributo) definem o tipo.
 >
-> **O passo a passo:** (1) exigiu a vantagem, impondo o peso do cargo: concussão, art. 316. (2) Solicitou, recebeu ou aceitou promessa: corrupção passiva, art. 317; o particular que ofereceu ou prometeu responde por corrupção ativa (art. 333), e o que só cedeu à exigência não responde. (3) O que exigiu foi **tributo ou contribuição social** que sabia ou deveria saber indevido, ou o tributo devido por meio vexatório ou gravoso: excesso de exação, § 1º, mesmo que haja ameaça, e não concussão. (4) Desviou o que recebeu para recolher aos cofres: § 2º.
+> ```text
+> O que o servidor fez?
+> ├─ exigiu
+> │    ├─ vantagem, impondo o peso do cargo
+> │    │    → concussão, art. 316
+> │    └─ tributo ou contribuição social
+> │         → excesso de exação, 316, § 1º
+> ├─ solicitou, recebeu ou aceitou promessa
+> │    → corrupção passiva, art. 317
+> └─ desviou o que recebeu para recolher
+>      aos cofres → art. 316, § 2º
+> ```
 >
-> *Exemplo ilustrativo (sem lastro):* o servidor que exige dinheiro de um particular para deixar de fiscalizar comete concussão. O fiscal que cobra um imposto que sabe não ser devido comete excesso de exação, ainda que não fique com nenhum valor.
+> - **Quando a exigência de tributo é excesso de exação:** ele sabia ou deveria saber que era indevido, ou era devido e usou <span class="g-cond">meio vexatório ou gravoso</span>. Vale mesmo que haja ameaça, e não vira concussão.
+> - **O particular:** se ofereceu ou prometeu, responde por corrupção ativa (art. 333); se só cedeu à exigência, não responde.
 >
-> **O erro clássico:** olhar só o verbo "exigir" e marcar concussão quando o objeto exigido é tributo. A FCC (SP 2025, Q23) pôs como distratores a corrupção passiva, a concussão, o abuso de autoridade e o peculato, e a resposta era o excesso de exação: [[FCC 2025 - SEFAZ-SP - Auditor Fiscal da Receita Estadual (Básicos)#Q23]].
+> *Exemplo ilustrativo (sem lastro):*
+> - O servidor exige dinheiro de um particular para deixar de fiscalizar: concussão.
+> - O fiscal cobra um imposto que sabe não ser devido: excesso de exação, ainda que não fique com nenhum valor.
+>
+> **O erro clássico:** olhar só o verbo "exigir" e marcar concussão <mark style="background:rgba(255,0,0,0.25)">quando o objeto exigido é tributo</mark>. A FCC (SP 2025, Q23) pôs como distratores a corrupção passiva, a concussão, o abuso de autoridade e o peculato, e a resposta era o excesso de exação: [[FCC 2025 - SEFAZ-SP - Auditor Fiscal da Receita Estadual (Básicos)#Q23]].
 
 > [!example]- Prova anterior: FCC 2025 · SEFAZ-SP (AFRE) · Q23 (gab. C · oficial)
 > **Diagnóstico:** o enunciado mostra uma auditora que exige imposto que sabia indevido e liga a não lavratura do auto de infração à quitação. A questão testa se o candidato escolhe o tipo especial do art. 316, § 1º, em vez dos crimes gerais que a narrativa sugere: corrupção passiva, concussão, abuso de autoridade e peculato. O verbo "exigir" sozinho não decide: o objeto da exigência, um tributo indevido, é que decide.
@@ -2636,9 +3088,13 @@ Os crimes funcionais (CP, Título XI, Capítulo I, até o art. 327) são, em reg
 > **Lastro:** PDF p. 14 · [[FCC 2026 - ISS Manaus - AFTM (Gerais)#Q51]]
 
 > [!tip]- Lupa de prova: corrupção passiva é formal
-> **O padrão:** solicitar, receber ou aceitar promessa consuma o art. 317; a banca tira o ato de ofício para testar a consumação (mais de uma prova no heading)
-> **A armadilha:** (A) "corrupção passiva apenas na forma tentada, pois a vantagem não foi integralmente recebida"
-> **Como resolver:** art. 317: solicitar ou receber, ainda que fora da função, mas em razão dela; o ato de ofício só agrava a pena (§ 1º)
+> **O padrão:** <mark style="background:#fff88f">solicitar, receber ou aceitar promessa</mark> consuma o art. 317; a banca tira o ato de ofício para testar a consumação (mais de uma prova no heading).
+>
+> **A armadilha:** (A) "corrupção passiva <mark style="background:rgba(255,0,0,0.25)">apenas na forma tentada</mark>, pois a vantagem não foi integralmente recebida".
+>
+> **Como resolver:**
+> - art. 317: solicitar ou receber, ainda que fora da função, mas <span class="g-cond">em razão dela</span>;
+> - o ato de ofício só agrava a pena (§ 1º).
 
 ### Facilitação de contrabando, prevaricação, condescendência e advocacia administrativa (arts. 318 a 321 do CP)
 - [ ] status [dom:: 1] [peso:: 2] [prova:: 1]
@@ -2661,13 +3117,36 @@ Os crimes funcionais (CP, Título XI, Capítulo I, até o art. 327) são, em reg
 | Tráfico de influência | Qualquer pessoa (doutrina) | **Solicita, exige, cobra ou obtém** vantagem ou promessa de vantagem **a pretexto de influir** em ato de funcionário público | Art. 332 |
 
 > [!tip]- Lupa: favor, interesse próprio ou indulgência
-> **A ideia em uma frase:** nos três primeiros casos o servidor falha no dever sem ganhar vantagem; o motivo da falha separa os crimes.
+> **A ideia em uma frase:** nos três primeiros casos o servidor falha no dever sem ganhar vantagem; <mark style="background:#fff88f">o motivo da falha</mark> separa os crimes.
 >
-> **O passo a passo:** (1) cedeu a pedido ou influência de alguém: corrupção passiva privilegiada (art. 317, § 2º). (2) Agiu por conta própria, para satisfazer interesse ou sentimento pessoal: prevaricação (art. 319). (3) É chefe e deixou de punir o subordinado por indulgência: condescendência criminosa (art. 320); se foi por medo ou interesse, prevaricação. (4) Em vez de falhar, passou a atuar em favor de um particular perante a administração, valendo-se do cargo: advocacia administrativa (art. 321).
+> ```text
+> Por que o servidor falhou no dever?
+> ├─ cedeu a pedido ou influência de alguém
+> │    → corrupção passiva privilegiada
+> │      (art. 317, § 2º)
+> ├─ agiu por conta própria, para satisfazer
+> │    interesse ou sentimento pessoal
+> │    → prevaricação (art. 319)
+> └─ é chefe e não puniu o subordinado,
+>      por indulgência
+>      → condescendência criminosa (art. 320)
 >
-> *Exemplo ilustrativo (sem lastro):* o servidor que segura o processo de um conhecido porque o chefe de outro setor pediu o favor comete o art. 317, § 2º. O que segura o processo de um desafeto, para prejudicá-lo, comete prevaricação. O chefe que deixa de apurar a falta do subordinado por pena dele comete condescendência criminosa.
+> Não falhou: atuou em favor de particular
+>      → advocacia administrativa (art. 321)
+> ```
 >
-> **O erro clássico:** trocar a privilegiada pela prevaricação, trocar a condescendência pela prevaricação, ou nomear o art. 321 como tráfico de influência (o art. 332 pune quem trafica influência, e não o servidor que patrocina o interesse alheio perante a administração).
+> - **Chefe que não puniu por medo ou interesse:** <mark style="background:rgba(255,0,0,0.25)">prevaricação</mark>, e não condescendência.
+> - **Advocacia administrativa:** a atuação é perante a administração, <span class="g-cond">valendo-se do cargo</span>.
+>
+> *Exemplo ilustrativo (sem lastro):*
+> - Segura o processo de um conhecido porque o chefe de outro setor pediu o favor: art. 317, § 2º.
+> - Segura o processo de um desafeto, para prejudicá-lo: prevaricação.
+> - O chefe deixa de apurar a falta do subordinado por pena dele: condescendência criminosa.
+>
+> **O erro clássico:**
+> - trocar a privilegiada pela prevaricação;
+> - trocar a condescendência pela prevaricação;
+> - nomear o art. 321 como tráfico de influência (o art. 332 pune quem trafica influência, e não o servidor que patrocina o interesse alheio perante a administração).
 
 > [!example]- Prova anterior: IBAM 2026 · Guarulhos · Q77 (gab. A · preliminar)
 > **Diagnóstico:** duas alternativas da questão tocam este heading. A correta descreve a condescendência criminosa com os dois verbos do art. 320 (deixar de responsabilizar o subordinado e, sem competência, não levar o fato à autoridade). A errada descreve o art. 321, advocacia administrativa, mas lhe dá o nome de tráfico de influência. A questão testa o nome de cada crime, e não o conceito.
@@ -2732,13 +3211,31 @@ Os crimes funcionais (CP, Título XI, Capítulo I, até o art. 327) são, em reg
 | 325, § 1º | "Quem" (sem exigir qualidade de funcionário) | Permitir ou facilitar o **acesso** de não autorizados; usar indevidamente o acesso restrito | Sem fim especial no tipo | As do caput do art. 325 (detenção de 6 meses a 2 anos, ou multa); com dano, § 2º: reclusão de 2 a 6 anos e multa |
 
 > [!tip]- Lupa: dados e sistemas, 313-A × 313-B × 325, § 1º
-> **A ideia em uma frase:** o 313-A trata do **dado** com um fim; o 313-B, do **sistema** sem autorização; o 325, § 1º, do **acesso** que se dá ou se usa.
+> **A ideia em uma frase:** o 313-A trata do <mark style="background:#fff88f">**dado** com um fim</mark>; o 313-B, do **sistema** sem autorização; o 325, § 1º, do **acesso** que se dá ou se usa.
 >
-> **O passo a passo:** (1) o funcionário, autorizado, inseriu dado falso ou alterou dado correto para obter vantagem ou causar dano? Art. 313-A. (2) Alterou o sistema ou o programa em si, sem autorização ou solicitação da autoridade competente? Art. 313-B. (3) Deu a senha a quem não podia acessar, ou usou indevidamente o acesso restrito? Art. 325, § 1º; se houve dano, § 2º.
+> ```text
+> O que o agente fez?
+> ├─ DADO: autorizado, inseriu falso ou
+> │    alterou correto, para obter vantagem
+> │    ou causar dano → art. 313-A
+> ├─ SISTEMA: alterou o sistema ou o
+> │    programa em si, sem autorização ou
+> │    solicitação da autoridade competente
+> │    → art. 313-B
+> └─ ACESSO: deu a senha a quem não podia
+>      acessar, ou usou indevidamente o
+>      acesso restrito → art. 325, § 1º
+>        └─ houve dano → § 2º
+> ```
 >
-> *Exemplo ilustrativo (sem lastro):* o servidor com acesso ao cadastro que apaga um débito para favorecer um contribuinte comete o art. 313-A. O servidor que altera o programa de cálculo sem pedido da autoridade comete o art. 313-B. O servidor que empresta a sua senha a um colega sem acesso ao sistema comete o art. 325, § 1º, I.
+> *Exemplo ilustrativo (sem lastro):*
+> - O servidor com acesso ao cadastro apaga um débito para favorecer um contribuinte: art. 313-A.
+> - O servidor altera o programa de cálculo <span class="g-cond">sem pedido da autoridade</span>: art. 313-B.
+> - O servidor empresta a sua senha a um colega sem acesso ao sistema: art. 325, § 1º, I.
 >
-> **O erro clássico:** exigir "funcionário autorizado" no 313-B, como fez a Q77 do IBAM, ou aplicar o 313-A quando o agente apenas cedeu o acesso, sem inserir nem alterar dado.
+> **O erro clássico:**
+> - exigir "funcionário autorizado" no 313-B, como fez a Q77 do IBAM;
+> - aplicar o 313-A quando o agente <mark style="background:rgba(255,0,0,0.25)">apenas cedeu o acesso</mark>, sem inserir nem alterar dado.
 
 > [!warning]- Pendência: leis e jurisprudência fora do cofre
 > - **Lei 13.869/2019 (abuso de autoridade):** a versão anterior registrava que parte da doutrina vê o art. 322 como revogado por ela, e que o STJ e o STF teriam reconhecido sua vigência. Não há o texto da lei nem das decisões no cofre; confirmar nos sites oficiais antes de citar.
@@ -2811,13 +3308,22 @@ Os crimes funcionais (CP, Título XI, Capítulo I, até o art. 327) são, em reg
 | Desacato | Ofende ou humilha (doutrina) | Funcionário no exercício da função ou em razão dela | Detenção de 6 meses a 2 anos, ou multa | Art. 331 |
 
 > [!tip]- Lupa: resistência, desobediência ou desacato
-> **A ideia em uma frase:** os três atingem a autoridade do funcionário; o meio que o particular usa e o alvo da conduta separam os crimes.
+> **A ideia em uma frase:** os três atingem a autoridade do funcionário; <mark style="background:#fff88f">o meio que o particular usa e o alvo da conduta</mark> separam os crimes.
 >
-> **O passo a passo:** (1) o agente se **opôs à execução** de ato legal usando violência ou ameaça contra o funcionário ou contra quem o auxilia? Resistência (art. 329); se o ato acabou não se executando, § 1º. (2) Só **não cumpriu** a ordem legal, sem violência nem ameaça? Desobediência (art. 330). (3) **Ofendeu ou humilhou** o funcionário, no exercício da função ou em razão dela? Desacato (art. 331).
+> **O passo a passo:**
+> 1. **Opôs-se à execução** de ato legal, usando <span class="g-cond">violência ou ameaça</span> contra o funcionário ou contra quem o auxilia? Resistência (art. 329). Se o ato acabou não se executando, § 1º.
+> 2. Só **não cumpriu** a ordem legal, sem violência nem ameaça? Desobediência (art. 330).
+> 3. **Ofendeu ou humilhou** o funcionário, no exercício da função ou em razão dela? Desacato (art. 331).
 >
-> *Exemplo ilustrativo (sem lastro):* quem empurra o agente que vai cumprir uma ordem de interdição, para impedi-lo, comete resistência. Quem apenas ignora a ordem de apresentar um documento comete desobediência. Quem insulta o agente durante a diligência, sem se opor à execução, comete desacato.
+> *Exemplo ilustrativo (sem lastro):*
+> - Empurra o agente que vai cumprir uma ordem de interdição, para impedi-lo: resistência.
+> - Apenas ignora a ordem de apresentar um documento: desobediência.
+> - Insulta o agente durante a diligência, sem se opor à execução: desacato.
 >
-> **O erro clássico:** exigir "grave ameaça" na resistência (o tipo diz só "ameaça"), tratar a violência contra a coisa, como danificar a viatura, como meio do crime (a doutrina a exige contra a pessoa) e chamar de resistência a mera recusa passiva, que é desobediência (doutrina).
+> **O erro clássico:**
+> - exigir "grave ameaça" na resistência (<mark style="background:rgba(255,0,0,0.25)">o tipo diz só "ameaça"</mark>);
+> - tratar a violência contra a coisa, como danificar a viatura, como meio do crime (a doutrina a exige contra a pessoa);
+> - chamar de resistência a mera recusa passiva, que é desobediência (doutrina).
 
 > [!warning]- Pendência: jurisprudência e leis fora do cofre
 > - **Tema 1060 do STJ** (ordem de parada no policiamento ostensivo e no trânsito), **HC 379.269/MS (STJ) e ADPF 496 (STF)** (vigência do desacato): a versão anterior se apoiava neles; o texto dessas decisões não está no cofre.
@@ -2882,13 +3388,37 @@ Os crimes funcionais (CP, Título XI, Capítulo I, até o art. 327) são, em reg
 | Tráfico de influência | Qualquer pessoa (doutrina) | <mark style="background:rgba(255,0,0,0.25)">Solicitar, exigir, cobrar ou obter vantagem</mark> **a pretexto de influir** em ato de funcionário | Art. 332 |
 
 > [!tip]- Lupa: quem pede, quem oferece, quem vende influência
-> **A ideia em uma frase:** os quatro crimes diferem por quem age e por quem recebe a vantagem: o funcionário que pede ou recebe, o particular que oferece, ou o terceiro que cobra por uma influência.
+> **A ideia em uma frase:** os quatro crimes diferem por <mark style="background:#fff88f">quem age e por quem recebe a vantagem</mark>: o funcionário que pede ou recebe, o particular que oferece, ou o terceiro que cobra por uma influência.
 >
-> **O passo a passo:** (1) quem age é o **funcionário**? Se exigiu, concussão (art. 316); se solicitou, recebeu ou aceitou promessa, corrupção passiva (art. 317). (2) Quem age é o **particular** e oferece ou promete vantagem ao funcionário para determiná-lo a agir? Corrupção ativa (art. 333). (3) O particular **cobra ou recebe** vantagem de outra pessoa dizendo que vai influir no funcionário? Tráfico de influência (art. 332); se o alvo é juiz, perito ou testemunha, art. 357. (4) O servidor que, em vez disso, atua perante a administração em favor de interesse privado comete advocacia administrativa (art. 321).
+> ```text
+> Quem age?
+> ├─ funcionário
+> │    ├─ exigiu → concussão (316)
+> │    ├─ solicitou, recebeu ou aceitou
+> │    │    promessa → corrupção passiva (317)
+> │    └─ atua em favor de interesse privado
+> │         perante a administração
+> │         → advocacia administrativa (321)
+> └─ particular
+>      ├─ oferece ou promete vantagem ao
+>      │    funcionário
+>      │    → corrupção ativa (333)
+>      └─ cobra ou recebe de outra pessoa,
+>           dizendo que vai influir
+>           → tráfico de influência (332)
+> ```
 >
-> *Exemplo ilustrativo (sem lastro):* o particular que oferece dinheiro ao fiscal para que deixe de lavrar o auto comete o art. 333, e o fiscal que aceita comete o art. 317. Quem recebe dinheiro de um empresário dizendo que "conhece alguém no órgão" e que resolverá o processo, sem pagar a ninguém, comete o art. 332.
+> - **Corrupção ativa:** a vantagem é para <span class="g-cond">determinar o funcionário a agir</span>.
+> - **Tráfico de influência:** a influência anunciada é sobre o funcionário. Se o alvo é juiz, perito ou testemunha, art. 357.
 >
-> **O erro clássico:** marcar concussão quando não houve exigência, trocar o par corrupção passiva e ativa, ou descrever a advocacia administrativa com o nome de tráfico de influência.
+> *Exemplo ilustrativo (sem lastro):*
+> - O particular oferece dinheiro ao fiscal para que deixe de lavrar o auto: art. 333. O fiscal que aceita comete o art. 317.
+> - Alguém recebe dinheiro de um empresário dizendo que "conhece alguém no órgão" e que resolverá o processo, sem pagar a ninguém: art. 332.
+>
+> **O erro clássico:**
+> - marcar concussão <mark style="background:rgba(255,0,0,0.25)">quando não houve exigência</mark>;
+> - trocar o par corrupção passiva e ativa;
+> - descrever a advocacia administrativa com o nome de tráfico de influência.
 
 > [!example]- Prova anterior: FCC 2026 · SEFAZ-GO (AFRE) · Q55 (gab. A · preliminar)
 > **Diagnóstico:** o enunciado traz um funcionário que recebe vantagem em razão da função e uma particular que a oferece para induzi-lo a omitir ato de ofício. Para este heading, a questão testa a corrupção **ativa** do particular, que oferece, em par com a corrupção passiva de quem recebe.
@@ -2958,9 +3488,23 @@ Os crimes funcionais (CP, Título XI, Capítulo I, até o art. 327) são, em reg
 - ⚠️ A prescrição de 8 e 12 anos acima é conta feita aqui a partir do art. 109 e do máximo de cada pena. Isso não decide sozinho a prescrição de um caso concreto (idade, reincidência e causas de interrupção ficam de fora).
 
 > [!tip]- Lupa: descaminho, contrabando e facilitação
-> **A ideia em uma frase:** no descaminho a mercadoria é lícita e a fraude é contra o imposto; no contrabando é a própria mercadoria que não podia entrar ou sair.
+> **A ideia em uma frase:** no descaminho a mercadoria é lícita e <mark style="background:#fff88f">a fraude é contra o imposto</mark>; no contrabando é <mark style="background:rgba(255,0,0,0.25)">a própria mercadoria</mark> que não podia entrar ou sair.
 >
-> **O passo a passo:** (1) a mercadoria podia entrar ou sair, mas o imposto foi iludido? → art. 334. (2) A mercadoria era proibida, ou dependia de registro, análise ou autorização que não houve? → art. 334-A. (3) O servidor que tinha o dever funcional de prevenir ou reprimir facilitou? → art. 318 para ele, e o particular responde pelo 334 ou 334-A. (4) Conte a prescrição pelo máximo da pena: 8 anos no 334 e 12 no 334-A. (5) Antes de aplicar insignificância ou extinção pelo pagamento, veja o callout de pendência: os valores e as teses estão fora do cofre.
+> ```text
+> A mercadoria podia entrar ou sair?
+> ├─ sim, mas o imposto foi iludido
+> │    → descaminho, art. 334
+> │      prescrição: 8 anos
+> └─ não: era proibida, ou dependia de
+>      registro, análise ou autorização
+>      que não houve
+>      → contrabando, art. 334-A
+>        prescrição: 12 anos
+> ```
+>
+> - **Prescrição:** os prazos do desenho são contados <span class="g-prazo">pelo máximo da pena</span>.
+> - **Servidor que facilitou:** se tinha o <span class="g-cond">dever funcional de prevenir ou reprimir</span>, art. 318 para ele; o particular responde pelo 334 ou 334-A.
+> - **Insignificância ou extinção pelo pagamento:** antes de aplicar, veja o callout de pendência; os valores e as teses estão fora do cofre.
 >
 > *Exemplo ilustrativo (sem lastro):* um viajante desembarca com vários aparelhos eletrônicos acima da cota e os esconde na bagagem para não pagar o imposto de importação → descaminho. Se a carga fosse de um produto cuja entrada a lei proíbe, o enquadramento seria o art. 334-A.
 >
@@ -3049,11 +3593,17 @@ Os crimes funcionais (CP, Título XI, Capítulo I, até o art. 327) são, em reg
 | Quem se abstém | Mesma pena (parágrafo único) | Sem regra | Mesma pena (parágrafo único) | Sem regra |
 
 > [!tip]- Lupa: concorrência e licitação
-> **A ideia em uma frase:** o art. 335 nasceu para a concorrência e a hasta pública; os arts. 337-I e 337-K cobrem o processo licitatório, e o art. 358 cobre a arrematação judicial.
+> **A ideia em uma frase:** o art. 335 nasceu para a concorrência e a hasta pública; os arts. 337-I e 337-K cobrem o <mark style="background:#fff88f">processo licitatório</mark>, e o art. 358 cobre a <mark style="background:rgba(255,0,0,0.25)">arrematação judicial</mark>.
 >
-> **O passo a passo:** (1) qual é o ambiente? Hasta pública, licitação ou arrematação em processo judicial. (2) Qual é a conduta? Atrapalhar o ato (impedir, perturbar, fraudar) ou afastar o licitante. (3) Houve violência ou grave ameaça? A pena da violência soma-se nos arts. 335, 337-K e 358. (4) Compare as penas: a do 337-K é reclusão de 3 a 5 anos, bem acima da do art. 335.
+> **O passo a passo:**
+> 1. **Qual é o ambiente?** Hasta pública, licitação ou arrematação em processo judicial.
+> 2. **Qual é a conduta?** Atrapalhar o ato (impedir, perturbar, fraudar) ou afastar o licitante.
+> 3. **Houve violência ou grave ameaça?** A pena da violência soma-se nos arts. 335, 337-K e 358.
+> 4. **Compare as penas:** a do 337-K é <span class="g-num">reclusão de 3 a 5 anos</span>, bem acima da do art. 335.
 >
-> *Exemplo ilustrativo (sem lastro):* alguém oferece dinheiro a um concorrente para que ele não apresente proposta numa licitação → o afastamento de licitante por vantagem aponta para o art. 337-K, e a abstenção do concorrente é alcançada pelo parágrafo único.
+> *Exemplo ilustrativo (sem lastro):* alguém oferece dinheiro a um concorrente para que ele não apresente proposta numa licitação.
+> - O afastamento de licitante por vantagem aponta para o art. 337-K.
+> - A abstenção do concorrente é alcançada pelo parágrafo único.
 >
 > **O erro clássico:** tratar o art. 335 e o art. 337-K como o mesmo tipo. As penas são diferentes e a doutrina discute até onde o art. 335 sobrevive; leia o ambiente descrito na questão antes de escolher o artigo.
 
@@ -3123,9 +3673,24 @@ Os crimes funcionais (CP, Título XI, Capítulo I, até o art. 327) são, em reg
 - Classificações da doutrina (doutrina, sem lastro em lei): o art. 359-A <mark style="background:#fff88f">é tipo misto alternativo</mark> (ordenar e realizar no mesmo contexto seria crime único); o art. 359-F é omissivo (o verbo é "deixar de") e, por isso, <mark style="background:#fff88f">não admitiria tentativa</mark>; os arts. 359-C e 359-G exigiriam agente detentor de mandato, não necessariamente eletivo.
 
 > [!tip]- Lupa: como a banca troca o termo nos arts. 359-A a 359-H
-> **A ideia em uma frase:** os oito tipos se parecem, e a questão costuma trocar só um elemento (o ente, o prazo, o sinal da comparação) para criar um tipo que não existe.
+> **A ideia em uma frase:** os oito tipos se parecem, e a questão costuma <mark style="background:#fff88f">trocar só um elemento</mark> (o ente, o prazo, o sinal da comparação) para criar um tipo que não existe.
 >
-> **O passo a passo:** (1) ache o artigo pelo núcleo: operação de crédito (359-A), restos a pagar (359-B e 359-F), fim de mandato (359-C e 359-G), despesa sem lei (359-D), garantia (359-E), títulos (359-H); (2) confira o ente que fixa o limite (resolução do **Senado Federal**, no art. 359-A, parágrafo único, I); (3) confira o sinal: contragarantia **igual ou superior** (359-E); restos a pagar em valor **superior** ao permitido (359-F); (4) confira o prazo: **cento e oitenta dias** (359-G) e **dois** quadrimestres (359-C); (5) confira o verbo: o art. 359-D só traz "ordenar".
+> **Primeiro, ache o artigo pelo núcleo:**
+>
+> ```text
+> operação de crédito ──→ 359-A
+> restos a pagar ───────→ 359-B e 359-F
+> fim de mandato ───────→ 359-C e 359-G
+> despesa sem lei ──────→ 359-D
+> garantia ─────────────→ 359-E
+> títulos ──────────────→ 359-H
+> ```
+>
+> **Depois, confira o elemento que a banca troca:**
+> - **Ente que fixa o limite:** resolução do <span class="g-comp">**Senado Federal**</span> (art. 359-A, parágrafo único, I).
+> - **Sinal:** contragarantia <mark style="background:rgba(255,0,0,0.25)">**igual ou superior**</mark> (359-E); restos a pagar em valor **superior** ao permitido (359-F).
+> - **Prazo:** <span class="g-prazo">**cento e oitenta dias**</span> (359-G) e <span class="g-prazo">**dois** quadrimestres</span> (359-C).
+> - **Verbo:** o art. 359-D só traz "ordenar".
 >
 > *Exemplo ilustrativo (sem lastro):* o enunciado diz que o gestor autorizou a assunção de obrigação "nos três últimos quadrimestres" do último ano do mandato. O art. 359-C fala em dois, então a alternativa descreve um tipo que não existe.
 >
