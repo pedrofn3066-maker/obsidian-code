@@ -1544,7 +1544,7 @@ III - que exijam **trabalhos adicionais de análise, interpretação ou consoli
 >
 > **Erro clássico:**
 > - somar o prazo <mark style="background:rgba(255,0,0,0.25)">à data da classificação</mark>;
-> - dizer que vencido o prazo a informação depende de ato para voltar a ser pública; o critério é o menos restritivo possível, como a FGV cobrou na SEFAZ-MG 2023 Q19 (ver a Ponte).
+> - dizer que vencido o prazo a informação depende de ato para voltar a ser pública: ela se torna pública **automaticamente** (Lei 12.527, art. 24, § 4º). Na classificação, o critério é o menos restritivo possível, como a FGV cobrou na SEFAZ-MG 2023 Q19 (ver a Ponte).
 
 > [!info]- Ponte
 > [[P1 - Direito Administrativo#- Direito de acesso à informação: normas constitucionais, Lei nº 12.527/2011.]]: o callout da FGV 2023 SEFAZ-MG Q19 (critério do menos restritivo) e os recursos contra a classificação.

@@ -2251,7 +2251,7 @@ Quadro-resumo da p. 37 (figura do PDF; "−" = sem efeito):
 >
 > **O erro clássico.** Decorar a regra da perfeita mobilidade e aplicar nas outras linhas.
 > - **Sem mobilidade:** a fiscal é <mark style="background:rgba(255,0,0,0.25)">ineficaz no fixo e eficaz no flexível</mark>.
-> - **Imperfeita:** as duas políticas deixam de ser nulas e a eficácia depende de a BP ser mais ou menos inclinada que a LM.
+> - **Imperfeita:** no fixo, a monetária segue ineficaz e a fiscal é eficaz; no flexível, as duas são eficazes. A força da fiscal depende de a BP ser mais ou menos inclinada que a LM.
 
 > [!example] 📊 Figura: Mundell-Fleming (IS-LM-BP), Mobilidade de Capitais e Cadeia Cambial
 > ![[Excalidraw/Macro Economia/Grafico - mundell fleming is lm bp e cambio.svg]]

@@ -546,8 +546,8 @@ As fórmulas fundamentais (contrapositiva, →∨, ∨→, De Morgan, negação 
 > Conectivo das alternativas
 > ├─ só condicionais → contrapositiva
 > ├─ "ou" → nega o 1º e mantém o 2º
-> └─ "e"  → só pode ser NEGAÇÃO (p ∧ ~q),
->           nunca equivalência
+> └─ "e"  → p ∧ ~q é NEGAÇÃO; só equivale
+>           se unir duas condicionais
 > ```
 >
 > 3. Aplique os passos da tabela e elimine a dupla negação.

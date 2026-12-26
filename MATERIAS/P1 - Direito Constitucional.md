@@ -2728,7 +2728,7 @@ O quadro antes e depois da EC 131/2023 e o texto literal do art. 12, §§ 4º e 
 >
 > **O erro clássico:**
 > - Cair em alternativa que repete a redação antiga do art. 12, § 4º, falando em <mark style="background:rgba(255,0,0,0.25)">*"atividade nociva ao interesse nacional"*</mark> ou em *"aquisição de outra nacionalidade, salvo reconhecimento de nacionalidade originária ou imposição para exercício de direitos civis"*.
-> - Esquecer que os cargos de **Ministro do STJ/TST/TSE (advogados)**, **Senador**, **Deputado Federal**, **Governador** e **Prefeito** **NÃO são privativos de brasileiro nato** (só os **Presidentes** da Câmara e do Senado, os Ministros do **STF** e o Ministro de Estado da **Defesa** o são).
+> - Esquecer que os cargos de **Ministro do STJ/TST/TSE (advogados)**, **Senador**, **Deputado Federal**, **Governador** e **Prefeito** **NÃO são privativos de brasileiro nato** (só o **Presidente** e o **Vice-Presidente da República**, os **Presidentes** da Câmara e do Senado, os Ministros do **STF**, os **diplomatas**, os **oficiais das Forças Armadas** e o Ministro de Estado da **Defesa** o são).
 
 > [!quote]- Texto literal: CF/88, art. 12, §§ 4º e 5º (com a redação da EC 131/2023) *(7. Direitos Sociais e de Nacionalida, pp. 38–42)*
 > § 4º Será declarada a perda da nacionalidade do brasileiro que:
@@ -5480,7 +5480,7 @@ O Senado atua como o "**Conselho de Administração**" das finanças da Federaç
 >
 > **O passo a passo para checar um caso FGV:**
 > 1. **Matéria reservada (servidor/remuneração/estrutura de órgão)?** Parlamentar propôs → **inconstitucional**, <mark style="background:#fff88f">mesmo sancionado</mark>; não pode contornar via Lei Orgânica/Constituição Estadual.
-> 2. **Emenda parlamentar em projeto do Executivo/MP/Judiciário?** Só vale se tiver <span class="g-cond">**pertinência temática** E **não aumentar despesa**</span> (art. 63, I).
+> 2. **Emenda parlamentar em projeto do Executivo/MP/Judiciário?** Só vale se tiver <span class="g-cond">**pertinência temática** E **não aumentar despesa**</span> (art. 63, I, projetos do Presidente; II, organização dos serviços administrativos do Judiciário federal e do MP).
 > 3. **Veto?** Siga os prazos:
 >
 > ```text
@@ -5892,7 +5892,7 @@ O Senado atua como o "**Conselho de Administração**" das finanças da Federaç
 >
 > **O erro clássico:**
 > - Dizer que o TCU "julga as contas do Presidente" (<mark style="background:rgba(255,0,0,0.25)">na verdade aprecia, mediante parecer prévio</mark>).
-> - Dizer que toda concessão de aposentadoria passa pelo TCU antes de produzir efeitos. A jurisprudência do STF (MS 24.268 e outros) distingue o ato inicial de concessão, sujeito a esse registro sem prazo decadencial pleno, das **melhorias posteriores** que não alteram o fundamento legal, essas sim fora do controle de registro.
+> - Dizer que toda concessão de aposentadoria passa pelo TCU antes de produzir efeitos. A jurisprudência do STF (MS 24.268 e outros) distingue o ato inicial de concessão, sujeito a esse registro (o Tribunal tem <span class="g-prazo">5 anos, contados da chegada do processo</span>; Tema 445), das **melhorias posteriores** que não alteram o fundamento legal, essas sim fora do controle de registro.
 
 > [!quote]- Texto literal: art. 71, caput, incisos I a XI e §§ 1º a 4º (Planalto)
 > Art. 71. O controle externo, a cargo do Congresso Nacional, será exercido com o auxílio do Tribunal de Contas da União, ao qual compete:
@@ -7411,7 +7411,7 @@ Teto anual de pagamento de precatórios por Estados, DF e Municípios (administr
 > └─ MPEs (um por Estado) → chefe: PGJ
 > ```
 >
-> **A pegadinha do MPDFT:** apesar de atuar no Distrito Federal, <mark style="background:rgba(255,0,0,0.25)">o **MPDFT é federal**</mark>. Integra o MPU, seus membros são custeados pela União e nomeados pelo Presidente da República (não é um "MP estadual do DF"). É por isso que o DF, mesmo sem ser Estado, tem seu MP organizado pela União, assim como o Judiciário do DF (TJDFT também é organizado e mantido pela União, art. 21, XIII).
+> **A pegadinha do MPDFT:** apesar de atuar no Distrito Federal, <mark style="background:rgba(255,0,0,0.25)">o **MPDFT é federal**</mark>. Integra o MPU, seus membros são custeados pela União e o seu Procurador-Geral de Justiça é nomeado pelo Presidente da República (LC 75/1993, art. 156) (não é um "MP estadual do DF"). É por isso que o DF, mesmo sem ser Estado, tem seu MP organizado pela União, assim como o Judiciário do DF (TJDFT também é organizado e mantido pela União, art. 21, XIII).
 >
 > | | PGR (Procurador-Geral da República) | PGJ (Procurador-Geral de Justiça) |
 > | --- | --- | --- |
@@ -7453,7 +7453,7 @@ Teto anual de pagamento de precatórios por Estados, DF e Municípios (administr
 > - **Irredutibilidade de subsídio.**
 >
 > **A diferença fica nas vedações:**
-> - O MP tem uma vedação a mais que o juiz não tem: **vedação de exercer advocacia** (o juiz também não pode, mas por razão diferente: incompatibilidade de função).
+> - **Exercer a advocacia:** a CF proíbe expressamente ao MP. O juiz também não pode, mas por razão diferente: incompatibilidade de função.
 > - **Atividade político-partidária (alínea "e"):** vedação <mark style="background:rgba(255,0,0,0.25)">**absoluta** desde a EC 45/2004</mark>. A redação anterior admitia "exceções previstas em lei"; hoje não há mais essa ressalva no texto.
 > - **Exceção às vedações de função pública:** o membro do MP pode acumular **uma** função de magistério (alínea "d"), mesma lógica do professor-servidor em geral (art. 37, XVI, "b").
 
@@ -8883,7 +8883,7 @@ O mapa completo, com os percentuais, está na lupa a seguir.
 > **O erro clássico:** achar que a LDO só trata de "diretrizes" genéricas. Desde a EC 109/2021 ela tem função fiscal reforçada (metas de resultado em consonância com a <mark style="background:rgba(255,0,0,0.25)">**sustentabilidade da dívida**</mark>, art. 165, § 2º).
 
 > [!tip]- Lupa: a "regra de ouro" (III) e a vedação de vincular imposto (IV)
-> **A ideia em uma frase:** dois dos doze incisos do art. 167 concentram praticamente toda a cobrança de prova.
+> **A ideia em uma frase:** dois dos quatorze incisos do art. 167 concentram praticamente toda a cobrança de prova.
 >
 > **Inciso III, regra de ouro:** o Estado não pode se endividar (operação de crédito) para pagar despesa **corrente**. É a trava contra "rolar dívida para pagar salário".
 >

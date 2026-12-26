@@ -4201,7 +4201,7 @@ Confronto GitFlow × Trunk-Based Development *(Estratégia RFB · PDF 28, p. 33)
   - **Fork:** cria uma cópia **independente** de um repositório no Hub; <mark>alterações no fork não atualizam o repositório original</mark> (p. 35–36).
 
 > [!tip]- Lupa: GitFlow × Trunk-Based Development na hora da prova
-> **A ideia em uma frase:** GitFlow isola o trabalho em 5 tipos de branches de longa duração; Trunk-Based integra tudo cedo no tronco único e <mark style="background:#fff88f">esconde o que está incompleto atrás de *feature flags*</mark>.
+> **A ideia em uma frase:** GitFlow isola o trabalho em 5 tipos de branches (2 contínuas e 3 de suporte); Trunk-Based integra tudo cedo no tronco único e <mark style="background:#fff88f">esconde o que está incompleto atrás de *feature flags*</mark>.
 >
 > **O passo a passo:**
 >

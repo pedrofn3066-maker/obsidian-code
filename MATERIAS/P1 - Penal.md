@@ -578,7 +578,7 @@ Não constava do edital baiano de 2019. Cobertura preventiva com recorte fiscal 
   - § 1º: <mark style="background:#fff88f">criminoso primário → só multa de 10 vezes o valor do tributo</mark>.
   - § 2º: agente que se prevalece do cargo público → aumento de **1/6**.
   - § 3º: <mark style="background:#fff88f">funcionário com atribuição de verificação, lançamento ou fiscalização de tributos que concorre para o crime → aumento de 1/3</mark>, com **abertura obrigatória** de processo administrativo.
-- **Extinção da punibilidade (art. 2º):** recolher o tributo devido **antes de ter início, na esfera administrativa, a ação fiscal própria**. O parágrafo único (sonegação anterior à lei) foi revogado pela Lei 8.383/1991.
+- **Extinção da punibilidade (art. 2º):** recolher o tributo devido **antes de ter início, na esfera administrativa, a ação fiscal própria**. ⚠️ <mark style="background:rgba(255,0,0,0.25)">**Revogado:** o art. 98 da Lei 8.383/1991 revoga "o art. 2°" da Lei 4.729, sem limitar a parágrafo</mark>; na página da Lei 4.729, o Planalto só anota a revogação no parágrafo único (sonegação anterior à lei).
 - **Só esta lei define sonegação (art. 3º):** "Sòmente os atos definidos nesta Lei poderão constituir crime de sonegação fiscal."
 - **Multa como receita (art. 4º):** é recolhida integralmente como receita pública extraordinária.
 - **Pessoa jurídica (art. 6º):** a responsabilidade penal é de todos os que, ligados a ela de modo permanente ou eventual, direta ou indiretamente, praticaram ou concorreram para a sonegação. É responsabilidade de quem participou, não responsabilidade penal objetiva (PDF 25, p. 6).
@@ -596,7 +596,7 @@ Não constava do edital baiano de 2019. Cobertura preventiva com recorte fiscal 
 > | Multa | 2 a 5 vezes o valor do tributo | 10 a 360 dias-multa (art. 8º) |
 > | Réu primário | só multa de 10 vezes o tributo (§ 1º) | sem regra própria |
 > | Servidor | +1/6 se se prevalece do cargo; +1/3 se é do fisco e concorre (§§ 2º e 3º) | +1/3 até a metade se cometido por servidor no exercício das funções (art. 12, II) |
-> | Pagamento | extingue antes do início da ação fiscal (art. 2º) | regime da Lei 10.684 e da Lei 9.249 (heading de extinção da punibilidade) |
+> | Pagamento | o art. 2º extinguia antes do início da ação fiscal; ⚠️ revogado pela Lei 8.383/1991, art. 98 (o Planalto só anota no parágrafo único) | regime da Lei 10.684 e da Lei 9.249 (heading de extinção da punibilidade) |
 >
 > **O passo a passo:** procure a pista no enunciado.
 > - "Sonegação fiscal" com multa em múltiplos do tributo, primário punido só com multa ou aumento de <span class="g-num">1/6</span> → Lei 4.729.
@@ -788,11 +788,11 @@ A disciplina dos prazos e frações no Código Penal possui regras próprias vol
   - **Pena de multa:** Desprezam-se as frações da moeda corrente nacional (centavos).
 
 > [!tip]- Lupa: confronto do prazo penal material (art. 10 do CP) x prazo processual penal (art. 798 do CPP)
-> | Ponto | Prazo penal (art. 10 do CP) | Prazo processual penal (art. 798, § 1º, do CPP) |
+> | Ponto | Prazo penal (art. 10 do CP) | Prazo processual penal (art. 798, §§ 1º e 3º, do CPP) |
 > |---|---|---|
 > | Dia do começo | **inclui** | não se computa |
 > | Fim | encerra-se com o término do último dia | inclui o dia do vencimento |
-> | Feriado | não prorroga por feriado ou recesso forense | prorroga para o primeiro dia útil seguinte se o termo inicial ou final recair em domingo ou feriado |
+> | Feriado | não prorroga por feriado ou recesso forense | termo **final** em domingo ou feriado: prorroga até o dia útil imediato (§ 3º); intimação na sexta-feira: começa na segunda ou, sem expediente, no primeiro dia útil seguinte (Súmula 310 do STF) |
 >
 > **Onde se usa o prazo penal:** por exemplo, <mark style="background:#fff88f">prescrição, decadência e cumprimento de pena</mark>. Nele o dia do início entra na conta e <span class="g-cond">não se admite prorrogação</span>.
 
@@ -2675,7 +2675,7 @@ A prescrição penal desdobra-se em prescrição da pretensão punitiva (PPP - a
 > *Exemplo ilustrativo (sem lastro):*
 > - Diz à autoridade, de viva voz, que é outra pessoa, para escapar de uma multa: art. 307.
 > - Apresenta a carteira de identidade do irmão, verdadeira, como se fosse a sua: art. 308.
-> - Apresenta uma carteira que ele mesmo adulterou: art. 304, com a pena da falsificação.
+> - Apresenta uma carteira adulterada por outra pessoa: art. 304, com a pena da falsificação. Se foi ele mesmo quem adulterou, prevalece responder só pela falsificação; há decisões recentes em sentido contrário.
 >
 > **O erro clássico:**
 > - chamar a falsa identidade de "falsidade ideológica" (o art. 299 <span class="g-cond">exige documento</span> e declaração nele inserida);
@@ -3094,7 +3094,7 @@ Os crimes funcionais (CP, Título XI, Capítulo I, até o art. 327) são, em reg
 >
 > **Como resolver:**
 > - art. 317: solicitar ou receber, ainda que fora da função, mas <span class="g-cond">em razão dela</span>;
-> - o ato de ofício só agrava a pena (§ 1º).
+> - a pena <span class="g-num">sobe um terço</span> se, em consequência da vantagem ou promessa, o funcionário retarda ou deixa de praticar o ato de ofício, ou o pratica infringindo dever funcional (§ 1º).
 
 ### Facilitação de contrabando, prevaricação, condescendência e advocacia administrativa (arts. 318 a 321 do CP)
 - [ ] status [dom:: 1] [peso:: 2] [prova:: 1]

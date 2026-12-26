@@ -1284,7 +1284,7 @@ cssclasses:
 > - Efeito que chega ao presente: *She has gone for a break* (ainda está fora).
 >
 > **O erro clássico:**
-> - Decidir pela tradução. O português usa o pretérito nos dois casos (*We have studied Japanese since January* = "estudamos japonês desde janeiro", p. 11), então a tradução não separa os tempos; o marcador separa.
+> - Decidir pela tradução. O português não tem um tempo que corresponda sempre ao *Present Perfect* (*We have studied Japanese since January* = "estudamos japonês desde janeiro", p. 11), então a tradução não separa os tempos; o marcador separa.
 > - Confundir *has been to* (foi e voltou) com *has gone to* (<mark style="background:rgba(255,0,0,0.25)">foi e está lá</mark>).
 
 - **Pontes:** [[05 - Tempos Verbais, Voz Passiva, Imperativo e Subjuntivo]] · [[P1 - Língua Inglesa#Verbos auxiliares (be, have, do/does/did): interrogativa, negativa, uso enfático e ain't]] (`have` auxiliar dispensa `do`) · [[P1 - Língua Inglesa#Passado Simples (Simple Past): regulares, 71 verbos irregulares de prova, passado definido e auxiliar did]].

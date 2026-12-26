@@ -410,7 +410,7 @@ Matéria grande para poucas questões: priorize o que a FGV já cobrou.
 >         autoriza reclamação direta
 > ```
 >
-> **O erro clássico:** dizer que a jurisprudência pacífica ou o <mark style="background:rgba(255,0,0,0.25)">costume administrativo reiterado</mark> revoga a lei por desuso (*desuetudo*). No direito público brasileiro vige o princípio da legalidade estrita e a regra do art. 2º da LINDB: a lei só deixa de vigorar quando outra expressamente a revogue.
+> **O erro clássico:** dizer que a jurisprudência pacífica ou o <mark style="background:rgba(255,0,0,0.25)">costume administrativo reiterado</mark> revoga a lei por desuso (*desuetudo*). No direito público brasileiro vige o princípio da legalidade estrita e a regra do art. 2º da LINDB: a lei só deixa de vigorar quando outra a revogue, de forma expressa ou tácita (§ 1º).
 
 > [!quote]- Texto literal: CF, art. 103-A (PDF 2 p. 45)
 > Art. 103-A. O <span class="g-comp">Supremo Tribunal Federal</span> poderá, de ofício ou por provocação, mediante decisão de <span class="g-num">dois terços dos seus membros</span>, <span class="g-cond">após reiteradas decisões sobre matéria constitucional</span>, aprovar súmula que, a partir de sua publicação na imprensa oficial, terá <mark>efeito vinculante em relação aos demais órgãos do Poder Judiciário</mark> e à administração pública direta e indireta, nas esferas federal, estadual e municipal, bem como proceder à sua revisão ou cancelamento, na forma estabelecida em lei.
@@ -476,7 +476,7 @@ A avocação é o ato discricionário mediante o qual **o superior hierárquico
 > ```text
 > estatal pode exercer poder de polícia?
 > ├─ CET/SP ou BHTRANS
-> │    empresas públicas de controle de
+> │    sociedades de economia mista de
 > │    trânsito, regime não concorrencial
 > │      └─ sim: multas de trânsito válidas
 > └─ Petrobras, Banco do Brasil
@@ -810,9 +810,9 @@ A avocação é o ato discricionário mediante o qual **o superior hierárquico
 > │    │  fundação pública, EP ou SEM
 > │    └─ entidade vira titular da atividade
 > └─ DELEGAÇÃO (por colaboração)
->      ├─ contrato: concessão
->      ├─ ato unilateral: permissão,
->      │  autorização
+>      ├─ contrato: concessão e permissão
+>      │  (de adesão, Lei 8.987, art. 40)
+>      ├─ ato unilateral: autorização
 >      └─ particular só executa
 > ```
 >
@@ -1842,7 +1842,7 @@ Consórcio público é a pessoa jurídica formada por **dois ou mais entes feder
 > - O hospital público que entrega toda a gestão administrativa e médica a uma entidade sem fins lucrativos firma **Contrato de Gestão** com uma OS qualificada pelo Estado.
 > - Se uma ONG de proteção animal busca verba pública para projeto <mark style="background:#fff88f">desenhado por ela própria</mark>, firma **Termo de Fomento** com base no MROSC.
 >
-> **O erro clássico:** dizer que a qualificação como OS é ato vinculado. Apenas a qualificação como OSCIP perante o Ministério da Justiça é ato vinculado; <mark style="background:rgba(255,0,0,0.25)">a qualificação como OS é discricionária</mark> e privativa do Chefe do Executivo.
+> **O erro clássico:** dizer que a qualificação como OS é ato vinculado. Apenas a qualificação como OSCIP perante o Ministério da Justiça é ato vinculado; <mark style="background:rgba(255,0,0,0.25)">a qualificação como OS é discricionária</mark> e depende de aprovação do ministro da área (Lei 9.637, art. 2º, II).
 
 > [!quote]- Texto literal: Lei 9.637/98, arts. 1º e 5º; Lei 9.790/99, art. 1º; Lei 13.019/14, art. 2º (PDF 5 pp. 6–35)
 > Art. 1º (Lei 9.637/98). O <span class="g-comp">Poder Executivo</span> poderá qualificar como organizações sociais pessoas jurídicas de direito privado, sem fins lucrativos, cujas atividades sejam dirigidas ao <mark>ensino, à pesquisa científica, ao desenvolvimento tecnológico</mark>, à proteção e preservação do meio ambiente, à cultura e à saúde, atendidos aos requisitos previstos nesta Lei.
@@ -2060,7 +2060,7 @@ Consórcio público é a pessoa jurídica formada por **dois ou mais entes feder
 >
 > | Pergunta | OS | OSCIP |
 > | --- | --- | --- |
-> | Quem qualifica e como? | Presidente, por juízo de conveniência | Ministério da Justiça, de forma vinculada |
+> | Quem qualifica e como? | Poder Executivo, com aprovação do ministro da área, por juízo de conveniência | Ministério da Justiça, de forma vinculada |
 > | Que papel se assina? | contrato de gestão | termo de parceria |
 > | Qual a lista? | 6 áreas | rol longo, com educação e saúde **gratuitas** e a vedação expressa de cooperativa e de OS |
 >
@@ -4063,7 +4063,7 @@ resumo tec: (https://www.tecconcursos.com.br/aulas/materias/1/assuntos/504).
 >      └─ PAD obrigatoriamente ARQUIVADO
 > ```
 >
-> **O erro clássico:** dizer que qualquer absolvição criminal extingue o processo administrativo disciplinar. A absolvição por falta de provas (o caso mais frequente em provas) <mark style="background:rgba(255,0,0,0.25)">mantém íntegra a competência punitiva</mark> administrativa.
+> **O erro clássico:** dizer que qualquer absolvição criminal extingue o processo administrativo disciplinar. A absolvição por falta de provas (o caso mais frequente em provas) <mark style="background:rgba(255,0,0,0.25)">mantém íntegra a competência punitiva</mark> administrativa. Há ainda um terceiro caso que amarra: absolvição imprópria por inimputabilidade (STJ, Info 828).
 
 > [!tip]- Lupa: a conta da Súmula 635 (caso da prova da RFB de 2023)
 > **A ideia em uma frase:** o prazo nasce no <mark style="background:#fff88f">conhecimento da autoridade</mark>, para na instauração e, <span class="g-prazo">140 dias depois</span>, recomeça do zero.
@@ -4148,7 +4148,7 @@ resumo tec: (https://www.tecconcursos.com.br/aulas/materias/1/assuntos/504).
 > - **(D)** condiciona ao arquivamento sem sanção.
 > - **(E)** dispensa o <mark style="background:rgba(255,0,0,0.25)">cumprimento da pena</mark>.
 >
-> **Como resolver:** volte ao trecho da nota: "quem responde a processo disciplinar só pode ser exonerado a pedido, ou aposentado voluntariamente, após a conclusão do processo".
+> **Como resolver:** volte ao trecho da nota: "quem responde a processo disciplinar só pode ser exonerado a pedido, ou aposentado voluntariamente, após a conclusão do processo e o cumprimento da penalidade, acaso aplicada" (Lei 8.112, art. 172).
 
 > [!example]- Prova anterior: FGV 2023 · RFB Analista (Específicos) · Q22 (gab. A · oficial)
 > **Trecho usado:** "começa quando a autoridade competente para instaurar conhece o fato; interrompe-se… volta a correr por inteiro depois de 140 dias"
@@ -7199,13 +7199,13 @@ O art. 25 foi vetado. Os arts. 20, 21, 23, 24 e 27 valem nas esferas **administr
 > | --- | --- |
 > | **Contrato** | interesses opostos (lucro) |
 > | **Convênio** | <mark style="background:#fff88f">interesses convergentes (cooperação)</mark> |
-> | **Consórcio Público** | pessoa jurídica federativa autárquica de cooperação regional |
+> | **Consórcio Público** | pessoa jurídica de cooperação entre entes federativos: associação pública (direito público) ou de direito privado |
 >
 > **Passo a passo / exemplo concreto:**
 > - **Convênio:** o Estado do RS repassa recursos para que a Prefeitura de Pelotas amplie um hospital municipal. Ambos têm o mesmo objetivo de saúde pública.
 > - **Consórcio:** dez municípios vizinhos criam o "Consórcio Intermunicipal de Saúde" para gerenciar o SAMU regional. Criam uma **associação pública** autárquica consorciada com <span class="g-num">limites de dispensa de licitação dobrados</span>.
 >
-> **O erro clássico:** dizer que convênio cria pessoa jurídica nova. <mark style="background:rgba(255,0,0,0.25)">O convênio é mero ajuste transitório</mark>; quem cria nova pessoa jurídica de cooperação interfederativa é o **Consórcio Público** de direito público.
+> **O erro clássico:** dizer que convênio cria pessoa jurídica nova. <mark style="background:rgba(255,0,0,0.25)">O convênio é mero ajuste transitório</mark>; quem cria nova pessoa jurídica de cooperação interfederativa é o **Consórcio Público**, de direito público ou privado (Lei 11.107, art. 6º).
 
 > [!quote]- Texto literal: Lei 11.107/2005, arts. 1º e 6º; Lei 14.133/2021, arts. 184 e 184-A (PDF 10 pp. 25–28; PDF 12 pp. 3–15)
 > Art. 1º (Lei 11.107/05). Esta Lei estabelece normas gerais para a União, os Estados, o Distrito Federal e os Municípios contratarem consórcios públicos para a realização de objetivos de interesse comum e dá outras providências. § 2º A União <span class="g-cond">somente participará</span> de consórcios públicos em que também façam parte todos os Estados em cujos territórios estejam situados os Municípios consorciados.
@@ -8068,13 +8068,13 @@ O art. 25 foi vetado. Os arts. 20, 21, 23, 24 e 27 valem nas esferas **administr
 > **A ideia em uma frase:** o art. 14 fecha a porta para quem teria vantagem indevida (autor do projeto), conflito (vínculo com quem decide), sanção ou ligação societária que anula a competição.
 >
 > **Passo a passo:** pergunte, sobre quem quer disputar:
-> 1. Elaborou o projeto ou é dirigente, controladora ou acionista com mais de 5% do capital votante da empresa que o fez? → I ou II.
+> 1. É o autor do projeto, a empresa que o elaborou, ou empresa da qual o autor é dirigente, gerente, controlador, responsável técnico, subcontratado ou dono de mais de 5% do capital votante? → I ou II.
 > 2. Está impedida por sanção, ou atua no lugar de quem está? → III e § 1º.
 > 3. Tem vínculo ou parentesco <mark style="background:#fff88f">até o 3º grau</mark> com dirigente ou agente da licitação, fiscalização ou gestão? → IV, e o edital deve trazer essa proibição.
 > 4. É controladora, controlada ou coligada de outra concorrente? → V (só se concorrerem entre si).
 > 5. Foi condenada com trânsito em julgado, nos <span class="g-prazo">5 anos anteriores à divulgação do edital</span>, por trabalho infantil ou escravo? → VI.
 >
-> **Exemplo ilustrativo (sem lastro):** uma construtora controlada pela empresa que fez o projeto básico não pode disputar a obra; o autor do projeto pode, a serviço exclusivo da Administração e sob supervisão de agentes públicos, apoiar o planejamento (§ 2º).
+> **Exemplo ilustrativo (sem lastro):** uma construtora da qual o autor do projeto básico tem 10% do capital votante não pode disputar a obra; o autor do projeto pode, a serviço exclusivo da Administração e sob supervisão de agentes públicos, apoiar o planejamento (§ 2º).
 >
 > **O erro clássico:**
 > - trocar "mais de 5%" por "5% ou mais";
@@ -10226,7 +10226,7 @@ O art. 25 foi vetado. Os arts. 20, 21, 23, 24 e 27 valem nas esferas **administr
 >
 > **Regras comuns:**
 > - edital de chamamento permanente;
-> - critérios objetivos de distribuição da demanda, se não couberem todos;
+> - critérios objetivos de distribuição da demanda, <span class="g-cond">só na contratação paralela (I)</span>, se não couberem todos;
 > - condições padronizadas;
 > - <span class="g-cond">sem subcontratação sem autorização</span>;
 > - denúncia pelas partes.
@@ -10340,7 +10340,7 @@ O art. 25 foi vetado. Os arts. 20, 21, 23, 24 e 27 valem nas esferas **administr
 >
 > **Quem entra e quem fica fora:**
 > - Quem pode aderir está no § 3º.
-> - Fora do dobro: transferências voluntárias de programa federal e medicamentos do Ministério da Saúde (§§ 6º e 7º).
+> - Fora do dobro: transferências voluntárias de programa federal (§ 6º) e <span class="g-cond">compra emergencial</span> de medicamentos e material médico-hospitalar, em ata gerenciada pelo Ministério da Saúde (§ 7º).
 > - <mark style="background:rgba(255,0,0,0.25)">Órgão federal não adere</mark> a ata de gerenciador estadual, distrital ou municipal (§ 8º).
 >
 > **O erro clássico:**
@@ -10550,8 +10550,8 @@ O art. 25 foi vetado. Os arts. 20, 21, 23, 24 e 27 valem nas esferas **administr
 > └─ nenhum aceitou (§ 4º)
 >      ├─ negociar preço melhor, mesmo
 >      │  acima do preço do adjudicatário
->      └─ ou adjudicar nas condições
->         que eles ofereceram
+>      └─ negociação frustrada: adjudicar
+>         nas condições que ofereceram
 > ```
 >
 > **Os detalhes:**
@@ -10852,8 +10852,9 @@ O art. 25 foi vetado. Os arts. 20, 21, 23, 24 e 27 valem nas esferas **administr
 > └─ EXCETO
 >      ├─ alteração unilateral da
 >      │  Administração (art. 124, I)
->      └─ tributos diretos alterados
->         por lei superveniente
+>      └─ tributos diretamente pagos pelo
+>         contratado, alterados por lei
+>         superveniente (§ 5º, II)
 > ```
 >
 > **Como a matriz funciona:**
@@ -11644,7 +11645,7 @@ O art. 25 foi vetado. Os arts. 20, 21, 23, 24 e 27 valem nas esferas **administr
 > Irregularidade sem saneamento
 > suspender ou declarar nula é medida
 > de interesse público?
-> (11 aspectos, art. 147)
+> (aspectos do art. 147, lista aberta)
 > ├─ não → o contrato continua
 > │    └─ indenização por perdas e danos,
 > │       com responsabilização (p.ú.)
@@ -11660,7 +11661,7 @@ O art. 25 foi vetado. Os arts. 20, 21, 23, 24 e 27 valem nas esferas **administr
 > **Os detalhes:**
 > - Eficácia futura: por <span class="g-prazo">até 6 meses, prorrogável uma única vez</span>.
 > - Indenização ao contratado (art. 149): o executado até a data da declaração e outros prejuízos comprovados, <span class="g-cond">desde que não imputáveis ao contratado</span>.
-> - Sem objeto caracterizado e sem crédito orçamentário do exercício, a contratação é nula (art. 150).
+> - Sem objeto caracterizado **ou** sem indicação do crédito orçamentário do exercício, a contratação é nula: a falta de um já basta (art. 150).
 >
 > **O erro clássico:**
 > - Dizer que a nulidade <mark style="background:rgba(255,0,0,0.25)">exonera a Administração de indenizar</mark> (o erro de 01/10).

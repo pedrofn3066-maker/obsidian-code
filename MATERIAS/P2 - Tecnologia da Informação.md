@@ -116,8 +116,8 @@ A literatura fala na "trindade" **CID** (<mark class="prova" style="background:r
 > | --- | --- | --- |
 > | Vulnerabilidade | a porta mal trancada | estacionar longe sem alarme |
 > | Agente | – | os assaltantes da região |
-> | Ameaça | quem pode entrar por ela | a chance de furto |
-> | Risco | a chance de isso acontecer e causar dano | – |
+> | Ameaça | quem pode entrar por ela | o furto |
+> | Risco | a chance de isso acontecer e causar dano | a chance de furto |
 > | Ataque | a tentativa | o assalto anunciado |
 > | Incidente | <mark style="background:#fff88f">o ataque que deu certo</mark> | – |
 > | Impacto | o tamanho do estrago | ficar sem o carro |
@@ -1601,7 +1601,7 @@ Os **quatro valores** do gerenciamento de projetos são <mark>equidade, responsa
 >      "Planejamento", "Incerteza"
 > ```
 >
-> Partes interessadas, equipe e valor aparecem nos dois lados: confira a forma da frase.
+> Partes interessadas e equipe aparecem nos dois lados (o "valor" é princípio; o domínio é "Entrega"): confira a forma da frase.
 >
 > **Erro clássico:** tratar os domínios como as antigas áreas de conhecimento.
 > - FCC CGM-SP 2025: os domínios <mark style="background:#fff88f">**substituem** as dez áreas</mark> e são oito, entre eles a incerteza.

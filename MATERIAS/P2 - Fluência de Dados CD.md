@@ -3593,8 +3593,8 @@ Experiências integradas no Microsoft Fabric *(Estratégia RFB · PDF 27, p. 6�
 > ```text
 > fontes internas ou externas
 >       │ [1] pipelines ingerem:
->       │     ETL se já tratados,
->       │     ELT se brutos
+>       │     ETL trata antes de gravar,
+>       │     ELT grava bruto e trata depois
 >       ▼
 >    ONELAKE
 >       ├─ [2] Lakehouse
