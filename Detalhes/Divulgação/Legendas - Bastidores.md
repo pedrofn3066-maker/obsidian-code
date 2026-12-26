@@ -347,3 +347,29 @@ A prova não pede essa demonstração. Eu a guardo porque uma fórmula entendida
 **Story** (uma linha, se quiser escrever por cima)
 
 Decorar o um terço leva um minuto. Entender, três integrais.
+
+---
+
+## A média caiu. O conhecimento, não.
+
+Carrossel de 7 (`evolucao-carrossel.py`): `Evolução - 1 Capa` → `2 Quatro meses` → `3 O que entrou` → `4 Ganho marginal` → `5 Quinze` → `6 Outras carreiras` → `7 O processo`. Dados do Diario até 25/12/2026.
+
+**Feed**
+
+Setembro, 71,6%. Outubro, 75%. Novembro, 78,1%. Dezembro, 74,9%.
+
+Olhando só a última linha, eu diria que piorei. Fui abrir o número.
+
+No começo de dezembro, troquei de prova: saí da SEFAZ-RS e fui para a Receita Federal. Entraram cinco matérias que eu ainda não treinava, e nelas comecei em 67,9%. No que eu já estudava, o acerto foi a 79,5%, o melhor até aqui. A média desceu porque a prova ficou maior.
+
+Tem outra coisa que a tabela mostra. De setembro para outubro, ganhei 3,4 pontos. Depois, 3,1. Depois, 1,4. No começo, uma regra aprendida resolve muita questão. Mais adiante, sobra a exceção, e cada ponto novo custa mais. O passo encolhe porque o chão já subiu.
+
+E o chão da área fiscal é largo. São quinze disciplinas no edital da Receita: direito, contabilidade, auditoria, estatística, dados, economia, administração, comércio internacional, duas línguas. Todo concurso grande é difícil, cada um à sua maneira. Neste, boa parte do esforço está em sair de uma lei e entrar num balanço sem perder o fio.
+
+Por isso eu meço. Cada questão fica registrada no Obsidian, e o Claude Code me ajuda a separar o que caiu do que só acabou de chegar. Confiar no processo, para mim, é conseguir olhar para um mês pior e saber o que ele quer dizer.
+
+#receitafederal #areafiscal #obsidian #claudecode #diariodeestudos
+
+**Story** (uma linha, se quiser escrever por cima)
+
+Nem toda queda é um passo para trás.

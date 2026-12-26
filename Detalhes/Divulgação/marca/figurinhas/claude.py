@@ -127,6 +127,12 @@ F4=[('celular','na mão.',masc(30,200,20,'feliz')+fone(290,40,dentro=linhas(312,
     ('cofrenamao','o cofre inteiro.',fone(120,24,180,350,cristal(210,206,.5)))]
 F5=[('integral','entendi.',masc(60,180,22,'feliz')+selo(330,110,f'<text x="330" y="134" text-anchor="middle" font-family="STIX Two Math,Georgia,serif" font-size="62" fill="{NAV}">∫</text>')),
     ('umterco','sei o porquê.',cristal(196,214,.98)+selo(318,92,f'<text x="318" y="86" text-anchor="middle" font-family="NY,Georgia,serif" font-weight="700" font-size="34" fill="{NAV}">1</text><path d="M298 94 h40" stroke="{NAV}" stroke-width="5"/><text x="318" y="124" text-anchor="middle" font-family="NY,Georgia,serif" font-weight="700" font-size="34" fill="{NAV}">3</text>'))]
+PLANTA=(f'<path d="M296 142 h72 l-10 50 h-52z" fill="{OU}" stroke="{NAV}" stroke-width="7" stroke-linejoin="round"/><path d="M332 140 V66" stroke="{NAV}" stroke-width="7" stroke-linecap="round"/>'
+        f'<path d="M332 104 q-44 4 -50 -36 q44 -4 50 36z" fill="{LIL}" stroke="{NAV}" stroke-width="6" stroke-linejoin="round"/><path d="M332 80 q0 -46 48 -48 q4 46 -48 48z" fill="{LIL}" stroke="{NAV}" stroke-width="6" stroke-linejoin="round"/>')
+PILHA=''.join(f'<rect x="{x}" y="{y}" width="{w}" height="26" rx="5" fill="{c}" stroke="{NAV}" stroke-width="6"/><path d="M{x+18} {y+3} v20 M{x+w-18} {y+3} v20" stroke="{NAV}" stroke-width="4"/>' for x,y,w,c in ((120,150,180,OU),(136,124,160,CR),(112,98,176,LIL),(132,72,150,COR),(124,46,170,OU)))
+F6=[('processo','um pouco por dia.',masc(40,200,20,'feliz')+PLANTA),
+    ('pilha','quinze matérias.',masc(78,182,22)+PILHA),
+    ('crescendo','crescendo.',cristal(180,250,.8)+f'<path d="M184 122 L300 74 M246 180 L300 74 M300 74 L356 130 M250 190 L356 130" stroke="{OU}" stroke-width="9" stroke-linecap="round"/>'+''.join(f'<circle cx="{x}" cy="{y}" r="15" fill="{OU}" stroke="{NAV}" stroke-width="6"/>' for x,y in ((300,74),(356,130))))]
 FILTRO='''<filter id="b" x="-20%" y="-20%" width="140%" height="140%"><feMorphology in="SourceAlpha" operator="dilate" radius="11" result="d"/>
 <feFlood flood-color="#fff"/><feComposite in2="d" operator="in" result="w"/><feGaussianBlur in="d" stdDeviation="6" result="s"/>
 <feFlood flood-color="#101629" flood-opacity=".28"/><feComposite in2="s" operator="in" result="sh"/><feOffset in="sh" dy="5" result="sh2"/>
@@ -138,8 +144,8 @@ def shot(h,png):
     (S/'x.html').write_text(h)
     subprocess.run(['/Applications/Google Chrome.app/Contents/MacOS/Google Chrome','--headless=new','--user-data-dir='+str(S/'cr'),'--hide-scrollbars','--force-device-scale-factor=1','--window-size=512,512','--default-background-color=00000000','--screenshot='+str(d/png),(S/'x.html').as_uri()],stderr=subprocess.DEVNULL,timeout=60)
 import sys
-RODADAS={1:(F,1),2:(F2,9),3:(F3,17),4:(F4,25),5:(F5,29)}
-for rod in ([int(x) for x in sys.argv[1:]] or [1,2,3,4,5]):
+RODADAS={1:(F,1),2:(F2,9),3:(F3,17),4:(F4,25),5:(F5,29),6:(F6,31)}
+for rod in ([int(x) for x in sys.argv[1:]] or [1,2,3,4,5,6]):
     lista,ini=RODADAS[rod]
     for i,(k,txt,desenho) in enumerate(lista,ini):
         nome=f'Claude - {i} {k}'
