@@ -679,7 +679,7 @@ No ponto de tangência as inclinações são iguais: <mark>TMS = Δq₂/Δq₁ =
 > 2. **Preços:** <mark style="background:#fff88f">TMS = p₁/p₂</mark>.
 > 3. **Utilidades:** como TMS = UMg₁/UMg₂, vem UMg₁/UMg₂ = p₁/p₂, o que equivale a UMg₁/p₁ = UMg₂/p₂ ("utilidade por real igual nos dois bens").
 >
-> **O erro clássico.** Aplicar essa igualdade aos casos de canto: nos substitutos perfeitos a TMS é constante e nunca iguala a razão de preços, e as regras acima <span class="g-cond">valem para curvas decrescentes e convexas</span> (p. 41).
+> **O erro clássico.** Aplicar essa igualdade aos casos de canto: nos substitutos perfeitos a TMS é constante e, em geral, diferente da razão de preços (se for igual, qualquer cesta da reta é ótima), e as regras acima <span class="g-cond">valem para curvas decrescentes e convexas</span> (p. 41).
 
 **Impostos (p. 43–44).** As curvas de indiferença independem dos preços; o imposto atua na restrição orçamentária. Imposto sobre a renda deixa o consumidor mais "pobre" (desloca a reta). Imposto sobre o consumo de um bem o encarece: m = (p₁ + t)·x₁ + p₂·x₂, e o efeito gráfico é o do aumento do preço (muda a inclinação). Para a mesma arrecadação do governo, o consumidor alcança uma curva de indiferença <mark>mais baixa</mark> com o imposto sobre a quantidade do que com o imposto sobre a renda.
 

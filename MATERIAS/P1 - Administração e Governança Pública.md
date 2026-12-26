@@ -599,14 +599,14 @@ Algumas informações cobradas com frequências nas provas:
 > **Lastro:** PDF p. 7 · [[FCC 2026 - SEFAZ-CE - Auditor Fiscal 1ª Classe (Gerais)#Q28]]
 
 > [!tip]- Lupa de prova: Publicização × privatização
-> **O padrão:** a banca descreve a reforma de 1995 e põe as outras formas de saída do Estado como distratoras (padrão de 1 prova, não confirmado).
+> **O padrão:** a FCC (SEFAZ-CE 2026, Q28) descreve a reforma de 1995 e põe as outras formas de saída do Estado como distratoras (padrão de 1 prova, não confirmado).
 >
 > **A armadilha:** ocupam o lugar do terceiro setor:
 > - (A) "contratos de concessão com empresas privadas";
 > - (B) "reestatização";
 > - (D) "privatização em massa".
 >
-> **Como resolver:** a nota diz que publicização é a transferência da <mark style="background:#fff88f">execução de serviços não exclusivos</mark> para o <mark style="background:rgba(255,0,0,0.25)">3º setor</mark> (ex.: saúde) (AGP:219).
+> **Como resolver:** a nota diz que publicização é a transferência da <mark style="background:#fff88f">execução de serviços não exclusivos</mark> para o <mark style="background:rgba(255,0,0,0.25)">3º setor</mark> (ex.: saúde).
 
 ### Reformas de 1808 a 1930: patrimonialismo e coronelismo
 - [ ] status [dom:: 0] [peso:: 2]

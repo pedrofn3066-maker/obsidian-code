@@ -1257,14 +1257,14 @@ Quadro: conversão do Discurso Direto para o Discurso Indireto (PDF 15, p. 11–
 > │    └─ acento obrigatório, sem olhar
 > │       terminação
 > └─ penúltima (paroxítona)
->      ├─ a, e, o, em, ens → não leva
+>      ├─ a, e, o, em, ens, am → não leva
 >      ├─ qualquer outra → leva
 >      │  (l, r, n, x, i, us, ps, ão)
 >      └─ ditongo oral → leva
 > ```
 >
 > - Antepenúltima: *sintático*.
-> - Penúltima sem acento: *mata, copo, homem, homens*.
+> - Penúltima sem acento: *mata, copo, homem, homens, falam*.
 > - Ditongo oral: *água, história*.
 >
 > **Passo 3.** Em *hífen*, a terminação é -N (leva acento). No plural *hifens*, passa a ser -ENS e cai na <mark style="background:rgba(255,0,0,0.25)">zona proibida</mark> (*homens*).
@@ -1386,7 +1386,7 @@ Quadro: conversão do Discurso Direto para o Discurso Indireto (PDF 15, p. 11–
 > - Iguais: *micro-ondas, anti-inflamatório, super-romântico*.
 > - Diferentes: *autoestrada, infraestrutura, hipermercado*.
 >
-> Lembre da trava: <span class="g-cond">*co-* junta sempre</span> (*cooperar, coordenar*).
+> Lembre das travas: <span class="g-cond">*co-* junta sempre</span> (*cooperar, coordenar*) e *re-* também (*reescrever*); *sub-* antes de R leva hífen (*sub-região*).
 >
 > **O erro clássico:** grafar com hífen formas duplicadas (*anti-social* ❌) ou usar hífen entre vogais diferentes (*auto-ajuda* ❌, o correto é <mark style="background:rgba(255,0,0,0.25)">*autoajuda*</mark>).
 
@@ -3165,7 +3165,7 @@ Em resumo: a inserção da vírgula após "modificados" é absolutamente correta
 > Para resolver as questões de reescrita, o que importa é a dupla: conjunção + tempo da subordinada -> tempo da principal. Se você estudasse, passaria. Nunca "se estudasse, passará" nem "se estudar, passaria". Caso você estude, passará; com "caso", a prova espera o presente do subjuntivo, não o futuro: "caso você estudar" é a forma que a banca aponta como erro. Pedi que viesse (errado: "pediu que sejam revistos"). Na conversão, o verbo SER assume o tempo e o modo do verbo original, que vai para o particípio: atira -> é atirado; atirou -> foi atirado; atirava -> era atirado; tem atirado -> tem sido atirado. A voz passiva pressupõe um paciente recebendo efeitos; verbos de posse (ter), existência (haver) ou semântica passiva (levar, sofrer) não aceitam transposição: "tive um cachorro" não vira "um cachorro foi tido".
 
 > [!tip]- Lupa: O gabarito mecânico da Correlação e da Voz Passiva na Reescrita
-> **A ideia em uma frase:** em reescrita com períodos hipotéticos, a desinência *-sse* casa unicamente com *-ria*, e *-r* casa unicamente com *-rá*; na voz passiva, <mark style="background:#fff88f">o tempo do verbo primitivo é herdado pelo verbo SER</mark>.
+> **A ideia em uma frase:** em reescrita com períodos hipotéticos, a prova espera a desinência *-sse* com *-ria*, e *-r* com *-rá* (com *-r*, a principal também aceita presente ou imperativo: *se puder, venha*); na voz passiva, <mark style="background:#fff88f">o tempo do verbo primitivo é herdado pelo verbo SER</mark>.
 >
 > **Passo 1. Período hipotético:**
 >

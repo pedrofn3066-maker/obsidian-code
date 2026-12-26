@@ -494,11 +494,12 @@ cssclasses:
 > │  outro substantivo
 > │    └─ genitivo (posse)
 > └─ It's, There's, That's, ou 's seguido
->    de adjetivo/verbo/-ing/particípio
+>    de verbo/-ing/particípio, ou de
+>    adjetivo sem substantivo depois
 >      └─ contração de is ou has
 > ```
 >
-> - **Genitivo:** *Tesla's interest*, *Teacher's presentation*. O `'s` vem ligado a **substantivo/nome próprio** e <mark style="background:#fff88f">seguido de outro **substantivo**</mark>, sem verbo auxiliar de particípio/`-ing`.
+> - **Genitivo:** *Tesla's interest*, *Teacher's presentation*. O `'s` vem ligado a **substantivo/nome próprio** e <mark style="background:#fff88f">seguido de outro **substantivo**</mark>, sem verbo auxiliar de particípio/`-ing`. Pode haver adjetivo no meio: *Tesla's new car* (exemplo ilustrativo, sem lastro).
 > - **Contração:** vale por <mark style="background:rgba(255,0,0,0.25)">**`is` ou `has`**</mark>.
 
 - **Pontes:** [[02 - Formação de Frases, Substantivos, Artigos, Pronomes e Preposições]].
@@ -2027,7 +2028,7 @@ cssclasses:
 > don't have to → facultativo
 > ```
 >
-> 2. **Ação feita à toa:** `needn't have + particípio` indica que <mark style="background:#fff88f">a ação **foi realizada**</mark> desnecessariamente (≠ `didn't need to`, em que não se fez).
+> 2. **Ação feita à toa:** `needn't have + particípio` indica que <mark style="background:#fff88f">a ação **foi realizada**</mark> desnecessariamente (≠ `didn't need to`, que só diz que não era necessário, sem afirmar se foi feita).
 >
 > 3. **Dedo da FGV na RFB 2023 (Q17):** a banca parafraseou *"We must immediately rethink"* usando o semi-modal formal <mark style="background:rgba(255,0,0,0.25)">**`ought to`**</mark> (*"ought to shift promptly"*).
 

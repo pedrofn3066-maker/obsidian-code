@@ -2475,7 +2475,7 @@ As **chaves primárias** das tabelas <font color="#548dd4">Dimensão</font> s�
 > ```
 >
 > **Passo a passo:**
-> 1. Alguma dimensão aponta para outra tabela além da fato? Se sim, é floco de neve.
+> 1. Alguma dimensão se liga a uma subdimensão (outra tabela que não a fato)? Se sim, é floco de neve.
 > 2. Há mais de uma fato <mark style="background:rgba(255,0,0,0.25)">compartilhando dimensões</mark>? É constelação.
 > 3. Para desempenho e simplicidade, a resposta da banca é a estrela.
 >
@@ -3423,7 +3423,7 @@ Em BI, vale a tríade: <mark class="prova" style="background:rgba(0,170,170,0.28
 > ```
 >
 > - **Dependente:** puxa dados já integrados e limpos do EDW. Dá mais governança, mas <span class="g-cond">exige que o EDW já exista</span>.
-> - **Independente:** implantação mais rápida, mas com risco de inconsistência entre Data Marts e de "ilhas de informação" (data silos).
+> - **Independente:** implantação mais rápida, mas com risco de inconsistência entre Data Marts e de "ilhas de informação" (data silos). Para evitar isso, Kimball propõe dimensões conformadas, compartilhadas entre os Data Marts.
 >
 > **O erro clássico:**
 > - trocar a autoria (dizer que Kimball defende o Top-Down ou Inmon o Bottom-Up);
@@ -3804,7 +3804,7 @@ C)** **Exclusive lock**: um bloqueio exclusivo previne outros usuários de aces
 > | potência | `**` | `^` ou `**` |
 > | resto | `%` | `%%` |
 > | divisão inteira | `//` | `%/%` |
-> | atribuição | só `=` | `<-`, `=` ou `->` |
+> | atribuição | `=` (e `+=`, `-=`…), nunca `<-` | `<-`, `=` ou `->` |
 > | índice | <mark style="background:rgba(255,0,0,0.25)">começa em 0</mark> | <mark style="background:rgba(255,0,0,0.25)">começa em 1</mark> |
 >
 > **O erro clássico:** marcar `^` ou `mod` como operador do Python, ou `<>` como "diferente".
@@ -4148,7 +4148,7 @@ Principais comandos do Git cobrados em prova *(Estratégia RFB · PDF 28, p. 4�
 >    - `merge`: preserva bifurcação criando commit de junção (rodado no destino).
 >    - `rebase`: lineariza reescrevendo histórico (rodado na origem).
 > 3. **Desfazer**
->    - `reset`: volta `HEAD` e descarta commits locais.
+>    - `reset`: volta `HEAD` e descarta commits locais; as alterações nos arquivos <span class="g-cond">só se perdem com `--hard`</span>.
 >    - `revert`: <mark style="background:rgba(255,0,0,0.25)">preserva o histórico</mark> criando um commit inverso.
 > 4. **Investigar**
 >    - `bisect`: busca binária por commit com bug.

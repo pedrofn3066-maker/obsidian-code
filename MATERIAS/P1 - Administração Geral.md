@@ -3305,7 +3305,7 @@ A organização e o funcionamento das ouvidorias de cada Poder e esfera vêm em 
 > - **Tose** tem <span class="g-num">**5 fases**</span> e começa na **contábil**.
 > - **Dutra** tem **3 fases** (operacional, gerencial, estratégica).
 >
-> **Erro clássico:** pôr Maslow e Herzberg no modelo estratégico de Fischer. Eles marcam <mark style="background:rgba(255,0,0,0.25)">a gestão do **comportamento humano**</mark> (anos 1930).
+> **Erro clássico:** pôr Maslow e Herzberg no modelo estratégico de Fischer. Eles marcam <mark style="background:rgba(255,0,0,0.25)">a gestão do **comportamento humano**</mark>, fase que o modelo de Fischer inicia nos anos 1930.
 
 > [!warning]- Pendência
 > O esquema das 3 eras de Chiavenato (PDF p. 12) e as tabelas-resumo das p. 17 e 26 são imagem; conferir no PDF.

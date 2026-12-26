@@ -1728,7 +1728,7 @@ Consórcio público é a pessoa jurídica formada por **dois ou mais entes feder
   - o Conselho de Administração pode alterar os valores para refletir a variação de custos (art. 29, § 3º).
 
 > [!tip]- Lupa: dispensa por valor na Lei 13.303 × na Lei 14.133
-> **A ideia em uma frase:** os números são os mesmos (100 e 50 mil); o que muda é a palavra, a lista e a atualização.
+> **A ideia em uma frase:** os números de partida são os mesmos (100 e 50 mil), mas os da Lei 14.133 são atualizados todo ano por decreto; o que muda é a palavra, a lista e a atualização.
 >
 > | | Lei 13.303 (estatais) | Lei 14.133 |
 > | --- | --- | --- |
@@ -3230,7 +3230,7 @@ resumo tec: (https://www.tecconcursos.com.br/aulas/materias/1/assuntos/504).
 >
 > | | Putativo | Usurpador |
 > | --- | --- | --- |
-> | Quem é | fiscal que realizou auto de infração após ter sua nomeação anulada por fraude na homologação do concurso | estelionatário que emite falso auto de infração para extorquir comerciantes |
+> | Quem é | fiscal que lavrou auto de infração e só depois teve a nomeação anulada por fraude na homologação do concurso | estelionatário que emite falso auto de infração para extorquir comerciantes |
 > | O ato | válido perante o contribuinte | juridicamente inexistente |
 > | Consequência | a remuneração pelo trabalho prestado é devida | comete crime |
 >
@@ -6939,7 +6939,7 @@ O art. 25 foi vetado. Os arts. 20, 21, 23, 24 e 27 valem nas esferas **administr
 > **O erro clássico:**
 > - trocar concessão por permissão na definição (<mark style="background:rgba(255,0,0,0.25)">pessoa física e precariedade são da permissão</mark>);
 > - chamar a permissão de "ato administrativo" (a lei a formaliza por contrato de adesão);
-> - achar que a ata de conveniência é publicada "até a assinatura" (é antes do edital).
+> - achar que o ato que justifica a conveniência é publicado "até a assinatura" (é antes do edital).
 
 > [!example]- Cobrado em prova (FGV, questões do PDF Estratégia, Serviços Públicos)
 > - FGV, ALE-RO 2026 → **F–F–F**: a definição dada à permissão é a da concessão; a concessão (não a permissão) é formalizada por contrato, e a permissão, por contrato de adesão; o ato de conveniência é publicado **previamente ao edital** (gab. D, p. 54–55).
@@ -9111,7 +9111,7 @@ O art. 25 foi vetado. Os arts. 20, 21, 23, 24 e 27 valem nas esferas **administr
 > - pedir a carta de solidariedade ao próprio fabricante que participa (<mark style="background:rgba(255,0,0,0.25)">ela serve ao revendedor ou distribuidor</mark>).
 
 > [!tip]- Lupa: o projeto em cada regime (art. 46)
-> **A ideia em uma frase:** <mark style="background:#fff88f">o regime define quem faz o projeto</mark> e quanto a Administração controla, mas em nenhum regime se faz obra sem projeto executivo.
+> **A ideia em uma frase:** <mark style="background:#fff88f">o regime define quem faz o projeto</mark> e quanto a Administração controla, mas em todos vale a regra: sem projeto executivo não se faz obra, salvo a ressalva do art. 18, § 3º.
 >
 > **Passo a passo:**
 > - **Regra geral:** vedada obra ou serviço de engenharia sem projeto executivo, <span class="g-cond">salvo a ressalva do art. 18, § 3º</span> (engenharia comum com termo de referência ou projeto básico).
@@ -10988,9 +10988,9 @@ O art. 25 foi vetado. Os arts. 20, 21, 23, 24 e 27 valem nas esferas **administr
 >
 > **O que cada fase exige:**
 > 1. **Contratar por até 5 anos (art. 106):** atesto da maior vantagem econômica, de créditos orçamentários no início e a cada exercício e da vantagem da manutenção.
-> 2. **Sair sem ônus (§ 1º):** a Administração pode extinguir se faltarem créditos ou vantagem, mas <mark style="background:rgba(255,0,0,0.25)">só no próximo aniversário</mark> e não em prazo inferior a <span class="g-prazo">2 meses</span> dele.
+> 2. **Sair sem ônus (art. 106, § 1º):** a Administração pode extinguir se faltarem créditos ou vantagem, mas <mark style="background:rgba(255,0,0,0.25)">só no próximo aniversário</mark> e não em prazo inferior a <span class="g-prazo">2 meses</span> dele.
 > 3. **Prorrogar (art. 107):** <span class="g-cond">previsão em edital</span> e atesto de que condições e preços seguem vantajosos.
-> 4. **Alcance:** vale para aluguel de equipamentos e programas de informática (§ 2º).
+> 4. **Alcance:** vale para aluguel de equipamentos e programas de informática (art. 106, § 2º).
 >
 > **O erro clássico:**
 > - Trocar 5 por 10 anos.
@@ -12655,7 +12655,7 @@ O art. 25 foi vetado. Os arts. 20, 21, 23, 24 e 27 valem nas esferas **administr
 >
 > **O erro clássico:**
 > - Chamar a concessão de uso especial para fins de moradia de "usucapião de bem público". <mark style="background:rgba(255,0,0,0.25)">Bem público é sempre imprescritível</mark>: o instituto é análogo, mas juridicamente distinto.
-> - Achar que toda ocupação de bem público gera direito à permanência. Em regra, é possível a retomada, respeitado o devido processo e eventual indenização por benfeitorias, conforme o instrumento usado.
+> - Achar que toda ocupação de bem público gera direito à permanência. Em regra, é possível a retomada, respeitado o devido processo. Indenização por benfeitorias só se discute para quem tinha instrumento de uso, conforme o que ele previa; <span class="g-cond">o ocupante irregular não tem direito a ela</span> (Súmula 619 do STJ).
 
 > [!info]- Ponte
 > - [[P1 - Direito Administrativo#- Licitações e Contratos Administrativos (Lei nº 14.133/2021).]]: os requisitos de alienação de bens públicos (art. 76 da Lei 14.133/2021) estão detalhados nessa nota.
@@ -12778,7 +12778,7 @@ O art. 25 foi vetado. Os arts. 20, 21, 23, 24 e 27 valem nas esferas **administr
 >
 > | Intervenção | O que faz | Indenização |
 > | --- | --- | --- |
-> | Desapropriação | tira a propriedade | **prévia**, em dinheiro |
+> | Desapropriação | tira a propriedade | **prévia**, em dinheiro (em títulos na desapropriação-sanção: CF, arts. 182, § 4º, III, e 184) |
 > | Servidão | grava o imóvel para obra perpétua | – |
 > | Requisição | é para perigo iminente | **posterior**, se houver dano |
 > | Limitação | é regra geral urbanística | gratuita |

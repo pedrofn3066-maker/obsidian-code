@@ -2300,7 +2300,8 @@ $$IC(\sigma^2) = \left[\frac{(n - 1)s^2}{\chi^2_{\text{sup}}} \; ; \; \frac{(n -
 >
 > **Decisão pelo p-valor (CGE-SC 2023, TCE-RR 2025):**
 > - <mark style="background:#fff88f">rejeitou a $5\%$ $\iff$ $\text{p-valor} < 5\%$</mark>;
-> - **não rejeitou** a $5\%$ $\iff$ $\text{p-valor} > 5\%$.
+> - **não rejeitou** a $5\%$ $\iff$ $\text{p-valor} > 5\%$;
+> - p-valor exatamente igual a $5\%$: muitos livros rejeitam ($\text{p-valor} \le \alpha$); siga a regra do enunciado.
 >
 > **Graus de liberdade:**
 >
@@ -2592,7 +2593,7 @@ $$\hat{\sigma}^2_{\text{EMV}} = \frac{\sum (Y_i - \hat{Y}_i)^2}{n} = \frac{SQR}{
 >
 > **O erro clássico:**
 > - usar a fórmula de β (Cov/Var(X)) achando que é r, ou vice-versa;
-> - trocar o sinal: se r é negativo, β também é negativo (<span class="g-cond">mesmo sinal sempre</span>, mas magnitudes diferentes).
+> - trocar o sinal: se r é negativo, β também é negativo (<span class="g-cond">mesmo sinal sempre</span>, mas magnitudes em geral diferentes: só coincidem se os desvios padrão de X e Y forem iguais ou se ambos forem zero).
 
 > [!example]- Prova anterior: FGV 2023 · RFB (Gerais) · Q32 (gab. D · oficial)
 > **Trecho usado:** — (a nota não traz o ponto decisivo; ver a prova resolvida)
@@ -2856,11 +2857,11 @@ Identificação Box-Jenkins pela FAC e FACP:
 >
 > **Checou estacionariedade de $Z_t = c + \phi Z_{t-1} + \varepsilon_t$ (CGE-SC 2023):**
 > - $|\phi| < 1 \implies$ estacionário com média $\mu = \frac{c}{1 - \phi}$ e $\text{Var}(Z_t) = \frac{\sigma^2}{1 - \phi^2}$;
-> - $|\phi| = 1 \implies$ passeio aleatório (<span class="g-cond">**não estacionário**</span>, precisa de $d = 1$).
+> - $\phi = 1 \implies$ passeio aleatório (<span class="g-cond">**não estacionário**</span>, precisa de $d = 1$); $\phi = -1$ também não é estacionário, mas não é passeio aleatório.
 >
 > **O erro clássico:**
 > - inverter FAC e FACP (achar que FAC corta em $AR(p)$);
-> - achar que passeio aleatório é estacionário só porque tem média constante (sua variância explode com $t$).
+> - achar que passeio aleatório é estacionário só porque, sem a constante $c$, tem média constante (sua variância explode com $t$).
 
 > [!info]- Ponte
 > Liga-se a [[P2 - Estatística Aplicada#Números-índice e séries temporais]], [[#Números Índices]] e [[#Coeficiente de Correlação Linear entre Dois Conjuntos de Dados]] (autocorrelação serial nos resíduos).

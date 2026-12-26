@@ -220,7 +220,7 @@ Pela destinação (p. 46): Renda = C + S + T + RLEE − TUR; nesse caso temos a 
 > [!tip]- Lupa de prova: Identidades das contas nacionais
 > **O padrão:** a FGV cobrou por literalidade (padrão de 1 prova FGV, não confirmado); o heading já tinha caído em 0 prova(s) de outras bancas e tem 9 entrada(s) suas no caderno de erros.
 >
-> **A armadilha:** As <span class="g-cond">três estão certas</span>; a III é a poupança externa = M − X + RLEE.
+> **A armadilha:** As <span class="g-cond">três estão certas</span>; a III é a poupança externa = M − X + RLEE, forma simplificada, sem as transferências unilaterais (TUR) que a nota desconta.
 >
 > **Como resolver:** volte ao trecho da nota: "M − X + RLEE − TUR = poupança externa".
 
@@ -317,7 +317,7 @@ Quanto maiores os impostos líquidos, maior a diferença entre PIBpm e PIBcf.
 >
 > **O erro clássico.** A banca descreve a soma de salários, juros, lucros e aluguéis e chama de "preços de mercado"; essa soma é <mark style="background:rgba(255,0,0,0.25)">a custo de fatores</mark> (é o item que está em [[ERRO MACRO]], CEBRASPE). Outras trocas:
 > - inverter o sinal do subsídio;
-> - achar que imposto direto entra na diferença entre as duas medidas (imposto de renda e IPTU incidem sobre a renda das famílias depois, nunca entram na conversão entre pm e cf).
+> - achar que imposto direto entra na diferença entre as duas medidas (imposto de renda, sobre a renda, e IPTU, sobre a propriedade, são cobrados depois e nunca entram na conversão entre pm e cf).
 
 > [!info]- Ponte
 > [[ERRO MACRO]] — CEBRASPE: "a soma da remuneração dos fatores de produção é o PIB a custo de fatores". [[#Conceitos e Identidades Macroeconômicos]] — Y = s + j + l + a.
@@ -2099,7 +2099,7 @@ A desvalorização eleva a inflação por dois canais: encarece insumos e capita
 >          └─ para valerem os mesmos
 >             102 dólares, o real precisa
 >             ter desvalorizado 12,75%
->             (R$ 5 → R$ 5,63)
+>             (R$ 5 → R$ 5,64)
 > ```
 >
 > As duas opções se igualam.

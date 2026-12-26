@@ -1939,7 +1939,7 @@ O neurônio faz a **soma ponderada mais o viés** e só depois aplica a ativaç�
 > ```text
 > soma nos quatro casos: 0, 1, 1 e 2
 > só (1, 1) deve dar 1
->   └─ T tem de ficar entre 1 e 2
+>   └─ T tem de ser maior que 1 e até 2
 >        └─ T = 1,5
 >           gab. D, "1, 1 e 1,5"
 > ```

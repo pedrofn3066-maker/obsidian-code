@@ -289,7 +289,7 @@ d. **Regime de Governo**: _Democracia Participativa_.
 (https://www.tecconcursos.com.br/aulas/materias/2/assuntos/4204?indice=1&materia=15225)
 
 > [!tip]- Lupa: 7 Constituições — outorgada × promulgada, o eixo que organiza tudo
-> **A ideia em uma frase:** decore o eixo **outorgada** (imposta, sem participação popular) × **promulgada/democrática** (com participação popular). Ele intercala ao longo da história e é a informação mais cobrada de cada Constituição.
+> **A ideia em uma frase:** decore o eixo **outorgada** (imposta, sem participação popular) × **promulgada/democrática** (com participação popular). Ele quase sempre se alterna ao longo da história (só 1891 e 1934 são promulgadas em sequência) e é a informação mais cobrada de cada Constituição.
 >
 > ```text
 > OUTORGADA              PROMULGADA
@@ -315,7 +315,7 @@ d. **Regime de Governo**: _Democracia Participativa_.
 >
 > **O erro clássico:**
 > - Trocar <mark style="background:rgba(255,0,0,0.25)">1934 (social, promulgada) com 1937 (autoritária, outorgada)</mark>. Ambas vieram de contextos de crise, mas uma é democrática e a outra é ditatorial.
-> - Esquecer que 1946 e 1988 são as duas Constituições **promulgadas por Assembleia Constituinte** genuinamente democrática do rol inteiro (1891 também foi promulgada, mas por Congresso Constituinte de legitimidade mais restrita que as de 1946/1988).
+> - Esquecer que são **quatro** as promulgadas: 1891, 1934, 1946 e 1988. A de 1891 veio de Congresso Constituinte, de legitimidade mais restrita; as outras três, de Assembleia Nacional Constituinte.
 ## - Constituição - Conceito, Estrutura e Classificação;
 - [ ] status [dom:: 2] [peso:: 2] [prova:: 1]
 
@@ -956,7 +956,7 @@ A pirâmide representa bem como funciona a hierarquia das normas.
 >      relações internacionais
 > ```
 >
-> - **Art. 1º:** forma de Estado (República Federativa, união **indissolúvel**: nenhum Estado-membro pode se separar, cláusula pétrea implícita) + tipo de Estado (Democrático de Direito) + 5 fundamentos.
+> - **Art. 1º:** forma de governo (República) + forma de Estado (Federação, união **indissolúvel**: nenhum Estado-membro pode se separar; a forma federativa é cláusula pétrea expressa, art. 60, § 4º, I) + tipo de Estado (Democrático de Direito) + 5 fundamentos.
 > - **Parágrafo único do art. 1º:** soberania popular exercida de forma **indireta** (representantes eleitos, regra geral) e **direta** (plebiscito, referendo, iniciativa popular do art. 14). O Brasil é uma <mark style="background:#fff88f">**democracia semidireta**</mark> exatamente por combinar as duas.
 > - **Art. 2º:** Poderes **independentes** (nenhum subordinado ao outro) e **harmônicos** (sistema de freios e contrapesos, cada um fiscalizando o outro). É cláusula pétrea (art. 60, § 4º, III).
 > - **Art. 3º:** são <mark style="background:rgba(255,0,0,0.25)">**metas a atingir**</mark>, não características já existentes; por isso o verbo é sempre no infinitivo (construir, garantir, erradicar, promover). ⚠️ Trocar "objetivo" por "fundamento" é a pegadinha mais comum entre os arts. 1º e 3º.
@@ -2287,7 +2287,7 @@ resumo tec: (https://www.tecconcursos.com.br/aulas/materias/2/assuntos/378?indic
 >
 > - **Habeas Data**, exemplo: SINCOR da Receita Federal (Tema 582). Cabe após <span class="g-cond">**recusa administrativa**</span>.
 > - **Mandado de Segurança**, exemplos: gastos de gabinete parlamentar, licitações.
-> - **Ação Popular** protege patrimônio público, moralidade administrativa, meio ambiente ou patrimônio histórico-cultural, e é julgada sempre em **1ª instância**.
+> - **Ação Popular** protege patrimônio público, moralidade administrativa, meio ambiente ou patrimônio histórico-cultural, e é julgada em regra em **1ª instância** (exceção: competência originária do STF, art. 102, I, "f" e "n").
 >
 > **O erro clássico:**
 > - Afirmar que todos os remédios constitucionais são gratuitos. <mark style="background:#fff88f">Só **HC** e **HD** são incondicionalmente gratuitos</mark>; a **Ação Popular** é gratuita salvo comprovada má-fé; <mark style="background:rgba(255,0,0,0.25)">**MS** e **MI** têm custas</mark>.
@@ -3086,6 +3086,8 @@ resumo tec: (https://www.tecconcursos.com.br/aulas/materias/2/assuntos/1882?indi
 >      │  recolhimento (III-A, EC 142/2026)
 >      └─ improbidade administrativa (V)
 > ```
+>
+> ⚠️ **Escusa de consciência:** a classificação como perda é a da doutrina tradicional; a Lei 8.239/1991 (art. 4º, § 2º) fala em **suspensão** dos direitos políticos.
 >
 > **Art. 17, partidos:**
 > - **Coligações** <span class="g-cond">só cabem em eleições **MAJORITÁRIAS**</span>; nas proporcionais só cabe **Federação Partidária**, com vínculo mínimo de 4 anos.
@@ -5310,7 +5312,7 @@ O Senado atua como o "**Conselho de Administração**" das finanças da Federaç
 > 3. posse do PR/VPR;
 > 4. **deliberar sobre veto** (IV): a sessão é conjunta, mas a rejeição exige <mark style="background:rgba(255,0,0,0.25)">**maioria absoluta dos Deputados e maioria absoluta dos Senadores**</mark>, apuradas por Casa.
 >
-> ⚠️ Há outras espalhadas na CF. Uma 5ª hipótese, fora do art. 57, é a **votação do orçamento** (PPA/LDO/LOA, via a Comissão Mista do art. 166), mas a votação final de cada casa é separada.
+> ⚠️ Há outras espalhadas na CF. Uma 5ª hipótese, fora do art. 57, é a **votação do orçamento** (PPA/LDO/LOA, via a Comissão Mista do art. 166), mas os votos são apurados separadamente em cada Casa.
 >
 > **Convocação extraordinária, quem pode e o que muda:**
 > - **Inciso I:** <span class="g-comp">Presidente do Senado</span>, só nas 4 hipóteses gravíssimas (defesa, intervenção, sítio, posse).
@@ -8644,7 +8646,7 @@ O mapa completo, com os percentuais, está na lupa a seguir.
 > | Repasse do art. 159, II recebido da União | Municípios do Estado | 25% |
 >
 > **O erro clássico:**
-> - Trocar o percentual do FPE (21,5%) com o do FPM (22,5%). Decore pela ordem alfabética inversa (Estados vem antes de Municípios no texto, e <span class="g-num">o percentual do Estado é **menor**</span>).
+> - Trocar o percentual do FPE (21,5%) com o do FPM (22,5%). Decore pela ordem alfabética (Estados vem antes de Municípios, e <span class="g-num">o percentual do Estado é **menor**</span>).
 > - Achar que o IOF-ouro (art. 153, § 5º) segue esse mesmo mapa. Na verdade é regra **própria e apartada**: <span class="g-num">30% ao Estado/DF de origem, 70% ao Município de origem</span>.
 
 **Duas parcelas que não aparecem no mapa:**
