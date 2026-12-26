@@ -74,8 +74,21 @@ cssclasses:
 
 > [!tip]- Lupa: generalidade × universalidade × progressividade
 > **A ideia em uma frase:** generalidade olha **quem** paga, universalidade olha **o que** é tributado, progressividade olha **quanto** se paga.
-> **Passo a passo:** (1) a frase fala de pessoas, categorias, profissões, nacionalidade? → **generalidade**. (2) Fala de tipo, origem, nome ou forma do rendimento, ou de renda do exterior? → **universalidade**. (3) Fala de alíquota crescendo com a base? → **progressividade**. Exemplo ilustrativo (sem lastro): "lei que isentasse do IR só os rendimentos de juízes" fere a **generalidade**; "lei que deixasse de fora os rendimentos recebidos em bens" fere a **universalidade**.
-> **O erro clássico:** trocar generalidade por universalidade; dizer que esses critérios proíbem isenção (não proíbem: a faixa isenta convive com eles); chamar o IR de imposto real (é **pessoal**).
+>
+> | A frase fala de... | Critério |
+> | --- | --- |
+> | pessoas, categorias, profissões, nacionalidade | <mark style="background:#fff88f">**generalidade**</mark> |
+> | tipo, origem, nome ou forma do rendimento, ou renda do exterior | **universalidade** |
+> | alíquota crescendo com a base | **progressividade** |
+>
+> **Exemplo ilustrativo (sem lastro):**
+> - "lei que isentasse do IR só os rendimentos de juízes" fere a **generalidade**;
+> - "lei que deixasse de fora os rendimentos recebidos em bens" fere a **universalidade**.
+>
+> **O erro clássico:**
+> - trocar generalidade por universalidade;
+> - dizer que esses critérios proíbem isenção (<mark style="background:rgba(255,0,0,0.25)">não proíbem</mark>: a faixa isenta convive com eles);
+> - chamar o IR de imposto real (<mark style="background:rgba(255,0,0,0.25)">é **pessoal**</mark>).
 
 > [!info]- Ponte
 > - [[P2 - Direito Tributário#Isonomia, não confisco, irretroatividade e uniformidade (CF, arts. 150 e 151)]]: a isonomia do art. 150, II, no quadro geral dos princípios.
@@ -116,9 +129,27 @@ cssclasses:
 > CTN, Art. 104. Entram em vigor no <span class="g-prazo">primeiro dia do exercício seguinte</span> àquele em que ocorra a sua publicação os dispositivos de lei, referentes a <mark>impostos sobre o patrimônio ou a renda</mark>: I - que instituem ou majoram tais impostos; II - que definem novas hipóteses de incidência; III - que extinguem ou reduzem isenções, <span class="g-cond">salvo</span> se a lei dispuser de maneira mais favorável ao contribuinte, e observado o disposto no artigo 178.
 
 > [!tip]- Lupa: lei de julho × lei de dezembro
-> **A ideia em uma frase:** no IR conta só o **ano** da publicação; os 90 dias não importam.
-> **Passo a passo:** (1) ache o ano em que a lei majoradora foi **publicada**. (2) Ela só alcança fatos geradores do **ano seguinte** em diante (o FG do ano corrente ocorre em 31/12, mas é formado por rendimentos anteriores à lei). (3) Não conte 90 dias: o IR está fora da noventena. Exemplo ilustrativo (sem lastro): lei publicada em 15/7/2026 → vale para o IR do ano-calendário 2027. Lei publicada em 30/12/2026 → também vale já para os rendimentos de 1º/1/2027, porque não há noventena no IR.
-> **O erro clássico:** aplicar a noventena ao IR; dizer que a lei de julho pode alcançar o IR do próprio ano "porque o FG só ocorre em 31/12" (a Súmula 584 do STF, que admitia isso, foi cancelada); confundir o marco da irretroatividade (**vigência**) com o da anterioridade (**publicação**).
+> **A ideia em uma frase:** no IR conta só o <mark style="background:#fff88f">**ano** da publicação</mark>; os 90 dias não importam.
+>
+> **Exemplo ilustrativo (sem lastro):**
+>
+> ```text
+> lei publicada em 15/7/2026 ───┐
+>                               ├─→ IR de 2027
+> lei publicada em 30/12/2026 ──┘
+>    (já pega os rendimentos de 1º/1/2027:
+>     não há noventena no IR)
+> ```
+>
+> **Passo a passo:**
+> 1. Ache o ano em que a lei majoradora foi **publicada**.
+> 2. Ela só alcança fatos geradores do <span class="g-prazo">**ano seguinte** em diante</span>. O FG do ano corrente ocorre em 31/12, mas é formado por rendimentos anteriores à lei.
+> 3. Não conte 90 dias: <mark style="background:rgba(255,0,0,0.25)">o IR está fora da noventena</mark>.
+>
+> **O erro clássico:**
+> - aplicar a noventena ao IR;
+> - dizer que a lei de julho pode alcançar o IR do próprio ano "porque o FG só ocorre em 31/12" (a Súmula 584 do STF, que admitia isso, foi cancelada);
+> - confundir o marco da irretroatividade (**vigência**) com o da anterioridade (**publicação**).
 
 > [!info]- Ponte
 > - [[P2 - Direito Tributário#Anterioridade — CTN × CF (art. 104 × CF 150, III)]]: o art. 104 do CTN comparado com a anterioridade da CF e a tabela de exceções.
@@ -180,9 +211,29 @@ cssclasses:
 > 5. <span class="g-cond">Não é necessário</span> que a renda se torne efetivamente disponível (disponibilidade financeira) para que se considere ocorrido o fato gerador do imposto de renda, limitando-se a lei a exigir a verificação do <mark>acréscimo patrimonial (disponibilidade econômica)</mark>. No caso, o incremento patrimonial verificado no balanço de uma empresa coligada ou controlada no exterior representa a majoração, proporcionalmente à participação acionária, do patrimônio da empresa coligada ou controladora no Brasil. (STJ, Segunda Turma, REsp 983.134/RS, Rel. Min. Castro Meira, julgado em 03/04/2008)
 
 > [!tip]- Lupa: qual disponibilidade é essa?
-> **A ideia em uma frase:** econômica é o patrimônio que cresceu; jurídica é o crédito que já é seu por lei ou contrato; financeira é o dinheiro na mão, e esta não é exigida.
-> **Passo a passo:** (1) houve acréscimo patrimonial efetivo (dinheiro ou bem conversível)? → **econômica**, FG ocorreu. (2) Não recebeu, mas já tem o direito, sem condição suspensiva? → **jurídica**, FG ocorreu. (3) O direito depende de evento futuro e incerto? → ainda **não há** disponibilidade. (4) A questão exige "recursos em caixa" para o FG? → errado: a financeira não é requisito. Exemplo ilustrativo (sem lastro): aluguel de dezembro vencido e não pago, com contrato válido → disponibilidade **jurídica**; prêmio prometido "se o time for campeão" → nenhuma, enquanto a condição não se cumpre.
-> **O erro clássico:** ler "econômica **e** jurídica" (é **ou**); igualar econômica a financeira; exigir caixa para o FG ocorrer.
+> **A ideia em uma frase:** econômica é o patrimônio que cresceu; jurídica é o crédito que já é seu por lei ou contrato; financeira é o dinheiro na mão, e <mark style="background:#fff88f">esta não é exigida</mark>.
+>
+> ```text
+> acréscimo patrimonial efetivo
+> (dinheiro ou bem conversível)?
+> ├─ sim → ECONÔMICA: FG ocorreu
+> └─ não recebeu
+>      ├─ já tem o direito, sem condição
+>      │  suspensiva → JURÍDICA: FG ocorreu
+>      └─ depende de evento futuro e incerto
+>         → ainda não há disponibilidade
+> ```
+>
+> A questão exige "recursos em caixa" para o FG? Errado: <mark style="background:rgba(255,0,0,0.25)">a financeira não é requisito</mark>.
+>
+> **Exemplo ilustrativo (sem lastro):**
+> - aluguel de dezembro vencido e não pago, com contrato válido → disponibilidade **jurídica**;
+> - prêmio prometido "se o time for campeão" → nenhuma, enquanto a condição não se cumpre.
+>
+> **O erro clássico:**
+> - ler "econômica **e** jurídica" (é <mark style="background:rgba(255,0,0,0.25)">**ou**</mark>);
+> - igualar econômica a financeira;
+> - exigir caixa para o FG ocorrer.
 
 > [!info]- Ponte
 > - [[P2 - Direito Tributário#Impostos da União: II/IE, IPI, IOF, IR e ITR (jurisprudência)]]: a troca econômica (caixa) × jurídica (competência) que a banca faz.
@@ -214,9 +265,28 @@ cssclasses:
 > Art. 19-A. Os <span class="g-comp">Auditores-Fiscais da Secretaria Especial da Receita Federal do Brasil</span> <mark>não constituirão os créditos tributários</mark> relativos aos temas de que trata o art. 19 desta Lei, observado: (Incluído pela Lei nº 13.874, de 2019)
 
 > [!tip]- Lupa: recompõe ou acrescenta?
-> **A ideia em uma frase:** só há IR se a indenização deixa o patrimônio **maior** do que estava antes do dano.
-> **Passo a passo:** (1) é dano **moral**? → não incide (Súm. 498). (2) É dano **material**? Compare o valor recebido com o dano: até o dano, não incide; o excedente, incide. (3) A verba remunera trabalho ou repõe ganho que viria (horas extras, lucros cessantes)? → incide, qualquer que seja o nome (Súm. 463). Exemplo ilustrativo (sem lastro): carro de R$ 40 mil destruído, indenização de R$ 40 mil → não incide; se a indenização fosse de R$ 50 mil, os R$ 10 mil a mais seriam acréscimo.
-> **O erro clássico:** achar que o rótulo "indenização" afasta o IR (é a natureza que manda); tributar dano moral; esquecer que lucros cessantes são tributados.
+> **A ideia em uma frase:** só há IR se a indenização <mark style="background:#fff88f">deixa o patrimônio **maior**</mark> do que estava antes do dano.
+>
+> ```text
+> o que a verba paga?
+> ├─ dano moral → não incide (Súm. 498)
+> ├─ dano material → compare com o dano
+> │    ├─ até o dano → não incide
+> │    └─ excedente → incide
+> └─ trabalho, ou ganho que viria
+>    (horas extras, lucros cessantes)
+>      → incide, qualquer que seja o nome
+>        (Súm. 463)
+> ```
+>
+> **Exemplo ilustrativo (sem lastro):** carro de R$ 40 mil destruído.
+> - Indenização de R$ 40 mil → não incide.
+> - Se a indenização fosse de R$ 50 mil, os R$ 10 mil a mais seriam acréscimo.
+>
+> **O erro clássico:**
+> - achar que o rótulo "indenização" afasta o IR (<mark style="background:rgba(255,0,0,0.25)">é a natureza que manda</mark>);
+> - tributar dano moral;
+> - esquecer que <mark style="background:rgba(255,0,0,0.25)">lucros cessantes são tributados</mark>.
 
 > [!info]- Ponte
 > - [[P2 - Direito Tributário#Impostos da União: II/IE, IPI, IOF, IR e ITR (jurisprudência)]]: as demais súmulas de IR reunidas no Tributário.
@@ -314,9 +384,31 @@ Alcance territorial e regime por condição do contribuinte:
 > V - que se ausente do Brasil em caráter temporário, <mark>a partir do dia seguinte</mark> àquele em que complete <span class="g-prazo">doze meses consecutivos</span> de ausência.
 
 > [!tip]- Lupa: residente × não residente nos casos de fronteira
-> **A ideia em uma frase:** a nacionalidade nunca decide; decide a **residência fiscal**, que puxa toda a renda mundial para o IRPF.
-> **Passo a passo:** (1) ignore o passaporte (japonês residente no Brasil tributa aqui até a aposentadoria do Japão; alemão residente nos EUA só tributa o aluguel do imóvel no Rio, p. 4 e 6). (2) Entrou no Brasil? Visto permanente ou visto temporário **com vínculo empregatício** → residente **na chegada**; visto temporário **sem vínculo** → não residente até 183 dias, virando residente no **184º dia** (consecutivos ou não, em 12 meses). (3) Saiu do Brasil? Com CSDP em saída permanente → não residente **na saída**; sem CSDP (ou saída temporária) → continua residente por **12 meses consecutivos**, virando não residente só no **13º mês**.
-> **O erro clássico:** exigir dias **consecutivos** na entrada (na entrada os 183/184 dias são **consecutivos ou não** em 12 meses; já os 12 meses de ausência na saída são **consecutivos**); dizer que não residente "não é contribuinte do IRPF" quando aufere renda de fonte brasileira.
+> **A ideia em uma frase:** a nacionalidade nunca decide; decide a <mark style="background:#fff88f">**residência fiscal**</mark>, que puxa toda a renda mundial para o IRPF.
+>
+> ```text
+> ENTROU no Brasil
+> ├─ visto permanente → residente na chegada
+> └─ visto temporário
+>      ├─ com vínculo empregatício
+>      │    → residente na chegada
+>      └─ sem vínculo
+>           ├─ até 183 dias → não residente
+>           └─ 184º dia → residente
+>
+> SAIU do Brasil
+> ├─ saída permanente com CSDP
+> │    → não residente na saída
+> └─ sem CSDP, ou saída temporária
+>      ├─ 12 meses → continua residente
+>      └─ 13º mês → não residente
+> ```
+>
+> **Ignore o passaporte** (p. 4 e 6): japonês residente no Brasil tributa aqui até a aposentadoria do Japão; alemão residente nos EUA só tributa o aluguel do imóvel no Rio.
+>
+> **O erro clássico:**
+> - exigir dias consecutivos na entrada. Na entrada, os 183/184 dias são <span class="g-prazo">**consecutivos ou não** em 12 meses</span>; na saída, os 12 meses de ausência são <span class="g-prazo">**consecutivos**</span>;
+> - dizer que não residente "não é contribuinte do IRPF" quando aufere renda de fonte brasileira.
 
 > [!info]- Ponte
 > - [[P2 - Legislação Tributária Federal#IR: capacidade contributiva, pessoalidade, generalidade, universalidade e progressividade (CF, arts. 145, § 1º, e 153, § 2º, I)]]: a universalidade (*worldwide income*) dos residentes e a generalidade do art. 1º do RIR/2018.
@@ -374,9 +466,32 @@ Obrigações na saída do País:
 > Parágrafo único. São <mark>considerados vencidos</mark>, na data a que se refere o caput, os prazos para pagamento dos débitos existentes.
 
 > [!tip]- Lupa: CSDP × DSDP e quem entra na regra dos 25%
-> **A ideia em uma frase:** a Comunicação (fevereiro) avisa que saiu para cortar a residência já na saída; a Declaração (abril) fecha a conta em quota única.
-> **Passo a passo:** (1) saiu em definitivo e entregou CSDP até o último dia de fevereiro seguinte → não residente desde a data da saída; entrega DSDP e paga tudo em **quota única** até o último dia útil de abril seguinte (sem parcelamento em quotas!). (2) Saiu sem comunicar (ou saiu temporariamente e não voltou) → fica **12 meses consecutivos** tributando renda mundial como residente; completados os 12 meses, caracteriza-se não residente e abre os prazos de CSDP (fevereiro seguinte) e DSDP (abril seguinte). (3) Está no exterior a serviço oficial? Confira o empregador: União/autarquia → residente com base reduzida a **25%**; Petrobras/Banco do Brasil (SEM/EP) ou contratado local → **fora** do benefício (p. 5 e 9–11).
-> **O erro clássico:** achar que a CSDP dispensa a DSDP; admitir parcelamento do imposto da DSDP (é **quota única**, vencendo todos os créditos pendentes); estender a isenção de 75% a empregado de estatal empresarial.
+> **A ideia em uma frase:** a Comunicação (fevereiro) avisa que saiu para cortar a residência já na saída; a Declaração (abril) fecha a conta em <mark style="background:#fff88f">quota única</mark>.
+>
+> ```text
+> saiu em definitivo e entregou a CSDP?
+> ├─ sim → não residente desde a saída
+> │    CSDP: até o último dia de fevereiro
+> │          seguinte
+> │    DSDP: até o último dia útil de abril
+> │          seguinte, imposto todo pago
+> └─ saiu sem comunicar, ou saiu
+>    temporariamente e não voltou
+>      → 12 meses consecutivos tributando
+>        renda mundial como residente
+>      → completou: não residente; abrem os
+>        prazos: CSDP (fevereiro seguinte)
+>        e DSDP (abril seguinte)
+> ```
+>
+> **Está no exterior a serviço oficial? Confira o empregador** (p. 5 e 9–11):
+> - União/autarquia → residente com <span class="g-num">base reduzida a **25%**</span>;
+> - Petrobras/Banco do Brasil (SEM/EP) ou contratado local → <span class="g-cond">**fora** do benefício</span>.
+>
+> **O erro clássico:**
+> - achar que a CSDP dispensa a DSDP;
+> - admitir parcelamento em quotas do imposto da DSDP (é <mark style="background:rgba(255,0,0,0.25)">**quota única**</mark>, vencendo todos os créditos pendentes);
+> - estender a isenção de 75% a empregado de estatal empresarial.
 
 > [!info]- Ponte
 > - [[P2 - Legislação Tributária Federal#IR: fato gerador (CTN, art. 43), renda × proventos e *pecunia non olet*]]: o § 2º do art. 43 do CTN (rendimentos oriundos do exterior).
@@ -409,9 +524,20 @@ Obrigações na saída do País:
 > Parágrafo único. <span class="g-cond">Opcionalmente</span>, o responsável pela manutenção do alimentado poderá <mark>considerá-lo seu dependente</mark> e incluir os rendimentos deste em sua declaração, ainda que em valores inferiores ao limite da primeira faixa da tabela progressiva anual (Lei nº 9.250, de 1995, art. 35, caput, incisos III ao V e VII).
 
 > [!tip]- Lupa: menor que ganha bem e pais divorciados (FGV Senado 2022)
-> **A ideia em uma frase:** o menor tributa no próprio CPF como regra, mas quem tem a **guarda judicial** pode trazê-lo como dependente na declaração conjunta, ganhe ele pouco ou muito.
-> **Passo a passo:** (1) descarte qualquer "isenção por incapacidade civil" (CTN, art. 126, I). (2) Veja se há guarda judicial: só o genitor guardião pode optar pela declaração em conjunto (art. 3º, § 3º). (3) Se declarar separado → CPF do menor, obrigação cumprida pelo guardião. Se declarar em conjunto → entra como dependente do guardião e **soma toda a renda**, mesmo que supere a do titular (FGV 2022, p. 32–33). (4) Se a renda for pensão alimentícia de direito de família → **não incide IRPF** (ADI 5.422).
-> **O erro clássico:** dizer que a declaração em conjunto é obrigatória; permitir ao pai sem guarda judicial incluir o menor em conjunto; impor limite de renda para o filho menor ser dependente; aplicar a letra antiga do RIR para tributar pensão alimentícia familiar.
+> **A ideia em uma frase:** o menor tributa no próprio CPF como regra, mas <mark style="background:#fff88f">quem tem a **guarda judicial**</mark> pode trazê-lo como dependente na declaração conjunta, ganhe ele pouco ou muito.
+>
+> **Passo a passo:**
+> 1. Descarte qualquer "isenção por incapacidade civil" (CTN, art. 126, I).
+> 2. Veja se há guarda judicial: <span class="g-cond">só o genitor guardião</span> pode optar pela declaração em conjunto (art. 3º, § 3º).
+> 3. Declarou **separado** → CPF do menor, obrigação cumprida pelo guardião.
+> 4. Declarou **em conjunto** → entra como dependente do guardião e **soma toda a renda**, <mark style="background:rgba(255,0,0,0.25)">mesmo que supere a do titular</mark> (FGV 2022, p. 32–33).
+> 5. A renda é pensão alimentícia de direito de família → **não incide IRPF** (ADI 5.422).
+>
+> **O erro clássico:**
+> - dizer que a declaração em conjunto é obrigatória;
+> - permitir ao pai sem guarda judicial incluir o menor em conjunto;
+> - impor limite de renda para o filho menor ser dependente;
+> - aplicar a letra antiga do RIR para tributar pensão alimentícia familiar.
 
 > [!info]- Ponte
 > - [[P2 - Direito Tributário#Obrigação principal e acessória: multas, fato gerador e capacidade]]: capacidade tributária passiva independente da capacidade civil (CTN, art. 126, I).
@@ -460,8 +586,19 @@ Comparativo entre declaração em separado e em conjunto:
 
 > [!tip]- Lupa: três armadilhas de prova na sociedade conjugal
 > **A ideia em uma frase:** separe **bens comuns** (vão num cônjuge só) de **rendimentos dos bens comuns** (50%/50% ou 100% num deles, mas no óbito o 100% só pode ir para o espólio).
-> **Passo a passo:** (1) casal declara separado e tem imóvel comum alugado → o **imóvel** entra na ficha de bens de **um só** (art. 6º, § 3º); o **aluguel** entra 50% em cada (ou 100% em um, levando junto 100% do IRRF). (2) Casados em separação total ou onde a esposa ganha o dobro do marido → **podem** declarar em conjunto com o marido como titular e a esposa como dependente (p. 15–16). (3) Um cônjuge morreu → o imóvel vai 100% para a declaração do **espólio**; o aluguel vai 50%/50% ou 100% no **espólio** (jamais 100% no viúvo, p. 35).
-> **O erro clássico:** dividir os próprios *bens* comuns meio a meio na ficha de bens; permitir dependente comum nas duas declarações; achar que separação de fato já obriga declaração individual ou que divórcio em janeiro de 2014 proíbe declaração conjunta do ano-calendário 2013.
+>
+> | Situação | O imóvel | O aluguel |
+> | --- | --- | --- |
+> | Casal declara separado | ficha de bens de <mark style="background:#fff88f">**um só**</mark> (art. 6º, § 3º) | 50% em cada, ou 100% em um, levando junto 100% do IRRF |
+> | Um cônjuge morreu | 100% na declaração do **espólio** | 50%/50%, ou 100% no **espólio** (<mark style="background:rgba(255,0,0,0.25)">jamais 100% no viúvo</mark>, p. 35) |
+>
+> **Declaração em conjunto:** casados em separação total, ou onde a esposa ganha o dobro do marido, **podem** declarar em conjunto com o marido como titular e a esposa como dependente (p. 15–16).
+>
+> **O erro clássico:**
+> - dividir os próprios *bens* comuns meio a meio na ficha de bens;
+> - permitir dependente comum nas duas declarações;
+> - achar que separação de fato já obriga declaração individual;
+> - achar que divórcio em janeiro de 2014 proíbe declaração conjunta do ano-calendário 2013.
 
 > [!info]- Ponte
 > - [[P2 - Legislação Tributária Federal#IR: capacidade contributiva, pessoalidade, generalidade, universalidade e progressividade (CF, arts. 145, § 1º, e 153, § 2º, I)]]: a pessoalidade do IRPF materializada nas deduções familiares e na escolha entre declaração conjunta e separada.
@@ -518,9 +655,25 @@ Prazo da Declaração Final de Espólio conforme o marco de encerramento:
 > III - do trânsito em julgado, quando este ocorrer <span class="g-prazo">a partir de 1º de março</span> do ano-calendário subsequente ao da decisão judicial da partilha, sobrepartilha ou adjudicação dos bens inventariados.
 
 > [!tip]- Lupa: o corte de fevereiro × 1º de março na declaração final de espólio
-> **A ideia em uma frase:** se a sentença do ano passado transitou até **fevereiro**, ainda dá tempo de entregar em **abril deste ano**; se transitou de **1º de março** em diante, joga para **abril do ano que vem**.
-> **Passo a passo:** (1) olhe primeiro o óbito: morreu em janeiro de 2014? A DIRPF entregue em abril de 2014 é do ano-calendário 2013 (**declaração do falecido**, não inicial do espólio, p. 19). (2) Olhe o encerramento: escritura pública em cartório → abril do ano seguinte à escritura. (3) Sentença judicial em 2014 → transitou até 28/29 de fevereiro de 2015? Entrega em abril de 2015. Transitou em 1º/03/2015 ou depois? Entrega em abril de 2016.
-> **O erro clássico:** dizer que a declaração final "corresponde ao ano-calendário subsequente" ao da decisão/trânsito (ela **corresponde** ao ano do encerramento e é **entregue** no subsequente, p. 37); entregar no mesmo ano da lavratura da escritura pública (p. 36).
+> **A ideia em uma frase:** se a sentença do ano passado transitou <mark style="background:#fff88f">até **fevereiro**</mark>, ainda dá tempo de entregar em **abril deste ano**; se transitou de <span class="g-prazo">**1º de março** em diante</span>, joga para **abril do ano que vem**.
+>
+> ```text
+> como o inventário terminou?
+> ├─ escritura pública em cartório
+> │    → abril do ano seguinte à escritura
+> └─ sentença judicial em 2014
+>      transitou em julgado...
+>      ├─ até 28/29 de fevereiro de 2015
+>      │    → entrega em abril de 2015
+>      └─ em 1º/03/2015 ou depois
+>           → entrega em abril de 2016
+> ```
+>
+> **Antes, olhe o óbito:** morreu em janeiro de 2014? A DIRPF entregue em abril de 2014 é do ano-calendário 2013. É a **declaração do falecido**, não a inicial do espólio (p. 19).
+>
+> **O erro clássico:**
+> - dizer que a declaração final "corresponde ao ano-calendário subsequente" ao da decisão/trânsito. Ela <mark style="background:rgba(255,0,0,0.25)">**corresponde** ao ano do encerramento</mark> e é **entregue** no subsequente (p. 37);
+> - entregar no mesmo ano da lavratura da escritura pública (p. 36).
 
 > [!info]- Ponte
 > - [[P2 - Direito Tributário#Responsabilidade Tributária]]: o espólio na fronteira entre contribuinte (fatos pós-óbito) e responsável por sucessão (fatos pré-óbito, CTN, art. 131, III).
@@ -588,9 +741,31 @@ Sujeição passiva *causa mortis* por marco do fato gerador (p. 23–24):
 > § 3º Os créditos tributários notificados ao de cujus antes da abertura da sucessão, ainda que neles incluídos encargos e penalidades, <mark>serão exigidos do espólio ou dos sucessores</mark>, observado o disposto no inciso I do caput.
 
 > [!tip]- Lupa: espólio contribuinte × espólio responsável × meeiro
-> **A ideia em uma frase:** a morte fecha a conta do *de cujus* e a partilha fecha a do espólio; quem vem depois assume como **responsável** a conta anterior, travada no tamanho do que recebeu na partilha.
-> **Passo a passo:** (1) FG ocorreu com a pessoa viva? Contribuinte = *de cujus*; responsável = espólio (e, após a partilha, sucessores/meeiro pelo § 3º e CTN, art. 131, II). (2) FG ocorreu durante o inventário? Contribuinte = **espólio**; responsável após a partilha = sucessores e **cônjuge meeiro** (mesmo que meação não seja herança no Direito Civil, a lei tributária inclui expressamente o meeiro até o limite da meação!). (3) FG ocorreu depois da partilha? Contribuinte = o próprio herdeiro/meeiro.
-> **O erro clássico:** excluir o cônjuge meeiro da responsabilidade; esquecer o teto do quinhão/legado/meação; pôr os herdeiros no rol de terceiros do art. 22/CTN 134 (questão da p. 39).
+> **A ideia em uma frase:** a morte fecha a conta do *de cujus* e a partilha fecha a do espólio; quem vem depois assume como **responsável** a conta anterior, <mark style="background:#fff88f">travada no tamanho do que recebeu</mark> na partilha.
+>
+> ```text
+> quando ocorreu o FG?
+> ├─ com a pessoa viva
+> │    contribuinte: de cujus
+> │    responsável: espólio; após a partilha,
+> │    sucessores/meeiro
+> ├─ durante o inventário
+> │    contribuinte: espólio
+> │    responsável após a partilha:
+> │    sucessores e cônjuge meeiro
+> └─ depois da partilha
+>      contribuinte: o próprio
+>      herdeiro/meeiro
+> ```
+>
+> **Base legal** dos sucessores/meeiro no FG em vida: § 3º e CTN, art. 131, II.
+>
+> **O meeiro entra:** mesmo que meação não seja herança no Direito Civil, a lei tributária <mark style="background:rgba(255,0,0,0.25)">inclui expressamente o meeiro</mark> <span class="g-cond">até o limite da meação</span>.
+>
+> **O erro clássico:**
+> - excluir o cônjuge meeiro da responsabilidade;
+> - esquecer o teto do quinhão/legado/meação;
+> - pôr os herdeiros no rol de terceiros do art. 22/CTN 134 (questão da p. 39).
 
 > [!info]- Ponte
 > - [[P2 - Direito Tributário#Responsabilidade Tributária]]: responsabilidade dos sucessores (CTN, arts. 129 a 133) e discussão sobre multas na sucessão.
@@ -652,8 +827,26 @@ Sujeição passiva *causa mortis* por marco do fato gerador (p. 23–24):
 > Parágrafo único. O endereço eletrônico de que trata o inciso II do caput <span class="g-cond">somente</span> será implementado com <mark>consentimento expresso do sujeito passivo</mark> e a administração tributária informará ao sujeito passivo as normas e as condições de sua utilização e de sua manutenção (Decreto nº 70.235, de 1972, art. 23, § 5º).
 
 > [!tip]- Lupa: omissão × recusa no domicílio da pessoa física
-> **A ideia em uma frase:** se o contribuinte **esqueceu** de escolher, o Fisco vai primeiro à casa/trabalho dele (§ 1º); se escolheu mal para **atrapalhar** a fiscalização, o Fisco recusa e vai **direto aos bens ou fatos** (§ 3º).
-> **Passo a passo:** (1) PF elegeu domicílio válido? Vale a eleição (caput). (2) PF **omitiu** a escolha? Aplique o § 1º: residência habitual → centro habitual de atividade (a questão da p. 29 tentou pular direto para o local dos fatos na omissão: errada!). Só se nem o § 1º resolver é que vai ao § 3º. (3) PF elegeu local que dificulta/impossibilita a fiscalização (ex.: todas as atividades, profissão e residência ficam noutro lugar, § 5º)? Autoridade **recusa** (§ 4º) e aplica **direto o § 3º** (situação dos bens ou ocorrência dos fatos). (4) Intimação eletrônica de PF? Exige **consentimento expresso** (art. 27, p. u.).
+> **A ideia em uma frase:** se o contribuinte **esqueceu** de escolher, o Fisco vai primeiro à casa/trabalho dele (§ 1º); se escolheu mal para **atrapalhar** a fiscalização, o Fisco recusa e vai <mark style="background:#fff88f">**direto aos bens ou fatos**</mark> (§ 3º).
+>
+> ```text
+> PF elegeu domicílio?
+> ├─ omitiu → § 1º
+> │    residência habitual
+> │      └─ centro habitual de atividade
+> │           └─ nem assim resolve → § 3º
+> └─ elegeu
+>      ├─ válido → vale a eleição (caput)
+>      └─ dificulta ou impossibilita a
+>         fiscalização → recusa (§ 4º)
+>           └─ direto ao § 3º: situação dos
+>              bens ou ocorrência dos fatos
+> ```
+>
+> - **Quando atrapalha (§ 5º):** por exemplo, todas as atividades, profissão e residência ficam noutro lugar.
+> - **Questão da p. 29:** tentou pular direto para o local dos fatos <mark style="background:rgba(255,0,0,0.25)">na omissão</mark>. Errada.
+> - **Intimação eletrônica de PF:** exige <span class="g-cond">**consentimento expresso**</span> (art. 27, p. u.).
+>
 > **O erro clássico:** inverter os caminhos da omissão (§ 1º) e da recusa (§ 3º); achar que o DTE da PF pode ser imposto de ofício sem autorização expressa.
 
 > [!info]- Ponte
@@ -785,8 +978,17 @@ Sujeição passiva *causa mortis* por marco do fato gerador (p. 23–24):
 
 > [!tip]- Lupa: as quatro travas de prova nas doenças graves e nos 65 anos
 > **A ideia em uma frase:** a isenção previdenciária olha **qual provento**, **qual beneficiário** e **qual doença do rol fechado**.
-> **Passo a passo:** (1) é salário da ativa ou aluguel? → **Tributa** (tanto nos ≥ 65 anos quanto na moléstia grave). (2) A doença está no rol taxativo de 16 + fibrose cística? Alzheimer, AVC, Chagas, perda auditiva e hemiparesia **ficam de fora** (FGV 2023–2024, p. 61, 64 e 78). (3) Contraiu a doença **depois** de aposentar ou não tem mais sintomas atuais? Continua **isento** (art. 35, II, "b", e Súm. 627). (4) É **pensão** e a doença da pensionista é **moléstia profissional**? **Tributa!** A moléstia profissional isenta o aposentado (`b`), mas está expressamente excluída na pensão (`c` — FGV ATRFB 2023, p. 69).
-> **O erro clássico:** cair na pegadinha da FGV sobre viúva pensionista com moléstia profissional; dizer que a parcela isenta dos ≥ 65 anos substitui (em vez de somar-se a) a 1ª faixa da tabela; esquecer o recorte temporal de **1989 a 1995** no resgate de previdência privada (`i`).
+>
+> **As quatro travas:**
+> 1. **Salário da ativa ou aluguel?** <mark style="background:#fff88f">**Tributa**</mark>, tanto nos ≥ 65 anos quanto na moléstia grave.
+> 2. **A doença está no rol taxativo de 16 + fibrose cística?** Alzheimer, AVC, Chagas, perda auditiva e hemiparesia <span class="g-cond">**ficam de fora**</span> (FGV 2023–2024, p. 61, 64 e 78).
+> 3. **Contraiu a doença depois de aposentar, ou não tem mais sintomas atuais?** Continua **isento** (art. 35, II, "b", e Súm. 627).
+> 4. **É pensão, e a doença da pensionista é moléstia profissional?** <mark style="background:rgba(255,0,0,0.25)">**Tributa**</mark>. A moléstia profissional isenta o aposentado (`b`), mas está expressamente excluída na pensão (`c`; FGV ATRFB 2023, p. 69).
+>
+> **O erro clássico:**
+> - cair na pegadinha da FGV sobre viúva pensionista com moléstia profissional;
+> - dizer que a parcela isenta dos ≥ 65 anos substitui a 1ª faixa da tabela (ela soma-se a essa faixa);
+> - esquecer o recorte temporal de <span class="g-prazo">**1989 a 1995**</span> no resgate de previdência privada (`i`).
 
 > [!info]- Ponte
 > - [[P2 - Direito Tributário#Impostos da União: II/IE, IPI, IOF, IR e ITR (jurisprudência)]]: jurisprudência dos tribunais superiores sobre IR e rol taxativo da Lei 7.713/1988 (CTN, art. 111, II).
@@ -798,9 +1000,13 @@ Sujeição passiva *causa mortis* por marco do fato gerador (p. 23–24):
 > **Lastro:** PDF p. 14 · [[FGV 2023 - RFB - Analista-Tributário (Específicos)#Q53]]
 
 > [!tip]- Lupa de prova: Pensão por moléstia profissional não é isenta (2 erros ✅ Condiz)
-> **O padrão:** Cobrado na ATRFB 2023 Q53 (`dom:: 0` + 2 erros reincidentes): exceção expressa do RIR/2018, art. 35, II, c.
-> **A armadilha:** Estender à pensão a mesma regra da aposentadoria por moléstia profissional (na aposentadoria isenta; na pensão, a lei exclui expressamente).
-> **Como resolver:** Aposentadoria por moléstia profissional = isenta; **pensão** decorrente de moléstia profissional = **tributável** (art. 35, II, c).
+> **O padrão:** cobrado na ATRFB 2023 Q53 (`dom:: 0` + 2 erros reincidentes): exceção expressa do RIR/2018, art. 35, II, c.
+>
+> **A armadilha:** estender à pensão a mesma regra da aposentadoria por moléstia profissional. Na aposentadoria isenta; na pensão, a lei exclui expressamente.
+>
+> **Como resolver:**
+> - **aposentadoria** por moléstia profissional = isenta;
+> - **pensão** decorrente de moléstia profissional = <mark style="background:rgba(255,0,0,0.25)">**tributável**</mark> (art. 35, II, c).
 
 ### IRPF: isenções indenizatórias e lucros e dividendos pós-Lei 15.270/2025 (RIR/2018, art. 35, III e § 8º; Lei 9.249/1995, art. 10)
 - [ ] status [dom:: 0] [peso:: 2]
@@ -858,9 +1064,27 @@ Regime dos lucros e dividendos a partir da Lei 15.270/2025 (p. 17–19):
 > Súmula STJ 215 – A indenização recebida pela adesão a programa de incentivo à demissão voluntária <mark>não está sujeita</mark> à incidência do imposto de renda.
 
 > [!tip]- Lupa: o que mudou nos dividendos com a Lei 15.270/2025
-> **A ideia em uma frase:** dividendo para o **exterior** agora paga **10% na fonte**; dividendo para **PF no Brasil** continua isento para o pequeno/médio, mas sofre trava de **10% na fonte acima de R$ 50 mil/mês por PJ** e entra no piso anual das altas rendas (inclusive vindo do Simples, segundo a RFB).
-> **Passo a passo:** (1) beneficiário mora no exterior? → IRRF de **10%** (Lei 9.249, art. 10, § 4º). (2) Beneficiário é PJ no Brasil? Continua sem IRRF e fora da base. (3) Beneficiário é PF residente no Brasil? Some quanto recebeu **daquela mesma PJ naquele mês** (inclusive ME/EPP do Simples, p. 19): passou de **R$ 50.000,00**? Retém **10%** (art. 6º-A), que funciona como **antecipação** do ajuste anual de altas rendas (art. 16-A, detalhado no PDF 8).
-> **O erro clássico:** responder com a regra antiga de 1996 ("dividendos remetidos ao exterior são isentos"); achar que os 10% acima de R$ 50 mil/mês são tributação definitiva isolada (entram no ajuste anual do art. 16-A); presumir que o Simples Nacional escapou da retenção mensal acima de R$ 50 mil.
+> **A ideia em uma frase:** dividendo para o **exterior** agora paga **10% na fonte**; dividendo para **PF no Brasil** continua isento para o pequeno/médio, mas sofre trava de <mark style="background:#fff88f">**10% na fonte acima de R$ 50 mil/mês por PJ**</mark> e entra no piso anual das altas rendas (inclusive vindo do Simples, segundo a RFB).
+>
+> ```text
+> quem recebe o dividendo?
+> ├─ mora no exterior → IRRF de 10%
+> │    (Lei 9.249, art. 10, § 4º)
+> ├─ PJ no Brasil → sem IRRF, fora da base
+> └─ PF residente no Brasil
+>      some: mesma PJ + mesmo mês
+>      (inclusive ME/EPP do Simples, p. 19)
+>      └─ passou de R$ 50.000,00
+>           → retém 10% (art. 6º-A)
+>           → antecipação do ajuste anual
+>             de altas rendas (art. 16-A,
+>             detalhado no PDF 8)
+> ```
+>
+> **O erro clássico:**
+> - responder com a regra antiga de 1996 ("dividendos remetidos ao exterior são isentos");
+> - achar que os 10% acima de R$ 50 mil/mês são tributação definitiva isolada (<mark style="background:rgba(255,0,0,0.25)">entram no ajuste anual</mark> do art. 16-A);
+> - presumir que o Simples Nacional escapou da retenção mensal acima de R$ 50 mil.
 
 > [!info]- Ponte
 > - [[P2 - Legislação Tributária Federal#IR: indenizações (Súmulas STJ 463 e 498; Lei 10.522/2002, arts. 19 e 19-A)]]: a regra matriz das indenizações (dano moral não incide; horas extras e lucros cessantes incidem).
@@ -934,9 +1158,26 @@ Três isenções clássicas na alienação de bens/direitos e imóveis (p. 21–
 > § 2º Para efeito do disposto nos incisos I e III do § 1º, consideram-se bens ou direitos da mesma natureza aqueles que <mark>guardam as mesmas características entre si</mark>, tais como automóveis e motocicletas; imóvel urbano e terra nua; quadros e esculturas.
 
 > [!tip]- Lupa: R$ 20 mil × R$ 35 mil (Q35 AFRFB 2023) e R$ 440 mil × 180 dias
-> **A ideia em uma frase:** olhe **o ativo**, **o valor total da venda no mês** (nunca o lucro!) e se os coproprietários são **casados** ou **companheiros/condôminos**.
-> **Passo a passo:** (1) ações em **bolsa** (mercado à vista), **ouro** financeiro ou ações em **balcão** → teto mensal de alienação = **R$ 20.000,00**. Qualquer outro bem/direito (carro, quadro, **criptomoeda** na Q35 da AFRFB 2023) → teto mensal = **R$ 35.000,00** por conjunto de bens de mesma natureza (vender R$ 30 mil em cripto no mês = isento; vender R$ 35 mil em quadros + R$ 35 mil num carro no mesmo mês = ambos isentos, porque têm naturezas distintas, p. 22). (2) Bem comum de R$ 70 mil vendido: se for **união estável** ou condomínio (50%/50%), cada um alienou R$ 35 mil → **isentos**; se for **casamento**, o casal tem teto único de R$ 35 mil → **tributa**! (3) Imóvel: único imóvel até **R$ 440 mil** (preço de venda, ex.: comprou por R$ 100 mil e vendeu por R$ 350 mil → isento sobre os R$ 250 mil de ganho, p. 23) × venda de imóvel **residencial** aplicada em outro **residencial no País em 180 dias** (pode ter vários imóveis e passar de R$ 440 mil, mas exige residência no Brasil e trava de 1 vez a cada 5 anos).
-> **O erro clássico:** aplicar os R$ 20 mil / R$ 35 mil / R$ 440 mil sobre o *ganho de capital* em vez do **preço de alienação**; dar R$ 35 mil para cada cônjuge no casamento; aceitar reinvestimento de imóvel comercial ou compra de terreno sem construção nos 180 dias.
+> **A ideia em uma frase:** olhe **o ativo**, <mark style="background:#fff88f">**o valor total da venda no mês**</mark> (nunca o lucro!) e se os coproprietários são **casados** ou **companheiros/condôminos**.
+>
+> | O que vendeu | Teto | Detalhe |
+> | --- | --- | --- |
+> | ações em **bolsa** (mercado à vista), **ouro** financeiro, ações em **balcão** | **R$ 20.000,00** por mês | alienação mensal |
+> | outro bem/direito: carro, quadro, **criptomoeda** (Q35 da AFRFB 2023) | **R$ 35.000,00** por mês | por conjunto de bens de mesma natureza |
+> | **único imóvel** | **R$ 440 mil** | preço de venda |
+> | imóvel **residencial**, aplicado em outro **residencial no País** | <span class="g-prazo">**180 dias**</span> | pode ter vários imóveis e passar de R$ 440 mil; exige residência no Brasil; 1 vez a cada 5 anos |
+>
+> **Exemplos:**
+> - R$ 30 mil em cripto no mês = isento.
+> - R$ 35 mil em quadros + R$ 35 mil num carro no mesmo mês = ambos isentos, porque têm naturezas distintas (p. 22).
+> - Bem comum de R$ 70 mil, em **união estável** ou condomínio (50%/50%): cada um alienou R$ 35 mil → **isentos**.
+> - O mesmo bem no **casamento**: <mark style="background:rgba(255,0,0,0.25)">o casal tem teto único de R$ 35 mil</mark> → **tributa**.
+> - Único imóvel comprado por R$ 100 mil e vendido por R$ 350 mil → isento sobre os R$ 250 mil de ganho (p. 23).
+>
+> **O erro clássico:**
+> - aplicar os R$ 20 mil / R$ 35 mil / R$ 440 mil sobre o *ganho de capital* em vez do <mark style="background:rgba(255,0,0,0.25)">**preço de alienação**</mark>;
+> - dar R$ 35 mil para cada cônjuge no casamento;
+> - aceitar reinvestimento de imóvel comercial ou compra de terreno sem construção nos 180 dias.
 
 > [!info]- Ponte
 > - [[FGV 2023 - RFB - Auditor-Fiscal (Específicos)#Q35]]: questão oficial da AFRFB 2023 resolvida diretamente pelo limite de R$ 35.000,00 mensais.
@@ -1056,8 +1297,16 @@ Três isenções clássicas na alienação de bens/direitos e imóveis (p. 21–
 > § 1º O imposto deve ser apurado utilizando a tabela progressiva mensal, tendo como base de cálculo o <mark>total do valor pago</mark> ao trabalhador, <span class="g-cond">independentemente</span> da quantidade de empresas às quais o beneficiário prestou serviço.
 
 > [!tip]- Lupa: bolsa, férias, seguro de vida e avulso — os 4 pares que a banca inverte
-> **A ideia em uma frase:** separe o que remunera trabalho/benefício indireto (tributa) do que apenas indeniza descanso perdido ou sinistro (não tributa).
-> **Passo a passo:** (1) **Bolsa de estudo:** enunciado seco ("bolsas de estudo e pesquisa", art. 36, I) ou com contraprestação → **tributável** (p. 33 e 80); enunciado diz "doação sem vantagem ao doador nem contraprestação" ou cita Mais Médicos/residência/Pronatec → **isenta**. (2) **Férias:** gozou as férias? Salário + 1/3 **tributáveis**. Não gozou (rescisão, necessidade do serviço, abono pecuniário, férias em dobro)? **Não incide** (vinculante na RFB). (3) **Seguro de vida empresarial:** **prêmio** pago pelo empregador → **tributável** (salário indireto); **capital** pago na morte → **isento**. (4) **Portuário avulso:** retenção centralizada no **OGMO** somando todas as tomadoras do mês.
+> **A ideia em uma frase:** separe <mark style="background:#fff88f">o que remunera trabalho/benefício indireto</mark> (tributa) do que apenas indeniza descanso perdido ou sinistro (não tributa).
+>
+> | Par | Tributa | Não tributa |
+> | --- | --- | --- |
+> | **Bolsa de estudo** | enunciado seco ("bolsas de estudo e pesquisa", art. 36, I) ou com contraprestação (p. 33 e 80) | "doação sem vantagem ao doador nem contraprestação", ou Mais Médicos/residência/Pronatec: **isenta** |
+> | **Férias** | gozadas: salário + 1/3 | <mark style="background:rgba(255,0,0,0.25)">não gozadas</mark>: rescisão, necessidade do serviço, abono pecuniário, férias em dobro. **Não incide** (vinculante na RFB) |
+> | **Seguro de vida empresarial** | <mark style="background:rgba(255,0,0,0.25)">**prêmio** pago pelo empregador</mark> (salário indireto) | **capital** pago na morte: **isento** |
+>
+> **O quarto par, portuário avulso:** retenção centralizada no <span class="g-comp">**OGMO**</span>, somando todas as tomadoras do mês.
+>
 > **O erro clássico:** dizer que remuneração de estagiário ou abono de permanência são isentos; deixar cada tomadora calcular isoladamente a retenção do avulso portuário.
 
 > [!info]- Ponte
@@ -1100,9 +1349,21 @@ Comparativo PGBL / Previdência Fechada / FAPI × VGBL (p. 39–41):
 > § 8º Caso os participantes não tenham exercido a opção pelo novo regime tributário de que trata este artigo, <span class="g-cond">poderão</span> <mark>os assistidos, os beneficiários ou seus representantes legais</mark> fazê-lo, desde que atendidos os requisitos necessários para a obtenção do benefício ou do resgate. (Incluído pela Lei nº 14.803, de 2024)
 
 > [!tip]- Lupa: "V" de Vida (VGBL) e a virada da Lei 14.803/2024
-> **A ideia em uma frase:** quem deduz na entrada (**PGBL**) paga sobre **tudo** na saída; quem não deduz na entrada (**VGBL**, seguro de vida por sobrevivência) paga **só sobre o lucro** na saída — e hoje escolhe entre progressivo e regressivo na hora de sacar.
-> **Passo a passo:** (1) viu na prova *"seguro de vida com cobertura por sobrevivência"*? É o **VGBL** → base = só os rendimentos (questão da p. 87). (2) Optou pelo **regressivo**? Escada de **35% até 10%** (-5 p.p. a cada 2 anos, chegando a 10% acima de **10 anos**), tributação **definitiva/exclusiva na fonte**. (3) Ficou no **progressivo** e pediu **resgate**? Retém **15%** na fonte como **antecipação** do ajuste anual. (4) Até quando pode optar pelo regressivo? **Até pedir o benefício ou o 1º resgate** (Lei 14.803/2024 — ignore comentários antigos que falam em "último dia útil do mês seguinte à adesão", p. 88).
-> **O erro clássico:** tributar o principal no VGBL; tratar os 15% de resgate no progressivo como definitivos; usar o prazo revogado de opção na entrada do plano.
+> **A ideia em uma frase:** quem deduz na entrada (**PGBL**) paga sobre **tudo** na saída; quem não deduz na entrada (**VGBL**, seguro de vida por sobrevivência) paga <mark style="background:#fff88f">**só sobre o lucro** na saída</mark>. E hoje escolhe entre progressivo e regressivo na hora de sacar.
+>
+> Viu na prova *"seguro de vida com cobertura por sobrevivência"*? É o **VGBL** → base = só os rendimentos (questão da p. 87).
+>
+> | | Regressivo | Progressivo (resgate) |
+> | --- | --- | --- |
+> | **Alíquota** | escada de **35% até 10%** (-5 p.p. a cada 2 anos; 10% acima de **10 anos**) | retém **15%** na fonte |
+> | **Natureza** | **definitiva/exclusiva na fonte** | <mark style="background:rgba(255,0,0,0.25)">**antecipação** do ajuste anual</mark> |
+>
+> **Até quando pode optar pelo regressivo?** <span class="g-prazo">**Até pedir o benefício ou o 1º resgate**</span> (Lei 14.803/2024). Ignore comentários antigos que falam em "último dia útil do mês seguinte à adesão" (p. 88).
+>
+> **O erro clássico:**
+> - tributar o principal no VGBL;
+> - tratar os 15% de resgate no progressivo como definitivos;
+> - usar o prazo revogado de opção na entrada do plano.
 
 > [!info]- Ponte
 > - [[P2 - Legislação Tributária Federal#IRPF: rendimento bruto e isenções do trabalho e assemelhados (RIR/2018, arts. 33 e 35, I)]]: na entrada, a contribuição paga pelo **empregador** ao PGBL/previdência privada ou FAPI é isenta para o empregado (art. 35, I, "j" e "k"); na saída, o resgate/benefício entra aqui.
@@ -1151,9 +1412,17 @@ Percentuais tributáveis mínimos no transporte e na garimpagem (p. 45–47):
 > § 3º Será considerado, para efeito de justificar o acréscimo patrimonial, <span class="g-cond">somente</span> o valor correspondente à parcela sobre a qual houver incidido o imposto (Lei nº 8.134, de 1990, art. 20).
 
 > [!tip]- Lupa: 10% e 60% são base, não alíquota — e cuidado com o caminhão emprestado
-> **A ideia em uma frase:** a lei presume que 90% do frete de carga (ou 40% no passageiro) foram gastos com diesel e manutenção, levando só **10%** (ou **60%**) à tabela progressiva.
-> **Passo a passo:** (1) a questão falou em *"alíquota fixa de 10% no transporte de carga"*? **Errada!** 10% é o percentual do rendimento bruto que vira **rendimento tributável** (p. 57–58). (2) Confira o título do veículo: próprio, alugado, *leasing*, reserva de domínio ou alienação fiduciária → **entra** (a questão da p. 75 tentou excluir o *leasing*: errada!); caminhão **emprestado pelo irmão** (comodato) → **tributa 100%** (p. 46). (3) Tabelião, leiloeiro e representante comercial com firma individual sem comércio próprio → todos **IRPF** (FGV ATRFB 2023, p. 70–71).
-> **O erro clássico:** confundir base reduzida (10%/60%) com alíquota; usar o percentual antigo de 40% para carga; achar que os 90% isentos justificam compra de imóveis/carros sem tributação complementar.
+> **A ideia em uma frase:** a lei presume que 90% do frete de carga (ou 40% no passageiro) foram gastos com diesel e manutenção, levando só <mark style="background:#fff88f">**10%** (ou **60%**) à tabela progressiva</mark>.
+>
+> **Passo a passo:**
+> 1. **Leu *"alíquota fixa de 10% no transporte de carga"*?** Errada. 10% é o percentual do rendimento bruto que vira <mark style="background:rgba(255,0,0,0.25)">**rendimento tributável**</mark> (p. 57–58).
+> 2. **Confira o título do veículo.** Próprio, alugado, *leasing*, reserva de domínio ou alienação fiduciária → **entra** (a questão da p. 75 tentou excluir o *leasing*: errada). Caminhão **emprestado pelo irmão** (comodato) → <span class="g-cond">**tributa 100%**</span> (p. 46).
+> 3. **Tabelião, leiloeiro e representante comercial** com firma individual sem comércio próprio → todos **IRPF** (FGV ATRFB 2023, p. 70–71).
+>
+> **O erro clássico:**
+> - confundir base reduzida (10%/60%) com alíquota;
+> - usar o percentual antigo de 40% para carga;
+> - achar que os 90% isentos justificam compra de imóveis/carros sem tributação complementar.
 
 > [!info]- Ponte
 > - [[P2 - Legislação Tributária Federal#IRPF: contribuintes, residentes × não residentes e regimes de apuração (RIR/2018, arts. 1º e 2º; IN SRF 208/2002)]]: rendimentos do trabalho não assalariado de residente integram o regime de ajuste anual (sujeitos a carnê-leão / retenção conforme a fonte).
@@ -1164,9 +1433,11 @@ Percentuais tributáveis mínimos no transporte e na garimpagem (p. 45–47):
 > **Lastro:** PDF p. 12 · [[FGV 2023 - RFB - Analista-Tributário (Específicos)#Q43]]
 
 > [!tip]- Lupa de prova: Tabeliães e leiloeiros — IRPF obrigatório (3 erros ✅ Condiz)
-> **O padrão:** Cobrado na ATRFB 2023 Q43 (`dom:: 0` + 3 erros reincidentes no caderno): RIR/2018 arts. 38, IV–V e 162, § 2º, IV–V.
-> **A armadilha:** Admitir opção pelo IRPJ ou equiparação a empresa individual para notários, tabeliães ou leiloeiros.
-> **Como resolver:** Serventuários não remunerados exclusivamente pelo erário e leiloeiros não se equiparam a PJ: tributação obrigatória pelo IRPF.
+> **O padrão:** cobrado na ATRFB 2023 Q43 (`dom:: 0` + 3 erros reincidentes no caderno): RIR/2018, arts. 38, IV–V e 162, § 2º, IV–V.
+>
+> **A armadilha:** admitir opção pelo IRPJ ou equiparação a empresa individual para notários, tabeliães ou leiloeiros.
+>
+> **Como resolver:** serventuários não remunerados exclusivamente pelo erário e leiloeiros <mark style="background:rgba(255,0,0,0.25)">não se equiparam a PJ</mark>: tributação <mark style="background:#fff88f">obrigatória pelo IRPF</mark>.
 
 ### IRPF: aluguéis e *royalties* (RIR/2018, arts. 41 a 45)
 - [ ] status [dom:: 0] [peso:: 2]
@@ -1217,9 +1488,26 @@ Percentuais tributáveis mínimos no transporte e na garimpagem (p. 45–47):
 > § 4º Na hipótese de o contrato de locação assegurar opção de compra ao locatário e prever a compensação de aluguéis com o preço de aquisição do bem, não serão considerados como aluguéis os pagamentos, ou a parte deles, que constituírem <mark>prestação do preço de aquisição</mark> (Lei nº 4.506, de 1964, art. 23, § 4º).
 
 > [!tip]- Lupa: conta líquida do aluguel e a fronteira direito autoral × *royalty*
-> **A ideia em uma frase:** no aluguel de imóvel só se tributa o que fica limpo no bolso do locador/sublocador, mas multa contratual e mora entram na base; no direito autoral, quem recebe decide o rótulo.
-> **Passo a passo:** (1) **Sublocação e encargos (exemplo da p. 48):** proprietário aluga a B por R$ 1.000, e B subloca a C por R$ 1.500 → proprietário tributa R$ 1.000; B deduz o aluguel pago e tributa só **R$ 500**; se o inquilino reembolsa R$ 100 de IPTU e condomínio, esses valores saem da base (art. 42, I e IV; nota: na p. 48 o PDF citou por lapso "art. 50, I", numeração do RIR/1999). Já a **multa rescisória** paga pelo inquilino **é tributável** (p. 81). (2) **Emprestou imóvel de graça:** para filho/pai/cônjuge → **isento**; para irmão/sobrinho (2º/3º grau) ou amigo → tributa **10% do valor venal** (p. 47–48 e 84). (3) **Direito autoral:** recebido pelo escritor/compositor → trabalho não assalariado (art. 38, VII); recebido pelos herdeiros ou cessionários → ***royalties*** (art. 44, IV).
-> **O erro clássico:** excluir da base a multa por rescisão da locação; estender a isenção da cessão gratuita a irmãos (2º grau); classificar direito autoral recebido pelo próprio autor como *royalty*.
+> **A ideia em uma frase:** no aluguel de imóvel só se tributa <mark style="background:#fff88f">o que fica limpo no bolso</mark> do locador/sublocador, mas multa contratual e mora entram na base; no direito autoral, quem recebe decide o rótulo.
+>
+> **Sublocação e encargos (exemplo da p. 48)**
+> - Proprietário aluga a B por R$ 1.000 → tributa R$ 1.000.
+> - B subloca a C por R$ 1.500 → deduz o aluguel pago e tributa só **R$ 500**.
+> - Inquilino reembolsa R$ 100 de IPTU e condomínio → esses valores saem da base (art. 42, I e IV; nota: na p. 48 o PDF citou por lapso "art. 50, I", numeração do RIR/1999).
+> - **Multa rescisória** paga pelo inquilino → <mark style="background:rgba(255,0,0,0.25)">**é tributável**</mark> (p. 81).
+>
+> **Emprestou imóvel de graça (p. 47–48 e 84)**
+> - Para filho/pai/cônjuge → **isento**.
+> - Para irmão/sobrinho (2º/3º grau) ou amigo → tributa <span class="g-num">**10% do valor venal**</span>.
+>
+> **Direito autoral**
+> - Recebido pelo escritor/compositor → trabalho não assalariado (art. 38, VII).
+> - Recebido pelos herdeiros ou cessionários → ***royalties*** (art. 44, IV).
+>
+> **O erro clássico:**
+> - excluir da base a multa por rescisão da locação;
+> - estender a isenção da cessão gratuita a irmãos (2º grau);
+> - classificar direito autoral recebido pelo próprio autor como *royalty*.
 
 > [!info]- Ponte
 > - [[P2 - Legislação Tributária Federal#IRPF: demais rendimentos isentos e remessas ao exterior (RIR/2018, art. 35, VII; Lei 9.249/1995, art. 22)]]: o espelho da isenção do valor locativo para uso próprio, cônjuge e parentes de 1º grau (art. 35, VII, "b").
@@ -1261,8 +1549,29 @@ Comparativo entre RRA de anos anteriores e RRA do ano em curso (p. 50–53):
 
 > [!tip]- Lupa: quando multiplica a tabela no RRA e o que pode deduzir
 > **A ideia em uma frase:** atrasados de **outros anos** ganham uma tabela "esticada" pelo número de meses e morrem na fonte (salvo opção irretratável na DAA); atrasados **deste mesmo ano** entram no bolo normal do ajuste anual.
-> **Passo a passo:** (1) olhe a competência dos salários/aposentadorias atrasados: são de anos passados (ex.: 2022–2024 pagos em 2026)? → **Exclusiva na fonte** com faixas e parcelas a deduzir multiplicadas pelo nº de meses (ex.: 6 meses atrasados = multiplica os limites da tabela mensal por 6, p. 50–51). São meses atrasados de 2026 pagos em dezembro de 2026? → **Ajuste anual** normal (art. 49). (2) Em **ambos**, abate antes os **honorários advocatícios e custas judiciais** pagos sem reembolso. (3) Na exclusiva na fonte do art. 702, **só** se deduzem **previdência oficial** e **pensão alimentícia** (não entram dependentes, saúde ou instrução na fonte — para usar essas deduções, o contribuinte teria de exercer a opção irretratável pelo ajuste anual no art. 704!).
-> **O erro clássico:** aplicar a tabela multiplicada e a tributação exclusiva na fonte para RRA do próprio ano-calendário em curso; dizer que a tributação exclusiva do RRA de anos anteriores não admite opção pelo ajuste anual.
+>
+> ```text
+> os atrasados são de que ano?
+> ├─ anos passados
+> │  (ex.: 2022–2024 pagos em 2026)
+> │    → EXCLUSIVA NA FONTE
+> │      faixas e parcelas a deduzir
+> │      × nº de meses
+> │      (ex.: 6 meses → limites da
+> │       tabela mensal × 6, p. 50–51)
+> └─ do próprio ano (ex.: meses de 2026
+>    pagos em dezembro de 2026)
+>      → AJUSTE ANUAL normal (art. 49)
+> ```
+>
+> **O que pode deduzir:**
+> - Em **ambos**, abata antes os <mark style="background:#fff88f">**honorários advocatícios e custas judiciais**</mark> pagos sem reembolso.
+> - Na exclusiva na fonte do art. 702, <span class="g-cond">**só** **previdência oficial** e **pensão alimentícia**</span>.
+> - Dependentes, saúde e instrução não entram na fonte. Para usar essas deduções, o contribuinte teria de exercer a opção irretratável pelo ajuste anual (art. 704).
+>
+> **O erro clássico:**
+> - aplicar a tabela multiplicada e a tributação exclusiva na fonte para RRA do próprio ano-calendário em curso;
+> - dizer que a tributação exclusiva do RRA de anos anteriores não admite opção pelo ajuste anual (<mark style="background:rgba(255,0,0,0.25)">admite, e é irretratável</mark>).
 
 > [!info]- Ponte
 > - [[P2 - Legislação Tributária Federal#IRPF: contribuintes, residentes × não residentes e regimes de apuração (RIR/2018, arts. 1º e 2º; IN SRF 208/2002)]]: o RRA de anos anteriores como exceção que migra do ajuste anual para a tributação exclusiva na fonte (com porta de retorno opcional no art. 704).
@@ -1371,9 +1680,16 @@ Comparativo entre RRA de anos anteriores e RRA do ano em curso (p. 50–53):
 > § 2º O disposto neste artigo <span class="g-cond">não se aplica</span> à atividade rural exercida no País <mark>por residente no exterior</mark> (Lei nº 9.250, de 1995, art. 20, § 1º).
 
 > [!tip]- Lupa: investimento à vista no campo e o preço da opção pelos 20%
-> **A ideia em uma frase:** na atividade rural da PF tudo segue o **caixa** (até um trator comprado à vista vira despesa integral no mês do pagamento), e limitar o lucro a **20% da receita** custa os prejuízos acumulados.
-> **Passo a passo:** (1) verifique se a atividade é rural: pasteurizar o próprio leite → **sim**; comprar gado para revender logo (intermediação) ou hospedar cavalos em haras → **não** (p. 53 e 82). (2) No Livro Caixa, comprou colheitadeira ou construiu galpão? Deduz **100% no mês do pagamento** (diferente da contabilidade societária, não deprecia em anos!). (3) Teve margem altíssima no ano e quer travar a base em **20% da receita bruta** (art. 63)? Pode, mas **zera o estoque de prejuízos rurais anteriores** (art. 59) e continua obrigado a guardar os comprovantes de receitas e despesas (p. 54).
-> **O erro clássico:** achar que a opção pelos 20% dispensa escrituração/comprovação de receitas e despesas; tentar compensar prejuízo anterior no mesmo ano em que opta pelos 20% (ou depois dele quanto aos anteriores à opção).
+> **A ideia em uma frase:** na atividade rural da PF <mark style="background:#fff88f">tudo segue o **caixa**</mark> (até um trator comprado à vista vira despesa integral no mês do pagamento), e limitar o lucro a **20% da receita** custa os prejuízos acumulados.
+>
+> **Passo a passo:**
+> 1. **É atividade rural?** Pasteurizar o próprio leite → **sim**. Comprar gado para revender logo (intermediação) ou hospedar cavalos em haras → <span class="g-cond">**não**</span> (p. 53 e 82).
+> 2. **Comprou colheitadeira ou construiu galpão?** No Livro Caixa, deduz <span class="g-num">**100% no mês do pagamento**</span>. É diferente da contabilidade societária: não deprecia em anos.
+> 3. **Margem altíssima no ano e quer travar a base em 20% da receita bruta (art. 63)?** Pode, mas <mark style="background:rgba(255,0,0,0.25)">**zera o estoque de prejuízos rurais anteriores**</mark> (art. 59) e continua obrigado a guardar os comprovantes de receitas e despesas (p. 54).
+>
+> **O erro clássico:**
+> - achar que a opção pelos 20% dispensa escrituração/comprovação de receitas e despesas;
+> - tentar compensar prejuízo anterior no mesmo ano em que opta pelos 20% (ou depois dele, quanto aos anteriores à opção).
 
 > [!info]- Ponte
 > - [[P2 - Legislação Tributária Federal#IRPF: sociedade conjugal, união estável, separação de fato e dissolução (RIR/2018, arts. 5º a 8º)]]: rendimentos da atividade rural podem integrar a opção pela declaração em conjunto do casal (art. 7º).
@@ -1458,9 +1774,20 @@ Regime de tributação × regime de retenção (p. 7–8):
 > Art. 128. Sem prejuízo do disposto neste capítulo, a lei pode atribuir <span class="g-cond">de modo expresso</span> a responsabilidade pelo crédito tributário a terceira pessoa, <mark>vinculada ao fato gerador</mark> da respectiva obrigação, excluindo a responsabilidade do contribuinte ou atribuindo-a a este em caráter supletivo do cumprimento total ou parcial da referida obrigação.
 
 > [!tip]- Lupa: os três casos do Sr. Tributino (quem paga quando a fonte falha)
-> **A ideia em uma frase:** a fonte é a responsável, mas só na retenção por antecipação o contribuinte fica de reserva; se a fonte reteve, o problema é dela.
-> **Passo a passo (situações da p. 10):** (1) salário do ano inteiro **sem retenção** → na DIRPF, declara tudo e **não deduz nada** como imposto pago (antecipação: responsabilidade supletiva). (2) **13º sem retenção** → nada a fazer: a retenção era exclusiva, a responsabilidade é só da fonte. (3) fonte **reteve e não recolheu** → declara tudo e **deduz o imposto retido**; a fonte responde, inclusive por apropriação indébita.
-> **O erro clássico:** dizer que o imposto da exclusiva na fonte é "antecipação" (não é: é o próprio imposto); chamar o regime definitivo de "sem retenção" (há antecipação no day-trade); mandar o empregado recolher o imposto que a fonte reteve e não repassou.
+> **A ideia em uma frase:** a fonte é a responsável, mas <mark style="background:#fff88f">só na retenção por antecipação</mark> o contribuinte fica de reserva; se a fonte reteve, o problema é dela.
+>
+> **Situações da p. 10:**
+>
+> | O que houve | O que o contribuinte faz | Por quê |
+> | --- | --- | --- |
+> | Salário do ano inteiro **sem retenção** | na DIRPF, declara tudo e <mark style="background:rgba(255,0,0,0.25)">**não deduz nada**</mark> como imposto pago | antecipação: responsabilidade supletiva |
+> | **13º sem retenção** | nada a fazer | retenção exclusiva: a responsabilidade é só da fonte |
+> | Fonte **reteve e não recolheu** | declara tudo e <mark style="background:rgba(255,0,0,0.25)">**deduz o imposto retido**</mark> | a fonte responde, inclusive por apropriação indébita |
+>
+> **O erro clássico:**
+> - dizer que o imposto da exclusiva na fonte é "antecipação" (não é: é o próprio imposto);
+> - chamar o regime definitivo de "sem retenção" (há antecipação no day-trade);
+> - mandar o empregado recolher o imposto que a fonte reteve e não repassou.
 
 > [!info]- Ponte
 > - [[P2 - Legislação Tributária Federal#IRPF: contribuintes, residentes × não residentes e regimes de apuração (RIR/2018, arts. 1º e 2º; IN SRF 208/2002)]]: os três regimes já aparecem na apresentação do contribuinte; aqui vem a mecânica de cada um.
@@ -1578,9 +1905,29 @@ Tabela anual (p. 4 e 38):
 > § 3º Na hipótese de rendimentos recebidos em moeda estrangeira, as deduções serão convertidas para reais, por meio da utilização do valor do dólar dos Estados Unidos da América estabelecido <mark>para venda</mark> pelo Banco Central do Brasil para o <span class="g-prazo">último dia útil da primeira quinzena do mês anterior</span> ao do pagamento do rendimento (Lei nº 9.250, de 1995, art. 5º, §2º).
 
 > [!tip]- Lupa: retenção na fonte × carnê-leão (quem paga a antecipação)
-> **A ideia em uma frase:** se quem paga é PJ (ou é PF empregadora), a fonte retém; se quem paga é PF sem vínculo ou alguém no exterior, o beneficiário recolhe sozinho.
-> **Passo a passo (inéditas das p. 22–23):** (1) **empregado doméstico** de PF → **retenção na fonte** pelo empregador PF, não carnê-leão (o trabalho assalariado é retido mesmo quando pago por PF). (2) **aluguel pago por PF** → carnê-leão; continua sendo regime **anual** (é antecipação), não definitivo. (3) **aluguel pago por PJ** → retenção na fonte **por antecipação**, também regime anual, não exclusiva.
-> **O erro clássico:** mandar o empregado doméstico ao carnê-leão; dizer que aluguel de PF é tributação definitiva ou que aluguel pago por PJ é exclusivo na fonte; deduzir a parcela isenta dos 65+ no carnê-leão.
+> **A ideia em uma frase:** se quem paga é PJ (ou é PF empregadora), a fonte retém; se quem paga é PF sem vínculo ou alguém no exterior, <mark style="background:#fff88f">o beneficiário recolhe sozinho</mark>.
+>
+> ```text
+> quem paga?
+> ├─ PJ → a fonte retém
+> │    ex.: aluguel pago por PJ
+> ├─ PF empregadora → a fonte retém
+> │    ex.: empregado doméstico
+> ├─ PF sem vínculo → carnê-leão
+> │    ex.: aluguel pago por PF
+> └─ alguém no exterior
+>      → o beneficiário recolhe sozinho
+> ```
+>
+> **Detalhes das inéditas (p. 22–23):**
+> - **Empregado doméstico:** <mark style="background:rgba(255,0,0,0.25)">retenção na fonte pelo empregador PF</mark>. O trabalho assalariado é retido mesmo quando pago por PF.
+> - **Aluguel pago por PF:** o carnê-leão continua sendo regime **anual** (é antecipação), não definitivo.
+> - **Aluguel pago por PJ:** a retenção é **por antecipação**, também <mark style="background:rgba(255,0,0,0.25)">regime anual, não exclusiva</mark>.
+>
+> **O erro clássico:**
+> - mandar o empregado doméstico ao carnê-leão;
+> - dizer que aluguel de PF é tributação definitiva ou que aluguel pago por PJ é exclusivo na fonte;
+> - deduzir a parcela isenta dos 65+ no carnê-leão.
 
 > [!info]- Ponte
 > - [[P2 - Legislação Tributária Federal#IRPF: aluguéis e *royalties* (RIR/2018, arts. 41 a 45)]]: o aluguel de PF é o caso típico de carnê-leão.
@@ -1611,9 +1958,25 @@ Tabela anual (p. 4 e 38):
 > § 2º O imposto pago no exterior será convertido em reais por meio da utilização do valor do dólar dos Estados Unidos da América estabelecido <mark>para compra</mark> pelo Banco Central do Brasil para o <span class="g-prazo">último dia útil da primeira quinzena do mês anterior</span> ao do recebimento do rendimento (Lei nº 9.250, de 1995, art. 6º).
 
 > [!tip]- Lupa: o teto da compensação do imposto pago lá fora
-> **A ideia em uma frase:** o Brasil devolve, no máximo, o imposto que ele próprio cobraria sobre aquela renda estrangeira.
-> **Passo a passo (exemplo da p. 25):** pagou R$ 1.000,00 de imposto no exterior. (1) calcule o IR só com a renda do Brasil; (2) calcule de novo somando a renda do exterior; (3) a diferença é o teto. Se a inclusão aumenta o imposto em **R$ 1.200,00**, deduz os R$ 1.000,00 inteiros; se aumenta em **R$ 800,00**, deduz só R$ 800,00.
-> **O erro clássico:** deduzir todo o imposto estrangeiro sempre; aceitar a dedução sem acordo nem reciprocidade; esquecer que imposto restituído ou compensado lá fora não se deduz aqui.
+> **A ideia em uma frase:** o Brasil devolve, <mark style="background:#fff88f">no máximo, o imposto que ele próprio cobraria</mark> sobre aquela renda estrangeira.
+>
+> **Exemplo da p. 25:** pagou R$ 1.000,00 de imposto no exterior.
+>
+> ```text
+>   IR com a renda do Brasil + exterior
+> − IR só com a renda do Brasil
+> ──────────────────────────────────────
+> = teto da dedução
+>
+> teto          pagou fora     deduz
+> R$ 1.200,00   R$ 1.000,00    R$ 1.000,00
+> R$   800,00   R$ 1.000,00    R$   800,00
+> ```
+>
+> **O erro clássico:**
+> - deduzir todo o imposto estrangeiro sempre;
+> - aceitar a dedução <span class="g-cond">sem acordo nem reciprocidade</span>;
+> - esquecer que imposto restituído ou compensado lá fora <mark style="background:rgba(255,0,0,0.25)">não se deduz aqui</mark>.
 
 > [!info]- Ponte
 > - [[P2 - Legislação Tributária Federal#IRPF: rendimentos recebidos acumuladamente — RRA (RIR/2018, arts. 49 e 702 a 705)]]: a opção irretratável pelo ajuste anual que transforma o IRRF do RRA em antecipação.
@@ -1688,9 +2051,17 @@ Quem pode ser dependente (Lei 9.250, art. 35; p. 31–32):
 > § 4º Os valores de contribuição excedentes àqueles a que se refere o § 3º poderão ser deduzidos, <span class="g-cond">desde que</span> seja observado o <mark>limite conjunto de dedução</mark> estabelecido no § 1º (Lei nº 9.532, de 1997, art. 11, § 7º).
 
 > [!tip]- Lupa: os 12% da previdência complementar
-> **A ideia em uma frase:** o INSS ou o RPPS se deduz inteiro; a previdência privada só até 12% da renda tributável e só para quem também contribui ao regime oficial.
-> **Passo a passo:** (1) previdência **oficial** → dedução integral (servidor com 11%, 13% ou 15% sobre R$ 25.000,00 deduz tudo, p. 33). (2) **PGBL/FAPI** → some até **12%** dos rendimentos tributáveis do ajuste, e só se houver contribuição ao RGPS/RPPS (o aposentado está dispensado dessa condição, não do teto). (3) **Funpresp e similares** → até a alíquota do patrocinador não há teto de 12%; o que passar disso disputa o teto conjunto de 12%.
-> **O erro clássico:** limitar a previdência oficial a 12%; aplicar o teto de 12% na retenção mensal; estender os 12% ao VGBL (que não se deduz).
+> **A ideia em uma frase:** o INSS ou o RPPS se deduz inteiro; a previdência privada <mark style="background:#fff88f">só até 12% da renda tributável</mark> e só para quem também contribui ao regime oficial.
+>
+> **Passo a passo:**
+> 1. **Previdência oficial** → <mark style="background:rgba(255,0,0,0.25)">dedução integral</mark>. Servidor com 11%, 13% ou 15% sobre R$ 25.000,00 deduz tudo (p. 33).
+> 2. **PGBL/FAPI** → some até **12%** dos rendimentos tributáveis do ajuste, e <span class="g-cond">só se houver contribuição ao RGPS/RPPS</span>. O aposentado está dispensado dessa condição, não do teto.
+> 3. **Funpresp e similares** → até a alíquota do patrocinador não há teto de 12%; o que passar disso disputa o teto conjunto de 12%.
+>
+> **O erro clássico:**
+> - limitar a previdência oficial a 12%;
+> - aplicar o teto de 12% na retenção mensal;
+> - estender os 12% ao VGBL (que <mark style="background:rgba(255,0,0,0.25)">não se deduz</mark>).
 
 > [!info]- Ponte
 > - [[P2 - Legislação Tributária Federal#IRPF: previdência complementar — PGBL × VGBL e regime regressivo (Lei 11.053/2004, art. 1º; Lei 14.803/2024)]]: por que só o PGBL entra nos 12%.
@@ -1739,9 +2110,22 @@ Quem pode ser dependente (Lei 9.250, art. 35; p. 31–32):
 > III - o doutorado.
 
 > [!tip]- Lupa: instrução × médica (onde a banca troca as categorias)
-> **A ideia em uma frase:** instrução tem teto por pessoa e lista fechada de níveis de ensino; médica não tem teto, mas exige pagamento a profissional ou hospital e não cobre remédio de farmácia.
-> **Passo a passo:** (1) é curso? Veja se é um dos níveis formais (infantil a pós, técnico): inglês, natação, música e cursinho estão **fora**. (2) é saúde? Profissional da lista, hospital, exame, prótese ou plano → **dentro**, sem limite; farmácia e DNA → **fora**. (3) houve reembolso? Deduz só o que não voltou.
-> **O erro clássico:** pôr limite nas despesas médicas; aceitar curso de idiomas ou cursinho como instrução; somar a sobra do limite de um filho ao do outro; deduzir instrução ou médica na base mensal; tratar instrução como dedução **do imposto** (é da base de cálculo, questão das p. 42–43).
+> **A ideia em uma frase:** instrução tem teto por pessoa e lista fechada de níveis de ensino; médica <mark style="background:#fff88f">não tem teto</mark>, mas exige pagamento a profissional ou hospital e não cobre remédio de farmácia.
+>
+> | | Instrução | Médica |
+> | --- | --- | --- |
+> | **Limite** | teto por pessoa | sem limite |
+> | **Dentro** | níveis formais (infantil a pós, técnico) | profissional da lista, hospital, exame, prótese ou plano |
+> | **Fora** | <span class="g-cond">inglês, natação, música e cursinho</span> | <span class="g-cond">farmácia e DNA</span> |
+>
+> **Houve reembolso?** Deduz só o que não voltou.
+>
+> **O erro clássico:**
+> - pôr limite nas despesas médicas;
+> - aceitar curso de idiomas ou cursinho como instrução;
+> - somar a sobra do limite de um filho ao do outro;
+> - deduzir instrução ou médica na base mensal;
+> - tratar instrução como dedução **do imposto** (<mark style="background:rgba(255,0,0,0.25)">é da base de cálculo</mark>, questão das p. 42–43).
 
 > [!info]- Ponte
 > - [[P2 - Legislação Tributária Federal#IRPF: menores, outros incapazes e alimentos (RIR/2018, arts. 3º e 4º; STF, ADI 5.422)]]: os alimentandos, cujas despesas médicas e de educação o alimentante deduz.
@@ -1766,9 +2150,27 @@ Quem pode ser dependente (Lei 9.250, art. 35; p. 31–32):
 > RIR/2018, Art. 79. O imposto sobre a renda devido na declaração de ajuste anual incidente sobre os rendimentos de pessoas físicas será calculado de acordo com a tabela progressiva anual correspondente à <mark>soma das tabelas progressivas mensais</mark> vigentes nos meses de cada ano-calendário (Lei nº 11.482, de 2007, art. 1º, parágrafo único).
 
 > [!tip]- Lupa: a conta do ajuste com desconto simplificado
-> **A ideia em uma frase:** tira 20% (até o teto), acha a faixa, multiplica e subtrai a parcela fixa.
-> **Passo a passo (exemplo da p. 39, sem incentivos nem antecipações):** rendimentos de R$ 317.740,00. (1) 20% daria R$ 63.548,00, mas o teto é **R$ 17.640,00** → base = **R$ 300.100,00**. (2) faixa de 27,5%: 300.100,00 × 27,5% = 82.527,50. (3) − 10.904,66 = **R$ 71.622,84** de imposto.
-> **O erro clássico:** aplicar 20% sem o teto; usar a tabela mensal no ajuste; usar o desconto simplificado e ainda deduzir doações ao Fundo da Criança; usar o desconto para justificar aumento de patrimônio.
+> **A ideia em uma frase:** tira 20% <mark style="background:#fff88f">(até o teto)</mark>, acha a faixa, multiplica e subtrai a parcela fixa.
+>
+> **Exemplo da p. 39, sem incentivos nem antecipações:**
+>
+> ```text
+> rendimentos              R$ 317.740,00
+> 20% daria R$ 63.548,00
+> − teto do desconto       R$  17.640,00
+> ──────────────────────────────────────
+> base                     R$ 300.100,00
+> × 27,5%                      82.527,50
+> − parcela fixa               10.904,66
+> ──────────────────────────────────────
+> imposto                  R$  71.622,84
+> ```
+>
+> **O erro clássico:**
+> - aplicar 20% <mark style="background:rgba(255,0,0,0.25)">sem o teto</mark>;
+> - usar a tabela mensal no ajuste;
+> - usar o desconto simplificado e ainda deduzir doações ao Fundo da Criança;
+> - usar o desconto para justificar aumento de patrimônio.
 
 > [!info]- Ponte
 > - [[P2 - Legislação Tributária Federal#IRPF: outros rendimentos tributáveis, acréscimo a descoberto e auxílio-creche (RIR/2018, art. 47)]]: o acréscimo patrimonial a descoberto, que o desconto simplificado não ajuda a justificar.
@@ -1826,9 +2228,27 @@ Incentivos e vigência para o ano-calendário de 2026 (p. 39–41):
 > § 4º As deduções de que trata o inciso IX do caput ficam limitadas, cada uma, a um por cento do imposto sobre a renda devido (Lei nº 12.715, de 2012, art. 4º, § 6º, inciso I, alínea “e”).
 
 > [!tip]- Lupa: os limites dos incentivos em escada
-> **A ideia em uma frase:** há um teto comum para os incentivos clássicos e tetos próprios para alguns, que ou cabem dentro dele ou correm por fora.
-> **Passo a passo (pela régua do PDF):** (1) some Criança, Idoso, Pronac e audiovisual: no máximo **6%** do imposto. (2) a doação ao Fundo da Criança feita na própria DAA não passa de **3%** e **consome** os 6%. (3) o desporto pode subir o total até **7%**. (4) Pronon e Pronas: **1% cada**, por fora (sem vigência em 2026).
-> **O erro clássico:** somar os 3% da Criança por fora dos 6%; tratar Pronon e Pronas como vigentes em 2026; aceitar incentivo com desconto simplificado; deduzir hoje a contribuição do empregador doméstico.
+> **A ideia em uma frase:** há um teto comum para os incentivos clássicos e tetos próprios para alguns, que <mark style="background:#fff88f">ou cabem dentro dele ou correm por fora</mark>.
+>
+> **Pela régua do PDF:**
+>
+> ```text
+> ┌─ teto comum: 6% do imposto ───────────┐
+> │ Criança + Idoso + Pronac + audiovisual│
+> │   └─ Criança doada na própria DAA:    │
+> │      até 3%, consumindo os 6%         │
+> └───────────────────────────────────────┘
+>   + desporto → total pode subir até 7%
+>
+> por fora: Pronon 1% │ Pronas 1%
+>           (sem vigência em 2026)
+> ```
+>
+> **O erro clássico:**
+> - somar os 3% da Criança por fora dos 6% (<mark style="background:rgba(255,0,0,0.25)">os 3% **consomem** os 6%</mark>);
+> - tratar Pronon e Pronas como vigentes em 2026;
+> - aceitar incentivo com desconto simplificado;
+> - deduzir hoje a contribuição do empregador doméstico.
 
 ### IRPF: redução do imposto mensal e anual da Lei 15.270/2025 (Lei 9.250/1995, arts. 3º-A e 11-A)
 - [ ] status [dom:: 0] [peso:: 2]
@@ -1862,12 +2282,38 @@ Tabelas de redução (Lei 9.250, arts. 3º-A e 11-A; p. 44 e 46):
 > § 2º Os contribuintes que tiverem rendimentos tributáveis sujeitos ao ajuste anual superiores a <span class="g-num">R$ 88.200,00</span> (oitenta e oito mil e duzentos reais) <span class="g-cond">não terão</span> redução no imposto devido.
 
 > [!tip]- Lupa: a redução em três salários (exemplos das p. 47–48)
-> **A ideia em uma frase:** até R$ 5 mil o imposto zera; de R$ 5 mil a R$ 7.350 a redução cai em linha reta; acima disso, nada muda.
-> **Passo a passo (com o desconto simplificado mensal de R$ 607,20):**
-> - **R$ 5.000,00:** (5.000 − 607,20) × 22,5% − 675,49 = **R$ 312,89**; a redução de até R$ 312,89 zera o imposto.
-> - **R$ 6.000,00:** (6.000 − 607,20) × 27,5% − 908,73 = R$ 574,29; redução = 978,62 − 0,133145 × 6.000 = 978,62 − 798,87 = **R$ 179,75**; imposto final = R$ 394,54 (essa última subtração é conta feita aqui; o PDF para na redução).
-> - **R$ 7.350,00:** (7.350 − 607,20) × 27,5% − 908,73 = R$ 945,54; redução = 978,62 − 978,62 ≈ **zero**.
-> **O erro clássico:** aplicar a fórmula sobre a base de cálculo, e não sobre os rendimentos; achar que a redução pode gerar crédito; negar a redução no 13º por ser exclusivo na fonte; aplicar a redução anual a quem passou de R$ 88.200,00.
+> **A ideia em uma frase:** até R$ 5 mil o imposto zera; de R$ 5 mil a R$ 7.350 a redução <mark style="background:#fff88f">cai em linha reta</mark>; acima disso, nada muda.
+>
+> **Os três salários, com o desconto simplificado mensal de R$ 607,20:**
+>
+> ```text
+> R$ 5.000,00
+> (5.000 − 607,20) × 22,5% − 675,49
+>   imposto             R$ 312,89
+>   redução de até      R$ 312,89 → zera
+>
+> R$ 6.000,00
+> (6.000 − 607,20) × 27,5% − 908,73
+>   imposto             R$ 574,29
+>   978,62 − 0,133145 × 6.000
+>   = 978,62 − 798,87
+>   redução             R$ 179,75
+>   imposto final       R$ 394,54
+>
+> R$ 7.350,00
+> (7.350 − 607,20) × 27,5% − 908,73
+>   imposto             R$ 945,54
+>   978,62 − 978,62
+>   redução             ≈ zero
+> ```
+>
+> A última subtração do salário de R$ 6.000,00 (imposto final) é conta feita aqui; o PDF para na redução.
+>
+> **O erro clássico:**
+> - aplicar a fórmula sobre a base de cálculo, e não <mark style="background:rgba(255,0,0,0.25)">sobre os rendimentos</mark>;
+> - achar que a redução pode gerar crédito;
+> - negar a redução no 13º por ser exclusivo na fonte;
+> - aplicar a redução anual a quem passou de <span class="g-num">R$ 88.200,00</span>.
 
 > [!warning]- Falhas do PDF nos exemplos (p. 48)
 > No exemplo de R$ 6.000,00, a linha da fórmula traz "R$ 574,29 − (0,133145 × rendimentos)" em vez de "R$ 978,62 − (...)"; a conta seguinte usa o 978,62 certo. No exemplo de R$ 7.350,00, a segunda linha escreve "× 22,5%", mas o resultado (R$ 945,54) só sai com 27,5%.
@@ -1909,9 +2355,20 @@ Tabelas de redução (Lei 9.250, arts. 3º-A e 11-A; p. 44 e 46):
 > § 3º A redução do imposto de que trata este artigo também será aplicada no cálculo do imposto cobrado <span class="g-cond">exclusivamente</span> na fonte no pagamento do <mark>décimo terceiro salário</mark> a que se refere o inciso VIII do caput do art. 7º da Constituição Federal.
 
 > [!tip]- Lupa: o 13º salário em quatro regras
-> **A ideia em uma frase:** o 13º é renda do trabalho, mas vive num regime à parte, calculado uma vez só, em dezembro.
-> **Passo a passo:** (1) a primeira parcela, paga antes, **não sofre retenção**; (2) em dezembro, some o 13º **inteiro**, inclusive o antecipado; (3) deduza o que for dele (dependentes, previdência, pensão) ou use o desconto simplificado mensal, e aplique a **tabela mensal**, sem somar ao salário de dezembro; (4) aplique a redução da Lei 15.270, que também alcança o 13º.
-> **O erro clássico:** somar o 13º ao salário de dezembro; reter na antecipação; levar o 13º ao ajuste anual; restringir os prêmios exclusivos na fonte aos pagos em dinheiro; pôr a PLR ou o JCP no regime anual ou no definitivo.
+> **A ideia em uma frase:** o 13º é renda do trabalho, mas vive num <mark style="background:#fff88f">regime à parte</mark>, calculado uma vez só, em dezembro.
+>
+> **As quatro regras:**
+> 1. A primeira parcela, paga antes, <mark style="background:rgba(255,0,0,0.25)">**não sofre retenção**</mark>.
+> 2. Em dezembro, some o 13º **inteiro**, inclusive o antecipado.
+> 3. Deduza o que for dele (dependentes, previdência, pensão) ou use o desconto simplificado mensal, e aplique a **tabela mensal**, <span class="g-cond">sem somar ao salário de dezembro</span>.
+> 4. Aplique a redução da Lei 15.270, que também alcança o 13º.
+>
+> **O erro clássico:**
+> - somar o 13º ao salário de dezembro;
+> - reter na antecipação;
+> - levar o 13º ao ajuste anual;
+> - restringir os prêmios exclusivos na fonte aos pagos em dinheiro;
+> - pôr a PLR ou o JCP no regime anual ou no definitivo.
 
 > [!info]- Ponte
 > - [[P2 - Legislação Tributária Federal#IRPF: regimes de tributação × regimes de retenção e falta de retenção (CTN, arts. 45, p. u., e 128; PN Cosit 1/2002)]]: o 13º sem retenção, que não passa a responsabilidade ao contribuinte.
@@ -1975,9 +2432,26 @@ Alíquotas do ganho de capital da pessoa física (RIR/2018, art. 153; p. 54):
 > III - exigíveis nos termos da legislação civil ou empresarial, desde que seu pagamento, crédito, emprego ou entrega ocorra nos <mark>termos originalmente previstos no ato de aprovação</mark>.
 
 > [!tip]- Lupa: a retenção mensal dos dividendos, mês a mês
-> **A ideia em uma frase:** olhe cada par "mesma PJ → mesma PF" dentro de cada mês; passou de R$ 50 mil, 10% sobre tudo.
-> **Passo a passo (exemplo do Sr. Tributado, p. 57–58):** recebe R$ 40.000,00 por mês de janeiro a outubro e R$ 250.000,00 em novembro e em dezembro. (1) janeiro a outubro: R$ 40.000,00 ≤ R$ 50.000,00 → **sem retenção**. (2) novembro: 10% × 250.000,00 = **R$ 25.000,00**. (3) dezembro: mais **R$ 25.000,00**. Total retido no ano: R$ 50.000,00, que vira antecipação da tributação mínima.
-> **O erro clássico:** aplicar os 10% só sobre o que excede R$ 50 mil; somar dividendos de PJ diferentes para atingir o gatilho; deixar escapar o fracionamento dentro do mês; tratar a retenção como tributação definitiva.
+> **A ideia em uma frase:** olhe cada par "mesma PJ → mesma PF" dentro de cada mês; passou de R$ 50 mil, <mark style="background:#fff88f">10% sobre tudo</mark>.
+>
+> **Exemplo do Sr. Tributado (p. 57–58):**
+>
+> ```text
+> mês          recebeu         retenção
+> jan. a out.  R$  40.000,00   sem retenção
+> (cada mês)   (≤ R$ 50.000,00)
+> novembro     R$ 250.000,00   R$ 25.000,00
+> dezembro     R$ 250.000,00   R$ 25.000,00
+> ─────────────────────────────────────────
+> retido no ano                R$ 50.000,00
+>   → antecipação da tributação mínima
+> ```
+>
+> **O erro clássico:**
+> - aplicar os 10% só sobre o que excede R$ 50 mil (<mark style="background:rgba(255,0,0,0.25)">é sobre tudo</mark>);
+> - somar dividendos de PJ diferentes para atingir o gatilho;
+> - deixar escapar o fracionamento <span class="g-prazo">dentro do mês</span>;
+> - tratar a retenção como tributação definitiva.
 
 > [!info]- Ponte
 > - [[P2 - Legislação Tributária Federal#IRPF: isenções indenizatórias e lucros e dividendos pós-Lei 15.270/2025 (RIR/2018, art. 35, III e § 8º; Lei 9.249/1995, art. 10)]]: o art. 10 da Lei 9.249, que remete ao art. 6º-A, e o IRRF de 10% dos dividendos para o exterior.
@@ -2062,14 +2536,39 @@ Exclusões da base da tributação mínima (Lei 9.250, art. 16-A, § 1º; p. 61�
 > § 7º No caso da atividade exercida pelos titulares dos serviços notariais e de registro de que trata o art. 236 da Constituição Federal, serão <span class="g-cond">excluídos</span> da base de cálculo da tributação mínima do Imposto sobre a Renda das Pessoas Físicas os <mark>repasses obrigatórios</mark> efetuados previstos em lei, incidentes sobre os emolumentos.
 
 > [!tip]- Lupa: a tributação mínima em cinco passos
-> **A ideia em uma frase:** quem recebe mais de R$ 600 mil no ano paga pelo menos uma alíquota mínima sobre quase tudo o que recebeu, abatido o que já pagou.
-> **Passo a passo (p. 67, com o Sr. Tributado das p. 63–64):**
-> 1. **Base (§ 1º):** some quase todos os rendimentos e tire só as 12 exclusões. Sr. Tributado: 10 × R$ 40.000,00 + 2 × R$ 250.000,00 = **R$ 900.000,00** em dividendos novos.
-> 2. **Alíquota (§ 2º):** 900.000 / 60.000 − 10 = **5%**.
-> 3. **Bruto:** base × alíquota (R$ 900.000,00 × 5% = R$ 45.000,00; conta feita aqui, o PDF para na alíquota).
-> 4. **Abatimentos (§ 3º):** IR do ajuste, exclusivo na fonte da base, Lei 14.754, definitivo e redutor do 16-B; negativo vira **zero** (§ 4º).
-> 5. **Retenção mensal (§ 5º) e ajuste (§ 6º; art. 13):** desconte a retenção do art. 6º-A (os R$ 50.000,00 de novembro e dezembro) e leve o saldo, que pode ser negativo, ao ajuste anual.
-> **O erro clássico:** aplicar sempre 10% acima de R$ 600 mil (só a partir de R$ 1,2 milhão, questão das p. 74); deixar os isentos fora da base; tirar os dividendos novos da base; achar que a tributação mínima negativa gera restituição própria (o piso é zero; o que pode ficar negativo é o saldo depois da retenção mensal).
+> **A ideia em uma frase:** quem recebe <span class="g-num">mais de R$ 600 mil no ano</span> paga pelo menos uma alíquota mínima sobre quase tudo o que recebeu, abatido o que já pagou.
+>
+> **Cinco passos (p. 67), com o Sr. Tributado das p. 63–64:**
+>
+> ```text
+> 1. BASE (§ 1º)
+>    10 × R$ 40.000,00 + 2 × R$ 250.000,00
+>    = R$ 900.000,00 em dividendos novos
+>         ▼
+> 2. ALÍQUOTA (§ 2º)
+>    900.000 / 60.000 − 10 = 5%
+>         ▼
+> 3. BRUTO
+>    R$ 900.000,00 × 5% = R$ 45.000,00
+>         ▼
+> 4. − ABATIMENTOS (§ 3º)
+>    negativo vira zero (§ 4º)
+>         ▼
+> 5. − RETENÇÃO MENSAL (§ 5º)
+>    R$ 50.000,00 (novembro e dezembro)
+>    → saldo vai ao ajuste (§ 6º; art. 13)
+> ```
+>
+> - **Base:** some quase todos os rendimentos e <mark style="background:#fff88f">tire só as 12 exclusões</mark>.
+> - **Bruto:** conta feita aqui; o PDF para na alíquota.
+> - **Abatimentos:** IR do ajuste, exclusivo na fonte da base, Lei 14.754, definitivo e redutor do 16-B.
+> - **Retenção mensal:** é a do art. 6º-A. O saldo pode ser negativo.
+>
+> **O erro clássico:**
+> - aplicar sempre 10% acima de R$ 600 mil (<mark style="background:rgba(255,0,0,0.25)">só a partir de R$ 1,2 milhão</mark>, questão das p. 74);
+> - deixar os isentos fora da base;
+> - tirar os dividendos novos da base;
+> - achar que a tributação mínima negativa gera restituição própria (o piso é zero; o que pode ficar negativo é o saldo depois da retenção mensal).
 
 > [!info]- Ponte
 > - [[P2 - Legislação Tributária Federal#IRPF: deduções do imposto a título de incentivo, saldo e quotas (Lei 9.250/1995, arts. 12 a 14; RIR/2018, arts. 80 e 917)]]: o art. 13, onde o saldo do ajuste e o da tributação mínima se somam.
@@ -2117,9 +2616,28 @@ Exclusões da base da tributação mínima (Lei 9.250, art. 16-A, § 1º; p. 61�
 > § 8º O valor das bolsas concedidas no âmbito do Programa Universidade para Todos (Prouni), instituído pela Lei nº 11.096, de 13 de janeiro de 2005, <mark>será considerado como imposto pago</mark> no cálculo da alíquota efetiva das pessoas jurídicas que aderiram ao programa, nos termos de regulamento.
 
 > [!tip]- Lupa: o redutor numa conta só
-> **A ideia em uma frase:** se a empresa já pagou muito imposto sobre o lucro, a tributação mínima da PF recua até a carga total caber no teto do setor.
-> **Passo a passo:** (1) AE-PJ = (IRPJ + CSLL devidos) ÷ lucro contábil; (2) AE-PF = quanto a tributação mínima subiu por causa dos dividendos ÷ dividendos; (3) some e compare com o teto (34%, 40% ou 45%); (4) excedeu? Redutor = dividendos × excesso. Exemplo ilustrativo (sem lastro): AE-PJ de 30% + AE-PF de 8% = 38% → excesso de 4 pontos sobre 34% → redutor = 4% dos dividendos daquela PJ.
-> **O erro clássico:** usar 34% para banco (é 45%) ou para seguradora (é 40%); calcular o redutor sobre a renda total da PF, e não sobre os dividendos de cada PJ; confundir o redutor do residente (16-B) com o **crédito optativo** do beneficiário no exterior (10-A, AE-PJ + 10 pontos).
+> **A ideia em uma frase:** se a empresa já pagou muito imposto sobre o lucro, a tributação mínima da PF recua até <mark style="background:#fff88f">a carga total caber no teto do setor</mark>.
+>
+> ```text
+>   AE-PJ = (IRPJ + CSLL devidos)
+>           ÷ lucro contábil
+> + AE-PF = quanto a tributação mínima
+>           subiu por causa dos dividendos
+>           ÷ dividendos
+> ──────────────────────────────────────
+> = carga total
+> − teto do setor (34%, 40% ou 45%)
+> ──────────────────────────────────────
+> = excesso
+> × dividendos → REDUTOR
+> ```
+>
+> **Exemplo ilustrativo (sem lastro):** AE-PJ de 30% + AE-PF de 8% = 38% → excesso de 4 pontos sobre 34% → redutor = 4% dos dividendos daquela PJ.
+>
+> **O erro clássico:**
+> - usar 34% para banco (<span class="g-num">é 45%</span>) ou para seguradora (<span class="g-num">é 40%</span>);
+> - calcular o redutor sobre a renda total da PF, e não <mark style="background:rgba(255,0,0,0.25)">sobre os dividendos de cada PJ</mark>;
+> - confundir o redutor do residente (16-B) com o **crédito optativo** do beneficiário no exterior (10-A, AE-PJ + 10 pontos).
 
 > [!info]- Ponte
 > - [[P2 - Legislação Tributária Federal#IRPF: isenções indenizatórias e lucros e dividendos pós-Lei 15.270/2025 (RIR/2018, art. 35, III e § 8º; Lei 9.249/1995, art. 10)]]: o texto literal do art. 10-A e do IRRF de 10% sobre a remessa ao exterior.
@@ -2289,9 +2807,31 @@ Exclusões da base da tributação mínima (Lei 9.250, art. 16-A, § 1º; p. 61�
 > II - pessoa jurídica, a pessoa que seja <mark>controladora, controlada ou coligada</mark>, conforme definido nos § 1º e § 2º do art. 243 da Lei nº 6.404, de 1976.
 
 > [!tip]- Lupa: equiparada × profissional liberal
-> **A ideia em uma frase:** a pessoa física só vira "empresa" para o IR quando vende bens ou serviços com fim especulativo de lucro, ou quando incorpora e loteia; o profissional que trabalha **sozinho** na sua profissão continua PF.
-> **Passo a passo:** (1) É PJ de direito privado no País, filial de estrangeira ou comitente no exterior? Contribuinte (art. 159). (2) É SCP? Equiparada (art. 160). (3) É PF? Veja se é empresário do CC, se explora atividade com fim especulativo vendendo a terceiros, ou se incorpora ou loteia (art. 162, § 1º). (4) A atividade está no § 2º e é exercida **individualmente** (ter uma secretária não muda isso; contratar outros profissionais para a mesma atividade muda, p. 7)? Então é **IRPF** com carnê-leão.
-> **O erro clássico:** incluir PJ de direito público entre os contribuintes (inédita da p. 8); excluir as **subsidiárias** das estatais (IBADE 2021, p. 40); dizer que **todo** empresário individual paga IRPF (CESPE PGE-RJ 2022, p. 39–40); tratar o condomínio de imóveis como sociedade em comum (art. 167).
+> **A ideia em uma frase:** a pessoa física só vira "empresa" para o IR quando vende bens ou serviços com fim especulativo de lucro, ou quando incorpora e loteia; o profissional que <mark style="background:#fff88f">trabalha **sozinho** na sua profissão</mark> continua PF.
+>
+> ```text
+> quem é?
+> ├─ PJ de direito privado no País, filial
+> │  de estrangeira, comitente no exterior
+> │    → contribuinte (art. 159)
+> ├─ SCP → equiparada (art. 160)
+> └─ PF
+>      ├─ empresário do CC; atividade com fim
+>      │  especulativo, vendendo a terceiros;
+>      │  incorpora ou loteia
+>      │    → equiparada (art. 162, § 1º)
+>      └─ atividade do § 2º, exercida
+>         individualmente
+>           → IRPF com carnê-leão
+> ```
+>
+> **O que é "individualmente"** (p. 7): ter uma secretária não muda isso; <span class="g-cond">contratar outros profissionais para a mesma atividade</span> muda.
+>
+> **O erro clássico:**
+> - incluir PJ de direito público entre os contribuintes (inédita da p. 8);
+> - excluir as **subsidiárias** das estatais (IBADE 2021, p. 40);
+> - dizer que <mark style="background:rgba(255,0,0,0.25)">**todo**</mark> empresário individual paga IRPF (CESPE PGE-RJ 2022, p. 39–40);
+> - tratar o condomínio de imóveis como sociedade em comum (art. 167).
 
 > [!info]- Ponte
 > - [[#IRPF: carnê-leão e livro-caixa (RIR/2018, arts. 68, 69 e 118 a 121)]]: onde vai a renda do profissional liberal que trabalha sozinho (art. 162, § 2º).
@@ -2347,9 +2887,31 @@ Exclusões da base da tributação mínima (Lei 9.250, art. 16-A, § 1º; p. 61�
 > Art. 199. O disposto neste Capítulo aplica-se por igual aos créditos tributários definitivamente constituídos ou em curso de constituição à data dos atos nele referidos, e aos constituídos posteriormente aos mesmos atos, <span class="g-cond">desde que</span> relativos a obrigações tributárias <mark>surgidas até a referida data</mark> (Lei nº 5.172, de 1966 - Código Tributário Nacional, art. 129).
 
 > [!tip]- Lupa: integral × subsidiária × solidária na sucessão empresarial
-> **A ideia em uma frase:** a intensidade da responsabilidade depende de o Fisco ainda conseguir achar o devedor original.
-> **Passo a passo:** (1) Houve transformação, fusão, incorporação ou cisão? A sucessora responde (art. 196); na cisão, olhe se é total (as receptoras, solidárias) ou parcial (a cindida **e** as receptoras, solidárias). (2) Houve compra de fundo ou estabelecimento? O adquirente só responde se **continuar a mesma exploração**. (3) O alienante parou de vez? Adquirente responde **integralmente**. Continuou ou voltou em até 6 meses, em qualquer ramo? Adquirente responde **subsidiariamente** (benefício de ordem). (4) Foi alienação judicial na falência ou de UPI na recuperação? Sem sucessão, salvo adquirente ligado ao devedor.
-> **O erro clássico:** chamar de "responsável" a PJ resultante quanto a fatos geradores posteriores (ela é contribuinte); achar que, na cisão parcial, só a receptora responde; esquecer que o prazo de seis meses vale para nova atividade **em qualquer ramo**.
+> **A ideia em uma frase:** a intensidade da responsabilidade depende de <mark style="background:#fff88f">o Fisco ainda conseguir achar o devedor original</mark>.
+>
+> ```text
+> o que aconteceu?
+> ├─ transformação, fusão, incorporação ou
+> │  cisão → a sucessora responde (art. 196)
+> ├─ compra de fundo ou estabelecimento,
+> │  continuando a mesma exploração
+> │    ├─ alienante parou de vez
+> │    │    → adquirente: INTEGRAL
+> │    └─ continuou ou voltou em até 6 meses
+> │         → adquirente: SUBSIDIÁRIA
+> └─ alienação judicial na falência ou de
+>    UPI na recuperação → sem sucessão
+> ```
+>
+> - **Cisão total:** respondem as receptoras, solidárias. **Cisão parcial:** respondem <mark style="background:rgba(255,0,0,0.25)">a cindida **e** as receptoras</mark>, solidárias.
+> - **Compra de fundo ou estabelecimento:** o adquirente só responde se **continuar a mesma exploração**.
+> - **Subsidiária** é a que tem benefício de ordem.
+> - **Falência e UPI:** há sucessão se o adquirente for ligado ao devedor.
+>
+> **O erro clássico:**
+> - chamar de "responsável" a PJ resultante quanto a fatos geradores posteriores (<mark style="background:rgba(255,0,0,0.25)">ela é contribuinte</mark>);
+> - achar que, na cisão parcial, só a receptora responde;
+> - esquecer que o prazo de <span class="g-prazo">seis meses</span> vale para nova atividade **em qualquer ramo**.
 
 > [!info]- Ponte
 > - [[P2 - Direito Tributário#Sucessão empresarial, denúncia espontânea e responsabilidade do sócio]]: CTN, arts. 132 e 133, de onde saem os arts. 196 e 197 do RIR.
@@ -2386,8 +2948,15 @@ Exclusões da base da tributação mínima (Lei 9.250, art. 16-A, § 1º; p. 61�
 > § 2º A extinção de firma ou sociedade de pessoas <span class="g-cond">não exime</span> o titular ou os sócios da responsabilidade solidária do débito fiscal (Decreto-Lei nº 5.844, de 1943, art. 53).
 
 > [!tip]- Lupa: art. 201 (subsidiária, só multa moratória) × art. 200 (pessoal, ato ilícito)
-> **A ideia em uma frase:** quem só se omitiu responde se o contribuinte não pagar; quem agiu com excesso de poderes ou infração responde **no lugar** dele.
-> **Passo a passo:** (1) O enunciado fala em ato **regular** ou omissão e em impossibilidade de cobrar do contribuinte? Art. 201: "solidária" (de fato subsidiária) e só multa moratória. (2) Fala em **excesso de poderes ou infração de lei, contrato social ou estatuto**? Art. 200: responsabilidade **pessoal**. (3) Aparecem diretor, gerente, mandatário, preposto ou empregado? Esses só estão no art. 200. (4) Sócio de sociedade de pessoas na liquidação aparece nos dois: regular → art. 201; com excesso → art. 200.
+> **A ideia em uma frase:** quem só se omitiu responde se o contribuinte não pagar; quem agiu com excesso de poderes ou infração responde <mark style="background:#fff88f">**no lugar** dele</mark>.
+>
+> | | Art. 201 | Art. 200 |
+> | --- | --- | --- |
+> | **O enunciado fala em** | ato **regular** ou omissão, e impossibilidade de cobrar do contribuinte | **excesso de poderes ou infração de lei, contrato social ou estatuto** |
+> | **Responsabilidade** | "solidária" (<mark style="background:rgba(255,0,0,0.25)">de fato subsidiária</mark>), <span class="g-cond">só multa moratória</span> | <mark style="background:rgba(255,0,0,0.25)">**pessoal**</mark> |
+> | **Diretor, gerente, mandatário, preposto, empregado** | não aparecem | só estão aqui |
+> | **Sócio de sociedade de pessoas na liquidação** | ato regular | com excesso |
+>
 > **O erro clássico:** dizer que a responsabilidade do sócio da sociedade de pessoas por excesso de poderes é subsidiária (é pessoal, inédita da p. 20); responsabilizar o sócio-quotista pelos atos dos diretores.
 
 > [!info]- Ponte
@@ -2483,9 +3052,18 @@ Exclusões da base da tributação mínima (Lei 9.250, art. 16-A, § 1º; p. 61�
 > Art. 505. Fica isento do imposto sobre a renda o ganho obtido nas operações de transferência de imóveis <mark>desapropriados para fins de reforma agrária</mark> (Constituição, art. 184, § 5º).
 
 > [!tip]- Lupa: os dois níveis de regra da imunidade das entidades de educação e assistência
-> **A ideia em uma frase:** a lei complementar diz **quem tem direito** à imunidade; a lei ordinária diz **como a entidade deve funcionar** para provar que tem.
-> **Passo a passo:** (1) Requisito sobre o **alcance** da imunidade (não distribuir, aplicar no País, escriturar)? Matéria de LC: CTN, art. 14. (2) Requisito sobre **constituição e funcionamento** (guardar documentos por 5 anos, declaração anual, destino do patrimônio)? Pode vir de lei ordinária (Lei 9.532/1997, art. 12, § 2º). (3) A lei ordinária foi além e criou condição de fruição? Inconstitucional (ADI 1.802). (4) Ter superávit não tira a imunidade, desde que ele seja aplicado nos objetivos sociais.
-> **O erro clássico:** confundir "sem fins lucrativos" com "sem superávit"; achar que imune não precisa reter IR na fonte nem prestar informações (art. 178); estender a imunidade a quem recebe pagamentos da entidade.
+> **A ideia em uma frase:** a lei complementar diz <mark style="background:#fff88f">**quem tem direito** à imunidade</mark>; a lei ordinária diz **como a entidade deve funcionar** para provar que tem.
+>
+> **Passo a passo:**
+> 1. **Requisito sobre o alcance da imunidade** (não distribuir, aplicar no País, escriturar)? Matéria de <span class="g-comp">LC</span>: CTN, art. 14.
+> 2. **Requisito sobre constituição e funcionamento** (guardar documentos por 5 anos, declaração anual, destino do patrimônio)? Pode vir de <span class="g-comp">lei ordinária</span> (Lei 9.532/1997, art. 12, § 2º).
+> 3. **A lei ordinária foi além e criou condição de fruição?** Inconstitucional (ADI 1.802).
+> 4. **Teve superávit?** <mark style="background:rgba(255,0,0,0.25)">Não tira a imunidade</mark>, desde que ele seja aplicado nos objetivos sociais.
+>
+> **O erro clássico:**
+> - confundir "sem fins lucrativos" com "sem superávit";
+> - achar que imune não precisa reter IR na fonte nem prestar informações (art. 178);
+> - estender a imunidade a quem recebe pagamentos da entidade.
 
 > [!info]- Ponte
 > - [[P2 - Direito Tributário#Limitações ao Poder de Tributar;]]: CF, art. 150, VI, "b" e "c", e §§ 2º a 4º, e a Súmula STF 730 (previdência fechada só é imune se não houver contribuição dos beneficiários).
@@ -2518,9 +3096,28 @@ Exclusões da base da tributação mínima (Lei 9.250, art. 16-A, § 1º; p. 61�
 > § 10. A entidade interessada disporá de <mark>todos os meios legais</mark> para impugnar os fatos que determinam a suspensão do benefício (Lei nº 9.430, de 1996, art. 32, § 12).
 
 > [!tip]- Lupa: a linha do tempo da suspensão
-> **A ideia em uma frase:** são dois prazos de 30 dias, um antes e outro depois do ato declaratório, e a suspensão vale desde a infração.
-> **Passo a passo:** (1) Notificação fiscal → 30 dias para alegar. (2) Delegado ou inspetor decide (ou o prazo passa em branco) → ato declaratório suspensivo. (3) Ciência da suspensão → 30 dias para impugnar na DRJ; o ato continua valendo durante o processo. (4) O auto de infração cobra o imposto desde a data da infração e corre no mesmo processo da impugnação do ato.
-> **O erro clássico:** dar efeito suspensivo à impugnação do ato declaratório; contar a suspensão da data do ato, e não da infração.
+> **A ideia em uma frase:** são <span class="g-prazo">dois prazos de 30 dias</span>, um antes e outro depois do ato declaratório, e a suspensão <mark style="background:#fff88f">vale desde a infração</mark>.
+>
+> ```text
+> infração ─── a suspensão vale desde aqui
+>    │
+> notificação fiscal
+>    │  30 dias para alegar
+>    ▼
+> delegado ou inspetor decide
+> (ou o prazo passa em branco)
+>    ▼
+> ato declaratório suspensivo
+>    │  ciência da suspensão
+>    │  30 dias para impugnar na DRJ
+>    │  (o ato continua valendo)
+>    ▼
+> auto de infração: imposto desde a data
+> da infração, no mesmo processo da
+> impugnação do ato
+> ```
+>
+> **O erro clássico:** dar efeito suspensivo à impugnação do ato declaratório (<mark style="background:rgba(255,0,0,0.25)">o ato continua valendo</mark> durante o processo); contar a suspensão da data do ato, e não da infração.
 
 ### IRPJ: isenções (RIR/2018, arts. 184 a 192 e 861)
 - [ ] status [dom:: 0] [peso:: 2]
@@ -2579,9 +3176,33 @@ Exclusões da base da tributação mínima (Lei 9.250, art. 16-A, § 1º; p. 61�
 > Parágrafo único. O imposto sobre a renda incidente na forma prevista neste artigo será considerado <mark>tributação definitiva</mark> (Lei nº 9.430, de 1996, art. 57, parágrafo único).
 
 > [!tip]- Lupa: imune ou isenta?
-> **A ideia em uma frase:** se a dispensa vem da Constituição, é imunidade; se vem de lei, é isenção, e o RIR separa as duas em seções diferentes.
-> **Passo a passo:** (1) Templo, partido, sindicato de trabalhadores, educação e assistência social, autarquia e fundação pública? Imunidade (arts. 179 a 182). (2) Filantrópica, recreativa, cultural, científica ou associação civil? **Isenção** (art. 184), que não cobre aplicação financeira, salvo ABL, ABI e IHGB. (3) Prouni, previdência complementar, transporte estrangeiro, APE, sociedade de investimento, Itaipu, FGC? Isenções (arts. 185 a 191). (4) Precisa de reconhecimento prévio? Só o transporte internacional.
-> **O erro clássico:** chamar a filantrópica de imune (inédita da p. 38); estender a isenção às aplicações financeiras de qualquer associação; exigir reconhecimento prévio para todas.
+> **A ideia em uma frase:** se a dispensa <mark style="background:#fff88f">vem da Constituição, é imunidade</mark>; se vem de lei, é isenção, e o RIR separa as duas em seções diferentes.
+>
+> ```text
+> de onde vem a dispensa?
+> ├─ da Constituição → IMUNIDADE
+> │    (arts. 179 a 182)
+> │    templo, partido, sindicato de
+> │    trabalhadores, educação e
+> │    assistência social, autarquia e
+> │    fundação pública
+> └─ de lei → ISENÇÃO
+>      ├─ art. 184: filantrópica, recreativa,
+>      │  cultural, científica, associação
+>      │  civil
+>      └─ arts. 185 a 191: Prouni,
+>         previdência complementar, APE,
+>         transporte estrangeiro, Itaipu,
+>         sociedade de investimento, FGC
+> ```
+>
+> - **Art. 184 e aplicação financeira:** a isenção não cobre, <span class="g-cond">salvo ABL, ABI e IHGB</span>.
+> - **Reconhecimento prévio:** <span class="g-cond">só o transporte internacional</span> precisa.
+>
+> **O erro clássico:**
+> - chamar a filantrópica de imune (<mark style="background:rgba(255,0,0,0.25)">é isenta</mark>, inédita da p. 38);
+> - estender a isenção às aplicações financeiras de qualquer associação;
+> - exigir reconhecimento prévio para todas.
 
 > [!info]- Ponte
 > - [[P2 - Direito Tributário#Isenção (arts. 175 a 179)]]: isenção como exclusão do crédito tributário (CTN, art. 175, I), o enquadramento das isenções do RIR.
@@ -2654,8 +3275,15 @@ Exclusões da base da tributação mínima (Lei 9.250, art. 16-A, § 1º; p. 61�
 > § 1º O balanço a que se refere este artigo deverá ser levantado até trinta dias antes do evento.
 
 > [!tip]- Lupa: quantos meses tem o período?
-> **A ideia em uma frase:** o calendário do IRPJ é fixo (trimestres que fecham em 31/3, 30/6, 30/9 e 31/12), e são os eventos da empresa que encurtam o período, nunca o alongam.
-> **Passo a passo:** (1) A empresa começou no meio do trimestre ou do ano? Conte só os meses a partir do início. (2) Houve incorporação, fusão ou cisão? A **sucedida** fecha o período na data da deliberação. (3) Extinção por liquidação? Fecha na data do encerramento. (4) Transformação (Ltda. → S.A.) ou continuação por sócio ou espólio? Nada muda. (5) O número de meses do período vai direto para o limite do adicional (R$ 20 mil × meses).
+> **A ideia em uma frase:** o calendário do IRPJ é fixo (<span class="g-prazo">trimestres que fecham em 31/3, 30/6, 30/9 e 31/12</span>), e são os eventos da empresa que <mark style="background:#fff88f">encurtam o período, nunca o alongam</mark>.
+>
+> **Quantos meses contar:**
+> 1. **Começou no meio do trimestre ou do ano?** Conte só os meses a partir do início.
+> 2. **Houve incorporação, fusão ou cisão?** A **sucedida** fecha o período na data da deliberação.
+> 3. **Extinção por liquidação?** Fecha na data do encerramento.
+> 4. **Transformação (Ltda. → S.A.) ou continuação por sócio ou espólio?** <mark style="background:rgba(255,0,0,0.25)">Nada muda</mark>.
+> 5. **E o adicional?** O número de meses do período vai direto para o limite dele (R$ 20 mil × meses).
+>
 > **O erro clássico:** dizer que o período é semestral ou quadrimestral (pegadinha da FGV de 2023 e da Legalle de 2025); achar que a transformação encerra o período.
 
 > [!info]- Ponte
@@ -2711,8 +3339,27 @@ Exclusões da base da tributação mínima (Lei 9.250, art. 16-A, § 1º; p. 61�
 > Parágrafo único. Caso o contribuinte tenha reconhecido o lucro na escrituração comercial no período de apuração em que ocorreu a venda, os ajustes e o controle decorrentes da aplicação do disposto neste artigo serão efetuados <mark>no Lalur</mark> (Decreto-Lei nº 1.598, de 1977, art. 6º, §2º e §3º, e art. 8º, caput, inciso I).
 
 > [!tip]- Lupa: quando o Fisco aceita o caixa no lucro real
-> **A ideia em uma frase:** a competência é a regra; o caixa só entra quando a lei deixa diferir o lucro de operações em que o dinheiro demora a chegar.
-> **Passo a passo:** (1) Veja quem é a contraparte e qual é o bem: poder público em empreitada ou fornecimento (480), imóvel vendido por quem atua no ramo imobiliário (484), ativo não circulante com recebimento depois do ano seguinte (503), infraestrutura de concessão (499) ou câmbio (407). (2) Se for um desses, o lucro sai do Lalur no período da venda (exclusão) e volta quando o dinheiro entra (adição) (art. 258, § 2º). (3) Se a empresa errou o período, pergunte: o imposto foi pago depois do devido, ou o lucro real ficou menor? Se não, não há lançamento (art. 285).
+> **A ideia em uma frase:** a competência é a regra; o caixa só entra <mark style="background:#fff88f">quando a lei deixa diferir o lucro</mark> de operações em que o dinheiro demora a chegar.
+>
+> ```text
+> é um destes casos?
+>  • poder público em empreitada ou
+>    fornecimento (480)
+>  • imóvel vendido por quem atua no
+>    ramo imobiliário (484)
+>  • infraestrutura de concessão (499)
+>  • ativo não circulante, recebimento
+>    depois do ano seguinte (503)
+>  • câmbio (407)
+>         ▼ sim
+> período da venda  → exclusão no Lalur
+>         ▼
+> dinheiro entra    → adição no Lalur
+>                     (art. 258, § 2º)
+> ```
+>
+> **A empresa errou o período?** Pergunte: o imposto foi pago <span class="g-prazo">depois do devido</span>, ou o lucro real ficou menor? Se não, <mark style="background:rgba(255,0,0,0.25)">não há lançamento</mark> (art. 285).
+>
 > **O erro clássico:** dizer que não há exceções à competência (inédita da p. 11); tratar toda inexatidão de período como infração, sem o teste da postergação ou da redução.
 
 ### IRPJ: alíquota, adicional e lançamento (RIR/2018, arts. 623, 624, 901 e 902)
@@ -2754,9 +3401,25 @@ Exclusões da base da tributação mínima (Lei 9.250, art. 16-A, § 1º; p. 61�
 > Parágrafo único. O lançamento de ofício, além das hipóteses previstas neste artigo, será aplicado àqueles em que o sujeito passivo, beneficiado com isenções ou reduções do imposto sobre a renda, <mark>deixar de cumprir os requisitos</mark> a que se subordinar o favor fiscal.
 
 > [!tip]- Lupa: o adicional depende do número de meses
-> **A ideia em uma frase:** a faixa isenta do adicional é de R$ 20 mil por mês do período, então trimestre normal = R$ 60 mil, ano = R$ 240 mil, e período encurtado = menos.
-> **Passo a passo:** (1) Ache a base do regime (real, presumido ou arbitrado). (2) Conte os meses do período, lembrando do início de atividade e dos eventos. (3) 15% sobre toda a base. (4) 10% só sobre o que passar de R$ 20 mil × meses. (5) Na estimativa mensal do real anual, o limite é R$ 20 mil por mês.
-> **O erro clássico:** usar 25% ou 34% "cheios" sobre todo o lucro (são 15% sobre tudo e 10% só sobre o excesso); usar limite mensal de R$ 200 mil ou R$ 2 milhões (alternativas da CESGRANRIO de 2023, p. 101).
+> **A ideia em uma frase:** a faixa isenta do adicional é de <mark style="background:#fff88f">R$ 20 mil por mês do período</mark>, então trimestre normal = R$ 60 mil, ano = R$ 240 mil, e período encurtado = menos.
+>
+> ```text
+> base do regime
+> (real, presumido ou arbitrado)
+> ├─ toda a base ─────────────→ × 15%
+> └─ só o que passar de
+>    R$ 20 mil × meses ───────→ × 10%
+>
+> limite: trimestre normal  R$  60 mil
+>         ano               R$ 240 mil
+>         estimativa mensal R$  20 mil
+> ```
+>
+> **Ao contar os meses,** lembre do início de atividade e dos eventos. A estimativa mensal é a do real anual.
+>
+> **O erro clássico:**
+> - usar 25% ou 34% "cheios" sobre todo o lucro (são 15% sobre tudo e <mark style="background:rgba(255,0,0,0.25)">10% só sobre o excesso</mark>);
+> - usar limite mensal de R$ 200 mil ou R$ 2 milhões (alternativas da CESGRANRIO de 2023, p. 101).
 
 > [!info]- Ponte
 > - [[#IRPF: lançamento por homologação, lançamento de ofício e sinais exteriores de riqueza (CTN, art. 150; RIR/2018, arts. 902, 909 e 910)]]: o mesmo art. 902 aplicado à pessoa física.
@@ -2797,8 +3460,16 @@ Exclusões da base da tributação mínima (Lei 9.250, art. 16-A, § 1º; p. 61�
 
 > [!tip]- Lupa: como lembrar a lista dos obrigados
 > **A ideia em uma frase:** é obrigado quem é grande, quem mexe com dinheiro dos outros, quem tem renda lá fora, quem ganha benefício ou quem já escolheu o real anual.
-> **Passo a passo:** (1) **Tamanho:** receita do ano anterior acima de R$ 78 milhões. (2) **Dinheiro alheio:** financeiras, seguradoras, previdência aberta, factoring e securitizadoras. (3) **Exterior:** lucro, rendimento ou ganho de capital vindo de fora (exportar não conta). (4) **Benefício:** isenção ou redução do IR. (5) **Escolha anterior:** pagou estimativa no ano. (6) **Casos especiais:** SPE de ME/EPP e emissoras de ações da Lei 13.043.
-> **O erro clássico:** colocar a previdência **fechada** na lista (é só a aberta, inciso II); achar que a exportadora é obrigada ao real.
+>
+> **A lista:**
+> - **Tamanho:** receita do ano anterior <span class="g-num">acima de R$ 78 milhões</span>.
+> - **Dinheiro alheio:** financeiras, seguradoras, previdência aberta, factoring e securitizadoras.
+> - **Exterior:** lucro, rendimento ou ganho de capital vindo de fora (<mark style="background:rgba(255,0,0,0.25)">exportar não conta</mark>).
+> - **Benefício:** isenção ou redução do IR.
+> - **Escolha anterior:** pagou estimativa no ano.
+> - **Casos especiais:** SPE de ME/EPP e emissoras de ações da Lei 13.043.
+>
+> **O erro clássico:** colocar a previdência **fechada** na lista (<mark style="background:rgba(255,0,0,0.25)">é só a aberta</mark>, inciso II); achar que a exportadora é obrigada ao real.
 
 ### IRPJ: lucro real — lucro líquido, adições e exclusões (RIR/2018, arts. 258 a 261)
 - [ ] status [dom:: 0] [peso:: 2]
@@ -2854,8 +3525,30 @@ Exclusões da base da tributação mínima (Lei 9.250, art. 16-A, § 1º; p. 61�
 
 > [!tip]- Lupa: adição ou exclusão?
 > **A ideia em uma frase:** a adição corrige o que a contabilidade deixou o lucro **menor** do que o Fisco aceita; a exclusão corrige o que deixou o lucro **maior**.
-> **Passo a passo:** (1) É despesa que a contabilidade lançou mas o Fisco não aceita (provisão, brinde, CSLL, multa punitiva, alimentação de sócio)? **Adiciona**. (2) É receita que o Fisco tributa mas a contabilidade não lançou? **Adiciona**. (3) É receita contabilizada que o Fisco não tributa (reversão de provisão indedutível, dividendos de PJ do País, ganho da reforma agrária)? **Exclui**. (4) É dedução que a lei permite mas não está na contabilidade (depreciação acelerada incentivada, exclusões da Lei do Bem)? **Exclui**. (5) Depois das duas, vem a compensação de prejuízo, limitada a 30%.
-> **O erro clássico:** decorar a lista sem a lógica; tratar a reversão de uma provisão que foi adicionada como receita tributável (ela é excluída, p. 43–44).
+>
+> ```text
+> DESPESA / DEDUÇÃO
+> ├─ a contabilidade lançou, o Fisco não
+> │  aceita → ADICIONA
+> └─ a lei permite, não está na
+>    contabilidade → EXCLUI
+>
+> RECEITA
+> ├─ o Fisco tributa, a contabilidade não
+> │  lançou → ADICIONA
+> └─ contabilizada, o Fisco não tributa
+>    → EXCLUI
+>
+> depois das duas: compensação de prejuízo,
+> limitada a 30%
+> ```
+>
+> **Exemplos:**
+> - **Despesa que adiciona:** provisão, brinde, CSLL, multa punitiva, alimentação de sócio.
+> - **Dedução que exclui:** depreciação acelerada incentivada, exclusões da Lei do Bem.
+> - **Receita que exclui:** reversão de provisão indedutível, dividendos de PJ do País, ganho da reforma agrária.
+>
+> **O erro clássico:** decorar a lista sem a lógica; tratar a reversão de uma provisão que foi adicionada como receita tributável (<mark style="background:rgba(255,0,0,0.25)">ela é excluída</mark>, p. 43–44).
 
 ### IRPJ: compensação de prejuízos fiscais — trava de 30%, não operacionais e atividade rural (RIR/2018, arts. 579 a 585)
 - [ ] status [dom:: 0] [peso:: 2] [prova:: 1]
@@ -2884,9 +3577,30 @@ Exclusões da base da tributação mínima (Lei 9.250, art. 16-A, § 1º; p. 61�
 > Parágrafo único. Na hipótese de <span class="g-cond">cisão parcial</span>, a pessoa jurídica cindida poderá compensar os seus próprios prejuízos, <mark>proporcionalmente à parcela remanescente</mark> do patrimônio líquido (Decreto-Lei nº 2.341, de 1987, art. 33, parágrafo único).
 
 > [!tip]- Lupa: os três testes da compensação
-> **A ideia em uma frase:** antes de compensar, pergunte de quem é o prejuízo, de que natureza ele é e quanto o período aguenta.
-> **Passo a passo:** (1) **De quem?** Só o da própria PJ; a sucessora não aproveita o da sucedida, e a própria PJ perde o seu se tiver mudado o controle **e** o ramo. (2) **De que natureza?** Prejuízo não operacional só abate lucro não operacional (salvo bens obsoletos); prejuízo rural só abate lucro rural. (3) **Quanto?** Até 30% do lucro ajustado, salvo o rural, que não tem trava. (4) **Até quando?** Sem prazo; o saldo fica na parte B do Lalur.
-> **O erro clássico:** calcular os 30% sobre o saldo de prejuízo, e não sobre o lucro ajustado (inédita da p. 33); achar que basta trocar o controle (ou só o ramo) para perder o direito.
+> **A ideia em uma frase:** antes de compensar, pergunte <mark style="background:#fff88f">de quem é o prejuízo</mark>, de que natureza ele é e quanto o período aguenta.
+>
+> ```text
+> 1. DE QUEM?
+>    só o da própria PJ
+>    ├─ sucessora não aproveita o da sucedida
+>    └─ a própria PJ perde o seu se mudou o
+>       controle E o ramo
+>         ▼
+> 2. DE QUE NATUREZA?
+>    ├─ não operacional → só abate lucro não
+>    │  operacional (salvo bens obsoletos)
+>    └─ rural → só abate lucro rural
+>         ▼
+> 3. QUANTO?
+>    ├─ até 30% do lucro ajustado
+>    └─ rural → sem trava
+> ```
+>
+> **Até quando?** <span class="g-prazo">Sem prazo</span>; o saldo fica na parte B do Lalur.
+>
+> **O erro clássico:**
+> - calcular os 30% sobre o saldo de prejuízo, e não <mark style="background:rgba(255,0,0,0.25)">sobre o lucro ajustado</mark> (inédita da p. 33);
+> - achar que basta trocar o controle (ou só o ramo) para perder o direito (<mark style="background:rgba(255,0,0,0.25)">é um **e** outro</mark>).
 
 > [!example]- Prova anterior: FGV 2023 · RFB Analista (Específicos) · Q54 (gab. D · oficial)
 > **Trecho usado:** "tiver mudado cumulativamente o controle societário e o ramo de atividade (art. 584)"
@@ -3023,9 +3737,22 @@ Exclusões da base da tributação mínima (Lei 9.250, art. 16-A, § 1º; p. 61�
 > § 5º O disposto no § 4º <span class="g-cond">também</span> se aplica aos contratos não tipificados como arrendamento mercantil que contenham elementos contabilizados como arrendamento mercantil por força de normas contábeis e da legislação comercial (Lei nº 12.973, de 2014, art. 49, caput, inciso I).
 
 > [!tip]- Lupa: depreciação acelerada contábil × incentivada
-> **A ideia em uma frase:** a dos turnos é desgaste real e entra na contabilidade; a incentivada é presente do legislador e só existe no Lalur.
-> **Passo a passo:** (1) A máquina roda dois ou três turnos? Multiplique a taxa por 1,5 ou 2,0, direto na contabilidade. (2) Há lei de incentivo para o setor? A quota extra é **exclusão** no Lalur (parte B controla o saldo). (3) Quando normal + acelerada chegar ao custo, o Fisco já deduziu tudo; a depreciação que a contabilidade segue lançando é **adicionada**. (4) Na venda ou baixa do bem, o saldo da parte B também volta por adição (art. 260, p. u., XIII).
-> **O erro clássico:** deixar a depreciação acumulada passar do custo; depreciar terreno ou obra de arte; aplicar a regra de turnos a bem imóvel (só vale para bens **móveis**).
+> **A ideia em uma frase:** a dos turnos é desgaste real e <mark style="background:#fff88f">entra na contabilidade</mark>; a incentivada é presente do legislador e só existe no Lalur.
+>
+> | | Dos turnos | Incentivada |
+> | --- | --- | --- |
+> | **Quando** | máquina roda dois ou três turnos | há lei de incentivo para o setor |
+> | **Como** | taxa × <span class="g-num">1,5 ou 2,0</span> | quota extra = **exclusão** |
+> | **Onde** | direto na contabilidade | Lalur (parte B controla o saldo) |
+>
+> **Como a incentivada volta:**
+> 1. Quando normal + acelerada chegar ao custo, o Fisco já deduziu tudo. A depreciação que a contabilidade segue lançando é <mark style="background:rgba(255,0,0,0.25)">**adicionada**</mark>.
+> 2. Na venda ou baixa do bem, o saldo da parte B também volta por adição (art. 260, p. u., XIII).
+>
+> **O erro clássico:**
+> - deixar a depreciação acumulada passar do custo;
+> - depreciar terreno ou obra de arte;
+> - aplicar a regra de turnos a bem imóvel (<span class="g-cond">só vale para bens **móveis**</span>).
 
 > [!info]- Ponte
 > - [[P1 - Contabilidade Geral#Imobilizado, depreciação e intangível]]: a depreciação pelo lado contábil (CPC 27), que o RIR ajusta no Lalur.
@@ -3106,9 +3833,18 @@ Exclusões da base da tributação mínima (Lei 9.250, art. 16-A, § 1º; p. 61�
 > § 7º As contribuições sociais incidentes sobre o faturamento ou a receita bruta e sobre o valor das importações, pagas pela pessoa jurídica na aquisição de bens destinados ao ativo não circulante investimentos, imobilizado e intangível, serão <mark>acrescidas ao custo de aquisição</mark> (Lei nº 8.981, de 1995, art. 41, § 6º; e Lei nº 6.404, de 1976, art. 178, § 1º).
 
 > [!tip]- Lupa: o que o Fisco deixa deduzir entre provisões, perdas e tributos
-> **A ideia em uma frase:** o Fisco aceita o que é certo (perda efetiva, tributo devido por competência) e recusa o que é estimativa ou punição.
-> **Passo a passo:** (1) É provisão? Indedutível, salvo técnica, estoque de livros, férias e 13º. (2) É perda de crédito? Veja garantia, valor, tempo vencido e se há ação judicial; se o devedor é ligado, nada se deduz. (3) É tributo? Deduz por competência, salvo exigibilidade suspensa, o próprio IR e a **CSLL**. (4) É multa? Só a compensatória ou a meramente formal sem falta de tributo.
-> **O erro clássico:** deduzir a PDD; deduzir a CSLL (o STF considerou constitucional essa vedação, Q36 da FGV de 2023); deduzir tributo com depósito judicial ou liminar.
+> **A ideia em uma frase:** o Fisco <mark style="background:#fff88f">aceita o que é certo</mark> (perda efetiva, tributo devido por competência) e recusa o que é estimativa ou punição.
+>
+> **Pergunte o que é:**
+> - **Provisão?** Indedutível, <span class="g-cond">salvo técnica, estoque de livros, férias e 13º</span>.
+> - **Perda de crédito?** Veja garantia, valor, tempo vencido e se há ação judicial. Se o devedor é ligado, nada se deduz.
+> - **Tributo?** Deduz por competência, salvo exigibilidade suspensa, o próprio IR e a <mark style="background:rgba(255,0,0,0.25)">**CSLL**</mark>.
+> - **Multa?** <span class="g-cond">Só a compensatória</span> ou a meramente formal sem falta de tributo.
+>
+> **O erro clássico:**
+> - deduzir a PDD;
+> - deduzir a CSLL (o STF considerou constitucional essa vedação, Q36 da FGV de 2023);
+> - deduzir tributo com depósito judicial ou liminar.
 
 > [!info]- Ponte
 > - [[#CSLL]]: a contribuição cuja dedução do IRPJ o art. 352, § 6º, proíbe.
@@ -3165,8 +3901,19 @@ Exclusões da base da tributação mínima (Lei 9.250, art. 16-A, § 1º; p. 61�
 > Parágrafo único. Não são dedutíveis as participações no lucro atribuídas a <mark>técnicos estrangeiros</mark>, domiciliados ou residentes no exterior, para execução de serviços especializados, em caráter provisório (Decreto-Lei nº 691, de 18 de julho de 1969, art. 2º, parágrafo único).
 
 > [!tip]- Lupa: o mnemônico DEAP
-> **A ideia em uma frase:** nas participações estatutárias, as duas primeiras letras deduzem e as duas últimas não.
-> **Passo a passo:** (1) **D**ebêntures → dedutível. (2) **E**mpregados → dedutível. (3) **A**dministradores → indedutível (volta por adição). (4) **P**artes beneficiárias → indedutível. (5) Gratificação ou PLR segue a mesma linha: empregado deduz, dirigente não.
+> **A ideia em uma frase:** nas participações estatutárias, <mark style="background:#fff88f">as duas primeiras letras deduzem</mark> e as duas últimas não.
+>
+> ```text
+> D  Debêntures            ─┐
+> E  Empregados            ─┴→ dedutível
+>
+> A  Administradores       ─┐
+> P  Partes beneficiárias  ─┴→ indedutível
+> ```
+>
+> - **Administradores:** a participação volta por adição.
+> - **Gratificação ou PLR** segue a mesma linha: empregado deduz, <mark style="background:rgba(255,0,0,0.25)">dirigente não</mark>.
+>
 > **O erro clássico:** deduzir a participação dos administradores por estar "no estatuto"; deduzir remuneração indireta paga a beneficiário não identificado.
 
 ### IRPJ: custo dos bens e serviços e avaliação de estoques (RIR/2018, arts. 301 a 310)
@@ -3225,9 +3972,30 @@ Exclusões da base da tributação mínima (Lei 9.250, art. 16-A, § 1º; p. 61�
 > IV - despesa com provisão, por meio de <mark>ajuste ao valor de mercado</mark>, se este for menor, do custo de aquisição ou produção dos bens existentes na data do balanço.
 
 > [!tip]- Lupa: os três critérios e o critério substitutivo
-> **A ideia em uma frase:** a empresa com contabilidade de custos escolhe entre médio, PEPS e preço menos margem; a que não tem leva a nota mais alta possível, para não subavaliar o estoque.
-> **Passo a passo:** (1) A contabilidade de custos é integrada e coordenada com a escrituração? Use custo médio, PEPS ou preço de venda menos margem (no exemplo da p. 53–54, CMV de R$ 1.800, R$ 1.700 e R$ 2.250). (2) Não é? Produto acabado = 70% do maior preço de venda; em processo = 1,5 × maior custo da matéria-prima ou 80% do acabado. (3) Em qualquer caso, nada de provisão para desvalorizar o estoque.
-> **O erro clássico:** admitir UEPS (não está na lista); incluir ICMS recuperável no custo; achar que a empresa rural é obrigada a usar o preço de mercado.
+> **A ideia em uma frase:** a empresa com contabilidade de custos escolhe entre médio, PEPS e preço menos margem; a que não tem <mark style="background:#fff88f">leva a nota mais alta possível</mark>, para não subavaliar o estoque.
+>
+> ```text
+> contabilidade de custos integrada e
+> coordenada com a escrituração?
+> ├─ sim → escolhe (CMV do exemplo,
+> │  p. 53–54):
+> │    ├─ custo médio             R$ 1.800
+> │    ├─ PEPS                    R$ 1.700
+> │    └─ preço de venda − margem  R$ 2.250
+> └─ não → critério substitutivo
+>      ├─ produto acabado
+>      │    70% do maior preço de venda
+>      └─ em processo
+>           1,5 × maior custo da matéria-prima
+>           ou 80% do acabado
+> ```
+>
+> **Em qualquer caso:** nada de <span class="g-cond">provisão para desvalorizar o estoque</span>.
+>
+> **O erro clássico:**
+> - admitir UEPS (<mark style="background:rgba(255,0,0,0.25)">não está na lista</mark>);
+> - incluir ICMS recuperável no custo;
+> - achar que a empresa rural é obrigada a usar o preço de mercado.
 
 > [!info]- Ponte
 > - [[P1 - Contabilidade Geral#Estoques e custo das mercadorias vendidas]]: os critérios pelo lado contábil (CPC 16), que o RIR limita.
@@ -3307,9 +4075,22 @@ Exclusões da base da tributação mínima (Lei 9.250, art. 16-A, § 1º; p. 61�
 > Art. 416. Os lucros ou os dividendos recebidos pela pessoa jurídica, em decorrência de participação societária avaliada pelo custo de aquisição, adquirida <span class="g-prazo">até seis meses antes da data da sua percepção</span>, serão registrados pelo contribuinte como <mark>diminuição do valor do custo</mark> e não influenciarão as contas de resultado (Decreto-Lei nº 2.072, de 20 de dezembro de 1983, art. 2º).
 
 > [!tip]- Lupa: competência ou caixa nas variações monetárias
-> **A ideia em uma frase:** índice segue a competência, câmbio segue o caixa, a não ser que a empresa escolha a competência em janeiro.
-> **Passo a passo:** (1) A correção vem de índice contratual ou legal? Competência (reconhece mês a mês). (2) Vem do câmbio? Reconhece na liquidação, salvo opção pela competência. (3) A opção é anual, feita em janeiro; só muda no meio do ano se o Executivo declarar elevada oscilação. (4) Se a variação cambial recai sobre saldo de AVP, fica fora do lucro real.
-> **O erro clássico:** dizer que a variação cambial segue sempre a competência; deixar trocar de regime a qualquer mês.
+> **A ideia em uma frase:** <mark style="background:#fff88f">índice segue a competência, câmbio segue o caixa</mark>, a não ser que a empresa escolha a competência em janeiro.
+>
+> ```text
+> de onde vem a variação?
+> ├─ índice contratual ou legal
+> │    → competência (mês a mês)
+> └─ câmbio
+>      ├─ regra → na liquidação
+>      ├─ fez a opção → competência
+>      └─ recai sobre saldo de AVP
+>           → fora do lucro real
+> ```
+>
+> **A opção é anual**, <span class="g-prazo">feita em janeiro</span>. Só muda no meio do ano se <span class="g-comp">o Executivo</span> declarar elevada oscilação.
+>
+> **O erro clássico:** dizer que a variação cambial segue <mark style="background:rgba(255,0,0,0.25)">sempre</mark> a competência; deixar trocar de regime a qualquer mês.
 
 > [!info]- Ponte
 > - [[P2 - Contabilidade Avançada e de Custos#- Ajuste a Valor Presente (CPC 12); e]]: como a contabilidade separa o componente financeiro que os arts. 412 e 413 neutralizam.
@@ -3436,8 +4217,26 @@ Exclusões da base da tributação mínima (Lei 9.250, art. 16-A, § 1º; p. 61�
 > § 9º O incentivo fiscal de que trata este artigo <span class="g-cond">não pode ser acumulado</span> com o regime de incentivos fiscais à pesquisa tecnológica e à inovação tecnológica, previstos nos art. 564 e art. 566, nem com a dedução a que se refere o inciso II do § 2º do art. 13 da Lei nº 9.249, de 1995, relativamente a projetos desenvolvidos pela Instituição Científica, Tecnológica e de Inovação ou pela entidade científica e tecnológica privada, sem fins lucrativos, com recursos despendidos na forma prevista no caput (Lei nº 11.196, de 2005, art. 19-A, § 11).
 
 > [!tip]- Lupa: JCP, quem deduz e quem tributa
-> **A ideia em uma frase:** o JCP é juro para quem paga (deduz) e rendimento para quem recebe (tributa), com IRRF no meio.
-> **Passo a passo:** (1) A pagadora está no lucro real? Pode deduzir, dentro da TJLP sobre as contas do PL admitidas. (2) Tem lucro do período ou lucros acumulados e reservas de lucros de pelo menos o dobro dos juros? Se não, não paga. (3) Retém o IRRF na data do pagamento ou crédito. (4) Quem recebe: PJ do real, presumido ou arbitrado usa o IRRF como antecipação; PF e PJ isenta, como definitivo; fundo de investimento é isento.
+> **A ideia em uma frase:** o JCP é juro para <mark style="background:#fff88f">quem paga (deduz)</mark> e rendimento para quem recebe (tributa), com IRRF no meio.
+>
+> ```text
+> PAGADORA
+>   no lucro real → pode deduzir, dentro da
+>   TJLP sobre as contas do PL admitidas
+>   lucros ≥ dobro dos juros?
+>   ├─ não → não paga
+>   └─ sim → retém o IRRF na data do
+>            pagamento ou crédito
+>         ▼
+> QUEM RECEBE
+> ├─ PJ do real, presumido ou arbitrado
+> │    → IRRF é antecipação
+> ├─ PF e PJ isenta → IRRF é definitivo
+> └─ fundo de investimento → isento
+> ```
+>
+> **O teste do dobro:** vale o <mark style="background:rgba(255,0,0,0.25)">lucro do período **ou**</mark> lucros acumulados e reservas de lucros, de <span class="g-num">pelo menos o dobro</span> dos juros.
+>
 > **O erro clássico:** tratar o IRRF do JCP como definitivo para a PJ do lucro real; exigir o dobro dos juros só em reservas, esquecendo o lucro do período.
 
 ### IRPJ: distribuição disfarçada de lucros (RIR/2018, arts. 528 a 532)
@@ -3486,8 +4285,14 @@ Exclusões da base da tributação mínima (Lei 9.250, art. 16-A, § 1º; p. 61�
 > Art. 532. O disposto no art. 531 aplica-se aos lucros disfarçadamente distribuídos e não prejudica as normas de indedutibilidade estabelecidas neste Regulamento.
 
 > [!tip]- Lupa: o teste da distribuição disfarçada
-> **A ideia em uma frase:** a lei não proíbe negociar com o sócio; proíbe negociar com ele em condições que não daria a um estranho.
-> **Passo a passo:** (1) A contraparte é pessoa ligada (sócio, administrador, cônjuge ou parente até o 3º grau, ou intermediário do controlador)? (2) O negócio se encaixa num dos seis incisos (preço notoriamente fora do mercado ou favorecimento)? (3) Se sim, presume-se a distribuição e aplica-se o efeito do art. 531 no lucro real. (4) A empresa consegue provar interesse próprio e comutatividade? A presunção cai. Se o preço veio de laudo, o ônus é do Fisco.
+> **A ideia em uma frase:** a lei não proíbe negociar com o sócio; proíbe negociar com ele <mark style="background:#fff88f">em condições que não daria a um estranho</mark>.
+>
+> **O teste:**
+> 1. **A contraparte é pessoa ligada?** Sócio, administrador, cônjuge ou parente <span class="g-num">até o 3º grau</span>, ou intermediário do controlador.
+> 2. **O negócio se encaixa num dos seis incisos?** Preço notoriamente fora do mercado ou favorecimento.
+> 3. **Se sim,** presume-se a distribuição e aplica-se o efeito do art. 531 no lucro real.
+> 4. **A empresa consegue provar interesse próprio e comutatividade?** <mark style="background:rgba(255,0,0,0.25)">A presunção cai</mark>. Se o preço veio de laudo, <span class="g-comp">o ônus é do Fisco</span>.
+>
 > **O erro clássico:** limitar "pessoa ligada" ao 2º grau; achar que usar uma empresa intermediária afasta a presunção quando o envolvido é o controlador.
 
 ### IRPJ: lucro real anual — estimativas mensais e balancetes de suspensão ou redução (RIR/2018, arts. 208, 218 a 222 e 227)
@@ -3567,9 +4372,28 @@ Exclusões da base da tributação mínima (Lei 9.250, art. 16-A, § 1º; p. 61�
 > § 4º Ato do Poder Executivo federal poderá dispor sobre as instruções para aplicação do disposto neste artigo (Lei nº 8.981, de 1995, art. 35, § 4º).
 
 > [!tip]- Lupa: estimativa e balancete
-> **A ideia em uma frase:** a estimativa é um palpite sobre a receita; o balancete é a conta de verdade sobre o lucro, e a empresa paga o menor dos dois.
-> **Passo a passo:** (1) Receita bruta do mês, menos devoluções, cancelamentos e descontos incondicionais. (2) Aplique o percentual da atividade (1,6, 8, 16 ou 32%). (3) Some ganhos de capital e demais receitas. (4) 15% sobre a base, mais 10% sobre o que passar de R$ 20 mil. (5) Se o balancete de 1º de janeiro até o mês mostrar que já se pagou o bastante, suspenda; se faltar menos que a estimativa, reduza.
-> **O erro clássico:** aplicar o percentual sobre o lucro, não sobre a receita; esquecer de deduzir as devoluções e os descontos incondicionais; achar que o balancete vale só a partir de fevereiro.
+> **A ideia em uma frase:** a estimativa é um palpite sobre a receita; o balancete é a conta de verdade sobre o lucro, e <mark style="background:#fff88f">a empresa paga o menor dos dois</mark>.
+>
+> ```text
+>   receita bruta do mês
+> − devoluções, cancelamentos e
+>   descontos incondicionais
+> × percentual (1,6, 8, 16 ou 32%)
+> + ganhos de capital e demais receitas
+> ──────────────────────────────────────
+> = base
+>   × 15%
+>   + 10% sobre o que passar de R$ 20 mil
+>
+> balancete de 1º de janeiro até o mês:
+> ├─ já se pagou o bastante → suspenda
+> └─ falta menos que a estimativa → reduza
+> ```
+>
+> **O erro clássico:**
+> - aplicar o percentual sobre o lucro, não <mark style="background:rgba(255,0,0,0.25)">sobre a receita</mark>;
+> - esquecer de deduzir as devoluções e os descontos incondicionais;
+> - achar que o balancete vale só a partir de fevereiro.
 
 > [!example]- Prova anterior: FGV 2023 · RFB Analista (Específicos) · Q44 (gab. D · oficial)
 > **Trecho usado:** "a PJ do lucro real pode optar por pagar IRPJ e adicional mensalmente sobre base estimada e apurar o lucro real em 31 de dezembro"
@@ -3657,9 +4481,28 @@ Exclusões da base da tributação mínima (Lei 9.250, art. 16-A, § 1º; p. 61�
 > Art. 1.025. Verificado pela autoridade fiscal, <span class="g-prazo">anteriormente ao encerramento do período de apuração</span>, que o contribuinte omitiu registro contábil total ou parcial de receita, ou registrou custos ou despesas cuja realização não possa comprovar, ou que tenha praticado qualquer ato tendente a reduzir o imposto sobre a renda correspondente, inclusive na hipótese prevista no art. 271 , ficará sujeito à multa em valor igual à <span class="g-num">metade da receita omitida ou da dedução indevida</span>, lançada e exigível <span class="g-cond">ainda que</span> não tenha terminado o período de apuração de incidência do imposto sobre a renda (Decreto-Lei nº 1.598, de 1977, art. 7º, § 3º).
 
 > [!tip]- Lupa: Diário, Razão e Lalur
-> **A ideia em uma frase:** o Diário conta a história do dia, o Razão soma conta por conta, e o Lalur traduz o lucro contábil em lucro fiscal.
-> **Passo a passo:** (1) Toda PJ escritura o **Diário** (dia a dia, individuado). (2) A do lucro real também precisa do **Razão**, e sem ele o lucro é arbitrado. (3) No **Lalur**, parte A ajusta o lucro do período; parte B guarda o que afeta períodos futuros (prejuízo a compensar, depreciação incentivada). (4) Tudo isso vai na **ECF**, até o último dia útil de julho do ano seguinte.
-> **O erro clássico:** dizer que a falta do Razão gera só multa (gera arbitramento); achar que a multa por falsificação depende do resultado da ação penal; registrar a receita pelo valor líquido do IRRF.
+> **A ideia em uma frase:** o Diário conta a história do dia, o Razão soma conta por conta, e o Lalur <mark style="background:#fff88f">traduz o lucro contábil em lucro fiscal</mark>.
+>
+> ```text
+> DIÁRIO   toda PJ
+>          dia a dia, individuado
+> RAZÃO    PJ do lucro real também precisa
+>          sem ele → lucro arbitrado
+> LALUR
+> ├─ parte A → ajusta o lucro do período
+> └─ parte B → guarda o que afeta períodos
+>              futuros (prejuízo a compensar,
+>              depreciação incentivada)
+>         ▼
+> ECF      recebe tudo isso
+> ```
+>
+> **Prazo da ECF:** até o <span class="g-prazo">último dia útil de julho do ano seguinte</span>.
+>
+> **O erro clássico:**
+> - dizer que a falta do Razão gera só multa (<mark style="background:rgba(255,0,0,0.25)">gera arbitramento</mark>);
+> - achar que a multa por falsificação depende do resultado da ação penal;
+> - registrar a receita pelo valor líquido do IRRF.
 
 ### IRPJ: lucro presumido — limite, opção e período de apuração (RIR/2018, arts. 587 a 590, 593 e 594)
 - [ ] status [dom:: 0] [peso:: 2]
@@ -3769,9 +4612,32 @@ Exclusões da base da tributação mínima (Lei 9.250, art. 16-A, § 1º; p. 61�
 > II – <span class="g-prazo">a partir de 1º de janeiro de 2027</span>, em relação aos demais tributos.
 
 > [!tip]- Lupa: base do presumido com o acréscimo da LC 224
-> **A ideia em uma frase:** o presumido troca a conta do lucro por um percentual da receita, e desde 2026 o percentual fica mais alto na fatia da receita que passa de R$ 5 milhões no ano.
-> **Passo a passo** (exemplo ilustrativo (sem lastro)): comércio com receita bruta de R$ 1.500.000,00 no 1º trimestre de 2026, sem devoluções, e R$ 10.000,00 de ganho de capital. (1) Limite do trimestre: R$ 1.250.000,00. (2) Parcela dentro do limite × 8% = R$ 100.000,00. (3) Excedente de R$ 250.000,00 × 8,8% = R$ 22.000,00. (4) Some o ganho de capital, que não entra na aferição do limite: base = R$ 132.000,00. (5) IRPJ = 15% × 132.000 + 10% × (132.000 − 60.000). Em 2027 o excedente seria multiplicado por 9,6%.
-> **O erro clássico:** aplicar o percentual sobre a receita líquida ou sobre o lucro; esquecer de tirar devoluções, cancelamentos e descontos **incondicionais** (os condicionais não saem); aplicar o acréscimo sobre a receita inteira, e não só sobre o excedente; jogar o ganho de capital na receita bruta (ele entra inteiro, depois do percentual).
+> **A ideia em uma frase:** o presumido troca a conta do lucro por um percentual da receita, e desde 2026 o percentual fica mais alto na fatia da receita que <mark style="background:#fff88f">passa de R$ 5 milhões no ano</mark>.
+>
+> **Exemplo ilustrativo (sem lastro):** comércio com receita bruta de R$ 1.500.000,00 no 1º trimestre de 2026, sem devoluções, e R$ 10.000,00 de ganho de capital.
+>
+> ```text
+> limite do trimestre      R$ 1.250.000,00
+>
+> dentro do limite × 8%    R$   100.000,00
+> excedente R$ 250.000,00
+>           × 8,8%         R$    22.000,00
+> + ganho de capital       R$    10.000,00
+> ────────────────────────────────────────
+> base                     R$   132.000,00
+>
+> IRPJ = 15% × 132.000
+>      + 10% × (132.000 − 60.000)
+> ```
+>
+> - O ganho de capital <mark style="background:rgba(255,0,0,0.25)">não entra na aferição do limite</mark>.
+> - Em 2027 o excedente seria multiplicado por <span class="g-num">9,6%</span>.
+>
+> **O erro clássico:**
+> - aplicar o percentual sobre a receita líquida ou sobre o lucro;
+> - esquecer de tirar devoluções, cancelamentos e descontos **incondicionais** (os condicionais não saem);
+> - aplicar o acréscimo sobre a receita inteira, e não <mark style="background:rgba(255,0,0,0.25)">só sobre o excedente</mark>;
+> - jogar o ganho de capital na receita bruta (ele entra inteiro, depois do percentual).
 
 > [!info]- Ponte
 > - [[#IRPJ: lucro real anual — estimativas mensais e balancetes de suspensão ou redução (RIR/2018, arts. 208, 218 a 222 e 227)]]: mesmos percentuais e mesmo conceito de receita bruta na estimativa mensal (o PDF diz que o cálculo é "bastante semelhante", p. 4).
@@ -3840,9 +4706,24 @@ Exclusões da base da tributação mínima (Lei 9.250, art. 16-A, § 1º; p. 61�
 > Art. 611. O arbitramento do lucro <span class="g-cond">não exclui</span> a aplicação das penalidades cabíveis.
 
 > [!tip]- Lupa: quem pode arbitrar e quando
-> **A ideia em uma frase:** o arbitramento é a saída quando a escrituração não serve para medir o lucro; por isso a causa é sempre uma falha do contribuinte, nunca uma escolha livre.
-> **Passo a passo:** (1) Houve uma das sete hipóteses do art. 603? Sem hipótese, não há arbitramento. (2) A receita bruta é conhecida? Se sim, o contribuinte pode arbitrar ele mesmo, com os percentuais do presumido acrescidos de 20%. (3) Se não, só o Fisco, de ofício, pelos coeficientes do art. 608.
-> **O erro clássico:** dizer que a opção indevida pelo **lucro real** leva ao arbitramento (todo mundo pode optar pelo real; a opção indevida é pelo **presumido**, inédita do PDF, p. 20); dizer que só a PJ do presumido pode ter o lucro arbitrado (a do real também, inédita, p. 59–60); achar que só o Fisco arbitra.
+> **A ideia em uma frase:** o arbitramento é a saída quando a escrituração não serve para medir o lucro; por isso a causa é <mark style="background:#fff88f">sempre uma falha do contribuinte</mark>, nunca uma escolha livre.
+>
+> ```text
+> houve uma das sete hipóteses do art. 603?
+> ├─ não → não há arbitramento
+> └─ sim
+>      a receita bruta é conhecida?
+>      ├─ sim → o contribuinte pode arbitrar
+>      │        ele mesmo: percentuais do
+>      │        presumido + 20%
+>      └─ não → só o Fisco, de ofício:
+>               coeficientes do art. 608
+> ```
+>
+> **O erro clássico:**
+> - dizer que a opção indevida pelo **lucro real** leva ao arbitramento. Todo mundo pode optar pelo real; a opção indevida é <mark style="background:rgba(255,0,0,0.25)">pelo **presumido**</mark> (inédita do PDF, p. 20);
+> - dizer que só a PJ do presumido pode ter o lucro arbitrado (<mark style="background:rgba(255,0,0,0.25)">a do real também</mark>, inédita, p. 59–60);
+> - achar que só o Fisco arbitra.
 
 > [!info]- Ponte
 > - [[#IRPJ: escrituração, livros, Lalur e ECF (RIR/2018, arts. 262 a 288 e 1.025)]]: Diário, Razão e Lalur; a falta do Razão é o inciso VII.
@@ -3921,9 +4802,28 @@ Exclusões da base da tributação mínima (Lei 9.250, art. 16-A, § 1º; p. 61�
 > Parágrafo único. Na hipótese em que o imposto sobre a renda retido na fonte ou pago seja superior ao devido, a diferença poderá ser utilizada na <mark>compensação de débitos próprios</mark>, nos termos estabelecidos no art. 940 (Lei nº 9.430, de 1996, art. 74).
 
 > [!tip]- Lupa: as duas contas do arbitrado
-> **A ideia em uma frase:** se o Fisco sabe quanto a empresa vendeu, usa o presumido com 20% a mais; se não sabe, escolhe outro número da empresa (lucro antigo, ativo, capital, PL, compras, folha, aluguel) e aplica um coeficiente.
-> **Passo a passo** (exemplo ilustrativo (sem lastro)): (a) receita conhecida de R$ 1.000.000,00 no trimestre, comércio: 1.000.000 × 9,6% = R$ 96.000,00, mais acréscimos. (b) Receita desconhecida, aluguel de R$ 10.000,00 por mês: 0,9 × 10.000 × 3 meses = R$ 27.000,00, mais acréscimos.
-> **O erro clássico:** dizer que o contribuinte pode arbitrar com receita desconhecida; usar o percentual do presumido sem o acréscimo de 20%; esquecer que instituições financeiras têm 45% fixo; trocar o 1,5 (lucro real) pelo 0,15.
+> **A ideia em uma frase:** se o Fisco sabe quanto a empresa vendeu, usa <mark style="background:#fff88f">o presumido com 20% a mais</mark>; se não sabe, escolhe outro número da empresa (lucro antigo, ativo, capital, PL, compras, folha, aluguel) e aplica um coeficiente.
+>
+> **Exemplo ilustrativo (sem lastro):**
+>
+> ```text
+> RECEITA CONHECIDA (comércio, trimestre)
+>   receita             R$ 1.000.000,00
+>   1.000.000 × 9,6%  = R$    96.000,00
+>   + acréscimos
+>
+> RECEITA DESCONHECIDA (pelo aluguel)
+>   aluguel por mês     R$    10.000,00
+>   0,9 × 10.000 × 3 meses
+>                     = R$    27.000,00
+>   + acréscimos
+> ```
+>
+> **O erro clássico:**
+> - dizer que o contribuinte pode arbitrar com receita desconhecida;
+> - usar o percentual do presumido <mark style="background:rgba(255,0,0,0.25)">sem o acréscimo de 20%</mark>;
+> - esquecer que instituições financeiras têm <span class="g-num">45% fixo</span>;
+> - trocar o 1,5 (lucro real) pelo 0,15.
 
 > [!info]- Ponte
 > - [[#IRPJ: lucro presumido — base de cálculo, percentuais e acréscimo da LC 224/2025 (RIR/2018, arts. 591, 592 e 595; LC 224/2025, art. 4º, §§ 4º e 5º)]]: mesmos percentuais de partida e mesmos acréscimos.
@@ -3962,9 +4862,25 @@ Exclusões da base da tributação mínima (Lei 9.250, art. 16-A, § 1º; p. 61�
 > Art. 300. Verificada a omissão de receita, a autoridade tributária determinará o valor do imposto sobre a renda e o valor do adicional a serem lançados de acordo com o <mark>regime de tributação a que estiver submetida</mark> a pessoa jurídica no período de apuração a que corresponder a omissão (Lei nº 9.249, de 1995, art. 24).
 
 > [!tip]- Lupa: as presunções de omissão
-> **A ideia em uma frase:** cada presunção é um rastro de dinheiro que entrou sem passar pela receita: caixa negativo, pagamento sem registro, dívida que já foi paga, sócio que "emprestou" sem provar, estoque que não fecha, depósito sem origem.
-> **Passo a passo:** (1) Ache o indício na escrituração. (2) A lei presume a omissão: o Fisco não precisa provar a venda. (3) A PJ pode provar o contrário. (4) Lance pelo regime do período: no real, pelo lucro; no presumido ou arbitrado, aplicando o percentual sobre a receita omitida.
-> **O erro clássico:** chamar a obrigação já paga mantida no passivo de "ativo fictício" ou de "devedores duvidosos" (é passivo fictício, omissão de receita: CESPE 2024, SEFAZ-AC, p. 46–47); jogar a receita omitida de origem incerta na atividade de percentual **menor**.
+> **A ideia em uma frase:** cada presunção é um <mark style="background:#fff88f">rastro de dinheiro que entrou sem passar pela receita</mark>.
+>
+> **Os rastros:**
+> - caixa negativo;
+> - pagamento sem registro;
+> - dívida que já foi paga;
+> - sócio que "emprestou" sem provar;
+> - estoque que não fecha;
+> - depósito sem origem.
+>
+> **Passo a passo:**
+> 1. Ache o indício na escrituração.
+> 2. A lei presume a omissão: <span class="g-comp">o Fisco não precisa provar a venda</span>.
+> 3. A PJ pode provar o contrário.
+> 4. Lance pelo regime do período: no real, pelo lucro; no presumido ou arbitrado, aplicando o percentual sobre a receita omitida.
+>
+> **O erro clássico:**
+> - chamar a obrigação já paga mantida no passivo de "ativo fictício" ou de "devedores duvidosos" (é <mark style="background:rgba(255,0,0,0.25)">passivo fictício</mark>, omissão de receita: CESPE 2024, SEFAZ-AC, p. 46–47);
+> - jogar a receita omitida de origem incerta na atividade de percentual **menor**.
 
 > [!info]- Ponte
 > - [[P2 - Reforma Tributária#Fiscalização: omissão de receita e presunções (art. 335)]]: as mesmas presunções na LC 214/2025 para IBS e CBS; a FGV cobrou quatro questões sobre elas.
@@ -4026,9 +4942,26 @@ Exclusões da base da tributação mínima (Lei 9.250, art. 16-A, § 1º; p. 61�
 > Art. 676. A pessoa jurídica beneficiária do incentivo de isenção ou de redução de que tratam os art. 628, art. 629, art. 634 e art. 635 destacará, em cada período de apuração, na sua declaração de rendimentos o valor da isenção ou da redução.
 
 > [!tip]- Lupa: lucro da exploração × lucro real
-> **A ideia em uma frase:** o incentivo regional premia a atividade instalada na região, não o ganho financeiro ou societário da empresa; por isso a base é o lucro líquido sem esses resultados.
-> **Passo a passo** (exemplo ilustrativo (sem lastro)): lucro líquido (depois da CSLL) de R$ 1.000.000,00, com R$ 100.000,00 de receita financeira líquida e R$ 50.000,00 de equivalência patrimonial. Lucro da exploração = 1.000.000 − 100.000 − 50.000 = R$ 850.000,00. Se o projeto é da SUDENE, a redução é de 75% do IRPJ e do adicional calculados sobre esses R$ 850.000,00.
-> **O erro clássico:** dizer que a redução de 75% incide sobre o **lucro real**; contar os 10 anos do início do **projeto** (contam do ano de início da **fruição**; inédita, p. 37); achar que a incorporação ou a fusão basta como modernização.
+> **A ideia em uma frase:** o incentivo regional premia a atividade instalada na região, não o ganho financeiro ou societário da empresa. Por isso <mark style="background:#fff88f">a base é o lucro líquido sem esses resultados</mark>.
+>
+> **A conta** (exemplo ilustrativo (sem lastro)), projeto da SUDENE:
+>
+> ```text
+> lucro líquido (após CSLL)   R$ 1.000.000,00
+> − receita financeira líq.   R$   100.000,00
+> − equivalência patrimonial  R$    50.000,00
+> ───────────────────────────────────────────
+> 1.000.000 − 100.000 − 50.000
+> = lucro da exploração       R$   850.000,00
+>    │
+>    └─ IRPJ e adicional sobre essa base
+>         └─ redução de 75%
+> ```
+>
+> **O erro clássico:**
+> - dizer que a redução de 75% incide sobre o <mark style="background:rgba(255,0,0,0.25)">**lucro real**</mark>;
+> - contar os 10 anos do início do **projeto** (contam do <span class="g-prazo">ano de início da **fruição**</span>; inédita, p. 37);
+> - achar que a incorporação ou a fusão basta como modernização.
 
 > [!info]- Ponte
 > - [[#IRPJ: lucro real — obrigados e opção (RIR/2018, art. 257)]]: quem goza de isenção ou redução é obrigado ao lucro real.
@@ -4076,21 +5009,24 @@ Exclusões da base da tributação mínima (Lei 9.250, art. 16-A, § 1º; p. 61�
 > Parágrafo único. A dedução de que trata o caput não poderá ultrapassar <span class="g-num">um por cento</span> do imposto sobre a renda devido (Lei nº 12.213, de 2010, art. 3º, parágrafo único).
 
 > [!tip]- Lupa: quadro das deduções do imposto
-> **A ideia em uma frase:** o incentivo sai do imposto, não do lucro; e quando sai do imposto, a lei quase sempre proíbe usar o mesmo valor como despesa (para não contar duas vezes).
+> **A ideia em uma frase:** <mark style="background:#fff88f">o incentivo sai do imposto, não do lucro</mark>. E, quando sai do imposto, a lei quase sempre proíbe usar o mesmo valor como despesa (para não contar duas vezes).
 >
 > | Incentivo | Limite | Também é despesa? |
 > | --- | --- | --- |
-> | PAT | 4% (excesso: 2 anos) | sim |
+> | PAT | 4% (excesso: 2 anos) | **sim** |
 > | Empresa Cidadã | sem limite próprio | não |
 > | Fundos da criança e do idoso | 1% cada | não |
 > | Rouanet, art. 18 (segmentos) | 4% (somado) | não |
-> | Rouanet, art. 26 (demais) | 40% das doações, 30% dos patrocínios, até 4% | sim |
-> | Audiovisual, investimento | 3% (o PDF diz 1%) | sim |
+> | Rouanet, art. 26 (demais) | 40% das doações, 30% dos patrocínios, até 4% | **sim** |
+> | Audiovisual, investimento | 3% (o PDF diz 1%) | **sim** |
 > | Audiovisual, patrocínio | 4% | não |
 > | Desporto (LC 222/2025) | 2% até 2027; 3% depois; 4% inclusão social | não |
 > | Pronon e Pronas/PCD | 1% cada | não |
 >
-> **O erro clássico:** deduzir o incentivo do adicional; aceitar Empresa Cidadã ou fundo da criança como despesa; achar que o presumido pode usar qualquer um deles.
+> **O erro clássico:**
+> - deduzir o incentivo <mark style="background:rgba(255,0,0,0.25)">do adicional</mark>;
+> - aceitar Empresa Cidadã ou fundo da criança <mark style="background:rgba(255,0,0,0.25)">como despesa</mark>;
+> - achar que o presumido pode usar qualquer um deles.
 
 > [!info]- Ponte
 > - [[#IRPJ: alíquota, adicional e lançamento (RIR/2018, arts. 623, 624, 901 e 902)]]: o adicional que nenhuma dedução de incentivo alcança.
@@ -4248,9 +5184,27 @@ Exclusões da base da tributação mínima (Lei 9.250, art. 16-A, § 1º; p. 61�
 > § 5º <span class="g-cond">Fica dispensada</span> da obrigação de que trata o § 2º a pessoa jurídica que comprovar que a legislação do país de origem do lucro, do rendimento ou do ganho de capital prevê a incidência do imposto sobre a renda que houver sido pago, por meio do documento de arrecadação apresentado (Lei nº 9.430, de 1996, art. 16, § 2º, inciso II).
 
 > [!tip]- Lupa: o que cada regime pode abater
-> **A ideia em uma frase:** quanto mais o regime confia na contabilidade da empresa, mais coisas ele deixa abater do imposto.
-> **Passo a passo:** (1) Calcule 15% e o adicional. (2) Real: tire a redução regional, depois os incentivos (só dos 15%), depois IRRF, estimativas e imposto do exterior. (3) Presumido ou arbitrado: tire só o IRRF sobre receitas que estão na base.
-> **O erro clássico:** deixar o presumido deduzir incentivo, estimativa ou imposto pago no exterior; deduzir o IRRF de uma receita que não entrou na base.
+> **A ideia em uma frase:** <mark style="background:#fff88f">quanto mais o regime confia na contabilidade da empresa</mark>, mais coisas ele deixa abater do imposto.
+>
+> ```text
+> calcule 15% + adicional
+>  │
+>  ├─ REAL, nesta ordem
+>  │    − redução regional
+>  │        ▼
+>  │    − incentivos (só dos 15%)
+>  │        ▼
+>  │    − IRRF, estimativas e
+>  │      imposto do exterior
+>  │
+>  └─ PRESUMIDO ou ARBITRADO
+>       − só o IRRF sobre receitas
+>         que estão na base
+> ```
+>
+> **O erro clássico:**
+> - deixar o <mark style="background:rgba(255,0,0,0.25)">presumido</mark> deduzir incentivo, estimativa ou imposto pago no exterior;
+> - deduzir o IRRF de uma receita que <span class="g-cond">não entrou na base</span>.
 
 > [!info]- Ponte
 > - [[#IRPJ: lucro real anual — estimativas mensais e balancetes de suspensão ou redução (RIR/2018, arts. 208, 218 a 222 e 227)]]: as estimativas que se abatem no ajuste.
@@ -4325,9 +5279,28 @@ Exclusões da base da tributação mínima (Lei 9.250, art. 16-A, § 1º; p. 61�
 > IV – <span class="g-cond">não permita o acesso</span> a informações relativas à composição societária, titularidade de bens ou direitos ou às operações econômicas realizadas. (Incluído pela Lei nº 11.727, de 2008)
 
 > [!tip]- Lupa: o que mudou em 2024
-> **A ideia em uma frase:** antes a lei dava a margem pronta; agora manda comparar com o que fariam partes independentes.
-> **Passo a passo:** (1) Há transação entre partes relacionadas, com uma delas no exterior? (2) Ou há transação com entidade em paraíso fiscal ou regime privilegiado, mesmo sem relação? (3) Se sim, delineie a transação, compare e ajuste a base do IRPJ e da CSLL.
-> **O erro clássico:** achar que arm's length exige fraude; dizer que vale só para exportação ou só para importação (vale para qualquer relação comercial ou financeira); usar o limite antigo de 20%.
+> **A ideia em uma frase:** antes a lei dava a margem pronta; agora manda <mark style="background:#fff88f">comparar com o que fariam partes independentes</mark>.
+>
+> ```text
+> há transação...
+> ├─ entre partes relacionadas,
+> │  com uma delas no exterior?
+> └─ ou com entidade em paraíso fiscal
+>    ou regime privilegiado,
+>    mesmo sem relação?
+>
+> deu sim em qualquer uma:
+>    delineie a transação
+>           ▼
+>        compare
+>           ▼
+>    ajuste a base do IRPJ e da CSLL
+> ```
+>
+> **O erro clássico:**
+> - achar que arm's length exige fraude;
+> - dizer que vale só para exportação ou só para importação (vale para <mark style="background:rgba(255,0,0,0.25)">qualquer relação comercial ou financeira</mark>);
+> - usar o limite antigo de 20%.
 
 > [!info]- Ponte
 > - [[#IRPF: transferência de domicílio, paraíso fiscal e domicílio de residentes no exterior (RIR/2018, arts. 28 a 32)]]: o mesmo conceito de tributação favorecida, do lado da pessoa física.
@@ -4378,8 +5351,19 @@ Exclusões da base da tributação mínima (Lei 9.250, art. 16-A, § 1º; p. 61�
 
 > [!tip]- Lupa: 25, 20, 50 e 10
 > **A ideia em uma frase:** cada número mora num lugar diferente, e a banca troca um pelo outro.
-> **Passo a passo:** **25%** = direito aos lucros (PT, inciso V). **20%** = mesmo sócio ou mesma família no capital de cada uma (PT, VI e VII). **Mais de 50%** = controle (PT, § 3º, II) e equiparação à controladora no exterior (capital **votante**, Lei 12.973, art. 83). **10%** = vinculação para a equiparação à controladora (Lei 12.973, art. 83, p. u., III).
-> **O erro clássico:** exigir percentual no controle comum (inciso VI não exige); trocar 3º por 4º grau; trocar 20% por 10%.
+>
+> | Número | O que mede | Onde está |
+> | --- | --- | --- |
+> | <span class="g-num">**25%**</span> | direito aos lucros | PT, inciso V |
+> | <span class="g-num">**20%**</span> | mesmo sócio ou mesma família no capital de cada uma | PT, VI e VII |
+> | **Mais de 50%** | controle | PT, § 3º, II |
+> | **Mais de 50%** | equiparação à controladora no exterior (capital **votante**) | Lei 12.973, art. 83 |
+> | **10%** | vinculação para a equiparação à controladora | Lei 12.973, art. 83, p. u., III |
+>
+> **O erro clássico:**
+> - exigir percentual no <mark style="background:rgba(255,0,0,0.25)">controle comum</mark> (inciso VI não exige);
+> - trocar 3º por 4º grau;
+> - trocar 20% por 10%.
 
 > [!info]- Ponte
 > - [[#IRPJ: lucros de controladas no exterior — competência, consolidação, prejuízos e equiparação (Lei 12.973/2014, arts. 76 a 80 e 83; RIR/2018, arts. 447 a 451 e 454)]]: a lista de "vinculadas" do art. 83 é outra, com 10%.
@@ -4439,8 +5423,13 @@ Exclusões da base da tributação mínima (Lei 9.250, art. 16-A, § 1º; p. 61�
 > Parágrafo único. Os efeitos de sinergia de grupo que <span class="g-cond">não decorram de uma ação deliberada</span> nos termos do caput deste artigo e que sejam meramente resultantes da participação da entidade no grupo multinacional serão considerados <mark>benefícios incidentais e não ficarão sujeitos a compensação</mark>.
 
 > [!tip]- Lupa: delinear antes de comparar
-> **A ideia em uma frase:** primeiro descubra o que de fato aconteceu; só depois procure com quem comparar.
-> **Passo a passo:** (1) Leia o contrato, mas confira a conduta (art. 7º, § 2º). (2) Quem faz o quê, com que ativos e assumindo que riscos? (3) Compare com transações entre independentes, ajustando diferenças. (4) Se ninguém racional faria aquilo, desconsidere (art. 8º), mas nunca só por falta de comparável.
+> **A ideia em uma frase:** <mark style="background:#fff88f">primeiro descubra o que de fato aconteceu</mark>; só depois procure com quem comparar.
+>
+> 1. Leia o contrato, mas <mark style="background:rgba(255,0,0,0.25)">confira a conduta</mark> (art. 7º, § 2º).
+> 2. Veja quem faz o quê, com que ativos e assumindo que riscos.
+> 3. Compare com transações entre independentes, ajustando diferenças.
+> 4. Se ninguém racional faria aquilo, desconsidere (art. 8º), mas <span class="g-cond">nunca só por falta de comparável</span>.
+>
 > **O erro clássico:** dar prevalência ao contrato sobre a conduta; tratar benefício de simplesmente pertencer ao grupo como serviço remunerável.
 
 ### IRPJ: preços de transferência — métodos, commodities, parte testada e intervalo (Lei 14.596/2023, arts. 11 a 16)
@@ -4519,8 +5508,14 @@ Exclusões da base da tributação mínima (Lei 9.250, art. 16-A, § 1º; p. 61�
 > § 5º <span class="g-cond">Poderão</span> ser utilizadas medidas estatísticas distintas das previstas neste artigo nas hipóteses de implementação de resultados acordados em soluções de disputas realizadas no âmbito dos acordos ou das convenções internacionais para eliminar a dupla tributação dos quais o Brasil seja signatário, bem como naquelas disciplinadas pela Secretaria Especial da Receita Federal do Brasil, com vistas a assegurar a aplicação correta do princípio previsto no art. 2º desta Lei.
 
 > [!tip]- Lupa: bruto, sobre custo, líquido
-> **A ideia em uma frase:** o nome do método diz o que ele mede.
-> **Passo a passo:** PIC mede **preço**. PRL olha quem **revende** (margem bruta da revenda). MCL olha quem **fornece** (lucro bruto sobre o custo). MLT mede margem **líquida**. MDL **divide** o lucro do conjunto.
+> **A ideia em uma frase:** <mark style="background:#fff88f">o nome do método diz o que ele mede</mark>.
+>
+> - **PIC** mede **preço**.
+> - **PRL** olha quem **revende** (margem bruta da revenda).
+> - **MCL** olha quem **fornece** (lucro <mark style="background:rgba(255,0,0,0.25)">bruto sobre o custo</mark>).
+> - **MLT** mede margem **líquida**.
+> - **MDL** **divide** o lucro do conjunto.
+>
 > **O erro clássico:** dizer que o MCL compara margem líquida (é bruta sobre custos; a líquida é do MLT); dizer que só o PIC é admitido ou que o PRL tem preferência.
 
 ### IRPJ: preços de transferência — ajustes espontâneo, compensatório e primário (Lei 14.596/2023, arts. 17 e 18)
@@ -4553,8 +5548,21 @@ Exclusões da base da tributação mínima (Lei 9.250, art. 16-A, § 1º; p. 61�
 
 > [!tip]- Lupa: quem mexe e onde
 > **A ideia em uma frase:** espontâneo mexe na base, compensatório mexe no preço, primário é o fisco.
-> **Passo a passo:** a empresa percebeu dentro do ano → as partes corrigem o preço (compensatório). Percebeu depois → adiciona na base (espontâneo). Não corrigiu → o auditor lança (primário).
-> **O erro clássico:** permitir ajuste que reduza a base "em qualquer situação" (só o compensatório regular e o acordo de tratado escapam da vedação).
+>
+> ```text
+> a empresa...
+> ├─ percebeu dentro do ano
+> │    └─ as partes corrigem o preço
+> │         → COMPENSATÓRIO
+> ├─ percebeu depois
+> │    └─ adiciona na base
+> │         → ESPONTÂNEO
+> └─ não corrigiu
+>      └─ o auditor lança
+>           → PRIMÁRIO
+> ```
+>
+> **O erro clássico:** permitir ajuste que reduza a base "em qualquer situação". <mark style="background:rgba(255,0,0,0.25)">Só o compensatório regular e o acordo de tratado</mark> escapam da vedação.
 
 ### IRPJ: preços de transferência — intangíveis, serviços, custos compartilhados, reestruturações e dívida × capital (Lei 14.596/2023, arts. 19 a 28)
 - [ ] status [dom:: 1] [peso:: 2]
@@ -4718,8 +5726,14 @@ Exclusões da base da tributação mínima (Lei 9.250, art. 16-A, § 1º; p. 61�
 
 > [!tip]- Lupa: o MEP não mexe no lucro real (no Brasil)
 > **A ideia em uma frase:** o lucro da investida já foi tributado lá; tributar de novo na investidora seria duplicar.
-> **Passo a passo:** (1) Resultado de equivalência de investida brasileira → exclui do lucro real. (2) Dividendo recebido → só baixa o investimento. (3) Mais-valia, goodwill e compra vantajosa → ficam no Lalur e só pesam na alienação ou na baixa (ou na incorporação, arts. 431 a 434).
-> **O erro clássico:** computar a equivalência no lucro real; tributar a compra vantajosa na aquisição. ⚠️ Investimento **no exterior** segue outra regra: o lucro da controlada lá fora entra no lucro real.
+>
+> - **Resultado de equivalência** de investida brasileira → exclui do lucro real.
+> - **Dividendo recebido** → só baixa o investimento.
+> - **Mais-valia, goodwill e compra vantajosa** → ficam no Lalur e <mark style="background:rgba(255,0,0,0.25)">só pesam na alienação ou na baixa</mark> (ou na incorporação, arts. 431 a 434).
+>
+> **O erro clássico:** computar a equivalência no lucro real; tributar a compra vantajosa na aquisição.
+>
+> ⚠️ Investimento **no exterior** segue outra regra: <mark style="background:#fff88f">o lucro da controlada lá fora entra no lucro real</mark>.
 
 > [!info]- Ponte
 > - [[P2 - Contabilidade Avançada e de Custos#5. Resultado da Equivalência Patrimonial (REP)]]: a contabilização que a lei tributária neutraliza.
@@ -4795,8 +5809,14 @@ Exclusões da base da tributação mínima (Lei 9.250, art. 16-A, § 1º; p. 61�
 > - Declaração da sucedida: o PDF (p. 54) diz "até o último dia útil do mês subsequente ao do evento"; o RIR, art. 232, § 4º, deixa forma e prazo para a RFB e dispensa a incorporadora sob o mesmo controle desde o ano anterior (§ 5º).
 
 > [!tip]- Lupa: no máximo × no mínimo
-> **A ideia em uma frase:** o que reduz imposto vai devagar; o que aumenta vai depressa.
-> **Passo a passo:** goodwill reduz o lucro real → **no máximo** 1/60 ao mês (não pode acelerar). Compra vantajosa aumenta o lucro real → **no mínimo** 1/60 ao mês (não pode adiar). Mais e menos-valia → viram custo do bem.
+> **A ideia em uma frase:** <mark style="background:#fff88f">o que reduz imposto vai devagar; o que aumenta vai depressa</mark>.
+>
+> | O quê | No lucro real | Ritmo |
+> | --- | --- | --- |
+> | Goodwill | reduz | <mark style="background:rgba(255,0,0,0.25)">**no máximo** 1/60 ao mês</mark> (não pode acelerar) |
+> | Compra vantajosa | aumenta | <mark style="background:rgba(255,0,0,0.25)">**no mínimo** 1/60 ao mês</mark> (não pode adiar) |
+> | Mais e menos-valia | viram custo do bem | — |
+>
 > **O erro clássico:** trocar "máximo" e "mínimo"; aceitar o goodwill entre partes dependentes ou sem laudo tempestivo.
 
 > [!info]- Ponte
@@ -4906,9 +5926,16 @@ Exclusões da base da tributação mínima (Lei 9.250, art. 16-A, § 1º; p. 61�
 > O RIR/2018, art. 449, ainda diz que a consolidação vale "até o ano-calendário de 2022". A Lei 12.973, art. 78, na redação da Lei 15.079/2024, estendeu o prazo **até 2029** (o PDF, p. 45, está certo). O inciso III do art. 84 (regime de subtributação, alíquota nominal inferior a 20%), citado no art. 78, II, foi **revogado** pela Lei 15.079/2024.
 
 > [!tip]- Lupa: controlada × coligada × filial
-> **A ideia em uma frase:** quem manda (controlada, filial) tributa ao apurar; quem só influencia (coligada) tributa ao receber, se cumprir as condições.
-> **Passo a passo:** filial ou sucursal → data do balanço. Controlada (ou coligada equiparada, > 50% do votante com vinculadas) → 31/12 do ano da apuração, pelo LAIR, sem variação cambial. Prejuízo → só com lucro futuro da mesma investida no exterior.
-> **O erro clássico:** usar o lucro **depois** do IR; compensar prejuízo da controlada com lucro da controladora brasileira; equiparar pela participação **isolada** ou pelo capital **total**.
+> **A ideia em uma frase:** <mark style="background:#fff88f">quem manda (controlada, filial) tributa ao apurar</mark>; quem só influencia (coligada) tributa ao receber, se cumprir as condições.
+>
+> - **Filial ou sucursal** → data do balanço.
+> - **Controlada** (ou coligada equiparada, > 50% do votante com vinculadas) → <span class="g-prazo">31/12 do ano da apuração</span>, pelo LAIR, sem variação cambial.
+> - **Prejuízo** → <span class="g-cond">só com lucro futuro da mesma investida</span> no exterior.
+>
+> **O erro clássico:**
+> - usar o lucro **depois** do IR;
+> - compensar prejuízo da controlada com lucro da controladora brasileira;
+> - equiparar pela participação **isolada** ou pelo capital **total**.
 
 > [!info]- Ponte
 > - [[#IRPJ: preços de transferência — partes relacionadas e transação controlada (Lei 14.596/2023, arts. 3º e 4º)]]: percentuais parecidos (20%, 25%, 50%) com outra finalidade.
@@ -4959,9 +5986,23 @@ Exclusões da base da tributação mínima (Lei 9.250, art. 16-A, § 1º; p. 61�
 > O RIR/2018, art. 452, I, ainda exige que a coligada "não esteja sujeita a regime de subtributação" (art. 455, III: alíquota nominal inferior a 20%). A Lei 15.079/2024 revogou o art. 81, I, e o art. 84, III, da Lei 12.973. Hoje a única condição efetiva é a do inciso II (não estar em paraíso fiscal nem em regime privilegiado). Na prova, cuidado com a literalidade do RIR.
 
 > [!tip]- Lupa: o que faz a coligada "virar" competência
-> **A ideia em uma frase:** coligada comum tributa no caixa; coligada em paraíso fiscal (ou por opção) tributa na apuração.
-> **Passo a passo:** (1) É equiparada à controladora? → regime das controladas. (2) Está em paraíso fiscal ou regime privilegiado? → competência (art. 82). (3) Não está? → disponibilização (art. 81), salvo opção pela competência (art. 82-A).
-> **O erro clássico:** exigir o pagamento em dinheiro (mútuo, adiantamento e crédito em passivo também disponibilizam); dizer que coligada em paraíso fiscal só tributa na remessa.
+> **A ideia em uma frase:** coligada comum tributa no caixa; <mark style="background:#fff88f">coligada em paraíso fiscal (ou por opção)</mark> tributa na apuração.
+>
+> ```text
+> equiparada à controladora?
+> ├─ sim → regime das controladas
+> └─ não
+>     paraíso fiscal ou regime
+>     privilegiado?
+>     ├─ sim → competência (art. 82)
+>     └─ não → disponibilização (art. 81)
+>          └─ salvo opção pela
+>             competência (art. 82-A)
+> ```
+>
+> **O erro clássico:**
+> - exigir o pagamento em dinheiro (<mark style="background:rgba(255,0,0,0.25)">mútuo, adiantamento e crédito em passivo</mark> também disponibilizam);
+> - dizer que coligada em paraíso fiscal só tributa na remessa.
 
 ### IRPJ: resultados no exterior — imposto pago lá fora e pagamento na proporção da distribuição (Lei 12.973/2014, arts. 87, 90 a 92)
 - [ ] status [dom:: 0] [peso:: 2]
@@ -5127,9 +6168,21 @@ Exclusões da base da tributação mínima (Lei 9.250, art. 16-A, § 1º; p. 61�
 > Art. 723. Ficam sujeitos ao desconto do imposto sobre a renda, à alíquota de <span class="g-num">um e meio por cento</span>, deduzido do apurado no encerramento do período de apuração, as importâncias pagas ou creditadas por pessoas jurídicas a título de prestação de serviços a outras pessoas jurídicas que explorem as atividades de prestação de serviços de <mark>assessoria creditícia, mercadológica, gestão de crédito</mark>, seleção e riscos, administração de contas a pagar e a receber (Lei nº 10.833, de 2003, art. 29) .
 
 > [!tip]- Lupa: 1% × 1,5% × 4,65% nas retenções entre pessoas jurídicas
-> **A ideia em uma frase:** no IRRF entre PJs, quase tudo é **1,5%**, mas o bloco operacional (**limpeza, conservação, segurança, vigilância e locação de mão de obra**) cai para **1%**.
-> **O passo a passo:** (1) serviço profissional, mediação/corretagem, propaganda (sem repasses a veículos), cooperativa de trabalho ou *factoring* → **1,5%**; (2) limpeza, conservação, segurança, vigilância ou locação de MO → **1%** (art. 716); (3) órgão/autarquia/fundação federal → **15% × % de presunção** (art. 720); (4) **4,65%** não inclui IRRF — é só CSRF (CSLL 1% + COFINS 3% + PIS 0,65%, Lei 10.833, art. 31).
-> **O erro clássico:** aplicar 1,5% para segurança/limpeza, aplicar 1,5% fixo em pagamento de órgão federal, ou achar que 4,65% já engloba o IRRF.
+> **A ideia em uma frase:** no IRRF entre PJs, quase tudo é **1,5%**, mas o bloco operacional (**limpeza, conservação, segurança, vigilância e locação de mão de obra**) cai para <mark style="background:#fff88f">**1%**</mark>.
+>
+> | Alíquota | Quando | Base legal |
+> | --- | --- | --- |
+> | **1,5%** | serviço profissional, mediação/corretagem, propaganda (sem repasses a veículos), cooperativa de trabalho ou *factoring* | — |
+> | **1%** | limpeza, conservação, segurança, vigilância ou locação de MO | art. 716 |
+> | **15% × % de presunção** | órgão/autarquia/fundação federal | art. 720 |
+> | **4,65%** | <mark style="background:rgba(255,0,0,0.25)">não inclui IRRF</mark>, é só CSRF | Lei 10.833, art. 31 |
+>
+> Os <span class="g-num">4,65%</span> abertos: CSLL 1% + COFINS 3% + PIS 0,65%.
+>
+> **O erro clássico:**
+> - aplicar 1,5% para segurança/limpeza;
+> - aplicar 1,5% fixo em pagamento de órgão federal;
+> - achar que 4,65% já engloba o IRRF.
 
 > [!info]- Ponte
 > - [[#IRPJ: lucro presumido — base de cálculo, percentuais e acréscimo da LC 224/2025 (RIR/2018, arts. 591, 592 e 595; LC 224/2025, art. 4º, §§ 4º e 5º)]]: os percentuais de estimativa usados na multiplicação do art. 720.
@@ -5236,9 +6289,25 @@ Exclusões da base da tributação mínima (Lei 9.250, art. 16-A, § 1º; p. 61�
 > Art. 740. Ficam sujeitas ao imposto sobre a renda na fonte, à alíquota de <span class="g-num">quinze por cento</span>, as multas ou as demais vantagens pagas ou creditadas por pessoa jurídica, ainda que a título de indenização, a pessoa física ou jurídica beneficiária, <span class="g-cond">inclusive isenta</span>, em decorrência de <mark>rescisão de contrato</mark> ( Lei nº 9.430, de 1996, art. 70, caput ).
 
 > [!tip]- Lupa: reajustamento da base nos 35% (art. 730) × dispensa de reajuste nos 20% (art. 733)
-> **A ideia em uma frase:** no beneficiário não identificado, o valor entregue já é o **líquido** (65%), então a fonte paga 35% sobre o bruto reajustado (equivalente a ~53,85% do líquido); nos prêmios em bens/serviços (20%), a lei afasta expressamente o reajuste.
-> **O passo a passo:** (1) PJ paga R$ 65.000 sem identificar o beneficiário (exemplo do PDF, p. 19); (2) reajusta a base: `65.000 / (1 − 0,35) = R$ 100.000`; (3) IRRF = `35% × 100.000 = R$ 35.000`; (4) além disso, a despesa é **indedutível** no lucro real (art. 316). Já num carro sorteado de R$ 100.000 (art. 733, § 2º), o IRRF é direto `20% × 100.000 = R$ 20.000`, sem reajuste (*exemplo ilustrativo (sem lastro)*).
-> **O erro clássico:** calcular 35% direto sobre R$ 65.000 no beneficiário não identificado, ou confundir os 30% das loterias com os 15% das apostas de quota fixa e os 20% dos prêmios em bens.
+> **A ideia em uma frase:** no beneficiário não identificado, <mark style="background:#fff88f">o valor entregue já é o **líquido** (65%)</mark>. A fonte paga 35% sobre o bruto reajustado (equivalente a ~53,85% do líquido). Nos prêmios em bens/serviços (20%), a lei <mark style="background:rgba(255,0,0,0.25)">afasta expressamente o reajuste</mark>.
+>
+> ```text
+> SEM IDENTIFICAR (exemplo do PDF, p. 19)
+> PJ paga               R$  65.000
+> ÷ (1 − 0,35)       →  R$ 100.000  bruto
+> × 35%              →  R$  35.000  IRRF
+>
+> CARRO SORTEADO (art. 733, § 2º)
+> valor do carro        R$ 100.000
+> sem reajuste
+> × 20%              →  R$  20.000  IRRF
+> ```
+>
+> O caso do carro é *exemplo ilustrativo (sem lastro)*. No beneficiário não identificado, além do IRRF, a despesa é <span class="g-cond">**indedutível** no lucro real</span> (art. 316).
+>
+> **O erro clássico:**
+> - calcular 35% direto sobre R$ 65.000 no beneficiário não identificado;
+> - confundir os 30% das loterias com os 15% das apostas de quota fixa e os 20% dos prêmios em bens.
 
 > [!info]- Ponte
 > - [[#IRPF: tributação exclusiva na fonte — 13º, PLR, aplicações, prêmios, JCP e não residentes (Lei 9.250/1995, art. 3º-A, § 3º; IN SRF 208/2002, arts. 35 e 36)]]: visão do lado da pessoa física beneficiária.
@@ -5285,9 +6354,33 @@ Exclusões da base da tributação mínima (Lei 9.250, art. 16-A, § 1º; p. 61�
 > **Parecer SEI 3.465/2025/MF**, ementa: A tabela progressiva deverá ser aplicada <span class="g-cond">somente em relação aos rendimentos de aposentadoria e de pensão</span> do residente no exterior. (...) A tributação das aposentadorias e pensões dos residentes no exterior, mediante a utilização da tabela progressiva, deverá ser realizada de forma <mark>exclusiva na fonte</mark> e <span class="g-cond">sem a possibilidade de deduções</span> e de ajuste anual.
 
 > [!tip]- Lupa: 15% × 25% nas remessas ao exterior
-> **A ideia em uma frase:** para o exterior, **serviço comum / trabalho / paraíso fiscal = 25%**; **serviço técnico / assistência técnica ou administrativa / regra geral = 15%**; **aposentadoria = tabela progressiva** (Tema 1174).
-> **O passo a passo:** (1) é aposentadoria/pensão previdenciária? Tabela progressiva (Tema 1174); pensão alimentícia de família? Não incide (ADI 5.422); (2) o beneficiário está em paraíso fiscal? **25%** (inclusive no ganho de capital, art. 745, § 4º); (3) é serviço técnico, assistência técnica ou administrativa? **15%** (art. 765); (4) é trabalho ou outro serviço comum? **25%** (art. 746); (5) demais rendimentos sem regra própria? **15%** (art. 744).
-> **O erro clássico:** cobrar 25% sobre assistência técnica (é 15%, art. 765) ou sobre aposentadoria de não residente (inconstitucional pelo Tema 1174), ou cobrar 15% sobre trabalho sem vínculo (é 25%, art. 746 — FCC 2025 TRT-15).
+> **A ideia em uma frase:** para o exterior, **serviço comum / trabalho / paraíso fiscal = 25%**; <mark style="background:#fff88f">**serviço técnico / assistência técnica ou administrativa / regra geral = 15%**</mark>; **aposentadoria = tabela progressiva** (Tema 1174).
+>
+> ```text
+> aposentadoria/pensão previdenciária?
+> ├─ sim → tabela progressiva
+> └─ não
+>    paraíso fiscal?
+>    ├─ sim → 25%
+>    └─ não
+>       serviço técnico, assist. técnica
+>       ou administrativa?
+>       ├─ sim → 15% (art. 765)
+>       └─ não
+>          trabalho ou outro
+>          serviço comum?
+>          ├─ sim → 25% (art. 746)
+>          └─ não → 15% (art. 744)
+> ```
+>
+> - Pensão alimentícia de família: <span class="g-cond">não incide</span> (ADI 5.422).
+> - Paraíso fiscal: 25% inclusive no ganho de capital (art. 745, § 4º).
+> - O último ramo são os demais rendimentos sem regra própria.
+>
+> **O erro clássico:**
+> - cobrar 25% sobre assistência técnica (é <mark style="background:rgba(255,0,0,0.25)">15%, art. 765</mark>);
+> - cobrar 25% sobre aposentadoria de não residente (inconstitucional pelo Tema 1174);
+> - cobrar 15% sobre trabalho sem vínculo (é <mark style="background:rgba(255,0,0,0.25)">25%, art. 746</mark>; FCC 2025 TRT-15).
 
 > [!info]- Ponte
 > - [[#IRPF: transferência de domicílio, paraíso fiscal e domicílio de residentes no exterior (RIR/2018, arts. 28 a 32)]]: critérios de caracterização de não residente.
@@ -5323,9 +6416,29 @@ Exclusões da base da tributação mínima (Lei 9.250, art. 16-A, § 1º; p. 61�
 > II - a base de cálculo do imposto sobre a renda devido pelas pessoas jurídicas tributadas com base no lucro real, presumido ou arbitrado.
 
 > [!tip]- Lupa: fonte não reteve — quando paga o principal e quando paga só multa/juros
-> **A ideia em uma frase:** se o imposto era **definitivo na fonte**, só a fonte pode pagar; se era **antecipação**, depois que o beneficiário já acertou as contas na declaração, cobrar o principal da fonte seria bis in idem — sobram só multa e juros.
-> **O passo a passo:** (1) fonte reteve e não recolheu → principal + acréscimos + **solidariedade** dos administradores (art. 783); (2) fonte não reteve em tributação **exclusiva** → fonte paga principal + multa + juros; (3) fonte não reteve em **antecipação** e beneficiário incluiu na declaração → fonte fica livre do principal, mas paga **multa e juros** (art. 782, p. u.; PN Cosit 1/2002).
-> **O erro clássico:** afirmar que a falta de retenção exonera o beneficiário na antecipação (errado — VUNESP 2023 Unicamp) ou exime a fonte de multa e juros quando o beneficiário declara.
+> **A ideia em uma frase:** se o imposto era **definitivo na fonte**, só a fonte pode pagar. Se era **antecipação** e o beneficiário já acertou as contas na declaração, cobrar o principal da fonte seria bis in idem: sobram só multa e juros.
+>
+> ```text
+> a fonte reteve?
+> ├─ sim, e não recolheu
+> │    └─ principal + acréscimos
+> │       + solidariedade dos
+> │         administradores (art. 783)
+> └─ não reteve
+>    ├─ tributação exclusiva
+>    │    └─ fonte paga principal
+>    │       + multa + juros
+>    └─ antecipação, e o beneficiário
+>       incluiu na declaração
+>         └─ fonte livre do principal,
+>            mas paga multa e juros
+> ```
+>
+> O último ramo está no art. 782, p. u., e no PN Cosit 1/2002: <mark style="background:#fff88f">livre do principal, mas paga **multa e juros**</mark>.
+>
+> **O erro clássico:**
+> - afirmar que a falta de retenção <mark style="background:rgba(255,0,0,0.25)">exonera o beneficiário</mark> na antecipação (errado, VUNESP 2023 Unicamp);
+> - afirmar que ela exime a fonte de multa e juros quando o beneficiário declara.
 
 > [!info]- Ponte
 > - [[#IRPF: regimes de tributação × regimes de retenção e falta de retenção (CTN, arts. 45, p. u., e 128; PN Cosit 1/2002)]]: a análise completa do PN Cosit 1/2002 no IRPF.
@@ -5429,9 +6542,15 @@ Exclusões da base da tributação mínima (Lei 9.250, art. 16-A, § 1º; p. 61�
 > **Lastro:** PDF p. 15 · [[FGV 2023 - RFB - Analista-Tributário (Específicos)#Q54]]
 
 > [!tip]- Lupa de prova: Regras comuns IRPJ ↔ CSLL na FGV RFB 2023
-> **O padrão:** as duas provas da RFB de 2023 cobraram a CSLL por ângulos diferentes: indedutibilidade na base do IRPJ (AFRFB Q36) e regras comuns com trava de base negativa (ATRFB Q54; padrão de 1 prova, não confirmado).
-> **A armadilha:** Permitir regimes distintos (real para IRPJ e presumido para CSLL) ou esquecer que mudança cumulativa de controle e ramo bloqueia a base negativa.
-> **Como resolver:** Art. 57 da Lei 8.981/95 aplica à CSLL as normas de apuração do IRPJ (inclusive a vedação do art. 584 do RIR/2018).
+> **O padrão:** as duas provas da RFB de 2023 cobraram a CSLL por ângulos diferentes:
+> - AFRFB Q36: indedutibilidade na base do IRPJ;
+> - ATRFB Q54: regras comuns com trava de base negativa (padrão de 1 prova, não confirmado).
+>
+> **A armadilha:**
+> - permitir <mark style="background:rgba(255,0,0,0.25)">regimes distintos</mark> (real para IRPJ e presumido para CSLL);
+> - esquecer que <span class="g-cond">mudança cumulativa de controle e ramo</span> bloqueia a base negativa.
+>
+> **Como resolver:** o art. 57 da Lei 8.981/95 <mark style="background:#fff88f">aplica à CSLL as normas de apuração do IRPJ</mark> (inclusive a vedação do art. 584 do RIR/2018).
 
 ### CSLL: base de cálculo — lucro real, base negativa, presumido e arbitrado (Lei 7.689/1988, art. 2º; Lei 9.065/1995, arts. 15 e 16; Lei 9.249/1995, art. 20; LC 224/2025; LC 239/2026)
 - [ ] status [dom:: 0] [peso:: 2]
@@ -5469,8 +6588,24 @@ Exclusões da base da tributação mínima (Lei 9.250, art. 16-A, § 1º; p. 61�
 > II – a partir de <span class="g-prazo">1º de janeiro de 2027</span>, em relação aos demais tributos.
 
 > [!tip]- Lupa: por que a LC 239 chega à CSLL dois meses depois do IRPJ
-> **A ideia em uma frase:** o IRPJ não respeita a noventena; a CSLL respeita.
-> **O passo a passo:** (1) a LC 239 saiu em 24/11/2026; (2) o IRPJ é exceção à noventena (CF, art. 150, § 1º), então vale a regra do inciso II: 1º/1/2027; (3) a CSLL segue a noventena do art. 195, § 6º, então vale o inciso I: 1º dia do 4º mês seguinte (dezembro, janeiro, fevereiro, **março**) = 1º/3/2027; (4) até lá, a CSLL fica com os 10% da LC 224.
+> **A ideia em uma frase:** <mark style="background:#fff88f">o IRPJ não respeita a noventena; a CSLL respeita</mark>.
+>
+> ```text
+> LC 239 sai em 24/11/2026
+> │
+> ├─ IRPJ: exceção à noventena
+> │    (CF, art. 150, § 1º)
+> │    └─ inciso II → 1º/1/2027
+> │
+> └─ CSLL: noventena do art. 195, § 6º
+>      └─ inciso I → 1º dia do
+>         4º mês seguinte
+>         dez → jan → fev → MARÇO
+>         = 1º/3/2027
+> ```
+>
+> Até <span class="g-prazo">1º/3/2027</span>, a CSLL fica com os 10% da LC 224.
+>
 > **O erro clássico:** aplicar à CSLL a data do IRPJ, ou esquecer que o acréscimo pega só o **excedente** de R$ 5 milhões.
 
 > [!info]- Ponte
@@ -5517,8 +6652,24 @@ Exclusões da base da tributação mínima (Lei 9.250, art. 16-A, § 1º; p. 61�
 > Art. 30. A pessoa jurídica que houver optado pela pagamento do imposto de renda na forma do art. 2º fica, também, sujeita ao <mark>pagamento mensal da contribuição social</mark> sobre o lucro líquido, determinada mediante a aplicação da alíquota a que estiver sujeita sobre a base de cálculo apurada na forma dos incisos I e II do artigo anterior.
 
 > [!tip]- Lupa: por que a provisão do IR fica fora da adição do item 3
-> **A ideia em uma frase:** você só adiciona o que já reduziu o lucro de partida; a base da CSLL já começa **antes** da provisão do IR.
-> **O passo a passo:** (1) o caput do art. 2º parte do resultado **antes da provisão para o IR**; (2) outras provisões não dedutíveis do lucro real (que já baixaram o lucro contábil) precisam ser somadas de volta (item 3); (3) se você também adicionasse a provisão do IR, estaria somando algo que nunca foi subtraído (*exemplo ilustrativo (sem lastro):* LAIR de R$ 200 mil e provisão não dedutível de R$ 20 mil já lançada como despesa → parte de R$ 200 mil e soma só os R$ 20 mil = R$ 220 mil; a provisão de IR não entra na conta). (4) Quando a provisão adicionada é revertida/baixada depois, exclui-se pelo item 6.
+> **A ideia em uma frase:** <mark style="background:#fff88f">você só adiciona o que já reduziu o lucro de partida</mark>; a base da CSLL já começa **antes** da provisão do IR (caput do art. 2º).
+>
+> **A conta** (*exemplo ilustrativo (sem lastro)*):
+>
+> ```text
+> LAIR (antes da provisão do IR) R$ 200 mil
+> + provisão não dedutível,
+>   já lançada como despesa      R$  20 mil
+> ─────────────────────────────────────────
+> base                           R$ 220 mil
+>
+> provisão do IR → não entra na conta
+> ```
+>
+> - **Outras provisões** não dedutíveis do lucro real já baixaram o lucro contábil: somam-se de volta (item 3).
+> - **Provisão do IR:** adicioná-la seria somar algo que <mark style="background:rgba(255,0,0,0.25)">nunca foi subtraído</mark>.
+> - **Reversão ou baixa** posterior da provisão adicionada: exclui-se pelo item 6.
+>
 > **O erro clássico:** achar que o item 3 torna a provisão do IR "dedutível" da CSLL, ou confundir com a **própria CSLL** (que é indedutível do IRPJ e de si mesma pela Lei 9.316, art. 1º).
 
 > [!info]- Ponte
@@ -5580,8 +6731,14 @@ Exclusões da base da tributação mínima (Lei 9.250, art. 16-A, § 1º; p. 61�
 > Art. 4º Este Título será aplicado a entidades constituintes de um grupo de empresas multinacional que tiver auferido receitas anuais de <span class="g-num">€ 750.000.000,00</span> (setecentos e cinquenta milhões de euros) ou mais nas Demonstrações Financeiras Consolidadas da Entidade Investidora Final em pelo menos <span class="g-num">2 (dois) dos 4 (quatro)</span> anos fiscais imediatamente anteriores ao analisado.
 
 > [!tip]- Lupa: a escada das alíquotas
-> **A ideia em uma frase:** quanto mais "banco" a instituição é, mais alta a alíquota.
-> **O passo a passo:** (1) banco → 20% (25% a partir de 1º/4/2027); (2) crédito, financiamento e investimentos e capitalização → 17,5% (20% em 2028); (3) seguros e os "parentes" do sistema financeiro (corretoras, distribuidoras, cartão, *leasing*, crédito imobiliário, cooperativas de crédito, APE) → 15%; (4) instituições de pagamento e infraestrutura de mercado (bolsas, balcão, liquidação) → 12% (15% em 2028); (5) resseguradora local e o resto → 9%.
+> **A ideia em uma frase:** <mark style="background:#fff88f">quanto mais "banco" a instituição é</mark>, mais alta a alíquota.
+>
+> - **20%:** banco (25% a partir de <span class="g-prazo">1º/4/2027</span>).
+> - **17,5%:** crédito, financiamento e investimentos e <mark style="background:rgba(255,0,0,0.25)">capitalização</mark> (20% em 2028).
+> - **15%:** seguros e os "parentes" do sistema financeiro (corretoras, distribuidoras, cartão, *leasing*, crédito imobiliário, <mark style="background:rgba(255,0,0,0.25)">cooperativas de crédito</mark>, APE).
+> - **12%:** instituições de pagamento e infraestrutura de mercado: bolsas, balcão, liquidação (15% em 2028).
+> - **9%:** resseguradora local e o resto.
+>
 > **O erro clássico:** pôr a cooperativa de crédito ou a administradora de cartão a 20% (são 15%), ou esquecer que capitalização foi para o grupo dos 17,5%.
 
 > [!info]- Ponte
@@ -5670,8 +6827,27 @@ Exclusões da base da tributação mínima (Lei 9.250, art. 16-A, § 1º; p. 61�
 > § 2o O disposto no inciso XXV do caput deste artigo <span class="g-cond">não alcança</span> a comercialização, licenciamento ou cessão de direito de uso de <mark>software importado</mark>. (Incluído pela Lei nº 11.051, de 2004)
 
 > [!tip]- Lupa: exceção subjetiva × exceção objetiva (regime misto)
-> **A ideia em uma frase:** se a exceção é pelo **sujeito** (art. 10, I–VI), a PJ inteira fica no cumulativo; se é pela **receita** (art. 10, VII–XXX), uma PJ do lucro real pode ter **regime misto** (cumulativo nessa receita, não cumulativo nas outras).
-> **O passo a passo:** (1) cheque o IRPJ (presumido/arbitrado → tudo cumulativo); (2) se for lucro real, cheque se o **sujeito** está nos incisos I a VI (ex.: banco, plano de saúde, vigilância, cooperativa comum → tudo cumulativo; cuidado: **corretora de seguros**, **factoring**, **cooperativa de produção agropecuária** e **cooperativa de consumo** ficam no não cumulativo); (3) se o sujeito não saiu, cheque se a **receita** está nos incisos VII a XXX (ex.: hospital, escola, construção civil, software nacional → só essa receita vai ao cumulativo; **software importado** permanece no não cumulativo pelo § 2º).
+> **A ideia em uma frase:** se a exceção é pelo **sujeito** (art. 10, I–VI), a PJ inteira fica no cumulativo. Se é pela **receita** (art. 10, VII–XXX), uma PJ do lucro real pode ter **regime misto**: <mark style="background:#fff88f">cumulativo nessa receita, não cumulativo nas outras</mark>.
+>
+> ```text
+> IRPJ presumido ou arbitrado?
+> ├─ sim → tudo cumulativo
+> └─ não, lucro real
+>    sujeito nos incisos I a VI?
+>    ├─ sim → tudo cumulativo
+>    │    banco, plano de saúde,
+>    │    vigilância, cooperativa comum
+>    └─ não
+>       receita nos incisos VII a XXX?
+>       └─ sim → só ela no cumulativo
+>            hospital, escola, constr.
+>            civil, software nacional
+> ```
+>
+> **Cuidado, ficam no não cumulativo:**
+> - <mark style="background:rgba(255,0,0,0.25)">**corretora de seguros**, **factoring**</mark>, **cooperativa de produção agropecuária** e **cooperativa de consumo**;
+> - <mark style="background:rgba(255,0,0,0.25)">**software importado**</mark> (§ 2º).
+>
 > **O erro clássico:** jogar **corretora de seguros**, **factoring** ou **software importado** no cumulativo, ou achar que cooperativa de consumo segue o regime cumulativo das cooperativas comuns.
 
 > [!info]- Ponte
@@ -5699,8 +6875,25 @@ Exclusões da base da tributação mínima (Lei 9.250, art. 16-A, § 1º; p. 61�
 > **Art. 146.** São também contribuintes da Cofins incidente sobre as receitas que não sejam decorrentes de atividades próprias, <mark>no regime de apuração não cumulativa</mark>, sem prejuízo da isenção de Cofins de que trata os arts. 23 (...): I - instituições de caráter filantrópico, recreativo, cultural, científico e as associações, a que se refere o art. 15 da Lei nº 9.532, de 1997; II - sindicatos, federações e confederações, <span class="g-cond">com exceção</span> das entidades sindicais dos trabalhadores; III - serviços sociais autônomos, criados ou autorizados por lei; IV - conselhos de fiscalização de profissões regulamentadas; V - fundações de direito privado; e VI - OCB e as Organizações Estaduais de Cooperativas (...).
 
 > [!tip]- Lupa: o corte fino entre imunes (cumulativo) e isentas (não cumulativo) na COFINS
-> **A ideia em uma frase:** no **PIS**, os dez grupos do art. 13 da MP 2.158-35 ficam juntos na **folha (1%)**; na **COFINS sobre receitas não próprias**, eles se dividem pelo critério da **imunidade constitucional**.
-> **O passo a passo:** (1) pergunte primeiro: é PIS ou COFINS? Se for PIS sobre receita, **nenhum** dos dez grupos do art. 13 (incluindo Senac, sindicato patronal e condomínio — Q39 da AFRFB 2023) é contribuinte; (2) se for COFINS sobre receita **não própria**, cheque se a entidade é imune a impostos (art. 150, VI — templos, partidos, sindicato de **trabalhadores**, educação/assistência social) ou fundação pública → **cumulativo** (art. 125); (3) se for associação, sindicato **patronal**, Sistema S, conselho profissional, fundação privada ou OCB → **não cumulativo** (art. 146).
+> **A ideia em uma frase:** no **PIS**, os dez grupos do art. 13 da MP 2.158-35 ficam juntos na **folha (1%)**. Na **COFINS sobre receitas não próprias**, eles se dividem pelo critério da <mark style="background:#fff88f">**imunidade constitucional**</mark>.
+>
+> ```text
+> PIS ou COFINS?
+> ├─ PIS sobre receita
+> │    └─ nenhum dos dez grupos
+> │       é contribuinte
+> └─ COFINS, receita não própria
+>    ├─ imune (art. 150, VI) ou
+>    │  fundação pública
+>    │    → CUMULATIVO (art. 125)
+>    └─ os demais
+>         → NÃO CUMULATIVO (art. 146)
+> ```
+>
+> - **PIS:** os dez grupos do art. 13 incluem Senac, sindicato patronal e condomínio (Q39 da AFRFB 2023).
+> - **Imunes a impostos:** templos, partidos, sindicato de <mark style="background:rgba(255,0,0,0.25)">**trabalhadores**</mark>, educação/assistência social.
+> - **Demais:** associação, sindicato <mark style="background:rgba(255,0,0,0.25)">**patronal**</mark>, Sistema S, conselho profissional, fundação privada ou OCB.
+>
 > **O erro clássico:** colocar **sindicato de empregadores** junto com sindicato de trabalhadores na imunidade do art. 125, ou achar que Senac/condomínio pagam PIS sobre faturamento (Q39 da FGV 2023).
 
 > [!info]- Ponte
@@ -5729,9 +6922,19 @@ Exclusões da base da tributação mínima (Lei 9.250, art. 16-A, § 1º; p. 61�
 > IV - as receitas da <mark>atividade ou objeto principal da pessoa jurídica</mark> não compreendidas nos incisos I a III.
 
 > [!tip]- Lupa: faturamento (cumulativo) × total das receitas (não cumulativo)
-> **A ideia em uma frase:** no cumulativo a base se limita à **receita bruta da atividade** (art. 12 do DL 1.598); no não cumulativo a base abre para **todas as receitas** (inclusive financeiras e eventuais), ressalvadas as exclusões legais.
-> **O passo a passo:** (1) identifique o regime da PJ (presumido/exceção do art. 10 → cumulativo; lucro real fora do art. 10 → não cumulativo); (2) no cumulativo, tribute só as receitas do art. 12 do DL 1.598 (atividade/objeto principal); (3) no não cumulativo, parta do total de receitas do mês; (4) em ambos, tire o **ICMS destacado** (Tema 69 / art. 1º, § 3º, XIII) e as exclusões do art. 1º, § 3º.
-> **O erro clássico:** achar que o cumulativo ainda se restringe apenas à venda de bens e serviços (a Lei 12.973/2014 incluiu o inciso IV: demais receitas da atividade principal) ou incluir o ICMS na base.
+> **A ideia em uma frase:** no cumulativo a base se limita à **receita bruta da atividade** (art. 12 do DL 1.598); no não cumulativo ela abre para <mark style="background:#fff88f">**todas as receitas** (inclusive financeiras e eventuais)</mark>, ressalvadas as exclusões legais.
+>
+> | | Cumulativo | Não cumulativo |
+> | --- | --- | --- |
+> | **Quem** | presumido/exceção do art. 10 | lucro real fora do art. 10 |
+> | **Parte de** | receitas do art. 12 do DL 1.598 (atividade/objeto principal) | total de receitas do mês |
+> | **Tira** | <mark style="background:rgba(255,0,0,0.25)">**ICMS destacado**</mark> e exclusões do art. 1º, § 3º | o mesmo |
+>
+> A saída do ICMS vem do Tema 69 / art. 1º, § 3º, XIII.
+>
+> **O erro clássico:**
+> - achar que o cumulativo ainda se restringe apenas à venda de bens e serviços (a Lei 12.973/2014 incluiu o inciso IV: <mark style="background:rgba(255,0,0,0.25)">demais receitas da atividade principal</mark>);
+> - incluir o ICMS na base.
 
 > [!info]- Ponte
 > - [[#PIS e COFINS: base constitucional, destino (art. 239), regimes, alíquotas e extinção pela CBS (CF, arts. 195 e 239; ADCT, art. 126)]]: alíquotas de 0,65%/3% e 1,65%/7,6% aplicadas sobre estas bases.
@@ -5838,9 +7041,28 @@ Exclusões da base da tributação mínima (Lei 9.250, art. 16-A, § 1º; p. 61�
 > Art. 13. O aproveitamento de crédito na forma do § 4o do art. 3o, do art. 4o e dos §§ 1o e 2o do art. 6o, bem como do § 2o e inciso II do § 4o e § 5o do art. 12, <span class="g-cond">não ensejará</span> <mark>atualização monetária ou incidência de juros</mark> sobre os respectivos valores. (Produção de efeito) (Vide Lei Complementar nº 214, de 2025) Produção de efeitos
 
 > [!tip]- Lupa: a matriz A → B → C da entrada e saída desonerada
-> **A ideia em uma frase:** no PIS/COFINS, saída desonerada **mantém** crédito; entrada não tributada **veda** crédito, salvo se houve **isenção** na entrada seguida de saída **tributada**.
-> **O passo a passo:** (1) A (não tributada) → B (não tributada) → C: **sem crédito** para B; (2) A (**isenta**) → B (**tributada**) → C: **há crédito** para B (art. 3º, § 2º, II); (3) A (**tributada**) → B (suspensão/isenção/alíquota zero/não incidência) → C: **mantém crédito** para B (Lei 11.033, art. 17).
-> **O erro clássico:** aplicar ao PIS/COFINS a lógica do ICMS (estornar crédito quando a saída é isenta), ou esquecer que a Lei 14.592/2023 tirou o **ICMS da aquisição** da base do crédito.
+> **A ideia em uma frase:** no PIS/COFINS, <mark style="background:#fff88f">saída desonerada **mantém** crédito</mark>; entrada não tributada **veda** crédito, salvo se houve **isenção** na entrada seguida de saída **tributada**.
+>
+> ```text
+>      A ──────────→ B ──────────→ C
+>        entrada        saída
+>
+> não tributada    não tributada
+>        → B SEM crédito
+>
+> isenta           tributada
+>        → B COM crédito
+>          (art. 3º, § 2º, II)
+>
+> tributada        suspensão, isenção,
+>                  alíq. zero, não incid.
+>        → B MANTÉM crédito
+>          (Lei 11.033, art. 17)
+> ```
+>
+> **O erro clássico:**
+> - aplicar ao PIS/COFINS a lógica do ICMS (<mark style="background:rgba(255,0,0,0.25)">estornar crédito</mark> quando a saída é isenta);
+> - esquecer que a Lei 14.592/2023 tirou o <mark style="background:rgba(255,0,0,0.25)">**ICMS da aquisição**</mark> da base do crédito.
 
 > [!info]- Ponte
 > - [[#PIS e COFINS: exclusões gerais da base de cálculo — comuns e do regime não cumulativo (Lei 10.833, art. 1º, § 3º; IN RFB 2.121/2022, arts. 26 e 27)]]: a mesma Lei 14.592/2023 excluiu o ICMS do débito (art. 1º, § 3º, XIII) e do crédito (art. 3º, § 2º, III).
@@ -5873,8 +7095,17 @@ Exclusões da base da tributação mínima (Lei 9.250, art. 16-A, § 1º; p. 61�
 > § 13. <span class="g-cond">Deverá ser estornado</span> o crédito da COFINS relativo a bens adquiridos para revenda ou utilizados como insumos na prestação de serviços e na produção ou fabricação de bens ou produtos destinados à venda, que tenham sido <mark>furtados ou roubados, inutilizados ou deteriorados</mark>, destruídos em sinistro ou, ainda, empregados em outros produtos que tenham tido a mesma destinação. (Incluído pela Lei nº 10.865, de 2004)
 
 > [!tip]- Lupa: os quatro pares de confronto favoritos da banca em insumos
-> **A ideia em uma frase:** tudo o que toca o **processo produtivo** (ou decorre de **lei**) entra; o que é **pós-produção/comercial/administrativo** (ou decorre de **acordo coletivo**) sai.
-> **O passo a passo:** teste os 4 pares na prova: (1) embalagem de **apresentação** (sim) × **transporte** (não); (2) frete entre estabelecimentos de **insumo/em elaboração** (sim) × **produto acabado** (não); (3) exigência por **norma legal/infralegal** ou **EPI** (sim) × **acordo/convenção coletiva** (não); (4) **molde fora do imobilizado** (sim) × **no imobilizado** (não como insumo — vai para depreciação).
+> **A ideia em uma frase:** <mark style="background:#fff88f">tudo o que toca o **processo produtivo** (ou decorre de **lei**) entra</mark>; o que é **pós-produção/comercial/administrativo** (ou decorre de **acordo coletivo**) sai.
+>
+> Teste os 4 pares na prova:
+>
+> | Par | Dá crédito | Não dá |
+> | --- | --- | --- |
+> | Embalagem | de **apresentação** | de **transporte** |
+> | Frete entre estabelecimentos | de **insumo/em elaboração** | de <mark style="background:rgba(255,0,0,0.25)">**produto acabado**</mark> |
+> | Exigência | por **norma legal/infralegal** ou **EPI** | por <mark style="background:rgba(255,0,0,0.25)">**acordo/convenção coletiva**</mark> |
+> | Molde | **fora do imobilizado** | **no imobilizado** (não como insumo: vai para depreciação) |
+>
 > **O erro clássico:** trocar transporte de produto em elaboração por transporte de produto acabado, ou dar crédito para benefício previsto em convenção coletiva.
 
 > [!info]- Ponte
@@ -6005,9 +7236,16 @@ Exclusões da base da tributação mínima (Lei 9.250, art. 16-A, § 1º; p. 61�
 > § 4o O direito de utilizar o crédito de acordo com o § 1o <span class="g-cond">não beneficia</span> a empresa comercial exportadora que tenha adquirido mercadorias com o fim previsto no inciso III do caput, ficando <span class="g-cond">vedada</span>, nesta hipótese, a apuração de créditos vinculados à receita de exportação.
 
 > [!tip]- Lupa: quando o crédito sai de PIS/COFINS e vira dinheiro ou compensação com outros tributos
-> **A ideia em uma frase:** no dia a dia o crédito só abate PIS/COFINS (regra geral); só quando fica **preso** por exportação ou saída desonerada (alíquota zero, isenção, suspensão, não incidência) é que a lei libera compensar com outros tributos da RFB ou pedir ressarcimento trimestral.
-> **O passo a passo:** (1) empresa mista separa créditos por apropriação direta ou rateio proporcional (mesmo método no ano inteiro e para PIS e COFINS); (2) desconta de débitos de PIS/COFINS no mercado interno; (3) se sobrar crédito vinculado a **exportação** ou **saída desonerada** ao fim do **trimestre-calendário**, pode compensar com outros tributos RFB (PER/DCOMP) ou pedir ressarcimento; (4) **comercial exportadora** não gera crédito de exportação nem Reintegra.
-> **O erro clássico:** achar que qualquer saldo credor de PIS/COFINS pode ser ressarcido em dinheiro imediatamente, ou permitir que a comercial exportadora aproveite o crédito da exportação ou do Reintegra.
+> **A ideia em uma frase:** no dia a dia o crédito só abate PIS/COFINS (regra geral). Só quando fica **preso** por <mark style="background:#fff88f">exportação ou saída desonerada</mark> (alíquota zero, isenção, suspensão, não incidência) é que a lei libera compensar com outros tributos da RFB ou pedir ressarcimento trimestral.
+>
+> 1. A empresa mista separa créditos por apropriação direta ou rateio proporcional (<span class="g-cond">mesmo método no ano inteiro</span> e para PIS e COFINS).
+> 2. Desconta de débitos de PIS/COFINS no mercado interno.
+> 3. Sobrou crédito vinculado a **exportação** ou **saída desonerada** ao fim do <span class="g-prazo">**trimestre-calendário**</span>? Pode compensar com outros tributos RFB (PER/DCOMP) ou pedir ressarcimento.
+> 4. **Comercial exportadora** <mark style="background:rgba(255,0,0,0.25)">não gera crédito de exportação nem Reintegra</mark>.
+>
+> **O erro clássico:**
+> - achar que qualquer saldo credor de PIS/COFINS pode ser ressarcido em dinheiro imediatamente;
+> - permitir que a comercial exportadora aproveite o crédito da exportação ou do Reintegra.
 
 > [!info]- Ponte
 > - [[#PIS e COFINS: sujeição ao regime cumulativo × não cumulativo, exceções por sujeito e por receita e regime de caixa (Lei 10.833, art. 10; IN RFB 2.121/2022, arts. 122 a 126 e 145 a 147)]]: quando uma PJ do lucro real cai no regime misto.
@@ -6106,9 +7344,27 @@ Exclusões da base da tributação mínima (Lei 9.250, art. 16-A, § 1º; p. 61�
 > Art. 313. O pagamento da Contribuição para o PIS/Pasep incidente sobre as receitas governamentais deverá ser efetuado até o <span class="g-prazo">25º (vigésimo quinto) dia do mês subsequente</span> ao de ocorrência do fato gerador (...).
 
 > [!tip]- Lupa: quem paga o PASEP na transferência — o dono da decisão
-> **A ideia em uma frase:** se a transferência é **obrigatória** (constitucional/legal), quem paga o PASEP é quem **recebe**; se é **voluntária** (convênio/repasse), quem paga é quem **transfere**.
-> **O passo a passo:** (1) FPM/FPE (constitucional): a União **exclui** das receitas correntes e o Estado/Município **inclui** nas transferências recebidas; (2) convênio voluntário com objeto definido: o ente transferidor **mantém** na sua base e o recebedor **exclui**; (3) note a assimetria das autarquias: repasse do Tesouro da **União** à autarquia federal fica fora dos dois lados; repasse de Estado/Município à sua autarquia entra.
-> **O erro clássico:** achar que empresas públicas ou sociedades de economia mista pagam PASEP sobre receitas governamentais (elas pagam PIS/COFINS sobre a receita como PJ privada), ou incluir convênios recebidos na base do ente beneficiário.
+> **A ideia em uma frase:** se a transferência é **obrigatória** (constitucional/legal), <mark style="background:#fff88f">quem paga o PASEP é quem **recebe**</mark>; se é **voluntária** (convênio/repasse), quem paga é quem **transfere**.
+>
+> ```text
+> OBRIGATÓRIA: FPM/FPE
+>   União ─────────→ Estado/Município
+>   exclui           inclui, e paga
+>
+> VOLUNTÁRIA: convênio, objeto definido
+>   transferidor ──→ recebedor
+>   mantém, e paga   exclui
+>
+> ENTE → SUA AUTARQUIA
+>   Tesouro da União → autarquia federal
+>      fora dos dois lados
+>   Estado/Município → sua autarquia
+>      entra
+> ```
+>
+> **O erro clássico:**
+> - achar que empresas públicas ou sociedades de economia mista pagam PASEP sobre receitas governamentais (elas pagam <mark style="background:rgba(255,0,0,0.25)">PIS/COFINS sobre a receita</mark> como PJ privada);
+> - incluir convênios recebidos na base do ente beneficiário.
 
 > [!info]- Ponte
 > - [[#PIS e COFINS: apuração mensal, prazo de recolhimento (25º dia) e dedução de retenções (Lei 10.833, art. 11; IN RFB 2.121/2022, arts. 113, 114 e 120)]]: mesmo vencimento no 25º dia do mês seguinte (antecipa se não útil).
@@ -6223,9 +7479,22 @@ Exclusões da base da tributação mínima (Lei 9.250, art. 16-A, § 1º; p. 61�
 > II - a majorar alíquotas, acrescentando <span class="g-num">até 30 (trinta) unidades</span> ao percentual de incidência fixado na lei;
 
 > [!tip]- Lupa: os 30 pontos do art. 69
-> **A ideia em uma frase:** o Executivo mexe no IPI rápido, por decreto, mas dentro de uma faixa: do zero até a alíquota da TIPI mais 30 pontos.
-> **Passo a passo:** (1) ache a alíquota básica do produto na TIPI vigente; (2) o piso é zero; (3) o teto é a alíquota básica **somada** a 30 unidades percentuais. Exemplo do PDF (p. 7): alíquota de 15% → o decreto pode levar de 0% a **45%**. Passar de 45% exige lei.
-> **O erro clássico:** ler "30 unidades percentuais" como "30% da alíquota" (15% × 1,3 = 19,5%): está errado, são pontos somados. Outra troca: dizer que o decreto pode alterar a **base de cálculo**.
+> **A ideia em uma frase:** o Executivo mexe no IPI rápido, por decreto, mas dentro de uma faixa: <mark style="background:#fff88f">do zero até a alíquota da TIPI mais 30 pontos</mark>.
+>
+> Exemplo do PDF (p. 7), produto com alíquota de 15%:
+>
+> ```text
+> 0%          15%                    45%
+> ├────────────┼──────────────────────┤
+> piso       TIPI       +30         teto
+> │                                   │
+> └─────── decreto pode levar ────────┘
+>                          acima → só lei
+> ```
+>
+> **O erro clássico:**
+> - ler "30 unidades percentuais" como "30% da alíquota" (15% × 1,3 = 19,5%): está errado, <mark style="background:rgba(255,0,0,0.25)">são pontos somados</mark>;
+> - dizer que o decreto pode alterar a <mark style="background:rgba(255,0,0,0.25)">**base de cálculo**</mark>.
 
 > [!info]- Ponte
 > - [[P2 - Direito Tributário#Alíquotas × base de cálculo — II, IE, IPI e IOF (arts. 21, 26, 65 × CF 153, §1º)]]: a mesma exceção à legalidade vista no Tributário, com os seis tributos que a CF excepciona.
@@ -6273,17 +7542,31 @@ Exclusões da base da tributação mínima (Lei 9.250, art. 16-A, § 1º; p. 61�
 > CF, art. 153, § 3º - O imposto previsto no inciso IV (IPI): (...) II - será não-cumulativo, compensando-se o que for devido em cada operação com o <mark>montante cobrado nas anteriores</mark>;
 
 > [!tip]- Lupa: débito menos crédito
-> **A ideia em uma frase:** cada elo da cadeia paga o IPI só sobre o que acrescentou, e no fim o total é o mesmo que uma única incidência sobre o preço final.
-> **Passo a passo (exemplo do PDF, p. 10–11, alíquota de 10%):**
+> **A ideia em uma frase:** <mark style="background:#fff88f">cada elo da cadeia paga o IPI só sobre o que acrescentou</mark>, e no fim o total é o mesmo que uma única incidência sobre o preço final.
 >
-> | Etapa | Preço | Débito | Crédito | A recolher |
-> | --- | --- | --- | --- | --- |
-> | Indústria de peças → indústria de motos | R$ 1.500 | R$ 150 | — | R$ 150 |
-> | Indústria de motos → concessionária | R$ 2.500 | R$ 250 | R$ 150 | R$ 100 |
-> | **Total recolhido** | | | | **R$ 250** (= 10% × R$ 2.500) |
+> **A conta** (exemplo do PDF, p. 10–11, alíquota de 10%):
 >
-> Se fosse cumulativo, seriam R$ 150 + R$ 250 = R$ 400. A concessionária não paga IPI porque não industrializa; o ônus chega ao consumidor no preço.
-> **O erro clássico:** a banca afirma que o IPI "será cumulativo" ou que o saldo credor se perde no período; também troca o "será seletivo" do IPI pelo "poderá ser seletivo" do ICMS.
+> ```text
+> indústria de peças
+>    │ vende por R$ 1.500
+>    │   débito 150, crédito —
+>    │   recolhe ............... R$ 150
+>    ▼
+> indústria de motos
+>    │ vende por R$ 2.500
+>    │   débito 250, crédito 150
+>    │   recolhe ............... R$ 100
+>    ▼                          ───────
+> concessionária          total R$ 250
+>                  (= 10% × R$ 2.500)
+> ```
+>
+> - Se fosse cumulativo, seriam R$ 150 + R$ 250 = R$ 400.
+> - A concessionária não paga IPI porque <span class="g-cond">não industrializa</span>; o ônus chega ao consumidor no preço.
+>
+> **O erro clássico:**
+> - afirmar que o IPI "será cumulativo" ou que o saldo credor se perde no período;
+> - trocar o <mark style="background:rgba(255,0,0,0.25)">"será seletivo" do IPI</mark> pelo "poderá ser seletivo" do ICMS.
 
 > [!info]- Ponte
 > - [[P2 - Direito Tributário#9. Impostos da União na CF (art. 153, §§ 1º a 5º)]]: o art. 153, § 3º, inteiro e o confronto IPI × ICMS na seletividade.
@@ -6332,8 +7615,20 @@ Exclusões da base da tributação mínima (Lei 9.250, art. 16-A, § 1º; p. 61�
 
 > [!tip]- Lupa: imune, fora do campo e isento
 > **A ideia em uma frase:** "não paga IPI" pode ter três causas diferentes, e a banca cobra justamente qual delas é.
-> **Passo a passo:** (1) a CF proíbe? Imunidade (livro, exportação, ouro ativo financeiro, energia e combustíveis). (2) Não é produto industrializado, ou a União não quis tributar? Não incidência pura, que na TIPI aparece como **NT** (p. 13 e 27–28). (3) A lei dispensa o pagamento de um fato gerador que ocorreu? Isenção, exclusão do crédito. Exemplos do PDF: moeda (União não usou a competência), petróleo bruto (sem competência, não industrializado), ouro ativo financeiro (imune).
-> **O erro clássico:** chamar de imunidade qualquer não incidência; dizer que a imunidade do papel é incondicionada; dizer que produto imune dispensa nota fiscal; ou que a imunidade dos combustíveis afasta também taxas e contribuições.
+>
+> | Causa | Por quê | Exemplos |
+> | --- | --- | --- |
+> | **Imunidade** | <mark style="background:#fff88f">a CF proíbe</mark> | livro, exportação, ouro ativo financeiro, energia e combustíveis |
+> | **Não incidência pura** | não é produto industrializado, ou a União não quis tributar; na TIPI aparece como **NT** (p. 13 e 27–28) | petróleo bruto (sem competência, não industrializado); moeda (União não usou a competência) |
+> | **Isenção** | a lei dispensa o pagamento de um <mark style="background:rgba(255,0,0,0.25)">fato gerador que ocorreu</mark>: exclusão do crédito | — |
+>
+> Os exemplos do PDF são a moeda, o petróleo bruto e o ouro ativo financeiro.
+>
+> **O erro clássico:**
+> - chamar de imunidade qualquer não incidência;
+> - dizer que a imunidade do papel é incondicionada;
+> - dizer que produto imune dispensa nota fiscal;
+> - dizer que a imunidade dos combustíveis afasta também taxas e contribuições.
 
 > [!info]- Ponte
 > - [[P2 - Legislação Aduaneira#IPI na importação: isenções, imunidade e suspensão (RA, arts. 243 a 247)]]: as mesmas imunidades vistas do lado da importação.
@@ -6402,9 +7697,26 @@ Exclusões da base da tributação mínima (Lei 9.250, art. 16-A, § 1º; p. 61�
 > O PDF (p. 16) põe as hipóteses do § 3º como "também alcançado pela imunidade", mas o § 3º, na redação vigente, diz que se aplica a elas o regime do **pagamento a prazo** do § 2º; o PDF também omite o § 3º do art. 19-A (venda a pessoa jurídica exportadora **não** é exportação por conta e ordem). Fica valendo o texto do Planalto acima.
 
 > [!tip]- Lupa: os dois róis de exportação sem saída
-> **A ideia em uma frase:** o produto não cruza a fronteira, mas a operação tem um pé no exterior (comprador, destino ou contrato estrangeiro), e por isso é tratada como exportação.
-> **Passo a passo:** (1) a venda é para **empresa no exterior** (petróleo e gás, ou incorporação a produto final exportado ao Brasil) ou para **governo estrangeiro/organismo internacional**, com pagamento em moeda conversível? É o caput do art. 19. (2) O produto vai para bem do comprador estrangeiro no País, licitação internacional, loja franca, brinde de coligada, reposição de defeituoso, missão diplomática, plataforma, aeronáutico, admissão temporária de aeronave ou Defesa? É o § 3º. (3) Pagamento a prazo? Efeitos desde a contratação, sob condição resolutória.
-> **O erro clássico:** trocar "condição resolutória" por "suspensiva"; dizer que o prazo do conta e ordem é contado da saída ou da emissão da nota (é da **contratação** da exportadora); ou tratar a venda a uma trading como conta e ordem (art. 19-A, § 3º). Na prova, compare com o rol da LC 214, art. 81, que é parecido mas não igual.
+> **A ideia em uma frase:** <mark style="background:#fff88f">o produto não cruza a fronteira, mas a operação tem um pé no exterior</mark> (comprador, destino ou contrato estrangeiro), e por isso é tratada como exportação.
+>
+> **Caput do art. 19:** venda com pagamento em <span class="g-cond">moeda conversível</span> para
+> - **empresa no exterior** (petróleo e gás, ou incorporação a produto final exportado ao Brasil); ou
+> - **governo estrangeiro/organismo internacional**.
+>
+> **§ 3º:** o produto vai para
+> - bem do comprador estrangeiro no País ou licitação internacional;
+> - loja franca, brinde de coligada ou reposição de defeituoso;
+> - missão diplomática ou Defesa;
+> - plataforma, aeronáutico ou admissão temporária de aeronave.
+>
+> **Pagamento a prazo:** efeitos desde a contratação, sob condição <mark style="background:rgba(255,0,0,0.25)">resolutória</mark>.
+>
+> **O erro clássico:**
+> - trocar "condição resolutória" por "suspensiva";
+> - dizer que o prazo do conta e ordem é contado da saída ou da emissão da nota (é da <span class="g-prazo">**contratação** da exportadora</span>);
+> - tratar a venda a uma trading como conta e ordem (art. 19-A, § 3º).
+>
+> Na prova, compare com o rol da LC 214, art. 81, que é parecido mas não igual.
 
 > [!info]- Ponte
 > - [[P2 - Reforma Tributária#Exportações (arts. 79 a 83)]]: o rol de exportação sem saída da LC 214, art. 81, para IBS e CBS.
@@ -6421,8 +7733,21 @@ Exclusões da base da tributação mínima (Lei 9.250, art. 16-A, § 1º; p. 61�
 > As entidades religiosas podem se caracterizar como instituições de assistência social a fim de se beneficiarem da imunidade tributária prevista no art. 150, VI, c, da Constituição, que abrangerá não só os impostos sobre o seu patrimônio, renda e serviços, mas também os <mark>impostos sobre a importação de bens</mark> a serem utilizados na consecução de seus objetivos estatutários.
 
 > [!tip]- Lupa: contribuinte de direito × de fato
-> **A ideia em uma frase:** a imunidade subjetiva protege quem é **devedor legal** do imposto, não quem só paga o preço com o imposto embutido.
-> **Passo a passo:** (1) quem é o contribuinte de direito na operação? No mercado interno, o industrial que dá saída ao produto; na importação, o importador. (2) A entidade imune é esse contribuinte de direito? Se sim (importação), a imunidade alcança o IPI. Se não (compra de um fabricante nacional), não alcança. Exemplo ilustrativo (sem lastro): um município que compra computadores de uma fábrica em São Paulo paga o preço com IPI embutido; o mesmo município importando os computadores diretamente fica imune ao IPI e ao II.
+> **A ideia em uma frase:** a imunidade subjetiva protege <mark style="background:#fff88f">quem é **devedor legal** do imposto</mark>, não quem só paga o preço com o imposto embutido.
+>
+> ```text
+> a entidade imune é o contribuinte
+> de direito na operação?
+> ├─ sim: ela mesma importa
+> │    └─ imunidade alcança o IPI
+> └─ não: compra de fabricante nacional
+>      │  (contribuinte = o industrial
+>      │   que dá saída ao produto)
+>      └─ imunidade não alcança
+> ```
+>
+> **Exemplo ilustrativo (sem lastro):** um município que compra computadores de uma fábrica em São Paulo paga o preço com IPI embutido. O mesmo município <mark style="background:rgba(255,0,0,0.25)">importando os computadores diretamente</mark> fica imune ao IPI e ao II.
+>
 > **O erro clássico:** afirmar que a imunidade recíproca alcança o IPI em toda compra do ente; ou o contrário, negar a imunidade na importação feita pela própria entidade.
 
 > [!info]- Ponte
@@ -6491,9 +7816,32 @@ Exclusões da base da tributação mínima (Lei 9.250, art. 16-A, § 1º; p. 61�
 > § 4º Para os produtos relacionados na Subposição 2401.20 da TIPI, a incidência do imposto <span class="g-cond">independe</span> da forma de apresentação, acondicionamento, estado ou peso do produto (Lei nº 10.865, de 30 de abril de 2004, art. 41, § 1º).
 
 > [!tip]- Lupa: qual das cinco é?
-> **A ideia em uma frase:** a pergunta-chave é o que aconteceu com o produto depois da operação: virou outra coisa, ficou melhor, foi juntado, ganhou embalagem de venda ou voltou a funcionar.
-> **Passo a passo:** (1) surgiu **espécie nova** a partir de insumos? Transformação. (2) É o **mesmo** produto, com aparência, acabamento ou funcionamento alterados? Beneficiamento. (3) Partes reunidas viraram **unidade autônoma**, mesmo com a classificação de uma das partes? Montagem. (4) Só mudou a **embalagem**? Veja se é de transporte (caixa sem acabamento, mais de 20 kg ou maior que a unidade de varejo, as duas condições juntas) ou de apresentação. (5) Era **usado ou deteriorado** e voltou a servir? Renovação.
-> **O erro clássico:** a banca diz que a montagem exige classificação fiscal **diferente** das partes (não exige); que a industrialização tem de ser **completa** (pode ser parcial ou intermediária); que importa o **local** ou o equipamento (é irrelevante); ou que toda colocação de embalagem é industrialização (a de transporte não é).
+> **A ideia em uma frase:** a pergunta-chave é <mark style="background:#fff88f">o que aconteceu com o produto depois da operação</mark>: virou outra coisa, ficou melhor, foi juntado, ganhou embalagem de venda ou voltou a funcionar.
+>
+> ```text
+> o que aconteceu com o produto?
+> ├─ surgiu espécie nova, de insumos
+> │    → TRANSFORMAÇÃO
+> ├─ é o mesmo, com aparência, acabamento
+> │  ou funcionamento alterados
+> │    → BENEFICIAMENTO
+> ├─ partes viraram unidade autônoma
+> │    → MONTAGEM
+> ├─ só mudou a embalagem
+> │    → é de transporte ou de
+> │      APRESENTAÇÃO?
+> └─ usado ou deteriorado que
+>    voltou a servir
+>      → RENOVAÇÃO
+> ```
+>
+> **Embalagem de transporte:** caixa sem acabamento, mais de 20 kg ou maior que a unidade de varejo, <span class="g-cond">as duas condições juntas</span>.
+>
+> **O erro clássico:**
+> - dizer que a montagem exige classificação fiscal **diferente** das partes (<mark style="background:rgba(255,0,0,0.25)">não exige</mark>: vale mesmo com a classificação de uma delas);
+> - dizer que a industrialização tem de ser **completa** (<mark style="background:rgba(255,0,0,0.25)">pode ser parcial ou intermediária</mark>);
+> - dizer que importa o **local** ou o equipamento (é irrelevante);
+> - dizer que toda colocação de embalagem é industrialização (a de transporte não é).
 
 > [!info]- Ponte
 > - [[P2 - Legislação Aduaneira#IPI na importação: incidência, fato gerador e base de cálculo (RA, arts. 237 a 242)]]: o mesmo conceito de produto industrializado, do lado da importação.
@@ -6586,9 +7934,37 @@ Exclusões da base da tributação mínima (Lei 9.250, art. 16-A, § 1º; p. 61�
 > Pediu a **única** hipótese de incidência do IPI entre cinco atividades. Quatro eram exclusões literais do art. 5º: refrigerante *post mix* para venda direta (II), vestuário por encomenda em oficina (IV), manipulação em farmácia com receita (VI) e montagem de óculos com receita (IX). A certa foi a **(C)**: preparo de alimentos **em embalagem de apresentação para revenda** ao varejo, que é acondicionamento e falha nas duas condições do inciso I. Ver [[FGV 2023 - RFB - Auditor-Fiscal (Específicos)#Q40]].
 
 > [!tip]- Lupa: as três travas do art. 5º
-> **A ideia em uma frase:** quase toda exclusão é atividade de pequena escala voltada a um consumidor identificado; quando o produto entra em cadeia de revenda ou em embalagem de venda, volta a ser industrialização.
-> **Passo a passo:** diante da alternativa, procure as três travas: (1) **destino**: venda **direta** a consumidor, ou encomenda **direta**? Se houver revenda, cai a exclusão (I, II, IV, V, VI). (2) **requisito formal**: **receita médica** (VI e IX), **sem embalagem de apresentação** (I), **produtos de terceiros** (X), **gratuidade e garantia** (XII), **sem interdependência** (XIV), **atividade acessória** (VII). (3) **porte**: oficina de até 5 operários e 5 kW, trabalho profissional de 60% ou mais (IV e V), artesão sem assalariados (III).
-> **O erro clássico:** tirar a receita médica (farmácia ou óculos), trocar venda direta por revenda, pôr a moagem de café como atividade principal, deixar a mistura de tintas entre empresas coligadas, ou concluir que, na construção (VIII), as peças também ficam sem IPI.
+> **A ideia em uma frase:** quase toda exclusão é <mark style="background:#fff88f">atividade de pequena escala voltada a um consumidor identificado</mark>; quando o produto entra em cadeia de revenda ou em embalagem de venda, volta a ser industrialização.
+>
+> Diante da alternativa, procure as três travas:
+>
+> ```text
+> 1. DESTINO
+>    venda direta a consumidor ou
+>    encomenda direta (I, II, IV, V, VI)
+>      └─ houve revenda? cai a exclusão
+>
+> 2. REQUISITO FORMAL
+>    receita médica ............ VI e IX
+>    sem embal. de apresentação  I
+>    produtos de terceiros ..... X
+>    gratuidade e garantia ..... XII
+>    sem interdependência ...... XIV
+>    atividade acessória ....... VII
+>
+> 3. PORTE
+>    oficina, trabalho prof. ... IV e V
+>    artesão sem assalariados .. III
+> ```
+>
+> Porte da oficina: <span class="g-num">até 5 operários e 5 kW</span>; trabalho profissional de <span class="g-num">60% ou mais</span>.
+>
+> **O erro clássico:**
+> - tirar a receita médica (farmácia ou óculos);
+> - trocar <mark style="background:rgba(255,0,0,0.25)">venda direta</mark> por revenda;
+> - pôr a moagem de café como atividade principal;
+> - deixar a mistura de tintas entre empresas coligadas;
+> - concluir que, na construção (VIII), as peças também ficam sem IPI.
 
 > [!info]- Ponte
 > - [[FGV 2023 - RFB - Auditor-Fiscal (Específicos)#Q40]]: a questão da RFB 2023 que cobrou este artigo.
@@ -6614,9 +7990,24 @@ Exclusões da base da tributação mínima (Lei 9.250, art. 16-A, § 1º; p. 61�
 > Parágrafo único. O campo de incidência do imposto abrange todos os produtos com alíquota, <span class="g-cond">ainda que zero</span>, relacionados na TIPI, observadas as disposições contidas nas respectivas notas complementares, <span class="g-cond">excluídos</span> aqueles a que corresponde a <mark>notação "NT"</mark> (não tributado) (Lei nº 10.451, de 10 de maio de 2002, art. 6º).
 
 > [!tip]- Lupa: zero, isento e NT
-> **A ideia em uma frase:** alíquota zero e isenção não pagam IPI, mas continuam **dentro** do imposto; NT está **fora** dele.
-> **Passo a passo:** (1) o produto está na TIPI com percentual, inclusive 0%? Está no campo. (2) Uma lei o isenta? Continua no campo: o fato gerador ocorre e só o crédito é excluído. (3) Na TIPI aparece "NT", ou a operação está no art. 5º? Fora do campo, sem fato gerador. Consequência prática já vista: a nota fiscal é exigida mesmo para produto isento, de alíquota zero ou imune (RIPI, art. 407, I, no heading das imunidades objetivas).
-> **O erro clássico:** dizer que produto de alíquota zero ou isento está "fora do campo de incidência"; ou que basta a TIPI dar alíquota positiva para haver IPI, ignorando as exclusões do art. 5º.
+> **A ideia em uma frase:** alíquota zero e isenção não pagam IPI, mas <mark style="background:#fff88f">continuam **dentro** do imposto</mark>; NT está **fora** dele.
+>
+> ```text
+> ┌─ DENTRO DO CAMPO ─────────────────┐
+> │ TIPI com percentual, até 0%       │
+> │ isento por lei: o fato gerador    │
+> │   ocorre, só o crédito é excluído │
+> └───────────────────────────────────┘
+>   FORA DO CAMPO (sem fato gerador)
+>     "NT" na TIPI
+>     operação do art. 5º
+> ```
+>
+> **Consequência prática já vista:** <mark style="background:rgba(255,0,0,0.25)">a nota fiscal é exigida</mark> mesmo para produto isento, de alíquota zero ou imune (RIPI, art. 407, I, no heading das imunidades objetivas).
+>
+> **O erro clássico:**
+> - dizer que produto de alíquota zero ou isento está "fora do campo de incidência";
+> - dizer que basta a TIPI dar alíquota positiva para haver IPI, ignorando as <span class="g-cond">exclusões do art. 5º</span>.
 
 > [!info]- Ponte
 > - [[P2 - Direito Tributário#Isenção (arts. 175 a 179)]]: a isenção como exclusão do crédito tributário.
@@ -6659,9 +8050,17 @@ Exclusões da base da tributação mínima (Lei 9.250, art. 16-A, § 1º; p. 61�
 > É constitucional a incidência do Imposto sobre Produtos Industrializados - IPI no desembaraço aduaneiro de bem industrializado e na <mark>saída do estabelecimento importador</mark> para comercialização no mercado interno.
 
 > [!tip]- Lupa: CTN × RIPI
-> **A ideia em uma frase:** o CTN desenha o tamanho máximo do IPI; a lei e o RIPI dizem quanto dele a União de fato cobrou.
-> **Passo a passo:** (1) a questão cita o **CTN**? São três fatos geradores, com a arrematação. (2) Cita o **RIPI** ou pergunta o que é cobrado hoje? São dois; a arrematação não é tributada. (3) Produto importado sumiu ou avariou e a fiscalização apurou? Conta como desembaraço, mesmo em admissão temporária. (4) A saída é doação, comodato ou uso próprio? Paga do mesmo jeito (art. 39).
-> **O erro clássico:** afirmar que o RIPI tributa a arrematação, ou que o CTN não a prevê; dizer que mercadoria em regime suspensivo extraviada não gera IPI; ou que a saída gratuita está fora do imposto.
+> **A ideia em uma frase:** o CTN desenha o tamanho máximo do IPI; <mark style="background:#fff88f">a lei e o RIPI dizem quanto dele a União de fato cobrou</mark>.
+>
+> - **A questão cita o CTN:** são três fatos geradores, com a arrematação.
+> - **Cita o RIPI, ou pergunta o que é cobrado hoje:** são dois; <mark style="background:rgba(255,0,0,0.25)">a arrematação não é tributada</mark>.
+> - **Produto importado sumiu ou avariou e a fiscalização apurou:** conta como desembaraço, mesmo em admissão temporária.
+> - **A saída é doação, comodato ou uso próprio:** <mark style="background:rgba(255,0,0,0.25)">paga do mesmo jeito</mark> (art. 39).
+>
+> **O erro clássico:**
+> - afirmar que o RIPI tributa a arrematação, ou que o CTN não a prevê;
+> - dizer que mercadoria em regime suspensivo extraviada não gera IPI;
+> - dizer que a saída gratuita está fora do imposto.
 
 > [!info]- Ponte
 > - [[P2 - Direito Tributário#Impostos da União: II/IE, IPI, IOF, IR e ITR (jurisprudência)]]: o Tema 906, o RE 723.651 e a Súm. 671/STJ (furto ou roubo depois da saída).
@@ -6711,9 +8110,30 @@ Exclusões da base da tributação mínima (Lei 9.250, art. 16-A, § 1º; p. 61�
 - ⚠️ <mark>Nem todo importador é equiparado</mark>: a indústria que importa uma máquina para o **ativo** <mark style="background:rgba(255,0,0,0.25)">só tem o fato gerador do desembaraço</mark> (p. 9).
 
 > [!tip]- Lupa: dois fatos geradores sem pagar duas vezes
-> **A ideia em uma frase:** o importador que revende paga IPI na entrada e na saída, mas o que pagou na entrada vira crédito na saída.
-> **Passo a passo:** (1) desembaraço: paga o IPI da importação; (2) registra esse valor como crédito; (3) na saída do produto do seu estabelecimento, como equiparado, debita o IPI sobre o preço de venda; (4) recolhe só a diferença (p. 9). Exemplo ilustrativo (sem lastro): IPI de R$ 100 no desembaraço e débito de R$ 130 na revenda dão R$ 30 a recolher na saída. Se o bem vai para o ativo imobilizado do importador, não há saída e não há o segundo fato gerador.
-> **O erro clássico:** dizer que pessoa física que importa carro para uso próprio não paga IPI (era o STJ, foi superado); que a decisão do STF só vale para o futuro; ou que todo importador é equiparado a industrial.
+> **A ideia em uma frase:** o importador que revende paga IPI na entrada e na saída, mas <mark style="background:#fff88f">o que pagou na entrada vira crédito na saída</mark>.
+>
+> **A conta** (p. 9; valores: exemplo ilustrativo (sem lastro)):
+>
+> ```text
+> desembaraço
+>    paga IPI ................. R$ 100
+>    │
+>    └─ registra como crédito
+>           ▼
+> saída, como equiparado
+>    débito sobre o preço
+>    de venda ................. R$ 130
+>    − crédito ................ R$ 100
+>                               ──────
+>    recolhe só a diferença ... R$  30
+> ```
+>
+> Se o bem vai para o <span class="g-cond">ativo imobilizado do importador</span>, não há saída e não há o segundo fato gerador.
+>
+> **O erro clássico:**
+> - dizer que pessoa física que importa carro para uso próprio não paga IPI (era o STJ, <mark style="background:rgba(255,0,0,0.25)">foi superado</mark>);
+> - dizer que a decisão do STF só vale para o futuro;
+> - dizer que todo importador é equiparado a industrial.
 
 > [!info]- Ponte
 > - [[P2 - Legislação Aduaneira#IPI na importação: incidência, fato gerador e base de cálculo (RA, arts. 237 a 242)]]: o RE 723.651 e o fato gerador do desembaraço, do lado aduaneiro.
@@ -6775,9 +8195,28 @@ Exclusões da base da tributação mínima (Lei 9.250, art. 16-A, § 1º; p. 61�
 > V - as máquinas, instrumentos, aparelhos e equipamentos, inclusive suas peças, partes e outros componentes, que se destinem a <mark>emprego no processo industrial</mark>.
 
 > [!tip]- Lupa: quem é atacadista
-> **A ideia em uma frase:** o que define atacadista não é o tipo de bem, é a quantidade e o destino da venda.
-> **Passo a passo:** (1) vende para **revendedor**? Atacadista. (2) Vende **bem de consumo** acima do que o comprador usa? Atacadista. (3) Vende **bem de produção**? Atacadista, salvo se vender a particular em quantidade de uso próprio. (4) Vende a consumidor e, às vezes, no atacado? Some as vendas por atacado do **semestre civil**: até 20% do total, continua varejista; acima, vira atacadista. Exemplo ilustrativo (sem lastro): loja com R$ 1 milhão de vendas no semestre e R$ 250 mil no atacado (25%) passa a ser atacadista.
-> **O erro clássico:** trocar "semestre civil" por "ano-calendário" ou "mês"; trocar 20% por outro percentual; incluir as **ferramentas manuais** entre os bens de produção.
+> **A ideia em uma frase:** o que define atacadista não é o tipo de bem, é <mark style="background:#fff88f">a quantidade e o destino da venda</mark>.
+>
+> ```text
+> para quem e quanto vende?
+> ├─ a revendedor → ATACADISTA
+> ├─ bem de consumo acima do que
+> │  o comprador usa → ATACADISTA
+> ├─ bem de produção → ATACADISTA
+> │    └─ salvo a particular, em
+> │       quantidade de uso próprio
+> └─ a consumidor e, às vezes,
+>    no atacado: some o semestre civil
+>      ├─ até 20% do total → varejista
+>      └─ acima → ATACADISTA
+> ```
+>
+> **Exemplo ilustrativo (sem lastro):** loja com R$ 1 milhão de vendas no semestre e R$ 250 mil no atacado (25%) passa a ser atacadista.
+>
+> **O erro clássico:**
+> - trocar <span class="g-prazo">"semestre civil"</span> por "ano-calendário" ou "mês";
+> - trocar <span class="g-num">20%</span> por outro percentual;
+> - incluir as **ferramentas manuais** entre os bens de produção.
 
 ### IPI: equiparados por lei: importação e encomenda (RIPI, art. 9º, I, II, IV, V e IX)
 - [ ] status [dom:: 0] [peso:: 2]
@@ -6830,8 +8269,9 @@ Exclusões da base da tributação mínima (Lei 9.250, art. 16-A, § 1º; p. 61�
 > § 3º Considera-se promovida por encomenda, nos termos do inciso IX, não configurando importação por conta e ordem, a importação realizada <mark>com recursos próprios da pessoa jurídica importadora</mark> que adquira mercadorias no exterior para revenda a encomendante predeterminado, <span class="g-cond">participando ou não</span> o encomendante das operações comerciais relativas à aquisição dos produtos no exterior, ressalvado o disposto na alínea "b" do inciso I do § 1º (Lei nº 11.281, de 2006, art. 11, caput e § 3º, e Lei nº 11.452, de 2007, art. 18).
 
 > [!tip]- Lupa: os três fatos geradores da importação por encomenda ou conta e ordem
-> **A ideia em uma frase:** cada estabelecimento que dá saída ao produto importado, até chegar ao comerciante que vende, entra na cadeia do IPI.
-> **Passo a passo (esquema do PDF, p. 10):**
+> **A ideia em uma frase:** <mark style="background:#fff88f">cada estabelecimento que dá saída ao produto importado</mark>, até chegar ao comerciante que vende, entra na cadeia do IPI.
+>
+> **Os fatos geradores** (esquema do PDF, p. 10):
 >
 > | Fato gerador | Quando | Contribuinte |
 > | --- | --- | --- |
@@ -6839,8 +8279,15 @@ Exclusões da base da tributação mínima (Lei 9.250, art. 16-A, § 1º; p. 61�
 > | 2 | saída do estabelecimento da importadora | importadora, como equiparada (art. 9º, I) |
 > | 3 | saída do estabelecimento do comerciante | encomendante ou adquirente, como equiparado (art. 9º, IX) |
 >
-> Depois, decida o tipo pela origem do dinheiro: recursos do terceiro, ou importação fora dos requisitos da RFB para encomenda → **conta e ordem**; recursos próprios da importadora, para revender a encomendante predeterminado → **encomenda**.
-> **O erro clássico:** dizer que só o atacadista é equiparado no inciso IX (o varejista também é); inverter de quem são os recursos; dizer que a RFB "deverá" exigir garantia (é "poderá"); ou restringir a marca na encomenda de bebidas.
+> **Depois, decida o tipo pela origem do dinheiro:**
+> - <mark style="background:rgba(255,0,0,0.25)">recursos do terceiro</mark>, ou importação fora dos requisitos da RFB para encomenda → **conta e ordem**;
+> - <mark style="background:rgba(255,0,0,0.25)">recursos próprios da importadora</mark>, para revender a encomendante predeterminado → **encomenda**.
+>
+> **O erro clássico:**
+> - dizer que só o atacadista é equiparado no inciso IX (o varejista também é);
+> - inverter de quem são os recursos;
+> - dizer que a RFB "deverá" exigir garantia (é <span class="g-cond">"poderá"</span>);
+> - restringir a marca na encomenda de bebidas.
 
 > [!info]- Ponte
 > - [[P2 - Legislação Aduaneira#Importação por conta e ordem × por encomenda]]: as duas modalidades do lado aduaneiro.
@@ -6863,9 +8310,31 @@ Exclusões da base da tributação mínima (Lei 9.250, art. 16-A, § 1º; p. 61�
 > II - a <span class="g-num">noventa por cento</span> do preço de venda aos consumidores, não inferior ao previsto no inciso I, quando o produto for remetido a outro estabelecimento da mesma empresa, <span class="g-cond">desde que</span> o destinatário opere exclusivamente na venda a varejo (Lei nº 4.502, de 1964, art. 15, inciso II, e Lei nº 9.532, de 1997, art. 37, inciso III);
 
 > [!tip]- Lupa: filial varejista, equiparada ou não
-> **A ideia em uma frase:** a filial que só vende no varejo fica fora da equiparação, e a lei compensa isso cobrando mais na remessa para ela.
-> **Passo a passo:** (1) a filial comercia produto importado, fabricado ou mandado fabricar por outro estabelecimento da mesma firma? (2) Recebeu o importado **direto da repartição aduaneira**? Equiparada (inciso II), mesmo varejista. (3) Não recebeu e é **exclusivamente varejista**? Não equiparada; a remessa para ela tem base mínima de 90% do preço ao consumidor. (4) Faz atacado? Equiparada (inciso III). Exemplo do PDF (p. 12): Alfa importa notebooks e manda para Beta, da mesma firma, revender no varejo; a remessa por preço simbólico é barrada pelo art. 195, II.
-> **O erro clássico:** dizer que toda filial que revende é equiparada; esquecer a ressalva do inciso II; ou trocar os 90% por outro percentual ou por "preço de atacado".
+> **A ideia em uma frase:** a filial que só vende no varejo fica fora da equiparação, e a lei compensa isso <mark style="background:#fff88f">cobrando mais na remessa para ela</mark>.
+>
+> ```text
+> filial comercia produto importado,
+> fabricado ou mandado fabricar por outro
+> estabelecimento da mesma firma
+> ├─ recebeu o importado direto da
+> │  repartição aduaneira?
+> │    → EQUIPARADA (inciso II),
+> │      mesmo varejista
+> ├─ não recebeu e é exclusivamente
+> │  varejista?
+> │    → NÃO EQUIPARADA
+> │      remessa com base mínima de 90%
+> │      do preço ao consumidor
+> └─ faz atacado?
+>      → EQUIPARADA (inciso III)
+> ```
+>
+> **Exemplo do PDF (p. 12):** Alfa importa notebooks e manda para Beta, da mesma firma, revender no varejo; a remessa por preço simbólico é barrada pelo art. 195, II.
+>
+> **O erro clássico:**
+> - dizer que toda filial que revende é equiparada;
+> - esquecer a <span class="g-cond">ressalva do inciso II</span>;
+> - trocar os <span class="g-num">90%</span> por outro percentual ou por "preço de atacado".
 
 ### IPI: atacadistas equiparados por produto (RIPI, art. 9º, VI, VII, VIII e X)
 - [ ] status [dom:: 0] [peso:: 2]
@@ -6915,9 +8384,31 @@ Exclusões da base da tributação mínima (Lei 9.250, art. 16-A, § 1º; p. 61�
 > Art. 339. As bebidas do Capítulo 22 da TIPI <span class="g-cond">somente</span> poderão ser remetidas ao comércio varejista, expostas à venda ou vendidas no varejo, acondicionadas em recipientes de <span class="g-num">capacidade máxima de um litro</span> (Lei nº 4.502, de 1964, Anexo, Alínea V, Observação 2ª).
 
 > [!tip]- Lupa: o atacadista que vira contribuinte por causa do produto
-> **A ideia em uma frase:** nesses produtos o risco de sonegação está no atacado (valor alto, embalagem a granel ou importação), então a lei leva o IPI até ele.
-> **Passo a passo:** (1) identifique o produto: joia e metal precioso, bebida quente a granel, cosmético importado ou automóvel; (2) confira a condição própria: nas joias, qualquer atacadista; nas bebidas, recipiente acima de 1 litro e destino ao industrial, atacadista, cooperativa ou engarrafador (com suspensão obrigatória); nos cosméticos, compra de importador; nos automóveis, inclusive o fabricante que revende veículo de outro; (3) concessionária só entra se passar de 20% de atacado no semestre.
-> **O erro clássico:** exigir que o atacadista de joias seja da mesma firma; dizer que a saída das bebidas a granel é tributada normalmente (é com suspensão); confundir o atacadista de cosmético importado com o próprio importador (que já é equiparado pelo inciso I); ou dizer que concessionária nunca é equiparada.
+> **A ideia em uma frase:** nesses produtos o risco de sonegação está no atacado (valor alto, embalagem a granel ou importação), então <mark style="background:#fff88f">a lei leva o IPI até ele</mark>.
+>
+> ```text
+> qual é o produto?
+> ├─ joia e metal precioso
+> │    └─ qualquer atacadista
+> ├─ bebida quente a granel
+> │    ├─ recipiente acima de 1 litro
+> │    ├─ para industrial, atacadista,
+> │    │  cooperativa ou engarrafador
+> │    └─ suspensão obrigatória
+> ├─ cosmético importado
+> │    └─ quem compra de importador
+> └─ automóvel
+>      └─ inclusive o fabricante que
+>         revende veículo de outro
+> ```
+>
+> Concessionária só entra se passar de <span class="g-num">20% de atacado no semestre</span>.
+>
+> **O erro clássico:**
+> - exigir que o atacadista de joias seja da mesma firma;
+> - dizer que a saída das bebidas a granel é tributada normalmente (é <mark style="background:rgba(255,0,0,0.25)">com suspensão</mark>);
+> - confundir o atacadista de cosmético importado com o próprio importador (que já é equiparado pelo inciso I);
+> - dizer que concessionária nunca é equiparada.
 
 ### IPI: atacadista de empresa interligada (RIPI, art. 10)
 - [ ] status [dom:: 0] [peso:: 2]
@@ -6993,9 +8484,29 @@ Exclusões da base da tributação mínima (Lei 9.250, art. 16-A, § 1º; p. 61�
 > IV - a partir da data de desistência, perderá o seu autor a condição de contribuinte, mas <span class="g-cond">não ficará desonerado</span> das obrigações tributárias decorrentes dos atos que haja praticado naquela qualidade.
 
 > [!tip]- Lupa: por que alguém escolhe pagar IPI
-> **A ideia em uma frase:** o comerciante de bens de produção que opta paga IPI, mas passa a vender com crédito, o que interessa ao cliente industrial.
-> **Passo a passo:** (1) o cliente é uma indústria, que abate o IPI das compras do IPI das vendas; (2) se o fornecedor comerciante não é contribuinte, não destaca IPI e o cliente fica sem crédito; (3) optando, o fornecedor destaca o imposto, o cliente se credita e a cadeia continua não cumulativa. Exemplo ilustrativo (sem lastro): a distribuidora de matéria-prima opta para não perder clientes industriais para concorrentes que dão crédito.
-> **O erro clássico:** dizer que a opção é irretratável; que a desistência apaga as obrigações dos atos praticados como contribuinte (art. 13, IV); ou que qualquer comerciante pode optar (só o de **bens de produção** e a cooperativa).
+> **A ideia em uma frase:** o comerciante de bens de produção que opta paga IPI, mas <mark style="background:#fff88f">passa a vender com crédito</mark>, o que interessa ao cliente industrial.
+>
+> ```text
+> cliente = indústria, que abate o IPI
+> das compras do IPI das vendas
+>
+> fornecedor comerciante
+> ├─ não é contribuinte
+> │    └─ não destaca IPI
+> │         └─ cliente sem crédito
+> └─ optou
+>      └─ destaca o imposto
+>           └─ cliente se credita
+>                └─ a cadeia continua
+>                   não cumulativa
+> ```
+>
+> **Exemplo ilustrativo (sem lastro):** a distribuidora de matéria-prima opta para não perder clientes industriais para concorrentes que dão crédito.
+>
+> **O erro clássico:**
+> - dizer que a opção é <mark style="background:rgba(255,0,0,0.25)">irretratável</mark>;
+> - dizer que a desistência apaga as obrigações dos atos praticados como contribuinte (art. 13, IV);
+> - dizer que qualquer comerciante pode optar (<span class="g-cond">só o de **bens de produção** e a cooperativa</span>).
 
 > [!info]- Ponte
 > - [[P2 - Legislação Tributária Federal#IPI: seletividade e não cumulatividade]]: o mecanismo de créditos que motiva a opção.
@@ -7067,10 +8578,33 @@ Exclusões da base da tributação mínima (Lei 9.250, art. 16-A, § 1º; p. 61�
 > c) ocorrer a <mark>destruição, o furto ou roubo</mark> dos produtos (Lei nº 9.532, de 1997, art. 39, § 3º, alínea "c");
 
 > [!tip]- Lupa: o 4º dia e os pares que a banca troca
-> **A ideia em uma frase:** a regra é a saída física; o art. 36 cria momentos fictícios para fechar brechas (produto que não sai, que sai por outro caminho ou que nunca sai).
-> **Passo a passo do inciso VI (exemplo do PDF, p. 10):** nota emitida em **01/01**. Se o produto sai em 02/01, o fato gerador é **02/01** (a saída, não a nota). Se não sai até **04/01** (o dia anterior), o fato gerador é **05/01**, por ficção. Conte <mark>dias corridos</mark>, não úteis.
-> **Pares que se confundem:** **VII** (industrialização **fora** do estabelecimento, no local de consumo: conclusão da operação) × **XI** (produto vendido e consumido **dentro** do estabelecimento industrial: momento da venda). **III** (importado direto da repartição a terceiros) × **IV** (encomenda direto do executor a terceiros): nos dois, a lei cria o segundo fato gerador que a remessa direta faria sumir. **V** (bens de produção, saída real) × **XII** (álcool, saída **simbólica**).
-> **O erro clássico:** "quarto dia útil"; fato gerador na emissão da nota quando o produto sai antes; trocar VII por XI; dizer que, no inciso X, o fato gerador é a data da revenda ou do furto (é a data da nota do industrial).
+> **A ideia em uma frase:** <mark style="background:#fff88f">a regra é a saída física</mark>; o art. 36 cria momentos fictícios para fechar brechas (produto que não sai, que sai por outro caminho ou que nunca sai).
+>
+> **Inciso VI** (exemplo do PDF, p. 10), em <span class="g-prazo">dias corridos</span>, não úteis (FG = fato gerador):
+>
+> ```text
+> 01/01      02/01      04/01      05/01
+>   ├──────────┼──────────┼──────────┤
+> nota       saiu?     dia anterior  │
+>              │                     │
+>              └─ FG = 02/01         │
+>                 (a saída, não      │
+>                  a nota)           │
+>                                    │
+> não saiu até 04/01 → FG = 05/01 ───┘
+>                      (ficção)
+> ```
+>
+> **Pares que se confundem:**
+> - **VII** (industrialização **fora** do estabelecimento, no local de consumo: conclusão da operação) × **XI** (produto vendido e consumido **dentro** do estabelecimento industrial: momento da venda).
+> - **III** (importado direto da repartição a terceiros) × **IV** (encomenda direto do executor a terceiros): nos dois, a lei cria o segundo fato gerador que a remessa direta faria sumir.
+> - **V** (bens de produção, saída real) × **XII** (álcool, saída **simbólica**).
+>
+> **O erro clássico:**
+> - "quarto dia <mark style="background:rgba(255,0,0,0.25)">útil</mark>";
+> - fato gerador na emissão da nota quando o produto sai antes;
+> - trocar VII por XI;
+> - dizer que, no inciso X, o fato gerador é a data da revenda ou do furto (é a <mark style="background:rgba(255,0,0,0.25)">data da nota do industrial</mark>).
 
 > [!info]- Ponte
 > - [[P2 - Legislação Tributária Federal#IPI: equiparação por opção e desistência (RIPI, arts. 11 a 13)]]: as cooperativas dos incisos V e XII.
@@ -7134,9 +8668,18 @@ Exclusões da base da tributação mínima (Lei 9.250, art. 16-A, § 1º; p. 61�
 > IV - a saída de produtos por motivo de <mark>mudança de endereço</mark> do estabelecimento.
 
 > [!tip]- Lupa: primeira saída, sim; as seguintes, não
-> **A ideia em uma frase:** o IPI pega o produto uma vez; se ele vai e volta sem ser reindustrializado, ou nunca deixou de ser nacional, não se tributa de novo.
-> **Passo a passo:** (1) é **retorno** de produto **nacional** exportado? Veja se o motivo é um dos cinco (consignação não vendida, defeito, mudança na sistemática, guerra ou calamidade, fator alheio ao exportador). (2) É **saída** de bem locado, arrendado ou usado em serviços pela própria firma? Só a **primeira** paga. (3) Bem do ativo com **mais de 5 anos**? Não paga. (4) **Mudança de endereço**? Não paga.
-> **O erro clássico:** dizer que toda saída para locação está fora do IPI (a primeira paga); que a nova locação paga mesmo sem reindustrialização; trocar "após cinco anos" por outro prazo; ou incluir o retorno por **vontade do exportador** (só fatores alheios a ela).
+> **A ideia em uma frase:** <mark style="background:#fff88f">o IPI pega o produto uma vez</mark>; se ele vai e volta sem ser reindustrializado, ou nunca deixou de ser nacional, não se tributa de novo.
+>
+> 1. **Retorno** de produto **nacional** exportado: veja se o motivo é um dos cinco (consignação não vendida, defeito, mudança na sistemática, guerra ou calamidade, fator alheio ao exportador).
+> 2. **Saída** de bem locado, arrendado ou usado em serviços pela própria firma: <mark style="background:rgba(255,0,0,0.25)">só a **primeira** paga</mark>.
+> 3. Bem do ativo com <span class="g-prazo">**mais de 5 anos**</span>: não paga.
+> 4. **Mudança de endereço:** não paga.
+>
+> **O erro clássico:**
+> - dizer que toda saída para locação está fora do IPI (a primeira paga);
+> - dizer que a nova locação paga mesmo sem reindustrialização;
+> - trocar "após cinco anos" por outro prazo;
+> - incluir o retorno por **vontade do exportador** (<span class="g-cond">só fatores alheios a ela</span>).
 
 > [!info]- Ponte
 > - [[P2 - Legislação Aduaneira#Exportação temporária: prazo, extinção e descumprimento (RA, arts. 437, 443 a 446 e 724)]]: o regime de exportação temporária do aviso acima.
@@ -7197,9 +8740,19 @@ Exclusões da base da tributação mínima (Lei 9.250, art. 16-A, § 1º; p. 61�
 > § 6º Os valores referidos no § 5º não poderão exceder a <span class="g-num">nove por cento</span> do valor total da operação (Lei nº 10.485, de 2002, art. 2º, § 2º, inciso I).
 
 > [!tip]- Lupa: montando a base de cálculo
-> **A ideia em uma frase:** na importação, soma-se tudo que entrou no custo de trazer o produto; na saída, soma-se tudo que se cobrou do comprador.
-> **Passo a passo:** (1) **desembaraço**: valor aduaneiro + II + taxas e demais tributos aduaneiros + encargos cambiais. (2) **saída** (nacional ou do importador revendendo): preço + frete + despesas acessórias cobradas do comprador; frete feito por empresa ligada entra mesmo que pareça "de fora". (3) Não há valor de operação? Preço corrente no atacado da praça do **remetente** (heading seguinte). Exemplo ilustrativo (sem lastro): venda por R$ 1.000 com R$ 80 de frete cobrado do cliente e alíquota de 10% → base R$ 1.080, IPI R$ 108.
-> **O erro clássico:** dizer que a base na importação é só o valor aduaneiro (faltam os acréscimos); trocar "atacadista" por "varejista" ou "praça do remetente" por "do destinatário"; excluir o frete feito por coligada; ou pôr o limite das concessionárias em outro percentual.
+> **A ideia em uma frase:** na importação, soma-se tudo que entrou no custo de trazer o produto; na saída, <mark style="background:#fff88f">soma-se tudo que se cobrou do comprador</mark>.
+>
+> 1. **Desembaraço:** valor aduaneiro + II + taxas e demais tributos aduaneiros + encargos cambiais.
+> 2. **Saída** (nacional ou do importador revendendo): preço + frete + despesas acessórias cobradas do comprador. Frete feito por <mark style="background:rgba(255,0,0,0.25)">empresa ligada entra</mark>, mesmo que pareça "de fora".
+> 3. **Não há valor de operação:** preço corrente no atacado da <mark style="background:rgba(255,0,0,0.25)">praça do **remetente**</mark> (heading seguinte).
+>
+> **Exemplo ilustrativo (sem lastro):** venda por R$ 1.000 com R$ 80 de frete cobrado do cliente e alíquota de 10% → base R$ 1.080, IPI R$ 108.
+>
+> **O erro clássico:**
+> - dizer que a base na importação é só o valor aduaneiro (faltam os acréscimos);
+> - trocar "atacadista" por "varejista" ou "praça do remetente" por "do destinatário";
+> - excluir o frete feito por coligada;
+> - pôr o limite das concessionárias em outro percentual.
 
 > [!info]- Ponte
 > - [[P2 - Legislação Aduaneira#IPI na importação: incidência, fato gerador e base de cálculo (RA, arts. 237 a 242)]]: a base de cálculo do IPI na importação pelo Regulamento Aduaneiro.
@@ -7221,9 +8774,28 @@ Exclusões da base da tributação mínima (Lei 9.250, art. 16-A, § 1º; p. 61�
 > Art. 52. Compete privativamente ao <span class="g-comp">Senado Federal</span>: X - suspender a execução, no todo ou em parte, de lei <mark>declarada inconstitucional por decisão definitiva</mark> do Supremo Tribunal Federal;
 
 > [!tip]- Lupa: incondicional × condicional
-> **A ideia em uma frase:** só sai da base o desconto que o comprador ganha sem fazer nada depois; o resto continua dentro.
-> **Passo a passo:** (1) o desconto consta da nota e não depende de evento futuro (pagar até certa data, atingir volume)? É **incondicional** → fora da base, pelo RE 567.935 e pela Resolução do Senado 1/2017. (2) Depende de condição posterior? É **condicional** → a decisão não o alcança. Exemplo ilustrativo (sem lastro): preço de tabela R$ 1.000 com 10% de desconto na própria nota → base R$ 900; desconto de 5% "se pagar em 10 dias" não reduz a base.
-> **O erro clássico:** aplicar a letra do § 3º como se estivesse em vigor; estender a decisão aos descontos condicionais; dizer que a Resolução do Senado revogou a lei (ela **suspende a execução**).
+> **A ideia em uma frase:** só sai da base <mark style="background:#fff88f">o desconto que o comprador ganha sem fazer nada depois</mark>; o resto continua dentro.
+>
+> ```text
+> o desconto depende de evento futuro?
+> (pagar até certa data, atingir volume)
+> ├─ não, e consta da nota
+> │    → INCONDICIONAL: fora da base
+> └─ sim
+>      → CONDICIONAL: a decisão
+>        não o alcança
+> ```
+>
+> A saída da base vem do RE 567.935 e da Resolução do Senado 1/2017.
+>
+> **Exemplo ilustrativo (sem lastro):**
+> - preço de tabela R$ 1.000 com 10% de desconto na própria nota → base R$ 900;
+> - desconto de 5% "se pagar em 10 dias" <mark style="background:rgba(255,0,0,0.25)">não reduz a base</mark>.
+>
+> **O erro clássico:**
+> - aplicar a letra do § 3º como se estivesse em vigor;
+> - estender a decisão aos descontos condicionais;
+> - dizer que a Resolução do Senado revogou a lei (ela <mark style="background:rgba(255,0,0,0.25)">**suspende a execução**</mark>).
 
 > [!info]- Ponte
 > - [[P2 - Direito Tributário#Impostos da União: II/IE, IPI, IOF, IR e ITR (jurisprudência)]]: a jurisprudência de IPI já reunida no Tributário.
@@ -7286,10 +8858,28 @@ Exclusões da base da tributação mínima (Lei 9.250, art. 16-A, § 1º; p. 61�
 > Art. 254, § 5º <span class="g-cond">Anular-se-á</span> o crédito no período de apuração do imposto em que ocorrer ou se verificar o fato determinante da anulação.
 
 > [!tip]- Lupa: crédito ou estorno?
-> **A ideia em uma frase:** olhe o destino do insumo, não a compra.
-> **Passo a passo:** (1) É MP, PI ou ME, ou é máquina do ativo permanente? Máquina não dá crédito. (2) O insumo entrou em produto **tributado**? Crédito mantido. (3) Entrou em produto **não tributado (NT)**, foi roubado ou estragou? Estorno, no período do fato.
-> **Exemplo ilustrativo (sem lastro):** compra de R$ 10.000 em MP a 10% dá crédito de R$ 1.000. Se 20% da MP for roubada, estornam-se R$ 200. A mesma compra feita de atacadista não contribuinte daria crédito de 10% sobre R$ 5.000, ou seja, R$ 500.
-> **O erro clássico:** exigir que o insumo se **integre** ao produto (basta ser consumido no processo) e dar crédito da máquina.
+> **A ideia em uma frase:** <mark style="background:#fff88f">olhe o destino do insumo, não a compra</mark>.
+>
+> ```text
+> o que foi comprado?
+> ├─ máquina do ativo permanente
+> │    → não dá crédito
+> └─ MP, PI ou ME
+>      └─ que fim levou?
+>         ├─ entrou em produto tributado
+>         │    → crédito mantido
+>         └─ entrou em produto NT, foi
+>            roubado ou estragou
+>              → estorno, no período
+>                do fato
+> ```
+>
+> **Exemplo ilustrativo (sem lastro):**
+> - compra de R$ 10.000 em MP a 10% → crédito de R$ 1.000;
+> - 20% da MP roubada → estornam-se R$ 200;
+> - a mesma compra de <span class="g-cond">atacadista não contribuinte</span> → 10% sobre R$ 5.000, ou seja, R$ 500.
+>
+> **O erro clássico:** exigir que o insumo se **integre** ao produto (<mark style="background:rgba(255,0,0,0.25)">basta ser consumido no processo</mark>) e dar crédito da máquina.
 
 > [!info]- Ponte
 > - [[P2 - Legislação Tributária Federal#IPI: seletividade e não cumulatividade]]: a regra constitucional que estes créditos executam.
@@ -7328,8 +8918,26 @@ Exclusões da base da tributação mínima (Lei 9.250, art. 16-A, § 1º; p. 61�
 > Parágrafo único. Se o dia do vencimento de que tratam os incisos II e III não for dia útil, considerar-se-á antecipado o prazo para o <mark>primeiro dia útil que o anteceder</mark> (...).
 
 > [!tip]- Lupa: a conta do mês
-> **A ideia em uma frase:** débito das saídas menos crédito das entradas, sempre do mesmo mês, mais o saldo credor que veio de trás.
-> **Exemplo ilustrativo (sem lastro):** em março, débitos de R$ 8.000 e créditos de R$ 10.000: saldo credor de R$ 2.000 vai para abril. Em abril, débitos de R$ 9.000 e créditos de R$ 4.000: 9.000 − 4.000 − 2.000 = R$ 3.000, a pagar até 25 de maio, ou no dia útil anterior.
+> **A ideia em uma frase:** <mark style="background:#fff88f">débito das saídas menos crédito das entradas</mark>, sempre do mesmo mês, mais o saldo credor que veio de trás.
+>
+> **Exemplo ilustrativo (sem lastro):**
+>
+> ```text
+> MARÇO
+>   débitos            R$  8.000
+>   créditos           R$ 10.000
+>   saldo credor       R$  2.000 ──┐
+>                                  │
+> ABRIL                            │
+>   débitos            R$  9.000   │
+>   − créditos         R$  4.000   │
+>   − saldo de março   R$  2.000 ──┘
+>   ────────────────────────────
+>   a pagar            R$  3.000
+> ```
+>
+> O valor de abril se paga <span class="g-prazo">até 25 de maio</span>, ou no <mark style="background:rgba(255,0,0,0.25)">dia útil anterior</mark>.
+>
 > **O erro clássico:** prorrogar o vencimento que cai no fim de semana e aplicar a apuração mensal ao IPI da importação.
 
 > [!info]- Ponte
@@ -7403,9 +9011,27 @@ Exclusões da base da tributação mínima (Lei 9.250, art. 16-A, § 1º; p. 61�
 > VIII - nas operações de câmbio destinadas ao cumprimento de obrigações das instituições que participem de arranjos de pagamento de abrangência transfronteiriça na qualidade de emissores destes, decorrentes de aquisição de bens e serviços do exterior quando forem usuários <mark>a União, os Estados, os Municípios, o Distrito Federal</mark>, suas fundações e autarquias: <span class="g-num">zero</span>; (Redação dada pelo Decreto nº 11.153, de 2022)
 
 > [!tip]- Lupa: por que o hospital imune paga IOF no cartão
-> **A ideia em uma frase:** o IOF do cartão internacional recai sobre o câmbio que a emissora fecha para pagar a conta lá fora; o usuário só vê o imposto repassado na fatura.
-> **O passo a passo:** (1) identifique a operação tributada: é o **câmbio da emissora**, não a compra do usuário; (2) quem é parte nesse câmbio é a emissora, logo ela é o contribuinte de direito; (3) a imunidade do art. 150, VI, "c", da CF olha o contribuinte de direito (Tema 342); (4) a única alíquota zero ligada ao usuário é a dos entes públicos (art. 15-B, VIII), e entidade beneficente não é ente público. *Exemplo ilustrativo (sem lastro):* uma igreja que paga uma conferência no exterior com cartão corporativo recebe a fatura com IOF; se ela mesma comprasse a moeda num banco, como contratante do câmbio, aí sim discutiria a imunidade, desde que a operação se ligasse às finalidades essenciais.
-> **O erro clássico:** estender a imunidade ao encargo da fatura (alternativa A da Q42), chamar a operação de "crédito externo" (C) ou dizer que o IOF não é imposto sobre patrimônio, renda ou serviços e por isso escapa da imunidade (E).
+> **A ideia em uma frase:** o IOF do cartão internacional recai sobre <mark style="background:#fff88f">o câmbio que a emissora fecha</mark> para pagar a conta lá fora; o usuário só vê o imposto repassado na fatura.
+>
+> ```text
+> usuário ──compra──→ exterior
+>    ▲                    ▲
+>    │ fatura com         │ câmbio
+>    │ IOF repassado      │ (tributado)
+>    │                    │
+>    └───── EMISSORA ─────┘
+>      contribuinte de direito
+> ```
+>
+> - **Imunidade** do art. 150, VI, "c", da CF: olha o <mark style="background:rgba(255,0,0,0.25)">contribuinte de direito</mark> (Tema 342).
+> - **Alíquota zero** ligada ao usuário: a única é a dos entes públicos (art. 15-B, VIII), e <span class="g-cond">entidade beneficente não é ente público</span>.
+>
+> *Exemplo ilustrativo (sem lastro):* uma igreja que paga uma conferência no exterior com cartão corporativo recebe a fatura com IOF. Se ela mesma comprasse a moeda num banco, como contratante do câmbio, aí sim discutiria a imunidade, desde que a operação se ligasse às finalidades essenciais.
+>
+> **O erro clássico** (alternativas da Q42):
+> - estender a imunidade ao encargo da fatura (A);
+> - chamar a operação de "crédito externo" (C);
+> - dizer que o IOF não é imposto sobre patrimônio, renda ou serviços e por isso escapa da imunidade (E).
 
 > [!info]- Ponte
 > - [[P2 - Direito Tributário#Imunidades: recíproca, religiosa, assistencial, cultural e musical (jurisprudência)]]: Tema 342 (só o contribuinte de direito) e Tema 328 (IOF das aplicações das entidades imunes).
@@ -7499,9 +9125,29 @@ Exclusões da base da tributação mínima (Lei 9.250, art. 16-A, § 1º; p. 61�
 > Parágrafo único. O IOF deve ser recolhido ao Tesouro Nacional até o <span class="g-prazo">terceiro dia útil subseqüente ao decêndio</span> da cobrança ou do registro contábil do imposto (Lei nº 11.196, de 21 de novembro de 2005, art. 70, inciso II, alínea "b").
 
 > [!tip]- Lupa: principal definido × saldos devedores diários
-> **A ideia em uma frase:** se o contrato já diz quanto vai ser emprestado, tributa-se o principal; se o valor usado oscila, tributa-se a soma dos saldos de cada dia.
-> **O passo a passo:** (1) o contrato fixa o principal? Base = principal entregue (ou de cada parcela). (2) o crédito é rotativo, reutilizável ou sem valor fixo (cheque especial, conta corrente garantida, mútuo em conta corrente entre empresas)? Base = soma dos saldos devedores diários, apurada no último dia do mês, com os encargos dentro (§ 12), e cobrança no 1º dia útil do mês seguinte (art. 10, I). (3) desconto ou *factoring*: base = valor líquido recebido. *Exemplo ilustrativo (sem lastro):* saldo devedor de R$ 1.000 em 10 dias do mês e zero nos demais dá somatório de R$ 10.000; a alíquota diária incide sobre esse somatório.
-> **O erro clássico:** usar o principal contratado no crédito rotativo, ou o valor de face do título no desconto.
+> **A ideia em uma frase:** se o contrato já diz quanto vai ser emprestado, tributa-se o principal; <mark style="background:#fff88f">se o valor usado oscila, tributa-se a soma dos saldos de cada dia</mark>.
+>
+> ```text
+> que crédito é?
+> ├─ principal fixado no contrato
+> │    └─ base = principal entregue
+> │       (ou de cada parcela)
+> ├─ rotativo, reutilizável ou
+> │  sem valor fixo
+> │    └─ base = soma dos saldos
+> │       devedores diários
+> └─ desconto ou factoring
+>      └─ base = valor líquido recebido
+> ```
+>
+> **No rotativo:**
+> - são exemplos cheque especial, conta corrente garantida e mútuo em conta corrente entre empresas;
+> - a soma é apurada no último dia do mês, com os encargos dentro (§ 12);
+> - a cobrança é no <span class="g-prazo">1º dia útil do mês seguinte</span> (art. 10, I).
+>
+> *Exemplo ilustrativo (sem lastro):* saldo devedor de R$ 1.000 em 10 dias do mês e zero nos demais dá somatório de R$ 10.000; a alíquota diária incide sobre esse somatório.
+>
+> **O erro clássico:** usar o <mark style="background:rgba(255,0,0,0.25)">principal contratado</mark> no crédito rotativo, ou o <mark style="background:rgba(255,0,0,0.25)">valor de face do título</mark> no desconto.
 
 ### IOF-crédito: alíquota zero, adicional de 0,38% e isenções (RIOF, arts. 8º e 9º)
 - [ ] status [dom:: 0] [peso:: 2]
@@ -7742,9 +9388,25 @@ Exclusões da base da tributação mínima (Lei 9.250, art. 16-A, § 1º; p. 61�
 > § 1º No caso de repactuação, o IOF será cobrado na <mark>data da ocorrência do fato gerador</mark>.
 
 > [!tip]- Lupa: a regra dos 95%
-> **A ideia em uma frase:** se uma aplicação "volta" por bem menos do que entrou, o IOF entra para desestimular operações que simulam perda; quem paga é a instituição, e o imposto não passa do que faltou para 95%.
-> **O passo a passo:** (1) calcule 95% do valor inicial; (2) o pagamento de liquidação ficou abaixo disso? Então a base é o **valor pago** (art. 28, IV); (3) o contribuinte é a **instituição financeira** (art. 26, II); (4) o IOF devido tem um teto: 95% do inicial menos o valor do resgate (§ 1º). No exemplo do PDF, 95.000 − 94.000 = R$ 1.000.
-> **O erro clássico:** pôr o aplicador como contribuinte nessa hipótese ou tomar os R$ 94.000 como o próprio imposto.
+> **A ideia em uma frase:** se uma aplicação "volta" por bem menos do que entrou, o IOF entra para desestimular operações que simulam perda. <mark style="background:#fff88f">Quem paga é a instituição</mark>, e o imposto não passa do que faltou para 95%.
+>
+> **A conta** (exemplo do PDF):
+>
+> ```text
+> 95% do valor inicial      R$ 95.000
+> valor pago na liquidação  R$ 94.000
+>    │
+>    └─ ficou abaixo dos 95%
+>         ├─ base = valor pago
+>         │    (art. 28, IV)
+>         └─ teto do IOF (§ 1º)
+>              95.000 − 94.000
+>              = R$ 1.000
+> ```
+>
+> O contribuinte é a <span class="g-comp">**instituição financeira**</span> (art. 26, II).
+>
+> **O erro clássico:** pôr o <mark style="background:rgba(255,0,0,0.25)">aplicador</mark> como contribuinte nessa hipótese ou tomar os R$ 94.000 como o próprio imposto.
 
 ### IOF-títulos: alíquotas, IOF regressivo e isenções (RIOF, arts. 29 a 34 e Anexo)
 - [ ] status [dom:: 0] [peso:: 2]
@@ -7782,9 +9444,27 @@ Exclusões da base da tributação mínima (Lei 9.250, art. 16-A, § 1º; p. 61�
 > ANEXO — Nº de dias / % limite do rendimento: 01 – 96; 02 – 93; 03 – 90; 04 – 86; 05 – 83; 06 – 80; 07 – 76; 08 – 73; 09 – 70; 10 – 66; 11 – 63; 12 – 60; 13 – 56; 14 – 53; 15 – 50; 16 – 46; 17 – 43; 18 – 40; 19 – 36; 20 – 33; 21 – 30; 22 – 26; 23 – 23; 24 – 20; 25 – 16; 26 – 13; 27 – 10; 28 – 06; 29 – 03; <span class="g-num">30 – 00</span>.
 
 > [!tip]- Lupa: o IOF regressivo da renda fixa
-> **A ideia em uma frase:** quem tira o dinheiro da renda fixa antes de 30 dias entrega ao IOF uma fatia do **rendimento** (não do principal), e essa fatia diminui a cada dia até sumir no 30º.
-> **O passo a passo:** (1) a operação é de renda fixa, ou resgate de fundo que não seja de ações? (2) o titular não é instituição financeira e o papel não está no § 2º (LCA, CRA, CDCA, debêntures, CRI, LF, ETF de renda fixa)? (3) conte os dias e aplique o limite do Anexo sobre o **rendimento**. *Exemplo ilustrativo (sem lastro):* CDB resgatado no 10º dia com rendimento de R$ 100 → IOF de até R$ 66 (66%); no 30º dia → zero. Depois vem o IR sobre o que sobrou do rendimento.
-> **O erro clássico:** aplicar o percentual sobre o valor resgatado inteiro, achar que o IOF regressivo alcança ações ou LCA, ou confundi-lo com o 0,5% ao dia do resgate antes da carência do fundo (art. 31), que afasta o art. 32.
+> **A ideia em uma frase:** quem tira o dinheiro da renda fixa antes de 30 dias entrega ao IOF <mark style="background:#fff88f">uma fatia do **rendimento** (não do principal)</mark>, e essa fatia diminui a cada dia até sumir no 30º.
+>
+> 1. Veja se a operação é de renda fixa, ou resgate de fundo que <span class="g-cond">não seja de ações</span>.
+> 2. Confira se o titular não é instituição financeira e se o papel não está no § 2º (LCA, CRA, CDCA, debêntures, CRI, LF, ETF de renda fixa).
+> 3. Conte os dias e aplique o limite do Anexo sobre o **rendimento**.
+>
+> *Exemplo ilustrativo (sem lastro)*, CDB com rendimento de R$ 100:
+>
+> ```text
+> 10º dia                       30º dia
+>   ├──── a fatia diminui ────────┤
+> IOF de até R$ 66 (66%)        zero
+>
+> depois vem o IR sobre o que
+> sobrou do rendimento
+> ```
+>
+> **O erro clássico:**
+> - aplicar o percentual sobre o <mark style="background:rgba(255,0,0,0.25)">valor resgatado inteiro</mark>;
+> - achar que o IOF regressivo alcança ações ou LCA;
+> - confundi-lo com o 0,5% ao dia do resgate antes da carência do fundo (art. 31), que afasta o art. 32.
 
 > [!info]- Ponte
 > - [[#IOF-títulos: fato gerador, contribuintes, responsáveis, base e regra dos 95% (RIOF, arts. 25 a 28 e 35)]]: base e contribuintes.
@@ -7882,9 +9562,30 @@ Exclusões da base da tributação mínima (Lei 9.250, art. 16-A, § 1º; p. 61�
 > IV – <span class="g-num">20%</span> (vinte por cento), se o sujeito passivo requerer o parcelamento no prazo de 30 (trinta) dias, contado da data em que foi notificado da decisão administrativa de primeira instância. (Incluído pela Lei nº 11.941, de 2009)
 
 > [!tip]- Lupa: a multa qualificada que o RIOF ainda "duplica"
-> **A ideia em uma frase:** o decreto copiou a Lei 9.430 de 2007 e não foi atualizado; a lei hoje diz 100%, e só a reincidência leva a 150%.
-> **O passo a passo:** (1) falta de pagamento ou declaração inexata, sem dolo: **75%**; (2) sonegação, fraude ou conluio (Lei 4.502, arts. 71 a 73), com dolo comprovado e individualizado: **100%**; (3) repetição da conduta em 2 anos do lançamento anterior: **150%**; (4) não atendeu à intimação: some **metade** (75% → 112,5%); (5) pagou em 30 dias da ciência do lançamento: **reduz 50%** da multa.
-> **O erro clássico:** responder "150%" para a primeira fraude, porque o RIOF (e muito material antigo) ainda fala em "duplicar"; ou aplicar as reduções sobre o imposto, e não sobre a multa.
+> **A ideia em uma frase:** o decreto copiou a Lei 9.430 de 2007 e não foi atualizado; <mark style="background:#fff88f">a lei hoje diz 100%, e só a reincidência leva a 150%</mark>.
+>
+> ```text
+>  75%  falta de pagamento ou declaração
+>       inexata, sem dolo
+>
+> 100%  sonegação, fraude ou conluio, dolo
+>       comprovado e individualizado
+>
+> 150%  repetição da conduta em 2 anos
+>       do lançamento anterior
+>
+> DEPOIS, AJUSTE A MULTA
+> ├─ não atendeu à intimação
+> │    → some metade (75% → 112,5%)
+> └─ pagou em 30 dias da ciência
+>      → reduz 50% da multa
+> ```
+>
+> Sonegação, fraude e conluio estão na Lei 4.502, arts. 71 a 73. Os <span class="g-prazo">30 dias</span> contam da ciência do lançamento.
+>
+> **O erro clássico:**
+> - responder "150%" para a <mark style="background:rgba(255,0,0,0.25)">primeira fraude</mark>, porque o RIOF (e muito material antigo) ainda fala em "duplicar";
+> - aplicar as reduções sobre o imposto, e não sobre a multa.
 
 > [!info]- Ponte
 > - [[#IOF-ouro: ativo financeiro, operação de origem, contribuinte, base, alíquota e repartição (CF, art. 153, § 5º; RIOF, arts. 36 a 40; RE 190.363)]]: onde se recolhe o IOF-ouro e o documentário fiscal.
@@ -7986,9 +9687,32 @@ Exclusões da base da tributação mínima (Lei 9.250, art. 16-A, § 1º; p. 61�
 > § 2o Observada a data prevista no § 1o, não serão aplicadas as penalidades estabelecidas nos arts. 7o e 9o para fatos geradores ocorridos até a data de publicação da lei decorrente da conversão da Medida Provisória no 651, de 9 de julho de 2014, e ficam anistiados os valores decorrentes de multas lançadas pela apresentação da declaração do ITR fora do prazo.
 
 > [!tip]- Lupa: imunidade × isenção no ITR
-> **A ideia em uma frase:** a CF protege o pequeno produtor que vive da sua única terra; a lei estende o benefício ao assentamento, a quem tem vários imóveis pequenos e aos quilombos, mas por isenção, com requisitos que se somam.
-> **O passo a passo:** (1) o imóvel cabe na tabela (100, 50 ou 30 ha conforme a região)? (2) se é **um só imóvel** e o dono não tem **outro imóvel** (de qualquer tipo), é imunidade; (3) se são **vários imóveis rurais** que somados cabem na tabela, o dono os explora com a família e **não tem imóvel urbano**, é isenção do art. 3º, II; (4) se é **assentamento**, confira os três requisitos cumulativos, com a tabela aplicada à **fração ideal por família**, não à área do assentamento inteiro. *Exemplo ilustrativo (sem lastro):* produtor no Polígono das Secas com dois sítios rurais de 20 ha cada e um apartamento na cidade não tem imunidade (tem outro imóvel) nem isenção do art. 3º, II (tem imóvel urbano).
-> **O erro clássico:** dizer que o ITR "incidirá" sobre a pequena gleba, chamar de isenção o que é imunidade (e vice-versa) ou esquecer que basta faltar **um** requisito do assentamento para perder a isenção.
+> **A ideia em uma frase:** a CF protege o pequeno produtor que vive da sua única terra. A lei estende o benefício ao assentamento, a quem tem vários imóveis pequenos e aos quilombos, mas <mark style="background:#fff88f">por isenção, com requisitos que se somam</mark>.
+>
+> ```text
+> cabe na tabela?
+> (100, 50 ou 30 ha conforme a região)
+> ├─ um só imóvel, e o dono não tem
+> │  outro imóvel de qualquer tipo
+> │    → IMUNIDADE
+> ├─ vários imóveis rurais que somados
+> │  cabem na tabela
+> │  + explora com a família
+> │  + não tem imóvel urbano
+> │    → ISENÇÃO (art. 3º, II)
+> └─ assentamento
+>    + três requisitos cumulativos
+>      → ISENÇÃO
+> ```
+>
+> No assentamento, a tabela se aplica à <mark style="background:rgba(255,0,0,0.25)">**fração ideal por família**</mark>, não à área do assentamento inteiro.
+>
+> *Exemplo ilustrativo (sem lastro):* produtor no Polígono das Secas com dois sítios rurais de 20 ha cada e um apartamento na cidade não tem imunidade (tem outro imóvel) nem isenção do art. 3º, II (tem imóvel urbano).
+>
+> **O erro clássico:**
+> - dizer que o ITR "incidirá" sobre a pequena gleba;
+> - chamar de isenção o que é imunidade (e vice-versa);
+> - esquecer que <span class="g-cond">basta faltar **um** requisito</span> do assentamento para perder a isenção.
 
 > [!info]- Ponte
 > - [[P2 - Direito Tributário#9. Impostos da União na CF (art. 153, §§ 1º a 5º)]]: o quadro dos §§ 1º a 5º e o texto literal do § 4º.
@@ -8026,9 +9750,26 @@ Exclusões da base da tributação mínima (Lei 9.250, art. 16-A, § 1º; p. 61�
 > § 3º O imóvel que pertencer a mais de um município deverá ser enquadrado no município onde fique a <mark>sede do imóvel</mark> e, se esta não existir, será enquadrado no município onde se localize a maior parte do imóvel.
 
 > [!tip]- Lupa: ITR ou IPTU?
-> **A ideia em uma frase:** o CTN usa a localização (critério topográfico), mas o DL 57/66 manda olhar o uso: terra que produz no campo paga ITR mesmo dentro da cidade.
-> **O passo a passo:** (1) o imóvel está em zona urbana definida em lei municipal, com 2 melhoramentos (ou em área de expansão urbana)? Se não, é ITR; (2) se está, ele é **comprovadamente** usado em exploração extrativa vegetal, agrícola, pecuária ou agroindustrial? Se sim, ITR; se não, IPTU. Na Q28 da FGV 2023, o terreno de marinha em **área urbana** dedicado ao **cultivo de hortaliças** paga ITR, e o **foreiro** é contribuinte.
-> **O erro clássico:** a alternativa "por estar em área urbana, incide o IPTU, e não o ITR"; ou pôr "detenção" no fato gerador do art. 29 (o CTN fala em propriedade, domínio útil ou posse).
+> **A ideia em uma frase:** o CTN usa a localização (critério topográfico), mas o DL 57/66 manda olhar o uso: <mark style="background:#fff88f">terra que produz no campo paga ITR mesmo dentro da cidade</mark>.
+>
+> ```text
+> em zona urbana definida em lei
+> municipal, com 2 melhoramentos
+> (ou em área de expansão urbana)?
+> ├─ não → ITR
+> └─ sim
+>    comprovadamente em exploração
+>    extrativa vegetal, agrícola,
+>    pecuária ou agroindustrial?
+>    ├─ sim → ITR
+>    └─ não → IPTU
+> ```
+>
+> **Na Q28 da FGV 2023:** o terreno de marinha em **área urbana** dedicado ao **cultivo de hortaliças** paga ITR, e <mark style="background:rgba(255,0,0,0.25)">o **foreiro** é contribuinte</mark>.
+>
+> **O erro clássico:**
+> - a alternativa "por estar em área urbana, incide o IPTU, e não o ITR";
+> - pôr "detenção" no fato gerador do art. 29 (o CTN fala em <mark style="background:rgba(255,0,0,0.25)">propriedade, domínio útil ou posse</mark>).
 
 > [!info]- Ponte
 > - [[P2 - Direito Tributário#6. Imposto sobre a Renda (IR) e ITR (arts. 29 a 31 e 43 a 45)]]: o ITR no CTN.
@@ -8076,8 +9817,20 @@ Exclusões da base da tributação mínima (Lei 9.250, art. 16-A, § 1º; p. 61�
 > § 3º Sem prejuízo do disposto no parágrafo único do art. 4º, o contribuinte poderá indicar no DIAC, <span class="g-cond">somente para fins de intimação</span>, endereço diferente daquele constante do domicílio tributário, que valerá para esse efeito até ulterior alteração.
 
 > [!tip]- Lupa: sede antes da área
-> **A ideia em uma frase:** o imóvel rural tem um município só para o ITR, e a lei escolhe pela sede; a maior parte da área é critério de reserva.
-> **O passo a passo:** (1) o imóvel tem sede? O município é o dela; (2) não tem? O da maior parte da área; (3) esse município é o domicílio tributário, sem escolha do contribuinte; (4) para receber intimações, o DIAC pode indicar outro endereço. Na Q37 da FGV 2023 (75% em Alfa, sede em Beta), o domicílio é **Beta**.
+> **A ideia em uma frase:** o imóvel rural tem um município só para o ITR, e <mark style="background:#fff88f">a lei escolhe pela sede</mark>; a maior parte da área é critério de reserva.
+>
+> ```text
+> o imóvel tem sede?
+> ├─ sim → município da sede
+> └─ não → município da maior
+>          parte da área
+> ```
+>
+> - Esse município é o domicílio tributário, <span class="g-cond">sem escolha do contribuinte</span>.
+> - Para receber intimações, o DIAC pode indicar outro endereço.
+>
+> **Na Q37 da FGV 2023** (75% em Alfa, sede em Beta), o domicílio é <mark style="background:rgba(255,0,0,0.25)">**Beta**</mark>.
+>
 > **O erro clássico:** "o domicílio é o Município Alfa, onde situada a maior parte do imóvel" (Q37, alternativa A) ou dizer que o endereço do DIAC muda o domicílio.
 
 > [!info]- Ponte
@@ -8188,9 +9941,40 @@ Exclusões da base da tributação mínima (Lei 9.250, art. 16-A, § 1º; p. 61�
 > § 5º É o produtor rural <span class="g-cond">autorizado</span> a <mark>apresentar o CAR</mark> de que trata o caput deste artigo, para fins de apuração da área tributável prevista no inciso II do § 1º do art. 10 da Lei nº 9.393, de 19 de dezembro de 1996, que dispõe sobre o Imposto sobre a Propriedade Territorial Rural (ITR).
 
 > [!tip]- Lupa: do VTN ao imposto
-> **A ideia em uma frase:** a alíquota mede o tamanho e a produtividade do imóvel (área total e GU); a base mede só o valor da terra que pode ser tributada (VTNt).
-> **O passo a passo:** (1) VTN = valor do imóvel sem benfeitorias, culturas, pastagens cultivadas e florestas plantadas; (2) área tributável = área total menos APP, reserva legal e demais exclusões; (3) VTNt = VTN × área tributável ÷ área total; (4) área aproveitável = área total menos benfeitorias e menos as exclusões; (5) GU = área utilizada ÷ área aproveitável; (6) alíquota do Anexo pela área **total** e pelo GU; (7) imposto = VTNt × alíquota, nunca abaixo de R$ 10,00. *Exemplo ilustrativo (sem lastro):* 1.000 ha, VTN de R$ 2.000.000, 200 ha de APP e reserva legal → área tributável 800 ha e VTNt R$ 1.600.000; aproveitável 750 ha (50 ha de benfeitorias), utilizada 525 ha → GU 70%; faixa "maior que 500 até 1.000" com GU "maior que 65 até 80" = 0,85% → ITR de R$ 13.600.
-> **O erro clássico:** aplicar a alíquota sobre o **VTN** em vez do **VTNt** (Q37 C da FGV 2023), usar a área tributável para achar a alíquota (é a área **total**) ou exigir ADA para excluir APP.
+> **A ideia em uma frase:** a alíquota mede o tamanho e a produtividade do imóvel (área total e GU); <mark style="background:#fff88f">a base mede só o valor da terra que pode ser tributada (VTNt)</mark>.
+>
+> **As peças:**
+> - **VTN** = valor do imóvel sem benfeitorias, culturas, pastagens cultivadas e florestas plantadas.
+> - **Área tributável** = área total menos APP, reserva legal e demais exclusões.
+> - **Área aproveitável** = área total menos benfeitorias e menos as exclusões.
+>
+> **A conta** (*exemplo ilustrativo (sem lastro)*):
+>
+> ```text
+> área total 1.000 ha · VTN R$ 2.000.000
+> │
+> ├─ BASE
+> │   tributável = 1.000 − 200 = 800 ha
+> │   (200 = APP e reserva legal)
+> │   VTNt = VTN × tributável ÷ total
+> │        = R$ 1.600.000
+> │
+> └─ ALÍQUOTA
+>     aproveitável = 750 ha
+>     (menos 50 ha de benfeitorias)
+>     GU = utilizada ÷ aproveitável
+>        = 525 ÷ 750 = 70%
+>     área total + GU → 0,85%
+>
+> ITR = 1.600.000 × 0,85% = R$ 13.600
+> ```
+>
+> No Anexo: faixa "maior que 500 até 1.000" com GU "maior que 65 até 80". O imposto <span class="g-num">nunca fica abaixo de R$ 10,00</span>.
+>
+> **O erro clássico:**
+> - aplicar a alíquota sobre o **VTN** em vez do <mark style="background:rgba(255,0,0,0.25)">**VTNt**</mark> (Q37 C da FGV 2023);
+> - usar a área tributável para achar a alíquota (é a <mark style="background:rgba(255,0,0,0.25)">área **total**</mark>);
+> - exigir ADA para excluir APP.
 
 > [!info]- Ponte
 > - [[FGV 2023 - RFB - Auditor-Fiscal (Específicos)#Q37]]: a alternativa C troca VTNt por VTN.
@@ -8247,8 +10031,12 @@ Exclusões da base da tributação mínima (Lei 9.250, art. 16-A, § 1º; p. 61�
 > § 4º Na hipótese do § 2º, o imóvel passará a integrar o <mark>patrimônio do INCRA</mark>, e a carta de adjudicação e o registro imobiliário serão expedidos em seu nome.
 
 > [!tip]- Lupa: para onde vai o imóvel adjudicado
-> **A ideia em uma frase:** a adjudicação do art. 18 serve à reforma agrária, por isso o imóvel vai para o INCRA, e não para o caixa da União.
-> **O passo a passo:** (1) execução de ITR com penhora do imóvel rural; (2) sem embargos ou com embargos rejeitados, a Fazenda pode adjudicar, **ouvido o INCRA**; (3) a carta de adjudicação e o registro saem em nome do **INCRA**.
+> **A ideia em uma frase:** a adjudicação do art. 18 serve à reforma agrária, por isso <mark style="background:#fff88f">o imóvel vai para o INCRA</mark>, e não para o caixa da União.
+>
+> 1. Execução de ITR com penhora do imóvel rural.
+> 2. <span class="g-cond">Sem embargos ou com embargos rejeitados</span>, a Fazenda pode adjudicar, <span class="g-comp">**ouvido o INCRA**</span>.
+> 3. A carta de adjudicação e o registro saem em nome do **INCRA**.
+>
 > **O erro clássico:** "o imóvel passará a integrar o patrimônio específico do ente federado União" (Q37 E da FGV 2023).
 
 > [!info]- Ponte
@@ -8299,9 +10087,23 @@ Exclusões da base da tributação mínima (Lei 9.250, art. 16-A, § 1º; p. 61�
 > II – <span class="g-num">cinquenta por cento</span> do produto da arrecadação do imposto da União sobre a propriedade territorial rural, relativamente aos imóveis neles situados, <mark>cabendo a totalidade na hipótese da opção</mark> a que se refere o art. 153, § 4º, III;
 
 > [!tip]- Lupa: competência × capacidade ativa no ITR
-> **A ideia em uma frase:** a União continua dona do imposto (cria, muda alíquota, concede isenção); o Município que opta só ganha o papel de fiscalizar, lançar e cobrar, e por isso fica com tudo o que arrecadar.
-> **O passo a passo:** (1) quem **institui**? Sempre a União (art. 153, VI); (2) quem **fiscaliza e cobra**? A Receita, ou o Município/DF que firmar convênio; (3) qual **lei** se aplica? Sempre a federal; (4) quanto fica com o Município? 100% se optou, 50% se não optou; (5) o convênio pode reduzir o imposto? Nunca.
-> **O erro clássico:** chamar o convênio de "transferência de competência", dizer que o optante fica com "metade", que a fiscalização é "privativa" dos auditores federais, que o convênio é vedado por ser delegação ou que o Município passa a ter competência "residual" para o ITR.
+> **A ideia em uma frase:** <mark style="background:#fff88f">a União continua dona do imposto</mark> (cria, muda alíquota, concede isenção); o Município que opta só ganha o papel de fiscalizar, lançar e cobrar, e por isso fica com tudo o que arrecadar.
+>
+> | Pergunta | Sem convênio | Com convênio |
+> | --- | --- | --- |
+> | Quem **institui**? | União (art. 153, VI) | União, sempre |
+> | Quem **fiscaliza e cobra**? | a Receita | <span class="g-comp">o Município/DF</span> |
+> | Qual **lei** se aplica? | a federal | a federal, sempre |
+> | Quanto fica com o Município? | 50% | <mark style="background:rgba(255,0,0,0.25)">100%</mark> |
+>
+> O convênio <span class="g-cond">nunca pode reduzir o imposto</span>.
+>
+> **O erro clássico:**
+> - chamar o convênio de "transferência de competência";
+> - dizer que o optante fica com "metade";
+> - dizer que a fiscalização é "privativa" dos auditores federais;
+> - dizer que o convênio é vedado por ser delegação;
+> - dizer que o Município passa a ter competência "residual" para o ITR.
 
 > [!info]- Ponte
 > - [[P2 - Direito Tributário#Competência × capacidade tributária ativa (arts. 6º a 8º)]]: a competência é indelegável; a capacidade ativa, não.
@@ -8433,8 +10235,29 @@ Exclusões da base da tributação mínima (Lei 9.250, art. 16-A, § 1º; p. 61�
 > IV - financiamento do auxílio destinado a mitigar o efeito do preço do <mark>gás liquefeito de petróleo</mark> sobre o orçamento das famílias de baixa renda. (Incluído pela Lei nº 14.237, de 2021)
 
 > [!tip]- Lupa: reduzir e restabelecer não é aumentar
-> **A ideia em uma frase:** o Executivo mexe na alíquota só **entre zero e o teto da lei**; acima do teto é aumento, e aumento é com lei.
-> **O passo a passo:** (1) a lei fixa o teto (gasolina: R$ 860/m³, art. 5º); (2) o decreto pode baixar (hoje R$ 100/m³) e depois **voltar** até R$ 860 sem lei e sem esperar o exercício seguinte; (3) a noventena continua valendo; (4) passar de R$ 860 exige lei, e aí entram a anterioridade anual e a noventena. *Exemplo ilustrativo (sem lastro):* um decreto que levasse a gasolina de R$ 100 para R$ 900/m³ seria inválido no excesso de R$ 40.
+> **A ideia em uma frase:** o Executivo mexe na alíquota só <mark style="background:#fff88f">**entre zero e o teto da lei**</mark>; acima do teto é aumento, e aumento é com lei.
+>
+> ```text
+> GASOLINA
+>      acima → só com LEI, e aí entram
+>      anterioridade anual e noventena
+> ─ R$ 860 ─ teto da lei (art. 5º) ──────
+>    ▲
+>    │ decreto pode voltar até o teto,
+>    │ sem lei e sem esperar o
+>    │ exercício seguinte
+>    │
+> ─ R$ 100 ─ hoje ───────────────────────
+>    │
+>    ▼ decreto pode baixar
+> ─ zero ────────────────────────────────
+> ```
+>
+> - Valores por volume: teto de R$ 860/m³, hoje R$ 100/m³.
+> - No que o decreto faz, <mark style="background:rgba(255,0,0,0.25)">a noventena continua valendo</mark>.
+>
+> *Exemplo ilustrativo (sem lastro):* um decreto que levasse a gasolina de R$ 100 para R$ 900/m³ seria inválido no excesso de R$ 40.
+>
 > **O erro clássico:** dizer que o Executivo pode "reduzir, mas não restabelecer" (distratora da Q41) ou que pode "majorar" por decreto.
 
 > [!info]- Ponte
@@ -8496,8 +10319,29 @@ Exclusões da base da tributação mínima (Lei 9.250, art. 16-A, § 1º; p. 61�
 > Art. 12. Respondem pela infração, <span class="g-cond">conjunta ou isoladamente</span>, relativamente à Cide, o adquirente de mercadoria de procedência estrangeira, no caso de importação realizada por sua conta e ordem, por intermédio de pessoa jurídica importadora.
 
 > [!tip]- Lupa: os dois prazos de pagamento e o termo inicial único do art. 10
-> **A ideia em uma frase:** o prazo para recolher muda conforme o motivo da perda da isenção, mas os acréscimos sempre retroagem ao mês seguinte ao da compra.
-> **O passo a passo:** (1) produtor vende com isenção à comercial exportadora em 10/01; (2) se passaram 180 dias sem exportar, ela tem até o **10º dia** após o vencimento dos 180 dias para recolher; (3) se ela revendeu no mercado interno em 20/03, recolhe até o **último dia útil da 1ª quinzena de abril**; (4) em ambos os casos, multa de mora e Selic correm desde **1º/02** (1º dia do mês seguinte à aquisição), com 1% no mês do pagamento (*exemplo ilustrativo (sem lastro)*).
+> **A ideia em uma frase:** o prazo para recolher muda conforme o motivo da perda da isenção, mas <mark style="background:#fff88f">os acréscimos sempre retroagem ao mês seguinte ao da compra</mark>.
+>
+> **Exemplo ilustrativo (sem lastro):**
+>
+> ```text
+> 10/01  compra com isenção pela
+>   │    comercial exportadora
+>   ▼
+> 1º/02  multa de mora e Selic correm
+>   │    daqui, nos dois casos
+>   │
+>   ├─ passaram 180 dias sem exportar
+>   │    └─ recolhe até o 10º dia após
+>   │       o vencimento dos 180 dias
+>   │
+>   └─ revendeu no mercado interno
+>      em 20/03
+>        └─ recolhe até o último dia
+>           útil da 1ª quinzena de abril
+> ```
+>
+> O marco dos acréscimos é o <mark style="background:rgba(255,0,0,0.25)">1º dia do mês seguinte à aquisição</mark>, com 1% no mês do pagamento.
+>
 > **O erro clássico:** contar juros e multa só a partir do fim dos 180 dias ou da revenda, ou trocar os dois vencimentos entre si.
 
 > [!info]- Ponte
@@ -8608,9 +10452,25 @@ Exclusões da base da tributação mínima (Lei 9.250, art. 16-A, § 1º; p. 61�
 > **Art. 1º-B** Do montante dos recursos que cabe a cada Estado, com base no caput do art. 1º-A desta Lei, <span class="g-num">25% (vinte e cinco por cento)</span> serão destinados aos seus Municípios para serem aplicados no financiamento de programas de infra-estrutura de transportes. (Incluído pela Lei nº 10.866, de 2004)
 
 > [!tip]- Lupa: de onde sai o 7,25%
-> **A ideia em uma frase:** o Município recebe um quarto do que o Estado recebeu.
-> **O passo a passo:** (1) 100 de arrecadação; (2) 29 vão aos Estados e DF; (3) 25% de 29 = 7,25 vão aos Municípios; (4) o Estado fica com 21,75. Para o Município, o dinheiro é **receita de transferência**, não receita tributária própria (VUNESP 2023, Bady Bassit).
-> **O erro clássico:** dar 25% do total aos Municípios, ou esquecer que a CIDE-Combustíveis é a única **CIDE** cuja arrecadação a CF reparte (o PDF, p. 9, diz "única contribuição", mas o **salário-educação** também tem cotas estaduais e municipais: CF, art. 212, § 6º).
+> **A ideia em uma frase:** <mark style="background:#fff88f">o Município recebe um quarto do que o Estado recebeu</mark>.
+>
+> ```text
+> arrecadação ................. 100
+>    │
+>    └─ 29% → Estados e DF ....  29
+>               │
+>               ├─ 25% de 29
+>               │  → Municípios  7,25
+>               │
+>               └─ fica com
+>                  o Estado ... 21,75
+> ```
+>
+> Para o Município, o dinheiro é <mark style="background:rgba(255,0,0,0.25)">**receita de transferência**</mark>, não receita tributária própria (VUNESP 2023, Bady Bassit).
+>
+> **O erro clássico:**
+> - dar 25% do total aos Municípios;
+> - esquecer que a CIDE-Combustíveis é a <span class="g-cond">única **CIDE**</span> cuja arrecadação a CF reparte. O PDF, p. 9, diz "única contribuição", mas o **salário-educação** também tem cotas estaduais e municipais (CF, art. 212, § 6º).
 
 > [!info]- Ponte
 > - [[P2 - Direito Tributário#Repartição: IRRF, ICMS (EC 108/2020), FPM e não repartidos]]: o quadro geral da repartição de receitas (arts. 157 a 159).
@@ -8671,9 +10531,21 @@ Exclusões da base da tributação mínima (Lei 9.250, art. 16-A, § 1º; p. 61�
 > Parágrafo único. A contribuição de que trata esta Lei sujeita-se às normas relativas ao processo administrativo fiscal (...), previstas no Decreto nº 70.235, de 6 de março de 1972, e alterações posteriores, bem como, <span class="g-cond">subsidiariamente</span> e no que couber, às disposições da <mark>legislação do imposto de renda</mark>, especialmente quanto a penalidades e demais acréscimos aplicáveis.
 
 > [!tip]- Lupa: CIDE-Remessas × CIDE-Combustíveis
-> **A ideia em uma frase:** a Remessas é *ad valorem* (10% do que vai para fora) e só de PJ; a Combustíveis é específica (reais por m³ ou tonelada) e alcança também a PF importadora.
-> **O passo a passo:** (1) há pagamento a residente no exterior? (2) é tecnologia, marca, patente, assistência técnica, serviço técnico ou royalty? (3) se for software, houve transferência da tecnologia? (4) o contratante é ente público pagando curso para servidor? Se sim no (4), não incide.
-> **O erro clássico:** trocar a legislação subsidiária (as duas usam a do **IR**) ou achar que a Remessas é administrada por órgão de ciência e tecnologia (é a RFB; o FNDCT só recebe).
+> **A ideia em uma frase:** a Remessas é *ad valorem* e só de PJ; a Combustíveis é específica e <mark style="background:#fff88f">alcança também a PF importadora</mark>.
+>
+> | | CIDE-Remessas | CIDE-Combustíveis |
+> | --- | --- | --- |
+> | **Alíquota** | <span class="g-num">10%</span> do que vai para fora | reais por m³ ou tonelada |
+> | **Quem** | só PJ | também a PF importadora |
+> | **Legislação subsidiária** | a do **IR** | a do **IR** |
+>
+> **Para saber se a Remessas incide:**
+> 1. Há pagamento a residente no exterior?
+> 2. É tecnologia, marca, patente, assistência técnica, serviço técnico ou royalty?
+> 3. Se for software, houve transferência da tecnologia?
+> 4. O contratante é ente público pagando curso para servidor? Se sim na pergunta 4, <span class="g-cond">não incide</span>.
+>
+> **O erro clássico:** trocar a legislação subsidiária ou achar que a Remessas é administrada por órgão de ciência e tecnologia (<mark style="background:rgba(255,0,0,0.25)">é a RFB; o FNDCT só recebe</mark>).
 
 > [!example]- Prova anterior: FGV 2023 · RFB Analista (Específicos) · Q49 (gab. E · oficial)
 > **Trecho usado:** "Software (§ 1º-A): não incide sobre a licença de uso ou a comercialização… salvo quando houver transferência da tecnologia"
@@ -8684,14 +10556,14 @@ Exclusões da base da tributação mínima (Lei 9.250, art. 16-A, § 1º; p. 61�
 - [ ] status [dom:: 0] [peso:: 2]
 
 > [!tip]- Lupa: uma remessa, dois tributos (CIDE-Remessas × IRRF)
-> **A ideia em uma frase:** CIDE e IRRF são tributos diferentes e convivem na mesma remessa; a CIDE só é devida por PJ, e o IRRF é o imposto de renda de quem recebe lá fora, retido aqui.
+> **A ideia em uma frase:** CIDE e IRRF são tributos diferentes e <mark style="background:#fff88f">convivem na mesma remessa</mark>. A CIDE só é devida por PJ, e o IRRF é o imposto de renda de quem recebe lá fora, retido aqui.
 >
 > | Remessa ao exterior paga por PJ | CIDE-Remessas (10%, art. 2º, § 4º) | IRRF |
 > | --- | --- | --- |
 > | royalties, marcas, patentes, fornecimento de tecnologia, assistência técnica (caput e § 1º) | incide | a Lei 10.168 não trata |
 > | serviços técnicos (§ 2º) | incide | a Lei 10.168 não trata |
-> | assistência administrativa e semelhantes (§ 2º e art. 2º-A) | incide | **15%** |
-> | software sem transferência de tecnologia (§ 1º-A) | não incide | a Lei 10.168 não trata |
+> | assistência administrativa e semelhantes (§ 2º e art. 2º-A) | incide | <span class="g-num">**15%**</span> |
+> | software sem transferência de tecnologia (§ 1º-A) | <mark style="background:rgba(255,0,0,0.25)">não incide</mark> | a Lei 10.168 não trata |
 > | ente público paga curso de servidor a instituição de ensino no exterior (§ 6º e art. 2º-B) | não incide | não incide |
 >
 > **O erro clássico:** achar que, sem tecnologia, a remessa escapa de tudo, ou que a CIDE substitui o IRRF.

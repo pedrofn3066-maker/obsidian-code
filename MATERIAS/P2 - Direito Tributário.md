@@ -183,33 +183,33 @@ O art. 145 diz que a União, os Estados, o DF e os Municípios <mark style="back
 - **§§ 3º e 4º:** princípios do Sistema Tributário Nacional e atenuação de efeitos regressivos (texto no bloco de EC 132, ver Ponte).
 
 > [!tip]- Lupa: vale para qual tributo?
-> **A ideia em uma frase:** a palavra que o artigo usa ("tributos", "impostos", "taxas", "contribuições") diz a quem a regra vale; leia essa palavra antes de decidir.
+> **A ideia em uma frase:** a palavra que o artigo usa ("tributos", "impostos", "taxas", "contribuições") diz a quem a regra vale; <mark style="background:#fff88f">leia essa palavra antes de decidir</mark>.
 > **Só reorganiza o que o cofre já tem**; nada aqui é fato novo.
 >
-> | Conceito | Vale para | Dispositivo | Onde na nota |
-> | --- | --- | --- | --- |
-> | Conceito de tributo; natureza pelo fato gerador | **Todos os tributos** | CTN, arts. 3º e 4º | [[P2 - Direito Tributário#Conceito de Tributo;]] |
-> | Lançamento por **homologação** | **Todos os tributos** cuja lei dê ao sujeito passivo o dever de antecipar o pagamento | CTN, art. 150 | [[P2 - Direito Tributário#Lançamento]] |
-> | Lei específica para subsídio, isenção, crédito presumido, anistia | **Impostos, taxas e contribuições** | CF, art. 150, §6º | [[P2 - Direito Tributário#Art. 150, §§ 1º a 7º (CF/88)]] |
-> | Responsável por fato gerador futuro | **Imposto ou contribuição** (não taxa) | CF, art. 150, §7º | [[P2 - Direito Tributário#Art. 150, §§ 1º a 7º (CF/88)]] |
-> | Caráter pessoal e graduação pela capacidade econômica | **Impostos** | CF, art. 145, §1º | esta seção e [[P2 - Direito Tributário#Limitações ao Poder de Tributar;]] |
-> | Imunidades recíproca, subjetiva e cultural | **Impostos** | CF, art. 150, VI | [[P2 - Direito Tributário#Limitações ao Poder de Tributar;]] |
-> | Executivo altera a alíquota (só a alíquota, não a base) | **II, IE, IPI e IOF** | CF, art. 153, §1º | [[P2 - Direito Tributário#Alíquotas × base de cálculo — II, IE, IPI e IOF (arts. 21, 26, 65 × CF 153, §1º)]] |
-> | **Seletivo** (obrigatório, "será") e **não cumulativo** | **IPI** | CF, art. 153, §3º | [[P2 - Direito Tributário#9. Impostos da União na CF (art. 153, §§ 1º a 5º)]] |
-> | **Não cumulativo** (§2º, I) e seletividade **facultativa** ("poderá", §2º, III) | **ICMS** | CF, art. 155, §2º | [[P1 - Direito Constitucional#Dos Impostos dos Estados e Distrito Federal (art. 155 da CF/1988)]]; LC 87/96, art. 19, em nota da Bahia (arquivada) |
-> | Não cumulatividade pelos setores que a lei definir | **Contribuições** do art. 195, I, "b" e IV (PIS/COFINS) | CF, art. 195, §12 | [[P2 - Direito Tributário#Contribuições especiais na CF (arts. 149 e 195; art. 8º, IV)]] |
-> | Serviço específico e divisível; poder de polícia | **Taxa** | CF, art. 145, II | [[P2 - Direito Tributário#Taxas (arts. 77 a 80)]] |
-> | Base de cálculo própria de imposto proibida | **Taxa** | CF, art. 145, §2º; SV 29 | [[P2 - Direito Tributário#Taxas (arts. 77 a 80)]] |
-> | Valorização imobiliária; limites total e individual | **Contribuição de melhoria** | CTN, arts. 81 e 82 | [[P2 - Direito Tributário#Contribuição de melhoria (arts. 81 e 82)]] |
-> | Competência exclusiva da União | **Contribuições especiais** | CF, art. 149 | [[P2 - Direito Tributário#Contribuições especiais na CF (arts. 149 e 195; art. 8º, IV)]] |
-> | Exigível só após 90 dias da lei | **Contribuições sociais da seguridade** | CF, art. 195, §6º | [[P2 - Direito Tributário#Contribuições especiais na CF (arts. 149 e 195; art. 8º, IV)]] |
-> | Só a União, por lei complementar; receita vinculada à despesa que o motivou | **Empréstimo compulsório** | CF, art. 148 | [[P2 - Direito Tributário#Espécies de Tributos;]] |
+> | Conceito | Vale para | Dispositivo e onde na nota |
+> | --- | --- | --- |
+> | Conceito de tributo; natureza pelo fato gerador | **Todos os tributos** | CTN, arts. 3º e 4º · [[P2 - Direito Tributário#Conceito de Tributo;]] |
+> | Lançamento por **homologação** | **Todos os tributos** cuja lei dê ao sujeito passivo o dever de antecipar o pagamento | CTN, art. 150 · [[P2 - Direito Tributário#Lançamento]] |
+> | Lei específica para subsídio, isenção, crédito presumido, anistia | **Impostos, taxas e contribuições** | CF, art. 150, §6º · [[P2 - Direito Tributário#Art. 150, §§ 1º a 7º (CF/88)]] |
+> | Responsável por fato gerador futuro | **Imposto ou contribuição** (não taxa) | CF, art. 150, §7º · [[P2 - Direito Tributário#Art. 150, §§ 1º a 7º (CF/88)]] |
+> | Caráter pessoal e graduação pela capacidade econômica | **Impostos** | CF, art. 145, §1º · esta seção e [[P2 - Direito Tributário#Limitações ao Poder de Tributar;]] |
+> | Imunidades recíproca, subjetiva e cultural | **Impostos** | CF, art. 150, VI · [[P2 - Direito Tributário#Limitações ao Poder de Tributar;]] |
+> | Executivo altera a alíquota (só a alíquota, não a base) | **II, IE, IPI e IOF** | CF, art. 153, §1º · [[P2 - Direito Tributário#Alíquotas × base de cálculo — II, IE, IPI e IOF (arts. 21, 26, 65 × CF 153, §1º)]] |
+> | **Seletivo** (obrigatório, "será") e **não cumulativo** | **IPI** | CF, art. 153, §3º · [[P2 - Direito Tributário#9. Impostos da União na CF (art. 153, §§ 1º a 5º)]] |
+> | **Não cumulativo** (§2º, I) e seletividade **facultativa** ("poderá", §2º, III) | **ICMS** | CF, art. 155, §2º · [[P1 - Direito Constitucional#Dos Impostos dos Estados e Distrito Federal (art. 155 da CF/1988)]]; LC 87/96, art. 19, em nota da Bahia (arquivada) |
+> | Não cumulatividade pelos setores que a lei definir | **Contribuições** do art. 195, I, "b" e IV (PIS/COFINS) | CF, art. 195, §12 · [[P2 - Direito Tributário#Contribuições especiais na CF (arts. 149 e 195; art. 8º, IV)]] |
+> | Serviço específico e divisível; poder de polícia | **Taxa** | CF, art. 145, II · [[P2 - Direito Tributário#Taxas (arts. 77 a 80)]] |
+> | Base de cálculo própria de imposto proibida | **Taxa** | CF, art. 145, §2º; SV 29 · [[P2 - Direito Tributário#Taxas (arts. 77 a 80)]] |
+> | Valorização imobiliária; limites total e individual | **Contribuição de melhoria** | CTN, arts. 81 e 82 · [[P2 - Direito Tributário#Contribuição de melhoria (arts. 81 e 82)]] |
+> | Competência exclusiva da União | **Contribuições especiais** | CF, art. 149 · [[P2 - Direito Tributário#Contribuições especiais na CF (arts. 149 e 195; art. 8º, IV)]] |
+> | Exigível só após 90 dias da lei | **Contribuições sociais da seguridade** | CF, art. 195, §6º · [[P2 - Direito Tributário#Contribuições especiais na CF (arts. 149 e 195; art. 8º, IV)]] |
+> | Só a União, por lei complementar; receita vinculada à despesa que o motivou | **Empréstimo compulsório** | CF, art. 148 · [[P2 - Direito Tributário#Espécies de Tributos;]] |
 >
 > **Quatro avisos:**
 > 1. **Imunidade nem sempre é só de imposto:** a do art. 195, II (aposentadoria e pensão) é de contribuição.
 > 2. **Destinação da receita:** o art. 4º do CTN a declara irrelevante para qualificar o tributo, mas contribuições e empréstimos compulsórios são tributos "finalísticos", em que a destinação importa. São regras de contextos diferentes.
-> 3. **IPI × ICMS na seletividade:** o IPI "**será** seletivo" (obrigatório); o ICMS "**poderá** ser seletivo" (facultativo). A não cumulatividade, ao contrário, é obrigatória nos dois.
-> 4. **Repartição de receitas:** é de **impostos** (IR, IPI, ICMS, IPVA, ITR etc.), mas **não só**: o art. 159, III, reparte 29% da **CIDE** (art. 177, §4º) com os Estados e o DF. Veja [[P2 - Direito Tributário#Repartição Constitucional de Receitas Tributárias.]].
+> 3. **IPI × ICMS na seletividade:** <mark style="background:rgba(255,0,0,0.25)">o IPI "**será** seletivo"</mark> (obrigatório); <mark style="background:rgba(255,0,0,0.25)">o ICMS "**poderá** ser seletivo"</mark> (facultativo). A não cumulatividade, ao contrário, é obrigatória nos dois.
+> 4. **Repartição de receitas:** é de **impostos** (IR, IPI, ICMS, IPVA, ITR etc.), mas **não só**: o art. 159, III, reparte <span class="g-num">29% da **CIDE**</span> (art. 177, §4º) com os Estados e o DF. Veja [[P2 - Direito Tributário#Repartição Constitucional de Receitas Tributárias.]].
 
 > [!info]- Ponte
 > - [[P1 - Direito Constitucional#Dos Princípios Gerais (Sistema Tributário Nacional, arts. 145 a 149-B da CF/1988)]]: texto literal do art. 145 (caput e §§ 1º a 4º) e a lupa da teoria pentapartite (por que são cinco espécies, e não três).
@@ -384,8 +384,21 @@ Segundo o STF, as contribuições residuais não poderão ter fato gerador ou b
 
 > [!tip]- Lupa de prova: Taxa de bombeiros: estadual sim, municipal não
 > **O padrão:** a questão pede a sentença correta sobre espécies tributárias e esconde o Tema 1.282 do STF entre distratores de outras espécies. (padrão de 1 prova, não confirmado)
-> **A armadilha:** a "(D)" diz que a taxa de coleta de lixo "não pode utilizar, em nenhuma hipótese, elementos integrantes da base de cálculo do IPTU, ainda que não haja identidade integral entre as duas bases de cálculo"; a "(B)" dá ao Município taxa de poder de polícia sobre postes de energia.
-> **Como resolver:** a nota diz que a taxa municipal de incêndio é inconstitucional e que a estadual, prestada pelos Corpos de Bombeiros Militares, é constitucional (Tema 1.282). Sobre a base da taxa, só a integral identidade com a do imposto é vedada (SV 29, no heading [[P2 - Direito Tributário#Taxas (arts. 77 a 80)]]).
+>
+> **A armadilha:**
+> - (D): a taxa de coleta de lixo "não pode utilizar, em nenhuma hipótese, elementos integrantes da base de cálculo do IPTU, ainda que não haja identidade integral entre as duas bases de cálculo".
+> - (B): dá ao Município taxa de poder de polícia sobre postes de energia.
+>
+> **Como resolver:** separe quem cobra a taxa.
+>
+> ```text
+> Taxa de incêndio (Tema 1.282)
+> ├─ municipal → inconstitucional
+> └─ estadual, prestada pelos Corpos de
+>    Bombeiros Militares → constitucional
+> ```
+>
+> Sobre a base da taxa, <mark style="background:rgba(255,0,0,0.25)">só a integral identidade</mark> com a do imposto é vedada (SV 29, no heading [[P2 - Direito Tributário#Taxas (arts. 77 a 80)]]).
 
 ### Imposto, competências especiais e a não afetação
 
@@ -446,20 +459,38 @@ Segundo o STF, as contribuições residuais não poderão ter fato gerador ou b
 > **Fonte:** ementa transcrita no comentário do TEC (questão #2173344, VUNESP/Piracicaba 2022). O portal do STF não abriu na consulta (HTTP 403); o resultado (taxa, proporcionalidade, limite, §§ 2º e 5º do art. 114 inconstitucionais) bate com resumos em páginas secundárias. Conferir no portal do STF quando possível.
 
 > [!tip]- Lupa: taxa × imposto na base de cálculo
-> **A ideia em uma frase:** a taxa remunera uma atuação específica do Estado (poder de polícia ou serviço específico e divisível); por isso o CTN a impede de ter fato gerador e base de cálculo idênticos aos de um imposto.
+> **A ideia em uma frase:** a taxa remunera uma <mark style="background:#fff88f">atuação específica do Estado</mark> (poder de polícia ou serviço específico e divisível); por isso o CTN a impede de ter fato gerador e base de cálculo idênticos aos de um imposto.
 >
-> **Passo a passo:**
-> 1. Identifique o fato gerador: exercício regular do poder de polícia **ou** utilização, efetiva ou potencial, de serviço público específico e divisível (art. 77).
-> 2. Se o serviço é "potencial", confira o art. 79, I, "b": só quando a utilização é **compulsória** e o serviço foi posto à disposição por atividade administrativa em **efetivo funcionamento**.
-> 3. Confira a base: o parágrafo único do art. 77 proíbe base ou fato gerador **idênticos** aos de imposto e o cálculo em função do **capital das empresas**.
-> 4. Ajuste pela SV 29 (já na nota): usar um ou mais elementos da base de um imposto é constitucional desde que **não haja integral identidade** entre uma base e outra.
+> ```text
+> Fato gerador da taxa (art. 77)
+> ├─ exercício regular do poder de polícia
+> └─ serviço público específico e divisível
+>      ├─ utilização efetiva
+>      └─ utilização potencial (79, I, "b")
+>           só se compulsória + atividade
+>           em efetivo funcionamento
+>
+> Base de cálculo da taxa
+> ├─ idêntica à de imposto → proibida
+> ├─ em função do capital das empresas
+> │    → proibida
+> └─ um ou mais elementos, sem integral
+>      identidade → constitucional (SV 29)
+> ```
+>
+> As proibições de base estão no parágrafo único do art. 77, que também veda fato gerador idêntico ao de imposto. No serviço potencial, é a atividade administrativa que o põe à disposição que deve estar em efetivo funcionamento.
 >
 > *Exemplo ilustrativo (sem lastro):* uma taxa de serviço cujo valor depende da área do imóvel usa um elemento que também entra no cálculo do IPTU, mas não repete a base do IPTU inteira; a SV 29 admite.
 >
-> **O erro clássico:** dizer que a taxa não pode usar **nenhum** elemento da base de imposto (a proibição é de identidade integral); tratar o serviço "potencial" como qualquer serviço disponível (o art. 79, I, "b", exige utilização compulsória e atividade em efetivo funcionamento); e afirmar que a destinação do produto define o tributo (o art. 4º, II, diz que é irrelevante).
+> **O erro clássico:**
+> - Dizer que a taxa não pode usar **nenhum** elemento da base de imposto: <mark style="background:rgba(255,0,0,0.25)">a proibição é de identidade integral</mark>.
+> - Tratar o serviço "potencial" como qualquer serviço disponível: o art. 79, I, "b", exige <span class="g-cond">utilização compulsória</span> e atividade em efetivo funcionamento.
+> - Afirmar que a destinação do produto define o tributo: o art. 4º, II, diz que é irrelevante.
 
 > [!example]- Lupa visual: art. 79 (efetivo × potencial, específico × divisível)
-> A banca (VUNESP) mantém o texto do CTN e **troca só os rótulos**. Erro de 22/09: [[ERRO DIREITO TRIBUTÁRIO#22/09]]. Os blocos e as casas são ilustração (sem lastro).
+> A banca (VUNESP) mantém o texto do CTN e <mark style="background:rgba(255,0,0,0.25)">**troca só os rótulos**</mark>.
+> Erro de 22/09: [[ERRO DIREITO TRIBUTÁRIO#22/09]].
+> Os blocos e as casas são ilustração (sem lastro).
 > ![[taxa-art79.svg]]
 
 > [!quote]- Texto literal: CTN, arts. 77 a 80 (Planalto, vigente)
@@ -496,8 +527,15 @@ Segundo o STF, as contribuições residuais não poderão ter fato gerador ou b
 
 > [!tip]- Lupa de prova: SV 29 e a base de cálculo da taxa
 > **O padrão:** a mesma prova cobra a SV 29 em duas questões (Q20 e Q32), as duas com taxa medida pela testada ou metragem e a pergunta "pode a base coincidir com a do IPTU?". (2 questões da mesma prova; padrão de 1 prova, não confirmado)
-> **A armadilha:** a Q20 (C) vira a SV 29 em proibição total ("vedada a utilização da mesma base"); a Q32 (4) diz "identidade" sem o "integral" — e a soma do gabarito o deixa de fora. A leitura do item (4) é inferência, não está no gabarito.
-> **Como resolver:** a SV 29 admite usar um ou mais elementos da base do imposto; o que a torna inconstitucional é a integral identidade entre as bases. Na dúvida, procure a palavra "integral".
+>
+> **A armadilha:**
+> - Q20 (C): vira a SV 29 em proibição total ("vedada a utilização da mesma base").
+> - Q32 (4) diz "identidade" sem o "integral", e a soma do gabarito o deixa de fora. A leitura do item (4) é inferência, não está no gabarito.
+>
+> **Como resolver:**
+> 1. A SV 29 <mark style="background:#fff88f">admite usar um ou mais elementos</mark> da base do imposto.
+> 2. O que torna a taxa inconstitucional é a <mark style="background:rgba(255,0,0,0.25)">integral identidade</mark> entre as bases.
+> 3. Na dúvida, procure a palavra "integral".
 
 > [!example]- Prova anterior: FCC 2026 · SEFAZ-CE · Q77 (gab. D · preliminar)
 > **Trecho usado:** "Fato gerador | (i) exercício regular do poder de polícia ou (ii) utilização, efetiva ou potencial, de serviço público específico e divisível"
@@ -511,8 +549,24 @@ Segundo o STF, as contribuições residuais não poderão ter fato gerador ou b
 
 > [!tip]- Lupa de prova: Taxa de pavimentação: serviço geral e indivisível
 > **O padrão:** caso concreto de obra de pavimentação cobrada como taxa pela testada; a pergunta é qual espécie tributária cabe. (padrão de 1 prova, não confirmado)
-> **A armadilha:** (A) "sempre que o custo da obra puder ser rateado em razão do tamanho da testada"; (B) "poder de polícia da Administração Pública ao autorizar o tráfego nas vias municipais"; (C) "só seria inconstitucional se o proprietário do imóvel fosse imune ou isento do IPTU"; (E) a testada como "substituto legal exato" da valorização.
-> **Como resolver:** taxa exige serviço específico e divisível (arts. 77 e 79); obra que valoriza o imóvel se cobra por contribuição de melhoria (ver [[P2 - Direito Tributário#Contribuição de melhoria (arts. 81 e 82)]]).
+>
+> **A armadilha:**
+> - (A) "sempre que o custo da obra puder ser rateado em razão do tamanho da testada"
+> - (B) "poder de polícia da Administração Pública ao autorizar o tráfego nas vias municipais"
+> - (C) "só seria inconstitucional se o proprietário do imóvel fosse imune ou isento do IPTU"
+> - (E) a testada como "substituto legal exato" da valorização
+>
+> **Como resolver:** olhe o que está sendo cobrado, <mark style="background:#fff88f">serviço ou obra</mark>.
+>
+> ```text
+> O que se cobra?
+> ├─ serviço específico e divisível
+> │    → taxa (arts. 77 e 79)
+> └─ obra que valoriza o imóvel
+>      → contribuição de melhoria
+> ```
+>
+> Ver [[P2 - Direito Tributário#Contribuição de melhoria (arts. 81 e 82)]].
 
 > [!example]- Prova anterior: FCC 2025 · SEFAZ-SP (AFRE) · Q35 (Básicos)
 > **Q35 (Básicos, gab. C · oficial, definitivo)**
@@ -588,9 +642,24 @@ Segundo o STF, as contribuições residuais não poderão ter fato gerador ou b
 > **Lastro:** Q85: PDF p. 6 · Q85 · Q86: PDF p. 6 · Q86 · Q105: PDF p. 11 · Q105 · Q32: Caderno tipo 3, p. 16 · Q32
 
 > [!tip]- Lupa de prova: Contribuição de melhoria: o limite é a valorização
-> **O padrão:** três questões de Guarulhos (Q85, Q86 e Q105, todas da Tarde) levam ao mesmo ponto: sem valorização do imóvel não há contribuição de melhoria. (3 questões da mesma prova; padrão de 1 prova, não confirmado)
-> **A armadilha:** Q85 (B) "arrecade montante superior ao custo total da obra"; Q85 (C) "mera execução física da obra pública"; Q85 (E) o custo total como "única base de cálculo"; Q105 (E) "mesmo que implique desvalorização do imóvel".
-> **Como resolver:** fato gerador: valorização imobiliária; limite total: o custo da obra; limite individual: a valorização do imóvel (tabela). Antes do lançamento, publicação prévia de memorial descritivo, orçamento, parcela do custo a financiar, zona beneficiada e fator de absorção.
+> **O padrão:** três questões de Guarulhos (Q85, Q86 e Q105, todas da Tarde) levam ao mesmo ponto: <mark style="background:#fff88f">sem valorização do imóvel não há contribuição de melhoria</mark>. (3 questões da mesma prova; padrão de 1 prova, não confirmado)
+>
+> **A armadilha:**
+> - Q85 (B): "arrecade montante superior ao custo total da obra"
+> - Q85 (C): "mera execução física da obra pública"
+> - Q85 (E): o custo total como "única base de cálculo"
+> - Q105 (E): "mesmo que implique desvalorização do imóvel"
+>
+> **Como resolver:** fato gerador primeiro, limites depois (tabela).
+>
+> ```text
+> Contribuição de melhoria
+> ├─ fato gerador: valorização imobiliária
+> ├─ limite total: custo da obra
+> └─ limite individual: valorização do imóvel
+> ```
+>
+> <span class="g-prazo">Antes do lançamento</span>, publicação prévia de memorial descritivo, orçamento, parcela do custo a financiar, zona beneficiada e fator de absorção.
 
 > [!example]- Prova anterior: FCC 2025 · SEFAZ-SP (AFRE) · Q2 (Específicos)
 > **Q2 (Específicos, gab. A · oficial, definitivo)**
@@ -648,17 +717,30 @@ Segundo o STF, as contribuições residuais não poderão ter fato gerador ou b
 | Incidência única | a lei define as hipóteses em que as contribuições incidem uma única vez (§ 4º) |
 
 > [!tip]- Lupa: art. 149, competência exclusiva da União e a exceção do regime próprio
-> **A ideia em uma frase:** o caput reserva à União as contribuições sociais, de intervenção no domínio econômico e das categorias profissionais ou econômicas, e o § 1º abre uma única exceção para os demais entes: a contribuição do regime próprio de previdência dos seus servidores.
+> **A ideia em uma frase:** o caput reserva à União as contribuições sociais, de intervenção no domínio econômico e das categorias profissionais ou econômicas. O § 1º abre uma <span class="g-cond">única exceção</span> para os demais entes: a contribuição do regime próprio de previdência dos seus servidores.
 >
-> **Passo a passo:**
-> 1. Identifique a contribuição. Social, CIDE ou de categoria: só a União institui (caput).
-> 2. Se ela custeia o regime próprio de previdência e é cobrada de servidores ativos, aposentados e pensionistas, qualquer ente institui, por lei (§ 1º).
-> 3. Confira a base: as contribuições sociais e de CIDE não incidem sobre receitas de exportação (§ 2º, I) e incidem também sobre a importação de produtos estrangeiros ou serviços (§ 2º, II).
-> 4. Se há déficit atuarial, a contribuição ordinária de aposentados e pensionistas pode incidir sobre o que passar do salário mínimo (§ 1º-A); a contribuição extraordinária só cabe à União (§ 1º-B).
+> ```text
+> Quem institui a contribuição?
+> ├─ social, CIDE ou de categoria
+> │    → só a União (caput)
+> ├─ do regime próprio de previdência
+> │    → qualquer ente, por lei (§ 1º)
+> │    paga: servidor ativo, aposentado
+> │          e pensionista
+> └─ extraordinária, se há déficit atuarial
+>      → só a União (§ 1º-B)
+> ```
 >
-> *Exemplo ilustrativo (sem lastro):* um Município que quer cobrar contribuição dos seus servidores para o regime próprio usa o § 1º, por lei municipal. Um Município que quer criar uma contribuição de intervenção no domínio econômico não encontra base no art. 149. A CF prevê para o Município, fora do art. 149, a contribuição do art. 149-A, para iluminação pública e monitoramento.
+> **Confira a base:**
+> - As contribuições sociais e de CIDE <mark style="background:rgba(255,0,0,0.25)">não incidem sobre receitas de exportação</mark> (§ 2º, I) e <mark style="background:rgba(255,0,0,0.25)">incidem também sobre a importação</mark> de produtos estrangeiros ou serviços (§ 2º, II).
+> - Com déficit atuarial, a contribuição ordinária de aposentados e pensionistas pode incidir sobre <span class="g-num">o que passar do salário mínimo</span> (§ 1º-A).
 >
-> **O erro clássico:** trocar "não incidirão" por "incidirão" (ou o contrário) na exportação e na importação; estender aos Estados e Municípios a competência do caput sem lembrar que a exceção do § 1º é só a do regime próprio; e atribuir a contribuição extraordinária do § 1º-B a qualquer ente.
+> *Exemplo ilustrativo (sem lastro):* um Município que quer cobrar contribuição dos seus servidores para o regime próprio usa o § 1º, por lei municipal. Se quer criar uma contribuição de intervenção no domínio econômico, não encontra base no art. 149. A CF prevê para o Município, fora do art. 149, a contribuição do art. 149-A, para iluminação pública e monitoramento.
+>
+> **O erro clássico:**
+> - Trocar "não incidirão" por "incidirão" (ou o contrário) na exportação e na importação.
+> - Estender aos Estados e Municípios a competência do caput sem lembrar que a exceção do § 1º é só a do regime próprio.
+> - Atribuir a contribuição extraordinária do § 1º-B a qualquer ente.
 
 > [!quote]- Texto literal: Art. 149, caput e §§ 1º a 4º (CF/88, ed. Senado 2026, p. 88–89)
 > Art. 149. Compete <span class="g-cond">exclusivamente</span> à <span class="g-comp">União</span> instituir contribuições sociais, <mark>de intervenção no domínio econômico</mark> e de interesse das categorias profissionais ou econômicas, como instrumento de sua atuação nas respectivas áreas, observado o disposto nos arts. 146, III, e 150, I e III, e sem prejuízo do previsto no art. 195, § 6º, relativamente às contribuições a que alude o dispositivo.
@@ -751,13 +833,16 @@ Segundo o STF, as contribuições residuais não poderão ter fato gerador ou b
 A assembleia geral <mark style="background:#fff88f">fixa</mark> a contribuição que, para a categoria profissional, é descontada em folha para custear o sistema confederativo da representação sindical, <mark style="background:#fff88f">independentemente da contribuição prevista em lei</mark>. *(CF/88, ed. Senado 2026, p. 19)*
 
 > [!tip]- Lupa: art. 8º, IV, a contribuição fixada em assembleia e a "prevista em lei"
-> **A ideia em uma frase:** o inciso IV trata de duas contribuições diferentes: a que a assembleia geral fixa para o sistema confederativo e a "prevista em lei"; o texto diz que a primeira vale independentemente da segunda.
+> **A ideia em uma frase:** o inciso IV trata de duas contribuições diferentes: a que a assembleia geral fixa para o sistema confederativo e a "prevista em lei". O texto diz que <mark style="background:#fff88f">a primeira vale independentemente da segunda</mark>.
 >
-> **Passo a passo:**
-> 1. Veja quem fixa: a assembleia geral, e não o legislador.
-> 2. Veja como se cobra: desconto em folha, para a categoria profissional, com a finalidade de custear o sistema confederativo da representação sindical.
-> 3. Veja a ressalva final: "independentemente da contribuição prevista em lei". Existe outra contribuição, a legal, que o inciso deixa fora dele.
-> 4. Se o enunciado descreve contribuição fixada em assembleia-geral para o sistema confederativo, é o inciso IV. Se descreve contribuição instituída por lei, é a outra.
+> | | Confederativa | "Prevista em lei" |
+> | --- | --- | --- |
+> | Quem fixa | <span class="g-comp">assembleia geral</span>, não o legislador | instituída por lei |
+> | Cobrança | desconto em folha, para a categoria profissional | o inciso deixa fora dele |
+> | Finalidade | custear o sistema confederativo da representação sindical | o inciso deixa fora dele |
+> | No enunciado | "fixada em assembleia-geral": é o inciso IV | "instituída por lei": é a outra |
+>
+> A ressalva final do inciso é "independentemente da contribuição prevista em lei".
 >
 > *Exemplo ilustrativo (sem lastro):* um enunciado que fala em "contribuição fixada pela assembleia-geral para custeio do sistema confederativo" descreve o art. 8º, IV, ainda que cite o sindicato.
 >
@@ -867,8 +952,24 @@ A **Contribuição para o Custeio do Serviço de Iluminação Pública e Sistema
 - **STF, Tema 44 (RE 573.675):** É constitucional a cobrança da COSIP calculada de forma <mark style="background:#fff88f">fixa ou progressiva em função do consumo</mark> de energia elétrica. Trata-se de tributo de arrecadação vinculada (sui generis).
 
 > [!tip]- Lupa: COSIP no CTN (art. 82-A) — o que pode e o que não pode ser custeado
-> **A ideia em uma frase:** a COSIP financia a luz e a vigilância dos espaços públicos da cidade inteira, rateada pela conta de luz, mas não paga a energia das repartições públicas nem pode ser cobrada como taxa.
-> **O passo a passo:** (1) É taxa? Não, taxa de iluminação é inconstitucional (SV 41). É contribuição municipal do art. 149-A da CF e art. 82-A do CTN. (2) O que ela custeia? Rede pública de luz (vias e praças) + videomonitoramento com IA e centros de controle + prevenção a desastres em logradouros públicos. (3) O que ela NÃO custeia? Contas de luz de prédios e repartições públicas (bens de uso especial). (4) Como pode ser cobrada? Diretamente na fatura de luz, por valor fixo ou proporcional/progressivo ao consumo (STF Tema 44).
+> **A ideia em uma frase:** a COSIP financia a luz e a vigilância dos espaços públicos da cidade inteira, rateada pela conta de luz, mas <mark style="background:rgba(255,0,0,0.25)">não paga a energia das repartições públicas</mark> nem pode ser cobrada como taxa.
+>
+> ```text
+> COSIP (CF, art. 149-A; CTN, art. 82-A)
+> ├─ custeia
+> │    ├─ rede pública de luz (vias, praças)
+> │    ├─ videomonitoramento com IA e
+> │    │  centros de controle
+> │    └─ prevenção a desastres em
+> │       logradouros públicos
+> └─ NÃO custeia
+>      └─ luz de prédios e repartições
+>         públicas (bens de uso especial)
+> ```
+>
+> - **É taxa?** Não. <mark style="background:#fff88f">Taxa de iluminação é inconstitucional</mark> (SV 41); a COSIP é contribuição municipal.
+> - **Como se cobra?** Diretamente na fatura de luz, por valor fixo ou proporcional/progressivo ao consumo (STF Tema 44).
+>
 > **O erro clássico:** achar que a COSIP só cobre iluminação (esquecendo o monitoramento/segurança e prevenção de desastres da EC 132/LC 227) ou admitir taxa de iluminação pública.
 
 > [!quote]- Texto literal: Art. 82-A do CTN (LC nº 227/2026) e Súmula Vinculante 41 (Aula 01 - LC 227/26, pp. 27-28)
@@ -995,8 +1096,12 @@ A **Contribuição para o Custeio do Serviço de Iluminação Pública e Sistema
 
 > [!tip]- Lupa de prova: Anuidades de conselhos: parafiscalidade
 > **O padrão:** a FGV cobrou por conceito (padrão de 1 prova FGV, não confirmado); o heading já tinha caído em 0 prova(s) de outras bancas e tem 3 entrada(s) suas no caderno de erros.
-> **A armadilha:** **(A)** ignora o teto; **(C)**, **(D)** e **(E)** negam a delegação.
-> **Como resolver:** volte ao trecho da nota: "a lei pode nomear outra PJ como sujeito ativo (arrecadar/fiscalizar)".
+>
+> **A armadilha:**
+> - **(A)** ignora o teto.
+> - **(C)**, **(D)** e **(E)** negam a delegação.
+>
+> **Como resolver:** volte ao trecho da nota: "a lei pode <mark style="background:#fff88f">nomear outra PJ como sujeito ativo</mark> (arrecadar/fiscalizar)".
 
 > [!example]- Prova anterior: FGV 2021 · SEFAZ-ES (Específicos) · Q7 (gab. E · oficial)
 > **Trecho usado:** "Residual (art. 154, I e art. 195, §4º): novos impostos/contribuições de seguridade, por LC, não cumulativos, com FG/BC diversos dos já discriminados (nas contribuições, diversos…"
@@ -1010,8 +1115,16 @@ A **Contribuição para o Custeio do Serviço de Iluminação Pública e Sistema
 
 > [!tip]- Lupa de prova: Contribuição de seguridade social residual — art. 195, § 4º
 > **O padrão:** ATRFB 2023 Q36, art. 195, § 4º; esta regra só apareceu aqui até agora (padrão de 1 prova, não confirmado). A SEFAZ-ES 2021 Q7 cobrou a repartição do imposto residual, e a AFRFB 2023 Q27, a parafiscalidade.
-> **A armadilha:** Exigir iniciativa privativa do Presidente da República ou sujeitar a contribuição social à anterioridade anual.
-> **Como resolver:** Competência residual (art. 154, I e art. 195, § 4º) exige LC, iniciativa concorrente, não cumulatividade e FG/BC novos; para seguridade, vale só a noventena.
+>
+> **A armadilha:** exigir iniciativa privativa do Presidente da República ou sujeitar a contribuição social à anterioridade anual.
+>
+> **Como resolver:** a competência residual (art. 154, I e art. 195, § 4º) exige:
+> - <mark style="background:#fff88f">LC</mark>
+> - <mark style="background:rgba(255,0,0,0.25)">iniciativa concorrente</mark>
+> - não cumulatividade
+> - FG/BC novos
+>
+> Para seguridade, <span class="g-prazo">vale só a noventena</span>.
 
 > [!info]- Ponte
 > - [[P2 - Direito Tributário#Competência × capacidade tributária ativa (arts. 6º a 8º)]]: indelegável/imprescritível e a capacidade ativa.
@@ -1056,9 +1169,21 @@ A **Contribuição para o Custeio do Serviço de Iluminação Pública e Sistema
 > **Lastro:** Q26: PDF p. 14 · Q26 · Q63: PDF p. 21 · Q63
 
 > [!tip]- Lupa de prova: Competência × capacidade: a revogação da atribuição
-> **O padrão:** duas provas do IBAM 2026 (São Vicente Q26 e Guarulhos Q63) cobram a mesma tabela: competência indelegável, funções delegáveis. (padrão de 2 provas da mesma banca)
+> **O padrão:** duas provas do IBAM 2026 (São Vicente Q26 e Guarulhos Q63) cobram a mesma tabela: <mark style="background:#fff88f">competência indelegável, funções delegáveis</mark>. (padrão de 2 provas da mesma banca)
+>
 > **A armadilha:** Guarulhos Q63 (E): "atribuição que não pode ser revogada por ato unilateral da pessoa jurídica de direito público que a tenha conferido, uma vez estabelecida", colada ao começo certo do art. 7º.
-> **Como resolver:** na linha "Revogação" da tabela: a atribuição das funções vale a qualquer tempo por ato unilateral do ente que conferiu (art. 7º, § 2º); a competência, essa, nunca se delega.
+>
+> **Como resolver:** vá à linha "Revogação" da tabela.
+>
+> ```text
+> competência → nunca se delega
+> funções     → podem ser atribuídas
+>   └─ revogação (art. 7º, § 2º)
+>        a qualquer tempo, por ato
+>        unilateral do ente que conferiu
+> ```
+>
+> Quem conferiu a atribuição a retira <mark style="background:rgba(255,0,0,0.25)">por ato unilateral</mark>.
 
 > [!example]- Prova anterior: FCC 2026 · SEFAZ-CE · Q10 (gab. A · preliminar)
 > **Trecho usado:** "Tributo cuja receita seja distribuída a outros entes fica na competência legislativa daquele a que foi atribuído (art. 6º, par. único)"
@@ -1358,8 +1483,14 @@ Distinção de regime: <mark style="background:#fff88f">preço público/tarifa �
 
 > [!tip]- Lupa de prova: Imunidade de contribuições (art. 195, § 7º) × impostos (art. 150, VI)
 > **O padrão:** ATRFB 2023 Q27, art. 195, § 7º, contra as alíneas do art. 150, VI, e a SV 52; esta regra só apareceu aqui até agora (padrão de 1 prova, não confirmado). As outras provas do heading cobraram imunidades de impostos.
-> **A armadilha:** Dizer que só existem imunidades de impostos, incluir sindicatos patronais ou negar imunidade a imóvel alugado de partido (SV 52).
-> **Como resolver:** Entidades beneficentes têm imunidade de contribuições sociais (art. 195, § 7º); sindicatos imunes são só os de trabalhadores; SV 52 protege imóvel alugado.
+>
+> **A armadilha e como resolver:**
+>
+> | A banca diz | O certo |
+> | --- | --- |
+> | Só existem imunidades de impostos | Entidades beneficentes têm <mark style="background:#fff88f">imunidade de contribuições sociais</mark> (art. 195, § 7º) |
+> | Sindicatos patronais também são imunes | Sindicatos imunes são <mark style="background:rgba(255,0,0,0.25)">só os de trabalhadores</mark> |
+> | Imóvel alugado de partido não tem imunidade | A SV 52 protege o imóvel alugado |
 
 > [!example]- Cobrado em prova (PDF 4, Imunidades Tributárias): 16 questões, 16 FGV (curadoria de 10/12/2026)
 > *Uma linha por questão, em palavras próprias: o ponto cobrado e onde ele está na nota. Página do PDF 4 entre parênteses.*
@@ -1467,9 +1598,26 @@ O CTN previa anterioridade só para impostos sobre patrimônio e renda (art. 104
 > **Lastro:** PDF p. 3 · [[FCC 2026 - SEFAZ-CE - Auditor Fiscal 1ª Classe (Específicos)#Q5]]
 
 > [!tip]- Lupa de prova: Anterioridade: o que é tributo e o que é carga
-> **O padrão:** três leis hipotéticas em um só enunciado, e só uma majora tributo: alíquota (Lei 001), base com alíquota menor (Lei 002) e obrigação acessória (Lei 003). O heading também foi cobrado na Guarulhos Q89. (padrão de 2 provas, bancas diferentes)
-> **A armadilha:** (A) e (C) aplicam 90 dias ou 1º de janeiro de 2025 à obrigação acessória; (B) ignora que a Lei 001 só entra em vigor em 1º/7/2025; (D) exige 1º de janeiro de 2025 para uma lei que não majora.
-> **Como resolver:** a anterioridade vale para tributos (trecho acima); confira se a lei cria ou majora tributo: 1,10 × 4% = 4,4% é menor que 5%. Que obrigação acessória fica fora é inferência, a nota não traz.
+> **O padrão:** três leis hipotéticas em um só enunciado, e só uma majora tributo. O heading também foi cobrado na Guarulhos Q89. (padrão de 2 provas, bancas diferentes)
+>
+> **A armadilha:**
+> - (A) e (C) aplicam 90 dias ou 1º de janeiro de 2025 à obrigação acessória.
+> - (B) ignora que a Lei 001 só entra em vigor em 1º/7/2025.
+> - (D) exige 1º de janeiro de 2025 para uma lei que não majora.
+>
+> **Como resolver:** a anterioridade vale para tributos (trecho acima); <mark style="background:#fff88f">confira se a lei cria ou majora tributo</mark>.
+>
+> ```text
+> A lei majora tributo?
+> ├─ Lei 001, alíquota → majora
+> ├─ Lei 002, base com alíquota menor
+> │    1,10 × 4% = 4,4%, menor que 5%
+> │    → não majora
+> └─ Lei 003, obrigação acessória
+>      → não majora
+> ```
+>
+> Que <span class="g-cond">obrigação acessória fica fora</span> é inferência, a nota não traz.
 
 > [!example]- Prova anterior: IBAM 2026 · Guarulhos · Q89 (gab. C · preliminar)
 > **Trecho usado:** "Exceção à anterioridade anual | II · IE · IPI · IOF · imposto extraordinário de guerra · empréstimos compulsórios"
@@ -1478,8 +1626,14 @@ O CTN previa anterioridade só para impostos sobre patrimônio e renda (art. 104
 
 > [!tip]- Lupa de prova: Anterioridade: quem não está na tabela vale as duas
 > **O padrão:** o ITCMD é o imposto do cenário e a banca quer saber se ele escapa de alguma das duas anterioridades. (padrão de 1 prova, não confirmado)
-> **A armadilha:** (D) "o ITCMD figura no rol de exceções constitucionais à anterioridade nonagesimal e à anterioridade de exercício"; (E) só a anterioridade anual seria violada.
-> **Como resolver:** as duas colunas da tabela trazem as exceções; imposto fora delas (como o ITCMD) segue a anterioridade de exercício e a nonagesimal, cumulativamente.
+>
+> **A armadilha:**
+> - (D) "o ITCMD figura no rol de exceções constitucionais à anterioridade nonagesimal e à anterioridade de exercício"
+> - (E) só a anterioridade anual seria violada
+>
+> **Como resolver:**
+> 1. As duas colunas da tabela trazem as exceções.
+> 2. <mark style="background:#fff88f">Imposto fora delas</mark> (como o ITCMD) segue a anterioridade de exercício e a nonagesimal, <mark style="background:rgba(255,0,0,0.25)">cumulativamente</mark>.
 
 ### Prazo de recolhimento, MP e empréstimo compulsório
 
@@ -1629,8 +1783,28 @@ O CTN previa anterioridade só para impostos sobre patrimônio e renda (art. 104
 
 > [!tip]- Lupa de prova: Anterioridade: o ITCMD fora das duas listas de exceção
 > **O padrão:** cenário datado (publicação em 17/11/2025, efeitos em 1º/02/2026) e a pergunta é a partir de quando se cobra. (padrão de 1 prova, não confirmado)
-> **A armadilha:** (B) a eficácia "fica suspensa até o primeiro dia do exercício financeiro seguinte ao do cumprimento da noventena"; (D) o ITCMD "figura no rol de exceções constitucionais"; (E) a lei "vulnera o princípio da anterioridade anual, embora atenda integralmente ao princípio da anterioridade nonagesimal".
-> **Como resolver:** as listas do § 1º não trazem o ITCMD, então valem as duas anterioridades ao mesmo tempo: a de exercício (1º de janeiro de 2026) e a de 90 dias (17/11/2025 mais 90 dias dá cerca de 15/02/2026, conta feita a partir das datas do enunciado, não está no gabarito); a cobrança sai na última data.
+>
+> **A armadilha:**
+> - (B) a eficácia "fica suspensa até o primeiro dia do exercício financeiro seguinte ao do cumprimento da noventena"
+> - (D) o ITCMD "figura no rol de exceções constitucionais"
+> - (E) a lei "vulnera o princípio da anterioridade anual, embora atenda integralmente ao princípio da anterioridade nonagesimal"
+>
+> **Como resolver:** as listas do § 1º não trazem o ITCMD, então <mark style="background:#fff88f">valem as duas anterioridades</mark> ao mesmo tempo.
+>
+> ```text
+> 17/11/2025: publicação
+>  │
+>  ├─ 1º de janeiro de 2026
+>  │    cumpre a de exercício
+>  │
+>  ├─ 1º/02/2026
+>  │    efeitos previstos no enunciado
+>  │
+>  └─ cerca de 15/02/2026
+>       cumpre a de 90 dias → cobrança
+> ```
+>
+> A cobrança sai <span class="g-prazo">na última data</span>. A conta dos 90 dias foi feita a partir das datas do enunciado, não está no gabarito.
 
 > [!info]- Ponte
 > - [[P2 - Direito Tributário#Anterioridade — CTN × CF (art. 104 × CF 150, III)]]: a tabela das exceções à anterioridade anual e nonagesimal que decorre do § 1º.
@@ -1722,17 +1896,31 @@ O art. 150, §5º ("a lei determinará medidas para que os consumidores sejam es
 **Prática administrativa na jurisprudência (REsp 98.703, STJ):** quem recolheu seguindo a prática do Fisco continua devendo a diferença, mas **sem juros de mora e sem correção** da base (art. 100, III e parágrafo único). *(PDF 6, p. 26; conferir no STJ)*
 
 > [!tip]- Lupa: art. 97, o que só a lei pode fazer
-> **A ideia em uma frase:** a reserva de lei do art. 97 é a versão do CTN para a legalidade tributária: o que cria ou onera tributo depende de lei, e o decreto só executa.
+> **A ideia em uma frase:** a reserva de lei do art. 97 é a versão do CTN para a legalidade tributária: <mark style="background:#fff88f">o que cria ou onera tributo depende de lei</mark>, e o decreto só executa.
 >
-> **Passo a passo:**
-> 1. Liste o rol do art. 97: instituir ou extinguir tributo; majorar ou reduzir; definir o fato gerador e o sujeito passivo; fixar alíquota e base de cálculo; cominar penalidades; definir hipóteses de exclusão, suspensão e extinção do crédito, ou de dispensa ou redução de penalidades.
-> 2. Note as ressalvas dos incisos II e IV (arts. 21, 26, 39, 57 e 65): são os casos em que o Executivo pode alterar alíquota ou base nas condições da lei.
-> 3. Aplique o §1º: modificar a base de cálculo para torná-la **mais onerosa** equivale a majorar.
-> 4. Aplique o §2º: **atualizar o valor monetário** da base não é majoração.
+> **O rol do art. 97:**
+> - instituir ou extinguir tributo; majorar ou reduzir
+> - definir o fato gerador e o sujeito passivo
+> - fixar alíquota e base de cálculo
+> - cominar penalidades
+> - definir hipóteses de exclusão, suspensão e extinção do crédito, ou de dispensa ou redução de penalidades
+>
+> **Ressalvas** dos incisos II e IV (arts. 21, 26, 39, 57 e 65): são os casos em que <span class="g-comp">o Executivo pode alterar</span> alíquota ou base nas condições da lei.
+>
+> ```text
+> O que mudou na base de cálculo?
+> ├─ ficou mais onerosa (§1º)
+> │    → equivale a majorar → exige lei
+> └─ só atualizou o valor monetário (§2º)
+>      → não é majoração
+> ```
 >
 > *Exemplo ilustrativo (sem lastro):* um decreto que corrige a tabela de valores pelo índice de inflação apenas atualiza (§2º); um decreto que inclui na base um elemento novo que a lei não previa a torna mais onerosa (§1º) e exige lei.
 >
-> **O erro clássico:** achar que a atualização monetária da base por ato do Executivo é majoração (o §2º diz que não é) ou, ao contrário, que qualquer mudança de base pode ser feita por decreto (o §1º equipara à majoração a que onera). Também esquecer que a definição do **sujeito passivo** está no rol do inciso III.
+> **O erro clássico:**
+> - Achar que a atualização monetária da base por ato do Executivo é majoração: <mark style="background:rgba(255,0,0,0.25)">o §2º diz que não é</mark>.
+> - Achar que qualquer mudança de base pode ser feita por decreto: o §1º equipara à majoração a que onera.
+> - Esquecer que a definição do **sujeito passivo** está no rol do inciso III.
 
 > [!quote]- Texto literal: CTN, arts. 97, 98, 100 e 103 (Planalto, vigente)
 > Art. 97. <span class="g-cond">Sòmente</span> a lei pode estabelecer:
@@ -1866,18 +2054,34 @@ O art. 150, §5º ("a lei determinará medidas para que os consumidores sejam es
 - As decisões do **CARF** <mark>não são</mark> "práticas reiteradamente observadas e aceitas pelas autoridades administrativas" do art. 100, III, do CTN (STJ, 2ª T., AREsp 2.554.882/SP, 21/5/2024, Info 814). — *Resumo Jurisp. Trib., p. 40*
 
 > [!tip]- Lupa: qual lei se aplica: art. 144 × art. 106
-> **A ideia em uma frase:** o lançamento congela a lei do momento do fato gerador; só a retroatividade **benigna** do art. 106 afasta essa regra, e apenas para penalidades e para lei interpretativa.
+> **A ideia em uma frase:** <mark style="background:#fff88f">o lançamento congela a lei do momento do fato gerador</mark>; só a retroatividade **benigna** do art. 106 afasta essa regra, e apenas para penalidades e para lei interpretativa.
 >
-> **Passo a passo:**
-> 1. Fixe a data do fato gerador: o lançamento se rege pela lei então vigente, ainda que depois modificada ou revogada (art. 144, caput).
-> 2. Veja o que se aplica ao lançamento mesmo sendo posterior (§1º): novos critérios de apuração ou processos de fiscalização, mais poderes de investigação, maiores garantias ou privilégios ao crédito; **exceto** para atribuir responsabilidade a terceiros.
-> 3. Veja o §2º: não vale para impostos lançados por períodos certos, se a lei fixa a data em que se considera ocorrido o fato gerador.
-> 4. Só depois pergunte pelo art. 106: lei **expressamente interpretativa** retroage (sem penalidade); ato **não definitivamente julgado** se beneficia de lei que deixa de defini-lo como infração, deixa de tratá-lo como contrário a qualquer exigência de ação ou omissão (desde que não fraudulento e sem falta de pagamento de tributo) ou comina penalidade menos severa.
-> 5. Fatos geradores futuros e pendentes seguem a lei nova (art. 105).
+> ```text
+> Que lei se aplica ao fato já ocorrido?
+> ├─ regra: a vigente no fato gerador
+> │    (art. 144, caput), ainda que depois
+> │    modificada ou revogada
+> ├─ § 1º: a posterior, no que é
+> │    procedimento, poder ou garantia
+> ├─ art. 106: a expressamente
+> │    interpretativa, sem penalidade
+> └─ art. 106: a mais benigna, se o ato não
+>      foi definitivamente julgado
+> ```
+>
+> **Os detalhes de cada ramo:**
+> - **§1º:** novos critérios de apuração ou processos de fiscalização, mais poderes de investigação, maiores garantias ou privilégios ao crédito; <span class="g-cond">**exceto** para atribuir responsabilidade a terceiros</span>.
+> - **§2º:** a regra não vale para impostos lançados por períodos certos, se a lei fixa a data em que se considera ocorrido o fato gerador.
+> - **Art. 106, ato não definitivamente julgado:** a lei deixa de defini-lo como infração, deixa de tratá-lo como contrário a qualquer exigência de ação ou omissão (desde que não fraudulento e sem falta de pagamento de tributo) ou comina penalidade menos severa.
+> - **Art. 105:** fatos geradores futuros e pendentes seguem a lei nova.
 >
 > *Exemplo ilustrativo (sem lastro):* uma lei posterior reduz a multa de uma infração; ela alcança o ato ainda não definitivamente julgado (art. 106, II, "c"), mas a mesma lei não faz o tributo do fato gerador antigo mudar.
 >
-> **O erro clássico:** aplicar o art. 106 ao **tributo**, e não à penalidade; esquecer a expressão "não definitivamente julgado"; trocar a regra do art. 144 (data do fato gerador) pela data do lançamento; e ignorar a exceção de **responsabilidade de terceiros** do §1º.
+> **O erro clássico:**
+> - Aplicar o art. 106 ao <mark style="background:rgba(255,0,0,0.25)">**tributo**</mark>, e não à penalidade.
+> - Esquecer a expressão "não definitivamente julgado".
+> - Trocar a regra do art. 144 (data do fato gerador) pela data do lançamento.
+> - Ignorar a exceção de **responsabilidade de terceiros** do §1º.
 
 > [!quote]- Texto literal: Art. 104, Art. 105 e Art. 106 (CTN Guruja, p. 42–43) · conferido no Planalto (07/12/2026)
 > Art. 104 Entram em vigor no <span class="g-prazo">primeiro dia do exercício seguinte</span> àquele em que ocorra a sua publicação os dispositivos de lei, referentes a <mark>impostos sobre o patrimônio ou a renda</mark>:
@@ -1913,8 +2117,13 @@ O art. 150, §5º ("a lei determinará medidas para que os consumidores sejam es
 
 > [!tip]- Lupa de prova: Ação judicial e renúncia à via administrativa; retroatividade benigna
 > **O padrão:** a FGV cobrou por literalidade (padrão de 1 prova FGV, não confirmado); o heading já tinha caído em 2 prova(s) de outras bancas.
-> **A armadilha:** **(A)** faz as vias correrem juntas; **(B)** nega que IN crie obrigação acessória (o art. 113, § 2º, fala em legislação); **(C)** e **(E)** ignoram o art. 106, II, a: a nova IN retroage, porque o ato não está definitivamente julgado.
-> **Como resolver:** volte ao trecho da nota: "II - tratando-se de ato não definitivamente julgado: a) quando deixe de defini-lo como infração.".
+>
+> **A armadilha:**
+> - **(A)** faz as vias correrem juntas.
+> - **(B)** nega que IN crie obrigação acessória (o art. 113, § 2º, fala em <mark style="background:rgba(255,0,0,0.25)">legislação</mark>).
+> - **(C)** e **(E)** ignoram o art. 106, II, a: a nova IN retroage, porque o ato não está definitivamente julgado.
+>
+> **Como resolver:** volte ao trecho da nota: "II - tratando-se de <mark style="background:#fff88f">ato não definitivamente julgado</mark>: a) quando deixe de defini-lo como infração.".
 
 > [!example]- Prova anterior: FCC 2026 · SEFAZ-CE · Q12 (gab. B · preliminar)
 > **Trecho usado:** "II - tratando-se de ato não definitivamente julgado: a) quando deixe de defini-lo como infração."
@@ -1927,9 +2136,24 @@ O art. 150, §5º ("a lei determinará medidas para que os consumidores sejam es
 > **Lastro:** PDF p. 10 · [[FCC 2026 - SEFAZ-MT - Fiscal de Tributos Estaduais (Gerais e Básicos)#Q33]]
 
 > [!tip]- Lupa de prova: art. 144, § 1º: o «exceto» do fim
-> **O padrão:** a banca lista cinco mudanças de uma lei de ITCD e pede as que NÃO alcançam fatos de 2022–2025.
+> **O padrão:** a banca lista cinco mudanças de uma lei de ITCD e pede <mark style="background:rgba(255,0,0,0.25)">as que NÃO alcançam</mark> fatos de 2022–2025.
+>
 > **A armadilha:** a exceção do fim do § 1º (responsabilidade tributária a terceiros) tira o item III do rol que retroage, junto com alíquota menor (I) e penalidade maior (V).
-> **Como resolver:** aplique o art. 144 (fato gerador) e só então as exceções: processos de fiscalização (II) e penalidade menor (IV, art. 106) retroagem (padrão de 1 prova, não confirmado).
+>
+> **Como resolver:** aplique o art. 144 (fato gerador) e <mark style="background:#fff88f">só então as exceções</mark>.
+>
+> ```text
+> I    alíquota menor       → não alcança
+> II   processos de
+>      fiscalização         → retroage
+> III  responsabilidade
+>      a terceiros          → não alcança
+> IV   penalidade menor
+>      (art. 106)           → retroage
+> V    penalidade maior     → não alcança
+> ```
+>
+> (padrão de 1 prova, não confirmado)
 
 > [!info]- Ponte
 > - [[P2 - Direito Tributário#Anterioridade — CTN × CF (art. 104 × CF 150, III)]]: o art. 104 aparece lá comparado com a CF.
@@ -1990,13 +2214,32 @@ Resumo TEC: (https://www.tecconcursos.com.br/aulas/materias/18/assuntos/590).
 > [!tip]- Lupa: integração (art. 108) e interpretação favorável (art. 112)
 > **A ideia em uma frase:** o CTN diz o que fazer quando a lei tributária é omissa (integração, em ordem) e quando há dúvida sobre infrações (interpretação mais favorável ao acusado); são regras diferentes e a banca mistura.
 >
-> **Passo a passo:**
-> 1. Lei omissa: a autoridade usa, **sucessivamente e nesta ordem**, (I) analogia, (II) princípios gerais de direito tributário, (III) princípios gerais de direito público, (IV) equidade.
-> 2. Trave os limites: analogia não pode resultar em **exigência de tributo não previsto em lei** (§1º); equidade não pode resultar em **dispensa de tributo devido** (§2º).
-> 3. Dúvida sobre **infração ou penalidade** (capitulação, fato, autoria, natureza ou graduação da pena): interpreta-se da maneira mais favorável ao acusado (art. 112).
-> 4. Literalidade é outra coisa: só nas hipóteses do art. 111 (suspensão ou exclusão do crédito, outorga de isenção, dispensa de acessórias), já transcrito na nota.
+> **Lei omissa (art. 108):** a autoridade usa os quatro meios <mark style="background:#fff88f">**sucessivamente e nesta ordem**</mark>.
 >
-> **O erro clássico:** inverter a ordem do art. 108 (a analogia vem antes da equidade); dizer que a analogia pode criar tributo; aplicar o art. 112 a isenção (o art. 112 é para infrações; isenção é literal pelo art. 111); e tratar a interpretação literal como regra geral.
+> ```text
+> I    analogia
+> │      não pode exigir tributo não
+> │      previsto em lei (§1º)
+> ▼
+> II   princípios gerais de
+> │    direito tributário
+> ▼
+> III  princípios gerais de
+> │    direito público
+> ▼
+> IV   equidade
+>        não pode dispensar tributo
+>        devido (§2º)
+> ```
+>
+> - **Dúvida sobre infração ou penalidade** (capitulação, fato, autoria, natureza ou graduação da pena): interpreta-se da maneira <mark style="background:rgba(255,0,0,0.25)">mais favorável ao acusado</mark> (art. 112).
+> - **Literalidade é outra coisa:** <span class="g-cond">só nas hipóteses do art. 111</span> (suspensão ou exclusão do crédito, outorga de isenção, dispensa de acessórias), já transcrito na nota.
+>
+> **O erro clássico:**
+> - Inverter a ordem do art. 108 (a analogia vem antes da equidade).
+> - Dizer que a analogia pode criar tributo.
+> - Aplicar o art. 112 a isenção (o art. 112 é para infrações; isenção é literal pelo art. 111).
+> - Tratar a interpretação literal como regra geral.
 
 > [!quote]- Texto literal: Art. 107, Art. 108 e Art. 112 (CTN Guruja, p. 44–45) · conferido no Planalto (07/12/2026)
 > Art. 107 A legislação tributária será interpretada conforme o disposto neste Capítulo.
@@ -2029,8 +2272,16 @@ Resumo TEC: (https://www.tecconcursos.com.br/aulas/materias/18/assuntos/590).
 
 > [!tip]- Lupa de prova: Arts. 108 a 110: os limites que a banca inverte
 > **O padrão:** três dos quatro itens desfazem um limite do CTN. (padrão de 1 prova, não confirmado)
-> **A armadilha:** "a equidade pode ser utilizada… para dispensar o pagamento de tributo devido"; "a analogia… para exigir tributo não previsto em lei"; "princípios gerais de direito privado… para alterar a definição de institutos de direito privado".
-> **Como resolver:** equidade não dispensa tributo devido (art. 108, §2º); analogia não cria tributo (§1º); o direito privado dá o conceito, não o efeito tributário (art. 109); o art. 110 protege os conceitos que a CF usa para definir competências.
+>
+> **A armadilha e como resolver:**
+>
+> | A banca diz | O CTN diz |
+> | --- | --- |
+> | "a equidade pode ser utilizada… para dispensar o pagamento de tributo devido" | <mark style="background:rgba(255,0,0,0.25)">equidade não dispensa</mark> tributo devido (art. 108, §2º) |
+> | "a analogia… para exigir tributo não previsto em lei" | <mark style="background:rgba(255,0,0,0.25)">analogia não cria tributo</mark> (§1º) |
+> | "princípios gerais de direito privado… para alterar a definição de institutos de direito privado" | o direito privado dá <mark style="background:#fff88f">o conceito, não o efeito tributário</mark> (art. 109) |
+>
+> O art. 110 protege os conceitos que a CF usa para definir competências.
 
 > [!example]- Prova anterior: IBAM 2026 · Guarulhos · Q82 (gab. B · preliminar)
 > **Trecho usado:** "Art. 110. A lei tributária não pode alterar a definição, o conteúdo e o alcance de institutos, conceitos e formas de direito privado"
@@ -2223,13 +2474,20 @@ O quadro com o texto do art. 113 está em [[P2 - Direito Tributário#Fato Gerado
 > [!tip]- Lupa: obrigação principal × acessória e a condição do art. 117
 > **A ideia em uma frase:** o CTN separa quem paga (principal) de quem faz ou deixa de fazer algo no interesse da fiscalização (acessória), e diz quando o fato gerador de um negócio condicional se considera ocorrido.
 >
-> **Passo a passo:**
-> 1. Principal (art. 113, §1º): surge com o fato gerador, tem por objeto pagar **tributo ou penalidade pecuniária** e se extingue com o crédito.
-> 2. Acessória (§2º): decorre da **legislação tributária** e tem por objeto prestações positivas ou negativas no interesse da arrecadação ou fiscalização.
-> 3. Se a acessória é descumprida, ela se converte em principal **quanto à penalidade pecuniária** (§3º).
-> 4. Condição suspensiva: o negócio se reputa perfeito **desde o implemento**; resolutória: **desde a prática do ato** (art. 117). Exemplos do PDF (p. 47): a casa doada se Maria passar no vestibular (suspensiva; o ITCMD só é devido com a aprovação) e o carro doado com retorno se Pedro se mudar (resolutória; o imposto é devido na doação e não é devolvido).
+> | Art. 113 | Principal (§1º) | Acessória (§2º) |
+> | --- | --- | --- |
+> | De onde vem | surge com o fato gerador | decorre da <mark style="background:rgba(255,0,0,0.25)">**legislação tributária**</mark> |
+> | Objeto | pagar **tributo ou penalidade pecuniária** | prestações positivas ou negativas no interesse da arrecadação ou fiscalização |
+> | Depois | se extingue com o crédito | descumprida, se converte em principal <mark style="background:#fff88f">**quanto à penalidade pecuniária**</mark> (§3º) |
 >
-> **O erro clássico:** dizer que a obrigação acessória só pode nascer de lei em sentido estrito (o art. 113, §2º, fala em legislação tributária); esquecer que a multa por descumprimento de acessória vira obrigação **principal**; e trocar suspensiva por resolutória na hora de fixar o fato gerador.
+> **Negócio sob condição (art. 117), com os exemplos do PDF (p. 47):**
+> - **Suspensiva:** o negócio se reputa perfeito <span class="g-prazo">**desde o implemento**</span>. A casa doada se Maria passar no vestibular: o ITCMD só é devido com a aprovação.
+> - **Resolutória:** <span class="g-prazo">**desde a prática do ato**</span>. O carro doado com retorno se Pedro se mudar: o imposto é devido na doação e não é devolvido.
+>
+> **O erro clássico:**
+> - Dizer que a obrigação acessória só pode nascer de lei em sentido estrito (o art. 113, §2º, fala em legislação tributária).
+> - Esquecer que a multa por descumprimento de acessória vira obrigação **principal**.
+> - Trocar suspensiva por resolutória na hora de fixar o fato gerador.
 
 > [!quote]- Texto literal: CTN, arts. 113, 115, 116 e 117 (Planalto, vigente)
 > Art. 113. A obrigação tributária é <mark>principal ou acessória</mark>.
@@ -2262,9 +2520,23 @@ O quadro com o texto do art. 113 está em [[P2 - Direito Tributário#Fato Gerado
 > **Lastro:** PDF p. 12 · [[FCC 2026 - ISS Manaus - AFTM (Específicos)#Q39]]
 
 > [!tip]- Lupa de prova: art. 117: suspensiva no implemento, resolutória desde o ato
-> **O padrão:** fato gerador do art. 117 aparece em muitas provas (6 no heading)
-> **A armadilha:** (E) "enquanto o fato gerador relativo à doação feita a Bianca não ocorreu"
-> **Como resolver:** suspensiva → implemento da condição; resolutória → desde a prática do ato; a resolução posterior não apaga o fato gerador
+> **O padrão:** fato gerador do art. 117 aparece em muitas provas (6 no heading).
+>
+> **A armadilha:** (E) "enquanto o fato gerador relativo à doação feita a Bianca não ocorreu".
+>
+> **Como resolver:** ache o tipo de condição e marque o ponto na linha.
+>
+> ```text
+> suspensiva
+>   ato ─────────── implemento da condição
+>                    └─ fato gerador
+>
+> resolutória
+>   ato ─────────── resolução posterior
+>    └─ fato gerador
+> ```
+>
+> Na resolutória, a resolução posterior <mark style="background:#fff88f">não apaga o fato gerador</mark>: ele vale <span class="g-prazo">desde a prática do ato</span>.
 
 > [!example]- Prova anterior: IBAM 2026 · Guarulhos · Q103 (gab. A · preliminar)
 > **Trecho usado:** "Art. 114. Fato gerador da obrigação principal é a situação definida em lei como necessária e suficiente à sua ocorrência."
@@ -2273,8 +2545,15 @@ O quadro com o texto do art. 113 está em [[P2 - Direito Tributário#Fato Gerado
 
 > [!tip]- Lupa de prova: Fato gerador: definido em lei, necessário e suficiente
 > **O padrão:** reproduz o art. 114 e cada errada troca quem define o fato gerador ou o que ele é. (padrão de 1 prova, não confirmado)
-> **A armadilha:** (B) "a situação que o contribuinte estabeleceu em contrato"; (D) "o fornecimento de informações fiscais do contribuinte a qualquer ente público"; (E) "a descrição linguística do evento que pode ser tributado pelo auditor fiscal".
-> **Como resolver:** obrigação principal: fato gerador é a situação definida em lei, necessária e suficiente; obrigação acessória: situação definida na legislação (sentido amplo) que impõe prática ou abstenção de ato que não seja pagamento (tabela abaixo).
+>
+> **A armadilha:**
+> - (B) "a situação que o contribuinte estabeleceu em contrato"
+> - (D) "o fornecimento de informações fiscais do contribuinte a qualquer ente público"
+> - (E) "a descrição linguística do evento que pode ser tributado pelo auditor fiscal"
+>
+> **Como resolver:** o fato gerador de cada obrigação (tabela abaixo).
+> - **Principal:** a situação <mark style="background:#fff88f">definida em lei, necessária e suficiente</mark>.
+> - **Acessória:** situação definida na <mark style="background:rgba(255,0,0,0.25)">legislação (sentido amplo)</mark> que impõe prática ou abstenção de ato que não seja pagamento.
 
 > [!example]- Prova anterior: IBAM 2026 · São Vicente · Q27 (gab. C · preliminar)
 > **Trecho usado:** "Fato gerador | situação definida em lei, necessária e suficiente | situação definida na legislação (sentido amplo) que impõe prática ou abstenção de ato que não seja pagamento"
@@ -2298,8 +2577,26 @@ O quadro com o texto do art. 113 está em [[P2 - Direito Tributário#Fato Gerado
 
 > [!tip]- Lupa de prova: Obrigação principal × acessória
 > **O padrão:** as duas provas de IBAM absorvidas cobram a distinção do art. 113: a Bragança (Q33) na alternativa incorreta e a Mauá (Q22) como item verdadeiro. (padrão de 2 provas da mesma banca)
+>
 > **A armadilha:** a Bragança Q33 (C) inverte: "não pode aplicar multas por descumprimento de obrigação acessória". A Mauá Q22 (2) é a versão correta da mesma ideia.
-> **Como resolver:** principal: pagar tributo ou penalidade pecuniária; acessória: prestação positiva ou negativa no interesse da arrecadação ou fiscalização; descumprir a acessória converte-a em principal quanto à multa (art. 113, § 3º).
+>
+> **Como resolver:** veja o que a obrigação manda fazer.
+>
+> ```text
+> principal
+>   pagar tributo ou penalidade pecuniária
+>   ▲
+>   │ descumpriu: converte-se em
+>   │ principal quanto à multa
+>   │ (art. 113, § 3º)
+>   │
+> acessória
+>   prestação positiva ou negativa no
+>   interesse da arrecadação ou
+>   fiscalização
+> ```
+>
+> Descumprir a acessória <mark style="background:#fff88f">gera multa</mark>, e a multa é obrigação <mark style="background:rgba(255,0,0,0.25)">principal</mark>.
 
 > [!example]- Prova anterior: IBAM 2025 · Arraial do Cabo · Q13 (gab. D · oficial)
 > **Trecho usado:** "Art. 118: interpreta-se pelo objeto, abstraindo-se da validade do ato"
@@ -2308,8 +2605,12 @@ O quadro com o texto do art. 113 está em [[P2 - Direito Tributário#Fato Gerado
 
 > [!tip]- Lupa de prova: Fato gerador: validade dos atos, não natureza
 > **O padrão:** o fato gerador aparece pela terceira prova seguida do IBAM absorvida (Bragança Q33, Mauá Q22, Arraial Q13), sempre com a alternativa incorreta trocando um termo do CTN. (padrão de 3 provas da mesma banca)
+>
 > **A armadilha:** a "(D)" troca a "validade" dos atos pela "natureza" dos atos.
-> **Como resolver:** a nota resume o art. 118: interpreta-se pelo objeto, abstraindo-se da validade do ato; ao ver "natureza" no lugar de "validade", desconfie.
+>
+> **Como resolver:**
+> 1. A nota resume o art. 118: interpreta-se pelo objeto, <mark style="background:#fff88f">abstraindo-se da validade do ato</mark>.
+> 2. Ao ver <mark style="background:rgba(255,0,0,0.25)">"natureza" no lugar de "validade"</mark>, desconfie.
 
 > [!info]- Ponte
 > - [[2026-09-17 Direito Tributário]]: errou em Obrigação Tributária (Conceito, Principal e Acessória) 3/4 e em Fato Gerador 1/2. A nota não trazia o art. 113 antes desta rodada.
@@ -2408,8 +2709,23 @@ O rol do art. 126 está completo em [[P2 - Direito Tributário#Obrigação princ
 
 > [!tip]- Lupa de prova: Solidariedade: sem benefício de ordem
 > **O padrão:** caso concreto de tomador e prestador sem nota fiscal; a pergunta é sobre quem o Fisco pode cobrar e em que ordem. (padrão de 1 prova, não confirmado)
-> **A armadilha:** (D) "apenas de forma subsidiária, sendo obrigatório ao Fisco esgotar primeiro a cobrança contra o marceneiro"; (C) "transferência integral e definitiva do débito tributário com a exclusão do prestador"; (B) "exclusivamente sobre o marceneiro".
-> **Como resolver:** art. 124, parágrafo único: a solidariedade não comporta benefício de ordem, então o Fisco cobra de qualquer dos obrigados; art. 125: o pagamento por um aproveita aos demais e a isenção ou remissão pessoal só exonera o beneficiado.
+>
+> **A armadilha:**
+> - (D) "apenas de forma subsidiária, sendo obrigatório ao Fisco esgotar primeiro a cobrança contra o marceneiro"
+> - (C) "transferência integral e definitiva do débito tributário com a exclusão do prestador"
+> - (B) "exclusivamente sobre o marceneiro"
+>
+> **Como resolver:** art. 124, parágrafo único: a solidariedade <mark style="background:#fff88f">não comporta benefício de ordem</mark>.
+>
+> ```text
+>              Fisco
+>         ┌──────┴──────┐
+>         ▼             ▼
+>      tomador      prestador
+>     cobra de qualquer dos obrigados
+> ```
+>
+> Art. 125: <mark style="background:rgba(255,0,0,0.25)">o pagamento por um aproveita aos demais</mark>, e a isenção ou remissão pessoal <span class="g-cond">só exonera o beneficiado</span>.
 
 *(CTN comentado, Guruja, p. 49–51)*
 
@@ -2432,15 +2748,31 @@ O rol do art. 126 está completo em [[P2 - Direito Tributário#Obrigação princ
 **Mais de um domicílio (REsp 23.371/SP, STJ):** a pessoa jurídica ou firma individual pode ter **mais de um domicílio tributário**, o que casa com a regra da sede **ou de cada estabelecimento** para os fatos nele ocorridos. *(PDF 7 da ficha de Obrigação Tributária, p. 50; conferir no STJ)*
 
 > [!tip]- Lupa: domicílio tributário, em ordem
-> **A ideia em uma frase:** o contribuinte escolhe o domicílio; só na falta de escolha (ou se a escolha atrapalha o Fisco) entram as regras do CTN.
+> **A ideia em uma frase:** <mark style="background:#fff88f">o contribuinte escolhe o domicílio</mark>; só na falta de escolha (ou se a escolha atrapalha o Fisco) entram as regras do CTN.
 >
-> **Passo a passo:**
-> 1. Regra geral: **eleição** pelo contribuinte ou responsável.
-> 2. Sem eleição: pessoa natural, residência habitual (ou centro habitual da atividade, se incerta); PJ de direito privado ou firma individual, a sede (ou cada estabelecimento, para os fatos nele ocorridos); PJ de direito público, qualquer repartição no território da entidade tributante (incisos I a III).
-> 3. Se nenhum inciso couber, vale o lugar da situação dos bens ou da ocorrência dos atos ou fatos (§1º).
-> 4. A autoridade pode **recusar** o domicílio eleito quando impossibilite ou dificulte a arrecadação ou a fiscalização (§2º).
+> ```text
+> Contribuinte ou responsável elegeu?
+> ├─ sim → vale o eleito
+> │    └─ impossibilita ou dificulta a
+> │       arrecadação ou a fiscalização
+> │       → pode ser recusado (§2º)
+> └─ não → incisos I a III
+>      ├─ pessoa natural
+>      │    residência habitual
+>      ├─ PJ privada ou firma individual
+>      │    sede
+>      ├─ PJ de direito público
+>      │    qualquer repartição
+>      └─ nenhum couber → §1º: lugar dos
+>         bens ou dos atos ou fatos
+> ```
 >
-> **O erro clássico:** aceitar o domicílio eleito sem condição (o §2º dá ao Fisco o poder de recusar) e trocar quais domicílios valem para cada tipo de sujeito (natural, PJ privada, PJ pública).
+> **Detalhes dos incisos:**
+> - **Pessoa natural:** se a residência habitual é incerta, o centro habitual da atividade.
+> - **PJ de direito privado ou firma individual:** a sede, ou cada estabelecimento, para os fatos nele ocorridos.
+> - **PJ de direito público:** qualquer repartição <span class="g-cond">no território da entidade tributante</span>.
+>
+> **O erro clássico:** aceitar o domicílio eleito sem condição (<mark style="background:rgba(255,0,0,0.25)">o §2º dá ao Fisco o poder de recusar</mark>) e trocar quais domicílios valem para cada tipo de sujeito (natural, PJ privada, PJ pública).
 
 > [!quote]- Texto literal: Art. 127 (CTN Guruja, p. 50) · conferido no Planalto (07/12/2026)
 > Art. 127 <span class="g-cond">Na falta de eleição</span>, pelo contribuinte ou responsável, de domicílio tributário, na forma da legislação aplicável, considera-se como tal:
@@ -2542,15 +2874,32 @@ VII - os sócios, no caso de liquidação de sociedade de pessoas.
 - A responsabilidade pelos débitos tributários que recaem sobre o **bem imóvel** arrematado **não** é do arrematante: pelo art. 130, parágrafo único, do CTN, os débitos **sub-rogam-se no preço** da arrematação, sendo <mark>inválida</mark> cláusula de edital que transfira essa responsabilidade ao arrematante (STJ, 1ª Seção, **Tema 1.134**, Rel. Min. Teodoro Silva Santos, julgado em 09/10/2024, com modulação: a tese vale para os leilões cujos editais sejam divulgados após a publicação da ata de julgamento, ressalvadas as ações judiciais e os pedidos administrativos pendentes, aos quais se aplica de imediato). ⚠️ *Corrige o entendimento anterior (Info 767), que admitia a transferência por menção no edital.* — *Resumo Jurisp. Trib., p. 23*
 
 > [!tip]- Lupa: quem responde pelo débito de outro: 133, 134 e 135
-> **A ideia em uma frase:** o CTN diz em que casos alguém responde por tributo que não é seu; a banca cobra o **grau** da responsabilidade (integral, subsidiária, solidária, pessoal).
+> **A ideia em uma frase:** o CTN diz em que casos alguém responde por tributo que não é seu; a banca cobra o <mark style="background:#fff88f">**grau** da responsabilidade</mark> (integral, subsidiária, solidária, pessoal).
 >
-> **Passo a passo:**
-> 1. Estabelecimento adquirido (art. 133): se o alienante **cessa** a exploração, o adquirente responde <mark>integralmente</mark>; se o alienante continua ou inicia nova atividade **em até 6 meses**, a responsabilidade é <mark>subsidiária</mark>.
-> 2. Terceiros (art. 134): respondem **solidariamente** com o contribuinte, **só** quando é impossível exigir o cumprimento dele, nos atos em que intervierem ou nas omissões de que forem responsáveis: pais, tutores e curadores, administradores de bens de terceiros, inventariante, síndico e comissário, tabeliães e serventuários, sócios na liquidação de sociedade de pessoas.
-> 3. Excesso de poderes ou infração de lei, contrato social ou estatutos (art. 135): a responsabilidade passa a ser **pessoal** (do administrador, mandatário, preposto ou diretor).
-> 4. Infração: art. 136 (independe da intenção, salvo lei em contrário), art. 137 (pessoal ao agente em três hipóteses) e art. 138 (denúncia espontânea exclui a responsabilidade).
+> ```text
+> Quem responde?
+> ├─ adquirente de estabelecimento (133)
+> │    ├─ alienante cessa a exploração
+> │    │    → integral
+> │    └─ alienante continua ou inicia nova
+> │       atividade em até 6 meses
+> │         → subsidiária
+> ├─ terceiros (134), só se impossível
+> │  exigir do contribuinte
+> │    → solidária
+> └─ excesso de poderes ou infração (135)
+>      → pessoal
+> ```
 >
-> **O erro clássico:** trocar "integral" por "subsidiária" no art. 133 (e esquecer o prazo de 6 meses); tratar o art. 134 como solidariedade sem condição (ela só existe se o contribuinte não puder ser cobrado); confundir a solidariedade do art. 134 com a responsabilidade **pessoal** do art. 135; e esquecer que a multa punitiva fica fora do art. 134 (ponto já destacado na nota).
+> - **Art. 134, quem são:** pais, tutores e curadores, administradores de bens de terceiros, inventariante, síndico e comissário, tabeliães e serventuários, sócios na liquidação de sociedade de pessoas. Respondem nos atos em que intervierem ou nas omissões de que forem responsáveis.
+> - **Art. 135:** infração de lei, contrato social ou estatutos; responde o administrador, mandatário, preposto ou diretor.
+> - **Infração:** art. 136 (independe da intenção, salvo lei em contrário), art. 137 (pessoal ao agente em três hipóteses) e art. 138 (denúncia espontânea exclui a responsabilidade).
+>
+> **O erro clássico:**
+> - Trocar "integral" por "subsidiária" no art. 133 (e esquecer <span class="g-prazo">o prazo de 6 meses</span>).
+> - Tratar o art. 134 como solidariedade sem condição: ela <span class="g-cond">só existe se o contribuinte não puder ser cobrado</span>.
+> - Confundir a solidariedade do art. 134 com a responsabilidade **pessoal** do art. 135.
+> - Esquecer que <mark style="background:rgba(255,0,0,0.25)">a multa punitiva fica fora do art. 134</mark> (ponto já destacado na nota).
 
 > [!quote]- Texto literal: CTN, arts. 130, 131 e 133 (Planalto, vigente)
 > Art. 130. Os créditos tributários relativos a impostos cujo fato gerador seja a propriedade, o domínio útil ou a posse de bens imóveis, e bem assim os relativos a taxas pela prestação de serviços referentes a tais bens, ou a contribuições de melhoria, <mark>sub-rogam-se na pessoa dos respectivos adquirentes</mark>, <span class="g-cond">salvo</span> quando conste do título a prova de sua quitação.
@@ -2620,9 +2969,22 @@ VII - os sócios, no caso de liquidação de sociedade de pessoas.
 > **Lastro:** PDF p. 10 · [[FGV 2022 - SEFAZ-AM - AFTE (Prova II)#Q48]]
 
 > [!tip]- Lupa de prova: Sucessão na alienação judicial da falência
-> **O padrão:** Caso de compra de estabelecimento em falência, com mesmo nome e lojas, para tentar levar à sucessão do art. 133. (padrão de 1 prova FGV estadual, não confirmado)
-> **A armadilha:** 'responderá integralmente por ter adquirido o fundo de comércio' (regra do caput) e 'subsidiariamente' (inciso II).
-> **Como resolver:** Alienação judicial na falência afasta a sucessão (art. 133, § 1º, I), salvo adquirente sócio, parente ou agente do falido (§ 2º).
+> **O padrão:** caso de compra de estabelecimento em falência, com mesmo nome e lojas, para tentar levar à sucessão do art. 133. (padrão de 1 prova FGV estadual, não confirmado)
+>
+> **A armadilha:**
+> - 'responderá integralmente por ter adquirido o fundo de comércio' (regra do caput)
+> - 'subsidiariamente' (inciso II)
+>
+> **Como resolver:** alienação judicial na falência <mark style="background:#fff88f">afasta a sucessão</mark>, <span class="g-cond">salvo adquirente ligado ao falido</span>.
+>
+> ```text
+> Alienação judicial na falência
+> ├─ regra: sem sucessão (133, § 1º, I)
+> └─ salvo se o adquirente é (§ 2º)
+>      ├─ sócio do falido
+>      ├─ parente do falido
+>      └─ agente do falido
+> ```
 
 > [!example]- Prova anterior: FGV 2023 · RFB Analista (Específicos) · Q34 (gab. D · oficial)
 > **Trecho usado:** "Em processo da falência, o produto da alienação judicial de empresa, filial ou unidade produtiva isolada permanecerá em conta de depósito à disposição do juízo de falência"
@@ -2656,8 +3018,17 @@ VII - os sócios, no caso de liquidação de sociedade de pessoas.
 
 > [!tip]- Lupa de prova: Súmulas 430 e 435: o sócio-gerente e o inadimplemento
 > **O padrão:** cenário sobre sócios, administradores e redirecionamento da execução fiscal, com cada alternativa virando uma regra do art. 135 ou das Súmulas STJ 430 e 435. (padrão de 1 prova, não confirmado)
-> **A armadilha:** (A) "A dissolução irregular da sociedade não autoriza o redirecionamento"; (B) "alcança automaticamente todos os sócios… ainda que não exerçam poderes de direção, gerência ou representação"; (C) "impede, em qualquer hipótese, a responsabilidade de diretores"; (D) "gera, por si só, a responsabilidade solidária".
-> **Como resolver:** Súmula STJ 430: o inadimplemento não gera, por si só, responsabilidade solidária do sócio-gerente; Súmula STJ 435: a dissolução irregular presumida legitima o redirecionamento; art. 135: a responsabilidade pessoal exige excesso de poderes ou infração de lei, contrato ou estatutos.
+>
+> **A armadilha:**
+> - (A) "A dissolução irregular da sociedade não autoriza o redirecionamento"
+> - (B) "alcança automaticamente todos os sócios… ainda que não exerçam poderes de direção, gerência ou representação"
+> - (C) "impede, em qualquer hipótese, a responsabilidade de diretores"
+> - (D) "gera, por si só, a responsabilidade solidária"
+>
+> **Como resolver:**
+> - **Súmula STJ 430:** o inadimplemento <mark style="background:rgba(255,0,0,0.25)">não gera, por si só,</mark> responsabilidade solidária do sócio-gerente.
+> - **Súmula STJ 435:** a dissolução irregular presumida <mark style="background:rgba(255,0,0,0.25)">legitima o redirecionamento</mark>.
+> - **Art. 135:** a responsabilidade pessoal exige <mark style="background:#fff88f">excesso de poderes ou infração</mark> de lei, contrato ou estatutos.
 
 > [!example]- Prova anterior: IBAM 2026 · Guarulhos · Q102 (gab. C · preliminar)
 > **Trecho usado:** "são pessoalmente responsáveis pelos créditos de atos praticados com excesso de poderes ou infração de lei, contrato social ou estatutos"
@@ -2667,8 +3038,12 @@ VII - os sócios, no caso de liquidação de sociedade de pessoas.
 
 > [!tip]- Lupa de prova: Falta de caixa não gera responsabilidade pessoal
 > **O padrão:** a banca pede a incorreta e coloca, entre alternativas certas sobre sucessão e terceiros, uma que atribui ao administrador o débito por simples falta de caixa. (padrão de 1 prova, não confirmado)
+>
 > **A armadilha:** (C) "respondem pelo pagamento dos tributos não adimplidos tempestivamente em decorrência de falta de caixa", no lugar do excesso de poderes ou da infração de lei, contrato social ou estatutos.
-> **Como resolver:** art. 135: a responsabilidade pessoal do diretor, gerente ou representante exige ato com excesso de poderes ou infração de lei, contrato social ou estatutos; o não pagamento por falta de caixa não está no rol (ver a Súmula STJ 430 no início do heading).
+>
+> **Como resolver:**
+> 1. Art. 135: a responsabilidade pessoal do diretor, gerente ou representante exige ato com <mark style="background:#fff88f">excesso de poderes ou infração</mark> de lei, contrato social ou estatutos.
+> 2. O não pagamento por falta de caixa <mark style="background:rgba(255,0,0,0.25)">não está no rol</mark> (ver a Súmula STJ 430 no início do heading).
 
 > [!info]- Ponte
 > - [[2026-09-17 Direito Tributário]]: errou em Responsabilidade Tributária (4/5) em 17/09.
@@ -2742,17 +3117,42 @@ VII - os sócios, no caso de liquidação de sociedade de pessoas.
 > - **Base real maior que a presumida:** a aula responde "sim" ao pagamento complementar (p. 13), mas as duas teses acima só tratam da restituição.
 
 > [!tip]- Lupa: quem é o substituído?
-> **A ideia em uma frase:** o nome diz onde está quem **sai** da cobrança: para trás, sai quem está atrás; para frente, sai quem está na frente.
-> **Passo a passo (exemplo ilustrativo (sem lastro) nos valores):**
-> 1. A montadora vende o carro à concessionária e já paga o ICMS da revenda, com base presumida de R$ 100 mil.
-> 2. A concessionária revende por R$ 90 mil: cabe restituir o ICMS sobre os R$ 10 mil de diferença.
-> 3. Se o carro não for revendido, o fato gerador presumido não ocorreu: restitui-se tudo o que foi pago por aquela revenda.
+> **A ideia em uma frase:** o nome diz onde está quem **sai** da cobrança: <mark style="background:#fff88f">para trás, sai quem está atrás; para frente, sai quem está na frente</mark>.
+>
+> **Passo a passo, para frente (exemplo ilustrativo (sem lastro) nos valores):**
+>
+> ```text
+> montadora ────→ concessionária ───→ revenda
+> paga já o ICMS   substituída
+> da revenda
+>
+> base presumida          R$ 100 mil
+> − revenda por           R$  90 mil
+> ──────────────────────────────────
+> diferença               R$  10 mil
+> → restitui o ICMS sobre ela
+> ```
+>
+> Se o carro não for revendido, o fato gerador presumido não ocorreu: <mark style="background:rgba(255,0,0,0.25)">restitui-se tudo</mark> o que foi pago por aquela revenda.
+>
 > **O erro clássico:** achar que "para frente" quer dizer que quem está na frente paga. É o contrário: ele é o substituído.
 
 > [!tip]- Lupa: liminar reformada (você errou em 28/10)
-> **Regra (REsp 887.585/RS):** o substituto recolheu a menos <span class="g-cond">por ordem judicial</span>, sem dolo nem culpa. Reformada a liminar, o Fisco cobra a diferença <mark style="background:#fff88f">só do substituído</mark>, dentro do prazo decadencial.
+> **Regra (REsp 887.585/RS):** o substituto recolheu a menos <span class="g-cond">por ordem judicial</span>, sem dolo nem culpa. Reformada a liminar, o Fisco cobra a diferença <mark style="background:#fff88f">só do substituído</mark>, <span class="g-prazo">dentro do prazo decadencial</span>.
+>
+> ```text
+> liminar: substituto recolhe a menos
+>  │
+>  ▼
+> liminar reformada: quem paga a diferença?
+>  ├─ substituto  → não é cobrado
+>  └─ substituído → é cobrado
+> ```
+>
 > **Por quê:** o substituto já não teria como repassar o ônus.
+>
 > **O erro clássico:** concluir que o crédito desaparece porque houve decisão judicial. Ele só não é cobrado do substituto.
+>
 > **Lastro:** FCC 2015 · TJ-PE (TEC #265176), em [[ERRO DIREITO TRIBUTÁRIO#💭 Dúvidas respondidas]]
 
 > [!example]- Prova anterior: FGV 2025 · CAGE-RS (Tarde) · Q65 (gab. A · oficial, definitivo)
@@ -2783,9 +3183,23 @@ VII - os sócios, no caso de liquidação de sociedade de pessoas.
 > A execução fiscal pode ser redirecionada em desfavor da empresa sucessora para cobrança de crédito tributário relativo a <mark>fato gerador ocorrido posteriormente à incorporação</mark> empresarial e ainda lançado em nome da sucedida, <mark>sem a necessidade de modificação da Certidão de Dívida Ativa</mark>, <span class="g-cond">quando verificado que esse negócio jurídico não foi informado oportunamente ao fisco</span>.
 
 > [!tip]- Lupa: por que a CDA não precisa mudar
-> **A ideia em uma frase:** quem não avisou o Fisco da incorporação não pode usar o próprio silêncio para anular a cobrança.
-> **O passo a passo:** exemplo ilustrativo (sem lastro): Alfa é incorporada por Beta em março e ninguém informa o Fisco. O tributo de junho sai em nome de Alfa. A execução segue contra Beta com a mesma CDA.
-> **O erro clássico:** aplicar a Súmula 392 e exigir nova CDA, ou esquecer a condição: a incorporação <mark>não foi informada</mark> oportunamente.
+> **A ideia em uma frase:** quem não avisou o Fisco da incorporação <mark style="background:#fff88f">não pode usar o próprio silêncio</mark> para anular a cobrança.
+>
+> **O passo a passo:** exemplo ilustrativo (sem lastro).
+>
+> ```text
+> março
+>  │  Alfa é incorporada por Beta
+>  │  ninguém informa o Fisco
+>  ▼
+> junho
+>  │  o tributo sai em nome de Alfa
+>  ▼
+> execução
+>     segue contra Beta, com a mesma CDA
+> ```
+>
+> **O erro clássico:** aplicar a Súmula 392 e exigir nova CDA, ou esquecer a condição: a incorporação <mark style="background:rgba(255,0,0,0.25)">não foi informada</mark> oportunamente.
 
 > [!info]- Ponte
 > - [[#1.2.3. Substituição da CDA]]: a Súmula 392 do STJ, que veda trocar a CDA para mudar o sujeito passivo.
@@ -2954,9 +3368,13 @@ VII - quando se comprove que o sujeito passivo, ou terceiro em benefício daquel
 > **Lastro:** PDF p. 10 · [[FGV 2023 - SEFAZ-MG - AFRE Tributação (Específicos)#Q32]]
 
 > [!tip]- Lupa de prova: Lei posterior no lançamento e revisão de ofício
-> **O padrão:** A FGV cobrou o art. 144, § 1º (novos critérios de fiscalização aplicam-se a fatos anteriores) e o art. 149 (revisão de ofício da declaração omissa). (padrão de 1 prova FGV estadual, não confirmado)
-> **A armadilha:** Alternativas que tratam a lei de fiscalização como lei material ('só para fatos futuros') ou deixam a correção só ao contribuinte.
-> **Como resolver:** Lei de fiscalização e apuração é procedimental: vale para fatos passados; omissão comprovada autoriza o lançamento de ofício dentro do prazo decadencial.
+> **O padrão:** a FGV cobrou o art. 144, § 1º (novos critérios de fiscalização aplicam-se a fatos anteriores) e o art. 149 (revisão de ofício da declaração omissa). (padrão de 1 prova FGV estadual, não confirmado)
+>
+> **A armadilha:** alternativas que tratam a lei de fiscalização como lei material ('só para fatos futuros') ou deixam a correção só ao contribuinte.
+>
+> **Como resolver:**
+> 1. Lei de fiscalização e apuração é procedimental: <mark style="background:#fff88f">vale para fatos passados</mark>.
+> 2. Omissão comprovada autoriza o <mark style="background:rgba(255,0,0,0.25)">lançamento de ofício</mark> <span class="g-prazo">dentro do prazo decadencial</span>.
 
 > [!example]- Prova anterior: FCC 2026 · SEFAZ-MT (FTE, Gerais e Básicos) · Q34 (gab. B · preliminar)
 > **Trecho usado:** "IV - quando se comprove falsidade, erro ou omissão quanto a qualquer elemento definido na legislação tributária como sendo de declaração obrigatória"
@@ -2993,8 +3411,15 @@ VII - quando se comprove que o sujeito passivo, ou terceiro em benefício daquel
 
 > [!tip]- Lupa de prova: Súmula 436: a declaração constitui o crédito
 > **O padrão:** afirmativas em bloco em que todas estão certas; quem desconfia de uma cai numa das opções que a deixa de fora. (padrão de 1 prova, não confirmado)
-> **A armadilha:** "(A) Somente o item I está correto", "(C) Somente o item II está correto" e "(D) Somente os itens I e II estão corretos": todas excluem o item III, que é a Súmula 436.
-> **Como resolver:** Súmula STJ 436: a entrega da declaração reconhecendo o débito constitui o crédito tributário, sem outra providência do fisco; art. 141: o crédito só se modifica, extingue, suspende ou exclui nos casos previstos em lei.
+>
+> **A armadilha:** todas estas excluem o item III, que é a Súmula 436.
+> - "(A) Somente o item I está correto"
+> - "(C) Somente o item II está correto"
+> - "(D) Somente os itens I e II estão corretos"
+>
+> **Como resolver:**
+> - **Súmula STJ 436:** a entrega da declaração reconhecendo o débito <mark style="background:#fff88f">constitui o crédito tributário</mark>, <mark style="background:rgba(255,0,0,0.25)">sem outra providência do fisco</mark>.
+> - **Art. 141:** o crédito só se modifica, extingue, suspende ou exclui <span class="g-cond">nos casos previstos em lei</span>.
 
 > [!example]- Prova anterior: IBAM 2025 · Arraial do Cabo · Q7 (gab. B · oficial)
 > **Trecho usado:** "Art. 141 — taxatividade: o crédito só pode ser suspenso, extinto ou excluído nos casos previstos em lei."
@@ -3020,8 +3445,16 @@ VII - quando se comprove que o sujeito passivo, ou terceiro em benefício daquel
 
 > [!tip]- Lupa de prova: Lançamento: a modalidade certa e o efeito do tempo
 > **O padrão:** duas questões de Guarulhos (Q67 e Q100) trocam a modalidade de lançamento ou o efeito dos 5 anos da homologação. (2 questões da mesma prova; padrão de 1 prova, não confirmado)
-> **A armadilha:** Q67 (E): no lançamento por declaração o crédito se constitui "exclusivamente pela atuação do sujeito passivo, dispensando-se posterior análise pela autoridade"; Q100 (A): passados 5 anos sem manifestação da Fazenda, o lançamento por homologação se converte "automaticamente… em lançamento por declaração"; Q100 (C): a homologação exige "ato administrativo expresso de concordância".
-> **Como resolver:** na tabela: por homologação, o silêncio da Fazenda por 5 anos do fato gerador é homologação tácita e extingue o crédito (salvo dolo, fraude ou simulação); por declaração, a retificação para reduzir o tributo só vale antes da notificação e com prova do erro; o arbitramento não é modalidade de lançamento (art. 148).
+>
+> **A armadilha:**
+> - Q67 (E): no lançamento por declaração o crédito se constitui "exclusivamente pela atuação do sujeito passivo, dispensando-se posterior análise pela autoridade".
+> - Q100 (A): passados 5 anos sem manifestação da Fazenda, o lançamento por homologação se converte "automaticamente… em lançamento por declaração".
+> - Q100 (C): a homologação exige "ato administrativo expresso de concordância".
+>
+> **Como resolver**, na tabela:
+> - **Por homologação:** o silêncio da Fazenda por <span class="g-prazo">5 anos do fato gerador</span> é <mark style="background:#fff88f">homologação tácita e extingue o crédito</mark> (salvo dolo, fraude ou simulação).
+> - **Por declaração:** a retificação para reduzir o tributo só vale <span class="g-cond">antes da notificação e com prova do erro</span>.
+> - **Arbitramento:** <mark style="background:rgba(255,0,0,0.25)">não é modalidade de lançamento</mark> (art. 148).
 
 > [!example]- Prova anterior: IBAM 2026 · Guarulhos · Q109 (gab. B · preliminar)
 > **Trecho usado:** "Art. 145 O lançamento regularmente notificado ao sujeito passivo só pode ser alterado em virtude de: I - impugnação do sujeito passivo; II - recurso de ofício; III - iniciativa de ofício da autoridade administrativa"
@@ -3029,9 +3462,24 @@ VII - quando se comprove que o sujeito passivo, ou terceiro em benefício daquel
 > **Lastro:** PDF p. 12 · Q109
 
 > [!tip]- Lupa de prova: Art. 145: o rol fechado de alteração do lançamento
-> **O padrão:** reproduz o art. 145 (impugnação, recurso de ofício e iniciativa de ofício) e cada errada enfia um intruso no rol. (padrão de 1 prova, não confirmado)
-> **A armadilha:** o "recurso voluntário" (A e D), o "adquirente do bem ou serviço" (C e D) e o "substituto tributário" (E), que não estão no rol do art. 145.
-> **Como resolver:** o lançamento notificado só se altera por impugnação do sujeito passivo, recurso de ofício ou iniciativa de ofício da autoridade nos casos do art. 149; quem não está nos três incisos está fora.
+> **O padrão:** reproduz o art. 145 e cada errada enfia um intruso no rol. (padrão de 1 prova, não confirmado)
+>
+> **A armadilha e como resolver:** o lançamento notificado <mark style="background:#fff88f">só se altera pelos três incisos</mark>; quem não está neles está fora.
+>
+> ```text
+> Art. 145: altera o lançamento
+> ├─ impugnação do sujeito passivo
+> ├─ recurso de ofício
+> └─ iniciativa de ofício da autoridade
+>    (casos do art. 149)
+>
+> Intrusos: não estão no rol
+> ├─ recurso voluntário (A e D)
+> ├─ adquirente do bem ou serviço (C e D)
+> └─ substituto tributário (E)
+> ```
+>
+> O recurso do rol é <mark style="background:rgba(255,0,0,0.25)">o de ofício</mark>, não o voluntário.
 
 > [!info]- Ponte
 > - Cálculo, Lançamento, Pagamento e Restituição (arts. 11-12) (nota da Bahia, arquivada): o lançamento no ICMS da Bahia.
@@ -3069,16 +3517,24 @@ VII - quando se comprove que o sujeito passivo, ou terceiro em benefício daquel
 > § 6º No caso de pagamento <span class="g-cond">parcial</span> do tributo sujeito a lançamento por homologação, <mark style="background:rgba(255,0,0,0.25)">o prazo decadencial é contado da ocorrência do fato gerador</mark>.
 
 > [!tip]- Lupa: redução da multa de ofício (art. 142, §§ 5º a 10)
-> **A ideia em uma frase:** quanto mais cedo e mais completo o acerto, maior o desconto sobre a **multa**; o tributo e os acréscimos continuam devidos (§ 7º).
+> **A ideia em uma frase:** quanto mais cedo e mais completo o acerto, maior o desconto sobre a **multa**; <mark style="background:#fff88f">o tributo e os acréscimos continuam devidos</mark> (§ 7º).
 >
-> **Passo a passo:**
-> 1. Até o fim do prazo da impugnação: pagar tudo reduz a multa em 50%; parcelar, em 40% (§ 5º, I e II).
-> 2. Depois desse prazo e antes da inscrição em dívida ativa: pagar reduz 30%; parcelar, 20% (§ 5º, III e IV).
-> 3. Quem participa de programa de conformidade ganha 10 pontos em cada degrau: 60, 50, 40 e 30% (§ 10, II).
-> 4. As atenuantes do § 10, I **aumentam a redução**; as agravantes do § 9º (fraude, sonegação, conluio, reincidência) aumentam a multa, dentro dos tetos do art. 113-A, § 1º: 75%, 100% e 150% (PDF 9, p. 15).
-> 5. Exemplo ilustrativo (sem lastro): multa de R$ 10.000 paga integralmente no prazo da impugnação → redução de 50% → R$ 5.000 de multa, mais o tributo e os juros.
+> | Quando (§ 5º, I a IV) | Pagar tudo | Parcelar |
+> | --- | --- | --- |
+> | Até o fim do prazo da impugnação | <span class="g-num">reduz 50%</span> | reduz 40% |
+> | Depois desse prazo e antes da inscrição em dívida ativa | reduz 30% | reduz 20% |
 >
-> **O erro clássico:** ler "poderão ser majorados" (§ 10, I) como multa maior, quando é **desconto maior**; estender a redução ao tributo; esquecer que o devedor contumaz não tem graduação nem redução (§ 6º); e dizer que o art. 211-A manda a União se adaptar: o dever é de Estados, DF e Municípios, em 2 anos (PDF 9, p. 14).
+> - **Programa de conformidade** (§ 10, II): 10 pontos a mais em cada degrau: 60, 50, 40 e 30%.
+> - **Atenuantes** do § 10, I: **aumentam a redução**.
+> - **Agravantes** do § 9º (fraude, sonegação, conluio, reincidência): aumentam a multa, dentro dos tetos do art. 113-A, § 1º: 75%, 100% e 150% (PDF 9, p. 15).
+>
+> *Exemplo ilustrativo (sem lastro):* multa de R$ 10.000 paga integralmente no prazo da impugnação → redução de 50% → R$ 5.000 de multa, mais o tributo e os juros.
+>
+> **O erro clássico:**
+> - Ler "poderão ser majorados" (§ 10, I) como multa maior, quando é <mark style="background:rgba(255,0,0,0.25)">**desconto maior**</mark>.
+> - Estender a redução ao tributo.
+> - Esquecer que o devedor contumaz <span class="g-cond">não tem graduação nem redução</span> (§ 6º).
+> - Dizer que o art. 211-A manda a União se adaptar: o dever é de <span class="g-comp">Estados, DF e Municípios</span>, em 2 anos (PDF 9, p. 14).
 
 > [!quote]- Texto literal: CTN, art. 142, §§ 3º a 11 (LC 236/2026) (Planalto, vigente)
 > § 3º O disposto no § 2º deste artigo aplica-se, <span class="g-cond">exclusivamente</span>, aos casos em que a suspensão da exigibilidade do crédito tenha ocorrido <mark>antes do início de qualquer procedimento de ofício</mark> a ele relativo.
@@ -3138,8 +3594,23 @@ VII - quando se comprove que o sujeito passivo, ou terceiro em benefício daquel
 
 > [!tip]- Lupa de prova: Decadência no lançamento por homologação com pagamento parcial
 > **O padrão:** a FGV cobrou por prazo/número (padrão de 1 prova FGV, não confirmado); o heading já tinha caído em 0 prova(s) de outras bancas e tem 2 entrada(s) suas no caderno de erros.
-> **A armadilha:** **(A)**, **(B)** e **(C)** chamam de prescrição; **(D)** aplica o art. 173, I, que é para quem nada pagou.
-> **Como resolver:** volte ao trecho da nota: "No caso de pagamento parcial do tributo sujeito a lançamento por homologação, o prazo decadencial é contado da ocorrência do fato gerador.".
+>
+> **A armadilha:**
+> - **(A)**, **(B)** e **(C)** chamam de prescrição.
+> - **(D)** aplica o art. 173, I, que é para quem nada pagou.
+>
+> **Como resolver:** o prazo é de <mark style="background:#fff88f">decadência</mark>; pergunte se houve pagamento.
+>
+> ```text
+> Lançamento por homologação
+> ├─ pagou em parte
+> │    → conta da ocorrência do
+> │      fato gerador
+> └─ nada pagou
+>      → art. 173, I
+> ```
+>
+> Trecho da nota: "No caso de <mark style="background:rgba(255,0,0,0.25)">pagamento parcial</mark> do tributo sujeito a lançamento por homologação, o prazo decadencial é contado <span class="g-prazo">da ocorrência do fato gerador</span>.".
 
 > [!example]- Cobrado em prova (PDF 9, lançamento)
 > - **FGV 2023, RFB — Analista-Tributário (p. 56):** o contribuinte declara o fato e os dados, e o Fisco apura e notifica → lançamento **por declaração** (gab. B) → [[#Lançamento]] (art. 147).
@@ -3259,14 +3730,36 @@ O detalhe de cada causa está logo abaixo, em [[P2 - Direito Tributário#Art. 15
 > **Lastro:** [[FGV 2018 - SEFIN-RO - Auditor Fiscal#Q76]]
 
 > [!tip]- Lupa de prova: art. 151: liminar suspende, depósito só se integral
-> **O padrão:** a causa de suspensão do art. 151 volta em várias provas (mais de uma no heading)
-> **A armadilha:** (A) "o depósito, mesmo que parcial, suspende a exigibilidade"
-> **Como resolver:** art. 151: moratória, depósito do montante **integral**, reclamações e recursos, liminar em MS, liminar ou tutela em outras ações, parcelamento *(rol anterior à LC 236/2026; hoje são 10 causas)*
+> **O padrão:** a causa de suspensão do art. 151 volta em várias provas (mais de uma no heading).
+>
+> **A armadilha:** (A) "o depósito, mesmo que parcial, suspende a exigibilidade".
+>
+> **Como resolver**, o rol do art. 151:
+> - moratória
+> - depósito do <mark style="background:rgba(255,0,0,0.25)">montante **integral**</mark>
+> - reclamações e recursos
+> - liminar em MS
+> - liminar ou tutela em outras ações
+> - parcelamento
+>
+> *(rol anterior à LC 236/2026; <span class="g-num">hoje são 10 causas</span>)*
 
 > [!tip]- Lupa de prova: Art. 151: o parcelamento suspende, não extingue
 > **O padrão:** duas provas do IBAM 2026 (Bragança Q35 e Guarulhos Q110) usam o parcelamento como exemplo de suspensão da exigibilidade. (padrão de 2 provas da mesma banca)
-> **A armadilha:** Guarulhos Q110 (E): "Depósito do montante integral, pagamento e parcelamento", com o parcelamento no lugar da causa de extinção; (A) e (C) embaralham a ordem suspensão, exclusão, extinção.
-> **Como resolver:** art. 151: moratória, depósito do montante integral, reclamações e recursos administrativos, liminar em mandado de segurança, liminar ou tutela antecipada em outras ações e parcelamento suspendem a exigibilidade; não extinguem o crédito. *(rol anterior à LC 236/2026; hoje são 10 causas)*
+>
+> **A armadilha:**
+> - Guarulhos Q110 (E): "Depósito do montante integral, pagamento e parcelamento", com o parcelamento no lugar da causa de extinção.
+> - (A) e (C) embaralham a ordem suspensão, exclusão, extinção.
+>
+> **Como resolver:** as causas do art. 151 <mark style="background:#fff88f">suspendem a exigibilidade</mark>; <mark style="background:rgba(255,0,0,0.25)">não extinguem o crédito</mark>.
+> - moratória
+> - depósito do montante integral
+> - reclamações e recursos administrativos
+> - liminar em mandado de segurança
+> - liminar ou tutela antecipada em outras ações
+> - parcelamento
+>
+> *(rol anterior à LC 236/2026; hoje são 10 causas)*
 
 > [!example]- Prova anterior: FCC 2026 · ISS Manaus (Gerais) · Q47 (gab. D · preliminar) e IBAM 2026 · Guarulhos · Q110 (gab. D · preliminar) e IBAM 2026 · Bragança Paulista · Q35 (gab. C · oficial)
 > **Trecho usado:** "Art. 151 — suspendem a exigibilidade: moratória; depósito do montante integral; reclamações e recursos administrativos; liminar em mandado de segurança; liminar ou tutela antecipada em outras ações; parcelamento."
@@ -3325,8 +3818,13 @@ O detalhe de cada causa está logo abaixo, em [[P2 - Direito Tributário#Art. 15
 
 > [!tip]- Lupa de prova: Parcelamento (art. 155-A do CTN)
 > **O padrão:** a FGV cobrou por literalidade (padrão de 1 prova FGV, não confirmado); o heading já tinha caído em 0 prova(s) de outras bancas e tem 1 entrada(s) suas no caderno de erros.
-> **A armadilha:** **(B)** nega a aplicação subsidiária da moratória; **(C)** troca a lei geral do ente pela lei federal; **(D)** e **(E)** tiram o parcelamento da suspensão.
-> **Como resolver:** volte ao trecho da nota: "salvo disposição de lei, não exclui juros e multas".
+>
+> **A armadilha:**
+> - **(B)** nega a aplicação subsidiária da moratória.
+> - **(C)** troca <mark style="background:rgba(255,0,0,0.25)">a lei geral do ente</mark> pela lei federal.
+> - **(D)** e **(E)** tiram o parcelamento da suspensão.
+>
+> **Como resolver:** volte ao trecho da nota: "<span class="g-cond">salvo disposição de lei</span>, <mark style="background:#fff88f">não exclui juros e multas</mark>".
 
 > [!example]- Prova anterior: FGV 2023 · SEFAZ-MG (Gerais) · Q62 (gab. C · oficial)
 > **Trecho usado:** "Parcelamento (art. 155-A): concedido na forma e condição de lei específica; salvo disposição de lei, não exclui juros e multas; a moratória é subsidiária (§2º);…"
@@ -3378,13 +3876,28 @@ O detalhe de cada causa está logo abaixo, em [[P2 - Direito Tributário#Art. 15
 > [!tip]- Lupa: moratória geral × individual
 > **A ideia em uma frase:** a moratória é prazo maior para pagar; o CTN distingue a **geral** (a lei concede a todos) da **individual** (despacho da autoridade a um contribuinte) e trata a revogação de forma diferente.
 >
-> **Passo a passo:**
-> 1. Geral (art. 152, I): concedida pela pessoa de direito público competente para instituir o tributo; a **União** pode conceder para tributos de outros entes só se o fizer **simultaneamente** para tributos federais e obrigações de direito privado.
-> 2. Individual (art. 152, II): **despacho** da autoridade, desde que autorizada por lei nas condições da geral.
-> 3. Créditos abrangidos (art. 154): os definitivamente constituídos à data da lei ou do despacho, ou com lançamento iniciado e notificado; **não** aproveita dolo, fraude ou simulação.
-> 4. Revogação da individual (art. 155): **não gera direito adquirido**. Com dolo ou simulação, cobra-se o crédito, juros de mora e **penalidade**, e o tempo da moratória **não conta** para a prescrição. Nos demais casos, só juros de mora, e a revogação só pode ocorrer **antes** de prescrito o direito.
+> **Quem concede:**
+> - **Geral** (art. 152, I): a pessoa de direito público competente para instituir o tributo. A **União** pode conceder para tributos de outros entes <span class="g-cond">só se o fizer **simultaneamente**</span> para tributos federais e obrigações de direito privado.
+> - **Individual** (art. 152, II): **despacho** da autoridade, desde que autorizada por lei nas condições da geral.
 >
-> **O erro clássico:** dizer que a moratória individual gera direito adquirido; aplicar penalidade em todos os casos de revogação; e trocar a regra da prescrição (com dolo, o tempo não conta; sem dolo, só se revoga antes de prescrever).
+> **Créditos abrangidos** (art. 154): os definitivamente constituídos à data da lei ou do despacho, ou com lançamento iniciado e notificado; **não** aproveita dolo, fraude ou simulação.
+>
+> ```text
+> Revogação da individual (art. 155)
+> ├─ com dolo ou simulação
+> │    ├─ crédito + juros + penalidade
+> │    └─ o tempo da moratória não conta
+> │       para a prescrição
+> └─ nos demais casos
+>      ├─ só juros de mora
+>      └─ revoga só antes de prescrito
+>         o direito
+> ```
+>
+> **O erro clássico:**
+> - Dizer que a moratória individual gera direito adquirido: <mark style="background:#fff88f">**não gera**</mark>.
+> - Aplicar penalidade em todos os casos de revogação: <mark style="background:rgba(255,0,0,0.25)">só com dolo ou simulação</mark>.
+> - Trocar a regra da prescrição (com dolo, o tempo não conta; sem dolo, <span class="g-prazo">só se revoga antes de prescrever</span>).
 
 > [!quote]- Texto literal: CTN, arts. 152 a 155 (Planalto, vigente)
 > Art. 152. A moratória <span class="g-cond">somente</span> pode ser concedida:
@@ -3442,8 +3955,24 @@ O detalhe de cada causa está logo abaixo, em [[P2 - Direito Tributário#Art. 15
 
 > [!tip]- Lupa de prova: Moratória (arts. 152 a 155)
 > **O padrão:** o enunciado põe datas de decisão definitiva (maio e outubro de 2025), de denúncia (maio), de depósito (julho) e de lei (setembro) para decidir o que a moratória alcança. Há recurso público pedindo anulação. (padrão de 1 prova, não confirmado)
-> **A armadilha:** (B) inclui a infração com simulação; (A), (C) e (D) erram sobre a denúncia espontânea.
-> **Como resolver:** art. 154: abrange créditos definitivamente constituídos à data da lei ou com lançamento já iniciado por ato notificado, e não aproveita dolo, fraude ou simulação.
+>
+> **A armadilha:**
+> - (B) inclui a infração com simulação.
+> - (A), (C) e (D) erram sobre a denúncia espontânea.
+>
+> **Como resolver:** art. 154, com o crédito visto <span class="g-prazo">na data da lei</span>.
+>
+> ```text
+> A moratória alcança o crédito?
+> ├─ definitivamente constituído
+> │  à data da lei → sim
+> ├─ lançamento já iniciado por
+> │  ato notificado → sim
+> └─ dolo, fraude ou simulação
+>      → não aproveita
+> ```
+>
+> A infração com simulação <mark style="background:rgba(255,0,0,0.25)">fica fora</mark>.
 
 > [!example]- Prova anterior: IBAM 2026 · Guarulhos · Q88 (gab. B · preliminar)
 > **Trecho usado:** "Moratória individual não gera direito adquirido. Revogação de ofício se o beneficiado não satisfazia ou deixou de satisfazer as condições ou requisitos"
@@ -3452,8 +3981,17 @@ O detalhe de cada causa está logo abaixo, em [[P2 - Direito Tributário#Art. 15
 
 > [!tip]- Lupa de prova: Moratória individual: sem direito adquirido
 > **O padrão:** caso de moratória de IPVA por estiagem, com afirmações sobre o caráter geral e o individual e sobre a revogação do despacho. (padrão de 1 prova, não confirmado)
-> **A armadilha:** (A) a moratória geral "concedida por despacho individual"; (D) a revogação "impede a cobrança de juros de mora e penalidades"; (E) "gera direito adquirido ao contribuinte, sendo vedada a sua revogação administrativa".
-> **Como resolver:** a moratória individual não gera direito adquirido e se revoga de ofício; com dolo ou simulação cobram-se crédito, juros de mora e penalidade; sem dolo, crédito e juros de mora, antes de prescrito o direito (tabela). A geral vem por lei e a individual, por despacho.
+>
+> **A armadilha:**
+> - (A) a moratória geral "concedida por despacho individual"
+> - (D) a revogação "impede a cobrança de juros de mora e penalidades"
+> - (E) "gera direito adquirido ao contribuinte, sendo vedada a sua revogação administrativa"
+>
+> **Como resolver** (tabela):
+> 1. <mark style="background:rgba(255,0,0,0.25)">A geral vem por lei</mark> e a individual, por despacho.
+> 2. A individual <mark style="background:#fff88f">não gera direito adquirido</mark> e se revoga de ofício.
+> 3. Com dolo ou simulação, cobram-se crédito, juros de mora e penalidade.
+> 4. Sem dolo, crédito e juros de mora, <span class="g-prazo">antes de prescrito o direito</span>.
 
 > [!example]- Prova anterior: IBAM 2025 · Arraial do Cabo · Q8 (gab. B · oficial)
 > **Trecho usado:** "IV - a concessão de medida liminar em mandado de segurança;"
@@ -3560,9 +4098,24 @@ O rol completo, inciso por inciso, está em [[P2 - Direito Tributário#Decadênc
 > **Lastro:** PDF p. 11 · [[FGV 2023 - RFB - Analista-Tributário (Específicos)#Q35]]
 
 > [!tip]- Lupa de prova: Parcelamento de crédito prescrito ou decaído não impede restituição
-> **O padrão:** Cobrado na ATRFB 2023 Q35 (padrão de 1 prova, com 3 erros vizinhos no caderno): CTN arts. 156, V e 165.
-> **A armadilha:** Aplicar a regra do Direito Civil (dívida prescrita paga não se repete) ou dizer que a confissão no parcelamento revive o crédito.
-> **Como resolver:** No Direito Tributário, decadência e prescrição extinguem o próprio crédito (art. 156, V); parcelar não o revive e o pago é repetível em ambos os casos.
+> **O padrão:** cobrado na ATRFB 2023 Q35 (padrão de 1 prova, com 3 erros vizinhos no caderno): CTN arts. 156, V e 165.
+>
+> **A armadilha:** aplicar a regra do Direito Civil (dívida prescrita paga não se repete) ou dizer que a confissão no parcelamento revive o crédito.
+>
+> **Como resolver:** no Direito Tributário, decadência e prescrição <mark style="background:#fff88f">extinguem o próprio crédito</mark> (art. 156, V).
+>
+> ```text
+> decadência ou prescrição
+>  │  extingue o crédito
+>  ▼
+> parcelamento
+>  │  não revive o crédito
+>  ▼
+> valor pago
+>     pode ser repetido nos dois casos
+> ```
+>
+> O pago é <mark style="background:rgba(255,0,0,0.25)">repetível em ambos os casos</mark>.
 
 > [!example]- Cobrado em prova (PDF 12, extinção)
 > ⚠️ **Padrão FGV:** a prescrição **extingue o crédito** (art. 156, V). Quem paga dívida prescrita (ou decaída), mesmo por parcelamento, tem direito à restituição (TCE-ES 2022, Câmara 2023, Analista RFB 2023, TJ-AP 2021, BH 2024). O PDF cita o STJ, REsp 646.328/RS, só pelo comentário.
@@ -3670,13 +4223,24 @@ O rol completo, inciso por inciso, está em [[P2 - Direito Tributário#Decadênc
 > O callout anterior (CTN comentado, Guruja, p. 68–69) trazia só os arts. 163 e 164. Agora vão os arts. 157 a 164 do Planalto, com o art. 161, § 3º, incluído pela LC 236/2026 (a liminar ou tutela interrompe a multa de mora).
 
 > [!tip]- Lupa: imputação do pagamento (art. 163)
-> **A ideia em uma frase:** quando o mesmo devedor tem vários débitos vencidos com o mesmo ente e paga menos do que a soma, o CTN fixa a ordem em que a autoridade os abate.
+> **A ideia em uma frase:** quando o mesmo devedor tem vários débitos vencidos com o mesmo ente e paga menos do que a soma, <mark style="background:#fff88f">o CTN fixa a ordem</mark> em que a autoridade os abate.
 >
-> **Passo a passo:**
-> 1. Primeiro, os débitos por **obrigação própria**; depois, os por responsabilidade tributária (inciso I).
-> 2. Dentro de cada grupo: **contribuições de melhoria**, depois **taxas**, por fim **impostos** (inciso II). O PDF (p. 68) resume: do tributo mais ligado à atuação do Estado ao menos ligado.
-> 3. Em seguida, na **ordem crescente dos prazos de prescrição** (inciso III).
-> 4. Por fim, na **ordem decrescente dos montantes** (inciso IV).
+> ```text
+> I    obrigação própria
+> │      depois: responsabilidade tributária
+> ▼
+> II   contribuições de melhoria
+> │      depois: taxas
+> │      por fim: impostos
+> ▼
+> III  prazos de prescrição
+> │      ordem crescente
+> ▼
+> IV   montantes
+>        ordem decrescente
+> ```
+>
+> O inciso II se aplica dentro de cada grupo do inciso I. O PDF (p. 68) resume: <mark style="background:rgba(255,0,0,0.25)">do tributo mais ligado à atuação do Estado ao menos ligado</mark>.
 >
 > *Exemplo ilustrativo (sem lastro):* dois impostos próprios vencidos, um de R$ 1.000 que prescreve em 2027 e outro de R$ 5.000 que prescreve em 2029. O pagamento parcial abate primeiro o de R$ 1.000.
 >
@@ -3749,14 +4313,20 @@ O rol completo, inciso por inciso, está em [[P2 - Direito Tributário#Decadênc
 > **Lastro:** PDF p. 6 · Q20
 
 > [!tip]- Lupa: restituição: os prazos 5, 5 e 2
-> **A ideia em uma frase:** o direito de pedir de volta o tributo pago indevido tem prazo de 5 anos, mas o termo inicial muda conforme o motivo; e há um prazo de 2 anos para anular a decisão que negou o pedido.
+> **A ideia em uma frase:** o direito de pedir de volta o tributo pago indevido tem prazo de 5 anos, mas <mark style="background:#fff88f">o termo inicial muda conforme o motivo</mark>; e há um prazo de 2 anos para anular a decisão que negou o pedido.
 >
-> **Passo a passo:**
-> 1. Pagamento indevido ou maior, ou erro (art. 165, I e II): 5 anos da **data da extinção do crédito**.
-> 2. Reforma, anulação, revogação ou rescisão de decisão condenatória (art. 165, III): 5 anos da data em que a decisão administrativa se tornou **definitiva** ou a judicial passou em **julgado**.
-> 3. Denegada a restituição na via administrativa: a ação **anulatória** prescreve em **2 anos** (art. 169), interrompida pelo início da ação e recomeçando **por metade** a partir da intimação da Fazenda.
+> | Situação | Prazo | Conta de |
+> | --- | --- | --- |
+> | Pagamento indevido ou maior, ou erro (art. 165, I e II) | 5 anos | <span class="g-prazo">data da extinção do crédito</span> |
+> | Reforma, anulação, revogação ou rescisão de decisão condenatória (art. 165, III) | 5 anos | data em que a decisão administrativa se tornou **definitiva** ou a judicial passou em **julgado** |
+> | Restituição negada na via administrativa: ação **anulatória** (art. 169) | <mark style="background:rgba(255,0,0,0.25)">**2 anos**</mark> | interrupção: ver abaixo |
 >
-> **O erro clássico:** usar os 5 anos como se o termo inicial fosse sempre o pagamento; trocar os 2 anos da anulatória por 5; e esquecer que a interrupção recomeça o prazo "por metade".
+> **Na anulatória:** a prescrição é interrompida pelo início da ação e recomeça <span class="g-cond">**por metade**</span> a partir da intimação da Fazenda.
+>
+> **O erro clássico:**
+> - Usar os 5 anos como se o termo inicial fosse sempre o pagamento.
+> - Trocar os 2 anos da anulatória por 5.
+> - Esquecer que a interrupção recomeça o prazo "por metade".
 
 > [!info]- Ponte
 > - Cálculo, Lançamento, Pagamento e Restituição (arts. 11-12) (nota da Bahia, arquivada): restituição no ICMS da Bahia.
@@ -3807,14 +4377,29 @@ O rol completo, inciso por inciso, está em [[P2 - Direito Tributário#Decadênc
 **Dação e novas causas criadas pelo próprio ente (ADI 2.405 × ADI 1.917):** o art. 156, XI, só prevê a dação em **imóveis**, mas isso não impede o ente de criar outras formas de quitar os **seus** créditos. Na <mark>ADI 2.405/RS</mark> (2019), o STF decidiu que <mark>não há reserva de lei complementar federal</mark> para novas hipóteses de suspensão e extinção: o Estado pode criar regras próprias de quitação. Na <mark>ADI 1.917/DF</mark> (2007), a lei distrital de dação em **bens móveis** caiu por <mark>ofender a licitação</mark> (CF, art. 37, XXI), porque o Fisco "comprava" materiais sem licitar, e não por falta de lei complementar. Na União, a dação em imóveis está regulada pela Lei 13.259/2016 (art. 4º). *(PDF 12, p. 4 e 66)*
 
 > [!tip]- Lupa: a dação na FGV
-> **A ideia em uma frase:** para a FGV, o ente pode criar por **lei própria (ordinária ou complementar)** a dação em imóveis e até em móveis, desde que não fure a licitação; o que o CTN prevê é só o piso nacional.
+> **A ideia em uma frase:** para a FGV, o ente pode criar por <mark style="background:#fff88f">**lei própria (ordinária ou complementar)**</mark> a dação em imóveis e até em móveis, desde que não fure a licitação; o que o CTN prevê é só o piso nacional.
 >
-> **Passo a passo:**
-> 1. Quem criou a causa? Lei do próprio ente para os próprios créditos → vale (ADI 2.405). Não precisa de LC.
-> 2. A dação é de móveis? Verifique a licitação: se o bem entra como aquisição sem licitação, cai (ADI 1.917); se o enunciado amarra a dação a uma hipótese de dispensa de licitação, vale.
-> 3. A pergunta é sobre a **União**? Aí a lei vigente (Lei 13.259/2016) só aceita **imóveis**.
+> ```text
+> Dação de quem?
+> ├─ União (lei vigente: 13.259/2016)
+> │    → só aceita imóveis
+> └─ ente, por lei própria, para os
+>    próprios créditos (ADI 2.405)
+>      ├─ imóveis → vale
+>      └─ móveis → olhe a licitação
+>           ├─ aquisição sem licitação
+>           │    → cai (ADI 1.917)
+>           └─ amarrada a uma hipótese de
+>              dispensa → vale
+> ```
 >
-> **Como a FGV cobrou:** SEFAZ-ES 2021 (lei ordinária estadual de dação em imóveis = válida, gab. A); Câmara 2023 (móveis e imóveis, por lei estadual complementar ou ordinária, gab. E); Rio 2023 (projeto de lei municipal com móveis e imóveis dentro da dispensa de licitação = ambas válidas, gab. A); EPE 2024 (quadros para quitar IR com a União = não, porque na União só imóveis, gab. D).
+> Para o ente criar a causa, <mark style="background:rgba(255,0,0,0.25)">não precisa de LC</mark>.
+>
+> **Como a FGV cobrou:**
+> - **SEFAZ-ES 2021:** lei ordinária estadual de dação em imóveis = válida, gab. A.
+> - **Câmara 2023:** móveis e imóveis, por lei estadual complementar ou ordinária, gab. E.
+> - **Rio 2023:** projeto de lei municipal com móveis e imóveis dentro da dispensa de licitação = ambas válidas, gab. A.
+> - **EPE 2024:** quadros para quitar IR com a União = não, porque <span class="g-cond">na União só imóveis</span>, gab. D.
 >
 > **O erro clássico:** marcar "bens móveis são proibidos pelo CTN" ou "só por lei complementar".
 
@@ -3900,9 +4485,26 @@ O rol completo, inciso por inciso, está em [[P2 - Direito Tributário#Decadênc
 > **Lastro:** PDF p. 12 · Q110
 
 > [!tip]- Lupa de prova: Suspensão, exclusão e extinção: a ordem da pergunta
-> **O padrão:** pede uma causa de suspensão, uma de exclusão e uma de extinção, nessa ordem; o mesmo formato caiu na Arraial Q8 (IBAM 2025) e agora na Guarulhos Q110. (padrão de 2 provas da mesma banca)
-> **A armadilha:** (A) "Pagamento, anistia e concessão de liminar em mandado de segurança" (a ordem virou extinção, exclusão, suspensão); (C) "Moratória, compensação e pagamento" (a compensação ocupa o lugar da exclusão); (E) "Depósito do montante integral, pagamento e parcelamento".
-> **Como resolver:** no art. 156, a compensação, o pagamento, a transação, a remissão e a prescrição extinguem o crédito; suspendem a exigibilidade as hipóteses do art. 151 (ver Moratória), e excluem a isenção e a anistia (art. 175, ver Isenção).
+> **O padrão:** pede uma causa de suspensão, uma de exclusão e uma de extinção, <mark style="background:#fff88f">nessa ordem</mark>; o mesmo formato caiu na Arraial Q8 (IBAM 2025) e agora na Guarulhos Q110. (padrão de 2 provas da mesma banca)
+>
+> **A armadilha:**
+> - (A) "Pagamento, anistia e concessão de liminar em mandado de segurança": a ordem virou extinção, exclusão, suspensão.
+> - (C) "Moratória, compensação e pagamento": a compensação ocupa o lugar da exclusão.
+> - (E) "Depósito do montante integral, pagamento e parcelamento".
+>
+> **Como resolver:** ponha cada causa na sua caixa.
+>
+> ```text
+> suspende (ver Moratória)
+>   └─ hipóteses do art. 151
+> exclui (art. 175, ver Isenção)
+>   └─ isenção e anistia
+> extingue (art. 156)
+>   └─ compensação, pagamento, transação,
+>      remissão e prescrição
+> ```
+>
+> A compensação <mark style="background:rgba(255,0,0,0.25)">extingue</mark>, não exclui.
 
 *(CTN comentado, Guruja, p. 65–66)*
 
@@ -3954,40 +4556,70 @@ O rol completo, inciso por inciso, está em [[P2 - Direito Tributário#Decadênc
 **ADI 124/SC (reserva de lei complementar):** a Constituição de Santa Catarina mandava arquivar o processo administrativo tributário não julgado no prazo e impedia revisar ou renovar o lançamento. Para o STF, esse efeito <mark>equivale à decadência</mark>, que só a <mark>lei complementar federal</mark> pode disciplinar (CF, art. 146, III, b); a regra estadual caiu. O que pesa é o efeito sobre o crédito: fixar prazo para julgar não basta para invadir a reserva; arquivar e impedir novo lançamento, sim. *(PDF 12, p. 29)*
 
 > [!tip]- Lupa: decadência, prescrição e o prazo de homologação
-> **A ideia em uma frase:** os três prazos usam "5 anos", mas contam de pontos diferentes e cobrem etapas diferentes: constituir o crédito (decadência) e cobrá-lo (prescrição).
+> **A ideia em uma frase:** os três prazos usam "5 anos", mas <mark style="background:#fff88f">contam de pontos diferentes</mark> e cobrem etapas diferentes: constituir o crédito (decadência) e cobrá-lo (prescrição).
 >
-> **Passo a passo:**
-> 1. Homologação (art. 150, §4º): se a lei não fixar prazo, são **5 anos do fato gerador**; passado esse tempo sem manifestação, considera-se homologado o lançamento e extinto o crédito, salvo dolo, fraude ou simulação.
-> 2. Decadência (art. 173): 5 anos do **primeiro dia do exercício seguinte** àquele em que o lançamento poderia ter sido efetuado, ou da data em que a decisão que **anulou por vício formal** o lançamento anterior se tornou definitiva; o parágrafo único conta da **notificação de medida preparatória** indispensável ao lançamento.
-> 3. Prescrição (art. 174): 5 anos da **constituição definitiva** do crédito; interrompe-se pelo despacho do juiz que ordena a citação em execução fiscal, protesto judicial ou extrajudicial, ato judicial que constitua o devedor em mora, ou ato inequívoco de reconhecimento do débito (incisos I a IV), e também pelas causas dos incisos V a IX, incluídas pela LC 236/2026.
+> ```text
+> fato gerador
+>  │  decadência: 5 anos para constituir
+>  │  ├─ homologação (150, §4º):
+>  │  │    do fato gerador
+>  │  └─ art. 173, I: do primeiro dia do
+>  │       exercício seguinte
+>  ▼
+> constituição definitiva
+>  │  prescrição (art. 174):
+>  │    5 anos para cobrar
+>  ▼
+> cobrança
+> ```
+>
+> - **Homologação:** prazo de 5 anos <span class="g-cond">se a lei não fixar prazo</span>. Passado sem manifestação, considera-se homologado o lançamento e extinto o crédito, salvo dolo, fraude ou simulação.
+> - **Art. 173, I:** o exercício seguinte é o que vem depois daquele em que o lançamento poderia ter sido efetuado.
+> - **Art. 173, outros marcos:** a data em que se tornou definitiva a decisão que **anulou por vício formal** o lançamento anterior; no parágrafo único, a **notificação de medida preparatória** indispensável ao lançamento.
+> - **Prescrição, o que interrompe** (incisos I a IV): despacho do juiz que ordena a citação em execução fiscal, protesto judicial ou extrajudicial, ato judicial que constitua o devedor em mora, ou ato inequívoco de reconhecimento do débito. Também as causas dos incisos V a IX, incluídas pela LC 236/2026.
 >
 > *Exemplo ilustrativo (sem lastro):* fato gerador em 10/03/2020; a contagem do art. 173, I, começa em 1º/01/2021 e a decadência se completa em 31/12/2025.
 >
-> **O erro clássico:** trocar o termo inicial (fato gerador no art. 150, §4º; primeiro dia do exercício seguinte no art. 173, I; constituição definitiva na prescrição); dizer que a decadência se interrompe; e confundir decadência (perde-se o direito de **constituir**) com prescrição (perde-se a ação de **cobrar**).
+> **O erro clássico:**
+> - Trocar o termo inicial: fato gerador no art. 150, §4º; <span class="g-prazo">primeiro dia do exercício seguinte</span> no art. 173, I; constituição definitiva na prescrição.
+> - Dizer que a decadência se interrompe.
+> - Confundir decadência (perde-se o <mark style="background:rgba(255,0,0,0.25)">direito de **constituir**</mark>) com prescrição (perde-se a <mark style="background:rgba(255,0,0,0.25)">ação de **cobrar**</mark>).
 
 > [!tip]- Lupa: SV 8, quem pode mexer em prescrição e decadência
-> **A ideia em uma frase:** prescrição e decadência tributárias são normas gerais que a Constituição reserva à lei complementar, e por isso um decreto-lei e uma lei ordinária não podiam disciplinar esses temas.
+> **A ideia em uma frase:** prescrição e decadência tributárias são normas gerais que a Constituição <mark style="background:#fff88f">reserva à lei complementar</mark>, e por isso um decreto-lei e uma lei ordinária não podiam disciplinar esses temas.
 >
 > **Passo a passo:**
-> 1. Identifique o assunto: a norma mexe em prescrição ou decadência de crédito tributário?
-> 2. Identifique o veículo: DL 1.569/1977 e Lei 8.212/1991 não são lei complementar. O art. 146, III, “b”, da CF (ver Ponte) põe “prescrição e decadência tributários” entre as normas gerais da lei complementar.
-> 3. Conclua: assunto reservado + veículo errado = inconstitucional, que é o que a SV 8 declara para os dispositivos citados.
+> 1. **Assunto:** a norma mexe em prescrição ou decadência de crédito tributário?
+> 2. **Veículo:** DL 1.569/1977 e Lei 8.212/1991 <mark style="background:rgba(255,0,0,0.25)">não são lei complementar</mark>. O art. 146, III, “b”, da CF (ver Ponte) põe “prescrição e decadência tributários” entre as normas gerais da lei complementar.
+> 3. **Conclusão:** assunto reservado + veículo errado = inconstitucional, que é o que a SV 8 declara para os dispositivos citados.
 >
 > *Exemplo ilustrativo (sem lastro):* um decreto estadual que fixasse para o ICMS um prazo de decadência diferente do do CTN seria barrado pelo mesmo raciocínio: o prazo é matéria de lei complementar, não de decreto.
 >
-> **O erro clássico:** trocar “lei complementar” por “lei ordinária” como veículo adequado; ou ler a SV como se ela fixasse os prazos (ela só derruba os dispositivos listados).
+> **O erro clássico:**
+> - Trocar “lei complementar” por “lei ordinária” como veículo adequado.
+> - Ler a SV como se ela fixasse os prazos: ela <span class="g-cond">só derruba os dispositivos listados</span>.
 
 > [!tip]- Lupa: quem pode mexer no prazo de decadência e prescrição
-> **A ideia em uma frase:** prazo, termo inicial e causa de extinção por decurso de tempo são normas gerais reservadas à **lei complementar federal**; lei ordinária, decreto-lei ou Constituição estadual não podem tocá-los (SV 8 e ADI 124).
+> **A ideia em uma frase:** prazo, termo inicial e causa de extinção por decurso de tempo são normas gerais reservadas à <mark style="background:#fff88f">**lei complementar federal**</mark>; lei ordinária, decreto-lei ou Constituição estadual não podem tocá-los (SV 8 e ADI 124).
 >
-> **Passo a passo:**
-> 1. A norma muda prazo, termo inicial ou interrupção? Ou produz, na prática, o efeito da decadência (extinguir o direito de lançar)?
-> 2. Se sim, só uma LC federal pode fazer isso. Uma LC federal **pode** mudar o prazo do CTN, inclusive para menos: a FGV (Rio 2023) deu como certa uma LC que baixasse a decadência para 3 anos, valendo a partir da sua vigência (gabarito do PDF 12, p. 113–114).
-> 3. Se a norma é estadual ou municipal, ou é lei ordinária federal, ela é inconstitucional nesse ponto.
+> ```text
+> A norma muda prazo, termo inicial ou
+> interrupção? Ou extingue, na prática,
+> o direito de lançar?
+> └─ sim → qual é o veículo?
+>      ├─ LC federal → pode, inclusive
+>      │    reduzir o prazo do CTN
+>      ├─ norma estadual ou municipal
+>      │    → inconstitucional
+>      └─ lei ordinária federal
+>           → inconstitucional
+> ```
+>
+> **Como a FGV cobrou (Rio 2023):** deu como certa uma LC que baixasse a decadência <span class="g-num">para 3 anos</span>, valendo a partir da sua vigência (gabarito do PDF 12, p. 113–114).
 >
 > *Exemplo ilustrativo (sem lastro):* lei municipal que declara extinto o crédito de ISS quando o processo administrativo não termina em 2 anos cria uma decadência própria e cai pelo mesmo motivo da ADI 124.
 >
-> **O erro clássico:** achar que o prazo de 5 anos está na Constituição (está no CTN, com status de LC) e, por isso, que nem a LC poderia alterá-lo.
+> **O erro clássico:** achar que o prazo de 5 anos está na Constituição (<mark style="background:rgba(255,0,0,0.25)">está no CTN, com status de LC</mark>) e, por isso, que nem a LC poderia alterá-lo.
 
 > [!quote]- Texto literal: CTN, arts. 173 e 174 (Planalto, vigente)
 > Art. 173. O direito de a Fazenda Pública constituir o crédito tributário extingue-se após <span class="g-prazo">5 (cinco) anos</span>, contados:
@@ -4056,13 +4688,47 @@ O rol completo, inciso por inciso, está em [[P2 - Direito Tributário#Decadênc
 
 > [!tip]- Lupa de prova: Decadência e prescrição
 > **O padrão:** os três itens têm a mesma data do fato gerador e mudam o pagamento antecipado e o dolo. (4 provas já absorvidas no mesmo heading)
-> **A armadilha:** (E) "I e III" e (A) "II e III" tratam a III (pago a menor, sem dolo) como lançável; (B) e (C) tratam só um item como lançável.
-> **Como resolver:** conte 5 anos do fato gerador (150, §4º) se houve pagamento antecipado sem dolo, fraude ou simulação; sem pagamento ou com dolo, fraude ou simulação, conte do 1º dia do exercício seguinte (173, I).
+>
+> **A armadilha:**
+> - (E) "I e III" e (A) "II e III" tratam a III (pago a menor, sem dolo) como lançável.
+> - (B) e (C) tratam só um item como lançável.
+>
+> **Como resolver:** são <span class="g-num">5 anos</span>; o que muda é <mark style="background:#fff88f">de onde se conta</mark>.
+>
+> ```text
+> Houve pagamento antecipado?
+> ├─ sim, sem dolo, fraude ou simulação
+> │    → do fato gerador (150, §4º)
+> ├─ sim, com dolo, fraude ou simulação
+> │    → do 1º dia do exercício
+> │      seguinte (173, I)
+> └─ não
+>      → do 1º dia do exercício
+>        seguinte (173, I)
+> ```
+>
+> O dolo leva à <mark style="background:rgba(255,0,0,0.25)">mesma contagem de quem não pagou</mark>.
 
 > [!tip]- Lupa de prova: Decadência e prescrição: o marco inicial
-> **O padrão:** as duas questões não perguntam o prazo (é de 5 anos nos dois), perguntam de onde ele começa a contar. (padrão de 1 prova, não confirmado)
-> **A armadilha:** a Q25 (IV) troca "constituição definitiva" por "ajuizamento da execução"; a Q35 (2) monta um caso que parece vencido (fato de 2019, AIIM de 2024). Contando como a nota manda, o prazo vai de 01/01/2020 a 31/12/2024, e o AIIM de março de 2024 está dentro (conta feita a partir da regra da nota e das datas do enunciado; o gabarito não a mostra).
-> **Como resolver:** escreva o exercício do fato gerador, some 1 ano para chegar ao 1º dia do exercício seguinte, some 5 anos e compare com a data do lançamento; a prescrição só começa depois da constituição definitiva.
+> **O padrão:** as duas questões não perguntam o prazo (é de 5 anos nos dois), perguntam <mark style="background:#fff88f">de onde ele começa a contar</mark>. (padrão de 1 prova, não confirmado)
+>
+> **A armadilha:**
+> - Q25 (IV): troca "constituição definitiva" por "ajuizamento da execução".
+> - Q35 (2) monta um caso que parece vencido (fato de 2019, AIIM de 2024).
+>
+> **Como resolver:** faça a conta da Q35 em quatro linhas.
+>
+> ```text
+> exercício do fato gerador         2019
+> + 1 ano: 1º dia do seguinte 01/01/2020
+> + 5 anos: fim do prazo      31/12/2024
+> ──────────────────────────────────────
+> AIIM: março de 2024 → dentro do prazo
+> ```
+>
+> A conta foi feita a partir da regra da nota e das datas do enunciado; o gabarito não a mostra.
+>
+> A prescrição só começa <mark style="background:rgba(255,0,0,0.25)">depois da constituição definitiva</mark>.
 
 > [!example]- Prova anterior: FCC 2025 · SEFAZ-SP (AFRE) · Q3 (Específicos), Q7 (Específicos)
 > **Q3 (Específicos, gab. D · oficial, definitivo)**
@@ -4175,8 +4841,21 @@ O rol completo, inciso por inciso, está em [[P2 - Direito Tributário#Decadênc
 
 > [!tip]- Lupa de prova: Exclusão × suspensão × extinção
 > **O padrão:** pede as três categorias na ordem e embaralha seis causas (isenção, anistia, transação, liminar em mandado de segurança, prescrição, pagamento). (padrão de 1 prova, não confirmado)
-> **A armadilha:** cada errada troca uma causa de categoria: a transação (que extingue) vira exclusão, a anistia (que exclui) vira suspensão, a isenção (que exclui) vira suspensão.
-> **Como resolver:** exclusão: isenção e anistia; suspensão: as hipóteses do art. 151 (moratória, depósito, reclamações e recursos, liminar em mandado de segurança, parcelamento); extinção: as do art. 156 (pagamento, compensação, transação, prescrição e decadência, entre outras).
+>
+> **A armadilha:** cada errada troca uma causa de categoria.
+> - a transação (<mark style="background:rgba(255,0,0,0.25)">que extingue</mark>) vira exclusão
+> - a anistia (<mark style="background:rgba(255,0,0,0.25)">que exclui</mark>) vira suspensão
+> - a isenção (que exclui) vira suspensão
+>
+> **Como resolver:** guarde a exclusão, <mark style="background:#fff88f">isenção e anistia</mark>, e separe o resto.
+>
+> | Exclusão | Suspensão (art. 151) | Extinção (art. 156) |
+> | --- | --- | --- |
+> | isenção | moratória | pagamento |
+> | anistia | depósito | compensação |
+> | | reclamações e recursos | transação |
+> | | liminar em mandado de segurança | prescrição e decadência |
+> | | parcelamento | entre outras |
 
 *(CTN comentado, Guruja, p. 75–77)*
 
@@ -4218,15 +4897,26 @@ O rol completo, inciso por inciso, está em [[P2 - Direito Tributário#Decadênc
 > Parágrafo único. O despacho referido neste artigo <mark>não gera direito adquirido</mark>, aplicando-se, quando cabível, o disposto no art. 155.
 
 > [!tip]- Lupa: isenção onerosa × não onerosa e vedações da anistia
-> **A ideia em uma frase:** isenção e anistia excluem o crédito, mas a isenção dispensa o **tributo** e a anistia perdoa a **penalidade**; e cada uma tem sua regra de revogação ou de vedações.
+> **A ideia em uma frase:** isenção e anistia excluem o crédito, mas <mark style="background:#fff88f">a isenção dispensa o **tributo** e a anistia perdoa a **penalidade**</mark>; e cada uma tem sua regra de revogação ou de vedações.
 >
-> **Passo a passo:**
-> 1. Isenção: sempre por **lei** que especifique condições, tributos e prazo (art. 176). Não se estende, salvo lei em contrário, às **taxas** e contribuições de melhoria nem aos tributos **criados depois** (art. 177).
-> 2. Isenção por **prazo certo e sob condições** (onerosa): gera direito adquirido durante o prazo e não pode ser revogada antes do fim, desde que cumpridas as condições. Sem prazo ou sem condições: revogável a qualquer tempo por lei, observado o art. 104, III (art. 178; PDF, p. 76).
-> 3. Anistia: só infrações **anteriores** à lei (art. 180). **Não** vale para crimes e contravenções, nem para dolo, fraude ou simulação (vedação absoluta); nem, salvo disposição em contrário, para **conluio** (vedação relativa).
-> 4. Modalidades da anistia (art. 181): geral ou limitada a tributo, a valor de multa, a região ou sob condição de pagamento do tributo.
+> | | Isenção | Anistia |
+> | --- | --- | --- |
+> | Alcança | tributo | infrações **anteriores** à lei (art. 180) e suas penalidades |
+> | Como vem | sempre por **lei** que especifique condições, tributos e prazo (art. 176) | geral ou limitada a tributo, a valor de multa, a região ou sob condição de pagamento do tributo (art. 181) |
+> | Não alcança | salvo lei em contrário: **taxas**, contribuições de melhoria e tributos **criados depois** (art. 177) | ver vedações abaixo |
 >
-> **O erro clássico:** dizer que a anistia perdoa o tributo (ela alcança as infrações e as penalidades); tratar a isenção onerosa como revogável a qualquer tempo; e trocar a vedação absoluta (crimes, contravenções, dolo, fraude, simulação) pela relativa (conluio, que a lei pode afastar).
+> **Revogação da isenção** (art. 178; PDF, p. 76):
+> - **Prazo certo e sob condições (onerosa):** gera direito adquirido durante o prazo e <mark style="background:rgba(255,0,0,0.25)">não pode ser revogada antes do fim</mark>, desde que cumpridas as condições.
+> - **Sem prazo ou sem condições:** revogável a qualquer tempo por lei, observado o art. 104, III.
+>
+> **Vedações da anistia:**
+> - **Absoluta:** crimes e contravenções, dolo, fraude ou simulação.
+> - **Relativa:** **conluio**, <span class="g-cond">salvo disposição em contrário</span>.
+>
+> **O erro clássico:**
+> - Dizer que a anistia perdoa o tributo (ela alcança as infrações e as penalidades).
+> - Tratar a isenção onerosa como revogável a qualquer tempo.
+> - Trocar a vedação absoluta (crimes, contravenções, dolo, fraude, simulação) pela relativa (conluio, que a lei pode afastar).
 
 > [!example]- Prova anterior: IBAM 2026 · Guarulhos · Q70 (gab. C · preliminar)
 > **Trecho usado:** "Natureza | exclusão do crédito referente a penalidades; abrange só infrações anteriores à vigência da lei"
@@ -4292,16 +4982,34 @@ O rol completo, inciso por inciso, está em [[P2 - Direito Tributário#Decadênc
 > - [[#Garantias e Privilégios do Crédito Tributário (arts. 183 a 193 do CTN)]]: o art. 186 e a ordem na falência, em que a legislação do trabalho vem antes do crédito tributário.
 
 > [!tip]- Lupa: ordem de preferência na falência e concurso entre entes
-> **A ideia em uma frase:** o crédito tributário tem preferência forte, mas na falência ele fica atrás de alguns créditos e a multa tributária vai para o fim; e entre os entes públicos a ordem do CTN foi afastada pelo STF.
+> **A ideia em uma frase:** o crédito tributário tem preferência forte, mas na falência <mark style="background:#fff88f">ele fica atrás de alguns créditos e a multa tributária vai para o fim</mark>; e entre os entes públicos a ordem do CTN foi afastada pelo STF.
 >
-> **Passo a passo:**
-> 1. Regra geral (art. 186, caput): o crédito tributário prefere a qualquer outro, **ressalvados** os da legislação do trabalho e do acidente de trabalho.
-> 2. Na falência (art. 186, p.ú.), a ordem do quadro do PDF (p. 80) é: 1º créditos extraconcursais; 2º legislação do trabalho (até 150 salários mínimos) e acidente do trabalho; 3º crédito com **garantia real** (até o limite do bem gravado); 4º **crédito tributário** (exceto multas); 5º quirografários; 6º **multas** (inclusive tributárias); 7º subordinados; 8º juros vencidos após a decretação da falência.
-> 3. A multa tributária prefere **apenas** aos créditos subordinados (art. 186, p.ú., III).
-> 4. A cobrança judicial não se sujeita a concurso de credores nem a habilitação (art. 187, caput).
-> 5. O parágrafo único do art. 187 previa concurso só entre entes (União, depois Estados e DF, depois Municípios); o STF, na ADPF 357, decidiu que ele **não foi recepcionado** (PDF, p. 81).
+> **Regra geral** (art. 186, caput): o crédito tributário prefere a qualquer outro, <span class="g-cond">**ressalvados** os da legislação do trabalho e do acidente de trabalho</span>.
 >
-> **O erro clássico:** colocar o crédito tributário à frente do trabalhista; tratar a multa tributária como se tivesse a mesma preferência do tributo (ela vai para o 6º lugar, à frente só dos subordinados); e afirmar que a União ainda tem preferência sobre Estados e Municípios.
+> **Na falência** (art. 186, p.ú.; quadro do PDF, p. 80):
+>
+> ```text
+> 1º extraconcursais
+> 2º trabalho (até 150 salários mínimos)
+>    e acidente do trabalho
+> 3º garantia real (até o limite do
+>    bem gravado)
+> 4º CRÉDITO TRIBUTÁRIO (exceto multas)
+> 5º quirografários
+> 6º MULTAS (inclusive tributárias)
+> 7º subordinados
+> 8º juros vencidos após a decretação
+>    da falência
+> ```
+>
+> - A multa tributária prefere **apenas** aos créditos subordinados (art. 186, p.ú., III).
+> - A cobrança judicial não se sujeita a concurso de credores nem a habilitação (art. 187, caput).
+> - **Concurso entre entes:** o parágrafo único do art. 187 previa a ordem União, depois Estados e DF, depois Municípios. O STF, na ADPF 357, decidiu que ele <mark style="background:rgba(255,0,0,0.25)">**não foi recepcionado**</mark> (PDF, p. 81).
+>
+> **O erro clássico:**
+> - Colocar o crédito tributário à frente do trabalhista.
+> - Tratar a multa tributária como se tivesse a mesma preferência do tributo: ela vai para o <span class="g-num">6º lugar</span>, à frente só dos subordinados.
+> - Afirmar que a União ainda tem preferência sobre Estados e Municípios.
 
 > [!quote]- Texto literal: CTN, arts. 183 a 193 (Planalto, vigente)
 > Art. 183. A enumeração das garantias atribuídas neste Capítulo ao crédito tributário <span class="g-cond">não exclui</span> outras que sejam expressamente previstas em lei, em função da natureza ou das características do tributo a que se refiram.
@@ -4465,9 +5173,40 @@ _Parágrafo único. A obrigação prevista neste artigo não abrange a prestaç�
 - **Perdimento de veículo:** é ilegal a pena de perdimento do veículo da <mark>locadora que não participou</mark> do contrabando ou descaminho (STJ, 1ª T., REsp 1.817.179/RS, 17/09/2019, Info 658). Havendo **conduta dolosa do transportador** com carro próprio, aplica-se a perda do veículo <mark>independentemente da desproporção</mark> de valor em relação às mercadorias (STJ, 1ª T., REsp 1.498.870/PR, 12/2/2015, Info 556). — *Resumo Jurisp. Trib., p. 27*
 
 > [!tip]- Lupa (aula 13/10, corrigida em 10/12 pela LC 236/2026): documento de início (art. 196) e requisitar × compartilhar (art. 198, §§4º-5º)
-> **Art. 196 (LC 236/2026):** o fiscal que preside a diligência lavra **os termos necessários** para documentar o procedimento; os termos vão, <span class="g-cond">sempre que possível</span>, num livro fiscal exibido, e se forem em separado o fiscalizado recebe <span class="g-comp">cópia autenticada</span> (§1º). **Novo §2º:** a fiscalização é <span class="g-cond">precedida de documento</span> que prevê o início, com a identificação das autoridades, do contribuinte e dos estabelecimentos, o objeto, o período, os documentos necessários, a forma de conferir a autenticidade e o <span class="g-prazo">prazo de duração</span>. §3º: na fiscalização no estabelecimento ou domicílio, uma via é entregue ao contribuinte, representante ou preposto. §4º: força policial só com <span class="g-cond">justo receio de resistência</span>, reduzido a termo e registrado no documento. ⚠️ A redação antiga ("termo de início" e "prazo máximo" fixado pela legislação) **não vale mais**. **Art. 194, §1º** (antigo parágrafo único): a legislação de fiscalização alcança contribuintes ou não, **inclusive imunes e isentos de caráter pessoal**. *(CTN, Planalto)*
-> **§4º requisita, §5º compartilha:** o §4º é o fisco **pedindo** dados cadastrais e patrimoniais a órgãos ou entidades, <span class="g-comp">públicos ou privados</span> ("sem prejuízo do art. 197"). O §5º manda a administração pública **entregar** as bases de dados <span class="g-cond">independentemente de requisição</span>, sem convênio nem pedido prévio.
-> **A banca troca:** inventa condição no §5º ("pedido prévio", "convênio"), restringe o §4º ("só privadas"), põe "cópia simples" no art. 196 ou troca o documento prévio por intimação ou prestação de informações (FGV, Caraguatatuba 2024). Item sem "sempre", "apenas" ou "qualquer" costuma ser cópia fiel da lei.
+> **Art. 196 (LC 236/2026):** o fiscal que preside a diligência lavra **os termos necessários** para documentar o procedimento.
+> - **§1º:** os termos vão, sempre que possível, num livro fiscal exibido; se forem em separado, o fiscalizado recebe <mark style="background:rgba(255,0,0,0.25)">cópia autenticada</mark>.
+> - **Novo §2º:** a fiscalização é <mark style="background:#fff88f">precedida de documento</mark> que prevê o início, com a identificação das autoridades, do contribuinte e dos estabelecimentos, o objeto, o período, os documentos necessários, a forma de conferir a autenticidade e o <span class="g-prazo">prazo de duração</span>.
+> - **§3º:** na fiscalização no estabelecimento ou domicílio, uma via é entregue ao contribuinte, representante ou preposto.
+> - **§4º:** força policial só com <span class="g-cond">justo receio de resistência</span>, reduzido a termo e registrado no documento.
+>
+> ⚠️ A redação antiga ("termo de início" e "prazo máximo" fixado pela legislação) **não vale mais**.
+>
+> **Art. 194, §1º** (antigo parágrafo único): a legislação de fiscalização alcança contribuintes ou não, **inclusive imunes e isentos de caráter pessoal**. *(CTN, Planalto)*
+>
+> **§4º requisita, §5º compartilha:**
+>
+> ```text
+> §4º: o fisco PEDE
+>   fisco ──→ órgãos ou entidades,
+>             públicos ou privados
+>   objeto: dados cadastrais e patrimoniais
+>
+> §5º: a administração pública ENTREGA
+>   administração pública ──→ fisco
+>   objeto: bases de dados
+>   sem convênio nem pedido prévio
+> ```
+>
+> O §4º vale "sem prejuízo do art. 197". O §5º manda entregar <span class="g-cond">independentemente de requisição</span>.
+>
+> **A banca troca:**
+> - inventa condição no §5º ("pedido prévio", "convênio")
+> - restringe o §4º ("só privadas")
+> - põe "cópia simples" no art. 196
+> - troca o documento prévio por intimação ou prestação de informações (FGV, Caraguatatuba 2024)
+>
+> Item sem "sempre", "apenas" ou "qualquer" costuma ser cópia fiel da lei.
+>
 > Erros do Pedro: [[ERRO DIREITO TRIBUTÁRIO#13/10]] e [[ERRO DIREITO TRIBUTÁRIO#12/10]] · aula: [[Claude - P2 - Direito Tributário#13/10]]
 
 > [!quote]- Texto literal: CTN, arts. 194, § 1º, 195 e 196 (Planalto, baixado em 06/12/2026; redação da LC 236/2026)
@@ -4526,9 +5265,21 @@ _Parágrafo único. A obrigação prevista neste artigo não abrange a prestaç�
 > **Lastro:** PDF p. 11 · [[FGV 2023 - SEFAZ-MG - AFRE Tributação (Específicos)#Q38]]
 
 > [!tip]- Lupa de prova: Dever de informar de terceiros
-> **O padrão:** Pessoa do rol do art. 197 intimada por escrito que se recusa a informar. (padrão de 1 prova FGV estadual, não confirmado)
-> **A armadilha:** Alegar sigilo bancário ou cláusula contratual.
-> **Como resolver:** Se está no rol do art. 197 (administradores de bens, bancos, corretores etc.), deve informar; só o sigilo profissional legal afasta.
+> **O padrão:** pessoa do rol do art. 197 intimada por escrito que se recusa a informar. (padrão de 1 prova FGV estadual, não confirmado)
+>
+> **A armadilha:** alegar sigilo bancário ou cláusula contratual.
+>
+> **Como resolver:** veja se a pessoa está no rol e qual sigilo ela alega.
+>
+> ```text
+> Está no rol do art. 197?
+> (administradores de bens, bancos,
+> corretores etc.)
+> └─ sim → deve informar
+>      └─ salvo sigilo profissional legal
+> ```
+>
+> <mark style="background:#fff88f">Só o sigilo profissional legal</mark> afasta o dever.
 
 > [!example]- Prova anterior: FGV 2021 · SEFAZ-ES (Específicos) · Q11 (gab. E · oficial)
 > **Trecho usado:** "representações fiscais para fins penais; inscrições na Dívida Ativa; parcelamento ou moratória"
@@ -4537,8 +5288,13 @@ _Parágrafo único. A obrigação prevista neste artigo não abrange a prestaç�
 
 > [!tip]- Lupa de prova: O que não é sigiloso
 > **O padrão:** lista de informações divulgadas, com pergunta sobre qual viola o sigilo. (padrão de 1 prova, não confirmado)
+>
 > **A armadilha:** cada errada acusa um item que está no rol permitido.
-> **Como resolver:** representação penal, dívida ativa e parcelamento ou moratória podem ser divulgados.
+>
+> **Como resolver:** <mark style="background:#fff88f">podem ser divulgados</mark>:
+> - representação penal
+> - dívida ativa
+> - parcelamento ou moratória
 
 > [!example]- Prova anterior: IBAM 2026 · São Vicente · Q36 e Q54 (gab. A e B · preliminar)
 > **Trecho usado:** "II - os bancos, casas bancárias, Caixas Econômicas e demais instituições financeiras"
@@ -4674,26 +5430,88 @@ _Parágrafo único. A obrigação prevista neste artigo não abrange a prestaç�
 **Arts. 10 e 11 — crime e responsabilidade do servidor.** A quebra de sigilo <mark style="background:#fff88f">fora das hipóteses autorizadas</mark> pela lei <span class="g-comp">constitui crime</span>, com **reclusão de um a quatro anos, e multa**, aplicando-se, no que couber, o Código Penal, sem prejuízo de outras sanções (art. 10); as mesmas penas atingem quem **omitir, retardar injustificadamente ou prestar falsamente** as informações requeridas (parágrafo único). O **servidor público** que utilizar ou viabilizar o uso de informação obtida pela quebra de sigilo responde <span class="g-cond">pessoal e diretamente</span> pelos danos, sem prejuízo da responsabilidade objetiva da entidade pública, quando comprovado que agiu de acordo com orientação oficial (art. 11). *(LC 105/2001, arts. 10 e 11)*
 
 > [!tip]- Lupa: o § 3º é rol de exceções, e o inciso VI aponta para o resto da lei
-> **A ideia:** o § 3º lista situações em que passar a informação adiante **não é violar o sigilo**. É o contrário de "quebra de sigilo": aqui nada se quebra, a lei já autoriza.
-> **O passo a passo:** (1) leia cada inciso como "quem pode receber o quê"; (2) o inciso VI não cria hipótese nova: ele manda olhar os arts. 2º a 7º e 9º, que são os casos de acesso por BACEN/CVM, Judiciário, Legislativo, administração tributária e Ministério Público; (3) desconfie do inciso que troca o objeto: o cadastro do inciso II é de **emitentes de cheques sem fundos e devedores inadimplentes**, enviado a entidades de proteção ao crédito. *Exemplo ilustrativo (sem lastro):* um banco repassa o nome de um correntista com cheques devolvidos a um serviço de proteção ao crédito; isso cabe no inciso II e não viola o sigilo.
+> **A ideia:** o § 3º lista situações em que passar a informação adiante <mark style="background:#fff88f">**não é violar o sigilo**</mark>. É o contrário de "quebra de sigilo": aqui nada se quebra, a lei já autoriza.
+>
+> **O passo a passo:**
+> 1. Leia cada inciso como "quem pode receber o quê".
+> 2. O inciso VI <mark style="background:rgba(255,0,0,0.25)">não cria hipótese nova</mark>: ele manda olhar os arts. 2º a 7º e 9º, que são os casos de acesso por BACEN/CVM, Judiciário, Legislativo, administração tributária e Ministério Público.
+> 3. Desconfie do inciso que troca o objeto: o cadastro do inciso II é de <mark style="background:rgba(255,0,0,0.25)">**emitentes de cheques sem fundos e devedores inadimplentes**</mark>, enviado a entidades de proteção ao crédito.
+>
+> *Exemplo ilustrativo (sem lastro):* um banco repassa o nome de um correntista com cheques devolvidos a um serviço de proteção ao crédito; isso cabe no inciso II e não viola o sigilo.
+>
 > **Cuidado com:** o objeto do cadastro do inciso II (a Q45 trocou cheques sem fundos por "patrimônio de pessoas físicas" e "grandes conglomerados varejistas").
 
 > [!tip]- Lupa: os três regimes de acesso à informação sigilosa (§ 3º × § 4º × art. 6º) — herdada da nota da Bahia
-> **A ideia:** a Lei separa três situações que a banca gosta de embaralhar — o que nunca foi violação de sigilo, o que autoriza a Justiça a decretar a quebra, e o que autoriza o próprio Fisco a examinar direto, sem passar pelo Judiciário.
+> **A ideia:** a Lei separa três situações que a banca gosta de embaralhar: o que nunca foi violação de sigilo, o que autoriza a Justiça a decretar a quebra, e o que autoriza o próprio Fisco a examinar direto, sem passar pelo Judiciário.
 >
-> **O passo a passo:** (1) art. 1º, § 3º — certas trocas de informação (cadastral, consentimento, comunicação de ilícito) **nunca foram sigilosas** para esses fins, então divulgá-las não é "quebra" de nada; (2) art. 1º, § 4º — quando o fato é sigiloso de verdade, a quebra depende de **decisão judicial**, dentro de inquérito ou processo, e a lista de crimes do § 4º é exemplificativa ("especialmente"); (3) art. 6º (abaixo) — para a autoridade fiscal tributária, a Lei cria uma **quarta via**: acesso direto aos documentos bancários, sem ordem judicial, desde que haja processo administrativo ou procedimento fiscal já instaurado e o exame seja indispensável. *Exemplo ilustrativo (sem lastro):* um auditor fiscal com procedimento fiscal já aberto contra um contribuinte pode requisitar os extratos bancários dele diretamente da instituição financeira, sem pedir isso a um juiz — o que só é possível pela via específica do art. 6º, não pelo § 4º.
+> ```text
+> Que situação é esta?
+> ├─ art. 1º, § 3º: troca de informação
+> │  (cadastral, consentimento,
+> │  comunicação de ilícito)
+> │    → nunca foi sigilosa p/ esses fins
+> ├─ art. 1º, § 4º: fato sigiloso
+> │    → decisão judicial, em inquérito
+> │      ou processo
+> └─ art. 6º: autoridade fiscal tributária
+>      → acesso direto, sem ordem judicial
+> ```
 >
-> **O erro clássico:** tratar toda quebra de sigilo bancário como dependente de autorização judicial. O § 4º trata da via judicial geral; o art. 6º é a exceção específica para a fiscalização tributária, e não aparece na lista de crimes do § 4º porque não é uma decretação judicial — é acesso administrativo direto.
+> - **§ 3º:** divulgar não é "quebra" de nada.
+> - **§ 4º:** a lista de crimes é <mark style="background:rgba(255,0,0,0.25)">exemplificativa ("especialmente")</mark>.
+> - **Art. 6º (abaixo):** a Lei cria uma **quarta via**, o acesso direto aos documentos bancários, <span class="g-cond">desde que haja</span> processo administrativo ou procedimento fiscal já instaurado e o exame seja indispensável.
+>
+> *Exemplo ilustrativo (sem lastro):* um auditor fiscal com procedimento fiscal já aberto contra um contribuinte pode requisitar os extratos bancários dele diretamente da instituição financeira, sem pedir isso a um juiz. Isso só é possível pela via específica do art. 6º, não pelo § 4º.
+>
+> **O erro clássico:** tratar toda quebra de sigilo bancário como dependente de autorização judicial. O § 4º trata da via judicial geral; <mark style="background:#fff88f">o art. 6º é a exceção específica</mark> para a fiscalização tributária. Ele não aparece na lista de crimes do § 4º porque não é uma decretação judicial: é acesso administrativo direto.
 
 > [!tip]- Lupa: o art. 5º é triagem, e o art. 6º é o exame
-> **A ideia:** o banco manda ao Fisco só **quem movimentou e quanto**, não **de onde veio** nem **no que foi gasto**. É um filtro para achar indício, não um extrato.
-> **O passo a passo:** (1) o informe chega com titular e total mensal (§ 2º); (2) se o total não bater com o que o contribuinte declarou e surgir indício de falha, omissão ou ilícito, a autoridade pode requisitar mais informações e fiscalizar (§ 4º); (3) para olhar documentos, livros e registros do banco, vale o **art. 6º**, com procedimento aberto. *Exemplo ilustrativo (sem lastro):* o banco informa que um titular movimentou R$ 500 mil no ano; a Receita não sabe se foi salário, venda de bem ou aplicação, e só pode pedir o detalhe depois de apurar indício.
-> **Cuidado com:** o conteúdo do informe (a lei veda "origem" e "natureza dos gastos", § 2º) e com as operações do próprio poder público, que o § 3º exclui.
+> **A ideia:** o banco manda ao Fisco <mark style="background:#fff88f">só **quem movimentou e quanto**</mark>, não **de onde veio** nem **no que foi gasto**. É um filtro para achar indício, não um extrato.
+>
+> ```text
+> informe do banco (§ 2º)
+>  │  titular e total mensal
+>  ▼
+> total não bate com o declarado e surge
+> indício de falha, omissão ou ilícito
+>  │
+>  ▼
+> Fisco pode requisitar mais informações
+> e fiscalizar (§ 4º)
+>  │
+>  ▼
+> documentos, livros e registros do banco
+>     art. 6º, com procedimento aberto
+> ```
+>
+> *Exemplo ilustrativo (sem lastro):* o banco informa que um titular movimentou R$ 500 mil no ano; a Receita não sabe se foi salário, venda de bem ou aplicação, e só pode pedir o detalhe <span class="g-cond">depois de apurar indício</span>.
+>
+> **Cuidado com:**
+> - O conteúdo do informe: <mark style="background:rgba(255,0,0,0.25)">a lei veda "origem" e "natureza dos gastos"</mark> (§ 2º).
+> - As operações do próprio poder público, que o § 3º exclui.
 
 > [!tip]- Lupa: os dois requisitos do art. 6º são cumulativos
-> **A ideia:** o Fisco pode ir direto ao banco, sem ordem judicial, mas só com duas condições ao mesmo tempo: um **procedimento formal já aberto** e um **exame indispensável**.
-> **O passo a passo:** (1) existe processo administrativo instaurado ou procedimento fiscal em curso contra o sujeito passivo; (2) a autoridade administrativa competente considera o exame indispensável; (3) com os dois, examina os documentos, e o resultado fica sob sigilo. *Exemplo ilustrativo (sem lastro):* um auditor abre procedimento fiscal por suspeita de omissão de receita e, entendendo indispensável, examina os registros da conta da empresa no banco. Sem o procedimento aberto, o mesmo exame não caberia pelo art. 6º.
-> **Cuidado com:** o rol de entes (a Q39 cobrou como exclusivo da Receita Federal, mas o art. 6º nomeia União, Estados, DF e Municípios) e com os dois requisitos, que valem juntos: procedimento aberto **e** exame indispensável.
+> **A ideia:** o Fisco pode ir direto ao banco, sem ordem judicial, mas só com <mark style="background:#fff88f">duas condições ao mesmo tempo</mark>: um **procedimento formal já aberto** e um **exame indispensável**.
+>
+> ```text
+> processo administrativo instaurado ou
+> procedimento fiscal em curso contra o
+> sujeito passivo
+>           +
+> exame indispensável, a juízo da
+> autoridade administrativa competente
+>           │
+>           ▼
+> examina os documentos; o resultado
+> fica sob sigilo
+> ```
+>
+> *Exemplo ilustrativo (sem lastro):* um auditor abre procedimento fiscal por suspeita de omissão de receita e, entendendo indispensável, examina os registros da conta da empresa no banco. Sem o procedimento aberto, o mesmo exame não caberia pelo art. 6º.
+>
+> **Cuidado com:**
+> - O rol de entes: a Q39 cobrou como exclusivo da Receita Federal, mas o art. 6º nomeia <span class="g-comp">União, Estados, DF e Municípios</span>.
+> - Os dois requisitos, que <mark style="background:rgba(255,0,0,0.25)">valem juntos</mark>: procedimento aberto **e** exame indispensável.
+>
 > Erros do Pedro sobre sigilo, no mesmo bloco: [[ERRO DIREITO TRIBUTÁRIO#06/10]]
 
 > [!quote]- Texto literal: Art. 1º, caput, §§ 1º e 2º (LC 105/2001, texto do Planalto)
@@ -4905,9 +5723,14 @@ _Parágrafo único. A obrigação prevista neste artigo não abrange a prestaç�
 > **Lastro:** PDF p. 9 · [[FCC 2026 - ISS Manaus - AFTM (Específicos)#Q24]]
 
 > [!tip]- Lupa de prova: LC 105, art. 6º: procedimento em curso + indispensável
-> **O padrão:** o art. 6º da LC 105 volta como literalidade em várias provas (mais de uma no heading)
-> **A armadilha:** (A) "fundada suspeita… ou quando houver expressa autorização judicial"
-> **Como resolver:** art. 6º: processo administrativo instaurado ou procedimento fiscal em curso e exame indispensável; não depende de ordem judicial (STF, ADI 2.859)
+> **O padrão:** o art. 6º da LC 105 volta como literalidade em várias provas (mais de uma no heading).
+>
+> **A armadilha:** (A) "fundada suspeita… ou quando houver expressa autorização judicial".
+>
+> **Como resolver**, com o art. 6º:
+> 1. Processo administrativo instaurado ou <mark style="background:#fff88f">procedimento fiscal em curso</mark>.
+> 2. <span class="g-cond">Exame indispensável</span>.
+> 3. <mark style="background:rgba(255,0,0,0.25)">Não depende de ordem judicial</mark> (STF, ADI 2.859).
 
 > [!info]- Ponte
 > - [[P2 - Direito Tributário#Fiscalização Tributária (arts. 194 a 200 do CTN)]]: as instituições financeiras também aparecem no art. 197 do CTN, entre os obrigados a prestar informações ao Fisco.
@@ -4994,11 +5817,23 @@ _Parágrafo único. A obrigação prevista neste artigo não abrange a prestaç�
 - **Tema 743 do STF (RE 770.149):** o **Município** pode obter certidão positiva com efeito de negativa <mark style="background:rgba(255,0,0,0.25)">mesmo que a **Câmara Municipal** do mesmo ente tenha débitos</mark> com a Fazenda Nacional (intranscendência subjetiva das sanções). **Tema 402 do STJ:** é <mark style="background:#fff88f">legítima a recusa de CND ou CPEN</mark> quando o fisco verifica **pagamento a menor** por divergência entre o declarado na **GFIP** e o recolhido em guia. *(PDF 14 da ficha 10, p. 32; conferir no STF/STJ)*
 
 > [!tip]- Lupa: art. 208, quem responde pela certidão falsa
-> **A ideia:** a certidão negativa vale como prova de quitação; se ela sai errada por dolo ou fraude e prejudica a Fazenda, o artigo escolhe como responsável o funcionário que a expediu.
+> **A ideia:** a certidão negativa vale como prova de quitação; se ela sai errada por dolo ou fraude e prejudica a Fazenda, o artigo escolhe como responsável <mark style="background:#fff88f">o funcionário que a expediu</mark>.
 >
-> **O passo a passo:** (1) a certidão negativa é expedida com dolo ou fraude; (2) contém erro contra a Fazenda Pública; (3) o funcionário que a expediu responde pessoalmente pelo crédito tributário e pelos juros de mora; (4) isso não afasta a responsabilidade criminal e funcional (parágrafo único). *Exemplo ilustrativo (sem lastro):* servidor emite negativa sabendo que há débito em aberto; responde pelo valor do tributo com juros e ainda pode responder no crime e na esfera funcional.
+> ```text
+> certidão negativa expedida com dolo
+> ou fraude + erro contra a Fazenda
+>  │
+>  ▼
+> funcionário que a expediu
+>  ├─ responde pessoalmente pelo crédito
+>  │  tributário e pelos juros de mora
+>  └─ sem afastar a responsabilidade
+>     criminal e funcional (p. único)
+> ```
 >
-> **O erro clássico:** trocar o responsável. A alternativa D da Q106 (IBAM) dizia que a certidão com dolo ou fraude responsabiliza pessoalmente "a pessoa física que a solicitar"; o texto é "o funcionário que a expedir".
+> *Exemplo ilustrativo (sem lastro):* servidor emite negativa sabendo que há débito em aberto; responde pelo valor do tributo com juros e ainda pode responder no crime e na esfera funcional.
+>
+> **O erro clássico:** trocar o responsável. A alternativa D da Q106 (IBAM) dizia que a certidão com dolo ou fraude responsabiliza pessoalmente "a pessoa física que a solicitar"; o texto é <mark style="background:rgba(255,0,0,0.25)">"o funcionário que a expedir"</mark>.
 
 > [!quote]- Texto literal: Art. 205 e Art. 206 (CTN Guruja, p. 87–88) · conferido no Planalto (07/12/2026)
 > Art. 205 A lei <span class="g-cond">poderá exigir</span> que a prova da quitação de determinado tributo, quando exigível, seja feita por certidão negativa, expedida <mark>à vista de requerimento do interessado</mark>, que contenha todas as informações necessárias à identificação de sua pessoa, domicílio fiscal e ramo de negócio ou atividade e indique o período a que se refere o pedido.
@@ -5022,8 +5857,13 @@ _Parágrafo único. A obrigação prevista neste artigo não abrange a prestaç�
 
 > [!tip]- Lupa de prova: Crédito constituído mas não vencido gera CPEN (art. 206)
 > **O padrão:** a CPEN por crédito ainda não vencido caiu em 3 provas (SEFAZ-ES 2021 Q13, ATRFB 2023 Q30 e Guarulhos 2026 Q62). A SEFAZ-MG 2023 Q55 cobrou a certidão durante o prazo de impugnação. O heading tem 6 provas.
-> **A armadilha:** Achar que, encerrado o recurso administrativo (fim da suspensão do art. 151, III), já só cabe certidão positiva mesmo dentro do prazo de 30 dias para pagar.
-> **Como resolver:** Crédito não vencido (vincendo), penhorado ou com exigibilidade suspensa gera sempre **CPEN** (art. 206).
+>
+> **A armadilha:** achar que, encerrado o recurso administrativo (fim da suspensão do art. 151, III), já só cabe certidão positiva mesmo <span class="g-prazo">dentro do prazo de 30 dias para pagar</span>.
+>
+> **Como resolver:** gera sempre <mark style="background:#fff88f">**CPEN**</mark> (art. 206) o crédito:
+> - <mark style="background:rgba(255,0,0,0.25)">não vencido (vincendo)</mark>
+> - penhorado
+> - com exigibilidade suspensa
 
 > [!example]- Prova anterior: FGV 2021 · SEFAZ-ES (Específicos) · Q13 (gab. C · oficial)
 > **Trecho usado:** "CPEN — certidão positiva com efeitos de negativa (art. 206): créditos não vencidos (vincendos), créditos em cobrança executiva com penhora efetivada e créditos com exigibilidade…"
@@ -5032,8 +5872,15 @@ _Parágrafo único. A obrigação prevista neste artigo não abrange a prestaç�
 
 > [!tip]- Lupa de prova: CND × CPEN
 > **O padrão:** monta um cenário de recusa em fornecer dados e pergunta sobre a certidão. (padrão de 1 prova, não confirmado)
-> **A armadilha:** a "(A)" soa certa porque fala de Dívida Ativa e parcelamento; mas exigibilidade suspensa é uma das hipóteses do art. 206, que dá certidão positiva com efeitos de negativa.
-> **Como resolver:** guarde as três hipóteses do art. 206: créditos não vencidos, em execução com penhora efetivada e com exigibilidade suspensa. Exigibilidade suspensa não significa "sem certidão".
+>
+> **A armadilha:** a "(A)" soa certa porque fala de Dívida Ativa e parcelamento; mas exigibilidade suspensa é uma das hipóteses do art. 206, que dá <mark style="background:#fff88f">certidão positiva com efeitos de negativa</mark>.
+>
+> **Como resolver:** guarde as três hipóteses do art. 206, créditos:
+> - não vencidos
+> - em execução <span class="g-cond">com penhora efetivada</span>
+> - com exigibilidade suspensa
+>
+> Exigibilidade suspensa <mark style="background:rgba(255,0,0,0.25)">não significa "sem certidão"</mark>.
 
 > [!example]- Prova anterior: FGV 2023 · SEFAZ-MG (Gerais) · Q55 (gab. E · oficial)
 > **Trecho usado:** — (a nota não traz o ponto decisivo; ver a prova resolvida)
@@ -5041,9 +5888,24 @@ _Parágrafo único. A obrigação prevista neste artigo não abrange a prestaç�
 > **Lastro:** PDF p. 14 · [[FGV 2023 - SEFAZ-MG - AFRE Tributação (Gerais)#Q55]]
 
 > [!tip]- Lupa de prova: Certidão durante o prazo de defesa
-> **O padrão:** Auto de infração com prazo para pagar ou impugnar e pedido de certidão no meio desse prazo. (padrão de 1 prova FGV estadual, não confirmado)
-> **A armadilha:** Alternativas que discutem a modalidade de lançamento ou a reserva de lei para o prazo de pagamento, desviando do ponto.
-> **Como resolver:** Crédito ainda não vencido dá certidão positiva com efeito de negativa (art. 206).
+> **O padrão:** auto de infração com prazo para pagar ou impugnar e pedido de certidão no meio desse prazo. (padrão de 1 prova FGV estadual, não confirmado)
+>
+> **A armadilha:** alternativas que discutem a modalidade de lançamento ou a reserva de lei para o prazo de pagamento, desviando do ponto.
+>
+> **Como resolver:** localize o pedido na linha do prazo.
+>
+> ```text
+> auto de infração
+>  │
+>  │  prazo para pagar ou impugnar
+>  │  ├─ crédito ainda não vencido
+>  │  └─ pedido de certidão → positiva
+>  │       com efeito de negativa
+>  ▼
+> fim do prazo
+> ```
+>
+> <mark style="background:#fff88f">Crédito ainda não vencido</mark> dá certidão positiva <mark style="background:rgba(255,0,0,0.25)">com efeito de negativa</mark> (art. 206).
 
 > [!example]- Prova anterior: IBAM 2026 · Guarulhos · Q62 (gab. E · preliminar)
 > **Trecho usado:** "declarado e não pago o débito pelo contribuinte, é legítima a recusa de certidão negativa ou positiva com efeito de negativa"
@@ -5052,8 +5914,23 @@ _Parágrafo único. A obrigação prevista neste artigo não abrange a prestaç�
 
 > [!tip]- Lupa de prova: Súmula STJ 446: declarado e não pago
 > **O padrão:** cenário de crédito definitivamente constituído e vencido, com pedido de certidão positiva com efeitos de negativa antes da execução, e cinco hipóteses de garantia. (padrão de 1 prova, não confirmado)
-> **A armadilha:** a "(A)" trata a fiança bancária como suspensão de exigibilidade; a "(C)" diz que a penhora "ainda que recaia sobre bem de valor inferior ao montante integral do débito" basta; a "(D)" diz que a ação judicial "suspende automaticamente a exigibilidade".
-> **Como resolver:** débito declarado e não pago: a recusa da certidão é legítima (Súmula STJ 446). A certidão com efeito de negativa só sai nas três hipóteses do art. 206 (créditos não vencidos, penhora efetivada em execução, exigibilidade suspensa).
+>
+> **A armadilha:**
+> - (A) trata a fiança bancária como suspensão de exigibilidade.
+> - (C) diz que a penhora "ainda que recaia sobre bem de valor inferior ao montante integral do débito" basta.
+> - (D) diz que a ação judicial "suspende automaticamente a exigibilidade".
+>
+> **Como resolver:** débito declarado e não pago: <mark style="background:#fff88f">a recusa da certidão é legítima</mark> (Súmula STJ 446).
+>
+> ```text
+> Certidão com efeito de negativa (206)
+> só sai com
+> ├─ créditos não vencidos
+> ├─ penhora efetivada em execução
+> └─ exigibilidade suspensa
+> ```
+>
+> Fora <span class="g-cond">dessas três hipóteses</span>, não sai.
 
 > [!example]- Prova anterior: IBAM 2026 · Guarulhos · Q95 (gab. C · preliminar) e IBAM 2026 · Bragança Paulista · Q40 (gab. D · oficial)
 > **Trecho usado:** "CPEN — certidão positiva com efeitos de negativa (art. 206): créditos não vencidos (vincendos), créditos em cobrança executiva com penhora efetivada e créditos com exigibilidade suspensa."
@@ -5070,8 +5947,20 @@ _Parágrafo único. A obrigação prevista neste artigo não abrange a prestaç�
 
 > [!tip]- Lupa de prova: Certidões: o art. 206, o prazo e o responsável
 > **O padrão:** as cinco alternativas cobram os arts. 205 a 208 do CTN, cada errada trocando um efeito, um número ou um responsável. (padrão de 1 prova, não confirmado)
-> **A armadilha:** (A) "A existência de débito não vencido impede a emissão"; (B) "no prazo máximo de 30 (trinta) dias"; (D) "A prova de quitação de tributos jamais poderá ser dispensada"; (E) "responde apenas administrativamente pelo ato, ficando isento de responsabilidade pelo pagamento do crédito tributário".
-> **Como resolver:** art. 206: créditos não vencidos, em execução com penhora efetivada ou com exigibilidade suspensa dão certidão com efeito de negativa; o prazo é de 10 dias (art. 205, parágrafo único); o art. 207 dispensa a quitação para evitar caducidade; o art. 208 responsabiliza pessoalmente o funcionário que expediu.
+>
+> **A armadilha e como resolver**, lado a lado:
+>
+> | A alternativa errada diz | O CTN diz |
+> | --- | --- |
+> | (A) "A existência de débito não vencido impede a emissão" | Art. 206: <mark style="background:rgba(255,0,0,0.25)">dá certidão com efeito de negativa</mark> |
+> | (B) "no prazo máximo de 30 (trinta) dias" | Art. 205, parágrafo único: <span class="g-prazo">10 dias</span> |
+> | (D) "A prova de quitação de tributos jamais poderá ser dispensada" | Art. 207: dispensa a quitação para evitar caducidade |
+> | (E) "responde apenas administrativamente pelo ato, ficando isento de responsabilidade pelo pagamento do crédito tributário" | Art. 208: <span class="g-comp">responsabiliza pessoalmente o funcionário</span> que expediu |
+>
+> **Os três créditos do art. 206** (certidão com efeito de negativa):
+> - não vencidos;
+> - em execução com penhora efetivada;
+> - com exigibilidade suspensa.
 
 ⚠️ **Pegadinha de prova** (captura 20/09, IBAM, Q106): o gabarito é a alternativa que repete o parágrafo único do art. 205 — certidão negativa <mark>sempre expedida nos termos em que tenha sido requerida</mark> e fornecida em <mark>10 dias</mark> da entrada do requerimento. As alternativas erradas trocavam: validade de <mark>180 dias</mark> "independentemente de ser relativa a tributo federal, estadual ou municipal" (A); responsabilização pessoal da <mark>pessoa física que solicitar</mark> a certidão expedida com dolo ou fraude (D); e impedimento do lançamento por <mark>30 dias</mark> a partir do protocolo do requerimento (E).
 
@@ -5118,11 +6007,31 @@ _Parágrafo único. A obrigação prevista neste artigo não abrange a prestaç�
 **Informação centralizada (art. 7º):** é obrigatório disponibilizar, em ambiente digital e centralizado, as informações relevantes para cumprir as obrigações; a administração consolida periodicamente a legislação por ato infralegal, <mark>preservando o conteúdo normativo original</mark> (§§ 1º e 2º); a lei poderá prever **redução de multas** se a administração descumprir o artigo (§ 3º).
 
 > [!tip]- Lupa: quem deve o quê nos arts. 3º a 5º
-> **A ideia:** o art. 3º diz o que a **administração** deve; o art. 4º, o que o **contribuinte** pode exigir; o art. 5º, o que o **contribuinte** deve. A troca de sujeito é a forma mais simples de montar uma alternativa errada.
+> **A ideia:** três artigos, três sujeitos. A troca de sujeito é a forma mais simples de montar uma alternativa errada.
 >
-> **O passo a passo:** (1) ache o sujeito: "presumir a boa-fé" e "impulsionar de ofício" são deveres da administração (art. 3º, VII e XII); "eximir-se de fornecer documento já entregue" é direito do contribuinte (art. 4º, IX); "guardar documentos" e "declarar operações relevantes" são deveres do contribuinte (art. 5º, IV e V). (2) Fixe os números e as ressalvas: recurso **pelo menos 1 vez** (art. 4º, VII); garantia liquidada **só após o trânsito em julgado** (art. 4º, XVII); vedação de exigir custas, garantia ou quitação **salvo se prevista em lei** (art. 4º, § 2º); despesas processuais **ressalvadas as previstas em lei** (art. 3º, X).
+> ```text
+> art. 3º → a ADMINISTRAÇÃO deve
+> ├─ presumir a boa-fé (VII)
+> └─ impulsionar de ofício (XII)
 >
-> **O erro clássico:** dizer que o direito ao advogado permite adiar ou suspender a fiscalização (o art. 4º, § 5º, veda usá-lo como impedimento) ou que o contribuinte deve reapresentar documento que o Fisco já tem (art. 4º, IX).
+> art. 4º → o CONTRIBUINTE pode exigir
+> └─ não fornecer de novo documento
+>    já entregue (IX)
+>
+> art. 5º → o CONTRIBUINTE deve
+> ├─ guardar documentos (IV)
+> └─ declarar operações relevantes (V)
+> ```
+>
+> **O passo a passo:** primeiro <mark style="background:#fff88f">ache o sujeito</mark> no esquema acima. Depois fixe os números e as ressalvas:
+> - recurso: <span class="g-num">**pelo menos 1 vez**</span> (art. 4º, VII);
+> - garantia liquidada: <span class="g-cond">**só após o trânsito em julgado**</span> (art. 4º, XVII);
+> - exigir custas, garantia ou quitação: vedado, **salvo se prevista em lei** (art. 4º, § 2º);
+> - despesas processuais: **ressalvadas as previstas em lei** (art. 3º, X).
+>
+> **O erro clássico:**
+> - dizer que o direito ao advogado permite adiar ou suspender a fiscalização (o art. 4º, § 5º, <mark style="background:rgba(255,0,0,0.25)">veda usá-lo como impedimento</mark>);
+> - dizer que o contribuinte deve reapresentar documento que o Fisco já tem (art. 4º, IX: é direito dele "eximir-se de fornecer documento já entregue").
 
 > [!quote]- Texto literal: Art. 3º da LC 225/2026 (Planalto, PDF da inbox: LC 225-2026 (Planalto).pdf)
 > Art. 3º A administração tributária deve:
@@ -5308,11 +6217,33 @@ _Parágrafo único. A obrigação prevista neste artigo não abrange a prestaç�
 **Cadastro e divulgação (arts. 16 e 17):** a **RFB** inclui o devedor contumaz nos cadastros que administra e retira a informação quando ele é descaracterizado ou há efeito suspensivo, sem prejuízo do registro no Cadin (Lei 10.522/2002); os demais entes informam a RFB (§ 1º). Concluído o procedimento, os dados de identificação são **divulgados** nos sites das administrações tributárias (§ 2º). Estados, DF e Municípios podem ter cadastro próprio (§ 3º). Cada ente disciplina a Seção (art. 17).
 
 > [!tip]- Lupa: devedor contumaz em quatro números
-> **A ideia:** a contumácia exige os três adjetivos juntos (substancial, reiterada e injustificada); cada um tem a sua régua, e a banca troca a régua.
+> **A ideia:** a contumácia exige <mark style="background:#fff88f">os três adjetivos juntos</mark> (substancial, reiterada e injustificada); cada um tem a sua régua, e a banca troca a régua.
 >
-> **O passo a passo:** (1) **substancial** (federal): R$ 15 milhões **e** mais de 100% do ativo do último balanço; os dois ao mesmo tempo. (2) **reiterada**: 4 períodos consecutivos **ou** 6 alternados, dentro de 12 meses. (3) **processo**: 30 dias da notificação para regularizar ou se defender com efeito suspensivo, que some nas 6 hipóteses de fraude do art. 12, § 5º. (4) **parcelamento**: adimplemento substancial é pagar mais de 75%. E a saída: pagamento integral **encerra**; parcelamento em dia **suspende** (art. 14).
+> ```text
+> contumácia
+> ├─ substancial (federal)
+> │    R$ 15 milhões
+> │    E mais de 100% do ativo
+> │    do último balanço
+> ├─ reiterada (dentro de 12 meses)
+> │    4 períodos consecutivos
+> │    OU 6 alternados
+> └─ injustificada
 >
-> **O erro clássico:** trocar o "e" do critério substancial por "ou"; inverter 4 e 6; dizer que a confederação patronal que impugna vira parte e pode recorrer (art. 12, § 4º); dizer que o parcelamento encerra o procedimento.
+> pagamento integral    → encerra
+> parcelamento em dia   → suspende
+> ```
+>
+> **O passo a passo do resto:**
+> 1. **Processo:** <span class="g-prazo">30 dias da notificação</span> para regularizar ou se defender com efeito suspensivo, que some nas 6 hipóteses de fraude do art. 12, § 5º.
+> 2. **Parcelamento:** adimplemento substancial é pagar <span class="g-num">mais de 75%</span>.
+> 3. **Saída:** encerrar ou suspender, como no esquema (art. 14).
+>
+> **O erro clássico:**
+> - trocar <mark style="background:rgba(255,0,0,0.25)">o "e" do critério substancial por "ou"</mark>;
+> - inverter 4 e 6;
+> - dizer que a confederação patronal que impugna vira parte e pode recorrer (art. 12, § 4º);
+> - dizer que o parcelamento encerra o procedimento.
 >
 > **Como a FGV já cobrou o tema:** em leis estaduais do ICMS, sempre pela contagem de períodos ([[FGV 2021 - SEFAZ-ES - AFRE (Específicos)#Q21]] e [[FGV 2023 - SEFAZ-MG - AFRE Tributação (Específicos)#Q45]]). As réguas dessas leis são outras e **não valem** para a LC 225.
 
@@ -5488,18 +6419,46 @@ _Parágrafo único. A obrigação prevista neste artigo não abrange a prestaç�
 - **Estímulo à conformidade aduaneira** (art. 39): pedidos de esclarecimento e comunicação de indícios de irregularidade, corrigíveis por **autorregularização**, vedada se houver **intuito doloso**; essas medidas <mark>não iniciam procedimento fiscal nem tiram a espontaneidade</mark> (§ 3º).
 
 > [!tip]- Lupa: Confia × Sintonia × OEA
-> **A ideia:** são três portas de conformidade da RFB. O Confia é um **acordo** (a empresa adere e cumpre um plano de trabalho); o Sintonia é uma **nota** (a RFB classifica e dá prioridade); o OEA é uma **certificação** aduaneira (a RFB autoriza e facilita o despacho).
+> **A ideia:** são três portas de conformidade da RFB, cada uma de uma natureza.
 >
-> | | Confia | Sintonia | OEA |
-> | --- | --- | --- | --- |
-> | Quem | PJ com governança e gestão de conformidade, nos critérios do art. 27 | Contribuintes classificados pelos 4 critérios do art. 30 | Intervenientes no comércio exterior |
-> | Como entra | Adesão voluntária | Classificação feita pela RFB | Autorização precária, por prazo indeterminado |
-> | O que ganha | Canal próprio, renovação colaborativa de certidão, confissão em 60 dias sem multa, multas menores; não vira devedor contumaz | Prioridades (art. 31) e até 60 meses para as contribuições (art. 32) | Menor verificação, liberação célere, pagamento diferido |
-> | Como sai | Ato declaratório executivo, com efeito desde o fato; volta após 2 anos | Cancelamento do selo (art. 44) | Processo de exclusão: 30 dias para impugnar, 20 para recorrer, sem efeito suspensivo |
-> | Selo (art. 40) | 1 ano | 1 ano, só no maior grau | Até 4 anos |
-> | Devedor contumaz | Não pode ser qualificado enquanto está no programa | Perde o selo | Não pode aderir; se virar, é excluído |
+> ```text
+> CONFIA = acordo
+> │  a empresa adere e cumpre um plano
+> └─ selo: 1 ano
 >
-> **O erro clássico:** tratar o Confia como obrigatório para grandes contribuintes; trocar os 60 dias da confissão (art. 24, § 2º) pelos 120 dias do plano (art. 25); dar efeito suspensivo ao recurso do OEA; dizer que as medidas do art. 39 iniciam o procedimento fiscal.
+> SINTONIA = nota
+> │  a RFB classifica e dá prioridade
+> └─ selo: 1 ano, só no maior grau
+>
+> OEA = certificação aduaneira
+> │  a RFB autoriza e facilita o despacho
+> └─ selo: até 4 anos
+> ```
+>
+> (Selos: art. 40.)
+>
+> **Confia**
+> - Quem: PJ com governança e gestão de conformidade, nos critérios do art. 27. Entra por <mark style="background:#fff88f">adesão voluntária</mark>.
+> - Ganha: canal próprio, renovação colaborativa de certidão, confissão em <span class="g-prazo">60 dias</span> sem multa, multas menores.
+> - Sai: ato declaratório executivo, com efeito desde o fato; volta após 2 anos.
+> - Devedor contumaz: não pode ser qualificado enquanto está no programa.
+>
+> **Sintonia**
+> - Quem: contribuintes classificados pela RFB, pelos 4 critérios do art. 30.
+> - Ganha: prioridades (art. 31) e até 60 meses para as contribuições (art. 32).
+> - Sai: cancelamento do selo (art. 44). Devedor contumaz perde o selo.
+>
+> **OEA**
+> - Quem: intervenientes no comércio exterior. Entra por autorização precária, por prazo indeterminado.
+> - Ganha: menor verificação, liberação célere, pagamento diferido.
+> - Sai: processo de exclusão, com 30 dias para impugnar e 20 para recorrer, <mark style="background:rgba(255,0,0,0.25)">sem efeito suspensivo</mark>.
+> - Devedor contumaz: não pode aderir; se virar, é excluído.
+>
+> **O erro clássico:**
+> - tratar o Confia como obrigatório para grandes contribuintes;
+> - trocar os 60 dias da confissão (art. 24, § 2º) pelos 120 dias do plano (art. 25);
+> - dar efeito suspensivo ao recurso do OEA;
+> - dizer que as medidas do art. 39 iniciam o procedimento fiscal.
 
 > [!quote]- Texto literal: Art. 19 da LC 225/2026 (Planalto, PDF da inbox: LC 225-2026 (Planalto).pdf)
 > Art. 19. O Confia é um programa de conformidade tributária de <span class="g-cond">adesão voluntária</span>, que visa incentivar o cumprimento das obrigações tributárias e aduaneiras por meio da construção de <mark>relacionamento cooperativo</mark> entre a RFB e os contribuintes participantes.
@@ -5730,11 +6689,25 @@ Em todas as vedações penais, deixar de ser devedor contumaz <mark>não afasta 
 **Adaptação e vigência (arts. 57 e 58):** União, Estados, DF e Municípios adaptam suas leis em <mark>até 1 ano</mark> da entrada em vigor (art. 57). A LC entra em vigor <mark>90 dias após a publicação</mark> quanto ao Confia, ao Sintonia e aos selos (arts. 19 a 32 e 40 a 47) e <mark>na data da publicação</mark> quanto ao resto, inclusive o devedor contumaz e o Programa OEA (art. 58).
 
 > [!tip]- Lupa: os números dos selos
-> **A ideia:** os selos são o "prêmio" visível dos programas; o dinheiro (bônus na CSLL) só vem para Confia e Sintonia, e só depois de um ano.
+> **A ideia:** os selos são o "prêmio" visível dos programas; o dinheiro (bônus na CSLL) só vem para <mark style="background:#fff88f">Confia e Sintonia</mark>, e só depois de um ano.
 >
-> **O passo a passo:** (1) validade: Confia e Sintonia, **1 ano** com renovação automática; OEA, **até 4 anos** com revalidação. (2) bônus: **1%** da CSLL à vista, a partir de **12 meses** com o selo, subindo **1 ponto por ano** até **3%**; teto de **R$ 250 mil, R$ 500 mil e R$ 1 milhão**; nada de Simples Nacional. (3) regularização sem multa de mora em **60 dias** (art. 42). (4) vigência: Confia, Sintonia e selos em **90 dias**; o resto, inclusive o OEA, na publicação.
+> ```text
+> selo ──── 12 meses ──── a cada ano ──── teto
+>   │          │               │            │
+> sem bônus   1% da CSLL    + 1 ponto      3%
+>             à vista
+> ```
 >
-> **O erro clássico:** dar o bônus de adimplência ao Selo OEA (o art. 41 só fala dos selos dos incisos I e II do art. 40); dizer que o bônus vale desde a concessão do selo; aplicar a vacância de 90 dias ao devedor contumaz ou ao OEA.
+> **O passo a passo:**
+> 1. **Validade:** Confia e Sintonia, **1 ano** com renovação automática; OEA, <span class="g-prazo">**até 4 anos**</span> com revalidação.
+> 2. **Bônus em reais:** teto de **R$ 250 mil, R$ 500 mil e R$ 1 milhão**; nada de Simples Nacional.
+> 3. **Regularização** sem multa de mora em <span class="g-prazo">**60 dias**</span> (art. 42).
+> 4. **Vigência:** Confia, Sintonia e selos em **90 dias**; o resto, inclusive o OEA, na publicação.
+>
+> **O erro clássico:**
+> - dar o bônus de adimplência ao Selo OEA (o art. 41 <mark style="background:rgba(255,0,0,0.25)">só fala dos selos dos incisos I e II</mark> do art. 40);
+> - dizer que o bônus vale desde a concessão do selo;
+> - aplicar a vacância de 90 dias ao devedor contumaz ou ao OEA.
 
 > [!quote]- Texto literal: Art. 40 da LC 225/2026 (Planalto, PDF da inbox: LC 225-2026 (Planalto).pdf)
 > Art. 40. São instituídos os seguintes Selos de Conformidade Tributária e Aduaneira (SCTA), a serem concedidos no âmbito dos programas previstos nesta Lei Complementar:
@@ -5869,11 +6842,25 @@ Os prazos são contados em <mark>dias úteis</mark>, excluindo o dia de início 
 **Art. 208-J:** o PAF sobre a mesma questão jurídica é **sobrestado automaticamente** quando STF/STJ suspenderam coletivamente processos judiciais sobre ela (precedente qualificado). Questões independentes no mesmo processo podem ser destacadas para autos apartados. Isso não impede liminar ou tutela provisória.
 
 > [!tip]- Lupa: PAF do CTN × PAT do IBS — a mesma mecânica, com números diferentes
-> **A ideia:** a LC 236/2026 criou normas **gerais** de processo administrativo fiscal, válidas para qualquer tributo de qualquer ente; a LC 227/2026 já tinha criado normas **específicas** para o IBS (arts. 56 a 102), com o CGIBS como pano de fundo. São regimes vizinhos, não o mesmo texto.
+> **A ideia:** são regimes vizinhos, não o mesmo texto. A LC 236/2026 criou normas **gerais** de processo administrativo fiscal, válidas para qualquer tributo de qualquer ente. A LC 227/2026 já tinha criado normas **específicas** para o IBS (arts. 56 a 102), com o CGIBS como pano de fundo.
 >
-> **O passo a passo (onde coincidem e onde não):** prazo de impugnação e de recurso: **20 dias** nos dois regimes. Embargos de declaração: **5 dias** nos dois. Contagem: **dias úteis**, exclui o começo e inclui o fim, nos dois. Mas o **PAF geral** (CTN) também suspende o prazo **entre 20/dez e 20/jan**, como o PAT do IBS (LC 227/26, art. 62, § 2º); a diferença é que o **PAT do IBS** tem uma regra que o PAF geral não tem — o **prazo em dobro** para recurso quando quem perde é a administração tributária estadual, distrital ou municipal (LC 227/26, art. 75, §2º). *Exemplo ilustrativo (sem lastro):* um PAF de IPTU (tributo municipal comum) segue só o CTN — sem prazo em dobro; um contencioso de IBS segue a LC 227 — com prazo em dobro para a Fazenda recorrer.
+> **O passo a passo (onde coincidem e onde não):**
 >
-> **O erro clássico:** aplicar uma regra do regime do IBS (prazo em dobro, CGIBS, Câmara Superior) a um PAF comum de ISS ou IPTU, ou vice-versa — cada um usa a sua lei complementar, mesmo quando o número do prazo coincide.
+> | Ponto | PAF geral (CTN) | PAT do IBS (LC 227/26) |
+> | --- | --- | --- |
+> | Impugnação e recurso | <span class="g-prazo">20 dias</span> | 20 dias |
+> | Embargos de declaração | 5 dias | 5 dias |
+> | Contagem | Dias úteis, exclui o começo e inclui o fim | Igual |
+> | Suspensão entre 20/dez e 20/jan | Sim | Sim (art. 62, § 2º) |
+> | **Prazo em dobro** para recurso | Não tem | <mark style="background:rgba(255,0,0,0.25)">Tem</mark> (art. 75, §2º) |
+>
+> O dobro vale quando quem perde é a <span class="g-comp">administração tributária estadual, distrital ou municipal</span>.
+>
+> *Exemplo ilustrativo (sem lastro):*
+> - PAF de IPTU (tributo municipal comum): segue só o CTN, sem prazo em dobro.
+> - Contencioso de IBS: segue a LC 227, com prazo em dobro para a Fazenda recorrer.
+>
+> **O erro clássico:** aplicar uma regra do regime do IBS (prazo em dobro, CGIBS, Câmara Superior) a um PAF comum de ISS ou IPTU, ou vice-versa. <mark style="background:#fff88f">Cada um usa a sua lei complementar</mark>, mesmo quando o número do prazo coincide.
 
 > [!quote]- Texto literal: Art. 208-A, §1º, e Art. 208-D, §§3º e 5º (L. 5.172/1966, incluído pela LC 236/2026, p. 2-3)
 > Art. 208-A [...] § 1º No contencioso administrativo fiscal, os entes federativos com <span class="g-num">mais de 100.000 (cem mil) habitantes</span> residentes deverão assegurar aos contribuintes o <mark>duplo grau de jurisdição</mark>, nos termos da legislação específica.
@@ -5889,8 +6876,21 @@ Os prazos são contados em <mark>dias úteis</mark>, excluindo o dia de início 
 
 > [!tip]- Lupa de prova: Impugnação e recurso: o que cada marco faz
 > **O padrão:** conta uma história com datas (notificação, impugnação, decisão de 1ª instância, recurso) e pergunta o efeito de cada marco sobre o crédito. (padrão de 1 prova, não confirmado)
-> **A armadilha:** a "(B)" dá à decisão de 1ª instância o efeito de constituir definitivamente o crédito mesmo com recurso pendente.
-> **Como resolver:** a nota liga a impugnação tempestiva à suspensão da exigibilidade "imediatamente" (art. 208-C; art. 151, III do CTN): enquanto houver impugnação ou recurso tempestivo, sem inscrição em Dívida Ativa e sem execução.
+>
+> ```text
+> notificação
+>     │
+> impugnação tempestiva ─┐
+>     │                  │ exigibilidade
+> decisão de             │ suspensa:
+> 1ª instância           │ sem inscrição,
+>     │                  │ sem execução
+> recurso tempestivo ────┘
+> ```
+>
+> **A armadilha:** a "(B)" dá à decisão de 1ª instância o efeito de <mark style="background:rgba(255,0,0,0.25)">constituir definitivamente o crédito</mark> mesmo com recurso pendente.
+>
+> **Como resolver:** a nota liga a impugnação tempestiva à suspensão da exigibilidade "imediatamente" (art. 208-C; art. 151, III do CTN). <mark style="background:#fff88f">Enquanto houver impugnação ou recurso tempestivo</mark>, não há inscrição em Dívida Ativa nem execução.
 
 > [!example]- Prova anterior: FCC 2026 · ISS Manaus (Específicos) · Q23 (gab. E · preliminar)
 > **Trecho usado:** "§ 5º Suspende-se o curso do prazo processual nos dias compreendidos entre 20 de dezembro e 20 de janeiro, inclusive."
@@ -5898,9 +6898,14 @@ Os prazos são contados em <mark>dias úteis</mark>, excluindo o dia de início 
 > **Lastro:** PDF p. 9 · [[FCC 2026 - ISS Manaus - AFTM (Específicos)#Q23]]
 
 > [!tip]- Lupa de prova: PAT do IBS: recesso de 20/12 a 20/01
-> **O padrão:** prazos do processo administrativo da LC 227 já caíram em mais de uma prova (mais de uma no heading)
-> **A armadilha:** (C) "se não houver prazo expressamente previsto… o prazo será de 05 dias"
-> **Como resolver:** dias úteis, exclui o início e inclui o vencimento, só em dia de expediente; residual de 10 dias; suspensão de 20/12 a 20/01
+> **O padrão:** prazos do processo administrativo da LC 227 já caíram em mais de uma prova (mais de uma no heading).
+>
+> **A armadilha:** (C) "se não houver prazo expressamente previsto… o prazo será de 05 dias".
+>
+> **Como resolver:**
+> - **Contagem:** <mark style="background:#fff88f">dias úteis</mark>, exclui o início e inclui o vencimento, só em dia de expediente.
+> - **Prazo residual:** <mark style="background:rgba(255,0,0,0.25)">10 dias</mark>.
+> - **Suspensão:** <span class="g-prazo">de 20/12 a 20/01</span>.
 
 > [!info]- Ponte
 > - [[P2 - Legislação Aduaneira#Exigência do crédito no processo aduaneiro: remessa ao PAF (RA, arts. 768 e 769)]] — o processo fiscal federal segue o Decreto 70.235/1972.
@@ -5982,9 +6987,23 @@ O texto abaixo é o vigente, já com a <mark>LC 227/2026</mark>. Artigo por arti
 > Art. 33. Da decisão caberá recurso voluntário, total ou parcial, <span class="g-cond">com efeito suspensivo</span>, dentro dos <span class="g-prazo">20 (vinte) dias úteis</span> seguintes à ciência da decisão.
 
 > [!tip]- Lupa: quais prazos são em dias úteis
-> **A ideia em uma frase:** a regra é dia corrido; dia útil só onde o Decreto escreve.
-> **Passo a passo:** (1) Impugnação e recurso voluntário: 20 dias **úteis**. (2) Recurso especial comum: 15 dias, sem "úteis", logo **corridos**. (3) Recurso especial da CBS e prazo sem previsão: 10 dias **úteis**. (4) Cobrança amigável: 30 dias, corridos.
-> **O erro clássico:** responder com os 30 dias antigos da impugnação e do recurso voluntário, ou com os 60 dias antigos do art. 7º, § 2º.
+> **A ideia em uma frase:** a regra é dia corrido; <mark style="background:#fff88f">dia útil só onde o Decreto escreve</mark>.
+>
+> ```text
+> o Decreto escreve "úteis"?
+> ├─ sim → dias ÚTEIS
+> │    ├─ impugnação: 20
+> │    ├─ recurso voluntário: 20
+> │    ├─ recurso especial da CBS: 10
+> │    └─ prazo sem previsão: 10
+> └─ não → dias CORRIDOS
+>      ├─ recurso especial comum: 15
+>      └─ cobrança amigável: 30
+> ```
+>
+> **O erro clássico:**
+> - responder com os <mark style="background:rgba(255,0,0,0.25)">30 dias antigos</mark> da impugnação e do recurso voluntário;
+> - responder com os 60 dias antigos do art. 7º, § 2º.
 
 > [!info]- Ponte
 > - [[P2 - Direito Tributário#Processo Administrativo Fiscal (arts. 208-A a 208-J do CTN)]]: as normas gerais do CTN para todos os entes; aqui está o rito **federal**.
@@ -6007,9 +7026,26 @@ O texto abaixo é o vigente, já com a <mark>LC 227/2026</mark>. Artigo por arti
 > [!tip]- Lupa: art. 210, contagem dos prazos
 > **A ideia:** prazo tributário corre todo dia (é contínuo), mas a contagem não começa no dia do ato e o último dia só vale se houver expediente.
 >
-> **O passo a passo:** (1) não conte o dia de início (o da intimação, por exemplo); (2) o dia seguinte é o dia 1; (3) conte todos os dias, inclusive sábados, domingos e feriados; (4) o dia do vencimento entra na conta; (5) mas o prazo só se inicia ou vence em dia de expediente normal na repartição (parágrafo único). *Exemplo ilustrativo (sem lastro):* intimado na segunda-feira, com prazo de 5 dias: o dia 1 é terça, o dia 5 cai no sábado; como o prazo só vence em dia de expediente normal, o último dia útil de repartição fecha a contagem.
+> **O passo a passo:**
+> 1. <mark style="background:#fff88f">Não conte o dia de início</mark> (o da intimação, por exemplo).
+> 2. O dia seguinte é o dia 1.
+> 3. Conte todos os dias, inclusive sábados, domingos e feriados.
+> 4. O dia do vencimento entra na conta.
+> 5. Mas o prazo <span class="g-cond">só se inicia ou vence</span> em dia de expediente normal na repartição (parágrafo único).
 >
-> **O erro clássico:** inverter a regra (incluir o dia do começo e excluir o do vencimento) ou trocar "contínuos" por dias úteis. A alternativa C da Q122 (LC 227) tinha essa forma: "dias corridos, incluindo-se o dia da intimação, e excluindo-se o dia do vencimento".
+> *Exemplo ilustrativo (sem lastro):* intimação na segunda-feira, prazo de 5 dias.
+>
+> ```text
+> segunda       terça         sábado
+>   │             │             │
+> intimação ──→ dia 1 ─ ... → dia 5
+> não conta                   cai fora do
+>                             expediente
+> ```
+>
+> Como o prazo só vence em dia de expediente normal, o último dia útil de repartição fecha a contagem.
+>
+> **O erro clássico:** inverter a regra (incluir o dia do começo e excluir o do vencimento) ou trocar "contínuos" por <mark style="background:rgba(255,0,0,0.25)">dias úteis</mark>. A alternativa C da Q122 (LC 227) tinha essa forma: "dias corridos, incluindo-se o dia da intimação, e excluindo-se o dia do vencimento".
 
 > [!quote]- Texto literal: CTN, arts. 209, 210 e 212 (Planalto, vigente)
 > Art. 209. A expressão "Fazenda Pública", quando empregada nesta Lei <span class="g-cond">sem qualificação</span>, abrange a Fazenda Pública da União, dos Estados, do Distrito Federal e dos Municípios.
@@ -6050,8 +7086,13 @@ O texto abaixo é o vigente, já com a <mark>LC 227/2026</mark>. Artigo por arti
 
 > [!tip]- Lupa de prova: CTN art. 210: o que a banca acrescenta à contagem
 > **O padrão:** duas provas cobram o art. 210 pela literalidade: a Guarulhos Q159, pela lei municipal que o repete, e a FCC 2026 SEFAZ-CE Q2, direto no CTN. (padrão de 2 provas, bancas diferentes)
-> **A armadilha:** a errada acrescenta "salvo disposição de lei em contrário" (B) ou troca por dias úteis (E), e separa o CTN da legislação tributária (C e D).
-> **Como resolver:** o art. 210 vale para os dois: prazos contínuos, exclui-se o dia de início e inclui-se o de vencimento (a lupa "art. 210" deste heading traz o passo a passo).
+>
+> **A armadilha**, em três versões:
+> - (B) acrescenta <mark style="background:rgba(255,0,0,0.25)">"salvo disposição de lei em contrário"</mark>;
+> - (E) troca por dias úteis;
+> - (C) e (D) separam o CTN da legislação tributária.
+>
+> **Como resolver:** o art. 210 vale para os dois. <mark style="background:#fff88f">Prazos contínuos</mark>, exclui-se o dia de início e inclui-se o de vencimento (a lupa "art. 210" deste heading traz o passo a passo).
 
 > [!info]- Ponte
 > - [[P2 - Direito Tributário#Espécies de Tributos;]] — o art. 217, IV cita o **FGTS**; a Súm. STJ 353 desse heading diz que as disposições do CTN **não se aplicam** às contribuições para o FGTS (não é tributo).
@@ -6125,21 +7166,55 @@ As administrações tributárias da União, dos Estados, do DF e dos Municípios
 - É inconstitucional decisão normativa do **TCU** que <mark style="background:#fff88f">altera os coeficientes do cálculo das cotas do **FPM**</mark> em desacordo com a LC 165/2019, por afronta à segurança jurídica e à proteção da confiança legítima (STF, Plenário, ADPF 1.043/DF, 15/03/2024, Info 1127). — *Resumo Jurisp. Trib., p. 40*
 
 > [!tip]- Lupa: por que três alíneas (d, e, f) fazem a mesma coisa
-> **A ideia em uma frase:** "d", "e" e "f" não são parcelas diferentes — são o **mesmo 1% ao FPM**, mas cada uma foi incluída por uma emenda distinta (EC 55/2007, EC 84/2014, EC 112/2021) para escalonar a entrega ao longo do ano, em vez de concentrar tudo em dezembro. Resultado: o FPM recebe reforços extras em **julho**, **setembro** e **dezembro**, além da fatia mensal regular do "b".
-> **Pendência fechada:** a alínea "c" não é para o FPE nem para o FPM — é uma parcela **regional** (3%), destinada a financiamento produtivo via instituições financeiras regionais (BASA, BNB, e os fundos constitucionais FNO/FNE/FCO), com reserva de metade dos recursos do Nordeste para o semiárido. As tabelas de fator do FPE e coeficientes do FPM (p. 37-38 do PDF) seguem de fora de propósito: dependem de LC própria (hoje, LC 62/1989 c/c LC 143/2013) e de cálculo anual do TCU (art. 161, parágrafo único, CF) — não são texto constitucional fixo para decorar.
+> **A ideia em uma frase:** "d", "e" e "f" não são parcelas de tipos diferentes: são <mark style="background:#fff88f">o **mesmo 1% ao FPM**</mark>, cada uma incluída por uma emenda distinta.
+>
+> ```text
+> quem recebe em cada alínea
+> ├─ b → FPM, fatia mensal regular
+> ├─ c → regional (3%)
+> │      financiamento produtivo
+> └─ d, e, f → o mesmo 1% ao FPM
+>      ├─ d: EC 55/2007
+>      ├─ e: EC 84/2014
+>      └─ f: EC 112/2021
+> ```
+>
+> **Por que três:** para escalonar a entrega ao longo do ano, em vez de concentrar tudo em dezembro. Resultado: o FPM recebe reforços extras em <span class="g-prazo">**julho**, **setembro** e **dezembro**</span>, além da fatia mensal do "b".
+>
+> **Pendência fechada:** a alínea "c" <mark style="background:rgba(255,0,0,0.25)">não é para o FPE nem para o FPM</mark>. É uma parcela **regional**, via instituições financeiras regionais (BASA, BNB, e os fundos constitucionais FNO/FNE/FCO), com reserva de metade dos recursos do Nordeste para o semiárido.
+>
+> **Fora de propósito:** as tabelas de fator do FPE e coeficientes do FPM (p. 37-38 do PDF). Dependem de LC própria (hoje, LC 62/1989 c/c LC 143/2013) e de cálculo anual do TCU (art. 161, parágrafo único, CF); não são texto constitucional fixo para decorar.
 
 > [!tip]- Lupa: o repasse constitucional pode ser retido, vinculado ou desvinculado?
-> **A ideia em uma frase:** o texto tem três regras sobre o dinheiro que pertence a Estados e Municípios, e cada uma responde a uma pergunta diferente: a entrega pode ser retida (art. 160), pode servir de pagamento ou garantia de dívida com a União (art. 167, § 4º) e a DRU a alcança (ADCT 76, § 5º)?
+> **A ideia em uma frase:** o texto tem três regras sobre o dinheiro que pertence a Estados e Municípios, e cada uma responde a uma pergunta diferente: a entrega pode ser retida, pode servir de pagamento ou garantia de dívida com a União, e a DRU a alcança?
 >
-> **Passo a passo:**
-> 1. *Reter ou restringir a entrega:* vedado (art. 160, caput), inclusive quanto a adicionais e acréscimos de impostos. A União e os Estados podem, porém, condicionar a entrega ao pagamento de seus créditos, inclusive de suas autarquias, e ao cumprimento do art. 198, § 2º, II e III (§ 1º).
-> 2. *Deduzir por contrato de dívida:* contratos, convênios, parcelamentos e renegociações firmados pela União com os entes devem conter cláusulas que autorizam a dedução dos valores devidos dos repasses das cotas dos Fundos de Participação ou dos precatórios federais (§ 2º).
-> 3. *Vincular como pagamento ou garantia:* permitido, para pagar débitos com a União ou dar-lhe garantia ou contragarantia, quanto às receitas listadas no art. 167, § 4º.
-> 4. *Aplicar a DRU:* até 31/12/2032, 30% da arrecadação da União (contribuições sociais, CIDE, taxas e receitas patrimoniais) são desvinculados; o § 5º do art. 76 do ADCT diz que isso não opera efeitos sobre os recursos que devam ser transferidos a Estados, DF e Municípios por norma constitucional ou legal.
+> ```text
+> repasse a Estados e Municípios
+> ├─ reter ou restringir → vedado
+> │    (art. 160, caput)
+> │    └─ condicionar ao pagamento de
+> │         créditos → pode (§ 1º)
+> ├─ deduzir por contrato de dívida
+> │    → cláusula deve autorizar (§ 2º)
+> ├─ pagar ou garantir dívida com a
+> │    União → permitido (art. 167, § 4º)
+> └─ aplicar a DRU → não alcança
+>      (ADCT 76, § 5º)
+> ```
+>
+> **Passo a passo (o que não coube):**
+> 1. *Reter:* a vedação inclui adicionais e acréscimos de impostos. A União e os Estados <span class="g-cond">podem, porém, condicionar a entrega</span> ao pagamento de seus créditos, inclusive de suas autarquias, e ao cumprimento do art. 198, § 2º, II e III.
+> 2. *Deduzir:* contratos, convênios, parcelamentos e renegociações firmados pela União com os entes devem conter cláusulas que autorizam a dedução dos valores devidos dos repasses das cotas dos Fundos de Participação ou dos precatórios federais.
+> 3. *Vincular:* serve para pagar débitos com a União ou dar-lhe garantia ou contragarantia, quanto às receitas listadas no art. 167, § 4º.
+> 4. *DRU:* até <span class="g-prazo">31/12/2032</span>, 30% da arrecadação da União (contribuições sociais, CIDE, taxas e receitas patrimoniais) são desvinculados. Isso <mark style="background:rgba(255,0,0,0.25)">não opera efeitos sobre os recursos que devam ser transferidos</mark> a Estados, DF e Municípios por norma constitucional ou legal.
 >
 > *Exemplo ilustrativo (sem lastro):* a União, credora de um Estado, condiciona a entrega de uma cota ao pagamento do crédito (art. 160, § 1º, I, permite). A mesma União não pode alegar a DRU para descontar 30% dessa cota (ADCT 76, § 5º).
 >
-> **O erro clássico:** dizer que é ilegítimo a União condicionar a entrega ao pagamento de créditos seus (o § 1º, I, permite) e dizer que a DRU é deduzida do montante repassado (o § 5º afasta). No caderno de 27/09 (CEBRASPE, TCE-PR), as alternativas "A" e "D" eram essas duas inversões.
+> **O erro clássico:**
+> - dizer que é ilegítimo a União condicionar a entrega ao pagamento de créditos seus (o § 1º, I, permite);
+> - dizer que a DRU é deduzida do montante repassado (o § 5º afasta).
+>
+> No caderno de 27/09 (CEBRASPE, TCE-PR), as alternativas "A" e "D" eram essas duas inversões.
 
 > [!quote]- Texto literal: CF/88, Art. 159, I, "a" a "f" (Planalto — redação dada pela EC nº 132/2023 e EC nº 112/2021)
 > Art. 159. A União entregará:
@@ -6262,8 +7337,12 @@ As administrações tributárias da União, dos Estados, do DF e dos Municípios
 
 > [!tip]- Lupa de prova: Cota municipal do ICMS: mínimo × máximo
 > **O padrão:** percentual certo com o limite trocado. (padrão de 1 prova, não confirmado)
-> **A armadilha:** "65%, **no máximo**", quando a Constituição diz no mínimo.
-> **Como resolver:** 65% no mínimo pelo valor adicionado; até 35% por lei estadual, com ao menos 10 pontos para a educação.
+>
+> **A armadilha:** "65%, <mark style="background:rgba(255,0,0,0.25)">**no máximo**</mark>", quando a Constituição diz no mínimo.
+>
+> **Como resolver:**
+> - <span class="g-num">65% no mínimo</span> pelo valor adicionado;
+> - <span class="g-num">até 35%</span> por lei estadual, com ao menos 10 pontos para a educação.
 
 > [!example]- Cobrado em prova (FGV, questões do Passo Estratégico, PDF 7)
 > - FGV, Pref. São José dos Campos 2024 → IPI-exportação: a União entrega 10% aos Estados e DF (art. 159, II), e os Estados passam 25% disso aos Municípios (art. 159, § 3º): **2,5%** do arrecadado (gab. C, p. 10).
@@ -6634,8 +7713,18 @@ Legitimidade ativa: o locatário não é contribuinte nem responsável pelo IPTU
 
 > [!tip]- Lupa de prova: IPTU: progressividade pelo valor não é exclusiva
 > **O padrão:** lista de três características do IPTU; as erradas trocam a progressividade, o prazo de atualização da base ou o Município competente. (padrão de 1 prova, não confirmado)
-> **A armadilha:** (D) e (E) "Será progressivo exclusivamente em função do valor venal do imóvel"; (C) "Não será progressivo para fatos geradores ocorridos após a edição da Emenda Constitucional 132/23"; (A) "compete ao Município onde está domiciliado o seu proprietário"; (D) atualização "a cada cinco anos".
-> **Como resolver:** art. 156, § 1º: o IPTU pode ser progressivo em razão do valor do imóvel e ter alíquotas diferentes por localização e uso, sem prejuízo da progressividade no tempo (art. 182, § 4º, II).
+>
+> **A armadilha:**
+> - (D) e (E): "Será progressivo <mark style="background:rgba(255,0,0,0.25)">exclusivamente</mark> em função do valor venal do imóvel";
+> - (C): "Não será progressivo para fatos geradores ocorridos após a edição da Emenda Constitucional 132/23";
+> - (A): "compete ao Município onde está domiciliado o seu proprietário";
+> - (D): atualização "a cada cinco anos".
+>
+> **Como resolver:** pelo art. 156, § 1º, o IPTU pode
+> - ser <mark style="background:#fff88f">progressivo em razão do valor</mark> do imóvel; e
+> - ter alíquotas diferentes por localização e uso.
+>
+> Tudo <span class="g-cond">sem prejuízo da progressividade no tempo</span> (art. 182, § 4º, II).
 
 > [!example]- Prova anterior: IBAM 2026 · Bragança Paulista · Q28 (gab. A · oficial)
 > **Trecho usado:** "Súmula STJ 399. Cabe à legislação municipal estabelecer o sujeito passivo do IPTU."
@@ -6654,8 +7743,18 @@ Legitimidade ativa: o locatário não é contribuinte nem responsável pelo IPTU
 
 > [!tip]- Lupa de prova: IPTU: zona urbana por melhoramentos ou por loteamento
 > **O padrão:** hipótese de quatro imóveis, cada um testando um conceito do IPTU (zona urbana, uso agrícola, obra em andamento, sítio de recreio). (padrão de 1 prova, não confirmado)
-> **A armadilha:** (E) a fixação do perímetro urbano "exige obrigatoriamente a presença simultânea de meio-fio e esgotamento sanitário"; (B) sítio de recreio fora da zona urbana "não constitui fato gerador"; (C) exploração agrícola com dois melhoramentos; (D) obra em andamento como imóvel edificado.
-> **Como resolver:** zona urbana exige pelo menos 2 de 5 melhoramentos, e a lei municipal pode incluir loteamento aprovado destinado à ocupação mesmo sem eles (tabela). As regras do sítio de recreio, do uso agrícola e da obra em andamento estão na lei municipal de Guarulhos (Lei 6.793/2010), que a nota não traz.
+>
+> **A armadilha:**
+> - (E): a fixação do perímetro urbano "exige obrigatoriamente a <mark style="background:rgba(255,0,0,0.25)">presença simultânea</mark> de meio-fio e esgotamento sanitário";
+> - (B): sítio de recreio fora da zona urbana "não constitui fato gerador";
+> - (C): exploração agrícola com dois melhoramentos;
+> - (D): obra em andamento como imóvel edificado.
+>
+> **Como resolver:** há dois caminhos para a zona urbana (tabela):
+> 1. Pelo menos <span class="g-num">2 de 5 melhoramentos</span>.
+> 2. A lei municipal pode incluir <mark style="background:#fff88f">loteamento aprovado destinado à ocupação</mark>, mesmo sem eles.
+>
+> As regras do sítio de recreio, do uso agrícola e da obra em andamento estão na lei municipal de Guarulhos (Lei 6.793/2010), que a nota não traz.
 
 > [!info]- Ponte
 > - [[P1 - Direito Constitucional#Dos Impostos dos Municípios (art. 156 da CF/1988)]]: texto do art. 156, caput e § 1º (com o inciso III, base atualizada pelo Executivo) e a lupa das duas progressividades (fiscal, art. 156, § 1º, e no tempo, art. 182, § 4º).
@@ -6852,9 +7951,27 @@ Jurisprudência: incidência do ISS sobre leasing financeiro e lease-back, mas n
 > RECURSO EXTRAORDINÁRIO. DIREITO TRIBUTÁRIO. ISS. ARRENDAMENTO MERCANTIL. OPERAÇÃO DE LEASING FINANCEIRO. ARTIGO 156, III, DA CONSTITUIÇÃO DO BRASIL. O arrendamento mercantil compreende três modalidades, [i] o leasing operacional, [ii] o leasing financeiro e [iii] o chamado lease-back. No primeiro caso há locação, nos outros dois, serviço. A lei complementar não define o que é serviço, apenas o declara, para os fins do inciso III do artigo 156 da Constituição. Não inventa, simplesmente descobre o que é serviço para os efeitos do inciso III do artigo 156 da Constituição. No arrendamento mercantil (leasing financeiro), contrato autônomo que não é misto, o núcleo é o financiamento, não uma prestação de dar. E financiamento é serviço, sobre o qual o ISS pode incidir, resultando irrelevante a existência de uma compra nas hipóteses do leasing financeiro e do lease-back. (STF – RE 592.905, Rel. Min. Eros Grau, Tribunal Pleno, j. 02/12/2009, repercussão geral).
 
 > [!tip]- Lupa (aula 13/10): trabalho temporário e a base do ISS (Súmula 524 do STJ)
-> **Ponte × time.** Na ==intermediação== a empresa só faz a ponte (o vínculo do trabalhador é com o tomador): o ISS incide <span class="g-comp">apenas sobre a taxa de agenciamento</span>. No ==fornecimento de mão de obra== os trabalhadores são dela: a base <span class="g-comp">inclui salários e encargos sociais</span>.
-> **A banca troca:** põe "e também os salários" na intermediação, ou "apenas a taxa" no fornecimento. O Pedro errou os dois lados (22/09 duas vezes e 13/10 duas vezes).
-> `exemplo ilustrativo (sem lastro)`: a Ponte Ltda. apresenta um motorista à loja e cobra R$ 500 de comissão: ISS sobre R$ 500. A Cede Ltda. mantém o motorista na folha e o aluga por R$ 5.000: ISS sobre R$ 5.000.
+> **Ponte × time.** O que muda a base é de quem é o trabalhador.
+>
+> ```text
+> INTERMEDIAÇÃO = ponte
+> └─ vínculo do trabalhador: com o tomador
+>      └─ ISS só sobre a taxa
+>
+> FORNECIMENTO DE MÃO DE OBRA = time
+> └─ os trabalhadores são da empresa
+>      └─ ISS inclui salários e encargos
+> ```
+>
+> - Na ==intermediação== a empresa só faz a ponte: o ISS incide <span class="g-comp">apenas sobre a taxa de agenciamento</span>.
+> - No ==fornecimento de mão de obra== a base <span class="g-comp">inclui salários e encargos sociais</span>.
+>
+> **A banca troca:** põe <mark style="background:rgba(255,0,0,0.25)">"e também os salários"</mark> na intermediação, ou "apenas a taxa" no fornecimento. O Pedro errou os dois lados (22/09 duas vezes e 13/10 duas vezes).
+>
+> `exemplo ilustrativo (sem lastro)`:
+> - a Ponte Ltda. apresenta um motorista à loja e cobra R$ 500 de comissão: ISS sobre R$ 500;
+> - a Cede Ltda. mantém o motorista na folha e o aluga por R$ 5.000: ISS sobre R$ 5.000.
+>
 > **Fonte:** enunciado da Súmula 524/STJ na alternativa E da questão TEC #2635915 (VUNESP, ISS São Paulo 2023), resolvida em [[ERRO DIREITO TRIBUTÁRIO#💭 Dúvidas respondidas]]. Sem o PDF da súmula no cofre.
 
 > [!quote]- Texto literal: Art. 156, caput, III e § 3º (CF/88, ed. Senado 2026, p. 95)
@@ -6904,8 +8021,25 @@ Jurisprudência: incidência do ISS sobre leasing financeiro e lease-back, mas n
 
 > [!tip]- Lupa de prova: ISS: o local do imposto e o estabelecimento prestador
 > **O padrão:** cinco alternativas sobre o local da prestação e o que caracteriza o estabelecimento; a certa junta a regra geral e as exceções. (padrão de 1 prova, não confirmado)
-> **A armadilha:** (A) transporte municipal e cessão de mão de obra "obrigatoriamente no local da sede administrativa"; (B) sede, filial ou escritório registrado "afasta automaticamente" o estabelecimento em outro local; (D) estabelecimento "unicamente pelo registro formal do endereço"; (E) "valor integral à sede do prestador".
-> **Como resolver:** regra: local do estabelecimento prestador ou, na falta, do domicílio do prestador, salvo as hipóteses dos incisos (tomador, execução da obra, mão de obra do tomador etc.). Estabelecimento é o local onde se presta o serviço, de modo permanente ou temporário, irrelevantes a denominação de sede, filial ou agência; nos serviços de ferrovia, rodovia, postes e cabos, o imposto é devido em cada Município com extensão do bem (§ 1º).
+>
+> ```text
+> onde é devido o ISS?
+> ├─ regra → estabelecimento prestador
+> │    └─ na falta → domicílio do prestador
+> ├─ incisos → tomador, execução da obra,
+> │            mão de obra do tomador etc.
+> └─ ferrovia, rodovia, postes e cabos
+>      └─ cada Município com extensão
+>         do bem (§ 1º)
+> ```
+>
+> **A armadilha:**
+> - (A) transporte municipal e cessão de mão de obra "obrigatoriamente no local da sede administrativa";
+> - (B) sede, filial ou escritório registrado "afasta automaticamente" o estabelecimento em outro local;
+> - (D) estabelecimento "unicamente pelo registro formal do endereço";
+> - (E) "valor integral à sede do prestador".
+>
+> **Como resolver:** siga o esquema para o local. Para o conceito, estabelecimento é <mark style="background:#fff88f">o local onde se presta o serviço</mark>, de modo permanente ou temporário, <mark style="background:rgba(255,0,0,0.25)">irrelevantes a denominação</mark> de sede, filial ou agência.
 
 > [!example]- Prova anterior: FCC 2026 · ISS Manaus (Específicos) · Q34 (gab. D · preliminar)
 > **Trecho usado:** "📍§ 3 o Considera-se ocorrido o fato gerador do imposto no local do estabelecimento prestador nos serviços executados em águas marítimas, excetuados os serviços descritos…"
@@ -6913,9 +8047,20 @@ Jurisprudência: incidência do ISS sobre leasing financeiro e lease-back, mas n
 > **Lastro:** PDF p. 11 · [[FCC 2026 - ISS Manaus - AFTM (Específicos)#Q34]]
 
 > [!tip]- Lupa de prova: ISS: águas marítimas vão ao estabelecimento
-> **O padrão:** o local do ISS do art. 3º da LC 116 é tema recorrente (mais de uma prova no heading)
-> **A armadilha:** (C) "São Luís, relativamente aos serviços de dragagem prestados no mar"
-> **Como resolver:** § 3º: serviço em águas marítimas → estabelecimento prestador (exceto 20.01); dragagem de rio (7.18) → local da execução
+> **O padrão:** o local do ISS do art. 3º da LC 116 é tema recorrente (mais de uma prova no heading).
+>
+> ```text
+> onde foi o serviço?
+> ├─ águas marítimas (§ 3º)
+> │    └─ estabelecimento prestador
+> │       (exceto 20.01)
+> └─ dragagem de rio (7.18)
+>      └─ local da execução
+> ```
+>
+> **A armadilha:** (C) "São Luís, relativamente aos serviços de dragagem prestados no mar".
+>
+> **Como resolver:** § 3º: serviço em águas marítimas <mark style="background:rgba(255,0,0,0.25)">vai ao estabelecimento prestador</mark>; a dragagem de rio fica no local da execução.
 
 **Provas: incidência e ISS × ICMS**
 
@@ -6927,8 +8072,22 @@ Jurisprudência: incidência do ISS sobre leasing financeiro e lease-back, mas n
 
 > [!tip]- Lupa de prova: ISS × ICMS: a ressalva do subitem
 > **O padrão:** cinco alternativas sobre a hipótese de incidência do ISS e sua relação com o ICMS; as erradas transformam a regra em "exclusivamente". (padrão de 1 prova, não confirmado) A FCC 2026 SEFAZ-CE Q14 repetiu o padrão com cinco itens da lista: um sem ressalva (certo) e quatro com a ressalva do material do tomador.
-> **A armadilha:** (B) "a totalidade de suas receitas tributadas exclusivamente pelo ISSQN, sendo vedada a cobrança de ICMS sobre as peças e alimentos fornecidos"; (D) as mercadorias produzidas fora do local "ficam sujeitas exclusivamente ao ISSQN"; (A) incidência "apenas sobre serviços que constituam a atividade econômica principal".
-> **Como resolver:** serviço previsto na lei, sem ressalva: ISS sobre serviços e mercadorias; com ressalva: ICMS sobre as mercadorias e ISS sobre os serviços. O ISS incide ainda que o serviço não seja a atividade preponderante do prestador; na nota, o bufê é ISS e a alimentação fornecida é ICMS.
+>
+> ```text
+> serviço previsto na lei
+> ├─ sem ressalva
+> │    └─ ISS sobre serviços e mercadorias
+> └─ com ressalva
+>      ├─ ICMS sobre as mercadorias
+>      └─ ISS sobre os serviços
+> ```
+>
+> **A armadilha:**
+> - (B) "a totalidade de suas receitas tributadas exclusivamente pelo ISSQN, sendo vedada a cobrança de ICMS sobre as peças e alimentos fornecidos";
+> - (D) as mercadorias produzidas fora do local "ficam sujeitas <mark style="background:rgba(255,0,0,0.25)">exclusivamente</mark> ao ISSQN";
+> - (A) incidência "apenas sobre serviços que constituam a atividade econômica principal".
+>
+> **Como resolver:** <mark style="background:#fff88f">procure a ressalva no item da lista</mark> e siga o esquema. O ISS incide <span class="g-cond">ainda que o serviço não seja a atividade preponderante</span> do prestador. Na nota, o bufê é ISS e a alimentação fornecida é ICMS.
 
 **Provas: responsabilidade e serviço do exterior**
 
@@ -6944,8 +8103,12 @@ Jurisprudência: incidência do ISS sobre leasing financeiro e lease-back, mas n
 
 > [!tip]- Lupa de prova: ISS e o serviço do exterior
 > **O padrão:** pede a afirmativa "não verdadeira" sobre o ISS e esconde a inversão na regra do exterior. (padrão de 1 prova, não confirmado)
-> **A armadilha:** a "(B)" diz que o imposto não incide sobre o serviço proveniente do exterior, quando a lei o cobra e põe o tomador como responsável.
-> **Como resolver:** a nota traz o art. 6º, § 2º, I, da LC 116: o tomador ou intermediário de serviço proveniente do exterior é responsável; ou seja, o imposto incide.
+>
+> **A armadilha:** a "(B)" diz que o imposto não incide sobre o serviço proveniente do exterior, quando <mark style="background:rgba(255,0,0,0.25)">a lei o cobra</mark> e põe o tomador como responsável.
+>
+> **Como resolver:** a nota traz o art. 6º, § 2º, I, da LC 116.
+> - Quem responde: <span class="g-comp">o tomador ou intermediário</span> de serviço proveniente do exterior.
+> - Conclusão: se há responsável, o imposto incide.
 
 > [!example]- Prova anterior: IBAM 2026 · Guarulhos · Q96 (gab. D · preliminar)
 > **Trecho usado:** "a pessoa jurídica, ainda que imune ou isenta, tomadora ou intermediária dos serviços descritos nos subitens 3.05, 7.02, 7.04, 7.05, 7.09, 7.10, 7.12, 7.16, 7.17, 7.19, 11.02, 17.05 e 17.10"
@@ -6954,8 +8117,17 @@ Jurisprudência: incidência do ISS sobre leasing financeiro e lease-back, mas n
 
 > [!tip]- Lupa de prova: ISS: o tomador que responde pela retenção
 > **O padrão:** caso de tomadora que contrata dois serviços de prestadoras de outro Município e pergunta quem retém o imposto. (padrão de 1 prova, não confirmado)
-> **A armadilha:** (B) a retenção seria dever "exclusivamente" de "órgãos da administração pública"; (C) a tomadora "fica isenta" se deixar de reter, "devendo a fiscalização cobrar primeiro as empresas contratadas"; (E) segurança privada "não admite retenção pelo tomador".
-> **Como resolver:** na LC 116, art. 6º, § 2º, II, a pessoa jurídica tomadora, ainda que imune ou isenta, responde pelos serviços da lista, entre eles o subitem 11.02 (vigilância); e, pelo § 1º, o responsável recolhe o imposto integral, com multa e acréscimos, mesmo que não tenha retido. A nota não traz as listas locais da Lei 5.986/2003.
+>
+> **A armadilha:**
+> - (B) a retenção seria dever <mark style="background:rgba(255,0,0,0.25)">"exclusivamente"</mark> de "órgãos da administração pública";
+> - (C) a tomadora "fica isenta" se deixar de reter, "devendo a fiscalização cobrar primeiro as empresas contratadas";
+> - (E) segurança privada "não admite retenção pelo tomador".
+>
+> **Como resolver**, pela LC 116, art. 6º:
+> 1. **Quem responde (§ 2º, II):** a <span class="g-comp">pessoa jurídica tomadora</span>, ainda que imune ou isenta, pelos serviços da lista, entre eles o subitem 11.02 (vigilância).
+> 2. **Quanto (§ 1º):** o responsável recolhe o imposto integral, com multa e acréscimos, <mark style="background:#fff88f">mesmo que não tenha retido</mark>.
+>
+> A nota não traz as listas locais da Lei 5.986/2003.
 
 > [!info]- Ponte
 > - Acima, nesta seção: a nota já registra a alíquota máxima de 5% e a mínima de 2% da LC 116, e a vedação de isenções que reduzam a alíquota mínima; o ADCT 88 é a regra constitucional provisória sobre o mesmo piso.
@@ -7020,31 +8192,88 @@ Art. 39: **revogado (2026)**.
 ⚠️ **Exceção:** não vale se o adquirente tem **atividade imobiliária preponderante** — > **50%** da receita operacional nos **2 anos anteriores + 2 seguintes** à aquisição; se a atividade começou após a aquisição ou há menos de 2 anos, considera-se os **3 primeiros anos** seguintes. **Exceção à exceção:** transmissão da **totalidade do patrimônio**.
 
 > [!tip]- Lupa: por que "exceto os de garantia"?
-> **Ideia:** o ITBI tributa a transferência de riqueza imobiliária. Direito real de **garantia** (hipoteca, anticrese) só assegura o pagamento de uma dívida: o credor não ganha uso, gozo nem propriedade do imóvel.
-> - **Uso e gozo** (usufruto, uso, habitação, servidão, superfície): o titular passa a fruir do bem, então o ITBI incide.
+> **Ideia:** o ITBI tributa a transferência de riqueza imobiliária. Direito real de **garantia** <mark style="background:#fff88f">só assegura o pagamento de uma dívida</mark>: o credor não ganha uso, gozo nem propriedade do imóvel.
+>
+> ```text
+> direito real sobre imóvel
+> ├─ uso e gozo → ITBI incide
+> │    usufruto, uso, habitação,
+> │    servidão, superfície
+> └─ garantia → ITBI não incide
+>      hipoteca, anticrese
+>      └─ credor adjudica ou arremata
+>           → há transmissão: incide
+> ```
+>
+> - **Uso e gozo:** o titular passa a fruir do bem.
 > - **Garantia:** é acessória do contrato de crédito. A riqueza que circula é o empréstimo, não o imóvel.
-> - **Execução da garantia:** se o credor adjudica ou arremata o imóvel, aí há transmissão de verdade e o ITBI incide sobre ela.
+> - **Execução da garantia:** aí há transmissão de verdade, e o ITBI incide sobre ela.
 > - **Penhor:** recai sobre bem móvel, então já ficaria fora do ITBI de qualquer forma.
 >
-> **Pegadinha:** a banca troca por "inclusive os de garantia" para tornar a assertiva falsa.
+> **Pegadinha:** a banca troca por <mark style="background:rgba(255,0,0,0.25)">"inclusive os de garantia"</mark> para tornar a assertiva falsa.
 >
 > *Exemplo ilustrativo (sem lastro):* hipotecar o apartamento ao banco não gera ITBI; se o banco adjudicar o imóvel por falta de pagamento, gera.
 >
 > **Lastro:** CTN, art. 35, II (texto na tabela acima). A mesma exceção consta do art. 156, II, da CF, não conferido no cofre: conferir antes de citar o número.
 
 > [!tip]- Lupa: Momento do fato gerador do ITBI — promessa de compra e venda × registro no RGI
-> **A ideia em uma frase:** assinar contrato de gaveta ou promessa de compra e venda não transfere imóvel perante a lei; o ITBI só pode ser cobrado quando a escritura for registrada no Cartório de Registro de Imóveis.
-> **O passo a passo:** (1) Houve celebração de promessa de compra e venda ou cessão de direitos preliminares, mesmo com quitação integral do preço? Não há fato gerador de ITBI. (2) Houve lavratura de escritura pública no tabelionato de notas? Ainda não há fato gerador. (3) A escritura foi levada a registro na matrícula do imóvel no Cartório de Registro de Imóveis (RGI)? **Neste momento nasce o fato gerador do ITBI** (CC, art. 1.245; o Tema 1.124 do STF aguarda julgamento de mérito quanto à cessão de direitos).
-> **O erro clássico:** cobrar ITBI antecipadamente na promessa de compra e venda ou na lavratura da escritura no cartório de notas; qualquer lei municipal que antecipe o fato gerador para antes do RGI é inconstitucional.
+> **A ideia em uma frase:** assinar contrato de gaveta ou promessa de compra e venda não transfere imóvel perante a lei; o ITBI só pode ser cobrado quando a escritura for <mark style="background:#fff88f">registrada no Cartório de Registro de Imóveis</mark>.
+>
+> ```text
+> promessa ───── escritura ───── registro
+> ou cessão      no tabelionato   no RGI
+>    │               │               │
+> não há fato    ainda não há     NASCE o
+> gerador        fato gerador     fato gerador
+> ```
+>
+> **O passo a passo:**
+> 1. Promessa ou cessão de direitos preliminares: não há fato gerador, <span class="g-cond">mesmo com quitação integral do preço</span>.
+> 2. Escritura pública lavrada no tabelionato de notas: ainda não há.
+> 3. Escritura levada a registro na matrícula do imóvel: **neste momento nasce o fato gerador do ITBI** (CC, art. 1.245; o Tema 1.124 do STF aguarda julgamento de mérito quanto à cessão de direitos).
+>
+> **O erro clássico:** cobrar ITBI <mark style="background:rgba(255,0,0,0.25)">antecipadamente na promessa</mark> de compra e venda ou na lavratura da escritura no cartório de notas. Qualquer lei municipal que antecipe o fato gerador para antes do RGI é inconstitucional.
 
 > [!tip]- Lupa: Imunidade na integralização de capital social — o limite do Tema 796 do STF
-> **A ideia em uma frase:** o sócio só tem imunidade de ITBI no valor exato que vira cota da empresa; o que ele transferir a mais para formar reserva de capital paga ITBI normalmente.
-> **O passo a passo:** (1) O sócio subscreveu capital social de R$ 100 mil na PJ. (2) Ele transfere um imóvel avaliado em R$ 400 mil para integralizar esse capital: R$ 100 mil integralizam as quotas e R$ 300 mil são destinados à conta de **reserva de capital**. (3) Aplicação da imunidade: os R$ 100 mil que integralizaram o capital são **imunes de ITBI** (CF art. 156, § 2º, I). Os R$ 300 mil que excederam o capital subscrito **não são imunes e pagam ITBI** (STF Tema 796).
-> **O erro clássico:** estender a imunidade para a totalidade do imóvel transferido, esquecendo que o excedente alocado em reserva de capital sofre incidência de ITBI.
+> **A ideia em uma frase:** o sócio só tem imunidade de ITBI no <mark style="background:#fff88f">valor exato que vira cota da empresa</mark>; o que ele transferir a mais para formar reserva de capital paga ITBI normalmente.
+>
+> **O passo a passo:** o sócio subscreveu R$ 100 mil de capital e transfere um imóvel para integralizá-lo.
+>
+> ```text
+> imóvel transferido         R$ 400 mil
+> − integraliza as quotas    R$ 100 mil
+>     → IMUNE de ITBI
+> ─────────────────────────────────────
+> = reserva de capital       R$ 300 mil
+>     → PAGA ITBI
+> ```
+>
+> - **Parte imune:** os R$ 100 mil que integralizaram o capital (CF art. 156, § 2º, I).
+> - **Parte tributada:** os R$ 300 mil que excederam o capital subscrito <span class="g-cond">**não são imunes**</span> (STF Tema 796).
+>
+> **O erro clássico:** estender a imunidade para <mark style="background:rgba(255,0,0,0.25)">a totalidade do imóvel</mark> transferido, esquecendo que o excedente alocado em reserva de capital sofre incidência de ITBI.
 
 > [!tip]- Lupa: Base de cálculo do ITBI pós-LC 227/26 — critérios técnicos, STJ 1.113 e contraditório
-> **A ideia em uma frase:** o Fisco municipal não pode impor valor mínimo de gabinete nem se vincular ao IPTU; o valor venal é o de mercado à vista, podendo ser estimado por critérios técnicos divulgados, sempre com direito a avaliação contraditória pelo contribuinte.
-> **O passo a passo:** (1) O contribuinte declara o valor da operação: goza de presunção de conformidade com o mercado. (2) O Fisco pode usar o valor venal do IPTU como piso mínimo do ITBI? Não, forma de apuração distinta (STJ Tema 1.113). (3) O Fisco pode estimar o valor com base em critérios técnicos objetivos (preços de mercado, dados de cartórios/bancos, características do imóvel)? Sim, conforme art. 38, § 2º da LC 227/26. (4) O Fisco é obrigado a divulgar esses critérios e admitir procedimento específico de contestação (avaliação contraditória do art. 38, § 3º).
+> **A ideia em uma frase:** o Fisco municipal não pode impor valor mínimo de gabinete nem se vincular ao IPTU. O valor venal é <mark style="background:#fff88f">o de mercado à vista</mark>, podendo ser estimado por critérios técnicos divulgados, sempre com direito a avaliação contraditória pelo contribuinte.
+>
+> ```text
+> contribuinte declara o valor
+> (presunção de conformidade)
+> │
+> ├─ Fisco usa o IPTU como piso?
+> │    └─ NÃO (STJ Tema 1.113)
+> └─ Fisco estima por critérios técnicos?
+>      └─ SIM (art. 38, § 2º)
+>           ├─ tem de divulgar os critérios
+>           └─ tem de admitir contestação
+>              (art. 38, § 3º)
+> ```
+>
+> **Os detalhes do passo a passo:**
+> - **Por que não o IPTU:** a <mark style="background:rgba(255,0,0,0.25)">forma de apuração é distinta</mark>.
+> - **Critérios técnicos objetivos:** preços de mercado, dados de cartórios/bancos, características do imóvel (art. 38, § 2º da LC 227/26).
+> - **Contestação:** procedimento específico, a <span class="g-cond">avaliação contraditória</span>.
+>
 > **O erro clássico:** arbitramento unilateral automático do ITBI por "pauta de valores" ou "tabela de referência", sem processo administrativo contraditório individualizado.
 
 > [!quote]- Texto literal: Art. 156, § 2º (CF/88, ed. Senado 2026, p. 95)
@@ -7110,9 +8339,15 @@ Art. 39: **revogado (2026)**.
 > **Lastro:** PDF p. 14 · [[FGV 2023 - SEFAZ-MG - AFRE Tributação (Gerais)#Q56]]
 
 > [!tip]- Lupa de prova: ITBI × ITCD em operações imobiliárias
-> **O padrão:** Um só caso com três operações (hipoteca, integralização de capital, direito de laje gratuito) para separar ITBI e ITCD. (padrão de 1 prova FGV estadual, não confirmado)
-> **A armadilha:** Dizer que incide ITBI na integralização ou na laje gratuita.
-> **Como resolver:** Garantia real não é transmissão; integralização de capital é imune; o que é gratuito é doação (ITCD).
+> **O padrão:** um só caso com três operações para separar ITBI e ITCD. (padrão de 1 prova FGV estadual, não confirmado)
+>
+> | Operação do caso | Como resolver |
+> | --- | --- |
+> | Hipoteca | Garantia real <span class="g-cond">não é transmissão</span> |
+> | Integralização de capital | É imune |
+> | Direito de laje gratuito | <mark style="background:#fff88f">O que é gratuito é doação</mark> (ITCD) |
+>
+> **A armadilha:** dizer que incide ITBI <mark style="background:rgba(255,0,0,0.25)">na integralização ou na laje gratuita</mark>.
 
 > [!example]- Prova anterior: FCC 2026 · ISS Manaus (Específicos) · Q38 (gab. B · preliminar)
 > **Trecho usado:** "Fato gerador | (I) transmissão onerosa da propriedade ou do domínio útil de bens imóveis por natureza ou acessão física; (II) transmissão onerosa de direitos…"
@@ -7131,8 +8366,27 @@ Art. 39: **revogado (2026)**.
 
 > [!tip]- Lupa de prova: ITBI: o que incide e o que a alternativa copia da não incidência
 > **O padrão:** pergunta "sobre o que incide" e esconde entre as erradas hipóteses de não incidência, uma delas com a condição da atividade preponderante. (padrão de 1 prova, não confirmado)
-> **A armadilha:** (B) integralização de capital "cuja atividade preponderante não seja a venda ou locação de propriedade imobiliária"; (D) "transmissão de imóvel da empresa incorporada para a empresa incorporadora"; (E) "transmissão causa mortis a título oneroso".
-> **Como resolver:** o fato gerador é a transmissão onerosa da propriedade, do domínio útil ou de direitos reais sobre imóveis (exceto os de garantia); não incidem a integralização de capital, a incorporação ou fusão e a devolução de bens aos sócios, salvo atividade imobiliária preponderante.
+>
+> ```text
+> ITBI INCIDE: transmissão onerosa de
+> ├─ propriedade
+> ├─ domínio útil
+> └─ direitos reais sobre imóveis
+>      (exceto os de garantia)
+>
+> NÃO INCIDE, salvo atividade
+> imobiliária preponderante:
+> ├─ integralização de capital
+> ├─ incorporação ou fusão
+> └─ devolução de bens aos sócios
+> ```
+>
+> **A armadilha:**
+> - (B) integralização de capital "cuja atividade preponderante <mark style="background:rgba(255,0,0,0.25)">não seja</mark> a venda ou locação de propriedade imobiliária";
+> - (D) "transmissão de imóvel da empresa incorporada para a empresa incorporadora";
+> - (E) "transmissão causa mortis a título oneroso".
+>
+> **Como resolver:** o fato gerador é a <mark style="background:#fff88f">transmissão onerosa</mark>. As hipóteses de não incidência e a ressalva estão no esquema.
 
 > [!info]- Ponte
 > - [[P2 - Direito Tributário#Lançamento]] — o art. 148 (arbitramento) já tratado ali também prevê avaliação contraditória quando o sujeito passivo contesta o valor arbitrado pelo Fisco; a mesma lógica agora está expressa no art. 38, §3º, específica para o ITBI.
@@ -7429,8 +8683,12 @@ Art. 76 (imposto extraordinário de guerra) ↔ CF 154, II: impostos extraordin�
 
 > [!tip]- Lupa de prova: ITCMD no exterior
 > **O padrão:** lei estadual cobra antes da lei complementar. (padrão de 1 prova, não confirmado)
-> **A armadilha:** "lei complementar **do Estado**" ou competência plena por omissão da União.
-> **Como resolver:** para a prova de 2021, sem lei complementar federal não havia cobrança. Em prova atual, confira a regra provisória da EC 132/2023 (art. 16).
+>
+> **A armadilha:** "lei complementar <mark style="background:rgba(255,0,0,0.25)">**do Estado**</mark>" ou competência plena por omissão da União.
+>
+> **Como resolver:**
+> - **Prova de 2021:** <mark style="background:#fff88f">sem lei complementar federal não havia cobrança</mark>.
+> - **Prova atual:** confira a regra provisória da EC 132/2023 (art. 16).
 
 > [!example]- Cobrado em prova (PDF 16, ITCMD e IPVA): 10 questões, 10 FGV (curadoria de 10/12/2026)
 > *Uma linha por questão, em palavras próprias. Página do PDF 16 entre parênteses.*
@@ -7486,13 +8744,27 @@ Art. 76 (imposto extraordinário de guerra) ↔ CF 154, II: impostos extraordin�
 > O alcance da decisão vem dos dois PDFs. O site do STF bloqueou a leitura em 21/12/2026, e o acórdão não foi conferido.
 
 > [!tip]- Lupa: a venda do terreno disfarçada de sociedade
-> **A ideia em uma frase:** na elisão você escolhe um caminho real mais barato; no abuso de formas você monta um caminho de fachada para chegar ao mesmo lugar.
-> **Passo a passo (exemplo do PDF 7, p. 25):**
-> 1. João quer vender um terreno a Maria, e o ITBI seria alto.
-> 2. Criam uma empresa: João entra com o terreno; Maria, com o dinheiro.
-> 3. Pouco depois a extinguem: João sai com o dinheiro; Maria, com o terreno.
-> 4. **Forma:** constituição e extinção de PJ. **Essência:** compra e venda do imóvel, que é o fato gerador dissimulado.
-> **O erro clássico:** chamar isso de elisão porque cada ato, isolado, é lícito; ou dizer que o Fisco **anula** o negócio entre as partes.
+> **A ideia em uma frase:** na elisão você escolhe um caminho real mais barato; no abuso de formas você monta um <mark style="background:#fff88f">caminho de fachada para chegar ao mesmo lugar</mark>.
+>
+> **Passo a passo (exemplo do PDF 7, p. 25):** João quer vender um terreno a Maria, e o ITBI seria alto.
+>
+> ```text
+> 1. criam uma empresa
+>      João  → entra com o terreno
+>      Maria → entra com o dinheiro
+>           │
+>           ▼
+> 2. pouco depois a extinguem
+>      João  → sai com o dinheiro
+>      Maria → sai com o terreno
+> ```
+>
+> - **Forma:** constituição e extinção de PJ.
+> - **Essência:** compra e venda do imóvel, que é o fato gerador dissimulado.
+>
+> **O erro clássico:**
+> - chamar isso de elisão porque <mark style="background:rgba(255,0,0,0.25)">cada ato, isolado, é lícito</mark>;
+> - dizer que o Fisco **anula** o negócio entre as partes.
 
 > [!info]- Ponte
 > - [[P2 - Direito Tributário#Fato Gerador (arts. 114 a 118 do CTN)]]: texto literal do art. 116, parágrafo único, e o art. 118 (abstrai-se a validade do ato).
@@ -7665,30 +8937,64 @@ Quadro: as três instâncias do art. 2º e o que cada uma faz
 - ⚠️ **Fracionar não adianta:** para a ME/EPP (art. 2º, I) e para o MEI (art. 100), ainda que em <mark>inscrições cadastrais distintas</mark> ou como contribuinte individual, devem ser considerados <mark>TODAS as atividades econômicas e as receitas brutas do mesmo ano-calendário</mark> e <mark>TODOS os débitos tributários exigíveis</mark>. *(art. 2º, §10, p. 4)*
 
 > [!tip]- Lupa: quem é quem no art. 2º (CGSN, Fórum e CGSIM)
-> **A ideia em uma frase:** o art. 2º reparte a gestão do tratamento favorecido por assunto; o que a banca troca é o assunto, o número de representantes e o quórum.
+> **A ideia em uma frase:** o art. 2º <mark style="background:#fff88f">reparte a gestão por assunto</mark> do tratamento favorecido; o que a banca troca é o assunto, o número de representantes e o quórum.
 >
 > **Passo a passo:**
-> 1. Pergunte pelo assunto: tributos do Simples → CGSN; os demais aspectos → Fórum Permanente; cadastro, registro e legalização → CGSIM.
-> 2. Na composição do CGSN, guarde **4-2-2-1-1**: União 4, Estados e DF 2, Municípios 2, Sebrae 1, confederações 1. A União leva o dobro de cada ente federado, e 3 dos 4 da União são da Receita Federal.
-> 3. No voto, não troque os objetos: o quórum de reunião é 3/4 **dos membros** (com o Presidente ou o substituto); a decisão é 3/4 **dos presentes**; só a exclusão de ocupação do MEI exige unanimidade.
+>
+> ```text
+> 1. qual é o assunto?
+> ├─ tributos do Simples → CGSN
+> ├─ cadastro, registro e
+> │  legalização → CGSIM
+> └─ demais aspectos → Fórum Permanente
+>
+> 2. quem compõe o CGSN (4-2-2-1-1)
+> ├─ União            4 (3 são da Receita)
+> ├─ Estados e DF     2
+> ├─ Municípios       2
+> ├─ Sebrae           1
+> └─ confederações    1
+> ```
+>
+> A União leva o dobro de cada ente federado.
+>
+> 3. No voto, não troque os objetos:
+> - reunião: <span class="g-num">3/4 **dos membros**</span> (com o Presidente ou o substituto);
+> - decisão: <mark style="background:rgba(255,0,0,0.25)">3/4 **dos presentes**</mark>;
+> - exclusão de ocupação do MEI: só ela exige <span class="g-cond">unanimidade</span>.
 >
 > *Exemplo ilustrativo (sem lastro):* com os 10 membros do CGSN, 3/4 pede ao menos 8 presentes (7,5 arredondado para cima); estando os 8, a decisão comum precisa de 6 votos (3/4 de 8).
 >
-> **O erro clássico:** trocar o número dos Municípios (a prova pôs 4, que é o da União, no lugar de 2); chamar o CGSIM de "empresa pública" quando ele é comitê; e listar só o CGSN, esquecendo o Fórum Permanente. Foram os três tropeços de 04/10 (IDECAN/SEFAZ RR e FUNDATEC/Criciúma).
+> **O erro clássico** (os três tropeços de 04/10, IDECAN/SEFAZ RR e FUNDATEC/Criciúma):
+> - trocar o número dos Municípios (a prova pôs 4, que é o da União, no lugar de 2);
+> - chamar o CGSIM de "empresa pública" quando ele é comitê;
+> - listar só o CGSN, esquecendo o Fórum Permanente.
 
 > [!tip]- Lupa: nova obrigação sem tratamento favorecido é inexigível
-> **A ideia em uma frase:** a LC protege a ME/EPP de obrigação criada sem o "pacote" de tratamento favorecido e sem prazo para o Fisco; sem o pacote, não se cobra.
+> **A ideia em uma frase:** a LC protege a ME/EPP de obrigação criada sem o "pacote" de tratamento favorecido e sem prazo para o Fisco; <mark style="background:#fff88f">sem o pacote, não se cobra</mark>.
 >
-> **Passo a passo:**
-> 1. A obrigação nova é tributária do Simples? O Capítulo IV fica ressalvado e segue as próprias regras.
-> 2. O instrumento que a criou especificou o tratamento diferenciado, simplificado e favorecido (§3º)? Se não, é inexigível (§6º).
-> 3. Havendo procedimentos adicionais, fixou prazo máximo para o órgão (§4º)? Se não, é inexigível (§6º).
-> 4. O órgão estourou o prazo? A obrigação fica inexigível até a visita de fiscalização orientadora e o reinício do prazo (§5º).
-> 5. Em qualquer dos casos, a inobservância dos §§3º a 6º é atentado aos direitos e garantias legais do exercício profissional (§7º).
+> ```text
+> a obrigação nova é tributária do Simples?
+> ├─ sim → ressalva: regras do Capítulo IV
+> └─ não
+>      ├─ sem tratamento favorecido (§3º)
+>      │    └─ inexigível (§6º)
+>      ├─ procedimento adicional sem prazo
+>      │  máximo para o órgão (§4º)
+>      │    └─ inexigível (§6º)
+>      └─ órgão estourou o prazo
+>           └─ inexigível até a visita
+>              orientadora e o reinício
+>              do prazo (§5º)
+> ```
+>
+> **Detalhes do passo a passo:**
+> - O tratamento que o instrumento de criação precisa especificar é o <span class="g-cond">diferenciado, simplificado e favorecido</span>.
+> - Em qualquer dos casos, a inobservância dos §§3º a 6º é atentado aos direitos e garantias legais do exercício profissional (§7º).
 >
 > *Exemplo ilustrativo (sem lastro):* o Município cria uma licença nova para ME, mas o ato não diz em quantos dias o órgão emite o documento; enquanto o prazo não for fixado, a exigência não pode ser cobrada da ME.
 >
-> **O erro clássico:** tratar a inexigibilidade como "multa reduzida" ou "prazo maior", e esquecer a ressalva do Capítulo IV (os tributos do Simples não seguem esta regra).
+> **O erro clássico:** tratar a inexigibilidade como <mark style="background:rgba(255,0,0,0.25)">"multa reduzida" ou "prazo maior"</mark>, e esquecer a ressalva do Capítulo IV (os tributos do Simples não seguem esta regra).
 
 > [!quote]- Texto literal: Art. 1º, §§1º e 3º a 7º (LC 123/2006, p. 1)
 > § 1º Cabe ao Comitê Gestor do Simples Nacional (CGSN) apreciar a necessidade de revisão, a partir de 1º de janeiro de 2015, dos valores expressos em moeda nesta Lei Complementar.
@@ -7796,29 +9102,74 @@ Efeitos do excesso de receita bruta (todas as linhas usam a régua de **20%** so
 - **Fora do Simples também vale** *(art. 3º-B)*: os dispositivos da LC, <span class="g-cond">com exceção do Capítulo IV</span>, aplicam-se a todas as ME e EPP definidas nos incisos I e II do caput e no §4º do art. 3º, ainda que não enquadradas no Simples Nacional, <mark style="background:#fff88f">por vedação ou por opção</mark>.
 
 > [!tip]- Lupa: o que entra e o que sai da receita bruta
-> **A ideia em uma frase:** a receita bruta do Simples é o que vem da atividade da empresa; a venda de um bem que ela só usa (ativo imobilizado), o encargo por atraso, o brinde incondicional e o rendimento financeiro ficam fora.
+> **A ideia em uma frase:** a receita bruta do Simples é <mark style="background:#fff88f">o que vem da atividade da empresa</mark>; a venda de um bem que ela só usa (ativo imobilizado), o encargo por atraso, o brinde incondicional e o rendimento financeiro ficam fora.
+>
+> ```text
+> ENTRA
+> ├─ venda, serviço prestado, conta alheia
+> │  ou atividade principal (art. 2º, II)
+> ├─ financiamento nas vendas a prazo (§4º)
+> ├─ gorjetas (§4º)
+> ├─ royalties, aluguéis, cessão de uso (§4º)
+> └─ patrocínio (§4º)
+>
+> SAI, com condição (§5º)
+> ├─ brinde: só se incondicional
+> ├─ indenização por rescisão: só se não
+> │  corresponder à parte executada
+> └─ ativo imobilizado: só se sair
+>    a partir do 13º mês
+> ```
 >
 > **Passo a passo:**
-> 1. Pergunte se o valor vem da venda, do serviço prestado, da conta alheia ou da atividade principal: entra (art. 2º, II).
-> 2. Confira as quatro extras do §4º que entram mesmo sem ser "venda": financiamento nas vendas a prazo, gorjetas, royalties/aluguéis/cessão de uso e patrocínio.
-> 3. Confira as sete exclusões do §5º **e a condição de cada uma**: brinde só se incondicional; indenização por rescisão só se não corresponder à parte executada; ativo só é imobilizado se a desincorporação ocorrer a partir do 13º mês.
-> 4. Se o pagamento foi por troca ou compensação, conta como receita para as duas partes (§7º).
+> 1. Compare o valor com o bloco "entra". As quatro extras do §4º <span class="g-cond">entram mesmo sem ser "venda"</span>.
+> 2. O §5º tem sete exclusões: confira **a condição de cada uma**, como no esquema.
+> 3. Pagamento por troca ou compensação conta como receita para as duas partes (§7º).
 >
 > *Exemplo ilustrativo (sem lastro):* uma loja vende por R$ 100 mil um equipamento de uso próprio, classificado como ativo imobilizado e desincorporado depois de 13 meses da entrada: essa venda não compõe a receita bruta. Já os R$ 2 mil de gorjetas do mês compõem, mesmo que voluntárias.
 >
-> **O erro clássico:** trocar item de coluna. Dizer que gorjeta "não obrigatória" fica fora (o §4º diz "compulsórias ou não"); tratar aluguel recebido como não receita (o §4º, III, inclui); esquecer a condição do brinde (só sai se incondicional e sem contraprestação).
+> **O erro clássico:** trocar item de coluna.
+> - Dizer que gorjeta "não obrigatória" fica fora (o §4º diz <mark style="background:rgba(255,0,0,0.25)">"compulsórias ou não"</mark>).
+> - Tratar aluguel recebido como não receita (o §4º, III, inclui).
+> - Esquecer a condição do brinde (só sai se incondicional e sem contraprestação).
 
 > [!tip]- Lupa: a régua dos 20% nos limites e sublimites
-> **A ideia em uma frase:** passar do teto não tira a empresa do Simples no mesmo instante, a não ser que a ultrapassagem seja grande (mais de 20%); o tamanho do excesso define **quando** os efeitos começam.
+> **A ideia em uma frase:** passar do teto não tira a empresa do Simples no mesmo instante, a não ser que a ultrapassagem seja grande (mais de 20%); <mark style="background:#fff88f">o tamanho do excesso define **quando**</mark> os efeitos começam.
+>
+> ```text
+> excesso sobre o teto
+> ├─ até 20%
+> │    └─ ano-calendário subsequente
+> └─ acima de 20%
+>      ├─ no ano de início
+>      │    └─ retroage ao início
+>      │       de atividade
+>      └─ nos anos seguintes
+>           └─ mês subsequente
+> ```
 >
 > **Passo a passo:**
-> 1. Identifique o teto ultrapassado: limite geral (R$ 4,8 mi), limite proporcional do ano de início (R$ 400 mil × meses) ou sublimite de ICMS/ISS (R$ 1,8 mi ou R$ 3,6 mi; no ano de início, R$ 150 mil ou R$ 300 mil × meses).
-> 2. Calcule 20% desse teto e compare com o excesso acumulado no ano.
-> 3. Leia o quadro acima: até 20%, o efeito é sempre no ano-calendário subsequente. Acima de 20%, depende do momento: no ano de início, retroage ao início de atividade; nos anos seguintes, vale a partir do mês subsequente.
+> 1. Ache o teto ultrapassado:
+>    - limite geral: R$ 4,8 mi;
+>    - limite proporcional do ano de início: R$ 400 mil × meses;
+>    - sublimite de ICMS/ISS: R$ 1,8 mi ou R$ 3,6 mi (no ano de início, R$ 150 mil ou R$ 300 mil × meses).
+> 2. Calcule <span class="g-num">20% desse teto</span> e compare com o excesso acumulado no ano.
+> 3. Leia o efeito no esquema (ou no quadro acima).
 >
-> *Exemplo ilustrativo (sem lastro):* empresa que abre em 1º de julho tem 6 meses no ano de início (julho a dezembro): limite proporcional de R$ 2.400.000,00 (R$ 400 mil × 6). A régua de 20% é R$ 480.000,00. Receita acumulada acima de R$ 2.880.000,00 gera exclusão retroativa ao início; entre R$ 2.400.000,00 e R$ 2.880.000,00, a exclusão vale a partir do ano seguinte.
+> *Exemplo ilustrativo (sem lastro):* empresa que abre em 1º de julho tem 6 meses no ano de início (julho a dezembro).
 >
-> **O erro clássico:** dar o mesmo efeito ao "acima de 20%" nos dois cenários. No ano de início ele é **retroativo ao início de atividade**; nos anos seguintes é o **mês subsequente**. E esquecer que, até 20%, a exclusão só vale no ano seguinte, nunca no mês seguinte.
+> ```text
+> limite: R$ 400 mil × 6    R$ 2.400.000,00
+> + régua de 20%            R$   480.000,00
+> ─────────────────────────────────────────
+> limite + 20%              R$ 2.880.000,00
+> ```
+>
+> Receita acumulada acima de R$ 2.880.000,00 gera exclusão retroativa ao início; entre R$ 2.400.000,00 e R$ 2.880.000,00, a exclusão vale a partir do ano seguinte.
+>
+> **O erro clássico:**
+> - dar o mesmo efeito ao "acima de 20%" nos dois cenários: no ano de início ele é <mark style="background:rgba(255,0,0,0.25)">**retroativo ao início de atividade**</mark>; nos anos seguintes é o **mês subsequente**;
+> - esquecer que, até 20%, a exclusão só vale no ano seguinte, nunca no mês seguinte.
 
 > [!quote]- Texto literal: Art. 2º, I, a e b, e §3º (Res. CGSN 140, p. 1–2)
 > Art. 2º Para fins desta Resolução, considera-se:
@@ -7918,14 +9269,16 @@ Efeitos do excesso de receita bruta (todas as linhas usam a régua de **20%** so
 > § 6º Na hipótese de a microempresa ou empresa de pequeno porte incorrer em alguma das situações previstas nos incisos do § 4º, será excluída do tratamento jurídico diferenciado previsto nesta Lei Complementar, bem como do regime de que trata o art. 12, com efeitos <span class="g-prazo">a partir do mês seguinte</span> ao que incorrida a situação impeditiva.
 
 > [!tip]- Lupa: cooperativa e S/A, o erro de inverter a regra
-> **A ideia em uma frase:** o §4º diz quem **não** pode; cooperativa está no rol, e o "salvo as de consumo" é a única que escapa.
+> **A ideia em uma frase:** o §4º diz quem **não** pode; cooperativa está no rol, e <mark style="background:#fff88f">o "salvo as de consumo" é a única que escapa</mark>.
 >
 > **Passo a passo:**
 > 1. Leia o inciso como proibição: cooperativa fica **fora**; só a de **consumo** está liberada.
-> 2. Sociedade por ações (X) fica fora **pela forma**, mesmo que o serviço não seja vedado (transporte municipal, por exemplo).
+> 2. Sociedade por ações (X) fica fora <span class="g-cond">**pela forma**</span>, mesmo que o serviço não seja vedado (transporte municipal, por exemplo).
 > 3. Se a alternativa disser "poderia ser ME" ou "poderá ser optante" para essas formas, está errada.
 >
-> **O erro clássico:** ler "cooperativa, salvo de consumo" como "pode, exceto de consumo". Foi assim que a alternativa E da questão VUNESP (Pref SP 2023, regras gerais) enganou. Nas questões CEBRASPE (SEFAZ RS 2019) e VUNESP (Pref GRU 2019), a banca também mirou nesses dois incisos.
+> **O erro clássico:** ler "cooperativa, salvo de consumo" como <mark style="background:rgba(255,0,0,0.25)">"pode, exceto de consumo"</mark>.
+> - Foi assim que a alternativa E da questão VUNESP (Pref SP 2023, regras gerais) enganou.
+> - Nas questões CEBRASPE (SEFAZ RS 2019) e VUNESP (Pref GRU 2019), a banca também mirou nesses dois incisos.
 
 > [!info]- Ponte
 > - A **Res. CGSN 140, art. 15** repete o rol com outra numeração (VII cooperativa, XI sociedade por ações); veja a tabela do capítulo "Dos Tributos e Contribuições" acima. Em prova, o inciso pode vir de qualquer das duas normas.
@@ -7938,8 +9291,14 @@ Efeitos do excesso de receita bruta (todas as linhas usam a régua de **20%** so
 
 > [!tip]- Lupa de prova: Vedações do Simples: o "desde que" que não existe
 > **O padrão:** duas alternativas erradas tentam liberar quem o rol do § 4º veda, uma com "tratado internacional" e outra com a forma de S/A. (padrão de 1 prova, não confirmado)
-> **A armadilha:** (C) a filial de empresa com sede no exterior seria permitida "desde que haja tratado internacional entre o país sede e o Brasil"; (E) sociedade por ações "podem ser optantes".
-> **Como resolver:** o rol do § 4º vale para nenhum efeito legal e não abre exceção por tratado: o inciso II veda a filial, sucursal, agência ou representação no País de PJ com sede no exterior, e o inciso X, a sociedade por ações.
+>
+> **A armadilha:**
+> - (C) a filial de empresa com sede no exterior seria permitida <mark style="background:rgba(255,0,0,0.25)">"desde que haja tratado internacional</mark> entre o país sede e o Brasil";
+> - (E) sociedade por ações "podem ser optantes".
+>
+> **Como resolver:** o rol do § 4º vale para nenhum efeito legal e <mark style="background:#fff88f">não abre exceção por tratado</mark>.
+> - **Inciso II:** veda a filial, sucursal, agência ou representação no País de PJ com sede no exterior.
+> - **Inciso X:** veda a sociedade por ações.
 
 > [!example]- Prova anterior: FGV 2023 · SEFAZ-MG (Específicos) · Q20 (gab. A · oficial)
 > **Trecho usado:** — (a nota não traz o ponto decisivo; ver a prova resolvida)
@@ -7993,17 +9352,33 @@ Mudança na relação de códigos *(art. 8º, §4º, p. 13)*:
 - No indeferimento, é expedido <mark>termo de indeferimento</mark> por autoridade fiscal do ente federado que decidiu pelo indeferimento, <mark>inclusive na hipótese de existência de débitos tributários</mark>. A ciência é dada pelo ente que indeferiu, na forma do art. 122 (DTE-SN), ou, no início de atividade, no momento da solicitação da opção (art. 14, parágrafo único).
 
 > [!tip]- Lupa: a baixa em 60 dias e a presunção de baixa
-> **A ideia em uma frase:** o registro e a baixa não esperam a regularização fiscal, mas o Fisco não perde o crédito e quem pede a baixa continua respondendo.
+> **A ideia em uma frase:** o registro e a baixa não esperam a regularização fiscal, mas <mark style="background:#fff88f">o Fisco não perde o crédito</mark> e quem pede a baixa continua respondendo.
 >
-> **Passo a passo:**
-> 1. O pedido de registro, alteração ou baixa não pode ser barrado por débito tributário, previdenciário ou trabalhista (art. 9º, caput; §1º, II dispensa a prova de quitação).
-> 2. Os órgãos têm 60 dias para efetivar a baixa (§6º).
-> 3. Passados os 60 dias sem manifestação do órgão, presume-se a baixa da ME ou da EPP (§7º).
-> 4. Depois da baixa, tributos e penalidades ainda podem ser lançados e cobrados (§4º), e titulares, sócios e administradores respondem solidariamente pelo período dos fatos geradores (§5º).
+> ```text
+> pedido de baixa
+>    │  débito não barra (art. 9º, caput)
+>    ▼
+> 60 dias para o órgão efetivar (§6º)
+>    │
+>    ├─ órgão calado → baixa presumida (§7º)
+>    ▼
+> depois da baixa
+>    ├─ ainda se lança e cobra (§4º)
+>    └─ titulares, sócios e administradores
+>       respondem solidariamente (§5º)
+> ```
+>
+> **Detalhes do passo a passo:**
+> - O débito que não barra registro, alteração ou baixa é o <span class="g-cond">tributário, previdenciário ou trabalhista</span>; o §1º, II dispensa a prova de quitação.
+> - A presunção vale para a ME e para a EPP, <span class="g-prazo">passados os 60 dias sem manifestação</span>.
+> - O que ainda se cobra são tributos e penalidades; a responsabilidade é pelo período dos fatos geradores.
 >
 > *Exemplo ilustrativo (sem lastro):* a ME pede a baixa em março com DAS atrasado; o órgão não responde; passados os 60 dias, a baixa é presumida, mas o Fisco pode lançar o débito e cobrar dos sócios.
 >
-> **O erro clássico:** ler a baixa como perdão da dívida, ou dizer que o órgão pode exigir quitação antes de baixar; e esquecer que o silêncio do órgão por 60 dias vale como baixa (§7º).
+> **O erro clássico:**
+> - ler a baixa como <mark style="background:rgba(255,0,0,0.25)">perdão da dívida</mark>;
+> - dizer que o órgão pode exigir quitação antes de baixar;
+> - esquecer que o silêncio do órgão por 60 dias vale como baixa (§7º).
 
 > [!quote]- Texto literal: Arts. 4º a 6º (LC 123/2006, p. 1)
 > Art. 4º Na elaboração de normas de sua competência, os órgãos e entidades envolvidos na abertura e fechamento de empresas, dos 3 (três) âmbitos de governo, deverão considerar a <mark style="background:#fff88f">unicidade do processo de registro e de legalização</mark> de empresários e de pessoas jurídicas, para tanto devendo articular as competências próprias com aquelas dos demais membros, e buscar, em conjunto, compatibilizar e integrar procedimentos, de modo a evitar a duplicidade de exigências e garantir a linearidade do processo, da perspectiva do usuário.
@@ -8093,8 +9468,17 @@ Mudança na relação de códigos *(art. 8º, §4º, p. 13)*:
 
 > [!tip]- Lupa de prova: Simples Nacional: a opção pelo Portal
 > **O padrão:** cinco alternativas sobre a Res. CGSN 140/2018, cada uma com um distrator de número, prazo ou vedação. (padrão de 1 prova, não confirmado)
-> **A armadilha:** (B) ME é quem aufere "receita bruta igual ou inferior a R$ 260.000,00"; (D) "em hipótese alguma haverá A retenção na fonte de ISS da ME ou EPP optante"; (C) filial de empresa com sede no exterior "desde que haja tratado internacional".
-> **Como resolver:** neste heading, a opção é formalizada no Portal do Simples Nacional e é irretratável para todo o ano-calendário. O limite da ME e a retenção do ISS ficam em outros headings da nota; S/A e filial de empresa estrangeira estão no rol de vedações.
+>
+> **A armadilha:**
+> - (B) ME é quem aufere "receita bruta igual ou inferior a <mark style="background:rgba(255,0,0,0.25)">R$ 260.000,00</mark>";
+> - (D) "em hipótese alguma haverá A retenção na fonte de ISS da ME ou EPP optante";
+> - (C) filial de empresa com sede no exterior "desde que haja tratado internacional".
+>
+> **Como resolver:** neste heading, a opção é
+> - formalizada no <span class="g-comp">Portal do Simples Nacional</span>; e
+> - <mark style="background:#fff88f">irretratável para todo o ano-calendário</mark>.
+>
+> O limite da ME e a retenção do ISS ficam em outros headings da nota; S/A e filial de empresa estrangeira estão no rol de vedações.
 
 > [!info]- Ponte
 > - [[P2 - Direito Tributário#Da Inscrição e da Baixa (arts. 4º a 11 da LC nº 123/2006)]]: neste mesmo heading, a opção em início de atividade usa o Portal da Redesim (Res. CGSN 140, art. 6º, §5º); a Redesim é a rede cujo comitê gestor é o CGSIM (art. 2º, III), e o art. 8º da LC descreve o processo integrado de registro.
@@ -8482,17 +9866,27 @@ Receita a prazo no regime de caixa *(art. 20, p. 24)*:
 > IV - na hipótese do impedimento de que trata o art. 12, e havendo a continuidade do Regime de Caixa, a receita auferida e ainda não recebida deverá integrar a base de cálculo do ICMS e do ISS do mês anterior ao dos efeitos do impedimento e seu recolhimento deve ser feito diretamente ao respectivo ente federado, na forma por ele estabelecida, observados os arts. 21 a 24. (2018)
 
 > [!tip]- Lupa: regime de caixa e o que continua sendo competência
-> **A ideia em uma frase:** o caixa deixa a empresa tributar o que **recebeu** no mês, mas só para calcular o valor mensal; para saber se cabe no limite, qual sublimite vale e qual é a alíquota, o Simples continua olhando a competência.
+> **A ideia em uma frase:** o caixa deixa a empresa tributar o que **recebeu** no mês, mas <mark style="background:#fff88f">só para calcular o valor mensal</mark>. Para o resto, o Simples continua olhando a competência.
+>
+> | Para saber | Vale |
+> | --- | --- |
+> | A base do mês | **Caixa**: receita recebida |
+> | A alíquota | **Competência**: sai da RBT12 |
+> | Se cabe no limite | **Competência** |
+> | Qual sublimite vale | **Competência** |
 >
 > **Passo a passo:**
-> 1. A escolha é feita no aplicativo do Portal, no momento da apuração indicada no art. 19 (novembro para quem já é optante) e vale para todo o ano seguinte.
-> 2. No mês, a base é a receita **recebida**; a alíquota, porém, sai da RBT12 apurada por competência.
-> 3. A empresa mantém o registro de valores a receber no Anexo IX (art. 77).
-> 4. A parcela a prazo ainda não recebida entra na base, obrigatoriamente, até o último mês do ano-calendário seguinte ao da operação (art. 20, I). Encerramento, retorno à competência e exclusão antecipam o restante para o mês indicado no art. 20, II.
+> 1. A escolha é feita no aplicativo do Portal, no momento da apuração indicada no art. 19 (novembro para quem já é optante), e vale para todo o ano seguinte.
+> 2. A empresa mantém o registro de valores a receber no Anexo IX (art. 77).
+> 3. A parcela a prazo ainda não recebida entra na base, obrigatoriamente, até o <span class="g-prazo">último mês do ano-calendário seguinte</span> ao da operação (art. 20, I).
+> 4. Encerramento, retorno à competência e exclusão antecipam o restante para o mês indicado no art. 20, II.
 >
 > *Exemplo ilustrativo (sem lastro):* venda a prazo em março de 2026, em 12 parcelas de R$ 1 mil. No caixa, a empresa tributa R$ 1 mil por mês, conforme recebe. Se em dezembro de 2027 ainda houver parcela não recebida, esse saldo é tributado naquele mês (último do ano subsequente, art. 20, I).
 >
-> **O erro clássico:** achar que o caixa vale para tudo (limites, sublimites e alíquota continuam por competência, art. 19, parágrafo único); esquecer que a parcela não vencida entra na base ao fim do prazo do art. 20, I; e dizer que a falta do registro do art. 77 não tem consequência (o art. 78 desconsidera a opção de ofício).
+> **O erro clássico:**
+> - achar que o caixa vale para tudo (<mark style="background:rgba(255,0,0,0.25)">limites, sublimites e alíquota continuam por competência</mark>, art. 19, parágrafo único);
+> - esquecer que a parcela não vencida entra na base ao fim do prazo do art. 20, I;
+> - dizer que a falta do registro do art. 77 não tem consequência (o art. 78 desconsidera a opção de ofício).
 
 **Res. CGSN 140/2018: alíquota efetiva** *(arts. 21 a 24, p. 25–30)*
 
@@ -8561,18 +9955,48 @@ Início de atividade e RBT12 *(art. 22, §§2º a 4º, p. 26)*:
 > II - no ano-calendário em curso for igual ou inferior aos limites previstos no § 1º do art. 2º.
 
 > [!tip]- Lupa: alíquota efetiva, RBT12 e o que muda quando estoura o sublimite ou o limite
-> **A ideia em uma frase:** a alíquota que se paga no mês não é a "nominal" do anexo, e sim uma média que abate a parcela a deduzir e depende da receita dos 12 meses anteriores; quando a receita passa de um teto, o Simples troca a fórmula só para a parcela excedente.
+> **A ideia em uma frase:** a alíquota que se paga no mês não é a "nominal" do anexo, e sim uma média que <mark style="background:#fff88f">abate a parcela a deduzir e depende da receita dos 12 meses anteriores</mark>. Quando a receita passa de um teto, o Simples troca a fórmula só para a parcela excedente.
 >
 > **Passo a passo:**
-> 1. Calcule a RBT12 (ou, no início de atividade, receita do mês × 12 no 1º mês e média × 12 nos 11 seguintes).
+> 1. Calcule a RBT12. No início de atividade: receita do mês × 12 no 1º mês e média × 12 nos 11 seguintes.
 > 2. Ache a faixa no anexo da atividade (as tabelas dos anexos não estão neste PDF) e aplique **(RBT12 × Aliq − PD) ÷ RBT12**.
-> 3. Multiplique a alíquota efetiva pelo percentual de repartição para achar o percentual de cada tributo; o ISS não passa de 5%.
-> 4. Se a receita acumulada no ano passou do **sublimite** (e não de R$ 4,8 mi), só a parcela excedente do mês usa a fórmula da 4ª ou da 5ª faixa para ICMS/ISS; a parcela abaixo do sublimite segue a alíquota efetiva normal.
-> 5. Se passou de **R$ 4,8 mi**, os federais da parcela excedente vão pela fórmula da 6ª faixa; ICMS/ISS continuam pela 4ª ou 5ª.
+> 3. Multiplique a alíquota efetiva pelo percentual de repartição para achar o percentual de cada tributo; o ISS <span class="g-num">não passa de 5%</span>.
 >
-> *Exemplo ilustrativo (sem lastro):* suponha, só para o cálculo, RBT12 de R$ 1.000.000,00, alíquota nominal de 10% e PD de R$ 20.000,00. Alíquota efetiva = (1.000.000 × 10% − 20.000) ÷ 1.000.000 = 8%. Sobre uma receita do mês de R$ 100.000,00, o total do DAS seria R$ 8.000,00 (a divisão entre os tributos segue o percentual de repartição do anexo).
+> **Se a receita acumulada no ano passou de um teto**, só a parcela excedente do mês muda de fórmula:
 >
-> **O erro clássico:** aplicar a alíquota nominal direto sobre a receita; esquecer que no 1º mês do início de atividade a RBT12 é receita do mês × 12; e misturar a 6ª faixa (tributos **federais** acima de R$ 4,8 mi) com a 4ª/5ª faixa (ICMS/ISS acima do **sublimite**).
+> ```text
+> passou do SUBLIMITE, não de R$ 4,8 mi
+> └─ ICMS/ISS → fórmula da 4ª ou 5ª faixa
+>
+> passou de R$ 4,8 mi
+> ├─ federais → fórmula da 6ª faixa
+> └─ ICMS/ISS → continuam na 4ª ou 5ª
+> ```
+>
+> A parcela abaixo do sublimite segue a alíquota efetiva normal.
+>
+> *Exemplo ilustrativo (sem lastro):* suponha, só para o cálculo:
+>
+> ```text
+> RBT12                  R$ 1.000.000,00
+> alíquota nominal       10%
+> PD                     R$    20.000,00
+>
+> (1.000.000 × 10% − 20.000)
+> ÷ 1.000.000
+> ──────────────────────────────────────
+> alíquota efetiva       8%
+> × receita do mês       R$   100.000,00
+> ──────────────────────────────────────
+> total do DAS           R$     8.000,00
+> ```
+>
+> (A divisão entre os tributos segue o percentual de repartição do anexo.)
+>
+> **O erro clássico:**
+> - aplicar a <mark style="background:rgba(255,0,0,0.25)">alíquota nominal direto sobre a receita</mark>;
+> - esquecer que no 1º mês do início de atividade a RBT12 é receita do mês × 12;
+> - misturar a 6ª faixa (tributos **federais** acima de R$ 4,8 mi) com a 4ª/5ª faixa (ICMS/ISS acima do **sublimite**).
 
 **Res. CGSN 140/2018: segregação de receitas e fator "r"** *(arts. 25 e 26, p. 31–41)*
 
@@ -8711,17 +10135,32 @@ Quadro: para onde vai cada grupo de serviços (art. 18, §§5º-B a 5º-M)
 | §5º-I: veterinária, engenharia, auditoria e consultoria, jornalismo e publicidade, representação comercial etc. | **V** | fator r < 28%; se ≥ 28%, vão para o **III** (§5º-J) |
 
 > [!tip]- Lupa: Anexo III, IV ou V: a ordem de decisão
-> **A ideia em uma frase:** cada serviço tem um anexo de partida; só alguns grupos mudam de anexo conforme o fator r, e a banca embaralha quais.
+> **A ideia em uma frase:** cada serviço tem um <mark style="background:#fff88f">anexo de partida</mark>; só alguns grupos mudam de anexo conforme o fator r, e a banca embaralha quais.
 >
-> **Passo a passo:**
-> 1. Comece pelo §5º-C: construção, vigilância, limpeza ou conservação e advocacia são **Anexo IV**, e a CPP fica fora do DAS.
-> 2. Se o serviço é intelectual do §5º-I (veterinária, engenharia, auditoria, consultoria, jornalismo etc.), parte do **Anexo V**; com fator r ≥ 28%, passa ao **III**.
-> 3. Se é saúde, arquitetura ou psicologia (§5º-B, XVI e XVIII a XXI) ou serviço do §5º-D (academias, laboratórios, programas de computador etc.), parte do **Anexo III**; com fator r < 28%, passa ao **V**.
-> 4. Os demais serviços do §5º-B (ensino, correios, viagem, lotérica, transporte municipal, contabilidade, instalação e manutenção etc.) ficam no **III** de qualquer jeito.
+> ```text
+> qual é o serviço?
+> ├─ §5º-C → IV (CPP fora do DAS)
+> ├─ intelectual do §5º-I → parte do V
+> │    └─ fator r ≥ 28% → passa ao III
+> ├─ §5º-B, XVI e XVIII a XXI,
+> │  ou §5º-D → parte do III
+> │    └─ fator r < 28% → passa ao V
+> └─ demais do §5º-B
+>      └─ III de qualquer jeito
+> ```
+>
+> **Quem está em cada grupo:**
+> 1. **§5º-C (Anexo IV):** construção, vigilância, limpeza ou conservação e advocacia.
+> 2. **§5º-I (parte do V):** veterinária, engenharia, auditoria, consultoria, jornalismo etc.
+> 3. **Parte do III:** saúde, arquitetura ou psicologia (§5º-B, XVI e XVIII a XXI); academias, laboratórios, programas de computador etc. (§5º-D).
+> 4. **Sempre III:** ensino, correios, viagem, lotérica, transporte municipal, contabilidade, instalação e manutenção etc.
 >
 > *Exemplo ilustrativo (sem lastro):* uma clínica de fisioterapia que gasta 30% da receita com folha (fator r 0,30) fica no Anexo III; com 20% (fator r 0,20), vai para o Anexo V.
 >
-> **O erro clássico:** mandar advocacia ou construção para o III ou V; esquecer que o fator r só mexe nos grupos dos §§5º-B (XVI, XVIII a XXI), 5º-D e 5º-I; e inverter o sentido do 28% (para os do §5º-I, 28% ou mais **melhora** para o III).
+> **O erro clássico:**
+> - mandar <mark style="background:rgba(255,0,0,0.25)">advocacia ou construção</mark> para o III ou V;
+> - esquecer que o fator r <span class="g-cond">só mexe nos grupos</span> dos §§5º-B (XVI, XVIII a XXI), 5º-D e 5º-I;
+> - inverter o sentido do 28% (para os do §5º-I, 28% ou mais **melhora** para o III).
 
 > [!info]- Ponte
 > - [[P2 - Direito Tributário#Dos Tributos e Contribuições (arts. 12 a 41 da LC nº 123/2006)]]: o quadro "segregação de receitas e fator r" da Res. CGSN 140 (arts. 25 e 26) usa a mesma régua de 0,28 e resume as atividades por anexo; aqui estão as listas completas do art. 18.
@@ -8972,9 +10411,14 @@ Recolhimento e DAS *(arts. 40 a 45, p. 51–55)*:
 > **Lastro:** PDF p. 9 · [[FGV 2023 - SEFAZ-MG - AFRE Tributação (Específicos)#Q24]]
 
 > [!tip]- Lupa de prova: O que entra no DAS
-> **O padrão:** A FGV dá pares de tributos e pede o par que entra no recolhimento único. (padrão de 1 prova FGV estadual, não confirmado)
-> **A armadilha:** Pares com uma exceção do art. 13, § 1º (IPI e PIS na importação, IR sobre ganho de capital, contribuição do trabalhador).
-> **Como resolver:** Procure em cada par a exceção do § 1º; o par certo não tem nenhuma.
+> **O padrão:** a FGV dá pares de tributos e pede o par que entra no recolhimento único. (padrão de 1 prova FGV estadual, não confirmado)
+>
+> **A armadilha:** pares com uma exceção do art. 13, § 1º:
+> - IPI e PIS <mark style="background:rgba(255,0,0,0.25)">na importação</mark>;
+> - IR sobre ganho de capital;
+> - contribuição do trabalhador.
+>
+> **Como resolver:** <mark style="background:#fff88f">procure em cada par a exceção do § 1º</mark>; o par certo não tem nenhuma.
 
 > [!example]- Cobrado em prova (FGV, questões do Passo Estratégico, PDF 15)
 > - FGV, Fiscal de Rendas do Rio 2023 → retenção de ISS (art. 21, § 4º): alíquota efetiva do mês anterior; com ISS em **valor fixo mensal**, não cabe retenção; alíquota informada a menor não exime o prestador: V, F, V (gab. C, p. 11).
@@ -8987,8 +10431,10 @@ Recolhimento e DAS *(arts. 40 a 45, p. 51–55)*:
 
 > [!tip]- Lupa de prova: Atividade que não entra no Simples
 > **O padrão:** a banca descreve uma empresa pequena, simpática e artesanal, e pergunta como fica a adesão. (padrão de 1 prova, não confirmado)
-> **A armadilha:** as quatro erradas discutem qual tributo fica de fora, como se a adesão fosse possível.
-> **Como resolver:** olhe primeiro a atividade: charuto está na lista de vedações, e a análise acaba ali.
+>
+> **A armadilha:** as quatro erradas discutem <mark style="background:rgba(255,0,0,0.25)">qual tributo fica de fora</mark>, como se a adesão fosse possível.
+>
+> **Como resolver:** <mark style="background:#fff88f">olhe primeiro a atividade</mark>. Charuto está na lista de vedações, e a análise acaba ali.
 
 > [!example]- Prova anterior: IBAM 2025 · Arraial do Cabo · Q1 (gab. D · oficial)
 > **Trecho usado:** "XV (débito com INSS ou Fazendas com exigibilidade não suspensa)"
@@ -8996,9 +10442,17 @@ Recolhimento e DAS *(arts. 40 a 45, p. 51–55)*:
 > **Lastro:** PDF p. 3 · Q1
 
 > [!tip]- Lupa de prova: Simples Nacional: três números trocados e uma vedação real
-> **O padrão:** quatro afirmações sobre o Simples em que três trocam um dado do regime (piso da EPP, prazo da opção, tributos abrangidos). (padrão de 1 prova, não confirmado)
-> **A armadilha:** o piso "R$240.000,00" (a EPP começa acima de R$ 360.000,00), a irretratabilidade "nos três primeiros meses" (é para todo o ano-calendário) e IPTU e ITR "incluídos" (não são tributos do Simples).
-> **Como resolver:** guarde os três dados da nota: EPP entre R$ 360.000,00 e R$ 4.800.000,00; opção irretratável para todo o ano-calendário; e a vedação de quem tem débito com INSS ou Fazendas com exigibilidade não suspensa (XV).
+> **O padrão:** quatro afirmações sobre o Simples em que três trocam um dado do regime. (padrão de 1 prova, não confirmado)
+>
+> **A armadilha e o dado certo:**
+>
+> | Dado | A banca pôs | O certo |
+> | --- | --- | --- |
+> | Piso da EPP | "R$240.000,00" | <span class="g-num">acima de R$ 360.000,00</span>, até R$ 4.800.000,00 |
+> | Prazo da opção | irretratável "nos três primeiros meses" | <span class="g-prazo">todo o ano-calendário</span> |
+> | Tributos abrangidos | IPTU e ITR "incluídos" | <mark style="background:rgba(255,0,0,0.25)">não são tributos do Simples</mark> |
+>
+> **Como resolver:** guarde a tabela e a vedação real: quem tem débito com INSS ou Fazendas <span class="g-cond">com exigibilidade não suspensa</span> (XV).
 
 > [!example]- Prova anterior: IBAM 2025 · Arraial do Cabo · Q18 (gab. D · oficial)
 > **Trecho usado:** "XII - que explore atividade de prestação cumulativa e contínua de serviços de assessoria creditícia, gestão de crédito, seleção e riscos"
@@ -9017,8 +10471,24 @@ Recolhimento e DAS *(arts. 40 a 45, p. 51–55)*:
 
 > [!tip]- Lupa de prova: Dos Tributos e Contribuições (arts. 12 a 41
 > **O padrão:** o enunciado mistura o domicílio dos sócios com o tipo de transporte (intramunicipal, intermunicipal, interestadual; fluvial ou rodoviário). (2 provas já absorvidas no mesmo heading)
-> **A armadilha:** (B) e (D) "se pelo menos um dos irmãos transferir seu domicílio"; (A) e (E) mantêm o transporte rodoviário intermunicipal e interestadual.
-> **Como resolver:** sócio domiciliado no exterior veda a empresa (todos precisam estar no país); o transporte intermunicipal e interestadual de passageiros é vedado salvo fluvial ou urbano/metropolitano; o intramunicipal pode.
+>
+> ```text
+> sócio domiciliado no exterior?
+> └─ sim → empresa vedada
+>
+> transporte de passageiros
+> ├─ intramunicipal → pode
+> └─ intermunicipal e interestadual
+>      → vedado, salvo
+>      ├─ fluvial
+>      └─ urbano/metropolitano
+> ```
+>
+> **A armadilha:**
+> - (B) e (D) "se <mark style="background:rgba(255,0,0,0.25)">pelo menos um</mark> dos irmãos transferir seu domicílio";
+> - (A) e (E) mantêm o transporte rodoviário intermunicipal e interestadual.
+>
+> **Como resolver:** são dois testes. No do domicílio, <mark style="background:#fff88f">todos os sócios precisam estar no país</mark>; no do transporte, siga o esquema.
 
 > [!example]- Prova anterior: FCC 2025 · SEFAZ-SP (AFRE) · Q43 (Básicos)
 > **Q43 (Básicos, gab. E · oficial, definitivo)**
@@ -9061,14 +10531,26 @@ Recolhimento e DAS *(arts. 40 a 45, p. 51–55)*:
 > § 2º O disposto no § 1º deste artigo <span class="g-cond">não se aplica</span> na hipótese de a pessoa jurídica manter <mark>escrituração contábil e evidenciar lucro superior</mark> àquele limite.
 
 > [!tip]- Lupa: o que fica isento e o que não fica
-> **A ideia em uma frase:** o sócio do Simples não paga IR de novo sobre o lucro que já foi tributado no DAS, mas só até o limite do lucro presumido — o que passar disso, sem contabilidade regular provando o contrário, é tributado.
+> **A ideia em uma frase:** o sócio do Simples não paga IR de novo sobre o lucro que já foi tributado no DAS, mas <mark style="background:#fff88f">só até o limite do lucro presumido</mark>. O que passar disso, sem contabilidade regular provando o contrário, é tributado.
 >
-> **Passo a passo:**
-> 1. Lucro/dividendo distribuído ao titular ou sócio: isento, dentro do limite.
-> 2. Pró-labore, aluguel pago ao sócio ou pagamento por serviço prestado por ele: **nunca** isento por este artigo, segue a tributação normal de pessoa física.
-> 3. Sem escrituração contábil regular, a isenção some acima do percentual presumido da Lei 9.249/95; com escrituração regular, o sócio pode provar lucro maior e ficar isento sobre ele também.
+> ```text
+> o que o sócio recebeu?
+> ├─ lucro ou dividendo
+> │    ├─ dentro do limite → isento
+> │    └─ acima do presumido
+> │         ├─ com escrituração regular
+> │         │    → pode provar lucro maior
+> │         │      e ficar isento
+> │         └─ sem escrituração → tributado
+> └─ pró-labore, aluguel ou serviço
+>      → nunca isento por este artigo
+> ```
 >
-> **O erro clássico:** achar que todo valor recebido pelo sócio de uma empresa do Simples é isento — pró-labore e aluguel pagam IR normalmente, só a distribuição de lucro (dentro do limite) é que é isenta.
+> **Detalhes do passo a passo:**
+> - O percentual presumido é o da Lei 9.249/95.
+> - Pró-labore, aluguel pago ao sócio e pagamento por serviço prestado por ele seguem a <span class="g-cond">tributação normal de pessoa física</span>.
+>
+> **O erro clássico:** achar que <mark style="background:rgba(255,0,0,0.25)">todo valor recebido pelo sócio</mark> de uma empresa do Simples é isento. Pró-labore e aluguel pagam IR normalmente; só a distribuição de lucro (dentro do limite) é que é isenta.
 
 ### Do MEI na LC 123 (arts. 18-A a 18-F da LC nº 123/2006)
 - [ ] status [dom:: 2] [peso:: 3] [prova:: 2]
@@ -9118,43 +10600,85 @@ Recolhimento e DAS *(arts. 40 a 45, p. 51–55)*:
 - **Outras garantias** *(§§21, 22 e 25)*: registro nos cadastros oficiais do guia de turismo inscrito como MEI (§21); <span class="g-cond">vedado às concessionárias de serviço público</span> aumentar tarifas do MEI pela mudança de pessoa física para jurídica (§22); o MEI pode usar a residência como sede do estabelecimento quando o local próprio não for indispensável (§25).
 
 > [!tip]- Lupa: MEI que pode e MEI que não pode
-> **A ideia em uma frase:** o MEI é um regime pequeno e fixo; as vedações do §4º barram estrutura (mais de um estabelecimento, startup, sócio em outra empresa), o empregado só entra dentro de uma regra estrita, e há dois desvios do padrão que a banca adora testar: o transportador de cargas (limite e alíquota maiores) e a empresa que contrata o MEI (que não se livra sozinha do INSS).
+> **A ideia em uma frase:** o MEI é um regime <mark style="background:#fff88f">pequeno e fixo</mark>. As vedações do §4º barram estrutura (mais de um estabelecimento, startup, sócio em outra empresa) e o empregado só entra dentro de uma regra estrita.
+>
+> **Dois desvios que a banca adora testar:** o transportador de cargas (limite e alíquota maiores) e a empresa que contrata o MEI (que não se livra sozinha do INSS).
+>
+> **Os números mudam por ano (LC 238/2026):**
+>
+> | | Até 2026 | Depois |
+> | --- | --- | --- |
+> | Receita no ano anterior | <span class="g-num">**R$ 81 mil**</span> | **R$ 110 mil** em 2027; **R$ 140 mil** desde 2028 |
+> | Empregados | **um só** | <span class="g-num">**até dois**</span> desde 1º/01/2027 |
+> | Sai do MEI com | dois empregados | três empregados |
 >
 > **Passo a passo:**
-> 1. Receita: até **R$ 81 mil** no ano anterior (**R$ 110 mil** em 2027 e **R$ 140 mil** desde 2028, LC 238/2026), sem confundir com o limite antigo ou com o da ME (R$ 360 mil) — **exceto** o transportador autônomo de cargas, que vai a **R$ 251.600** (art. 18-F).
-> 2. Estrutura: **um** estabelecimento, sem participar de outra empresa, **nunca startup**.
-> 3. Empregado: **até dois** desde 1º/01/2027 (**um só** até 2026; LC 238/2026), com **1 salário mínimo ou o piso**, e o MEI recolhe **3%** de CPP sobre ele; três empregados (dois, até 2026) ou salário maior tira o MEI.
-> 4. Extrativista pode; a atividade tributada pelos Anexos V ou VI, não.
-> 5. Quem contrata o MEI para hidráulica, elétrica, pintura, alvenaria, carpintaria ou conserto de veículo **não fica livre do INSS** por isso — só fica livre se não houver vínculo de emprego disfarçado.
+> 1. **Receita:** não confunda com o limite antigo nem com o da ME (R$ 360 mil). **Exceção:** o transportador autônomo de cargas vai a **R$ 251.600** (art. 18-F).
+> 2. **Estrutura:** **um** estabelecimento, sem participar de outra empresa, <span class="g-cond">**nunca startup**</span>.
+> 3. **Empregado:** ganha **1 salário mínimo ou o piso**, e o MEI recolhe **3%** de CPP sobre ele; salário maior tira o MEI.
+> 4. **Atividade:** extrativista pode; a tributada pelos Anexos V ou VI, não.
+> 5. **Quem contrata o MEI** para hidráulica, elétrica, pintura, alvenaria, carpintaria ou conserto de veículo **não fica livre do INSS** por isso; só fica livre se não houver vínculo de emprego disfarçado.
 >
-> **O erro clássico:** trocar o limite (R$ 180 mil, das questões CEBRASPE SEFAZ AC 2024), dizer que o MEI é "lucro presumido" (é optante do Simples) ou tratar startup como permitida (VUNESP Pref SP 2023); confundir o limite geral do MEI (R$ 81 mil até 2026; R$ 110 mil em 2027, LC 238/2026) com o do transportador autônomo de cargas (R$ 251.600, art. 18-F); e achar que a empresa contratante do MEI (art. 18-B) está sempre livre de obrigação previdenciária. Também erra quem descreve o MEI como política de "pequenos e médios empresários" com caráter "eminentemente fiscal": o art. 18-E diz o contrário.
+> **O erro clássico:**
+> - trocar o limite (R$ 180 mil, das questões CEBRASPE SEFAZ AC 2024);
+> - dizer que o MEI é <mark style="background:rgba(255,0,0,0.25)">"lucro presumido"</mark> (é optante do Simples) ou tratar startup como permitida (VUNESP Pref SP 2023);
+> - confundir o limite geral do MEI (R$ 81 mil até 2026; R$ 110 mil em 2027, LC 238/2026) com o do transportador autônomo de cargas (R$ 251.600, art. 18-F);
+> - achar que a empresa contratante do MEI (art. 18-B) está sempre livre de obrigação previdenciária;
+> - descrever o MEI como política de "pequenos e médios empresários" com caráter "eminentemente fiscal": o art. 18-E diz o contrário.
 
 > [!tip]- Lupa: a mecânica do desenquadramento do MEI
-> **A ideia em uma frase:** o MEI sai da sistemática de valores fixos por três portas (opção, vedação nova, excesso de receita) e o momento dos efeitos depende da porta e do tamanho do excesso.
+> **A ideia em uma frase:** o MEI sai da sistemática de valores fixos por três portas (opção, vedação nova, excesso de receita), e <mark style="background:#fff88f">o momento dos efeitos depende da porta e do tamanho do excesso</mark>.
 >
-> **Passo a passo:**
-> 1. Por opção: comunica no início do ano-calendário e os efeitos valem de 1º de janeiro do ano da comunicação (§7º, I).
-> 2. Por vedação nova do §4º (por exemplo, abriu filial): comunica até o último dia útil do mês seguinte; efeitos a partir do mês subsequente à situação (§7º, II; §17).
-> 3. Por excesso do limite anual (§1º): comunica até o último dia útil do mês seguinte; excesso de até 20% → efeitos em 1º de janeiro do ano seguinte; mais de 20% → retroativos a 1º de janeiro do ano do excesso (§7º, III).
-> 4. Excesso do limite de início de atividade (§2º): até 20% → ano seguinte; mais de 20% → retroativo ao início de atividade (§7º, IV).
-> 5. Desenquadrado, recolhe pela regra geral (§9º); no excesso de até 20%, paga a diferença em parcela única, sem acréscimos, com a apuração de janeiro (§10).
+> ```text
+> por que saiu? → quando valem os efeitos
+> ├─ opção (§7º, I)
+> │    → 1º de janeiro do ano da comunicação
+> ├─ vedação nova (§7º, II; §17)
+> │    → mês subsequente à situação
+> ├─ excesso do limite anual (§7º, III)
+> │    ├─ até 20% → 1º/jan do ano seguinte
+> │    └─ mais de 20% → 1º/jan do ano
+> │                     do excesso
+> └─ excesso no início de ativ. (§7º, IV)
+>      ├─ até 20% → ano seguinte
+>      └─ mais de 20% → início de atividade
+> ```
 >
-> *Exemplo ilustrativo (sem lastro):* o MEI com limite anual de R$ 81.000,00 fatura R$ 95.000,00 em 2026; o excesso (R$ 14.000,00) é menor que 20% do limite (R$ 16.200,00), então o desenquadramento vale a partir de 1º/01/2027; se tivesse faturado R$ 100.000,00 (excesso de R$ 19.000,00, acima de R$ 16.200,00), retroagiria a 1º/01/2026.
+> **Passo a passo (quando comunicar e como pagar):**
+> 1. Opção: comunica no início do ano-calendário.
+> 2. Vedação nova do §4º (por exemplo, abriu filial) e excesso do limite anual (§1º): comunica até o <span class="g-prazo">último dia útil do mês seguinte</span>.
+> 3. O limite de início de atividade é o do §2º.
+> 4. Desenquadrado, recolhe pela regra geral (§9º). No excesso de até 20%, paga a diferença em parcela única, <span class="g-cond">sem acréscimos</span>, com a apuração de janeiro (§10).
 >
-> **O erro clássico:** dizer que a opção pelos valores fixos pode ser alterada no meio do ano (o §5º, I a torna irretratável para todo o ano-calendário; a saída por opção só vale no início do ano, §7º, I) e trocar a régua de 20% (até 20%: ano seguinte; acima de 20%: retroativo).
+> *Exemplo ilustrativo (sem lastro):* MEI com limite anual de R$ 81.000,00; 20% do limite são R$ 16.200,00.
+> - Fatura R$ 95.000,00 em 2026: excesso de R$ 14.000,00, menor que a régua. Desenquadramento a partir de 1º/01/2027.
+> - Fatura R$ 100.000,00: excesso de R$ 19.000,00, acima de R$ 16.200,00. Retroage a 1º/01/2026.
+>
+> **O erro clássico:**
+> - dizer que a opção pelos valores fixos pode ser <mark style="background:rgba(255,0,0,0.25)">alterada no meio do ano</mark> (o §5º, I a torna irretratável para todo o ano-calendário; a saída por opção só vale no início do ano, §7º, I);
+> - trocar a régua de 20% (até 20%: ano seguinte; acima de 20%: retroativo).
 
 > [!tip]- Lupa: cancelar, baixar, dispensar: os três verbos do MEI
-> **A ideia em uma frase:** o MEI sai do cadastro por cancelamento (o Estado faz, depois de 12 meses de inatividade) ou por baixa (ele faz, pelo portal), e já nasce dispensado de certas obrigações; a banca troca o verbo, o prazo e o sujeito.
+> **A ideia em uma frase:** o MEI sai do cadastro por cancelamento ou por baixa, e já nasce dispensado de certas obrigações; <mark style="background:#fff88f">a banca troca o verbo, o prazo e o sujeito</mark>.
 >
-> **Passo a passo:**
-> 1. Cancelamento automático: 12 meses consecutivos sem recolhimento **ou declarações**, sem notificação, com publicação no Portal do Empreendedor (§15-B).
-> 2. Quem cancela é o Município? Só se tiver regulamentação própria de classificação de risco e processo simplificado (§18).
-> 3. Baixa: feita pelo MEI no portal, dispensa comunicar os órgãos públicos (§16-A).
-> 4. Dispensas (§13): Rais, art. 32, IV da Lei 8.212/91 e declaração de ausência de fato gerador do FGTS; tudo ressalvado o art. 18-C (MEI com empregado).
+> | Verbo | Quem faz | Como |
+> | --- | --- | --- |
+> | **Cancelar** (§15-B) | <span class="g-comp">o Estado</span> | Automático, após <span class="g-prazo">12 meses consecutivos</span> sem recolhimento **ou declarações**, sem notificação |
+> | **Baixar** (§16-A) | o MEI, pelo portal | Dispensa comunicar os órgãos públicos |
+> | **Dispensar** (§13) | já nasce dispensado | Rais, art. 32, IV da Lei 8.212/91 e declaração de ausência de fato gerador do FGTS |
+>
+> **Os detalhes:**
+> - O cancelamento é publicado no Portal do Empreendedor.
+> - O Município <span class="g-cond">só cancela</span> se tiver regulamentação própria de classificação de risco e processo simplificado (§18).
+> - As dispensas ficam todas ressalvadas pelo art. 18-C (MEI com empregado).
 >
 > *Exemplo ilustrativo (sem lastro):* o MEI não paga o DAS nem entrega a DASN por 12 meses seguidos: pode ter a inscrição cancelada sem aviso; quem baixa por conta própria no portal não precisa avisar nenhum outro órgão.
 >
-> **O erro clássico:** trocar o prazo (180 dias ou 24 meses no lugar de 12), trocar "recolhimento ou declarações" por só "recolher tributos", dizer que o MEI está obrigado à Rais e negar que ele possa optar pelos valores fixos. Foi o que derrubou as questões CEBRASPE/Maringá e FGV/Rio de 04/10.
+> **O erro clássico** (foi o que derrubou as questões CEBRASPE/Maringá e FGV/Rio de 04/10):
+> - trocar o prazo (180 dias ou 24 meses no lugar de 12);
+> - trocar "recolhimento ou declarações" por <mark style="background:rgba(255,0,0,0.25)">só "recolher tributos"</mark>;
+> - dizer que o MEI está obrigado à Rais;
+> - negar que ele possa optar pelos valores fixos.
 
 > [!quote]- Texto literal: Art. 18-A (caput, §1º, §4º e §4º-A), Art. 18-B, Art. 18-C (caput e §§1º e 2º), Art. 18-D, Art. 18-E e Art. 18-F (LC 123/2006, p. 1-2)
 > Art. 18-A. O Microempreendedor Individual - MEI poderá optar pelo recolhimento dos impostos e contribuições abrangidos pelo Simples Nacional <mark>em valores fixos mensais, <span class="g-cond">independentemente da receita bruta</span> por ele auferida no mês</mark>, na forma prevista neste artigo.
@@ -9256,8 +10780,12 @@ Recolhimento e DAS *(arts. 40 a 45, p. 51–55)*:
 
 > [!tip]- Lupa de prova: MEI rural e empregado
 > **O padrão:** regra certa do MEI com um requisito a mais. (padrão de 1 prova, não confirmado)
-> **A armadilha:** "desde que **não tenha empregados**".
-> **Como resolver:** desconfie da condição acrescentada: MEI pode ter empregado (um até 2026; até dois desde 1º/01/2027, LC 238/2026).
+>
+> **A armadilha:** "desde que <mark style="background:rgba(255,0,0,0.25)">**não tenha empregados**</mark>".
+>
+> **Como resolver:** <mark style="background:#fff88f">desconfie da condição acrescentada</mark>. MEI pode ter empregado:
+> - <span class="g-num">um</span> até 2026;
+> - <span class="g-num">até dois</span> desde 1º/01/2027 (LC 238/2026).
 
 > [!info]- Ponte
 > - [[P2 - Direito Tributário#Do MEI (Res. CGSN 140, arts. 100 a 120)]]: onde a nota trata do MEI pela Res. CGSN 140 (opção, desenquadramento e obrigações).
@@ -9290,14 +10818,17 @@ Recolhimento e DAS *(arts. 40 a 45, p. 51–55)*:
 > § 4º (VETADO).
 
 > [!tip]- Lupa: o que a banca acrescenta ou inverte no art. 34
-> **A ideia em uma frase:** o art. 34 amplia as presunções (todas as dos tributos do Simples), libera a troca de informações e cria uma notificação que **não** é fiscalização.
+> **A ideia em uma frase:** o art. 34 amplia as presunções (todas as dos tributos do Simples), libera a troca de informações e cria uma <mark style="background:#fff88f">notificação que **não** é fiscalização</mark>.
 >
-> **Passo a passo:**
-> 1. Presunções: de **todos** os tributos incluídos, nunca "exclusivamente" as do IR.
-> 2. Assistência mútua: permitida **sem convênio específico**; se a alternativa exigir convênio, é falsa.
-> 3. Notificação prévia: **não** é início de procedimento fiscal e **não** impede ação fiscal individual.
+> **Passo a passo:** três pontos, três trocas.
 >
-> **O erro clássico:** marcar a alternativa que exige "convênio específico" (FCC Pref J Guararapes 2024) ou que diz que a notificação "constituirá início de procedimento".
+> | Ponto | O art. 34 | A troca da banca |
+> | --- | --- | --- |
+> | Presunções | De **todos** os tributos incluídos | "exclusivamente" as do IR |
+> | Assistência mútua | Permitida <span class="g-cond">**sem convênio específico**</span> | exigir convênio |
+> | Notificação prévia | **Não** é início de procedimento fiscal e **não** impede ação fiscal individual | dizer que é início |
+>
+> **O erro clássico:** marcar a alternativa que exige <mark style="background:rgba(255,0,0,0.25)">"convênio específico"</mark> (FCC Pref J Guararapes 2024) ou que diz que a notificação "constituirá início de procedimento".
 
 ### Do Processo Administrativo Fiscal e Judicial do Simples (arts. 39 a 41 da LC nº 123/2006)
 - [ ] status [dom:: 3] [peso:: 3]
@@ -9321,15 +10852,28 @@ Recolhimento e DAS *(arts. 40 a 45, p. 51–55)*:
 > § 1º Os Estados, Distrito Federal e Municípios <mark>prestarão auxílio</mark> à Procuradoria-Geral da Fazenda Nacional, em relação aos tributos de sua competência, na forma a ser disciplinada por ato do Comitê Gestor.
 
 > [!tip]- Lupa: dois PATs, dois times de julgadores — não confundir Simples com IBS
-> **A ideia em uma frase:** desde 2026, o contencioso do Simples não é mais "sempre o ente que lançou" — quando o lançamento nasceu do IBS, quem julga é o CGIBS, o mesmo colegiado que julga o processo administrativo tributário do IBS por fora do Simples.
+> **A ideia em uma frase:** desde 2026, o contencioso do Simples não é mais "sempre o ente que lançou". Quando o lançamento nasceu do IBS, <mark style="background:#fff88f">quem julga é o CGIBS</mark>, o mesmo colegiado que julga o processo administrativo tributário do IBS por fora do Simples.
 >
-> **Passo a passo:**
-> 1. Pergunte: o lançamento/indeferimento/exclusão veio da União (RFB)? Julga a estrutura federal.
-> 2. Veio de tributo do IBS dentro do Simples? Julga o **CGIBS**, não o Estado/Município isoladamente.
-> 3. Veio de outro tributo estadual/municipal (não IBS) dentro do Simples? Julga o órgão daquele ente, podendo o Município transferir por convênio ao Estado.
-> 4. Em qualquer caso, quem representa a União em juízo é sempre a **PGFN**, nunca a PGE ou a Procuradoria do Município — mesmo quando o tributo discutido é estadual ou municipal.
+> ```text
+> de onde veio o lançamento,
+> o indeferimento ou a exclusão?
+> ├─ União (RFB)
+> │    └─ estrutura federal julga
+> ├─ IBS dentro do Simples
+> │    └─ CGIBS julga
+> └─ outro tributo estadual/municipal
+>      └─ órgão daquele ente julga
+>           └─ Município pode transferir
+>              por convênio ao Estado
 >
-> **O erro clássico:** achar que o processo administrativo tributário do IBS (LC 227/26, fora do Simples) e o contencioso do Simples que envolve IBS seguem exatamente o mesmo rito e prazos — são regimes vizinhos, mas o art. 39 só manda usar o CGIBS como órgão julgador; não importa automaticamente todo o procedimento do PAT do IBS "puro".
+> em juízo → sempre a PGFN
+> ```
+>
+> **Dois cuidados:**
+> - No IBS, julga o CGIBS, <span class="g-cond">não o Estado/Município isoladamente</span>.
+> - Em juízo, quem representa a União é <span class="g-comp">sempre a **PGFN**</span>, nunca a PGE ou a Procuradoria do Município, mesmo quando o tributo discutido é estadual ou municipal.
+>
+> **O erro clássico:** achar que o processo administrativo tributário do IBS (LC 227/26, fora do Simples) e o contencioso do Simples que envolve IBS seguem <mark style="background:rgba(255,0,0,0.25)">exatamente o mesmo rito e prazos</mark>. São regimes vizinhos, mas o art. 39 só manda usar o CGIBS como órgão julgador; não importa automaticamente todo o procedimento do PAT do IBS "puro".
 
 > [!info]- Ponte
 > - [[P2 - Reforma Tributária#Processo administrativo tributário do IBS (LC 227/26)]]: o CGIBS que julga o Simples quando o tributo é IBS é o mesmo colegiado desse processo — errou 12/16 (75%) no Contencioso Administrativo e 7/10 (70%) nas Normas Processuais, no caderno de 21/09 em Reforma Tributária.
@@ -9363,15 +10907,30 @@ Recolhimento e DAS *(arts. 40 a 45, p. 51–55)*:
 > III - <span class="g-cond">deverá</span> estabelecer, em certames para aquisição de bens de natureza divisível, <mark>cota de até <span class="g-num">25% (vinte e cinco por cento)</span></mark> do objeto para a contratação de microempresas e empresas de pequeno porte.
 
 > [!tip]- Lupa: débito não barra a participação na licitação
-> **A ideia em uma frase:** a ME/EPP com débito **pode participar**; a regularização só é cobrada na hora de assinar o contrato, e ela ganha 5 dias úteis para isso.
+> **A ideia em uma frase:** a ME/EPP com débito <mark style="background:#fff88f">**pode participar**</mark>; a regularização só é cobrada na hora de assinar o contrato, e ela ganha 5 dias úteis para isso.
 >
-> **Passo a passo:**
-> 1. Participar: apresenta a documentação **mesmo com restrição**.
-> 2. Vencer: se houver restrição, abre-se o prazo de 5 dias úteis (prorrogável).
-> 3. Não regularizar: perde o direito à contratação; a administração chama os remanescentes ou revoga.
-> 4. Empate: 10% (5% no pregão), com preferência para ME/EPP.
+> ```text
+> participar
+> │  apresenta a documentação
+> │  mesmo com restrição
+> ▼
+> vencer
+> │  com restrição: 5 dias úteis
+> │  (prorrogável)
+> ▼
+> não regularizou
+>    perde o direito à contratação
+>    ├─ chama os remanescentes
+>    └─ ou revoga
+> ```
 >
-> **O erro clássico:** achar que o débito impede a participação (foi o que derrubou o item I na CEBRASPE, MPC TCE-PA 2019, marcada C em vez de E). O segundo erro é tratar a subcontratação como **obrigatória**: no art. 48, II é "poderá".
+> - **Prazo para regularizar:** <span class="g-prazo">5 dias úteis</span>, que pode ser prorrogado.
+> - **Quem chama ou revoga:** a administração.
+> - **Empate:** <span class="g-num">10% (5% no pregão)</span>, com preferência para ME/EPP.
+>
+> **O erro clássico:**
+> - achar que o débito impede a participação (foi o que derrubou o item I na CEBRASPE, MPC TCE-PA 2019, marcada C em vez de E);
+> - tratar a subcontratação como <mark style="background:rgba(255,0,0,0.25)">**obrigatória**</mark>: no art. 48, II é "poderá".
 
 **LC 123/2006: empate ficto, objetivos, subcontratação e exportação (arts. 45, 47, 48 §§2º e 3º, 49-A)**
 
@@ -9396,18 +10955,36 @@ Recolhimento e DAS *(arts. 40 a 45, p. 51–55)*:
 > Parágrafo único. As pessoas jurídicas prestadoras de serviço de logística internacional, quando contratadas pelas empresas descritas nesta Lei Complementar, estão autorizadas a realizar atividades relativas a licenciamento administrativo, despacho aduaneiro, consolidação e desconsolidação de carga e a contratar seguro, câmbio, transporte e armazenagem de mercadorias, objeto da prestação do serviço, de forma simplificada e por meio eletrônico, na forma de regulamento. (Redação dada pela Lei Complementar nº 155, de 2016)
 
 > [!tip]- Lupa: o empate ficto passo a passo
-> **A ideia em uma frase:** o empate ficto dá à ME/EPP a chance de cobrir a melhor oferta, mas só quando a melhor oferta inicial **não** é de ME/EPP e a diferença está dentro de 10% (5% no pregão).
+> **A ideia em uma frase:** o empate ficto dá à ME/EPP a chance de cobrir a melhor oferta, mas <mark style="background:#fff88f">só quando a melhor oferta inicial **não** é de ME/EPP</mark> e a diferença está dentro de 10% (5% no pregão).
 >
-> **Passo a passo:**
-> 1. Verifique se a proposta mais bem classificada foi de ME/EPP: se foi, não há empate ficto (art. 45, §2º).
-> 2. Se não foi, olhe as propostas de ME/EPP até 10% acima (5% no pregão) da melhor (art. 44, §§1º e 2º).
-> 3. A ME/EPP mais bem classificada dentro dessa faixa pode cobrir a melhor oferta: no pregão, tem 5 minutos após os lances (art. 45, §3º).
-> 4. Se cobrir, ganha; se não, chama-se a próxima ME/EPP da faixa, na ordem de classificação, e se as propostas forem iguais, há sorteio (art. 45, II e III).
-> 5. Se nenhuma cobrir, vence a proposta originalmente vencedora (art. 45, §1º).
+> ```text
+> a melhor proposta é de ME/EPP?
+> ├─ sim → não há empate ficto (§2º)
+> └─ não → há ME/EPP na faixa?
+>      │   até 10% acima (5% no pregão)
+>      └─ a mais bem classificada
+>         pode cobrir
+>           ├─ cobriu → ganha
+>           └─ não cobriu → próxima
+>              ME/EPP da faixa
+>                └─ nenhuma cobriu →
+>                   vence a proposta
+>                   original (§1º)
+> ```
 >
-> *Exemplo ilustrativo (sem lastro):* a melhor proposta é de R$ 100,00, de empresa que não é ME/EPP, e duas ME/EPP ofertam R$ 108,00 e R$ 109,00. Numa licitação com faixa de 10% (até R$ 110,00), as duas estão na faixa e a de R$ 108,00 é chamada primeiro para cobrir a melhor oferta; no pregão, a faixa é de 5% (até R$ 105,00), então nenhuma delas está na faixa e não há empate ficto.
+> **Os artigos e o detalhe do pregão:**
+> - Faixa: art. 44, §§1º e 2º. Todo o resto do esquema: art. 45.
+> - No pregão, a ME/EPP tem <span class="g-prazo">5 minutos após os lances</span> para cobrir (art. 45, §3º).
+> - A chamada segue a ordem de classificação; se as propostas forem iguais, há <span class="g-cond">sorteio</span> (art. 45, II e III).
 >
-> **O erro clássico:** aplicar o empate ficto quando a melhor oferta já é de ME/EPP, trocar 10% e 5% entre modalidades e esquecer o prazo de 5 minutos e a preclusão no pregão.
+> *Exemplo ilustrativo (sem lastro):* a melhor proposta é de R$ 100,00, de empresa que não é ME/EPP, e duas ME/EPP ofertam R$ 108,00 e R$ 109,00.
+> - **Faixa de 10%** (até R$ 110,00): as duas estão na faixa, e a de R$ 108,00 é chamada primeiro para cobrir a melhor oferta.
+> - **Pregão, faixa de 5%** (até R$ 105,00): nenhuma delas está na faixa e não há empate ficto.
+>
+> **O erro clássico:**
+> - aplicar o empate ficto quando <mark style="background:rgba(255,0,0,0.25)">a melhor oferta já é de ME/EPP</mark>;
+> - trocar 10% e 5% entre modalidades;
+> - esquecer o prazo de 5 minutos e a preclusão no pregão.
 
 > [!info]- Ponte
 > - [[P2 - Direito Tributário#Das Licitações Públicas e da Cédula de Crédito Microempresarial (arts. 42 a 49 da LC nº 123/2006)]]: neste heading o art. 44 (10% e 5%) e o art. 48 (R$ 80.000,00, subcontratação e cota de 25%) já estão com literal; o art. 45 é o passo seguinte do empate.
@@ -9464,18 +11041,33 @@ Quadro: dupla visita (art. 55, §1º e §6º)
 | auto lavrado sem dupla visita (§6º) | **nulo**, obrigação principal ou acessória |
 
 > [!tip]- Lupa: dupla visita: a regra e o que a derruba
-> **A ideia em uma frase:** a primeira visita orienta, a segunda autua; sem a primeira, o auto é nulo, salvo nas hipóteses em que a lei tira a orientação.
+> **A ideia em uma frase:** <mark style="background:#fff88f">a primeira visita orienta, a segunda autua</mark>; sem a primeira, o auto é nulo, salvo nas hipóteses em que a lei tira a orientação.
 >
-> **Passo a passo:**
-> 1. Veja a matéria: trabalhista, metrológica, sanitária, ambiental, de segurança, de consumo ou de uso do solo? Se for tributo, o art. 55 não vale (§4º).
-> 2. Veja o risco: alto risco fica fora (§3º), e as hipóteses do §9º também.
-> 3. Veja a infração: falta de registro de empregado, falta de anotação da CTPS, reincidência, fraude, resistência ou embaraço dispensam a dupla visita (§1º).
-> 4. Nas demais, a primeira visita é orientadora; só a segunda autua.
-> 5. Auto lavrado sem dupla visita é nulo (§6º), seja a obrigação principal ou acessória.
+> ```text
+> é tributo?
+> ├─ sim → art. 55 não vale (§4º)
+> └─ não → alto risco (§3º) ou
+>      │   hipótese do §9º?
+>      ├─ sim → fora da regra
+>      └─ não → infração do §1º?
+>           ├─ sim → dispensa a dupla visita
+>           └─ não → 1ª visita orienta,
+>                │   só a segunda autua
+>                └─ sem dupla visita
+>                     → auto nulo (§6º)
+> ```
+>
+> **Detalhes do passo a passo:**
+> - **Matérias do art. 55:** trabalhista, metrológica, sanitária, ambiental, de segurança, de consumo ou de uso do solo.
+> - **Infrações do §1º:** falta de registro de empregado, falta de anotação da CTPS, reincidência, fraude, resistência ou embaraço.
+> - **Nulidade:** vale para a obrigação <span class="g-cond">principal ou acessória</span>.
 >
 > *Exemplo ilustrativo (sem lastro):* a Vigilância Sanitária autua a ME na primeira visita por alvará sanitário desatualizado, sem fraude nem reincidência, em atividade de risco compatível com a regra: o auto é nulo; se fosse falta de registro de empregado, a autuação direta seria válida.
 >
-> **O erro clássico:** estender a dupla visita ao processo tributário (o §4º manda aplicar os arts. 39 e 40), esquecer que reincidência e fraude a dispensam e achar que a nulidade só vale para obrigação principal (o §6º inclui a acessória).
+> **O erro clássico:**
+> - estender a dupla visita ao <mark style="background:rgba(255,0,0,0.25)">processo tributário</mark> (o §4º manda aplicar os arts. 39 e 40);
+> - esquecer que reincidência e fraude a dispensam;
+> - achar que a nulidade só vale para obrigação principal (o §6º inclui a acessória).
 
 > [!info]- Ponte
 > - [[P2 - Direito Tributário#Da Fiscalização e das Penalidades (Res. CGSN 140, arts. 85 a 99)]]: a fiscalização do Simples (tributária) tem regras próprias na Res. CGSN 140; o art. 55, §4º da LC manda separá-la desta fiscalização orientadora.
@@ -9510,16 +11102,18 @@ Quadro: dupla visita (art. 55, §1º e §6º)
 > § 4º A microempresa ou a empresa de pequeno porte <mark><span class="g-cond">não poderá participar simultaneamente</span> de mais de uma sociedade de propósito específico</mark> de que trata este artigo.
 
 > [!tip]- Lupa: o macete da SPE
-> **A ideia em uma frase:** a SPE é um veículo de exportação das ME/EPP optantes, com regime próprio: lucro real, PIS/Cofins não cumulativo, sociedade limitada e nenhum crédito na compra para exportar.
+> **A ideia em uma frase:** a SPE é um <mark style="background:#fff88f">veículo de exportação das ME/EPP optantes</mark>, com regime próprio: lucro real, PIS/Cofins não cumulativo, sociedade limitada e nenhum crédito na compra para exportar.
 >
 > **Passo a passo:**
-> 1. Sócios: só ME/EPP **optantes**; PJ não optante não entra.
-> 2. Forma: **limitada**; cooperativa e S/A não.
-> 3. Tributos: **lucro real** e PIS/Cofins **não cumulativos**.
-> 4. Exportação: exporta **só** os bens das sócias e **sem crédito** (§3º).
-> 5. Vedado: exercer atividade vedada às ME/EPP.
+> 1. **Sócios:** <span class="g-cond">só ME/EPP **optantes**</span>; PJ não optante não entra.
+> 2. **Forma:** **limitada**; cooperativa e S/A não.
+> 3. **Tributos:** **lucro real** e PIS/Cofins **não cumulativos**.
+> 4. **Exportação:** exporta **só** os bens das sócias e **sem crédito** (§3º).
+> 5. **Vedado:** exercer atividade vedada às ME/EPP.
 >
-> **O erro clássico:** trocar o regime de apuração (lucro presumido, cumulativo) ou dizer que "ao menos uma" sócia optante basta (VUNESP Pref SP 2023, marcada C; correta A).
+> **O erro clássico:**
+> - trocar o regime de apuração (lucro presumido, cumulativo);
+> - dizer que <mark style="background:rgba(255,0,0,0.25)">"ao menos uma"</mark> sócia optante basta (VUNESP Pref SP 2023, marcada C; correta A).
 
 ### Do Investidor-Anjo (arts. 61-A a 61-D da LC nº 123/2006)
 - [ ] status [dom:: 0] [peso:: 2]
@@ -9552,16 +11146,25 @@ Quadro: dupla visita (art. 55, §1º e §6º)
 > § 7º O investidor-anjo <span class="g-cond">somente</span> poderá exercer o direito de resgate depois de decorridos, <span class="g-prazo">no mínimo, 2 (dois) anos</span> do aporte de capital, ou prazo superior estabelecido no contrato de participação, e seus haveres serão pagos na forma prevista no art. 1.031 da Lei nº 10.406, de 10 de janeiro de 2002 (Código Civil), não permitido ultrapassar o valor investido devidamente corrigido por índice previsto em contrato.
 
 > [!tip]- Lupa: investidor-anjo, dinheiro dentro e pessoa fora
-> **A ideia em uma frase:** o dinheiro do anjo entra na empresa, mas ele fica do lado de fora: não manda e não responde por dívida.
+> **A ideia em uma frase:** o dinheiro do anjo entra na empresa, mas <mark style="background:#fff88f">ele fica do lado de fora</mark>: não manda e não responde por dívida.
 >
 > **Passo a passo:**
-> 1. A alternativa lhe dá voto, gerência ou veto? Errada: a participação é só consultiva.
+> 1. A alternativa lhe dá voto, gerência ou veto? Errada: a participação é <span class="g-cond">só consultiva</span>.
 > 2. Faz com que ele responda por dívida, ainda que por confusão patrimonial? Errada.
-> 3. Traz prazo? **2** é o mínimo para resgatar; **7** é o máximo para remunerar e para a vigência.
+> 3. Traz prazo? <span class="g-prazo">**2** é o mínimo para resgatar</span>; **7** é o máximo para remunerar e para a vigência.
 >
-> *Exemplo ilustrativo (sem lastro):* Ana aporta R$ 100 mil numa ME em 2027. Pode resgatar a partir de 2029 e ser remunerada até 2034, no máximo. Se a ME falir, ninguém cobra a dívida dela.
+> *Exemplo ilustrativo (sem lastro):* Ana aporta R$ 100 mil numa ME em 2027.
 >
-> **O erro clássico:** aceitar prazo de resgate menor que 2 anos porque "está no contrato": o contrato só pode aumentar.
+> ```text
+> 2027 ─────── 2029 ───────────── 2034
+>  │            │                  │
+> aporta       já pode            fim da
+> R$ 100 mil   resgatar           remuneração
+> ```
+>
+> Se a ME falir, ninguém cobra a dívida dela.
+>
+> **O erro clássico:** aceitar prazo de resgate <mark style="background:rgba(255,0,0,0.25)">menor que 2 anos</mark> porque "está no contrato": o contrato só pode aumentar.
 
 > [!example]- Cobrado em prova (FGV, questões do Passo Estratégico, PDF 15)
 > - FGV, CGE-SC 2023 (Auditor, Direito) → só é certo o exame de livros e caixa a qualquer momento; erradas a remuneração de "2 a 10 anos" e a ressalva da confusão patrimonial (gab. E, p. 6).
@@ -9593,17 +11196,22 @@ Quadro: art. 70, o quórum da ME/EPP contra o do Código Civil
 | publicação do ato societário | **dispensada** | art. 71 |
 
 > [!tip]- Lupa: o quórum de mais da metade do capital
-> **A ideia em uma frase:** numa ME ou EPP, quem tem mais da metade do capital decide sem convocar reunião; o número que o enunciado dá (por exemplo 3/5) é só o capital dos sócios que votaram, não o quórum.
+> **A ideia em uma frase:** numa ME ou EPP, <mark style="background:#fff88f">quem tem mais da metade do capital decide</mark> sem convocar reunião. O número que o enunciado dá (por exemplo 3/5) é só o capital dos sócios que votaram, não o quórum.
 >
 > **Passo a passo:**
 > 1. Confirme que a sociedade é ME ou EPP: se sim, vale o art. 70, e a assembleia ou reunião é dispensada.
 > 2. Some o capital dos sócios que votaram a favor e compare com a metade do capital social.
-> 3. Se passar da metade, a deliberação é válida (o "primeiro número inteiro superior à metade").
-> 4. Verifique as exceções do §1º: cláusula contratual contrária, justa causa para exclusão de sócio ou sócio que ponha a empresa em risco; aí se reúne.
+> 3. Se passar da metade, a deliberação é válida (o <span class="g-num">"primeiro número inteiro superior à metade"</span>).
+> 4. Verifique as exceções do §1º, em que se reúne:
+>    - cláusula contratual contrária;
+>    - justa causa para exclusão de sócio;
+>    - sócio que ponha a empresa em risco.
 >
-> *Exemplo ilustrativo (sem lastro):* sociedade com capital de 1.000 quotas: o "primeiro número inteiro superior à metade" é 501; sócios com 600 quotas aprovam sem reunião, como Lafaiete e Carmelo na questão de 04/10, que detinham 3/5 do capital.
+> *Exemplo ilustrativo (sem lastro):* sociedade com capital de 1.000 quotas: o "primeiro número inteiro superior à metade" é 501. Sócios com 600 quotas aprovam sem reunião, como Lafaiete e Carmelo na questão de 04/10, que detinham 3/5 do capital.
 >
-> **O erro clássico:** tomar o 3/5 do enunciado como se fosse o quórum exigido e achar que é quórum do Código Civil (3/4, 4/5 ou unanimidade); a LC 123 substitui isso pela maioria do capital para ME/EPP.
+> **O erro clássico:**
+> - tomar <mark style="background:rgba(255,0,0,0.25)">o 3/5 do enunciado</mark> como se fosse o quórum exigido;
+> - achar que é quórum do Código Civil (3/4, 4/5 ou unanimidade); a LC 123 substitui isso pela maioria do capital para ME/EPP.
 
 > [!quote]- Texto literal: Arts. 68, 70, 71, 73 e 73-A (LC 123/2006, p. 3)
 > Art. 68. Considera-se <mark style="background:#fff88f">pequeno empresário</mark>, para efeito de aplicação do disposto nos arts. 970 e 1.179 da Lei nº 10.406, de 10 de janeiro de 2002 (Código Civil), o empresário individual caracterizado como microempresa na forma desta Lei Complementar que aufira receita bruta anual até o limite previsto no § 1º do art. 18-A.
@@ -9790,18 +11398,32 @@ Efeitos da exclusão de ofício *(art. 84)*:
 - Inciso XXV do art. 15: o titular ou sócio é considerado <mark>empregado</mark> (ou empregado doméstico) e a contratante fica sujeita a todas as obrigações da relação, inclusive tributárias e previdenciárias (§9º).
 
 > [!tip]- Lupa: exclusão por comunicação × exclusão de ofício
-> **A ideia em uma frase:** quando a causa da exclusão é conhecida pela empresa, ela tem de comunicar no prazo e os efeitos seguem o art. 81; quando é o fisco que descobre, a exclusão é de ofício e os efeitos seguem o art. 84, que, se faltou comunicação obrigatória, manda usar as mesmas datas do art. 81.
+> **A ideia em uma frase:** se a causa é conhecida pela empresa, <mark style="background:#fff88f">ela tem de comunicar no prazo</mark>; se é o fisco que descobre, a exclusão é de ofício.
+>
+> ```text
+> causa de comunicação obrigatória
+> (art. 81, II)
+> ├─ a empresa comunicou
+> │    └─ datas do art. 81
+> └─ não comunicou → exclusão de ofício
+>      ├─ quem, termo, impugnação: art. 83
+>      └─ efeitos: art. 84
+>           └─ faltou comunicação obrigatória
+>                → mesmas datas do art. 81
+> ```
 >
 > **Passo a passo:**
 > 1. Identifique o motivo: excesso de receita, vedação do art. 15, débito ou infração.
-> 2. Veja se era caso de comunicação obrigatória (art. 81, II) e em que prazo. Se a empresa comunicou, valem as datas do art. 81.
-> 3. Se não comunicou, o ente exclui de ofício: art. 83 (quem, termo, impugnação) e art. 84 (efeitos).
-> 4. Nas hipóteses V e VI do art. 84 (cadastro e débito), há 90 dias após a ciência para regularizar e permanecer.
-> 5. Nas condutas do art. 84, IV, a exclusão vale no próprio mês e a empresa fica 3 anos sem poder optar (10, se houve fraude).
+> 2. Siga o esquema e confira em que prazo cabia a comunicação.
+> 3. Hipóteses V e VI do art. 84 (cadastro e débito): há <span class="g-prazo">90 dias após a ciência</span> para regularizar e permanecer.
+> 4. Condutas do art. 84, IV: a exclusão vale no próprio mês e a empresa fica <span class="g-num">3 anos</span> sem poder optar (10, se houve fraude).
 >
 > *Exemplo ilustrativo (sem lastro):* em março a empresa passa a ter sócio pessoa jurídica (vedação do art. 15, II). Deveria comunicar até o último dia útil de abril, e os efeitos seriam a partir de 1º de abril (art. 81, II, "c").
 >
-> **O erro clássico:** trocar "ano-calendário subsequente" (débito, art. 81, II, "d", e art. 84, VI) por "mês seguinte" (vedações do art. 15); esquecer que as condutas do art. 84, IV, valem **no próprio mês** e bloqueiam nova opção por 3 anos; e achar que a impugnação nunca tem efeito: o termo só se torna efetivo depois da decisão definitiva desfavorável (art. 83, §3º).
+> **O erro clássico:**
+> - trocar <mark style="background:rgba(255,0,0,0.25)">"ano-calendário subsequente"</mark> (débito, art. 81, II, "d", e art. 84, VI) por "mês seguinte" (vedações do art. 15);
+> - esquecer que as condutas do art. 84, IV, valem **no próprio mês** e bloqueiam nova opção por 3 anos;
+> - achar que a impugnação nunca tem efeito: o termo só se torna efetivo depois da decisão definitiva desfavorável (art. 83, §3º).
 
 > [!quote]- Texto literal: Arts. 81 e 84 (caput a §5º) (Res. CGSN 140, p. 75–82)
 > Art. 81. A exclusão do Simples Nacional, mediante comunicação da ME ou da EPP à RFB, em aplicativo disponibilizado no Portal do Simples Nacional, dar-se-á:
@@ -9900,11 +11522,29 @@ Efeitos da exclusão de ofício *(art. 84)*:
 > Art. 37. A imposição das multas de que trata esta Lei Complementar <span class="g-cond">não exclui</span> a aplicação das <mark>sanções previstas na legislação penal</mark>, inclusive em relação a declaração falsa, adulteração de documentos e emissão de nota fiscal em desacordo com a operação efetivamente praticada, a que estão sujeitos o titular ou sócio da pessoa jurídica.
 
 > [!tip]- Lupa: de onde vêm os acréscimos do Simples
-> **A ideia:** o Simples não tem regra própria de juros e multa sobre o tributo pago fora do prazo; ele pega emprestada a do **imposto de renda** e a estende ao ICMS e ao ISS recolhidos no DAS.
+> **A ideia:** o Simples não tem regra própria de juros e multa sobre o tributo pago fora do prazo; ele <mark style="background:#fff88f">pega emprestada a do **imposto de renda**</mark> e a estende ao ICMS e ao ISS recolhidos no DAS.
 >
-> **O passo a passo:** (1) atraso sem ação fiscal → juros e multa de mora pela regra federal do IR; (2) lançamento de ofício → multas do art. 96 da Res. CGSN 140 (75% como regra); (3) obrigação acessória (Defis, PGDAS-D, comunicação de exclusão) → multas próprias da LC 123, arts. 36 a 38-B; (4) crime → art. 37, sem prejuízo das multas.
+> **O passo a passo:**
 >
-> **O erro clássico:** dizer que o ICMS e o ISS do Simples seguem os juros e multas da legislação estadual ou municipal (seguem a do IR, art. 35), ou que pagar a multa afasta a responsabilidade penal do sócio (art. 37).
+> ```text
+> o que aconteceu?
+> ├─ atraso sem ação fiscal
+> │    → juros e multa de mora do IR
+> ├─ lançamento de ofício
+> │    → multas do art. 96 da Res. CGSN 140
+> │      (75% como regra)
+> ├─ obrigação acessória
+> │    → multas próprias da LC 123,
+> │      arts. 36 a 38-B
+> └─ crime
+>      → art. 37, sem prejuízo das multas
+> ```
+>
+> Obrigação acessória, aqui, é Defis, PGDAS-D e comunicação de exclusão. A regra do IR é a <span class="g-cond">federal</span>.
+>
+> **O erro clássico:**
+> - dizer que o ICMS e o ISS do Simples seguem os juros e multas da <mark style="background:rgba(255,0,0,0.25)">legislação estadual ou municipal</mark> (seguem a do IR, art. 35);
+> - dizer que pagar a multa afasta a responsabilidade penal do sócio (art. 37).
 
 > [!info]- Ponte
 > - [[P2 - Legislação Tributária Federal#ITR: pagamento — prazo, quotas e acréscimos (Lei 9.393/1996, arts. 12 e 13)]]: os acréscimos moratórios dos tributos federais, que o art. 35 manda aplicar.
@@ -10120,17 +11760,38 @@ Multas por declaração e comunicação *(arts. 97-A, 98 e 99)*:
 > § 9º Na hipótese de a receita bruta auferida no ano-calendário exceder em mais de <span class="g-num">20% (vinte por cento)</span> os limites previstos no art. 100, conforme o caso, o contribuinte deverá informar no PGDAS-D as receitas efetivas mensais, e recolher as diferenças relativas aos tributos <mark>com os acréscimos legais</mark> na forma prevista na legislação do Imposto sobre a Renda, sem prejuízo do disposto no § 7º.
 
 > [!tip]- Lupa: desenquadrar do Simei não é ser excluído do Simples
-> **A ideia em uma frase:** o Simei é só a forma de pagar valor fixo; sair dele em regra devolve o contribuinte à regra geral do Simples Nacional, e o tamanho do excesso de receita define quando e como se paga a diferença.
+> **A ideia em uma frase:** o Simei é só a forma de pagar valor fixo; sair dele em regra <mark style="background:#fff88f">devolve o contribuinte à regra geral do Simples Nacional</mark>. O tamanho do excesso de receita define quando e como se paga a diferença.
+>
+> ```text
+> excesso sobre o limite
+> ├─ até 20%
+> │    ├─ efeitos: 1º de janeiro
+> │    │  do ano seguinte
+> │    └─ diferença SEM acréscimos,
+> │       no DAS de janeiro
+> └─ acima de 20%
+>      ├─ efeitos retroativos:
+>      │    ├─ 1º de janeiro do ano
+>      │    │  do excesso
+>      │    └─ no início de atividade,
+>      │       ao início
+>      └─ diferença COM acréscimos
+> ```
 >
 > **Passo a passo:**
-> 1. Compare a receita do ano com o limite (R$ 81 mil até 2026 e R$ 110 mil em 2027 (LC 238/2026), ou o proporcional no início de atividade) e calcule 20% dele.
-> 2. Excesso **até 20%**: comunica até o último dia útil do mês seguinte ao excesso; efeitos em 1º de janeiro do ano seguinte; paga a diferença **sem acréscimos** no DAS de janeiro (art. 115, §8º).
-> 3. Excesso **acima de 20%**: comunica no mesmo prazo; efeitos **retroativos** (1º de janeiro do ano do excesso; no início de atividade, ao início); informa as receitas mensais no PGDAS-D e paga a diferença **com acréscimos** (§9º).
-> 4. Em ambos os casos o MEI continua no Simples pela regra geral, salvo se também for excluído (§§1º, 6º e 7º).
+> 1. **Limite:** R$ 81 mil até 2026 e R$ 110 mil em 2027 (LC 238/2026), ou o proporcional no início de atividade. Calcule 20% dele.
+> 2. **Comunicação, nos dois casos:** até o <span class="g-prazo">último dia útil do mês seguinte</span> ao excesso.
+> 3. **Como paga:** até 20%, art. 115, §8º; acima, informa as receitas mensais no PGDAS-D (§9º).
+> 4. **Depois:** o MEI continua no Simples pela regra geral, <span class="g-cond">salvo se também for excluído</span> (§§1º, 6º e 7º).
 >
-> *Exemplo ilustrativo (sem lastro):* MEI com limite de R$ 81.000,00; 20% é R$ 16.200,00, então o teto da faixa branda é R$ 97.200,00. Receita de R$ 90.000,00: desenquadramento em 1º de janeiro do ano seguinte e diferença paga sem acréscimos. Receita de R$ 100.000,00: efeitos retroativos a 1º de janeiro do ano do excesso, com juros e multa.
+> *Exemplo ilustrativo (sem lastro):* limite de R$ 81.000,00; 20% é R$ 16.200,00, então o teto da faixa branda é R$ 97.200,00.
+> - Receita de R$ 90.000,00: desenquadramento em 1º de janeiro do ano seguinte e diferença paga sem acréscimos.
+> - Receita de R$ 100.000,00: efeitos retroativos a 1º de janeiro do ano do excesso, com juros e multa.
 >
-> **O erro clássico:** dizer que o excesso acima de 20% retroage sempre ao início de atividade (só retroage ao início quando o excesso é sobre o limite proporcional; para o limite anual é 1º de janeiro do ano do excesso); achar que desenquadrar do Simei é o mesmo que ser excluído do Simples (art. 115, §1º); e esquecer que o prazo de comunicação é o último dia útil do **mês seguinte** ao excesso.
+> **O erro clássico:**
+> - dizer que o excesso acima de 20% retroage <mark style="background:rgba(255,0,0,0.25)">sempre ao início de atividade</mark> (só retroage ao início quando o excesso é sobre o limite proporcional; para o limite anual é 1º de janeiro do ano do excesso);
+> - achar que desenquadrar do Simei é o mesmo que ser excluído do Simples (art. 115, §1º);
+> - esquecer que o prazo de comunicação é o último dia útil do **mês seguinte** ao excesso.
 
 
 ### Do Processo (Res. CGSN 140, arts. 121 a 141-G)
@@ -10280,8 +11941,16 @@ A dívida regularmente inscrita goza de <mark class="prova" style="background:rg
 
 > [!tip]- Lupa de prova: Dívida ativa: a presunção do art. 204
 > **O padrão:** pergunta genérica sobre a dívida ativa; a certa copia o caput do art. 204 e as erradas inventam regras de liquidez e de conteúdo da CDA. (padrão de 1 prova, não confirmado)
-> **A armadilha:** (B) "a fluência de juros de mora superior a um ano compromete a liquidez do crédito"; (C) "não precisa conter a data de vencimento"; (E) a descrição do fato gerador "torna desnecessária a indicação da capitulação legal".
-> **Como resolver:** art. 204: a dívida regularmente inscrita goza da presunção de certeza e liquidez e tem efeito de prova pré-constituída; a presunção é relativa e cede a prova inequívoca do sujeito passivo ou do terceiro.
+>
+> **A armadilha:**
+> - (B) "a fluência de juros de mora superior a um ano <mark style="background:rgba(255,0,0,0.25)">compromete a liquidez</mark> do crédito";
+> - (C) "não precisa conter a data de vencimento";
+> - (E) a descrição do fato gerador "torna desnecessária a indicação da capitulação legal".
+>
+> **Como resolver**, pelo art. 204:
+> 1. A dívida regularmente inscrita goza da <mark style="background:#fff88f">presunção de certeza e liquidez</mark>.
+> 2. Tem efeito de prova pré-constituída.
+> 3. A presunção é <span class="g-cond">relativa</span>: cede a prova inequívoca do sujeito passivo ou do terceiro.
 
 #### 1.2.2. Requisitos do Termo de Inscrição da Dívida Ativa
 - [x] status [dom:: 3.5] [peso:: 3] ✅ 2026-10-02
@@ -10337,8 +12006,12 @@ Base legal: <mark class="prova" style="background:rgba(0,170,170,0.28)">CTN art.
 
 > [!tip]- Lupa de prova: CDA na execução fiscal
 > **O padrão:** V/F sobre valor da causa, ausência da CDA e substituição. (padrão de 1 prova FGV estadual, não confirmado)
-> **A armadilha:** Trocar 'até a decisão de primeira instância' por outro marco.
-> **Como resolver:** Art. 2º, § 8º, da LEF: emenda ou substituição até a decisão de primeira instância, com devolução do prazo para embargos.
+>
+> **A armadilha:** trocar 'até a decisão de primeira instância' por <mark style="background:rgba(255,0,0,0.25)">outro marco</mark>.
+>
+> **Como resolver:** art. 2º, § 8º, da LEF.
+> - **Até quando:** emenda ou substituição <span class="g-prazo">até a decisão de primeira instância</span>.
+> - **Efeito:** devolução do prazo para embargos.
 
 > [!example]- Prova anterior: IBAM 2026 · Guarulhos · Q69 (gab. D · preliminar)
 > **Trecho usado:** "a Fazenda Pública pode substituir a certidão de dívida ativa (CDA) até a prolação da sentença de embargos, quando se tratar de correção de erro material ou formal, vedada a modificação do sujeito passivo da execução"
@@ -10348,8 +12021,19 @@ Base legal: <mark class="prova" style="background:rgba(0,170,170,0.28)">CTN art.
 
 > [!tip]- Lupa de prova: Substituição da CDA: o que a Súmula 392 permite
 > **O padrão:** cinco alternativas sobre dívida ativa e CDA; a certa é a que copia a Súmula 392 do STJ. (padrão de 1 prova, não confirmado)
-> **A armadilha:** (A) "A inscrição em dívida ativa constitui, por si só, o crédito tributário"; (B) "presunção absoluta de certeza e liquidez"; (C) "deve ser obrigatoriamente acompanhada de demonstrativo de cálculo do débito"; (E) "a petição inicial pode ser indeferida sob o argumento da falta de indicação do CPF ou CNPJ".
-> **Como resolver:** Súmula STJ 392: a substituição vai até a sentença dos embargos, só para corrigir erro material ou formal, vedada a modificação do sujeito passivo; a tabela da nota mostra o que pode e o que não pode ser corrigido (Temas 166 e 1350).
+>
+> **A armadilha:**
+> - (A) "A inscrição em dívida ativa constitui, por si só, o crédito tributário";
+> - (B) "presunção <mark style="background:rgba(255,0,0,0.25)">absoluta</mark> de certeza e liquidez";
+> - (C) "deve ser obrigatoriamente acompanhada de demonstrativo de cálculo do débito";
+> - (E) "a petição inicial pode ser indeferida sob o argumento da falta de indicação do CPF ou CNPJ".
+>
+> **Como resolver**, pela Súmula STJ 392:
+> 1. **Até quando:** a substituição vai <span class="g-prazo">até a sentença dos embargos</span>.
+> 2. **Para quê:** só para corrigir <mark style="background:#fff88f">erro material ou formal</mark>.
+> 3. **Limite:** <span class="g-cond">vedada a modificação do sujeito passivo</span>.
+>
+> A tabela da nota mostra o que pode e o que não pode ser corrigido (Temas 166 e 1350).
 
 > [!example]- Prova anterior: IBAM 2026 · São Vicente · Q49 (gab. B · preliminar)
 > **Trecho usado:** "CTN art. 203 (nulidade sanável até decisão de 1ª instância)"
@@ -10390,11 +12074,23 @@ A execução fiscal é regida pela **Lei 6.830/1980 (LEF)** e, **subsidiariament
 > Parágrafo Único - A propositura, pelo contribuinte, da ação prevista neste artigo importa em <mark>renúncia ao poder de recorrer na esfera administrativa</mark> e desistência do recurso acaso interposto."
 
 > [!tip]- Lupa: foi ao Judiciário, largou o recurso
-> **A ideia em uma frase:** as duas vias não correm juntas; quem escolhe a judicial renuncia à administrativa.
+> **A ideia em uma frase:** as duas vias não correm juntas; <mark style="background:#fff88f">quem escolhe a judicial renuncia à administrativa</mark>.
 >
-> **O passo a passo:** auto de infração → recurso administrativo pendente → contribuinte ajuíza anulatória → o recurso é tido por desistido e o processo administrativo se extingue.
+> **O passo a passo:**
 >
-> **O erro clássico:** dizer que a esfera administrativa continua em paralelo ou que só a execução fiscal produz esse efeito.
+> ```text
+> auto de infração
+>    ▼
+> recurso administrativo pendente
+>    ▼
+> contribuinte ajuíza anulatória
+>    ├─ recurso: tido por desistido
+>    └─ processo administrativo: extinto
+> ```
+>
+> **O erro clássico:**
+> - dizer que a esfera administrativa <mark style="background:rgba(255,0,0,0.25)">continua em paralelo</mark>;
+> - dizer que só a execução fiscal produz esse efeito.
 
 ### Execução fiscal: jurisprudência nova (SERASAJUD, falência, penhora)
 
@@ -10627,11 +12323,24 @@ O **devedor pode garantir a execução** das seguintes maneiras (art. 9º da LEF
 > A fiança bancária e o seguro garantia só poderão ser liquidados, no todo ou parcialmente, após o <mark>trânsito em julgado</mark> de decisão de mérito em desfavor do contribuinte, <span class="g-cond">vedada</span> a sua liquidação antecipada.
 
 > [!tip]- Lupa: só o depósito em dinheiro cessa juros e correção
-> **A ideia em uma frase:** garantir a execução não congela a dívida — só o dinheiro efetivamente entregue ao Juízo faz o valor parar de crescer.
+> **A ideia em uma frase:** garantir a execução não congela a dívida; <mark style="background:#fff88f">só o dinheiro efetivamente entregue ao Juízo</mark> faz o valor parar de crescer.
 >
-> **Passo a passo:** citado, o executado garante a execução (depósito, fiança/seguro ou nomeação de bens à penhora). Se optar pelo *depósito em dinheiro* (§ 4º), a atualização monetária e os juros de mora param; com fiança, seguro ou penhora, a dívida continua a ser corrigida e acrescida de juros até o desfecho. E a fiança/seguro só é liquidada depois do trânsito em julgado desfavorável.
+> **Passo a passo:** citado, o executado garante a execução.
 >
-> **Erro clássico:** a banca afirma que fiança bancária ou seguro garantia também cessam juros e correção. Não cessam: é exclusividade do depósito em dinheiro.
+> ```text
+> como garantiu?
+> ├─ depósito em dinheiro (§ 4º)
+> │    └─ correção e juros PARAM
+> ├─ fiança ou seguro
+> │    └─ correção e juros CONTINUAM
+> └─ bens à penhora
+>      └─ correção e juros CONTINUAM
+> ```
+>
+> - "Continuam" quer dizer: a dívida é corrigida e acrescida de juros até o desfecho.
+> - A fiança/seguro só é liquidada <span class="g-cond">depois do trânsito em julgado desfavorável</span>.
+>
+> **Erro clássico:** a banca afirma que fiança bancária ou seguro garantia também cessam juros e correção. Não cessam: é <mark style="background:rgba(255,0,0,0.25)">exclusividade do *depósito em dinheiro*</mark>.
 
 > [!warning]- Redação antiga: só o depósito suspendia (antes da LC 236/2026)
 > Somente o **depósito em dinheiro** suspende a exigibilidade do crédito tributário (art. 151, II, do CTN).
@@ -10706,11 +12415,26 @@ Com o arquivamento, retoma-se a contagem do prazo prescricional, findo o qual o 
 > É constitucional o art. 40 da Lei 6.830/1980 (Lei de Execução Fiscal – LEF), tendo <mark>natureza processual</mark> o prazo de <span class="g-prazo">um ano</span> de suspensão da execução fiscal. Após o decurso desse prazo, inicia-se automaticamente a contagem do prazo prescricional tributário de <span class="g-prazo">cinco anos</span>.
 
 > [!tip]- Lupa: quando começa a prescrição intercorrente
-> **A ideia em uma frase:** o art. 40 da LEF só marca o *termo inicial* da prescrição intercorrente — não muda o prazo de 5 anos do CTN.
+> **A ideia em uma frase:** o art. 40 da LEF só marca o *termo inicial* da prescrição intercorrente; <mark style="background:#fff88f">não muda o prazo de 5 anos do CTN</mark>.
 >
-> **Passo a passo:** executado não localizado ou sem bens penhoráveis → suspensão da execução por **1 ano** (sem correr prescrição). Terminado esse ano, a prescrição intercorrente de **5 anos** começa a contar **sozinha**, ainda que o juiz não tenha ordenado o arquivamento nem a Fazenda tenha pedido. Decorridos os 5 anos, o juiz (depois de ouvida a Fazenda) reconhece a prescrição de ofício.
+> **Passo a passo:**
 >
-> **Erro clássico:** a banca condiciona o início da contagem ao *despacho de arquivamento*. Errado: o fluxo é automático após o ano de suspensão (Súmula 314 do STJ e Tema 390 do STF).
+> ```text
+> executado não localizado
+> ou sem bens penhoráveis
+>    ▼
+> suspensão: 1 ano (sem prescrição)
+>    ▼
+> prescrição intercorrente: 5 anos
+> (começa a contar sozinha)
+>    ▼
+> ouvida a Fazenda, o juiz reconhece
+> de ofício
+> ```
+>
+> A contagem começa <span class="g-cond">ainda que o juiz não tenha ordenado o arquivamento</span> nem a Fazenda tenha pedido.
+>
+> **Erro clássico:** a banca condiciona o início da contagem ao <mark style="background:rgba(255,0,0,0.25)">*despacho de arquivamento*</mark>. Errado: o fluxo é automático após o ano de suspensão (Súmula 314 do STJ e Tema 390 do STF).
 
 > [!info]- Ponte
 > - [[P2 - Direito Tributário#1.3. Inscrição em Dívida Ativa e Suspensão da Prescrição]]: outra suspensão distinta — a inscrição em dívida ativa suspende a prescrição por 180 dias (LEF, art. 2º, § 3º; para o STJ, só na dívida não tributária); o art. 40 da LEF suspende por 1 ano no curso da execução.
@@ -10793,9 +12517,24 @@ Os **embargos à execução fiscal** constituem a principal modalidade de **defe
 > [!tip]- Lupa: a pegadinha do art. 20 (execução por carta)
 > **A ideia em uma frase:** na execução por carta, oferecer e julgar os embargos ficam em juízos diferentes.
 >
-> **Passo a passo:** os embargos são **oferecidos** no juízo deprecado (onde a carta é cumprida), mas **remetidos** ao juízo deprecante (o da execução) para instrução e julgamento. Única exceção: vícios ou irregularidades de atos do próprio juízo deprecado são julgados por ele mesmo.
+> **Passo a passo:**
 >
-> **Erro clássico:** a banca inverte — afirma que os embargos são oferecidos *e* julgados no juízo deprecado, ou que o deprecante apenas instrui. Lembre: **oferece no deprecado, julga no deprecante** (salvo vício do próprio deprecado).
+> ```text
+> juízo DEPRECADO (cumpre a carta)
+> │  embargos oferecidos
+> ├─ vício de ato do próprio deprecado
+> │    └─ ele mesmo julga
+> └─ todo o resto: remete
+>      ▼
+> juízo DEPRECANTE (o da execução)
+>    instrui e julga
+> ```
+>
+> A <span class="g-cond">única exceção</span> são os vícios ou irregularidades de atos do próprio juízo deprecado.
+>
+> **Erro clássico:** a banca inverte. Afirma que os embargos são <mark style="background:rgba(255,0,0,0.25)">oferecidos *e* julgados no juízo deprecado</mark>, ou que o deprecante apenas instrui.
+>
+> Lembre: <mark style="background:#fff88f">**oferece no deprecado, julga no deprecante**</mark> (salvo vício do próprio deprecado).
 
 > [!info]- Ponte
 > - [[P2 - Direito Tributário#3.1. Características Gerais]]: lá está a regra geral de que os embargos são distribuídos por dependência ao juízo da execução; o art. 20 é a particularidade da execução por carta.
@@ -11039,7 +12778,12 @@ Quando proposta contra pessoa jurídica, a indisponibilidade recai **<mark style
 
 > [!tip]- Lupa de prova: Medida cautelar fiscal (Lei 8.397/92)
 > **O padrão:** a FGV cobrou por literalidade (padrão de 1 prova FGV, não confirmado); o heading já tinha caído em 0 prova(s) de outras bancas e tem 1 entrada(s) suas no caderno de erros.
-> **A armadilha:** A indisponibilidade de PJ recai somente sobre o ativo permanente; a cautelar pode ser substituída por seguro garantia, ouvida a Fazenda; e o indeferimento **não** impede a execução (art. 15), salvo se o juiz reconhecer decadência ou prescrição.
+>
+> **A armadilha** está em três pontos:
+> - **Alcance:** a indisponibilidade de PJ recai <mark style="background:#fff88f">somente sobre o ativo permanente</mark>.
+> - **Substituição:** a cautelar pode ser substituída por seguro garantia, <span class="g-cond">ouvida a Fazenda</span>.
+> - **Indeferimento:** <mark style="background:rgba(255,0,0,0.25)">**não** impede a execução</mark> (art. 15), salvo se o juiz reconhecer decadência ou prescrição.
+>
 > **Como resolver:** volte ao trecho da nota: "somente sobre os bens do ativo permanente".
 
 ### 5.5. Procedimento
@@ -11160,14 +12904,16 @@ A **eficácia** da medida cautelar fiscal **cessa** (art. 13):
 > **Lastro:** arts. 4º, § 1º, 10 e 15 da Lei 8.397/92 · [[FGV 2023 - RFB - Auditor-Fiscal (Específicos)#Q34]]
 
 > [!tip]- Lupa: os três itens da Q34 (RFB 2023)
-> **A ideia em uma frase:** a cautelar é acessória da execução. Pode ser trocada por garantia, e perder a cautelar não tira da Fazenda o direito de executar.
+> **A ideia em uma frase:** a cautelar é acessória da execução. Pode ser trocada por garantia, e <mark style="background:#fff88f">perder a cautelar não tira da Fazenda o direito de executar</mark>.
 >
 > **O passo a passo:**
-> 1. "Indisponibilidade de PJ só no ativo permanente": **V**, é o literal do art. 4º, § 1º.
-> 2. "Substituível a qualquer tempo por seguro garantia, ouvida necessariamente a Fazenda": **V**. O art. 10 manda para o art. 9º da LEF, que inclui o seguro garantia, e o parágrafo único diz "ouvida necessariamente".
+> 1. "Indisponibilidade de PJ só no ativo permanente": **V**. É o literal do art. 4º, § 1º.
+> 2. "Substituível a qualquer tempo por seguro garantia, ouvida necessariamente a Fazenda": **V**. O art. 10 manda para o art. 9º da LEF, que inclui o seguro garantia, e o parágrafo único diz <span class="g-cond">"ouvida necessariamente"</span>.
 > 3. "O indeferimento obsta a execução": **F**. O art. 15 diz o contrário; a única exceção é o juiz reconhecer, já na cautelar, a extinção do crédito (pagamento, prescrição, decadência etc.).
 >
-> **O erro clássico:** ler a exceção do art. 15 como regra e achar que perder a cautelar impede a execução; ou achar que a substituição depende de concordância expressa da Fazenda (o silêncio em 5 dias vale como aceite).
+> **O erro clássico:**
+> - ler a <mark style="background:rgba(255,0,0,0.25)">exceção do art. 15 como regra</mark> e achar que perder a cautelar impede a execução;
+> - achar que a substituição depende de concordância expressa da Fazenda (o silêncio em <span class="g-prazo">5 dias</span> vale como aceite).
 
 > [!info]- Ponte
 > - [[#2.5.3. Garantia da Execução]]: o art. 9º da LEF, para onde o art. 10 remete (depósito, fiança bancária, seguro garantia, penhora).

@@ -103,9 +103,30 @@ cssclasses:
 > [exclave] a parte do território de um Estado-Parte do MERCOSUL na qual se permite a aplicação da <mark>legislação aduaneira de um terceiro Estado</mark>, nos termos do acordo internacional que assim o estabeleça.
 
 > [!tip]- Lupa: zona primária, zona secundária e a ZPE
-> **A ideia em uma frase:** zona primária é a "porta" do país (onde o bem cruza a fronteira, sob alfandegamento); todo o resto, inclusive mar territorial e espaço aéreo, é zona secundária, e a jurisdição aduaneira vale nas duas.
-> **Passo a passo:** (1) o local é porto, aeroporto ou ponto de fronteira **alfandegado** e a área foi **demarcada** pela autoridade local? Então é zona primária. (2) Não é? Zona secundária, mesmo que lá exista recinto alfandegado (porto seco, por exemplo). (3) A pergunta é sobre **controle aduaneiro** de ZPE? Trate como zona primária (§ 1º); a pergunta é sobre **onde a ZPE está**? Zona secundária (p. 34).
-> **O erro clássico:** a banca tira o "para efeito de controle aduaneiro" do § 1º e afirma que a ZPE "integra" ou "faz parte" da zona primária. Outra troca: dizer que águas territoriais e espaço aéreo ficam fora do território aduaneiro, quando o art. 3º, II, os põe na zona secundária.
+> **A ideia em uma frase:** zona primária é a "porta" do país, onde o bem cruza a fronteira, sob alfandegamento. Todo o resto, inclusive mar territorial e espaço aéreo, é zona secundária. <mark style="background:#fff88f">A jurisdição aduaneira vale nas duas.</mark>
+>
+> **Passo a passo:**
+>
+> ```text
+> Porto, aeroporto ou ponto de fronteira
+> ALFANDEGADO, com área DEMARCADA?
+> ├─ sim → zona primária
+> └─ não → zona secundária
+>      (mesmo que lá exista recinto
+>       alfandegado, como o porto seco)
+>
+> ZPE: o que a questão pergunta?
+> ├─ controle aduaneiro
+> │    └─ trate como zona primária (§ 1º)
+> └─ onde a ZPE está
+>      └─ zona secundária
+> ```
+>
+> Quem demarca a área é a <span class="g-comp">autoridade local</span>. Onde a ZPE está: p. 34.
+>
+> **O erro clássico:**
+> - A banca tira o <mark style="background:rgba(255,0,0,0.25)">"para efeito de controle aduaneiro"</mark> do § 1º e afirma que a ZPE "integra" ou "faz parte" da zona primária.
+> - Outra troca: dizer que águas territoriais e espaço aéreo ficam fora do território aduaneiro, quando o art. 3º, II, os põe na zona secundária.
 
 > [!info]- Ponte
 > - [[P2 - Comércio Internacional#Mercosul]]: a "união aduaneira imperfeita" e as Áreas de Controle Integrado do Acordo de Recife pertencem ao Mercosul.
@@ -130,8 +151,16 @@ cssclasses:
 - **Ordem de uma importação** (p. 9–10): habilitação no Siscomex → controle administrativo, **se** a mercadoria exigir (a maior parte das importações é <mark style="background:rgba(255,0,0,0.25)">**dispensada** de licença</mark>) → DUIMP → desembaraço → pagamento ao exterior (câmbio).
 
 > [!tip]- Lupa: qual controle?
-> **A ideia em uma frase:** **autorizar** a operação é controle administrativo (SECEX e anuentes); **fiscalizar** a entrada, a saída e os tributos é controle aduaneiro (RFB); **câmbio** é BACEN.
-> **O erro clássico:** "emitir licença de importação é controle aduaneiro" (p. 10: errado, é **administrativo**). "Administrar cotas tarifárias e não tarifárias compete à administração aduaneira" (ESAF, Ajudante de Despachante, p. 68: errado, é controle administrativo e política de comércio exterior). "A RFB é órgão anuente" (APEX-Brasil, p. 14: errado; a RFB faz o controle aduaneiro, quem é anuente é o MAPA, o Ministério da Saúde, o IBAMA…). "O operador precisa vincular o contrato de câmbio à DI" (p. 15: errado hoje).
+> **A ideia em uma frase:** ache o verbo e você acha o controle.
+> - **Autorizar** a operação → controle administrativo (<span class="g-comp">SECEX e anuentes</span>).
+> - **Fiscalizar** a entrada, a saída e os tributos → controle aduaneiro (<span class="g-comp">RFB</span>).
+> - **Câmbio** → <span class="g-comp">BACEN</span>.
+>
+> **O erro clássico:**
+> - "Emitir licença de importação é controle aduaneiro" (p. 10): errado, é <mark style="background:rgba(255,0,0,0.25)">**administrativo**</mark>.
+> - "Administrar cotas tarifárias e não tarifárias compete à administração aduaneira" (ESAF, Ajudante de Despachante, p. 68): errado, é controle administrativo e política de comércio exterior.
+> - "A RFB é órgão anuente" (APEX-Brasil, p. 14): errado. A RFB faz o controle aduaneiro; quem é anuente é o MAPA, o Ministério da Saúde, o IBAMA…
+> - "O operador precisa vincular o contrato de câmbio à DI" (p. 15): errado hoje.
 
 > [!info]- Ponte
 > - [[#Administração aduaneira (CF, art. 237; RA, arts. 15, 16 e 25)]]: o art. 237 da CF e a fiscalização do comércio exterior.
@@ -176,6 +205,7 @@ cssclasses:
 > (...)
 
 > [!tip]- Lupa: modelo antigo × Novo Processo
+> **A ideia em uma frase:** no Portal Único a licença deixou de ser porta de entrada do despacho e <mark style="background:#fff88f">virou condição da saída da mercadoria</mark>.
 >
 > | | Modelo antigo (Siscomex) | Novo Processo (Portal Único) |
 > | --- | --- | --- |
@@ -184,8 +214,9 @@ cssclasses:
 > | Declaração de exportação | DE (extinta) | DU-E |
 > | Licença condiciona | o **registro** da declaração | o **desembaraço** |
 >
-> **A ideia em uma frase:** no Portal Único a licença deixou de ser porta de entrada do despacho e virou condição da saída da mercadoria.
-> **O erro clássico:** "a gestão do Siscomex é do Ministério da Agricultura / das Relações Exteriores" (EMGEPRON 2021, p. 24: é **Fazenda e MDIC**). "O BACEN é gestor do Siscomex" (deixou de ser em 2014).
+> **O erro clássico:**
+> - "A gestão do Siscomex é do Ministério da Agricultura / das Relações Exteriores" (EMGEPRON 2021, p. 24): é <span class="g-comp">**Fazenda e MDIC**</span>.
+> - "O BACEN é gestor do Siscomex": <mark style="background:rgba(255,0,0,0.25)">deixou de ser em 2014</mark>.
 
 > [!info]- Ponte
 > - [[#Taxa de Utilização do Siscomex]]: a taxa devida no registro da DI ou da DUIMP (Q54 da RFB 2023).
@@ -254,9 +285,31 @@ cssclasses:
 > III - <mark>produtores rurais pessoa física</mark> a que se refere o inciso X do § 2º do art. 4º.
 
 > [!tip]- Lupa: habilitação × licença
-> **A ideia em uma frase:** a **habilitação** (RFB, RADAR) diz **quem** pode operar e quanto; a **licença** (SECEX e anuentes) diz se **aquela mercadoria** pode entrar.
-> **Passo a passo:** (1) é S.A. aberta, subsidiária integral, empresa pública ou SEM? → expressa, sem limite → (2) senão, quanto cabe na capacidade financeira em 6 meses? → até 50 mil ou até 150 mil = limitada; acima = ilimitada → (3) a mercadoria exige anuência? → LPCO; a maioria não exige.
-> **O erro clássico:** "habilitação expressa para quem importa mais de US$ 150 mil" (Ajudante de Despachante 2018, p. 25: errado; acima de 150 mil é **ilimitada**, e expressa depende da **forma** da empresa, não do valor). "O RADAR é documento com dados dos produtos" (SEBRAE, p. 23: errado, é o sistema da habilitação). "Antes de importar, é sempre obrigatório ter RADAR **e** licença" (SEBRAE, p. 23: errado, a licença é exceção). "A habilitação é do BACEN ou da SECEX" (SEBRAE, p. 23: é da **RFB**).
+> **A ideia em uma frase:** a **habilitação** (RFB, RADAR) diz <mark style="background:#fff88f">**quem** pode operar e quanto</mark>; a **licença** (SECEX e anuentes) diz se **aquela mercadoria** pode entrar.
+>
+> **Passo a passo:**
+>
+> ```text
+> 1. HABILITAÇÃO
+> S.A. aberta, subsidiária integral,
+> empresa pública ou SEM?
+> ├─ sim → expressa, sem limite
+> └─ não → quanto cabe na capacidade
+>      financeira em 6 meses?
+>        ├─ até 50 mil ou
+>        │  até 150 mil → limitada
+>        └─ acima       → ilimitada
+>
+> 2. LICENÇA
+> a mercadoria exige anuência?
+> └─ se exige → LPCO (a maioria não exige)
+> ```
+>
+> **O erro clássico:**
+> - "Habilitação expressa para quem importa mais de US$ 150 mil" (Ajudante de Despachante 2018, p. 25): errado. Acima de 150 mil é **ilimitada**; expressa <mark style="background:rgba(255,0,0,0.25)">depende da **forma** da empresa, não do valor</mark>.
+> - "O RADAR é documento com dados dos produtos" (SEBRAE, p. 23): errado, é o sistema da habilitação.
+> - "Antes de importar, é sempre obrigatório ter RADAR **e** licença" (SEBRAE, p. 23): errado, <span class="g-cond">a licença é exceção</span>.
+> - "A habilitação é do BACEN ou da SECEX" (SEBRAE, p. 23): é da <span class="g-comp">**RFB**</span>.
 
 > [!info]- Ponte
 > - [[#Importação por conta e ordem × por encomenda]]: o adquirente e o encomendante, que também se habilitam.
@@ -395,9 +448,30 @@ cssclasses:
 > Parágrafo único. A execução das operações e a prestação dos serviços referidos no caput serão efetivadas mediante o <mark>regime de permissão</mark>, <span class="g-cond">salvo</span> quando os serviços devam ser prestados em porto seco instalado em imóvel pertencente à União, caso em que será adotado o regime de concessão precedida da execução de obra pública.
 
 > [!tip]- Lupa: recinto de zona secundária (Q60 da RFB 2023)
-> **A ideia em uma frase:** o recinto alfandegado de zona secundária existe para desafogar a zona primária, então funciona como uma **extensão dela**, mas sob o controle da unidade da RFB **do lugar onde está**, não da unidade por onde a mercadoria entrou (comentário do PDF, p. 45).
-> **Passo a passo:** a mercadoria entra pelo porto de Santos, segue em **trânsito aduaneiro** e fica depositada em entreposto num porto seco da cidade de São Paulo. Quem controla? A **Alfândega de São Paulo**, que jurisdiciona o porto seco, não a de Santos (exemplo do PDF, p. 45). O mesmo raciocínio no exemplo da p. 43: empresa em Feira de Santana importa pelo porto de Salvador e despacha no porto seco de Feira de Santana.
-> **O erro clássico:** na Q60, as alternativas A e C punham o recinto "sob o controle do órgão local de entrada da mercadoria" ou "da repartição de zona primária de entrada"; a D dava o controle ao beneficiário do regime; a E negava a equiparação à zona primária. Gabarito **B**: controle da repartição da jurisdição onde o recinto se encontra e extensão da zona primária.
+> **A ideia em uma frase:** o recinto alfandegado de zona secundária existe para desafogar a zona primária. Funciona como uma **extensão dela**, mas sob o controle da unidade da RFB <mark style="background:#fff88f">**do lugar onde está**</mark>, não da unidade por onde a mercadoria entrou (comentário do PDF, p. 45).
+>
+> **Passo a passo** (exemplo do PDF, p. 45):
+>
+> ```text
+> Porto de Santos          entrada
+>       │
+>       │  trânsito aduaneiro
+>       ▼
+> Porto seco na cidade     depósito em
+> de São Paulo             entreposto
+>       │
+>       ▼
+> Quem controla?
+> Alfândega de São Paulo (não a de Santos)
+> ```
+>
+> O mesmo raciocínio no exemplo da p. 43: empresa em Feira de Santana importa pelo porto de Salvador e despacha no porto seco de Feira de Santana.
+>
+> **O erro clássico (Q60):**
+> - A e C punham o recinto "sob o controle do órgão local de entrada da mercadoria" ou "da repartição de zona primária de entrada".
+> - D dava o controle ao beneficiário do regime.
+> - E negava a equiparação à zona primária.
+> - Gabarito **B**: controle da <mark style="background:rgba(255,0,0,0.25)">repartição da jurisdição onde o recinto se encontra</mark> e extensão da zona primária.
 
 ### Administração aduaneira (CF, art. 237; RA, arts. 15, 16 e 25)
 - [ ] status [dom:: 0] [peso:: 2]
@@ -449,9 +523,21 @@ cssclasses:
 > § 2º O disposto neste artigo aplica-se <span class="g-cond">igualmente</span> à <mark>zona de vigilância aduaneira</mark>, devendo as demais autoridades prestar à autoridade aduaneira a colaboração que for solicitada. (Redação dada pelo Decreto nº 7.213, de 2010).
 
 > [!tip]- Lupa: como a FGV cobrou a precedência (Q51 da RFB 2023)
-> **A ideia em uma frase:** onde a mercadoria cruza a fronteira, a Aduana manda primeiro; as outras autoridades continuam com suas atribuições, mas cedem quando o interesse é fiscal e ajudam quando requisitadas.
-> **Passo a passo:** (1) o fundamento está na **CF** (art. 37, XVIII), mas ela remete "**na forma da lei**": o limite vem do DL 37/66 (lei) e do RA (art. 17, §§ 1º e 2º). (2) A precedência alcança qualquer autoridade, inclusive delegado da Polícia Federal, que não é subordinado ao Ministro da Fazenda. (3) A apreensão de mercadoria é competência da própria RFB, não exceção à precedência (comentários do PDF, p. 67-68).
-> **O erro clássico:** a Q51 ofereceu exceções inventadas (apreensão em flagrante pela PF; autoridades de saúde em produtos químicos e alimentícios), limites "estabelecidos pelo Ministro da Fazenda, conforme a Constituição" e "lei ordinária ou Medida Provisória". Gabarito **E**: a precedência existe "sempre que se manifestarem interesses conflitantes sobre fatos de natureza fiscal". O próprio comentário do PDF lembra que ela **não se limita** ao conflito: o dever de auxílio imediato (§ 1º, I) existe sem conflito nenhum (p. 68).
+> **A ideia em uma frase:** onde a mercadoria cruza a fronteira, <mark style="background:#fff88f">a Aduana manda primeiro</mark>. As outras autoridades continuam com suas atribuições, mas cedem quando o interesse é fiscal e ajudam quando requisitadas.
+>
+> **Passo a passo:**
+> 1. **De onde vem.** O fundamento está na **CF** (art. 37, XVIII), mas ela remete "**na forma da lei**": o limite vem do DL 37/66 (lei) e do RA (art. 17, §§ 1º e 2º).
+> 2. **Quem alcança.** Qualquer autoridade, inclusive delegado da Polícia Federal, que não é subordinado ao Ministro da Fazenda.
+> 3. **O que não é exceção.** A apreensão de mercadoria é <span class="g-comp">competência da própria RFB</span>, não exceção à precedência (comentários do PDF, p. 67-68).
+>
+> **O erro clássico (Q51):**
+> - exceções inventadas: apreensão em flagrante pela PF; autoridades de saúde em produtos químicos e alimentícios;
+> - limites "estabelecidos pelo Ministro da Fazenda, conforme a Constituição";
+> - "lei ordinária ou Medida Provisória".
+>
+> Gabarito **E**: a precedência existe "sempre que se manifestarem interesses conflitantes sobre fatos de natureza fiscal".
+>
+> O próprio comentário do PDF lembra que ela **não se limita** ao conflito: <mark style="background:rgba(255,0,0,0.25)">o dever de auxílio imediato (§ 1º, I) existe sem conflito nenhum</mark> (p. 68).
 
 > [!info]- Ponte
 > - [[P1 - Direito Constitucional#Disposições Gerais (Administração Pública - arts. 37 e 38 da CF/1988)]]: o inciso XVIII já está transcrito no rol do art. 37.
@@ -703,9 +789,33 @@ cssclasses:
 > Art. 658. A conferência final do manifesto de carga destina-se a constatar <mark>extravio ou acréscimo</mark> de volume ou de mercadoria entrada no território aduaneiro, mediante confronto do manifesto com os registros, informatizados ou não, de descarga ou armazenamento (Decreto-Lei nº 37, de 1966, art. 39, § 1º). (Redação dada pelo Decreto nº 8.010, de 2013)
 
 > [!tip]- Lupa: conferência final de manifesto
-> **A ideia em uma frase:** a RFB confere se o que o transportador **disse** que trazia (manifesto) é o que **chegou** (registro de descarga); o extravio vira tributo e multa contra o transportador, se constatado até o fim da descarga, ou contra o depositário, se depois, sob sua custódia (art. 660, § 1º).
-> **Passo a passo:** (1) o navio traz carga dos EUA, do Canadá e do México e descarrega em Santos e em Paranaguá: **6 manifestos**, um por origem e ponto de descarga (exemplo do PDF, p. 74-75). (2) Na descarga, transportador e depositário registram os volumes; avaria ou violação → pesagem e anotação (art. 63). (3) Na conferência final, manifesto × registros (art. 658): faltou volume = **extravio**; sobrou = **acréscimo**. (4) Antes disso, o transportador ainda pode suprir volume omitido que tenha conhecimento regular, se a autoridade ainda não sabia (art. 48).
-> **O erro clássico:** dizer que vale a ressalva do transportador no manifesto (art. 49 diz o contrário) ou que, na divergência, prevalece o manifesto (prevalece o **conhecimento**, art. 47). Outra troca: confundir a correção do **manifesto** (de ofício) com a do **conhecimento** (carta de correção do emitente, em regra antes do despacho; depois, só a critério da autoridade, até o desembaraço).
+> **A ideia em uma frase:** a RFB confere se o que o transportador **disse** que trazia (manifesto) é o que **chegou** (registro de descarga). O extravio vira tributo e multa.
+>
+> ```text
+> manifesto  ×  registros de descarga
+>       (art. 658)
+> ├─ sobrou volume → ACRÉSCIMO
+> └─ faltou volume → EXTRAVIO
+>      constatado quando?
+>      ├─ até o fim da descarga
+>      │    └─ transportador
+>      └─ depois, sob custódia do
+>         depositário
+>           └─ depositário
+> ```
+>
+> Os dois responsáveis estão no art. 660, § 1º.
+>
+> **Passo a passo:**
+> 1. O navio traz carga dos EUA, do Canadá e do México e descarrega em Santos e em Paranaguá: <span class="g-num">**6 manifestos**</span>, um por origem e ponto de descarga (exemplo do PDF, p. 74-75).
+> 2. Na descarga, transportador e depositário registram os volumes. Avaria ou violação → pesagem e anotação (art. 63).
+> 3. Na conferência final, compara-se o manifesto com os registros.
+> 4. Antes disso, o transportador ainda pode suprir volume omitido que tenha conhecimento regular, <span class="g-cond">se a autoridade ainda não sabia</span> (art. 48).
+>
+> **O erro clássico:**
+> - Dizer que vale a ressalva do transportador no manifesto (art. 49 diz o contrário).
+> - Dizer que, na divergência, prevalece o manifesto (<mark style="background:rgba(255,0,0,0.25)">prevalece o **conhecimento**</mark>, art. 47).
+> - Confundir a correção do **manifesto** (de ofício) com a do **conhecimento** (carta de correção do emitente, em regra antes do despacho; depois, só a critério da autoridade, até o desembaraço).
 
 > [!info]- Ponte
 > - [[#II: não ocorrência e não incidência]]: o extravio apurado aqui é o que torna o II devido (exigido do transportador) na Q57 da RFB 2023.
@@ -749,9 +859,26 @@ cssclasses:
 
 
 > [!tip]- Lupa: quem compra e com que dinheiro
-> **A ideia em uma frase:** na conta e ordem, o dinheiro e a compra são do **adquirente** e o importador só presta o serviço do despacho; na encomenda, a importadora compra com **o próprio dinheiro** e depois revende.
-> **Na prova:** AFRFB 2010 (curso de formação): gabarito (E), "importador atua como mero mandatário do adquirente, sendo que este último pactua a compra internacional e dispõe de capacidade econômica". Erradas: adquirente dispensado de habilitação; adquirente tem de controlar o importador; importador é "laranja" (isso pressupõe fraude); adquirente é contribuinte do II (p. 50; ⚠️ errada em 2010, mas **certa hoje**, pela LC 227/2026).
-> **O erro clássico:** chamar o **encomendante** de contribuinte do II (ele é responsável solidário), manter o **adquirente** da conta e ordem como solidário (desde a LC 227/2026 ele é o contribuinte) ou dizer que, na encomenda, o encomendante paga o fornecedor estrangeiro.
+> **A ideia em uma frase:** pergunte de quem é o dinheiro da compra.
+>
+> | | Conta e ordem | Encomenda |
+> | --- | --- | --- |
+> | Dinheiro e compra | do **adquirente** | da importadora, com **o próprio dinheiro** |
+> | Papel do importador | só presta o serviço do despacho | compra e depois revende |
+> | O outro, no II | adquirente é **contribuinte** (LC 227/2026) | encomendante é **responsável solidário** |
+>
+> **Na prova:** AFRFB 2010 (curso de formação), gabarito (E): "<mark style="background:#fff88f">importador atua como mero mandatário do adquirente</mark>, sendo que este último pactua a compra internacional e dispõe de capacidade econômica".
+>
+> As erradas:
+> - adquirente dispensado de habilitação;
+> - adquirente tem de controlar o importador;
+> - importador é "laranja" (isso pressupõe fraude);
+> - adquirente é contribuinte do II (p. 50; ⚠️ errada em 2010, mas <mark style="background:rgba(255,0,0,0.25)">**certa hoje**, pela LC 227/2026</mark>).
+>
+> **O erro clássico:**
+> - chamar o **encomendante** de contribuinte do II;
+> - manter o **adquirente** da conta e ordem como solidário (desde a LC 227/2026 ele é o contribuinte);
+> - dizer que, na encomenda, o encomendante paga o fornecedor estrangeiro.
 
 > [!info]- Ponte
 > - [[#II: sujeitos e mercadoria não identificada]]: o literal do RA, arts. 104 a 106, e as presunções de conta e ordem por uso de recursos de terceiro.
@@ -854,11 +981,33 @@ cssclasses:
 > Art. 643. Nas hipóteses a que se refere o art. 642, o importador, <span class="g-prazo">antes de aplicada a pena de perdimento</span>, poderá iniciar o respectivo despacho de importação, mediante o cumprimento das formalidades exigíveis e o pagamento dos tributos incidentes na importação, acrescidos de <mark>juros e de multa de mora</mark>, e das despesas decorrentes da permanência da mercadoria em recinto alfandegado (Lei nº 9.779, de 1999, art. 18, caput).
 
 > [!tip]- Lupa: quando começa, até quando dá e o que está fora
-> **A ideia em uma frase:** o despacho começa no **registro** da declaração; se ninguém registrar no prazo, a mercadoria vira **abandonada**, e o importador só se salva enquanto o perdimento não for aplicado.
-> **Passo a passo:** (1) onde a mercadoria está? Zona primária → 90 dias da descarga; zona secundária → 75 de permanência + 45; bagagem → 45 da chegada. (2) Venceu? Abandono (art. 642). (3) Perdimento ainda não aplicado? Pode despachar pagando tributos + juros + multa de mora + armazenagem (art. 643).
+> **A ideia em uma frase:** o despacho começa no <mark style="background:#fff88f">**registro** da declaração</mark>. Se ninguém registrar no prazo, a mercadoria vira **abandonada**, e o importador só se salva enquanto o perdimento não for aplicado.
+>
+> **Passo a passo:**
+>
+> ```text
+> zona primária   90 dias da descarga    ─┐
+> zona secundária 75 de permanência + 45 ─┤
+> bagagem         45 da chegada          ─┤
+>                                         │
+>       ┌─────────── venceu ──────────────┘
+>       ▼
+>   ABANDONO (art. 642)
+>       │  perdimento ainda não aplicado
+>       ▼
+>   ainda pode despachar (art. 643), pagando
+>   tributos + juros + multa de mora
+>   + armazenagem
+> ```
+>
 > **Na prova:** "toda mercadoria, **sujeita ou não ao II**, passa por despacho"; "mala diplomática é dispensada"; "o despacho se inicia na data do registro".
-> **O erro clássico:** dizer que a bagagem do diplomata é dispensada de despacho (é a **mala** que é); que o despacho sempre se processa com DI ou DUIMP (há a **DSI**, p. 8); ou que o drawback é despachado para admissão (é para **consumo**).
-> **Exemplo ilustrativo (sem lastro):** contêiner descarregado em Santos em 1º/3 → a DUIMP precisa ser registrada até 30/5; sem registro, abandono e processo de perdimento.
+>
+> **O erro clássico:**
+> - dizer que a bagagem do diplomata é dispensada de despacho (<mark style="background:rgba(255,0,0,0.25)">é a **mala** que é</mark>);
+> - dizer que o despacho sempre se processa com DI ou DUIMP (há a **DSI**, p. 8);
+> - dizer que o drawback é despachado para admissão (é para **consumo**).
+>
+> **Exemplo ilustrativo (sem lastro):** contêiner descarregado em Santos em 1º/3 → a DUIMP precisa ser registrada <span class="g-prazo">até 30/5</span>; sem registro, abandono e processo de perdimento.
 
 > [!info]- Ponte
 > - [[#II: fato gerador e seu momento]]: o registro da declaração como fato gerador do II.
@@ -1014,10 +1163,30 @@ cssclasses:
 > Art. 569. Na quantificação ou identificação da mercadoria, a fiscalização aduaneira <span class="g-cond">poderá</span> solicitar perícia, observado o disposto no art. 813 e na legislação específica.
 
 > [!tip]- Lupa: os quatro canais e quem verifica
-> **A ideia em uma frase:** cada canal acrescenta uma camada: verde nada, amarelo papel, vermelho papel + mercadoria, cinza papel + mercadoria + investigação de fraude.
-> **Passo a passo:** (1) a banca descreveu só exame de documentos? amarelo. (2) Falou em verificação física sem fraude? vermelho. (3) Falou em indícios de fraude (subfaturamento, falsa origem)? cinza. (4) Quem verifica? AFRFB, ou ATRFB **sob supervisão** do AFRFB; o depositário pode substituir o importador na presença.
+> **A ideia em uma frase:** cada canal acrescenta uma camada de conferência.
+>
+> ```text
+>                               investiga
+> canal      papel  mercadoria   fraude
+> ─────────────────────────────────────
+> verde        ─        ─          ─
+> amarelo     sim       ─          ─
+> vermelho    sim      sim         ─
+> cinza       sim      sim        sim
+> ```
+>
+> **Passo a passo:**
+> 1. A banca descreveu só exame de documentos? Amarelo.
+> 2. Falou em verificação física sem fraude? Vermelho.
+> 3. Falou em <mark style="background:#fff88f">indícios de fraude</mark> (subfaturamento, falsa origem)? Cinza.
+> 4. Quem verifica? <span class="g-comp">AFRFB, ou ATRFB **sob supervisão** do AFRFB</span>; o depositário pode substituir o importador na presença.
+>
 > **Na prova:** item do AFRFB 2014 adaptado: "no canal cinza, será realizado o exame documental, a verificação da mercadoria e a apuração de elementos indiciários de fraude" = **certo** (p. 40).
-> **O erro clássico:** dizer que o canal verde impede qualquer conferência (o chefe pode mandar conferir), que o Analista verifica sozinho, ou que a mala diplomática pode ser verificada com fundadas razões (isso é a **bagagem**; a mala é inviolável).
+>
+> **O erro clássico:**
+> - dizer que o canal verde impede qualquer conferência (o chefe pode mandar conferir);
+> - dizer que o Analista verifica sozinho;
+> - dizer que a mala diplomática pode ser verificada com fundadas razões (isso é a **bagagem**; <mark style="background:rgba(255,0,0,0.25)">a mala é inviolável</mark>).
 
 > [!info]- Ponte
 > - [[#Prerrogativas da fiscalização: documentos, acesso e informações de terceiros (RA, arts. 18 a 22 e 24)]]: os poderes da fiscalização que apoiam a conferência.
@@ -1051,9 +1220,29 @@ cssclasses:
 > § 4º Quando exigível o depósito ou o pagamento de quaisquer ônus financeiros ou cambiais ou o cumprimento de obrigações semelhantes, o despacho será <mark>interrompido até a satisfação da exigência</mark>.
 
 > [!tip]- Lupa: a mercadoria fica presa até pagar?
-> **A ideia em uma frase:** no despacho, sim: a mercadoria só é desembaraçada depois de atendida a exigência de crédito (ou com garantia, se o Ministro autorizar), e o STF diz que isso não é a apreensão coercitiva da Súmula 323.
-> **Passo a passo:** (1) a fiscalização registra a exigência → despacho interrompido. (2) O importador concorda → paga sem processo e o despacho segue. (3) Discorda → o AFRFB lança (auto de infração, Decreto 70.235) e a mercadoria só sai com garantia nas hipóteses autorizadas (art. 571, § 1º, I). (4) Fica parado 60 dias por culpa do importador → abandono.
-> **Na prova:** a FGV gosta de testar súmula × tese. "A retenção da mercadoria até o pagamento da diferença arbitrada viola a Súmula 323" = **errado** (Tema 1.042).
+> **A ideia em uma frase:** no despacho, a mercadoria fica presa, sim: <mark style="background:#fff88f">só é desembaraçada depois de atendida a exigência de crédito</mark> (ou com garantia, se o Ministro autorizar). O STF diz que isso não é a apreensão coercitiva da Súmula 323.
+>
+> **Passo a passo:**
+>
+> ```text
+> fiscalização registra a exigência
+>           │
+>           ▼
+>   despacho INTERROMPIDO
+>   ├─ importador concorda
+>   │    └─ paga sem processo → segue
+>   ├─ importador discorda
+>   │    └─ AFRFB lança (auto de infração)
+>   │         └─ só sai com garantia, nas
+>   │            hipóteses autorizadas
+>   └─ parado 60 dias por culpa dele
+>        └─ abandono
+> ```
+>
+> O auto segue o Decreto 70.235; a saída com garantia está no art. 571, § 1º, I.
+>
+> **Na prova:** a FGV gosta de testar súmula × tese. "A retenção da mercadoria até o pagamento da diferença arbitrada viola a Súmula 323" = <mark style="background:rgba(255,0,0,0.25)">**errado** (Tema 1.042)</mark>.
+>
 > **O erro clássico:** achar que a inconformidade do importador obriga a liberar a mercadoria, ou que o pagamento da diferença depende de processo administrativo.
 
 > [!info]- Ponte
@@ -1128,10 +1317,31 @@ cssclasses:
 > Parágrafo único. O cancelamento da declaração <span class="g-cond">não exime</span> o importador da responsabilidade por eventuais infrações (Norma Relativa ao Despacho Aduaneiro de Mercadorias, Artigo 32, item 2, aprovada pela Decisão CMC nº 50, de 2004, e internalizada pelo Decreto nº 6.870, de 2009). (Redação dada pelo Decreto nº 7.213, de 2010).
 
 > [!tip]- Lupa: desembaraço × entrega
-> **A ideia em uma frase:** desembaraçar é **registrar o fim da conferência**; entregar é **soltar a mercadoria** ao importador, o que ainda depende do ICMS (e do AFRMM).
-> **Passo a passo:** (1) conferência terminou sem pendência? → desembaraço. (2) Há crédito exigido sem pagamento? → só com garantia, se o Ministro autorizar. (3) Desembaraçou → entrega com prova do ICMS. (4) Mercadoria nociva → nunca desembaraça: devolve ou destrói (importador → transportador → depositário).
-> **Na prova:** itens inéditos e da ESAF: "desembaraço aduaneiro na importação é o ato pelo qual é registrada a conclusão da conferência aduaneira" = **certo**; "o cancelamento da declaração exime o importador da responsabilidade por infrações" = **errado** (p. 40-41).
-> **O erro clássico:** confundir o desembaraço (fato gerador do IPI) com o registro da declaração (fato gerador do II), ou pôr o depositário como primeiro obrigado a devolver a mercadoria nociva.
+> **A ideia em uma frase:** desembaraçar é <mark style="background:#fff88f">**registrar o fim da conferência**</mark>; entregar é **soltar a mercadoria** ao importador, o que ainda depende do ICMS (e do AFRMM).
+>
+> **Passo a passo:**
+>
+> ```text
+> conferência terminou sem pendência
+>         │   (crédito exigido e não pago:
+>         │    só com garantia, se o
+>         ▼    Ministro autorizar)
+>    DESEMBARAÇO
+>         │   prova do ICMS
+>         ▼
+>      ENTREGA
+>
+> mercadoria nociva: nunca desembaraça
+> └─ devolve ou destrói, nesta ordem:
+>    importador → transportador
+>               → depositário
+> ```
+>
+> **Na prova:** itens inéditos e da ESAF.
+> - "Desembaraço aduaneiro na importação é o ato pelo qual é registrada a conclusão da conferência aduaneira" = **certo**.
+> - "O cancelamento da declaração exime o importador da responsabilidade por infrações" = **errado** (p. 40-41).
+>
+> **O erro clássico:** confundir o <mark style="background:rgba(255,0,0,0.25)">desembaraço (fato gerador do IPI)</mark> com o registro da declaração (fato gerador do II), ou pôr o depositário como primeiro obrigado a devolver a mercadoria nociva.
 
 > [!info]- Ponte
 > - [[#IPI na importação: incidência, fato gerador e base de cálculo (RA, arts. 237 a 242)]]: o desembaraço como fato gerador do IPI.
@@ -1211,17 +1421,48 @@ cssclasses:
 > § 3º A fiscalização de condição de isenção tributária reconhecida na forma estabelecida no § 2º do art. 1º da Lei nº 8.010, de 1990, será efetuada prioritariamente em <mark>controle pós-despacho aduaneiro</mark>. (Incluído pelo Decreto nº 9.283, de 2018)
 
 > [!tip]- Lupa: qual declaração usar
-> **A ideia em uma frase:** a declaração completa (a DI no RA, hoje a DUIMP) é a regra; a DSI é a via simplificada para operações pequenas ou especiais, e algumas remessas nem passam pelo SISCOMEX. ⚠️ Desde 11/12/2026 o Siscomex não aceita novo registro de DI nem de DSI (Notícia Siscomex Importação 113/2026); o RA ainda traz as duas.
-> **Passo a passo:** (1) valor até US$ 3.000 ou caso da lista do art. 3º da IN 611? → DSI eletrônica. (2) Amostra sem valor, até US$ 500 de pessoa física, órgão para transplante, animal doméstico, remédio com receita? → DSI formulário. (3) Remessa expressa → DIR; remessa postal até US$ 500 → NTS. (4) CNPq e pesquisador credenciado: o teto sobe a US$ 10.000.
-> **Na prova:** "o despacho de importação sempre se processa com DI ou DUIMP" = **errado** (p. 8). "A certificação OEA tem prazo de validade determinado" = **errado** (é indeterminado e precária).
+> **A ideia em uma frase:** a declaração completa (a DI no RA, hoje a DUIMP) é a regra; a DSI é a via simplificada para operações pequenas ou especiais, e algumas remessas nem passam pelo SISCOMEX.
+>
+> ⚠️ Desde 11/12/2026 o Siscomex <span class="g-cond">não aceita novo registro de DI nem de DSI</span> (Notícia Siscomex Importação 113/2026); o RA ainda traz as duas.
+>
+> **Passo a passo:**
+>
+> ```text
+> O que está entrando?
+> ├─ valor até US$ 3.000 ou caso da lista
+> │  do art. 3º da IN 611
+> │    └─ DSI eletrônica
+> ├─ amostra sem valor, até US$ 500 de
+> │  pessoa física, órgão para transplante,
+> │  animal doméstico, remédio com receita
+> │    └─ DSI formulário
+> ├─ remessa expressa
+> │    └─ DIR
+> └─ remessa postal até US$ 500
+>      └─ NTS
+> ```
+>
+> Para CNPq e pesquisador credenciado, o teto sobe a <span class="g-num">US$ 10.000</span>.
+>
+> **Na prova:**
+> - "O despacho de importação sempre se processa com DI ou DUIMP" = **errado** (p. 8).
+> - "A certificação OEA tem prazo de validade determinado" = **errado** (é <mark style="background:rgba(255,0,0,0.25)">indeterminado e precária</mark>).
+>
 > **O erro clássico:** dar a entrega antes do despacho a quem está inadimplente, ou achar que o OEA é obrigatório para operar no comércio exterior.
 
 > [!tip]- Lupa: o OEA depois da LC 225/2026
-> **A ideia:** nada do que o PDF ensinava caiu (voluntário, precário, prazo indeterminado); a LC 225 subiu o programa para lei complementar e acrescentou a vedação do devedor contumaz e o pagamento diferido.
+> **A ideia:** nada do que o PDF ensinava caiu (voluntário, precário, prazo indeterminado). A LC 225 subiu o programa para lei complementar e acrescentou <mark style="background:#fff88f">a vedação do devedor contumaz e o pagamento diferido</mark>.
 >
-> **O passo a passo:** (1) quem é devedor contumaz não entra, e quem vira contumaz sai; (2) o diferimento vai até o **20º dia do mês seguinte ao registro da DI** e, pela IN RFB 2.318/2026, é só do **OEA-C Referência** (a lei o descreve de forma geral); (3) na exclusão, as facilidades acabam **já na ciência** da abertura do processo; (4) impugnação 30 dias, recurso 20 dias, sem efeito suspensivo.
+> **O passo a passo:**
+> 1. **Entrada:** quem é devedor contumaz não entra, e quem vira contumaz sai.
+> 2. **Diferimento:** vai até o <span class="g-prazo">**20º dia do mês seguinte ao registro da DI**</span>. Pela IN RFB 2.318/2026, é só do **OEA-C Referência** (a lei o descreve de forma geral).
+> 3. **Exclusão:** as facilidades acabam **já na ciência** da abertura do processo.
+> 4. **Defesa:** impugnação 30 dias, recurso 20 dias, <mark style="background:rgba(255,0,0,0.25)">sem efeito suspensivo</mark>.
 >
-> **O erro clássico:** dar efeito suspensivo ao recurso contra a exclusão; contar o diferimento a partir do desembaraço; dizer que o AFRMM e o *antidumping* são diferidos por lei (a lei só **autoriza** a RFB a estender).
+> **O erro clássico:**
+> - dar efeito suspensivo ao recurso contra a exclusão;
+> - contar o diferimento a partir do desembaraço;
+> - dizer que o AFRMM e o *antidumping* são diferidos por lei (a lei só **autoriza** a RFB a estender).
 
 > [!info]- Ponte
 > - [[#II: regimes de tributação simplificada, especial e unificada]]: os regimes de tributação de remessa e bagagem que andam com a DSI e a NTS.
@@ -1336,6 +1577,7 @@ cssclasses:
 > Art. 596. Aplicam-se ao despacho de exportação, <span class="g-cond">no que couber</span>, as normas estabelecidas para o despacho de importação (Decreto-Lei nº 1.578, de 1977, art. 8º).
 
 > [!tip]- Lupa: importação × exportação no despacho
+> **A ideia em uma frase:** a importação termina no desembaraço; <mark style="background:#fff88f">a exportação só termina na **averbação**</mark>.
 >
 > | | Importação | Exportação |
 > | --- | --- | --- |
@@ -1346,8 +1588,14 @@ cssclasses:
 > | Desembaraço | registra a conclusão da conferência | idem **+ autoriza o embarque** |
 > | Ato final | **desembaraço** | **averbação** (confirmação da saída) |
 >
-> **Na prova:** AFRFB 2000 (ESAF): ato final da importação e da exportação = "desembaraço aduaneiro (1) e averbação de embarque ou de transposição de fronteira (2)" (p. 84). Ajudante de despachante 2018: declarante, despacho domiciliar e averbação certos; "RUC **reutilizável**" errado (é única e irrepetível) (p. 88).
-> **O erro clássico:** dizer que a mercadoria está exportada com o desembaraço, trazer o canal cinza (ou o amarelo) para a DU-E, ou registrar uma DU-E por lote no despacho fracionado.
+> **Na prova:**
+> - AFRFB 2000 (ESAF): ato final da importação e da exportação = "desembaraço aduaneiro (1) e averbação de embarque ou de transposição de fronteira (2)" (p. 84).
+> - Ajudante de despachante 2018: declarante, despacho domiciliar e averbação certos; "RUC **reutilizável**" errado (é <mark style="background:rgba(255,0,0,0.25)">única e irrepetível</mark>) (p. 88).
+>
+> **O erro clássico:**
+> - dizer que a mercadoria está exportada com o desembaraço;
+> - trazer o canal cinza (ou o amarelo) para a DU-E;
+> - registrar uma DU-E por lote no despacho fracionado.
 
 > [!info]- Ponte
 > - [[#Conferência aduaneira: finalidade, canais, locais e verificação (RA, arts. 564 a 569)]]: os quatro canais da importação.
@@ -1477,10 +1725,23 @@ cssclasses:
 > Art. 636-A. É <span class="g-cond">proibida</span> a importação de <mark>resíduos sólidos perigosos e rejeitos</mark>, bem como de resíduos sólidos cujas características causem dano ao meio ambiente, à saúde pública e animal ou à sanidade vegetal, <span class="g-cond">ainda que</span> para tratamento, reforma, reuso, reutilização ou recuperação (Lei nº 12.305, de 2 de agosto de 2010, art. 49). (Incluído pelo Decreto nº 8.010, de 2013)
 
 > [!tip]- Lupa: o que a banca troca nos casos especiais
-> **A ideia em uma frase:** cada caso tem um **verbo** (importar, exportar, sair) e um **órgão**; a pegadinha troca um deles ou inverte a exceção.
-> **Passo a passo:** (1) o controle é na entrada, na saída ou nas duas? Bens sensíveis: só **exportação**; fauna silvestre: **introdução**; patrimônio cultural: **saída**; diamantes e nucleares: as duas. (2) Quem autoriza? MCT, CNEN, CTNBio, IPHAN, Ministério da Cultura, PF. (3) Qual a exceção? Cavalos: 3 anos; equídeos de evento: 60 dias; couros: proibido **em bruto**.
-> **Na prova:** inéditas do PDF: "é proibida a exportação de peles e couros de anfíbios e répteis, **exceto** em bruto" = **errado**; "importação e exportação de diamantes brutos dependem do Certificado de Kimberley" = **certo** (p. 101).
-> **O erro clássico:** pôr o IPHAN no lugar do Ministério da Cultura (obras até a monarquia e livros antigos) ou vice-versa; achar que o DDT só não pode ser importado (também não pode ser exportado nem armazenado).
+> **A ideia em uma frase:** cada caso tem <mark style="background:#fff88f">um **verbo** (importar, exportar, sair) e um **órgão**</mark>; a pegadinha troca um deles ou inverte a exceção.
+>
+> **Passo a passo:**
+>
+> 1. O controle é na entrada, na saída ou nas duas?
+>    - Bens sensíveis: só **exportação**.
+>    - Fauna silvestre: **introdução**.
+>    - Patrimônio cultural: **saída**.
+>    - Diamantes e nucleares: as duas.
+> 2. Quem autoriza? <span class="g-comp">MCT, CNEN, CTNBio, IPHAN, Ministério da Cultura, PF</span>.
+> 3. Qual a exceção? Cavalos: <span class="g-prazo">3 anos</span>; equídeos de evento: <span class="g-prazo">60 dias</span>; couros: proibido **em bruto**.
+>
+> **Na prova** (inéditas do PDF, p. 101):
+> - "É proibida a exportação de peles e couros de anfíbios e répteis, **exceto** em bruto" = **errado**.
+> - "Importação e exportação de diamantes brutos dependem do Certificado de Kimberley" = **certo**.
+>
+> **O erro clássico:** pôr o IPHAN no lugar do Ministério da Cultura (obras até a monarquia e livros antigos) ou vice-versa; achar que o DDT só não pode ser importado (<mark style="background:rgba(255,0,0,0.25)">também não pode ser exportado nem armazenado</mark>).
 
 > [!info]- Ponte
 > - [[#Desembaraço, entrega da mercadoria e cancelamento da declaração (RA, arts. 571 a 577)]]: devolução ou destruição de mercadoria nociva (art. 574), ao lado da proibição de resíduos (art. 636-A).
@@ -1510,9 +1771,23 @@ cssclasses:
 > § 3º Considera-se concluída a revisão aduaneira na data da <mark>ciência, ao interessado, da exigência</mark> do crédito tributário apurado.
 
 > [!tip]- Lupa: revisão × conferência
-> **A ideia em uma frase:** a conferência acontece **durante** o despacho e termina no desembaraço; a revisão acontece **depois** do desembaraço, dentro dos 5 anos.
-> **Passo a passo:** (1) a mercadoria já foi desembaraçada? Sim → revisão. (2) Achou diferença de tributo? → lançamento de ofício, com multa de ofício. (3) Prazo: 5 anos do registro da declaração; a revisão termina quando o interessado toma ciência da exigência.
-> **Na prova:** inédita do PDF: "a revisão aduaneira deve estar concluída no prazo de cinco anos contados do **desembaraço** da DUIMP" = **errado** (conta do **registro**) (p. 103).
+> **A ideia em uma frase:** a conferência acontece **durante** o despacho e termina no desembaraço; a revisão acontece <mark style="background:#fff88f">**depois** do desembaraço</mark>, dentro dos 5 anos.
+>
+> ```text
+> registro         desembaraço        5 anos
+>    │  CONFERÊNCIA     │    REVISÃO     │
+>    ├──────────────────┼────────────────┤
+>    ▲
+>    └─ os 5 anos contam daqui
+> ```
+>
+> **Passo a passo:**
+> 1. A mercadoria já foi desembaraçada? Sim → revisão.
+> 2. Achou diferença de tributo? → lançamento de ofício, com multa de ofício.
+> 3. A revisão termina quando o interessado <span class="g-cond">toma ciência da exigência</span>.
+>
+> **Na prova:** inédita do PDF: "a revisão aduaneira deve estar concluída no prazo de cinco anos contados do **desembaraço** da DUIMP" = **errado** (<mark style="background:rgba(255,0,0,0.25)">conta do **registro**</mark>) (p. 103).
+>
 > **O erro clássico:** contar do desembaraço, ou achar que a revisão só alcança tributos (alcança também benefício fiscal e exatidão das informações).
 
 > [!info]- Ponte
@@ -1623,9 +1898,31 @@ cssclasses:
 > § 10. É <span class="g-cond">vedado</span>, a quem exerce cargo, emprego ou função pública, o exercício da atividade de despachante ou ajudante de despachante aduaneiro. (Incluído pelo Decreto nº 7.213, de 2010).
 
 > [!tip]- Lupa: quem pode o quê
-> **A ideia em uma frase:** o despachante representa qualquer um e faz tudo do art. 808; o empregado só representa a PJ com **mandato de plenos poderes**; o ajudante só prepara documentos, acompanha a verificação e recebe a mercadoria.
-> **Passo a passo:** (1) quem é o interessado? PJ privada → dirigente/empregado com mandato; órgão público ou missão → servidor designado; pessoa física → ela mesma. (2) Despachante cabe sempre. (3) A atividade envolve assinar termo de responsabilidade, restituição ou compensação? → mandato com cláusula expressa.
-> **Na prova:** TTN 1998: atividade relacionada ao despacho = "assistir à verificação de mercadorias nos recintos alfandegados e seu recebimento após desembaraçadas" (B; art. 808, IV e V). Inédita do PDF: "o empregado com vínculo exclusivo pode representar o importador **independentemente de mandato**" = **errado** (p. 111-113).
+> **A ideia em uma frase:** o que muda entre os três é o tamanho do poder.
+> - **Despachante:** representa qualquer um e faz <mark style="background:#fff88f">tudo do art. 808</mark>.
+> - **Empregado:** só representa a PJ, com <span class="g-cond">**mandato de plenos poderes**</span>.
+> - **Ajudante:** só prepara documentos, acompanha a verificação e recebe a mercadoria.
+>
+> **Passo a passo:**
+>
+> ```text
+> Quem é o interessado?
+> ├─ PJ privada
+> │    └─ dirigente/empregado com mandato
+> ├─ órgão público ou missão
+> │    └─ servidor designado
+> └─ pessoa física
+>      └─ ela mesma
+>
+> Despachante: cabe sempre
+> ```
+>
+> A atividade envolve assinar termo de responsabilidade, restituição ou compensação? → mandato com <span class="g-cond">cláusula expressa</span>.
+>
+> **Na prova:**
+> - TTN 1998: atividade relacionada ao despacho = "assistir à verificação de mercadorias nos recintos alfandegados e seu recebimento após desembaraçadas" (B; art. 808, IV e V).
+> - Inédita do PDF: "o empregado com vínculo exclusivo pode representar o importador <mark style="background:rgba(255,0,0,0.25)">**independentemente de mandato**</mark>" = **errado** (p. 111-113).
+>
 > **O erro clássico:** pedir nacionalidade brasileira só ao despachante (o § 4º manda o ajudante cumprir os incisos II a V, que incluem o IV-A) ou achar que servidor público pode ser despachante.
 
 > [!info]- Ponte
@@ -1744,10 +2041,33 @@ cssclasses:
 ^lei9611
 
 > [!tip]- Lupa: o que o OTM faz e por quanto tempo responde (Q44)
-> **A ideia em uma frase:** o OTM faz o caminho inteiro com um só contrato, incluindo unitizar e consolidar; responde ao cliente do recebimento à entrega, e ao fisco durante o trânsito aduaneiro.
-> **Passo a passo:** (1) há um contrato e duas ou mais modalidades? → multimodal. (2) Que serviços entram? Transporte + coleta, unitização/desunitização, movimentação, armazenagem, entrega + consolidação/desconsolidação documental. (3) Responsabilidade: contratante, do recebimento à entrega; fisco, da concessão do trânsito à entrega no recinto de destino.
-> **Na prova:** **Q44 do AFRFB 2023 (FGV)**, de Comércio Internacional: gabarito (C), dois ou mais meios de transporte, com o OTM responsável pela unitização e desunitização **e também** pela consolidação e desconsolidação (Lei 9.611, art. 3º). (A) e (B) tiram uma das duas; (D) fala em "qualquer modalidade"; (E) limita a responsabilidade a cada transportador. No **AFRFB 2000 (ESAF)**, o gabarito (A) foi o par contratante (recebimento → entrega) e fisco (concessão do trânsito → recinto de destino) (p. 113-114).
-> **O erro clássico:** tirar a consolidação documental do OTM, dizer que ele responde só pelo trecho que ele mesmo transporta, ou trocar o prazo da habilitação (10 anos prorrogáveis por igual período).
+> **A ideia em uma frase:** o OTM faz o caminho inteiro com <mark style="background:#fff88f">um só contrato</mark>, incluindo unitizar e consolidar. Responde ao cliente do recebimento à entrega, e ao fisco durante o trânsito aduaneiro.
+>
+> **Responsabilidade do OTM:**
+>
+> ```text
+> perante o CONTRATANTE
+> recebimento ───────────────────→ entrega
+>
+> perante o FISCO
+> concessão do ────→ entrega no recinto
+> trânsito           de destino
+> ```
+>
+> **Passo a passo:**
+> 1. Há um contrato e duas ou mais modalidades? → multimodal.
+> 2. Que serviços entram? Transporte + coleta, unitização/desunitização, movimentação, armazenagem, entrega + consolidação/desconsolidação documental.
+>
+> **Na prova, Q44 do AFRFB 2023 (FGV)**, de Comércio Internacional:
+> - Gabarito (C): dois ou mais meios de transporte, com o OTM responsável pela unitização e desunitização <mark style="background:rgba(255,0,0,0.25)">**e também** pela consolidação e desconsolidação</mark> (Lei 9.611, art. 3º).
+> - (A) e (B) tiram uma das duas; (D) fala em "qualquer modalidade"; (E) limita a responsabilidade a cada transportador.
+>
+> **No AFRFB 2000 (ESAF)**, o gabarito (A) foi o par contratante (recebimento → entrega) e fisco (concessão do trânsito → recinto de destino) (p. 113-114).
+>
+> **O erro clássico:**
+> - tirar a consolidação documental do OTM;
+> - dizer que ele responde só pelo trecho que ele mesmo transporta;
+> - trocar o prazo da habilitação (<span class="g-prazo">10 anos prorrogáveis por igual período</span>).
 
 > [!info]- Ponte
 > - [[#II: sujeitos e mercadoria não identificada]]: OTM e expedidor como responsáveis solidários (RA, art. 106, V).
@@ -1816,10 +2136,28 @@ cssclasses:
 > Art. 648. Considera-se abandonado o veículo, de passageiro ou de carga, em viagem doméstica ou internacional, quando não houver sido recolhida a multa prevista no art. 731, decorrido o prazo de quarenta e cinco dias de sua aplicação ou da ciência da decisão que julgou improcedente a impugnação (Lei nº 10.833, de 2003, art. 75, § 4º).
 
 > [!tip]- Lupa: art. 642 × art. 644
-> **A ideia em uma frase:** no art. 642 o abandono é **infração** (dano ao Erário → perdimento); no art. 644 é só uma **declaração** de abandono, sem dano ao Erário.
-> **Passo a passo:** (1) quem importou? Órgão público, missão diplomática, organismo internacional, licitação, RTU → art. 644. (2) Importador comum → art. 642 (90/45/60 dias). (3) Venceu o prazo → o depositário avisa a RFB em 5 dias, ou paga a conta da armazenagem que passar disso.
-> **Na prova:** inédita do PDF: "considera-se abandonada a mercadoria [...] em 45 dias do aviso de chegada da remessa postal sujeita à importação comum" = **errado** (são **90**) (p. 9).
-> **O erro clássico:** achar que o abandono já é o perdimento. O abandono **abre** o processo; até a pena ser aplicada, o importador ainda pode despachar (art. 643).
+> **A ideia em uma frase:** no art. 642 o abandono é **infração** (dano ao Erário → perdimento); no art. 644 é só uma **declaração** de abandono, <mark style="background:#fff88f">sem dano ao Erário</mark>.
+>
+> **Passo a passo:**
+>
+> ```text
+> Quem importou?
+> ├─ órgão público, missão diplomática,
+> │  organismo internacional,
+> │  licitação, RTU
+> │    └─ art. 644
+> └─ importador comum
+>      └─ art. 642 (90/45/60 dias)
+>
+> Venceu o prazo?
+> └─ o depositário avisa a RFB em 5 dias
+>      └─ não avisou → paga a armazenagem
+>         que passar disso
+> ```
+>
+> **Na prova:** inédita do PDF: "considera-se abandonada a mercadoria [...] em 45 dias do aviso de chegada da remessa postal sujeita à importação comum" = **errado** (<span class="g-prazo">são **90**</span>) (p. 9).
+>
+> **O erro clássico:** achar que o abandono já é o perdimento. O abandono <mark style="background:rgba(255,0,0,0.25)">**abre** o processo</mark>; até a pena ser aplicada, o importador ainda pode despachar (art. 643).
 
 > [!info]- Ponte
 > - [[#Despacho de importação: conceito, universalidade, início e prazos (RA, arts. 542 a 549, 642 e 643)]]: os prazos do art. 642 e o direito de iniciar ou retomar o despacho.
@@ -1842,8 +2180,10 @@ cssclasses:
 > Parágrafo único. Para efeito do disposto no caput, a identificação das mercadorias poderá ser realizada, <mark>no curso do despacho aduaneiro ou em outro momento</mark>, com base em documentos, inclusive obtidos junto a clientes ou fornecedores, ou no processo produtivo em que tenham sido ou venham a ser utilizadas (Lei nº 10.833, de 2003, art. 68, parágrafo único).
 
 > [!tip]- Lupa: presunção relativa, a qualquer tempo
-> **A ideia em uma frase:** o fisco pode usar a DI anterior do mesmo importador para identificar a mercadoria de hoje, durante ou depois do despacho, e o importador pode provar o contrário.
-> **Na prova:** inédita do PDF: a identificação por presunção de identidade "só pode ser feita no curso do despacho" = **errado** (no curso **ou em outro momento**, notadamente na revisão aduaneira) (p. 113–114).
+> **A ideia em uma frase:** o fisco pode usar a DI anterior <mark style="background:#fff88f">do mesmo importador</mark> para identificar a mercadoria de hoje, durante ou depois do despacho, e o importador pode provar o contrário.
+>
+> **Na prova:** inédita do PDF: a identificação por presunção de identidade "só pode ser feita no curso do despacho" = **errado** (no curso <mark style="background:rgba(255,0,0,0.25)">**ou em outro momento**</mark>, notadamente na revisão aduaneira) (p. 113–114).
+>
 > **O erro clássico:** tratar a presunção como absoluta, ou estendê-la a declarações de **outro** contribuinte.
 
 > [!info]- Ponte
@@ -1873,9 +2213,25 @@ cssclasses:
 > Art. 668. Compete à Secretaria da Receita Federal do Brasil o <mark>controle aduaneiro</mark> de malas e remessas postais internacionais (Decreto-Lei nº 37, de 1966, art. 61).
 
 > [!tip]- Lupa: RPI × REI, DIR × DSI × DUIMP
-> **A ideia em uma frase:** Correios → remessa **postal**; courier → remessa **expressa**; e o tipo de declaração depende de valor e de quem importa.
-> **Passo a passo:** (1) até US$ 3.000, sem vedação → DIR. (2) Não cabe DIR, mas está até US$ 3.000 → DSI (com ou sem RTS). (3) Nada disso → DI ou DUIMP, no regime comum, e o destinatário tem de ser pessoa jurídica. ⚠️ Desde 11/12/2026 não há novo registro de DI nem de DSI (Notícia Siscomex Importação 113/2026).
-> **O erro clássico:** pôr o despacho da remessa na mão do destinatário. Quem promove o despacho é a ECT ou o courier.
+> **A ideia em uma frase:** Correios → remessa **postal**; courier → remessa **expressa**. O tipo de declaração depende de <mark style="background:#fff88f">valor e de quem importa</mark>.
+>
+> **Passo a passo:**
+>
+> ```text
+> Até US$ 3.000 e sem vedação?
+> ├─ sim → DIR
+> └─ não cabe DIR
+>      ├─ mas está até US$ 3.000
+>      │    └─ DSI (com ou sem RTS)
+>      └─ nada disso
+>           └─ DI ou DUIMP, regime comum
+>              (destinatário tem de ser
+>               pessoa jurídica)
+> ```
+>
+> ⚠️ Desde 11/12/2026 <span class="g-cond">não há novo registro de DI nem de DSI</span> (Notícia Siscomex Importação 113/2026).
+>
+> **O erro clássico:** pôr o despacho da remessa na mão do destinatário. Quem promove o despacho é <mark style="background:rgba(255,0,0,0.25)">a ECT ou o courier</mark>.
 
 > [!info]- Ponte
 > - [[#II: regimes de tributação simplificada, especial e unificada]]: o RTS e o Remessa Conforme.
@@ -1956,10 +2312,29 @@ cssclasses:
 > § 6º As contribuições sociais de que trata este artigo só poderão ser exigidas após decorridos <span class="g-prazo">noventa dias</span> da <mark>data da publicação da lei</mark> que as houver instituído ou modificado, não se lhes aplicando o disposto no art. 150, III, "b".
 
 > [!tip]- Lupa: quem escapa de qual princípio
-> **A ideia em uma frase:** quanto mais "regulatório" o tributo, mais exceções; II e IE escapam de tudo (salvo da irretroatividade), o IPI só não escapa da noventena, as contribuições só escapam da anterioridade anual, e o IBS e o IS não escapam de nada.
-> **Passo a passo:** (1) é II ou IE? alíquota por ato da CAMEX, efeito imediato. (2) É IPI? alíquota por decreto (TIPI), sem anterioridade anual, mas **espera 90 dias**. (3) É contribuição do art. 195 (PIS/COFINS-Importação, CBS)? Lei para a alíquota, **sem** anterioridade anual, **com** noventena. (4) É IBS ou IS? Regra cheia.
+> **A ideia em uma frase:** quanto mais "regulatório" o tributo, mais exceções.
+>
+> ```text
+> mais exceções
+>   ▲  II e IE        escapam de tudo, salvo
+>   │                 da irretroatividade
+>   │  IPI            só não escapa da
+>   │                 noventena
+>   │  contribuições  só escapam da
+>   │                 anterioridade anual
+>   │  IBS e IS       não escapam de nada
+> menos exceções
+> ```
+>
+> **Passo a passo:**
+> 1. **É II ou IE?** Alíquota por ato da <span class="g-comp">CAMEX</span>, efeito imediato.
+> 2. **É IPI?** Alíquota por decreto (TIPI), sem anterioridade anual, mas <span class="g-prazo">**espera 90 dias**</span>.
+> 3. **É contribuição do art. 195 (PIS/COFINS-Importação, CBS)?** Lei para a alíquota, **sem** anterioridade anual, **com** noventena.
+> 4. **É IBS ou IS?** Regra cheia.
+>
 > **Exemplo do PDF (p. 8-9):** lei que majora tributo em 1º/11/2026: pela anterioridade, cobra em 1º/1/2027; somando a noventena, só a partir de **31/1/2027** (o PDF arredonda para 1º/2/2027).
-> **O erro clássico:** tratar a CBS e o IBS como gêmeos na anterioridade (a CBS segue o art. 195, § 6º; o IBS, a regra geral) ou incluir a irretroatividade entre as exceções do II.
+>
+> **O erro clássico:** tratar a CBS e o IBS como gêmeos na anterioridade (<mark style="background:rgba(255,0,0,0.25)">a CBS segue o art. 195, § 6º; o IBS, a regra geral</mark>) ou incluir a irretroatividade entre as exceções do II.
 
 > [!info]- Ponte
 > - [[P2 - Direito Tributário#Legalidade: exceções e atualização monetária]]: as exceções à legalidade e à anterioridade no quadro geral dos tributos.
@@ -2111,9 +2486,32 @@ cssclasses:
 > Parágrafo único. A <span class="g-comp">Secretaria da Receita Federal do Brasil</span> expedirá os atos necessários à aplicação do disposto no caput (Lei nº 9.779, de 1999, art. 20).
 
 > [!tip]- Lupa: o momento do fato gerador (Q52)
-> **A ideia em uma frase:** o fato gerador é a entrada, mas, para calcular, o RA "congela" o fato num ato documentado: o registro da declaração ou, quando não há declaração, o lançamento.
-> **Passo a passo:** (1) houve declaração de importação para consumo? → **registro** (art. 73, I). (2) Não houve declaração (RTS, bagagem, extravio, mercadoria sumida)? → **lançamento** (art. 73, II). (3) Mercadoria abandonada cujo despacho começou antes do perdimento? → **fim do prazo** de permanência (III). (4) Admissão temporária para utilização econômica? → **registro** da declaração de admissão (IV).
-> **Na prova:** na **Q52** do AFRFB 2023 (FGV), "para fins de cálculo", a resposta foi a **data do registro da DI** no Siscomex; as erradas trocaram por descarga, extravio, licenciamento e **desembaraço**. A questão gêmea do Analista 2023 (FGV) deu a mesma resposta, contra licenciamento, desembarque, abandono, perdimento e retorno de exportação temporária (p. 74-77).
+> **A ideia em uma frase:** o fato gerador é a entrada, mas, para calcular, o RA "congela" o fato num ato documentado: <mark style="background:#fff88f">o registro da declaração ou, quando não há declaração, o lançamento</mark>.
+>
+> **Passo a passo (art. 73):**
+>
+> ```text
+> I   declaração para consumo
+>     └─→ REGISTRO
+>
+> II  sem declaração: RTS, bagagem,
+>     extravio, mercadoria sumida
+>     └─→ LANÇAMENTO
+>
+> III abandonada, com despacho iniciado
+>     antes do perdimento
+>     └─→ FIM DO PRAZO de permanência
+>
+> IV  admissão temporária para
+>     utilização econômica
+>     └─→ REGISTRO da declaração
+>         de admissão
+> ```
+>
+> **Na prova** (p. 74-77):
+> - **Q52** do AFRFB 2023 (FGV): "para fins de cálculo", a resposta foi a <mark style="background:rgba(255,0,0,0.25)">**data do registro da DI**</mark> no Siscomex. As erradas trocaram por descarga, extravio, licenciamento e **desembaraço**.
+> - A questão gêmea do Analista 2023 (FGV) deu a mesma resposta, contra licenciamento, desembarque, abandono, perdimento e retorno de exportação temporária.
+>
 > **O erro clássico:** cair no **desembaraço** (é o fim do despacho, não o fato gerador) ou na **descarga/entrada física** (é o elemento espacial, não o momento do cálculo).
 
 > [!example]- Prova anterior: FGV 2023 · RFB Analista (Específicos) · Q57 (gab. B · oficial)
@@ -2189,9 +2587,34 @@ cssclasses:
 > Parágrafo único. Na hipótese de descumprimento de que trata o inciso II, <mark>aplica-se a multa</mark> referida no art. 724.
 
 > [!tip]- Lupa: quando o II é devido mesmo sem nacionalizar (Q57)
-> **A ideia em uma frase:** o art. 71 só afasta o II na **destruição acidental** em trânsito de passagem; o **extravio** é outra coisa, porque a lei presume que a mercadoria extraviada entrou (art. 72, § 1º) e cobra do transportador.
-> **Passo a passo:** (1) a mercadoria é nacional exportada que voltou? Veja se cabe uma exceção do art. 70 (defeito, erro, guerra, calamidade, consignação, fator alheio). (2) É estrangeira? Veja o art. 71. (3) Em trânsito para outro país: **destruída por acidente** → não incide (VII); **extraviada** → incide, exigido do transportador (art. 660, § 1º, I, citado no PDF).
-> **Na prova:** na **Q57** do AFRFB 2023 (FGV), o II era devido na **(D)**, mercadoria em trânsito terrestre para o Paraguai **extraviada**. As outras eram não incidência: (A) retorno por defeito técnico, art. 70, II; (B) erro de expedição, art. 71, I; (C) guerra ou calamidade, art. 70, IV; (E) amostra, isenção do art. 136, II, "b" (p. 81-82).
+> **A ideia em uma frase:** o art. 71 só afasta o II na **destruição acidental** em trânsito de passagem. O **extravio** é outra coisa: <mark style="background:#fff88f">a lei presume que a mercadoria extraviada entrou</mark> (art. 72, § 1º) e cobra do transportador.
+>
+> **Passo a passo:**
+>
+> ```text
+> Nacional exportada que voltou?
+> └─ veja as exceções do art. 70: defeito,
+>    erro, guerra, calamidade,
+>    consignação, fator alheio
+>
+> Estrangeira?
+> └─ veja o art. 71
+>      └─ em trânsito para outro país
+>           ├─ destruída por acidente
+>           │    └─ NÃO incide (VII)
+>           └─ extraviada
+>                └─ INCIDE, exigido do
+>                   transportador
+> ```
+>
+> A cobrança do transportador está no art. 660, § 1º, I, citado no PDF.
+>
+> **Na prova, Q57** do AFRFB 2023 (FGV): o II era devido na **(D)**, mercadoria em trânsito terrestre para o Paraguai <mark style="background:rgba(255,0,0,0.25)">**extraviada**</mark>. As outras eram não incidência (p. 81-82):
+> - (A) retorno por defeito técnico, art. 70, II;
+> - (B) erro de expedição, art. 71, I;
+> - (C) guerra ou calamidade, art. 70, IV;
+> - (E) amostra, isenção do art. 136, II, "b".
+>
 > **O erro clássico:** equiparar "extravio" a "destruição acidental", ou achar que todo bem exportado em definitivo volta sem II.
 
 > [!info]- Ponte
@@ -2272,9 +2695,27 @@ cssclasses:
 > Parágrafo único. Para os fins de que trata o caput, os protestos formados a bordo de navio ou de aeronave <span class="g-cond">somente</span> produzirão efeito se <mark>ratificados pela autoridade judiciária competente</mark>. (Incluído pelo Decreto nº 8.010, de 2013)
 
 > [!tip]- Lupa: transportador × depositário
-> **A ideia em uma frase:** a responsabilidade passa do transportador para o depositário no momento da **entrega sem ressalva**.
-> **Passo a passo:** (1) o volume chegou violado, mais leve, menor ou trocado? → transportador. (2) O depositário recebeu sem ressalva e depois sumiu? → depositário (presunção). (3) Força maior comprovada → ninguém responde pelo tributo do extravio. (4) O importador que já pagou pede restituição integral, sem esperar o responsável.
-> **Na prova:** inédita do PDF: "o **depositário** será responsável quando houver extravio em volume descarregado com indícios de violação" = **errado** (é o **transportador**) (p. 18). Na **Q57** do AFRFB 2023, a mercadoria em trânsito extraviada pagava II.
+> **A ideia em uma frase:** a responsabilidade passa do transportador para o depositário no momento da <mark style="background:#fff88f">**entrega sem ressalva**</mark>.
+>
+> ```text
+>          entrega sem ressalva
+>                   │
+>  TRANSPORTADOR    │    DEPOSITÁRIO
+> ──────────────────┼────────────────────→
+>  volume chegou    │  recebeu sem
+>  violado, mais    │  ressalva e depois
+>  leve, menor      │  sumiu
+>  ou trocado       │  (presunção)
+> ```
+>
+> **Os outros dois casos:**
+> - **Força maior comprovada** → <span class="g-cond">ninguém responde pelo tributo</span> do extravio.
+> - **O importador que já pagou** pede restituição integral, sem esperar o responsável.
+>
+> **Na prova:**
+> - Inédita do PDF: "o **depositário** será responsável quando houver extravio em volume descarregado com indícios de violação" = **errado** (<mark style="background:rgba(255,0,0,0.25)">é o **transportador**</mark>) (p. 18).
+> - Na **Q57** do AFRFB 2023, a mercadoria em trânsito extraviada pagava II.
+>
 > **O erro clássico:** pensar que extravio apaga o tributo. O tributo continua; só muda de devedor.
 
 > [!info]- Ponte
@@ -2365,10 +2806,39 @@ cssclasses:
 > § 2º Na falta de informação sobre o peso da mercadoria, adotar-se-á o <mark>peso líquido admitido na unidade de carga</mark> utilizada no seu transporte.
 
 > [!tip]- Lupa: quem é contribuinte (Q53)
-> **A ideia em uma frase:** contribuinte é quem tem relação pessoal e direta com a entrada; transportador e depositário só respondem por fato próprio (extravio), e os do art. 106 dividem a conta com o contribuinte.
-> **Passo a passo:** (1) quem promoveu a entrada? → **importador** (contribuinte), mesmo que a entrada seja irregular. (2) É remessa postal? → o **destinatário** indicado pelo remetente (contribuinte), nunca os Correios. (3) É mercadoria entrepostada vendida? → o **adquirente** (contribuinte). (4) Sumiu sob guarda de alguém? → transportador ou depositário (**responsáveis**). (5) Conta e ordem? → contribuinte é o **adquirente**, e quem registra a declaração em seu nome é **solidário** (LC 227/2026). (6) Encomendante ou quem recebeu mercadoria isenta? → **solidários**.
-> **Na prova:** na **Q53** do AFRFB 2023 (FGV), o gabarito foi a **(B)**, "toda pessoa, física ou jurídica, que ingresse no país com mercadoria ou produto sujeito a tributos". O PDF anota que a entrada irregular não tira a condição de contribuinte (art. 104, I) e que o viajante só é contribuinte quanto à bagagem; os Correios não são contribuintes (p. 78-80). No Analista 2023 (FGV), o contribuinte era o **destinatário de remessa postal** (A); entrepostário, transportador no extravio e encomendante eram as trocas (p. 75-76).
-> **O erro clássico:** pôr o transportador ou o encomendante como **contribuinte** (são responsável e responsável solidário, arts. 105 e 106, IV).
+> **A ideia em uma frase:** contribuinte é quem tem <mark style="background:#fff88f">relação pessoal e direta com a entrada</mark>. Transportador e depositário só respondem por fato próprio (extravio), e os do art. 106 dividem a conta com o contribuinte.
+>
+> **Passo a passo:**
+>
+> ```text
+> CONTRIBUINTE
+> ├─ quem promoveu a entrada: importador
+> │    (mesmo que ela seja irregular)
+> ├─ remessa postal: destinatário
+> │    indicado pelo remetente
+> ├─ entrepostada vendida: adquirente
+> └─ conta e ordem: adquirente
+>
+> RESPONSÁVEL (sumiu sob sua guarda)
+> └─ transportador ou depositário
+>
+> SOLIDÁRIO
+> ├─ conta e ordem: quem registra a
+> │    declaração em seu nome
+> ├─ encomendante
+> └─ quem recebeu mercadoria isenta
+> ```
+>
+> Na remessa postal, <span class="g-cond">nunca os Correios</span>. A regra da conta e ordem vem da LC 227/2026.
+>
+> **Na prova, Q53** do AFRFB 2023 (FGV), gabarito **(B)**: "toda pessoa, física ou jurídica, que ingresse no país com mercadoria ou produto sujeito a tributos". O PDF anota (p. 78-80):
+> - a entrada irregular não tira a condição de contribuinte (art. 104, I);
+> - o viajante só é contribuinte quanto à bagagem;
+> - os Correios não são contribuintes.
+>
+> **No Analista 2023 (FGV)**, o contribuinte era o **destinatário de remessa postal** (A); entrepostário, transportador no extravio e encomendante eram as trocas (p. 75-76).
+>
+> **O erro clássico:** pôr o transportador ou o encomendante como **contribuinte** (<mark style="background:rgba(255,0,0,0.25)">são responsável e responsável solidário</mark>, arts. 105 e 106, IV).
 
 > [!info]- Ponte
 > - [[P2 - Direito Tributário#3. Imposto de Importação e Imposto de Exportação (arts. 19 a 28)]]: o contribuinte do II no CTN (art. 22: importador ou equiparado e arrematante).
@@ -2565,10 +3035,21 @@ cssclasses:
 > Art. 1º A redução temporária da alíquota do Imposto de Importação de Bens de Capital - BK e de Bens de Informática e de Telecomunicações - BIT, bem como de suas partes, peças e componentes, <mark>sem capacidade de produção nacional equivalente</mark>, assinalados na Tarifa Externa Comum - TEC como BK ou BIT, <span class="g-cond">poderá</span> ser concedida na condição de Ex-tarifário, em conformidade com os requisitos e procedimentos estabelecidos nesta Resolução.
 
 > [!tip]- Lupa: isenção subjetiva × objetiva (3 e 5 anos)
-> **A ideia em uma frase:** a isenção subjetiva "gruda" na pessoa (mudou o dono, paga), e a objetiva "gruda" no uso (mudou o uso, paga).
-> **Passo a passo:** (1) a isenção veio por **quem** importou (art. 136, I)? Transferir obriga a pagar antes, salvo para quem tem o mesmo benefício, ou depois de **3 anos** (missão diplomática, organismo internacional) ou **5 anos** (os demais). (2) Veio pelo **destino** do bem (art. 136, II)? Pode transferir sem pagar, mantida a finalidade e com decisão prévia; desviar a finalidade cobra o II desde o registro (art. 132).
-> **Exemplo do PDF (p. 58, 60):** instituição científica que cede equipamento isento a escola privada paga antes da cessão; equipamento de treino olímpico revendido paga o II retroativo.
-> **O erro clássico:** trocar os prazos (3 anos é só para diplomatas e organismos internacionais) ou aplicar à isenção objetiva o "paga antes de transferir".
+> **A ideia em uma frase:** a isenção subjetiva "gruda" na pessoa (mudou o dono, paga), e a objetiva <mark style="background:#fff88f">"gruda" no uso (mudou o uso, paga)</mark>.
+>
+> | | Subjetiva | Objetiva |
+> | --- | --- | --- |
+> | Veio por | **quem** importou (art. 136, I) | **destino** do bem (art. 136, II) |
+> | Transferir | paga antes | pode sem pagar, mantida a finalidade e com decisão prévia |
+> | Cuidado | não paga quem transfere a quem tem o mesmo benefício, ou depois do prazo | desviar a finalidade cobra o II desde o registro (art. 132) |
+>
+> **Prazo da subjetiva:** <span class="g-prazo">**3 anos**</span> (missão diplomática, organismo internacional) ou <span class="g-prazo">**5 anos**</span> (os demais).
+>
+> **Exemplo do PDF (p. 58, 60):**
+> - Instituição científica que cede equipamento isento a escola privada paga antes da cessão.
+> - Equipamento de treino olímpico revendido paga o II retroativo.
+>
+> **O erro clássico:** trocar os prazos (<mark style="background:rgba(255,0,0,0.25)">3 anos é só para diplomatas e organismos internacionais</mark>) ou aplicar à isenção objetiva o "paga antes de transferir".
 
 > [!info]- Ponte
 > - [[P2 - Comércio Internacional#Políticas de comércio exterior do Brasil e financiamento às exportações]]: ex-tarifário como instrumento de política industrial.
@@ -2694,9 +3175,27 @@ cssclasses:
 > § 2º A <span class="g-comp">Secretaria da Receita Federal do Brasil</span> disciplinará o disposto neste artigo (Lei nº 9.430, de 1996, art. 74, § 14, com a redação dada pela Lei nº 11.051, de 29 de dezembro de 2004, art. 4º).
 
 > [!tip]- Lupa: a restituição na admissão temporária
-> **A ideia em uma frase:** na admissão temporária para utilização econômica paga-se 1% ao mês do imposto cheio; se o bem sai antes, devolve-se a parte dos meses não usados.
-> **Exemplo do PDF (p. 71-72):** guindaste com valor aduaneiro de R$ 100.000 e II de 20% → imposto cheio de R$ 20.000. Previsto para 10 meses → paga 10% de R$ 20.000 = **R$ 2.000**; os outros R$ 18.000 ficam suspensos. Voltou ao exterior em **5 meses** → restitui **metade**, R$ 1.000.
-> **O erro clássico:** achar que a restituição do art. 110 depende de o transportador indenizar antes (§ 1º diz que não) ou que o crédito pode quitar os tributos do próprio registro da DUIMP (§ 1º do art. 113 veda).
+> **A ideia em uma frase:** na admissão temporária para utilização econômica paga-se <span class="g-num">1% ao mês do imposto cheio</span>; se o bem sai antes, <mark style="background:#fff88f">devolve-se a parte dos meses não usados</mark>.
+>
+> **Exemplo do PDF (p. 71-72), guindaste:**
+>
+> ```text
+> valor aduaneiro            R$ 100.000
+> × II de 20%
+> ─────────────────────────────────────
+> imposto cheio              R$  20.000
+>
+> previsto: 10 meses → 10%
+> ├─ paga                    R$   2.000
+> └─ fica suspenso           R$  18.000
+>
+> voltou ao exterior em 5 meses
+> └─ restitui metade         R$   1.000
+> ```
+>
+> **O erro clássico:**
+> - achar que a restituição do art. 110 depende de o transportador indenizar antes (<mark style="background:rgba(255,0,0,0.25)">§ 1º diz que não</mark>);
+> - achar que o crédito pode quitar os tributos do próprio registro da DUIMP (§ 1º do art. 113 veda).
 
 > [!info]- Ponte
 > - [[P2 - Legislação Aduaneira#Regimes aduaneiros especiais]]: a admissão temporária para utilização econômica e a suspensão parcial.
@@ -2741,9 +3240,19 @@ cssclasses:
 > f) a partir da 51ª - <span class="g-num">R$ 3,86</span> (três reais e oitenta e seis centavos).
 
 > [!tip]- Lupa: o momento da Taxa Siscomex (Q54)
-> **A ideia em uma frase:** a taxa paga o uso do sistema, e o uso que a lei tributa é **registrar a declaração de importação**.
-> **Passo a passo:** (1) houve registro de DI/DUIMP? → taxa devida (R$ 115,67 + adições). (2) É exportação? → não há taxa. (3) Valores reajustados acima da inflação? → afastados no RE 1.258.934; atualização pela inflação, permitida.
-> **Na prova:** na **Q54** do AFRFB 2023 (FGV), "nos termos da legislação e de decisões dos Tribunais Superiores", a taxa incide **no registro da DI no Siscomex** (B); as erradas trocaram por emissão da fatura, atracação (com base no conhecimento de carga), chegada ao porto e transporte só marítimo.
+> **A ideia em uma frase:** a taxa paga o uso do sistema, e o uso que a lei tributa é <mark style="background:#fff88f">**registrar a declaração de importação**</mark>.
+>
+> **Passo a passo:**
+> 1. Houve registro de DI/DUIMP? → taxa devida (<span class="g-num">R$ 115,67 + adições</span>).
+> 2. É exportação? → <span class="g-cond">não há taxa</span>.
+> 3. Valores reajustados acima da inflação? → afastados no RE 1.258.934; atualização pela inflação, permitida.
+>
+> **Na prova, Q54** do AFRFB 2023 (FGV), "nos termos da legislação e de decisões dos Tribunais Superiores": a taxa incide <mark style="background:rgba(255,0,0,0.25)">**no registro da DI no Siscomex**</mark> (B). As erradas trocaram por:
+> - emissão da fatura;
+> - atracação (com base no conhecimento de carga);
+> - chegada ao porto;
+> - transporte só marítimo.
+>
 > **O erro clássico:** estender a taxa à exportação ou ligar o fato gerador a um evento físico (chegada, atracação) em vez do registro.
 
 ### Imposto de Exportação (RA, arts. 212 a 217)
@@ -2783,11 +3292,32 @@ cssclasses:
 > Art. 217. É contribuinte do imposto o exportador, assim considerada qualquer pessoa que <mark>promova a saída de mercadoria</mark> do território aduaneiro (Decreto-Lei nº 1.578, de 1977, art. 5º).
 
 > [!tip]- Lupa: a base de cálculo do IE
-> **A ideia em uma frase:** o IE olha para o mercado internacional (preço normal, FOB), e não para o preço interno nem para o valor aduaneiro (CIF) do II.
-> **Passo a passo:** (1) qual o preço normal em livre concorrência lá fora? O FOB indica. (2) É difícil apurar ou oscila muito? CAMEX: critérios ou pauta mínima. (3) O preço declarado ficou abaixo de custo + tributos + 15%? Vale o piso.
-> **Exemplo do PDF (p. 146):** custo de produção R$ 850 + tributos R$ 150 = R$ 1.000; com 15% de margem, a base não pode ficar abaixo de **R$ 1.150**.
-> **Na prova:** no **Analista 2023** (FGV), a base do IE era o **preço normal em livre concorrência, considerado o FOB** (C); as erradas falavam em CIF declarado, preço pago pelo importador com frete e seguro, preço interno com IPI e ICMS e preço de aquisição interno (p. 149-150).
-> **O erro clássico:** trocar FOB por CIF (o CIF, com frete e seguro, é a lógica do valor aduaneiro do II).
+> **A ideia em uma frase:** o IE olha para o mercado internacional (<mark style="background:#fff88f">preço normal, FOB</mark>), e não para o preço interno nem para o valor aduaneiro (CIF) do II.
+>
+> **Passo a passo:**
+> 1. Qual o preço normal em livre concorrência lá fora? O FOB indica.
+> 2. É difícil apurar ou oscila muito? <span class="g-comp">CAMEX</span>: critérios ou pauta mínima.
+> 3. O preço declarado ficou abaixo de custo + tributos + 15%? Vale o piso.
+>
+> **Exemplo do PDF (p. 146), o piso:**
+>
+> ```text
+> custo de produção      R$   850
+> + tributos             R$   150
+> ───────────────────────────────
+> soma                   R$ 1.000
+> + 15% de margem
+> ───────────────────────────────
+> base mínima            R$ 1.150
+> ```
+>
+> **Na prova, Analista 2023** (FGV): a base do IE era o **preço normal em livre concorrência, considerado o FOB** (C). As erradas (p. 149-150):
+> - CIF declarado;
+> - preço pago pelo importador com frete e seguro;
+> - preço interno com IPI e ICMS;
+> - preço de aquisição interno.
+>
+> **O erro clássico:** trocar FOB por CIF (<mark style="background:rgba(255,0,0,0.25)">o CIF, com frete e seguro, é a lógica do valor aduaneiro do II</mark>).
 
 > [!info]- Ponte
 > - [[P2 - Direito Tributário#3. Imposto de Importação e Imposto de Exportação (arts. 19 a 28)]]: o IE no CTN.
@@ -2854,10 +3384,29 @@ cssclasses:
 > Art. 242. O imposto será recolhido <mark>por ocasião do registro da declaração de importação</mark> (Lei nº 4.502, de 1964, art. 26, inciso I).
 
 > [!tip]- Lupa: desembaraço × registro (geladeiras)
-> **A ideia em uma frase:** no IPI-Importação o dinheiro sai no **registro**, mas o fato gerador é o **desembaraço**; quando a alíquota muda no meio, acerta-se a conta pela data do desembaraço.
-> **Exemplo do PDF (p. 163-164):** DUIMP de geladeiras registrada em 15/04/2026 com IPI de 30%; desembaraço em 30/04/2026, quando a alíquota já era 10%. Pagou-se 30% no registro, mas a alíquota aplicável é **10%**: o importador tem direito à restituição. Se a alíquota tivesse subido, o Fisco cobraria a diferença.
-> **Na prova:** no **Analista 2023** (FGV), a correta era **(E)**, fato gerador no desembaraço, "etapa final do despacho". As erradas puseram o fato gerador na entrada com incidência no registro, negaram a vedação ao confisco, fizeram o IPI incidir sobre petróleo bruto e igualaram o fato gerador ao do II (p. 177-178).
-> **O erro clássico:** dizer que a alíquota do desembaraço "não gera efeito" porque o recolhimento já foi feito no registro (p. 185).
+> **A ideia em uma frase:** no IPI-Importação o dinheiro sai no **registro**, mas <mark style="background:#fff88f">o fato gerador é o **desembaraço**</mark>. Quando a alíquota muda no meio, acerta-se a conta pela data do desembaraço.
+>
+> **Exemplo do PDF (p. 163-164), DUIMP de geladeiras:**
+>
+> ```text
+> 15/04/2026                    30/04/2026
+> REGISTRO ────────────────→ DESEMBARAÇO
+> IPI de 30%                    IPI de 10%
+> pagou 30%                  aplica-se 10%
+>                                 │
+>                                 ▼
+>                    direito à restituição
+> ```
+>
+> Se a alíquota tivesse subido, o Fisco cobraria a diferença.
+>
+> **Na prova, Analista 2023** (FGV): a correta era **(E)**, fato gerador no desembaraço, "etapa final do despacho". As erradas (p. 177-178):
+> - puseram o fato gerador na entrada com incidência no registro;
+> - negaram a vedação ao confisco;
+> - fizeram o IPI incidir sobre petróleo bruto;
+> - igualaram o fato gerador ao do II.
+>
+> **O erro clássico:** dizer que a alíquota do desembaraço <mark style="background:rgba(255,0,0,0.25)">"não gera efeito"</mark> porque o recolhimento já foi feito no registro (p. 185).
 
 > [!info]- Ponte
 > - [[P2 - Legislação Tributária Federal#IPI]]: o IPI no mercado interno (RIPI), inclusive o que não é industrialização (Q40 da RFB 2023).
@@ -2868,9 +3417,13 @@ cssclasses:
 > **Lastro:** PDF p. 16 · [[FGV 2023 - RFB - Analista-Tributário (Específicos)#Q63]]
 
 > [!tip]- Lupa de prova: Fato gerador do IPI-Importação = desembaraço (5 erros no caderno)
-> **O padrão:** Cobrado na ATRFB 2023 Q63 (`dom:: 0` + 5 erros recentes): separar fato gerador (desembaraço) de momento do recolhimento (registro da DI).
-> **A armadilha:** Trocar desembaraço aduaneiro pelo registro da DI (que é do II) ou pela entrega da mercadoria.
-> **Como resolver:** II = entrada (cálculo no registro da DI, art. 73); IPI-Importação = **desembaraço aduaneiro** (art. 238), embora recolhido no registro (art. 242).
+> **O padrão:** Cobrado na ATRFB 2023 Q63 (`dom:: 0` + 5 erros recentes): separar <mark style="background:#fff88f">fato gerador (desembaraço) de momento do recolhimento (registro da DI)</mark>.
+>
+> **A armadilha:** Trocar desembaraço aduaneiro pelo registro da DI (<mark style="background:rgba(255,0,0,0.25)">que é do II</mark>) ou pela entrega da mercadoria.
+>
+> **Como resolver:**
+> - **II** = entrada (cálculo no registro da DI, art. 73).
+> - **IPI-Importação** = **desembaraço aduaneiro** (art. 238), embora recolhido no registro (art. 242).
 
 ### IPI na importação: isenções, imunidade e suspensão (RA, arts. 243 a 247)
 - [ ] status [dom:: 0] [peso:: 2]
@@ -3042,10 +3595,29 @@ cssclasses:
 > Art. 11. O pagamento do AFRMM, acrescido da Taxa de Utilização do Sistema de Controle de Arrecadação do Adicional ao Frete para Renovação da Marinha Mercante - MERCANTE, será efetuado pelo contribuinte <span class="g-prazo">antes da autorização de entrega da mercadoria</span> correspondente pela Secretaria da Receita Federal do Brasil. (Redação dada pela Lei nº 12.599, de 2012)
 
 > [!tip]- Lupa: o AFRMM em três perguntas
-> **A ideia em uma frase:** é uma CIDE sobre o **frete marítimo** de quem recebe a carga, paga antes de a RFB liberar a entrega.
-> **Passo a passo:** (1) qual navegação? Longo curso e cabotagem: 8%; fluvial e lacustre: só Norte e Nordeste (40% granel líquido, 8% o resto). (2) Quem paga? O **consignatário** do conhecimento; o dono da carga é solidário. (3) Quando? FG no início do descarregamento, mas no longo curso, desde a LC 227/2026, no **registro da DI**; pagamento antes da autorização de entrega.
-> **Exemplo ilustrativo (sem lastro):** frete de longo curso de US$ 10.000 mais US$ 500 de despesas portuárias no conhecimento, câmbio do II a R$ 5,00 → base R$ 52.500 × 8% = **R$ 4.200**.
-> **O erro clássico:** pôr o **armador** ou o transportador como contribuinte, calcular sobre o **valor da mercadoria** (é sobre o frete) ou dizer que o AFRMM incide em toda navegação interior do País.
+> **A ideia em uma frase:** é uma CIDE sobre o <mark style="background:#fff88f">**frete marítimo** de quem recebe a carga</mark>, paga antes de a RFB liberar a entrega.
+>
+> **Passo a passo:**
+> 1. **Qual navegação?** Longo curso e cabotagem: <span class="g-num">8%</span>. Fluvial e lacustre: <span class="g-cond">só Norte e Nordeste</span> (40% granel líquido, 8% o resto).
+> 2. **Quem paga?** O **consignatário** do conhecimento; o dono da carga é solidário.
+> 3. **Quando?** FG no início do descarregamento, mas no longo curso, desde a LC 227/2026, no **registro da DI**; pagamento antes da autorização de entrega.
+>
+> **Exemplo ilustrativo (sem lastro), longo curso:**
+>
+> ```text
+> frete                    US$ 10.000
+> + despesas portuárias
+>   no conhecimento        US$    500
+> × câmbio do II             R$  5,00
+> ───────────────────────────────────
+> base                      R$ 52.500
+> × 8%                    → R$  4.200
+> ```
+>
+> **O erro clássico:**
+> - pôr o **armador** ou o transportador como contribuinte;
+> - calcular sobre o **valor da mercadoria** (<mark style="background:rgba(255,0,0,0.25)">é sobre o frete</mark>);
+> - dizer que o AFRMM incide em toda navegação interior do País.
 
 > [!info]- Ponte
 > - [[P2 - Direito Tributário]] (seção *CIDE*, conceito de tributo): AFRMM, SEBRAE e INCRA são CIDE.
@@ -3147,9 +3719,27 @@ cssclasses:
 > Art. 52-B. O disposto no art. 74 da Lei nº 9.430, de 27 de dezembro de 1996, <span class="g-cond">não se aplica</span> ao AFRMM e à Taxa de Utilização do Mercante. (Incluído pela Lei nº 12.788, de 2013)
 
 > [!tip]- Lupa: isenção × suspensão × não incidência no AFRMM
-> **A ideia em uma frase:** perdimento e navegação interior fora do N/NE **não incidem**; o art. 14 **isenta** pela carga, pelo importador ou pelo destino; regime especial só **suspende**, e a conta volta no despacho para consumo.
-> **Passo a passo:** (1) a carga vai a perdimento? Não incide. (2) Está no rol do art. 14 (livro, ente público, Amazônia Ocidental com exceções, loja franca, depósito franco, retorno)? Isenta. (3) Entrou em regime especial? Suspenso até a DI para consumo; se o regime falhar, juros e multa desde a admissão.
-> **O erro clássico:** tratar a importação de **automóvel** ou **bebida** para a Amazônia Ocidental como isenta (está na lista de exclusões) ou achar que o importador pode compensar AFRMM via PER/DCOMP (art. 52-B veda).
+> **A ideia em uma frase:** perdimento e navegação interior fora do N/NE **não incidem**; o art. 14 **isenta** pela carga, pelo importador ou pelo destino; regime especial <mark style="background:#fff88f">só **suspende**</mark>, e a conta volta no despacho para consumo.
+>
+> **Passo a passo:**
+>
+> ```text
+> A carga vai a perdimento?
+> └─ sim → NÃO INCIDE
+>
+> Está no rol do art. 14?
+> (livro, ente público, Amazônia Ocidental
+> com exceções, loja franca, depósito
+> franco, retorno)
+> └─ sim → ISENTA
+>
+> Entrou em regime especial?
+> └─ sim → SUSPENSO até a DI para consumo
+>      └─ se o regime falhar: juros e
+>         multa desde a admissão
+> ```
+>
+> **O erro clássico:** tratar a importação de **automóvel** ou **bebida** para a Amazônia Ocidental como isenta (<mark style="background:rgba(255,0,0,0.25)">está na lista de exclusões</mark>) ou achar que o importador pode compensar AFRMM via PER/DCOMP (<span class="g-cond">art. 52-B veda</span>).
 
 ### Taxa de Utilização do Mercante (Lei 10.893/2004, art. 37)
 - [ ] status [dom:: 0] [peso:: 2]
@@ -3178,18 +3768,30 @@ cssclasses:
 > § 4º O produto da arrecadação da taxa de que trata o caput fica <mark>vinculado ao Fundo Especial de Desenvolvimento</mark> e Aperfeiçoamento das Atividades de Fiscalização - FUNDAF, instituído pelo art. 6º do Decreto-Lei nº 1.437, de 17 de dezembro de 1975. (Incluído pela Lei nº 12.599, de 2012)
 
 > [!tip]- Lupa: AFRMM × Taxa do Mercante × Taxa Siscomex
-> **A ideia em uma frase:** o AFRMM é CIDE sobre o frete; as duas taxas pagam o uso de um sistema e financiam o FUNDAF.
+> **A ideia em uma frase:** o AFRMM é <mark style="background:#fff88f">CIDE sobre o frete</mark>; as duas taxas pagam o uso de um sistema e financiam o FUNDAF.
 >
-> | | AFRMM | Taxa do Mercante | Taxa Siscomex |
-> |---|---|---|---|
-> | Espécie | CIDE | taxa | taxa |
-> | Fato gerador | início do descarregamento (longo curso: registro da DI) | emissão do CE-Mercante | registro da DI/DUIMP |
-> | Valor | 8% / 40% sobre o frete | R$ 50 por CE (teto) | R$ 115,67 + adições |
-> | Contribuinte | consignatário | (pago com o AFRMM) | importador |
-> | Receita | FMM | FUNDAF | FUNDAF |
-> | Exportação | fora do campo (incide na carga descarregada em porto brasileiro, art. 5º) | não incide | não incide |
+> **AFRMM:**
+> - **Espécie:** CIDE.
+> - **Fato gerador:** início do descarregamento (longo curso: registro da DI).
+> - **Valor:** 8% / 40% sobre o frete.
+> - **Contribuinte:** consignatário.
+> - **Receita:** <mark style="background:rgba(255,0,0,0.25)">FMM</mark>.
+> - **Exportação:** fora do campo (incide na carga descarregada em porto brasileiro, art. 5º).
 >
-> **O erro clássico:** trocar o destino das receitas (AFRMM no FUNDAF) ou ligar a Taxa do Mercante ao registro da DI (essa é a Siscomex). ⚠️ A linha "Contribuinte" da Taxa do Mercante é leitura do art. 11 (paga pelo contribuinte do AFRMM, com ele); o art. 37 não nomeia sujeito passivo.
+> **As duas taxas:**
+>
+> | | Taxa do Mercante | Taxa Siscomex |
+> | --- | --- | --- |
+> | Espécie | taxa | taxa |
+> | Fato gerador | emissão do CE-Mercante | registro da DI/DUIMP |
+> | Valor | R$ 50 por CE (teto) | R$ 115,67 + adições |
+> | Contribuinte | (pago com o AFRMM) | importador |
+> | Receita | FUNDAF | FUNDAF |
+> | Exportação | não incide | não incide |
+>
+> **O erro clássico:** trocar o destino das receitas (AFRMM no FUNDAF) ou ligar a Taxa do Mercante ao registro da DI (<mark style="background:rgba(255,0,0,0.25)">essa é a Siscomex</mark>).
+>
+> ⚠️ A linha "Contribuinte" da Taxa do Mercante é leitura do art. 11 (paga pelo contribuinte do AFRMM, com ele); o art. 37 não nomeia sujeito passivo.
 
 ### CBS e IBS na importação de bens materiais (LC 214/2025, arts. 63 e 65 a 78)
 - [ ] status [dom:: 0] [peso:: 2]
@@ -3232,7 +3834,7 @@ cssclasses:
 ![[P2 - Reforma Tributária#^lc214-434]]
 
 > [!tip]- Lupa: base e momento do pagamento na importação (CBS × IS × AFRMM × Siscomex)
-> **A ideia em uma frase:** a base da CBS **engorda** com quase tudo (inclusive IS e AFRMM); a do IS leva só o II; e cada tributo tem seu momento de pagar.
+> **A ideia em uma frase:** a base da CBS **engorda** com quase tudo (inclusive IS e AFRMM); <mark style="background:#fff88f">a do IS leva só o II</mark>; e cada tributo tem seu momento de pagar.
 >
 > | Tributo | Base na importação | Quando se paga |
 > |---|---|---|
@@ -3242,9 +3844,25 @@ cssclasses:
 > | AFRMM | frete porto a porto | antes da autorização de entrega |
 > | Taxa Siscomex | por DI e adição | registro da DI |
 >
-> **Exemplo ilustrativo (sem lastro, alíquotas inventadas):** valor aduaneiro R$ 100.000, II 10% (R$ 10.000), IS 20% sobre R$ 110.000 (R$ 22.000), Taxa Siscomex R$ 154,23 (1 DI e 1 adição), AFRMM R$ 4.200. Base da CBS = 100.000 + 10.000 + 22.000 + 154,23 + 4.200 = **R$ 136.354,23**.
+> **Exemplo ilustrativo (sem lastro, alíquotas inventadas):**
+>
+> ```text
+> valor aduaneiro          R$ 100.000,00
+> + II 10%                 R$  10.000,00
+> + IS 20% sobre 110.000   R$  22.000,00
+> + Taxa Siscomex          R$     154,23
+>   (1 DI e 1 adição)
+> + AFRMM                  R$   4.200,00
+> ──────────────────────────────────────
+> base da CBS              R$ 136.354,23
+> ```
+>
 > **Na prova:** a RFB 2023 não cobrou CBS nem IS (vieram depois). Padrão a vigiar: a FGV troca o momento (liberação × registro × entrega) e põe IPI ou ICMS na base da CBS.
-> **O erro clássico:** incluir IPI na base da CBS-Importação, somar a CBS na base do IS ou dizer que o IS se paga na entrega, como a CBS.
+>
+> **O erro clássico:**
+> - incluir IPI na base da CBS-Importação;
+> - somar a CBS na base do IS;
+> - dizer que o IS se paga <mark style="background:rgba(255,0,0,0.25)">na entrega, como a CBS</mark>.
 
 > [!info]- Ponte
 > - [[P2 - Reforma Tributária#Imposto Seletivo: incidência única, fato gerador e base de cálculo]]: o IS no mercado interno.
@@ -3292,10 +3910,32 @@ cssclasses:
 > § 16. <mark>Aplica-se à contribuição</mark> prevista no inciso V do caput o disposto no art. 156-A, § 1º, I a VI, VIII, X a XIII, § 3º, § 5º, II a VI e IX, e §§ 6º a 11 e 13.
 
 > [!tip]- Lupa: o crédito presumido de IPI
-> **A ideia em uma frase:** é calculado e usado no IPI, mas devolve o PIS e a COFINS embutidos nos insumos de quem exporta sem ter crédito dessas contribuições.
-> **Exemplo do PDF (p. 205):** receita de exportação R$ 200 mil ÷ receita operacional bruta R$ 400 mil = **50%**; aquisições de insumos R$ 300 mil × 50% = base de **R$ 150 mil**; × 5,37% = crédito de **R$ 8.055**.
-> **E o ICMS (p. 199-200):** A vende a B por R$ 1.000 (ICMS 10% = R$ 100); B vende a C por R$ 1.500 (débito R$ 150, crédito R$ 100, paga R$ 50); C exporta com imunidade e **mantém o crédito de R$ 150**, que vira saldo credor a imputar ou transferir dentro do Estado.
-> **O erro clássico:** dizer que a manutenção de crédito do IPI tem sede constitucional (é da Lei 8.402), que a imunidade alcança a CSLL ou que o crédito acumulado de ICMS é restituído em dinheiro.
+> **A ideia em uma frase:** é calculado e usado no IPI, mas <mark style="background:#fff88f">devolve o PIS e a COFINS embutidos nos insumos</mark> de quem exporta sem ter crédito dessas contribuições.
+>
+> **Exemplo do PDF (p. 205):**
+>
+> ```text
+> receita de exportação      R$ 200 mil
+> ÷ receita oper. bruta      R$ 400 mil
+> ─────────────────────────────────────
+> proporção                         50%
+> × aquisições de insumos    R$ 300 mil
+> ─────────────────────────────────────
+> base                       R$ 150 mil
+> × 5,37%
+> ─────────────────────────────────────
+> crédito                    R$   8.055
+> ```
+>
+> **E o ICMS (p. 199-200):**
+> 1. A vende a B por R$ 1.000 (ICMS 10% = R$ 100).
+> 2. B vende a C por R$ 1.500 (débito R$ 150, crédito R$ 100, paga R$ 50).
+> 3. C exporta com imunidade e <mark style="background:rgba(255,0,0,0.25)">**mantém o crédito de R$ 150**</mark>, que vira saldo credor a imputar ou transferir dentro do Estado.
+>
+> **O erro clássico:**
+> - dizer que a manutenção de crédito do IPI tem sede constitucional (é da Lei 8.402);
+> - dizer que a imunidade alcança a CSLL;
+> - dizer que o crédito acumulado de ICMS é restituído em dinheiro.
 
 > [!info]- Ponte
 > - [[P2 - Reforma Tributária#Exportações (arts. 79 a 83)]]: a imunidade de IBS e CBS na exportação pela LC 214.
@@ -3351,9 +3991,18 @@ cssclasses:
 > § 2º As operações previstas no caput estarão sujeitas ao cumprimento de obrigações e formalidades de natureza administrativa e fiscal, conforme estabelecido em ato normativo da Secretaria da Receita Federal do Brasil (Lei nº 9.826, de 1999, art. 6º, parágrafo único; e Lei nº 10.833, de 2003, art. 92).
 
 > [!tip]- Lupa: Reintegra em números
-> **A ideia em uma frase:** é uma devolução em percentual fixo sobre a receita de exportação, maior para os pequenos, para compensar os tributos federais que ficam presos na cadeia.
-> **Exemplo do PDF (p. 210):** EPP com R$ 1.000.000 de receita de exportação apura **R$ 30.000** (3%); empresa grande, **R$ 1.000** (0,1%). Desse valor, 17,84% é PIS e 82,16% é COFINS.
-> **O erro clássico:** atrelar os 3% à opção pelo Simples (o critério é o **porte**), dar o Reintegra à trading (é de quem vende a ela) ou negar o ressarcimento em dinheiro (ele existe, ao lado da compensação).
+> **A ideia em uma frase:** é uma devolução em <mark style="background:#fff88f">percentual fixo sobre a receita de exportação</mark>, maior para os pequenos, para compensar os tributos federais que ficam presos na cadeia.
+>
+> **Exemplo do PDF (p. 210)**, com R$ 1.000.000 de receita de exportação:
+> - **EPP** apura **R$ 30.000** (<span class="g-num">3%</span>).
+> - **Empresa grande** apura **R$ 1.000** (<span class="g-num">0,1%</span>).
+>
+> Desse valor, 17,84% é PIS e 82,16% é COFINS.
+>
+> **O erro clássico:**
+> - atrelar os 3% à opção pelo Simples (<mark style="background:rgba(255,0,0,0.25)">o critério é o **porte**</mark>);
+> - dar o Reintegra à trading (é de quem vende a ela);
+> - negar o ressarcimento em dinheiro (ele existe, ao lado da compensação).
 
 ### Lançamento dos tributos na importação (RA, arts. 744 e 745)
 - [ ] status [dom:: 0] [peso:: 2]
@@ -3458,10 +4107,32 @@ cssclasses:
 ^ra-746
 
 > [!tip]- Lupa: qual multa, quanto e quando
-> **A ideia em uma frase:** pagou atrasado por conta própria → multa de **mora** (até 20%); o fisco teve de lançar → multa de **ofício** (75%, 100% com dolo, 150% na reincidência), e as duas nunca se somam; os juros SELIC correm nos dois casos.
-> **Passo a passo:** (1) houve lançamento de ofício? Não → mora, 0,33% ao dia até 20%. (2) Sim → 75%. (3) Houve sonegação, fraude ou conluio provados e individualizados? → 100%. (4) Repetiu em 2 anos? → 150%. (5) Ignorou a intimação? → + metade. (6) Lançamento só para prevenir decadência, com exigibilidade já suspensa? → sem multa de ofício.
-> **Na prova:** cuidado com item que copie o RA, art. 725 (150% para a qualificada): pela Lei 14.689/2023, a qualificada é **100%**.
-> **O erro clássico:** cumular multa de mora com multa de ofício; aplicar 150% à primeira fraude; esquecer que a consulta no prazo suspende os juros (CTN, art. 161, § 2º).
+> **A ideia em uma frase:** pagou atrasado por conta própria → multa de **mora**; o fisco teve de lançar → multa de **ofício**. <mark style="background:#fff88f">As duas nunca se somam</mark>; os juros SELIC correm nos dois casos.
+>
+> **Passo a passo:**
+>
+> ```text
+> Houve lançamento de ofício?
+> ├─ não → MORA: 0,33% ao dia, até 20%
+> └─ sim → OFÍCIO: 75%
+>      ├─ sonegação, fraude ou conluio
+>      │  provados e individualizados
+>      │    └─ 100%
+>      │         └─ repetiu em 2 anos
+>      │              └─ 150%
+>      ├─ ignorou a intimação
+>      │    └─ + metade
+>      └─ só para prevenir decadência,
+>         exigibilidade já suspensa
+>           └─ sem multa de ofício
+> ```
+>
+> **Na prova:** cuidado com item que copie o RA, art. 725 (150% para a qualificada): pela Lei 14.689/2023, <mark style="background:rgba(255,0,0,0.25)">a qualificada é **100%**</mark>.
+>
+> **O erro clássico:**
+> - cumular multa de mora com multa de ofício;
+> - aplicar 150% à primeira fraude;
+> - esquecer que a consulta no prazo <span class="g-cond">suspende os juros</span> (CTN, art. 161, § 2º).
 
 > [!info]- Ponte
 > - [[#AFRMM: não incidência, isenções e suspensão (Lei 10.893/2004, arts. 4º, 14 a 16 e 52-B; RA, art. 309)]]: o AFRMM em atraso segue a mesma Lei 9.430.
@@ -3520,7 +4191,7 @@ cssclasses:
 > Art. 757. Prescreve em <span class="g-prazo">dois anos</span> a <mark>ação anulatória</mark> da decisão administrativa que denegar a restituição de tributo (Lei nº 5.172, de 1966, art. 169, caput).
 
 > [!tip]- Lupa: de onde conta cada prazo de 5 anos
-> **A ideia em uma frase:** todos os prazos são de 5 anos (menos a anulatória da restituição, de 2); o que muda é o termo inicial.
+> **A ideia em uma frase:** todos os prazos são de <span class="g-prazo">5 anos</span> (menos a anulatória da restituição, de <span class="g-prazo">2</span>); <mark style="background:#fff88f">o que muda é o termo inicial</mark>.
 >
 > | Direito | Termo inicial |
 > | --- | --- |
@@ -3532,7 +4203,8 @@ cssclasses:
 > | Cobrar o crédito (prescrição) | constituição definitiva |
 > | Anular decisão que negou restituição | 2 anos da decisão |
 >
-> **Exemplo ilustrativo (sem lastro):** "o direito de impor penalidade extingue-se em cinco anos contados do primeiro dia do exercício seguinte" = **errado** (é da infração).
+> **Exemplo ilustrativo (sem lastro):** "o direito de impor penalidade extingue-se em cinco anos contados do primeiro dia do exercício seguinte" = **errado** (<mark style="background:rgba(255,0,0,0.25)">é da infração</mark>).
+>
 > **O erro clássico:** contar a diferença do fato gerador (o RA diz pagamento) ou achar que a prescrição precisa ser alegada pelo devedor (é reconhecível de ofício).
 
 > [!info]- Ponte
@@ -3591,9 +4263,18 @@ cssclasses:
 > § 2º O disposto neste artigo <span class="g-cond">não se aplica</span> aos casos de não incidência previstos no art. 18 da Lei nº 11.033, de 21 de dezembro de 2004, e no art. 11 da Lei nº 11.482, de 2007 (Lei nº 11.033, de 2004, art. 18; e Lei nº 11.482, de 2007, art. 11).
 
 > [!tip]- Lupa: o que caracteriza um regime especial (Q55)
-> **A ideia em uma frase:** em regra é **suspensão** (não isenção nem dispensa) dos tributos **federais**, por **prazo** fixado, ligada à **finalidade** da operação.
-> **Passo a passo:** (1) a entrada é definitiva? Então é regime comum, mesmo com isenção. (2) Não é definitiva ou tem finalidade própria (exposição, trânsito, industrialização para exportar)? Regime especial, com despacho para admissão (salvo drawback). (3) A suspensão tem prazo e se resolve pelo cumprimento ou pelo descumprimento.
-> **Na prova:** na **Q55** do AFRFB 2023 (FGV), a correta era **(C)**: "em regra, pela suspensão dos tributos, pelo prazo previsto em lei e pela finalidade econômica do bem". A (A) punha o **ICMS** no pacote (a extensão ao ICMS depende de convênio do CONFAZ); a (B) e a (E) falavam em dispensa ou isenção total; a (D) dizia que a suspensão **se converte em isenção**, o que não acontece, por exemplo, no entreposto extinto por despacho para consumo (p. 16).
+> **A ideia em uma frase:** em regra é <mark style="background:#fff88f">**suspensão** (não isenção nem dispensa)</mark> dos tributos **federais**, por **prazo** fixado, ligada à **finalidade** da operação.
+>
+> **Passo a passo:**
+> 1. A entrada é definitiva? Então é regime comum, mesmo com isenção.
+> 2. Não é definitiva ou tem finalidade própria (exposição, trânsito, industrialização para exportar)? Regime especial, com despacho para admissão (<span class="g-cond">salvo drawback</span>).
+> 3. A suspensão tem prazo e se resolve pelo cumprimento ou pelo descumprimento.
+>
+> **Na prova, Q55** do AFRFB 2023 (FGV), a correta era **(C)**: "em regra, pela suspensão dos tributos, pelo prazo previsto em lei e pela finalidade econômica do bem". As erradas (p. 16):
+> - (A) punha o **ICMS** no pacote (<mark style="background:rgba(255,0,0,0.25)">a extensão ao ICMS depende de convênio do CONFAZ</mark>);
+> - (B) e (E) falavam em dispensa ou isenção total;
+> - (D) dizia que a suspensão **se converte em isenção**, o que não acontece, por exemplo, no entreposto extinto por despacho para consumo.
+>
 > **O erro clássico:** tratar todo regime especial como isenção.
 
 > [!info]- Ponte
@@ -3626,9 +4307,29 @@ cssclasses:
 > Art. 314. A Secretaria da Receita Federal do Brasil fica autorizada a estabelecer hipóteses em que, na substituição de beneficiário de regime aduaneiro suspensivo, o termo inicial para o cálculo de juros e multa de mora relativos aos tributos suspensos passe a ser a <mark>data da transferência da mercadoria</mark> (Lei nº 10.833, de 2003, art. 63, inciso I).
 
 > [!tip]- Lupa: condição resolutória
-> **A ideia em uma frase:** a suspensão nasce valendo e cai se o regime for descumprido; por isso juros e multa voltam à data da admissão.
-> **Exemplo do PDF (p. 9):** máquina em admissão temporária. Na admissão ocorre o fato gerador, mas o crédito fica suspenso enquanto se cumpre o regime (retorno ao exterior no prazo). Se não volta, a condição resolutória se implementa e os tributos ficam exigíveis desde o registro da admissão.
-> **O erro clássico:** dizer que o termo de responsabilidade guarda obrigação "sob condição **suspensiva**" (inédita do PDF, p. 14: errado, é **resolutória**).
+> **A ideia em uma frase:** a suspensão <mark style="background:#fff88f">nasce valendo e cai se o regime for descumprido</mark>; por isso juros e multa voltam à data da admissão.
+>
+> **Exemplo do PDF (p. 9), máquina em admissão temporária:**
+>
+> ```text
+> ADMISSÃO
+> ocorre o fato gerador
+>      │
+>      ▼
+> CRÉDITO SUSPENSO
+> enquanto se cumpre o regime
+> (retorno ao exterior no prazo)
+>      │
+>      │  não voltou
+>      ▼
+> CONDIÇÃO RESOLUTÓRIA se implementa
+>      │
+>      ▼
+> tributos exigíveis desde o registro
+> da admissão
+> ```
+>
+> **O erro clássico:** dizer que o termo de responsabilidade guarda obrigação "sob condição **suspensiva**" (inédita do PDF, p. 14: errado, <mark style="background:rgba(255,0,0,0.25)">é **resolutória**</mark>).
 
 > [!info]- Ponte
 > - [[#II: fato gerador e seu momento]]: o art. 73, IV, fixa o momento só na admissão temporária para utilização econômica (pagamento parcial).
@@ -3692,9 +4393,27 @@ cssclasses:
 > Art. 766. A exigência de crédito tributário apurado em procedimento posterior à apresentação do termo de responsabilidade, em decorrência de aplicação de penalidade ou de ajuste no cálculo de tributo devido, será <mark>formalizada em auto de infração</mark>, lavrado por <span class="g-comp">Auditor-Fiscal da Receita Federal do Brasil</span>, observado o disposto no Decreto nº 70.235, de 1972.
 
 > [!tip]- Lupa: o fluxo do descumprimento
-> **A ideia em uma frase:** primeiro se ouve o beneficiário (10 dias), depois se cobra o que já está no termo (depósito ou 30 dias), e o que não está no termo (multas, ajustes) vai por auto de infração.
-> **Passo a passo:** (1) descumpriu? Intimação: 10 dias para alegar. (2) Alegou? Revisão; não alegou? Exigência direta. (3) Tinha depósito? Converte em renda. Fiança, seguro ou nada? 30 dias para pagar, intimando também fiador ou seguradora. (4) Não pagou? PFN, dívida ativa.
-> **O erro clássico:** pôr a multa dentro do crédito do termo.
+> **A ideia em uma frase:** primeiro se ouve o beneficiário, depois se cobra o que já está no termo; o que não está no termo (multas, ajustes) <mark style="background:#fff88f">vai por auto de infração</mark>.
+>
+> **Passo a passo:**
+>
+> ```text
+> Descumpriu → INTIMAÇÃO:
+> 10 dias para alegar
+> ├─ alegou → revisão
+> └─ não alegou → exigência direta
+>
+> EXIGÊNCIA: tinha depósito?
+> ├─ sim → converte em renda
+> └─ fiança, seguro ou nada
+>      └─ 30 dias para pagar
+>           └─ não pagou → PFN,
+>              dívida ativa
+> ```
+>
+> Nos <span class="g-prazo">30 dias para pagar</span>, intima-se também o fiador ou a seguradora.
+>
+> **O erro clássico:** pôr <mark style="background:rgba(255,0,0,0.25)">a multa</mark> dentro do crédito do termo.
 
 > [!info]- Ponte
 > - [[#Infrações e penalidades aduaneiras]]: as multas que o auto de infração cobra fora do termo.
@@ -3775,7 +4494,8 @@ cssclasses:
 > Parágrafo único. A Secretaria da Receita Federal do Brasil poderá estabelecer outros casos de dispensa da habilitação prévia.
 
 > [!tip]- Lupa: modalidade → beneficiário
-> **A ideia em uma frase:** cada modalidade tem o "dono" natural da carga como beneficiário, e três figuras logísticas valem para todas.
+> **A ideia em uma frase:** cada modalidade tem o <mark style="background:#fff88f">"dono" natural da carga</mark> como beneficiário, e três figuras logísticas valem para todas.
+>
 > **Quadro:**
 >
 > | Modalidade (art. 318) | Beneficiário (art. 321) |
@@ -3785,9 +4505,9 @@ cssclasses:
 > | IV (interno, entre recintos da zona secundária) | depositante |
 > | V (passagem) | representante no País do estrangeiro |
 > | qualquer uma | OTM, transportador habilitado, agente de unitização |
-> | todas, menos a V | depositário de recinto alfandegado |
+> | <span class="g-cond">todas, menos a V</span> | depositário de recinto alfandegado |
 >
-> **O erro clássico:** incluir o depositário na passagem.
+> **O erro clássico:** incluir <mark style="background:rgba(255,0,0,0.25)">o depositário na passagem</mark>.
 
 > [!info]- Ponte
 > - [[#Recintos alfandegados e portos secos (RA, arts. 9º a 12)]]: o porto seco de zona secundária, destino típico do trânsito de importação.
@@ -3908,8 +4628,14 @@ cssclasses:
 > III - o volume for descarregado com <mark>peso ou dimensão inferior</mark> ao constante no conhecimento de carga, no manifesto ou em documento de efeito equivalente. (Redação dada pelo Decreto nº 8.010, de 2013)
 
 > [!tip]- Lupa: extravio no trânsito
-> **A ideia em uma frase:** extravio em trânsito não tira o tributo do caminho; ele vira lançamento de ofício contra o responsável (em regra o transportador), salvo se o beneficiário pagar espontaneamente.
-> **Passo a passo:** (1) onde se viu o extravio? Na origem, no percurso ou depois. (2) Dá para seguir? A autoridade pode deixar, apurada a quantidade. (3) Quem paga? O responsável, por lançamento de ofício; sem vistoria. (4) Na passagem, só a **destruição acidental** afasta o II; o **extravio**, não.
+> **A ideia em uma frase:** extravio em trânsito não tira o tributo do caminho. Ele <mark style="background:#fff88f">vira lançamento de ofício contra o responsável</mark> (em regra o transportador), <span class="g-cond">salvo se o beneficiário pagar espontaneamente</span>.
+>
+> **Passo a passo:**
+> 1. Onde se viu o extravio? Na origem, no percurso ou depois.
+> 2. Dá para seguir? A autoridade pode deixar, apurada a quantidade.
+> 3. Quem paga? O responsável, por lançamento de ofício; sem vistoria.
+> 4. E na passagem? Só a **destruição acidental** afasta o II; <mark style="background:rgba(255,0,0,0.25)">o **extravio**, não</mark>.
+>
 > **Na prova:** na **Q57** do AFRFB 2023 (FGV), o II era devido na mercadoria em trânsito terrestre para o Paraguai **extraviada**.
 
 > [!info]- Ponte
@@ -3978,7 +4704,8 @@ cssclasses:
 > Art. 379. O regime de admissão temporária de que trata este Capítulo <span class="g-cond">não se aplica</span> à entrada no território aduaneiro de bens objeto de <mark>arrendamento mercantil financeiro</mark>, contratado com entidades arrendadoras domiciliadas no exterior (Lei nº 6.099, de 12 de setembro de 1974, art. 17, com a redação dada pela Lei nº 7.132, de 26 de outubro de 1983, art. 1º, inciso III).
 
 > [!tip]- Lupa: art. 358 × art. 363
-> **A ideia em uma frase:** o 358 é o checklist da autoridade **para conceder**; o 363 é o compromisso do beneficiário **durante** o regime.
+> **A ideia em uma frase:** o 358 é o checklist da autoridade <mark style="background:#fff88f">**para conceder**</mark>; o 363 é o compromisso do beneficiário **durante** o regime.
+>
 > **Quadro:**
 >
 > | Art. 358 (conceder) | Art. 363 (aplicar) |
@@ -3987,7 +4714,7 @@ cssclasses:
 > | sem cobertura cambial | termo de responsabilidade |
 > | adequação à finalidade | identificação dos bens |
 >
-> **O erro clássico:** pôr "termo de responsabilidade" e "identificação" entre os requisitos de concessão (era assim antes do Decreto 8.010/2013).
+> **O erro clássico:** pôr <mark style="background:rgba(255,0,0,0.25)">"termo de responsabilidade" e "identificação"</mark> entre os requisitos de concessão (era assim antes do Decreto 8.010/2013).
 
 ### Admissão temporária: extinção, descumprimento e multa (RA, arts. 367 a 372 e 709)
 - [ ] status [dom:: 0] [peso:: 2]
@@ -4086,9 +4813,26 @@ cssclasses:
 > § 3º A aplicação da multa a que se refere o caput <span class="g-cond">não prejudica</span> a exigência dos tributos incidentes, a aplicação de outras penalidades cabíveis e a representação fiscal para fins penais, quando for o caso (Lei nº 10.833, de 2003, art. 72, § 2º).
 
 > [!tip]- Lupa: as cinco saídas
-> **A ideia em uma frase:** só o despacho para consumo cobra os tributos suspensos; reexportar, entregar e destruir encerram sem cobrança, e transferir empurra a suspensão para outro regime.
-> **Exemplo do PDF (p. 56):** frete mais caro que o bem → entregar à Fazenda; a RFB não aceita e nacionalizar sai caro → destruir sob controle aduaneiro; guindaste alugado que a empresa quer manter → despacho para consumo.
-> **O erro clássico:** achar que destruir ou entregar obriga a pagar os tributos.
+> **A ideia em uma frase:** <mark style="background:#fff88f">só o despacho para consumo cobra</mark> os tributos suspensos.
+>
+> ```text
+> COMO SAIR DO REGIME
+> ├─ encerram sem cobrança
+> │    ├─ reexportar
+> │    ├─ entregar
+> │    └─ destruir
+> ├─ empurra a suspensão para outro regime
+> │    └─ transferir
+> └─ cobra os tributos suspensos
+>      └─ despacho para consumo
+> ```
+>
+> **Exemplo do PDF (p. 56):**
+> - Frete mais caro que o bem → entregar à Fazenda.
+> - A RFB não aceita e nacionalizar sai caro → destruir <span class="g-cond">sob controle aduaneiro</span>.
+> - Guindaste alugado que a empresa quer manter → despacho para consumo.
+>
+> **O erro clássico:** achar que destruir ou entregar <mark style="background:rgba(255,0,0,0.25)">obriga a pagar os tributos</mark>.
 
 > [!info]- Ponte
 > - [[#Infrações e penalidades aduaneiras]]: a multa de 10% do art. 709 entre as multas aduaneiras.
@@ -4138,9 +4882,30 @@ cssclasses:
 > Art. 378. Na administração do regime de admissão temporária para utilização econômica, aplica-se <span class="g-cond">subsidiariamente</span> o disposto na Seção I.
 
 > [!tip]- Lupa: a conta do 1% ao mês
-> **A ideia em uma frase:** paga-se 1% do tributo cheio por mês de regime; o resto fica suspenso e só vira pagamento se o bem for nacionalizado.
-> **Exemplo do PDF (p. 50-51):** guindaste com valor aduaneiro de R$ 500.000 e II de 30% → II cheio de R$ 150.000. Em 10 meses de uso econômico, paga **R$ 15.000** (10%) e ficam suspensos R$ 135.000 no termo. Se nacionalizar, paga os R$ 135.000 restantes, com juros desde a admissão.
-> **Na prova:** na **Q59** do AFRFB 2023 (FGV), filial de estrangeira que traz máquinas para obra de infraestrutura e as devolve depois → **(E)** admissão temporária para **utilização econômica**; a (B) era aperfeiçoamento ativo (os bens não seriam industrializados nem consertados) e a (C), "aperfeiçoamento **passivo**", não existe na admissão temporária (p. 89). No **Analista 2023** (FGV), a draga holandesa para desobstruir o canal de Paranaguá → **(D)**, II proporcional a **1% ao mês**; as erradas falavam em depreciação, isenção e proibição de transferir o regime (p. 88).
+> **A ideia em uma frase:** paga-se <span class="g-num">1% do tributo cheio por mês</span> de regime; o resto fica suspenso e <mark style="background:#fff88f">só vira pagamento se o bem for nacionalizado</mark>.
+>
+> **Exemplo do PDF (p. 50-51), guindaste:**
+>
+> ```text
+> valor aduaneiro            R$ 500.000
+> × II de 30%
+> ─────────────────────────────────────
+> II cheio                   R$ 150.000
+>
+> 10 meses de uso econômico → 10%
+> ├─ paga                    R$  15.000
+> └─ suspenso no termo       R$ 135.000
+>      └─ se nacionalizar, paga esse
+>         resto, com juros desde a
+>         admissão
+> ```
+>
+> **Na prova, Q59** do AFRFB 2023 (FGV): filial de estrangeira que traz máquinas para obra de infraestrutura e as devolve depois → **(E)** admissão temporária para **utilização econômica** (p. 89).
+> - (B) era aperfeiçoamento ativo (os bens não seriam industrializados nem consertados).
+> - (C), "aperfeiçoamento **passivo**", <mark style="background:rgba(255,0,0,0.25)">não existe na admissão temporária</mark>.
+>
+> **No Analista 2023** (FGV): a draga holandesa para desobstruir o canal de Paranaguá → **(D)**, II proporcional a **1% ao mês**. As erradas falavam em depreciação, isenção e proibição de transferir o regime (p. 88).
+>
 > **O erro clássico:** pôr a depreciação do bem na conta, ou chamar de isenção.
 
 > [!info]- Ponte
@@ -4182,9 +4947,22 @@ cssclasses:
 > Art. 382. Aplicam-se ao regime, <span class="g-cond">no que couber</span>, as normas previstas para o regime de admissão temporária.
 
 > [!tip]- Lupa: aperfeiçoamento ativo × passivo
-> **A ideia em uma frase:** **ativo** é bem estrangeiro que **entra** para ser trabalhado aqui (admissão temporária); **passivo** é bem nacional que **sai** para ser trabalhado lá fora (exportação temporária).
+> **A ideia em uma frase:** olhe a nacionalidade do bem e <mark style="background:#fff88f">o sentido da viagem</mark>.
+>
+> ```text
+> ATIVO    bem ESTRANGEIRO
+>          entra → é trabalhado aqui
+>          └─ admissão temporária
+>
+> PASSIVO  bem NACIONAL
+>          sai → é trabalhado lá fora
+>          └─ exportação temporária
+> ```
+>
 > **Exemplo do PDF (p. 60):** máquina estrangeira que entra para conserto e volta ao exterior → aperfeiçoamento ativo.
-> **Na prova:** a Q59 do AFRFB 2023 usou "admissão temporária para aperfeiçoamento passivo" como distrator (C): não existe (p. 89).
+>
+> **Na prova:** a Q59 do AFRFB 2023 usou "admissão temporária para aperfeiçoamento passivo" como distrator (C): <mark style="background:rgba(255,0,0,0.25)">não existe</mark> (p. 89).
+>
 > **O erro clássico:** aceitar transformação no aperfeiçoamento ativo.
 
 ### Drawback: modalidades e competência (RA, arts. 383 e 397 a 399)
@@ -4225,16 +5003,32 @@ cssclasses:
 > Art. 399. Na modalidade de restituição, o regime será aplicado pela <span class="g-comp">unidade aduaneira que jurisdiciona o estabelecimento produtor</span>, atendidas as normas estabelecidas pela Secretaria da Receita Federal do Brasil, para reconhecimento do direito creditório.
 
 > [!tip]- Lupa: as três modalidades
-> **A ideia em uma frase:** a pergunta é quando a exportação acontece em relação ao benefício.
+> **A ideia em uma frase:** a pergunta é <mark style="background:#fff88f">quando a exportação acontece em relação ao benefício</mark>.
 >
-> | Modalidade | Exportação | Benefício | Quem concede |
-> | --- | --- | --- | --- |
-> | Suspensão | depois | tributo suspenso na compra do insumo | SECEX |
-> | Isenção | antes | repõe o estoque sem tributo | SECEX |
-> | Restituição | antes | devolve o tributo pago (crédito fiscal) | RFB |
+> ```text
+> SUSPENSÃO (SECEX)
+> benefício ────────────→ exportação
+> tributo suspenso na compra do insumo
 >
-> **Exemplo do PDF (p. 91-92):** montadora importa pneus e motores com suspensão para carro a exportar (suspensão); se pagou tudo e já exportou, a próxima compra equivalente sai isenta (isenção); se não quer comprar mais, pede a devolução do que pagou (restituição).
-> **Na prova:** no **Analista 2023** (FGV), a correta era **(B)**: suspensão e isenção autorizadas pela **SECEX** por ato concessório. A (A) dava a suspensão à RFB; a (C) e a (D) chamavam de "reposição de estoque" a restituição e a suspensão (é a **isenção**); a (E) dava tudo à RFB (p. 102-103).
+> ISENÇÃO (SECEX)
+> exportação ───────────→ benefício
+> repõe o estoque sem tributo
+>
+> RESTITUIÇÃO (RFB)
+> exportação ───────────→ benefício
+> devolve o tributo pago (crédito fiscal)
+> ```
+>
+> **Exemplo do PDF (p. 91-92), montadora:**
+> - Importa pneus e motores com suspensão para carro a exportar → suspensão.
+> - Pagou tudo e já exportou: a próxima compra equivalente sai isenta → isenção.
+> - Não quer comprar mais: pede a devolução do que pagou → restituição.
+>
+> **Na prova, Analista 2023** (FGV): a correta era **(B)**, suspensão e isenção autorizadas pela <span class="g-comp">**SECEX**</span> por ato concessório. As erradas (p. 102-103):
+> - (A) dava a suspensão à RFB;
+> - (C) e (D) chamavam de "reposição de estoque" a restituição e a suspensão (<mark style="background:rgba(255,0,0,0.25)">é a **isenção**</mark>);
+> - (E) dava tudo à RFB.
+>
 > **O erro clássico:** trocar a reposição de estoque (isenção) por outra modalidade.
 
 > [!info]- Ponte
@@ -4355,10 +5149,24 @@ cssclasses:
 > § 2º A aplicação do disposto neste artigo fica <span class="g-cond">condicionada</span> à edição de ato normativo específico conjunto da Secretaria da Receita Federal do Brasil e da Secretaria de Comércio Exterior (Lei nº 11.774, de 2008, art. 17, § 2º, com a redação dada pela Lei nº 12.350, de 2010, art. 32). (Incluído pelo Decreto nº 8.010, de 2013)
 
 > [!tip]- Lupa: não exportou, e agora?
-> **A ideia em uma frase:** são 30 dias para dar destino ao insumo, e só o consumo interno paga tributo.
-> **Passo a passo:** (1) o prazo do compromisso venceu sem exportação? (2) Em 30 dias: devolver ao exterior, destruir, despachar para consumo (paga) ou entregar à Fazenda. (3) Não fez nada? Inadimplemento total ou parcial.
+> **A ideia em uma frase:** são <span class="g-prazo">30 dias para dar destino</span> ao insumo, e <span class="g-cond">só o consumo interno</span> paga tributo.
+>
+> ```text
+> Prazo do compromisso venceu
+> sem exportação?
+> └─ sim → 30 dias para dar destino
+>      ├─ devolver ao exterior
+>      ├─ destruir
+>      ├─ despachar para consumo → paga
+>      ├─ entregar à Fazenda
+>      └─ não fez nada → inadimplemento
+>         total ou parcial
+> ```
+>
 > **Exemplo do PDF (p. 97):** peças importadas para carros que não foram fabricados podem ser **devolvidas** ao exterior, sem tributo.
-> **O erro clássico:** chamar a devolução de "reexportação" ou exigir que a peça exportada seja fisicamente a mesma que entrou (a fungibilidade dispensa).
+> **O erro clássico:**
+> - chamar a <mark style="background:rgba(255,0,0,0.25)">devolução</mark> de "reexportação";
+> - exigir que a peça exportada seja fisicamente a mesma que entrou (<mark style="background:rgba(255,0,0,0.25)">a fungibilidade dispensa</mark>).
 
 ### Entreposto aduaneiro na importação (RA, arts. 404 a 409)
 - [ ] status [dom:: 0] [peso:: 2]
@@ -4430,17 +5238,19 @@ cssclasses:
 > § 3º A destinação prevista no inciso III <span class="g-cond">não se aplica</span> a mercadorias admitidas no regime para permanência em feira, congresso, mostra ou evento semelhante.
 
 > [!tip]- Lupa: com ou sem cobertura cambial
-> **A ideia em uma frase:** se a compra já foi paga lá fora (com cobertura), a mercadoria já tem dono aqui e não volta; se não foi (sem cobertura), ela ainda pode ser vendida a qualquer um ou voltar.
+> **A ideia em uma frase:** o que separa os dois casos é se a compra já foi paga lá fora.
+> - **Paga (com cobertura):** a mercadoria já tem dono aqui e <mark style="background:rgba(255,0,0,0.25)">não volta</mark>.
+> - **Não paga (sem cobertura):** ainda pode ser vendida a qualquer um ou voltar.
 >
 > | | Com cobertura cambial | Sem cobertura cambial |
 > | --- | --- | --- |
-> | Despacho para consumo | só o próprio beneficiário | terceiro que compre direto do proprietário no exterior |
+> | Despacho para consumo | <span class="g-cond">só o próprio beneficiário</span> | terceiro que compre direto do proprietário no exterior |
 > | Reexportação | não cabe | cabe |
 > | Exportação | cabe (DI para efeitos cambiais na admissão) | cabe, depois de nacionalizar |
 > | Admissão temporária depois | não cabe (exige sem cobertura) | cabe |
 >
 > **Fonte:** arts. 409 e 358, II, e p. 123-124, 140.
-> **O erro clássico:** deixar terceiro despachar para consumo mercadoria admitida **com** cobertura cambial (questão do PDF, p. 140: errado).
+> **O erro clássico:** deixar terceiro despachar para consumo mercadoria admitida <mark style="background:rgba(255,0,0,0.25)">**com** cobertura cambial</mark> (questão do PDF, p. 140: errado).
 
 > [!info]- Ponte
 > - [[#Recintos alfandegados e portos secos (RA, arts. 9º a 12)]]: o entreposto em recinto de zona secundária (Q60 do AFRFB 2023).
@@ -4500,17 +5310,18 @@ cssclasses:
 > III - em qualquer outro caso, <mark>pagar os tributos suspensos e ressarcir os benefícios fiscais</mark> acaso fruídos em razão da admissão da mercadoria no regime.
 
 > [!tip]- Lupa: comum × extraordinário
->
 > | | Regime comum | Regime extraordinário |
 > | --- | --- | --- |
 > | Recinto | uso público | uso privativo |
-> | Quem | quem deposita a mercadoria | só comercial exportadora |
+> | Quem | quem deposita a mercadoria | <span class="g-cond">só comercial exportadora</span> |
 > | Vantagem | suspensão dos impostos federais | benefícios da exportação antes do embarque |
 > | Começa | entrada na armazenagem | saída do produtor-vendedor |
-> | Prazo | 1 ano, até 2 (excepcionalmente 3) | 180 dias |
+> | Prazo | 1 ano, até 2 (excepcionalmente 3) | <span class="g-prazo">180 dias</span> |
 > | Sem exportar | volta ao estoque | paga e ressarce |
 >
-> **O erro clássico:** dar o extraordinário a qualquer exportador ou pôr nele o prazo de 1 ano.
+> **O erro clássico:**
+> - dar o extraordinário a <mark style="background:rgba(255,0,0,0.25)">qualquer exportador</mark>;
+> - pôr nele o prazo de <mark style="background:rgba(255,0,0,0.25)">1 ano</mark>.
 
 > [!info]- Ponte
 > - [[#Empresa comercial exportadora, exportação ficta, Simples Nacional e Reintegra (RA, arts. 228 a 233)]]: a venda a comercial exportadora com remessa para entreposto extraordinário equiparada à exportação.
@@ -4601,9 +5412,21 @@ cssclasses:
 > Art. 426. A Secretaria da Receita Federal do Brasil estabelecerá <mark>a forma e o momento</mark> para o cálculo e para o pagamento dos tributos.
 
 > [!tip]- Lupa: RECOF × drawback
-> **A ideia em uma frase:** os dois desoneram insumo de produto exportado, mas o drawback amarra a operação a um compromisso de exportação concedido pela SECEX, e o RECOF habilita a empresa na RFB, com metas anuais e parte da produção livre para o mercado interno.
-> **Exemplo do PDF (p. 143):** empresa que admite US$ 30 milhões no RECOF em 2027 tem de exportar ao menos **US$ 15 milhões** (50%).
-> **O erro clássico:** achar que a venda no mercado interno dentro do RECOF sai sem tributo.
+> **A ideia em uma frase:** os dois desoneram insumo de produto exportado; muda o que amarra o benefício.
+>
+> ```text
+> insumo de produto exportado
+> ├─ DRAWBACK → amarra a operação
+> │    compromisso de exportação
+> │    concedido pela SECEX
+> └─ RECOF → habilita a empresa na RFB
+>      ├─ metas anuais
+>      └─ parte da produção livre
+>         para o mercado interno
+> ```
+>
+> **Exemplo do PDF (p. 143):** empresa que admite US$ 30 milhões no RECOF em 2027 tem de exportar <span class="g-num">ao menos **US$ 15 milhões** (50%)</span>.
+> **O erro clássico:** achar que a <mark style="background:rgba(255,0,0,0.25)">venda no mercado interno</mark> dentro do RECOF sai sem tributo.
 
 ### Exportação temporária: conceito, bens e concessão (RA, arts. 431 a 441)
 - [ ] status [dom:: 0] [peso:: 2]
@@ -4660,16 +5483,18 @@ cssclasses:
 > Art. 441. No caso de bagagem acompanhada, será feito, <mark>a pedido do viajante</mark>, simples registro de saída dos bens para efeito de comprovação no seu retorno.
 
 > [!tip]- Lupa: temporária × definitiva × em consignação
-> **A ideia em uma frase:** o que decide o tributo na volta é o ânimo da saída: quem saiu para voltar não deixou de ser nacional.
-> **O passo a passo (p. 151):**
+> **A ideia em uma frase:** o que decide o tributo na volta é o **ânimo da saída**: <mark style="background:#fff88f">quem saiu para voltar</mark> não deixou de ser nacional.
+> **Os três casos (p. 151):**
 >
-> | Saída | Quem concede | Objetivo | Na volta |
-> | --- | --- | --- | --- |
-> | Exportação temporária | RFB (regime aduaneiro especial) | voltar no prazo | **reimportação**: não é fato gerador do II (art. 74, II) |
-> | Exportação em consignação | SECEX (tratamento administrativo, não é regime especial) | ser **vendida** lá fora | se não vendida, volta como mercadoria **não estrangeira** (art. 70, I) |
-> | Exportação definitiva | — | ficar lá fora | **importação** comum, com todos os tributos |
+> | Saída e quem concede | Objetivo | Na volta |
+> | --- | --- | --- |
+> | **Temporária**: RFB (regime aduaneiro especial) | voltar no prazo | **reimportação**: <mark style="background:rgba(255,0,0,0.25)">não é fato gerador do II</mark> (art. 74, II) |
+> | **Em consignação**: SECEX (tratamento administrativo, não é regime especial) | ser **vendida** lá fora | se não vendida, volta como mercadoria **não estrangeira** (art. 70, I) |
+> | **Definitiva**: — | ficar lá fora | **importação** comum, com todos os tributos |
 >
-> **O erro clássico:** chamar a exportação em consignação de regime aduaneiro especial, ou dar a ela um prazo de 180 dias (CESPE 2008, p. 158: errado).
+> **O erro clássico:**
+> - chamar a <mark style="background:rgba(255,0,0,0.25)">exportação em consignação</mark> de regime aduaneiro especial;
+> - dar a ela um prazo de 180 dias (CESPE 2008, p. 158: errado).
 
 > [!info]- Ponte
 > - [[#II: não ocorrência e não incidência]]: o art. 74, II (exportação temporária, ainda que descumprida) e o art. 70, I (volta da consignação) já estão lá.
@@ -4741,10 +5566,27 @@ cssclasses:
 > § 2º A aplicação da multa a que se refere o caput <span class="g-cond">não prejudica</span> a exigência dos impostos incidentes, a aplicação de outras penalidades cabíveis e a representação fiscal para fins penais, quando for o caso (Lei nº 10.833, de 2003, art. 72, § 2º).
 
 > [!tip]- Lupa: a volta fora do prazo (FGV, Analista 2023)
-> **A ideia em uma frase:** descumprir o prazo é infração com multa, não é tributo, porque o bem nunca deixou de ser nacional.
-> **Na prova:** na questão do **Analista Tributário RFB 2023 (FGV)**, o retorno fora do prazo ensejava **(A)** "a cobrança apenas de multa, tendo em vista que a mercadoria não se torna estrangeira". As erradas cobravam tributos e multa (B), II por "desnacionalização" (C), apreensão (D) e reexportação (E), que é instituto da admissão temporária (p. 154-155).
-> **O passo a passo:** volta fora do prazo → não é fato gerador do II (art. 74, II, "ainda que descumprido o regime") → multa de 5% do preço normal (art. 724), mínimo R$ 500.
-> **O erro clássico:** importar para a exportação temporária a lógica da admissão temporária, em que o bem estrangeiro que fica além do prazo paga os tributos suspensos.
+> **A ideia em uma frase:** descumprir o prazo é <mark style="background:#fff88f">infração com multa, não é tributo</mark>, porque o bem nunca deixou de ser nacional.
+>
+> ```text
+> volta fora do prazo
+>   ▼
+> não é fato gerador do II
+> (art. 74, II: "ainda que
+> descumprido o regime")
+>   ▼
+> multa de 5% do preço normal
+> (art. 724), mínimo R$ 500
+> ```
+>
+> **Na prova:** no **Analista Tributário RFB 2023 (FGV)**, o retorno fora do prazo ensejava **(A)** "a cobrança apenas de multa, tendo em vista que a mercadoria não se torna estrangeira".
+> **As erradas (p. 154-155):**
+> - (B) tributos e multa;
+> - (C) II por "desnacionalização";
+> - (D) apreensão;
+> - (E) reexportação, que é instituto da admissão temporária.
+>
+> **O erro clássico:** importar para cá a lógica da <mark style="background:rgba(255,0,0,0.25)">admissão temporária</mark>, em que o bem **estrangeiro** que fica além do prazo paga os tributos suspensos.
 
 > [!info]- Ponte
 > - [[#II: não ocorrência e não incidência]]: o art. 74, II, com o "ainda que descumprido o regime".
@@ -4814,10 +5656,24 @@ cssclasses:
 > Art. 457. Aplicam-se ao regime, <span class="g-cond">no que couber</span>, as normas previstas para o regime de exportação temporária.
 
 > [!tip]- Lupa: o que se paga na volta do aperfeiçoamento passivo
-> **A ideia em uma frase:** o País só tributa o que foi acrescentado lá fora, porque o resto já era nacional.
-> **O passo a passo:** (1) calcule os tributos de importação do produto que voltou; (2) calcule os tributos que a mercadoria que saiu pagaria se fosse importada naquela data, do mesmo país; (3) pague a diferença (art. 455). No conserto, em vez disso, tributam-se só os materiais aplicados (art. 456).
-> **Exemplo ilustrativo (sem lastro):** um motor sai valendo 100 e volta montado num conjunto que vale 160; se a carga for de 20% sobre os dois, paga-se 32 − 20 = 12.
-> **O erro clássico:** dizer que a reimportação do passivo não é fato gerador do II (vale para a exportação temporária comum, não para o passivo), ou que o passivo dispensa tributação "porque a industrialização foi no exterior" (ESAF 2000, anulada, p. 159-160).
+> **A ideia em uma frase:** o País <mark style="background:#fff88f">só tributa o que foi acrescentado</mark> lá fora, porque o resto já era nacional.
+> **A conta (art. 455), com exemplo ilustrativo (sem lastro):** um motor sai valendo 100 e volta montado num conjunto que vale 160; carga de 20% sobre os dois.
+>
+> ```text
+> tributos do produto que voltou
+>    160 × 20%                       32
+> − tributos da mercadoria que saiu,
+>   como se importada naquela data,
+>   do mesmo país
+>    100 × 20%                     − 20
+> ─────────────────────────────────────
+> paga a diferença                   12
+> ```
+>
+> **No conserto é outra regra:** tributam-se <span class="g-cond">só os materiais aplicados</span> (art. 456).
+> **O erro clássico:**
+> - dizer que a reimportação do passivo não é fato gerador do II (isso vale para a <mark style="background:rgba(255,0,0,0.25)">exportação temporária comum</mark>, não para o passivo);
+> - dizer que o passivo dispensa tributação "porque a industrialização foi no exterior" (ESAF 2000, anulada, p. 159-160).
 
 > [!info]- Ponte
 > - [[#Admissão temporária para aperfeiçoamento ativo e Carnê ATA (RA, arts. 380 a 382)]]: a lupa ativo × passivo e a Q59 do AFRFB 2023, que usou "admissão temporária para aperfeiçoamento passivo" como distrator.
@@ -4922,10 +5778,30 @@ cssclasses:
 > § 8º A comprovação do atendimento de exigências relativas à importação e à exportação de bens, a cargo de outros órgãos ou entidades da administração pública, quando for o caso, <span class="g-cond">somente</span> será solicitada por ocasião da utilização dos tratamentos aduaneiros referidos nos incisos I a III do caput e no § 3º, todos do art. 458. (Incluído pelo Decreto nº 7.296, de 2010).
 
 > [!tip]- Lupa: REPETRO de antes e de hoje
-> **A ideia em uma frase:** o REPETRO nasceu como uma engenharia de exportação de mentira (sem saída) para pôr o bem nacional em admissão temporária sem tributo; hoje é, na maior parte, importação definitiva com suspensão.
-> **O passo a passo do desenho original (p. 197-198):** (1) o fabricante habilitado importa insumos em **drawback suspensão**; (2) fabrica o bem e o vende a pessoa no exterior, com entrega aqui: **exportação ficta**, que cumpre o compromisso do drawback; (3) o bem entra em **admissão temporária** para a petroleira operar. Em nenhum passo se paga tributo.
-> **Hoje:** REPETRO-SPED (definitivo com suspensão → isenção, até 2040) + REPETRO-Industrialização (no lugar do drawback). Na reforma: suspensão → **alíquota zero** de IBS e CBS.
-> **O erro clássico:** trocar as técnicas (isenção × alíquota zero) ou as datas (2020 é o fim do originário; 2040 é o limite do SPED e da LC 214).
+> **A ideia em uma frase:** o REPETRO nasceu como uma exportação de mentira (sem saída) para pôr o bem nacional em admissão temporária sem tributo; hoje é, na maior parte, <mark style="background:#fff88f">importação definitiva com suspensão</mark>.
+> **O desenho original (p. 197-198):**
+>
+> ```text
+> (1) DRAWBACK SUSPENSÃO
+>     fabricante habilitado importa insumos
+>       ▼
+> (2) EXPORTAÇÃO FICTA
+>     fabrica e vende a pessoa no exterior,
+>     com entrega aqui
+>     → cumpre o compromisso do drawback
+>       ▼
+> (3) ADMISSÃO TEMPORÁRIA
+>     o bem entra para a petroleira operar
+>
+> em nenhum passo se paga tributo
+> ```
+>
+> **Hoje:**
+> - REPETRO-SPED: definitivo com suspensão → isenção, até 2040;
+> - REPETRO-Industrialização: no lugar do drawback;
+> - na reforma: suspensão → <mark style="background:rgba(255,0,0,0.25)">**alíquota zero** de IBS e CBS</mark>.
+>
+> **O erro clássico:** trocar as técnicas (isenção × alíquota zero) ou as datas: <span class="g-prazo">2020 é o fim do originário</span>; <span class="g-prazo">2040 é o limite do SPED</span> e da LC 214.
 
 > [!info]- Ponte
 > - [[#Admissão temporária para utilização econômica (RA, arts. 373 a 378)]]: a exceção do art. 376 (sem pagamento proporcional até 31/12/2040) é a que o art. 460 aplica ao REPETRO.
@@ -4969,9 +5845,15 @@ cssclasses:
 > Art. 470. A Secretaria da Receita Federal do Brasil poderá, no âmbito de sua competência, editar atos normativos para a implementação do disposto neste Capítulo.
 
 > [!tip]- Lupa: REPEX não é estoque estratégico (Q58)
-> **A ideia em uma frase:** o REPEX existe para **reexportar** petróleo e derivados; vender aqui só vale se a exportação equivalente vier depois.
-> **Na prova:** na **Q58** do AFRFB 2023 (FGV), a correta era **(D)**: importação de petróleo "basicamente para fornecimento a mercados estrangeiros, em regra, para países limítrofes" (p. 15). As erradas falavam em estoque estratégico (A), monopólio da Petrobras (B), atender necessidade interna (C) e uso só em crise energética, sem exportação (E).
-> **O erro clássico:** contar abastecimento de navio ou avião estrangeiro como exportação do REPEX.
+> **A ideia em uma frase:** o REPEX existe para <mark style="background:#fff88f">**reexportar** petróleo e derivados</mark>; vender aqui <span class="g-cond">só vale se a exportação equivalente</span> vier depois.
+> **Na prova:** na **Q58** do AFRFB 2023 (FGV), a correta era **(D)**: importação de petróleo "basicamente para fornecimento a mercados estrangeiros, em regra, para países limítrofes" (p. 15).
+> **As erradas falavam em:**
+> - (A) estoque estratégico;
+> - (B) monopólio da Petrobras;
+> - (C) atender necessidade interna;
+> - (E) uso só em crise energética, sem exportação.
+>
+> **O erro clássico:** contar <mark style="background:rgba(255,0,0,0.25)">abastecimento de navio ou avião estrangeiro</mark> como exportação do REPEX.
 
 ### Loja franca: conceito, habilitação e tributação (RA, arts. 476 a 479)
 - [ ] status [dom:: 0] [peso:: 2]
@@ -5084,10 +5966,26 @@ cssclasses:
 > Os arts. 21, 23 e 44 da IN RFB 2.075/2022 e os arts. 26 e 32 (cotas e venda na saída) vêm do PDF, não da IN publicada. Conferir antes de tratar como literal oficial.
 
 > [!tip]- Lupa: as duas cotas de quem chega de avião
-> **A ideia em uma frase:** quem desembarca do exterior tem duas isenções que não se somam nem se confundem: a da bagagem e a do *free shop* de chegada.
-> **O passo a passo (p. 168-169):** (1) bagagem acompanhada: livros, uso pessoal e outros bens até **US$ 1.000** (aéreo ou marítimo); (2) loja franca **depois do desembarque**: mais **US$ 1.000**; (3) o que passar de cada cota paga o **regime especial**, II a 50% sobre o excesso. O que foi comprado no *free shop* da **ida** é exportação e, na volta, entra na conta da bagagem.
-> **Exemplo do PDF (p. 168):** laptop de US$ 1.400 na bagagem → US$ 400 tributáveis a 50%.
-> **O erro clássico:** juntar as duas cotas em US$ 2.000 para qualquer compra, ou pôr a compra da ida na cota do *free shop* de chegada.
+> **A ideia em uma frase:** quem desembarca do exterior tem duas isenções que <mark style="background:#fff88f">não se somam nem se confundem</mark>: a da bagagem e a do *free shop* de chegada.
+>
+> ```text
+> QUEM CHEGA (p. 168-169)
+> ├─ cota da bagagem acompanhada
+> │    livros, uso pessoal e outros bens
+> │    até US$ 1.000 (aéreo ou marítimo)
+> ├─ cota da loja franca
+> │    compra depois do desembarque
+> │    mais US$ 1.000
+> └─ o que passar de cada cota
+>      → regime especial:
+>        II a 50% sobre o excesso
+> ```
+>
+> **Compra no *free shop* da ida:** é exportação e, na volta, <mark style="background:rgba(255,0,0,0.25)">entra na conta da bagagem</mark>.
+> **Exemplo do PDF (p. 168):** laptop de US$ 1.400 na bagagem → <span class="g-num">US$ 400 tributáveis a 50%</span>.
+> **O erro clássico:**
+> - juntar as duas cotas em US$ 2.000 para qualquer compra;
+> - pôr a compra da ida na cota do *free shop* de chegada.
 
 > [!info]- Ponte
 > - [[#II: regimes de tributação simplificada, especial e unificada]]: o regime especial da bagagem (art. 101, II a 50%) e as cotas da IN 1.059/2010.
@@ -5265,15 +6163,45 @@ cssclasses:
 > [!tip]- Lupa: os quatro depósitos
 > **A ideia em uma frase:** cada depósito tem um dono e uma finalidade; a banca troca a definição de um pelo nome do outro.
 >
-> | Regime | O que guarda | Para quem | Onde | Prazo | Marca |
-> | --- | --- | --- | --- | --- | --- |
-> | Depósito especial | peças de reposição e manutenção, sem cobertura cambial | empresas das atividades da IN 386 ou representante do fabricante | **local não alfandegado** possível | até 5 anos | consumo até o dia 10 do mês seguinte |
-> | Depósito afiançado | materiais de manutenção de avião ou navio, sem cobertura cambial | empresa de **transporte comercial internacional** | — | até 5 anos | estrangeira: acordo **ou reciprocidade** |
-> | Depósito franco | mercadoria estrangeira | fluxo de **países limítrofes** com terceiros | recinto alfandegado | fixado pela RFB | **só acordo**, sem reciprocidade |
-> | DAC | mercadoria **nacional** vendida ao exterior | exportador | recinto de uso público ou porto privativo misto | até 1 ano | **exportação ficta** pelo CDA |
+> ```text
+> DEPÓSITO ESPECIAL (até 5 anos)
+> ├─ peças de reposição e manutenção,
+> │  sem cobertura cambial
+> ├─ empresas das atividades da IN 386
+> │  ou representante do fabricante
+> ├─ local não alfandegado: possível
+> └─ consumo até o dia 10 do mês seguinte
 >
-> **Na prova (inédita, p. 193-194):** "afiançado é o que armazena para o fluxo de países limítrofes" (é o **franco**); "depósito especial só para empresas de transporte internacional" (é o **afiançado**); "depósito especial só em recinto alfandegado" (pode ser não alfandegado).
-> **O erro clássico:** dar reciprocidade ao depósito franco, ou fluxo do **Brasil** com terceiros países.
+> DEPÓSITO AFIANÇADO (até 5 anos)
+> ├─ materiais de manutenção de avião
+> │  ou navio, sem cobertura cambial
+> ├─ empresa de transporte comercial
+> │  internacional
+> └─ estrangeira: acordo ou reciprocidade
+> ```
+>
+> ```text
+> DEPÓSITO FRANCO (prazo fixado pela RFB)
+> ├─ mercadoria estrangeira
+> ├─ fluxo de países limítrofes
+> │  com terceiros
+> ├─ recinto alfandegado
+> └─ só acordo, sem reciprocidade
+>
+> DAC (até 1 ano)
+> ├─ mercadoria nacional vendida
+> │  ao exterior, do exportador
+> ├─ recinto de uso público ou porto
+> │  privativo misto
+> └─ exportação ficta pelo CDA
+> ```
+>
+> **Na prova (inédita, p. 193-194), três trocas:**
+> - "afiançado é o que armazena para o fluxo de países limítrofes": é o <mark style="background:rgba(255,0,0,0.25)">**franco**</mark>;
+> - "depósito especial só para empresas de transporte internacional": é o <mark style="background:rgba(255,0,0,0.25)">**afiançado**</mark>;
+> - "depósito especial só em recinto alfandegado": <mark style="background:rgba(255,0,0,0.25)">pode ser não alfandegado</mark>.
+>
+> **O erro clássico:** dar reciprocidade ao depósito franco (<span class="g-cond">só acordo</span>), ou fluxo do **Brasil** com terceiros países.
 
 > [!info]- Ponte
 > - [[#Trânsito aduaneiro: conceito, modalidades e beneficiários (RA, arts. 315 a 324)]]: a modalidade de passagem que leva a mercadoria do depósito franco ao país vizinho.
@@ -5304,9 +6232,28 @@ Regime Tributário para Incentivo à Modernização e à Ampliação da Estrutur
 > **§ 1º** Pode ainda ser beneficiário do Reporto o <mark>concessionário de transporte ferroviário</mark>.
 
 > [!tip]- Lupa: REPORTO — beneficiários e pegadinhas FGV
-> **A ideia:** o REPORTO nasce como **suspensão** (não isenção imediata) e só vira isenção (II/IPI) ou alíquota zero (PIS/COFINS) depois de **5 anos** no ativo imobilizado.
-> **O passo a passo:** (1) cheque se o ente está no rol (porto organizado, terminal privativo inclusive *offshore*, **ferrovia**, dragagem, recinto de zona secundária); (2) confirme se o bem vai para o imobilizado e não tem similar nacional (para II); (3) descumpriu finalidade ou imobilizado → multa de **50%** (não 100%).
-> **O erro clássico:** a FGV (ATRFB 2023 Q67) afirma que o REPORTO é isenção imediata, exclui o concessionário ferroviário, estende ao transporte aéreo ou dobra a multa para 100%.
+> **A ideia:** o REPORTO nasce como <mark style="background:#fff88f">**suspensão** (não isenção imediata)</mark> e só vira benefício definitivo depois de <span class="g-prazo">**5 anos** no ativo imobilizado</span>.
+>
+> ```text
+> suspensão
+>   │ 5 anos no ativo imobilizado
+>   ▼
+>   ├─ II/IPI → isenção
+>   └─ PIS/COFINS → alíquota zero
+>
+> descumpriu finalidade ou imobilizado
+>  → multa de 50% (não 100%)
+> ```
+>
+> **Antes, confira:**
+> 1. O ente está no rol? Porto organizado, terminal privativo inclusive *offshore*, **ferrovia**, dragagem, recinto de zona secundária.
+> 2. O bem vai para o imobilizado e não tem similar nacional (para II)?
+>
+> **O erro clássico:** a FGV (ATRFB 2023 Q67) troca assim:
+> - afirma que o REPORTO é isenção imediata;
+> - exclui o <mark style="background:rgba(255,0,0,0.25)">concessionário ferroviário</mark>, que está no rol;
+> - estende ao transporte aéreo;
+> - dobra a multa para 100% (é <span class="g-num">**50%**</span>).
 
 > [!info]- Ponte
 > [[P2 - Legislação Aduaneira#Subfaturamento, mercadoria clandestina consumida, RTU e REPORTO (RA, arts. 703 a 705)]] (multa de 50% do art. 705) · [[FGV 2023 - RFB - Analista-Tributário (Específicos)#Q67]]
@@ -5357,11 +6304,18 @@ Regime Tributário para Incentivo à Modernização e à Ampliação da Estrutur
 > Art. 92-B. As leis instituidoras dos tributos previstos nos arts. 156-A e 195, V, da Constituição Federal estabelecerão os mecanismos necessários, <span class="g-cond">com ou sem contrapartidas</span>, para <mark>manter, em caráter geral, o diferencial competitivo</mark> assegurado à Zona Franca de Manaus pelos arts. 40 e 92-A e às áreas de livre comércio existentes em <span class="g-prazo">31 de maio de 2023</span>, nos níveis estabelecidos pela legislação relativa aos tributos extintos a que se referem os arts. 126 a 129, todos deste Ato das Disposições Constitucionais Transitórias. (Incluído pela Emenda Constitucional nº 132, de 2023)
 
 > [!tip]- Lupa: regime especial × regime de área (Q56, anulada)
-> **A ideia em uma frase:** o regime especial segue a **mercadoria** numa operação (admitir, transitar, industrializar para exportar) e vale em qualquer lugar; o regime de área segue o **lugar**: entrar, ficar e sair de uma área definida em lei.
-> **Passo a passo:** (1) o benefício depende de onde a mercadoria está (Manaus, Tabatinga, uma ZPE)? → área especial. (2) Depende de a mercadoria cumprir uma finalidade com prazo e depois sair do regime (reexportar, exportar o produto)? → regime especial. (3) Os dois se combinam: a ZPE admite regimes suspensivos (Lei 11.508, art. 18-B, I).
-> **Na prova:** na **Q56** do AFRFB 2023 (FGV, **anulada**), a alternativa mais próxima dizia que no primeiro caso os benefícios vão para **mercadorias** e no segundo para **cidades ou áreas delimitadas por lei** (C). Foi anulada porque os regimes de área também beneficiam mercadorias. As erradas falavam em dispensa de tributos estaduais, em beneficiar só pessoas jurídicas e em incentivo × benefício fiscal.
+> **A ideia em uma frase:** o regime especial segue a **mercadoria** numa operação (admitir, transitar, industrializar para exportar) e vale em qualquer lugar; <mark style="background:#fff88f">o regime de área segue o **lugar**</mark>: entrar, ficar e sair de uma área definida em lei.
+> **Passo a passo:**
+> 1. O benefício depende de onde a mercadoria está (Manaus, Tabatinga, uma ZPE)? → **área especial**.
+> 2. Depende de ela cumprir uma finalidade com prazo e depois sair do regime (reexportar, exportar o produto)? → **regime especial**.
+> 3. Os dois se combinam: a ZPE admite regimes suspensivos (Lei 11.508, art. 18-B, I).
+>
+> **Na prova:** a **Q56** do AFRFB 2023 (FGV) foi **anulada**. A alternativa mais próxima (C) dizia que no primeiro caso os benefícios vão para **mercadorias** e no segundo para **cidades ou áreas delimitadas por lei**. Caiu porque <mark style="background:rgba(255,0,0,0.25)">os regimes de área também beneficiam mercadorias</mark>.
+> **As erradas falavam em:** dispensa de tributos estaduais, beneficiar só pessoas jurídicas e incentivo × benefício fiscal.
 > **Na ESAF (p. 18):** a ZFM foi chamada de "regime aduaneiro especial **atípico**", nome antigo para os regimes de área.
-> **O erro clássico:** contar errado o prazo da ZFM (EC 42 somou **10** anos, não 15) ou achar que a Reforma acabou com a ZFM (o art. 92-B manda preservar o diferencial).
+> **O erro clássico:**
+> - contar errado o prazo da ZFM (a EC 42 somou <span class="g-prazo">**10** anos, não 15</span>);
+> - achar que a Reforma acabou com a ZFM (o art. 92-B manda <mark style="background:rgba(255,0,0,0.25)">preservar o diferencial</mark>).
 
 > [!info]- Ponte
 > - [[P2 - Reforma Tributária#ADCT: Zona Franca de Manaus (art. 92-B)]]: o art. 92-B na Reforma.
@@ -5409,10 +6363,36 @@ Regime Tributário para Incentivo à Modernização e à Ampliação da Estrutur
 > Art. 4º A exportação de mercadorias de origem nacional para consumo ou industrialização na Zona Franca de Manaus, ou reexportação para o estrangeiro, será, para todos os efeitos fiscais constantes da legislação em vigor, <mark>equivalente a uma exportação brasileira para o estrangeiro</mark>, <span class="g-cond">exceto</span> a exportação ou reexportação de petróleo, lubrificantes e combustíveis líquidos e gasosos derivados de petróleo para a Zona Franca de Manaus. (Redação dada pela Lei nº 14.183, de 2021)
 
 > [!tip]- Lupa: o que a ZFM isenta na entrada (Analista 2023 e SEFAZ-AM 2022)
-> **A ideia em uma frase:** na entrada, a ZFM isenta só os **impostos federais aduaneiros**, II e IPI, e com exclusões em lista (armas, fumo, bebidas, automóveis de passageiros, petróleo e derivados, perfumaria).
-> **Passo a passo:** (1) é estrangeira e tem destinação do art. 505? → isenta de II e IPI. (2) Está nas exclusões (armas, fumo, bebidas alcoólicas, automóvel de passageiro, perfumaria; e **petróleo, lubrificantes e combustíveis** derivados, DL 288/1967, art. 3º, § 1º, redação da Lei 14.183/2021)? → paga. (3) PIS/COFINS-Importação? → **suspensão**, não isenção. (4) ICMS? → nada de isenção federal; o Amazonas tem benefícios próprios (diferimento, redução de base).
-> **Na prova:** no **Analista Tributário RFB 2023** (FGV), a Q69 foi **anulada**; o PDF a comenta com o gabarito **isenção de II e IPI** (A), com "convênio com o Amazonas em estudo para o ICMS" (o comentário do PDF aponta que esse convênio não existe). As erradas estendiam a isenção a ICMS e PIS/COFINS, falavam em suspensão que vira isenção (é a lógica das **ALC**), limitavam aos Estados do Norte e vedavam a venda para outros Estados (a internação é permitida) (p. 12-13). Na **SEFAZ-AM 2022** (FGV), entre automóveis, perfumaria, bebidas, armas e **pesca**, só a pesca era isenta (p. 10).
-> **O erro clássico:** dizer que a remessa nacional para a ZFM é **imune** como exportação (é **equiparada** por lei) ou isentar o produto nacional que foi exportado e voltou pela ZFM.
+> **A ideia em uma frase:** na entrada, a ZFM isenta <mark style="background:#fff88f">só os **impostos federais aduaneiros**, II e IPI</mark>, e com exclusões em lista.
+>
+> ```text
+> mercadoria estrangeira com
+> destinação do art. 505?
+> └─ sim → está nas exclusões?
+>      ├─ não → isenta de II e IPI
+>      └─ sim → paga
+>           armas, fumo, bebidas alcoólicas,
+>           automóvel de passageiro,
+>           perfumaria, petróleo,
+>           lubrificantes e combustíveis
+>
+> outros tributos na entrada
+> ├─ PIS/COFINS-Importação → suspensão
+> └─ ICMS → nada de isenção federal
+> ```
+>
+> **Detalhes:** petróleo, lubrificantes e combustíveis **derivados** estão excluídos pelo DL 288/1967, art. 3º, § 1º, redação da Lei 14.183/2021. No ICMS, o Amazonas tem benefícios próprios (diferimento, redução de base).
+> **No Analista Tributário RFB 2023 (FGV):** a Q69 foi **anulada**. O PDF a comenta com o gabarito **isenção de II e IPI** (A), com "convênio com o Amazonas em estudo para o ICMS" (o comentário do PDF aponta que esse convênio não existe).
+> **As erradas (p. 12-13):**
+> - estendiam a isenção a ICMS e PIS/COFINS;
+> - falavam em suspensão que vira isenção (é a lógica das <mark style="background:rgba(255,0,0,0.25)">**ALC**</mark>);
+> - limitavam aos Estados do Norte;
+> - vedavam a venda para outros Estados (<mark style="background:rgba(255,0,0,0.25)">a internação é permitida</mark>).
+>
+> **Na SEFAZ-AM 2022 (FGV):** entre automóveis, perfumaria, bebidas, armas e **pesca**, <span class="g-cond">só a pesca</span> era isenta (p. 10).
+> **O erro clássico:**
+> - dizer que a remessa nacional para a ZFM é **imune** como exportação (é <mark style="background:rgba(255,0,0,0.25)">**equiparada** por lei</mark>);
+> - isentar o produto nacional que foi exportado e voltou pela ZFM.
 
 ### ZFM: internação, PPB e IPI (RA, arts. 508 a 514)
 - [ ] status [dom:: 0] [peso:: 2]
@@ -5469,10 +6449,30 @@ Regime Tributário para Incentivo à Modernização e à Ampliação da Estrutur
 > Parágrafo único. A isenção de que trata o caput <span class="g-cond">não se aplica</span> às mercadorias referidas no § 1º do art. 505 (Decreto-Lei nº 288, de 1967, art. 9º, § 2º, com a redação dada pela Lei nº 8.387, de 1991, art. 1º).
 
 > [!tip]- Lupa: o que se paga ao sair da ZFM
-> **A ideia em uma frase:** o que entrou isento e sai **como entrou** paga tudo; o que foi **industrializado** lá paga só o II dos insumos estrangeiros, reduzido, e nada de IPI.
-> **Passo a passo:** (1) mercadoria estrangeira revendida sem industrializar → todos os tributos da importação. (2) Produto industrializado na ZFM com PPB → II sobre os insumos estrangeiros × (1 − coeficiente de redução); IPI isento. (3) Destino Amazônia Ocidental (produto da pauta) ou **ALC localizada na Amazônia Ocidental** → sem pagamento (art. 509, parágrafo único, III e IV); Macapá e Santana (AP) ficam fora. (4) Bagagem → regras de bagagem.
-> **Exemplo ilustrativo (sem lastro):** produto feito na ZFM com R$ 600 de insumos nacionais, R$ 200 de mão de obra e R$ 200 de insumos estrangeiros. Coeficiente = (600 + 200) ÷ (600 + 200 + 200) = **80%**. Se o II normal sobre os R$ 200 de insumos estrangeiros for de 10% (R$ 20), paga-se só **R$ 4** (20% de R$ 20).
-> **Na ESAF (AFRF 1997, p. 13-14):** a mercadoria estrangeira que sai da ZFM sem industrialização (fora bagagem e Amazônia Ocidental) "fica sujeita ao pagamento de todos os impostos exigíveis sobre importações do exterior" (C).
+> **A ideia em uma frase:** o que entrou isento e sai **como entrou** paga tudo; o que foi <mark style="background:#fff88f">**industrializado** lá paga só o II</mark> dos insumos estrangeiros, reduzido, e nada de IPI.
+> **Passo a passo:**
+> 1. Estrangeira revendida sem industrializar → todos os tributos da importação.
+> 2. Industrializado na ZFM com PPB → II sobre os insumos estrangeiros × (1 − coeficiente de redução); <mark style="background:rgba(255,0,0,0.25)">IPI isento</mark>.
+> 3. Destino Amazônia Ocidental (produto da pauta) ou **ALC localizada na Amazônia Ocidental** → sem pagamento (art. 509, parágrafo único, III e IV); <span class="g-cond">Macapá e Santana (AP) ficam fora</span>.
+> 4. Bagagem → regras de bagagem.
+>
+> **Exemplo ilustrativo (sem lastro):** o passo do PPB, com II normal de 10%.
+>
+> ```text
+> insumos nacionais            R$ 600
+> mão de obra                  R$ 200
+> insumos estrangeiros         R$ 200
+>
+> coeficiente de redução
+> (600 + 200) ÷ (600 + 200 + 200) = 80%
+>
+> II normal: 10% de R$ 200     R$  20
+> × (1 − 80%) = 20%
+> ───────────────────────────────────
+> paga-se só                   R$   4
+> ```
+>
+> **Na ESAF (AFRF 1997, p. 13-14):** a estrangeira que sai da ZFM sem industrialização (fora bagagem e Amazônia Ocidental) "fica sujeita ao pagamento de todos os impostos exigíveis sobre importações do exterior" (C).
 > **O erro clássico:** cobrar IPI na internação do produto industrializado na ZFM, ou achar que a internação é proibida.
 
 ### ZFM: exportação, saída temporária, remessas postais e entreposto internacional (RA, arts. 515, 517 a 523; DL 288, art. 39)
@@ -5555,10 +6555,25 @@ Regime Tributário para Incentivo à Modernização e à Ampliação da Estrutur
 > § 2º O despacho de importação dos bens relacionados no caput poderá ser processado nas unidades aduaneiras de Manaus (AM), Porto Velho (RO), Boa Vista (RR) e Rio Branco (AC), ou em outros locais autorizados em ato normativo da Secretaria da Receita Federal do Brasil.
 
 > [!tip]- Lupa: Amazônia Ocidental não é "ZFM ampliada"
-> **A ideia em uma frase:** a Amazônia Ocidental só recebe sem pagar o que está na **pauta** e vem da ZFM ou de uma ALC.
-> **Passo a passo:** (1) qual Estado? Só AM, AC, RO e RR (Pará e Amapá ficam fora). (2) O produto está na pauta dos 7 grupos? (3) Sai da ZFM ou de uma ALC? → sem pagamento. Fora disso, internação comum.
-> **Na prova:** item inédito do PDF (p. 34): produtos **alimentares** importados pela ZFM e destinados à Amazônia Ocidental podem sair sem pagar os impostos da importação (**certo**, art. 516, VI, e art. 509, III). No **Analista 2023**, a alternativa que estendia os benefícios ao Pará e ao Amapá estava errada (p. 13).
-> **O erro clássico:** incluir o **Pará** ou o **Amapá** na Amazônia Ocidental, ou tratar o art. 516 como isenção ampla na entrada.
+> **A ideia em uma frase:** a Amazônia Ocidental só recebe sem pagar o que <mark style="background:#fff88f">está na **pauta** e vem da ZFM</mark> ou de uma ALC.
+>
+> ```text
+> O Estado é AM, AC, RO ou RR?
+> └─ sim → o produto está na pauta
+>          dos 7 grupos?
+>      └─ sim → sai da ZFM ou de uma ALC?
+>           └─ sim → SEM PAGAMENTO
+>
+> fora disso → internação comum
+> ```
+>
+> **Na prova:**
+> - Item inédito do PDF (p. 34): produtos **alimentares** importados pela ZFM e destinados à Amazônia Ocidental podem sair sem pagar os impostos da importação (**certo**, art. 516, VI, e art. 509, III).
+> - **Analista 2023**: a alternativa que estendia os benefícios ao Pará e ao Amapá estava errada (p. 13).
+>
+> **O erro clássico:**
+> - incluir o Pará ou o Amapá (<mark style="background:rgba(255,0,0,0.25)">**Pará** e **Amapá** ficam fora</mark>);
+> - tratar o art. 516 como isenção ampla na entrada.
 
 ### Áreas de Livre Comércio (RA, arts. 524 a 533)
 - [ ] status [dom:: 0] [peso:: 2]
@@ -5625,10 +6640,21 @@ Regime Tributário para Incentivo à Modernização e à Ampliação da Estrutur
 > Art. 530. As áreas de livre comércio serão administradas pela <span class="g-comp">Superintendência da Zona Franca de Manaus</span>.
 
 > [!tip]- Lupa: ALC aduaneira × área de livre comércio da integração (Q43)
-> **A ideia em uma frase:** o mesmo nome tem dois sentidos. Na **Legislação Aduaneira**, ALC é um **município de fronteira do Norte** com regime fiscal especial; no **Comércio Internacional**, é a **etapa de integração** em que os países-membros eliminam as barreiras ao comércio de bens entre si.
-> **Passo a passo:** (1) o enunciado fala em Tabatinga, Suframa ou suspensão de II e IPI? → ALC aduaneira (RA, art. 524). (2) Fala em países-membros, tarifa externa comum, mercado comum? → integração econômica.
-> **Na prova:** a **Q43** do AFRFB 2023 (FGV, Comércio Internacional) pediu a etapa definida pela eliminação dos obstáculos à circulação de bens entre os membros: **área de livre comércio** (B). Na **CESPE/MDIC 2008** (p. 31-32), o item que tratava a ALC aduaneira como espaço transfronteiriço de integração econômica entre países estava **errado**.
-> **O erro clássico:** dar à ALC a isenção direta da ZFM (é **suspensão** que vira isenção) ou equiparar a exportação a venda para qualquer ALC (só Boa Vista e Bonfim).
+> **A ideia em uma frase:** o mesmo nome tem dois sentidos, e a matéria do enunciado decide qual vale.
+> - **Legislação Aduaneira:** ALC é um <mark style="background:#fff88f">**município de fronteira do Norte**</mark> com regime fiscal especial.
+> - **Comércio Internacional:** é a <mark style="background:rgba(255,0,0,0.25)">**etapa de integração**</mark> em que os países-membros eliminam as barreiras ao comércio de bens entre si.
+>
+> **Como reconhecer no enunciado:**
+> 1. Fala em Tabatinga, Suframa ou suspensão de II e IPI? → ALC aduaneira (RA, art. 524).
+> 2. Fala em países-membros, tarifa externa comum, mercado comum? → integração econômica.
+>
+> **Na prova:**
+> - **Q43** do AFRFB 2023 (FGV, Comércio Internacional): pediu a etapa definida pela eliminação dos obstáculos à circulação de bens entre os membros. Resposta: **área de livre comércio** (B).
+> - **CESPE/MDIC 2008** (p. 31-32): o item que tratava a ALC aduaneira como espaço transfronteiriço de integração econômica entre países estava **errado**.
+>
+> **O erro clássico:**
+> - dar à ALC a isenção direta da ZFM (é <mark style="background:rgba(255,0,0,0.25)">**suspensão** que vira isenção</mark>);
+> - equiparar a exportação a venda para qualquer ALC (<span class="g-cond">só Boa Vista e Bonfim</span>).
 
 > [!info]- Ponte
 > - [[P2 - Comércio Internacional#Integração comercial: zona de preferência, área de livre comércio, união aduaneira]]: a ALC como etapa de integração (Q43).
@@ -5692,10 +6718,34 @@ Regime Tributário para Incentivo à Modernização e à Ampliação da Estrutur
 > III - <mark>sujeitos ao Imposto de Exportação</mark>.
 
 > [!tip]- Lupa: a ZPE depois da Lei 14.184/2021
-> **A ideia em uma frase:** a ZPE ficou mais aberta: pode vender no mercado interno, aceitar prestadora de serviços e ser proposta por ente privado, e acabou o compromisso de exportar 80%.
-> **Passo a passo:** (1) quem propõe? Estado, Município ou **ente privado**. (2) Quem aprova o projeto? **CZPE**. (3) Quem cria? **Decreto**. (4) Quando funciona? Depois do alfandegamento das **áreas segregadas**. (5) Por quanto tempo? 20 anos + prorrogações de até 20.
-> **Na prova:** item do PDF (p. 26) copia o art. 4º: o funcionamento depende do prévio alfandegamento do conjunto das áreas segregadas (**certo**). Na ESAF 1996 (p. 25), ZPE = "regime de livre comércio com o exterior destinado à instalação de empresas industriais voltadas para a exportação" (E).
-> **O erro clássico:** cobrar o **compromisso de 80%** de receita de exportação (art. 536 do RA, **desatualizado**), exigir o alfandegamento de toda a ZPE ou admitir a mudança de uma fábrica já instalada no País.
+> **A ideia em uma frase:** a ZPE ficou mais aberta: pode vender no mercado interno, aceitar prestadora de serviços e ser proposta por ente privado, e <mark style="background:#fff88f">acabou o compromisso de exportar 80%</mark>.
+>
+> ```text
+> QUEM PROPÕE
+> Estado, Município ou ente privado
+>   ▼
+> QUEM APROVA O PROJETO
+> CZPE
+>   ▼
+> QUEM CRIA
+> Decreto
+>   ▼
+> QUANDO FUNCIONA
+> depois do alfandegamento
+> das áreas segregadas
+>   ▼
+> POR QUANTO TEMPO
+> 20 anos + prorrogações de até 20
+> ```
+>
+> **Na prova:**
+> - Item do PDF (p. 26) copia o art. 4º: o funcionamento depende do prévio alfandegamento do <mark style="background:rgba(255,0,0,0.25)">conjunto das áreas segregadas</mark> (**certo**).
+> - ESAF 1996 (p. 25): ZPE = "regime de livre comércio com o exterior destinado à instalação de empresas industriais voltadas para a exportação" (E).
+>
+> **O erro clássico:**
+> - cobrar o **compromisso de 80%** de receita de exportação (art. 536 do RA, <mark style="background:rgba(255,0,0,0.25)">**desatualizado**</mark>);
+> - exigir o alfandegamento de toda a ZPE;
+> - admitir a mudança de uma fábrica já instalada no País.
 
 ### ZPE: suspensões, venda no mercado interno e perdimento (Lei 11.508/2007, arts. 6º-A a 6º-F, 18-B e 23)
 - [ ] status [dom:: 0] [peso:: 2]
@@ -5816,16 +6866,42 @@ Regime Tributário para Incentivo à Modernização e à Ampliação da Estrutur
 > Parágrafo único. Aplica-se o disposto no <mark>Decreto-Lei nº 1.455, de 7 de abril de 1976</mark>, para efeitos de aplicação e julgamento da pena de perdimento estabelecida neste artigo. (Redação dada pela Lei nº 11.732, de 2008)
 
 > [!tip]- Lupa: isenção × suspensão nas três áreas
-> **A ideia em uma frase:** a **ZFM** isenta na entrada; a **ALC** suspende e converte pela destinação; a **ZPE** suspende e converte pelo **tempo** (bens de capital) ou pela **exportação** (insumos).
+> **A ideia em uma frase:** a **ZFM** isenta na entrada; a **ALC** suspende e converte pela destinação; a **ZPE** suspende e converte <mark style="background:#fff88f">pelo **tempo** (bens de capital)</mark> ou <mark style="background:rgba(255,0,0,0.25)">pela **exportação** (insumos)</mark>.
 >
-> | | Entrada de estrangeira | Vira benefício definitivo quando | Venda ao resto do País |
-> |---|---|---|---|
-> | ZFM | isenção de II e IPI | na entrada, com destinação | internação: paga tudo; industrializado com PPB paga II reduzido dos insumos |
-> | ALC | suspensão de II e IPI | destinação do art. 525 | internação: tratamento de importação |
-> | ZPE | suspensão de II, IPI, PIS/COFINS e AFRMM | 2 anos (alíquota zero) / 5 anos (isenção de II e AFRMM) ou exportação do produto | permitida, pagando os suspensos com acréscimos |
+> ```text
+> ZFM
+> ├─ entrada de estrangeira:
+> │    isenção de II e IPI
+> ├─ definitivo: na entrada,
+> │    com destinação
+> └─ venda ao resto do País: internação
+>      ├─ paga tudo
+>      └─ industrializado com PPB:
+>         II reduzido dos insumos
+> ALC
+> ├─ entrada: suspensão de II e IPI
+> ├─ definitivo: destinação do art. 525
+> └─ venda: internação, com tratamento
+>      de importação
+> ```
 >
-> **Na prova:** item do PDF (p. 23-24): "as empresas instaladas em ZPE não podem vender para o mercado interno" (**errado**); "não é permitida a aplicação de regimes suspensivos em ZPE" (**errado**, art. 18-B, I).
-> **O erro clássico:** trocar os prazos (2 anos para II e AFRMM) ou dizer que a ZPE só pode exportar.
+> ```text
+> ZPE
+> ├─ entrada: suspensão de II, IPI,
+> │    PIS/COFINS e AFRMM
+> ├─ definitivo:
+> │    ├─ 2 anos → alíquota zero
+> │    ├─ 5 anos → isenção de II e AFRMM
+> │    └─ ou exportação do produto
+> └─ venda ao resto do País: permitida,
+>      paga os suspensos com acréscimos
+> ```
+>
+> **Na prova (p. 23-24), dois itens errados:**
+> - "as empresas instaladas em ZPE não podem vender para o mercado interno" (**errado**);
+> - "não é permitida a aplicação de regimes suspensivos em ZPE" (**errado**, art. 18-B, I).
+>
+> **O erro clássico:** trocar os prazos (2 anos para II e AFRMM; o certo é <span class="g-prazo">5 anos</span>) ou dizer que a ZPE só pode exportar.
 
 > [!info]- Ponte
 > - [[01 - Regimes Aduaneiros Especiais, ZPE e Bens de Capital (LC 214-25)]]: IBS e CBS na ZPE (LC 214, arts. 99 a 104).
@@ -5885,9 +6961,18 @@ Regime Tributário para Incentivo à Modernização e à Ampliação da Estrutur
 > II - dos bens exportados <mark>a partir das zonas de processamento de exportação</mark>.
 
 > [!tip]- Lupa: suspensão que vira isenção × alíquota zero
-> **A ideia em uma frase:** na ZPE, os tributos ligados ao comércio exterior (II e AFRMM) terminam em **isenção**; os tributos sobre consumo e receita (IPI, PIS/COFINS, IBS e CBS) terminam em **alíquota zero**.
-> **Passo a passo:** (1) bem de capital → 2 anos (IPI, PIS/COFINS, IBS, CBS: alíquota zero) ou 5 anos (II e AFRMM: isenção). (2) Insumo → exportou o produto, todos convertem (alíquota zero ou isenção, conforme o tributo). (3) Vendeu no mercado interno → paga o suspenso com acréscimos e o tributo da venda.
-> **O erro clássico:** pôr o IBS e a CBS no prazo de 5 anos, ou achar que a LC 214 proibiu a venda da ZPE no mercado interno.
+> **A ideia em uma frase:** na ZPE, tributo ligado ao comércio exterior termina em **isenção**; tributo sobre consumo e receita termina em <mark style="background:#fff88f">**alíquota zero**</mark>.
+>
+> | | II e AFRMM | IPI, PIS/COFINS, IBS e CBS |
+> | --- | --- | --- |
+> | Termina em | isenção | alíquota zero |
+> | Bem de capital | <span class="g-prazo">5 anos</span> | <span class="g-prazo">2 anos</span> |
+> | Insumo | exportou o produto → isenção | exportou o produto → alíquota zero |
+>
+> **Vendeu no mercado interno?** Paga o suspenso com acréscimos e o tributo da venda.
+> **O erro clássico:**
+> - pôr o <mark style="background:rgba(255,0,0,0.25)">IBS e a CBS</mark> no prazo de 5 anos;
+> - achar que a LC 214 proibiu a venda da ZPE no mercado interno.
 
 > [!info]- Ponte
 > - [[01 - Regimes Aduaneiros Especiais, ZPE e Bens de Capital (LC 214-25)]]: ficha do PDF de Reforma que cobre a ZPE.
@@ -6061,10 +7146,34 @@ Regime Tributário para Incentivo à Modernização e à Ampliação da Estrutur
 ^lc214-450
 
 > [!tip]- Lupa: como a Reforma preserva a ZFM
-> **A ideia em uma frase:** no ICMS e no IPI a ZFM ganhava **isenção**; no IBS e na CBS ela é **tributada e devolvida por crédito presumido**, sem quebrar o crédito do comprador.
-> **Passo a passo:** (1) o bem entra na ZFM vindo do resto do País? → alíquota zero na venda, IBS de 70% na entrada no Amazonas (salvo para a indústria incentivada) e crédito presumido de 7,5% ou 13,5% ao comprador. (2) Importação pela indústria incentivada? → suspensão que vira isenção. (3) A indústria vende o produto? → débito normal; crédito presumido de IBS (55% a 100% do saldo devedor) e de CBS (6% ou 2% da venda); o comprador credita tudo.
-> **Exemplo ilustrativo (sem lastro, alíquotas inventadas):** indústria incentivada vende bem de consumo final por R$ 1.000 com IBS de 17,7% (R$ 177) e CBS de 8,8% (R$ 88). Créditos das compras de IBS: R$ 37 → saldo devedor de IBS de R$ 140 × 55% = **R$ 77** de crédito presumido (paga R$ 63). CBS: crédito presumido de 2% × R$ 1.000 = **R$ 20**. O comprador credita os **R$ 177 + R$ 88** cheios.
-> **O erro clássico:** dizer que a saída da ZFM é **isenta** de IBS e CBS (é tributada, com crédito presumido) ou que o comprador só credita o valor efetivamente pago pela indústria.
+> **A ideia em uma frase:** no ICMS e no IPI a ZFM ganhava **isenção**; no IBS e na CBS ela é <mark style="background:#fff88f">**tributada e devolvida por crédito presumido**</mark>, sem quebrar o crédito do comprador.
+> **Os três momentos:**
+> 1. **Bem entra vindo do resto do País** → alíquota zero na venda, IBS de 70% na entrada no Amazonas (salvo para a indústria incentivada) e crédito presumido de 7,5% ou 13,5% ao comprador.
+> 2. **Importação pela indústria incentivada** → suspensão que vira isenção.
+> 3. **A indústria vende o produto** → débito normal; crédito presumido de IBS (55% a 100% do <mark style="background:rgba(255,0,0,0.25)">saldo devedor</mark>) e de CBS (6% ou 2% <mark style="background:rgba(255,0,0,0.25)">da venda</mark>); o comprador credita tudo.
+>
+> **Exemplo ilustrativo (sem lastro, alíquotas inventadas):** indústria incentivada vende bem de consumo final por R$ 1.000.
+>
+> ```text
+> IBS
+> débito 17,7% × 1.000         R$ 177
+> − créditos das compras       R$  37
+> ───────────────────────────────────
+> saldo devedor                R$ 140
+> × 55% = crédito presumido    R$  77
+> paga                         R$  63
+>
+> CBS
+> débito 8,8% × 1.000          R$  88
+> crédito presumido
+> 2% × R$ 1.000                R$  20
+>
+> comprador credita cheio: R$ 177 + R$ 88
+> ```
+>
+> **O erro clássico:**
+> - dizer que a saída da ZFM é **isenta** de IBS e CBS (é <mark style="background:rgba(255,0,0,0.25)">tributada, com crédito presumido</mark>);
+> - dizer que o comprador só credita o valor efetivamente pago pela indústria.
 
 ### IBS e CBS nas Áreas de Livre Comércio (LC 214/2025, arts. 458 a 470)
 - [ ] status [dom:: 0] [peso:: 2]
@@ -6161,16 +7270,23 @@ Regime Tributário para Incentivo à Modernização e à Ampliação da Estrutur
 > § 3º Aos adquirentes dos bens de que trata o caput, caso estejam sujeitos ao regime regular do IBS e da CBS, é garantida a <mark>apropriação integral dos créditos relativos à CBS</mark> pelo valor incidente na operação registrado em documento fiscal idôneo, observadas as regras previstas nos arts. 47 a 56 desta Lei Complementar.
 
 > [!tip]- Lupa: ZFM × ALC × ZPE no IBS e na CBS
-> **A ideia em uma frase:** ZFM e ALC usam a mesma engrenagem (suspensão na importação, alíquota zero na entrada de bem nacional, IBS de 70% no Estado, crédito presumido ao comprador); a ALC tem menos na saída; a ZPE só suspende e zera.
+> **A ideia em uma frase:** ZFM e ALC usam a mesma engrenagem; <mark style="background:#fff88f">a ALC tem menos na saída</mark>; a ZPE só suspende e zera.
+> **A engrenagem comum:** suspensão na importação, alíquota zero na entrada de bem nacional, IBS de 70% no Estado, crédito presumido ao comprador.
 >
-> | | ZFM | ALC | ZPE |
-> |---|---|---|---|
-> | Importação pela indústria | suspensão → isenção (consumo ou 48 meses) | suspensão → isenção (só regime regular) | suspensão → alíquota zero (2 anos ou exportação) |
-> | Entrada de bem nacional | alíquota zero + IBS de 70% no AM + crédito presumido de 7,5% ou 13,5% | igual, no Estado da ALC | suspensão → alíquota zero |
-> | Saída da indústria para o País | tributada; crédito presumido de IBS (55% a 100%) e CBS (6% ou 2%) | tributada; crédito presumido **só de CBS (6%)** | paga os suspensos + tributo da venda |
-> | Critério da indústria | projeto + PPB | matéria-prima regional preponderante | projeto aprovado pelo CZPE |
+> | | ZFM | ALC |
+> | --- | --- | --- |
+> | Importação pela indústria | suspensão → isenção (consumo ou 48 meses) | suspensão → isenção (só regime regular) |
+> | Entrada de bem nacional | alíquota zero + IBS de 70% no AM + crédito presumido de 7,5% ou 13,5% | igual, no Estado da ALC |
+> | Saída da indústria para o País | tributada; crédito presumido de IBS (55% a 100%) e CBS (6% ou 2%) | tributada; crédito presumido <span class="g-cond">**só de CBS (6%)**</span> |
+> | Critério da indústria | projeto + PPB | matéria-prima regional preponderante |
 >
-> **O erro clássico:** dar à ALC o crédito presumido de IBS da ZFM, ou contar Pacaraima entre as ALC da LC 214.
+> **E a ZPE:**
+> - importação pela indústria: suspensão → <mark style="background:rgba(255,0,0,0.25)">alíquota zero</mark> (2 anos ou exportação);
+> - entrada de bem nacional: suspensão → alíquota zero;
+> - saída para o País: paga os suspensos + tributo da venda;
+> - critério: projeto aprovado pelo CZPE.
+>
+> **O erro clássico:** dar à ALC o <mark style="background:rgba(255,0,0,0.25)">crédito presumido de IBS</mark> da ZFM, ou contar Pacaraima entre as ALC da LC 214.
 
 > [!info]- Ponte
 > - [[#Áreas de Livre Comércio (RA, arts. 524 a 533)]]: II e IPI nas ALC.
@@ -6277,10 +7393,28 @@ Regime Tributário para Incentivo à Modernização e à Ampliação da Estrutur
 > II - cujo desembaraço tenha sido pleiteado, pelo destinatário, como <mark>bagagem desacompanhada</mark>.
 
 > [!tip]- Lupa: os cinco "P-M-S" do art. 675
-> **A ideia em uma frase:** três perdimentos (veículo, mercadoria, moeda) + multa + sanção administrativa.
-> **Passo a passo:** (1) a alternativa cita algo fora dessa lista (proibição de viajar, suspensão de cadastro, auto de infração)? → errada. (2) "Aplicáveis só isoladamente"? → errado: **separada ou cumulativamente**. (3) Quem aplica? Propõe o AFRFB; aplica a autoridade julgadora (no perdimento, o DL 1.455, art. 27, diz que o Auditor-Fiscal aplica).
-> **Na prova:** **Analista RFB 2023 (FGV)**: gabarito "perdimento do veículo, da mercadoria e da moeda, multa e sanções administrativas"; as erradas traziam proibição de transacionar com a Fazenda, proibição de viajar e suspensão do cadastro (p. 27). Na ESAF 2018, "auto de infração" não é penalidade (p. 28).
-> **O erro clássico:** "a responsabilidade independe **sempre** da intenção" = errado (há o "salvo disposição expressa", p. 34).
+> **A ideia em uma frase:** três perdimentos + multa + sanção administrativa.
+>
+> ```text
+> PENALIDADES ADUANEIRAS
+> ├─ perdimento
+> │    ├─ do veículo
+> │    ├─ da mercadoria
+> │    └─ da moeda
+> ├─ multa
+> └─ sanção administrativa
+> ```
+>
+> **Passo a passo:**
+> 1. A alternativa cita algo fora da lista (proibição de viajar, suspensão de cadastro, auto de infração)? → errada.
+> 2. "Aplicáveis só isoladamente"? → errado: <mark style="background:rgba(255,0,0,0.25)">**separada ou cumulativamente**</mark>.
+> 3. Quem aplica? Propõe o AFRFB; <span class="g-comp">aplica a autoridade julgadora</span> (no perdimento, o DL 1.455, art. 27, diz que o Auditor-Fiscal aplica).
+>
+> **Na prova:**
+> - **Analista RFB 2023 (FGV)**: gabarito "perdimento do veículo, da mercadoria e da moeda, multa e sanções administrativas"; as erradas traziam proibição de transacionar com a Fazenda, proibição de viajar e suspensão do cadastro (p. 27).
+> - ESAF 2018: "auto de infração" não é penalidade (p. 28).
+>
+> **O erro clássico:** "a responsabilidade independe **sempre** da intenção" = errado (há o <span class="g-cond">"salvo disposição expressa"</span>, p. 34).
 
 > [!info]- Ponte
 > - [[#Termo de início e espontaneidade no despacho (RA, arts. 23 e 683)]]: o art. 683 inteiro.
@@ -6341,10 +7475,28 @@ Regime Tributário para Incentivo à Modernização e à Ampliação da Estrutur
 > § 4º O titular da unidade de destino comunicará o fato referido no § 3º à <span class="g-comp">autoridade policial competente</span>, para efeito de apuração do crime de <mark>contrabando ou de descaminho</mark>.
 
 > [!tip]- Lupa: quando o veículo vai junto
-> **A ideia em uma frase:** o veículo perde-se pelo que **ele** fez (descarregar fora, transbordar, desviar, navegar sem nome, abandono) ou por carregar mercadoria ilícita **do próprio dono**.
-> **Passo a passo:** (1) a mercadoria transportada é de terceiro e o dono do veículo não participou? → sem perdimento do veículo (cabe multa e retenção; segundo o PDF, R$ 15 mil, art. 731, lote B). (2) Multa não paga em 45 dias da aplicação ou da ciência da decisão definitiva → **convertida** em perdimento do veículo (Lei 10.833, art. 75, § 4º; RA, art. 688, VII). (3) Descarga fora do local, transbordo ou desvio → perde **veículo e mercadoria**.
-> **Exemplo do PDF:** Kombi com cigarros paraguaios em fundo falso: os cigarros vão a perdimento, e a Kombi também, se for do responsável (p. 37).
-> **O erro clássico:** aplicar a cumulação do § 1º ao inciso V. Ela vale só para **II, III e VI**.
+> **A ideia em uma frase:** o veículo perde-se pelo que **ele** fez (descarregar fora, transbordar, desviar, navegar sem nome, abandono) ou por carregar mercadoria ilícita <mark style="background:#fff88f">**do próprio dono**</mark>.
+>
+> ```text
+> O que aconteceu?
+> ├─ mercadoria é de terceiro e o dono do
+> │  veículo não participou
+> │    → sem perdimento do veículo
+> │      (cabe multa e retenção)
+> │       └─ multa não paga em 45 dias
+> │          → convertida em perdimento
+> │            do veículo
+> └─ descarga fora do local,
+>    transbordo ou desvio
+>      → perde veículo e mercadoria
+> ```
+>
+> **Detalhes:**
+> - a multa, segundo o PDF, é de R$ 15 mil (art. 731, lote B);
+> - os 45 dias contam <span class="g-prazo">da aplicação ou da ciência</span> da decisão definitiva (Lei 10.833, art. 75, § 4º; RA, art. 688, VII).
+>
+> **Exemplo do PDF:** Kombi com cigarros paraguaios em fundo falso: os cigarros vão a perdimento, e a Kombi também, <span class="g-cond">se for do responsável</span> (p. 37).
+> **O erro clássico:** aplicar a cumulação do § 1º ao inciso V. Ela vale <mark style="background:rgba(255,0,0,0.25)">só para **II, III e VI**</mark>.
 
 > [!info]- Ponte
 > - [[#Controle aduaneiro de veículos (RA, arts. 26 a 36 e 64)]]: as proibições do art. 27 (descarga fora de local habilitado, desvio de rota) e do art. 28 (transbordo).
@@ -6448,10 +7600,32 @@ Regime Tributário para Incentivo à Modernização e à Ampliação da Estrutur
 > § 6º Para os efeitos do inciso XXII, presume-se interposição fraudulenta na operação de comércio exterior a não-comprovação da <mark>origem, disponibilidade e transferência dos recursos</mark> empregados (Decreto-Lei nº 1.455, de 1976, art. 23, § 2º, com a redação dada pela Lei nº 10.637, de 2002, art. 59).
 
 > [!tip]- Lupa: VIII × XIX nos falsificados; VI × multa no subfaturamento
-> **A ideia em uma frase:** marca falsa que é **característica essencial** do produto → inciso VIII; quando a marca não é essencial → inciso XIX; preço falso sozinho → **multa**, não perdimento.
-> **Passo a passo:** (1) o documento é falso em quê? Origem, conteúdo, quantidade → perdimento (VI). Só o preço, subfaturado → multa (§ 3º-A, lote B). (2) Quem declarou falso o conteúdo? Exportador ou transportador, antes do despacho → XII. (3) O importador não prova de onde veio o dinheiro → presume-se a interposição (XXII).
-> **Exemplo do PDF:** ventiladores chineses (com antidumping) declarados como indianos numa fatura falsa → VI; prensa manual declarada como automática para pegar o ex-tarifário → XI (p. 40–41).
-> **O erro clássico:** exigir dolo em todas as hipóteses. Só a XI fala em **artifício doloso**, e a XXII exige fraude ou simulação (com presunção de interposição se a origem dos recursos não for provada, § 6º); a regra geral é a responsabilidade objetiva.
+> **A ideia em uma frase:** na marca falsa, pergunte se ela é essencial ao produto; no preço falso sozinho, a resposta é <mark style="background:#fff88f">**multa**, não perdimento</mark>.
+>
+> ```text
+> O que é falso?
+> ├─ a marca
+> │    ├─ característica essencial
+> │    │  do produto → VIII
+> │    └─ marca não essencial → XIX
+> ├─ o documento
+> │    ├─ origem, conteúdo, quantidade
+> │    │    → perdimento (VI)
+> │    └─ só o preço, subfaturado
+> │         → multa (§ 3º-A, lote B)
+> └─ o conteúdo declarado por exportador
+>    ou transportador, antes do despacho
+>      → XII
+> ```
+>
+> **E a origem do dinheiro?** Se o importador não prova de onde veio, <mark style="background:rgba(255,0,0,0.25)">presume-se a interposição</mark> (XXII).
+> **Exemplos do PDF (p. 40–41):**
+> - ventiladores chineses (com antidumping) declarados como indianos numa fatura falsa → VI;
+> - prensa manual declarada como automática para pegar o ex-tarifário → XI.
+>
+> **O erro clássico:** exigir dolo em todas as hipóteses. A regra geral é a <mark style="background:rgba(255,0,0,0.25)">responsabilidade objetiva</mark>.
+> - <span class="g-cond">Só a XI</span> fala em **artifício doloso**.
+> - A XXII exige fraude ou simulação (com presunção de interposição se a origem dos recursos não for provada, § 6º).
 
 > [!info]- Ponte
 > - [[#Licenciamento, declaração de importação e documentos instrutivos (RA, arts. 550 a 563)]]: os documentos do art. 553.
@@ -6529,10 +7703,24 @@ Regime Tributário para Incentivo à Modernização e à Ampliação da Estrutur
 > Parágrafo único. No caso de perdimento de veículo, a conversão em multa <span class="g-cond">não poderá ultrapassar</span> em <span class="g-num">três vezes o valor da mercadoria transportada</span>, à qual se vincule a infração (Lei nº 9.611, de 1998, art. 29, parágrafo único).
 
 > [!tip]- Lupa: perdimento que vira multa
-> **A ideia em uma frase:** sem a mercadoria para perder, cobra-se o **valor** dela.
-> **Passo a passo:** (1) a mercadoria está disponível? → perdimento. (2) Foi consumida, revendida, não achada? → multa = valor aduaneiro (importação) ou preço da NF (exportação). (3) Era proibida ou com licença vedada? → multa **e** apreensão se aparecer.
+> **A ideia em uma frase:** sem a mercadoria para perder, <mark style="background:#fff88f">cobra-se o **valor** dela</mark>.
+>
+> ```text
+> A mercadoria está disponível?
+> ├─ sim → perdimento
+> └─ não (consumida, revendida,
+>    não achada) → multa
+>      ├─ importação: valor aduaneiro
+>      └─ exportação: preço da NF
+>
+> Era proibida ou com licença vedada?
+> └─ sim → multa e apreensão se aparecer
+> ```
+>
 > **Item ilustrativo (sem lastro):** "a multa substitutiva impede a posterior apreensão da mercadoria" = **errado** nos casos do § 2º.
-> **O erro clássico:** confundir esta conversão (mercadoria sumida) com a **relevação** (mercadoria presente, pena trocada por multa a pedido).
+> **O erro clássico:** confundir dois institutos:
+> - **conversão**: <mark style="background:rgba(255,0,0,0.25)">mercadoria sumida</mark>;
+> - **relevação**: <mark style="background:rgba(255,0,0,0.25)">mercadoria presente</mark>, pena trocada por multa a pedido.
 
 > [!info]- Ponte
 > - [[#ZPE: suspensões, venda no mercado interno e perdimento (Lei 11.508/2007, arts. 6º-A a 6º-F, 18-B e 23)]]: o perdimento da ZPE na lei.
@@ -6577,9 +7765,9 @@ Regime Tributário para Incentivo à Modernização e à Ampliação da Estrutur
 > § 5º O perdimento de moeda <span class="g-cond">não exclui</span> a aplicação das sanções penais previstas para a hipótese (Lei nº 9.069, de 1995, art. 65, § 3º).
 
 > [!tip]- Lupa: excedente × totalidade
-> **A ideia em uma frase:** perde-se só o que passou do limite (Lei 14.286, art. 14, § 3º).
+> **A ideia em uma frase:** perde-se <mark style="background:#fff88f">só o que passou do limite</mark> (Lei 14.286, art. 14, § 3º).
 > **Exemplo ilustrativo (sem lastro):** viajante com o equivalente a 15 mil no limite de 10 mil → perde 5 mil.
-> **O erro clássico:** contar cheque de viagem como moeda em espécie (§ 1º exclui).
+> **O erro clássico:** contar <mark style="background:rgba(255,0,0,0.25)">cheque de viagem</mark> como moeda em espécie (§ 1º exclui).
 
 > [!info]- Ponte
 > - [[#Perdimento do veículo (RA, arts. 686 a 688)]]: a natureza da pena de perdimento.
@@ -6638,10 +7826,18 @@ Regime Tributário para Incentivo à Modernização e à Ampliação da Estrutur
 > Parágrafo único. A relevação a que se refere o caput compete ao <span class="g-comp">titular da unidade da Secretaria da Receita Federal do Brasil</span> responsável pela apuração da infração.
 
 > [!tip]- Lupa: valor aduaneiro, 1% ou o dobro
-> **A ideia em uma frase:** abandono → paga o **valor inteiro**; infração sem prejuízo de tributo → **1%**; veículo abandonado → o **dobro** da multa.
-> **Passo a passo:** (1) houve falta de tributo? Sim → o art. 737 não serve. (2) A mercadoria já foi destinada? Sim → nenhuma relevação. (3) Já houve relevação para essa mercadoria? Sim → não cabe outra.
+> **A ideia em uma frase:** cada situação tem seu preço.
+> - Abandono → paga o <span class="g-num">**valor inteiro**</span>.
+> - Infração sem prejuízo de tributo → <span class="g-num">**1%**</span>.
+> - Veículo abandonado → o <span class="g-num">**dobro** da multa</span>.
+>
+> **Antes de relevar, três filtros:**
+> 1. Houve falta de tributo? Sim → o art. 737 não serve.
+> 2. A mercadoria já foi destinada? Sim → nenhuma relevação.
+> 3. Já houve relevação para essa mercadoria? Sim → não cabe outra.
+>
 > **Item ilustrativo (sem lastro):** "a relevação do art. 737 pode ser deferida mais de uma vez, desde que antes da destinação" = **errado** (§ 1º, I).
-> **O erro clássico:** trocar os valores: 1% é a do art. 737, não a conversão do abandono (que é o valor aduaneiro inteiro).
+> **O erro clássico:** trocar os valores: 1% é a do art. 737, não a <mark style="background:rgba(255,0,0,0.25)">conversão do abandono</mark> (que é o valor aduaneiro inteiro).
 
 > [!info]- Ponte
 > - [[#Abandono: bens declarados abandonados, comunicação do depositário e armazenagem (RA, arts. 644 a 648)]]: o veículo abandonado do art. 648.
@@ -6714,10 +7910,14 @@ Regime Tributário para Incentivo à Modernização e à Ampliação da Estrutur
 > § 6º A multa referida na alínea “b” do inciso V aplica-se <span class="g-cond">somente</span> aos casos em que a legislação específica atribua ao beneficiário do regime a obrigação de comprovar, perante a unidade aduaneira de origem, a entrega da mercadoria na unidade aduaneira de destino.
 
 > [!tip]- Lupa: bem isento desviado (100%) × transferido sem autorização (50%) × perdimento
-> **A ideia em uma frase:** a multa do art. 702 é sobre o **imposto** que a isenção poupou; o perdimento do art. 689, XIII, é para a isenção **subjetiva** transferida sem pagar os tributos.
-> **Passo a passo:** (1) o bem isento foi usado fora da finalidade ou desviado → 100% do II. (2) Foi transferido a terceiro sem autorização da unidade → 50% do II, mais o tributo. (3) A isenção era das listadas no art. 689, XIII (arts. 142, 143, 162, 163 e 187) → perdimento.
-> **Exemplo do PDF:** hospital beneficente importa ecógrafo com isenção e o transfere a hospital privado, sem pagar e sem autorização → multa de **50%** do II que incidiria, mais o próprio II (p. 59).
-> **O erro clássico:** calcular a multa sobre o **valor aduaneiro**. No art. 702, a base é o **imposto**.
+> **A ideia em uma frase:** a multa do art. 702 é <mark style="background:#fff88f">sobre o **imposto**</mark> que a isenção poupou; o perdimento do art. 689, XIII, é para a isenção **subjetiva** transferida sem pagar os tributos.
+> **Passo a passo:**
+> 1. O bem isento foi usado fora da finalidade ou desviado → <span class="g-num">100% do II</span>.
+> 2. Foi transferido a terceiro sem autorização da unidade → <span class="g-num">50% do II</span>, mais o tributo.
+> 3. A isenção era das listadas no art. 689, XIII (arts. 142, 143, 162, 163 e 187) → perdimento.
+>
+> **Exemplo do PDF (p. 59):** hospital beneficente importa ecógrafo com isenção e o transfere a hospital privado, sem pagar e sem autorização → multa de **50%** do II que incidiria, mais o próprio II.
+> **O erro clássico:** calcular a multa sobre o **valor aduaneiro**. No art. 702, <mark style="background:rgba(255,0,0,0.25)">a base é o **imposto**</mark>.
 
 > [!info]- Ponte
 > - [[#II: isenções, reduções e ex-tarifários]]: as isenções cujo desvio o art. 702 pune.
@@ -6788,10 +7988,23 @@ Regime Tributário para Incentivo à Modernização e à Ampliação da Estrutur
 > Parágrafo único. A aplicação da multa referida no caput <span class="g-cond">não prejudica</span> a exigência dos tributos suspensos e de acréscimos legais, nem a aplicação de outras penalidades cabíveis (Lei nº 11.033, de 2004, art. 14, § 12, com a redação dada pela Lei nº 11.726, de 2008, art. 3º).
 
 > [!tip]- Lupa: preço falso dá multa, não perdimento
-> **A ideia em uma frase:** a falsidade **só no preço** (subfaturamento) é punida com 100% da diferença (art. 703); a falsidade em qualquer outro dado do documento leva ao perdimento (art. 689, VI e § 3º-A).
-> **Passo a passo:** (1) o documento mente só no preço? → multa do art. 703. (2) Não apresentou fatura? → a mesma multa. (3) A fatura aparece depois e é falsa ou adulterada → perdimento. (4) Couberam multa e perdimento ao mesmo tempo → só o perdimento.
+> **A ideia em uma frase:** a falsidade <mark style="background:#fff88f">**só no preço** (subfaturamento)</mark> é punida com 100% da diferença (art. 703); a falsidade em qualquer outro dado do documento leva ao perdimento (art. 689, VI e § 3º-A).
+>
+> ```text
+> Qual é o problema da fatura?
+> ├─ mente só no preço
+> │    → multa do art. 703
+> ├─ não foi apresentada
+> │    → a mesma multa
+> │      └─ aparece depois e é falsa
+> │         ou adulterada → perdimento
+> └─ couberam multa e perdimento
+>    ao mesmo tempo
+>      → só o perdimento
+> ```
+>
 > **Na prova:** inédita do PDF: "preço declarado diferente do arbitrado ou do efetivamente praticado → multa de 100% sobre a diferença, sem prejuízo dos tributos, da multa de ofício e dos acréscimos" = **certo** (p. 73).
-> **O erro clássico:** pôr a multa sobre o **valor aduaneiro** inteiro. É sobre a **diferença** de preço.
+> **O erro clássico:** pôr a multa sobre o **valor aduaneiro** inteiro. É <mark style="background:rgba(255,0,0,0.25)">sobre a **diferença** de preço</mark>.
 
 > [!info]- Ponte
 > - [[#Perdimento da mercadoria: as 22 hipóteses de dano ao Erário (RA, art. 689)]]: o § 3º-A (subfaturamento).
@@ -6864,10 +8077,21 @@ Regime Tributário para Incentivo à Modernização e à Ampliação da Estrutur
 > Art. 708. Para fins do art. 706 e para efeitos tributários, o embarque da mercadoria a ser importada ou exportada considera-se ocorrido na <mark>data da emissão do conhecimento de carga</mark> (Lei nº 6.562, de 1978, art. 5º).
 
 > [!tip]- Lupa: 30, 20 ou 10%, e o teto de R$ 5.000
-> **A ideia em uma frase:** quanto mais tarde o embarque em relação à LI, maior a multa; passados 40 dias, é como se a LI não existisse.
-> **Passo a passo:** (1) havia LI quando embarcou? Não → 30%. (2) Havia, mas vencida: até 20 dias → 10%; de 20 a 40 → 20%; mais de 40 → sem LI, 30%. (3) Calcule sobre o valor aduaneiro, respeite o mínimo de R$ 500 e, salvo na importação sem LI, o teto de R$ 5.000.
-> **Exemplo do PDF:** dois guindastes do REPORTO (R$ 900 mil) embarcados antes da LI → 30% daria R$ 270 mil, mas a multa fica no **teto de R$ 5.000** (p. 62–63).
-> **O erro clássico:** somar as multas de LI. Na ocorrência simultânea, só a mais grave.
+> **A ideia em uma frase:** quanto mais tarde o embarque em relação à LI, maior a multa; <mark style="background:#fff88f">passados 40 dias, é como se a LI não existisse</mark>.
+>
+> ```text
+> Havia LI quando embarcou?
+> ├─ não → 30%
+> └─ havia, mas vencida
+>      ├─ até 20 dias ─────── 10%
+>      ├─ de 20 a 40 dias ─── 20%
+>      └─ mais de 40 dias ─── 30%
+>                        (sem LI)
+> ```
+>
+> **Como calcular:** sobre o valor aduaneiro, com <span class="g-num">mínimo de R$ 500</span> e, <span class="g-cond">salvo na importação sem LI</span>, teto de R$ 5.000.
+> **Exemplo do PDF (p. 62–63):** dois guindastes do REPORTO (R$ 900 mil) embarcados antes da LI → 30% daria R$ 270 mil, mas a multa fica no <span class="g-num">**teto de R$ 5.000**</span>.
+> **O erro clássico:** somar as multas de LI. Na ocorrência simultânea, <mark style="background:rgba(255,0,0,0.25)">só a mais grave</mark>.
 
 > [!info]- Ponte
 > - [[#Licenciamento, declaração de importação e documentos instrutivos (RA, arts. 550 a 563)]]: o licenciamento.
@@ -6901,9 +8125,12 @@ Regime Tributário para Incentivo à Modernização e à Ampliação da Estrutur
 > O literal do art. 709 está em [[#Admissão temporária: extinção, descumprimento e multa (RA, arts. 367 a 372 e 709)]].
 
 > [!tip]- Lupa: a fatura que sumiu
-> **A ideia em uma frase:** perdeu os documentos de instrução depois do desembaraço → arbitramento do valor aduaneiro **e** multa de 5%.
-> **Exemplo do PDF:** a empresa não acha a fatura das prensas importadas no semestre anterior → o auditor arbitra o valor aduaneiro e aplica 5% do valor aduaneiro (p. 63). Se a fatura não foi apresentada no despacho, a multa é a de 100% do art. 703, § 1º.
-> **O erro clássico:** trocar 10% (admissão temporária, sobre o valor aduaneiro) por 5% (exportação temporária, sobre o preço normal).
+> **A ideia em uma frase:** perdeu os documentos de instrução depois do desembaraço → <mark style="background:#fff88f">arbitramento do valor aduaneiro **e** multa de 5%</mark>.
+> **Exemplo do PDF (p. 63):** a empresa não acha a fatura das prensas importadas no semestre anterior → o auditor arbitra o valor aduaneiro e aplica 5% do valor aduaneiro.
+> **Caso vizinho:** a fatura <mark style="background:rgba(255,0,0,0.25)">não foi apresentada no despacho</mark> → a multa é a de 100% do art. 703, § 1º.
+> **O erro clássico:** trocar os percentuais e as bases:
+> - admissão temporária: <span class="g-num">10% sobre o valor aduaneiro</span>;
+> - exportação temporária: <span class="g-num">5% sobre o preço normal</span>.
 
 > [!info]- Ponte
 > - [[#Admissão temporária: extinção, descumprimento e multa (RA, arts. 367 a 372 e 709)]]: o art. 367, § 9º.
@@ -6969,9 +8196,24 @@ Regime Tributário para Incentivo à Modernização e à Ampliação da Estrutur
 > § 6º A aplicação da multa referida no caput não prejudica a exigência dos tributos, da multa por declaração inexata de que trata o art. 725, e de outras penalidades administrativas, bem como dos acréscimos legais cabíveis (Medida Provisória nº 2.158-35, de 2001, art. 84, § 2º).
 
 > [!tip]- Lupa: a conta da multa de 1%
-> **Só para questão anterior à LC 227/2026.** **A ideia em uma frase:** conte **por mercadoria** (não por conduta), aplique o piso de R$ 500 em cada uma e confira o teto de 10% da DI.
-> **Exemplo do PDF (com correção):** camisas de R$ 40 mil (NCM errada e unidade estatística errada) e sapatos de R$ 80 mil (NCM errada e informação omitida). Camisas: 1% = R$ 400 → piso de **R$ 500**. Sapatos: 1% = **R$ 800**. Total **R$ 1.300** (p. 64). ⚠️ O PDF escreve "1% de R$ 50.000 = R$ 400"; o valor do enunciado é R$ 40 mil, e o resultado bate com ele.
-> **O erro clássico:** aplicar a multa duas vezes à mesma mercadoria porque houve duas condutas.
+> **Só para questão anterior à LC 227/2026.**
+> **A ideia em uma frase:** conte <mark style="background:#fff88f">**por mercadoria** (não por conduta)</mark>, aplique o piso de R$ 500 em cada uma e confira o teto de 10% da DI.
+> **Exemplo do PDF, com correção (p. 64):**
+>
+> ```text
+> CAMISAS, R$ 40 mil
+> NCM errada e unidade estatística errada
+>   1% = R$ 400 → piso        R$   500
+>
+> SAPATOS, R$ 80 mil
+> NCM errada e informação omitida
+>   1%                        R$   800
+> ────────────────────────────────────
+> total                       R$ 1.300
+> ```
+>
+> ⚠️ O PDF escreve "1% de R$ 50.000 = R$ 400"; o valor do enunciado é R$ 40 mil, e o resultado bate com ele.
+> **O erro clássico:** aplicar a multa <mark style="background:rgba(255,0,0,0.25)">duas vezes à mesma mercadoria</mark> porque houve duas condutas.
 
 > [!info]- Ponte
 > - [[#Acréscimos legais: multa de mora, multa de ofício e juros (RA, arts. 746 a 750; Lei 9.430/1996, arts. 44, 61 e 63)]]: a multa de ofício por declaração inexata, que se soma a esta.
@@ -7031,9 +8273,20 @@ Regime Tributário para Incentivo à Modernização e à Ampliação da Estrutur
 > § 2º Vencido o prazo a que se refere o parágrafo único do art. 789 sem que tenha havido o pagamento dos direitos, a Secretaria da Receita Federal do Brasil deverá <mark>exigi-los de ofício</mark>, mediante a lavratura de auto de infração, aplicando-se a multa e os juros de mora referidos no inciso II do caput, a partir do término de tal prazo (Lei nº 9.019, de 1995, art. 8º, § 2º, com a redação dada pela Lei nº 10.833, de 2003, art. 79).
 
 > [!tip]- Lupa: o viajante no "nada a declarar"
-> **A ideia em uma frase:** quem passa pelo "nada a declarar" com bens acima da cota paga o II do regime especial **e** a multa de 50% sobre o excedente.
-> **Exemplo do PDF:** dois notebooks de US$ 2.000 no "nada a declarar", com cota de US$ 1.000 → II de 50% sobre US$ 3.000 e multa de 50% sobre os mesmos US$ 3.000 (p. 65).
-> **O erro clássico:** aplicar 200% à declaração falsa. Os 200% são para bagagem **vendida ou posta em comércio**.
+> **A ideia em uma frase:** quem passa pelo "nada a declarar" com bens acima da cota paga o II do regime especial <mark style="background:#fff88f">**e** a multa de 50% sobre o excedente</mark>.
+> **Exemplo do PDF (p. 65):** dois notebooks de US$ 2.000 no "nada a declarar", com cota de US$ 1.000.
+>
+> ```text
+> dois notebooks de US$ 2.000
+> − cota                     US$ 1.000
+> ───────────────────────────────────
+> excedente                  US$ 3.000
+> ├─ II do regime especial: 50%
+> └─ multa: 50% sobre os mesmos
+>    US$ 3.000
+> ```
+>
+> **O erro clássico:** aplicar 200% à declaração falsa. Os 200% são para bagagem <mark style="background:rgba(255,0,0,0.25)">**vendida ou posta em comércio**</mark>.
 
 > [!info]- Ponte
 > - [[#II: regimes de tributação simplificada, especial e unificada]]: o regime de tributação especial da bagagem.
@@ -7078,9 +8331,13 @@ Regime Tributário para Incentivo à Modernização e à Ampliação da Estrutur
 > O literal do art. 724 está em [[#Exportação temporária: prazo, extinção e descumprimento (RA, arts. 437, 443 a 446 e 724)]].
 
 > [!tip]- Lupa: as duas tolerâncias de "10% e 5%"
-> **A ideia em uma frase:** na LI de importação (art. 706, § 5º) e na exportação (art. 718, § 1º) a regra é a mesma: até 10% no preço e 5% na quantidade não é infração, desde que não ocorram **juntas**.
-> **Passo a passo:** (1) só o preço variou, até 10% → sem infração. (2) Só a quantidade, até 5% → sem infração. (3) As duas variaram ao mesmo tempo → a tolerância cai.
-> **O erro clássico:** decorar os 25% do PDF. O RA vigente dá uma **faixa**, de 20 a 50%.
+> **A ideia em uma frase:** na LI de importação (art. 706, § 5º) e na exportação (art. 718, § 1º) a regra é a mesma: <span class="g-num">até 10% no preço</span> e <span class="g-num">5% na quantidade</span> não é infração, desde que <span class="g-cond">não ocorram **juntas**</span>.
+> **Passo a passo:**
+> 1. Só o preço variou, até 10% → sem infração.
+> 2. Só a quantidade, até 5% → sem infração.
+> 3. As duas variaram ao mesmo tempo → a tolerância cai.
+>
+> **O erro clássico:** decorar os 25% do PDF. O RA vigente dá uma <mark style="background:rgba(255,0,0,0.25)">**faixa**, de 20 a 50%</mark>.
 
 > [!info]- Ponte
 > - [[#Exportação temporária: prazo, extinção e descumprimento (RA, arts. 437, 443 a 446 e 724)]]: a multa do art. 724 no regime.
@@ -7126,9 +8383,16 @@ Regime Tributário para Incentivo à Modernização e à Ampliação da Estrutur
 > § 3º A multa de que trata o caput <mark>não prejudica a aplicação da pena de perdimento</mark> às mercadorias na importação ou na exportação. (Redação dada pelo Decreto nº 7.213, de 2010).
 
 > [!tip]- Lupa: interposição fraudulenta, dos dois lados
-> **A ideia em uma frase:** na interposição, a **mercadoria** vai a perdimento (art. 689, XXII) e quem **emprestou o nome** paga 10% do valor da operação (art. 727).
-> **Passo a passo:** (1) há um importador de fachada e um real adquirente oculto? → perdimento da mercadoria. (2) A empresa de fachada cedeu nome ou documentos → multa de 10%, no mínimo R$ 5.000. (3) Mercadoria já revendida → o perdimento vira multa do valor aduaneiro (art. 689, § 1º).
-> **O erro clássico:** responder 150% para a multa qualificada pelo RA. A lei vigente dá 100% (150% só na reincidência).
+> **A ideia em uma frase:** na interposição, cada lado perde de um jeito.
+> - A **mercadoria** <mark style="background:#fff88f">vai a perdimento</mark> (art. 689, XXII).
+> - Quem **emprestou o nome** paga <span class="g-num">10% do valor da operação</span> (art. 727).
+>
+> **Passo a passo:**
+> 1. Há um importador de fachada e um real adquirente oculto? → perdimento da mercadoria.
+> 2. A empresa de fachada cedeu nome ou documentos → multa de 10%, no mínimo R$ 5.000.
+> 3. Mercadoria já revendida → o perdimento vira multa do valor aduaneiro (art. 689, § 1º).
+>
+> **O erro clássico:** responder 150% para a multa qualificada pelo RA. <mark style="background:rgba(255,0,0,0.25)">A lei vigente dá 100%</mark> (150% <span class="g-cond">só na reincidência</span>).
 
 > [!info]- Ponte
 > - [[#Perdimento da mercadoria: as 22 hipóteses de dano ao Erário (RA, art. 689)]]: o inciso XXII (interposição fraudulenta).
@@ -7278,9 +8542,28 @@ Regime Tributário para Incentivo à Modernização e à Ampliação da Estrutur
 > § 3º O disposto neste artigo <span class="g-cond">não se aplica</span> nas hipóteses em que o veículo estiver sujeito à pena de perdimento prevista no inciso V do art. 688, nem prejudica a aplicação de outras penalidades cabíveis (Lei nº 10.833, de 2003, art. 75, § 6º).
 
 > [!tip]- Lupa: do art. 731 ao perdimento do veículo
-> **A ideia em uma frase:** o transportador que não é o dono da mercadoria ilícita paga **multa** (R$ 15 mil ou R$ 30 mil); se não pagar, o veículo vira **abandonado** e vai a perdimento.
-> **Passo a passo:** (1) o veículo é do responsável pela infração? → perdimento do veículo (art. 688, V), sem a multa do art. 731. (2) Não é → multa do art. 731 e retenção do veículo. (3) Multa não paga em 45 dias da aplicação ou da ciência da decisão definitiva → **convertida** em perdimento do veículo (Lei 10.833, art. 75, § 4º; RA, art. 688, VII). (4) Ainda dá para relevar pagando o **dobro** da multa (art. 739).
-> **O erro clássico:** confundir os R$ 15.000 do art. 731 (transportador de mercadoria sujeita a perdimento) com os R$ 15.000 do art. 728, II (contêiner em trânsito não localizado).
+> **A ideia em uma frase:** o transportador que <mark style="background:#fff88f">não é o dono da mercadoria ilícita</mark> paga **multa** (R$ 15 mil ou R$ 30 mil); se não pagar, o veículo vira **abandonado** e vai a perdimento.
+>
+> ```text
+> O veículo é do responsável
+> pela infração?
+> ├─ sim → perdimento do veículo
+> │        (art. 688, V), sem a multa
+> │        do art. 731
+> └─ não → multa do art. 731
+>          e retenção do veículo
+>            └─ não paga em 45 dias
+>               → convertida em
+>                 perdimento do veículo
+>                 └─ ainda dá para relevar:
+>                    dobro da multa
+>                    (art. 739)
+> ```
+>
+> **Os 45 dias** contam <span class="g-prazo">da aplicação ou da ciência</span> da decisão definitiva (Lei 10.833, art. 75, § 4º; RA, art. 688, VII).
+> **O erro clássico:** confundir os dois valores de R$ 15.000:
+> - art. 731: <mark style="background:rgba(255,0,0,0.25)">transportador</mark> de mercadoria sujeita a perdimento;
+> - art. 728, II: <mark style="background:rgba(255,0,0,0.25)">contêiner em trânsito</mark> não localizado.
 
 > [!info]- Ponte
 > - [[#Perdimento do veículo (RA, arts. 686 a 688)]]: os incisos III, V e VII do art. 688.
@@ -7331,9 +8614,22 @@ Regime Tributário para Incentivo à Modernização e à Ampliação da Estrutur
 > V - outras hipóteses de não-redução previstas em lei.
 
 > [!tip]- Lupa: 50, 40, 30, 20
-> **A ideia em uma frase:** pagar rende mais que parcelar (10 pontos a mais), e agir logo rende mais que esperar a decisão de 1ª instância (20 pontos a mais).
-> **Passo a passo:** (1) já houve decisão de 1ª instância? Não → 50 (paga) ou 40 (parcela). Sim → 30 (paga) ou 20 (parcela). (2) O prazo é sempre de **30 dias** da notificação. (3) A multa está na lista do art. 734? → sem redução.
-> **O erro clássico:** reduzir a multa de valor fixo do art. 728. Está fora da redução. (A de 1% do art. 711 também estava, mas foi revogada pela LC 227/2026.)
+> **A ideia em uma frase:** <mark style="background:#fff88f">pagar rende mais que parcelar</mark> (10 pontos a mais), e agir logo rende mais que esperar a decisão de 1ª instância (20 pontos a mais).
+>
+> ```text
+>         Já houve decisão
+>         de 1ª instância?
+>           │
+>      ┌────┴─────┐
+>     não        sim
+>      │          │
+>  paga    50   paga    30
+>  parcela 40   parcela 20
+> ```
+>
+> **O prazo** é sempre de <span class="g-prazo">**30 dias** da notificação</span>.
+> **A multa está na lista do art. 734?** Então fica <span class="g-cond">sem redução</span>.
+> **O erro clássico:** reduzir a <mark style="background:rgba(255,0,0,0.25)">multa de valor fixo</mark> do art. 728. Está fora da redução. (A de 1% do art. 711 também estava, mas foi revogada pela LC 227/2026.)
 
 > [!info]- Ponte
 > - [[01 - Processo Administrativo Fiscal Federal (Decreto 70.235-1972)]]: a impugnação e a decisão de 1ª instância.
@@ -7542,10 +8838,29 @@ Regime Tributário para Incentivo à Modernização e à Ampliação da Estrutur
 > § 3º Aplica-se <span class="g-cond">somente</span> a sanção administrativa prevista neste artigo quando a conduta praticada pelo infrator se enquadrar também no disposto no art. 735. (Incluído pelo Decreto nº 8.010, de 2013)
 
 > [!tip]- Lupa: advertência → suspensão → cassação
-> **A ideia em uma frase:** a sanção sobe de grau pela **repetição** (advertência reincidente → suspensão; suspensões somando mais de 12 meses em 3 anos → cassação) ou pela **gravidade** do ato (dolo, crime, embaraço → cassação direto).
-> **Passo a passo:** (1) é falha operacional (atraso, documento, informação)? → advertência. (2) Repetiu em 365 dias ou não sanou em um mês? → suspensão. (3) Agrediu ou desacatou? → suspensão (pela lei). (4) Agiu com dolo para ocultar a operação, embaraçou a fiscalização ou foi condenado por crime contra a administração ou a ordem tributária? → cassação.
-> **Na prova:** inédita do PDF: desacato à autoridade aduaneira punido com **cassação** = **errado**; é **suspensão** (Lei 10.833, art. 76, II, f) (p. 97).
-> **O erro clássico:** responder pelo texto do RA. Nas sanções, o RA ficou para trás da lei.
+> **A ideia em uma frase:** a sanção <mark style="background:#fff88f">sobe de grau pela **repetição**</mark> ou pela **gravidade** do ato.
+>
+> ```text
+> ADVERTÊNCIA
+> falha operacional: atraso,
+> documento, informação
+>   │ repetiu em 365 dias
+>   │ ou não sanou em um mês
+>   ▼
+> SUSPENSÃO
+> também: agrediu ou desacatou (pela lei)
+>   │ suspensões somando mais de
+>   │ 12 meses em 3 anos
+>   ▼
+> CASSAÇÃO
+> direto: dolo para ocultar a operação,
+> embaraço à fiscalização, condenação
+> por crime contra a administração ou
+> a ordem tributária
+> ```
+>
+> **Na prova:** inédita do PDF: desacato à autoridade aduaneira punido com **cassação** = **errado**; <mark style="background:rgba(255,0,0,0.25)">é **suspensão**</mark> (Lei 10.833, art. 76, II, f) (p. 97).
+> **O erro clássico:** responder pelo texto do RA. Nas sanções, <span class="g-cond">o RA ficou para trás</span> da lei.
 
 > [!info]- Ponte
 > - [[#Atividades relacionadas ao despacho, representação e despachante aduaneiro (RA, arts. 808 a 810)]]: o despachante e o ajudante.
@@ -7569,9 +8884,13 @@ Regime Tributário para Incentivo à Modernização e à Ampliação da Estrutur
 > Parágrafo único. Na hipótese de concessão de parcelamento do crédito tributário, a representação fiscal para fins penais <span class="g-cond">somente</span> será encaminhada ao Ministério Público <mark>após a exclusão da pessoa física ou jurídica do parcelamento</mark> (Lei nº 9.430, de 1996, art. 83, § 1º, com a redação dada pela Lei nº 12.382, de 2011, art. 6º). (Incluído pelo Decreto nº 8.010, de 2013)
 
 > [!tip]- Lupa: tese × decisão final
-> **A ideia em uma frase:** o auditor **representa** quando vê o crime em tese; o **envio** ao MP, nos crimes contra a ordem tributária, espera o fim do processo administrativo.
-> **Passo a passo:** (1) é contrabando ou descaminho? → não depende de decisão administrativa sobre tributo (a espera do art. 741 é só para os crimes contra a ordem tributária). (2) É crime contra a ordem tributária? → espera a decisão final. (3) O contribuinte parcelou? → só depois de ser excluído do parcelamento.
-> **O erro clássico:** achar que o próprio auditor manda a representação ao MP. Quem encaminha é o titular da unidade, por ofício.
+> **A ideia em uma frase:** o auditor **representa** quando vê o crime em tese; o **envio** ao MP, nos crimes contra a ordem tributária, <mark style="background:#fff88f">espera o fim do processo administrativo</mark>.
+> **Passo a passo:**
+> 1. É contrabando ou descaminho? → <mark style="background:rgba(255,0,0,0.25)">não depende de decisão administrativa</mark> sobre tributo (a espera do art. 741 é só para os crimes contra a ordem tributária).
+> 2. É crime contra a ordem tributária? → espera a decisão final.
+> 3. O contribuinte parcelou? → só depois de ser excluído do parcelamento.
+>
+> **O erro clássico:** achar que o próprio auditor manda a representação ao MP. Quem encaminha é o <span class="g-comp">titular da unidade</span>, por ofício.
 
 > [!info]- Ponte
 > - [[02 - Crimes contra a Ordem Tributária e Sonegação (Leis 8.137-1990 e 4.729-1965)]]: os crimes que a representação noticia.
@@ -7649,9 +8968,26 @@ Regime Tributário para Incentivo à Modernização e à Ampliação da Estrutur
 > II - a regulamentação da forma de destruição de cigarros e outros derivados do tabaco, apreendidos por infração fiscal sujeita a pena de perdimento, observada a legislação ambiental (Decreto-Lei nº 1.593, de 1977, art. 14, § 2º, com a redação dada pela Lei nº 9.822, de 1999, art. 1º). (Incluído pelo Decreto nº 8.010, de 2013)
 
 > [!tip]- Lupa: pode destinar antes do fim do processo?
-> **A ideia em uma frase:** em regra, basta a revelia ou a decisão administrativa de 1ª instância (não espera a 2ª instância nem a Justiça); as exceções são o que não pode esperar: animal, perecível, perigoso, estragado e cigarro.
-> **Passo a passo:** (1) há revelia ou decisão administrativa de 1ª instância? → pode destinar, mesmo com ação judicial, salvo ordem do juiz. (2) Não há, mas é perecível, perigoso, estragado ou cigarro? → destina já. (3) A Justiça mandou devolver o que já foi destinado? → indenização pelo FUNDAF.
-> **O erro clássico:** dividir o leilão "meio a meio" ou dizer que nele incidem tributos federais.
+> **A ideia em uma frase:** em regra, <mark style="background:#fff88f">basta a revelia ou a decisão</mark> administrativa de 1ª instância (<span class="g-cond">não espera a 2ª instância</span> nem a Justiça); as exceções são o que não pode esperar: animal, perecível, perigoso, estragado e cigarro.
+>
+> ```text
+> Há revelia ou decisão administrativa
+> de 1ª instância?
+> ├─ sim → pode destinar, mesmo com
+> │        ação judicial, salvo ordem
+> │        do juiz
+> └─ não → é perecível, perigoso,
+>          estragado ou cigarro?
+>            └─ sim → destina já
+>
+> A Justiça mandou devolver o que
+> já foi destinado?
+> └─ sim → indenização pelo FUNDAF
+> ```
+>
+> **O erro clássico:**
+> - dividir o leilão <mark style="background:rgba(255,0,0,0.25)">"meio a meio"</mark>;
+> - dizer que nele incidem tributos federais.
 
 > [!info]- Ponte
 > - [[#Abandono: bens declarados abandonados, comunicação do depositário e armazenagem (RA, arts. 644 a 648)]]: as mercadorias abandonadas.
@@ -7677,8 +9013,9 @@ Regime Tributário para Incentivo à Modernização e à Ampliação da Estrutur
 > Art. 743. O <span class="g-comp">Ministro de Estado da Fazenda</span> disciplinará os procedimentos fiscais a serem adotados pelas unidades aduaneiras na ocorrência de infrações na importação, que envolvam órgãos da administração pública (Decreto-Lei nº 1.455, de 1976, art. 34, § 3º).
 
 > [!tip]- Lupa: órgão público sem LI
-> **A ideia em uma frase:** quando o importador é órgão público, quem responde pela falta de LI é o **chefe do órgão**, em inquérito, e o despacho fica parado até o inquérito acabar.
-> **O erro clássico:** achar que o órgão público fica fora do controle administrativo. A LI continua exigida; muda quem responde.
+> **A ideia em uma frase:** quando o importador é órgão público, quem responde pela falta de LI é o <span class="g-comp">**chefe do órgão**</span>, em inquérito.
+> **E o despacho?** Fica <mark style="background:#fff88f">parado até o inquérito acabar</mark>.
+> **O erro clássico:** achar que o órgão público fica fora do controle administrativo. <mark style="background:rgba(255,0,0,0.25)">A LI continua exigida</mark>; muda quem responde.
 
 > [!info]- Ponte
 > - [[#Controle administrativo das importações: licença de importação (RA, arts. 706 a 708)]]: a multa de 30% para os demais importadores.
@@ -7791,9 +9128,30 @@ Regime Tributário para Incentivo à Modernização e à Ampliação da Estrutur
 > II - aplicar a alíquota de <span class="g-num">cinqüenta por cento</span> sobre o valor arbitrado das mercadorias apreendidas para determinar o montante correspondente à soma do imposto de importação e do imposto sobre produtos industrializados que seriam devidos na importação.
 
 > [!tip]- Lupa: o rito velho do RA × o rito da Lei 14.651
-> **A ideia em uma frase:** o perdimento deixou de ser julgado em instância única; hoje são duas instâncias, com 20 dias para impugnar e 20 para recorrer.
-> **Passo a passo:** (1) auto + termo de apreensão (+ guarda) → (2) intimação, em qualquer modalidade, sem ordem → (3) **20 dias** para impugnar; sem impugnação, revelia e destinação liberada → (4) 1ª instância (monocrática, segundo o PDF) → (5) desfavorável: **20 dias** para recorrer, e a destinação já pode correr → (6) 2ª instância (colegiada) é definitiva.
-> **O erro clássico:** marcar "instância única do Ministro" porque está no RA, art. 774, § 6º. Foi o gabarito do Despachante 2012 e hoje é **errado** (p. 5). O outro: trocar os 20 dias por 10, ou os 15 do edital por 20.
+> **A ideia em uma frase:** o perdimento deixou de ser julgado em instância única; hoje são <mark style="background:#fff88f">duas instâncias</mark>, com <span class="g-prazo">20 dias para impugnar</span> e <span class="g-prazo">20 para recorrer</span>.
+>
+> ```text
+> auto + termo de apreensão (+ guarda)
+>   ▼
+> intimação: qualquer modalidade, sem ordem
+>   ▼
+> 20 dias para impugnar
+>   ├─ sem impugnação → revelia
+>   │    e destinação liberada
+>   ▼
+> 1ª instância
+>   ▼
+> desfavorável: 20 dias para recorrer
+>   │  (a destinação já pode correr)
+>   ▼
+> 2ª instância (colegiada): definitiva
+> ```
+>
+> **Detalhe:** a 1ª instância é monocrática, segundo o PDF.
+> **O erro clássico:**
+> - marcar "instância única do Ministro" porque está no RA, art. 774, § 6º. Foi o gabarito do Despachante 2012 e <mark style="background:rgba(255,0,0,0.25)">hoje é **errado**</mark> (p. 5);
+> - trocar os 20 dias por 10, ou os <span class="g-prazo">15 do edital</span> por 20.
+>
 > **Exemplo ilustrativo (sem lastro):** edital publicado no dia 1º → intimação considerada feita no dia 16 → impugnação até 20 dias depois.
 
 > [!info]- Ponte
@@ -7832,8 +9190,14 @@ Regime Tributário para Incentivo à Modernização e à Ampliação da Estrutur
 > Parágrafo único. O disposto no caput será aplicado na forma disciplinada pela Secretaria da Receita Federal do Brasil, que disporá sobre o prazo máximo de retenção, bem como sobre as situações em que as mercadorias poderão ser entregues ao importador, <mark>antes da conclusão do procedimento de fiscalização</mark>, mediante a adoção das adequadas medidas de cautela fiscal (Medida Provisória nº 2.158-35, de 2001, art. 68, parágrafo único).
 
 > [!tip]- Lupa: indício × prova
-> **A ideia em uma frase:** com **indício**, a mercadoria fica **retida** enquanto se investiga; com a infração **comprovada**, lavra-se o auto e começa o processo de perdimento.
-> **O erro clássico:** achar que o simplificado vale para qualquer mercadoria barata. Ele exige **abandono** (ou o inciso IX) e **não** alcança importação proibida; se alguém se manifesta contra, volta o rito comum.
+> **A ideia em uma frase:** o que muda tudo é o grau de certeza.
+> - Com **indício**: a mercadoria <mark style="background:#fff88f">fica **retida** enquanto se investiga</mark>.
+> - Com a infração **comprovada**: <mark style="background:rgba(255,0,0,0.25)">lavra-se o auto</mark> e começa o processo de perdimento.
+>
+> **O erro clássico:** achar que o simplificado vale para qualquer mercadoria barata.
+> - Ele <span class="g-cond">exige **abandono**</span> (ou o inciso IX).
+> - Ele <span class="g-cond">**não** alcança importação proibida</span>.
+> - Se alguém se manifesta contra, volta o rito comum.
 
 > [!info]- Ponte
 > - [[#Abandono: bens declarados abandonados, comunicação do depositário e armazenagem (RA, arts. 644 a 648)]]: os prazos do abandono.
@@ -7868,9 +9232,12 @@ Regime Tributário para Incentivo à Modernização e à Ampliação da Estrutur
 > Parágrafo único. O disposto no caput <span class="g-cond">não se aplica</span> nos casos em que o interessado tenha apresentado <mark>manifestação de inconformidade</mark>, hipótese em que serão adotados os procedimentos a que se refere o art. 779 (Medida Provisória nº 2.158-35, de 2001, art. 89, § 6º, inciso I).
 
 > [!tip]- Lupa: libera o que está dentro do limite
-> **A ideia em uma frase:** o viajante já sai com a parte que não passou do limite; só o excedente fica retido, salvo indício que exija reter tudo.
-> **Exemplo ilustrativo (sem lastro):** limite de 10 mil, viajante com 13 mil em notas de 100 → retém 3 mil e libera 10 mil; se a conta não fecha pelas cédulas, retém o menor valor acima do excedente.
-> **O erro clássico:** responder "não cabe recurso" com base no RA, art. 779, par. ún. A Lei 14.651 estendeu as duas instâncias à moeda (DL 1.455, art. 27-F).
+> **A ideia em uma frase:** o viajante já sai com a parte que não passou do limite; <mark style="background:#fff88f">só o excedente fica retido</mark>, <span class="g-cond">salvo indício que exija reter tudo</span>.
+> **Exemplo ilustrativo (sem lastro):** limite de 10 mil, viajante com 13 mil em notas de 100.
+> - Retém 3 mil e libera 10 mil.
+> - Se a conta não fecha pelas cédulas, retém o <mark style="background:rgba(255,0,0,0.25)">menor valor acima do excedente</mark>.
+>
+> **O erro clássico:** responder "não cabe recurso" com base no RA, art. 779, par. ún. A Lei 14.651 <mark style="background:rgba(255,0,0,0.25)">estendeu as duas instâncias à moeda</mark> (DL 1.455, art. 27-F).
 
 > [!info]- Ponte
 > - [[#Perdimento de moeda (RA, art. 700)]]: as hipóteses e a pendência do limite (Lei 14.286/2021).
@@ -7924,9 +9291,30 @@ Regime Tributário para Incentivo à Modernização e à Ampliação da Estrutur
 > § 9º Se não for possível a retenção do veículo no momento da lavratura do auto de infração, o processo de que trata o § 2º será formalizado para exigência da multa, contando-se o prazo referido no § 3º <mark>a partir da ciência do auto de infração</mark>, observados o rito e a competência referidos neste artigo.
 
 > [!tip]- Lupa: a linha do tempo do caminhão retido
-> **A ideia em uma frase:** multa de 15 mil, caminhão parado até o fim do processo; não pagou em 45 dias, perde o caminhão.
-> **Passo a passo:** (1) auto + termo de retenção, um só processo → (2) **20 dias** para impugnar → (3a) sem impugnação: **45 dias da aplicação** para pagar → (3b) com impugnação: 1ª instância; perdeu, **20 dias** para recorrer; decisão definitiva → **45 dias da ciência** → (4) pagou: veículo devolvido; não pagou: perdimento → (5) antes da destinação, relevação por **2× a multa**.
-> **O erro clássico:** "não retém se o infrator não é o dono" (p. 9: errado, retém e o dono cobra do infrator). Outro: confundir os **20 dias** de defesa com os **45** de pagamento.
+> **A ideia em uma frase:** multa de 15 mil, caminhão parado até o fim do processo; <mark style="background:#fff88f">não pagou em 45 dias</mark>, perde o caminhão.
+>
+> ```text
+> (1) auto + termo de retenção,
+>     um só processo
+>   ▼
+> (2) 20 dias para impugnar
+>   ├─ (3a) sem impugnação
+>   │    → 45 dias da aplicação p/ pagar
+>   └─ (3b) com impugnação: 1ª instância
+>        └─ perdeu → 20 dias p/ recorrer
+>             └─ decisão definitiva
+>                  → 45 dias da ciência
+>   ▼
+> (4) pagou?
+>   ├─ sim → veículo devolvido
+>   └─ não → perdimento
+>        └─ (5) antes da destinação:
+>               relevação por 2× a multa
+> ```
+>
+> **O erro clássico:**
+> - "não retém se o infrator não é o dono" (p. 9: errado, <mark style="background:rgba(255,0,0,0.25)">retém e o dono cobra do infrator</mark>);
+> - confundir os **20 dias** de defesa com os <span class="g-prazo">**45** de pagamento</span>.
 
 > [!info]- Ponte
 > - [[#Multas de valor fixo e do transportador (RA, arts. 728 a 731)]]: o art. 731 na lista das multas.
@@ -7969,15 +9357,22 @@ Regime Tributário para Incentivo à Modernização e à Ampliação da Estrutur
 > § 5º O recurso a que se refere o § 4º terá <mark>efeito suspensivo</mark>.
 
 > [!tip]- Lupa: os três processos lado a lado
-> **A ideia em uma frase:** perdimento e multa do transportador têm 20 + 20 dias; a sanção ao interveniente tem 20 + **30**, e o recurso **suspende**.
+> **A ideia em uma frase:** perdimento e multa do transportador têm 20 + 20 dias; a sanção ao interveniente tem <mark style="background:#fff88f">20 + **30**, e o recurso **suspende**</mark>.
 >
-> | Processo | Impugnação | Recurso | Quem julga o recurso | Edital |
-> | --- | --- | --- | --- | --- |
-> | Perdimento (mercadoria, veículo, moeda) | 20 dias | 20 dias, sem impedir a destinação | 2ª instância (CEJUL, segundo o PDF) | sem ordem de preferência; 15 dias |
-> | Multa do transportador | 20 dias | 20 dias; veículo segue retido | 2ª instância (CEJUL, segundo o PDF) | (Lei 10.833, art. 75, não detalha) |
-> | Sanção ao interveniente | 20 dias | **30 dias**, **efeito suspensivo** | autoridade imediatamente superior; **Superintendente** no caso do despachante | só se os outros meios falharem ou PJ inapta; 15 dias |
+> | Processo | Impugnação e recurso | Quem julga o recurso |
+> | --- | --- | --- |
+> | Perdimento (mercadoria, veículo, moeda) | 20 dias + 20 dias, sem impedir a destinação | 2ª instância (CEJUL, segundo o PDF) |
+> | Multa do transportador | 20 dias + 20 dias; veículo segue retido | 2ª instância (CEJUL, segundo o PDF) |
+> | Sanção ao interveniente | 20 dias + <span class="g-prazo">**30 dias**</span>, **efeito suspensivo** | autoridade imediatamente superior; **Superintendente** no caso do despachante |
 >
-> **O erro clássico:** "a sanção ao interveniente é julgada em instância única" (p. 11: errado, cabe recurso em 30 dias). Outro: dar ao titular da unidade a **cassação**, que é de quem habilitou.
+> **E o edital?**
+> - Perdimento: sem ordem de preferência; 15 dias.
+> - Multa do transportador: a Lei 10.833, art. 75, não detalha.
+> - Sanção ao interveniente: <span class="g-cond">só se os outros meios falharem</span> ou PJ inapta; 15 dias.
+>
+> **O erro clássico:**
+> - "a sanção ao interveniente é julgada em instância única" (p. 11: errado, <mark style="background:rgba(255,0,0,0.25)">cabe recurso em 30 dias</mark>);
+> - dar ao titular da unidade a **cassação**, que é <span class="g-comp">de quem habilitou</span>.
 
 > [!info]- Ponte
 > - [[#Intervenientes e sanções administrativas (Lei 10.833/2003, art. 76; RA, arts. 735 a 735-C)]]: quem são os intervenientes, as condutas e o texto literal do art. 76, §§ 8º a 15.
@@ -8000,7 +9395,7 @@ Regime Tributário para Incentivo à Modernização e à Ampliação da Estrutur
 > Art. 769. A determinação e a exigência dos créditos tributários decorrentes de infração às <mark>medidas de salvaguarda</mark> obedecerão ao disposto no art. 768.
 
 > [!tip]- Lupa: qual rito para qual pena
-> **A ideia em uma frase:** dinheiro de tributo (e multa que vira crédito) vai para o PAF; perda do bem vai para o DL 1.455; sanção ao interveniente fica na Lei 10.833.
+> **A ideia em uma frase:** <mark style="background:#fff88f">dinheiro de tributo vai para o PAF</mark> (e também a multa que vira crédito); perda do bem vai para o DL 1.455; sanção ao interveniente fica na Lei 10.833.
 >
 > | O que se exige | Rito | Onde está |
 > | --- | --- | --- |
@@ -8009,7 +9404,7 @@ Regime Tributário para Incentivo à Modernização e à Ampliação da Estrutur
 > | Multa do transportador + retenção | **Lei 10.833, art. 75** | [[#Multa do transportador e retenção do veículo (Lei 10.833/2003, art. 75; RA, arts. 731 e 781)]] |
 > | Advertência, suspensão, cassação | **Lei 10.833, art. 76** | [[#Processo das sanções administrativas aos intervenientes (RA, arts. 782 e 783; Lei 10.833/2003, art. 76, §§ 8º a 13)]] |
 >
-> **O erro clássico:** mandar a conversão do perdimento em multa (art. 689, § 1º) para o rito do perdimento. Virou crédito, então segue o PAF.
+> **O erro clássico:** mandar a conversão do perdimento em multa (art. 689, § 1º) para o rito do perdimento. <mark style="background:rgba(255,0,0,0.25)">Virou crédito, então segue o PAF</mark>.
 
 > [!info]- Ponte
 > - [[01 - Processo Administrativo Fiscal Federal (Decreto 70.235-1972)]]: o rito do PAF.
@@ -8057,10 +9452,30 @@ Regime Tributário para Incentivo à Modernização e à Ampliação da Estrutur
 > **Art. 50.** Aplicam-se aos processos de consulta relativos à <mark>classificação de mercadorias</mark> as disposições dos arts. 46 a 53 do Decreto nº 70.235, de 6 de março de 1972 e do art. 48 desta Lei.
 
 > [!tip]- Lupa: o que a consulta protege e o que não protege
-> **A ideia em uma frase:** a consulta feita a tempo trava a fiscalização sobre aquele ponto e os juros, mas não adia o pagamento do tributo que o próprio contribuinte retém ou calcula.
-> **Passo a passo:** (1) é fato concreto? (em tese → ineficaz) → (2) foi apresentada antes do vencimento? → sem juros (e, pelas INs, sem multa de mora) → (3) é tributo retido ou autolançado? → o prazo de pagar **corre normalmente** → (4) saiu a solução → 30 dias para pagar sem procedimento fiscal.
-> **O erro clássico:** "impede os juros, mas não a multa de mora" (p. 20: errado pelas INs). Outro: "só o sujeito passivo pode consultar" (PGE/SC 2018, p. 19: errado, órgãos públicos e entidades também podem).
-> **Exemplo ilustrativo (sem lastro):** importador em dúvida sobre a NCM de um único equipamento consulta antes do registro da DI; enquanto a consulta pende, a RFB não abre fiscalização sobre aquela classificação.
+> **A ideia em uma frase:** a consulta feita a tempo trava a fiscalização sobre aquele ponto e os juros, mas <mark style="background:#fff88f">não adia o pagamento do tributo</mark> que o próprio contribuinte retém ou calcula.
+>
+> ```text
+> É fato concreto?
+> └─ não, é em tese → ineficaz
+>
+> Foi apresentada antes do vencimento?
+> └─ sim → sem juros
+>          (pelas INs, sem multa de mora)
+>
+> É tributo retido ou autolançado?
+> └─ sim → o prazo de pagar corre
+>          normalmente
+>
+> Saiu a solução?
+> └─ 30 dias para pagar sem
+>    procedimento fiscal
+> ```
+>
+> **O erro clássico:**
+> - "impede os juros, mas não a multa de mora" (p. 20: errado pelas INs);
+> - "só o sujeito passivo pode consultar" (PGE/SC 2018, p. 19: errado, <mark style="background:rgba(255,0,0,0.25)">órgãos públicos e entidades também podem</mark>).
+>
+> **Exemplo ilustrativo (sem lastro):** importador em dúvida sobre a NCM de um único equipamento consulta <span class="g-prazo">antes do registro da DI</span>; enquanto a consulta pende, a RFB não abre fiscalização sobre aquela classificação.
 
 > [!info]- Ponte
 > - [[01 - Processo Administrativo Fiscal Federal (Decreto 70.235-1972)]]: a seção 7 da ficha trata da consulta pelo Decreto 70.235.
@@ -8099,8 +9514,16 @@ Regime Tributário para Incentivo à Modernização e à Ampliação da Estrutur
 > VIII - quando não descrever, completa ou exatamente, a hipótese a que se referir, ou não contiver os elementos necessários à sua solução <span class="g-cond">salvo</span> se a <mark>inexatidão ou omissão for escusável</mark>, a critério da autoridade julgadora.
 
 > [!tip]- Lupa: a pergunta que mata a consulta
-> **A ideia em uma frase:** a consulta serve para quem tem dúvida legítima **antes** de o Fisco chegar; se o Fisco já chegou, a lei já responde ou a dúvida é teórica, ela não produz efeito.
-> **O erro clássico:** "litígio sobre a matéria, ainda que o consulente não seja parte, torna a consulta ineficaz" (p. 18: errado, ele precisa ser **parte**). Outro: confundir fato **futuro** com consulta **em tese**. A consulta em tese, sobre fato genérico, é ineficaz (IN RFB 2.058/2021, art. 27, II; foi o caso da situação hipotética do TJ/MS 2008, p. 19). Já o fato que ainda não ocorreu <mark>pode</mark> ser consultado, se o consulente demonstrar o vínculo com ele e a efetiva possibilidade de ocorrer (art. 13, § 1º).
+> **A ideia em uma frase:** a consulta serve para quem tem dúvida legítima <mark style="background:#fff88f">**antes** de o Fisco chegar</mark>.
+> **Ela não produz efeito se:**
+> - o Fisco já chegou;
+> - a lei já responde;
+> - a dúvida é teórica.
+>
+> **O erro clássico:** "litígio sobre a matéria, ainda que o consulente não seja parte, torna a consulta ineficaz" (p. 18: errado, <mark style="background:rgba(255,0,0,0.25)">ele precisa ser **parte**</mark>).
+> **O outro erro:** confundir fato **futuro** com consulta **em tese**.
+> - **Em tese**, sobre fato genérico: é ineficaz (IN RFB 2.058/2021, art. 27, II; foi o caso da situação hipotética do TJ/MS 2008, p. 19).
+> - **Fato que ainda não ocorreu**: <mark>pode</mark> ser consultado, <span class="g-cond">se o consulente demonstrar o vínculo</span> com ele e a efetiva possibilidade de ocorrer (art. 13, § 1º).
 
 > [!info]- Ponte
 > - [[#Termo de início e espontaneidade no despacho (RA, arts. 23 e 683)]]: o procedimento fiscal iniciado que também tira a espontaneidade.
@@ -8180,9 +9603,29 @@ Regime Tributário para Incentivo à Modernização e à Ampliação da Estrutur
 > - **Pendente:** conferir a vigência da LC 236/2026 e se as INs foram ajustadas. Até lá, em questão FGV, prefira a letra do CTN se a banca citar a LC 236; a das INs se citar a regulamentação da RFB.
 
 > [!tip]- Lupa: instância única, mas com uma porta
-> **A ideia em uma frase:** contra a solução não há recurso; contra **duas soluções que se contradizem** há o recurso especial de divergência.
-> **Passo a passo:** (1) saiu a solução → não recorre, não pede reconsideração → (2) apareceu outra solução sobre a mesma matéria e a mesma norma, com conclusão diferente? → (3) destinatário da divergente: 30 dias da **ciência**; quem seguia a anterior: 30 dias da **publicação** → (4) recurso **sem efeito suspensivo**, à unidade central → (5) ato uniformizador, efeito a partir da ciência.
-> **O erro clássico:** "instância única, sem recurso nem em caso de divergência" (p. 18: errado). Outro: dar efeito suspensivo ao recurso de divergência (é o da sanção ao interveniente que tem efeito suspensivo).
+> **A ideia em uma frase:** contra a solução não há recurso; contra <mark style="background:#fff88f">**duas soluções que se contradizem**</mark> há o recurso especial de divergência.
+>
+> ```text
+> saiu a solução
+> → não recorre, não pede reconsideração
+>   ▼
+> apareceu outra solução: mesma matéria,
+> mesma norma, conclusão diferente
+>   ├─ destinatário da divergente:
+>   │    30 dias da ciência
+>   └─ quem seguia a anterior:
+>        30 dias da publicação
+>   ▼
+> recurso à unidade central,
+> sem efeito suspensivo
+>   ▼
+> ato uniformizador:
+> efeito a partir da ciência
+> ```
+>
+> **O erro clássico:**
+> - "instância única, sem recurso nem em caso de divergência" (p. 18: errado);
+> - dar efeito suspensivo ao recurso de divergência (é o da <mark style="background:rgba(255,0,0,0.25)">sanção ao interveniente</mark> que tem efeito suspensivo).
 
 > [!info]- Ponte
 > - [[01 - Processo Administrativo Fiscal Federal (Decreto 70.235-1972)]]: a seção 7 da ficha traz o texto do Decreto (1ª e 2ª instância, arts. 54 a 58), afastado na RFB pela Lei 9.430, art. 49.
@@ -8242,16 +9685,20 @@ Regime Tributário para Incentivo à Modernização e à Ampliação da Estrutur
 > § 8º Antes de decorridos pelo menos <span class="g-prazo">dois anos</span> do término do período de duração de uma medida de salvaguarda, <span class="g-cond">é vedada</span> a aplicação de nova medida sobre um mesmo produto.
 
 > [!tip]- Lupa: provisória × definitiva
+> **A ideia em uma frase:** salvaguarda é remédio contra <mark style="background:#fff88f">**excesso** de importação leal</mark>; por isso exige investigação, é temporária e pode virar cota.
 >
 > | | Provisória | Definitiva |
 > | --- | --- | --- |
 > | Quando | circunstância crítica, antes do fim da investigação | depois da investigação |
-> | Forma | **só** adicional à TEC | adicional à TEC **ou cota** |
-> | Prazo | até **200 dias** (contam na definitiva) | até 4 anos, prorrogáveis, teto de **10** |
+> | Forma | <span class="g-cond">**só** adicional à TEC</span> | adicional à TEC **ou cota** |
+> | Prazo | até <span class="g-prazo">**200 dias**</span> (contam na definitiva) | até 4 anos, prorrogáveis, teto de <span class="g-prazo">**10**</span> |
 > | Se a investigação der improcedente | **restitui** | — |
 >
-> **A ideia em uma frase:** salvaguarda é remédio contra **excesso** de importação leal; por isso exige investigação, é temporária e pode virar cota.
-> **O erro clássico:** "a salvaguarda dispensa investigação, por ser exceção a comércio leal" (AFRFB 2012, p. 24: errado). "Vigora por no máximo 6 anos" (AFRFB 2012, p. 23: errado). "A definitiva é só adicional à TEC" (AFRF 2014, p. 23: errado, pode ser cota). "Aplicada independentemente de obrigação tributária" (TRF2, p. 25: errado, isso é do antidumping).
+> **O erro clássico, em quatro versões:**
+> - "a salvaguarda dispensa investigação, por ser exceção a comércio leal" (AFRFB 2012, p. 24: errado);
+> - "vigora por no máximo 6 anos" (AFRFB 2012, p. 23: errado);
+> - "a definitiva é só adicional à TEC" (AFRF 2014, p. 23: errado, <mark style="background:rgba(255,0,0,0.25)">pode ser cota</mark>);
+> - "aplicada independentemente de obrigação tributária" (TRF2, p. 25: errado, isso é do antidumping).
 
 > [!info]- Ponte
 > - [[P2 - Comércio Internacional#Defesa comercial: antidumping, subsídios e salvaguardas (Artigo VI do GATT)]]: o Acordo sobre Salvaguardas e a defesa comercial no GATT.
@@ -8297,17 +9744,18 @@ Regime Tributário para Incentivo à Modernização e à Ampliação da Estrutur
 > Parágrafo único. O ato de imposição de direitos antidumping ou Compensatórios, provisórios ou definitivos, deverá indicar <mark>o prazo de vigência, o produto atingido</mark>, o valor da obrigação, o país de origem ou de exportação, as razões pelas quais a decisão foi tomada, e, quando couber, o nome dos exportadores. (Redação dada pela Medida Provisória nº 2.158-35, de 2001)
 
 > [!tip]- Lupa: as três defesas comerciais
+> **A ideia em uma frase:** <mark style="background:#fff88f">só a salvaguarda pode virar cota</mark> e só ela é tributo; antidumping e compensatório são resposta a prática desleal e se cobram por fora do tributo.
 >
-> | | Salvaguarda | Antidumping | Compensatório |
-> | --- | --- | --- | --- |
-> | Contra o quê | surto de importação **leal** | **dumping** (empresa estrangeira) | **subsídio** (governo estrangeiro) |
-> | Dano exigido | prejuízo **grave** | dano (ou ameaça, ou atraso na implantação) | dano (ou ameaça, ou atraso na implantação) |
-> | Forma | adicional à TEC ou **cota** | só alíquota, **nunca cota** | só alíquota, **nunca cota** |
-> | É tributo? | sim, como adicional do II | **não** | **não** |
-> | Quem investiga / quem aplica | SECEX / CAMEX | SECEX / CAMEX | SECEX / CAMEX |
+> | | Salvaguarda | Antidumping e compensatório |
+> | --- | --- | --- |
+> | Contra o quê | surto de importação **leal** | antidumping: <mark style="background:rgba(255,0,0,0.25)">**dumping** (empresa estrangeira)</mark>; compensatório: <mark style="background:rgba(255,0,0,0.25)">**subsídio** (governo estrangeiro)</mark> |
+> | Dano exigido | prejuízo **grave** | dano (ou ameaça, ou atraso na implantação) |
+> | Forma | adicional à TEC ou **cota** | só alíquota, <span class="g-cond">**nunca cota**</span> |
+> | É tributo? | sim, como adicional do II | **não** |
+> | Quem investiga / quem aplica | SECEX / CAMEX | SECEX / CAMEX |
 >
-> **A ideia em uma frase:** só a salvaguarda pode virar cota e só ela é tributo; antidumping e compensatório são resposta a prática desleal e se cobram por fora do tributo.
-> **O erro clássico:** responder "salvaguarda" contra dumping (AFRFB 2009, p. 39: errado, é antidumping). Outro: generalizar a vedação de cumular as duas medidas. O Decreto 10.839/2021, art. 2º, § 2º, proíbe aplicar antidumping e compensatória ao mesmo tempo para neutralizar a **mesma situação** de dumping ou de subsídio à exportação.
+> **O erro clássico:** responder "salvaguarda" contra dumping (AFRFB 2009, p. 39: errado, é antidumping).
+> **O outro erro:** generalizar a vedação de cumular as duas medidas. O Decreto 10.839/2021, art. 2º, § 2º, proíbe aplicar antidumping e compensatória ao mesmo tempo para neutralizar a <span class="g-cond">**mesma situação**</span> de dumping ou de subsídio à exportação.
 
 > [!info]- Ponte
 > - [[P2 - Comércio Internacional#Defesa comercial: antidumping, subsídios e salvaguardas (Artigo VI do GATT)]]: o Artigo VI do GATT e a investigação.
@@ -8359,9 +9807,30 @@ Regime Tributário para Incentivo à Modernização e à Ampliação da Estrutur
 > Parágrafo único. Nos casos de retroatividade, a Secretaria da Receita Federal do Brasil intimará o contribuinte ou responsável para pagar os direitos antidumping ou compensatórios, provisórios ou definitivos, no prazo de <span class="g-prazo">trinta dias</span>, <span class="g-cond">sem a incidência</span> de quaisquer acréscimos moratórios (Lei nº 9.019, de 1995, art. 8º, § 1º, com a redação dada pela Lei nº 10.833, de 2003, art. 79).
 
 > [!tip]- Lupa: a vida do direito antidumping na aduana
-> **A ideia em uma frase:** a CAMEX cria, a RFB cobra no registro da DI e a mercadoria só entra paga ou garantida.
-> **Passo a passo:** (1) CAMEX publica o ato → vale para despachos **a partir da publicação** → (2) registro da DI: o direito é **devido** → (3) provisório? o importador pode **garantir** (depósito ou fiança), se a CAMEX deixar, e desembaraça → (4) não pagou nem garantiu → **auto de infração** em até 5 anos da DI, com o rito do PAF → (5) não pagou → dívida ativa, prescrição de 5 anos.
-> **O erro clássico:** contar os 5 anos do fato gerador ou do desembaraço (é do **registro da DI**). Outro: achar que a retroatividade traz juros e multa (é em **30 dias, sem acréscimos**).
+> **A ideia em uma frase:** a <span class="g-comp">CAMEX cria, a RFB cobra</span> no registro da DI e a mercadoria só entra paga ou garantida.
+>
+> ```text
+> CAMEX publica o ato
+> → vale para despachos a partir
+>   da publicação
+>   ▼
+> registro da DI → direito é devido
+>   │
+>   ├─ provisório: pode garantir
+>   │    (depósito ou fiança), se a
+>   │    CAMEX deixar, e desembaraça
+>   │
+>   └─ não pagou nem garantiu
+>        → auto de infração em até
+>          5 anos da DI (rito do PAF)
+>            └─ não pagou → dívida ativa,
+>               prescrição de 5 anos
+> ```
+>
+> **O erro clássico:**
+> - contar os 5 anos do fato gerador ou do desembaraço (é <mark style="background:rgba(255,0,0,0.25)">do **registro da DI**</mark>);
+> - achar que a retroatividade traz juros e multa (é em <span class="g-prazo">**30 dias, sem acréscimos**</span>).
+>
 > **Exemplo ilustrativo (sem lastro):** direito provisório de 20% sobre um lote de 100 mil → o importador deposita 20 mil mais a garantia dos encargos e desembaraça; se a investigação terminar sem direito definitivo, o depósito volta.
 
 > [!info]- Ponte
@@ -8430,10 +9899,30 @@ Regime Tributário para Incentivo à Modernização e à Ampliação da Estrutur
 > Art. 43. A aplicação de penalidades relacionadas com a comprovação de origem <mark>não prejudica a cobrança</mark>, provisória ou definitiva, de direito antidumping ou compensatório ou, ainda, de medidas de salvaguarda, pela Secretaria da Receita Federal do Brasil.
 
 > [!tip]- Lupa: de onde vem a mercadoria?
-> **A ideia em uma frase:** origem não preferencial é o "passaporte" que decide se a mercadoria pega o antidumping, a salvaguarda ou a cota aplicada a um país; mudar de embalagem num terceiro país não troca o passaporte.
-> **Passo a passo:** (1) foi totalmente obtida ou feita só com material do país? É de lá. (2) Usou material de fora? Mudou a posição do SH (4 dígitos) **ou** o material de fora ficou em até 50% do FOB? É de onde houve a transformação. (3) A operação foi só montagem, embalagem, mistura em água? Não conta. (4) Nada disso? Vale o país do material com maior peso no FOB.
-> **Exemplo ilustrativo (sem lastro):** pneu fabricado no país X, sob antidumping, é só reembalado no país Y e importado como "origem Y". A reembalagem não dá origem (§ 3º): é de X, paga o antidumping, e a falta de comprovação da origem declarada rende multa de 30% do valor aduaneiro (art. 42).
-> **O erro clássico:** trocar as competências: a **Secex** verifica por denúncia ou de ofício, havendo indícios (art. 36); a **RFB** verifica no despacho ou em ação fiscal posterior e aplica as multas (art. 39); achar que a multa afasta o antidumping (art. 43: não afasta).
+> **A ideia em uma frase:** origem não preferencial é o "passaporte" que decide se a mercadoria pega o antidumping, a salvaguarda ou a cota aplicada a um país; <mark style="background:#fff88f">mudar de embalagem num terceiro país</mark> não troca o passaporte.
+>
+> ```text
+> Totalmente obtida, ou feita só com
+> material do país?
+> ├─ sim → é de lá
+> └─ usou material de fora
+>      ├─ mudou a posição do SH (4 dígitos)
+>      │  ou o material de fora ficou
+>      │  em até 50% do FOB
+>      │    → é de onde houve
+>      │      a transformação
+>      ├─ só montagem, embalagem,
+>      │  mistura em água → não conta
+>      └─ nada disso → país do material
+>         com maior peso no FOB
+> ```
+>
+> **Exemplo ilustrativo (sem lastro):** pneu fabricado no país X, sob antidumping, é só reembalado no país Y e importado como "origem Y". A reembalagem não dá origem (§ 3º): é de X e paga o antidumping. A falta de comprovação da origem declarada rende <span class="g-num">multa de 30% do valor aduaneiro</span> (art. 42).
+> **O erro clássico, trocar as competências:**
+> - a <span class="g-comp">**Secex** verifica por denúncia</span> ou de ofício, havendo indícios (art. 36);
+> - a <span class="g-comp">**RFB** verifica no despacho</span> ou em ação fiscal posterior e aplica as multas (art. 39).
+>
+> **O outro erro:** achar que a multa afasta o antidumping (art. 43: <mark style="background:rgba(255,0,0,0.25)">não afasta</mark>).
 
 > [!info]- Ponte
 > - [[#Direitos antidumping e compensatórios: conceito, natureza e quem faz o quê (RA, arts. 784 e 785; Lei 9.019/1995, arts. 1º e 4º a 6º)]]: o direito que a origem decide cobrar.
