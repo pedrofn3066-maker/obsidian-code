@@ -90,14 +90,24 @@ Fluxo: os **programas de aplicação** consultam ou manipulam (inserem, atualiza
 | <mark>Compartilhamento de dados e transação multiusuário</mark> | Vários usuários e aplicações acessam os mesmos dados; o SGBD precisa **garantir o controle de concorrência**. As transações são unidades lógicas de trabalho que auxiliam o controle de concorrência e a consistência, com as quatro propriedades <mark style="background:rgba(255,0,0,0.25)">atomicidade, consistência, isolamento e durabilidade</mark>. |
 
 > [!tip]- Lupa: abstração × independência de dados do programa
-> **A ideia em uma frase:** a independência de dados do programa é o **resultado** (a aplicação não muda quando a estrutura muda) e a abstração de dados é o **meio** que a viabiliza (a aplicação enxerga o dado sem os detalhes de como ele é guardado).
+> **A ideia em uma frase:** a independência de dados do programa é o **resultado** (a aplicação não muda quando a estrutura muda); a abstração de dados é o **meio** que a viabiliza (a aplicação enxerga o dado sem os detalhes de como ele é guardado).
 >
 > **O passo a passo:**
-> 1. Abstração: o SGBD sabe quantos bytes o campo `data` ocupa e onde ele está no disco, mas só informa à aplicação que o campo devolve uma data no formato dd/mm/aaaa (TEC · SGBD, p. 3–4).
-> 2. Independência: se um campo novo é incluído na tabela, <mark style="background:rgba(255,0,0,0.25)">nada muda para os programas</mark> que acessavam os outros dados da mesma tabela (p. 3).
-> 3. Contraste: no processamento de arquivos a estrutura está **<mark style="background:rgba(255,0,0,0.25)">embutida nos programas</mark>**; incluir um campo no arquivo obriga a alterar a aplicação (p. 3).
+> 1. **Abstração:** o SGBD sabe quantos bytes o campo `data` ocupa e onde ele está no disco, mas só informa à aplicação que o campo devolve uma data no formato dd/mm/aaaa (TEC · SGBD, p. 3–4).
+> 2. **Independência:** se um campo novo é incluído na tabela, <mark style="background:rgba(255,0,0,0.25)">nada muda para os programas</mark> que acessavam os outros dados da mesma tabela (p. 3).
+> 3. **Contraste:** no processamento de arquivos a estrutura está **<mark style="background:rgba(255,0,0,0.25)">embutida nos programas</mark>** (p. 3).
 >
-> **O erro clássico:** a banca inverte a comparação e diz que, no processamento tradicional de arquivos, as aplicações "não precisam conhecer" a estrutura dos dados (é o contrário), ou troca causa e efeito entre abstração e independência.
+> ```text
+> incluir um campo novo
+> ├─ no arquivo → obriga a alterar
+> │               a aplicação
+> └─ na tabela  → nada muda para quem usava
+>                 os outros dados dela
+> ```
+>
+> **O erro clássico:**
+> - inverter a comparação e dizer que, no processamento tradicional de arquivos, as aplicações "não precisam conhecer" a estrutura dos dados (é o contrário);
+> - trocar causa e efeito entre abstração e independência.
 
 **Características adicionais** *(p. 4–5)*
 
@@ -155,9 +165,30 @@ Antes dos SGBDs, cada setor mantinha seus próprios **arquivos esparsos**, com d
 | **Abstração de dados** | suprimir detalhes de organização e armazenamento, destacando o essencial | — |
 
 > [!tip]- Lupa: esquema, instância e abstração
-> **A ideia em uma frase:** o esquema é a planta da casa; a instância é quem está morando nela hoje.
-> **O passo a passo:** 1) "estrutura", "descrição", "definição", "intensão" → **esquema**; 2) "dados em determinado instante", "conjunto de tuplas agora", "estado" → **instância**; 3) "suprimir detalhes de armazenamento" → **abstração**; 4) "coleção de conceitos para descrever a estrutura" → **modelo de dados**.
-> **O erro clássico:** a FGV troca as definições: "instância = supressão de detalhes" (é abstração) e "esquema = conjunto de tuplas num instante" (é instância).
+> **A ideia em uma frase:** o esquema é a planta da casa; a instância é <mark style="background:#fff88f">quem está morando nela hoje</mark>.
+>
+> **O passo a passo:** ache a palavra do enunciado.
+>
+> ```text
+> "estrutura", "descrição",
+> "definição", "intensão"
+>   └─ ESQUEMA
+>
+> "dados em determinado instante",
+> "conjunto de tuplas agora", "estado"
+>   └─ INSTÂNCIA
+>
+> "suprimir detalhes de armazenamento"
+>   └─ ABSTRAÇÃO
+>
+> "coleção de conceitos para descrever
+> a estrutura"
+>   └─ MODELO DE DADOS
+> ```
+>
+> **O erro clássico:** a FGV troca as definições:
+> - "instância = supressão de detalhes" (<mark style="background:rgba(255,0,0,0.25)">é abstração</mark>);
+> - "esquema = conjunto de tuplas num instante" (<mark style="background:rgba(255,0,0,0.25)">é instância</mark>).
 
 > [!example]- Cobrado em prova (FGV, questões do PDF Flu. 12)
 > - **FGV, SEFAZ-BA 2022 → só a II certa: modelo de dados é a coleção de conceitos para descrever a estrutura do banco; a I descreve abstração com o nome de instância, e a III descreve instância com o nome de abstração (gab. B) (p. 104–105).**
@@ -191,15 +222,28 @@ Antes dos SGBDs, cada setor mantinha seus próprios **arquivos esparsos**, com d
 **Na prática, nos SGBDs atuais** *(p. 5–6)*: a maioria **não implementa por completo** a arquitetura. A <mark>independência física é alcançada na maioria dos SGBDs</mark>; a <mark>independência lógica é muito difícil</mark>, porque as aplicações dependem muito da estrutura lógica dos dados que acessam.
 
 > [!tip]- Lupa: mapeamento e independência lógica × física
-> **A ideia em uma frase:** cada nível esconde do de cima os detalhes do de baixo, então dá para mexer num nível sem quebrar quem está acima.
+> **A ideia em uma frase:** cada nível esconde do de cima os detalhes do de baixo, então dá para <mark style="background:#fff88f">mexer num nível sem quebrar quem está acima</mark>.
+>
+> ```text
+> EXTERNO     a visão do usuário
+>    │ mapeamento
+>    ▼
+> CONCEITUAL  mudou? independência LÓGICA
+>    │ mapeamento
+>    ▼
+> INTERNO     mudou? independência FÍSICA
+>             (os registros ficam aqui)
+> ```
 >
 > **O passo a passo:**
-> 1. O usuário pede um dado no esquema **externo** (a visão dele).
-> 2. O pedido é convertido para o **conceitual** e depois para o **interno**: cada conversão é um mapeamento (TEC · ANSI, p. 3).
-> 3. Mudou o **interno** (ex.: índice novo)? Independência **física**: conceitual e externo seguem iguais.
-> 4. Mudou o **conceitual** (ex.: campo validade em produto)? Independência **lógica**: o externo da aplicação que só lê o valor segue igual (p. 4–5).
+> 1. O usuário pede um dado no esquema externo. O pedido é convertido para o conceitual e depois para o interno: cada conversão é um mapeamento (TEC · ANSI, p. 3).
+> 2. Mudou o **interno** (ex.: índice novo)? Independência <mark style="background:rgba(255,0,0,0.25)">**física**</mark>: conceitual e externo seguem iguais.
+> 3. Mudou o **conceitual** (ex.: campo validade em produto)? Independência <mark style="background:rgba(255,0,0,0.25)">**lógica**</mark>: o externo da aplicação que só lê o valor segue igual (p. 4–5).
 >
-> **O erro clássico:** a banca troca os pares ("independência lógica é alterar o esquema interno"), diz que os registros ficam no nível conceitual ou externo (ficam só no interno), ou diz que a independência lógica é a fácil de obter nos SGBDs atuais (é a difícil).
+> **O erro clássico:**
+> - trocar os pares ("independência lógica é alterar o esquema interno");
+> - dizer que os registros ficam no nível conceitual ou externo (ficam <span class="g-cond">só no interno</span>);
+> - dizer que a independência lógica é a fácil de obter nos SGBDs atuais (é a difícil).
 
 > [!example] 📊 Figura: Arquitetura ANSI/SPARC (3 esquemas) × Fases do Projeto de BD
 > Figura ilustrativa (sem lastro). Separa visualmente os três esquemas (independência física × lógica) das 4 fases de construção (requisitos → conceitual → lógico → físico).
@@ -235,8 +279,25 @@ O projeto de banco de dados representa a estrutura em três níveis de abstraç�
 
 > [!tip]- Lupa: os "conceituais" diferentes
 > **A ideia:** a palavra "conceitual" aparece nas duas classificações com sentidos diferentes. No projeto, é o rascunho de negócio (DER). Na ANSI/SPARC, é o nível do meio, a estrutura lógica completa do banco.
-> **Passo a passo:** pergunte qual classificação a questão usa. "Projeto, modelagem, DER, entidades": conceitual, lógico, físico. "Três esquemas, ANSI/SPARC, visões de usuário, independência de dados": externo, conceitual, interno. Na tradução entre elas, físico ↔ interno e lógico ↔ conceitual; o conceitual do projeto não tem par.
-> **Erro clássico:** igualar o modelo conceitual do projeto ao nível externo, ou dizer que o modelo lógico independe do tipo de SGBD (FIOCRUZ 2024).
+>
+> **Passo a passo:** pergunte qual classificação a questão usa.
+> - "Projeto, modelagem, DER, entidades": conceitual, lógico, físico.
+> - "Três esquemas, ANSI/SPARC, visões de usuário, independência de dados": externo, conceitual, interno.
+>
+> Na tradução entre elas:
+>
+> ```text
+> PROJETO              ANSI/SPARC
+> conceitual (DER)     (não tem par)
+> lógico       ─────── conceitual
+> físico       ─────── interno
+> ```
+>
+> <mark style="background:#fff88f">O conceitual do projeto não tem par.</mark>
+>
+> **Erro clássico:**
+> - igualar o modelo conceitual do projeto ao nível externo;
+> - dizer que o modelo lógico <mark style="background:rgba(255,0,0,0.25)">independe do tipo de SGBD</mark> (FIOCRUZ 2024).
 
 > [!info]- Ponte
 > - [[P2 - Fluência de Dados BD#- Arquitetura ANSI/SPARC (três esquemas)]]: os três esquemas e a independência física e lógica.
@@ -307,15 +368,32 @@ O projeto de banco de dados representa a estrutura em três níveis de abstraç�
 *(Quadro refeito a partir da figura do PDF, p. 7 e 9.)*
 
 > [!tip]- Lupa: níveis de isolamento e bloqueios
-> **A ideia em uma frase:** quanto mais alto o nível de isolamento, menos problemas de concorrência o SGBD permite; cada degrau do quadro elimina mais uma leitura anômala.
+> **A ideia em uma frase:** quanto mais alto o nível de isolamento, menos problemas de concorrência o SGBD permite. Cada degrau elimina mais uma leitura anômala.
+>
+> ```text
+> READ UNCOMMITTED
+>    │ sobe → acaba a leitura SUJA
+> READ COMMITTED
+>    │ sobe → acaba a NÃO REPETITIVA
+> REPEATABLE READ
+>    │ sobe → acaba a FANTASMA
+> SERIALIZABLE
+> ```
 >
 > **O passo a passo** (com o exemplo do estoque do PDF):
-> 1. A vende 2 unidades (10 → 8) e ainda não confirmou. Se B lê 8, é **leitura suja**: só acontece em READ UNCOMMITTED.
-> 2. A partir de READ COMMITTED, B só enxerga dado confirmado. Mas se A lê 5, B confirma 3 e A relê, A vê valores diferentes: **leitura não repetitiva**, que só some em REPEATABLE READ.
-> 3. Se a consulta de A devolve um número diferente de linhas porque B inseriu ou excluiu, é **leitura fantasma**: só SERIALIZABLE a evita.
-> 4. Nos bloqueios: o **exclusivo** barra qualquer outro bloqueio (nem leitura compartilhada nem outra escrita) enquanto durar, então ninguém lê o dado enquanto ele está sendo alterado; o **compartilhado** admite várias leituras ao mesmo tempo, mas barra o exclusivo (TEC · Transações, p. 5–6).
+> 1. **Suja:** A vende 2 unidades (10 → 8) e ainda não confirmou; B lê 8. <span class="g-cond">Só acontece em READ UNCOMMITTED</span>: a partir de READ COMMITTED, B só enxerga dado confirmado.
+> 2. **Não repetitiva:** A lê 5, B confirma 3 e A relê: vê valores diferentes. <mark style="background:rgba(255,0,0,0.25)">Só some em REPEATABLE READ</mark>.
+> 3. **Fantasma:** a consulta de A devolve um número diferente de linhas porque B inseriu ou excluiu. <span class="g-cond">Só SERIALIZABLE a evita</span>.
 >
-> **O erro clássico:** a banca inverte um "Sim/Não" do quadro (ex.: dizer que REPEATABLE READ ainda admite leitura não repetitiva), troca **deadlock** (espera circular por objetos) por **starvation** (espera indefinida por prioridade; a fila FIFO resolve), diz que timestamp também gera deadlock, ou atribui ao bloqueio compartilhado o que é do exclusivo.
+> **Nos bloqueios** (TEC · Transações, p. 5–6):
+> - **exclusivo:** barra qualquer outro bloqueio enquanto durar (nem leitura compartilhada nem outra escrita), então ninguém lê o dado enquanto ele está sendo alterado;
+> - **compartilhado:** admite várias leituras ao mesmo tempo, mas barra o exclusivo.
+>
+> **O erro clássico:**
+> - inverter um "Sim/Não" do quadro (ex.: dizer que REPEATABLE READ ainda admite leitura não repetitiva);
+> - trocar **deadlock** (espera circular por objetos) por **starvation** (espera indefinida por prioridade; a fila FIFO resolve);
+> - dizer que timestamp também gera deadlock;
+> - atribuir ao bloqueio compartilhado o que é do exclusivo.
 
 > [!example] 📊 Figura: ciclo de estados da transação, matriz de isolamento e Locks × 2PC
 > Figura ilustrativa (sem lastro). Destaca a escada de isolamento (3 → 2 → 1 → 0 anomalias) e a diferença entre *Exclusive Lock* (isolamento / evita *dirty read*) e 2PC/3PC (atomicidade distribuída).
@@ -335,9 +413,24 @@ O projeto de banco de dados representa a estrutura em três níveis de abstraç�
 - **Controle de concorrência** previne a **exposição de dados transitórios** (dado ainda não confirmado lido por outra transação), <mark style="background:rgba(255,0,0,0.25)">não falhas de sistema nem de mídia</mark> (p. 104).
 
 > [!tip]- Lupa: qual letra do ACID o cenário viola
-> **A ideia em uma frase:** pergunte o que deu errado: ficou pela metade, outro viu o que não devia, sumiu depois do commit ou quebrou uma regra.
-> **O passo a passo:** 1) uma parte foi feita e a outra não → **atomicidade**; 2) outra transação leu o resultado parcial → **isolamento**; 3) completou e depois a falha apagou → **durabilidade**; 4) o dado final fere restrição de integridade → **consistência**.
-> **O erro clássico:** trocar isolamento por consistência quando outra transação lê dado provisório; no caso da CGU 2022 a ordem é atomicidade, isolamento, durabilidade.
+> **A ideia em uma frase:** <mark style="background:#fff88f">pergunte o que deu errado</mark>.
+>
+> ```text
+> O que deu errado?
+> ├─ ficou pela metade: uma parte foi
+> │  feita e a outra não
+> │    └─ ATOMICIDADE
+> ├─ outra transação leu o resultado
+> │  parcial
+> │    └─ ISOLAMENTO
+> ├─ completou, e depois a falha apagou
+> │    └─ DURABILIDADE
+> └─ o dado final fere restrição de
+>    integridade
+>      └─ CONSISTÊNCIA
+> ```
+>
+> **O erro clássico:** trocar isolamento por consistência quando outra transação lê dado provisório (<mark style="background:rgba(255,0,0,0.25)">é isolamento</mark>). No caso da CGU 2022, a ordem é atomicidade, isolamento, durabilidade.
 
 > [!example]- Cobrado em prova (FGV, questões do PDF Flu. 12)
 > - **FGV, SEFAZ-RJ 2008 → dois usuários alterando ao mesmo tempo o mesmo registro (o mesmo boleto), um recebe falha = deadlock (gab. E) (p. 115–116).** ⚠️ O cenário descreve mais um conflito de bloqueio do que um impasse circular; vale o gabarito oficial.
@@ -405,14 +498,25 @@ END;
 Usos: <mark>auditar mudanças</mark> (quem alterou e quando), atualizar outras tabelas, impedir ações e validar dados. ⚠️ Mal projetadas, pesam no desempenho e podem entrar em **loop** (uma trigger ativa outra, que ativa a primeira de novo) (p. 211).
 
 > [!tip]- Lupa: trigger × procedure × view
-> **A ideia em uma frase:** a trigger **reage sozinha** a um evento; a procedure **precisa ser chamada**; a view **é consultada**.
+> **A ideia em uma frase:** a trigger <mark style="background:#fff88f">**reage sozinha** a um evento</mark>; a procedure **precisa ser chamada**; a view **é consultada**.
 >
 > **O passo a passo** (questão da RFB 2023, p. 321–322): monitorar e anotar todo insert e update de uma tabela usada por muitas aplicações e usuários.
-> 1. Tem de rodar sem depender de quem fez a operação? Só a trigger dispara no próprio evento.
-> 2. A procedure exigiria uma chamada explícita em cada aplicação.
-> 3. View, cursor e utilitário de exportação não reagem a evento.
 >
-> **O erro clássico:** trocar BEFORE por INSTEAD OF (este substitui o evento; é o das views), dizer que trigger só dispara em DML, ou que a trigger de linha roda uma vez por comando.
+> ```text
+> Tem de rodar sem depender de quem
+> fez a operação?
+> ├─ trigger   → só ela dispara no
+> │              próprio evento
+> ├─ procedure → exigiria chamada explícita
+> │              em cada aplicação
+> └─ view, cursor e utilitário de
+>    exportação → não reagem a evento
+> ```
+>
+> **O erro clássico:**
+> - trocar BEFORE por INSTEAD OF (<mark style="background:rgba(255,0,0,0.25)">este substitui o evento</mark>; é o das views);
+> - dizer que trigger só dispara em DML;
+> - dizer que a trigger de linha roda uma vez por comando.
 
 > [!example]- Cobrado em prova (FGV, questões do PDF Flu. 15)
 > - **FGV, RFB 2023 (Analista Tributário)** → monitorar e anotar insert e update de uma tabela usada por várias aplicações e muitos usuários, para auditoria: **triggers** (procedures pedem chamada explícita; cursores, views e exportação não monitoram) (gab. C) (p. 321–322).
@@ -449,14 +553,28 @@ As tarefas do DA ocorrem principalmente **antes da construção** do banco, porq
 *Questão do PDF (p. 2):* CEBRASPE, Analista de Controle Externo (TCE-MG), 2018. Pergunta qual é atribuição da **administração de dados**. Gabarito **E**, "identificar, documentar e modelar os dados que serão armazenados e gerenciados". As outras alternativas (definir e criar tabelas e índices, monitorar e ajustar a performance, manter o tempo de resposta do SGBD, conhecer o funcionamento do SGBD) são do DBA.
 
 > [!tip]- Lupa: DBA × DA, como separar
-> **A ideia em uma frase:** DBA mexe no **banco físico**; DA cuida do **significado e da padronização dos dados**.
+> **A ideia em uma frase:** DBA mexe no <mark style="background:#fff88f">**banco físico**</mark>; DA cuida do **significado e da padronização dos dados**.
 >
 > **O passo a passo:**
-> 1. Pergunte: a tarefa mexe no banco e no SGBD (tabelas, índices, backup, performance, acesso, hardware)? É do **DBA**.
-> 2. Ou é sobre quais dados importam e como padronizá-los (necessidades dos usuários, modelo de dados, dicionário de dados)? É do **DA**.
-> 3. A pegadinha está nas listas do próprio PDF: "definir o **esquema do banco**" é do DBA, mas "escolher um **modelo de dados**" é do DA (p. 1–2).
 >
-> **O erro clássico:** a banca coloca uma tarefa de DBA (criar tabelas, ajustar performance) na lista do DA, como na alternativa A–D da questão CEBRASPE acima, ou atribui ao DBA a criação do dicionário de dados.
+> ```text
+> A tarefa é sobre o quê?
+> ├─ mexer no banco e no SGBD (tabelas,
+> │  índices, backup, performance,
+> │  acesso, hardware)
+> │    └─ DBA
+> └─ quais dados importam e como
+>    padronizá-los (necessidades dos
+>    usuários, modelo de dados,
+>    dicionário de dados)
+>      └─ DA
+> ```
+>
+> A pegadinha está nas listas do próprio PDF: "definir o **esquema do banco**" <mark style="background:rgba(255,0,0,0.25)">é do DBA</mark>, mas "escolher um **modelo de dados**" <mark style="background:rgba(255,0,0,0.25)">é do DA</mark> (p. 1–2).
+>
+> **O erro clássico:**
+> - colocar uma tarefa de DBA (criar tabelas, ajustar performance) na lista do DA, como na alternativa A–D da questão CEBRASPE acima;
+> - atribuir ao DBA a criação do dicionário de dados.
 
 > [!info]- Ponte
 > - [[P2 - Fluência de Dados BD#- Catálogo e Dicionário de Dados|Catálogo e Dicionário de Dados]]: o DA cria o dicionário de dados; o catálogo é a estrutura do SGBD que guarda os metadados.
@@ -667,9 +785,20 @@ Mais especificamente, '`preferencias'` é um **atributo composto** (ou docume
 *(p. 30–32)* Como a partição de rede não se evita, na prática a escolha é **entre C e A quando P acontece**. Em geral os NoSQL <mark>enfraquecem a consistência</mark> (consistência eventual) para manter disponibilidade e tolerância a partição (p. 32–33). O PDF marca incidência **baixa**, mas a RFB cobrou em 2023.
 
 > [!tip]- Lupa: o que a banca troca no CAP
-> **A ideia em uma frase:** CAP = Consistency, Availability, Partition tolerance; com a rede partida, escolhe-se entre C e A.
-> **O passo a passo:** 1) confira as três palavras da sigla; 2) se aparecer atomicidade, durabilidade, persistência, completude, concorrência, cache ou performance, a alternativa é falsa, porque isso é ACID ou outra coisa; 3) confira a definição de cada letra: P é **continuar operando** apesar da falha de comunicação, não "parar de operar com consistência"; 4) em "o NoSQL costuma abrir mão de...", a resposta é consistência.
-> **O erro clássico:** ler o "A" do CAP como Atomicidade. O "A" do ACID é atomicidade; o "A" do CAP é disponibilidade (*availability*).
+> **A ideia em uma frase:** CAP = Consistency, Availability, Partition tolerance; com a rede partida, <mark style="background:#fff88f">escolhe-se entre C e A</mark>.
+>
+> **O passo a passo:**
+> 1. Confira as três palavras da sigla.
+> 2. Apareceu atomicidade, durabilidade, persistência, completude, concorrência, cache ou performance? A alternativa é falsa, porque isso é ACID ou outra coisa.
+> 3. Confira a definição de cada letra: P é <mark style="background:rgba(255,0,0,0.25)">**continuar operando** apesar da falha de comunicação</mark>, não "parar de operar com consistência".
+> 4. Em "o NoSQL costuma abrir mão de...", a resposta é consistência.
+>
+> **O erro clássico:** ler o "A" do CAP como Atomicidade.
+>
+> | Sigla | O "A" é |
+> | --- | --- |
+> | ACID | atomicidade |
+> | CAP | <mark style="background:rgba(255,0,0,0.25)">disponibilidade (*availability*)</mark> |
 
 > [!info]- Ponte
 > - [[P2 - Fluência de Dados BD#- Transações (Locks, ACID, etc.)]]: o ACID das transações relacionais, que o BASE relaxa.
@@ -704,9 +833,20 @@ Mais especificamente, '`preferencias'` é um **atributo composto** (ou docume
 - **Grafo:** os nós correspondem às <mark style="background:rgba(255,0,0,0.25)">**linhas** (tuplas) do relacional, não às colunas</mark>; as chaves de acesso aos nós são geradas pelo sistema; há dois modelos principais, o **RDF** (triplas sujeito–predicado–objeto, Web Semântica) e o **LPG** (*Labeled Property Graph*, nós e arestas com rótulos e propriedades) (p. 48–50).
 
 > [!tip]- Lupa: o cenário decide o modelo
-> **A ideia em uma frase:** a FGV descreve um sistema e pergunta o modelo; a palavra-chave do cenário aponta a resposta.
-> **O passo a passo:** 1) "relações", "conexões", "caminhos", "rede", "muitos-para-muitos", "rastreabilidade entre..." → **grafo**; 2) "JSON", "perfil com campos variados", "estrutura hierárquica", "registro autocontido" → **documento**; 3) "acesso pela chave", "cache", "sessão", "velocidade de leitura e escrita" → **chave-valor**; 4) "análise de grandes volumes por atributo", "Big Data analítico" → **colunar**; 5) nos nomes: Cassandra é colunar, MongoDB é documento, Neo4j é grafo, Redis é chave-valor.
-> **O erro clássico:** trocar os SGBDs de modelo (Cassandra "orientado a grafos", Neo4j "família de colunas") ou dizer que documentos escalam "verticalmente".
+> **A ideia em uma frase:** a FGV descreve um sistema e pergunta o modelo; <mark style="background:#fff88f">a palavra-chave do cenário aponta a resposta</mark>.
+>
+> **O passo a passo:**
+>
+> | Palavra-chave do cenário | Modelo | SGBD |
+> | --- | --- | --- |
+> | "relações", "conexões", "caminhos", "rede", "muitos-para-muitos", "rastreabilidade entre..." | **grafo** | Neo4j |
+> | "JSON", "perfil com campos variados", "estrutura hierárquica", "registro autocontido" | **documento** | MongoDB |
+> | "acesso pela chave", "cache", "sessão", "velocidade de leitura e escrita" | **chave-valor** | Redis |
+> | "análise de grandes volumes por atributo", "Big Data analítico" | **colunar** | <mark style="background:rgba(255,0,0,0.25)">Cassandra</mark> |
+>
+> **O erro clássico:**
+> - trocar os SGBDs de modelo (Cassandra "orientado a grafos", Neo4j "família de colunas");
+> - dizer que documentos escalam "verticalmente".
 
 > [!info]- Ponte
 > - [[P2 - Fluência de Dados CD#JSON]] e [[P2 - Fluência de Dados CD#XML]]: os formatos do modelo de documentos.
@@ -746,8 +886,12 @@ Mais especificamente, '`preferencias'` é um **atributo composto** (ou docume
 
 > [!tip]- Lupa de prova: NoSQL Key-Value — velocidade sem esquema (padrão de 1 prova)
 > **O padrão:** ATRFB 2023 Q68, modelo NoSQL pelo caso de uso; esta regra só apareceu aqui até agora (padrão de 1 prova, não confirmado).
-> **A armadilha:** Confundir Key-Value (acesso ultrarrápido pela chave sem esquema) com Document (JSON consultável por campos) ou Wide-Column.
-> **Como resolver:** Velocidade máxima + alta vazão leitura/escrita + sem esquema prévio = **Key-Value** (chave-valor).
+>
+> **A armadilha:** confundir Key-Value com os vizinhos.
+> - **Key-Value:** acesso ultrarrápido pela chave, sem esquema.
+> - **Document** (JSON <mark style="background:rgba(255,0,0,0.25)">consultável por campos</mark>) ou **Wide-Column:** não são ele.
+>
+> **Como resolver:** velocidade máxima + alta vazão leitura/escrita + sem esquema prévio = <mark style="background:#fff88f">**Key-Value** (chave-valor)</mark>.
 
 ### Orientação a agregados
 - [ ] status [dom:: 0] [peso:: 2]
@@ -853,8 +997,28 @@ Assim, cada uma dessas dependências é "não trivial" pois não é uma repeti�
 
 > [!tip]- Lupa: qual restrição de integridade
 > **A ideia em uma frase:** cada restrição protege uma coisa diferente: o identificador, a ligação, o valor ou a regra de negócio.
-> **O passo a passo:** 1) chave primária não pode ser nula nem repetir → **integridade de entidade**; 2) chave estrangeira não pode apontar para registro inexistente (sem registro órfão) → **integridade referencial**; 3) tipo, formato e valores válidos → **domínio** (CHECK); 4) regra que o esquema não expressa e a aplicação impõe → **semântica** (definida pelo usuário).
-> **O erro clássico:** dizer que a integridade referencial impede chave primária nula (é a de entidade), ou que trata da "coesão entre o modelo conceitual e o lógico".
+>
+> **O passo a passo:**
+>
+> ```text
+> O que a restrição protege?
+> ├─ identificador: chave primária não
+> │  pode ser nula nem repetir
+> │    └─ integridade de ENTIDADE
+> ├─ ligação: chave estrangeira não pode
+> │  apontar para registro inexistente
+> │  (sem registro órfão)
+> │    └─ integridade REFERENCIAL
+> ├─ valor: tipo, formato, valores válidos
+> │    └─ DOMÍNIO (CHECK)
+> └─ regra que o esquema não expressa e a
+>    aplicação impõe
+>      └─ SEMÂNTICA (definida pelo usuário)
+> ```
+>
+> **O erro clássico:**
+> - dizer que a integridade referencial impede chave primária nula (<mark style="background:rgba(255,0,0,0.25)">é a de entidade</mark>);
+> - dizer que ela trata da "coesão entre o modelo conceitual e o lógico".
 
 > [!example]- Cobrado em prova (FGV, questões do PDF Flu. 14)
 > - **FGV, SEFAZ-BA 2022 → restrições que não podem ser expressas no modelo e são impostas pelos programas de aplicação = semânticas (gab. D) (p. 122).**
@@ -951,7 +1115,10 @@ O **MER** é um dos modelos conceituais mais usados em projeto de banco de dados
 | Participação **parcial** | linha **simples** | não é necessário estar no relacionamento |
 
 > [!example]- 🖼️ Notação do MER (lupa visual)
-> Desenho da tabela acima (TEC · MER, p. 1–11); os nomes dentro das figuras são exemplo ilustrativo (sem lastro).
+> Desenho da tabela acima (TEC · MER, p. 1–11).
+>
+> Os nomes dentro das figuras são exemplo ilustrativo (sem lastro).
+>
 > ![[mer-notacao.svg]]
 
 Outros tipos de atributo (p. 2–5): **simples** (atômico) = indivisível (CPF); de **valor único** = um só valor (data de nascimento); **armazenado** = salvo no banco; **domínio** = conjunto de valores válidos do atributo.
@@ -959,11 +1126,27 @@ Outros tipos de atributo (p. 2–5): **simples** (atômico) = indivisível (CPF)
 ⚠️ **Composto × multivalorado** (p. 4): <mark style="background:rgba(255,0,0,0.25)">o composto se divide em vários atributos simples</mark> e **não contém mais de um valor**; o multivalorado **pode** assumir vários valores (não é obrigatório ter mais de um: a pessoa pode ter nenhum, um ou vários cursos de graduação).
 
 > [!tip]- Lupa: composto × multivalorado
-> **A ideia em uma frase:** composto é sobre **partes** de um valor; multivalorado é sobre **quantidade** de valores.
+> **A ideia em uma frase:** composto é sobre <mark style="background:#fff88f">**partes** de um valor</mark>; multivalorado é sobre <mark style="background:#fff88f">**quantidade** de valores</mark>.
 >
-> **O passo a passo:** o PDF dá o teste: *uma pessoa pode ter mais de um nome?* Não, então `nome` é **composto** (prenome + sobrenome). *Uma pessoa pode ter mais de um curso superior?* Pode, então `curso de graduação` é **multivalorado**, mesmo que algumas pessoas tenham zero ou um (TEC · MER, p. 4).
+> **O passo a passo:** o PDF dá o teste (TEC · MER, p. 4).
 >
-> **O erro clássico:** a banca chama de multivalorado um atributo que só se divide em partes (endereço) ou de composto um que admite vários valores (telefone), ou exige que o multivalorado tenha sempre mais de um valor (o termo é *pode*).
+> ```text
+> Uma pessoa pode ter mais de um nome?
+> └─ não → nome é COMPOSTO
+>          (prenome + sobrenome)
+>
+> Uma pessoa pode ter mais de um
+> curso superior?
+> └─ pode → curso de graduação é
+>           MULTIVALORADO
+> ```
+>
+> Continua multivalorado mesmo que algumas pessoas tenham zero ou um.
+>
+> **O erro clássico:**
+> - chamar de multivalorado um atributo que só se divide em partes (endereço);
+> - chamar de composto um que admite vários valores (telefone);
+> - exigir que o multivalorado tenha sempre mais de um valor (<mark style="background:rgba(255,0,0,0.25)">o termo é *pode*</mark>).
 
 **Relacionamentos** *(p. 5–10)*
 
@@ -986,20 +1169,48 @@ Outros tipos de atributo (p. 2–5): **simples** (atômico) = indivisível (CPF)
 | "garra" | vários |
 
 > [!tip]- Lupa: ler a cardinalidade do lado oposto
-> **A ideia em uma frase:** a cardinalidade escrita junto de uma entidade diz **quantas ocorrências dela** se associam a **uma** ocorrência da outra entidade, então se lê olhando o lado oposto.
+> **A ideia em uma frase:** a cardinalidade escrita junto de uma entidade diz **quantas ocorrências dela** se associam a **uma** ocorrência da outra entidade, então <mark style="background:#fff88f">se lê olhando o lado oposto</mark>.
 >
-> **O passo a passo** (exemplo do PDF, p. 8–9): no desenho Aluno–Disciplina, junto de **Disciplina** está "um ou vários" e junto de **Aluno** está "zero ou vários". Leitura: um **aluno** cursa uma ou várias **disciplinas**; uma **disciplina** é cursada por nenhum ou vários **alunos**. Com só os máximos, fica N:N.
+> **O passo a passo** (exemplo do PDF, p. 8–9):
 >
-> **O erro clássico:** ler o símbolo do mesmo lado da entidade analisada (e inverter "zero ou vários" com "um ou vários"), ou confundir cardinalidade mínima (0 ou 1) com participação total/parcial.
+> ```text
+> ┌───────┐                   ┌────────────┐
+> │ Aluno ├───────────────────┤ Disciplina │
+> └───────┘                   └────────────┘
+>  zero ou vários              um ou vários
+> ```
+>
+> - Um **aluno** cursa <mark style="background:rgba(255,0,0,0.25)">uma ou várias **disciplinas**</mark>.
+> - Uma **disciplina** é cursada por <mark style="background:rgba(255,0,0,0.25)">nenhum ou vários **alunos**</mark>.
+> - Com só os máximos, fica N:N.
+>
+> **O erro clássico:**
+> - ler o símbolo do mesmo lado da entidade analisada (e inverter "zero ou vários" com "um ou vários");
+> - confundir cardinalidade mínima (0 ou 1) com participação total/parcial.
 
 **Entidade fraca** *(p. 10–11)*: a entidade **forte** (proprietária) tem atributo-chave. A **fraca** não tem atributo capaz de identificar uma ocorrência sozinha, então **precisa estar associada a uma entidade forte para existir**, por um relacionamento de identificação. A **chave parcial** identifica a fraca entre as ligadas à mesma forte. Exemplo do PDF: Autor (CPF, nome) escreve Livro (só título). Livros diferentes podem ter o mesmo título, mas um autor não repete título; logo o par **(CPF, Título)** identifica o livro.
 
 > [!tip]- Lupa: forte × fraca e a chave parcial
-> **A ideia em uma frase:** a fraca só se identifica **pelo par** (chave da forte + chave parcial), e por isso não existe sem a forte.
+> **A ideia em uma frase:** a fraca só se identifica <mark style="background:#fff88f">**pelo par** (chave da forte + chave parcial)</mark>, e por isso não existe sem a forte.
 >
-> **O passo a passo:** Livro não tem chave própria (títulos repetem entre autores); dentro de **um** autor, o título não repete, então é chave **parcial** (sublinhado pontilhado). Identificar um livro = olhar (CPF do autor, Título) (TEC · MER, p. 11).
+> **O passo a passo** (TEC · MER, p. 11):
 >
-> **O erro clássico:** a banca diz que a entidade fraca "tem atributo-chave próprio", ou chama a chave parcial de chave primária da entidade fraca isoladamente.
+> ```text
+> Autor (forte)        Livro (fraca)
+> chave: CPF           chave parcial: Título
+>      │                    │
+>      └─────────┬──────────┘
+>                ▼
+>    identifica UM livro:
+>    (CPF do autor, Título)
+> ```
+>
+> - Livro não tem chave própria: títulos repetem entre autores.
+> - Dentro de **um** autor, o título não repete. Por isso é chave **parcial** (sublinhado pontilhado).
+>
+> **O erro clássico:**
+> - dizer que a entidade fraca "tem atributo-chave próprio";
+> - chamar a <mark style="background:rgba(255,0,0,0.25)">chave parcial</mark> de chave primária da entidade fraca isoladamente.
 
 **MER estendido** *(p. 12–15)*: o MER básico descreve a maioria dos bancos e, segundo o professor, representa 95% do que as bancas cobram; o estendido agrega conceitos para modelagens mais complexas.
 
@@ -1018,11 +1229,28 @@ Uma restrição **não substitui** a outra; as combinações são disjunção to
 > Na p. 14, o exemplo de completude total diz "Cliente PJ (pessoa física)". Pelo contexto do próprio PDF (PF = pessoa física, PJ = jurídica), é erro de digitação; a nota segue o sentido do texto.
 
 > [!tip]- Lupa: disjunção × completude
-> **A ideia em uma frase:** são duas perguntas independentes sobre a mesma especialização: *quantas* subclasses por vez (disjunção) e *se é obrigatório* ter subclasse (completude).
+> **A ideia em uma frase:** são <mark style="background:#fff88f">duas perguntas independentes</mark> sobre a mesma especialização: *quantas* subclasses por vez (disjunção) e *se é obrigatório* ter subclasse (completude).
 >
-> **O passo a passo:** (1) Pode estar em duas subclasses ao mesmo tempo? Não = disjunta; sim = sobreposição. (2) Pode ficar só na superclasse? Não = total; sim = parcial. Responda as duas e tem-se uma das quatro combinações. Ex. do PDF: cliente é PF **ou** PJ (nunca os dois, nunca nenhum) = disjunção total (TEC · MER, p. 13–15).
+> **O passo a passo:** responda as duas e tem-se uma das quatro combinações.
 >
-> **O erro clássico:** usar "total/parcial" para responder se pode pertencer a duas subclasses, ou "disjunta/sobreposição" para responder se é obrigatório pertencer a uma.
+> ```text
+> DISJUNÇÃO
+> Pode estar em duas subclasses
+> ao mesmo tempo?
+> ├─ não → disjunta
+> └─ sim → sobreposição
+>
+> COMPLETUDE
+> Pode ficar só na superclasse?
+> ├─ não → total
+> └─ sim → parcial
+> ```
+>
+> Ex. do PDF: cliente é PF **ou** PJ (nunca os dois, nunca nenhum) = <mark style="background:rgba(255,0,0,0.25)">disjunção total</mark> (TEC · MER, p. 13–15).
+>
+> **O erro clássico:**
+> - usar "total/parcial" para responder se pode pertencer a duas subclasses;
+> - usar "disjunta/sobreposição" para responder se é obrigatório pertencer a uma.
 
 > [!info]- Ponte
 > - [[P2 - Fluência de Dados BD#modelagem de um banco de dados|Modelagem de um banco de dados]]: o MER é a ferramenta da fase de modelagem conceitual (a questão IBAM Guarulhos Q39 cobrou a ordem das fases).
@@ -1082,8 +1310,27 @@ A **cardinalidade** indica quantas ocorrências de uma entidade podem ou devem a
 
 > [!tip]- Lupa: onde vai a chave?
 > **A ideia:** a chave estrangeira mora onde há "um só" do outro lado.
-> **Passo a passo:** (1) Pergunte, de cada lado, "quantos do outro lado, no máximo?". (2) Se um lado tem "muitos" e o outro "um" (1:N), a chave do lado 1 vai para a tabela do lado N: cada cartão tem uma pessoa, então o cartão guarda a chave da pessoa. (3) Se os dois lados têm "muitos" (N:N), nenhum dos dois consegue guardar uma lista de chaves: cria-se a tabela associativa. (4) 1:1: olhe a cardinalidade mínima.
-> **Erro clássico:** pôr a chave estrangeira no lado 1, ou achar que a chave estrangeira não pode ser nula. Pode, quando a participação é opcional (o aluno ainda não matriculado, p. 64).
+>
+> **Passo a passo:**
+>
+> ```text
+> De cada lado: quantos do outro lado,
+> no máximo?
+> ├─ um lado "muitos", o outro "um" (1:N)
+> │    └─ a chave do lado 1 vai para a
+> │       tabela do lado N
+> ├─ os dois lados "muitos" (N:N)
+> │    └─ cria-se a tabela associativa
+> └─ 1:1
+>      └─ olhe a cardinalidade mínima
+> ```
+>
+> - **1:N:** cada cartão tem uma pessoa, então <mark style="background:#fff88f">o cartão guarda a chave da pessoa</mark>.
+> - **N:N:** nenhum dos dois consegue guardar uma lista de chaves.
+>
+> **Erro clássico:**
+> - pôr a chave estrangeira no lado 1;
+> - achar que a chave estrangeira não pode ser nula. <mark style="background:rgba(255,0,0,0.25)">Pode, quando a participação é opcional</mark> (o aluno ainda não matriculado, p. 64).
 
 **Ler a cardinalidade no `CREATE TABLE`** *(TI Descomplicada · Modelo Relacional, p. 92–93)*
 
@@ -1099,16 +1346,26 @@ Olhe só para a coluna da chave estrangeira. **Filha** = a tabela que tem a FK; 
 A apostila resolve a primeira linha; as outras três aplicam as mesmas regras.
 
 > [!tip]- Lupa: duas palavras decidem a cardinalidade
-> **A ideia em uma frase:** `NULL` mexe no **mínimo** da filha; `UNIQUE` mexe no **máximo** do pai.
+> **A ideia em uma frase:** `NULL` mexe no <mark style="background:#fff88f">**mínimo** da filha</mark>; `UNIQUE` mexe no <mark style="background:#fff88f">**máximo** do pai</mark>.
 >
 > **O passo a passo** *(FGV, TCE-TO 2022: `B2 int`, FK de T2 para `T1(A1)`)*:
 > 1. **Ache a FK:** B2, em T2. Logo, T2 é a filha e T1 é o pai.
 > 2. **Aceita nulo?** Não há `NOT NULL`, então aceita: a linha de T2 pode ficar sem par, mínimo **0**.
 > 3. **Máximo da filha:** sempre **1**, porque a FK aponta para uma coluna única.
 > 4. **Tem `UNIQUE` na FK?** Não: o valor pode se repetir, e uma linha de T1 pode ter **n** linhas em T2.
-> 5. **Resposta:** cada linha de T2 se relaciona a **0 ou 1** linha de T1 (gab. D).
+> 5. **Resposta:** cada linha de T2 se relaciona a <span class="g-num">**0 ou 1** linha de T1</span> (gab. D).
 >
-> **O erro clássico:** olhar o `UNIQUE` ou o `NOT NULL` da **chave primária** (A1, A2). Quem decide é a coluna da **FK**. Outro: inverter o sentido, pois "cada linha de T1" pede a coluna pai → filha.
+> ```text
+> T2 (filha)                T1 (pai)
+> B2 (FK) ────────────────→ A1
+>
+> cada linha de T2 → 0 ou 1 linha de T1
+> cada linha de T1 → pode ter n em T2
+> ```
+>
+> **O erro clássico:**
+> - olhar o `UNIQUE` ou o `NOT NULL` da **chave primária** (A1, A2). <mark style="background:rgba(255,0,0,0.25)">Quem decide é a coluna da **FK**.</mark>
+> - inverter o sentido, pois "cada linha de T1" pede a coluna pai → filha.
 
 > [!info]- Ponte
 > - [[P2 - Fluência de Dados BD#CREATE TABLE, tipos e restrições]]: o que `UNIQUE`, `NOT NULL` e `FOREIGN KEY` fazem, com a mesma questão do TCE-TO.
@@ -1178,9 +1435,15 @@ Linguagem formal para operar relações (tabelas): cada operação recebe relaç
 União, interseção e diferença eliminam as repetidas. A coluna "Em SQL" cruza as duas aulas de SQL do curso; não é um quadro do PDF. **Primitiva** é a que **não** se obtém combinando as outras (o PDF, p. 22, inverte essa frase; vale o enunciado da FGV da p. 23).
 
 > [!tip]- Lupa: o SELECT do SQL não é a seleção
-> **A ideia em uma frase:** a **seleção** da álgebra é o **WHERE**; o **SELECT** do SQL é a **projeção**.
+> **A ideia em uma frase:** a **seleção** da álgebra é o <mark style="background:#fff88f">**WHERE**</mark>; o **SELECT** do SQL é a <mark style="background:rgba(255,0,0,0.25)">**projeção**</mark>.
 >
-> **O passo a passo:** em `SELECT a.X, b.Y FROM T1 a, T2 b WHERE a.R = b.S`: 1) `FROM` com duas tabelas → **produto**; 2) `WHERE` → **seleção**; 3) lista do `SELECT` → **projeção** (FGV, PGM Niterói 2023, gab. D, p. 25).
+> **O passo a passo:** em `SELECT a.X, b.Y FROM T1 a, T2 b WHERE a.R = b.S` (FGV, PGM Niterói 2023, gab. D, p. 25):
+>
+> | No SQL | Na álgebra |
+> | --- | --- |
+> | `FROM` com duas tabelas | **produto** |
+> | `WHERE` | **seleção** |
+> | lista do `SELECT` | **projeção** |
 >
 > **O erro clássico:** traduzir pela palavra e casar SELECT com seleção.
 
@@ -1218,13 +1481,19 @@ Processo sistemático de decomposição de tabelas relacionais para **eliminar r
 | Composição | A → B e C → D, então AC → BD | derivada |
 
 > [!tip]- Lupa: achar a chave a partir das dependências
-> **A ideia em uma frase:** é chave quem, seguindo as setas, alcança **todas** as colunas.
+> **A ideia em uma frase:** é chave quem, seguindo as setas, <mark style="background:#fff88f">alcança **todas** as colunas</mark>.
 >
-> **O passo a passo** *(p. 9 e 96–97; FGV, TJ-SE 2023)*: X→Y, X→Z, Z→X, Y→Z, X→W.
-> 1. Parta de cada lado esquerdo e siga as setas até não crescer mais.
-> 2. X alcança Y, Z e W: tudo. Z alcança X e, por ele, o resto. Y alcança Z, depois X e o resto. W não alcança nada.
-> 3. Quem alcançou tudo é **superchave**; sem atributo sobrando, é **chave candidata**. Aqui: X, Y e Z.
-> 4. No `CREATE TABLE`: `UNIQUE` em X, em Y e em Z, **separadamente** (gab. C). `UNIQUE (X, Y, Z)` só garante o trio, não cada coluna.
+> **O passo a passo** *(p. 9 e 96–97; FGV, TJ-SE 2023)*: X→Y, X→Z, Z→X, Y→Z, X→W. Parta de cada lado esquerdo e siga as setas até não crescer mais.
+>
+> ```text
+> X → Y, Z e W              alcança tudo
+> Z → X → o resto           alcança tudo
+> Y → Z → X → o resto       alcança tudo
+> W → nada                  não é chave
+> ```
+>
+> 1. Quem alcançou tudo é **superchave**; <span class="g-cond">sem atributo sobrando</span>, é **chave candidata**. Aqui: X, Y e Z.
+> 2. No `CREATE TABLE`: `UNIQUE` em X, em Y e em Z, <mark style="background:rgba(255,0,0,0.25)">**separadamente**</mark> (gab. C). `UNIQUE (X, Y, Z)` só garante o trio, não cada coluna.
 >
 > **O erro clássico:** no aumento, trocar a letra. De X → Y sai XW → **YW**, não XW → ZW.
 
@@ -1392,15 +1661,23 @@ CPF_DONO CHAR(11) REFERENCES PESSOA(CPF) ON DELETE CASCADE ON UPDATE CASCADE
 > O PDF (p. 8) afirma que RESTRICT é a opção padrão do banco. Uma busca rápida (fontes não oficiais) indica que, no PostgreSQL, o padrão é NO ACTION, que se comporta como RESTRICT quando a restrição não é adiável. Conferir na documentação do SGBD antes de tratar como regra de prova.
 
 > [!tip]- Lupa: as quatro ações referenciais
-> **A ideia em uma frase:** a ação diz o que acontece com as linhas **filhas** (as que têm a chave estrangeira) quando a linha **pai** referenciada é excluída ou atualizada.
+> **A ideia em uma frase:** a ação diz o que acontece com as <mark style="background:#fff88f">linhas **filhas**</mark> (as que têm a chave estrangeira) quando a linha **pai** referenciada é excluída ou atualizada.
 >
 > **O passo a passo** (exemplo do PDF, p. 8–9): PESSOA tem Joaquim (CPF 09809485910) e CACHORRO tem Belinha com `CPF_DONO` = 09809485910. Excluir Joaquim:
-> 1. `RESTRICT`: a exclusão é **rejeitada**.
-> 2. `SET NULL`: Joaquim sai e a chave de Belinha vira **NULL**.
-> 3. `SET DEFAULT`: Joaquim sai e a chave de Belinha recebe o **valor padrão**.
-> 4. `CASCADE`: Joaquim sai e **Belinha também é excluída**. Em `ON UPDATE CASCADE`, mudar o CPF de Joaquim muda também o `CPF_DONO` de Belinha.
 >
-> **O erro clássico:** a banca troca o efeito de uma ação pelo de outra (ex.: SET NULL "exclui as linhas dependentes"), diz que CASCADE só vale para exclusão (vale para `ON DELETE` e `ON UPDATE`), ou que sem cláusula a ação é CASCADE (o PDF diz RESTRICT).
+> | Ação | O que acontece |
+> | --- | --- |
+> | `RESTRICT` | a exclusão é **rejeitada** |
+> | `SET NULL` | Joaquim sai e a chave de Belinha vira **NULL** |
+> | `SET DEFAULT` | Joaquim sai e a chave de Belinha recebe o **valor padrão** |
+> | `CASCADE` | Joaquim sai e <mark style="background:rgba(255,0,0,0.25)">**Belinha também é excluída**</mark> |
+>
+> Em `ON UPDATE CASCADE`, mudar o CPF de Joaquim muda também o `CPF_DONO` de Belinha.
+>
+> **O erro clássico:**
+> - trocar o efeito de uma ação pelo de outra (ex.: SET NULL "exclui as linhas dependentes");
+> - dizer que CASCADE só vale para exclusão (vale para `ON DELETE` e `ON UPDATE`);
+> - dizer que sem cláusula a ação é CASCADE (<mark style="background:rgba(255,0,0,0.25)">o PDF diz RESTRICT</mark>).
 
 **Complementos do curso RFB** *(Estratégia RFB · SQL, p. 259–271)*
 
@@ -1447,11 +1724,19 @@ CPF_DONO CHAR(11) REFERENCES PESSOA(CPF) ON DELETE CASCADE ON UPDATE CASCADE
 > **Lastro:** PDF p. 3 · [[FCC 2026 - SEFAZ-MT - Fiscal de Tributos Estaduais (Específicos)#Q9]]
 
 > [!tip]- Lupa: DROP × TRUNCATE × DELETE
-> **A ideia em uma frase:** só o `DROP` leva a **tabela** embora; `TRUNCATE` e `DELETE` mexem só nas **linhas**.
+> **A ideia em uma frase:** <mark style="background:#fff88f">só o `DROP` leva a **tabela** embora</mark>; `TRUNCATE` e `DELETE` mexem só nas **linhas**.
 >
-> **O passo a passo:** o objetivo é esvaziar a tabela mantendo a estrutura: `TRUNCATE` (mais rápido) ou `DELETE` sem `WHERE`. O objetivo é tirar só algumas linhas: `DELETE ... WHERE`. O objetivo é apagar a própria tabela: `DROP TABLE` (TEC · SQL, p. 9, 11).
+> **O passo a passo** (TEC · SQL, p. 9, 11):
 >
-> **O erro clássico:** a banca diz que o `TRUNCATE` "remove a tabela do banco" ou que o `DROP` "mantém a estrutura"; ou troca o desempenho (o PDF diz que o `TRUNCATE` tem desempenho melhor que o `DELETE`).
+> | Objetivo | Comando |
+> | --- | --- |
+> | esvaziar a tabela mantendo a estrutura | `TRUNCATE` (mais rápido) ou `DELETE` sem `WHERE` |
+> | tirar só algumas linhas | `DELETE ... WHERE` |
+> | apagar a própria tabela | `DROP TABLE` |
+>
+> **O erro clássico:**
+> - dizer que o `TRUNCATE` "remove a tabela do banco" ou que o `DROP` "mantém a estrutura";
+> - trocar o desempenho (o PDF diz que o <mark style="background:rgba(255,0,0,0.25)">`TRUNCATE` tem desempenho melhor</mark> que o `DELETE`).
 
 **INSERT** *(p. 10–11)*: insere novas linhas. Sem lista de colunas, os valores seguem **a ordem da tabela**; com lista, qualquer ordem. É possível **omitir** colunas que aceitam nulo (recebem NULL) e as com `DEFAULT` (recebem o padrão). Todas as restrições valem: valor do domínio; chave primária sem nulo e sem repetir; chave estrangeira apontando para valor que existe; `NOT NULL` sem nulo; `UNIQUE` sem repetir.
 
@@ -1498,11 +1783,19 @@ UPDATE produto SET estoque = estoque - 20, valor = valor * 1,2 WHERE codigo = 17
 **ORDER BY** *(p. 18–19)*: vem **depois do `WHERE`**. `ASC` é **opcional** (crescente é o padrão); o decrescente **exige `DESC`**. Funciona com números, datas e qualquer tipo comparável.
 
 > [!tip]- Lupa: LIKE (% × _) e BETWEEN
-> **A ideia em uma frase:** no `LIKE`, `%` cobre **qualquer quantidade** de caracteres e `_` cobre **exatamente um**; o `BETWEEN` é um intervalo **fechado**.
+> **A ideia em uma frase:** no `LIKE`, `%` cobre **qualquer quantidade** de caracteres e `_` cobre <mark style="background:#fff88f">**exatamente um**</mark>; o `BETWEEN` é um intervalo <mark style="background:rgba(255,0,0,0.25)">**fechado**</mark>.
 >
-> **O passo a passo:** `NOME LIKE 'A%'` traz quem começa com A (o `%` aceita zero ou mais caracteres, inclusive nenhum). `NOME LIKE '_b%'` exige **um** caractere qualquer e depois "b": o b fica na 2ª posição. `IDADE BETWEEN 20 AND 60` traz as idades 20, 21, ..., 60 (TEC · SQL, p. 16–17).
+> **O passo a passo** (TEC · SQL, p. 16–17):
 >
-> **O erro clássico:** a banca troca `%` por `_` (dizer que `_` aceita vários caracteres, ou que `%` exige pelo menos um), ou diz que o `BETWEEN` **exclui** os extremos.
+> | Condição | O que traz |
+> | --- | --- |
+> | `NOME LIKE 'A%'` | quem começa com A (o `%` aceita zero ou mais caracteres, inclusive nenhum) |
+> | `NOME LIKE '_b%'` | **um** caractere qualquer e depois "b": o b fica na 2ª posição |
+> | `IDADE BETWEEN 20 AND 60` | as idades 20, 21, ..., 60 |
+>
+> **O erro clássico:**
+> - trocar `%` por `_` (dizer que `_` aceita vários caracteres, ou que `%` exige pelo menos um);
+> - dizer que o `BETWEEN` **exclui** os extremos.
 
 > [!info]- Ponte
 > - [[P2 - Fluência de Dados BD#- Conceitos e Fundamentos de Modelo Relacional;|Conceitos e Fundamentos de Modelo Relacional]]: a diferença `PRIMARY KEY` × `UNIQUE` (a primária não aceita NULL) foi cobrada pela IBAM Guarulhos Q37; o PDF diz o mesmo (a primária equivale a UNIQUE + NOT NULL).
@@ -1578,15 +1871,23 @@ O AND e o OR são simétricos: `NULL AND TRUE` dá o mesmo que `TRUE AND NULL` (
 - <mark style="background:#fff88f">Achar duplicados</mark>: `DISTINCT` ou `SELECT NOME FROM CLIENTES GROUP BY NOME HAVING COUNT(*) > 1;`. Tirar nulos e duplicados antes de processar é boa prática do ETL (p. 228).
 
 > [!tip]- Lupa: o WHERE só deixa passar TRUE
-> **A ideia em uma frase:** o WHERE mantém só a linha cuja condição dá **TRUE**; o UNKNOWN cai fora junto com o FALSE.
+> **A ideia em uma frase:** o WHERE mantém <mark style="background:#fff88f">só a linha cuja condição dá **TRUE**</mark>; o UNKNOWN cai fora junto com o FALSE.
 >
 > **O passo a passo:**
 > 1. Troque cada comparação que envolve NULL por `?` (UNKNOWN): `nota <> null`, `Z = null` e `Z < X` com Z nulo, tudo vira `?`.
 > 2. Resolva AND e OR pela tabela: o `?` só desaparece diante de quem domina (FALSE no AND, TRUE no OR).
 > 3. `NOT ?` continua `?`.
-> 4. Exemplo do PDF (FGV STN 2024, p. 140–141): X = 10, Y = 20, Z = null. `Z is null or Z = null` → TRUE OR ? = **TRUE**, a linha volta. `not Z is null or Z = null` → FALSE OR ? = ?, a linha não volta.
 >
-> **O erro clássico:** achar que `nota <> null` traz as linhas preenchidas (traz **zero**) ou que `NOT (E = NULL)` equivale a `NOT (E IS NULL)` (não equivale).
+> **Exemplo do PDF** (FGV STN 2024, p. 140–141): X = 10, Y = 20, Z = null.
+>
+> | Condição | Conta | A linha |
+> | --- | --- | --- |
+> | `Z is null or Z = null` | TRUE OR ? = **TRUE** | volta |
+> | `not Z is null or Z = null` | FALSE OR ? = ? | não volta |
+>
+> **O erro clássico:**
+> - achar que `nota <> null` traz as linhas preenchidas (<mark style="background:rgba(255,0,0,0.25)">traz **zero**</mark>);
+> - achar que `NOT (E = NULL)` equivale a `NOT (E IS NULL)` (não equivale).
 
 **NULL nas funções de agregação** *(TI Descomplicada · SQL 2, p. 49–51; contagens refeitas em banco de teste, porque o PDF erra a linha de RH 2025)*
 
@@ -1609,14 +1910,29 @@ Tabela `receita`: Vendas 120 e NULL (2025), Vendas 200 (2026), RH 60 (2025), RH 
 **CHECK × WHERE** *(TI Descomplicada · SQL 1, p. 75–77)*: <mark>o WHERE só deixa passar TRUE; o CHECK só barra FALSE</mark>. Com UNKNOWN, a linha cai no WHERE e passa no CHECK ([documentação do PostgreSQL](https://www.postgresql.org/docs/current/ddl-constraints.html)).
 
 > [!tip]- Lupa: NULL comparado com ele mesmo
-> **A ideia em uma frase:** uma linha com NULL na coluna comparada não casa com ninguém, **nem com ela mesma**.
+> **A ideia em uma frase:** uma linha com NULL na coluna comparada não casa com ninguém, <mark style="background:#fff88f">**nem com ela mesma**</mark>.
 >
 > **O passo a passo** (IFSP 2026, gab. C, SQL 1, p. 75–77): `CHECK (dt_fim >= dt_inicio AND (status <> 'CONCLUIDO' OR dt_fim IS NOT NULL))`, com `dt_fim` nulo:
-> 1. A primeira parte compara com NULL: UNKNOWN.
-> 2. Status 'AGENDADO': a segunda parte é TRUE. UNKNOWN AND TRUE = UNKNOWN, e o CHECK **aceita**.
-> 3. Status 'CONCLUIDO': a segunda parte é FALSE. UNKNOWN AND FALSE = FALSE, e o CHECK **rejeita**.
 >
-> **O erro clássico:** achar que juntar a tabela com ela mesma por colunas iguais sempre casa todas as linhas, ou que `NOT IN` funciona quando a lista tem um NULL.
+> ```text
+> primeira parte compara com NULL: UNKNOWN
+> │
+> ├─ status 'AGENDADO'
+> │    segunda parte: TRUE
+> │    UNKNOWN AND TRUE = UNKNOWN
+> │      └─ o CHECK aceita
+> │
+> └─ status 'CONCLUIDO'
+>      segunda parte: FALSE
+>      UNKNOWN AND FALSE = FALSE
+>        └─ o CHECK rejeita
+> ```
+>
+> Repare: no CHECK, <mark style="background:rgba(255,0,0,0.25)">UNKNOWN é aceito</mark>.
+>
+> **O erro clássico:**
+> - achar que juntar a tabela com ela mesma por colunas iguais sempre casa todas as linhas;
+> - achar que `NOT IN` funciona quando a lista tem um NULL.
 
 > [!example]- Cobrado em prova (FGV, TI Descomplicada · SQL 2; gabarito impresso no PDF)
 > - FGV, PGM Niterói 2023 → T `LEFT JOIN` T por A, B e C iguais, 4 linhas, 2 delas com NULL: **4** linhas; as duas com NULL não casam, mas o LEFT as mantém (gab. B) (p. 149–150).
@@ -1653,8 +1969,12 @@ Tabela `receita`: Vendas 120 e NULL (2025), Vendas 200 (2026), RH 60 (2025), RH 
 
 > [!tip]- Lupa de prova: Comparação com `= NULL` em SQL sempre retorna 0 linhas
 > **O padrão:** a lógica de três valores (`TRUE`, `FALSE`, `UNKNOWN`) caiu nas duas provas da RFB de 2023 (AFRFB Q80 e ATRFB Q69).
-> **A armadilha:** Achar que `NULL = NULL` dá `TRUE` quando a coluna realmente contém `NULL`.
-> **Como resolver:** `= NULL` e `!= NULL` sempre avaliam para `UNKNOWN`, que o `WHERE` descarta; para testar nulo, só `IS NULL` / `IS NOT NULL`.
+>
+> **A armadilha:** achar que `NULL = NULL` dá `TRUE` quando a coluna realmente contém `NULL`.
+>
+> **Como resolver:**
+> - `= NULL` e `!= NULL` sempre avaliam para <mark style="background:rgba(255,0,0,0.25)">`UNKNOWN`</mark>, que o `WHERE` descarta.
+> - Para testar nulo, <mark style="background:#fff88f">só `IS NULL` / `IS NOT NULL`</mark>.
 
 ### Subconsultas: IN, EXISTS e anti-junção
 - [ ] status [dom:: 0] [peso:: 2] [prova:: 2]
@@ -1684,26 +2004,54 @@ Tabela `receita`: Vendas 120 e NULL (2025), Vendas 200 (2026), RH 60 (2025), RH 
 **"Para todos" (divisão)** *(FGV TCE-RR 2025, p. 299–301)*: a consulta com `NOT EXISTS` e `EXCEPT` devolve os velejadores que reservaram **todos** os barcos, porque não sobra barco sem reserva daquele velejador.
 
 > [!tip]- Lupa: como ler uma subconsulta correlacionada
-> **A ideia em uma frase:** a subconsulta é uma pergunta de sim ou não feita **para cada linha** de fora, com os valores daquela linha.
+> **A ideia em uma frase:** a subconsulta é uma pergunta de sim ou não feita <mark style="background:#fff88f">**para cada linha** de fora</mark>, com os valores daquela linha.
 >
-> **O passo a passo** (exemplo do PDF, p. 149–152): ARVORE_GENEALOGICA (ASCENDENTE, DESCENDENTE) com (ALICE, LAURA), (BRUNO, ELIS), (BRUNO, HUGO), (ELIS, CAIO), (GABI, ALICE), (HUGO, GABI) e (JUDITH, LAURA). A linha externa volta se `EXISTS (SELECT * FROM ARVORE_GENEALOGICA AG WHERE AG.ASCENDENTE = 'BRUNO' AND AG.DESCENDENTE = ARVORE_GENEALOGICA.ASCENDENTE)`.
+> **O passo a passo** (exemplo do PDF, p. 149–152): a linha externa volta se `EXISTS (SELECT * FROM ARVORE_GENEALOGICA AG WHERE AG.ASCENDENTE = 'BRUNO' AND AG.DESCENDENTE = ARVORE_GENEALOGICA.ASCENDENTE)`.
+>
+> ```text
+> ARVORE_GENEALOGICA
+> ASCENDENTE  DESCENDENTE
+> ALICE       LAURA
+> BRUNO       ELIS        → filtro fixo
+> BRUNO       HUGO        → filtro fixo
+> ELIS        CAIO        → VOLTA
+> GABI        ALICE
+> HUGO        GABI        → VOLTA
+> JUDITH      LAURA
+> ```
+>
 > 1. Comece pelo filtro fixo da interna: `AG.ASCENDENTE = 'BRUNO'` só em (BRUNO, ELIS) e (BRUNO, HUGO).
 > 2. Logo, a interna devolve alguma linha quando o ASCENDENTE da linha externa é ELIS ou HUGO.
-> 3. Linhas externas com esse ascendente: (ELIS, CAIO) e (HUGO, GABI). Resultado: **2 linhas**, os registros cujo ascendente é descendente de Bruno.
+> 3. Linhas externas com esse ascendente: (ELIS, CAIO) e (HUGO, GABI). Resultado: <span class="g-num">**2 linhas**</span>, os registros cujo ascendente é descendente de Bruno.
 > 4. O atalho evita as 7 × 7 = 49 avaliações (p. 151).
 >
-> **O erro clássico:** achar que o EXISTS compara valores (ele só testa se há linha) ou contar as linhas da subconsulta em vez das linhas de fora que passam.
+> **O erro clássico:**
+> - achar que o EXISTS compara valores (<mark style="background:rgba(255,0,0,0.25)">ele só testa se há linha</mark>);
+> - contar as linhas da subconsulta em vez das linhas de fora que passam.
 
 > [!tip]- Lupa: "todos" com dois NOT EXISTS
-> **A ideia em uma frase:** o SQL não tem "para todo"; escreve-se "não existe um que falte".
+> **A ideia em uma frase:** o SQL não tem "para todo"; escreve-se <mark style="background:#fff88f">"não existe um que falte"</mark>.
 >
 > **O passo a passo:**
-> 1. Traduza: "tenista que venceu **todos** os torneios" = "tenista para quem **não existe** torneio que ele **não** tenha vencido".
-> 2. Cada "não existe" vira um `NOT EXISTS`: o de fora percorre os torneios (v2); o de dentro procura a vitória daquele tenista naquele torneio (v3).
-> 3. Forma da Q77 da RFB 2023: `select distinct Tenista from Vencedores v1 where not exists (select * from Vencedores v2 where not exists (select * from Vencedores v3 where v2.Torneio = v3.Torneio and v1.Tenista = v3.Tenista))`.
-> 4. A TCE-RR 2025 (p. 299–301) faz o mesmo com `NOT EXISTS` + `EXCEPT`: tira dos barcos os que o velejador reservou; se não sobra nenhum, ele reservou todos.
+> 1. **Traduza:** "tenista que venceu **todos** os torneios" = "tenista para quem **não existe** torneio que ele **não** tenha vencido".
+> 2. **Cada "não existe" vira um `NOT EXISTS`:**
 >
-> **O erro clássico:** marcar o `exists` com `v1.Torneio = v1.Torneio` (a linha comparada com ela mesma, sempre verdadeiro) ou um `for all`, como nas alternativas erradas da Q77.
+> ```text
+> tenista (v1)
+> └─ não existe torneio (v2)
+>      └─ sem vitória daquele tenista
+>         naquele torneio (v3)
+> ```
+>
+> O de fora percorre os torneios (v2); o de dentro procura a vitória (v3).
+>
+> **Forma da Q77 da RFB 2023:** `select distinct Tenista from Vencedores v1 where not exists (select * from Vencedores v2 where not exists (select * from Vencedores v3 where v2.Torneio = v3.Torneio and v1.Tenista = v3.Tenista))`.
+>
+> **A TCE-RR 2025** (p. 299–301) faz o mesmo com `NOT EXISTS` + `EXCEPT`: tira dos barcos os que o velejador reservou; <span class="g-cond">se não sobra nenhum</span>, ele reservou todos.
+>
+> **O erro clássico** (alternativas erradas da Q77):
+> - marcar o `exists` com `v1.Torneio = v1.Torneio` (a linha comparada com ela mesma, <mark style="background:rgba(255,0,0,0.25)">sempre verdadeiro</mark>);
+> - marcar um `for all`.
 
 > [!example]- Prova anterior: FGV 2023 · RFB (Gerais) · Q77 (gab. E · definitivo)
 > **Trecho usado:** "a consulta com NOT EXISTS e EXCEPT devolve os velejadores que reservaram todos os barcos"
@@ -1739,15 +2087,27 @@ Funcionários ganham 4000, 6000, 8000 e 10000; gerentes, 5000, 7000 e 9000:
 O atalho do mínimo e do máximo vale para lista não vazia e sem NULL.
 
 > [!tip]- Lupa: contar linhas sem montar a tabela
-> **A ideia em uma frase:** calcule o produto cartesiano e **subtraia** o que o filtro tira.
+> **A ideia em uma frase:** calcule o produto cartesiano e <mark style="background:#fff88f">**subtraia** o que o filtro tira</mark>.
 >
-> **O passo a passo** *(TI Descomplicada · SQL 2, p. 23–29, 68–73 e 153–155)*:
-> 1. **Produto:** `FROM N n1, N n2` com 100 números = 100 × 100 = 10.000.
-> 2. **O que o filtro tira:** `n1.numero <> n2.numero` tira os 100 pares iguais.
-> 3. **Subtraia:** 10.000 − 100 = **9.900** (FGV, ISS-RJ 2023, gab. C).
-> 4. Com `NOT EXISTS`, o que sai são os pares que existem: 6 × 6 − 6 disputas = **30** (FGV, TJ-AP 2024, gab. D).
+> **O passo a passo** *(TI Descomplicada · SQL 2, p. 23–29, 68–73 e 153–155)*: `FROM N n1, N n2` com 100 números e o filtro `n1.numero <> n2.numero` (FGV, ISS-RJ 2023, gab. C).
 >
-> **EXISTS: a pergunta que decide.** A subconsulta cita a tabela de fora? Se **não** cita, o resultado é **igual para todas as linhas**: basta a outra tabela ter uma linha para todas passarem.
+> ```text
+> produto           100 × 100 = 10.000
+> − pares iguais                   100
+> ────────────────────────────────────
+> linhas                         9.900
+> ```
+>
+> Com `NOT EXISTS`, o que sai são os pares que existem (FGV, TJ-AP 2024, gab. D):
+>
+> ```text
+> produto               6 × 6
+> − disputas                6
+> ───────────────────────────
+> linhas                   30
+> ```
+>
+> **EXISTS: a pergunta que decide.** A subconsulta cita a tabela de fora? Se **não** cita, o resultado é <mark style="background:rgba(255,0,0,0.25)">**igual para todas as linhas**</mark>: basta a outra tabela ter uma linha para todas passarem.
 >
 > **O erro clássico:** usar o EXISTS sem vínculo como se filtrasse linha a linha.
 
@@ -1769,8 +2129,12 @@ O atalho do mínimo e do máximo vale para lista não vazia e sem NULL.
 
 > [!tip]- Lupa de prova: DELETE com EXISTS correlacionado e ordem lexicográfica
 > **O padrão:** ATRFB 2023 Q70, quantas linhas o DELETE apaga com subconsulta correlacionada; esta regra só apareceu aqui até agora (padrão de 1 prova, não confirmado). A AFRFB 2023 Q77 cobrou a divisão relacional com NOT EXISTS duplo.
-> **A armadilha:** Esquecer que `EXISTS` sem filtro de desigualdade casa a linha consigo mesma (apaga tudo) ou errar qual string concatenada é a menor em ordem alfabética.
-> **Como resolver:** Avalie a subconsulta linha a linha: em `>` estrito, exatamente o menor valor do conjunto (`'EdsonMaria'`) não tem antecessor e sobrevive.
+>
+> **A armadilha:**
+> - esquecer que `EXISTS` sem filtro de desigualdade <mark style="background:rgba(255,0,0,0.25)">casa a linha consigo mesma</mark> (apaga tudo);
+> - errar qual string concatenada é a menor em ordem alfabética.
+>
+> **Como resolver:** avalie a subconsulta linha a linha. Em `>` estrito, <mark style="background:#fff88f">exatamente o menor valor do conjunto</mark> (`'EdsonMaria'`) não tem antecessor e sobrevive.
 
 ### Funções de texto, data e número
 - [ ] status [dom:: 0] [peso:: 2]
@@ -1819,14 +2183,25 @@ SELECT cliente, valor FROM vendas_altas;
 | `LEAD()` / `LAG()` | valor da linha **seguinte** / **anterior** na ordem da janela |
 
 > [!tip]- Lupa: ROW_NUMBER × RANK × DENSE_RANK
-> **A ideia em uma frase:** os três numeram na ordem do `ORDER BY` da janela; a diferença aparece só no empate.
+> **A ideia em uma frase:** os três numeram na ordem do `ORDER BY` da janela; <mark style="background:#fff88f">a diferença aparece só no empate</mark>.
 >
-> **O passo a passo** (exemplo ilustrativo, sem lastro): notas 9, 8, 8 e 7.
-> 1. `ROW_NUMBER()` → 1, 2, 3, 4 (desempata de qualquer jeito).
-> 2. `RANK()` → 1, 2, 2, 4 (o empate consome duas posições).
-> 3. `DENSE_RANK()` → 1, 2, 2, 3 (o empate não abre lacuna).
+> **O passo a passo** (exemplo ilustrativo, sem lastro):
 >
-> **O erro clássico:** trocar RANK e DENSE_RANK (quem pula é o RANK) ou dizer que a window function reduz as linhas como o GROUP BY.
+> ```text
+> nota                  9   8   8   7
+> ───────────────────────────────────
+> ROW_NUMBER            1   2   3   4
+> RANK                  1   2   2   4
+> DENSE_RANK            1   2   2   3
+> ```
+>
+> - `ROW_NUMBER()` desempata de qualquer jeito.
+> - `RANK()`: o empate <mark style="background:rgba(255,0,0,0.25)">consome duas posições</mark>.
+> - `DENSE_RANK()`: o empate não abre lacuna.
+>
+> **O erro clássico:**
+> - trocar RANK e DENSE_RANK (<mark style="background:rgba(255,0,0,0.25)">quem pula é o RANK</mark>);
+> - dizer que a window function reduz as linhas como o GROUP BY.
 
 > [!example]- Cobrado em prova (questão do PDF Flu. 15)
 > - SEFAZ-RJ, Auditor Fiscal (banca não indicada no PDF) → a principal função do `WITH` é definir blocos de consulta nomeados que podem ser referenciados várias vezes (gab. E) (p. 236).
@@ -1901,29 +2276,49 @@ No exemplo do PDF, a turma de SQL tem Ana, Bruno, Carla e Diego; a de Python tem
 > O PDF afirma que "a única cláusula obrigatória do SELECT é o FROM" e que, "se houver um HAVING, antes deve existir um GROUP BY" (p. 179). Conferir na documentação do SGBD antes de tratar como regra de prova. A lista de precedência do mapa mental (p. 257) também difere da do texto (p. 217): põe IS NULL, IS NOT NULL, LIKE, IN, NOT IN, BETWEEN e NOT BETWEEN em níveis separados.
 
 > [!tip]- Lupa: contar as linhas de um JOIN
-> **A ideia em uma frase:** comece pelo INNER (os pares que casam) e some o que cada lado acrescenta sem par.
+> **A ideia em uma frase:** comece pelo INNER (os pares que casam) e <mark style="background:#fff88f">some o que cada lado acrescenta sem par</mark>.
 >
 > **O passo a passo** (FGV TJ-MS 2024, p. 304–305): A tem 10 registros, B tem 12, e 9 casam pela chave.
-> 1. `INNER JOIN` = os pares: **9**.
-> 2. `LEFT JOIN` = INNER + as linhas de A sem par (10 − 9 = 1): **10**.
-> 3. `RIGHT JOIN` = INNER + as linhas de B sem par (12 − 9 = 3): **12**.
-> 4. `FULL OUTER JOIN` = INNER + os sem par dos dois lados: 9 + 1 + 3 = **13**.
-> 5. `CROSS JOIN` = produto: 10 × 12 = **120**.
-> 6. Sem saber quantos casam, mas com chave primária nos dois lados (FGV SEFAZ-AM 2022, p. 122–123: T1 com 20 linhas e T2 com 30): o FULL OUTER fica **entre 30** (todas as 20 casam) **e 50** (nenhuma casa).
 >
-> **O erro clássico:** somar as duas tabelas no FULL (22), esquecendo que cada par conta uma vez; ou achar que o `DISTINCT *` encolhe um produto cartesiano de tabelas sem linhas repetidas.
+> ```text
+> sem par em A   10 − 9 = 1
+> sem par em B   12 − 9 = 3
+>
+> INNER JOIN       os pares           9
+> LEFT JOIN        9 + 1             10
+> RIGHT JOIN       9 + 3             12
+> FULL OUTER JOIN  9 + 1 + 3         13
+> CROSS JOIN       10 × 12          120
+> ```
+>
+> **Sem saber quantos casam**, mas com chave primária nos dois lados (FGV SEFAZ-AM 2022, p. 122–123: T1 com 20 linhas e T2 com 30): o FULL OUTER fica <span class="g-num">**entre 30** (todas as 20 casam) **e 50** (nenhuma casa)</span>.
+>
+> **O erro clássico:**
+> - somar as duas tabelas no FULL (22), esquecendo que <mark style="background:rgba(255,0,0,0.25)">cada par conta uma vez</mark>;
+> - achar que o `DISTINCT *` encolhe um produto cartesiano de tabelas sem linhas repetidas.
 
 > [!tip]- Lupa: WHERE ou HAVING?
-> **A ideia em uma frase:** o WHERE julga **uma linha**; o HAVING julga **um grupo já formado**.
+> **A ideia em uma frase:** o WHERE julga <mark style="background:#fff88f">**uma linha**</mark>; o HAVING julga <mark style="background:#fff88f">**um grupo já formado**</mark>.
 >
 > **O passo a passo** *(TI Descomplicada · SQL 2, p. 47–54)*:
-> 1. Dá para decidir a condição olhando uma linha só (`tipo = 'Transportadora'`)? **WHERE**.
-> 2. É preciso ter o grupo pronto (soma, média, contagem)? **HAVING**.
-> 3. Vai no HAVING? Confira se a coluna está no `GROUP BY` ou dentro de uma função de agregação. Se não estiver, o comando está errado.
 >
-> **O erro clássico:** marcar `GROUP BY cidade HAVING tipo = 'Transportadora'`: `tipo` não está agrupado nem agregado. O certo é `WHERE tipo = 'Transportadora' GROUP BY cidade` (FCC, SEFAZ-PI 2025, gab. D, p. 51–52).
+> ```text
+> O que é preciso para decidir a condição?
+> ├─ olhar uma linha só → WHERE
+> └─ ter o grupo pronto (soma, média,
+>    contagem) → HAVING
+>      └─ a coluna está no GROUP BY ou
+>         dentro de função de agregação?
+>           └─ não → comando errado
+> ```
 >
-> **Dois casos que enganam:** HAVING sem agregação é válido se a coluna estiver agrupada (`GROUP BY setor HAVING setor <> 'RH'`, p. 47–48); e o WHERE aceita agregação **dentro de uma subconsulta** (`WHERE A = (SELECT MAX(A) FROM T1)`; FGV, SEMA Manaus 2022, gab. B, p. 52–54).
+> Exemplo de linha só: `tipo = 'Transportadora'`.
+>
+> **O erro clássico:** marcar `GROUP BY cidade HAVING tipo = 'Transportadora'`: `tipo` <mark style="background:rgba(255,0,0,0.25)">não está agrupado nem agregado</mark>. O certo é `WHERE tipo = 'Transportadora' GROUP BY cidade` (FCC, SEFAZ-PI 2025, gab. D, p. 51–52).
+>
+> **Dois casos que enganam:**
+> - HAVING sem agregação é válido <span class="g-cond">se a coluna estiver agrupada</span> (`GROUP BY setor HAVING setor <> 'RH'`, p. 47–48);
+> - o WHERE aceita agregação **dentro de uma subconsulta** (`WHERE A = (SELECT MAX(A) FROM T1)`; FGV, SEMA Manaus 2022, gab. B, p. 52–54).
 
 > [!example]- Cobrado em prova (FGV, questões do PDF Flu. 15)
 > - FGV, TJ-MS 2024 → INNER, RIGHT, FULL OUTER, CROSS e LEFT entre A (10) e B (12): **9, 12, 13, 120 e 10** (gab. C) (p. 304–305).
@@ -2066,18 +2461,59 @@ As **chaves primárias** das tabelas <font color="#548dd4">Dimensão</font> s�
 > - [[P2 - Fluência de Dados BD#NULL e lógica de três valores]]: por que SUM e AVG ignoram o nulo.
 
 > [!tip]- Lupa: estrela × floco de neve
-> **A ideia:** a diferença está só nas **dimensões**. A fato fica no centro, igual nos dois esquemas. Na estrela, cada dimensão é uma tabela larga; no floco de neve, a dimensão se ramifica em subtabelas normalizadas (produto → categoria → departamento).
-> **Passo a passo:** (1) Olhe se alguma dimensão aponta para outra tabela além da fato. Se sim, é floco de neve. (2) Se há mais de uma fato compartilhando dimensões, é constelação. (3) Para desempenho e simplicidade, a resposta da banca é a estrela.
-> **Erro clássico:** dizer que no floco de neve a fato é normalizada, chamar a fato de "desnormalizada" (o PDF diz que não é correto, p. 109) ou afirmar que na constelação as fatos é que são compartilhadas (CESPE, TCE-RJ 2021).
+> **A ideia:** <mark style="background:#fff88f">a diferença está só nas **dimensões**</mark>. A fato fica no centro, igual nos dois esquemas.
+>
+> ```text
+> ESTRELA
+> fato ── dimensão (uma tabela larga)
+>
+> FLOCO DE NEVE
+> fato ── produto ── categoria
+>                      └─ departamento
+> (a dimensão se ramifica em subtabelas
+>  normalizadas)
+> ```
+>
+> **Passo a passo:**
+> 1. Alguma dimensão aponta para outra tabela além da fato? Se sim, é floco de neve.
+> 2. Há mais de uma fato <mark style="background:rgba(255,0,0,0.25)">compartilhando dimensões</mark>? É constelação.
+> 3. Para desempenho e simplicidade, a resposta da banca é a estrela.
+>
+> **Erro clássico:**
+> - dizer que no floco de neve a fato é normalizada;
+> - chamar a fato de "desnormalizada" (o PDF diz que não é correto, p. 109);
+> - afirmar que na constelação as fatos é que são compartilhadas (CESPE, TCE-RJ 2021).
 
 > [!example] 📊 Figura: Esquema Estrela × Floco de Neve × Constelação de Fatos
 > Figura ilustrativa (sem lastro). Contraste visual: Estrela (menos joins, mais rápido), Floco de Neve (dimensões normalizadas, economiza disco) e Constelação (fatos compartilham dimensões conformes, sem ligação direta entre fatos).
 > ![[Grafico - estrela floco de neve e constelacao.svg]]
 
 > [!tip]- Lupa: aditiva × semiaditiva × não aditiva
-> **A ideia:** a pergunta é "somar isso faz sentido?", dimensão por dimensão.
-> **Passo a passo:** some o valor de venda de dois dias: faz sentido, logo é aditiva. Some o estoque de dois produtos no mesmo dia (50 + 30 = 80): faz sentido; some o estoque do mesmo produto em dois dias (50 + 47): não faz, logo é semiaditiva, porque falha no tempo. Some a margem de dois produtos (30% + 25%): não faz em dimensão nenhuma, logo é não aditiva. *(p. 39-40)*
-> **Erro clássico:** somar percentuais ou médias, ou tratar saldo como aditivo no tempo.
+> **A ideia:** a pergunta é <mark style="background:#fff88f">"somar isso faz sentido?"</mark>, dimensão por dimensão.
+>
+> **Passo a passo** *(p. 39-40)*:
+>
+> ```text
+> VALOR DE VENDA
+> └─ dois dias → faz sentido
+>      └─ ADITIVA
+>
+> ESTOQUE
+> ├─ dois produtos, mesmo dia
+> │    50 + 30 = 80 → faz sentido
+> └─ mesmo produto, dois dias
+>      50 + 47 → não faz
+>      └─ SEMIADITIVA (falha no tempo)
+>
+> MARGEM
+> └─ dois produtos: 30% + 25% → não faz
+>      em dimensão nenhuma
+>      └─ NÃO ADITIVA
+> ```
+>
+> **Erro clássico:**
+> - somar percentuais ou médias;
+> - tratar <mark style="background:rgba(255,0,0,0.25)">saldo</mark> como aditivo no tempo.
 
 > [!example]- Cobrado em prova (FGV, TI Descomplicada · Multidimensional e Infraestrutura Analítica; gabarito impresso no PDF)
 > - **FGV, SEFAZ-MG 2023 → incorreta: "todo o contexto descritivo está nas tabelas de fato" (está nas dimensões); certos os 4 passos e a granularidade como significado de uma linha da fato (gab. C) (p. 37).**
@@ -2150,9 +2586,32 @@ As **operações OLAP** permitem explorar o cubo de dados de diferentes formas
 A pergunta pede que se identifique, entre as opções, o tipo de aplicação que geralmente opera de forma predominante em _lote_ (batch). Em linhas gerais, processamento em lote se caracteriza por executar grandes quantidades de dados de forma programada, <mark style="background:#fff88f">sem a necessidade de interação imediata do usuário e sem exigir respostas em tempo real.</mark>
 
 > [!tip]- Lupa: qual sentido de drill-across e drill-through usar?
-> **A ideia:** o PDF registra a polêmica; a prova costuma usar o sentido de "navegação".
-> **Passo a passo:** (1) O enunciado fala em pular um nível da mesma hierarquia? Drill-across (sentido de prova; FCC, DPE-SP 2009). (2) Fala em comparar fatos ou data marts diferentes por uma dimensão comum? Drill-across no sentido de Kimball. (3) Fala em sair do resumo para ver os registros de origem, ou recuperar detalhe de outra estrutura? Drill-through (CESPE, TCE-MG 2018). (4) Fala em ir de uma dimensão a outra? Drill-through, no sentido usado em prova. A nota acima já traz esse sentido.
-> **Erro clássico:** responder drill-down quando a questão diz "pular um nível". O drill-down desce a hierarquia passo a passo. Além disso, lembre que **decomposição (*slice/dice*)** cria uma exibição **bidimensional** do cubo.
+> **A ideia:** o PDF registra a polêmica; a prova costuma usar o sentido de <mark style="background:#fff88f">"navegação"</mark>.
+>
+> **Passo a passo:**
+>
+> ```text
+> O enunciado fala em...
+> ├─ pular um nível da mesma hierarquia
+> │    └─ DRILL-ACROSS (sentido de prova)
+> ├─ comparar fatos ou data marts
+> │  diferentes por dimensão comum
+> │    └─ DRILL-ACROSS (Kimball)
+> ├─ sair do resumo para ver os registros
+> │  de origem, ou recuperar detalhe de
+> │  outra estrutura
+> │    └─ DRILL-THROUGH
+> └─ ir de uma dimensão a outra
+>      └─ DRILL-THROUGH (sentido de prova)
+> ```
+>
+> - Pular um nível: FCC, DPE-SP 2009.
+> - Registros de origem ou outra estrutura: CESPE, TCE-MG 2018.
+> - De uma dimensão a outra: a nota acima já traz esse sentido.
+>
+> **Erro clássico:** responder drill-down quando a questão diz "pular um nível". O drill-down desce a hierarquia <mark style="background:rgba(255,0,0,0.25)">passo a passo</mark>.
+>
+> Além disso, lembre que **decomposição (*slice/dice*)** cria uma exibição **bidimensional** do cubo.
 
 ***Slice* × *dice*** *(TI Descomplicada · Modelagem Multidimensional, p. 42–43)*: o ***slice*** fixa **uma** dimensão e <mark>reduz o cubo</mark> (de 3 para 2 dimensões); o ***dice*** recorta um subcubo e <mark>**mantém** as dimensões</mark>. ⚠️ A lupa acima, de outra fonte, junta os dois em "exibição bidimensional"; isso descreve o *slice*.
 
@@ -2245,9 +2704,31 @@ A definição que as bancas usam é a do **NIST** (SP 800-145): modelo que permi
 *(p. 10–19 e 62)* O que tornou a nuvem possível: **virtualização, internet e computação escalável** (p. 70, na questão comentada).
 
 > [!tip]- Lupa: qual característica o cenário descreve
-> **A ideia em uma frase:** cada característica responde a uma pergunta; ache a palavra do cenário que aponta para ela.
-> **O passo a passo:** 1) "sem falar com o provedor", "sozinho, pelo portal" → **autosserviço sob demanda**; 2) "de qualquer dispositivo" → **amplo acesso à rede**; 3) "vários clientes compartilham" → **agrupamento de recursos**; 4) "cresce e encolhe com a carga" → **elasticidade rápida**; 5) "paga pelo que usa, uso medido" → **serviço mensurável**.
-> **O erro clássico:** confundir elasticidade (automática, nos dois sentidos) com escalabilidade (capacidade de crescer), ou pôr o "paga pelo uso" no autosserviço.
+> **A ideia em uma frase:** cada característica responde a uma pergunta; <mark style="background:#fff88f">ache a palavra do cenário</mark> que aponta para ela.
+>
+> **O passo a passo:**
+>
+> ```text
+> "sem falar com o provedor",
+> "sozinho, pelo portal"
+>   └─ AUTOSSERVIÇO SOB DEMANDA
+>
+> "de qualquer dispositivo"
+>   └─ AMPLO ACESSO À REDE
+>
+> "vários clientes compartilham"
+>   └─ AGRUPAMENTO DE RECURSOS
+>
+> "cresce e encolhe com a carga"
+>   └─ ELASTICIDADE RÁPIDA
+>
+> "paga pelo que usa, uso medido"
+>   └─ SERVIÇO MENSURÁVEL
+> ```
+>
+> **O erro clássico:**
+> - confundir elasticidade (<mark style="background:rgba(255,0,0,0.25)">automática, nos dois sentidos</mark>) com escalabilidade (capacidade de crescer);
+> - pôr o "paga pelo uso" no autosserviço.
 
 > [!info]- Ponte
 > - [[P2 - Fluência de Dados BD#Definições, tipos de dados e os Vs]]: a nuvem como infraestrutura do Big Data.
@@ -2284,9 +2765,26 @@ Pilha do mais baixo ao mais alto: rede, armazenamento, servidores, virtualizaç�
 *(p. 64)*
 
 > [!tip]- Lupa: quem administra o sistema operacional
-> **A ideia em uma frase:** a linha do sistema operacional separa IaaS de PaaS, e o navegador separa PaaS de SaaS.
-> **O passo a passo:** 1) o cliente instala SO, aplica patch, configura firewall → **IaaS**; 2) o cliente só sobe código e dados, sem cuidar de SO nem servidor de aplicação → **PaaS**; 3) o usuário final só usa o software pronto → **SaaS**; 4) numa cadeia, separe o que a empresa **recebe** do provedor do que ela **entrega** ao cliente dela.
-> **O erro clássico:** no streaming por assinatura, dizer que a empresa "recebe SaaS"; ela recebe a plataforma (PaaS) e entrega o software (SaaS).
+> **A ideia em uma frase:** <mark style="background:#fff88f">a linha do sistema operacional</mark> separa IaaS de PaaS, e o navegador separa PaaS de SaaS.
+>
+> **O passo a passo:**
+>
+> ```text
+> O que o cliente faz?
+> ├─ instala SO, aplica patch,
+> │  configura firewall
+> │    └─ IaaS
+> ├─ só sobe código e dados, sem cuidar
+> │  de SO nem servidor de aplicação
+> │    └─ PaaS
+> └─ usuário final: só usa o software
+>    pronto
+>      └─ SaaS
+> ```
+>
+> Numa cadeia, separe o que a empresa **recebe** do provedor do que ela **entrega** ao cliente dela.
+>
+> **O erro clássico:** no streaming por assinatura, dizer que a empresa "recebe SaaS". Ela <mark style="background:rgba(255,0,0,0.25)">recebe a plataforma (PaaS) e entrega o software (SaaS)</mark>.
 
 > [!info]- Ponte
 > - [[P2 - Fluência de Dados BD#- Cloud Computing (Computação em Nuvem)]]: a figura da linha do SO e o texto de IaaS, PaaS e SaaS, acima.
@@ -2387,8 +2885,15 @@ O **Apache Spark** é um motor distribuído baseado na abstração de **RDDs** (
 
 > [!tip]- Lupa de prova: Spark (memória/RDDs) × Hadoop (disco/MapReduce)
 > **O padrão:** Spark × Hadoop caiu em 2 provas (SEFAZ-MT 2026 Q15 e ATRFB 2023 Q63). As outras provas de Big Data cobraram outros pontos.
-> **A armadilha:** Inverter qual é mais rápido ou afirmar que ambos usam as mesmas técnicas de processamento.
-> **Como resolver:** Hadoop/MapReduce grava intermediários em disco (maior latência); Spark processa em memória com RDDs (mais rápido).
+>
+> **A armadilha:** inverter qual é mais rápido ou afirmar que ambos usam as mesmas técnicas de processamento.
+>
+> **Como resolver:**
+>
+> | Hadoop/MapReduce | Spark |
+> | --- | --- |
+> | grava intermediários <mark style="background:rgba(255,0,0,0.25)">em disco</mark> | processa <mark style="background:#fff88f">em memória com RDDs</mark> |
+> | maior latência | mais rápido |
 
 > [!example]- Prova anterior: FCC 2026 · SEFAZ-CE · Q69 (gab. B · preliminar)
 > **Trecho usado:** "Conjunto de dados que supera a capacidade de processamento dos sistemas convencionais, com alta variedade (estruturados e não estruturados) e que exige escalabilidade horizontal."
@@ -2407,8 +2912,12 @@ O **Apache Spark** é um motor distribuído baseado na abstração de **RDDs** (
 
 > [!tip]- Lupa de prova: Big Data: os Vs citados
 > **O padrão:** a prova deu como verdadeira uma frase que cita só três dos cinco Vs (volume, velocidade e variedade), com "dimensões como" abrindo uma lista exemplificativa. (padrão de 1 prova, não confirmado)
+>
 > **A armadilha:** achar o item falso porque a nota traz 5 Vs. O item falso da mesma questão é outro: "A mineração de dados consiste na transferência de grandes volumes de dados brutos entre repositórios, sem a aplicação de algoritmos de descoberta de padrões" (mineração está na nota Fluência de Dados CD).
-> **Como resolver:** Big Data = Volume, Velocidade, Variedade, Veracidade e Valor. Citar só parte deles não torna a frase falsa; ela só erra se trocar o que um V mede.
+>
+> **Como resolver:**
+> - Big Data = Volume, Velocidade, Variedade, Veracidade e Valor.
+> - <mark style="background:#fff88f">Citar só parte deles não torna a frase falsa</mark>; ela só erra se <mark style="background:rgba(255,0,0,0.25)">trocar o que um V mede</mark>.
 
 #### Hadoop
 
@@ -2480,9 +2989,23 @@ Segundo o **DAMA-DMBOK**, os 3 Vs a mais são <mark>veracidade, volatilidade e v
 **Características do banco Big Data** cobradas pela FGV: esquema **dinâmico** ou *schemaless*, **infraestrutura escalável**, dados heterogêneos de alto volume e alta velocidade; **não** exige ACID, SQL, tabelas relacionais nem esquema pré-definido (p. 78–84, nas questões comentadas).
 
 > [!tip]- Lupa: qual V o cenário descreve
-> **A ideia em uma frase:** a FGV descreve um problema e pede o V; a palavra-chave do cenário aponta a resposta.
-> **O passo a passo:** 1) "tipos de dados", "formatos", "fontes heterogêneas" → **variedade**; 2) "ruído", "limpeza", "confiabilidade", "precisão", "conformidade" → **veracidade**; 3) "petabytes", "quantidade" → **volume**; 4) "tempo real", "rapidez de geração e tratamento" → **velocidade**; 5) "utilidade", "extrair informação útil", "benefício" → **valor**; 6) em "os 3 Vs clássicos", a resposta é volume, velocidade e variedade.
-> **O erro clássico:** pôr veracidade nos 3 Vs originais, ou ler "volume" como diversidade de fontes (isso é variedade).
+> **A ideia em uma frase:** a FGV descreve um problema e pede o V; <mark style="background:#fff88f">a palavra-chave do cenário aponta a resposta</mark>.
+>
+> **O passo a passo:**
+>
+> | Palavra-chave | V |
+> | --- | --- |
+> | "tipos de dados", "formatos", "fontes heterogêneas" | **variedade** |
+> | "ruído", "limpeza", "confiabilidade", "precisão", "conformidade" | **veracidade** |
+> | "petabytes", "quantidade" | **volume** |
+> | "tempo real", "rapidez de geração e tratamento" | **velocidade** |
+> | "utilidade", "extrair informação útil", "benefício" | **valor** |
+>
+> Em "os 3 Vs clássicos", a resposta é <span class="g-num">volume, velocidade e variedade</span>.
+>
+> **O erro clássico:**
+> - pôr veracidade nos 3 Vs originais;
+> - ler "volume" como diversidade de fontes (<mark style="background:rgba(255,0,0,0.25)">isso é variedade</mark>).
 
 > [!info]- Ponte
 > - [[P2 - Fluência de Dados BD#Conceitos e características]]: o NoSQL é o banco que atende ao esquema dinâmico e à escala horizontal.
@@ -2639,9 +3162,28 @@ Os provedores de nuvem oferecem serviços gerenciados para cada etapa do Big Dat
 O Google Cloud não tem seção no PDF; os serviços dele aparecem só na questão da RFB: Cloud Storage, DataProc, BigQuery e Pub/Sub.
 
 > [!tip]- Lupa: a exceção nos serviços de nuvem
-> **A ideia em uma frase:** serviço de Big Data trabalha o dado (guardar, processar, consultar, transmitir); serviço de hospedar aplicação não é de Big Data.
-> **O passo a passo:** 1) classifique cada trio pela etapa: armazenamento (S3, Blob, Cloud Storage), processamento (EMR, HDInsight, DataProc), análise (Athena, BigQuery), streaming (Kinesis, Pub/Sub); 2) o trio que só **implanta e executa aplicações** (Elastic Beanstalk, App Service, App Engine) é PaaS de uso geral e é a exceção.
-> **O erro clássico:** marcar o streaming como exceção por achar que tempo real não é Big Data; a velocidade é um dos Vs.
+> **A ideia em uma frase:** serviço de Big Data <mark style="background:#fff88f">trabalha o dado</mark> (guardar, processar, consultar, transmitir); serviço de hospedar aplicação não é de Big Data.
+>
+> **O passo a passo:** classifique cada trio pela etapa.
+>
+> ```text
+> BIG DATA
+> ├─ armazenamento
+> │    S3, Blob, Cloud Storage
+> ├─ processamento
+> │    EMR, HDInsight, DataProc
+> ├─ análise
+> │    Athena, BigQuery
+> └─ streaming
+>      Kinesis, Pub/Sub
+>
+> A EXCEÇÃO: PaaS de uso geral
+> └─ só implanta e executa aplicações
+>      Elastic Beanstalk, App Service,
+>      App Engine
+> ```
+>
+> **O erro clássico:** marcar o streaming como exceção por achar que tempo real não é Big Data; <mark style="background:rgba(255,0,0,0.25)">a velocidade é um dos Vs</mark>.
 
 > [!info]- Ponte
 > - [[P2 - Fluência de Dados BD#- Cloud Computing (Computação em Nuvem)]]: IaaS, PaaS e SaaS; App Engine e congêneres são PaaS.
@@ -2682,8 +3224,20 @@ O Gartner define Data and Analytics (D&A) como a forma como as organizações ge
 
 > [!tip]- Lupa de prova: Quatro tipos de análise — prescritiva
 > **O padrão:** ATRFB 2023 Q59, definição de análise prescritiva; esta regra só apareceu aqui até agora (padrão de 1 prova, não confirmado). Guarulhos 2026 Q28 cobrou BI e Analytics em verdadeiro ou falso.
-> **A armadilha:** Confundir diagnóstica ('causas subjacentes', C) ou preditiva ('o que vai acontecer') com prescritiva ('o que fazer').
-> **Como resolver:** Descritiva = o que houve; Diagnóstica = por que houve; Preditiva = o que virá; Prescritiva = **recomendar a melhor ação/solução**.
+>
+> **A armadilha:** confundir diagnóstica ('causas subjacentes', C) ou preditiva ('o que vai acontecer') com prescritiva (<mark style="background:rgba(255,0,0,0.25)">'o que fazer'</mark>).
+>
+> **Como resolver:**
+>
+> ```text
+> Descritiva   → o que houve
+> Diagnóstica  → por que houve
+> Preditiva    → o que virá
+> Prescritiva  → recomendar a melhor
+>                ação/solução
+> ```
+>
+> Na prescritiva, a marca é <mark style="background:#fff88f">**recomendar**</mark>.
 
 > [!example]- Prova anterior: IBAM 2026 · Guarulhos · Q28 (gab. E · preliminar)
 > **Trecho usado:** "Conjunto de ferramentas, processos e aplicações que … extrai e apresenta informações úteis para suporte à análise e à tomada de decisão"
@@ -2692,8 +3246,19 @@ O Gartner define Data and Analytics (D&A) como a forma como as organizações ge
 
 > [!tip]- Lupa de prova: Analytics não é só relatório do passado
 > **O padrão:** a prova reduziu Analytics à análise descritiva e a banca esperava que o candidato reconhecesse a frase como falsa. (padrão de 1 prova, não confirmado)
-> **A armadilha:** "O termo Analytics designa a produção de relatórios sobre eventos passados, deixando de abranger as análises preditivas de comportamento futuro": a frase corta os tipos preditivo e prescritivo.
-> **Como resolver:** a nota traz quatro níveis de análise (descritiva: o que aconteceu; diagnóstica: por que aconteceu; preditiva: o que pode acontecer; prescritiva: o que devemos fazer). A descritiva é só o primeiro; frase que limita Analytics a ela é falsa.
+>
+> **A armadilha:** "O termo Analytics designa a produção de relatórios sobre eventos passados, deixando de abranger as análises preditivas de comportamento futuro": a frase <mark style="background:rgba(255,0,0,0.25)">corta os tipos preditivo e prescritivo</mark>.
+>
+> **Como resolver:** a nota traz quatro níveis de análise.
+>
+> ```text
+> descritiva   → o que aconteceu
+> diagnóstica  → por que aconteceu
+> preditiva    → o que pode acontecer
+> prescritiva  → o que devemos fazer
+> ```
+>
+> <mark style="background:#fff88f">A descritiva é só o primeiro</mark>; frase que limita Analytics a ela é falsa.
 
 ### Componentes, capacidades e práticas de BI
 - [ ] status [dom:: 0] [peso:: 2]
@@ -2839,16 +3404,46 @@ Em BI, vale a tríade: <mark class="prova" style="background:rgba(0,170,170,0.28
 - **Data mart híbrido** *(p. 110)*: além do dependente (Inmon) e do independente (Kimball), há o **híbrido**, que recebe dados <mark style="background:#fff88f">tanto do DW quanto das fontes transacionais</mark>; é mais consistente que o independente, permite evolução gradual para um EDW e exige governança forte (risco de duplicidade).
 
 > [!tip]- Lupa: Data Mart dependente × independente (Inmon × Kimball)
-> **A ideia em uma frase:** a banca cobra quem defende cada abordagem e a direção do fluxo de dados.
-> 
-> **O passo a passo:** no modelo **dependente** (Top-Down, Bill Inmon), o Data Mart nasce **depois** do EDW — puxa dados já integrados e limpos dele, o que dá mais governança mas exige que o EDW já exista. No modelo **independente** (Bottom-Up, Ralph Kimball), o Data Mart é construído **direto dos sistemas transacionais**, sem depender de um DW central — implantação mais rápida, mas com risco de inconsistência entre Data Marts e de "ilhas de informação" (data silos). O modelo **híbrido** combina os dois: recebe dados do DW e de fontes operacionais.
-> 
-> **O erro clássico:** trocar a autoria (dizer que Kimball defende o Top-Down ou Inmon o Bottom-Up) ou afirmar que o modelo independente sempre é pior — ele só troca governança por velocidade de implantação.
+> **A ideia em uma frase:** a banca cobra <mark style="background:#fff88f">quem defende cada abordagem e a direção do fluxo de dados</mark>.
+>
+> **O passo a passo:**
+>
+> ```text
+> DEPENDENTE (Top-Down, Bill Inmon)
+> EDW ──→ Data Mart
+> o Data Mart nasce depois do EDW
+>
+> INDEPENDENTE (Bottom-Up, Ralph Kimball)
+> sistemas transacionais ──→ Data Mart
+> sem depender de um DW central
+>
+> HÍBRIDO
+> DW ──────────────────┬──→ Data Mart
+> fontes operacionais ─┘
+> ```
+>
+> - **Dependente:** puxa dados já integrados e limpos do EDW. Dá mais governança, mas <span class="g-cond">exige que o EDW já exista</span>.
+> - **Independente:** implantação mais rápida, mas com risco de inconsistência entre Data Marts e de "ilhas de informação" (data silos).
+>
+> **O erro clássico:**
+> - trocar a autoria (dizer que Kimball defende o Top-Down ou Inmon o Bottom-Up);
+> - afirmar que o modelo independente sempre é pior: ele só <mark style="background:rgba(255,0,0,0.25)">troca governança por velocidade de implantação</mark>.
 
 > [!tip]- Lupa: qual propriedade do Inmon
-> **A ideia em uma frase:** cada uma das quatro propriedades responde a uma pergunta diferente, e a FGV dá a descrição para você achar o nome.
-> **O passo a passo:** 1) "organizado por temas de análise, não por aplicação" → **orientado por assunto**; 2) "formato consistente, resolve conflitos de nomes e unidades" → **integrado**; 3) "foco na mudança ao longo do tempo, histórico, posicionado no tempo" → **variante no tempo**; 4) "uma vez inserido, não muda, não é apagado nem atualizado" → **não volátil**.
-> **O erro clássico:** pôr "posicionar no tempo" na não volatilidade, ou dizer que o DW é mais volátil que o banco transacional.
+> **A ideia em uma frase:** cada uma das quatro propriedades responde a uma pergunta diferente, e <mark style="background:#fff88f">a FGV dá a descrição para você achar o nome</mark>.
+>
+> **O passo a passo:**
+>
+> | Descrição | Propriedade |
+> | --- | --- |
+> | "organizado por temas de análise, não por aplicação" | **orientado por assunto** |
+> | "formato consistente, resolve conflitos de nomes e unidades" | **integrado** |
+> | "foco na mudança ao longo do tempo, histórico, posicionado no tempo" | <mark style="background:rgba(255,0,0,0.25)">**variante no tempo**</mark> |
+> | "uma vez inserido, não muda, não é apagado nem atualizado" | **não volátil** |
+>
+> **O erro clássico:**
+> - pôr "posicionar no tempo" na não volatilidade;
+> - dizer que o DW é mais volátil que o banco transacional.
 
 > [!info]- Ponte
 > - [[P2 - Fluência de Dados BD#- OLAP e suas diferenças com OLTP]]: OLTP × OLAP e as operações no cubo.
@@ -2909,8 +3504,22 @@ O Data Lake adota <mark class="prova" style="background:rgba(0,170,170,0.28)">**
 
 > [!tip]- Lupa de prova: Data Lake: dado bruto e governança
 > **O padrão:** a afirmativa errada dá ao Data Lake o atributo do Data Warehouse (dado tratado) e tira dele a governança. (padrão de 1 prova, não confirmado)
-> **A armadilha:** "por conter dados já tratados e agregados, dispensa processos de governança" — troca "brutos" por "tratados e agregados".
-> **Como resolver:** Data Lake = schema-on-read, dados brutos; Data Warehouse = schema-on-write; sem governança, catalogação, controle de acesso e versionamento o Data Lake vira Data Swamp.
+>
+> **A armadilha:** "por conter dados já tratados e agregados, dispensa processos de governança". A frase troca <mark style="background:rgba(255,0,0,0.25)">"brutos"</mark> por "tratados e agregados".
+>
+> **Como resolver:**
+>
+> ```text
+> Data Lake      → schema-on-read,
+>                  dados brutos
+> Data Warehouse → schema-on-write
+>
+> Data Lake SEM governança, catalogação,
+> controle de acesso e versionamento
+>   └─ vira Data Swamp
+> ```
+>
+> <mark style="background:#fff88f">O Data Lake não dispensa governança.</mark>
 
 ⚠️ Sem governança, catalogação, controle de acesso e versionamento, o Data Lake vira um **Data Swamp** (pântano de dados): arquivos duplicados, dados desatualizados, sem metadados e sem utilidade prática.
 
@@ -2925,11 +3534,23 @@ O Data Lake adota <mark class="prova" style="background:rgba(0,170,170,0.28)">**
 É uma convenção de organização, **não uma tecnologia**; três camadas não é regra absoluta. Cada camada pode ter a sua regra de acesso, qualidade e retenção (p. 56).
 
 > [!tip]- Lupa: qual camada do medalhão?
-> **A ideia em uma frase:** a qualidade sobe a cada camada: bruto → limpo → pronto.
+> **A ideia em uma frase:** <mark style="background:#fff88f">a qualidade sobe a cada camada</mark>: bruto → limpo → pronto.
 >
-> **O passo a passo:** 1) "cópia fiel da origem", "reprocessar" → **Bronze**; 2) "remover duplicados", "padronizar formatos" → **Silver**; 3) "indicador", "painel", "agregação" → **Gold**.
+> **O passo a passo:**
 >
-> **O erro clássico:** aceitar o nome errado porque a descrição está certa. A FGV (Pref. BH 2024, gab. A, F–F–F) descreveu bem as três camadas e as chamou de "Ouro, Platina e Diamante" (p. 57–58; gabarito impresso no PDF).
+> ```text
+> BRONZE (bruto)
+> │  "cópia fiel da origem", "reprocessar"
+> ▼
+> SILVER (limpo)
+> │  "remover duplicados",
+> │  "padronizar formatos"
+> ▼
+> GOLD (pronto)
+>    "indicador", "painel", "agregação"
+> ```
+>
+> **O erro clássico:** aceitar <mark style="background:rgba(255,0,0,0.25)">o nome errado</mark> porque a descrição está certa. A FGV (Pref. BH 2024, gab. A, F–F–F) descreveu bem as três camadas e as chamou de "Ouro, Platina e Diamante" (p. 57–58; gabarito impresso no PDF).
 
 > [!info]- Ponte
 > - [[P2 - Fluência de Dados BD#ETL × ELT e staging area]]: a limpeza da Silver é a etapa de transformação.
@@ -2952,9 +3573,20 @@ O Data Lake adota <mark class="prova" style="background:rgba(0,170,170,0.28)">**
 *(Estratégia, BI e DW, p. 122-123)*
 
 > [!tip]- Lupa: DW, Lake ou Lakehouse
-> **A ideia em uma frase:** DW é dado tratado e estruturado; lake é dado bruto de qualquer tipo; lakehouse é o lake com ACID e governança.
-> **O passo a passo:** 1) "formato original", "sem esquema pré-definido", "estruturado, semi e não estruturado" → **data lake**; 2) "armazenamento de objetos + atualizações incrementais, exclusões, histórico de tabelas, *rollback*" → **lakehouse**; 3) "orientado a assunto, histórico, relatórios" → **DW**; 4) "domínios, dados como produto, descentralizado" → **data mesh**.
-> **O erro clássico:** dizer que o lakehouse é anterior ao DW ou que não tem ACID; ou dar ao data lake o *schema-on-write*.
+> **A ideia em uma frase:** DW é dado tratado e estruturado; lake é dado bruto de qualquer tipo; lakehouse é <mark style="background:#fff88f">o lake com ACID e governança</mark>.
+>
+> **O passo a passo:**
+>
+> | Pista do enunciado | Resposta |
+> | --- | --- |
+> | "formato original", "sem esquema pré-definido", "estruturado, semi e não estruturado" | **data lake** |
+> | "armazenamento de objetos + atualizações incrementais, exclusões, histórico de tabelas, *rollback*" | **lakehouse** |
+> | "orientado a assunto, histórico, relatórios" | **DW** |
+> | "domínios, dados como produto, descentralizado" | **data mesh** |
+>
+> **O erro clássico:**
+> - dizer que o lakehouse é anterior ao DW ou que <mark style="background:rgba(255,0,0,0.25)">não tem ACID</mark>;
+> - dar ao data lake o *schema-on-write*.
 
 > [!info]- Ponte
 > - [[P2 - Fluência de Dados BD#Evolução do armazenamento]]: a linha do tempo até o data mesh.
@@ -3045,9 +3677,27 @@ No **ELT**, a ordem é Extrair → Carregar → **Transformar**: os dados brutos
 > **Lastro:** PDF p. 4 · [[FCC 2026 - SEFAZ-MT - Fiscal de Tributos Estaduais (Específicos)#Q20]]
 
 > [!tip]- Lupa: ETL × ELT, o que a banca troca
-> **A ideia em uma frase:** a diferença é **onde** e **quando** se transforma: no ETL, antes de carregar; no ELT, depois, dentro do destino.
-> **O passo a passo:** 1) "transforma no trânsito", "área de preparação" → **ETL**; 2) "carrega bruto direto no destino e transforma conforme necessário" → **ELT**; 3) destino data lake, grandes volumes na nuvem → **ELT**; 4) "ELT é mais eficiente com pouco volume e processamento fora do destino" é **falso**.
-> **O erro clássico:** trocar as descrições (a FGV pôs a definição do ELT com o nome ETL e vice-versa) ou dizer que a staging area é usada na carga.
+> **A ideia em uma frase:** a diferença é <mark style="background:#fff88f">**onde** e **quando** se transforma</mark>: no ETL, antes de carregar; no ELT, depois, dentro do destino.
+>
+> ```text
+> ETL
+> TRANSFORMA ──→ carrega no destino
+> (no trânsito, em área de preparação)
+>
+> ELT
+> carrega bruto ──→ TRANSFORMA
+> (direto no destino, conforme necessário)
+> ```
+>
+> **O passo a passo:**
+> 1. "Transforma no trânsito", "área de preparação": **ETL**.
+> 2. "Carrega bruto direto no destino e transforma conforme necessário": **ELT**.
+> 3. Destino data lake, grandes volumes na nuvem: <mark style="background:rgba(255,0,0,0.25)">**ELT**</mark>.
+> 4. "ELT é mais eficiente com pouco volume e processamento fora do destino" é **falso**.
+>
+> **O erro clássico:**
+> - trocar as descrições (a FGV pôs a definição do ELT com o nome ETL e vice-versa);
+> - dizer que a staging area é usada na carga.
 
 > [!info]- Ponte
 > - [[P2 - Fluência de Dados BD#Pipeline de dados]]: ETL/ELT como uma das etapas do pipeline.
@@ -3145,8 +3795,18 @@ C)** **Exclusive lock**: um bloqueio exclusivo previne outros usuários de aces
 - **Comentários:** `#` numa linha; três aspas simples ou três aspas duplas em várias (p. 40 e 111).
 
 > [!tip]- Lupa: os operadores que a banca troca entre Python e R
-> **A ideia em uma frase:** as duas linguagens usam símbolos parecidos para coisas diferentes, e a FGV põe o símbolo da outra na alternativa errada.
-> **O passo a passo:** 1) potência: Python `**`; R `^` ou `**`; 2) resto: Python `%`; R `%%`; 3) divisão inteira: Python `//`; R `%/%`; 4) atribuição: Python só `=`; R `<-`, `=` ou `->`; 5) índice: Python começa em 0; R em 1.
+> **A ideia em uma frase:** as duas linguagens usam símbolos parecidos para coisas diferentes, e <mark style="background:#fff88f">a FGV põe o símbolo da outra</mark> na alternativa errada.
+>
+> **O passo a passo:**
+>
+> | Operação | Python | R |
+> | --- | --- | --- |
+> | potência | `**` | `^` ou `**` |
+> | resto | `%` | `%%` |
+> | divisão inteira | `//` | `%/%` |
+> | atribuição | só `=` | `<-`, `=` ou `->` |
+> | índice | <mark style="background:rgba(255,0,0,0.25)">começa em 0</mark> | <mark style="background:rgba(255,0,0,0.25)">começa em 1</mark> |
+>
 > **O erro clássico:** marcar `^` ou `mod` como operador do Python, ou `<>` como "diferente".
 
 > [!info]- Ponte
@@ -3181,9 +3841,25 @@ Tipos básicos: `bool`, `int`, `float`, `complex` (`2-9j`), `str` *(Estratégia 
 - `len()` dá o tamanho (p. 63).
 
 > [!tip]- Lupa: qual coleção o enunciado descreve
-> **A ideia em uma frase:** três perguntas resolvem: muda? tem ordem? aceita repetido?
-> **O passo a passo:** 1) imutável → **tupla**; 2) sem ordem e sem repetição → **set**; 3) acesso por chave → **dicionário**; 4) ordenada, mutável, com repetição → **lista**.
-> **O erro clássico:** dizer que o set é indexável ou que a tupla aceita `append`; ou pôr a ordem do dicionário como "não garantida" (era assim antes da versão 3.7).
+> **A ideia em uma frase:** <mark style="background:#fff88f">três perguntas resolvem</mark>: muda? tem ordem? aceita repetido?
+>
+> **O passo a passo:**
+>
+> ```text
+> imutável
+>   └─ TUPLA
+> sem ordem e sem repetição
+>   └─ SET
+> acesso por chave
+>   └─ DICIONÁRIO
+> ordenada, mutável, com repetição
+>   └─ LISTA
+> ```
+>
+> **O erro clássico:**
+> - dizer que o set é indexável;
+> - dizer que a tupla aceita `append` (<mark style="background:rgba(255,0,0,0.25)">ela é imutável</mark>);
+> - pôr a ordem do dicionário como "não garantida" (era assim antes da versão 3.7).
 
 > [!info]- Ponte
 > - [[P2 - Fluência de Dados BD#Vetores, c() e indexação]]: no R o vetor é homogêneo e o índice começa em 1.
@@ -3208,8 +3884,14 @@ Tipos básicos: `bool`, `int`, `float`, `complex` (`2-9j`), `str` *(Estratégia 
 - **Protocolo de iteração:** o objeto iterável tem `__iter__()`, chamado por `iter(obj)`, que <mark style="background:#fff88f">devolve o iterador</mark>; cada `next(iterador)` chama `__next__()` e devolve o próximo valor *(documentação oficial do Python, glossário "iterator" e tipos iteradores; o PDF não trata do tema)*.
 
 > [!tip]- Lupa: como rastrear um iterador ou gerador
-> **A ideia em uma frase:** faça uma tabela com o estado antes e depois de cada `next`, e anote o que é **devolvido**, não o que foi guardado.
-> **O passo a passo:** 1) veja o que `__iter__` (ou o início da função) inicializa; 2) a cada `next`, guarde o valor a devolver, depois atualize o estado; 3) conte as chamadas (`range(5)` = 5 `next`); 4) responda a posição pedida (o "quarto número").
+> **A ideia em uma frase:** faça uma tabela com o estado antes e depois de cada `next`, e anote <mark style="background:#fff88f">o que é **devolvido**</mark>, não o que foi guardado.
+>
+> **O passo a passo:**
+> 1. Veja o que `__iter__` (ou o início da função) inicializa.
+> 2. A cada `next`, guarde o valor a devolver, <mark style="background:rgba(255,0,0,0.25)">depois atualize o estado</mark>.
+> 3. Conte as chamadas (`range(5)` = 5 `next`).
+> 4. Responda a posição pedida (o "quarto número").
+>
 > **O erro clássico:** devolver o valor já atualizado. Na Q78, `__next__` devolve `y` (o valor antigo) e só depois reduz `x` à metade: sai 128, 64, 32, 16, 8.
 
 > [!example]- Prova anterior: FGV 2023 · RFB (Gerais) · Q78 (gab. C · oficial)
@@ -3235,8 +3917,12 @@ Tipos básicos: `bool`, `int`, `float`, `complex` (`2-9j`), `str` *(Estratégia 
 
 > [!tip]- Lupa de prova: Rastreamento de Python na FGV — range, slice e while
 > **O padrão:** simular código curto passo a passo caiu nas duas provas da RFB de 2023: iterador com `__next__` (AFRFB Q78) e `range`, fatiamento e `while` (ATRFB Q65 e Q66).
-> **A armadilha:** Incluir o limite superior em `range(início, fim, passo)` ou em `L[início:fim]`, ou começar a indexação em 1.
-> **Como resolver:** Em Python, índice começa em `0` e o `fim` fica sempre de fora tanto no `range()` quanto no fatiamento `[i:j]`.
+>
+> **A armadilha:**
+> - incluir o limite superior em `range(início, fim, passo)` ou em `L[início:fim]`;
+> - começar a indexação em 1.
+>
+> **Como resolver:** em Python, <mark style="background:rgba(255,0,0,0.25)">índice começa em `0`</mark> e <mark style="background:#fff88f">o `fim` fica sempre de fora</mark>, tanto no `range()` quanto no fatiamento `[i:j]`.
 
 ### Arquivos e f-string
 - [ ] status [dom:: 0] [peso:: 2]
@@ -3295,9 +3981,19 @@ O vetor é a estrutura básica: **unidimensional e homogênea**. Misturar tipos 
 - **`grep(padrão, x)`** <mark style="background:rgba(255,0,0,0.25)">devolve as **posições**</mark> dos elementos de `x` que contêm o padrão; por isso `x[grep(padrão, x)]` devolve os próprios elementos *(documentação oficial do R, `?grep`; o PDF não trata do `grep`)*.
 
 > [!tip]- Lupa: ler código R como a FGV cobra
-> **A ideia em uma frase:** as alternativas erradas misturam sintaxe de Python ou de outra linguagem num código que se diz R; quem conhece quatro marcas do R elimina quase tudo.
-> **O passo a passo:** 1) função se define com `nome <- function(args) { }`, nunca com `def`; 2) vetor se cria com `c(...)`, não com `[...]` nem com `a(...)`; 3) argumento não leva tipo (`lista:list` é Python com anotação, não R); 4) colchetes servem para **indexar**, a partir de 1, e aceitam um vetor de posições, como o que o `grep` devolve.
-> **O erro clássico:** ver `function` e `return` e aceitar a alternativa sem conferir como o vetor foi criado; na Q76 de 2023, a C só difere da certa no `["manga", ...]`.
+> **A ideia em uma frase:** as alternativas erradas misturam sintaxe de Python ou de outra linguagem num código que se diz R; <mark style="background:#fff88f">quem conhece quatro marcas do R elimina quase tudo</mark>.
+>
+> **O passo a passo:**
+>
+> | Marca | Em R | Não é R |
+> | --- | --- | --- |
+> | função | `nome <- function(args) { }` | `def` |
+> | vetor | <mark style="background:rgba(255,0,0,0.25)">`c(...)`</mark> | `[...]` nem `a(...)` |
+> | argumento | não leva tipo | `lista:list` (é Python com anotação) |
+>
+> Colchetes servem para **indexar**, a partir de 1, e aceitam um vetor de posições, como o que o `grep` devolve.
+>
+> **O erro clássico:** ver `function` e `return` e aceitar a alternativa <span class="g-cond">sem conferir como o vetor foi criado</span>. Na Q76 de 2023, a C só difere da certa no `["manga", ...]`.
 
 > [!example]- Prova anterior: FGV 2023 · RFB (Gerais) · Q76 (gab. D · definitivo)
 > **Trecho usado:** vetor com `c(...)`, função com `function`, `lista[grep(palavra, lista)]` filtra os elementos que contêm a palavra.
@@ -3327,9 +4023,15 @@ O vetor é a estrutura básica: **unidimensional e homogênea**. Misturar tipos 
 - `data.frame()` cria a tabela; `order()` <mark style="background:rgba(255,0,0,0.25)">devolve os **índices** da ordenação, não os valores</mark>; `aggregate(x, by, FUN)` aplica uma função por grupo (p. 175).
 
 > [!tip]- Lupa: matriz se preenche por coluna
-> **A ideia em uma frase:** o vetor desce pela 1ª coluna, depois pela 2ª, e assim por diante, salvo `byrow = TRUE`.
-> **O passo a passo:** 1) escreva o vetor em ordem; 2) encha a coluna 1 de cima para baixo com os primeiros `nrow` valores; 3) siga para a próxima coluna; 4) só então leia o índice pedido (`m[l, c]` ou `diag()`).
-> **O erro clássico:** preencher por linha; em `matrix(16:1, 4, 4)` a diagonal é 16, 11, 6, 1, e não 16, 15, 14, 13.
+> **A ideia em uma frase:** o vetor desce pela <mark style="background:#fff88f">1ª coluna</mark>, depois pela 2ª, e assim por diante, <span class="g-cond">salvo `byrow = TRUE`</span>.
+>
+> **O passo a passo:**
+> 1. Escreva o vetor em ordem.
+> 2. Encha a coluna 1 de cima para baixo com os primeiros `nrow` valores.
+> 3. Siga para a próxima coluna.
+> 4. Só então leia o índice pedido (`m[l, c]` ou `diag()`).
+>
+> **O erro clássico:** preencher por linha. Em `matrix(16:1, 4, 4)` a diagonal é <mark style="background:rgba(255,0,0,0.25)">16, 11, 6, 1</mark>, e não 16, 15, 14, 13.
 
 > [!example]- Cobrado em prova (FGV, questões do PDF Flu. 8)
 > - FGV, TCE-ES 2022 → `mat <- matrix(c(16:1), ncol = 4, nrow = 4)` e `diag(mat)[1:3]`: saída `[1] 16 11 6` (gab. A) (p. 81).
@@ -3347,9 +4049,25 @@ O vetor é a estrutura básica: **unidimensional e homogênea**. Misturar tipos 
 - **Recursão:** <mark class="prova" style="background:rgba(0,170,170,0.28)">a função chama a si mesma com um argumento menor até a condição de parada</mark>.
 
 > [!tip]- Lupa: em que ordem a recursão imprime
-> **A ideia em uma frase:** se o `print` vem **depois** da chamada recursiva, nada sai na descida; tudo sai na volta, do caso mais simples para o mais complexo.
-> **O passo a passo:** 1) desça as chamadas até a condição de parada e anote o valor que ela devolve; 2) suba calculando cada nível com o valor que veio de baixo; 3) a ordem dos `print` é a da subida.
-> **O erro clássico:** listar na ordem da descida (do maior para o menor) ou esquecer o nível da primeira chamada.
+> **A ideia em uma frase:** se o `print` vem **depois** da chamada recursiva, nada sai na descida; <mark style="background:#fff88f">tudo sai na volta</mark>, do caso mais simples para o mais complexo.
+>
+> **O passo a passo:**
+>
+> ```text
+> DESCIDA: siga as chamadas (nada sai)
+>    │
+>    ▼
+> PARADA: anote o valor que ela devolve
+>    │
+>    ▼
+> SUBIDA: calcule cada nível com o valor
+>         que veio de baixo
+>    └─ a ordem dos print é esta
+> ```
+>
+> **O erro clássico:**
+> - listar <mark style="background:rgba(255,0,0,0.25)">na ordem da descida</mark> (do maior para o menor);
+> - esquecer o nível da primeira chamada.
 
 > [!example]- Cobrado em prova (FGV, questões do PDF Flu. 8)
 > - **FGV, Receita Federal 2023 → função recursiva `lista(param)` que devolve 0 quando `param <= -3`, senão soma `param` ao retorno de `lista(param - 3)` e imprime; `lista(15)` exibe 0, 3, 9, 18, 30, 45 (gab. D) (p. 198–199). O código é imagem no PDF, descrito pelo comentário; não está nas provas de AFRFB do cofre, então o cargo não foi conferido.**
@@ -3417,9 +4135,29 @@ Principais comandos do Git cobrados em prova *(Estratégia RFB · PDF 28, p. 4�
 | Outros | `git tag` / `git clean` / `git reflog` / `.gitignore` | Marca versão em commit / remove não rastreados / histórico de referências / arquivo de padrões ignorados (p. 27–28, 42) |
 
 > [!tip]- Lupa: merge × rebase, reset × revert e fetch × pull
-> **A ideia em uma frase:** quase toda pegadinha de Git na FGV troca um comando de uma dupla parecida pelo seu par.
-> **O passo a passo:** 1) **Sincronização:** `fetch` só traz metadados/commits sem tocar nos seus arquivos; `pull` traz e já mescla (`fetch + merge`); `push` empurra para o remoto; `clone` só cria a cópia inicial. 2) **Integração:** `merge` preserva bifurcação criando commit de junção (rodado no destino); `rebase` lineariza reescrevendo histórico (rodado na origem). 3) **Desfazer:** `reset` volta `HEAD` e descarta commits locais; `revert` preserva o histórico criando um commit inverso. 4) **Investigar:** `bisect` faz busca binária por commit com bug; `blame` aponta autor/commit linha a linha; `stash` guarda rascunho não commitado.
-> **O erro clássico:** marcar `git revert` quando o enunciado pede para descartar commits **apenas locais** voltando ao último push (é `git reset`), ou confundir `git log` com `git blame` quando a questão pede o autor de **cada linha** do arquivo.
+> **A ideia em uma frase:** quase toda pegadinha de Git na FGV <mark style="background:#fff88f">troca um comando de uma dupla parecida pelo seu par</mark>.
+>
+> **O passo a passo:**
+>
+> 1. **Sincronização**
+>    - `fetch`: só traz metadados/commits, sem tocar nos seus arquivos.
+>    - `pull`: traz e já mescla (`fetch + merge`).
+>    - `push`: empurra para o remoto.
+>    - `clone`: só cria a cópia inicial.
+> 2. **Integração**
+>    - `merge`: preserva bifurcação criando commit de junção (rodado no destino).
+>    - `rebase`: lineariza reescrevendo histórico (rodado na origem).
+> 3. **Desfazer**
+>    - `reset`: volta `HEAD` e descarta commits locais.
+>    - `revert`: <mark style="background:rgba(255,0,0,0.25)">preserva o histórico</mark> criando um commit inverso.
+> 4. **Investigar**
+>    - `bisect`: busca binária por commit com bug.
+>    - `blame`: aponta autor/commit linha a linha.
+>    - `stash`: guarda rascunho não commitado.
+>
+> **O erro clássico:**
+> - marcar `git revert` quando o enunciado pede para descartar commits **apenas locais** voltando ao último push (é `git reset`);
+> - confundir `git log` com `git blame` quando a questão pede o autor de <mark style="background:rgba(255,0,0,0.25)">**cada linha**</mark> do arquivo.
 
 > [!info]- Ponte
 > - [[P2 - Fluência de Dados BD#Python]] e [[P2 - Fluência de Dados BD#Linguagem R]]: linguagens cujos scripts e notebooks são versionados com Git no fluxo de dados.
@@ -3463,9 +4201,31 @@ Confronto GitFlow × Trunk-Based Development *(Estratégia RFB · PDF 28, p. 33)
   - **Fork:** cria uma cópia **independente** de um repositório no Hub; <mark>alterações no fork não atualizam o repositório original</mark> (p. 35–36).
 
 > [!tip]- Lupa: GitFlow × Trunk-Based Development na hora da prova
-> **A ideia em uma frase:** GitFlow isola o trabalho em 5 tipos de branches de longa duração; Trunk-Based integra tudo cedo no tronco único e esconde o que está incompleto atrás de *feature flags*.
-> **O passo a passo:** 1) no GitFlow, lembre a divisão **2 contínuas** (`master` + `develop`) e **3 de suporte** (`feature`, `release`, `hotfix`); 2) cheque sempre a origem e o destino: `feature` e `release` nascem de `develop`, mas `hotfix` nasce de `master` e fecha em **ambas** (`master` e `develop`); 3) no TBD, não há `feature branch` longa — o isolamento ocorre por *feature flag* + testes automatizados em CI/CD.
-> **O erro clássico:** trocar `hotfix` por `fix` ou `test` na lista de branches de suporte do GitFlow, ou afirmar que o TBD usa branches de longa duração para isolar funcionalidades incompletas.
+> **A ideia em uma frase:** GitFlow isola o trabalho em 5 tipos de branches de longa duração; Trunk-Based integra tudo cedo no tronco único e <mark style="background:#fff88f">esconde o que está incompleto atrás de *feature flags*</mark>.
+>
+> **O passo a passo:**
+>
+> ```text
+> GITFLOW
+> ├─ 2 contínuas: master e develop
+> └─ 3 de suporte:
+>      ├─ feature: nasce de develop
+>      ├─ release: nasce de develop
+>      └─ hotfix:  nasce de master
+>           └─ fecha em AMBAS
+>              (master e develop)
+>
+> TRUNK-BASED (TBD)
+> └─ não há feature branch longa
+>      └─ isolamento por feature flag +
+>         testes automatizados em CI/CD
+> ```
+>
+> Cheque sempre a origem e o destino: <mark style="background:rgba(255,0,0,0.25)">`hotfix` nasce de `master`</mark> e fecha nas duas.
+>
+> **O erro clássico:**
+> - trocar `hotfix` por `fix` ou `test` na lista de branches de suporte do GitFlow;
+> - afirmar que o TBD usa branches de longa duração para isolar funcionalidades incompletas.
 
 > [!info]- Ponte
 > - [[P2 - Fluência de Dados BD#Git: estados, comandos, branches e reversão]]: comandos de branch e merge que operacionalizam GitFlow e TBD.
@@ -3511,9 +4271,25 @@ Estratégias de merge no GitLab *(Estratégia RFB · PDF 28, p. 65–67)*:
 | **Rebase and Merge** | Reaplica os commits da origem um a um sobre o destino | Evita commits de merge mantendo linearidade (p. 65–66) |
 
 > [!tip]- Lupa: Artifacts × Cache, Image × Services e Fast-Forward no GitLab
-> **A ideia em uma frase:** no GitLab CI/CD, a FGV testa quatro pares conceituais onde uma única palavra define a resposta.
-> **O passo a passo:** 1) **Mesmo pipeline** → `artifacts`; **entre pipelines diferentes** → `cache`. 2) **Container principal do build** → `image`; **container auxiliar efêmero** (como banco de dados) → `services`. 3) **Acesso físico ao host sem isolamento e mínima customização** → executor `shell`; **isolamento em container** → `docker`. 4) **Mesmo hash final, linearidade e mesma quantidade de commits** → `fast-forward merge` (exige branch de origem atualizada).
-> **O erro clássico:** marcar `artifacts` no lugar de `services` para subir um container de banco de dados no build Docker, ou marcar `merge commit`/`squash` quando o enunciado diz que o hash do destino ficou idêntico ao da origem.
+> **A ideia em uma frase:** no GitLab CI/CD, a FGV testa quatro pares conceituais onde <mark style="background:#fff88f">uma única palavra define a resposta</mark>.
+>
+> **O passo a passo:**
+>
+> | Pista | Resposta |
+> | --- | --- |
+> | **mesmo pipeline** | `artifacts` |
+> | **entre pipelines diferentes** | `cache` |
+> | **container principal do build** | `image` |
+> | **container auxiliar efêmero** (como banco de dados) | <mark style="background:rgba(255,0,0,0.25)">`services`</mark> |
+> | **acesso físico ao host sem isolamento e mínima customização** | executor `shell` |
+> | **isolamento em container** | `docker` |
+> | **mesmo hash final, linearidade e mesma quantidade de commits** | <mark style="background:rgba(255,0,0,0.25)">`fast-forward merge`</mark> |
+>
+> O `fast-forward merge` <span class="g-cond">exige branch de origem atualizada</span>.
+>
+> **O erro clássico:**
+> - marcar `artifacts` no lugar de `services` para subir um container de banco de dados no build Docker;
+> - marcar `merge commit`/`squash` quando o enunciado diz que o hash do destino ficou idêntico ao da origem.
 
 > [!info]- Ponte
 > - [[P2 - Fluência de Dados BD#Git: estados, comandos, branches e reversão]]: comandos locais (`merge`, `rebase`, `push`) integrados ao fluxo de Merge Requests e pipelines.

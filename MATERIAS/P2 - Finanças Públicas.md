@@ -136,11 +136,32 @@ Consequências das duas características (p. 28–29): a <mark>não exclusividad
 Qualquer medida do governo para reduzir externalidade negativa ou incentivar a positiva é <mark>função alocativa</mark> (p. 44).
 
 > [!tip]- Lupa: Coase × Pigou
-> **A ideia em uma frase.** Coase diz quando o mercado resolve sozinho (direitos definidos e barganha sem custo); Pigou é o que o governo faz quando ele não resolve.
+> **A ideia em uma frase.** Coase diz quando o mercado resolve sozinho (<mark style="background:#fff88f">direitos definidos e barganha sem custo</mark>); Pigou é o que o governo faz quando ele não resolve.
 >
-> **Passo a passo (exemplos do PDF).** (1) Fazendas A e B: duas partes, barganha barata. Seja quem for o dono do direito, a cerca sai quando é socialmente eficiente; o governo não precisa entrar. (2) Fábrica e milhares de vizinhos: os custos de transação são altos e a barganha não acontece. (3) Entra o governo: imposto de Pigou por unidade de poluente (o custo social vira custo privado), limite de emissão ou licenças negociáveis.
+> **Passo a passo (exemplos do PDF).**
 >
-> **O erro clássico.** Dizer que pelo teorema de Coase o resultado depende de quem recebe o direito de propriedade (não depende, se a barganha for sem custo), ou que o imposto de Pigou reduz a eficiência como os demais tributos (ele a aumenta, porque corrige uma falha).
+> ```text
+> Fazendas A e B: duas partes
+> └─ barganha barata
+>      └─ a cerca sai quando é
+>         socialmente eficiente
+>           └─ governo não precisa entrar
+>
+> Fábrica e milhares de vizinhos
+> └─ custos de transação altos
+>      └─ a barganha não acontece
+>           └─ entra o governo:
+>              ├─ imposto de Pigou
+>              ├─ limite de emissão ou
+>              └─ licenças negociáveis
+> ```
+>
+> - Nas fazendas, o resultado vale seja quem for o dono do direito.
+> - O imposto de Pigou é por unidade de poluente: o custo social vira custo privado.
+>
+> **O erro clássico.** Dizer que:
+> - pelo teorema de Coase o resultado depende de quem recebe o direito de propriedade (<mark style="background:rgba(255,0,0,0.25)">não depende, se a barganha for sem custo</mark>);
+> - o imposto de Pigou reduz a eficiência como os demais tributos (<mark style="background:rgba(255,0,0,0.25)">ele a aumenta</mark>, porque corrige uma falha).
 
 > [!example] 📊 Figura: externalidade negativa ($CS > CP$) e comparativo dos 4 instrumentos de correção
 > Figura ilustrativa (sem lastro). Resume os 4 mecanismos que a FCC mais troca entre si: Coase (privado), Imposto de Pigou (certeza de custo), Limite de emissão (certeza de nível) e Licenças negociáveis (teto ao menor custo total).
@@ -209,8 +230,15 @@ As quatro "limitadas" são a classificação de <mark>Joseph Stiglitz</mark>; ca
 
 > [!tip]- Lupa: falha de mercado ou falha de governo?
 > **1. O que é.** Duas listas de ineficiência: uma nasce das trocas privadas, a outra da intervenção que deveria corrigi-las.
+>
 > **2. Por que a banca cobra.** O PDF avisa que as bancas "adoram misturar as duas listas" (p. 58). Nas questões FGV do PDF 9 o tema ainda não apareceu; só em outras bancas.
-> **3. Como reconhecer.** Bens públicos, externalidades, assimetria de informação e poder de mercado são falhas de **mercado**. Captura, rent seeking, burocracia orçamento-maximizadora e miopia eleitoral são falhas de **governo**. Se o agente é político, burocrata ou regulador, é falha de governo.
+>
+> **3. Como reconhecer.**
+>
+> - **Falhas de mercado:** bens públicos, externalidades, assimetria de informação e poder de mercado.
+> - **Falhas de governo:** captura, rent seeking, burocracia orçamento-maximizadora e miopia eleitoral.
+>
+> Se o agente é <span class="g-comp">político, burocrata ou regulador</span>, é <mark style="background:#fff88f">falha de governo</mark>.
 
 > [!info]- Ponte
 > - [[#Funções do Estado e falhas de mercado]]: as falhas de mercado que justificam a intervenção.
@@ -332,11 +360,37 @@ Estuda como desenhar um sistema tributário que arrecade minimizando distorçõe
 **Alíquota média × marginal (p. 66–68).** <mark>Média</mark> = imposto total ÷ renda total; mede o **sacrifício** do contribuinte. <mark>Marginal</mark> = imposto sobre R$ 1,00 adicional; é a que **distorce** decisões e, por isso, <mark>determina o peso morto</mark>. No lump-sum a marginal é **zero**, e por isso ele não causa peso morto; não é adotado porque fere a equidade. No sistema **progressivo**, média e marginal sobem com a renda e a marginal fica acima da média; no **regressivo**, ambas caem e a média fica acima da marginal (o que incentiva aumentar a renda). Questão FCC no PDF: o proporcional influencia menos a escolha trabalho × lazer que o progressivo, porque sua marginal é constante (p. 65–66).
 
 > [!tip]- Lupa: alíquota média × marginal e elasticidade-renda da arrecadação
-> **A ideia em uma frase.** A média diz quanto dói; a marginal diz quanto muda o comportamento.
+> **A ideia em uma frase.** A média diz quanto dói; <mark style="background:#fff88f">a marginal diz quanto muda o comportamento</mark>.
 >
-> **Passo a passo (exemplos do PDF).** (1) Tabela de 10% até R$ 3.000 e 50% acima: quem ganha R$ 4.000 paga 300 + 500 = R$ 800; média = 800 ÷ 4.000 = **20%**; marginal = **50%** (p. 66). (2) Lump-sum de R$ 400: média de 10% para quem ganha R$ 4.000 e de 40% para quem ganha R$ 1.000; marginal **zero** para os dois (p. 67). (3) Elasticidade-renda com a tabela do IRPF de maio de 2025: renda de R$ 3.000 paga 3.000 × 15% − 394,16 = R$ 55,84; renda de R$ 6.000 paga 6.000 × 27,5% − 908,73 = R$ 741,27; a renda subiu 100% e a arrecadação 1.227,49%, então ERᴀ ≈ 12,27 (> 1, progressivo) (p. 19–20). O PDF avisa que, desde janeiro de 2026, a Lei 15.270/2025 aplica uma redução sobre essa tabela; para estudar a elasticidade usa-se a tabela sem ela.
+> **Passo a passo (exemplos do PDF).**
 >
-> **O erro clássico.** Dizer que o imposto é progressivo porque "quem ganha mais paga mais em reais" (isso também acontece no proporcional); ou ligar a distorção à alíquota média.
+> ```text
+> (1) 10% até R$ 3.000 e 50% acima
+>     quem ganha R$ 4.000 paga
+>     300 + 500 = R$ 800
+>     média    = 800 ÷ 4.000 = 20%
+>     marginal = 50%
+>
+> (2) Lump-sum de R$ 400
+>     ganha R$ 4.000 → média de 10%
+>     ganha R$ 1.000 → média de 40%
+>     marginal = zero para os dois
+>
+> (3) IRPF de maio de 2025
+>     3.000 × 15%   − 394,16 = R$  55,84
+>     6.000 × 27,5% − 908,73 = R$ 741,27
+>     renda       + 100%
+>     arrecadação + 1.227,49%
+>     ERᴀ ≈ 12,27 (> 1, progressivo)
+> ```
+>
+> - Páginas: (1) p. 66; (2) p. 67; (3) p. 19–20.
+> - O caso (3) é a elasticidade-renda, com rendas de R$ 3.000 e R$ 6.000.
+> - O PDF avisa que, <span class="g-prazo">desde janeiro de 2026</span>, a Lei 15.270/2025 aplica uma redução sobre essa tabela; para estudar a elasticidade usa-se a tabela sem ela.
+>
+> **O erro clássico.**
+> - Dizer que o imposto é progressivo porque "quem ganha mais paga mais em reais" (<mark style="background:rgba(255,0,0,0.25)">isso também acontece no proporcional</mark>).
+> - Ligar a distorção à alíquota média.
 
 > [!example]- Prova anterior: FGV 2023 · SEFAZ-MG (Gerais) · Q75 (gab. A · oficial)
 > **Trecho usado:** — (a nota não traz o ponto decisivo; ver a prova resolvida)
@@ -403,11 +457,33 @@ Estuda como desenhar um sistema tributário que arrecade minimizando distorçõe
 - <mark>IVA dual</mark> da EC 132/2023: CBS (União) e IBS (estados e municípios), não cumulativos, crédito amplo, cobrança no destino e "por fora". Pela LC 214/2025, a CBS começa em 2027 (fim de PIS e Cofins) e o IBS substitui o ICMS e o ISS de 2029 a 2032, com extinção dos dois em 2033 (p. 29).
 
 > [!tip]- Lupa: por dentro, IVA multiestágio e cascata
-> **A ideia em uma frase.** No IVA cada etapa paga o imposto da sua venda menos o crédito da compra; na cascata o imposto vira base do imposto seguinte.
+> **A ideia em uma frase.** No IVA cada etapa paga o imposto da sua venda <mark style="background:#fff88f">menos o crédito da compra</mark>; na cascata o imposto vira base do imposto seguinte.
 >
-> **Passo a passo (exemplos do PDF).** (1) *Por dentro*, 15% sobre R$ 100: R$ 100 = 85% do total; t = 15 ÷ 0,85 = **R$ 17,65** (p. 24). (2) *IVA de 20% por fora, 4 etapas* (FCC SEFAZ-SP 2006): etapa 1 vende 100 + 20 e paga 20; a etapa 2 dobra o valor líquido (200), vende a 240, deve 40 e abate 20 de crédito (paga 20); a etapa 3 paga 80 − 40 = 40; a etapa 4 paga 160 − 80 = 80; total **160** = 20% do valor final de 800 (p. 27–28). (3) *Cascata de 10% em 2 etapas* (FGV SEAD-AP 2010): k ≤ 1,1² − 1 = **até 21%** (p. 111–112).
+> **Passo a passo (exemplos do PDF).**
 >
-> **O erro clássico.** Achar que o IVA estimula a integração vertical (é a cascata); cravar "20%" na cascata de duas etapas quando o certo é "até"; ou confundir senhoriagem com imposto inflacionário.
+> (1) *Por dentro*, 15% sobre R$ 100: R$ 100 = 85% do total; t = 15 ÷ 0,85 = **R$ 17,65** (p. 24).
+>
+> (2) *IVA de 20% por fora, 4 etapas* (FCC SEFAZ-SP 2006, p. 27–28):
+>
+> ```text
+> etapa  imposto − crédito = paga
+>   1         20              20
+>   2         40 −  20    =   20
+>   3         80 −  40    =   40
+>   4        160 −  80    =   80
+> ──────────────────────────────
+> total                      160
+>   └─ 20% do valor final de 800
+> ```
+>
+> A etapa 1 vende 100 + 20. A etapa 2 dobra o valor líquido (200) e vende a 240.
+>
+> (3) *Cascata de 10% em 2 etapas* (FGV SEAD-AP 2010): k ≤ 1,1² − 1 = <span class="g-num">**até 21%**</span> (p. 111–112).
+>
+> **O erro clássico.**
+> - Achar que o IVA estimula a integração vertical (<mark style="background:rgba(255,0,0,0.25)">é a cascata</mark>).
+> - Cravar "20%" na cascata de duas etapas quando o certo é "até".
+> - Confundir senhoriagem com imposto inflacionário.
 
 > [!example]- Cobrado em prova — FGV
 > - **FGV 2010 · SEAD-AP · Fiscal da Receita (gab. E):** cascata de 10% em dois estágios equivale a alíquota **de até 21%**. ⚠️ A (D) "de 20% se o repasse for zero" só valeria como "até 20%" (p. 111–112).
@@ -460,11 +536,32 @@ Estuda como desenhar um sistema tributário que arrecade minimizando distorçõe
 - **Ramsey (p. 63–65):** duas regras. <mark>Elasticidade invertida</mark> (τ = λ/|Epd|: alíquota maior nos bens de demanda inelástica) e <mark>base ampla</mark>: melhor tributar muitos bens a alíquota moderada que poucos a alíquota alta, porque o acréscimo de peso morto cresce com a alíquota (de 10% para 20% gera mais peso morto que de 0% para 10%). A base ampla compensa a elasticidade invertida. Equidade: o exemplo do leite (inelástico, alíquota alta) × uísque 12 anos (elástico, alíquota baixa) mostra que Ramsey fere a equidade vertical; corrigir pela renda dos consumidores custa eficiência (*trade-off*).
 
 > [!tip]- Lupa: as três substituições na curva de oferta
-> **A ideia em uma frase.** O imposto sobre vendas muda o que o produtor efetivamente recebe; por isso troca-se P, na oferta, pelo preço líquido.
+> **A ideia em uma frase.** O imposto sobre vendas muda o que o produtor efetivamente recebe; por isso <mark style="background:#fff88f">troca-se P, na oferta, pelo preço líquido</mark>.
 >
-> **Passo a passo (do PDF).** (1) Específico: oferta com (P − T); iguale à demanda; P′ é o preço pago pelo consumidor; o produtor recebe P′ − T; a parcela do consumidor é P′ − P (p. 53–56). (2) Ad valorem por dentro: oferta com P·(1 − T); imposto = P′·T; produtor recebe P′·(1 − T). (3) Ad valorem por fora: oferta com P/(1 + T); produtor recebe P′/(1 + T); imposto = T·P′/(1 + T). Exemplo de concurso no PDF (S = −400 + 400p, D = 5.000 − 500p, 10% por fora): consumidor paga cerca de 6,25, produtor recebe 5,682, imposto de 0,568, do qual 0,25 do consumidor (p. 54–56).
+> **Passo a passo (do PDF).** P′ é o preço pago pelo consumidor. Troque P na oferta e iguale à demanda:
 >
-> **O erro clássico.** Mexer na demanda quando a questão não diz que o imposto é cobrado do consumidor (o resultado é o mesmo, mas o preço achado passa a ser o do produtor); ou concluir que quem recolhe é quem paga.
+> | Imposto | Na oferta | Produtor recebe |
+> | --- | --- | --- |
+> | Específico | (P − T) | P′ − T |
+> | Ad valorem por dentro | P·(1 − T) | P′·(1 − T) |
+> | Ad valorem por fora | P/(1 + T) | P′/(1 + T) |
+>
+> - **Específico:** a parcela do consumidor é P′ − P (p. 53–56).
+> - **Por dentro:** imposto = P′·T.
+> - **Por fora:** imposto = T·P′/(1 + T).
+>
+> Exemplo de concurso no PDF (p. 54–56), 10% por fora, com S = −400 + 400p e D = 5.000 − 500p:
+>
+> ```text
+> consumidor paga    cerca de 6,25
+> produtor recebe             5,682
+> imposto                     0,568
+>   └─ do qual 0,25 do consumidor
+> ```
+>
+> **O erro clássico.**
+> - Mexer na demanda quando a questão não diz que o imposto é cobrado do consumidor (o resultado é o mesmo, mas <mark style="background:rgba(255,0,0,0.25)">o preço achado passa a ser o do produtor</mark>).
+> - Concluir que quem recolhe é quem paga.
 
 > [!example]- Cobrado em prova — FGV
 > - **FGV 2024 · Câmara dos Deputados · Analista Legislativo (gab. C, F-V-V):** imposto sobre bebida: o peso morto **não** é negativo; com Laffer, nem sempre dá para aumentar a receita subindo a alíquota; oferta mais elástica, peso morto maior (p. 89–90).
@@ -520,8 +617,23 @@ Estuda como desenhar um sistema tributário que arrecade minimizando distorçõe
 
 > [!tip]- Lupa: quatro perguntas para classificar um ingresso
 > **A ideia em uma frase:** cada critério responde a uma pergunta diferente, e a mesma receita tem uma resposta em cada um.
-> **O passo a passo:** exemplo ilustrativo (sem lastro): o Estado toma 100 emprestados no banco. (1) Vai devolver? Sim, mas é operação de crédito comum, não ARO: é **orçamentária**. (2) Categoria? Constitui dívida: **de capital**. (3) O PL aumentou? Não, entrou caixa e entrou dívida: **não efetiva**. (4) É primária? Não: **financeira**.
-> **O erro clássico:** tratar toda operação de crédito como extraorçamentária. Só a <mark>ARO</mark> é.
+>
+> **O passo a passo:** exemplo ilustrativo (sem lastro): o Estado toma 100 emprestados no banco.
+>
+> ```text
+> (1) Vai devolver?
+>     sim, mas é operação de crédito
+>     comum, não ARO → ORÇAMENTÁRIA
+> (2) Categoria?
+>     constitui dívida → DE CAPITAL
+> (3) O PL aumentou?
+>     não, entrou caixa e entrou
+>     dívida → NÃO EFETIVA
+> (4) É primária?
+>     não → FINANCEIRA
+> ```
+>
+> **O erro clássico:** tratar toda operação de crédito como extraorçamentária. <mark style="background:rgba(255,0,0,0.25)">Só a ARO é.</mark>
 
 > [!info] Fonte
 > Sprint AFRFB, P1, p. 136 e 137. Os ingressos extraorçamentários e a divisão efetiva × não efetiva foram conferidos no MCASP, 11ª edição, p. 36 e 37.
@@ -556,9 +668,17 @@ Estuda como desenhar um sistema tributário que arrecade minimizando distorçõe
 > [!tip]- Lupa: quem disse o quê (Wagner, Peacock-Wiseman, Musgrave-Rostow, Baumol)
 > **A ideia em uma frase.** Cada nome explica um motivo diferente para o gasto público crescer, e a banca troca o autor de lugar ou transforma um motivo em "o único motivo".
 >
-> **Passo a passo (item FCC SEFAZ-CE 2026 do PDF, p. 8–9).** O enunciado define a "lei dos dispêndios públicos crescentes" (Wagner). A certa foi "o desenvolvimento das sociedades industriais gera pressões permanentes para o aumento do gasto público". As erradas: gasto que **diminui** com a renda (é o contrário); guerras como **único** motivo (é Peacock e Wiseman, e nem eles dizem que é o único); eficiência do setor privado sobre o público (Wagner não compara eficiência); inflação como causa primária (Wagner trata da expansão do Estado com o desenvolvimento).
+> **Passo a passo (item FCC SEFAZ-CE 2026 do PDF, p. 8–9).** O enunciado define a "lei dos dispêndios públicos crescentes" (Wagner). A certa foi "o desenvolvimento das sociedades industriais gera pressões permanentes para o aumento do gasto público".
 >
-> **O erro clássico.** Atribuir guerras a Wagner, ou ler "o gasto cresce" como crescimento só em valor absoluto: a lei fala em crescer **mais que a renda**, logo em proporção do PIB.
+> As erradas:
+> - gasto que **diminui** com a renda (é o contrário);
+> - guerras como **único** motivo (<mark style="background:rgba(255,0,0,0.25)">é Peacock e Wiseman</mark>, e nem eles dizem que é o único);
+> - eficiência do setor privado sobre o público (Wagner não compara eficiência);
+> - inflação como causa primária (Wagner trata da expansão do Estado com o desenvolvimento).
+>
+> **O erro clássico.**
+> - Atribuir guerras a Wagner.
+> - Ler "o gasto cresce" como crescimento só em valor absoluto: a lei fala em crescer <mark style="background:#fff88f">**mais que a renda**</mark>, logo em proporção do PIB.
 
 > [!example] 📊 Figura: teorias do crescimento dos gastos públicos e classificação Corrente × Capital
 > Figura ilustrativa (sem lastro). Contrasta a curva contínua de Wagner, os degraus de Peacock-Wiseman, os 3 estágios de Musgrave-Rostow e a pegadinha clássica da dívida (Juros = Corrente; Amortização + Obras = Capital).
@@ -637,11 +757,26 @@ A dívida externa traz <mark>risco cambial</mark>: com o real desvalorizado, a m
 ⚠️ Apesar da previsão constitucional, o Senado <mark>nunca fixou o limite da dívida consolidada da União</mark>; o tema voltou com o PRS 8/2025 (p. 36), que está no quadro de instrumentos de [[P1 - Macro Economia#- Dívida Pública, NFSP e Tipos de Déficit Público no Brasil]].
 
 > [!tip]- Lupa: calcular os limites com a RCL
-> **A ideia em uma frase.** A Res. 40 limita o **estoque** (quanto o ente pode dever) e a Res. 43 limita o **fluxo** do ano (quanto pode tomar e quanto pode gastar com o serviço da dívida), tudo como múltiplo ou percentual da RCL.
+> **A ideia em uma frase.** A Res. 40 limita o **estoque** (quanto o ente pode dever) e a Res. 43 limita o **fluxo** do ano (quanto pode tomar e quanto pode gastar com o serviço da dívida), tudo como <mark style="background:#fff88f">múltiplo ou percentual da RCL</mark>.
 >
-> **Passo a passo (exemplo do PDF, p. 36).** Município com RCL de R$ 500 mi: (1) DCL máxima = 1,2 × 500 = R$ 600 mi; (2) novas operações de crédito no ano = 16% × 500 = R$ 80 mi; (3) serviço da dívida no ano = 11,5% × 500 = R$ 57,5 mi. Se fosse um Estado, a DCL máxima seria 2 × 500 = R$ 1 bi.
+> **Passo a passo (exemplo do PDF, p. 36).** Município com RCL de R$ 500 mi:
 >
-> **O erro clássico.** Trocar o 2 (Estados e DF) pelo 1,2 (Municípios); atribuir ao Congresso os limites globais da dívida consolidada (são do Senado; o Congresso trata do montante da dívida mobiliária federal); e achar que a Regra de Ouro limita o tamanho da dívida (ela só limita o destino).
+> ```text
+> DCL máxima
+>   1,2 × 500            = R$ 600   mi
+> novas operações de crédito no ano
+>   16% × 500            = R$  80   mi
+> serviço da dívida no ano
+>   11,5% × 500          = R$  57,5 mi
+>
+> se fosse um Estado, a DCL máxima
+>   2 × 500              = R$   1   bi
+> ```
+>
+> **O erro clássico.**
+> - Trocar o <span class="g-num">2 (Estados e DF)</span> pelo <span class="g-num">1,2 (Municípios)</span>.
+> - Atribuir ao Congresso os limites globais da dívida consolidada (<span class="g-comp">são do Senado</span>; o Congresso trata do montante da dívida mobiliária federal).
+> - Achar que a Regra de Ouro limita o tamanho da dívida (ela só limita o destino).
 
 > [!quote]- Texto literal: CF, arts. 48, XIV, e 52, VI a IX; LRF, art. 31 (Planalto, 13/12/2026); Res. SF 40/2001, art. 3º, e 43/2001, arts. 7º, 9º e 10 (texto atualizado, Câmara dos Deputados, 13/12/2026)
 > **CF**, Art. 48. Cabe ao <span class="g-comp">Congresso Nacional</span>, <span class="g-cond">com a sanção do Presidente da República</span>, (...) dispor sobre todas as matérias de competência da União, especialmente sobre: (...) XIV - moeda, seus limites de emissão, e <mark>montante da dívida mobiliária federal</mark>.
@@ -709,11 +844,35 @@ A dívida externa traz <mark>risco cambial</mark>: com o real desvalorizado, a m
 O piso e o teto dão caráter <mark>anticíclico</mark> à regra, e a proporção de 70% (ou 50%) faz um ajuste gradual pelo lado da despesa. Ponto fraco: despesas obrigatórias que crescem sozinhas acima do limite (benefícios vinculados ao salário mínimo, pisos de saúde e educação) comprimem as demais, e o regime vem recebendo exceções e ajustes, o que ilustra o dilema flexibilidade × credibilidade (p. 39).
 
 > [!tip]- Lupa: a conta do 70% com piso e teto
-> **A ideia em uma frase.** A despesa cresce menos que a receita (por isso o primário melhora aos poucos), mas nunca menos de 0,6% nem mais de 2,5% reais ao ano.
+> **A ideia em uma frase.** A despesa cresce menos que a receita (por isso o primário melhora aos poucos), mas <mark style="background:#fff88f">nunca menos de 0,6% nem mais de 2,5% reais ao ano</mark>.
 >
-> **Passo a passo (os três casos do PDF, p. 38).** (1) Receita real +3% → despesa pode crescer 70% × 3% = 2,1%: sobra espaço para melhorar o primário sem corte brusco. (2) Receita +5% → a conta daria 3,5%, mas o teto de 2,5% segura: o boom de arrecadação não vira boom de gasto. (3) Receita −1% → a conta daria −0,7%, mas o piso de 0,6% garante algum crescimento real, evitando corte que aprofundaria a recessão. Meta de primário descumprida no período: troque 70% por 50%.
+> **Passo a passo (os três casos do PDF, p. 38).**
 >
-> **O erro clássico.** Dizer que o arcabouço "congela" a despesa em termos reais (isso era o teto da EC 95); dizer que limita o **déficit** (limita a despesa); pôr o piso de 0,6% no teto de gastos; ou dizer que o teto da EC 95 limitava os juros (só a despesa primária). Todos esses distratores aparecem nas questões FGV abaixo.
+> ```text
+> receita real +3%
+> └─ 70% × 3% = 2,1%
+>      └─ é o que a despesa pode crescer
+>
+> receita +5%
+> └─ a conta daria 3,5%
+>      └─ o TETO segura em 2,5%
+>
+> receita −1%
+> └─ a conta daria −0,7%
+>      └─ o PISO garante 0,6%
+> ```
+>
+> - **+3%:** sobra espaço para melhorar o primário sem corte brusco.
+> - **+5%:** o boom de arrecadação não vira boom de gasto.
+> - **−1%:** algum crescimento real, evitando corte que aprofundaria a recessão.
+>
+> Meta de primário descumprida no período: <span class="g-num">troque 70% por 50%</span>.
+>
+> **O erro clássico.** Todos estes distratores aparecem nas questões FGV abaixo:
+> - dizer que o arcabouço "congela" a despesa em termos reais (isso era o teto da EC 95);
+> - dizer que limita o **déficit** (<mark style="background:rgba(255,0,0,0.25)">limita a despesa</mark>);
+> - pôr o piso de 0,6% no teto de gastos;
+> - dizer que o teto da EC 95 limitava os juros (só a despesa primária).
 
 > [!example]- Cobrado em prova — FGV
 > - **FGV 2026 · ALEGO · Analista Legislativo (gab. A):** com a despesa primária nominal crescendo só pelo IPCA (teto da EC 95) e a receita fixa como fração do PIB, crescimento real positivo faz a despesa/PIB cair e melhora o primário. Distratores: o teto **não** limita juros (a dívida segue dependendo de r − g); déficit primário com juros positivos não dá superávit nominal; estabilizar a dívida não exige primário igual aos juros nominais; o teto não equivale a fixar o primário em % do PIB (PDF, p. 82–84).

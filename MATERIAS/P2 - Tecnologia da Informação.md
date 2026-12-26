@@ -110,9 +110,19 @@ A literatura fala na "trindade" **CID** (<mark class="prova" style="background:r
 ⚠️ Na SEFAZ-RS (FUNDATEC 2014, Técnico Tributário), "a possibilidade de uma ameaça explorar vulnerabilidades de um ativo, prejudicando a organização" era **risco**, contra os distratores impacto, incidente, evento e criticidade. *(p. 110)*
 
 > [!tip]- Lupa: ameaça × vulnerabilidade × risco × incidente
-> **A ideia:** a vulnerabilidade é a porta mal trancada; a ameaça é quem pode entrar por ela; o risco é a chance de isso acontecer e causar dano; o ataque é a tentativa; o incidente é o ataque que deu certo; o impacto é o tamanho do estrago.
-> **Passo a passo:** pelo exemplo do PDF (p. 10): o carro novo é o ativo; estacionar longe sem alarme é a vulnerabilidade; os assaltantes da região são os agentes; a chance de furto é a ameaça; o assalto anunciado é o ataque; ficar sem o carro é o impacto.
-> **Erro clássico:** chamar de "impacto" ou de "incidente" a **possibilidade** de a ameaça explorar a vulnerabilidade. Possibilidade é risco (FUNDATEC, SEFAZ-RS 2014).
+> **A ideia:** imagine uma porta. O exemplo do carro é do PDF (p. 10).
+>
+> | Conceito | Na porta | No carro novo (o ativo) |
+> | --- | --- | --- |
+> | Vulnerabilidade | a porta mal trancada | estacionar longe sem alarme |
+> | Agente | – | os assaltantes da região |
+> | Ameaça | quem pode entrar por ela | a chance de furto |
+> | Risco | a chance de isso acontecer e causar dano | – |
+> | Ataque | a tentativa | o assalto anunciado |
+> | Incidente | <mark style="background:#fff88f">o ataque que deu certo</mark> | – |
+> | Impacto | o tamanho do estrago | ficar sem o carro |
+>
+> **Erro clássico:** chamar de "impacto" ou de "incidente" a **possibilidade** de a ameaça explorar a vulnerabilidade. <mark style="background:rgba(255,0,0,0.25)">Possibilidade é risco</mark> (FUNDATEC, SEFAZ-RS 2014).
 
 ##### Princípios Básicos (Pilares da Segurança da Informação)
 - [x] status [dom:: 2] [peso:: 3] [prova:: 1] ✅ 2026-09-18
@@ -297,9 +307,27 @@ Boas práticas de senha: <mark class="prova" style="background:rgba(0,170,170,0.
 - Ordem do acesso a um recurso: **identificação → autenticação → autorização → auditoria**; autenticação = validação do usuário (p. 140–141).
 
 > [!tip]- Lupa: identificação × autenticação × autorização
-> **A ideia:** são três portas em sequência: dizer quem é, provar que é, e só então saber até onde pode ir.
-> **Passo a passo:** digitar o CPF no site do banco é identificação; digitar a senha ou o código do celular é autenticação; poder consultar o saldo, mas não aprovar empréstimo, é autorização. Exemplo ilustrativo (sem lastro).
-> **Erro clássico:** tratar autorização como sinônimo de autenticação, ou dar à autorização a definição de outro princípio (FCC, MP-MA 2013).
+> **A ideia:** são três portas em sequência.
+>
+> ```text
+> IDENTIFICAÇÃO   dizer quem é
+>       │         digitar o CPF no site
+>       │         do banco
+>       ▼
+> AUTENTICAÇÃO    provar que é
+>       │         digitar a senha ou o
+>       │         código do celular
+>       ▼
+> AUTORIZAÇÃO     até onde pode ir
+>                 consultar o saldo, mas não
+>                 aprovar empréstimo
+> ```
+>
+> Exemplo ilustrativo (sem lastro).
+>
+> **Erro clássico:**
+> - Tratar <mark style="background:rgba(255,0,0,0.25)">autorização como sinônimo de autenticação</mark>.
+> - Dar à autorização a definição de outro princípio (FCC, MP-MA 2013).
 
 > [!example]- Cobrado em prova (FGV, questões do PDF Flu. 1: autenticação e controle de acesso)
 > - FGV, MP-GO 2022 → aplicativo autenticador instalado no celular = verificação em duas etapas por código de verificação (gab. A) (p. 103).
@@ -419,14 +447,50 @@ Um único incidente pode violar múltiplos princípios. Por exemplo, um invasor 
 | **Phreaking / warez** | hacking de sistemas telefônicos / software pirata |
 
 > [!tip]- Lupa: qual malware
-> **A ideia em uma frase:** pergunte como ele chega e se espalha e o que ele faz depois de instalado.
-> **O passo a passo:** 1) precisa de hospedeiro e de execução → **vírus**; se espalha sozinho pela rede → **worm**; 2) controle remoto pelo invasor → **bot** (se propaga) ou **backdoor** (só a porta); 3) parece útil → **cavalo de Troia**; 4) se esconde com privilégio → **rootkit**; 5) cifra e cobra → **ransomware**; 6) espiona → **spyware** (teclas = keylogger; tela = screenlogger).
-> **O erro clássico:** dizer que o vírus se replica "sem execução" (é o worm) ou chamar de vírus o adware e o backdoor.
+> **A ideia em uma frase:** pergunte <mark style="background:#fff88f">como ele chega e se espalha</mark> e o que ele faz depois de instalado.
+>
+> ```text
+> [1] Como se espalha?
+>     ├─ precisa de hospedeiro e de
+>     │  execução → vírus
+>     └─ sozinho pela rede → worm
+> [2] Controle remoto pelo invasor
+>     ├─ se propaga → bot
+>     └─ só a porta → backdoor
+> [3] Parece útil → cavalo de Troia
+> [4] Se esconde com privilégio → rootkit
+> [5] Cifra e cobra → ransomware
+> [6] Espiona → spyware
+>     ├─ teclas = keylogger
+>     └─ tela = screenlogger
+> ```
+>
+> **O erro clássico:**
+> - Dizer que o vírus se replica "sem execução" (<mark style="background:rgba(255,0,0,0.25)">é o worm</mark>).
+> - Chamar de vírus o adware e o backdoor.
 
 > [!tip]- Lupa: phishing × pharming × spear phishing × whaling
-> **A ideia em uma frase:** todos enganam para obter dados; muda o canal e o alvo.
-> **O passo a passo:** 1) e-mail ou página falsa em massa → **phishing**; 2) a pessoa digitou o endereço certo e foi redirecionada → **pharming** (DNS); 3) mensagem personalizada para uma pessoa ou grupo → **spear phishing**; 4) alvo é diretor ou CEO → **whaling**; 5) por SMS → **smishing**; por telefone → **vishing**.
-> **O erro clássico:** confundir pharming com phishing (no pharming não há link clicado) ou phishing com malware (phishing é golpe, não programa).
+> **A ideia em uma frase:** todos enganam para obter dados; <mark style="background:#fff88f">muda o canal e o alvo</mark>.
+>
+> ```text
+> [1] e-mail ou página falsa em massa
+>      └─ PHISHING
+> [2] a pessoa digitou o endereço certo
+>     e foi redirecionada (DNS)
+>      └─ PHARMING
+> [3] mensagem personalizada para uma
+>     pessoa ou grupo
+>      └─ SPEAR PHISHING
+> [4] alvo é diretor ou CEO
+>      └─ WHALING
+> [5] outro canal
+>      ├─ por SMS → SMISHING
+>      └─ por telefone → VISHING
+> ```
+>
+> **O erro clássico:**
+> - Confundir pharming com phishing (<mark style="background:rgba(255,0,0,0.25)">no pharming não há link clicado</mark>).
+> - Confundir phishing com malware (phishing é golpe, não programa).
 
 > [!example]- Cobrado em prova (FGV, questões do PDF Flu. 3: malwares)
 > - FGV, TCE-TO 2022 → senha digitada em teclado virtual e mesmo assim capturada = screenlogger (gab. E) (p. 121).
@@ -558,8 +622,20 @@ Certificados seguem o padrão **X.509** (versão, número de série, algoritmo, 
 
 > [!tip]- Lupa de prova: AC-Raiz × AR na ICP-Brasil
 > **O padrão:** a afirmativa troca o papel de dois elos da cadeia, dando à AR o topo da hierarquia. Padrão de 1 prova, não confirmado (só a Guarulhos Manhã cobrou este heading).
-> **A armadilha:** o item II — "a autoridade de registro ocupa o topo da hierarquia e responde pelo credenciamento das demais autoridades certificadoras do país" — vem entre dois itens verdadeiros (I e III); quem não confere a hierarquia cai em "(B) I, II e III." ou em "(E) I e II, apenas."
-> **Como resolver:** pela nota, o topo é a AC-Raiz; a AC emite e gerencia certificados; a AR só identifica o solicitante, registra e encaminha o pedido à AC. Item que põe a AR no topo é falso (Mapa de Fixação: AC → emite | AR → identifica e encaminha).
+>
+> **A armadilha:** o item II diz que "a autoridade de registro ocupa o topo da hierarquia e responde pelo credenciamento das demais autoridades certificadoras do país". Ele vem entre dois itens verdadeiros (I e III). Quem não confere a hierarquia cai em "(B) I, II e III." ou em "(E) I e II, apenas."
+>
+> **Como resolver**, pela nota:
+>
+> ```text
+> AC-RAIZ   topo da hierarquia
+> AC        emite e gerencia certificados
+> AR        só identifica o solicitante,
+>           registra e encaminha o pedido
+>           à AC
+> ```
+>
+> <mark style="background:rgba(255,0,0,0.25)">Item que põe a AR no topo é falso</mark> (Mapa de Fixação: AC → emite | AR → identifica e encaminha).
 
 > [!example]- Prova anterior: IBAM 2026 · Guarulhos · Q31 (gab. B · preliminar)
 > **Trecho usado:** "Simétrica | Mesma chave para cifrar/decifrar; rápida; problema de distribuição da chave"
@@ -608,9 +684,32 @@ Certificados seguem o padrão **X.509** (versão, número de série, algoritmo, 
 | **Diffie-Hellman** | assimétrico | variável | <mark>troca de chaves</mark> em canal inseguro |
 
 > [!tip]- Lupa: qual chave usar?
-> **A ideia:** quem quer **sigilo** tranca com o cadeado do destinatário; quem quer **provar autoria** tranca com a própria chave.
-> **Passo a passo:** (1) "só o destinatário pode ler": cifre com a chave **pública do destinatário**, e ele abre com a privada dele. (2) "o destinatário tem de ter certeza de que fui eu": cifre com a sua **privada**, e qualquer um abre com a sua pública; não há sigilo, há autenticidade (e não repúdio). (3) Troca de chave em canal inseguro: Diffie-Hellman, ou a criptografia híbrida, que usa a assimétrica só para a chave de sessão.
-> **Erro clássico:** dizer que a criptografia simétrica garante não repúdio, que usa par de chaves, ou que a assinatura (cifrar com a própria privada) dá confidencialidade. Os dois últimos caíram nos treinos de 14/10 do caderno de erros.
+> **A ideia:** quem quer **sigilo** tranca com <mark style="background:#fff88f">o cadeado do destinatário</mark>; quem quer **provar autoria** tranca com a própria chave.
+>
+> ```text
+> O que o enunciado quer?
+> ├─ "só o destinatário pode ler"
+> │    cifra: pública do destinatário
+> │    abre:  privada dele
+> ├─ "o destinatário tem de ter certeza
+> │  de que fui eu"
+> │    cifra: a sua privada
+> │    abre:  qualquer um, com a sua pública
+> │    └─ não há sigilo, há autenticidade
+> │       (e não repúdio)
+> └─ troca de chave em canal inseguro
+>      ├─ Diffie-Hellman
+>      └─ ou criptografia híbrida: usa a
+>         assimétrica só para a chave
+>         de sessão
+> ```
+>
+> **Erro clássico:**
+> - Dizer que a criptografia simétrica garante não repúdio.
+> - Dizer que ela usa par de chaves.
+> - Dizer que a <mark style="background:rgba(255,0,0,0.25)">assinatura (cifrar com a própria privada) dá confidencialidade</mark>.
+>
+> Os dois últimos caíram nos treinos de 14/10 do caderno de erros.
 
 > [!info]- Ponte
 > - [[ERRO TECNOLOGIA DA INFORMAÇÃO#14/10]]: os três itens de 14/10 (simétrica com a mesma chave; simétrica × assimétrica × híbrida; assinatura sem confidencialidade) são resolvidos por este quadro.
@@ -624,9 +723,25 @@ Certificados seguem o padrão **X.509** (versão, número de série, algoritmo, 
 - Algoritmos cobrados pela FGV: simétricos = DES, 3DES, AES (chave de 128, 192 ou 256 bits), IDEA, RC4, Blowfish; assimétricos = RSA (<mark style="background:#fff88f">força na fatoração de inteiros grandes</mark>), ElGamal. <mark style="background:#fff88f">SSL/HTTPS combina os dois</mark> (questões, p. 99, 108, 114, 122, 124).
 
 > [!tip]- Lupa: esconder × embaralhar × quebrar
-> **A ideia em uma frase:** a esteganografia esconde que há mensagem; a criptografia deixa ver a mensagem, mas ilegível; a criptoanálise tenta lê-la sem a chave.
-> **O passo a passo:** 1) "ocultar dentro de outra", "imagem com mensagem escondida", "não percebida por terceiros" → **esteganografia**; 2) "cifrar", "chave", "texto ininteligível" → **criptografia**; 3) "quebrar", "decifrar sem a chave", "força bruta" → **criptoanálise**; 4) as três juntas → **criptologia**.
-> **O erro clássico:** chamar a cifra de César de transposição (é substituição: cada letra vira outra) ou tratar esteganografia como sinônimo de criptografia.
+> **A ideia em uma frase:** <mark style="background:#fff88f">a esteganografia esconde que há mensagem</mark>; a criptografia deixa ver a mensagem, mas ilegível; a criptoanálise tenta lê-la sem a chave.
+>
+> ```text
+> [4] CRIPTOLOGIA = as três juntas
+> ├─ [1] ESTEGANOGRAFIA
+> │      "ocultar dentro de outra"
+> │      "imagem com mensagem escondida"
+> │      "não percebida por terceiros"
+> ├─ [2] CRIPTOGRAFIA
+> │      "cifrar", "chave"
+> │      "texto ininteligível"
+> └─ [3] CRIPTOANÁLISE
+>        "quebrar", "força bruta"
+>        "decifrar sem a chave"
+> ```
+>
+> **O erro clássico:**
+> - Chamar a cifra de César de transposição (<mark style="background:rgba(255,0,0,0.25)">é substituição: cada letra vira outra</mark>).
+> - Tratar esteganografia como sinônimo de criptografia.
 
 > [!example]- Cobrado em prova (FGV, questões do PDF Flu. 1: criptografia)
 > - **FGV, SEFAZ-MT 2023 → Blowfish é cifra simétrica de blocos; erradas: 3DES "função unidirecional", ElGamal "de chave privada", AES "assimétrico de chave fixa", SHA "de chave pública" (gab. D) (p. 99).**
@@ -711,9 +826,23 @@ Série **A** (assinatura): confirmação de identidade na web, em e-mails, VPNs 
 *(p. 71, 92)*
 
 > [!tip]- Lupa: quem emite o quê na ICP-Brasil
-> **A ideia:** a cadeia é hierárquica. Cada nível assina o certificado do nível de baixo, e a raiz assina o próprio.
-> **Passo a passo:** ITI (AC-Raiz) → certifica as ACs de primeiro nível → as ACs certificam pessoas, empresas e equipamentos. A AR só atende o usuário: confere documentos, valida o pedido e o encaminha à AC.
-> **Erro clássico:** dizer que a AC-Raiz emite certificado para o usuário final ou que a AR emite certificado (Consulplan, TRF-2 2016, p. 79-80), além da pegadinha já registrada acima, de pôr a AR no topo.
+> **A ideia:** a cadeia é hierárquica. Cada nível assina o certificado do nível de baixo, e <mark style="background:#fff88f">a raiz assina o próprio</mark>.
+>
+> ```text
+> ITI (AC-RAIZ)
+>    │ certifica
+>    ▼
+> ACs de primeiro nível
+>    │ certificam
+>    ▼
+> pessoas, empresas e equipamentos
+> ```
+>
+> **E a AR?** Só atende o usuário: confere documentos, valida o pedido e o encaminha à AC.
+>
+> **Erro clássico:**
+> - Dizer que a AC-Raiz emite certificado para o usuário final ou que <mark style="background:rgba(255,0,0,0.25)">a AR emite certificado</mark> (Consulplan, TRF-2 2016, p. 79-80).
+> - Pôr a AR no topo, a pegadinha já registrada acima.
 
 > [!example]- Cobrado em prova (FGV, questões do PDF Flu. 1: hash, assinatura e certificado)
 > - FGV, TCE-TO 2022 → hash forte: difícil achar duas entradas com o mesmo hash; erradas: mesma entrada com saídas diferentes, reverter a entrada, pequena mudança com pequena mudança no hash, tamanhos diferentes de saída (gab. B) (p. 101).
@@ -761,9 +890,20 @@ O tema gira em torno de dois princípios: **manter a disponibilidade** e **não 
 O plano de ações do PCN deve prever, entre outros: como o PCN é ativado; quem o ativa e por qual procedimento; quem é consultado antes e informado depois; quem vai para onde e quando; quais serviços ficam disponíveis, onde e quando; e como a informação será comunicada. *(p. 5-6)*
 
 > [!tip]- Lupa: os quatro subplanos
-> **A ideia:** cada subplano cuida de um momento diferente da crise.
-> **Passo a passo:** "quem faz o quê na crise": Administração de Crises. "Deu tudo errado, ação imediata": Contingência. "Voltar a operar os ativos principais o quanto antes" (o exemplo é a internet que caiu): Continuidade Operacional. "Passada a crise, voltar ao nível original de operação": Recuperação de Desastres.
-> **Erro clássico:** a FCC (DPE-AM 2017) descreveu os quatro planos e embaralhou os nomes nas alternativas; a única correta associava o "retome seus níveis originais de operação" à Recuperação de Desastres. Também é errado tratar o PCN como sinônimo do Plano de Recuperação de Desastres, que é subplano dele (FCC, DPE-RS 2017). *(p. 24-26)*
+> **A ideia:** cada subplano cuida de um <mark style="background:#fff88f">momento diferente da crise</mark>.
+>
+> | O enunciado diz | Subplano |
+> | --- | --- |
+> | "Quem faz o quê na crise" | **Administração de Crises** |
+> | "Deu tudo errado, ação imediata" | **Contingência** |
+> | "Voltar a operar os ativos principais o quanto antes" (o exemplo é a internet que caiu) | **Continuidade Operacional** |
+> | "Passada a crise, voltar ao nível original de operação" | **Recuperação de Desastres** |
+>
+> **Erro clássico:**
+> - A FCC (DPE-AM 2017) descreveu os quatro planos e embaralhou os nomes nas alternativas. A única correta associava o "retome seus níveis originais de operação" à <mark style="background:rgba(255,0,0,0.25)">Recuperação de Desastres</mark>.
+> - Também é errado tratar o PCN como sinônimo do Plano de Recuperação de Desastres, que é subplano dele (FCC, DPE-RS 2017).
+>
+> *(p. 24-26)*
 
 **NBR 15999 (norma antiga; o tema está hoje na ABNT NBR ISO 22301 e 22313): Gestão de Continuidade de Negócio (GCN)** *(p. 6-16)*
 
@@ -995,9 +1135,23 @@ O **desempenho de um processo** é o seu rendimento em termos de tempo, custo, c
 O CBOK lista **doze características** dos indicadores de desempenho de processos (PPI): alinhamento, responsabilidade, tendência, acionável, poucos em número, fácil de entender, equilibrados e vinculados, transformador, padronizado, orientado a contexto, reforçado e relevante. *(p. 73)*
 
 > [!tip]- Lupa: medida × métrica × indicador
-> **A ideia:** é uma escada: dado, depois informação, depois informação comparada a uma meta.
-> **Passo a passo:** "10 cm" é medida. "Defeitos ÷ produção total" é métrica, porque já é uma conta feita sobre medidas. Quando essa razão aparece num painel ao lado da meta, vira indicador. Exemplo ilustrativo (sem lastro): taxa de 2% de defeitos num velocímetro cuja faixa verde vai até 3%.
-> **Erro clássico:** dar a definição de indicador ("de forma simples e intuitiva", "comparada a uma referência ou alvo") e chamar de métrica (CESPE, STJ 2015, p. 70-71).
+> **A ideia:** é uma escada: dado, depois informação, depois <mark style="background:#fff88f">informação comparada a uma meta</mark>.
+>
+> ```text
+> MEDIDA      "10 cm"
+>    │
+>    ▼
+> MÉTRICA     "defeitos ÷ produção total"
+>    │        já é uma conta feita sobre
+>    │        medidas
+>    ▼
+> INDICADOR   essa razão num painel,
+>             ao lado da meta
+> ```
+>
+> Exemplo ilustrativo (sem lastro): taxa de 2% de defeitos num velocímetro cuja faixa verde vai até 3%.
+>
+> **Erro clássico:** dar a definição de indicador ("de forma simples e intuitiva", <mark style="background:rgba(255,0,0,0.25)">"comparada a uma referência ou alvo"</mark>) e chamar de métrica (CESPE, STJ 2015, p. 70-71).
 
 > [!info]- Ponte
 > - [[P2 - Fluência de Dados CD#Indicadores de TI: KPI]]: o mesmo vocabulário de indicadores aparece aplicado à TI.
@@ -1025,9 +1179,22 @@ Abordagens de melhoria *(p. 75-77)*:
 ⚠️ A reengenharia **não** é orientada à melhoria contínua (CESPE, TRE-ES 2010); modelagem e redesenho não são técnicas equivalentes (CESPE, SEEDF 2016). *(p. 78-80)*
 
 > [!tip]- Lupa: melhoria × redesenho × reengenharia
-> **A ideia:** a régua é quanto do processo atual sobrevive.
-> **Passo a passo:** pequenos ajustes no que existe: melhoria (Lean, Six Sigma, TQM). Repensar o processo inteiro, mas partindo do atual: redesenho. Descartar o atual e começar do zero, com mudança radical: reengenharia. Criar um mercado novo em vez de competir: mudança de paradigma.
-> **Erro clássico:** ligar a reengenharia à melhoria contínua ou à inclusão gradual de controles (CESPE, TRE-ES 2010, p. 79-80).
+> **A ideia:** a régua é <mark style="background:#fff88f">quanto do processo atual sobrevive</mark>.
+>
+> ```text
+> MELHORIA      pequenos ajustes no que
+>               existe (Lean, Six Sigma, TQM)
+>
+> REDESENHO     repensar o processo inteiro,
+>               mas partindo do atual
+>
+> REENGENHARIA  descartar o atual e começar
+>               do zero, com mudança radical
+> ```
+>
+> Criar um mercado novo em vez de competir é **mudança de paradigma**.
+>
+> **Erro clássico:** ligar a reengenharia à <mark style="background:rgba(255,0,0,0.25)">melhoria contínua</mark> ou à inclusão gradual de controles (CESPE, TRE-ES 2010, p. 79-80).
 
 ##### 7. Organização e Tecnologias de BPM
 - [ ] status [dom:: 2] [peso:: 3]
@@ -1116,9 +1283,33 @@ De acordo com Chinosi e Trombetta (2012), o BPMN pode modelar três tipos difere
 ⚠️ A coreografia **não tem controlador central**: o CESPE (MPOG 2015) errou ao dizer que ela o tem "assim como os processos privados". Coreografia e conversação são **diagramas de interação** (FCC, Infraero 2011). A conversação representa a relação das trocas de informação, e a coreografia, o fluxo das mensagens (CESPE, FUB 2013). *(p. 14, 17)*
 
 > [!tip]- Lupa: orquestração × coreografia × colaboração
-> **A ideia:** a pergunta é "quem dirige o fluxo?". Na orquestração, um processo dirige as próprias atividades. Na coreografia ninguém dirige: há só a ordem das mensagens entre participantes. Na colaboração aparecem os pools de cada participante e as mensagens entre eles.
-> **Passo a passo:** (1) um só pool, nada sai dele: processo privado. (2) Aparecem só as atividades que conversam com o exterior: processo público. (3) A atividade traz faixas com o nome de dois participantes: tarefa de coreografia. Foi esse o símbolo do AFRE-RS 2018 (CESPE), cujo gabarito é "tarefa de coreografia que representa uma interação entre dois participantes" (p. 15). (4) Dois pools com processo detalhado e fluxos de mensagem entre eles: colaboração.
-> **Erro clássico:** dar à coreografia um controlador central (CESPE, MPOG 2015) ou chamar coreografia e conversação de conectores, artefatos ou subprocessos, quando são diagramas de interação (FCC, Infraero 2011). *(p. 14-15)*
+> **A ideia:** a pergunta é "quem dirige o fluxo?".
+> - **Orquestração:** um processo dirige as próprias atividades.
+> - **Coreografia:** <mark style="background:#fff88f">ninguém dirige</mark>; há só a ordem das mensagens entre participantes.
+> - **Colaboração:** aparecem os pools de cada participante e as mensagens entre eles.
+>
+> ```text
+> O que o desenho mostra?
+> ├─ um só pool, nada sai dele
+> │    └─ processo privado
+> ├─ só as atividades que conversam
+> │  com o exterior
+> │    └─ processo público
+> ├─ atividade com faixas, com o nome
+> │  de dois participantes
+> │    └─ tarefa de coreografia
+> └─ dois pools com processo detalhado e
+>    fluxos de mensagem entre eles
+>      └─ colaboração
+> ```
+>
+> A tarefa de coreografia foi o símbolo do AFRE-RS 2018 (CESPE), cujo gabarito é "tarefa de coreografia que representa uma interação entre dois participantes" (p. 15).
+>
+> **Erro clássico:**
+> - Dar à coreografia <mark style="background:rgba(255,0,0,0.25)">um controlador central</mark> (CESPE, MPOG 2015).
+> - Chamar coreografia e conversação de conectores, artefatos ou subprocessos, quando são diagramas de interação (FCC, Infraero 2011).
+>
+> *(p. 14-15)*
 
 ###### Materiais Complementares de Consulta
 - [ ] status [dom:: 1] [peso:: 3]
@@ -1202,9 +1393,30 @@ O **subprocesso** abstrai um conjunto lógico de atividades com propósito espec
 | **Baseado em eventos** | figura na p. 30 | a continuação depende de um evento; segue só o caminho do evento que ocorrer **primeiro**; nas saídas, apenas eventos ou tarefas de recebimento |
 
 > [!tip]- Lupa: qual gateway?
-> **A ideia:** o gateway responde a "quantos caminhos seguem daqui, e quem decide?".
-> **Passo a passo:** (1) O enunciado diz "apenas um", "ou isso ou aquilo": exclusivo (X ou vazio). (2) Diz "um ou mais", "todas as combinações possíveis": inclusivo (círculo). Foi o caso das linhas de investigação que podem seguir em paralelo ou não (FCC, MP-PE 2018, p. 31-32). (3) Diz "todos, sem avaliar condição", "simultaneamente": paralelo (+). (4) Diz "aguardar uma mensagem, um prazo ou outra condição": baseado em eventos (FCC, SEPLAG-Recife 2019, p. 36). No exemplo do PDF, a empresa envia uma cotação e, ou o pedido é confirmado, ou o prazo de 15 dias vence e o pedido é cancelado (p. 35). (5) Regra numérica de sincronização: complexo.
-> **Erro clássico:** trocar marca e comportamento. No FCC SEPLAG-Recife 2019 as alternativas erradas diziam que o paralelo executa só uma das tarefas seguintes e que o exclusivo permite tarefas simultâneas (p. 36).
+> **A ideia:** o gateway responde a <mark style="background:#fff88f">"quantos caminhos seguem daqui, e quem decide?"</mark>.
+>
+> ```text
+> O que o enunciado diz?
+> ├─ "apenas um", "ou isso ou aquilo"
+> │    └─ EXCLUSIVO (X ou vazio)
+> ├─ "um ou mais", "todas as combinações
+> │  possíveis"
+> │    └─ INCLUSIVO (círculo)
+> ├─ "todos, sem avaliar condição",
+> │  "simultaneamente"
+> │    └─ PARALELO (+)
+> ├─ "aguardar uma mensagem, um prazo ou
+> │  outra condição"
+> │    └─ BASEADO EM EVENTOS
+> └─ regra numérica de sincronização
+>      └─ COMPLEXO
+> ```
+>
+> **Nas provas e no PDF:**
+> - **Inclusivo:** linhas de investigação que podem seguir em paralelo ou não (FCC, MP-PE 2018, p. 31-32).
+> - **Baseado em eventos:** FCC, SEPLAG-Recife 2019, p. 36. No exemplo do PDF, a empresa envia uma cotação e, ou o pedido é confirmado, ou o <span class="g-prazo">prazo de 15 dias</span> vence e o pedido é cancelado (p. 35).
+>
+> **Erro clássico:** trocar marca e comportamento. No FCC SEPLAG-Recife 2019 as alternativas erradas diziam que <mark style="background:rgba(255,0,0,0.25)">o paralelo executa só uma</mark> das tarefas seguintes e que o exclusivo permite tarefas simultâneas (p. 36).
 
 > [!info]- Ponte
 > - [[P2 - Tecnologia da Informação#1. Business Process Model and Notation (BPMN)]]: a imagem de fork e join no fim desse heading é um gateway paralelo dividindo e depois juntando o fluxo.
@@ -1244,9 +1456,21 @@ O **subprocesso** abstrai um conjunto lógico de atividades com propósito espec
 - **Anotação de texto**: área de texto marcada por uma borda lateral, conectada ou não a um elemento.
 
 > [!tip]- Lupa: sequência × mensagem × associação
-> **A ideia:** a sequência trata da ordem dentro do processo; a mensagem, da comunicação entre participantes; a associação só pendura uma informação num elemento.
-> **Passo a passo:** olhe o traço. Sólido com seta cheia: sequência. Tracejado com ponta vazada e bolinha na cauda: mensagem, que sempre cruza a fronteira entre pools. Pontilhado: associação (anotação, objeto de dados).
-> **Erro clássico:** a FCC (ALE-SP 2010) descreveu "seta inteira com ponta preenchida" e "seta tracejada com ponta vazada e círculo na cauda" para que se respondesse fluxo de sequência e fluxo de mensagem. O CESPE (STJ 2018) mostrou um fluxo de mensagem e o chamou de fluxo de sequência. *(p. 41)*
+> **A ideia:** olhe o traço.
+>
+> | Fluxo | Traço | Para quê |
+> | --- | --- | --- |
+> | **Sequência** | sólido, seta cheia | ordem dentro do processo |
+> | **Mensagem** | tracejado, ponta vazada e bolinha na cauda | comunicação entre participantes |
+> | **Associação** | pontilhado | só pendura uma informação num elemento (anotação, objeto de dados) |
+>
+> A mensagem <mark style="background:#fff88f">sempre cruza a fronteira entre pools</mark>.
+>
+> **Erro clássico:**
+> - A FCC (ALE-SP 2010) descreveu "seta inteira com ponta preenchida" e "seta tracejada com ponta vazada e círculo na cauda" para que se respondesse fluxo de sequência e fluxo de mensagem.
+> - O CESPE (STJ 2018) mostrou um <mark style="background:rgba(255,0,0,0.25)">fluxo de mensagem</mark> e o chamou de fluxo de sequência.
+>
+> *(p. 41)*
 
 ### Conceitos de Governança de TI
 - [ ] status [dom:: 2] [peso:: 3]
@@ -1366,8 +1590,24 @@ Os **quatro valores** do gerenciamento de projetos são <mark>equidade, responsa
 
 > [!tip]- Lupa: princípio × domínio
 > **A ideia:** princípio diz <mark style="background:rgba(255,0,0,0.25)">**como se comportar** (é uma frase de conduta, no imperativo)</mark>; domínio diz **onde se concentra o trabalho** (é uma área de foco, um substantivo).
-> **Passo a passo:** se o item vier no imperativo ("navegue", "otimize", "aceite", "faça a adaptação"), é princípio. Se vier como área ("Partes Interessadas", "Planejamento", "Incerteza"), é domínio. Partes interessadas, equipe e valor aparecem nos dois lados: confira a forma da frase.
-> **Erro clássico:** tratar os domínios como as antigas áreas de conhecimento. O FCC CGM-SP 2025 cobrou que os domínios **substituem** as dez áreas e são oito, entre eles a incerteza; o FCC TRT-7 2024, que se relacionam de forma diferente em cada projeto, mas estão presentes em todos. *(p. 186, 196)*
+>
+> ```text
+> Como o item vem escrito?
+> ├─ no imperativo → PRINCÍPIO
+> │    "navegue", "otimize", "aceite",
+> │    "faça a adaptação"
+> └─ como área → DOMÍNIO
+>      "Partes Interessadas",
+>      "Planejamento", "Incerteza"
+> ```
+>
+> Partes interessadas, equipe e valor aparecem nos dois lados: confira a forma da frase.
+>
+> **Erro clássico:** tratar os domínios como as antigas áreas de conhecimento.
+> - FCC CGM-SP 2025: os domínios <mark style="background:#fff88f">**substituem** as dez áreas</mark> e são oito, entre eles a incerteza.
+> - FCC TRT-7 2024: eles se relacionam de forma diferente em cada projeto, mas estão presentes em todos.
+>
+> *(p. 186, 196)*
 
 #### Os 8 domínios de desempenho
 - [ ] status [dom:: 2] [peso:: 3]
@@ -1412,9 +1652,27 @@ Domínio de desempenho é um <mark>grupo de atividades relacionadas, críticas p
 ⚠️ Como a FCC cobrou (CGM-SP 2025): trocou falha interna com falha externa e pôs prevenção no custo da não conformidade; o gabarito foi a avaliação (medir e monitorar a conformidade). *(p. 120-121)*
 
 > [!tip]- Lupa: exatidão × precisão; compressão × paralelismo
-> **A ideia:** exatidão é acertar o alvo; precisão é o tamanho do detalhe. Compressão compra tempo com dinheiro; paralelismo compra tempo com risco.
-> **Passo a passo:** "o projeto custará entre 80 e 120 mil" é pouco preciso; se o custo final for 100 mil, foi exato. Para recuperar atraso: pôs mais gente ou horas extras na atividade, é compressão (*crashing*); começou a atividade B antes de terminar a A, é paralelismo (*fast tracking*). Exemplo ilustrativo (sem lastro) nos valores.
-> **Erro clássico:** inverter as definições de exatidão e precisão, ou dizer que o paralelismo adiciona recursos.
+> **A ideia:** <mark style="background:#fff88f">exatidão é acertar o alvo; precisão é o tamanho do detalhe</mark>. Compressão compra tempo com dinheiro; paralelismo compra tempo com risco.
+>
+> **Exatidão × precisão:** "o projeto custará entre 80 e 120 mil" é pouco preciso; se o custo final for 100 mil, foi exato.
+>
+> **Para recuperar atraso:**
+>
+> ```text
+> O que você fez?
+> ├─ pôs mais gente ou horas extras
+> │  na atividade
+> │    └─ COMPRESSÃO (crashing)
+> └─ começou a atividade B antes de
+>    terminar a A
+>      └─ PARALELISMO (fast tracking)
+> ```
+>
+> Exemplo ilustrativo (sem lastro) nos valores.
+>
+> **Erro clássico:**
+> - Inverter as definições de exatidão e precisão.
+> - Dizer que <mark style="background:rgba(255,0,0,0.25)">o paralelismo adiciona recursos</mark>.
 
 #### Tailoring, modelos, métodos e artefatos
 - [ ] status [dom:: 2] [peso:: 3]
@@ -1484,9 +1742,16 @@ A ITIL é um guia de **melhores práticas** para gerenciamento de serviços de T
 O consumidor contribui para mitigar riscos ao participar da definição dos requisitos e dos resultados esperados (CESPE, APEX-Brasil 2021). *(p. 7)*
 
 > [!tip]- Lupa: utilidade × garantia
-> **A ideia:** um serviço só gera valor se fizer a coisa certa (utilidade) e se fizer bem e de forma estável (garantia).
-> **Passo a passo:** se a frase fala de **funcionalidade**, de para que o serviço serve ou de remover uma restrição, é utilidade. Se fala de **disponibilidade, capacidade, segurança, continuidade** ou de nível de serviço acordado, é garantia. Exemplo ilustrativo (sem lastro): o sistema de emissão de nota fiscal emite a nota (utilidade) e fica no ar 99,9% do mês (garantia).
-> **Erro clássico:** colar "adequado ao uso" na utilidade e "adequado ao propósito" na garantia; é o inverso.
+> **A ideia:** um serviço só gera valor se fizer <mark style="background:#fff88f">a coisa certa (utilidade)</mark> e se fizer bem e de forma estável (garantia).
+>
+> | | Utilidade | Garantia |
+> | --- | --- | --- |
+> | A frase fala de | **funcionalidade**, para que o serviço serve, remover uma restrição | **disponibilidade, capacidade, segurança, continuidade** ou nível de serviço acordado |
+> | Sistema de nota fiscal | emite a nota | fica no ar 99,9% do mês |
+>
+> A última linha é exemplo ilustrativo (sem lastro).
+>
+> **Erro clássico:** colar "adequado ao uso" na utilidade e "adequado ao propósito" na garantia; <mark style="background:rgba(255,0,0,0.25)">é o inverso</mark>.
 
 #### Modelo de quatro dimensões
 - [ ] status [dom:: 2] [peso:: 3]
@@ -1557,9 +1822,31 @@ O SVS (relevância altíssima) é o modelo que representa como todos os componen
 ⚠️ <mark style="background:rgba(255,0,0,0.25)">O SVS contém a CVS e as práticas</mark>, e não o inverso: o CESPE (SEFAZ-CE 2021, Auditor Fiscal de TI) disse que a CVS é composta por práticas e pelo SVS, e o item estava errado. A FCC (COPERGAS 2023) comparou ITIL e COBIT; o gabarito destacou as 6 atividades da cadeia de valor, e o distrator dava à ITIL "5 princípios orientadores". *(p. 22, 145)*
 
 > [!tip]- Lupa: SVS, CVS e práticas
-> **A ideia:** são caixas uma dentro da outra. O SVS é a caixa grande (o sistema inteiro); dentro dele estão a CVS (as 6 atividades), as práticas (os 34 conjuntos de recursos), os princípios, a governança e a melhoria contínua.
-> **Passo a passo:** pergunte "isto é o sistema todo ou uma peça?". Entradas e saídas (oportunidade/demanda → valor) são do SVS. Engajar, planejar, projeto e transição, obter/construir, entregar e suportar, melhorar são da CVS. Gerenciamento de incidentes, mudanças etc. são práticas.
-> **Erro clássico:** inverter a relação de continência (CESPE, SEFAZ-CE 2021) ou trocar o número de princípios (7) e de atividades da CVS (6).
+> **A ideia:** são caixas uma dentro da outra. O SVS é a caixa grande (o sistema inteiro).
+>
+> ```text
+> oportunidade/demanda
+>       ▼
+> SVS (o sistema inteiro)
+> ├─ CVS: as 6 atividades
+> │    engajar, planejar, projeto e
+> │    transição, obter/construir,
+> │    entregar e suportar, melhorar
+> ├─ práticas: os 34 conjuntos de recursos
+> │    gerenciamento de incidentes,
+> │    mudanças etc.
+> ├─ princípios
+> ├─ governança
+> └─ melhoria contínua
+>       ▼
+> valor
+> ```
+>
+> **Passo a passo:** pergunte "isto é o sistema todo ou uma peça?". <mark style="background:#fff88f">Entradas e saídas são do SVS</mark>.
+>
+> **Erro clássico:**
+> - <mark style="background:rgba(255,0,0,0.25)">Inverter a relação de continência</mark> (CESPE, SEFAZ-CE 2021).
+> - Trocar o número de princípios (7) e de atividades da CVS (6).
 
 #### As 34 práticas de gerenciamento
 - [ ] status [dom:: 2] [peso:: 3]
@@ -1618,9 +1905,28 @@ São 34 práticas em três grupos (relevância altíssima): **14 de gerenciament
 ⚠️ Como a FCC cobra a ITIL: definição literal da prática e do tipo. COPERGAS 2023 pediu a implantação **Big Bang** (todos os destinos ao mesmo tempo); TRT-18 2022 classificou mudanças como **normal** (agendada, avaliada e autorizada), **emergencial** (fora do cronograma, autorização acelerada) e <mark style="background:rgba(255,0,0,0.25)">**padrão** (pré-autorizada, baixo risco, documentada)</mark>. *(p. 143-145)*
 
 > [!tip]- Lupa: incidente × problema × requisição
-> **A ideia:** o incidente apaga o incêndio; o problema descobre por que ele começou; a requisição é um pedido normal, sem incêndio nenhum.
-> **Passo a passo:** o serviço caiu ou piorou sem aviso: incidente, e a meta é restaurar rápido. A mesma falha se repete e alguém investiga a causa: problema (erro conhecido, solução de contorno). O usuário pede acesso, cartucho ou relatório: requisição de serviço. Todos entram pela central de serviço. No exemplo da FGV (DPE-RJ 2018), o segmento de rede que falhou sem aviso é incidente; a manutenção avisada e a senha bloqueada após cinco tentativas, não. *(p. 46-47)*
-> **Erro clássico:** exigir a causa-raiz para fechar o incidente, ou dizer que a ITIL 4 fundiu incidente e problema numa só prática (CESPE, ME 2020).
+> **A ideia:** <mark style="background:#fff88f">o incidente apaga o incêndio; o problema descobre por que ele começou</mark>; a requisição é um pedido normal, sem incêndio nenhum.
+>
+> ```text
+> O que chegou à central de serviço?
+> ├─ o serviço caiu ou piorou sem aviso
+> │    └─ INCIDENTE
+> │       meta: restaurar rápido
+> ├─ a mesma falha se repete e alguém
+> │  investiga a causa
+> │    └─ PROBLEMA
+> │       erro conhecido, solução de
+> │       contorno
+> └─ o usuário pede acesso, cartucho ou
+>    relatório
+>      └─ REQUISIÇÃO DE SERVIÇO
+> ```
+>
+> **No exemplo da FGV (DPE-RJ 2018):** o segmento de rede que falhou sem aviso é incidente; a manutenção avisada e a senha bloqueada após cinco tentativas, não. *(p. 46-47)*
+>
+> **Erro clássico:**
+> - <mark style="background:rgba(255,0,0,0.25)">Exigir a causa-raiz para fechar o incidente</mark>.
+> - Dizer que a ITIL 4 fundiu incidente e problema numa só prática (CESPE, ME 2020).
 
 > [!info]- Ponte
 > - [[P2 - Fluência de Dados CD#SLA, OLA e contrato de apoio]]: os acordos que sustentam a prática de nível de serviço e a dimensão parceiros e fornecedores.
@@ -1681,9 +1987,16 @@ Os princípios se dividem em dois grupos (relevância alta, "o tópico mais cobr
 ⚠️ Como as bancas cobram: a FGV (TJDFT 2022) usou como distratores "unificar governança e gestão", "concentrar-se apenas nas funções de TI" e "ser estático e imutável"; o gabarito foi satisfazer as partes interessadas e gerar valor a partir da I&T. A FCC (TRT-18 2022) inventou o princípio "*Static and Stable Governance System*"; o certo era *Tailored to Enterprise Needs*. *(p. 12-13, 130)*
 
 > [!tip]- Lupa: os 3 princípios da estrutura × os 6 do sistema
-> **A ideia:** a **estrutura** (framework) é o "manual" que serve para construir sistemas de governança, e por isso seus princípios falam do próprio modelo (conceitual, aberto, alinhado a padrões). O **sistema** é a governança funcionando dentro da empresa, e por isso seus princípios falam da empresa (valor, holística, dinâmico, governança ≠ gestão, sob medida, ponta a ponta).
-> **Passo a passo:** se o princípio fala de "padrões", "modelo conceitual" ou "aberto e flexível", é da estrutura. Se fala de partes interessadas, componentes, fatores de projeto, governança × gestão ou da empresa inteira, é do sistema.
-> **Erro clássico:** trocar um princípio do sistema por um antônimo ("estático", "unificar governança e gestão", "só a TI") ou contar 5 ou 9 em vez de 3 + 6. A novidade de 2019 foi justamente dividir os princípios nesses dois grupos (p. 54).
+> **A ideia:** a **estrutura** (framework) é o "manual" que serve para construir sistemas de governança; por isso seus princípios falam <mark style="background:#fff88f">do próprio modelo</mark>. O **sistema** é a governança funcionando dentro da empresa; por isso seus princípios falam da empresa.
+>
+> | | Estrutura (3) | Sistema (6) |
+> | --- | --- | --- |
+> | Princípios | conceitual, aberto, alinhado a padrões | valor, holística, dinâmico, governança ≠ gestão, sob medida, ponta a ponta |
+> | O item fala de | "padrões", "modelo conceitual", "aberto e flexível" | partes interessadas, componentes, fatores de projeto, governança × gestão, empresa inteira |
+>
+> **Erro clássico:**
+> - Trocar um princípio do sistema por um antônimo (<mark style="background:rgba(255,0,0,0.25)">"estático", "unificar governança e gestão", "só a TI"</mark>).
+> - Contar 5 ou 9 em vez de <span class="g-num">3 + 6</span>. A novidade de 2019 foi justamente dividir os princípios nesses dois grupos (p. 54).
 
 #### Componentes, áreas de foco e fatores de projeto
 - [ ] status [dom:: 2] [peso:: 3]
@@ -1763,8 +2076,32 @@ São 40 objetivos de governança e gestão em 5 domínios (relevância altíssim
 
 > [!tip]- Lupa: governança (EDM) × gestão (APO, BAI, DSS, MEA)
 > **A ideia:** governança decide para onde ir e confere se chegou; gestão faz a viagem.
-> **Passo a passo:** se o objetivo começa com "Garantir/Assegurar…" (benefícios, riscos, recursos, transparência, modelo de governança), é EDM. Se é planejar e organizar (estratégia, arquitetura, portfólio, orçamento, RH, riscos, segurança, dados), é APO. Construir ou adquirir (requisitos, soluções, mudanças, projetos, ativos), é BAI. Operar (operações, incidentes, problemas, continuidade), é DSS. Monitorar e garantir (desempenho, controle interno, conformidade externa, *assurance*), é MEA.
-> **Erro clássico:** chamar o MEA de domínio de governança porque "monitora". O monitorar da governança está no EDM; o MEA é gestão. O gerenciamento de riscos aparece nos dois lados: EDM03 (garantir a otimização) e APO12 (gerenciar).
+>
+> ```text
+> GOVERNANÇA
+> └─ EDM "Garantir/Assegurar…"
+>      benefícios, riscos, recursos,
+>      transparência, modelo de governança
+>
+> GESTÃO
+> ├─ APO planejar e organizar
+> │    estratégia, arquitetura, portfólio,
+> │    orçamento, RH, riscos, segurança,
+> │    dados
+> ├─ BAI construir ou adquirir
+> │    requisitos, soluções, mudanças,
+> │    projetos, ativos
+> ├─ DSS operar
+> │    operações, incidentes, problemas,
+> │    continuidade
+> └─ MEA monitorar e garantir
+>      desempenho, controle interno,
+>      conformidade externa, assurance
+> ```
+>
+> **Erro clássico:** chamar o MEA de domínio de governança porque "monitora". O monitorar da governança está no EDM; <mark style="background:rgba(255,0,0,0.25)">o MEA é gestão</mark>.
+>
+> O gerenciamento de riscos aparece nos dois lados: <mark style="background:#fff88f">EDM03 (garantir a otimização) e APO12 (gerenciar)</mark>.
 
 #### Desempenho (CPM), implementação e novidades
 - [ ] status [dom:: 2] [peso:: 3]

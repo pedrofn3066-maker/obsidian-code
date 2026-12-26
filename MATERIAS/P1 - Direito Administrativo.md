@@ -100,9 +100,23 @@ Matéria grande para poucas questões: priorize o que a FGV já cobrou.
 - **Máxima divulgação (STJ):** no regime de transparência brasileiro <mark style="background:rgba(255,0,0,0.25)">"vige o princípio da máxima divulgação"</mark>: a publicidade é regra e o sigilo, exceção; "é dever do Estado demonstrar razões consistentes para negar a publicidade ativa e ainda mais fortes para rejeitar o atendimento ao dever de transparência passiva" (STJ, REsp 1.857.098/MS; transcrito no PDF 1 de Direito Administrativo do Estratégia RFB, p. 113–114). O sigilo não se presume: depende de classificação e justificativa.
 
 > [!tip]- Lupa: Critério Formal vs. Material no Brasil
-> - **A ideia em uma frase**: No Brasil adota-se o critério **formal** para definir Administração Pública: é Administração quem a Constituição diz que é (órgãos e entidades diretas e indiretas), mesmo que exerça atividade privada; e não é Administração o particular que presta serviço público.
-> - **Passo a passo / exemplo concreto**: A concessionária privada de ônibus presta serviço público (atividade materialmente administrativa), mas pertence à iniciativa privada (não é Administração em sentido formal). Já uma estatal exploradora de petróleo é Administração em sentido formal, mesmo exercendo atividade econômica sob direito privado.
-> - **O erro clássico**: Considerar que concessionárias, permissionárias ou entidades do Terceiro Setor (OS/OSCIP) integram a Administração Pública Indireta em razão do serviço prestado. Elas apenas **colaboram** com o Poder Público, mantendo personalidade de direito privado alheia ao quadro estatal.
+> **A ideia em uma frase:** no Brasil adota-se o critério <mark style="background:#fff88f">**formal**</mark> para definir Administração Pública: é Administração quem a Constituição diz que é (órgãos e entidades diretas e indiretas), mesmo que exerça atividade privada. O particular que presta serviço público não é Administração.
+>
+> **Exemplo concreto:**
+>
+> ```text
+> concessionária privada de ônibus
+> ├─ atividade: presta serviço público
+> │    (materialmente administrativa)
+> └─ quem é: iniciativa privada
+>      └─ NÃO é Administração formal
+>
+> estatal exploradora de petróleo
+> ├─ atividade: econômica, sob direito privado
+> └─ quem é: Administração em sentido formal
+> ```
+>
+> **O erro clássico:** considerar que concessionárias, permissionárias ou entidades do Terceiro Setor (OS/OSCIP) integram a Administração Pública Indireta em razão do serviço prestado. Elas <mark style="background:rgba(255,0,0,0.25)">apenas **colaboram** com o Poder Público</mark>, mantendo personalidade de direito privado alheia ao quadro estatal.
 
 > [!quote]- Texto literal: CF, art. 37, caput e § 1º; STF Súmulas 346 e 473 (PDF 1 p. 8; PDF 2 p. 14)
 > Art. 37. A administração pública <mark>direta e indireta</mark> de qualquer dos Poderes da União, dos Estados, do Distrito Federal e dos Municípios obedecerá aos princípios de <mark>legalidade, impessoalidade, moralidade, publicidade e eficiência</mark> e, também, ao seguinte:
@@ -180,10 +194,20 @@ Matéria grande para poucas questões: priorize o que a FGV já cobrou.
 > **Lastro:** PDF p. 8 · [[FGV 2021 - SEFAZ-ES - AFRE (Gerais)#Q29]]
 
 > [!tip]- Lupa: nome do gestor na publicidade oficial
-> - **A ideia em uma frase**: o art. 37, § 1º, veda a **promoção pessoal**, não toda menção ao nome; nas questões de 2025 e 2026 a FGV cobrou exatamente esse limite.
-> - **Passo a passo**: (1) a peça tem caráter educativo, informativo ou de orientação social? (2) nomes, símbolos ou imagens servem para promover a autoridade? Se a resposta a (1) é sim e a (2) é não, a publicidade pode ser feita, mesmo que traga benefício indireto ao gestor.
-> - **O erro clássico**: marcar "não pode constar o nome ou a imagem" sem olhar a finalidade (TJ-SC 2026, gab. D) ou "não pode, porque favorece o pré-candidato" (CNU 2025, gab. C). E o inverso: norma estadual que diz que a divulgação pela autoridade "não caracteriza promoção pessoal" é inconstitucional, porque o § 1º não admite flexibilização (MP-GO 2022).
-> - Fonte: questões FGV do PDF 1 (p. 65, 78 e 139); a leitura do padrão é análise das questões, não texto de lei.
+> **A ideia em uma frase:** o art. 37, § 1º, veda a <mark style="background:#fff88f">**promoção pessoal**</mark>, não toda menção ao nome. Nas questões de 2025 e 2026 a FGV cobrou exatamente esse limite.
+>
+> **Passo a passo:**
+> 1. A peça tem caráter educativo, informativo ou de orientação social?
+> 2. Nomes, símbolos ou imagens servem para promover a autoridade?
+>
+> Se a resposta à primeira é sim e à segunda é não, a publicidade pode ser feita, <mark style="background:rgba(255,0,0,0.25)">mesmo que traga benefício indireto ao gestor</mark>.
+>
+> **O erro clássico:**
+> - Marcar "não pode constar o nome ou a imagem" sem olhar a finalidade (TJ-SC 2026, gab. D).
+> - Marcar "não pode, porque favorece o pré-candidato" (CNU 2025, gab. C).
+> - O inverso: norma estadual que diz que a divulgação pela autoridade "não caracteriza promoção pessoal" é **inconstitucional**, porque o § 1º não admite flexibilização (MP-GO 2022).
+>
+> Fonte: questões FGV do PDF 1 (p. 65, 78 e 139); a leitura do padrão é análise das questões, não texto de lei.
 
 > [!info]- Ponte
 > - [[P1 - Direito Administrativo#Criação, Transformação e Extinção de Cargos Públicos]]: a SV 13 com mais detalhe, na parte de agentes públicos.
@@ -372,9 +396,21 @@ Matéria grande para poucas questões: priorize o que a FGV já cobrou.
     - **Princípios Gerais do Direito**: postulados fundamentais de justiça, igualdade e segurança que informam o sistema jurídico.
 
 > [!tip]- Lupa: Eficácia Vinculante no Direito Administrativo
-> - **A ideia em uma frase**: Apenas a **lei** e as **Súmulas Vinculantes do STF** (além das decisões em ADI/ADC/ADPF) vinculam compulsoriamente a atuação da Administração Pública; doutrina, jurisprudência comum e praxe administrativa jamais criam obrigação originária.
-> - **Passo a passo / exemplo concreto**: Se o STF edita súmula vinculante (ex.: Súmula Vinculante nº 13 - nepotismo), o administrador que a descumprir responde por reclamação constitucional perante o STF e processo administrativo. Já súmulas não vinculantes do STJ/STF orientam, mas não autorizam o ajuizamento de reclamação direta por si sós.
-> - **O erro clássico**: Dizer que a jurisprudência pacífica ou o costume administrativo reiterado revoga a lei por desuso (*desuetudo*). No direito público brasileiro vige o princípio da legalidade estrita e a regra do art. 2º da LINDB: a lei só deixa de vigorar quando outra expressamente a revogue.
+> **A ideia em uma frase:** apenas a **lei** e as **Súmulas Vinculantes do STF** (além das decisões em ADI/ADC/ADPF) <mark style="background:#fff88f">vinculam compulsoriamente a Administração Pública</mark>. Doutrina, jurisprudência comum e praxe administrativa jamais criam obrigação originária.
+>
+> **Exemplo concreto:**
+>
+> ```text
+> administrador descumpre a súmula?
+> ├─ VINCULANTE (ex.: SV nº 13, nepotismo)
+> │    ├─ reclamação constitucional no STF
+> │    └─ processo administrativo
+> └─ NÃO vinculante (STJ/STF)
+>      └─ orienta, mas por si só não
+>         autoriza reclamação direta
+> ```
+>
+> **O erro clássico:** dizer que a jurisprudência pacífica ou o <mark style="background:rgba(255,0,0,0.25)">costume administrativo reiterado</mark> revoga a lei por desuso (*desuetudo*). No direito público brasileiro vige o princípio da legalidade estrita e a regra do art. 2º da LINDB: a lei só deixa de vigorar quando outra expressamente a revogue.
 
 > [!quote]- Texto literal: CF, art. 103-A (PDF 2 p. 45)
 > Art. 103-A. O <span class="g-comp">Supremo Tribunal Federal</span> poderá, de ofício ou por provocação, mediante decisão de <span class="g-num">dois terços dos seus membros</span>, <span class="g-cond">após reiteradas decisões sobre matéria constitucional</span>, aprovar súmula que, a partir de sua publicação na imprensa oficial, terá <mark>efeito vinculante em relação aos demais órgãos do Poder Judiciário</mark> e à administração pública direta e indireta, nas esferas federal, estadual e municipal, bem como proceder à sua revisão ou cancelamento, na forma estabelecida em lei.
@@ -433,9 +469,22 @@ A avocação é o ato discricionário mediante o qual **o superior hierárquico
 ![[Pasted image 20260817170833.png|788]]
 
 > [!tip]- Lupa: Ciclo de Polícia e Delegação a Estatais (Tema 532 STF)
-> - **A ideia em uma frase**: Apenas estatais não concorrenciais, de capital social majoritariamente público e prestadoras de serviço público exclusivo podem exercer fases do poder de polícia (consentimento, fiscalização e sanção).
-> - **Passo a passo / exemplo concreto**: A CET/SP ou BHTRANS (empresas públicas de controle de trânsito em regime não concorrencial) podem aplicar multas de trânsito válidas. Porém, estatais que exploram atividade econômica concorrencial (ex.: Petrobras, Banco do Brasil) jamais podem exercer poder de polícia.
-> - **O erro clássico**: Dizer que o Poder de Polícia é absolutamente indelegável em todas as fases a qualquer entidade de direito privado. O STF assentou que estatais não concorrenciais de capital público podem exercer até mesmo a fase sancionatória.
+> **A ideia em uma frase:** apenas estatais <mark style="background:#fff88f">não concorrenciais, de capital social majoritariamente público</mark> e prestadoras de serviço público exclusivo podem exercer fases do poder de polícia (consentimento, fiscalização e sanção).
+>
+> **Exemplo concreto:**
+>
+> ```text
+> estatal pode exercer poder de polícia?
+> ├─ CET/SP ou BHTRANS
+> │    empresas públicas de controle de
+> │    trânsito, regime não concorrencial
+> │      └─ sim: multas de trânsito válidas
+> └─ Petrobras, Banco do Brasil
+>      atividade econômica concorrencial
+>        └─ jamais
+> ```
+>
+> **O erro clássico:** dizer que o Poder de Polícia é absolutamente indelegável em todas as fases a qualquer entidade de direito privado. O STF assentou que estatais não concorrenciais de capital público podem exercer <mark style="background:rgba(255,0,0,0.25)">até mesmo a fase sancionatória</mark>.
 
 > [!quote]- Texto literal: CTN, art. 78; CF, art. 84, VI; STF Tema 532 (PDF 5, Poderes, pp. 29–52)
 > Art. 78 (CTN). Considera-se poder de polícia atividade da administração pública que, <mark>limitando ou disciplinando direito, interêsse ou liberdade</mark>, <mark>regula a prática de ato ou abstenção de fato</mark>, em razão de intêresse público concernente à segurança, à higiene, à ordem, aos costumes, à disciplina da produção e do mercado, ao exercício de atividades econômicas dependentes de concessão ou autorização do Poder Público, à tranqüilidade pública ou ao respeito à propriedade e aos direitos individuais ou coletivos.
@@ -537,10 +586,28 @@ A avocação é o ato discricionário mediante o qual **o superior hierárquico
 > É proibida a extinção, por ato unilateralmente editado pelo chefe do Poder Executivo, de colegiado cuja existência encontre <mark>menção em lei em sentido formal</mark>, <mark style="background:rgba(255,0,0,0.25)">ainda que ausente a expressa referência</mark> "sobre a competência ou a composição".
 
 > [!tip]- Lupa: "regulamentar" ou "normativo"? Como a FGV pergunta
-> - **A ideia em uma frase:** se o ato é do chefe do Executivo e regulamenta lei por decreto, a resposta é **regulamentar**; se é de outra autoridade (resolução de tribunal, ato do PGJ, instrução normativa), a FGV aceita os dois rótulos, conforme a alternativa que oferecer.
-> - **Passo a passo:** (1) é decreto do Presidente, governador ou prefeito para a fiel execução? → regulamentar; (2) inova sem lei, nas alíneas do art. 84, VI? → decreto autônomo; (3) ato geral de outra autoridade? → procure a alternativa "normativo"; se só houver "regulamentar" (sentido amplo), é ela.
-> - **O erro clássico:** descartar "normativo" por achar que "isso é regulamentar". Normativo é o gênero: a alternativa não fica errada por usar o termo mais amplo.
-> - **Prova da incoerência da banca:** FGV TJ-CE 2019 chamou resolução do Órgão Especial de "normativo" (p. 90); FGV MP-BA 2017 chamou ato normativo do PGJ de "regulamentar" (p. 109).
+> **A ideia em uma frase:** se o ato é do chefe do Executivo e regulamenta lei por decreto, a resposta é <mark style="background:#fff88f">**regulamentar**</mark>. Se é de outra autoridade (resolução de tribunal, ato do PGJ, instrução normativa), a FGV aceita os dois rótulos, conforme a alternativa que oferecer.
+>
+> **Passo a passo:**
+>
+> ```text
+> que ato é este?
+> ├─ decreto do Presidente, governador ou
+> │  prefeito, para a fiel execução
+> │    └─ regulamentar
+> ├─ inova sem lei (alíneas do art. 84, VI)
+> │    └─ decreto autônomo
+> └─ ato geral de outra autoridade
+>      ├─ há a opção "normativo" → é ela
+>      └─ só há "regulamentar"
+>         (sentido amplo) → é ela
+> ```
+>
+> **O erro clássico:** descartar "normativo" por achar que "isso é regulamentar". <mark style="background:rgba(255,0,0,0.25)">Normativo é o gênero</mark>: a alternativa não fica errada por usar o termo mais amplo.
+>
+> **Prova da incoerência da banca:**
+> - FGV TJ-CE 2019 chamou resolução do Órgão Especial de "normativo" (p. 90).
+> - FGV MP-BA 2017 chamou ato normativo do PGJ de "regulamentar" (p. 109).
 
 > [!example]- Cobrado em prova (FGV, questões do PDF Estratégia, Poderes)
 > - FGV, TCE-PA 2024 (Auditor) → regulamentos com fundamento direto na CF, que inovam sem intermediação legislativa: **autônomos** (gab. D) (p. 64).
@@ -617,10 +684,27 @@ A avocação é o ato discricionário mediante o qual **o superior hierárquico
 > **Lastro:** PDF Poderes p. 84–85 · [[FGV 2023 - RFB - Auditor-Fiscal (Específicos)#Q7]]
 
 > [!tip]- Lupa: exigibilidade × executoriedade (o ponto da Q7 da RFB 2023)
-> - **A ideia em uma frase:** na exigibilidade a Administração **pressiona** e o particular cumpre (meio indireto); na executoriedade ela **faz por conta própria** (meio direto).
-> - **Passo a passo:** pergunte quem pratica o ato final. Exigir a quitação das multas para licenciar o carro: é você quem paga → exigibilidade. Apreender a mercadoria, demolir a obra, interditar a fábrica: é o Estado quem age → executoriedade.
-> - **O erro clássico:** chamar a exigência de quitação de "autoexecutoriedade" ou de "sanção política" inconstitucional. O STF a julgou constitucional e ligada ao poder de polícia, não ao disciplinar.
-> - **Para não confundir com o Tributário:** sanção política (meio indireto de cobrar tributo que inviabiliza a atividade) é vedada pelo STF; a exigência do CTB não é sanção política porque se liga à regularidade do veículo. (exemplo ilustrativo (sem lastro): o fiscal que lacra o estabelecimento só para forçar o pagamento do imposto estaria no campo da sanção política).
+> **A ideia em uma frase:** na exigibilidade a Administração **pressiona** e o particular cumpre (meio indireto); na executoriedade ela **faz por conta própria** (meio direto).
+>
+> **Passo a passo:** <mark style="background:#fff88f">pergunte quem pratica o ato final</mark>.
+>
+> ```text
+> quem pratica o ato final?
+> ├─ VOCÊ → exigibilidade
+> │    quitar as multas para
+> │    licenciar o carro: é você quem paga
+> └─ o ESTADO → executoriedade
+>      ├─ apreender a mercadoria
+>      ├─ demolir a obra
+>      └─ interditar a fábrica
+> ```
+>
+> **O erro clássico:** chamar a exigência de quitação de "autoexecutoriedade" ou de "sanção política" inconstitucional. O STF a julgou <mark style="background:rgba(255,0,0,0.25)">constitucional e ligada ao poder de polícia</mark>, não ao disciplinar.
+>
+> **Para não confundir com o Tributário:**
+> - Sanção política (meio indireto de cobrar tributo que inviabiliza a atividade) é <span class="g-cond">vedada pelo STF</span>.
+> - A exigência do CTB não é sanção política porque se liga à regularidade do veículo.
+> - Exemplo ilustrativo (sem lastro): o fiscal que lacra o estabelecimento só para forçar o pagamento do imposto estaria no campo da sanção política.
 
 > [!example]- Cobrado em prova (FGV, questões do PDF Estratégia, Poderes)
 > - FGV, ADAB 2024 (Técnico) → escolher as datas de fiscalização em cada zona da cidade é discricionariedade; apreender alimentos vencidos sem o Judiciário é autoexecutoriedade (gab. A) (p. 70).
@@ -714,14 +798,29 @@ A avocação é o ato discricionário mediante o qual **o superior hierárquico
 ⚠️ **Desconcentração** não é espécie de descentralização: é a distribuição interna de competências **dentro da mesma pessoa jurídica**, entre órgãos hierarquizados (ex.: Secretarias, Delegacias Regionais). Não cria nova pessoa jurídica, não afasta a hierarquia — o traço que distingue desconcentração de descentralização é justamente a **ausência (desconcentração) ou presença (descentralização) de hierarquia** entre quem transfere e quem recebe a competência.
 
 > [!tip]- Lupa: outorga x delegação
-> **A ideia em uma frase:** outorga transfere a **titularidade** do serviço (por lei, para pessoa da Administração Indireta); delegação transfere só a **execução** (por contrato ou ato, a particular), mantendo o Estado titular.
+> **A ideia em uma frase:** outorga transfere a **titularidade** do serviço (por lei, para pessoa da Administração Indireta); delegação <mark style="background:#fff88f">transfere só a **execução**</mark> (por contrato ou ato, a particular), mantendo o Estado titular.
 >
-> **O passo a passo:**
-> 1. **Outorga** (descentralização por serviços): **só por lei específica**; cria autarquia, ou autoriza a criação de fundação pública, empresa pública ou sociedade de economia mista; a entidade passa a ser titular da atividade.
-> 2. **Delegação** (descentralização por colaboração): **contrato** (concessão) ou **ato unilateral** (permissão, autorização); o particular só executa, o Estado permanece titular e pode retomar a qualquer momento (nos limites do contrato).
-> 3. Em ambos os casos há **descentralização**: a execução sai da pessoa jurídica central. A diferença é **quem passa a exercer** — pessoa da própria Administração (outorga) ou particular estranho a ela (delegação).
+> **O passo a passo:** nos dois casos há **descentralização**, porque a execução sai da pessoa jurídica central. A diferença é quem passa a exercer.
 >
-> **O erro clássico:** a banca chama de "desconcentração" a criação de uma autarquia (é descentralização, porque cria nova pessoa jurídica); ou diz que a permissionária de serviço público "passa a ser titular" do serviço (ela só executa — a titularidade é indelegável, salvo outorga por lei).
+> ```text
+> DESCENTRALIZAÇÃO
+> ├─ OUTORGA (por serviços)
+> │    ├─ só por lei específica
+> │    ├─ cria autarquia ou autoriza criar
+> │    │  fundação pública, EP ou SEM
+> │    └─ entidade vira titular da atividade
+> └─ DELEGAÇÃO (por colaboração)
+>      ├─ contrato: concessão
+>      ├─ ato unilateral: permissão,
+>      │  autorização
+>      └─ particular só executa
+> ```
+>
+> Na outorga, exerce uma pessoa da própria Administração; na delegação, um particular estranho a ela. O Estado permanece titular do serviço delegado e pode retomar a qualquer momento (nos limites do contrato).
+>
+> **O erro clássico:**
+> - Chamar de "desconcentração" a criação de uma autarquia: <mark style="background:rgba(255,0,0,0.25)">é descentralização, porque cria nova pessoa jurídica</mark>.
+> - Dizer que a permissionária de serviço público "passa a ser titular" do serviço. Ela só executa: a titularidade é indelegável, salvo outorga por lei.
 
 **Órgãos públicos**
 
@@ -764,9 +863,38 @@ A avocação é o ato discricionário mediante o qual **o superior hierárquico
 > § 2º - Os Territórios Federais <mark>integram a União</mark>, e sua criação, transformação em Estado ou reintegração ao Estado de origem serão reguladas <span class="g-cond">em lei complementar</span>.
 
 > [!tip]- Lupa: pessoa nova ou divisão interna?
-> - **A ideia em uma frase:** antes de dar nome à técnica, pergunte se nasceu uma **pessoa jurídica** (descentralização) ou só uma **repartição** dentro da mesma pessoa (desconcentração).
-> - **Passo a passo:** (1) secretaria, ministério, departamento, coordenadoria, núcleo, polícia civil, tribunal = **órgão** → desconcentração, mesmo que a lei lhe dê "autonomia"; (2) autarquia, fundação, EP, SEM criadas ou autorizadas por lei = **entidade** → descentralização por outorga, Administração indireta; (3) concessionária ou permissionária privada = descentralização por **delegação** (só a execução); (4) o caminho de volta: extinguir órgão e aglutinar = **concentração**; extinguir a autarquia e devolver as tarefas ao ente = **centralização**; (5) entre ente e entidade, vínculo é **tutela**; entre órgãos da mesma pessoa, **hierarquia**.
-> - **O erro clássico:** chamar de desconcentração a criação de autarquia "para exercer atribuições antes de um órgão" (é descentralização); dizer que a delegação transfere a **titularidade**; achar que a desconcentração só acontece na direta; ou que a descentralização mantém hierarquia.
+> **A ideia em uma frase:** antes de dar nome à técnica, pergunte se nasceu uma <mark style="background:#fff88f">**pessoa jurídica** (descentralização)</mark> ou só uma **repartição** dentro da mesma pessoa (desconcentração).
+>
+> **Passo a passo:**
+>
+> ```text
+> o que nasceu?
+> ├─ ÓRGÃO → desconcentração
+> │    secretaria, ministério, departamento,
+> │    coordenadoria, núcleo, polícia civil,
+> │    tribunal
+> ├─ ENTIDADE → descentralização por outorga
+> │    autarquia, fundação, EP, SEM
+> │    (Administração indireta)
+> └─ concessionária ou permissionária
+>    privada → descentralização por delegação
+>      (só a execução)
+>
+> o caminho de volta
+> ├─ extinguir órgão e aglutinar
+> │    └─ concentração
+> └─ extinguir autarquia e devolver ao ente
+>      └─ centralização
+> ```
+>
+> - Órgão é desconcentração mesmo que a lei lhe dê "autonomia". As entidades são criadas ou autorizadas por lei.
+> - Entre ente e entidade, o vínculo é <span class="g-cond">**tutela**</span>; entre órgãos da mesma pessoa, **hierarquia**.
+>
+> **O erro clássico:**
+> - Chamar de desconcentração a criação de autarquia "para exercer atribuições antes de um órgão" (<mark style="background:rgba(255,0,0,0.25)">é descentralização</mark>).
+> - Dizer que a delegação transfere a **titularidade**.
+> - Achar que a desconcentração só acontece na direta.
+> - Achar que a descentralização mantém hierarquia.
 
 > [!info]- Ponte
 > - Lupa "outorga x delegação", no começo deste `##`: o mesmo par em uma tela.
@@ -804,9 +932,18 @@ A avocação é o ato discricionário mediante o qual **o superior hierárquico
 > **Súmula 525 do STJ.** A Câmara de Vereadores não possui personalidade jurídica, <mark style="background:rgba(255,0,0,0.25)">apenas personalidade judiciária</mark>, somente podendo demandar em juízo para defender os seus <span class="g-cond">direitos institucionais</span>.
 
 > [!tip]- Lupa: o órgão não tem personalidade, mas às vezes tem processo
-> - **A ideia em uma frase:** personalidade jurídica é **nunca** (órgão é parte do corpo); capacidade processual é **excepcional** (só os de cúpula constitucional, para defender as próprias prerrogativas).
-> - **Passo a passo:** (1) dano causado por agente de um ministério → réu é a União, não o ministério; (2) conflito entre órgãos independentes sobre competência → MS do próprio órgão é admitido; (3) "órgão" + "personalidade" na mesma alternativa → errado; (4) "órgão" + "capacidade processual excepcional" → certo.
-> - **O erro clássico:** "órgãos têm sempre capacidade judiciária" (ENAM 2024), "têm legitimidade passiva para a responsabilidade civil do Estado" (TJ-MT 2024), ou "deixam de existir com a vacância do cargo" (confunde órgão com agente).
+> **A ideia em uma frase:** personalidade jurídica é **nunca** (órgão é parte do corpo); capacidade processual é <mark style="background:#fff88f">**excepcional**</mark> (só os de cúpula constitucional, para defender as próprias prerrogativas).
+>
+> **Passo a passo:**
+> 1. Dano causado por agente de um ministério: <mark style="background:rgba(255,0,0,0.25)">réu é a União, não o ministério</mark>.
+> 2. Conflito entre órgãos independentes sobre competência: MS do próprio órgão é admitido.
+> 3. "Órgão" + "personalidade" na mesma alternativa: errado.
+> 4. "Órgão" + "capacidade processual excepcional": certo.
+>
+> **O erro clássico:**
+> - "Órgãos têm sempre capacidade judiciária" (ENAM 2024).
+> - "Têm legitimidade passiva para a responsabilidade civil do Estado" (TJ-MT 2024).
+> - "Deixam de existir com a vacância do cargo" (confunde órgão com agente).
 
 > [!info]- Ponte
 > - Bullets "Órgãos públicos" no começo deste `##`: o resumo; aqui, as teorias, o processo e a criação.
@@ -871,18 +1008,37 @@ A avocação é o ato discricionário mediante o qual **o superior hierárquico
 ⚠️ **Regime de pessoal da autarquia:** pelo PDF (Estratégia, Organização, p. 40–41), desde 2024 o STF julgou válida a redação do art. 39 dada pela EC 19/1998 (ADI 2135): o RJU **não é mais obrigatório**, e a lei da carreira pode adotar estatutário ou celetista. A FGV de 2024 (São José dos Campos) ainda deu como certa "deve adotar o regime jurídico único", na linha clássica. Ver [[#Autarquias: conceito, criação, controle e regime jurídico]].
 
 > [!tip]- Lupa: reconhecer a entidade certa na questão
-> **A ideia em uma frase:** três perguntas resolvem 90% das questões de identificação — tem capital social? é S.A.? explora atividade econômica ou é atividade típica de Estado?
+> **A ideia em uma frase:** três perguntas resolvem 90% das questões de identificação: tem capital social? é S.A.? explora atividade econômica ou é atividade típica de Estado?
 >
 > **O passo a passo:**
-> 1. **Tem personalidade de direito público, sem capital social e exerce atividade típica de Estado** (poder de polícia, regulação, previdência)? → **Autarquia**.
-> 2. **Patrimônio destacado para fim social, sem fins lucrativos** (saúde, pesquisa, cultura)? → **Fundação pública**. Se a lei diz que ela tem personalidade de direito público, trate como uma "autarquia fundacional" (mesmo regime); se de direito privado, regime mais próximo de empresa estatal.
-> 3. **Tem sócios, é sociedade e o capital é 100% público**? → **Empresa pública** (qualquer forma societária — inclusive **Ltda.** ou forma singular, como a EBC ou os Correios).
-> 4. **Capital público e privado, com o Estado no controle acionário**? → **Sociedade de economia mista** — e ela **só pode ser S.A.** (nunca Ltda.).
-> 5. Quer saber o **foro**? A empresa pública **federal** vai para a **Justiça Federal** (CF, art. 109, I); a sociedade de economia mista, mesmo federal, vai para a **Justiça Estadual** (Súmula 556 do STF), salvo se a União intervier como assistente ou opoente (Súmula 517) (Estratégia, Estatais, p. 38).
+>
+> ```text
+> qual é a entidade?
+> ├─ direito público, sem capital social,
+> │  atividade típica de Estado
+> │    └─ AUTARQUIA
+> ├─ patrimônio destacado para fim social,
+> │  sem fins lucrativos
+> │    └─ FUNDAÇÃO PÚBLICA
+> ├─ tem sócios, é sociedade e o capital
+> │  é 100% público
+> │    └─ EMPRESA PÚBLICA (qualquer forma)
+> └─ capital público e privado, Estado no
+>    controle acionário
+>      └─ SOC. DE ECONOMIA MISTA (só S.A.)
+> ```
+>
+> - **Atividade típica de Estado:** poder de polícia, regulação, previdência. **Fim social:** saúde, pesquisa, cultura.
+> - **Fundação:** se a lei diz que tem personalidade de direito público, trate como uma "autarquia fundacional" (mesmo regime); se de direito privado, regime mais próximo de empresa estatal.
+> - **Empresa pública:** inclusive **Ltda.** ou forma singular, como a EBC ou os Correios. A sociedade de economia mista <mark style="background:rgba(255,0,0,0.25)">**só pode ser S.A.** (nunca Ltda.)</mark>.
+> - **Foro:** a empresa pública **federal** vai para a <span class="g-comp">**Justiça Federal**</span> (CF, art. 109, I). A sociedade de economia mista, mesmo federal, vai para a <span class="g-comp">**Justiça Estadual**</span> (Súmula 556 do STF), salvo se a União intervier como assistente ou opoente (Súmula 517) (Estratégia, Estatais, p. 38).
 >
 > _Exemplo ilustrativo (sem lastro):_ um edital cria uma "sociedade anônima com 60% do capital votante da União e ações negociadas em bolsa" para operar um porto. É **sociedade de economia mista** (capital misto + S.A. obrigatória), sujeita à Lei 13.303/2016, sem imunidade tributária (exploração econômica), Justiça Estadual.
 >
-> **O erro clássico:** achar que toda empresa pública é S.A. (pode ser qualquer forma, a SEM que é sempre S.A.); mandar a sociedade de economia mista federal para a Justiça Federal (ela fica na Estadual; quem vai para a Federal é a empresa pública federal, pelo art. 109, I); confundir a **imunidade tributária** (existe se presta serviço público, não existe se explora atividade econômica em concorrência) com **isenção** (que é benefício legal, revogável, e não constitucional).
+> **O erro clássico:**
+> - Achar que toda empresa pública é S.A. (pode ser qualquer forma; a SEM é que é sempre S.A.).
+> - Mandar a sociedade de economia mista federal para a Justiça Federal. Ela fica na Estadual; quem vai para a Federal é a empresa pública federal, pelo art. 109, I.
+> - Confundir a **imunidade tributária** (existe se presta serviço público, não existe se explora atividade econômica em concorrência) com **isenção** (que é benefício legal, revogável, e não constitucional).
 
 > [!example]- Prova anterior: FCC 2025 · SEFAZ-SP (AFRE) · Q9 (Básicos)
 > **Q9 (Básicos, gab. B · oficial, definitivo)**
@@ -951,7 +1107,7 @@ A avocação é o ato discricionário mediante o qual **o superior hierárquico
 > **RE 716.378 (STF, Plenário, Tema 545, 7/8/2019):** "1. A qualificação de uma fundação instituída pelo Estado como sujeita ao regime público ou privado depende (i) <mark>do estatuto de sua criação ou autorização</mark> e (ii) das atividades por ela prestadas. As atividades de conteúdo econômico e as passíveis de delegação, quando definidas como objetos de dada fundação, ainda que essa seja instituída ou mantida pelo Poder Público, podem se submeter ao regime jurídico de direito privado. 2. A estabilidade especial do art. 19 do ADCT <mark style="background:rgba(255,0,0,0.25)">não se estende aos empregados das fundações públicas de direito privado</mark>, aplicando-se tão somente aos servidores das pessoas jurídicas de direito público."
 
 > [!tip]- Lupa: fundação pública de direito público × de direito privado
-> - **A ideia em uma frase:** a de direito público é uma autarquia com outro nome; a de direito privado parece uma estatal sem lucro, mas conserva a imunidade e a Lei 14.133.
+> **A ideia em uma frase:** a de direito público é uma autarquia com outro nome; a de direito privado parece uma estatal sem lucro, mas <mark style="background:#fff88f">conserva a imunidade e a Lei 14.133</mark>.
 >
 > | | Direito público | Direito privado |
 > | --- | --- | --- |
@@ -964,7 +1120,11 @@ A avocação é o ato discricionário mediante o qual **o superior hierárquico
 > | Pessoal | estatutário ou celetista (predomina estatutário) | celetista |
 > | Foro, se federal | Justiça Federal | doutrina: Estadual; STJ: Federal |
 >
-> - **O erro clássico:** "toda fundação pública é de direito público" (ou "só de direito privado", como o DL 200); negar imunidade à de direito privado; dar isenção de custas ou precatório a ela; pôr o Ministério Público velando a fundação autárquica.
+> **O erro clássico:**
+> - "Toda fundação pública é de direito público" (ou "só de direito privado", como o DL 200).
+> - <mark style="background:rgba(255,0,0,0.25)">Negar imunidade</mark> à de direito privado.
+> - Dar isenção de custas ou precatório à de direito privado.
+> - Pôr o Ministério Público velando a fundação autárquica.
 
 > [!info]- Ponte
 > - [[P1 - Direito Administrativo#As quatro entidades — características comparadas]]: a coluna "Fundação Pública" do quadro.
@@ -1027,9 +1187,22 @@ A avocação é o ato discricionário mediante o qual **o superior hierárquico
 | Foro (federal) | Justiça Federal (CF, art. 109, I) | Celetista: Justiça do Trabalho |
 
 > [!tip]- Lupa: a autarquia é o Estado de crachá próprio
-> - **A ideia em uma frase:** tudo que vale para o ente político (bens públicos, precatório, imunidade, prazos, execução fiscal) vale para a autarquia, porque ela é pessoa de direito público; o que muda é que ela tem **nome próprio** e **não tem chefe hierárquico**, só tutela.
-> - **Passo a passo:** (1) "criada" ou "autorizada"? autarquia é **criada** por lei, sem registro; (2) "subordinada"? não, **vinculada**; (3) bens? públicos; dívida judicial? precatório; (4) pessoal? concurso sempre; regime: estatutário pela linha clássica, estatutário ou celetista pela leitura de 2024; (5) foro: federal → Justiça Federal.
-> - **O erro clássico:** "autarquia integra a Administração direta", "submetida a controle hierárquico", "patrimônio de bens privados", "personalidade com o registro dos atos constitutivos", "prazo em quádruplo" ou "não exige concurso".
+> **A ideia em uma frase:** tudo que vale para o ente político (bens públicos, precatório, imunidade, prazos, execução fiscal) vale para a autarquia, porque ela é <mark style="background:#fff88f">pessoa de direito público</mark>. O que muda é que ela tem **nome próprio** e **não tem chefe hierárquico**, só tutela.
+>
+> **Passo a passo:**
+> 1. "Criada" ou "autorizada"? Autarquia é <mark style="background:rgba(255,0,0,0.25)">**criada** por lei, sem registro</mark>.
+> 2. "Subordinada"? Não, **vinculada**.
+> 3. Bens? Públicos. Dívida judicial? Precatório.
+> 4. Pessoal? Concurso sempre. Regime: estatutário pela linha clássica, estatutário ou celetista pela leitura de 2024.
+> 5. Foro: federal → <span class="g-comp">Justiça Federal</span>.
+>
+> **O erro clássico:**
+> - "Autarquia integra a Administração direta".
+> - "Submetida a controle hierárquico".
+> - "Patrimônio de bens privados".
+> - "Personalidade com o registro dos atos constitutivos".
+> - "Prazo em quádruplo".
+> - "Não exige concurso".
 
 > [!info]- Ponte
 > - [[P1 - Direito Administrativo#As quatro entidades — características comparadas]]: a coluna da autarquia, lado a lado com as outras três.
@@ -1088,9 +1261,23 @@ A avocação é o ato discricionário mediante o qual **o superior hierárquico
 > **Lastro:** PDF p. 12 · [[FGV 2023 - RFB - Analista-Tributário (Gerais)#Q51]]
 
 > [!tip]- Lupa de prova: Agência Executiva × Reguladora × Terceiro Setor
-> **O padrão:** ATRFB 2023 Q51, agência executiva como qualificação dada a autarquia ou fundação, não entidade nova; esta regra só apareceu aqui até agora (padrão de 1 prova, não confirmado). No mesmo heading, por outro ângulo: contrato de gestão (SEFAZ-CE 2026 Q29) e agência reguladora (Guarulhos 2026 Q42).
-> **A armadilha:** Misturar Agência Executiva (autarquia/fundação estatal com contrato de gestão) com OS/OSCIP (entidades privadas do terceiro setor).
-> **Como resolver:** Autarquia/fundação preexistente + plano de reestruturação + contrato de gestão = Agência Executiva (Lei 9.649/98, arts. 51–52).
+> **O padrão:** ATRFB 2023 Q51, agência executiva como <mark style="background:#fff88f">qualificação dada a autarquia ou fundação</mark>, não entidade nova. Esta regra só apareceu aqui até agora (padrão de 1 prova, não confirmado).
+>
+> No mesmo heading, por outro ângulo: contrato de gestão (SEFAZ-CE 2026 Q29) e agência reguladora (Guarulhos 2026 Q42).
+>
+> **A armadilha:** misturar Agência Executiva (autarquia/fundação <mark style="background:rgba(255,0,0,0.25)">estatal</mark> com contrato de gestão) com OS/OSCIP (entidades privadas do terceiro setor).
+>
+> **Como resolver:**
+>
+> ```text
+>   autarquia/fundação preexistente
+> + plano de reestruturação
+> + contrato de gestão
+> ─────────────────────────────────
+> = AGÊNCIA EXECUTIVA
+> ```
+>
+> Base: Lei 9.649/98, arts. 51–52.
 
 > [!example]- Prova anterior: FCC 2026 · SEFAZ-CE (Gerais) · Q29 (gab. A · preliminar)
 > **Trecho usado:** "mediante contrato de gestão com o ministério supervisor e um plano de reestruturação, em troca de mais autonomia gerencial, orçamentária e financeira"
@@ -1122,9 +1309,29 @@ A avocação é o ato discricionário mediante o qual **o superior hierárquico
 > **Art. 3º.** A natureza especial conferida à agência reguladora é caracterizada pela <mark>ausência de tutela ou de subordinação hierárquica</mark>, pela autonomia funcional, decisória, administrativa e financeira e pela <mark>investidura a termo de seus dirigentes</mark> e estabilidade durante os mandatos, bem como pelas demais disposições constantes desta Lei ou de leis específicas voltadas à sua implementação.
 
 > [!tip]- Lupa: o que faz da agência uma agência
-> - **A ideia em uma frase:** a agência é uma autarquia como as outras (criada por lei, direito público, bens públicos, imunidade), mais uma **blindagem do diretor**: mandato fixo, sabatina, sem demissão livre e com quarentena.
-> - **Passo a passo:** (1) natureza? **autarquia sob regime especial**, nunca empresa, fundação ou "nova espécie"; (2) como nasce? por **descentralização**, criada por lei, sem registro; (3) o que tem de especial? mandato fixo e estabilidade (art. 3º); (4) o que **não** tem? competência tributária, subordinação, concurso sem autorização, duodécimo garantido; (5) quem tem base na CF? só Anatel e ANP.
-> - **O erro clássico:** "agências são autarquias ou fundações que celebraram contrato de gestão" (isso é agência executiva); "o controle externo é do TCU com auxílio da CGU" (é do Congresso, com auxílio do TCU); "a ausência de tutela decorre do poder normativo técnico" (decorre da lei).
+> **A ideia em uma frase:** a agência é uma autarquia como as outras (criada por lei, direito público, bens públicos, imunidade), mais uma <mark style="background:#fff88f">**blindagem do diretor**</mark>: mandato fixo, sabatina, sem demissão livre e com quarentena.
+>
+> **Passo a passo:**
+>
+> ```text
+> AGÊNCIA REGULADORA
+> ├─ natureza: autarquia sob regime especial
+> │    nunca empresa, fundação ou
+> │    "nova espécie"
+> ├─ como nasce: por descentralização,
+> │    criada por lei, sem registro
+> ├─ tem de especial: mandato fixo e
+> │    estabilidade (art. 3º)
+> ├─ NÃO tem: competência tributária,
+> │    subordinação, concurso sem
+> │    autorização, duodécimo garantido
+> └─ base na CF: só Anatel e ANP
+> ```
+>
+> **O erro clássico:**
+> - "Agências são autarquias ou fundações que celebraram contrato de gestão" (<mark style="background:rgba(255,0,0,0.25)">isso é agência executiva</mark>).
+> - "O controle externo é do TCU com auxílio da CGU" (é do <span class="g-comp">Congresso, com auxílio do TCU</span>).
+> - "A ausência de tutela decorre do poder normativo técnico" (decorre da lei).
 
 > [!info]- Ponte
 > - [[P1 - Direito Administrativo#Agências reguladoras e agências executivas]]: o resumo de uma tela, com as questões IBAM e FCC.
@@ -1211,9 +1418,19 @@ Consórcio público é a pessoa jurídica formada por **dois ou mais entes feder
   - **Governança Corporativa**: exigência de Conselho de Administração com membros independentes (<span class="g-num">mínimo de 25%</span>), Comitê de Auditoria Estatutário, Comitê de Elegibilidade e <mark style="background:#fff88f">vedações de indicação política</mark> (art. 17).
 
 > [!tip]- Lupa: Foro Competente das Estatais Federais (EP vs. SEM)
-> - **A ideia em uma frase**: Empresa Pública federal litiga na Justiça Federal (art. 109, I); Sociedade de Economia Mista federal litiga na Justiça Estadual (Súmula 556 do STF).
-> - **Passo a passo / exemplo concreto**: Se um correntista processa a Caixa Econômica Federal (EP federal), a ação tramita perante a **Justiça Federal**. Se o mesmo cliente processa o Banco do Brasil (SEM federal), a ação tramita perante a **Justiça Estadual** da comarca local.
-> - **O erro clássico**: Generalizar a competência da Justiça Federal para todas as estatais federais. A SEM é exceção expressa do art. 109, I da CF ("empresa pública federal forem interessadas..."), sendo julgada pela Justiça Estadual conforme a Súmula 556 do STF.
+> **A ideia em uma frase:** Empresa Pública federal litiga na Justiça Federal (art. 109, I); Sociedade de Economia Mista federal litiga na <mark style="background:#fff88f">Justiça Estadual (Súmula 556 do STF)</mark>.
+>
+> **Exemplo concreto:** o mesmo cliente, dois bancos.
+>
+> ```text
+> correntista processa...
+> ├─ Caixa Econômica Federal (EP federal)
+> │    └─ Justiça FEDERAL
+> └─ Banco do Brasil (SEM federal)
+>      └─ Justiça ESTADUAL da comarca local
+> ```
+>
+> **O erro clássico:** generalizar a competência da Justiça Federal para todas as estatais federais. <mark style="background:rgba(255,0,0,0.25)">A SEM é exceção expressa</mark> do art. 109, I da CF ("empresa pública federal forem interessadas..."), sendo julgada pela Justiça Estadual conforme a Súmula 556 do STF.
 
 > [!quote]- Texto literal: CF, art. 37, XIX, art. 109, I e art. 173; STF Súmula 556 (PDF 4 pp. 25–48)
 > Art. 37, XIX (CF). <span class="g-cond">Somente por lei específica</span> poderá ser criada autarquia e <mark style="background:rgba(255,0,0,0.25)">autorizada a instituição de empresa pública</mark>, de sociedade de economia mista e de fundação, cabendo à lei complementar, neste último caso, definir as áreas de sua atuação;
@@ -1282,7 +1499,7 @@ Consórcio público é a pessoa jurídica formada por **dois ou mais entes feder
 > **ADI 6.241/DF (STF, 8/2/2021):** "Para a desestatização de empresa estatal é suficiente a autorização prevista em <mark>lei que veicule programa de desestatização</mark>."
 
 > [!tip]- Lupa: o que a lei faz em cada etapa da vida da estatal
-> - **A ideia em uma frase:** a lei **autoriza** e nunca **cria** a estatal; depois, quanto mais longe da "mãe", menos lei se exige.
+> **A ideia em uma frase:** a lei <mark style="background:#fff88f">**autoriza** e nunca **cria** a estatal</mark>; depois, quanto mais longe da "mãe", menos lei se exige.
 >
 > | Etapa | Lei? | Licitação? |
 > | --- | --- | --- |
@@ -1292,7 +1509,10 @@ Consórcio público é a pessoa jurídica formada por **dois ou mais entes feder
 > | Vender o controle da EP ou SEM | sim (pode ser genérica) | **sim** |
 > | Vender o controle da subsidiária | **não** | **não** (só procedimento competitivo) |
 >
-> - **O erro clássico:** "a empresa pública é **criada** por lei" (é autorizada; criada por lei é a autarquia); "cada subsidiária exige lei própria" ("em cada caso" admite autorização genérica); "vender a subsidiária exige leilão" (não exige licitação).
+> **O erro clássico:**
+> - "A empresa pública é **criada** por lei" (é autorizada; <mark style="background:rgba(255,0,0,0.25)">criada por lei é a autarquia</mark>).
+> - "Cada subsidiária exige lei própria" ("em cada caso" admite autorização genérica).
+> - "Vender a subsidiária exige leilão" (não exige licitação).
 
 > [!info]- Ponte
 > - [[P1 - Direito Administrativo#Características comuns às entidades da Administração Indireta]]: criação por lei × autorização para as quatro entidades.
@@ -1366,18 +1586,39 @@ Consórcio público é a pessoa jurídica formada por **dois ou mais entes feder
 > **REsp 1.635.716-DF (STJ, 1ª Turma, 4/10/2022):** "Aplica-se a <mark>prescrição quinquenal</mark> do Decreto nº 20.910/1932 às empresas estatais prestadoras de serviços públicos essenciais, <span class="g-cond">não dedicadas à exploração de atividade econômica</span> com finalidade lucrativa e natureza concorrencial."
 
 > [!tip]- Lupa: a "autarquização" em três perguntas
-> - **A ideia em uma frase:** quanto mais a estatal se parece com o Estado (serviço público, sem lucro, sem concorrente), mais ela ganha as prerrogativas da Fazenda Pública.
+> **A ideia em uma frase:** quanto mais a estatal se parece com o Estado (serviço público, sem lucro, sem concorrente), mais ela <mark style="background:#fff88f">ganha as prerrogativas da Fazenda Pública</mark>.
 >
-> | | Exploradora (concorrência) | Prestadora em concorrência | Prestadora não concorrencial, sem lucro |
-> | --- | --- | --- | --- |
-> | Responsabilidade | subjetiva | objetiva | objetiva |
-> | Bens | privados, penhoráveis | os afetados ao serviço são impenhoráveis | impenhoráveis; execução por precatório |
-> | Imunidade recíproca | não | em regra não | **sim** (ACO 3410) |
-> | Poder de polícia | não | não | pode receber por lei (RE 633.782) |
-> | Falência | não | não | não |
+> **O passo a passo:** três perguntas. Só "sim, não, não" leva à autarquização.
+> 1. Presta serviço público?
+> 2. Visa lucro, distribui a acionistas ou tem ações em bolsa?
+> 3. Atua com concorrentes?
 >
-> - **O passo a passo:** (1) presta serviço público? (2) visa lucro, distribui a acionistas ou tem ações em bolsa? (3) atua com concorrentes? Só "sim, não, não" leva à autarquização.
-> - **O erro clássico:** dar imunidade porque a estatal "é da Administração"; negar falência só à prestadora (nenhuma estatal vai à falência); chamar a estatal autarquizada de "Fazenda Pública" (ela ganha prerrogativas, mas continua de direito privado).
+> ```text
+> EXPLORADORA (concorrência)
+> ├─ responsabilidade: subjetiva
+> ├─ bens: privados, penhoráveis
+> └─ imunidade e poder de polícia: não
+>
+> PRESTADORA EM CONCORRÊNCIA
+> ├─ responsabilidade: objetiva
+> ├─ bens afetados ao serviço: impenhoráveis
+> ├─ imunidade: em regra não
+> └─ poder de polícia: não
+>
+> PRESTADORA NÃO CONCORRENCIAL, SEM LUCRO
+> ├─ responsabilidade: objetiva
+> ├─ bens: impenhoráveis
+> ├─ execução: por precatório
+> ├─ imunidade: SIM
+> └─ poder de polícia: pode receber por lei
+> ```
+>
+> A imunidade é a recíproca (o "sim" vem da ACO 3410); o poder de polícia por lei, do RE 633.782. Falência: <mark style="background:rgba(255,0,0,0.25)">nenhuma das três</mark>.
+>
+> **O erro clássico:**
+> - Dar imunidade porque a estatal "é da Administração".
+> - Negar falência só à prestadora (nenhuma estatal vai à falência).
+> - Chamar a estatal autarquizada de "Fazenda Pública" (ela ganha prerrogativas, mas continua de direito privado).
 
 > [!info]- Ponte
 > - [[P2 - Direito Tributário#Imunidades: recíproca, religiosa, assistencial, cultural e musical (jurisprudência)]]: imunidade recíproca e a extensão do § 2º.
@@ -1438,12 +1679,34 @@ Consórcio público é a pessoa jurídica formada por **dois ou mais entes feder
 > **ADI 7.331/DF (STF, julgamento finalizado em 9/5/2024):** "<mark>São constitucionais as normas dos incisos I e II</mark> do § 2º do art. 17 da Lei 13.303/2016, que impõem vedações à indicação de membros para o Conselho de Administração e para a diretoria de empresas estatais (CF, art. 173, § 1º)."
 
 > [!tip]- Lupa: os números do art. 17
-> - **A ideia em uma frase:** a Lei das Estatais pede experiência (10 ou 4 anos) e afasta quem esteve perto da política (36 meses) ou do negócio (3 anos).
-> - **O passo a passo:**
->   1. **10 anos** na área; ou **4 anos** em chefia superior, DAS-4, docência ou pesquisa; ou **4 anos** como profissional liberal.
->   2. Empregado de carreira se livra da exigência só com concurso **+** mais de 10 anos na casa **+** gestão superior.
->   3. Partido ou campanha: quarentena de **36 meses**. Contrato com a estatal ou o ente: **3 anos**. Parentes: até o **3º grau**, só para a lista do inciso I.
-> - **O erro clássico:** tratar o dirigente como celetista ou estatutário (o vínculo é especial); exigir PAD para demitir empregado de estatal (basta motivação); aplicar o teto à estatal que não depende do ente.
+> **A ideia em uma frase:** a Lei das Estatais pede experiência (10 ou 4 anos) e afasta quem esteve perto da política (36 meses) ou do negócio (3 anos).
+>
+> **O passo a passo:**
+>
+> ```text
+> EXPERIÊNCIA (basta uma)
+> ├─ 10 anos na área
+> ├─ 4 anos em chefia superior, DAS-4,
+> │  docência ou pesquisa
+> └─ 4 anos como profissional liberal
+>
+> EMPREGADO DE CARREIRA SEM A EXIGÊNCIA
+>   concurso
+> + mais de 10 anos na casa
+> + gestão superior
+>
+> QUARENTENA
+> ├─ partido ou campanha → 36 meses
+> └─ contrato com a estatal ou o ente
+>      └─ 3 anos
+> ```
+>
+> O empregado de carreira <span class="g-cond">só se livra da exigência com os três requisitos somados</span>. Parentes: até o <span class="g-num">**3º grau**</span>, só para a lista do inciso I.
+>
+> **O erro clássico:**
+> - Tratar o dirigente como celetista ou estatutário (<mark style="background:rgba(255,0,0,0.25)">o vínculo é especial</mark>).
+> - Exigir PAD para demitir empregado de estatal (basta motivação).
+> - Aplicar o teto à estatal que não depende do ente.
 
 > [!info]- Ponte
 > - [[P1 - Direito Administrativo#Classificação dos Agentes Públicos]]: empregado público × servidor estatutário.
@@ -1465,7 +1728,7 @@ Consórcio público é a pessoa jurídica formada por **dois ou mais entes feder
   - o Conselho de Administração pode alterar os valores para refletir a variação de custos (art. 29, § 3º).
 
 > [!tip]- Lupa: dispensa por valor na Lei 13.303 × na Lei 14.133
-> - **A ideia em uma frase:** os números são os mesmos (100 e 50 mil); o que muda é a palavra, a lista e a atualização.
+> **A ideia em uma frase:** os números são os mesmos (100 e 50 mil); o que muda é a palavra, a lista e a atualização.
 >
 > | | Lei 13.303 (estatais) | Lei 14.133 |
 > | --- | --- | --- |
@@ -1473,7 +1736,9 @@ Consórcio público é a pessoa jurídica formada por **dois ou mais entes feder
 > | Valor maior vale para | obras e serviços de engenharia | também manutenção de veículos |
 > | Atualização | Conselho de Administração pode alterar | anual, por decreto |
 >
-> - **O erro clássico:** dizer que a estatal que vende o próprio produto "dispensa" licitação pelos casos de dispensável (é licitação **dispensada**, fora da lei inteira); aplicar a Lei 14.133 às estatais por inteiro.
+> **O erro clássico:**
+> - Dizer que a estatal que vende o próprio produto "dispensa" licitação pelos casos de dispensável (<mark style="background:rgba(255,0,0,0.25)">é licitação **dispensada**</mark>, fora da lei inteira).
+> - Aplicar a Lei 14.133 às estatais por inteiro.
 
 > [!info]- Ponte
 > - [[P1 - Direito Administrativo#Contratação direta (arts. 72 a 75)]]: dispensa e inexigibilidade na Lei 14.133, para comparar.
@@ -1508,7 +1773,7 @@ Consórcio público é a pessoa jurídica formada por **dois ou mais entes feder
 > **RO 275-PR (STJ, Segunda Turma, julgado em 4/2/2025):** "A Lei das Estatais (Lei n. 13.303/2016) <mark style="background:rgba(255,0,0,0.25)">não incide às empresas supranacionais</mark>, condição da Itaipu Binacional."
 
 > [!tip]- Lupa: EP × SEM em três linhas
-> - **A ideia em uma frase:** SEM é sempre S.A., com sócio privado e na Justiça Estadual; EP tem qualquer forma, só dinheiro público e, se federal, Justiça Federal.
+> **A ideia em uma frase:** <mark style="background:#fff88f">SEM é sempre S.A.</mark>, com sócio privado e na Justiça Estadual; EP tem qualquer forma, só dinheiro público e, se federal, Justiça Federal.
 >
 > | | Empresa pública | Sociedade de economia mista |
 > | --- | --- | --- |
@@ -1516,7 +1781,11 @@ Consórcio público é a pessoa jurídica formada por **dois ou mais entes feder
 > | Capital | só público (outros entes, autarquias e até SEM) | público + privado, maioria votante pública |
 > | Foro, se federal | Justiça Federal | Justiça Estadual (Federal se a União intervier) |
 >
-> - **O erro clássico:** "SEM sob forma de S.A. **ou Ltda.**"; "EP não pode ser S.A."; ver capital de SEM numa EP e concluir que ela virou SEM (o capital continua todo público); dizer que a personalidade jurídica ou o controle estatal diferenciam as duas (são iguais).
+> **O erro clássico:**
+> - "SEM sob forma de S.A. **ou Ltda.**".
+> - "EP não pode ser S.A.".
+> - Ver capital de SEM numa EP e concluir que ela virou SEM (<mark style="background:rgba(255,0,0,0.25)">o capital continua todo público</mark>).
+> - Dizer que a personalidade jurídica ou o controle estatal diferenciam as duas (são iguais).
 
 > [!info]- Ponte
 > - [[P1 - Direito Administrativo#As quatro entidades — características comparadas]]: o quadro com as quatro entidades lado a lado.
@@ -1561,9 +1830,19 @@ Consórcio público é a pessoa jurídica formada por **dois ou mais entes feder
     - Controle: sujeitam-se à prestação de contas e fiscalização do Tribunal de Contas da União (TCU).
 
 > [!tip]- Lupa: Quadro Comparativo dos Instrumentos de Parceria do 3º Setor
-> - **A ideia em uma frase**: OS usa Contrato de Gestão (discricionário); OSCIP usa Termo de Parceria (vinculado pelo Min. da Justiça); OSC usa Colaboração/Fomento/Acordo (MROSC).
-> - **Passo a passo / exemplo concreto**: O hospital público que entrega toda a gestão administrativa e médica a uma entidade sem fins lucrativos firma Contrato de Gestão com uma OS qualificada pelo Estado. Se uma ONG de proteção animal busca verba pública para projeto desenhado por ela própria, firma Termo de Fomento com base no MROSC.
-> - **O erro clássico**: Dizer que a qualificação como OS é ato vinculado. Apenas a qualificação como OSCIP perante o Ministério da Justiça é ato vinculado; a qualificação como OS é discricionária e privativa do Chefe do Executivo.
+> **A ideia em uma frase:** cada entidade tem o seu instrumento, e só a qualificação da OSCIP é vinculada.
+>
+> | Entidade | Instrumento | Observação |
+> | --- | --- | --- |
+> | OS | Contrato de Gestão | discricionário |
+> | OSCIP | Termo de Parceria | vinculado pelo Min. da Justiça |
+> | OSC | Colaboração/Fomento/Acordo | MROSC |
+>
+> **Exemplo concreto:**
+> - O hospital público que entrega toda a gestão administrativa e médica a uma entidade sem fins lucrativos firma **Contrato de Gestão** com uma OS qualificada pelo Estado.
+> - Se uma ONG de proteção animal busca verba pública para projeto <mark style="background:#fff88f">desenhado por ela própria</mark>, firma **Termo de Fomento** com base no MROSC.
+>
+> **O erro clássico:** dizer que a qualificação como OS é ato vinculado. Apenas a qualificação como OSCIP perante o Ministério da Justiça é ato vinculado; <mark style="background:rgba(255,0,0,0.25)">a qualificação como OS é discricionária</mark> e privativa do Chefe do Executivo.
 
 > [!quote]- Texto literal: Lei 9.637/98, arts. 1º e 5º; Lei 9.790/99, art. 1º; Lei 13.019/14, art. 2º (PDF 5 pp. 6–35)
 > Art. 1º (Lei 9.637/98). O <span class="g-comp">Poder Executivo</span> poderá qualificar como organizações sociais pessoas jurídicas de direito privado, sem fins lucrativos, cujas atividades sejam dirigidas ao <mark>ensino, à pesquisa científica, ao desenvolvimento tecnológico</mark>, à proteção e preservação do meio ambiente, à cultura e à saúde, atendidos aos requisitos previstos nesta Lei.
@@ -1617,9 +1896,18 @@ Consórcio público é a pessoa jurídica formada por **dois ou mais entes feder
 > **ADI 1.956/PR (ementa, trecho):** "Longe de significar a “privatização” de uma atividade essencialmente estatal, o modelo adotado pelo Estado do Paraná permite uma nova forma de gestão, mais eficiente, por não se sujeitar às amarras burocráticas e administrativas das pessoas jurídicas de direito público, mas ao mesmo tempo sujeita a <mark>amplos meios de controle finalístico</mark> que asseguram seu funcionamento regular e o atendimento da sua finalidade institucional."
 
 > [!tip]- Lupa: Sistema S clássico × "novo" serviço social autônomo
-> - **A ideia em uma frase:** no clássico, a lei só autoriza e a categoria econômica cria e dirige; no novo, o Executivo cria, nomeia o presidente e paga pelo orçamento, o que, para a doutrina, serve para fugir de licitação e concurso.
-> - **Passo a passo:** pergunte (1) quem registrou o ato constitutivo (particular × Executivo); (2) de onde vem o dinheiro (contribuição parafiscal × orçamento da União); (3) há contrato de gestão e supervisão ministerial? Três "particular / parafiscal / não" = clássico. Ex. do PDF: Sest e Senat (clássicos) × Embratur de 2019 (novo) (p. 7–9).
-> - **O erro clássico:** dizer que o Sistema S faz concurso, segue a Lei 14.133 ou é julgado na Justiça Federal porque arrecada tributo. Nada disso: processo seletivo, regulamento próprio e Justiça Estadual (Súm. 516).
+> **A ideia em uma frase:** no clássico, a lei só autoriza e <mark style="background:#fff88f">a categoria econômica cria e dirige</mark>. No novo, o Executivo cria, nomeia o presidente e paga pelo orçamento, o que, para a doutrina, serve para fugir de licitação e concurso.
+>
+> **Passo a passo:** três perguntas separam os dois.
+>
+> | Pergunta | Clássico | Novo |
+> | --- | --- | --- |
+> | Quem registrou o ato constitutivo? | particular | Executivo |
+> | De onde vem o dinheiro? | contribuição parafiscal | orçamento da União |
+> | Há contrato de gestão e supervisão ministerial? | não | sim |
+> | Ex. do PDF (p. 7–9) | Sest e Senat | Embratur de 2019 |
+>
+> **O erro clássico:** dizer que o Sistema S faz concurso, segue a Lei 14.133 ou é julgado na Justiça Federal porque arrecada tributo. Nada disso: <mark style="background:rgba(255,0,0,0.25)">processo seletivo, regulamento próprio e Justiça Estadual</mark> (Súm. 516).
 
 > [!info]- Ponte
 > - [[P1 - Direito Administrativo#Sujeitos passivo e ativo (arts. 1º a 3º, 8º e 8º-A)]]: a entidade que recebe contribuição parafiscal é sujeito passivo da improbidade.
@@ -1668,9 +1956,34 @@ Consórcio público é a pessoa jurídica formada por **dois ou mais entes feder
 > **ADI 1.923 (interpretação conforme, como resumida no PDF):** (i) o procedimento de qualificação seja <mark>conduzido de forma pública, objetiva e impessoal</mark>, com observância dos princípios do caput do art. 37 da Constituição Federal, e de acordo com parâmetros fixados em abstrato segundo o que prega o art. 20 da Lei nº 9.637/98; (ii) a celebração do contrato de gestão seja conduzida de forma pública, objetiva e impessoal, com observância dos princípios do caput do art. 37 da Constituição Federal; (iii) as hipóteses de dispensa de licitação para contratações (Lei nº 8.666/93, art. 24, XXIV) e outorga de permissão de uso de bem público (Lei nº 9.637/98, art. 12, § 3º) sejam conduzidas de forma pública, objetiva e impessoal, com observância dos princípios do caput do art. 37 da Constituição Federal; (iv) os contratos a serem celebrados pela Organização Social com terceiros, com recursos públicos, sejam conduzidos de forma pública, objetiva e impessoal, com observância dos princípios do caput do art. 37 da Constituição Federal, e nos termos do <mark>regulamento próprio a ser editado por cada entidade</mark>; (v) a seleção de pessoal pelas Organizações Sociais seja conduzida de forma pública, objetiva e impessoal, com observância dos princípios do caput do art. 37 da CF, e nos termos do regulamento próprio a ser editado por cada entidade; e (vi) <mark>para afastar qualquer interpretação que restrinja o controle</mark>, pelo Ministério Público e pelo Tribunal de Contas da União, da aplicação de verbas públicas.
 
 > [!tip]- Lupa: os dois "contratos de gestão" e as duas licitações
-> - **A ideia em uma frase:** o mesmo nome serve a duas coisas, e a licitação aparece em dois momentos diferentes; a banca troca um pelo outro.
-> - **Passo a passo:** (1) quem assina? Poder Público + entidade privada qualificada = contrato de gestão da OS (Lei 9.637); Poder Público + autarquia ou fundação = contrato do art. 37, § 8º, que leva à agência executiva. (2) licitação para escolher a OS? Não: é parceria, com seleção impessoal (ADI 1.923). (3) licitação quando a OS compra com dinheiro público? Também não: regulamento próprio, publicado em 90 dias, com os princípios do art. 37. Ex. do PDF: o Ministério da Saúde entrega a gestão de um hospital a uma OS, que usa o prédio por permissão de uso e pode receber os servidores cedidos (p. 12 e 18).
-> - **O erro clássico:** "a OS adquire a qualificação por licitação" ou "a OS segue a Lei 14.133". Outro: chamar de **subsidiária** a responsabilidade de quem fiscaliza e não avisa o TCU; ela é **solidária** (art. 9º).
+> **A ideia em uma frase:** o mesmo nome serve a duas coisas, e a licitação aparece em dois momentos diferentes; a banca troca um pelo outro.
+>
+> **Passo a passo:**
+>
+> ```text
+> "CONTRATO DE GESTÃO": quem assina com
+> o Poder Público?
+> ├─ entidade privada qualificada
+> │    └─ contrato da OS (Lei 9.637)
+> └─ autarquia ou fundação
+>      └─ contrato do art. 37, § 8º
+>           └─ leva à agência executiva
+>
+> LICITAÇÃO: em que momento?
+> ├─ escolher a OS → não: é parceria, com
+> │    seleção impessoal (ADI 1.923)
+> └─ OS compra com dinheiro público
+>      └─ também não: regulamento próprio
+> ```
+>
+> O regulamento próprio é publicado em <span class="g-prazo">90 dias</span>, com os princípios do art. 37.
+>
+> **Ex. do PDF:** o Ministério da Saúde entrega a gestão de um hospital a uma OS, que usa o prédio por permissão de uso e pode receber os servidores cedidos (p. 12 e 18).
+>
+> **O erro clássico:**
+> - "A OS adquire a qualificação por licitação".
+> - "A OS segue a Lei 14.133".
+> - Chamar de **subsidiária** a responsabilidade de quem fiscaliza e não avisa o TCU; <mark style="background:rgba(255,0,0,0.25)">ela é **solidária**</mark> (art. 9º).
 
 > [!info]- Ponte
 > - [[P1 - Direito Administrativo#Agências reguladoras e agências executivas]]: o contrato de gestão do art. 37, § 8º, que qualifica a agência executiva.
@@ -1741,9 +2054,24 @@ Consórcio público é a pessoa jurídica formada por **dois ou mais entes feder
 > IX - parecer e relatório de auditoria, <span class="g-cond">se for o caso</span>.
 
 > [!tip]- Lupa: separar OS de OSCIP em três perguntas
-> - **A ideia em uma frase:** a OS é a escolhida do governo para gerir um serviço; a OSCIP é a entidade que cumpre a lei e tem direito ao título.
-> - **Passo a passo:** (1) quem qualifica e como? Presidente, por juízo de conveniência = OS; Ministério da Justiça, de forma vinculada = OSCIP. (2) que papel se assina? Contrato de gestão = OS; termo de parceria = OSCIP. (3) qual a lista? 6 áreas = OS; rol longo, com educação e saúde **gratuitas** e a vedação expressa de cooperativa e de OS = OSCIP. Ex. do PDF: associação de voluntariado pode virar OSCIP; cooperativa de trabalhadores rurais, não (p. 76 e 99).
-> - **O erro clássico:** trocar os instrumentos (OSCIP com contrato de gestão), pôr a OSCIP sob ato discricionário, ou trocar o Ministério da Justiça por outro (Casa Civil, Desenvolvimento Social, "Ação Social"). Nas provas de Administração, a FGV também pede "a organização que recebe qualificação do governo" e dá OSCIP como gabarito, mesmo com OS entre as opções (TCE-PA 2024 e Macaé 2024): fique com a resposta da banca.
+> **A ideia em uma frase:** a OS é a escolhida do governo para gerir um serviço; a OSCIP é a entidade que <mark style="background:#fff88f">cumpre a lei e tem direito ao título</mark>.
+>
+> **Passo a passo:** três perguntas separam as duas.
+>
+> | Pergunta | OS | OSCIP |
+> | --- | --- | --- |
+> | Quem qualifica e como? | Presidente, por juízo de conveniência | Ministério da Justiça, de forma vinculada |
+> | Que papel se assina? | contrato de gestão | termo de parceria |
+> | Qual a lista? | 6 áreas | rol longo, com educação e saúde **gratuitas** e a vedação expressa de cooperativa e de OS |
+>
+> **Ex. do PDF:** associação de voluntariado pode virar OSCIP; <span class="g-cond">cooperativa de trabalhadores rurais, não</span> (p. 76 e 99).
+>
+> **O erro clássico:**
+> - Trocar os instrumentos (<mark style="background:rgba(255,0,0,0.25)">OSCIP com contrato de gestão</mark>).
+> - Pôr a OSCIP sob ato discricionário.
+> - Trocar o Ministério da Justiça por outro (Casa Civil, Desenvolvimento Social, "Ação Social").
+>
+> **Nas provas de Administração**, a FGV também pede "a organização que recebe qualificação do governo" e dá OSCIP como gabarito, mesmo com OS entre as opções (TCE-PA 2024 e Macaé 2024): fique com a resposta da banca.
 
 > [!info]- Ponte
 > - [[P1 - Direito Administrativo#- Convênios, Consórcios e Instrumentos Congêneres.]]: o termo de parceria somou-se ao convênio tradicional.
@@ -1853,9 +2181,37 @@ Consórcio público é a pessoa jurídica formada por **dois ou mais entes feder
 > O PDF não transcreve o inciso III do art. 39 (dirigente membro de Poder ou do MP) nem o art. 72, III. Os dois aparecem só nos comentários das questões (p. 71 e 75). A teoria do PDF termina no art. 35: execução, monitoramento, prestação de contas e sanções (arts. 36 a 78) ficam para conferir na lei.
 
 > [!tip]- Lupa: chamamento público × licitação
-> - **A ideia em uma frase:** o chamamento escolhe um **parceiro** (que, com a Administração, persegue um interesse comum), enquanto a licitação escolhe um **contratado** (que tem interesse oposto ao dela); por isso a lei imita a licitação, mas muda as peças.
-> - **Passo a passo:** (1) há transferência de recursos? Sem recursos = acordo de cooperação, sem chamamento, salvo comodato ou doação. (2) recurso de emenda parlamentar? Não se faz chamamento. (3) se for o caso, é dispensável (escolha do gestor) ou inexigível (não há competição)? (4) se houver chamamento: edital com 30 dias, julgamento pela comissão, **habilitação depois**, homologação sem direito à assinatura. Exemplo do PDF: "X" pediu R$ 100 mil e foi inabilitada; "Y", segunda colocada, assina por **R$ 110 mil**, que é a proposta dela, e não a de "X" (p. 53).
-> - **O erro clássico:** dizer que a cláusula territorial é vedada (é admitida), que o acordo de cooperação exige chamamento, que a homologação obriga a celebração ou que a segunda colocada assume a proposta da primeira. Também confundir os anos de existência: 1 ano para **município**, 3 anos para a **União** (a OSCIP federal também pede 3).
+> **A ideia em uma frase:** o chamamento escolhe um **parceiro** (que, com a Administração, persegue um <mark style="background:#fff88f">interesse comum</mark>), enquanto a licitação escolhe um **contratado** (que tem interesse oposto ao dela). Por isso a lei imita a licitação, mas muda as peças.
+>
+> **Passo a passo:**
+>
+> ```text
+> há transferência de recursos?
+> ├─ não → acordo de cooperação
+> │    └─ sem chamamento, salvo
+> │       comodato ou doação
+> └─ sim
+>      ├─ emenda parlamentar?
+>      │    └─ não se faz chamamento
+>      ├─ é o caso de afastar?
+>      │    ├─ dispensável: escolha do gestor
+>      │    └─ inexigível: não há competição
+>      └─ houve chamamento:
+>           1. edital com 30 dias
+>           2. julgamento pela comissão
+>           3. habilitação DEPOIS
+>           4. homologação, sem direito
+>              à assinatura
+> ```
+>
+> **Exemplo do PDF:** "X" pediu R$ 100 mil e foi inabilitada; "Y", segunda colocada, assina por <span class="g-num">**R$ 110 mil**</span>, que é a proposta dela, e não a de "X" (p. 53).
+>
+> **O erro clássico:**
+> - Dizer que a cláusula territorial é vedada (<mark style="background:rgba(255,0,0,0.25)">é admitida</mark>).
+> - Dizer que o acordo de cooperação exige chamamento.
+> - Dizer que a homologação obriga a celebração.
+> - Dizer que a segunda colocada assume a proposta da primeira.
+> - Confundir os anos de existência: 1 ano para **município**, 3 anos para a **União** (a OSCIP federal também pede 3).
 
 > [!info]- Ponte
 > - [[P1 - Direito Administrativo#- Licitações e Contratos Administrativos (Lei nº 14.133/2021).]]: as mesmas categorias de dispensa e inexigibilidade, mas o chamamento não é modalidade licitatória.
@@ -2019,9 +2375,28 @@ resumo tec: (https://www.tecconcursos.com.br/aulas/materias/1/assuntos/504).
 > "a motivação demonstrará <mark>a necessidade e a adequação da medida</mark> imposta ou da invalidação de ato, contrato, ajuste, processo ou norma administrativa, inclusive em face das possíveis alternativas"
 
 > [!tip]- Lupa: motivo, móvel e motivação
-> - **A ideia em uma frase:** motivo é **o que aconteceu** e a regra que se aplica (objetivo, externo); móvel é **o que o agente queria** (subjetivo, interno); motivação é **o papel** que expõe o motivo.
-> - **Passo a passo:** o servidor faltou (motivo de fato), o estatuto pune a falta (motivo de direito), o chefe queria se livrar dele (móvel), e o ato diz "considerando a falta do dia X, aplico advertência" (motivação). Motivo falso → vício de **motivo**; motivação ausente quando obrigatória → vício de **forma**; móvel de perseguição no ato discricionário → **desvio de finalidade**.
-> - **O erro clássico:** chamar o motivo de "situação subjetiva do agente" (isso é o móvel) ou achar que a teoria dos motivos determinantes só vale quando a motivação é obrigatória. Exonerar comissionado dispensa motivação, mas, se motivar, o motivo tem de ser verdadeiro.
+> **A ideia em uma frase:** motivo é **o que aconteceu** e a regra que se aplica (objetivo, externo); móvel é **o que o agente queria** (subjetivo, interno); motivação é <mark style="background:#fff88f">**o papel** que expõe o motivo</mark>.
+>
+> **Passo a passo:** o servidor faltou e o chefe o adverte.
+>
+> ```text
+> motivo de fato     o servidor faltou
+> motivo de direito  o estatuto pune a falta
+> móvel              o chefe queria se
+>                    livrar dele
+> motivação          "considerando a falta
+>                    do dia X, aplico
+>                    advertência"
+> ```
+>
+> Onde cai o vício:
+> - Motivo falso: vício de **motivo**.
+> - Motivação ausente quando obrigatória: <mark style="background:rgba(255,0,0,0.25)">vício de **forma**</mark>.
+> - Móvel de perseguição no ato discricionário: **desvio de finalidade**.
+>
+> **O erro clássico:**
+> - Chamar o motivo de "situação subjetiva do agente" (isso é o móvel).
+> - Achar que a teoria dos motivos determinantes só vale quando a motivação é obrigatória. Exonerar comissionado dispensa motivação, mas, <span class="g-cond">se motivar, o motivo tem de ser verdadeiro</span>.
 
 > [!info]- Ponte
 > - [[P1 - Direito Administrativo#Decisão e motivação (arts. 48 a 50)]]: o rol do art. 50 da Lei 9.784 e os §§ 1º (motivação por remissão a parecer) e 2º (meio mecânico), que a FGV cobrou no ENAM 2025.
@@ -2053,9 +2428,25 @@ resumo tec: (https://www.tecconcursos.com.br/aulas/materias/1/assuntos/504).
 > O desvio de finalidade "se verifica quando o agente pratica o ato visando a <mark>fim diverso daquele previsto</mark>, explícita ou implicitamente, na regra de competência".
 
 > [!tip]- Lupa: o que se convalida
-> - **A ideia em uma frase:** só se salvam os vícios de **competência** e de **forma** ("FOCO"); finalidade, motivo e objeto são insanáveis.
-> - **Passo a passo:** (1) o vício é de quem praticou? se não for competência exclusiva, a autoridade competente ratifica; (2) é de forma? se não era essencial nem atingiu direito, corrige; (3) é de finalidade, motivo ou objeto? anula.
-> - **O erro clássico:** convalidar ato de competência **exclusiva** praticado por outro, ou tratar a falta de motivação obrigatória como vício de motivo (é de forma, e pode ser suprida pela motivação posterior nas condições da p. 52).
+> **A ideia em uma frase:** só se salvam os vícios de <mark style="background:#fff88f">**competência** e de **forma**</mark> ("FOCO"); finalidade, motivo e objeto são insanáveis.
+>
+> **Passo a passo:**
+>
+> ```text
+> onde está o vício?
+> ├─ COMPETÊNCIA (quem praticou)
+> │    └─ se não for exclusiva, a autoridade
+> │       competente ratifica
+> ├─ FORMA
+> │    └─ se não era essencial nem atingiu
+> │       direito, corrige
+> └─ FINALIDADE, MOTIVO ou OBJETO
+>      └─ anula
+> ```
+>
+> **O erro clássico:**
+> - Convalidar ato de competência <span class="g-cond">**exclusiva**</span> praticado por outro.
+> - Tratar a falta de motivação obrigatória como vício de motivo (<mark style="background:rgba(255,0,0,0.25)">é de forma</mark>, e pode ser suprida pela motivação posterior nas condições da p. 52).
 
 > [!info]- Ponte
 > - [[P1 - Direito Administrativo#- Ausência de Competência: agente de fato.]]: o agente de fato e a teoria da aparência.
@@ -2133,9 +2524,29 @@ resumo tec: (https://www.tecconcursos.com.br/aulas/materias/1/assuntos/504).
 > Nos processos perante o <span class="g-comp">TCU</span> asseguram-se o contraditório e a ampla defesa quando da decisão puder resultar anulação ou revogação de ato administrativo que beneficie o interessado, <span class="g-cond">excetuada a apreciação da legalidade do ato de concessão inicial</span> de aposentadoria, reforma e pensão.
 
 > [!tip]- Lupa: simples, complexo ou composto
-> - **A ideia em uma frase:** conte **vontades** e **atos**: uma vontade é simples (mesmo que seja de um colegiado); duas vontades fundidas num ato só é complexo; um ato principal mais um ato que o aprova é composto.
-> - **Passo a passo:** (1) quantos órgãos se manifestam? um só, ainda que colegiado, é simples; (2) se são dois ou mais, as manifestações formam **um** ato (portaria interministerial, nomeação de ministro do STF depois da aprovação do Senado, aposentadoria com registro no TCU) ou **dois** (ato principal + visto, aprovação ou homologação de outra autoridade)? um é complexo, dois é composto.
-> - **O erro clássico:** chamar de complexa a decisão de colegiado (é simples) ou de composta a aposentadoria, que o STF trata como complexa. E esquecer que o ato complexo só se **revoga** com as mesmas vontades que o formaram (STJ, MS 14.731, no `###` de revogação).
+> **A ideia em uma frase:** <mark style="background:#fff88f">conte **vontades** e **atos**</mark>. Uma vontade é simples (mesmo que seja de um colegiado); duas vontades fundidas num ato só é complexo; um ato principal mais um ato que o aprova é composto.
+>
+> **Passo a passo:**
+>
+> ```text
+> quantos órgãos se manifestam?
+> ├─ um só, ainda que colegiado
+> │    └─ SIMPLES
+> └─ dois ou mais: formam quantos atos?
+>      ├─ UM ato → COMPLEXO
+>      │    portaria interministerial;
+>      │    ministro do STF, nomeado depois
+>      │    da aprovação do Senado;
+>      │    aposentadoria com registro no TCU
+>      └─ DOIS atos → COMPOSTO
+>           ato principal + visto, aprovação
+>           ou homologação de outra autoridade
+> ```
+>
+> **O erro clássico:**
+> - Chamar de complexa a decisão de colegiado (é simples).
+> - Chamar de composta a aposentadoria, que <mark style="background:rgba(255,0,0,0.25)">o STF trata como complexa</mark>.
+> - Esquecer que o ato complexo só se **revoga** com as mesmas vontades que o formaram (STJ, MS 14.731, no `###` de revogação).
 
 > [!info]- Ponte
 > - [[P1 - Direito Administrativo#- Controle da administração pública no direito brasileiro.]]: registro de aposentadoria no Tribunal de Contas e o prazo do art. 54.
@@ -2176,9 +2587,24 @@ resumo tec: (https://www.tecconcursos.com.br/aulas/materias/1/assuntos/504).
 > Compete exclusivamente ao <span class="g-comp">Congresso Nacional</span> "sustar os atos normativos do Poder Executivo que <mark>exorbitem do poder regulamentar</mark> ou dos limites de delegação legislativa".
 
 > [!tip]- Lupa: os três pareceres
-> - **A ideia em uma frase:** "obrigatório" fala de **pedir** o parecer; "vinculante" fala de **seguir** o parecer.
-> - **Passo a passo:** (1) a lei manda ouvir o órgão? se não manda, o parecer é **facultativo** e a autoridade decide como quiser; (2) se manda e só manda ouvir, é **obrigatório**: a falta dele é **vício de forma**, mas a autoridade pode decidir contra a opinião; (3) se manda ouvir e acatar, é **vinculante** (aposentadoria por invalidez presa ao laudo da junta médica, em Di Pietro).
-> - **O erro clássico:** achar que o parecer obrigatório prende a autoridade às suas conclusões "sob pena de responsabilidade" (Cespe, Câmara dos Deputados 2014, no PDF p. 104: errado).
+> **A ideia em uma frase:** "obrigatório" fala de **pedir** o parecer; "vinculante" fala de <mark style="background:#fff88f">**seguir** o parecer</mark>.
+>
+> **Passo a passo:**
+>
+> ```text
+> a lei manda ouvir o órgão?
+> ├─ não → FACULTATIVO
+> │    └─ a autoridade decide como quiser
+> └─ sim: manda também acatar?
+>      ├─ só ouvir → OBRIGATÓRIO
+>      │    ├─ sem ele: vício de forma
+>      │    └─ pode decidir contra a opinião
+>      └─ ouvir e acatar → VINCULANTE
+> ```
+>
+> Exemplo de vinculante: aposentadoria por invalidez presa ao laudo da junta médica, em Di Pietro.
+>
+> **O erro clássico:** achar que o parecer <mark style="background:rgba(255,0,0,0.25)">obrigatório</mark> prende a autoridade às suas conclusões "sob pena de responsabilidade" (Cespe, Câmara dos Deputados 2014, no PDF p. 104: errado).
 
 > [!info]- Ponte
 > - [[P1 - Direito Administrativo#Poder regulamentar (normativo)]]: decreto executivo × autônomo e o art. 84, VI, da CF.
@@ -2221,9 +2647,27 @@ resumo tec: (https://www.tecconcursos.com.br/aulas/materias/1/assuntos/504).
   - Fundamento: <mark style="background:#fff88f">**poder disciplinar**</mark> (servidores e particulares com vínculo especial, como o contratado) ou <mark style="background:#fff88f">**poder de polícia**</mark> (sempre sanção externa).
 
 > [!tip]- Lupa: licença, autorização ou permissão
-> - **A ideia em uma frase:** cumpriu os requisitos e **tem direito**? licença; a Administração **ainda escolhe** e o interesse é sobretudo do particular? autorização; a escolha é dela e o uso privativo serve sobretudo ao público? permissão.
-> - **Passo a passo:** (1) a lei obriga a conceder a quem preenche os requisitos? licença (vinculada, definitiva; acaba por cassação ou anulação, não por revogação); (2) senão, é discricionária e precária: quem ganha mais, o particular (arma, fechar a rua para a festa da associação) ou o público (quiosque na praia)? autorização ou permissão; (3) é delegação de **serviço público** com licitação? permissão como contrato (Lei 8.987).
-> - **O erro clássico:** dizer que a licença se revoga, ou chamar de licença o fechamento de rua para festa (é autorização, Paulínia 2016 e MACAEPREV 2024).
+> **A ideia em uma frase:** cumpriu os requisitos e <mark style="background:#fff88f">**tem direito**</mark>? Licença. A Administração **ainda escolhe** e o interesse é sobretudo do particular? Autorização. A escolha é dela e o uso privativo serve sobretudo ao público? Permissão.
+>
+> **Passo a passo:**
+>
+> ```text
+> a lei obriga a conceder a quem
+> preenche os requisitos?
+> ├─ sim → LICENÇA (vinculada, definitiva)
+> └─ não → discricionária e precária
+>      quem ganha mais?
+>      ├─ o particular → AUTORIZAÇÃO
+>      │    arma; fechar a rua para a
+>      │    festa da associação
+>      └─ o público → PERMISSÃO
+>           quiosque na praia
+> ```
+>
+> - A licença acaba por cassação ou anulação, <mark style="background:rgba(255,0,0,0.25)">não por revogação</mark>.
+> - É delegação de **serviço público** com licitação? Permissão como contrato (Lei 8.987).
+>
+> **O erro clássico:** dizer que a licença se revoga, ou chamar de licença o fechamento de rua para festa (é autorização, Paulínia 2016 e MACAEPREV 2024).
 
 > [!info]- Ponte
 > - [[P1 - Direito Administrativo#Poder de polícia: atributos, meios de atuação e ciclo]]: o consentimento de polícia (licença e autorização) como fase do ciclo.
@@ -2339,16 +2783,35 @@ resumo tec: (https://www.tecconcursos.com.br/aulas/materias/1/assuntos/504).
 > **MS 14.731/DF (STJ, Primeira Seção, julgado em 14/12/2016):** "Por simetria, apenas se admite a revogação do ato administrativo <mark>por autoridade/órgão competente para produzi-lo</mark>."
 
 > [!tip]- Lupa: anulação, revogação, cassação ou caducidade
-> - **A ideia em uma frase:** pergunte **por que** o ato morre: nasceu ilegal (anulação), ficou inconveniente (revogação), o beneficiário descumpriu as condições (cassação) ou uma lei nova o proibiu (caducidade).
+> **A ideia em uma frase:** pergunte <mark style="background:#fff88f">**por que** o ato morre</mark>: nasceu ilegal (anulação), ficou inconveniente (revogação), o beneficiário descumpriu as condições (cassação) ou uma lei nova o proibiu (caducidade).
 >
-> | | Ato atingido | Causa | Quem faz | Natureza e efeitos |
-> | --- | --- | --- | --- | --- |
-> | Anulação | ilegal | vício de legalidade | Administração ou Judiciário (provocado) | ex tunc (modulável) |
-> | Revogação | válido, discricionário | mérito superveniente | só a Administração que editou | ex nunc |
-> | Cassação | válido | falta do beneficiário | Administração | vinculada e sancionatória |
-> | Caducidade | válido | lei superveniente | Administração (retirada) | "ilegalidade posterior" |
+> ```text
+> ANULAÇÃO: ato ilegal
+> ├─ causa: vício de legalidade
+> ├─ quem: Administração ou Judiciário
+> │        (provocado)
+> └─ efeito: ex tunc (modulável)
 >
-> - **O erro clássico:** "revogar" o ato ilegal, revogar a licença (vinculada: cassa-se ou anula-se) ou dar efeito ex nunc à convalidação (ela retroage, como a anulação).
+> REVOGAÇÃO: ato válido, discricionário
+> ├─ causa: mérito superveniente
+> ├─ quem: só a Administração que editou
+> └─ efeito: ex nunc
+>
+> CASSAÇÃO: ato válido
+> ├─ causa: falta do beneficiário
+> ├─ quem: Administração
+> └─ natureza: vinculada e sancionatória
+>
+> CADUCIDADE: ato válido
+> ├─ causa: lei superveniente
+> ├─ quem: Administração (retirada)
+> └─ natureza: "ilegalidade posterior"
+> ```
+>
+> **O erro clássico:**
+> - "Revogar" o ato ilegal.
+> - Revogar a licença (<mark style="background:rgba(255,0,0,0.25)">vinculada: cassa-se ou anula-se</mark>).
+> - Dar efeito ex nunc à convalidação (ela retroage, como a anulação).
 
 > [!info]- Ponte
 > - [[P1 - Direito Administrativo#Vícios do ato administrativo]]: a lupa *o que se convalida* (FoCo) e os vícios de cada elemento.
@@ -2401,9 +2864,23 @@ resumo tec: (https://www.tecconcursos.com.br/aulas/materias/1/assuntos/504).
 - **Particulares em colaboração** (honoríficos): mesário, jurado e, nas questões da FGV, o **estagiário** são <mark style="background:#fff88f">agentes públicos sem cargo ou emprego</mark> (p. 8 e 13). **Notários e registradores** são delegatários de serviço público, aprovados em concurso, e <mark style="background:rgba(255,0,0,0.25)">não se aposentam compulsoriamente</mark>, porque não ocupam cargo efetivo (CF, art. 236) (p. 9; questões p. 222 e 279).
 
 > [!tip]- Lupa: classificar o agente numa história da FGV
-> - **A ideia em uma frase:** pergunte primeiro se a investidura foi regular (de direito ou de fato) e depois qual é o vínculo (cargo, emprego, função ou colaboração).
-> - **Passo a passo:** (1) concurso anulado depois de seis meses de exercício → agente de fato **putativo**; (2) jurado convocado → particular em colaboração, agente **de direito**; (3) concursado da Petrobras → empregado público **celetista**; (4) analista do MP ou do Judiciário → **estatutário** (órgãos da Administração direta); (5) concursado de autarquia → estatutário; de empresa pública ou SEM → celetista.
-> - **O erro clássico:** chamar o jurado de agente de fato; chamar o estagiário de "não agente"; pôr o concursado de empresa estatal no regime estatutário.
+> **A ideia em uma frase:** pergunte primeiro se a <mark style="background:#fff88f">investidura foi regular</mark> (de direito ou de fato) e depois qual é o vínculo (cargo, emprego, função ou colaboração).
+>
+> **Passo a passo:**
+>
+> | Na história | Classificação |
+> | --- | --- |
+> | Concurso anulado depois de seis meses de exercício | agente de fato **putativo** |
+> | Jurado convocado | particular em colaboração, agente **de direito** |
+> | Concursado da Petrobras | empregado público **celetista** |
+> | Analista do MP ou do Judiciário | **estatutário** (órgãos da Administração direta) |
+> | Concursado de autarquia | estatutário |
+> | Concursado de empresa pública ou SEM | celetista |
+>
+> **O erro clássico:**
+> - Chamar o <mark style="background:rgba(255,0,0,0.25)">jurado de agente de fato</mark>.
+> - Chamar o estagiário de "não agente".
+> - Pôr o concursado de empresa estatal no regime estatutário.
 
 > [!example]- Cobrado em prova (FGV, questões do PDF Estratégia, Agentes Públicos)
 > - FGV, Câmara dos Deputados 2023 → jurado = particular em colaboração, agente **de direito**; concurso anulado = agente de fato **putativo**; concursado da Petrobras = celetista, agente de direito (gab. D, p. 247).
@@ -2514,9 +2991,29 @@ resumo tec: (https://www.tecconcursos.com.br/aulas/materias/1/assuntos/504).
 > A suspensão dos direitos políticos prevista no artigo 15, III, da Constituição Federal ("condenação criminal transitada em julgado, enquanto durarem seus efeitos") <mark style="background:rgba(255,0,0,0.25)">não impede a nomeação e posse</mark> de candidato aprovado em concurso público, <span class="g-cond">desde que não incompatível com a infração penal</span> praticada, em respeito aos princípios da dignidade da pessoa humana e do valor social do trabalho (CF, art. 1º, III e IV) e do dever do Estado em proporcionar as condições necessárias para a harmônica integração social do condenado, objetivo principal da execução penal, nos termos do artigo 1º da LEP (Lei nº 7.210/84). O início do efetivo exercício do cargo ficará condicionado ao regime da pena ou à decisão judicial do juízo de execuções, que analisará a compatibilidade de horários.
 
 > [!tip]- Lupa: quando o aprovado tem direito de ser nomeado
-> - **A ideia em uma frase:** dentro das vagas, sempre; fora delas, só se a Administração passar alguém na frente dele.
-> - **Passo a passo:** (1) está dentro das vagas do edital? → tem direito, no momento que a Administração escolher, até o fim da validade; (2) nomearam alguém pior colocado? → tem direito (Súmula 15); (3) surgiram vagas ou abriram concurso novo? → só tem direito se houver preterição arbitrária e imotivada; (4) houve fato excepcional e motivado, ou extinção dos cargos pelo limite prudencial antes do fim da validade? → o direito cede.
-> - **O erro clássico:** "aprovado dentro das vagas tem mera expectativa de direito"; "nova vaga, por si, gera direito ao cadastro de reserva"; "nomeação tardia por decisão judicial gera indenização".
+> **A ideia em uma frase:** <mark style="background:#fff88f">dentro das vagas, sempre</mark>; fora delas, só se a Administração passar alguém na frente dele.
+>
+> **Passo a passo:**
+>
+> ```text
+> o aprovado tem direito à nomeação?
+> ├─ está dentro das vagas do edital
+> │    └─ sim, no momento que a
+> │       Administração escolher, até o
+> │       fim da validade
+> ├─ nomearam alguém pior colocado
+> │    └─ sim (Súmula 15)
+> └─ surgiram vagas ou concurso novo
+>      └─ só se houver preterição
+>         arbitrária e imotivada
+> ```
+>
+> **Quando o direito cede:** houve fato excepcional e motivado, ou extinção dos cargos pelo limite prudencial <span class="g-prazo">antes do fim da validade</span>.
+>
+> **O erro clássico:**
+> - "Aprovado dentro das vagas tem <mark style="background:rgba(255,0,0,0.25)">mera expectativa de direito</mark>".
+> - "Nova vaga, por si, gera direito ao cadastro de reserva".
+> - "Nomeação tardia por decisão judicial gera indenização".
 
 > [!info]- Ponte
 > - [[P1 - Direito Constitucional#Agentes Públicos e Concurso Público (art. 37)]]: o texto da CF sobre o concurso e a remarcação do teste físico da candidata grávida.
@@ -2597,9 +3094,29 @@ resumo tec: (https://www.tecconcursos.com.br/aulas/materias/1/assuntos/504).
 - **Cargo técnico, exemplo:** **tradutor e intérprete de Libras** <mark style="background:#fff88f">exige conhecimento específico</mark>; por isso acumula com o de professor (Passo Estratégico, PDF 26, p. 41).
 
 > [!tip]- Lupa: o servidor foi eleito, e agora?
-> - **A ideia em uma frase:** só o vereador pode ficar nos dois; o prefeito escolhe o salário; os demais só recebem o do mandato.
-> - **Passo a passo:** (1) qual mandato? federal, estadual ou distrital → afastado, sem opção; (2) prefeito → afastado, com opção; (3) vereador → olhe o horário: compatível, acumula as duas remunerações; incompatível, afastado com opção; (4) em todo afastamento, o tempo conta, menos para promoção por merecimento.
-> - **O erro clássico:** dar opção de remuneração ao deputado; afastar o vereador com horário compatível; contar o tempo para promoção por merecimento.
+> **A ideia em uma frase:** <mark style="background:#fff88f">só o vereador pode ficar nos dois</mark>; o prefeito escolhe o salário; os demais só recebem o do mandato.
+>
+> **Passo a passo:**
+>
+> ```text
+> qual mandato?
+> ├─ federal, estadual ou distrital
+> │    └─ afastado, SEM opção
+> ├─ prefeito
+> │    └─ afastado, COM opção
+> └─ vereador: e o horário?
+>      ├─ compatível
+>      │    └─ acumula as duas remunerações
+>      └─ incompatível
+>           └─ afastado, COM opção
+> ```
+>
+> Em todo afastamento, o tempo conta, <mark style="background:rgba(255,0,0,0.25)">menos para promoção por merecimento</mark>.
+>
+> **O erro clássico:**
+> - Dar opção de remuneração ao deputado.
+> - Afastar o vereador com horário compatível.
+> - Contar o tempo para promoção por merecimento.
 
 > [!info]- Ponte
 > - [[P1 - Direito Constitucional#Acumulação Remunerada de Cargos, Empregos e Funções (art. 37, XVI e XVII)]]: o texto da CF.
@@ -2634,9 +3151,17 @@ resumo tec: (https://www.tecconcursos.com.br/aulas/materias/1/assuntos/504).
   - ⚠️ A p. 13 imprime "90,75%" no teto dos procuradores municipais; o percentual é **90,25%**.
 
 > [!tip]- Lupa: a revisão geral na prova da RFB de 2023
-> - **A ideia em uma frase:** o Prefeito que não manda o projeto de revisão não gera indenização; ele só tem de explicar por que não mandou.
-> - **Passo a passo:** (1) há omissão na revisão? → sim, mas não gera direito subjetivo a indenização (Tema 19); (2) o juiz fixa o índice para repor a inflação? → não (Tema 624); (3) o que se exige do Executivo? → pronunciamento fundamentado das razões.
-> - **O erro clássico:** tratar a omissão como responsabilidade civil objetiva; deixar o Judiciário fixar o índice; ler a revisão como aumento.
+> **A ideia em uma frase:** o Prefeito que não manda o projeto de revisão <mark style="background:#fff88f">não gera indenização</mark>; ele só tem de explicar por que não mandou.
+>
+> **Passo a passo:**
+> 1. Há omissão na revisão? Sim, mas não gera direito subjetivo a indenização (Tema 19).
+> 2. O juiz fixa o índice para repor a inflação? <mark style="background:rgba(255,0,0,0.25)">Não</mark> (Tema 624).
+> 3. O que se exige do Executivo? <span class="g-comp">Pronunciamento fundamentado</span> das razões.
+>
+> **O erro clássico:**
+> - Tratar a omissão como responsabilidade civil objetiva.
+> - Deixar o Judiciário fixar o índice.
+> - Ler a revisão como aumento.
 
 > [!info]- Ponte
 > - [[P1 - Direito Constitucional#Dos Servidores Públicos (arts. 39 a 41 da CF/1988)]]: o texto do art. 39.
@@ -2699,9 +3224,17 @@ resumo tec: (https://www.tecconcursos.com.br/aulas/materias/1/assuntos/504).
   - **Efeitos dos atos**: são atos **inexistentes**, destituídos de qualquer eficácia jurídica, não admitindo convalidação sob nenhuma hipótese.
 
 > [!tip]- Lupa: Agente Putativo vs. Usurpador de Função Pública
-> - **A ideia em uma frase**: O agente putativo tem aparência de legitimidade e seus atos valem para proteger o cidadão de boa-fé; o usurpador é um farsante criminoso e seus atos são inexistentes.
-> - **Passo a passo / exemplo concreto**: O fiscal que realizou auto de infração após ter sua nomeação anulada por fraude na homologação do concurso é agente putativo; a autuação praticada é válida perante o contribuinte e a remuneração pelo trabalho prestado é devida ao fiscal. Já o estelionatário que emite falso auto de infração para extorquir comerciantes comete crime e o ato é juridicamente inexistente.
-> - **O erro clássico**: Anular todos os atos praticados por agente cuja investidura foi julgada nula anos depois. A invalidação da investidura não invalida automaticamente os atos expedidos que atingiram terceiros de boa-fé.
+> **A ideia em uma frase:** o agente putativo tem aparência de legitimidade e <mark style="background:#fff88f">seus atos valem para proteger o cidadão de boa-fé</mark>; o usurpador é um farsante criminoso e seus atos são inexistentes.
+>
+> **Exemplo concreto:**
+>
+> | | Putativo | Usurpador |
+> | --- | --- | --- |
+> | Quem é | fiscal que realizou auto de infração após ter sua nomeação anulada por fraude na homologação do concurso | estelionatário que emite falso auto de infração para extorquir comerciantes |
+> | O ato | válido perante o contribuinte | juridicamente inexistente |
+> | Consequência | a remuneração pelo trabalho prestado é devida | comete crime |
+>
+> **O erro clássico:** anular todos os atos praticados por agente cuja investidura foi julgada nula anos depois. A invalidação da investidura <mark style="background:rgba(255,0,0,0.25)">não invalida automaticamente os atos</mark> expedidos que atingiram terceiros de boa-fé.
 
 > [!quote]- Texto literal: Código Penal, art. 328 e Lei 9.784/99, art. 2º (PDF 7 pp. 24–27)
 > Art. 328 (CP). Usurpar o exercício de função pública: Pena - detenção, <span class="g-prazo">de três meses a dois anos</span>, e multa. Parágrafo único. <span class="g-cond">Se do fato o agente aufere vantagem</span>: Pena - reclusão, <span class="g-prazo">de dois a cinco anos</span>, e multa.
@@ -2758,9 +3291,30 @@ resumo tec: (https://www.tecconcursos.com.br/aulas/materias/1/assuntos/504).
 > Parágrafo único. O servidor ocupante de cargo em comissão ou de natureza especial poderá ser nomeado para ter exercício, interinamente, em outro cargo de confiança, sem prejuízo das atribuições do que atualmente ocupa, hipótese em que deverá <mark>optar pela remuneração de um deles</mark> durante o período da interinidade.
 
 > [!tip]- Lupa: qual provimento é?
-> - **A ideia em uma frase:** pergunte de onde o servidor vem e por que mudou; cada causa tem um nome só.
-> - **Passo a passo:** sem vínculo que explique → **nomeação**; sobe na mesma carreira → **promoção**; limitação física ou mental → **readaptação**; estava **aposentado** → **reversão**; estava em **disponibilidade** → **aproveitamento**; teve a **demissão invalidada** → **reintegração**; volta ao **cargo anterior** (reprovou ou desistiu do estágio em outro cargo, ou o antigo titular foi reintegrado) → **recondução**.
-> - **O erro clássico:** trocar reversão (aposentado) por reintegração (demitido); chamar de recondução o retorno do disponível (é aproveitamento); listar ascensão, transferência ou cessão como provimento.
+> **A ideia em uma frase:** pergunte <mark style="background:#fff88f">de onde o servidor vem e por que mudou</mark>; cada causa tem um nome só.
+>
+> **Passo a passo:**
+>
+> ```text
+> de onde vem / o que houve → provimento
+> ├─ sem vínculo que explique → NOMEAÇÃO
+> ├─ sobe na mesma carreira → PROMOÇÃO
+> ├─ limitação física ou mental
+> │    └─ READAPTAÇÃO
+> ├─ estava aposentado → REVERSÃO
+> ├─ estava em disponibilidade
+> │    └─ APROVEITAMENTO
+> ├─ demissão invalidada → REINTEGRAÇÃO
+> └─ volta ao cargo anterior → RECONDUÇÃO
+>      ├─ reprovou ou desistiu do estágio
+>      │  em outro cargo
+>      └─ o antigo titular foi reintegrado
+> ```
+>
+> **O erro clássico:**
+> - Trocar reversão (<mark style="background:rgba(255,0,0,0.25)">aposentado</mark>) por reintegração (<mark style="background:rgba(255,0,0,0.25)">demitido</mark>).
+> - Chamar de recondução o retorno do disponível (é aproveitamento).
+> - Listar ascensão, transferência ou cessão como provimento.
 
 > [!info]- Ponte
 > - [[P1 - Direito Administrativo#Aproveitamento, reintegração e recondução (arts. 28 a 32; CF, art. 41, §§ 2º e 3º)]], [[P1 - Direito Administrativo#Readaptação (art. 24)]] e [[P1 - Direito Administrativo#Provimento: reversão (art. 25)]]: cada forma derivada no seu `###`.
@@ -2845,9 +3399,32 @@ resumo tec: (https://www.tecconcursos.com.br/aulas/materias/1/assuntos/504).
 | Recondução | Estável em outro cargo | Reprovou ou desistiu do estágio; antigo titular reintegrado | Cargo anterior |
 
 > [!tip]- Lupa: a cadeia da reintegração
-> - **A ideia em uma frase:** a reintegração de um puxa a recondução de outro, e se a cadeia trava, entra a disponibilidade.
-> - **Passo a passo:** (1) Gilson tem a demissão anulada → **reintegrado** com todas as vantagens; (2) Pedro, estável, ocupava o cargo → **reconduzido** ao cargo de origem, sem indenização; (3) cargo de origem de Pedro ocupado → **aproveitado** em outro; (4) sem cargo compatível → **disponibilidade** proporcional; (5) se o cargo de Gilson tivesse sido extinto, quem iria para a disponibilidade seria **Gilson**.
-> - **O erro clássico:** dizer que o reintegrado "não pode voltar porque o cargo está ocupado", que o ocupante é **redistribuído** ou **demitido**, ou que a recondução dá **indenização**.
+> **A ideia em uma frase:** <mark style="background:#fff88f">a reintegração de um puxa a recondução de outro</mark>, e se a cadeia trava, entra a disponibilidade.
+>
+> **Passo a passo:**
+>
+> ```text
+> Gilson tem a demissão anulada
+>   └─ REINTEGRADO, com todas as vantagens
+>           │
+>           ▼
+> Pedro, estável, ocupava o cargo
+>   └─ RECONDUZIDO ao cargo de origem,
+>      sem indenização
+>           │ cargo de origem ocupado
+>           ▼
+>   APROVEITADO em outro
+>           │ sem cargo compatível
+>           ▼
+>   DISPONIBILIDADE proporcional
+> ```
+>
+> Se o cargo de Gilson tivesse sido extinto, quem iria para a disponibilidade seria <mark style="background:rgba(255,0,0,0.25)">**Gilson**</mark>.
+>
+> **O erro clássico:**
+> - Dizer que o reintegrado "não pode voltar porque o cargo está ocupado".
+> - Dizer que o ocupante é **redistribuído** ou **demitido**.
+> - Dizer que a recondução dá **indenização**.
 
 > [!info]- Ponte
 > - [[P1 - Direito Administrativo#Estágio probatório e estabilidade (arts. 20 a 22)]]: a inabilitação no estágio é a porta da recondução.
@@ -3054,11 +3631,26 @@ resumo tec: (https://www.tecconcursos.com.br/aulas/materias/1/assuntos/504).
 > IV - auxílio-moradia.
 
 > [!tip]- Lupa: indenização × adicional
-> **A ideia em uma frase:** indenização **devolve um gasto** que o servidor teve por causa do serviço; adicional e gratificação **pagam uma condição** do trabalho.
+> **A ideia em uma frase:** indenização <mark style="background:#fff88f">**devolve um gasto**</mark> que o servidor teve por causa do serviço; adicional e gratificação **pagam uma condição** do trabalho.
 >
-> **Passo a passo:** pergunte "o servidor gastou do próprio bolso por causa do serviço?". Mudou de sede (ajuda de custo), viajou a serviço (diárias), usou meio próprio de locomoção a serviço (transporte), teve de morar fora (auxílio-moradia): indenização. Trabalhou à noite, em hora extra ou em ambiente insalubre: adicional. Exemplo ilustrativo (sem lastro): servidor removido de ofício para outra cidade, que trabalha em turno noturno, recebe ajuda de custo (indenização) e adicional noturno (adicional).
+> **Passo a passo:**
 >
-> **O erro clássico:** ler "indenização" no sentido comum (compensar algo ruim) e marcar insalubridade ou hora extra. Foi o erro de 09/11 no caderno C04 DADM.
+> ```text
+> o servidor gastou do próprio bolso
+> por causa do serviço?
+> ├─ sim → INDENIZAÇÃO
+> │    ├─ mudou de sede: ajuda de custo
+> │    ├─ viajou a serviço: diárias
+> │    ├─ usou meio próprio de locomoção
+> │    │  a serviço: transporte
+> │    └─ teve de morar fora: auxílio-moradia
+> └─ trabalhou à noite, em hora extra ou
+>    em ambiente insalubre → ADICIONAL
+> ```
+>
+> **Exemplo ilustrativo (sem lastro):** servidor removido de ofício para outra cidade, que trabalha em turno noturno, recebe ajuda de custo (indenização) e adicional noturno (adicional).
+>
+> **O erro clássico:** ler "indenização" no sentido comum (compensar algo ruim) e marcar <mark style="background:rgba(255,0,0,0.25)">insalubridade ou hora extra</mark>. Foi o erro de 09/11 no caderno C04 DADM.
 
 > [!info]- Ponte
 > - [[ERRO DIREITO ADMINISTRATIVO#09/11]]: o erro da Q9 (marcou a lista de adicionais).
@@ -3087,9 +3679,23 @@ resumo tec: (https://www.tecconcursos.com.br/aulas/materias/1/assuntos/504).
 > b) <span class="g-num">1,2%</span> (um inteiro e dois décimos por cento), em se tratando de atividade prevista nos incisos III e IV do caput deste artigo.
 
 > [!tip]- Lupa: os números dos adicionais
-> - **A ideia em uma frase:** cada adicional tem um número que a banca troca; decore o par "percentual + limite".
-> - **Passo a passo:** hora extra = **50%** e **2 h por jornada** (8 h × 5 dias permite no máximo 10 h na semana); noturno = **25%**, **22 h às 5 h**, hora de **52min30s**; férias = **1/3**; natalina = **1/12** por mês, fração de 15 dias, até **20/12**; encargo de curso = **eventual**, até **120 h** por ano; insalubridade e periculosidade = **escolhe uma**.
-> - **O erro clássico:** noturno de 24 h às 6 h com 50%; hora extra "de 25% a 50%" ou 100%; 5 horas extras por jornada; insalubridade somada à periculosidade; gratificação de concurso "permanente" ou "incorporável".
+> **A ideia em uma frase:** cada adicional tem um número que a banca troca; <mark style="background:#fff88f">decore o par "percentual + limite"</mark>.
+>
+> | Parcela | Número | Limite ou detalhe |
+> | --- | --- | --- |
+> | Hora extra | **50%** | **2 h por jornada** (8 h × 5 dias permite no máximo 10 h na semana) |
+> | Noturno | **25%** | **22 h às 5 h**, hora de **52min30s** |
+> | Férias | **1/3** | — |
+> | Natalina | **1/12** por mês | fração de 15 dias, até **20/12** |
+> | Encargo de curso | até **120 h** por ano | **eventual** |
+> | Insalubridade e periculosidade | — | **escolhe uma** |
+>
+> **O erro clássico:**
+> - Noturno de 24 h às 6 h com 50%.
+> - Hora extra "de 25% a 50%" ou 100%.
+> - <mark style="background:rgba(255,0,0,0.25)">5 horas extras por jornada</mark>.
+> - Insalubridade somada à periculosidade.
+> - Gratificação de concurso "permanente" ou "incorporável".
 
 > [!info]- Ponte
 > - [[P1 - Direito Administrativo#Vantagens: indenizações (art. 51)]]: a lupa indenização × adicional.
@@ -3174,11 +3780,24 @@ resumo tec: (https://www.tecconcursos.com.br/aulas/materias/1/assuntos/504).
 > c) para o desempenho de mandato classista ou participação de gerência ou administração em sociedade cooperativa constituída por servidores para prestar serviços a seus membros, <mark style="background:rgba(255,0,0,0.25)">exceto para efeito de promoção por merecimento</mark>;
 
 > [!tip]- Lupa: o tempo de mandato e a promoção
-> **A ideia em uma frase:** quem sai para exercer mandato (eletivo ou classista) não perde tempo de serviço, mas não pode ser avaliado pelo mérito de um trabalho que não fez.
+> **A ideia em uma frase:** quem sai para exercer mandato (eletivo ou classista) <mark style="background:#fff88f">não perde tempo de serviço</mark>, mas não pode ser avaliado pelo mérito de um trabalho que não fez.
 >
-> **Passo a passo:** (1) o afastamento conta como efetivo exercício para tudo; (2) a única exceção é a **promoção por merecimento**, porque merecimento depende de avaliação do desempenho no cargo; (3) a promoção por **antiguidade** depende só do tempo, e o tempo conta. A mesma regra aparece na CF (art. 38, IV) e na Lei 8.112 (art. 102, V e VIII, c).
+> **Passo a passo:**
 >
-> **O erro clássico:** trocar merecimento por antiguidade. Foi a ilusão de saber de 09/11 (Q12 do caderno C04 DADM, marcada com certeza).
+> ```text
+> afastamento para mandato
+> ├─ conta como efetivo exercício para tudo
+> │    └─ inclusive promoção por ANTIGUIDADE
+> │       (depende só do tempo)
+> └─ única exceção
+>      └─ promoção por MERECIMENTO
+>         (depende de avaliação do
+>          desempenho no cargo)
+> ```
+>
+> A mesma regra aparece na CF (art. 38, IV) e na Lei 8.112 (art. 102, V e VIII, c).
+>
+> **O erro clássico:** trocar <mark style="background:rgba(255,0,0,0.25)">merecimento por antiguidade</mark>. Foi a ilusão de saber de 09/11 (Q12 do caderno C04 DADM, marcada com certeza).
 
 > [!info]- Ponte
 > - [[P1 - Direito Constitucional#Dos Servidores Públicos (arts. 39 a 41 da CF/1988)]]: CF, art. 38, IV, a mesma exceção do merecimento.
@@ -3261,9 +3880,32 @@ resumo tec: (https://www.tecconcursos.com.br/aulas/materias/1/assuntos/504).
 - **Autotutela e vista:** a Administração revê seus atos ilegais <mark style="background:#fff88f">a qualquer tempo</mark> (art. 114); o servidor ou procurador tem vista do processo na repartição (art. 113) (p. 38).
 
 > [!tip]- Lupa: a escada do direito de petição
-> - **A ideia em uma frase:** primeiro pede, depois pede de novo à mesma autoridade (uma vez só), depois sobe a escada, sempre passando pela chefia.
-> - **Passo a passo:** (1) **requerimento** ao competente, via chefe imediato; (2) negado → **reconsideração** ao mesmo, uma única vez, em 30 dias; (3) negada → **recurso** ao superior, em 30 dias, com efeito suspensivo só se a autoridade quiser; (4) negado → recursos sucessivos para cima; (5) a via judicial continua aberta o tempo todo.
-> - **O erro clássico:** "só resta o Judiciário" ou "só resta o recurso"; reconsiderações ilimitadas; efeito suspensivo na reconsideração; prescrição de 3 anos para crédito; prazo de 10 dias úteis.
+> **A ideia em uma frase:** primeiro pede, depois pede de novo à mesma autoridade (<span class="g-cond">uma vez só</span>), depois sobe a escada, sempre passando pela chefia.
+>
+> **Passo a passo:**
+>
+> ```text
+> REQUERIMENTO
+> │  ao competente, via chefe imediato
+> ▼ negado
+> RECONSIDERAÇÃO
+> │  ao mesmo, uma única vez, em 30 dias
+> ▼ negada
+> RECURSO
+> │  ao superior, em 30 dias
+> ▼ negado
+> RECURSOS SUCESSIVOS para cima
+> ```
+>
+> - No recurso, o efeito suspensivo só existe <mark style="background:rgba(255,0,0,0.25)">se a autoridade quiser</mark>.
+> - A via judicial continua <mark style="background:#fff88f">aberta o tempo todo</mark>.
+>
+> **O erro clássico:**
+> - "Só resta o Judiciário" ou "só resta o recurso".
+> - Reconsiderações ilimitadas.
+> - Efeito suspensivo na reconsideração.
+> - Prescrição de 3 anos para crédito.
+> - Prazo de 10 dias úteis.
 
 > [!info]- Ponte
 > - [[P1 - Direito Administrativo#Vencimento, remuneração e vantagens (arts. 40 a 50)]]: descontos na remuneração, o crédito que prescreve em 5 anos.
@@ -3321,9 +3963,30 @@ resumo tec: (https://www.tecconcursos.com.br/aulas/materias/1/assuntos/504).
 > Pela <mark>falta residual</mark>, não compreendida na absolvição pelo juízo criminal, <mark style="background:rgba(255,0,0,0.25)">é admissível a punição administrativa</mark> do servidor público.
 
 > [!tip]- Lupa: quando a sentença penal amarra o PAD
-> - **A ideia em uma frase:** só amarra quando o juiz criminal diz algo que o PAD não pode contradizer: que o fato não existiu, que o servidor não foi o autor ou que ele era inimputável.
-> - **Passo a passo:** (1) condenado no penal → pode ser punido no PAD; (2) absolvido por **inexistência do fato** ou **negativa de autoria** → não pode; (3) absolvido por **falta de provas** ou **atipicidade** → pode (falta residual); (4) absolvido **impropriamente** por inimputabilidade, com medida de segurança → não pode, e a Administração avalia licença ou aposentadoria por invalidez (STJ, Info 828).
-> - **O erro clássico:** "a absolvição por falta de provas vincula"; "o PAD espera o trânsito em julgado da ação penal"; "a cumulação de sanções civil e administrativa é *bis in idem*"; "a responsabilidade civil é só da Administração".
+> **A ideia em uma frase:** só amarra quando o juiz criminal diz algo que o PAD não pode contradizer: que <mark style="background:#fff88f">o fato não existiu, que o servidor não foi o autor</mark> ou que ele era inimputável.
+>
+> **Passo a passo:**
+>
+> ```text
+> sentença penal: pode punir no PAD?
+> ├─ condenado → pode
+> └─ absolvido por...
+>      ├─ inexistência do fato → NÃO
+>      ├─ negativa de autoria → NÃO
+>      ├─ falta de provas → pode
+>      ├─ atipicidade → pode
+>      └─ inimputabilidade (imprópria, com
+>         medida de segurança) → NÃO
+> ```
+>
+> - Falta de provas e atipicidade: pode punir pela <mark style="background:rgba(255,0,0,0.25)">falta residual</mark>.
+> - Inimputabilidade: a Administração avalia licença ou aposentadoria por invalidez (STJ, Info 828).
+>
+> **O erro clássico:**
+> - "A absolvição por falta de provas vincula".
+> - "O PAD espera o trânsito em julgado da ação penal".
+> - "A cumulação de sanções civil e administrativa é *bis in idem*".
+> - "A responsabilidade civil é só da Administração".
 
 > [!info]- Ponte
 > - [[P1 - Direito Administrativo#Regime disciplinar (arts. 116 a 142 e 172)]]: a lupa das duas exceções da lei, agora com a terceira do STJ.
@@ -3384,14 +4047,51 @@ resumo tec: (https://www.tecconcursos.com.br/aulas/materias/1/assuntos/504).
     - *Não vinculam o PAD*: a absolvição criminal por **falta de provas** (art. 386, VII do CPP) ou por **atipicidade penal** (o fato não constitui crime, mas configura ilícito administrativo residual) <mark style="background:rgba(255,0,0,0.25)">**NÃO impede a demissão ou aplicação de sanção disciplinar**</mark> no âmbito administrativo.
 
 > [!tip]- Lupa: Incomunicabilidade de Instâncias e as Duas Exceções Penais
-> - **A ideia em uma frase**: A esfera penal só amarra a esfera administrativa se o juiz criminal disser com certeza absoluta que o fato não existiu ou que o servidor não foi o autor; falta de provas não salva no PAD.
-> - **Passo a passo / exemplo concreto**: O servidor acusado de peculato é absolvido na vara criminal por "falta de provas suficientes para a condenação". A comissão do PAD, que reuniu provas testemunhais e documentais do desvio, pode validamente aplicar a pena de demissão administrativa. Já se o juiz penal absolver porque a perícia provou que o dinheiro nunca saiu dos cofres (inexistência do fato), o PAD é obrigatoriamente arquivado.
-> - **O erro clássico**: Dizer que qualquer absolvição criminal extingue o processo administrativo disciplinar. A absolvição por falta de provas (o caso mais frequente em provas) mantém íntegra a competência punitiva administrativa.
+> **A ideia em uma frase:** a esfera penal só amarra a esfera administrativa se o juiz criminal disser com certeza absoluta que <mark style="background:#fff88f">o fato não existiu ou que o servidor não foi o autor</mark>; falta de provas não salva no PAD.
+>
+> **Exemplo concreto:** servidor acusado de peculato.
+>
+> ```text
+> por que o juiz penal absolveu?
+> ├─ "falta de provas suficientes para a
+> │   condenação"
+> │    └─ a comissão do PAD reuniu provas
+> │       testemunhais e documentais
+> │         └─ pode validamente DEMITIR
+> └─ a perícia provou que o dinheiro nunca
+>    saiu dos cofres (inexistência do fato)
+>      └─ PAD obrigatoriamente ARQUIVADO
+> ```
+>
+> **O erro clássico:** dizer que qualquer absolvição criminal extingue o processo administrativo disciplinar. A absolvição por falta de provas (o caso mais frequente em provas) <mark style="background:rgba(255,0,0,0.25)">mantém íntegra a competência punitiva</mark> administrativa.
 
 > [!tip]- Lupa: a conta da Súmula 635 (caso da prova da RFB de 2023)
-> - **A ideia em uma frase:** o prazo nasce no conhecimento da autoridade, para na instauração e, 140 dias depois, recomeça do zero.
-> - **Passo a passo:** fato em 21/08/2015 (não importa) → autoridade conhece em **09/10/2016** (começa a correr) → PAD instaurado em **20/07/2017** (interrompe) → +140 dias = **07/12/2017** (volta a correr, inteiro) → 5 anos = **07/12/2022** → demissão aplicada em 31/07/2022: **não prescreveu** (questão do PDF, p. 79–80).
-> - **O erro clássico:** contar da data do fato; achar que o PAD aberto suspende a prescrição para sempre; somar o tempo antes da instauração ao tempo depois dela; usar 8 anos do crime quando a conduta não é crime.
+> **A ideia em uma frase:** o prazo nasce no <mark style="background:#fff88f">conhecimento da autoridade</mark>, para na instauração e, <span class="g-prazo">140 dias depois</span>, recomeça do zero.
+>
+> **Passo a passo:**
+>
+> ```text
+> 21/08/2015  fato (não importa)
+>      │
+> 09/10/2016  autoridade conhece
+>      │      → começa a correr
+> 20/07/2017  PAD instaurado
+>      │      → interrompe
+>      │  + 140 dias
+> 07/12/2017  volta a correr, inteiro
+>      │
+> 31/07/2022  demissão aplicada
+>      │      → NÃO PRESCREVEU
+> 07/12/2022  fim dos 5 anos
+> ```
+>
+> Questão do PDF, p. 79–80.
+>
+> **O erro clássico:**
+> - Contar da <mark style="background:rgba(255,0,0,0.25)">data do fato</mark>.
+> - Achar que o PAD aberto suspende a prescrição para sempre.
+> - Somar o tempo antes da instauração ao tempo depois dela.
+> - Usar 8 anos do crime quando a conduta não é crime.
 
 > [!quote]- Texto literal: Lei 8.112/90, arts. 125 e 126 (PDF 15 pp. 140–158)
 > Art. 125. As sanções civis, penais e administrativas poderão cumular-se, <mark>sendo independentes entre si</mark>.
@@ -3442,7 +4142,12 @@ resumo tec: (https://www.tecconcursos.com.br/aulas/materias/1/assuntos/504).
 
 > [!tip]- Lupa de prova: PAD e aposentadoria voluntária (art. 172 da Lei 8.112/90)
 > **O padrão:** a FGV cobrou por jurisprudência (padrão de 1 prova FGV, não confirmado); o heading já tinha caído em 0 prova(s) de outras bancas e tem 2 entrada(s) suas no caderno de erros.
-> **A armadilha:** **(A)** e **(B)** restringem a vedação à pena de demissão; **(D)** condiciona ao arquivamento sem sanção; **(E)** dispensa o cumprimento da pena.
+>
+> **A armadilha:**
+> - **(A)** e **(B)** restringem a vedação à pena de demissão.
+> - **(D)** condiciona ao arquivamento sem sanção.
+> - **(E)** dispensa o <mark style="background:rgba(255,0,0,0.25)">cumprimento da pena</mark>.
+>
 > **Como resolver:** volte ao trecho da nota: "quem responde a processo disciplinar só pode ser exonerado a pedido, ou aposentado voluntariamente, após a conclusão do processo".
 
 > [!example]- Prova anterior: FGV 2023 · RFB Analista (Específicos) · Q22 (gab. A · oficial)
@@ -3714,15 +4419,22 @@ Quadro: direitos do administrado (art. 3º) × deveres (art. 4º), item a item.
 > **Súmula Vinculante 5:** "A falta de defesa técnica por advogado no processo administrativo disciplinar <mark style="background:rgba(255,0,0,0.25)">não ofende a Constituição</mark>."
 
 > [!tip]- Lupa: direitos do administrado e quem é interessado
-> **A ideia em uma frase:** a lei garante ao administrado ser ouvido **antes** de a Administração decidir, e define quem tem o direito de participar do processo.
+> **A ideia em uma frase:** a lei garante ao administrado <mark style="background:#fff88f">ser ouvido **antes**</mark> de a Administração decidir, e define quem tem o direito de participar do processo.
 >
 > **O passo a passo:**
-> 1. Quem **inicia** o processo (por escrito, ou oral nos casos admitidos) é interessado, e a Administração não pode recusar o documento sem motivo: orienta e deixa suprir a falha.
+> 1. Quem **inicia** o processo (por escrito, ou oral nos casos admitidos) é interessado. A Administração não pode recusar o documento sem motivo: orienta e deixa suprir a falha.
 > 2. Quem **não iniciou**, mas pode ser afetado pela decisão, também é interessado, assim como as associações (interesses coletivos ou difusos).
 > 3. Todo interessado pode ver os autos, pedir cópias e apresentar alegações e documentos **antes** da decisão.
-> 4. O advogado é **facultativo**, a não ser que a lei exija representação. *(exemplo ilustrativo, sem lastro: um morador cujo imóvel será afetado por uma decisão e que não pediu o processo ainda é interessado pelo inciso II.)*
+> 4. O advogado é <mark style="background:rgba(255,0,0,0.25)">**facultativo**</mark>, a não ser que a lei exija representação.
 >
-> **O erro clássico:** trocar "facultativamente" por "obrigatoriamente" para o advogado, ou dizer que as alegações podem ser feitas "antes **e depois**" da decisão; e esquecer que a recusa imotivada de documento é vedada. As provas do PDF (p. 11 e 12) trocam exatamente esses termos.
+> *(exemplo ilustrativo, sem lastro: um morador cujo imóvel será afetado por uma decisão e que não pediu o processo ainda é interessado pelo inciso II.)*
+>
+> **O erro clássico:**
+> - Trocar "facultativamente" por "obrigatoriamente" para o advogado.
+> - Dizer que as alegações podem ser feitas "antes **e depois**" da decisão.
+> - Esquecer que a recusa imotivada de documento é <span class="g-cond">vedada</span>.
+>
+> As provas do PDF (p. 11 e 12) trocam exatamente esses termos.
 
 > [!info]- Ponte
 > - [[P1 - Direito Constitucional#Jurisprudência: direitos e garantias fundamentais]]: a SV 5 (falta de defesa técnica por advogado no PAD não ofende a Constituição) combina com o advogado facultativo do art. 3º, IV.
@@ -3761,13 +4473,33 @@ Quadro: delegação × avocação.
 > **A ideia em uma frase:** a competência é de quem a lei indicou e não se abre mão dela, mas a lei admite dois desvios controlados: a delegação (passar uma parte adiante) e a avocação (puxar para si).
 >
 > **O passo a passo:**
-> 1. Pergunte primeiro **o que** se quer delegar: atos normativos, decisão de recursos e competência exclusiva **nunca** (art. 13). Fora disso, sim.
-> 2. Se pode, o ato de delegação precisa ser **publicado**, dizer o que vai, os limites, a duração e o recurso cabível.
-> 3. A decisão tomada por delegação **diz que é delegada** e vale como decisão do **delegado**; a delegação pode ser retirada **a qualquer tempo**.
-> 4. Já a avocação só é cabível sobre órgão **inferior**, em caso **excepcional**, **justificada** e **temporária**.
+>
+> ```text
+> DELEGAR: o quê?
+> ├─ NUNCA (art. 13)
+> │    ├─ atos normativos
+> │    ├─ decisão de recursos
+> │    └─ competência exclusiva
+> └─ fora disso, sim, com ato PUBLICADO:
+>      o que vai, limites, duração e
+>      recurso cabível
+>
+> AVOCAR: só cabe sobre órgão INFERIOR
+> └─ caso excepcional, justificada
+>    e temporária
+> ```
+>
+> A decisão tomada por delegação **diz que é delegada** e <mark style="background:#fff88f">vale como decisão do **delegado**</mark>. A delegação pode ser retirada <span class="g-prazo">**a qualquer tempo**</span>.
+>
 > *(exemplo ilustrativo, sem lastro: um diretor delega a assinatura de certidões a um chefe de outro setor, que não é seu subordinado, mas não pode delegar a decisão de um recurso.)*
 >
-> **O erro clássico:** dizer que a delegação exige **subordinação** (o art. 12 diz "ainda que não subordinados"), que a decisão de **recurso** pode ser delegada, que a avocação é a regra, ou que a decisão por delegação é do **delegante**. O art. 13 apareceu no erro de 08/10 (#3337899).
+> **O erro clássico:**
+> - Dizer que a delegação exige **subordinação** (o art. 12 diz "<mark style="background:rgba(255,0,0,0.25)">ainda que não subordinados</mark>").
+> - Dizer que a decisão de **recurso** pode ser delegada.
+> - Dizer que a avocação é a regra.
+> - Dizer que a decisão por delegação é do **delegante**.
+>
+> O art. 13 apareceu no erro de 08/10 (#3337899).
 
 > [!quote]- Texto literal: arts. 11 a 17 (Lei 9.784/1999, PDF p. 16 a 22)
 > Art. 11. A competência é <mark>irrenunciável</mark> e se exerce pelos órgãos administrativos a que foi atribuída como própria, <span class="g-cond">salvo os casos de delegação e avocação</span> legalmente admitidos.
@@ -3839,14 +4571,23 @@ Quadro: impedimento × suspeição.
 > Art. 21. O indeferimento de alegação de suspeição poderá ser objeto de recurso, <mark style="background:rgba(255,0,0,0.25)">sem efeito suspensivo</mark>.
 
 > [!tip]- Lupa: impedimento e suspeição
-> **A ideia em uma frase:** impedimento é uma situação **objetiva** que tira o servidor do processo (interesse, atuação anterior, litígio); suspeição é uma relação **pessoal** (amizade ou inimizade) que precisa ser alegada.
+> **A ideia em uma frase:** impedimento é uma situação <mark style="background:#fff88f">**objetiva**</mark> que tira o servidor do processo (interesse, atuação anterior, litígio); suspeição é uma relação **pessoal** (amizade ou inimizade) que precisa ser alegada.
 >
 > **O passo a passo:**
-> 1. Há interesse na matéria, atuação como perito, testemunha ou representante, ou litígio com o interessado? É **impedimento**: ele comunica e se afasta.
-> 2. Se é amizade íntima ou inimizade notória, é **suspeição**: alguém a argúi.
-> 3. Se a suspeição for **indeferida**, cabe recurso, mas ele **não suspende** o processo.
 >
-> **O erro clássico:** estender os parentes para o **quarto** grau (a lei diz terceiro), trocar "impedimento" por "suspeição" no mesmo enunciado, ou dar efeito **suspensivo** ao recurso contra o indeferimento. As provas do PDF (p. 23 e 30) usam essas trocas.
+> | | Impedimento | Suspeição |
+> | --- | --- | --- |
+> | Quando | interesse na matéria; atuação como perito, testemunha ou representante; litígio com o interessado | amizade íntima ou inimizade notória |
+> | Quem age | o servidor comunica e se afasta | alguém a argúi |
+>
+> Se a suspeição for **indeferida**, cabe recurso, mas ele <mark style="background:rgba(255,0,0,0.25)">**não suspende** o processo</mark>.
+>
+> **O erro clássico:**
+> - Estender os parentes para o **quarto** grau (a lei diz <span class="g-num">terceiro</span>).
+> - Trocar "impedimento" por "suspeição" no mesmo enunciado.
+> - Dar efeito **suspensivo** ao recurso contra o indeferimento.
+>
+> As provas do PDF (p. 23 e 30) usam essas trocas.
 
 > [!info]- Ponte
 > - [[ERRO DIREITO ADMINISTRATIVO#29/09]]: o erro #2926827 (IBAM) incluía o art. 18, I.
@@ -3990,13 +4731,36 @@ Quadro: prazos da lei, do início à decisão do recurso (confira cada dispositi
 > **A ideia em uma frase:** a lei tem muitos números parecidos (3, 5, 10, 15, 30), e a banca troca um pelo outro; o jeito de não errar é seguir a **linha do tempo** do processo.
 >
 > **O passo a passo:**
-> 1. **Intimação:** pelo menos 3 dias úteis de antecedência (arts. 26 e 41).
-> 2. **Instrução:** se precisa de parecer obrigatório, 15 dias (art. 42); sem prazo específico, os atos saem em 5 dias, que podem dobrar com justificativa (art. 24).
-> 3. **Encerrada a instrução:** o interessado tem até 10 dias para se manifestar (art. 44).
-> 4. **Decisão:** 30 dias, prorrogáveis por igual período, com motivação (art. 49).
-> 5. **Recurso:** 10 dias para recorrer (art. 59); a autoridade tem 5 dias para reconsiderar (art. 56, § 1º); os demais interessados têm 5 dias úteis para alegar (art. 62); decisão do recurso em 30 dias, prorrogáveis (art. 59, §§ 1º e 2º).
 >
-> **O erro clássico:** colocar 40, 45 ou 20 dias onde a lei diz 30 (art. 49) ou 10 (art. 44). O erro de 29/09 (#2926827) foi marcar 40 dias para o art. 49. Cuidado também com "dias úteis": a intimação e a intimação de prova (3) e as alegações no recurso (5) são em **dias úteis**; os demais prazos em dias contam-se de modo contínuo (art. 66, § 2º).
+> ```text
+> INTIMAÇÃO
+> │  3 dias ÚTEIS de antecedência, no mínimo
+> ▼
+> INSTRUÇÃO
+> │  parecer obrigatório: 15 dias
+> │  atos sem prazo próprio: 5 dias
+> │    (podem dobrar com justificativa)
+> ▼
+> ENCERRADA A INSTRUÇÃO
+> │  interessado se manifesta: até 10 dias
+> ▼
+> DECISÃO
+> │  30 dias + igual período, com motivação
+> ▼
+> RECURSO
+>    recorrer: 10 dias
+>    autoridade reconsiderar: 5 dias
+>    demais interessados: 5 dias ÚTEIS
+>    decidir: 30 dias, prorrogáveis
+> ```
+>
+> **Onde está cada um:**
+> - Intimação: arts. 26 e 41. Parecer: art. 42. Atos: art. 24. Manifestação: art. 44. Decisão: art. 49.
+> - Recurso: art. 59; reconsideração: art. 56, § 1º; alegações: art. 62; decisão do recurso: art. 59, §§ 1º e 2º.
+>
+> **O erro clássico:** colocar 40, 45 ou 20 dias onde a lei diz <span class="g-prazo">30 (art. 49)</span> ou <span class="g-prazo">10 (art. 44)</span>. O erro de 29/09 (#2926827) foi marcar 40 dias para o art. 49.
+>
+> **Cuidado também com "dias úteis":** a intimação e a intimação de prova (3) e as alegações no recurso (5) são em <mark style="background:rgba(255,0,0,0.25)">**dias úteis**</mark>; os demais prazos em dias contam-se de modo contínuo (art. 66, § 2º).
 
 > [!info]- Ponte
 > - [[P1 - Direito Administrativo#Instrução do processo licitatório (arts. 18 a 27)]]: a Lei 14.133 também prevê audiência e consulta públicas (art. 21), com regime próprio.
@@ -4076,15 +4840,19 @@ Quadro: decisão coordenada — quando cabe × quando é vedada.
 > O PDF 20 parafraseia os arts. 49-B a 49-G (e indica "art. 49-G, § 13" na p. 30), sem transcrever a redação literal integral deles. Conferir o texto oficial consolidado da Lei 9.784/1999 no Planalto antes de fechar a literalidade desses artigos.
 
 > [!tip]- Lupa: decisão coordenada (erro #3544438)
-> **A ideia em uma frase:** quando **3 ou mais** órgãos federais precisam decidir juntos um tema relevante e há impasse travando o processo, a lei cria uma mesa conjunta para destravar sem apagar a responsabilidade de cada órgão.
+> **A ideia em uma frase:** quando <mark style="background:#fff88f">**3 ou mais** órgãos federais</mark> precisam decidir juntos um tema relevante e há impasse travando o processo, a lei cria uma mesa conjunta para destravar sem apagar a responsabilidade de cada órgão.
 >
 > **O passo a passo:**
 > 1. Conte os órgãos/setores/entidades: **3 ou mais** (2 não basta).
 > 2. Elimine as 3 proibições (**Li-San-Po**): **li**citação, poder **san**cionador e **Po**deres distintos.
-> 3. Interessados do art. 9º podem entrar como **ouvintes** (com possível direito a voz), por decisão **irrecorrível** de quem convocou.
+> 3. Interessados do art. 9º podem entrar como **ouvintes** (com possível direito a voz), por decisão <mark style="background:rgba(255,0,0,0.25)">**irrecorrível**</mark> de quem convocou.
 > 4. Ao final, lavra-se **ata** (publicada por extrato no DOU), mas cada órgão continua respondendo pela decisão da sua competência.
 >
-> **O erro clássico:** trocar **3 ou mais** por "2 ou mais" (FGV EPE 2024), dizer que a decisão que defere o ouvinte é **recorrível** (erro #3544438 de 24/10 — é **irrecorrível**), dizer que cabe em qualquer processo ou que exclui a responsabilidade originária.
+> **O erro clássico:**
+> - Trocar **3 ou mais** por "2 ou mais" (FGV EPE 2024).
+> - Dizer que a decisão que defere o ouvinte é **recorrível** (erro #3544438 de 24/10: é **irrecorrível**).
+> - Dizer que cabe em qualquer processo.
+> - Dizer que exclui a responsabilidade originária.
 
 > [!info]- Ponte
 > - [[ERRO DIREITO ADMINISTRATIVO#24/10]]: erro #3544438 (FCC TRF4 2025) — decisão coordenada, habilitação de ouvintes por decisão **irrecorrível** (art. 49-B).
@@ -4132,14 +4900,31 @@ O art. 54 (decadência de 5 anos) e a lupa de prazos já estão em [[P1 - Direit
 > **Súmula 85 (STJ):** "Nas relações jurídicas de trato sucessivo em que a Fazenda Pública figure como devedora, quando não tiver sido negado o próprio direito reclamado, a prescrição atinge <mark>apenas as prestações vencidas</mark> antes do <span class="g-prazo">qüinqüênio</span> anterior à propositura da ação."
 
 > [!tip]- Lupa: prescrição das parcelas × prescrição do fundo de direito (Tema 1410/STJ)
-> **A ideia em uma frase:** se a Administração apenas **se omite** em pagar um benefício mensal previsto em lei, o servidor perde só as parcelas anteriores aos últimos 5 anos; o direito em si (fundo de direito) só começa a prescrever depois de uma **negativa formal**.
+> **A ideia em uma frase:** se a Administração apenas **se omite** em pagar um benefício mensal previsto em lei, o servidor perde só as parcelas anteriores aos últimos 5 anos. O direito em si (fundo de direito) só começa a prescrever <mark style="background:#fff88f">depois de uma **negativa formal**</mark>.
 >
 > **O passo a passo:**
-> 1. Pergunte se a Administração **negou expressamente** o benefício (por ato normativo de efeito concreto ou ato administrativo formalizado com ciência ao servidor).
-> 2. **Não negou (mera omissão/inércia):** aplica-se a Súmula 85 e o Tema 1410/STJ — o fundo de direito **não** prescreveu; prescrevem apenas as parcelas vencidas há mais de 5 anos.
-> 3. **Negou expressamente:** a partir da ciência da negativa (ou publicação do ato normativo concreto) correm 5 anos; passados 5 anos, prescreve o **fundo de direito** (perde tudo, inclusive parcelas futuras). *(Exemplo do PDF 20, p. 48: lei de março/2025 cria benefício; sem negativa formal, ação em 2033 cobra os últimos 5 anos, sem prescrição do fundo de direito.)*
 >
-> **O erro clássico:** contar o prazo de 5 anos do fundo de direito a partir da vigência da lei ou da simples omissão em implantar o pagamento em folha.
+> ```text
+> a Administração NEGOU expressamente?
+> ├─ não (mera omissão/inércia)
+> │    ├─ fundo de direito NÃO prescreveu
+> │    └─ prescrevem só as parcelas vencidas
+> │       há mais de 5 anos
+> └─ sim
+>      └─ 5 anos da ciência da negativa (ou
+>         da publicação do ato normativo
+>         concreto)
+>           └─ prescreve o FUNDO DE DIREITO:
+>              perde tudo, inclusive
+>              parcelas futuras
+> ```
+>
+> - **Negar expressamente** é por ato normativo de efeito concreto ou ato administrativo formalizado com ciência ao servidor.
+> - **Na omissão**, aplica-se a Súmula 85 e o Tema 1410/STJ.
+>
+> *(Exemplo do PDF 20, p. 48: lei de março/2025 cria benefício; sem negativa formal, ação em 2033 cobra os últimos 5 anos, sem prescrição do fundo de direito.)*
+>
+> **O erro clássico:** contar o prazo de 5 anos do fundo de direito a partir da <mark style="background:rgba(255,0,0,0.25)">vigência da lei ou da simples omissão</mark> em implantar o pagamento em folha.
 
 > [!info]- Ponte
 > - [[P1 - Direito Administrativo#- Controle da administração pública no direito brasileiro.]]: art. 54 (5 anos, salvo má-fé), autotutela e Súmula 473 do STF.
@@ -4234,17 +5019,41 @@ Quadro: recurso administrativo, o que a banca troca.
 > **Súmula Vinculante 21:** "<mark style="background:rgba(255,0,0,0.25)">É inconstitucional</mark> a exigência de <mark>depósito ou arrolamento prévios</mark> de dinheiro ou bens para admissibilidade de recurso administrativo."
 
 > [!tip]- Lupa: o caminho do recurso administrativo
-> **A ideia em uma frase:** o recurso sobe por etapas curtas, com prazos curtos, e em regra **não paralisa** a decisão.
+> **A ideia em uma frase:** o recurso sobe por etapas curtas, com prazos curtos, e em regra <mark style="background:#fff88f">**não paralisa** a decisão</mark>.
 >
 > **O passo a passo:**
-> 1. A decisão é comunicada. Em **10 dias** o interessado recorre, **à autoridade que decidiu**, com os fundamentos (legalidade e mérito).
-> 2. Essa autoridade tem **5 dias** para reconsiderar; se não o faz, envia à autoridade superior.
-> 3. Os demais interessados são intimados e têm **5 dias úteis** para alegar.
-> 4. O órgão superior decide em **30 dias** (prorrogáveis por igual período, com justificativa) e pode confirmar, modificar, anular ou revogar. Se for piorar a situação do recorrente, ele é **cientificado** antes para alegar.
-> 5. Durante tudo isso a decisão **continua valendo**, salvo efeito suspensivo concedido por justo receio de prejuízo de difícil reparação.
+>
+> ```text
+> decisão comunicada
+> │  10 dias
+> ▼
+> RECURSO à autoridade que decidiu
+> │  5 dias para reconsiderar
+> ▼  não reconsiderou
+> AUTORIDADE SUPERIOR
+> │  demais interessados são intimados:
+> │  5 dias úteis para alegar
+> ▼
+> DECISÃO em 30 dias
+>    (+ igual período, com justificativa)
+>    confirma, modifica, anula ou revoga
+> ```
+>
+> - O recurso traz os fundamentos (legalidade e mérito).
+> - Se for piorar a situação do recorrente, ele é <span class="g-cond">**cientificado** antes</span> para alegar.
+> - Durante tudo isso a decisão **continua valendo**, salvo efeito suspensivo concedido por justo receio de prejuízo de difícil reparação.
+>
 > *(exemplo ilustrativo, sem lastro: um servidor multado recorre; o recurso não paralisa a multa, a menos que a autoridade conceda efeito suspensivo.)*
 >
-> **O erro clássico:** dar efeito suspensivo como regra, trocar os números (5, 10, 30), limitar o recurso à legalidade, exigir caução ou ter duas instâncias como teto. Note os dois "agravamentos": no recurso (art. 64) é admitido com ciência do recorrente; na revisão da sanção (art. 65) é vedado. Na FCC (2017 e 2018) o conjunto dos arts. 56, 59, 61, 63 e 65 é o grupo mais cobrado.
+> **O erro clássico:**
+> - Dar efeito suspensivo como regra.
+> - Trocar os números (5, 10, 30).
+> - Limitar o recurso à legalidade.
+> - Exigir caução ou ter duas instâncias como teto.
+>
+> **Note os dois "agravamentos":** no recurso (art. 64) é admitido com ciência do recorrente; na revisão da sanção (art. 65) <mark style="background:rgba(255,0,0,0.25)">é vedado</mark>.
+>
+> Na FCC (2017 e 2018) o conjunto dos arts. 56, 59, 61, 63 e 65 é o grupo mais cobrado.
 
 > [!info]- Ponte
 > - [[P1 - Direito Constitucional#Jurisprudência: direitos e garantias fundamentais]]: a SV 21 (inconstitucional exigir depósito ou arrolamento prévios para admitir recurso administrativo) combina com o art. 56, § 2º (independe de caução, salvo exigência legal).
@@ -4354,12 +5163,12 @@ O art. 25 foi vetado. Os arts. 20, 21, 23, 24 e 27 valem nas esferas **administr
 - **STF, ADI 6.421 (Plenário, sessão virtual de 1º a 8/3/2024):** mantidos o art. 28 da LINDB e os arts. 12 e 14 do Decreto nº 9.830/2019. Pela tese, o legislador ordinário pode dimensionar a culpa do art. 37, § 6º, da CF, respeitada a proporcionalidade, sobretudo a vedação à proteção insuficiente; e o erro grosseiro abrange imprudência, negligência e imperícia, <mark style="background:#fff88f">quando graves</mark>. *(decisão publicada na base de normas do Senado)*
 
 > [!tip]- Lupa: as trocas que a banca faz nos arts. 20 a 30
-> **A ideia em uma frase:** a letra da lei muda pouco na alternativa errada; quase sempre muda o **verbo**.
+> **A ideia em uma frase:** a letra da lei muda pouco na alternativa errada; <mark style="background:#fff88f">quase sempre muda o **verbo**</mark>.
 >
-> 1. **"Poderá" vira "deverá":** compromisso (26), compensação (27) e consulta pública (29) são faculdades.
+> 1. **"Poderá" vira "deverá":** compromisso (26), compensação (27) e consulta pública (29) são <mark style="background:rgba(255,0,0,0.25)">faculdades</mark>.
 > 2. **"Considerar" vira "desconsiderar":** consequências, obstáculos do gestor e sanções anteriores (20 a 22) sempre **entram** na conta.
 > 3. **O art. 24 ganha requisito inventado:** fraude, má-fé ou vantagem para a Administração. A lei só pergunta qual era a orientação geral da época.
-> 4. **O art. 28 ganha exceção inventada:** "salvo se o dano for expressivo". O tamanho do dano, sozinho, não prova erro grosseiro.
+> 4. **O art. 28 ganha exceção inventada:** "salvo se o dano for expressivo". O tamanho do dano, sozinho, <span class="g-cond">não prova erro grosseiro</span>.
 >
 > **O erro clássico:** achar que proteger a situação constituída proíbe tudo. O decreto deixa suspender os efeitos **futuros** da relação em curso.
 
@@ -4524,15 +5333,31 @@ O art. 25 foi vetado. Os arts. 20, 21, 23, 24 e 27 valem nas esferas **administr
 - **Flagrante inconstitucionalidade:** <mark style="background:rgba(255,0,0,0.25)">a jurisprudência afasta a decadência</mark>, e a estabilização pelo decurso do tempo não se aplica. Exemplo do bizu: investidura em cargo público sem concurso.
 
 > [!tip]- Lupa: prazo para a Administração desfazer o próprio ato
-> **A ideia em uma frase:** a autotutela tem relógio: passado o prazo, o ato ilegal que beneficia o administrado se estabiliza, salvo má-fé ou inconstitucionalidade grave.
+> **A ideia em uma frase:** a autotutela tem relógio: passado o prazo, o ato ilegal que beneficia o administrado <mark style="background:#fff88f">se estabiliza, salvo má-fé</mark> ou inconstitucionalidade grave.
 >
 > **O passo a passo:**
-> 1. O ato é **favorável** ao administrado? Prazo **decadencial de 5 anos**, e a má-fé comprovada afasta a proteção.
-> 2. É outro tipo de ato? A Lei 9.784 não fixa prazo; os **10 anos** do Código Civil, por analogia, são posição do bizu, sem apoio no texto da lei.
-> 3. Consumada a decadência, o ato se **estabiliza** e seus efeitos se mantêm.
-> 4. Mas se a ilegalidade é **flagrante inconstitucionalidade**, a decadência não opera. Exemplo do bizu: investidura sem concurso. *(exemplo ilustrativo, sem lastro: servidor nomeado sem concurso e mantido por muitos anos; o tempo não legitima a investidura.)*
 >
-> **O erro clássico:** estender o prazo de 5 anos a quem agiu de má-fé, ou dizer que o decurso do tempo convalida qualquer ato ilegal (a inconstitucionalidade flagrante é a exceção que a banca explora). Atenção ao par 5 anos (atos favoráveis) × demais atos (sem prazo na Lei 9.784; os 10 anos do Código Civil são analogia do bizu).
+> ```text
+> o ato é FAVORÁVEL ao administrado?
+> ├─ sim → decadência de 5 anos
+> │    ├─ consumada → o ato se estabiliza
+> │    │    e seus efeitos se mantêm
+> │    ├─ má-fé comprovada → afasta a
+> │    │    proteção
+> │    └─ flagrante inconstitucionalidade
+> │         → a decadência não opera
+> └─ é outro tipo de ato
+>      └─ a Lei 9.784 não fixa prazo
+> ```
+>
+> - Para os demais atos, os **10 anos** do Código Civil, por analogia, são posição do bizu, <span class="g-cond">sem apoio no texto da lei</span>.
+> - Exemplo do bizu de flagrante inconstitucionalidade: investidura sem concurso. *(exemplo ilustrativo, sem lastro: servidor nomeado sem concurso e mantido por muitos anos; o tempo não legitima a investidura.)*
+>
+> **O erro clássico:**
+> - Estender o prazo de 5 anos a quem agiu de <mark style="background:rgba(255,0,0,0.25)">má-fé</mark>.
+> - Dizer que o decurso do tempo convalida qualquer ato ilegal (a inconstitucionalidade flagrante é a exceção que a banca explora).
+>
+> Atenção ao par 5 anos (atos favoráveis) × demais atos (sem prazo na Lei 9.784; os 10 anos do Código Civil são analogia do bizu).
 
 **Instrumentos de controle administrativo** (Guruja Bizu, p. 3-4):
 
@@ -4555,15 +5380,37 @@ O art. 25 foi vetado. Os arts. 20, 21, 23, 24 e 27 valem nas esferas **administr
 | **Revisão** | pedido de reexame de sanção em razão de **fatos novos** surgidos após a decisão |
 
 > [!tip]- Lupa: qual recurso administrativo é este?
-> **A ideia em uma frase:** cada recurso se distingue por duas perguntas: quem pode pedir e a quem o pedido se dirige.
+> **A ideia em uma frase:** cada recurso se distingue por duas perguntas: <mark style="background:#fff88f">quem pode pedir e a quem o pedido se dirige</mark>.
 >
 > **O passo a passo:**
-> 1. **Quem pede?** O administrado afetado diretamente: reclamação. Qualquer pessoa, sem ser afetada: representação (denúncia).
-> 2. **A quem se dirige?** À própria autoridade que editou o ato: pedido de reconsideração. À autoridade hierarquicamente superior: recurso hierárquico próprio. A órgão especializado, sem hierarquia, só se a lei previr: recurso hierárquico impróprio (ex.: CARF).
-> 3. **Há fato novo depois da decisão sobre sanção?** Revisão.
-> 4. *(exemplo ilustrativo, sem lastro: o morador cuja loja foi autuada reclama; o vizinho que apenas denuncia a irregularidade faz representação.)*
 >
-> **O erro clássico:** trocar "próprio" por "impróprio" (o próprio vai ao superior; o impróprio vai a órgão sem hierarquia e exige lei), trocar reclamação por representação (quem é afetado) e confundir revisão (fatos novos) com reconsideração (mesma autoridade).
+> ```text
+> QUEM PEDE?
+> ├─ administrado afetado diretamente
+> │    └─ reclamação
+> └─ qualquer pessoa, sem ser afetada
+>      └─ representação (denúncia)
+>
+> A QUEM SE DIRIGE?
+> ├─ à própria autoridade que editou o ato
+> │    └─ pedido de reconsideração
+> ├─ à autoridade hierarquicamente superior
+> │    └─ recurso hierárquico PRÓPRIO
+> └─ a órgão especializado, sem hierarquia
+>      └─ recurso hierárquico IMPRÓPRIO
+>
+> FATO NOVO após decisão sobre sanção?
+> └─ revisão
+> ```
+>
+> O impróprio existe <span class="g-cond">só se a lei previr</span> (ex.: CARF).
+>
+> *(exemplo ilustrativo, sem lastro: o morador cuja loja foi autuada reclama; o vizinho que apenas denuncia a irregularidade faz representação.)*
+>
+> **O erro clássico:**
+> - Trocar "próprio" por "impróprio" (o próprio vai ao superior; <mark style="background:rgba(255,0,0,0.25)">o impróprio vai a órgão sem hierarquia</mark> e exige lei).
+> - Trocar reclamação por representação (quem é afetado).
+> - Confundir revisão (fatos novos) com reconsideração (mesma autoridade).
 
 > [!quote]- Texto literal: Súmula Vinculante 21, STF (Guruja Bizu, p. 4)
 > <mark style="background:rgba(255,0,0,0.25)">É inconstitucional</mark> a exigência de depósito ou arrolamento prévios de dinheiro ou bens para admissibilidade de recurso administrativo.
@@ -4582,14 +5429,35 @@ O art. 25 foi vetado. Os arts. 20, 21, 23, 24 e 27 valem nas esferas **administr
 - **Competências do TCU** (CF, art. 71) — as mais cobradas: apreciar as **contas do Presidente da República**, mediante **parecer prévio** (quem **julga** essas contas é o **Congresso Nacional**, não o TCU); **julgar** as contas dos **administradores e demais responsáveis** por dinheiros, bens e valores públicos (aqui o TCU **julga diretamente**, decisão definitiva na esfera administrativa); apreciar a **legalidade dos atos de admissão de pessoal** e de concessão de aposentadorias, reformas e pensões, **para registro**; realizar **inspeções e auditorias**; fiscalizar as contas nacionais das empresas supranacionais; fiscalizar a aplicação de recursos repassados a Estados/DF/Municípios; <mark style="background:#fff88f">**sustar**, <mark style="background:rgba(255,0,0,0.25)">se não atendido</mark>, a **execução do ato impugnado**</mark> (comunicando à Câmara e ao Senado) e, no caso de **contrato**, comunicar ao Congresso, que **solicita** ao Executivo as medidas — se o Congresso ou o Executivo não agirem em 90 dias, **o próprio TCU decide** a respeito (art. 71, § 1º e § 2º).
 
 > [!tip]- Lupa: TCU julga ou só aprecia?
-> **A ideia em uma frase:** para as contas do **Chefe do Executivo**, o TCU só **opina** (quem julga é o Legislativo); para as contas de **todo o resto**, o TCU **julga** de forma definitiva.
+> **A ideia em uma frase:** para as contas do **Chefe do Executivo**, o TCU <mark style="background:#fff88f">só **opina**</mark> (quem julga é o Legislativo); para as contas de **todo o resto**, o TCU **julga** de forma definitiva.
 >
 > **O passo a passo:**
-> 1. **Contas do Presidente/Governador/Prefeito**: TCU emite **parecer prévio** (opinativo, e, nas contas do **Prefeito**, só deixa de prevalecer por decisão de **2/3** dos membros da Câmara Municipal) — quem **julga** é o **Legislativo**.
-> 2. **Contas de administradores e demais responsáveis** (ordenadores de despesa, gestores de autarquias etc.): o TCU **julga diretamente**, sem passar pelo Legislativo — a decisão, se imputar débito ou multa, tem **eficácia de título executivo extrajudicial** (CF, art. 71, § 3º).
-> 3. **Sustar ato**: <mark style="background:rgba(255,0,0,0.25)">o TCU pode sustar diretamente</mark>, comunicando ao Legislativo. **Sustar contrato**: o TCU <mark style="background:rgba(255,0,0,0.25)">**não pode sustar diretamente**</mark> — comunica ao Legislativo, que aciona o Executivo; só se ninguém agir em 90 dias o TCU decide.
 >
-> **O erro clássico:** dizer que o TCU "julga as contas do Presidente" (ele só aprecia/emite parecer — quem julga é o Congresso); achar que o TCU pode sustar contrato do mesmo jeito que sustar um ato administrativo comum (o rito para contrato é mais longo, passando pelo Legislativo e pelo Executivo antes).
+> ```text
+> CONTAS
+> ├─ Presidente/Governador/Prefeito
+> │    ├─ TCU: parecer prévio (opinativo)
+> │    └─ quem julga: LEGISLATIVO
+> └─ administradores e demais responsáveis
+>      └─ quem julga: TCU, diretamente, sem
+>         passar pelo Legislativo
+>
+> SUSTAR
+> ├─ ato → TCU pode sustar, comunicando
+> │        ao Legislativo
+> └─ contrato → TCU comunica ao Legislativo
+>      └─ Legislativo aciona o Executivo
+>           └─ ninguém agiu em 90 dias
+>                └─ o TCU decide
+> ```
+>
+> - Nas contas do **Prefeito**, o parecer só deixa de prevalecer por decisão de <span class="g-num">**2/3**</span> dos membros da Câmara Municipal.
+> - Demais responsáveis: ordenadores de despesa, gestores de autarquias etc. A decisão, se imputar débito ou multa, tem **eficácia de título executivo extrajudicial** (CF, art. 71, § 3º).
+> - **Ato:** <mark style="background:rgba(255,0,0,0.25)">o TCU pode sustar diretamente</mark>. **Contrato:** o TCU <mark style="background:rgba(255,0,0,0.25)">**não pode sustar diretamente**</mark>.
+>
+> **O erro clássico:**
+> - Dizer que o TCU "julga as contas do Presidente" (ele só aprecia/emite parecer; quem julga é o Congresso).
+> - Achar que o TCU pode sustar contrato do mesmo jeito que sustar um ato administrativo comum (o rito para contrato é mais longo, passando pelo Legislativo e pelo Executivo antes).
 
 **Controle pelo Judiciário**
 - O Brasil adota o <mark style="background:#fff88f">**sistema de jurisdição una**</mark> (inglês/americano — CF, art. 5º, XXXV, princípio da inafastabilidade): só o Judiciário profere decisão <mark style="background:#fff88f">**definitiva e com força de coisa julgada material**</mark> sobre atos da Administração — diferente do sistema de **dualidade de jurisdição/contencioso administrativo** francês, em que o próprio Judiciário administrativo julga em definitivo.
@@ -4609,14 +5477,19 @@ O art. 25 foi vetado. Os arts. 20, 21, 23, 24 e 27 valem nas esferas **administr
 | **Mandado de segurança** | proteger direito líquido e certo, não amparado por habeas corpus ou habeas data, quando o responsável pela ilegalidade ou abuso de poder for autoridade pública ou agente de pessoa jurídica no exercício de atribuições do Poder Público |
 
 > [!tip]- Lupa: sistema de jurisdição una x dualidade de jurisdição
-> **A ideia em uma frase:** no sistema francês (dualidade), o próprio Judiciário administrativo julga em definitivo os litígios com a Administração; no sistema inglês/brasileiro (unicidade), só o Poder Judiciário comum tem a última palavra.
+> **A ideia em uma frase:** no sistema francês (dualidade), o próprio Judiciário administrativo julga em definitivo os litígios com a Administração; no sistema inglês/brasileiro (unicidade), <mark style="background:#fff88f">só o Poder Judiciário comum tem a última palavra</mark>.
 >
 > **O passo a passo:**
-> 1. **Dualidade de jurisdição** (França): existe um contencioso administrativo **separado** do Judiciário comum, com força de coisa julgada própria — a Administração pode, em tese, "julgar" definitivamente certos litígios.
-> 2. **Jurisdição una** (Inglaterra, EUA, **Brasil**): mesmo que a Administração decida internamente (processo administrativo, julgamento do TCU), essa decisão **nunca é definitiva** — cabe sempre revisão pelo Judiciário (CF, art. 5º, XXXV).
-> 3. Isso não significa que o Judiciário decida tudo **de novo**: ele revisa **legalidade**, não substitui o **mérito** administrativo (ver o limite clássico acima).
 >
-> **O erro clássico:** achar que o Brasil adota "contencioso administrativo" só porque existe processo administrativo e TCU (esses são controles **internos/externos administrativos**, sempre revisáveis pelo Judiciário — a unicidade de jurisdição é sobre **quem tem a última palavra**, não sobre a existência de instâncias administrativas).
+> | | Dualidade de jurisdição | Jurisdição una |
+> | --- | --- | --- |
+> | Onde | França | Inglaterra, EUA, **Brasil** |
+> | Como é | contencioso administrativo **separado** do Judiciário comum, com força de coisa julgada própria | a Administração decide internamente (processo administrativo, julgamento do TCU) |
+> | Decisão da Administração | pode, em tese, "julgar" definitivamente certos litígios | **nunca é definitiva**: cabe sempre revisão pelo Judiciário (CF, art. 5º, XXXV) |
+>
+> Isso não significa que o Judiciário decida tudo **de novo**: ele revisa **legalidade**, <span class="g-cond">não substitui o **mérito**</span> administrativo (ver o limite clássico acima).
+>
+> **O erro clássico:** achar que o Brasil adota "contencioso administrativo" só porque existe processo administrativo e TCU. Esses são controles **internos/externos administrativos**, sempre revisáveis pelo Judiciário. A unicidade de jurisdição é sobre <mark style="background:rgba(255,0,0,0.25)">**quem tem a última palavra**</mark>, não sobre a existência de instâncias administrativas.
 
 - #jurisprudencia 
 - <mark style="background:rgba(240, 167, 216, 0.55)">A intervenção do Judiciário em políticas públicas de direitos fundamentais, havendo ausência ou deficiência grave do serviço, não viola a separação dos poderes</mark>. Em regra, a decisão judicial não deve determinar medidas pontuais, e sim fixar as finalidades a alcançar e determinar que a Administração apresente plano/meios adequados. *(RE 684.612, STF, Tema 698; o Guruja Bizu, p. 5, traz "Tema 220", número errado.)*
@@ -4649,9 +5522,11 @@ O art. 25 foi vetado. Os arts. 20, 21, 23, 24 e 27 valem nas esferas **administr
 > **Lastro:** PDF p. 10 · [[FGV 2023 - SEFAZ-MG - AFRE Tributação (Específicos)#Q31]]
 
 > [!tip]- Lupa de prova: Recurso hierárquico impróprio
-> **O padrão:** A FGV narra recurso de decisão de autarquia (ou órgão de outra pessoa jurídica) dirigido ao Secretário e pede a classificação; caiu duas vezes na mesma prova (M24 e T31). (padrão de 1 prova FGV estadual, não confirmado)
+> **O padrão:** a FGV narra recurso de decisão de autarquia (ou órgão de outra pessoa jurídica) dirigido ao Secretário e pede a classificação; caiu duas vezes na mesma prova (M24 e T31). (padrão de 1 prova FGV estadual, não confirmado)
+>
 > **A armadilha:** 'hierárquico próprio' ou 'decorrente do poder hierárquico'.
-> **Como resolver:** Se a autoridade que julga é de outra pessoa jurídica, o recurso é impróprio e nasce da tutela (controle finalístico), não da hierarquia.
+>
+> **Como resolver:** se a autoridade que julga é de outra pessoa jurídica, <mark style="background:#fff88f">o recurso é impróprio</mark> e nasce da <mark style="background:rgba(255,0,0,0.25)">tutela (controle finalístico)</mark>, não da hierarquia.
 
 > [!example]- Prova anterior: FCC 2026 · ISS Manaus (Gerais) · Q29 (gab. A · preliminar)
 > **Trecho usado:** "Ação civil pública | responsabilização por danos ao meio ambiente, consumidor, patrimônio público, ordem econômica etc."
@@ -4675,8 +5550,17 @@ O art. 25 foi vetado. Os arts. 20, 21, 23, 24 e 27 valem nas esferas **administr
 
 > [!tip]- Lupa de prova: autotutela: poder-dever com limites
 > **O padrão:** autotutela cobrada em duas provas do IBAM já absorvidas (Bragança Q24 e Guarulhos Q156); em Guarulhos as erradas tiram ou exageram o limite da revisão feita pela própria Administração. (padrão de 2 provas da mesma banca)
-> **A armadilha:** (B) "somente poderá ocorrer mediante autorização judicial"; (A) "independentemente de fundamento legal ou observância das garantias processuais do interessado"; (D) "após a decisão de primeira instância, nenhum ato administrativo poderá ser objeto de reexame pela própria Administração"; (E) "qualquer servidor público poderá alterar livremente decisão tributária definitiva".
-> **Como resolver:** a Administração revê os próprios atos sem provocação do Judiciário (Súmulas 346 e 473), o que elimina B e D; o poder tem limite na Lei 9.784/1999, art. 54 (decadência de 5 anos para atos favoráveis, salvo má-fé). Competência, motivação e procedimento, que sustentam a certa (C), não estão nesta nota.
+>
+> **A armadilha:**
+> - (A) "independentemente de fundamento legal ou observância das garantias processuais do interessado";
+> - (B) "somente poderá ocorrer mediante autorização judicial";
+> - (D) "após a decisão de primeira instância, nenhum ato administrativo poderá ser objeto de reexame pela própria Administração";
+> - (E) "qualquer servidor público poderá alterar livremente decisão tributária definitiva".
+>
+> **Como resolver:**
+> - A Administração revê os próprios atos <mark style="background:#fff88f">sem provocação do Judiciário</mark> (Súmulas 346 e 473), o que elimina B e D.
+> - O poder tem limite na Lei 9.784/1999, art. 54 (<span class="g-prazo">decadência de 5 anos</span> para atos favoráveis, <span class="g-cond">salvo má-fé</span>).
+> - Competência, motivação e procedimento, que sustentam a certa (C), não estão nesta nota.
 
 > [!info]- Ponte
 > - Acima, neste heading: o art. 54 da Lei 9.784/1999 (5 anos, salvo má-fé) e a jurisprudência do STF sobre prazo decadencial estadual (em [[P1 - Direito Administrativo#- Processo Administrativo Federal (Lei nº 9.784/1999).]]).
@@ -4846,14 +5730,25 @@ O art. 25 foi vetado. Os arts. 20, 21, 23, 24 e 27 valem nas esferas **administr
 - **Nomenclatura do bizu** (Guruja Bizu, p. 2; o PDF indica questão do IBAM, #1735849): omissão **própria** (específica) → responsabilidade <mark style="background:#fff88f">objetiva</mark> (risco administrativo); omissão **imprópria** (genérica) → responsabilidade <mark style="background:#fff88f">subjetiva</mark> (culpa administrativa). A omissão **genérica** ocorre quando o Estado tem dever genérico de prestar serviços (ex.: fiscalização de vias de trânsito, segurança pública) e exige comprovar a culpa ou falha do serviço. A omissão **específica** ocorre quando o Estado tem o dever jurídico de uma conduta específica, concreta e individualizada (ex.: detento sob custódia que morre por falta de assistência médica; aluno de escola pública que se machuca por falta de supervisão).
 
 > [!tip]- Lupa: omissão específica × genérica
-> **A ideia em uma frase:** o Estado só responde sem prova de culpa pela omissão quando tinha o dever jurídico de agir sobre aquela pessoa ou situação; quando o dever é amplo, a vítima precisa mostrar que o serviço falhou.
+> **A ideia em uma frase:** o Estado só responde sem prova de culpa pela omissão quando tinha o <mark style="background:#fff88f">dever jurídico de agir sobre aquela pessoa ou situação</mark>; quando o dever é amplo, a vítima precisa mostrar que o serviço falhou.
 >
-> **O passo a passo:**
-> 1. O dever do Estado era **específico, concreto, individualizado** (detento sob custódia, aluno de escola pública)? É omissão **própria/específica**: risco administrativo, responsabilidade objetiva.
-> 2. O dever era **genérico** de prestar um serviço (fiscalização de vias, segurança pública)? É omissão **imprópria/genérica**: culpa administrativa, e é preciso comprovar a culpa ou falha do serviço (não existiu, funcionou mal ou atrasou).
-> 3. Não há dois pares diferentes: própria = específica = objetiva; imprópria = genérica = subjetiva.
+> **O passo a passo:** não há dois pares diferentes, cada coluna anda junta.
 >
-> **O erro clássico:** tratar toda omissão como objetiva (ou toda como subjetiva), ou cruzar os nomes ("omissão genérica é própria"). Os exemplos do bizu ajudam a fixar: segurança pública e fiscalização de trânsito ficam do lado genérico; detento e aluno, do lado específico.
+> | | Omissão própria | Omissão imprópria |
+> | --- | --- | --- |
+> | Outro nome | específica | genérica |
+> | Dever do Estado | específico, concreto, individualizado | genérico, de prestar um serviço |
+> | Exemplos | detento sob custódia, aluno de escola pública | fiscalização de vias, segurança pública |
+> | Teoria | risco administrativo | culpa administrativa |
+> | Responsabilidade | **objetiva** | **subjetiva** |
+>
+> Na imprópria é preciso comprovar a <span class="g-cond">culpa ou falha do serviço</span> (não existiu, funcionou mal ou atrasou).
+>
+> **O erro clássico:**
+> - Tratar toda omissão como objetiva (ou toda como subjetiva).
+> - Cruzar os nomes ("<mark style="background:rgba(255,0,0,0.25)">omissão genérica é própria</mark>").
+>
+> Os exemplos do bizu ajudam a fixar: segurança pública e fiscalização de trânsito ficam do lado genérico; detento e aluno, do lado específico.
 
 **Excludentes e atenuantes da responsabilidade**
 - **Caso fortuito e força maior**: em regra <mark style="background:#fff88f">excluem o nexo causal</mark> (<span class="g-cond">salvo risco integral</span>); se o dano decorreu de obra ou omissão estatal **conjugada** ao evento natural, a responsabilidade pode subsistir (ex.: enchente agravada por falta de manutenção do sistema de drenagem).
@@ -4896,14 +5791,35 @@ O art. 25 foi vetado. Os arts. 20, 21, 23, 24 e 27 valem nas esferas **administr
 - ⚠️ <mark style="background:rgba(255,0,0,0.25)">**Reserva do possível não é excludente de responsabilidade civil do Estado**</mark>: o dever de ressarcir danos (inclusive morais) efetivamente causados por agentes estatais decorre diretamente do art. 37, § 6º, CF — dispositivo <mark style="background:#fff88f">**autoaplicável**</mark>, que não depende de intermediação legislativa/administrativa. Ocorrendo o dano e comprovado o nexo causal, nasce a responsabilidade civil do Estado; os recursos para o pagamento são providos na forma do art. 100 da CF (precatórios) — não antes, pela via da reserva do possível ou da insuficiência de recursos (STJ).
 
 > [!tip]- Lupa: risco administrativo x risco integral, na prática
-> **A ideia em uma frase:** o risco administrativo (a regra) admite defesa do Estado provando excludente; o risco integral (a exceção) não admite defesa nenhuma.
+> **A ideia em uma frase:** o risco administrativo (a regra) admite defesa do Estado provando excludente; o risco integral (a exceção) <mark style="background:#fff88f">não admite defesa nenhuma</mark>.
 >
 > **O passo a passo:**
-> 1. Pergunta: **existe previsão legal específica** afastando as excludentes (dano nuclear, terrorismo em aeronave, e para parte da doutrina, dano ambiental)? Se sim → **risco integral**, Estado responde mesmo com culpa exclusiva da vítima ou força maior.
-> 2. Se não há previsão especial → **risco administrativo** (regra do art. 37, § 6º): Estado responde objetivamente, mas pode **provar** caso fortuito/força maior, culpa exclusiva da vítima ou de terceiro para se eximir (total ou parcialmente).
-> 3. A **omissão genérica** foge dessa lógica: aí o STF, em regra, volta a exigir prova de **culpa do serviço** (corrente subjetiva) — não confundir com o risco administrativo aplicado à conduta comissiva.
 >
-> **O erro clássico:** aplicar risco integral como regra geral (é exceção, prevista em lei específica); achar que a vítima pode acionar o agente público diretamente (a dupla garantia veda); achar que toda omissão segue o mesmo regime da conduta comissiva (a jurisprudência trata a omissão, em regra, sob culpa do serviço, salvo posição de garante — ex.: detento sob custódia).
+> ```text
+> há previsão legal específica afastando
+> as excludentes?
+> ├─ sim → RISCO INTEGRAL
+> │    ├─ dano nuclear
+> │    ├─ terrorismo em aeronave
+> │    └─ dano ambiental (parte da doutrina)
+> │    responde mesmo com culpa exclusiva
+> │    da vítima ou força maior
+> └─ não → RISCO ADMINISTRATIVO (regra)
+>      responde objetivamente, mas pode
+>      PROVAR, para se eximir (total ou
+>      parcialmente):
+>      ├─ caso fortuito/força maior
+>      └─ culpa exclusiva da vítima ou
+>         de terceiro
+> ```
+>
+> - A regra é a do art. 37, § 6º.
+> - A **omissão genérica** foge dessa lógica: aí o STF, em regra, volta a exigir prova de <span class="g-cond">**culpa do serviço**</span> (corrente subjetiva). Não confundir com o risco administrativo aplicado à conduta comissiva.
+>
+> **O erro clássico:**
+> - Aplicar risco integral como regra geral (<mark style="background:rgba(255,0,0,0.25)">é exceção, prevista em lei específica</mark>).
+> - Achar que a vítima pode acionar o agente público diretamente (a dupla garantia veda).
+> - Achar que toda omissão segue o mesmo regime da conduta comissiva. A jurisprudência trata a omissão, em regra, sob culpa do serviço, salvo posição de garante (ex.: detento sob custódia).
 
 > [!example]- Prova anterior: FGV 2023 · SEFAZ-MG (Específicos) · Q6 (gab. C · oficial)
 > **Trecho usado:** — (a nota não traz o ponto decisivo; ver a prova resolvida)
@@ -5098,11 +6014,29 @@ O art. 25 foi vetado. Os arts. 20, 21, 23, 24 e 27 valem nas esferas **administr
 > 4) O novo regime prescricional previsto na Lei 14.230/2021 é irretroativo, aplicando-se os novos marcos temporais a partir da publicação da lei. [ARE 843.989 (Tema 1.199). Rel. Min. Alexandre de Moraes. Julg. em 18/8/2022]
 
 > [!tip]- Lupa: a reforma de 2021 retroage ou não?
-> **A ideia em uma frase:** a mudança benéfica alcança o processo que ainda está em curso, mas não desfaz coisa julgada nem antecipa prescrição.
+> **A ideia em uma frase:** a mudança benéfica alcança o <mark style="background:#fff88f">processo que ainda está em curso</mark>, mas não desfaz coisa julgada nem antecipa prescrição.
 >
-> **O passo a passo:** (1) Há condenação transitada em julgado? Então nada retroage, nem na execução das penas. Exemplo do PDF: o prefeito Jorge, condenado com trânsito por dano culposo a cinco anos de suspensão dos direitos políticos, não consegue rescindir a condenação alegando a lei nova (p. 16–17). (2) Sem trânsito, a mudança benéfica de tipo se aplica: culpa revogada, dolo genérico, caput genérico do art. 11, incisos I e II revogados, prejuízo presumido. O processo não se extingue sozinho: o juiz examina o elemento subjetivo; se houve só culpa, não prossegue; se houve dolo, segue (p. 17–19). (3) A conduta migrou para um inciso novo, como o nepotismo para o XI? Não houve abolição: continuidade típico-normativa, a ação segue (p. 19). (4) Prescrição: os marcos novos só começaram a contar em 26/10/2021 (p. 17).
+> **O passo a passo:**
 >
-> **O erro clássico:** aplicar à improbidade a retroatividade da lei penal benéfica (CF, art. 5º, XL) como regra; o STF a recusou porque a ação é civil (tempus regit actum). Também é erro dizer que a revogação da culpa extinguiu automaticamente os processos em curso.
+> ```text
+> há condenação transitada em julgado?
+> ├─ sim → nada retroage, nem na
+> │        execução das penas
+> └─ não → a mudança benéfica de tipo se
+>      aplica; o juiz examina o elemento
+>      subjetivo
+>      ├─ só culpa → não prossegue
+>      └─ dolo → segue
+> ```
+>
+> - **Com trânsito**, exemplo do PDF: o prefeito Jorge, condenado por dano culposo a cinco anos de suspensão dos direitos políticos, não consegue rescindir a condenação alegando a lei nova (p. 16–17).
+> - **Sem trânsito**, a mudança alcança: culpa revogada, dolo genérico, caput genérico do art. 11, incisos I e II revogados, prejuízo presumido. O processo <span class="g-cond">não se extingue sozinho</span> (p. 17–19).
+> - **A conduta migrou para um inciso novo**, como o nepotismo para o XI? Não houve abolição: continuidade típico-normativa, a ação segue (p. 19).
+> - **Prescrição:** os marcos novos só começaram a contar em <span class="g-prazo">26/10/2021</span> (p. 17).
+>
+> **O erro clássico:**
+> - Aplicar à improbidade a retroatividade da lei penal benéfica (CF, art. 5º, XL) como regra; o STF a recusou porque <mark style="background:rgba(255,0,0,0.25)">a ação é civil</mark> (tempus regit actum).
+> - Dizer que a revogação da culpa extinguiu automaticamente os processos em curso.
 
 > [!info]- Ponte
 > - [[P1 - Direito Constitucional#Disposições Gerais (Administração Pública - arts. 37 e 38 da CF/1988)]]: o texto literal do art. 37, § 4º, que é a base da LIA, já está lá.

@@ -171,11 +171,17 @@ Macete do PDF (p. 66): <mark>preço e quantidade na mesma direção = mudou a de
 **Álgebra do equilíbrio (p. 76–78; incidência MÉDIA).** Iguale qD = qO e jogue o preço em qualquer das funções. Exemplo do PDF: qD = 400 − 10p e qO = 100 + 5p → 300 = 15p → p = 20 e q = 200. PETROBRAS (Certo): Q = 2.100 − 100p e Q = 1.800 + 200p → p = 1 e Q = 2.000.
 
 > [!tip]- Lupa: movimento ao longo × deslocamento, e o choque
-> **A ideia em uma frase.** A curva só se move quando muda algo que não está nos eixos; se o que mudou foi o preço do próprio bem, anda-se sobre a curva.
+> **A ideia em uma frase.** A curva só se move quando muda algo que não está nos eixos; <mark style="background:#fff88f">se o que mudou foi o preço do próprio bem, anda-se sobre a curva</mark>.
 >
-> **Passo a passo (exemplo do PDF, SEFAZ-RJ 2013).** (1) Pergunte em qual curva o fato bate primeiro: gosto do fumante é demanda; imposto sobre a fabricação é custo, logo oferta. (2) Desloque só essa curva (a demanda para a esquerda; a oferta para a esquerda). (3) Leia o novo equilíbrio pela tabela de choques. (4) A outra curva não se move: no caso do imposto, o preço sobe e a quantidade demandada cai ao longo da demanda.
+> **Passo a passo (exemplo do PDF, SEFAZ-RJ 2013).**
+> 1. Pergunte em qual curva o fato bate primeiro: gosto do fumante é demanda; imposto sobre a fabricação é custo, logo oferta.
+> 2. Desloque só essa curva (a demanda para a esquerda; a oferta para a esquerda).
+> 3. Leia o novo equilíbrio pela tabela de choques.
+> 4. A outra curva não se move: no caso do imposto, o preço sobe e a quantidade demandada cai ao longo da demanda.
 >
-> **O erro clássico.** Dizer que o imposto "desloca a demanda" (ele desloca a oferta), ou trocar "aumento da demanda" (curva inteira) por "aumento da quantidade demandada" (ponto da curva).
+> **O erro clássico.**
+> - Dizer que o imposto "desloca a demanda" (<mark style="background:rgba(255,0,0,0.25)">ele desloca a oferta</mark>).
+> - Trocar "aumento da demanda" (curva inteira) por "aumento da quantidade demandada" (ponto da curva).
 
 > [!example] 📊 Figura: Demanda e Oferta — movimento ao longo × deslocamento, excedentes e teto de preços
 > Figura ilustrativa (sem lastro). À esquerda: preço do próprio bem (endógena) move **ao longo**; fatores exógenos **deslocam** a curva. À direita: excedentes (EC, EP) e o triângulo de peso morto gerado pelo teto de preços.
@@ -198,11 +204,31 @@ Macete do PDF (p. 66): <mark>preço e quantidade na mesma direção = mudou a de
 **Piso** acima do equilíbrio (salário mínimo): peso morto e excesso de oferta (de trabalho) (p. 75).
 
 > [!tip]- Lupa: excedente e peso morto pelas tabelas do PDF
-> **A ideia em uma frase.** O excedente é um triângulo entre a curva e o preço; o peso morto é o triângulo das trocas que o controle de preço impediu.
+> **A ideia em uma frase.** O excedente é um triângulo entre a curva e o preço; o peso morto é o <mark style="background:#fff88f">triângulo das trocas que o controle de preço impediu</mark>.
 >
-> **Passo a passo (tabelas da p. 67).** (1) Excedente do consumidor: base = quantidade de equilíbrio (8); altura = maior preço de reserva − preço de equilíbrio (4.500 − 2.750 = 1.750); área = 8 × 1.750 ÷ 2 = 7.000. (2) Teto de R$ 2.000: só vendem P1 a P5, então a quantidade cai para 5. (3) Peso morto: triângulo entre a demanda e a oferta, de q = 5 a q = 8. Em q = 5 o 5º comprador (C5) pagaria R$ 3.500 e o 5º vendedor (P5) aceitaria R$ 2.000; altura = 1.500, base = 3; área = 3 × 1.500 ÷ 2 = 2.250, o número que o PDF dá na p. 74.
+> **Passo a passo (tabelas da p. 67).**
 >
-> **O erro clássico.** Achar que o teto aumenta o bem-estar do consumidor "porque o preço caiu" (parte dos consumidores fica sem o bem e o excedente total cai), ou medir a escassez pela quantidade de equilíbrio (é a distância entre demandada e ofertada ao preço do teto: 11 − 5).
+> ```text
+> EXCEDENTE DO CONSUMIDOR
+> base   = quantidade de equilíbrio = 8
+> altura = maior preço de reserva
+>          − preço de equilíbrio
+>        = 4.500 − 2.750 = 1.750
+> área   = 8 × 1.750 ÷ 2 = 7.000
+>
+> PESO MORTO (teto de R$ 2.000)
+> base   = de q = 5 a q = 8 → 3
+> altura = 3.500 − 2.000 = 1.500
+> área   = 3 × 1.500 ÷ 2 = 2.250
+> ```
+>
+> - Com o teto só vendem P1 a P5, então a quantidade cai para 5.
+> - O peso morto fica entre a demanda e a oferta. Em q = 5 o 5º comprador (C5) pagaria R$ 3.500 e o 5º vendedor (P5) aceitaria R$ 2.000.
+> - 2.250 é o número que o PDF dá na p. 74.
+>
+> **O erro clássico.**
+> - Achar que o teto aumenta o bem-estar do consumidor "porque o preço caiu" (parte dos consumidores fica sem o bem e o excedente total cai).
+> - Medir a escassez pela quantidade de equilíbrio (é a <mark style="background:rgba(255,0,0,0.25)">distância entre demandada e ofertada ao preço do teto</mark>: 11 − 5).
 
 > [!example]- Prova anterior: FGV 2025 · CAGE-RS (Manhã) · Q38 (gab. B · oficial, definitivo)
 > **Trecho usado:** "Macete do PDF (p. 66): preço e quantidade na mesma direção = mudou a demanda; em direções opostas = mudou a oferta. FCC/TCE-CE 2015: queda…"
@@ -294,11 +320,25 @@ Matematicamente, a elasticidade da demanda é definida como a razão entre **a 
 FCC/SEFAZ-CE 2026 (p. 18–19): preço de R$ 100 para R$ 80, quantidade de 400 para 600. Quantidade média 500 → 200 ÷ 500 = 40%; preço médio 90 → 20 ÷ 90 = 22,2%; EPD = 1,80, elástica; a RT sobe de R$ 40.000 para R$ 48.000 (gab. C).
 
 > [!tip]- Lupa: receita total e elasticidade-arco
-> **A ideia em uma frase.** Elasticidade maior que 1 quer dizer que a quantidade reage mais que o preço; por isso, numa demanda elástica, baixar o preço aumenta a receita.
+> **A ideia em uma frase.** Elasticidade maior que 1 quer dizer que a quantidade reage mais que o preço; por isso, <mark style="background:#fff88f">numa demanda elástica, baixar o preço aumenta a receita</mark>.
 >
-> **Passo a passo (FCC/SEFAZ-CE, p. 18–19).** (1) Variação da quantidade sobre a média: 200 ÷ [(400 + 600) ÷ 2] = 40%. (2) Variação do preço sobre a média: 20 ÷ [(100 + 80) ÷ 2] = 22,2%. (3) EPD = 40 ÷ 22,2 = 1,80 > 1, elástica. (4) Confira a receita: 100 × 400 = 40.000; 80 × 600 = 48.000. Subiu, como a tabela prevê para preço em queda com demanda elástica.
+> **Passo a passo (FCC/SEFAZ-CE, p. 18–19).**
 >
-> **O erro clássico.** Usar o valor inicial como base quando a questão pede ponto médio (dá 50% ÷ 20% = 2,5, que não é o gabarito), ou dizer que a demanda linear tem elasticidade única (ela muda ponto a ponto: elástica em cima, inelástica embaixo).
+> ```text
+> quantidade: 200 ÷ [(400 + 600) ÷ 2] = 40%
+> preço:       20 ÷ [(100 + 80) ÷ 2]  = 22,2%
+> ───────────────────────────────────────────
+> EPD = 40 ÷ 22,2 = 1,80 > 1 → elástica
+>
+> receita antes:  100 × 400 = 40.000
+> receita depois:  80 × 600 = 48.000 → subiu
+> ```
+>
+> É o que a tabela prevê para preço em queda com demanda elástica.
+>
+> **O erro clássico.**
+> - Usar o valor inicial como base quando a questão pede <mark style="background:rgba(255,0,0,0.25)">ponto médio</mark> (dá 50% ÷ 20% = 2,5, que não é o gabarito).
+> - Dizer que a demanda linear tem elasticidade única (ela muda ponto a ponto: elástica em cima, inelástica embaixo).
 
 **5. O que torna a demanda mais ou menos elástica**
 
@@ -365,11 +405,16 @@ FCC/SEFAZ-CE 2026 (p. 18–19): preço de R$ 100 para R$ 80, quantidade de 400 p
 ⚠️ FCC/TCE-SP 2008, adaptada (Errado, p. 25): "o bem X é normal se a proporção da renda gasta com ele aumenta à medida que a renda diminui". Essa condição só diz que a ERD é menor que 1, o que vale para o bem inferior e para o normal necessário. Exemplo do PDF: a renda cai 10% e a demanda de arroz cai 5%; o arroz é normal e passa a pesar mais no orçamento. <mark>Bem normal é o que tem ERD positiva</mark>, e não o que muda de peso no orçamento.
 
 > [!tip]- Lupa: a pegadinha da proporção da renda
-> **A ideia em uma frase.** A fatia da renda gasta com um bem sobe quando a renda cai sempre que a quantidade cai menos que a renda, isto é, sempre que a ERD é menor que 1.
+> **A ideia em uma frase.** A fatia da renda gasta com um bem sobe quando a renda cai sempre que a quantidade cai menos que a renda, isto é, <mark style="background:#fff88f">sempre que a ERD é menor que 1</mark>.
 >
-> **Passo a passo (exemplo do PDF, p. 25).** Renda −10%, quantidade de arroz −5%: ERD = −5 ÷ −10 = 0,5, positiva e menor que 1, bem normal necessário. O gasto com arroz caiu menos que a renda, logo a fatia subiu. Um bem inferior (ERD negativa) faria a fatia subir ainda mais, porque a quantidade cresceria com a renda menor. A fatia subir serve aos dois casos e não separa normal de inferior.
+> **Passo a passo (exemplo do PDF, p. 25).**
+> 1. Renda −10%, quantidade de arroz −5%: ERD = −5 ÷ −10 = 0,5.
+> 2. Positiva e menor que 1: bem normal necessário.
+> 3. O gasto com arroz caiu menos que a renda, logo a fatia subiu.
 >
-> **O erro clássico.** Tomar "pesa mais no orçamento quando a renda cai" como definição de bem inferior ou de bem normal; o que define o tipo é o sinal da ERD.
+> Um bem inferior (ERD negativa) faria a fatia subir ainda mais, porque a quantidade cresceria com a renda menor. A fatia subir serve aos dois casos e <span class="g-cond">não separa normal de inferior</span>.
+>
+> **O erro clássico.** Tomar "pesa mais no orçamento quando a renda cai" como definição de bem inferior ou de bem normal; o que define o tipo é <mark style="background:rgba(255,0,0,0.25)">o sinal da ERD</mark>.
 
 > [!example]- Cobrado em prova — FGV (PDF 2, edição atual)
 > - **FGV 2016 · SMF Cuiabá · Auditor Fiscal (gab. D):** renda −10%; bem A −20% (cai mais que a renda) = supérfluo ou de luxo; bem B +10% (sobe com a renda caindo) = inferior (p. 58).
@@ -467,11 +512,28 @@ FCC/SEFAZ-CE 2026 (p. 18–19): preço de R$ 100 para R$ 80, quantidade de 400 p
 Exemplos do PDF: com p₁ de R$ 3 para R$ 5, o máximo do bem 1 cai de 100 para 60 e o intercepto vertical não muda (p. 17); com a renda de R$ 300 para R$ 240, a reta se desloca para dentro e a inclinação continua a mesma (p. 18). Alterações simultâneas e proporcionais nos preços mantêm a inclinação (p. 18).
 
 > [!tip]- Lupa: giro × deslocamento da reta orçamentária
-> **A ideia em uma frase.** A inclinação só depende da razão entre os preços; a renda só empurra a reta para dentro ou para fora.
+> **A ideia em uma frase.** A inclinação só depende da <mark style="background:#fff88f">razão entre os preços</mark>; a renda só empurra a reta para dentro ou para fora.
 >
-> **Passo a passo (exemplo do PDF, p. 17–18).** Parta da reta de R$ 300 (interceptos 100 e 75). Se o pão de queijo vai de R$ 3 para R$ 5, o ponto de 100 passa a 60 e o de 75 fica: a reta gira em torno do intercepto vertical. Se a renda vai para R$ 240 com preços iguais, os dois interceptos caem na mesma proporção e a reta fica paralela à anterior.
+> **Passo a passo (exemplo do PDF, p. 17–18).**
 >
-> **O erro clássico.** Dizer que a variação da renda altera a inclinação (não altera) ou que a variação de preços sempre muda a inclinação (se os dois preços variam na mesma proporção, ela fica igual).
+> ```text
+> reta de R$ 300: interceptos 100 e 75
+>
+> pão de queijo vai de R$ 3 para R$ 5
+> ├─ o ponto de 100 passa a 60
+> ├─ o de 75 fica
+> └─ a reta GIRA em torno do
+>    intercepto vertical
+>
+> renda vai para R$ 240, preços iguais
+> ├─ os dois interceptos caem na
+> │  mesma proporção
+> └─ a reta fica PARALELA à anterior
+> ```
+>
+> **O erro clássico.**
+> - Dizer que a variação da renda altera a inclinação (<mark style="background:rgba(255,0,0,0.25)">não altera</mark>).
+> - Dizer que a variação de preços sempre muda a inclinação (se os dois preços variam na mesma proporção, ela fica igual).
 
 > [!example]- Cobrado em prova — FGV (PDF 3, edição atual)
 > - **FGV 2024 · ALETO · Analista Legislativo (gab. C):** a restrição orçamentária são **todas** as combinações de pizza e refrigerante que a renda compra aos preços dados, não só o máximo de um bem (p. 113).
@@ -541,11 +603,24 @@ Exemplo do PDF (p. 33): U = min(q₁, ½·q₂) com 6 saquinhos e 8 litros → m
 | U = x⁶ · 4y¹⁴ | 30% | 70% |
 
 > [!tip]- Lupa: Cobb-Douglas e a fatia da renda
-> **A ideia em uma frase.** Na Cobb-Douglas o consumidor que maximiza a utilidade gasta sempre a mesma fração da renda com cada bem, e essa fração sai direto dos expoentes.
+> **A ideia em uma frase.** Na Cobb-Douglas o consumidor que maximiza a utilidade gasta <mark style="background:#fff88f">sempre a mesma fração da renda</mark> com cada bem, e essa fração sai direto dos expoentes.
 >
-> **Passo a passo (exemplo do PDF, p. 37–38).** Em U = x⁶ · 4y¹⁴ a soma dos expoentes é 6 + 14 = 20. Fatia de x = 6/20 = 30%; fatia de y = 14/20 = 70%. Conhecendo a renda, conhece-se a cesta: com renda m, o gasto em x é 0,3·m e em y é 0,7·m. O coeficiente "4" não altera as fatias.
+> **Passo a passo (exemplo do PDF, p. 37–38).** Em U = x⁶ · 4y¹⁴:
 >
-> **O erro clássico.** Tomar o expoente como fatia sem dividir pela soma dos expoentes (quando a + b ≠ 1), ou achar que a TMS da Cobb-Douglas depende dos preços (ela depende do consumo: a/b · q₂/q₁).
+> ```text
+> soma dos expoentes = 6 + 14 = 20
+> ├─ fatia de x =  6/20 = 30%
+> │    └─ gasto em x = 0,3·m
+> └─ fatia de y = 14/20 = 70%
+>      └─ gasto em y = 0,7·m
+> (m = renda)
+> ```
+>
+> Conhecendo a renda, conhece-se a cesta. O coeficiente "4" não altera as fatias.
+>
+> **O erro clássico.**
+> - Tomar o expoente como fatia <mark style="background:rgba(255,0,0,0.25)">sem dividir pela soma dos expoentes</mark> (quando a + b ≠ 1).
+> - Achar que a TMS da Cobb-Douglas depende dos preços (ela depende do consumo: a/b · q₂/q₁).
 
 > [!example]- Prova anterior: FGV 2023 · RFB (Gerais) · Q33 (gab. B · oficial)
 > **Trecho usado:** "Substitutos perfeitos | U = q₁ + q₂"
@@ -554,7 +629,12 @@ Exemplo do PDF (p. 33): U = min(q₁, ½·q₂) com 6 saquinhos e 8 litros → m
 
 > [!tip]- Lupa de prova: Substitutos perfeitos
 > **O padrão:** a FGV cobrou por conceito (padrão de 1 prova FGV, não confirmado); o heading já tinha caído em 1 prova(s) de outras bancas.
-> **A armadilha:** **(A)** a TMS é constante, mas só vale −1 se a troca for 1 por 1; **(C)** e **(D)** descrevem complementares perfeitos; **(E)** TMS nula ou infinita também é de complementares.
+>
+> **A armadilha:**
+> - **(A)** a TMS é constante, mas <mark style="background:rgba(255,0,0,0.25)">só vale −1 se a troca for 1 por 1</mark>;
+> - **(C)** e **(D)** descrevem complementares perfeitos;
+> - **(E)** TMS nula ou infinita também é de complementares.
+>
 > **Como resolver:** volte ao trecho da nota: "Substitutos perfeitos | U = q₁ + q₂".
 
 > [!example]- Cobrado em prova — FGV (PDF 3, edição atual)
@@ -594,9 +674,12 @@ No ponto de tangência as inclinações são iguais: <mark>TMS = Δq₂/Δq₁ =
 > [!tip]- Lupa: uma condição do ótimo, três formas
 > **A ideia em uma frase.** No ótimo, a troca que o consumidor aceita fazer (TMS) é igual à troca que o mercado oferece (razão de preços).
 >
-> **Passo a passo.** (1) Gráfico: curva de indiferença e reta com a mesma inclinação. (2) Preços: TMS = p₁/p₂. (3) Utilidades: como TMS = UMg₁/UMg₂, vem UMg₁/UMg₂ = p₁/p₂, o que equivale a UMg₁/p₁ = UMg₂/p₂ ("utilidade por real igual nos dois bens").
+> **Passo a passo.** A mesma condição, em três formas:
+> 1. **Gráfico:** curva de indiferença e reta com a mesma inclinação.
+> 2. **Preços:** <mark style="background:#fff88f">TMS = p₁/p₂</mark>.
+> 3. **Utilidades:** como TMS = UMg₁/UMg₂, vem UMg₁/UMg₂ = p₁/p₂, o que equivale a UMg₁/p₁ = UMg₂/p₂ ("utilidade por real igual nos dois bens").
 >
-> **O erro clássico.** Aplicar essa igualdade aos casos de canto: nos substitutos perfeitos a TMS é constante e nunca iguala a razão de preços, e as regras acima valem para curvas decrescentes e convexas (p. 41).
+> **O erro clássico.** Aplicar essa igualdade aos casos de canto: nos substitutos perfeitos a TMS é constante e nunca iguala a razão de preços, e as regras acima <span class="g-cond">valem para curvas decrescentes e convexas</span> (p. 41).
 
 **Impostos (p. 43–44).** As curvas de indiferença independem dos preços; o imposto atua na restrição orçamentária. Imposto sobre a renda deixa o consumidor mais "pobre" (desloca a reta). Imposto sobre o consumo de um bem o encarece: m = (p₁ + t)·x₁ + p₂·x₂, e o efeito gráfico é o do aumento do preço (muda a inclinação). Para a mesma arrecadação do governo, o consumidor alcança uma curva de indiferença <mark>mais baixa</mark> com o imposto sobre a quantidade do que com o imposto sobre a renda.
 
@@ -640,11 +723,25 @@ No ponto de tangência as inclinações são iguais: <mark>TMS = Δq₂/Δq₁ =
 Bem inferior (p. 51): aquele cuja demanda se reduz quando a renda aumenta. No exemplo do PDF (picanha e frango), o efeito substituição fica maior que o efeito total, porque o efeito renda age em sentido contrário. Bem de Giffen (p. 53–55): é tão inferior que, ao cair o preço, o consumidor usa o orçamento que sobrou para outros bens, e a quantidade demandada diminui.
 
 > [!tip]- Lupa: quem domina, o efeito renda ou o substituição
-> **A ideia em uma frase.** O efeito substituição empurra sempre na direção "preço sobe, demanda cai"; o efeito renda empurra a favor (bem normal) ou contra (bem inferior), e só no Giffen ele vence.
+> **A ideia em uma frase.** O efeito substituição empurra sempre na direção "preço sobe, demanda cai"; o efeito renda empurra a favor (bem normal) ou contra (bem inferior), e <mark style="background:#fff88f">só no Giffen ele vence</mark>.
 >
-> **Passo a passo.** (1) Escreva o efeito substituição com sinal negativo. (2) Veja o sinal do efeito renda (bem normal: positivo; inferior ou Giffen: negativo). (3) Compare os tamanhos: se o efeito renda negativo é menor que o substituição, é inferior; se é maior, é Giffen.
+> **Passo a passo.** Escreva o efeito substituição com sinal negativo. Depois:
 >
-> **O erro clássico.** Dizer que "todo bem inferior é de Giffen" (todo Giffen é inferior, mas não o contrário) ou que o efeito substituição pode ser positivo (nunca é), ou que num bem normal o efeito renda atenua o substituição (reforça).
+> ```text
+> Qual o sinal do efeito renda?
+> ├─ positivo → bem NORMAL
+> └─ negativo → inferior ou Giffen
+>      Compare os tamanhos:
+>      ├─ menor que o substituição
+>      │    └─ INFERIOR
+>      └─ maior que o substituição
+>           └─ GIFFEN
+> ```
+>
+> **O erro clássico.** Dizer que:
+> - "todo bem inferior é de Giffen" (<mark style="background:rgba(255,0,0,0.25)">todo Giffen é inferior, mas não o contrário</mark>);
+> - o efeito substituição pode ser positivo (nunca é);
+> - num bem normal o efeito renda atenua o substituição (<mark style="background:rgba(255,0,0,0.25)">reforça</mark>).
 
 **2. Demanda marshalliana, hicksiana e a equação de Slutsky**
 
@@ -665,9 +762,18 @@ Observação do PDF: os resultados são negativos quando a lei da demanda é obs
 > [!tip]- Lupa: Slutsky em três contas
 > **A ideia em uma frase.** A equação desmonta o efeito total de um preço em "troca entre bens" (substituição) e "mudança de poder de compra" (renda).
 >
-> **Passo a passo (exemplo do PDF).** Efeito substituição = −3 nos três casos. Bem normal: −3 − 2 = −5 (total maior que o ES, em módulo). Inferior: −3 − (−1) = −2 (total menor). Giffen: −3 − (−4) = +1 (o sinal vira).
+> **Passo a passo (exemplo do PDF).** <mark style="background:#fff88f">Efeito substituição = −3 nos três casos</mark>:
 >
-> **O erro clássico.** Atribuir à demanda marshalliana a propriedade "mantém a utilidade constante" (é da hicksiana) ou dizer que a hicksiana inclui o efeito renda.
+> ```text
+> normal    −3 − 2    = −5
+>   └─ total maior que o ES, em módulo
+> inferior  −3 − (−1) = −2
+>   └─ total menor
+> Giffen    −3 − (−4) = +1
+>   └─ o sinal vira
+> ```
+>
+> **O erro clássico.** Atribuir à demanda marshalliana a propriedade "mantém a utilidade constante" (<mark style="background:rgba(255,0,0,0.25)">é da hicksiana</mark>) ou dizer que a hicksiana inclui o efeito renda.
 
 > [!example] 📊 Figura: equilíbrio do consumidor ($TMS = p_1/p_2$), imposto (renda × consumo) e efeitos renda × substituição
 > Figura ilustrativa (sem lastro). Mostra a tangência do ótimo, por que o imposto sobre a renda preserva utilidade maior que o sobre o consumo (para a mesma arrecadação) e a decomposição Normal × Inferior × Giffen.
@@ -731,10 +837,17 @@ Observação do PDF: os resultados são negativos quando a lei da demanda é obs
 **Heurística × viés: a banca não separa (p. 8).** São conceitos diferentes (um é causa e o outro, efeito), mas a divisão não é rígida. Se a banca falar em "viés de ancoragem" ou "efeito ancoragem", considere <mark>correto</mark>.
 
 > [!tip]- Lupa: erro, viés e heurística sem confusão
-> **1. O que é.** Erro é ruído sem direção; viés é desvio com direção; heurística é o atalho que produz o viés.
+> **1. O que é.** Erro é ruído sem direção; <mark style="background:#fff88f">viés é desvio com direção</mark>; heurística é o atalho que produz o viés.
+>
 > **2. Por que a banca cobra.** A FGV chama heurística de viés, o que o PDF manda aceitar (p. 8), e troca o nome de um viés por outro, como na ALE-RO 2026.
-> **3. Como reconhecer.** Pergunte "dá para prever para que lado a pessoa vai errar?". Se der, é viés. Se o desvio sumiria na média de muitas pessoas, é erro.
-> *exemplo ilustrativo (sem lastro)*: dez pessoas estimam o preço de um carro; umas chutam alto, outras baixo, e a média acerta (erro). Se antes alguém falou "esse carro já foi vendido por R$ 500 mil", todas chutam alto (viés, pela ancoragem).
+>
+> **3. Como reconhecer.** Pergunte "dá para prever para que lado a pessoa vai errar?".
+> - Se der, é <mark style="background:rgba(255,0,0,0.25)">viés</mark>.
+> - Se o desvio sumiria na média de muitas pessoas, é <mark style="background:rgba(255,0,0,0.25)">erro</mark>.
+>
+> *exemplo ilustrativo (sem lastro)*: dez pessoas estimam o preço de um carro.
+> - Umas chutam alto, outras baixo, e a média acerta (erro).
+> - Se antes alguém falou "esse carro já foi vendido por R$ 500 mil", todas chutam alto (viés, pela ancoragem).
 
 > [!example]- Cobrado em prova — FGV
 > - **FGV 2021 · IMBEL · Analista Administrativo (gab. A):** pela Teoria da Racionalidade Limitada, os gestores decidem com <mark>informação insuficiente</mark>, por restrições cognitivas, de tempo e de recursos para obter dados mais completos. As outras alternativas misturam decisão programada, ancoragem, excesso de racionalização e sazonalidade de mercado (PDF, p. 34).
@@ -768,12 +881,16 @@ Observação do PDF: os resultados são negativos quando a lei da demanda é obs
 
 > [!tip]- Lupa: os quatro nomes que a FGV troca
 > **1. O que é.** Quatro atalhos que a banca descreve em um caso e pede o nome: ancoragem, disponibilidade, representatividade e confirmação.
-> **2. Por que a banca cobra.** Na SEFAZ-PR 2025 (Auditor Fiscal), o caso era de ancoragem e a afirmativa o chamou de confirmação. Na ALE-RO 2026, "dar significado a eventos aleatórios" foi rotulado como escalada de comprometimento.
+>
+> **2. Por que a banca cobra.**
+> - Na SEFAZ-PR 2025 (Auditor Fiscal), <mark style="background:rgba(255,0,0,0.25)">o caso era de ancoragem</mark> e a afirmativa o chamou de confirmação.
+> - Na ALE-RO 2026, "dar significado a eventos aleatórios" foi rotulado como escalada de comprometimento.
+>
 > **3. Como reconhecer**, pela pergunta-chave:
 >
 > | Nome | Pergunta-chave | Caso FGV |
 > | --- | --- | --- |
-> | Ancoragem | partiu de um número inicial e ajustou pouco? | "preço original" do casaco (SEFAZ-PR), média salarial + 30% (TJDFT), preço mínimo do leilão (Pref. Salvador) |
+> | Ancoragem | <mark style="background:#fff88f">partiu de um número inicial</mark> e ajustou pouco? | "preço original" do casaco (SEFAZ-PR), média salarial + 30% (TJDFT), preço mínimo do leilão (Pref. Salvador) |
 > | Disponibilidade | pesou o que estava fresco na memória? | *recall* amplamente divulgado (TRF1) |
 > | Representatividade | julgou pela semelhança com um estereótipo ou por um traço isolado? | ver padrão em eventos aleatórios (ALE-RO, afirmativa III) |
 > | Confirmação | só procurou o que confirma o que já pensava? | foi o rótulo **errado** dado à ancoragem na SEFAZ-PR |
@@ -818,9 +935,21 @@ Observação do PDF: os resultados são negativos quando a lei da demanda é obs
 - Combinações que o PDF aponta: autoridade + confirmação; status quo + autoridade ou confirmação; sobrecarga + status quo (vale a opção padrão); excesso de confiança + confirmação (p. 22–24).
 
 > [!tip]- Lupa: aversão à perda × aversão ao risco, e o caso TJ-MT
-> **1. O que é.** Aversão ao risco é preferir o certo ao incerto, e a teoria clássica já a conhece. Aversão à perda é pesar mais a perda que o ganho do mesmo valor. É ela que faz a mesma pessoa ser avessa ao risco nos ganhos e propensa ao risco nas perdas (efeito disposição).
-> **2. Por que a banca cobra.** Na ALE-AM 2025, a alternativa D usa "aversão ao risco em ambos os casos" para o investidor que segura a ação em queda. Ele está **aceitando** risco, então a alternativa está errada. Na ALE-GO 2026, a afirmativa de que a aversão à perda implica "neutralidade ao risco em apostas pequenas" é falsa: quem é neutro olha só o valor esperado, e quem tem aversão à perda recusa até a aposta vantajosa (cara ganha R$ 110, coroa perde R$ 100) (p. 26–27).
-> **3. Onde mora a armadilha.** No efeito disposição, a aversão à perda leva a **segurar** o papel que caiu. Na TJ-MT 2024, a banca deu como certa a aversão à perda levando a **vender rápido** numa queda generalizada, junto com a manada. O PDF aceita o gabarito como "o outro lado da mesma moeda" (o medo de uma perda maior) e orienta: fique com o comportamento que o enunciado descreve (p. 31–32). Fica registrado aqui como ponto de atrito, sem conclusão própria.
+> **1. O que é.**
+> - **Aversão ao risco:** preferir o certo ao incerto; a teoria clássica já a conhece.
+> - **Aversão à perda:** <mark style="background:#fff88f">pesar mais a perda que o ganho do mesmo valor</mark>.
+>
+> É a aversão à perda que faz a mesma pessoa ser avessa ao risco nos ganhos e propensa ao risco nas perdas (efeito disposição).
+>
+> **2. Por que a banca cobra.**
+> - **ALE-AM 2025:** a alternativa D usa "aversão ao risco em ambos os casos" para o investidor que segura a ação em queda. Ele está <mark style="background:rgba(255,0,0,0.25)">**aceitando** risco</mark>, então a alternativa está errada.
+> - **ALE-GO 2026:** a afirmativa de que a aversão à perda implica "neutralidade ao risco em apostas pequenas" é falsa. Quem é neutro <span class="g-cond">olha só o valor esperado</span>, e quem tem aversão à perda recusa até a aposta vantajosa (cara ganha R$ 110, coroa perde R$ 100) (p. 26–27).
+>
+> **3. Onde mora a armadilha.** O mesmo motivo aparece com dois comportamentos:
+> - No efeito disposição, a aversão à perda leva a **segurar** o papel que caiu.
+> - Na TJ-MT 2024, a banca deu como certa a aversão à perda levando a **vender rápido** numa queda generalizada, junto com a manada.
+>
+> O PDF aceita o gabarito como "o outro lado da mesma moeda" (o medo de uma perda maior) e orienta: fique com o comportamento que o enunciado descreve (p. 31–32). Fica registrado aqui como ponto de atrito, sem conclusão própria.
 
 > [!example]- Cobrado em prova — FGV
 > - **FGV 2026 · ALE-GO · Analista Legislativo, Economista (gab. D, V-F-V):** aversão à perda explica a relutância em realizar prejuízo (V); **não** implica neutralidade ao risco em apostas pequenas (F); na manada, ignoram-se as próprias informações para imitar os outros, o que pode gerar escolhas coletivamente ineficientes (V) (PDF, p. 26–27).
@@ -880,9 +1009,27 @@ A **lei dos rendimentos marginais decrescentes** diz que, ao aumentar o fator va
 > [!tip]- Lupa: PT, PMe e PMg no curto prazo
 > **A ideia em uma frase.** Com um fator fixo, cada trabalhador extra acrescenta menos que o anterior a partir de certo ponto, e isso comanda o formato das três curvas.
 >
-> **Passo a passo (tabela do PDF).** O PMg sobe até L = 3 (especialização), depois cai. O PT cresce rápido até L = 3, mais devagar depois, para de crescer em L = 8 (PMg = 0, PT = 1.120) e cai em L = 9. O PMe sobe até 200 (L = 3 e L = 4) e cai depois; em L = 4 o PMg (200) iguala o PMe (200), e dali em diante o PMg fica abaixo do PMe e os dois decrescem.
+> **Passo a passo (tabela do PDF).**
 >
-> **O erro clássico.** Dizer que o produto é máximo quando o PMg é máximo (é quando o PMg é zero) ou que o PMg cruza o PMe no mínimo (cruza no máximo do PMe).
+> ```text
+> PMg  sobe até L = 3 (especialização)
+>      └─ depois cai
+>
+> PT   cresce rápido até L = 3
+>      └─ mais devagar depois
+>           └─ para de crescer em L = 8
+>              (PMg = 0, PT = 1.120)
+>                └─ cai em L = 9
+>
+> PMe  sobe até 200 (L = 3 e L = 4)
+>      └─ cai depois
+> ```
+>
+> Em L = 4 o PMg (200) iguala o PMe (200). Dali em diante o PMg fica abaixo do PMe e os dois decrescem.
+>
+> **O erro clássico.** Dizer que:
+> - o produto é máximo quando o PMg é máximo (é <mark style="background:#fff88f">quando o PMg é zero</mark>);
+> - o PMg cruza o PMe no mínimo (<mark style="background:rgba(255,0,0,0.25)">cruza no máximo do PMe</mark>).
 
 **3. Longo prazo: isoquantas**
 
@@ -900,11 +1047,25 @@ A **lei dos rendimentos marginais decrescentes** diz que, ao aumentar o fator va
 Função Leontief: a produção é o menor dos insumos. min(3, 5) = 3; min(3, 5.000) = 3. Com proporção diferente de 1:1, q = min(K, 4L) pede 4 de capital por 1 de trabalho: com 8 de cada, min(8, 32) = 8, que também se obteria com 2 de trabalho (min(8, 4·2) = 8). No segmento horizontal da isoquanta em L o PMgK é zero; no vertical, o PMgL é zero.
 
 > [!tip]- Lupa: a função min (Leontief)
-> **A ideia em uma frase.** Insumos complementares só rendem em par: o que sobra de um não produz nada.
+> **A ideia em uma frase.** Insumos complementares só rendem em par: <mark style="background:#fff88f">o que sobra de um não produz nada</mark>.
 >
-> **Passo a passo (exemplo do PDF, p. 22).** Em q = min(K, 4L) com K = 8 e L = 8: calcule os dois lados (K = 8; 4L = 32), pegue o menor (8). Sobraram 6 unidades de L que não produziram nada: com L = 2, 4L = 8 e a produção é a mesma.
+> **Passo a passo (exemplo do PDF, p. 22).** Em q = min(K, 4L) com K = 8 e L = 8:
 >
-> **O erro clássico.** Achar que aumentar só o insumo em excesso aumenta o produto (PMg zero nesse trecho) ou ler "min(K, 4L)" como "4 de trabalho para 1 de capital" (é o inverso: 4 de capital para 1 de trabalho).
+> ```text
+> calcule os dois lados
+> ├─ K  = 8
+> └─ 4L = 32
+>      ▼
+> pegue o menor → 8
+>
+> com L = 2: 4L = 8 → mesma produção
+>   └─ sobraram 6 unidades de L
+>      que não produziram nada
+> ```
+>
+> **O erro clássico.**
+> - Achar que aumentar só o insumo em excesso aumenta o produto (PMg zero nesse trecho).
+> - Ler "min(K, 4L)" como "4 de trabalho para 1 de capital" (é o inverso: <mark style="background:rgba(255,0,0,0.25)">4 de capital para 1 de trabalho</mark>).
 
 **4. Escala, grau da função e substituição**
 
@@ -921,9 +1082,22 @@ Função Leontief: a produção é o menor dos insumos. min(3, 5) = 3; min(3, 5.
 > [!tip]- Lupa: grau da função e rendimento de escala
 > **A ideia em uma frase.** O grau responde "se eu dobrar tudo, o produto dobra, mais que dobra ou menos que dobra?".
 >
-> **Passo a passo (exemplo do PDF, p. 25).** Em q = K¹ᐟ²·L¹ᐟ³ some os expoentes: 1/2 + 1/3 = 0,83. Menor que 1, logo rendimentos decrescentes: dobrando K e L (9 → 18 e 8 → 16), o produto vai de 6 para 10,69, menos que o dobro (12).
+> **Passo a passo (exemplo do PDF, p. 25).** Em q = K¹ᐟ²·L¹ᐟ³ some os expoentes:
 >
-> **O erro clássico.** Confundir <mark>rendimentos de escala</mark> (todos os fatores, grau da função) com <mark>rendimentos marginais decrescentes</mark> (um fator variável, o outro fixo). São conceitos diferentes: o primeiro mede o que acontece quando todos os fatores crescem na mesma proporção; o segundo, quando só um fator varia.
+> ```text
+> 1/2 + 1/3 = 0,83 → menor que 1
+>   └─ rendimentos DECRESCENTES
+>
+> dobrando K e L:
+> K         9 → 18
+> L         8 → 16
+> produto   6 → 10,69
+>   └─ menos que o dobro (12)
+> ```
+>
+> **O erro clássico.** Confundir dois conceitos diferentes:
+> - <mark style="background:rgba(255,0,0,0.25)">rendimentos de escala</mark>: <mark style="background:#fff88f">todos os fatores</mark> crescem na mesma proporção (grau da função);
+> - <mark style="background:rgba(255,0,0,0.25)">rendimentos marginais decrescentes</mark>: só um fator varia, o outro fica fixo.
 
 **Teorema de Euler (p. 25–26; incidência BAIXA).** Se Q é homogênea de grau H: <mark>K·PMgK + L·PMgL = H·Q</mark>. Com H = 1, K·PMgK + L·PMgL = Q (ex.: Q = Kᵃ·L¹⁻ᵃ).
 
@@ -1012,11 +1186,14 @@ O CMg é a <mark>primeira derivada</mark> da função de custo: de qⁿ vem n·q
 Relações (p. 17): a curva de CT é a soma das curvas de CF e CV. O <mark>CMg cruza o CMe e o CVMe em seus pontos mínimos</mark> (valor adicionado acima de uma média a faz subir). Todos os custos médios têm formato de "U", <mark><mark style="background:rgba(255,0,0,0.25)">exceto o custo fixo médio</mark></mark>. O PMg do insumo variável e o CMg são negativamente relacionados (p. 40).
 
 > [!tip]- Lupa: por que o CMg corta as médias nos mínimos
-> **A ideia em uma frase.** Uma média cai enquanto o valor que se acrescenta está abaixo dela e sobe quando passa para cima; o ponto de virada é onde o marginal a cruza.
+> **A ideia em uma frase.** Uma média cai enquanto o valor que se acrescenta está abaixo dela e sobe quando passa para cima; <mark style="background:#fff88f">o ponto de virada é onde o marginal a cruza</mark>.
 >
-> **Passo a passo (tabela do PDF).** CMe cai de q = 1 a q = 8 porque o CMg (até 60) fica abaixo do CMe (63,8 em q = 8); em q = 9 o CMg (75) passa o CMe (65) e o CMe sobe: o mínimo está em q = 8. O CVMe tem mínimo de 50 em q = 6 e 7, onde o CMg (50 em q = 7) o alcança.
+> **Passo a passo (tabela do PDF).**
+> - **De q = 1 a q = 8:** o CMe cai, porque o CMg (até 60) fica abaixo do CMe (63,8 em q = 8).
+> - **Em q = 9:** o CMg (75) passa o CMe (65) e o CMe sobe. O mínimo está em <span class="g-num">q = 8</span>.
+> - **CVMe:** tem mínimo de 50 em q = 6 e 7, onde o CMg (50 em q = 7) o alcança.
 >
-> **O erro clássico.** Confundir CVMe com CMg e achar que o CFMe também tem formato de "U" (ele só diminui).
+> **O erro clássico.** Confundir CVMe com CMg e achar que o CFMe também tem formato de "U" (<mark style="background:rgba(255,0,0,0.25)">ele só diminui</mark>).
 
 **4. Longo prazo**
 
@@ -1040,11 +1217,20 @@ Relações (p. 17): a curva de CT é a soma das curvas de CF e CV. O <mark>CMg c
 | Negativo (< 0) | elásticos em relação à produção | deseconomias de escala | CMg > CMe | EC > 1 |
 
 > [!tip]- Lupa: EC e IES com a tabela do PDF
-> **A ideia em uma frase.** Se o custo de produzir mais uma unidade (CMg) é menor que o custo médio, a média está caindo, e isso é economia de escala.
+> **A ideia em uma frase.** Se o custo de produzir mais uma unidade (CMg) é <mark style="background:#fff88f">menor que o custo médio</mark>, a média está caindo, e isso é economia de escala.
 >
-> **Passo a passo (cálculo a partir da tabela da p. 16).** Em q = 5: CMg = 35 e CMe = 72 → EC = 35/72 ≈ 0,49 < 1 (economias), IES ≈ +0,51. Em q = 9: CMg = 75 e CMe = 65 → EC ≈ 1,15 > 1 (deseconomias), IES ≈ −0,15.
+> **Passo a passo (cálculo a partir da tabela da p. 16).** EC é o CMg dividido pelo CMe:
 >
-> **O erro clássico.** Inverter o sinal do IES (positivo = economias) ou ler "economias de escala" como "custo total diminui" (o custo total sempre cresce; o que cai é o custo médio).
+> | | Em q = 5 | Em q = 9 |
+> | --- | --- | --- |
+> | CMg e CMe | 35 e 72 | 75 e 65 |
+> | EC | 35/72 ≈ 0,49 < 1 | ≈ 1,15 > 1 |
+> | IES | ≈ +0,51 | ≈ −0,15 |
+> | Leitura | economias | deseconomias |
+>
+> **O erro clássico.**
+> - Inverter o sinal do IES (<mark style="background:rgba(255,0,0,0.25)">positivo = economias</mark>).
+> - Ler "economias de escala" como "custo total diminui" (o custo total sempre cresce; <mark style="background:rgba(255,0,0,0.25)">o que cai é o custo médio</mark>).
 
 **Economias de escopo e curvas de transformação (p. 35–37).** Há economia de escopo quando uma única empresa produz maiores quantidades de dois bens do que duas empresas separadas com as mesmas quantidades de insumos. Exemplo do PDF: banco múltiplo com 100 funcionários faz 200 aplicações em fundos e 300 operações de crédito (500 no total); um banco de investimento com 50 funcionários faz 180 e um banco comercial com 50 faz 250 (430). Curvas de transformação (mesma quantidade de insumos ao longo da curva):
 
@@ -1061,11 +1247,24 @@ Relações (p. 17): a curva de CT é a soma das curvas de CF e CV. O <mark>CMg c
 **Funções de custo por grau (p. 37–40).** Grau = maior expoente. <mark>Linear</mark>: C = CF + βq → CMg = β (constante). <mark>Quadrática</mark>: C = CF + βq + γq² → CMg = β + 2γq (linear; crescente se γ > 0). <mark>Cúbica</mark>: C = α + βq + γq² + δq³ → CF = α; CV = βq + γq² + δq³; CVMe = β + γq + δq²; CMg = β + 2γq + 3δq². As funções de CVMe e CMg é que dão as curvas em "U".
 
 > [!tip]- Lupa: tirar todos os custos de uma função cúbica
-> **A ideia em uma frase.** Dada C(q), o fixo é o que não tem q, o variável é o resto, os médios são divisões por q e o marginal é a derivada.
+> **A ideia em uma frase.** Dada C(q), o fixo é o que não tem q, o variável é o resto, os médios são divisões por q e <mark style="background:#fff88f">o marginal é a derivada</mark>.
 >
-> **Passo a passo (função do PDF).** C = α + βq + γq² + δq³. (1) CF = α. (2) CV = C − α = βq + γq² + δq³. (3) CVMe = CV/q = β + γq + δq². (4) CMg = derivada: baixa o expoente e subtrai 1 de cada termo; α some → β + 2γq + 3δq².
+> **Passo a passo (função do PDF).**
 >
-> **O erro clássico.** Esquecer que o custo fixo some na derivada (o CMg não tem α) ou dividir o CMg por q para achar o CVMe (o CVMe sai da divisão do CV, não do CMg).
+> ```text
+> C = α + βq + γq² + δq³
+> ├─ CF   = α
+> ├─ CV   = C − α = βq + γq² + δq³
+> │    └─ CVMe = CV/q = β + γq + δq²
+> └─ CMg  = derivada
+>      = β + 2γq + 3δq²
+> ```
+>
+> Na derivada, baixa o expoente e subtrai 1 de cada termo; α some.
+>
+> **O erro clássico.**
+> - Esquecer que o custo fixo some na derivada (<mark style="background:rgba(255,0,0,0.25)">o CMg não tem α</mark>).
+> - Dividir o CMg por q para achar o CVMe (o CVMe sai da divisão do CV, não do CMg).
 
 > [!example]- Cobrado em prova — FGV (PDF 5, edição atual)
 > - **FGV 2024 · CM-SP · Consultor Técnico Legislativo (gab. B):** no gráfico, A = CFM, B = CVM, C = CMg, e o custo médio fica **acima** do CVM (a distância entre eles é o CFM). O CMg corta CVM e CMe nos mínimos (p. 55–56). O gráfico não veio no texto convertido.
@@ -1137,11 +1336,32 @@ Relações (p. 17): a curva de CT é a soma das curvas de CF e CV. O <mark>CMg c
 O <mark>CVMe mínimo é o preço de encerramento</mark>, e a firma só produz no trecho ascendente do CMg acima do CVMe (p. 26). O PDF supõe custos fixos irreversíveis; se fossem todos reversíveis, o abandono se daria abaixo do custo total médio (p. 27).
 
 > [!tip]- Lupa: as cinco situações e a regra de fechamento
-> **A ideia em uma frase.** No curto prazo o custo fixo já está perdido de qualquer jeito; a firma só fecha quando cada unidade vendida não paga nem o custo variável dela.
+> **A ideia em uma frase.** No curto prazo o custo fixo já está perdido de qualquer jeito; a firma só fecha quando <mark style="background:#fff88f">cada unidade vendida não paga nem o custo variável dela</mark>.
 >
-> **Passo a passo (exemplos do PDF).** (1) Compare p com o CMe: acima, lucro; igual, lucro zero. (2) Se p está abaixo do CMe, compare com o CVMe. (3) Situação 3: prejuízo de R$ 16 produzindo contra R$ 32 de custo fixo parando, então produz. (4) Situação 5: prejuízo de R$ 40 produzindo contra R$ 32 parando, então fecha. (5) No meio, p = CVMe, os dois prejuízos empatam (R$ 28).
+> **Passo a passo (exemplos do PDF).**
 >
-> **O erro clássico.** Dizer que a firma fecha quando o preço fica abaixo do custo médio total (no curto prazo o limite é o CVMe), ou que a curva de oferta é o CMg inteiro (só o trecho acima do CVMe mínimo).
+> ```text
+> Compare p com o CMe
+> ├─ acima → lucro
+> ├─ igual → lucro zero
+> └─ abaixo → compare p com o CVMe
+>      ├─ p acima do CVMe (situação 3)
+>      │    produzindo:  −R$ 16
+>      │    parando:     −R$ 32
+>      │    └─ PRODUZ
+>      ├─ no meio, p = CVMe
+>      │    └─ prejuízos empatam (R$ 28)
+>      └─ p abaixo do CVMe (situação 5)
+>           produzindo:  −R$ 40
+>           parando:     −R$ 32
+>           └─ FECHA
+> ```
+>
+> O prejuízo de quem para é o custo fixo.
+>
+> **O erro clássico.**
+> - Dizer que a firma fecha quando o preço fica abaixo do custo médio total (<mark style="background:rgba(255,0,0,0.25)">no curto prazo o limite é o CVMe</mark>).
+> - Dizer que a curva de oferta é o CMg inteiro (<span class="g-cond">só o trecho acima do CVMe mínimo</span>).
 
 **Curvas de oferta (p. 27–33).** <mark>A oferta de curto prazo da firma é o trecho do CMg acima do CVMe</mark>; abaixo dele, a firma não oferta (p. 28–29). A oferta de mercado de curto prazo é a <mark>soma horizontal</mark> das ofertas das firmas: no exemplo, a p = 3 só a firma 3 oferta (4 unidades); a p = 5, as três ofertam 5 + 3 + 1 = 9 (p. 30). No longo prazo a curva de mercado depende do setor (p. 31–33):
 
@@ -1214,11 +1434,23 @@ Enquanto a RMg é positiva a RT cresce; negativa, a RT cai. Relação com a elas
 > **Lastro:** PDF p. 9 · [[FGV 2023 - RFB - Auditor-Fiscal (Gerais)#Q34]]
 
 > [!tip]- Lupa: receita marginal, mark-up e Lerner
-> **A ideia em uma frase.** O poder do monopolista depende de quão pouco o consumidor reage ao preço: demanda menos elástica, preço mais acima do custo marginal.
+> **A ideia em uma frase.** O poder do monopolista depende de quão pouco o consumidor reage ao preço: <mark style="background:#fff88f">demanda menos elástica, preço mais acima do custo marginal</mark>.
 >
-> **Passo a passo (CEBRASPE/CAESB, p. 22).** EPD = 1,5 em módulo. (1) 1/|EPD| = 1/1,5 = 2/3. (2) 1 − 2/3 = 1/3. (3) p = CMg ÷ (1/3) = 3 × CMg: o preço é o triplo do custo marginal (gab. E). (4) Lerner com esse preço: (3·CMg − CMg) ÷ 3·CMg = 2/3.
+> **Passo a passo (CEBRASPE/CAESB, p. 22).** EPD = 1,5 em módulo.
 >
-> **O erro clássico.** Dizer que o monopolista produz onde p = CMg (isso é concorrência perfeita; ele produz onde RMg = CMg e cobra acima do CMg), ou que ele pode operar onde a demanda é inelástica.
+> ```text
+> 1/|EPD| = 1/1,5          = 2/3
+> 1 − 2/3                  = 1/3
+> p = CMg ÷ (1/3)          = 3 × CMg
+>   └─ o preço é o triplo do CMg (gab. E)
+>
+> Lerner com esse preço:
+> (3·CMg − CMg) ÷ 3·CMg    = 2/3
+> ```
+>
+> **O erro clássico.** Dizer que o monopolista:
+> - produz onde p = CMg (isso é concorrência perfeita; ele <mark style="background:rgba(255,0,0,0.25)">produz onde RMg = CMg e cobra acima do CMg</mark>);
+> - pode operar onde a demanda é inelástica.
 
 **Lucro (p. 23).** <mark>Lucro = (RMe − CMe) × q*</mark>. Com barreiras à entrada, o lucro extraordinário pode persistir no longo prazo, ao contrário da concorrência perfeita. No curto prazo, a regra de fechar é a mesma: preço abaixo do CVMe.
 
@@ -1378,11 +1610,32 @@ O 2º e o 3º graus são cobrados só conceitualmente (p. 33–34).
 Confessar é <mark>estratégia dominante</mark> para os dois, e o resultado é um Nash em estratégias dominantes (−3, −3) que <mark>não é eficiente no sentido de Pareto</mark>: se ambos silenciassem, os dois ficariam melhor (−1, −1), mas não podem se comunicar. "Payoffs típicos do dilema dos prisioneiros" = Nash em estratégias puras que não é Pareto-eficiente (p. 19).
 
 > [!tip]- Lupa: achar o Nash na matriz
-> **A ideia em uma frase.** Uma célula é Nash quando nenhum dos dois quer mudar sozinho, dado o que o outro escolheu.
+> **A ideia em uma frase.** Uma célula é Nash quando <mark style="background:#fff88f">nenhum dos dois quer mudar sozinho</mark>, dado o que o outro escolheu.
 >
-> **Passo a passo (dilema dos prisioneiros do PDF).** (1) Fixe a coluna "P2 confessa": para P1, confessar dá −3 e silenciar dá −6; marque −3. (2) Fixe "P2 silencia": 0 contra −1; marque 0. P1 marcou sempre "confessa", logo é dominante. (3) Faça o mesmo nas linhas para P2: marca −3 na primeira e 0 na segunda, sempre "confessa". (4) A célula com as duas marcas é (−3, −3): é o Nash. (5) Teste Pareto: (−1, −1) melhora os dois, então o Nash não é eficiente. O PDF recomenda rabiscar a matriz na prova (p. 6).
+> **Passo a passo (dilema dos prisioneiros do PDF).** Fixe a escolha de P2 e marque a melhor resposta de P1:
 >
-> **O erro clássico.** Achar que o equilíbrio de Nash é sempre o melhor resultado para todos (no dilema não é), ou que todo Nash exige estratégia dominante (o jogo das empresas A e B tem dois Nash e nenhuma dominante).
+> ```text
+> P2 confessa
+> ├─ P1 confessa → −3 (marque)
+> └─ P1 silencia → −6
+>
+> P2 silencia
+> ├─ P1 confessa →  0 (marque)
+> └─ P1 silencia → −1
+>
+> P1 marcou sempre "confessa": é dominante
+> ```
+>
+> Depois:
+> 1. Faça o mesmo nas linhas para P2: marca −3 na primeira e 0 na segunda, sempre "confessa".
+> 2. A célula com as duas marcas é (−3, −3): é o Nash.
+> 3. Teste Pareto: (−1, −1) melhora os dois, então <mark style="background:rgba(255,0,0,0.25)">o Nash não é eficiente</mark>.
+>
+> O PDF recomenda rabiscar a matriz na prova (p. 6).
+>
+> **O erro clássico.** Achar que:
+> - o equilíbrio de Nash é sempre o melhor resultado para todos (no dilema não é);
+> - todo Nash exige estratégia dominante (o jogo das empresas A e B tem <mark style="background:rgba(255,0,0,0.25)">dois Nash e nenhuma dominante</mark>).
 
 **Estratégia maxmin (p. 14–15).** Estratégia conservadora: <mark>maximizar o ganho mínimo</mark> (ou minimizar a perda máxima). Na matriz do PDF (lançar ou não um produto), a empresa 2 só ganha (10) se as duas lançarem e perde 100 se só ela lançar; pelo maxmin, a empresa 2 não lança (mínimo −10, em vez de −100) e a empresa 1 lança (mínimo 10): equilíbrio maxmin [lançar, não lançar] = (10, −10).
 
@@ -1429,11 +1682,17 @@ Confessar é <mark>estratégia dominante</mark> para os dois, e o resultado é u
 | 2º | <mark>toda alocação eficiente pode ser sustentada como equilíbrio competitivo</mark>, se o governo redistribuir as dotações iniciais e deixar o mercado funcionar | vale se os agentes decidem considerando a escassez refletida nos preços; assim, <mark>eficiência e equidade podem ser tratadas separadamente</mark> |
 
 > [!tip]- Lupa: Pareto, eficiência e equidade
-> **A ideia em uma frase.** Pareto só pergunta se ainda sobra troca que melhore alguém sem custo para ninguém; não pergunta se a divisão é justa.
+> **A ideia em uma frase.** Pareto só pergunta se ainda sobra troca que melhore alguém sem custo para ninguém; <mark style="background:#fff88f">não pergunta se a divisão é justa</mark>.
 >
-> **Passo a passo (exemplos do PDF).** (1) Trufa e cachorro-quente nas mãos erradas: a troca melhora os dois, então havia ineficiência. (2) Depois da troca, qualquer mudança piora alguém: eficiente. (3) Um agente com tudo e outro com nada: também eficiente, porque tirar do primeiro o piora. (4) Para chegar a uma divisão mais justa sem perder eficiência, o 2º teorema diz: redistribua as dotações iniciais e deixe o mercado competitivo trocar.
+> **Passo a passo (exemplos do PDF).**
+> 1. **Trufa e cachorro-quente nas mãos erradas:** a troca melhora os dois, então havia ineficiência.
+> 2. **Depois da troca:** qualquer mudança piora alguém, logo eficiente.
+> 3. **Um agente com tudo e outro com nada:** <mark style="background:rgba(255,0,0,0.25)">também eficiente</mark>, porque tirar do primeiro o piora.
+> 4. **Divisão mais justa sem perder eficiência:** o 2º teorema diz para redistribuir as dotações iniciais e deixar o mercado competitivo trocar.
 >
-> **O erro clássico.** Confundir eficiência de Pareto com bem-estar máximo ou com justiça social, ou dizer que o 1º teorema vale mesmo com externalidades (ele as exclui).
+> **O erro clássico.**
+> - Confundir eficiência de Pareto com bem-estar máximo ou com justiça social.
+> - Dizer que o 1º teorema vale mesmo com externalidades (<span class="g-cond">ele as exclui</span>).
 
 > [!example]- Prova anterior: FGV 2023 · SEFAZ-MG (Gerais) · Q76 (gab. D · oficial)
 > **Trecho usado:** — (a nota não traz o ponto decisivo; ver a prova resolvida)
@@ -1482,8 +1741,22 @@ Confessar é <mark>estratégia dominante</mark> para os dois, e o resultado é u
 **2º teorema do bem-estar (p. 13–14).** <mark>Desde que as preferências dos consumidores sejam convexas</mark>, cada alocação eficiente (cada ponto da curva de contrato) corresponde a um equilíbrio competitivo. Outro enunciado: qualquer alocação eficiente pode ser atingida com um equilíbrio geral competitivo por meio de uma <mark>realocação dos recursos</mark>. Na prática, para chegar a um ótimo mais igualitário, basta redistribuir as dotações iniciais, com transferências que não distorçam preços, e deixar a concorrência funcionar. Por isso se diz que o 2º teorema <mark>separa a eficiência da distribuição</mark>.
 
 > [!tip]- Lupa: curva de contrato e os dois teoremas, do jeito que a FGV troca
-> **1. O que é.** O 1º teorema vai do equilíbrio para a eficiência: todo equilíbrio competitivo é Pareto-eficiente. O 2º vai da eficiência para o equilíbrio: toda alocação eficiente vira equilíbrio competitivo, com redistribuição das dotações e preferências convexas.
-> **2. Por que a banca cobra.** A FGV troca o conteúdo de um teorema pelo do outro (TCE-TO 2022, Pref. Salvador 2017, STN 2024) e testa a curva de contrato por características.
+> **1. O que é.** Os dois teoremas andam em sentidos opostos:
+>
+> ```text
+> 1º teorema: equilíbrio → eficiência
+>   todo equilíbrio competitivo
+>   é Pareto-eficiente
+>
+> 2º teorema: eficiência → equilíbrio
+>   toda alocação eficiente vira
+>   equilíbrio competitivo, com
+>   redistribuição das dotações E
+>   preferências convexas
+> ```
+>
+> **2. Por que a banca cobra.** A FGV <mark style="background:rgba(255,0,0,0.25)">troca o conteúdo de um teorema pelo do outro</mark> (TCE-TO 2022, Pref. Salvador 2017, STN 2024) e testa a curva de contrato por características.
+>
 > **3. Como reconhecer.**
 >
 > | Afirmação sobre a curva de contrato | Certo? | Questão |
@@ -1491,9 +1764,9 @@ Confessar é <mark>estratégia dominante</mark> para os dois, e o resultado é u
 > | inclui as duas origens (um tem tudo, o outro nada) | certo | CGE-SC 2023, CM-SP 2024, TCE-TO 2022 |
 > | é reta entre as origens com preferências idênticas e homotéticas | certo | STN 2024, CGE-SC 2023 |
 > | inclui os quatro extremos da caixa | **errado** | CGE-SC 2023 |
-> | é o lugar das alocações com equidade | **errado** (são as eficientes) | TCE-TO 2022 |
-> | ponto de cruzamento pertence a ela | **errado** (só tangência) | CM-SP 2024 |
-> | eficiência = utilidades marginais iguais | **errado** (são as TMS) | Pref. Vitória 2024 |
+> | é o lugar das alocações com equidade | **errado** (<mark style="background:#fff88f">são as eficientes</mark>) | TCE-TO 2022 |
+> | ponto de cruzamento pertence a ela | **errado** (<span class="g-cond">só tangência</span>) | CM-SP 2024 |
+> | eficiência = utilidades marginais iguais | **errado** (<mark style="background:rgba(255,0,0,0.25)">são as TMS</mark>) | Pref. Vitória 2024 |
 > | toda alocação factível da caixa é sem desperdício | **errado** | STN 2024 |
 >
 > Fonte: comentários das questões, p. 15–23.

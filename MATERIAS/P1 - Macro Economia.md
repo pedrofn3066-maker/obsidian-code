@@ -175,13 +175,29 @@ Portanto <mark>I = Sp + Sg + Sext</mark>. Governo que gasta mais do que arrecada
 > **A ideia em uma frase.** Todo investimento é bancado por alguém que gastou menos do que ganhou; a identidade só diz quem: as famílias (Sp), o governo (Sg) ou o resto do mundo (Sext).
 >
 > **Passo a passo (exemplo do PDF, FCC/ALAP 2020, p. 119–120).** Dados: C = 1.500; G = 500; formação líquida de capital fixo = 300; X − M = −400; PIB = 2.000.
-> 1. Y = C + (FLKF + d + ΔE) + G + (X − M) → 2.000 = 1.500 + (300 + d + ΔE) + 500 − 400 → d + ΔE = 100.
-> 2. Duas incógnitas; o PDF assume ΔE = 0 porque a questão nada informou (p. 120) → d = 100, que é 5% do PIB.
-> 3. Investimento = 300 + 100 + 0 = 400.
-> 4. Poupança nacional = Y − C − G = 2.000 − 1.500 − 500 = 0.
-> 5. Os 400 de investimento foram financiados por poupança externa = −(X − M) = 400. Gabarito: a.
 >
-> **O erro clássico.** Trocar poupança externa por reservas internacionais. Dentro do mesmo exemplo, a banca também testou: "superávit comercial deixa a demanda agregada maior que a oferta" (errado: é a oferta que supera a demanda, porque atendeu à demanda externa) e "exportações líquidas = renda líquida enviada ao exterior" (errado: X − M é fluxo de bens e serviços; RLEE é fluxo de rendas) (p. 120).
+> ```text
+> 1. Y = C + (FLKF + d + ΔE) + G + (X − M)
+>    2.000 = 1.500 + (300 + d + ΔE)
+>            + 500 − 400
+>    → d + ΔE = 100
+>
+> 2. ΔE = 0 → d = 100 (5% do PIB)
+>
+> 3. Investimento = 300 + 100 + 0 = 400
+>
+> 4. Poupança nacional = Y − C − G
+>    2.000 − 1.500 − 500 = 0
+>
+> 5. Poupança externa = −(X − M) = 400
+>    → financiou os 400 de investimento
+> ```
+>
+> Sobram duas incógnitas (d e ΔE); o PDF assume ΔE = 0 porque a questão nada informou (p. 120). Gabarito: a.
+>
+> **O erro clássico.** Trocar poupança externa por reservas internacionais. Dentro do mesmo exemplo, a banca também testou (p. 120):
+> - "superávit comercial deixa a demanda agregada maior que a oferta": errado, <mark style="background:rgba(255,0,0,0.25)">é a oferta que supera a demanda</mark>, porque atendeu à demanda externa;
+> - "exportações líquidas = renda líquida enviada ao exterior": errado, X − M é <mark style="background:rgba(255,0,0,0.25)">fluxo de bens e serviços</mark>; RLEE é fluxo de rendas.
 
 **5. Da Renda Nacional à renda disponível**
 
@@ -203,7 +219,9 @@ Pela destinação (p. 46): Renda = C + S + T + RLEE − TUR; nesse caso temos a 
 
 > [!tip]- Lupa de prova: Identidades das contas nacionais
 > **O padrão:** a FGV cobrou por literalidade (padrão de 1 prova FGV, não confirmado); o heading já tinha caído em 0 prova(s) de outras bancas e tem 9 entrada(s) suas no caderno de erros.
-> **A armadilha:** As três estão certas; a III é a poupança externa = M − X + RLEE.
+>
+> **A armadilha:** As <span class="g-cond">três estão certas</span>; a III é a poupança externa = M − X + RLEE.
+>
 > **Como resolver:** volte ao trecho da nota: "M − X + RLEE − TUR = poupança externa".
 
 > [!example]- Cobrado em prova — FGV (PDF 13, edição atual)
@@ -276,17 +294,30 @@ Quanto maiores os impostos líquidos, maior a diferença entre PIBpm e PIBcf.
 > [!tip]- Lupa: PIB a preços de mercado × a custo de fatores (por que o cf é mais depurado?)
 > **A ideia em uma frase.** O PIBpm é o preço de vitrine que o consumidor paga (com imposto dentro e subsídio fora); o PIBcf é a renda pura que remunera quem produziu.
 >
-> **Para que serve cada um.** O PIBpm serve para medir o dispêndio da sociedade e o volume financeiro transacionado (é o PIB padrão divulgado no noticiário). O PIBcf serve para medir a capacidade produtiva real e como a renda se distribui entre trabalhadores (salários) e donos de capital (lucros, juros, aluguéis).
+> **Para que serve cada um.**
+> - **PIBpm:** medir o dispêndio da sociedade e o volume financeiro transacionado (é o PIB padrão divulgado no noticiário).
+> - **PIBcf:** medir a capacidade produtiva real e como a renda se distribui entre trabalhadores (salários) e donos de capital (lucros, juros, aluguéis).
 >
-> **Por que o custo de fatores é mais depurado.** Os impostos indiretos e subsídios são interferências artificiais do Estado sobre os preços. Se o governo aumentar alíquotas de tributos amanhã, o PIBpm cresce sem que a economia tenha produzido uma unidade física a mais. O PIBcf "limpa" essa maquiagem tributária, revelando apenas a remuneração dos fatores. Por isso, ao se buscar a **Renda Nacional**, a medida canônica é o **PNLcf** (produto nacional, líquido de depreciação e a custo de fatores).
+> **Por que o custo de fatores é mais depurado.** Impostos indiretos e subsídios são interferências artificiais do Estado sobre os preços. Se o governo aumentar alíquotas de tributos amanhã, o PIBpm cresce sem que a economia tenha produzido uma unidade física a mais. O PIBcf "limpa" essa maquiagem tributária e revela apenas a remuneração dos fatores.
+>
+> Por isso, ao se buscar a **Renda Nacional**, a medida canônica é o <mark style="background:#fff88f">**PNLcf**</mark> (produto nacional, líquido de depreciação e a custo de fatores).
 >
 > **Passo a passo com valores.** Parta do PIBpm, retire os impostos indiretos e devolva os subsídios. Exemplo ilustrativo (sem lastro):
-> - Garrafa vendida na vitrine por R$ 100 (PIBpm).
-> - Impostos indiretos embutidos = R$ 15; subsídio concedido pelo governo = R$ 5.
-> - PIBcf = 100 − 15 + 5 = R$ 90 (impostos líquidos = 15 − 5 = 10; logo 90 + 10 = 100).
-> - Exemplo agregado: PIBpm = 1.000, impostos indiretos = 150, subsídios = 30 → PIBcf = 1.000 − 150 + 30 = 880.
 >
-> **O erro clássico.** A banca descreve a soma de salários, juros, lucros e aluguéis e chama de "preços de mercado"; essa soma é <mark>a custo de fatores</mark> (é o item que está em [[ERRO MACRO]], CEBRASPE). Outras trocas: inverter o sinal do subsídio e achar que imposto direto entra na diferença entre as duas medidas (imposto de renda e IPTU incidem sobre a renda das famílias depois, nunca entram na conversão entre pm e cf).
+> ```text
+>                        garrafa  agregado
+> PIBpm (vitrine)         R$ 100     1.000
+> − impostos indiretos    R$  15       150
+> + subsídios             R$   5        30
+> ────────────────────────────────────────
+> PIBcf                   R$  90       880
+> ```
+>
+> Prova real da garrafa: impostos líquidos = 15 − 5 = 10; logo 90 + 10 = 100.
+>
+> **O erro clássico.** A banca descreve a soma de salários, juros, lucros e aluguéis e chama de "preços de mercado"; essa soma é <mark style="background:rgba(255,0,0,0.25)">a custo de fatores</mark> (é o item que está em [[ERRO MACRO]], CEBRASPE). Outras trocas:
+> - inverter o sinal do subsídio;
+> - achar que imposto direto entra na diferença entre as duas medidas (imposto de renda e IPTU incidem sobre a renda das famílias depois, nunca entram na conversão entre pm e cf).
 
 > [!info]- Ponte
 > [[ERRO MACRO]] — CEBRASPE: "a soma da remuneração dos fatores de produção é o PIB a custo de fatores". [[#Conceitos e Identidades Macroeconômicos]] — Y = s + j + l + a.
@@ -311,11 +342,29 @@ Exemplo do PDF (milhões de dólares):
 ⚠️ FCC/MANAUSPREV 2021 (p. 115–116): o produto nacional líquido é o PIB descontados a RLEE (interno → nacional) e a depreciação (bruto → líquido), <mark>não</mark> as reservas internacionais; o investimento bruto é FBKF **somada** à variação de estoques, não FBKF descontada a depreciação.
 
 > [!tip]- Lupa: do PIB ao PNB e ao produto líquido
-> **A ideia em uma frase.** O PIB olha onde se produz; o PNB olha de quem é o fator que produz; o "líquido" tira o desgaste do capital.
+> **A ideia em uma frase.** O PIB olha <mark style="background:#fff88f">onde se produz</mark>; o PNB olha de quem é o fator que produz; o "líquido" tira o desgaste do capital.
 >
-> **Passo a passo (exemplo do PDF).** Brasileira em Portugal: produção fora do território, fator brasileiro → fora do PIB, dentro do PNB (+350). Alemã no Brasil: dentro do PIB (+800), fora do PNB. RLEE = 800 − 350 = 450 → PNB = 1.300 − 450 = 850. Para chegar ao produto nacional líquido, desça mais um degrau: PNL = PNB − depreciação.
+> **Passo a passo (exemplo do PDF).**
 >
-> **O erro clássico.** Afirmar "o PNB nunca é maior que o PIB" (só vale se RLEE ≥ 0; com RLEE negativa o PNB é maior) e tratar reserva internacional como ajuste entre as medidas (o ajuste é RLEE e depreciação).
+> ```text
+> Brasileira em Portugal (350)
+> ├─ produção fora do território → fora do PIB
+> └─ fator brasileiro → dentro do PNB
+>
+> Alemã no Brasil (800)
+> ├─ dentro do PIB
+> └─ fora do PNB
+>
+> RLEE = 800 − 350         =   450
+> PNB  = 1.300 − 450       =   850
+> PNL  = PNB − depreciação
+> ```
+>
+> O último degrau, a depreciação, é o que leva ao produto nacional líquido.
+>
+> **O erro clássico.**
+> - Afirmar "o PNB nunca é maior que o PIB": só vale se RLEE ≥ 0; <mark style="background:rgba(255,0,0,0.25)">com RLEE negativa o PNB é maior</mark>.
+> - Tratar reserva internacional como ajuste entre as medidas (o ajuste é RLEE e depreciação).
 
 > [!info]- Ponte
 > [[ERRO MACRO]] — mesmas medidas de produto cobradas pela CEBRASPE; a FCC cobra o cálculo (ver Q35 e Q64 em [[#PRODUTO NOMINAL x PRODUTO REAL (DEFLATOR DO PIB)]]).
@@ -355,9 +404,17 @@ Componentes de cada medida (tabela da p. 47):
 > [!tip]- Lupa: qual ótica é qual
 > **A ideia em uma frase.** O produto é um número só, visto de três lados (o que se produz, o que se paga aos fatores, o que se gasta); a banca troca os rótulos.
 >
-> **Passo a passo.** Pergunte "o que estou somando?". Valor adicionado das etapas → produção. Salários, lucros, juros e aluguéis → renda. C + I + G + X − M → despesa. Exemplo do PDF (p. 21): picolé de R$ 10 → produção R$ 10; renda R$ 10 (R$ 7 de salário + R$ 3 de lucro); despesa R$ 10.
+> **Passo a passo.** Pergunte <mark style="background:#fff88f">"o que estou somando?"</mark>. Exemplo do PDF (p. 21), um picolé de R$ 10:
 >
-> **O erro clássico.** Colocar salários, lucros e juros na ótica da despesa (FCC/MANAUSPREV 2021, alternativa e: errada, p. 116) ou chamar de "ótica da produção" a soma dos bens finais (é despesa).
+> | O que se soma | Ótica | Picolé |
+> | --- | --- | --- |
+> | valor adicionado das etapas | produção | R$ 10 |
+> | salários, lucros, juros e aluguéis | renda | R$ 10 (R$ 7 de salário + R$ 3 de lucro) |
+> | C + I + G + X − M | despesa | R$ 10 |
+>
+> **O erro clássico.**
+> - Colocar salários, lucros e juros na ótica da despesa (FCC/MANAUSPREV 2021, alternativa e: errada, p. 116).
+> - Chamar de "ótica da produção" a soma dos bens finais (<mark style="background:rgba(255,0,0,0.25)">é despesa</mark>).
 
 > [!example]- Cobrado em prova — FGV (PDF 13, edição atual)
 > - **FGV 2026 · ALEGO · Analista Legislativo (gab. C, I, II e IV):** III errada: RLEE positiva faz o PNB **menor** que o PIB (p. 71).
@@ -511,11 +568,29 @@ A "linha" é o saldo em transações correntes (também "saldo da conta corrente
 > Na p. 14–15 o saldo em transações correntes de 2018 é −14.511 e a conta financeira, −9.318. Na p. 45, também para 2018, o PDF usa transações correntes −41.540, conta financeira −42.422 e ativos de reserva 2.928. Não concilio; vale como exemplo de cada identidade, não como dado.
 
 > [!tip]- Lupa: acima e abaixo da linha
-> **A ideia em uma frase.** Acima da linha estão as rendas e os bens e serviços que o país compra e vende; abaixo, quem financiou a diferença.
+> **A ideia em uma frase.** Acima da linha estão as rendas e os bens e serviços que o país compra e vende; abaixo, <mark style="background:#fff88f">quem financiou a diferença</mark>.
 >
-> **Passo a passo (exemplo do PDF, p. 14–15).** Some as quatro contas de cima: 53.587 − 33.952 − 36.668 + 2.522 = −14.511 (o país gastou mais dólares do que recebeu). Para fechar, some a conta capital (440) e erros e omissões (4.754): −14.511 + 440 + 4.754 = −9.317, que é a conta financeira (o PDF mostra −9.318): entraram dólares por passivos.
+> **Passo a passo (exemplo do PDF, p. 14–15).** Some as quatro contas de cima e depois feche com as de baixo:
 >
-> **O erro clássico.** Colocar a conta capital acima da linha (é abaixo) ou achar que o saldo comercial positivo garante saldo positivo em transações correntes (o Brasil tem superávit comercial, mas serviços e rendas são deficitários, p. 30).
+> ```text
+>                        53.587
+>                      − 33.952
+>                      − 36.668
+>                      +  2.522
+> ─────────────────────────────
+> soma de cima         − 14.511
+> + conta capital           440
+> + erros e omissões      4.754
+> ─────────────────────────────
+> conta financeira     −  9.317
+> ```
+>
+> - −14.511: o país gastou mais dólares do que recebeu.
+> - −9.317 (o PDF mostra −9.318): entraram dólares por passivos.
+>
+> **O erro clássico.**
+> - Colocar a conta capital acima da linha (<mark style="background:rgba(255,0,0,0.25)">é abaixo</mark>).
+> - Achar que o saldo comercial positivo garante saldo positivo em transações correntes (o Brasil tem superávit comercial, mas serviços e rendas são deficitários, p. 30).
 
 > [!info]- Ponte
 > [[ERRO MACRO]] — o BP já caiu em CEBRASPE (balança comercial × serviços, reservas × base monetária). [[#- Conceitos Básicos;]] — o BP é a contabilidade do Banco Central pelo BPM/FMI.
@@ -545,9 +620,21 @@ Receitas e despesas são lançadas com sinal positivo e o saldo é a diferença 
 > [!tip]- Lupa: em que conta vai cada operação
 > **A ideia em uma frase.** O BP separa o bem (balança comercial), o serviço que acompanha o bem, a renda de quem é dono do fator e a transferência sem contrapartida.
 >
-> **Passo a passo (exemplo do PDF, p. 48).** Importação de máquina de 10 com frete de 1 e seguro de 1: a máquina (FOB) vai à balança comercial; o frete (transportes) e o seguro vão à balança de serviços; a contrapartida, 12, sai das reservas.
+> **Passo a passo (exemplo do PDF, p. 48).** Importação de máquina com frete e seguro:
 >
-> **O erro clássico.** Lançar passagem em "viagens" (é transportes), manutenção de avião na balança comercial (no BPM6 é serviços) ou aluguel de equipamento em renda primária (é serviço; FGV/ALEP, gabarito b).
+> ```text
+> máquina (FOB)          10 → balança
+>                             comercial
+> frete (transportes)     1 ┐ balança de
+> seguro                  1 ┘ serviços
+> ─────────────────────────
+> contrapartida          12 → sai das reservas
+> ```
+>
+> **O erro clássico.** Lançar:
+> - passagem em "viagens" (<mark style="background:rgba(255,0,0,0.25)">é transportes</mark>);
+> - manutenção de avião na balança comercial (no BPM6 é serviços);
+> - aluguel de equipamento em renda primária (<mark style="background:rgba(255,0,0,0.25)">é serviço</mark>; FGV/ALEP, gabarito b).
 
 > [!info]- Ponte
 > [[ERRO MACRO]] — a questão da CEBRASPE em que frete e taxa entram na balança de serviços e só o valor do bem na balança comercial (critério FOB).
@@ -586,9 +673,21 @@ CEBRASPE/SEPLAN-RR: "aumento da poupança externa decorre de política agressiva
 > [!tip]- Lupa: do saldo em transações correntes à variação das reservas
 > **A ideia em uma frase.** O que falta nas transações correntes é financiado pelo resto do mundo; o que sobra ou falta depois de tudo vira variação de reservas.
 >
-> **Passo a passo (exemplo do PDF, p. 45).** Transações correntes −41.540, conta capital 440, erros e omissões −1.322, conta financeira sem reservas (CF*) −45.350: −41.540 + 440 − 1.322 − (−45.350) = +2.928, que é a variação dos ativos de reserva. Superávit do BP de 2.928, isto é, aumento de reservas.
+> **Passo a passo (exemplo do PDF, p. 45).** CF* é a conta financeira sem reservas, e ela entra <mark style="background:#fff88f">subtraindo</mark>:
 >
-> **O erro clássico.** Concluir que entrada de investimento sobe as reservas (só o saldo total as altera) ou confundir poupança externa com reservas internacionais.
+> ```text
+> transações correntes         − 41.540
+> + conta capital                   440
+> + erros e omissões           −  1.322
+> − CF*                      − (−45.350)
+> ─────────────────────────────────────
+> variação dos ativos
+> de reserva                   +  2.928
+> ```
+>
+> Superávit do BP de 2.928, isto é, aumento de reservas.
+>
+> **O erro clássico.** Concluir que entrada de investimento sobe as reservas (<mark style="background:rgba(255,0,0,0.25)">só o saldo total as altera</mark>) ou confundir poupança externa com reservas internacionais.
 
 > [!example]- Cobrado em prova — FGV (PDF 14, edição atual)
 > **Estrutura e classificação (BPM6)**
@@ -639,9 +738,17 @@ CEBRASPE/SEPLAN-RR: "aumento da poupança externa decorre de política agressiva
 O iPad (p. 49–50) não altera o saldo em transações correntes (a balança comercial cai e a renda secundária sobe no mesmo valor) nem as reservas, mas <mark>reduz o saldo da balança comercial</mark>. O reinvestimento de lucros (p. 51–52) não muda o saldo do BP nem as reservas, mas altera o saldo em transações correntes.
 
 > [!tip]- Lupa: como lançar sem decorar
-> **A ideia em uma frase.** Raciocine pela entrada ou saída de divisas: entrou dinheiro, debita a caixa (ativos de reserva) e credita o fato gerador; saiu, o contrário.
+> **A ideia em uma frase.** Raciocine pela entrada ou saída de divisas: <mark style="background:#fff88f">entrou dinheiro, debita a caixa</mark> (ativos de reserva) e credita o fato gerador; saiu, o contrário.
 >
-> **Passo a passo (exemplo do PDF, p. 51–52).** Fiat reinveste 5 de lucros no Brasil: o dinheiro não sai do país, então não há contrapartida em reservas; o lucro é renda do fator (renda primária) e o reinvestimento é investimento direto na conta financeira → D Rendas primárias 5 / C Conta financeira 5.
+> **Passo a passo (exemplo do PDF, p. 51–52).** Fiat reinveste 5 de lucros no Brasil:
+> 1. O dinheiro não sai do país, então <mark style="background:rgba(255,0,0,0.25)">não há contrapartida em reservas</mark>.
+> 2. O lucro é renda do fator (renda primária).
+> 3. O reinvestimento é investimento direto na conta financeira.
+>
+> ```text
+> D  Rendas primárias       5
+> C  Conta financeira       5
+> ```
 >
 > **O erro clássico.** Lançar contrapartida em reservas quando a transferência é feita em bens (iPad) ou quando o lucro é reinvestido.
 
@@ -708,9 +815,26 @@ No modelo keynesiano simples (curto prazo, preços rígidos e capacidade ociosa)
 - **Moeda e juros (p. 24–28).** Para Keynes, a moeda afeta a renda pela <mark>taxa de juros</mark>, que move o investimento. Três motivos da demanda por moeda: <mark>transação</mark> e <mark>precaução</mark> (variam com a renda) e <mark>especulação</mark> (varia inversamente com os juros). Cada indivíduo tem uma <mark>taxa de juros crítica</mark>: abaixo dela, espera alta dos juros e retém moeda; acima, compra títulos. Na <mark>armadilha da liquidez</mark> (trecho horizontal da demanda especulativa), a política monetária é ineficaz.
 
 > [!tip]- Lupa: gasto, tributo e orçamento equilibrado, os três multiplicadores lado a lado
-> **1. O que é.** Com tributo autônomo e sem t nem m: k_G = 1/(1 − c), k_T = −c/(1 − c) e, somando, ΔG = ΔT dá multiplicador 1 (ΔY = ΔG) (PDF, p. 22–23).
-> **2. Por que a banca cobra.** A FGV pede o efeito de ΔG = ΔT, mas às vezes com **imposto proporcional à renda (t)**. Aí o resultado não é 1. Na ALEGO 2026, com c = 0,8 e t = 0,25, o denominador é 1 − 0,8 + 0,8 × 0,25 = 0,4, então k = 2,5 e k_T = −2: ΔG = ΔT₀ = 100 dá ΔY = 250 − 200 = **50**, e não 100 (PDF, p. 44–45).
-> **3. Como reconhecer.** Primeiro veja se há t ou m no enunciado. Se não houver, ΔG = ΔT vale ΔY = ΔG. Se houver, calcule os dois multiplicadores com o denominador completo e some. Em módulo, k_T é sempre menor que k_G.
+> **1. O que é.** Com tributo autônomo e sem t nem m: k_G = 1/(1 − c), k_T = −c/(1 − c) e, somando, <mark style="background:#fff88f">ΔG = ΔT dá multiplicador 1</mark> (ΔY = ΔG) (PDF, p. 22–23).
+>
+> **2. Por que a banca cobra.** A FGV pede o efeito de ΔG = ΔT, mas às vezes com **imposto proporcional à renda (t)**. Aí o <mark style="background:rgba(255,0,0,0.25)">resultado não é 1</mark>. Na ALEGO 2026, com c = 0,8 e t = 0,25 (PDF, p. 44–45):
+>
+> ```text
+> denominador = 1 − 0,8 + 0,8 × 0,25 = 0,4
+> k   =  2,5
+> k_T = −2
+>
+> ΔG  = 100  →  + 250
+> ΔT₀ = 100  →  − 200
+> ───────────────────
+> ΔY         =     50   (e não 100)
+> ```
+>
+> **3. Como reconhecer.** Primeiro veja se há t ou m no enunciado.
+> - Se não houver, ΔG = ΔT vale ΔY = ΔG.
+> - Se houver, calcule os dois multiplicadores com o denominador completo e some.
+>
+> Em módulo, k_T é sempre menor que k_G.
 
 > [!example]- Cobrado em prova — FGV (cap. 18, modelo keynesiano)
 > - **Renda de equilíbrio (contas):** ALEGO 2026 (Y = 1.000, C = 800 → I = 200, gab. E); ALEP 2024 (C = 200 + 0,8Y_d, T = 0,5Y, I = 100, G = 200, X − M = 100 → Y = 1.000, gab. B); ALETO 2024 (sem Cₐ, c = 0,8, I + G = 300 → Y = 1.500, gab. E); TCE-PA 2024 (C = 50 + 0,5Y, I passa a 200 → k = 2 e Y = 500, gab. D); Câmara 2023 (economia aberta com I = 200 − 500i → Y = 1.200 e resultado orçamentário T − G = 20, gab. A); EPE 2022 (I = 5 − 0,3Y → Y = 25, gab. B); SEFAZ-ES 2022 (Cₐ = 100, PMgP = 0,1, I = 200 → Y = 3.000, c = 0,9 e k = 10, gab. A); TJ-RO 2021 (c = 0,5, t = 0,2, m = 0,4 → Y = 700, saldo comercial 20 e multiplicador 1, gab. A); ALERO 2018 (Y = 500 e saldo 150, gab. A); TJ-RO 2015 (C = 100 + 0,2Y com c = 0,4 → t = 50% e Y = 150, gab. C); TJ-AM 2013 (Y = 10, gab. C); DPE-RJ 2014 (Y = 600, gab. A); **SEFAZ-RJ 2011, Auditor Fiscal** (Y = 500, C = 490, X − M = −20, todas verdadeiras, gab. D) (PDF, p. 43–66).
@@ -784,12 +908,16 @@ Resumo tec: (https://www.tecconcursos.com.br/aulas/materias/33/assuntos/1655)
 
 > [!tip]- Lupa: ciclos reais × keynesianos, em uma tabela
 > **1. O que é.** São duas respostas opostas à pergunta "por que a economia oscila?".
-> **2. Por que a banca cobra.** A FGV põe a visão keynesiana, a monetarista ou a de Minsky nas alternativas sobre ciclos reais (CVM 2024) e testa se a fiscal é "irrelevante" nos ciclos reais (TCE-SC 2026: não é).
+>
+> **2. Por que a banca cobra.** A FGV:
+> - põe a visão keynesiana, a monetarista ou a de Minsky nas alternativas sobre ciclos reais (CVM 2024);
+> - testa se a fiscal é "irrelevante" nos ciclos reais (TCE-SC 2026: <mark style="background:rgba(255,0,0,0.25)">não é</mark>).
+>
 > **3. Como reconhecer.**
 >
 > | | Ciclos reais | Keynesianos |
 > | --- | --- | --- |
-> | Origem do ciclo | choques de **oferta** (tecnologia) | **demanda** (investimento instável) |
+> | Origem do ciclo | choques de <mark style="background:#fff88f">**oferta** (tecnologia)</mark> | **demanda** (investimento instável) |
 > | Mercados | sempre em equilíbrio; preços e salários flexíveis | podem não se equilibrar; rigidez |
 > | Desemprego | voluntário | involuntário |
 > | Moeda | neutra, mesmo no curto prazo | afeta a renda via juros |
@@ -831,8 +959,15 @@ Resumo tec: (https://www.tecconcursos.com.br/aulas/materias/33/assuntos/1655)
 
 > [!tip]- Lupa: qual modelo explica qual rigidez
 > **1. O que é.** Cada modelo novo-keynesiano explica um tipo de rigidez com base em decisões individuais.
+>
 > **2. Por que a banca cobra.** A pergunta típica troca o modelo pela rigidez que ele explica, ou põe Minsky (pós-keynesiano) entre os novo-keynesianos e os ciclos reais (CVM 2024, alternativa E).
-> **3. Como reconhecer.** Custo de menu é rigidez de **preço**, nominal, e pede concorrência imperfeita. Salário de eficiência é rigidez **real** do salário, decidida pela firma. Insider-outsider é rigidez do salário real pela negociação dos incluídos, e é o único que explica **histerese**. Minsky não trata de rigidez, e sim de **financiamento** (hedge, especulativo, Ponzi).
+>
+> **3. Como reconhecer.**
+> - **Custo de menu:** rigidez de **preço**, nominal; pede concorrência imperfeita.
+> - **Salário de eficiência:** rigidez **real** do salário, <span class="g-comp">decidida pela firma</span>.
+> - **Insider-outsider:** rigidez do salário real pela negociação dos incluídos; é o <mark style="background:#fff88f">único que explica **histerese**</mark>.
+> - **Minsky:** <mark style="background:rgba(255,0,0,0.25)">não trata de rigidez</mark>, e sim de **financiamento** (hedge, especulativo, Ponzi).
+>
 > Fonte: PDF 19, p. 12–17.
 
 > [!info]- Ponte
@@ -896,9 +1031,25 @@ Resumo tec: (https://www.tecconcursos.com.br/aulas/materias/33/assuntos/1655)
 > [!tip]- Lupa: qual função a questão descreve
 > **A ideia em uma frase.** Troca agora = meio de troca; guardar para depois = reserva de valor; medir e comparar preços = unidade de conta.
 >
-> **Passo a passo.** Procure o verbo do enunciado. "Aceitação geral", "intermediário", "dupla coincidência" → meio de troca. "Guardar", "separação temporal", "perde na inflação alta" → reserva de valor. "Padrão", "referência do montante", "expressar valores" → unidade de conta.
+> **Passo a passo.** <mark style="background:#fff88f">Procure o verbo do enunciado</mark>:
 >
-> **O erro clássico.** Achar que a hiperinflação destrói primeiro a unidade de conta. A FGV (CM-SP 2024) ligou a perda à **reserva de valor**. Ponte com o Plano Real: a URV foi criada justamente como unidade de conta separada do meio de troca.
+> ```text
+> "aceitação geral"
+> "intermediário"           → MEIO DE TROCA
+> "dupla coincidência"
+>
+> "guardar"
+> "separação temporal"      → RESERVA DE VALOR
+> "perde na inflação alta"
+>
+> "padrão"
+> "referência do montante"  → UNIDADE DE CONTA
+> "expressar valores"
+> ```
+>
+> **O erro clássico.** Achar que a hiperinflação destrói primeiro a unidade de conta. A FGV (CM-SP 2024) ligou a perda à <mark style="background:rgba(255,0,0,0.25)">**reserva de valor**</mark>.
+>
+> Ponte com o Plano Real: a URV foi criada justamente como unidade de conta separada do meio de troca.
 
 > [!example]- Cobrado em prova — FGV (PDF 16, edição atual)
 > - **FGV 2024 · CM-SP · Consultor Legislativo (gab. E, 3–2–1):** perde-se na hiperinflação = reserva de valor; referência do montante entre mercadorias = unidade de conta; separa compra e venda = meio de troca, na numeração da questão (p. 45).
@@ -941,11 +1092,27 @@ O quadro de exemplos da p. 12 veio embaralhado no texto convertido; registrei s�
 **Bancos comerciais e sistema monetário (p. 15–17).** Ao emprestar, o banco lança o empréstimo no ativo e o depósito à vista no passivo: <mark>toda concessão de crédito cria moeda escritural</mark>, e o banco não precisa ter recebido depósito antes. Somando os balancetes, o que é passivo do BC e ativo dos bancos (reservas) se anula, o que é ativo do BC e passivo dos bancos (redescontos) também; o que está do mesmo lado (títulos públicos no ativo) se soma. No passivo do sistema sobra o **M1**.
 
 > [!tip]- Lupa: cria, destrói ou é neutra?
-> **A ideia em uma frase.** Pergunte quem está dos dois lados e se o M1 do público mudou.
+> **A ideia em uma frase.** Pergunte quem está dos dois lados e <mark style="background:#fff88f">se o M1 do público mudou</mark>.
 >
-> **Passo a passo.** 1) Os dois lados são do setor bancário, ou os dois são público? → neutra. 2) Um é público e o outro é banco/BC: o público ganhou PMPP ou depósito à vista? → cria; perdeu? → destrói. 3) Banco de investimento conta como **público**.
+> **Passo a passo.**
 >
-> **O erro clássico.** Achar que o governo pagando salário cria moeda (é público com público) ou que o BC comprando título de banco comercial cria M1 (aumenta reservas, não o M1 do público). Na FGV/TCM-SP 2015 (p. 17–18), nenhuma das transações afetava o balancete do BC, e o empréstimo do BC a Ministério era falso por ser proibido.
+> ```text
+> 1) Quem está dos dois lados?
+> ├─ só setor bancário, ou só público
+> │    └─ NEUTRA
+> └─ 2) um é público e o outro é banco/BC
+>      ├─ público ganhou PMPP ou
+>      │  depósito à vista → CRIA
+>      └─ público perdeu → DESTRÓI
+> ```
+>
+> **3)** Banco de investimento conta como <span class="g-cond">**público**</span>.
+>
+> **O erro clássico.**
+> - Achar que o governo pagando salário cria moeda (é público com público).
+> - Achar que o BC comprando título de banco comercial cria M1 (<mark style="background:rgba(255,0,0,0.25)">aumenta reservas, não o M1 do público</mark>).
+>
+> Na FGV/TCM-SP 2015 (p. 17–18), nenhuma das transações afetava o balancete do BC, e o empréstimo do BC a Ministério era falso por ser proibido.
 
 > [!info]- Ponte
 > [[#- Sistema Monetário;]] — a fórmula do multiplicador (m = M1/B) liga a base ao M1. [[#- Política Fiscal e Monetária;]] — compra e venda de títulos no mercado aberto, compulsórios e redesconto agem sobre estas contas.
@@ -991,9 +1158,19 @@ Por isso a curva IS é <mark>decrescente</mark>: com juros altos (ponto A) o inv
 > [!tip]- Lupa: inclinação da IS e PMgC
 > **A ideia em uma frase.** A IS é mais inclinada quando o multiplicador é pequeno, porque aí a renda reage pouco a qualquer estímulo.
 >
-> **Passo a passo (item CEBRASPE/SEPLAN-RR do PDF, p. 19).** O item dizia que a inclinação da IS cai se a PMgC cair. Resolva em cadeia: PMgC menor, multiplicador keynesiano menor, IS mais inclinada. O item está **errado**: é o contrário.
+> **Passo a passo (item CEBRASPE/SEPLAN-RR do PDF, p. 19).** O item dizia que a inclinação da IS cai se a PMgC cair. Resolva em cadeia:
 >
-> **O erro clássico.** Inverter o sentido: associar "menos consumo" a "curva mais plana". PMgC e multiplicador crescem juntos, e ambos andam no sentido oposto ao da inclinação.
+> ```text
+> PMgC menor
+>   ▼
+> multiplicador keynesiano menor
+>   ▼
+> IS MAIS inclinada
+> ```
+>
+> O item está **errado**: é o contrário.
+>
+> **O erro clássico.** Inverter o sentido: associar "menos consumo" a "curva mais plana". PMgC e multiplicador crescem juntos, e ambos andam <mark style="background:rgba(255,0,0,0.25)">no sentido oposto ao da inclinação</mark>.
 
 > [!example]- Cobrado em prova — FGV (PDF 20, edição atual)
 > - **FGV 2024 · STN · Auditor Federal (gab. E, exceção):** a IS **não** fica mais horizontal quando a propensão marginal a tributar aumenta (fica mais inclinada) (p. 78).
@@ -1033,11 +1210,17 @@ O ponto E, onde as duas curvas se cruzam, dá a renda e os juros que equilibram 
 **Exemplo do PDF (p. 26–28).** Y = C + I + G; C = 100 + 0,8Y; I = 100 − 20r; G = 100; demanda real de moeda M/P = 0,8Y − 20r; oferta de moeda = 200. Passos: (1) IS: Y = 100 + 0,8Y + 100 − 20r + 100, logo 0,2Y = 300 − 20r e Y = 1500 − 100r. (2) LM: 0,8Y − 20r = 200, logo Y = 250 + 25r. (3) Igualar: 1500 − 100r = 250 + 25r, r = 10 e Y = 500.
 
 > [!tip]- Lupa: achar juros e renda de equilíbrio
-> **A ideia em uma frase.** Uma curva diz o que equilibra os bens, a outra o que equilibra a moeda, e o equilíbrio é onde as duas dão o mesmo Y para o mesmo r.
+> **A ideia em uma frase.** Uma curva diz o que equilibra os bens, a outra o que equilibra a moeda, e o equilíbrio é onde as duas dão <mark style="background:#fff88f">o mesmo Y para o mesmo r</mark>.
 >
-> **Passo a passo.** (1) Escreva a IS: coloque C, I e G em Y = C + I + G e isole Y em função de r. (2) Escreva a LM: iguale demanda e oferta de moeda e isole Y em função de r. (3) Iguale as duas expressões e ache r. (4) Volte a r em qualquer uma das duas para achar Y. O exemplo acima (r = 10, Y = 500) é do PDF.
+> **Passo a passo.**
+> 1. **Escreva a IS:** coloque C, I e G em Y = C + I + G e isole Y em função de r.
+> 2. **Escreva a LM:** iguale demanda e oferta de moeda e isole Y em função de r.
+> 3. **Iguale** as duas expressões e ache r.
+> 4. **Volte a r** em qualquer uma das duas para achar Y.
 >
-> **O erro clássico.** Parar no juro e entregar r como se fosse a renda, ou esquecer que a oferta de moeda (M/P) entra como valor fixo na LM e não na IS.
+> O exemplo acima (r = 10, Y = 500) é do PDF.
+>
+> **O erro clássico.** Parar no juro e entregar r como se fosse a renda, ou esquecer que a oferta de moeda (M/P) entra como valor fixo <mark style="background:rgba(255,0,0,0.25)">na LM e não na IS</mark>.
 
 **Fora do equilíbrio: as quatro regiões (p. 89–92, item FGV/TCE-PA comentado).** Fora da IS, o mercado de bens está em desequilíbrio: <mark>à direita da IS há excesso de oferta de bens</mark> (o juro alto derruba o investimento) e, à esquerda, excesso de demanda (o juro baixo eleva o investimento). Pela lógica keynesiana, o ajuste no mercado de bens vem pela <mark>produção (renda)</mark>: com excesso de oferta as empresas produzem menos, com excesso de demanda, mais (p. 90). Fora da LM: <mark>à direita da LM há excesso de demanda por moeda</mark> (o juro baixo desestimula aplicar em títulos) e, à esquerda, excesso de oferta; o ajuste vem pela <mark>taxa de juros</mark>: excesso de demanda eleva o juro, excesso de oferta o reduz (p. 90–91).
 
@@ -1055,9 +1238,18 @@ Na região I, o duplo excesso de oferta pressiona para baixo tanto a renda quant
 > [!tip]- Lupa: ler a região pelo lado de cada curva
 > **A ideia em uma frase.** Cada curva divide o plano em dois lados, o lado diz o tipo de excesso, e a região é só a soma das duas leituras.
 >
-> **Passo a passo.** (1) IS: o ponto está à direita? Excesso de oferta de bens; à esquerda, de demanda. (2) LM: o ponto está à direita? Excesso de demanda por moeda; à esquerda, de oferta. (3) Junte as duas. Exemplo do PDF: a região I fica à direita da IS e à esquerda da LM, então EOB e EOM (p. 92).
+> **Passo a passo.** Leia a IS, leia a LM e junte as duas:
 >
-> **O erro clássico.** Aplicar à LM a regra da IS ("direita = excesso de oferta"): na LM a direita é excesso de **demanda** por moeda. O segundo erro é trocar o canal de ajuste: bens se ajustam pela produção, moeda pelos juros (distrator do item FGV/CGE-SC do caderno C02 MACRO).
+> | O ponto está | da IS (bens) | da LM (moeda) |
+> | --- | --- | --- |
+> | à direita | excesso de oferta | excesso de <mark style="background:rgba(255,0,0,0.25)">**demanda**</mark> |
+> | à esquerda | excesso de demanda | excesso de oferta |
+>
+> Exemplo do PDF: a região I fica à direita da IS e à esquerda da LM, então EOB e EOM (p. 92).
+>
+> **O erro clássico.**
+> - Aplicar à LM a regra da IS ("direita = excesso de oferta"): na LM a direita é excesso de **demanda** por moeda.
+> - Trocar o canal de ajuste: <mark style="background:#fff88f">bens se ajustam pela produção, moeda pelos juros</mark> (distrator do item FGV/CGE-SC do caderno C02 MACRO).
 
 > [!example]- Cobrado em prova — FGV (PDF 20, edição atual)
 > - **FGV 2024 · TCE-PA · Auditor (gab. A):** região I do gráfico = excesso de oferta de moeda e excesso de oferta de bens (EOM e EOB); ver as quatro regiões acima (p. 79–82).
@@ -1100,11 +1292,26 @@ Relações entre as variáveis (p. 34):
 **Banco Central fixando os juros (p. 37–38).** Se o BC fixa a taxa de juros, ele responde à política fiscal expansionista com política monetária também expansionista (LM para a direita), mantém os juros e amplia o efeito sobre o produto. Portanto o gasto do governo tem mais efeito sobre o produto quando <mark>a taxa de juros é fixada</mark> pela autoridade monetária do que quando ela fixa a quantidade de moeda (item CEBRASPE/TCDF, gabarito Errado, p. 37–38).
 
 > [!tip]- Lupa: qual curva decide a eficácia
-> **A ideia em uma frase.** Cada política desloca uma curva, e quem decide o quanto ela rende é a inclinação da **outra** curva.
+> **A ideia em uma frase.** Cada política desloca uma curva, e quem decide o quanto ela rende é <mark style="background:#fff88f">a inclinação da **outra** curva</mark>.
 >
-> **Passo a passo.** Monetária desloca a LM e quem decide é a IS (IS plana: rende muito). Fiscal desloca a IS e quem decide é a LM (LM plana: rende muito, porque o crowding out é pequeno). Se o BC fixa os juros, a LM se acomoda e vira, na prática, horizontal para a fiscal.
+> **Passo a passo.**
 >
-> **O erro clássico.** Trocar "juros" por "renda" na sensibilidade: o item CEBRASPE/ANM do PDF (p. 25) dizia que a política fiscal rende mais quanto maior a sensibilidade da demanda por moeda **à renda**, e estava errado; o certo era a sensibilidade **aos juros** (LM mais horizontal). A segunda armadilha é achar que juros fixados pelo BC enfraquecem a fiscal.
+> ```text
+> MONETÁRIA → desloca a LM
+>   └─ quem decide é a IS
+>        └─ IS plana: rende muito
+>
+> FISCAL → desloca a IS
+>   └─ quem decide é a LM
+>        └─ LM plana: rende muito
+>           (crowding out pequeno)
+> ```
+>
+> Se o BC fixa os juros, a LM se acomoda e vira, na prática, horizontal para a fiscal.
+>
+> **O erro clássico.**
+> - Trocar "juros" por "renda" na sensibilidade. O item CEBRASPE/ANM do PDF (p. 25) dizia que a política fiscal rende mais quanto maior a sensibilidade da demanda por moeda **à renda**, e estava errado; o certo era a sensibilidade <mark style="background:rgba(255,0,0,0.25)">**aos juros**</mark> (LM mais horizontal).
+> - Achar que juros fixados pelo BC enfraquecem a fiscal.
 
 > [!example] 📊 Figura: Modelo IS-LM — 4 Regiões de Desequilíbrio e 4 Casos Extremos
 > ![[Excalidraw/Macro Economia/Grafico - modelo is lm casos extremos e regioes.svg]]
@@ -1223,9 +1430,25 @@ $$(1-c) + \frac{bk}{h} > (1-c) \;\Longrightarrow\; \gamma < \alpha \;\Longrighta
 > [!tip]- Lupa: o que a regra de Taylor manda fazer
 > **A ideia em uma frase.** O BC sobe o juro quando a inflação passa da meta e quando a economia está acima do potencial, e desce quando ocorre o contrário.
 >
-> **Passo a passo (UniRIO, p. 25–26).** Expectativas de inflação abaixo da meta e hiato do produto muito negativo: a economia tem baixa demanda e opera abaixo do potencial. Seguindo a regra, o BC deve **reduzir** o juro nominal de curto prazo (gabarito B). Aumentar o juro agravaria a desaceleração; reduzir a base monetária seria política contracionista; manter o juro não resolve; congelar preços e salários não faz parte da regra.
+> **Passo a passo (UniRIO, p. 25–26).**
 >
-> **O erro clássico.** Responder o nominal quando a questão pede o juro real (a do BNDES pede o real: nominal menos inflação), ou esquecer que α e β pesam inflação e produto.
+> ```text
+> expectativas de inflação abaixo da meta
+> + hiato do produto muito negativo
+>   ▼
+> baixa demanda, abaixo do potencial
+>   ▼
+> REDUZIR o juro nominal de curto prazo
+> (gabarito B)
+> ```
+>
+> Por que as outras caem:
+> - aumentar o juro agravaria a desaceleração;
+> - reduzir a base monetária seria política contracionista;
+> - manter o juro não resolve;
+> - congelar preços e salários <span class="g-cond">não faz parte da regra</span>.
+>
+> **O erro clássico.** Responder o nominal quando a questão pede o juro real (a do BNDES pede o real: <mark style="background:rgba(255,0,0,0.25)">nominal menos inflação</mark>), ou esquecer que α e β pesam inflação e produto.
 
 **Índices de preços ao consumidor (p. 51, 53, 93, comentários de questões).** O <mark>IPCA</mark> é calculado mensalmente pelo <mark>IBGE</mark> e é a medida oficial da inflação no Brasil, usada pelo CMN e pelo Banco Central no sistema de metas (p. 51, 53). O INPC também é apurado pelo IBGE, com recorte de renda menor (p. 93).
 
@@ -1326,16 +1549,28 @@ Laspeyres e Paasche continuam sem texto no PDF. As faixas de renda vêm do curso
 
 > [!tip]- Lupa: qual plano fez o quê
 > **1. O que é.** Cinco planos em cinco anos, que a banca embaralha trocando uma medida de um pelo outro.
-> **2. Por que a banca cobra.** A FGV pede a alternativa que **não** foi do Cruzado (TCE-PA 2024, BANESTES 2023, Senado 2022) e troca URP por URV no Bresser (BB 2023).
-> **3. Como reconhecer.**
 >
-> | Plano | Moeda | Marca | Fiscal e monetária | Câmbio |
-> | --- | --- | --- | --- | --- |
-> | Cruzado (1986) | Cr$ → Cz$ | gatilho de 20%, congelamento sem prazo | passivas | fixado |
-> | Bresser (1987) | sem nova moeda | URP (média geométrica de 3 meses), congelamento de 3 meses | contracionistas | minidesvalorizações |
-> | Verão (1989) | Cz$ → NCz$ | fim da URP, salário pela média de 1988 + 26,05% | contracionistas | 1:1 com o dólar |
-> | Collor I (1990) | NCz$ → Cr$ | bloqueio de ~80% do M4 | aumento de IPI e IOF | flutuante |
-> | Collor II (1991) | sem nova moeda | fim do BTN, TR e FAF | racionalizar gastos | — |
+> **2. Por que a banca cobra.** A FGV pede a alternativa que <span class="g-cond">**não** foi do Cruzado</span> (TCE-PA 2024, BANESTES 2023, Senado 2022) e troca URP por URV no Bresser (BB 2023).
+>
+> **3. Como reconhecer.** Primeiro a moeda e a marca:
+>
+> | Plano | Moeda | Marca |
+> | --- | --- | --- |
+> | Cruzado (1986) | Cr$ → Cz$ | gatilho de 20%, congelamento sem prazo |
+> | Bresser (1987) | sem nova moeda | <mark style="background:rgba(255,0,0,0.25)">URP</mark> (média geométrica de 3 meses), congelamento de 3 meses |
+> | Verão (1989) | Cz$ → NCz$ | fim da URP, salário pela média de 1988 + 26,05% |
+> | Collor I (1990) | NCz$ → Cr$ | bloqueio de <span class="g-num">~80% do M4</span> |
+> | Collor II (1991) | sem nova moeda | fim do BTN, TR e FAF |
+>
+> Depois a política e o câmbio:
+>
+> | Plano | Fiscal e monetária | Câmbio |
+> | --- | --- | --- |
+> | Cruzado | <mark style="background:#fff88f">passivas</mark> | fixado |
+> | Bresser | contracionistas | minidesvalorizações |
+> | Verão | contracionistas | 1:1 com o dólar |
+> | Collor I | aumento de IPI e IOF | flutuante |
+> | Collor II | racionalizar gastos | — |
 >
 > Fonte: PDF 24, p. 4–10. O "sem nova moeda" do Bresser está no comentário da p. 71.
 
@@ -1379,8 +1614,12 @@ Laspeyres e Paasche continuam sem texto no PDF. As faixas de renda vêm do curso
 
 > [!tip]- Lupa: a URV em uma frase
 > **1. O que é.** Uma régua de preços estável que convivia com a moeda velha: tudo se cotava em URV e se pagava em cruzeiro real pela cotação do dia.
+>
 > **2. Por que a banca cobra.** A FGV oferece a URV como "moeda física", "meio de troca final" ou "câmbio fixo" (ALEGO 2026) e embaralha a ordem das três fases (STN 2024, Salvador 2019).
-> **3. Como reconhecer.** URV = **unidade de conta**, nunca meio de pagamento. Ordem: **ajuste fiscal → indexação total (URV) → reforma monetária**. Exemplo do PDF (p. 15): chinelo a 1 URV e salário de 100 URVs; com 10% de inflação passam a CR$ 11 e CR$ 1.100, e ninguém precisa renegociar.
+>
+> **3. Como reconhecer.** URV = <mark style="background:#fff88f">**unidade de conta**</mark>, <mark style="background:rgba(255,0,0,0.25)">nunca meio de pagamento</mark>. Ordem: **ajuste fiscal → indexação total (URV) → reforma monetária**.
+>
+> Exemplo do PDF (p. 15): chinelo a 1 URV e salário de 100 URVs; com 10% de inflação passam a CR$ 11 e CR$ 1.100, e ninguém precisa renegociar.
 
 > [!example]- Cobrado em prova — FGV
 > - **FGV 2026 · ALEGO · Analista Legislativo (gab. E):** a URV atuava como unidade de conta, com preços em URV e pagamentos em cruzeiros reais pela cotação diária. Erradas: moeda física; poder liberatório; financiar o déficit por emissão; câmbio fixo permanente (p. 62–63).
@@ -1480,16 +1719,34 @@ Com inflação esperada maior, as empresas preferem vender depois do aumento esp
 > [!tip]- Lupa: Lucas ou rigidez?
 > **A ideia em uma frase.** A OA de curto prazo sobe por um de dois motivos, e a banca cobra quem defende qual: preço que não se ajusta (rigidez) ou preço que se ajusta, mas é mal lido (informação).
 >
-> **Passo a passo.** (1) A alternativa fala em preço rígido, "não ajustam imediatamente" ou poder de mercado? Não é Lucas. (2) Fala em preço flexível com informação perfeita? Isso dá OA vertical, também não é a explicação de curto prazo. (3) Lucas = preço flexível + assimetria de informação. Exemplo ilustrativo (sem lastro): o produtor de leite vê o leite subir 10% e produz mais, achando que só o leite encareceu; quando percebe que tudo subiu 10%, volta ao nível de antes.
+> **Passo a passo.**
 >
-> **O erro clássico.** Escolher a rigidez porque ela também explica OA inclinada. Ela explica, mas é a versão keynesiana, não a de Lucas (erro de 11/11).
+> ```text
+> De que preço a alternativa fala?
+> ├─ rígido, "não ajustam imediatamente"
+> │  ou poder de mercado
+> │    └─ não é Lucas
+> └─ flexível
+>      ├─ com informação perfeita
+>      │    └─ OA vertical: também não é a
+>      │       explicação de curto prazo
+>      └─ com assimetria de informação
+>           └─ LUCAS
+> ```
+>
+> Exemplo ilustrativo (sem lastro): o produtor de leite vê o leite subir 10% e produz mais, achando que só o leite encareceu; quando percebe que tudo subiu 10%, volta ao nível de antes.
+>
+> **O erro clássico.** Escolher a rigidez porque ela também explica OA inclinada. Ela explica, mas <mark style="background:rgba(255,0,0,0.25)">é a versão keynesiana, não a de Lucas</mark> (erro de 11/11).
 
 > [!tip]- Lupa: DA e OA, o que muda de lado com a inflação esperada
-> **A ideia em uma frase.** A inflação esperada aparece nas duas tabelas, mas com sentidos diferentes: aumenta a DA e reduz a OA.
+> **A ideia em uma frase.** A inflação esperada aparece nas duas tabelas, mas com sentidos diferentes: <mark style="background:#fff88f">aumenta a DA e reduz a OA</mark>.
 >
-> **Passo a passo.** Na DA, expectativa de preço maior leva à direita (PDF, p. 12). Na OA, o mesmo aumento da inflação esperada leva à esquerda (p. 16), porque as empresas adiam a venda.
+> **Passo a passo.**
 >
-> **O erro clássico.** Decorar uma tabela só e reaplicar na outra. Os demais itens também se opõem entre si: o juro maior desloca a DA para a esquerda, e o salário maior desloca a OA para a esquerda.
+> - **Na DA:** expectativa de preço maior leva à direita (PDF, p. 12).
+> - **Na OA:** o mesmo aumento da inflação esperada leva à esquerda (p. 16), porque as empresas adiam a venda.
+>
+> **O erro clássico.** Decorar uma tabela só e reaplicar na outra. Os demais itens também se opõem entre si: o juro maior desloca <mark style="background:rgba(255,0,0,0.25)">a DA para a esquerda</mark>, e o salário maior desloca <mark style="background:rgba(255,0,0,0.25)">a OA para a esquerda</mark>.
 
 > [!example] 📊 Figura: Oferta e Demanda Agregada (OA-DA) — Curto × Longo Prazo e Lucas × Keynes
 > ![[Excalidraw/Macro Economia/Grafico - oferta e demanda agregada oa da.svg]]
@@ -1536,11 +1793,14 @@ A Phillips espelha a OA: movimentos **na** curva vêm da demanda; movimentos **d
 **Lei de Okun (p. 22–24).** O nível de emprego se relaciona diretamente ao produto: <mark>(μ − μN) = λ·(Yp − Y)</mark>, com λ a sensibilidade do desemprego ao hiato do produto, Yp o produto potencial e Y o efetivo. Desemprego acima do natural significa produto abaixo do potencial (hiato do produto); desemprego abaixo do natural, produto acima do potencial, hiato inflacionário (p. 23). Cruzando Phillips (inflação sobe, desemprego cai) com Okun (desemprego cai, produto sobe): a inflação se relaciona positivamente com o produto quando ele está acima do potencial (p. 24).
 
 > [!tip]- Lupa: "ao longo" ou "deslocamento" da Phillips
-> **A ideia em uma frase.** A demanda anda pela mesma curva de Phillips; a oferta empurra a curva inteira.
+> **A ideia em uma frase.** A demanda anda pela mesma curva de Phillips; <mark style="background:#fff88f">a oferta empurra a curva inteira</mark>.
 >
-> **Passo a passo (p. 20–22).** DA sobe: preços e renda sobem, a inflação sobe e o desemprego cai, tudo sobre a curva. Choque favorável de oferta: renda maior e preços menores, o que só é possível deslocando a Phillips para a esquerda.
+> **Passo a passo (p. 20–22).**
 >
-> **O erro clássico.** Tratar um choque de custos (salário, matéria-prima) como movimento ao longo da curva. É deslocamento da curva, como o ε positivo do choque adverso.
+> - **DA sobe:** preços e renda sobem, a inflação sobe e o desemprego cai, tudo sobre a curva.
+> - **Choque favorável de oferta:** renda maior e preços menores, o que só é possível deslocando a Phillips para a esquerda.
+>
+> **O erro clássico.** Tratar um choque de custos (salário, matéria-prima) como movimento ao longo da curva. É <mark style="background:rgba(255,0,0,0.25)">deslocamento da curva</mark>, como o ε positivo do choque adverso.
 
 > [!example] 📊 Figura: Curva de Phillips (CP × LP), Expectativas Racionais e Lei de Okun
 > ![[Excalidraw/Macro Economia/Grafico - curva de phillips e expectativas.svg]]
@@ -1583,11 +1843,26 @@ A Phillips espelha a OA: movimentos **na** curva vêm da demanda; movimentos **d
 A política expansionista só deveria ser adotada em momento de <mark>demanda reprimida</mark> (economia abaixo do potencial); em economia aquecida causa inflação. A restritiva cabe no superaquecimento, para aliviar a pressão inflacionária; em baixa atividade, agrava a recessão ou compromete o crescimento.
 
 > [!tip]- Lupa: classificar uma medida fiscal
-> **A ideia em uma frase.** Pergunte se a medida aumenta ou diminui a demanda agregada: gasto e transferência para cima, ou imposto para baixo, expandem.
+> **A ideia em uma frase.** Pergunte se a medida aumenta ou diminui a demanda agregada: <mark style="background:#fff88f">gasto e transferência para cima, ou imposto para baixo, expandem</mark>.
 >
-> **Passo a passo (itens do PDF).** Aumento do Bolsa Família: transferência para cima → expansionista. Redução da alíquota do IR: imposto para baixo → expansionista. Aumento da idade mínima para aposentadoria: transferências para baixo → restritiva. Recriação da CPMF: imposto para cima → restritiva.
+> **Passo a passo (itens do PDF).**
 >
-> **O erro clássico.** Tratar corte de transferência como "gasto que sobe" ou considerar que um aumento de gasto é restritivo "porque o governo gasta menos em outra área". O sentido é o da variação do instrumento (G, Tr, T) entre os dois momentos.
+> ```text
+> EXPANSIONISTA
+> ├─ aumento do Bolsa Família
+> │    └─ transferência para cima
+> └─ redução da alíquota do IR
+>      └─ imposto para baixo
+>
+> RESTRITIVA
+> ├─ aumento da idade mínima
+> │  para aposentadoria
+> │    └─ transferências para baixo
+> └─ recriação da CPMF
+>      └─ imposto para cima
+> ```
+>
+> **O erro clássico.** Tratar corte de transferência como "gasto que sobe" ou considerar que um aumento de gasto é restritivo "porque o governo gasta menos em outra área". O sentido é o da <mark style="background:rgba(255,0,0,0.25)">variação do instrumento (G, Tr, T)</mark> entre os dois momentos.
 
 **Objetivos da política fiscal (p. 6).** Além da estabilização (controle da demanda agregada no curto prazo, atenuando ciclos): fornecimento de <mark>bens públicos</mark> (segurança, saúde, lazer), <mark>redistribuição de renda</mark> (transferências como Bolsa Família e Previdência) e <mark>promoção do desenvolvimento</mark> (créditos produtivos subsidiados e educação, estimulando a oferta agregada). Os últimos relacionam-se também com o longo prazo.
 
@@ -1618,11 +1893,27 @@ A política expansionista só deveria ser adotada em momento de <mark>demanda re
 | aumento da segurança dos bancos por normatização de garantias | |
 
 > [!tip]- Lupa: sinal das medidas monetárias
-> **A ideia em uma frase.** Medida que coloca mais moeda ou crédito na economia é expansionista; a que retira, restritiva.
+> **A ideia em uma frase.** Medida que <mark style="background:#fff88f">coloca mais moeda ou crédito na economia é expansionista</mark>; a que retira, restritiva.
 >
-> **Passo a passo (itens do PDF).** BC compra título → paga em reais → mais moeda → expansionista. BC vende título → recolhe reais → restritiva. BC compra dólar de exportador → entrega reais → expansionista. Aumento do compulsório → bancos têm menos para emprestar → restritiva.
+> **Passo a passo (itens do PDF).**
 >
-> **O erro clássico.** Trocar "taxa de redesconto" por "redescontos" (o PDF destaca: aumentar a <mark>taxa</mark> de redesconto é restritivo; aumentar os <mark>redescontos</mark> é expansionista), ou trocar compra por venda de títulos.
+> ```text
+> EXPANSIONISTA
+> ├─ BC compra título
+> │    └─ paga em reais → mais moeda
+> └─ BC compra dólar de exportador
+>      └─ entrega reais
+>
+> RESTRITIVA
+> ├─ BC vende título
+> │    └─ recolhe reais
+> └─ aumento do compulsório
+>      └─ bancos têm menos para emprestar
+> ```
+>
+> **O erro clássico.** Trocar compra por venda de títulos, ou trocar "taxa de redesconto" por "redescontos". O PDF destaca:
+> - aumentar a <mark style="background:rgba(255,0,0,0.25)">taxa</mark> de redesconto é restritivo;
+> - aumentar os <mark style="background:rgba(255,0,0,0.25)">redescontos</mark> é expansionista.
 
 **Juros nominais e reais; curva de juros (p. 13–16).** Juros são o preço do dinheiro no tempo. <mark>Juros nominais = juros reais + inflação</mark> ("definição, não fórmula"; o cálculo exato, pela equação de Fisher, é de Matemática Financeira). Exemplo do PDF: empréstimo de R$ 100 com inflação esperada de 10%, pago por R$ 118: R$ 10 repõem a inflação e R$ 8 são os juros reais; os 18% são os nominais. Curva de juros: prazos mais longos pagam taxas maiores (ex.: 6 meses a 5,88% a.a. até 60 meses a 8,69% a.a.), pelo maior risco, inclusive de inflação. A <mark>Selic</mark> é a taxa básica porque determina o piso dos juros de curtíssimo prazo e influencia os de longo prazo; reduzi-la desloca a curva para baixo. Com títulos públicos (risco de crédito muito baixo), a curva revela basicamente as expectativas de inflação; com contratos bancários, inclui também risco de crédito e cambial.
 
@@ -1695,9 +1986,14 @@ Crédito, quase débito, câmbio e reservas afetam o balanço do banco central (
 **Defasagens (p. 23).** Os efeitos levam meses para chegar à atividade e mais tempo para chegar à inflação; por isso o BC decide pela <mark>inflação projetada</mark>, não pela de hoje. **Crédito direcionado** (parte do rural e do habitacional, com juros por regra própria) não reage à Selic: enfraquece o canal dos juros e exige juros mais altos para o mesmo efeito. A **credibilidade** fortalece o canal das expectativas e barateia o combate à inflação.
 
 > [!tip]- Lupa: canal certo para cada efeito
-> **A ideia em uma frase.** Preço do crédito = juros; quantidade de crédito = crédito; dólar = câmbio; patrimônio = preço dos ativos; reajuste pela meta = expectativas.
+> **A ideia em uma frase.** Cada canal tem a sua palavra:
+> - preço do crédito = juros;
+> - quantidade de crédito = crédito;
+> - dólar = câmbio;
+> - patrimônio = preço dos ativos;
+> - reajuste pela meta = expectativas.
 >
-> **O erro clássico.** Trocar canal de juros por canal de crédito (preço × quantidade) ou achar que a Selic age na inflação de imediato.
+> **O erro clássico.** Trocar canal de juros por canal de crédito (<mark style="background:rgba(255,0,0,0.25)">preço × quantidade</mark>) ou achar que a Selic age na inflação de imediato.
 
 > [!info]- Ponte
 > [[#- Política Fiscal e Monetária;]] — instrumentos, curva de juros e a sinalização (forward guidance) entre as PMNC. [[#- Inflação;]] — regime de metas e regra de Taylor. [[#- Regimes Cambiais;]] — o canal do câmbio.
@@ -1732,11 +2028,20 @@ Pela convenção do incerto, quando a taxa **sobe** a moeda nacional **desvalori
 **Marshall-Lerner e curva J (p. 11–12).** O PDF traz só um item (ES, Errado): com a condição de Marshall-Lerner válida e os efeitos da curva J, a depreciação cambial **não** gera aumento das exportações líquidas no curto prazo; inicialmente elas **caem**, porque os agentes não ajustam as quantidades rápido (trecho inicial e decrescente do "J") (p. 12). O PDF não define a condição de Marshall-Lerner.
 
 > [!tip]- Lupa: apreciação, valorização e o sentido da taxa
-> **A ideia em uma frase.** Pela convenção do incerto, o número do câmbio é o preço do dólar em reais: sobe quando o real perde valor.
+> **A ideia em uma frase.** Pela convenção do incerto, o número do câmbio é o preço do dólar em reais: <mark style="background:#fff88f">sobe quando o real perde valor</mark>.
 >
-> **Passo a passo (exemplo do PDF, p. 4–5).** Ontem R$ 3 por dólar, hoje R$ 4. A taxa **aumentou**, a taxa **desvalorizou** (ou depreciou) e a moeda doméstica **desvalorizou**. Pense do ponto de vista de quem tem reais: R$ 4/U$ vale menos que R$ 3/U$.
+> **Passo a passo (exemplo do PDF, p. 4–5).**
 >
-> **O erro clássico.** Ler "valorização da taxa" como "taxa sobe". É o contrário: valorização da taxa é queda do número. Outra troca é achar que apreciação e valorização são sempre intercambiáveis: na prática sim, no conceito não (mercado × governo).
+> Ontem R$ 3 por dólar, hoje R$ 4:
+> - a taxa **aumentou**;
+> - a taxa **desvalorizou** (ou depreciou);
+> - a moeda doméstica **desvalorizou**.
+>
+> Pense do ponto de vista de quem tem reais: R$ 4/U$ vale menos que R$ 3/U$.
+>
+> **O erro clássico.**
+> - Ler "valorização da taxa" como "taxa sobe". É o contrário: <mark style="background:rgba(255,0,0,0.25)">valorização da taxa é queda do número</mark>.
+> - Achar que apreciação e valorização são sempre intercambiáveis: na prática sim, no conceito não (mercado × governo).
 
 **Regimes cambiais (p. 12–18).** O regime é a forma como o governo lida com a taxa. A maior intervenção está no câmbio fixo, a maior liberdade no flutuante. ⚠️ O <mark>controle cambial</mark> (o governo pode até proibir transações em moeda estrangeira) é mais restritivo que o câmbio fixo, mas <mark>não é um tipo de regime cambial</mark> (p. 13). Quadro-resumo da p. 13 (figura do PDF):
 
@@ -1781,18 +2086,49 @@ A desvalorização eleva a inflação por dois canais: encarece insumos e capita
 **Paridade de juros (p. 22–25).** <mark>Paridade descoberta (PDTJ)</mark>: a diferença entre os juros de dois países deve igualar a depreciação ou apreciação esperada da taxa de câmbio: (1 + i) = (1 + i*) × (1 + e_esp). Exemplos do PDF: 10% e 4%: 1,10 ÷ 1,04 = 1,057, e_esp = 5,7% (desvalorização esperada); 15% e 2%: e_esp = 12,75% (p. 22–23). Conclusão: <mark>quanto maior o diferencial de juros, maior a desvalorização esperada da moeda doméstica</mark> (p. 24). A <mark>paridade coberta (PCTJ)</mark> usa contratos a termo (acordo hoje para comprar ou vender moeda a preço fixado em data futura; "coberta" = hedge): a diferença de juros é compensada pela diferença entre a taxa à vista e a taxa a termo, sem arbitragem; é considerada mais robusta que a descoberta (p. 24–25).
 
 > [!tip]- Lupa: paridade descoberta de juros, com o exemplo do PDF
-> **A ideia em uma frase.** Se o juro aqui é maior que lá, o mercado espera que a moeda daqui desvalorize na mesma proporção, senão haveria ganho fácil.
+> **A ideia em uma frase.** Se o juro aqui é maior que lá, o mercado espera que a moeda daqui <mark style="background:#fff88f">desvalorize na mesma proporção</mark>, senão haveria ganho fácil.
 >
-> **Passo a passo (p. 23).** Com 100 dólares e câmbio de R$ 5: (1) investir no exterior a 2% dá 102 dólares; (2) comprar R$ 500 e investir a 15% dá R$ 575, e para valerem os mesmos 102 dólares o real precisa ter desvalorizado 12,75% (R$ 5 para R$ 5,63). As duas opções se igualam.
+> **Passo a passo (p. 23).** Com 100 dólares e câmbio de R$ 5:
 >
-> **O erro clássico.** Tratar a desvalorização esperada como certeza: o PDF diz que é só o que se espera, e na prática a expectativa muda o tempo todo e há desvios relevantes; é por isso que existe a versão coberta, com contrato a termo.
+> ```text
+> (1) investir no exterior a 2%
+>     └─ 102 dólares
+>
+> (2) comprar R$ 500 e investir a 15%
+>     └─ R$ 575
+>          └─ para valerem os mesmos
+>             102 dólares, o real precisa
+>             ter desvalorizado 12,75%
+>             (R$ 5 → R$ 5,63)
+> ```
+>
+> As duas opções se igualam.
+>
+> **O erro clássico.** Tratar a desvalorização esperada como certeza: o PDF diz que é <mark style="background:rgba(255,0,0,0.25)">só o que se espera</mark>, e na prática a expectativa muda o tempo todo e há desvios relevantes. É por isso que existe a versão coberta, com contrato a termo.
 
 > [!tip]- Lupa: queda dos juros, câmbio e balança comercial
 > **A ideia em uma frase.** Juro menor expulsa capital, o câmbio sobe e a balança comercial melhora.
 >
-> **Passo a passo (quadro da p. 22 e p. 7).** (1) Juros internos caem; pelo quadro, menos capital entra e a taxa de câmbio sobe (desvalorização). (2) A taxa maior desvaloriza a moeda e, segundo o PDF, aumenta as exportações (p. 7); pelo quadro, a taxa valorizada é a que estimula importações, logo a desvalorizada reduz as importações. (3) Exportações sobem e importações caem: X − M aumenta.
+> **Passo a passo (quadro da p. 22 e p. 7).**
 >
-> **O erro clássico.** Acertar a depreciação e errar o efeito dela sobre a balança comercial: foi o erro de 28/10 (#279663), que marcou "depreciação e redução da balança". A balança anda no mesmo sentido do câmbio.
+> ```text
+> juros internos caem
+>   ▼
+> menos capital entra
+>   ▼
+> taxa de câmbio sobe (desvalorização)
+> ├─ exportações sobem
+> └─ importações caem
+>   ▼
+> X − M aumenta
+> ```
+>
+> De onde vem cada seta:
+> - **Juros e câmbio:** o quadro.
+> - **Exportações:** segundo o PDF, a taxa maior desvaloriza a moeda e aumenta as exportações (p. 7).
+> - **Importações:** pelo quadro, a taxa valorizada é a que estimula importações, logo a desvalorizada as reduz.
+>
+> **O erro clássico.** Acertar a depreciação e errar o efeito dela sobre a balança comercial: foi o erro de 28/10 (#279663), que marcou "depreciação e redução da balança". <mark style="background:rgba(255,0,0,0.25)">A balança anda no mesmo sentido do câmbio.</mark>
 
 > [!example]- Cobrado em prova — FGV (PDF 15, edição atual)
 > **Regimes**
@@ -1842,11 +2178,27 @@ Renda externa maior aumenta as exportações; renda interna maior aumenta as imp
 Na mobilidade imperfeita (p. 25–28): quanto <mark>maior a sensibilidade dos capitais aos juros, menos inclinada</mark> a BP (pequeno aumento dos juros compensa grande déficit); quanto <mark>maior a propensão marginal a importar</mark> (PmgM = ΔM ÷ ΔY), <mark>mais inclinada</mark>. Pontos **abaixo** da BP são combinações de renda alta demais para os juros, com déficit no BP (item CESGRANRIO/PETROBRAS, p. 8–9).
 
 > [!tip]- Lupa: o formato da BP em uma frase por caso
-> **A ideia em uma frase.** A BP tem o formato do que decide o equilíbrio externo: se só importam os juros, é horizontal; se só importa a renda, é vertical.
+> **A ideia em uma frase.** A BP tem o formato do que decide o equilíbrio externo: <mark style="background:#fff88f">se só importam os juros, é horizontal; se só importa a renda, é vertical</mark>.
 >
-> **Passo a passo.** Pergunte o que financia o déficit comercial. Capital livre (perfeita): tudo depende de r em relação a r*, então a curva é uma reta horizontal. Sem capital: só a renda (importações) importa, então a curva é vertical. Capital parcial (imperfeita): renda maior exige juros maiores, curva ascendente, mais íngreme se a PmgM é alta ou o capital é pouco sensível.
+> **Passo a passo.** Pergunte o que financia o déficit comercial.
 >
-> **O erro clássico.** Confundir "mais inclinada" com "mais mobilidade": é o contrário. BP mais inclinada (mais vertical) é menos mobilidade de capital, e a BP menos inclinada é mais mobilidade.
+> ```text
+> capital livre (perfeita)
+> └─ tudo depende de r em relação a r*
+>      └─ reta HORIZONTAL
+>
+> sem capital
+> └─ só a renda (importações) importa
+>      └─ VERTICAL
+>
+> capital parcial (imperfeita)
+> └─ renda maior exige juros maiores
+>      └─ ASCENDENTE, mais íngreme se
+>         a PmgM é alta ou o capital é
+>         pouco sensível
+> ```
+>
+> **O erro clássico.** Confundir "mais inclinada" com "mais mobilidade": é o contrário. BP mais inclinada (mais vertical) é <mark style="background:rgba(255,0,0,0.25)">menos mobilidade de capital</mark>, e a BP menos inclinada é mais mobilidade.
 
 **Eficácia das políticas por regime e mobilidade (p. 11–36).** Resumo prévio do PDF para perfeita mobilidade (p. 18): <mark>câmbio fixo: monetária ineficaz e fiscal eficaz; câmbio flexível: monetária eficaz e fiscal ineficaz</mark>.
 
@@ -1875,11 +2227,31 @@ Quadro-resumo da p. 37 (figura do PDF; "−" = sem efeito):
 ⚠️ Sob câmbio fixo e perfeita mobilidade a política monetária é **passiva**: o BC deve abrir mão dela como instrumento (itens CESPE TCE-MG 2018 e SEEDF 2017, p. 14–15). Se há alta mobilidade (não perfeita) com câmbio fixo, a monetária tem capacidade reduzida de alterar os juros (item TRANSPETRO, p. 20).
 
 > [!tip]- Lupa: quem se acomoda decide a eficácia
-> **A ideia em uma frase.** Sob câmbio fixo o BC absorve a política monetária; sob câmbio flexível é o câmbio que absorve a política fiscal.
+> **A ideia em uma frase.** Sob câmbio fixo o <span class="g-comp">BC absorve a política monetária</span>; sob câmbio flexível é o <span class="g-comp">câmbio que absorve a política fiscal</span>.
 >
-> **Passo a passo (perfeita mobilidade, p. 12–17).** Monetária expansiva: juros caem e o capital sai. Se o câmbio é **fixo**, o BC vende divisas para segurar a taxa, e isso é uma contração que desfaz a expansão: ineficaz. Se é **flexível**, a moeda desvaloriza, as exportações crescem e a renda sobe: eficaz. Fiscal expansiva: juros sobem e o capital entra. No fixo, o BC compra divisas e expande a moeda, reforçando a renda: eficaz. No flexível, a moeda valoriza, as importações crescem e a renda volta: ineficaz.
+> **Passo a passo (perfeita mobilidade, p. 12–17).**
 >
-> **O erro clássico.** Decorar a regra da perfeita mobilidade e aplicar nas outras linhas. Sem mobilidade, a fiscal é ineficaz no fixo e eficaz no flexível, e na imperfeita as duas políticas deixam de ser nulas e a eficácia depende de a BP ser mais ou menos inclinada que a LM.
+> ```text
+> MONETÁRIA expansiva: juros caem, capital sai
+> ├─ fixo: BC vende divisas para segurar a
+> │  taxa → contração desfaz a expansão
+> │    └─ INEFICAZ
+> └─ flexível: moeda desvaloriza →
+>    exportações crescem → renda sobe
+>      └─ EFICAZ
+>
+> FISCAL expansiva: juros sobem, capital entra
+> ├─ fixo: BC compra divisas e expande a
+> │  moeda → reforça a renda
+> │    └─ EFICAZ
+> └─ flexível: moeda valoriza →
+>    importações crescem → renda volta
+>      └─ INEFICAZ
+> ```
+>
+> **O erro clássico.** Decorar a regra da perfeita mobilidade e aplicar nas outras linhas.
+> - **Sem mobilidade:** a fiscal é <mark style="background:rgba(255,0,0,0.25)">ineficaz no fixo e eficaz no flexível</mark>.
+> - **Imperfeita:** as duas políticas deixam de ser nulas e a eficácia depende de a BP ser mais ou menos inclinada que a LM.
 
 > [!example] 📊 Figura: Mundell-Fleming (IS-LM-BP), Mobilidade de Capitais e Cadeia Cambial
 > ![[Excalidraw/Macro Economia/Grafico - mundell fleming is lm bp e cambio.svg]]
@@ -1921,9 +2293,21 @@ O método tradicional apresenta incorreções, porque considera só a administra
 > [!tip]- Lupa: DP = Spriv − Ipriv + Sext e o sinal da poupança externa
 > **A ideia em uma frase.** O déficit do governo precisa de quem o financie: a poupança privada que sobrou depois do investimento privado e a poupança vinda do exterior.
 >
-> **Passo a passo.** (1) Isole os termos públicos: Ipub − Spub, que é o déficit. (2) Do outro lado ficam Spriv − Ipriv + Sext. *Exemplo ilustrativo (sem lastro):* o setor privado poupa 16 e investe 15, e o governo está em equilíbrio (G = T, déficit zero). Então 0 = 16 − 15 + Sext e Sext = −1. O país está poupando 1 para o resto do mundo.
+> **Passo a passo.**
+> 1. Isole os termos públicos: Ipub − Spub, que é o déficit.
+> 2. Do outro lado ficam <mark style="background:#fff88f">Spriv − Ipriv + Sext</mark>.
 >
-> **O erro clássico.** Ler "poupança externa negativa" como déficit externo. Poupança externa é o oposto do saldo em transações correntes: negativa significa saldo positivo. Foi o erro de 28/10 (#435911).
+> *Exemplo ilustrativo (sem lastro):* o setor privado poupa 16 e investe 15, e o governo está em equilíbrio (G = T, déficit zero).
+>
+> ```text
+> déficit = Spriv − Ipriv + Sext
+>    0    =  16   −  15   + Sext
+> Sext    = −1
+>   → o país está poupando 1 para o
+>     resto do mundo
+> ```
+>
+> **O erro clássico.** Ler "poupança externa negativa" como déficit externo. Poupança externa é o oposto do saldo em transações correntes: <mark style="background:rgba(255,0,0,0.25)">negativa significa saldo positivo</mark>. Foi o erro de 28/10 (#435911).
 
 **2. Déficit primário, operacional e nominal**
 
@@ -1948,11 +2332,23 @@ A figura da p. 20 empilha os conceitos assim:
 Os mesmos conceitos valem para superávit, e com superávit a NFSP é negativa (p. 20). O primário é o mais citado na mídia, mas o mais relevante é o nominal. O primário mostra a condução da política fiscal e separa o esforço fiscal do efeito dos juros (p. 20–21). O Brasil busca superávits primários em porcentagem do PIB para reduzir a dívida (p. 14).
 
 > [!tip]- Lupa: qual juro entra em qual déficit
-> **A ideia em uma frase.** Cada déficit é o anterior mais uma camada: primário (sem juros), operacional (mais juros reais) e nominal (mais a correção monetária e cambial).
+> **A ideia em uma frase.** Cada déficit é o anterior mais uma camada:
 >
-> **Passo a passo (exemplo do PDF, p. 19).** R$ 100 aplicados viram R$ 130 com inflação de 30% no período: juros nominais de 30% e juros reais de 0%. Como nominal = real + inflação, somar os juros **nominais** ao primário já inclui a correção, e dá o déficit **nominal**. Somar só os **reais** dá o **operacional**.
+> ```text
+> primário      sem juros
+>   ▼  + juros reais
+> operacional
+>   ▼  + correção monetária e cambial
+> nominal
+> ```
 >
-> **O erro clássico.** Trocar o conceito pelo vizinho. A questão FUNIVERSA/COFECON de 2009 (p. 24–25) trazia "déficit operacional é a soma do primário com os juros nominais" (é o nominal) e "déficit nominal é o operacional menos a correção monetária e cambial" (é mais, não menos).
+> **Passo a passo (exemplo do PDF, p. 19).** R$ 100 aplicados viram R$ 130 com inflação de 30% no período: juros nominais de 30% e juros reais de 0%. Como nominal = real + inflação:
+> - somar os juros **nominais** ao primário já inclui a correção, e dá o déficit <mark style="background:#fff88f">**nominal**</mark>;
+> - somar só os **reais** dá o **operacional**.
+>
+> **O erro clássico.** Trocar o conceito pelo vizinho. A questão FUNIVERSA/COFECON de 2009 (p. 24–25) trazia:
+> - "déficit operacional é a soma do primário com os juros nominais" (<mark style="background:rgba(255,0,0,0.25)">é o nominal</mark>);
+> - "déficit nominal é o operacional menos a correção monetária e cambial" (<mark style="background:rgba(255,0,0,0.25)">é mais, não menos</mark>).
 
 **3. Acima e abaixo da linha**
 
@@ -1973,11 +2369,16 @@ Conceitos abaixo da linha, no Manual de Finanças Públicas do BCB, como o PDF o
 **Regime de contabilização (p. 23–24).** Competência registra no fato gerador; caixa, no pagamento ou recebimento. O PDF dá o exemplo da compra de 10 aviões de caça por US$ 1,5 bilhão: pela competência a despesa entra na compra, pelo caixa só quando se paga. <mark>No Brasil, as NFSP são apuradas por regime de caixa, exceto os juros, que seguem a competência</mark>. Isso deixa a despesa de juros mais regular e coerente com a apuração da dívida junto ao sistema financeiro (p. 24).
 
 > [!tip]- Lupa: "acima da linha" no déficit fiscal e no balanço de pagamentos
-> **A ideia em uma frase.** A mesma expressão serve a duas contas diferentes. No resultado fiscal, acima da linha são receitas e despesas e abaixo é a variação da dívida. No balanço de pagamentos, a "linha" é o saldo em transações correntes.
+> **A ideia em uma frase.** A mesma expressão serve a <mark style="background:#fff88f">duas contas diferentes</mark>.
+> - **Resultado fiscal:** acima da linha são receitas e despesas e abaixo é a variação da dívida.
+> - **Balanço de pagamentos:** a "linha" é o saldo em transações correntes.
 >
-> **Passo a passo.** Olhe os termos da questão. NFSP, resultado primário, dívida líquida e financiamento do déficit indicam o resultado fiscal. Transações correntes, conta capital e conta financeira indicam o balanço de pagamentos.
+> **Passo a passo.** Olhe os termos da questão:
 >
-> **O erro clássico.** Levar a regra de uma conta para a outra. No resultado fiscal, abaixo da linha é a variação da dívida.
+> - NFSP, resultado primário, dívida líquida e financiamento do déficit indicam o **resultado fiscal**.
+> - Transações correntes, conta capital e conta financeira indicam o **balanço de pagamentos**.
+>
+> **O erro clássico.** Levar a regra de uma conta para a outra. No resultado fiscal, <mark style="background:rgba(255,0,0,0.25)">abaixo da linha é a variação da dívida</mark>.
 
 **4. Setor público, governo geral e os conceitos de dívida**
 
@@ -2029,11 +2430,20 @@ Dinâmica: <mark>Δb = b·(r − g) − s</mark>, em que b é a dívida/PIB, r a
 Restrição orçamentária (questão FUNIVERSA/COFECON, p. 24–25): Bt − Bt−1 = r·Bt−1 + (Gt − Tt), com r real e Tt a receita menos as transferências. Bt − Bt−1 é o déficit e os juros sobre a dívida do ano anterior somam ao déficit. Para <mark>estabilizar a dívida</mark>, o déficit tem de ser zero, ou seja, o superávit primário (Tt − Gt) deve igualar os juros reais sobre a dívida existente (r·Bt−1) (p. 25).
 
 > [!tip]- Lupa: quando a dívida/PIB sobe ou desce
-> **A ideia em uma frase.** A razão dívida/PIB sobe quando os juros reais superam o crescimento e o superávit primário não cobre a diferença.
+> **A ideia em uma frase.** A razão dívida/PIB sobe quando <mark style="background:#fff88f">os juros reais superam o crescimento e o superávit primário não cobre a diferença</mark>.
 >
-> **Passo a passo (exemplo do PDF, p. 34).** Dívida de 80% do PIB, r = 5% e g = 2%. (1) Diferencial r − g = 3%. (2) b·(r − g) = 0,8 × 3% = 2,4% do PIB. (3) Esse é o primário que deixa Δb em zero. Com primário menor, Δb fica positivo e a razão sobe; com primário maior, a razão cai.
+> **Passo a passo (exemplo do PDF, p. 34).** Dívida de 80% do PIB, r = 5% e g = 2%.
 >
-> **O erro clássico.** A banca troca as letras (r − y, z no lugar de s) ou o termo: superávit primário igual aos juros **reais** (certo, p. 25), e não aos juros nominais nem ao déficit nominal.
+> ```text
+> r − g       = 5% − 2%   = 3%
+> b·(r − g)   = 0,8 × 3%  = 2,4% do PIB
+>   └─ é o primário que deixa Δb em zero
+>        ├─ primário menor → Δb positivo,
+>        │  a razão sobe
+>        └─ primário maior → a razão cai
+> ```
+>
+> **O erro clássico.** A banca troca as letras (r − y, z no lugar de s) ou o termo: superávit primário igual aos <mark style="background:rgba(255,0,0,0.25)">juros **reais**</mark> (certo, p. 25), e não aos juros nominais nem ao déficit nominal.
 
 > [!example] 📊 Figura: NFSP (Acima × Abaixo da Linha), Camadas do Déficit e Dinâmica Dívida/PIB
 > ![[Excalidraw/Macro Economia/Grafico - nfsp camadas deficit e divida pib.svg]]

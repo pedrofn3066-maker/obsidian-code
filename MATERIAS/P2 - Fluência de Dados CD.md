@@ -191,7 +191,13 @@ A transformação de dados é um processo no qual os dados brutos são modificad
 |**MNAR** _(Missing Not at Random)_|Dados ausentes dependem da própria variável ausente ou de outras variáveis não observadas; as ausências têm um padrão específico.|Modelagem de equações estruturais, métodos bayesianos, modelagem direta do padrão de ausência.|Em um estudo de renda, pessoas com rendas muito altas ou muito baixas podem optar por não reportar seus rendimentos, e essa ausência está **relacionada diretamente ao valor da própria renda**.|
 
 > [!example]- Lupa visual: MCAR × MAR × MNAR na mesma pesquisa de renda
-> Exemplo ilustrativo (sem lastro). A pergunta que decide: **outra coluna que eu tenho prevê a falta?** Sim → MAR. Só sorte → MCAR. Só o próprio valor explica → MNAR.
+> Exemplo ilustrativo (sem lastro).
+>
+> A pergunta que decide: <mark style="background:#fff88f">**outra coluna que eu tenho prevê a falta?**</mark>
+> - Sim → MAR.
+> - Só sorte → MCAR.
+> - Só o próprio valor explica → MNAR.
+>
 > ![[dados-ausentes.svg]]
 
 **1.6 Atributos dos Dados**
@@ -226,8 +232,13 @@ A transformação de dados é um processo no qual os dados brutos são modificad
 
 > [!tip]- Lupa de prova: PCA — objetivo principal × pré-requisitos
 > **O padrão:** ATRFB 2023 Q56, objetivo principal do PCA; esta regra só apareceu aqui até agora (padrão de 1 prova, não confirmado). As outras provas do heading não cobraram PCA.
-> **A armadilha:** Confundir padronização/normalização (que costumam ser feitas *antes* do PCA) com o objetivo principal do PCA.
-> **Como resolver:** PCA = **redução de dimensionalidade**; padronização e normalização são escalonamento; discretização cria faixas.
+>
+> **A armadilha:** confundir padronização/normalização (que costumam ser feitas <mark style="background:rgba(255,0,0,0.25)">*antes* do PCA</mark>) com o objetivo principal do PCA.
+>
+> **Como resolver:**
+> - PCA = <mark style="background:#fff88f">**redução de dimensionalidade**</mark>;
+> - padronização e normalização são escalonamento;
+> - discretização cria faixas.
 
 ### Transformação de dados: escala, faixas, codificação e ausentes
 - [ ] status [dom:: 0] [peso:: 1]
@@ -265,14 +276,27 @@ O *binning* também **suaviza ruído**; nesse uso é técnica de **limpeza** (p.
 | **Binary** | o inteiro escrito em bits | muitas categorias: cerca de log2(n) colunas |
 
 > [!tip]- Lupa: normalizar, padronizar ou discretizar?
-> **A ideia em uma frase:** normalizar e padronizar devolvem **número**; discretizar devolve **faixa**.
+> **A ideia em uma frase:** normalizar e padronizar devolvem **número**; discretizar devolve <mark style="background:#fff88f">**faixa**</mark>.
 >
-> **O passo a passo** (valores de 5 a 25, contas refeitas):
-> 1. Min-Max: x = 5 → **0**; 10 → 5 ÷ 20 = **0,25**; 20 → **0,75**; 25 → **1** (o PDF imprime 25 na p. 44, por engano).
-> 2. "Intervalo de 0 a 1" → Min-Max. "**Média 0 e desvio 1**" → Z-Score.
-> 3. "Número finito de intervalos", "partição sem sobreposição" → discretização.
+> **O passo a passo** (Min-Max, valores de 5 a 25, contas refeitas):
 >
-> **O erro clássico:** achar que o Z-Score deixa os dados com distribuição normal. Ele centra e divide pelo desvio; o formato continua o mesmo ([documentação do scikit-learn](https://scikit-learn.org/stable/modules/preprocessing.html)). ⚠️ A FGV já escreveu "distribuição normal, isto é, com média igual a zero e desvio padrão igual a um" (CGE-PB 2024): na prova, essa redação aponta para a **padronização**.
+> ```text
+> x =  5                   → 0
+> x = 10  →  5 ÷ 20        → 0,25
+> x = 20                   → 0,75
+> x = 25                   → 1
+> ```
+>
+> O PDF imprime 25 no lugar do último resultado, na p. 44, por engano.
+>
+> **A pista do enunciado:**
+> - "Intervalo de 0 a 1" → Min-Max.
+> - "**Média 0 e desvio 1**" → <mark style="background:rgba(255,0,0,0.25)">Z-Score</mark>.
+> - "Número finito de intervalos", "partição sem sobreposição" → discretização.
+>
+> **O erro clássico:** achar que o Z-Score deixa os dados com distribuição normal. Ele centra e divide pelo desvio; <mark style="background:rgba(255,0,0,0.25)">o formato continua o mesmo</mark> ([documentação do scikit-learn](https://scikit-learn.org/stable/modules/preprocessing.html)).
+>
+> ⚠️ A FGV já escreveu "distribuição normal, isto é, com média igual a zero e desvio padrão igual a um" (CGE-PB 2024): na prova, essa redação aponta para a **padronização**.
 
 **Dados ausentes: remover ou imputar** *(TI Descomplicada · Tratamento de Dados, p. 29–35)*
 
@@ -288,15 +312,22 @@ O *binning* também **suaviza ruído**; nesse uso é técnica de **limpeza** (p.
 | **Interpolação linear** | reta entre dois pontos conhecidos | séries temporais |
 
 > [!tip]- Lupa: faltou dado, e agora?
-> **A ideia em uma frase:** primeiro descubra **por que** faltou; depois veja se dá para perder a linha ou se dá para estimar o valor.
+> **A ideia em uma frase:** primeiro descubra <mark style="background:#fff88f">**por que** faltou</mark>; depois veja se dá para perder a linha ou se dá para estimar o valor.
 >
-> **O passo a passo:**
-> 1. Classifique a falta: MCAR, MAR ou MNAR (tabela do item 1.5, acima).
-> 2. Sobra observação e a falta é ao acaso? Remover não enviesa.
-> 3. Faltam observações, ou os atributos dependem uns dos outros? Impute.
-> 4. Interpolação, com os pontos (1; 15) e (3; 18) e x = 2: 15 + (1 ÷ 2) × 3 = **16,5**.
+> **O passo a passo:** classifique a falta: MCAR, MAR ou MNAR (tabela do item 1.5, acima). Depois:
 >
-> **O erro clássico:** decidir sempre por imputar. O PDF diz isso do MNAR (p. 30), mas ali a falta depende do próprio valor, e preencher às cegas distorce; vale a tabela do item 1.5.
+> ```text
+> Como estão os dados?
+> ├─ sobra observação E a falta é ao acaso
+> │    └─ remover não enviesa
+> └─ faltam observações, OU os atributos
+>    dependem uns dos outros
+>      └─ impute
+> ```
+>
+> **Interpolação,** com os pontos (1; 15) e (3; 18) e x = 2: 15 + (1 ÷ 2) × 3 = <span class="g-num">**16,5**</span>.
+>
+> **O erro clássico:** decidir sempre por imputar. O PDF diz isso do MNAR (p. 30), mas ali <mark style="background:rgba(255,0,0,0.25)">a falta depende do próprio valor</mark>, e preencher às cegas distorce; vale a tabela do item 1.5.
 
 > [!example]- Cobrado em prova (FGV, TI Descomplicada · Tratamento de Dados; gabarito impresso no PDF)
 > - **FGV, CGE-PB 2024 → escalas diferentes, outliers e "média zero e desvio padrão um": Z-Score (gab. D) (p. 73–74).** O que decide é "média 0 e desvio 1", não o outlier.
@@ -413,14 +444,30 @@ Três modelos operacionais de Governança de Dados no DAMA-DMBOK2 *(Estratégia 
 ⚠️ **Pegadinha de nomenclatura na FGV:** no DMBOK2 os nomes oficiais são **Centralizado, Replicado e Federado** ("simplificado" e "híbrido" são distratores falsos — CGM-BH 2024). Quando a FGV cobra **modelo colegiado** isoladamente (TJ-MT 2024), define-o como **múltiplas áreas compartilhando a responsabilidade sob liderança de um comitê interdepartamental**.
 
 > [!tip]- Lupa: Governança × Gestão, modelos operacionais e papéis (erro 17/11)
-> **A ideia em uma frase:** Governança **manda e fiscaliza** (CDO / políticas / direitos de decisão); Gestão **executa** (CIO / TI / processos); os 3 modelos do DMBOK2 são **Centralizado, Replicado e Federado**.
+> **A ideia em uma frase:** Governança <mark style="background:#fff88f">**manda e fiscaliza**</mark> (CDO / políticas / direitos de decisão); Gestão **executa** (CIO / TI / processos). Os 3 modelos do DMBOK2 são **Centralizado, Replicado e Federado**.
 >
 > **O passo a passo:**
-> 1. O enunciado fala em *exercício de autoridade e controle de estratégias* → **Governança de Dados** (SEFAZ-MG 2023). Fala em *manter dados no ciclo de vida* → **Armazenamento e Operações**; *Golden Record* → **MDM**.
-> 2. O enunciado cita os tipos do **DAMA-DMBOK2**? Busque exatamente o trio **Centralizado, Replicado e Federado** (descarte "simplificado", "híbrido", "startup", "ad hoc").
-> 3. **Data Steward** atua *dentro da área de negócios* (não é etapa de teste nem usuário consumidor); **Data Owner** tem autoridade formal de aprovação (*accountability*); **Normas** são **obrigatórias** e **Procedimentos** dizem o **"como fazer"**.
 >
-> **O erro clássico:** confundir modelo **federado** com "híbrido" quando a FGV testa a nomenclatura literal do DMBOK2 (CGM-BH 2024), ou achar que *normas* são recomendações facultativas (TCE-PA 2024).
+> ```text
+> O enunciado fala em...
+> ├─ exercício de autoridade e controle
+> │  de estratégias
+> │    └─ GOVERNANÇA DE DADOS
+> ├─ manter dados no ciclo de vida
+> │    └─ ARMAZENAMENTO E OPERAÇÕES
+> └─ Golden Record
+>      └─ MDM
+> ```
+>
+> - **Governança de Dados** nesses termos: SEFAZ-MG 2023.
+> - **Tipos do DAMA-DMBOK2:** busque exatamente o trio <mark style="background:rgba(255,0,0,0.25)">**Centralizado, Replicado e Federado**</mark> (descarte "simplificado", "híbrido", "startup", "ad hoc").
+> - **Data Steward:** atua *dentro da área de negócios* (não é etapa de teste nem usuário consumidor).
+> - **Data Owner:** tem <span class="g-comp">autoridade formal de aprovação</span> (*accountability*).
+> - **Normas** são <mark style="background:rgba(255,0,0,0.25)">**obrigatórias**</mark>; **Procedimentos** dizem o **"como fazer"**.
+>
+> **O erro clássico:**
+> - confundir modelo **federado** com "híbrido" quando a FGV testa a nomenclatura literal do DMBOK2 (CGM-BH 2024);
+> - achar que *normas* são recomendações facultativas (TCE-PA 2024).
 
 > [!example]- Cobrado em prova (FGV, questões do PDF Flu. 11)
 > - FGV, CAGE-RS 2025 → governança **centralizada**: um único departamento (geralmente TI) é responsável pela gestão e controle dos dados (gab. A) (GD, p. 132–133).
@@ -503,16 +550,23 @@ Onze dimensões de Qualidade de Dados no DAMA-DMBOK2 *(p. 66–67)*:
 - **Regras de Negócio de DQ** *(p. 69)*: traduzem expectativas de negócio em <mark style="background:#fff88f">restrições mensuráveis</mark> (formato, domínio, completude, consistência lógica) vinculadas a SLAs.
 
 > [!tip]- Lupa: Validade × Acurácia × Consistência × Unicidade e Profiling × Cleansing × Enhancement
-> **A ideia em uma frase:** **Validade** checa a forma (domínio/formato), **Acurácia** checa a realidade, **Consistência** checa contradições entre fontes e **Unicidade** checa duplicatas; **Profiling** só diagnostica, nunca corrige.
+> **A ideia em uma frase:** **Validade** checa a forma (domínio/formato), **Acurácia** checa a realidade, **Consistência** checa contradições entre fontes e **Unicidade** checa duplicatas; **Profiling** <mark style="background:#fff88f">só diagnostica, nunca corrige</mark>.
 >
 > **O passo a passo:**
-> 1. Valor fora do domínio ou formato errado (ponto vs. vírgula) → **Validade**.
-> 2. Erro de digitação que diverge da realidade → **Acurácia**.
-> 3. Mesmo CPF ligado a 2 clientes em bancos diferentes → **Consistência**.
-> 4. Identificador único sem duplicidade → **Unicidade (singularidade)**.
-> 5. Levantar nº de tabelas, nulos, espaços em branco, formatos → **Profiling** (diagnóstico). Corrigir → **Cleansing**. Somar dados internos **ou externos** → **Enhancement**.
 >
-> **O erro clássico:** dizer que *Data Profiling* remove outliers/duplicatas e adiciona timestamps (TJ-RR 2024, falso) ou que *Data Enhancement* usa apenas fontes internas (TJ-RR 2024, falso).
+> | Situação | Nome |
+> | --- | --- |
+> | valor fora do domínio ou formato errado (ponto vs. vírgula) | **Validade** |
+> | erro de digitação que diverge da realidade | **Acurácia** |
+> | mesmo CPF ligado a 2 clientes em bancos diferentes | **Consistência** |
+> | identificador único sem duplicidade | **Unicidade (singularidade)** |
+> | levantar nº de tabelas, nulos, espaços em branco, formatos | **Profiling** (diagnóstico) |
+> | corrigir | **Cleansing** |
+> | somar dados internos <mark style="background:rgba(255,0,0,0.25)">**ou externos**</mark> | **Enhancement** |
+>
+> **O erro clássico:**
+> - dizer que *Data Profiling* remove outliers/duplicatas e adiciona timestamps (TJ-RR 2024, falso);
+> - dizer que *Data Enhancement* usa apenas fontes internas (TJ-RR 2024, falso).
 
 > [!example]- Cobrado em prova (FGV, questões do PDF Flu. 11)
 > - FGV, TCE-RR 2025 → tempo de resposta e acesso satisfatório aos requisitos de uso: **performance** (observação do PDF: corresponde à ideia de Tempo Adequado) (gab. A) (GD, p. 133–134).
@@ -567,14 +621,25 @@ Comparativo entre os três tipos de dados corporativos no DMBOK *(Estratégia RF
 - **Gestão de Hierarquias (Afiliação) e Stewardship em MDM** *(p. 57–58)*: <mark style="background:#fff88f">afiliações são mais flexíveis que pai-filho rígido</mark>; **Data Stewards** atuam manualmente em falsos positivos/negativos da resolução de entidades e reconciliam definições corporativas.
 
 > [!tip]- Lupa: Dados Mestres × Dados de Referência × Metadados e SOR × System of Reference
-> **A ideia em uma frase:** **Mestres** são os cadastros centrais (*quem/o quê*), **Referência** são as tabelas de domínio/códigos que classificam os mestres, e **Metadados** descrevem a estrutura/contexto (nunca são o dado de cliente).
+> **A ideia em uma frase:** **Mestres** são <mark style="background:#fff88f">os cadastros centrais (*quem/o quê*)</mark>, **Referência** são as tabelas de domínio/códigos que classificam os mestres, e **Metadados** descrevem a estrutura/contexto (nunca são o dado de cliente).
 >
 > **O passo a passo:**
 > 1. Vários sistemas têm tabelas duplicadas de *promotor, juiz, funcionário, aluno, UF, tipo de processo* → área de **Dados Mestres e de Referência** (MPU 2025, TJ-MS 2024, TCE-PA 2024).
-> 2. Onde o dado é **criado/mantido** na operação = **System of Record (SOR)**; onde é **consolidado para consulta** = **System of Reference** (MDM/DW).
-> 3. **Golden Record** nasce da **resolução de entidades** (matching + merging), com possibilidade de **unmerge**.
+> 2. Onde o dado mora:
 >
-> **O erro clássico:** chamar cadastro de *clientes* de "dado de referência" (é **Dado Mestre**) ou atribuir a criação de visão única de entidades cadastrais à área de *Metadados* ou *Integração*.
+> ```text
+> criado/mantido na operação
+>   └─ System of Record (SOR)
+>
+> consolidado para consulta
+>   └─ System of Reference (MDM/DW)
+> ```
+>
+> **Golden Record** nasce da **resolução de entidades** (matching + merging), com possibilidade de **unmerge**.
+>
+> **O erro clássico:**
+> - chamar cadastro de *clientes* de "dado de referência" (<mark style="background:rgba(255,0,0,0.25)">é **Dado Mestre**</mark>);
+> - atribuir a criação de visão única de entidades cadastrais à área de *Metadados* ou *Integração*.
 
 > [!example]- Cobrado em prova (FGV, questões do PDF Flu. 11)
 > - FGV, MPU 2025 → unificar cadastros repetidos entre sistemas (`PROMOTOR, JUIZ, ESTADO, FUNCIONÁRIO`) com versão mais precisa e oportuna: **Dados Mestres e de Referência** (gab. D) (GD, p. 134–135).
@@ -706,8 +771,12 @@ O Estratégia também apresenta o KDD em **cinco fases**: <mark>seleção → pr
 
 > [!tip]- Lupa de prova: Mineração de dados: o que ela faz
 > **O padrão:** a prova descreve a mineração com o oposto da fase 5 do KDD, tirando dela a descoberta de padrões. (padrão de 1 prova, não confirmado) A FCC 2026 SEFAZ-CE Q70 cobrou o agrupamento (clusterização) de contribuintes em contraste com projeções e tendências.
-> **A armadilha:** "transferência de grandes volumes de dados brutos entre repositórios, sem a aplicação de algoritmos de descoberta de padrões" — a fase 5 é identificação de padrões e relacionamentos.
-> **Como resolver:** na nota, mineração é a fase 5 e identifica padrões e relacionamentos (agrupamento, regressão, classificação, associação); mover dados entre repositórios não é mineração.
+>
+> **A armadilha:** "transferência de grandes volumes de dados brutos entre repositórios, sem a aplicação de algoritmos de descoberta de padrões". A fase 5 é identificação de padrões e relacionamentos.
+>
+> **Como resolver:**
+> - Na nota, mineração é a fase 5 e <mark style="background:#fff88f">identifica padrões e relacionamentos</mark> (agrupamento, regressão, classificação, associação).
+> - Mover dados entre repositórios <mark style="background:rgba(255,0,0,0.25)">não é mineração</mark>.
 
 ## CRISP-DM: as seis fases
 - [ ] status [dom:: 2] [peso:: 3] [prova:: 2]
@@ -733,9 +802,31 @@ Mnemônico do bizu: <mark style="background:#fff88f">NEGÓCIO → DADOS → PREP
 > **Lastro:** Bizu Guruja, Fluência de Dados, 07/10/2026, pp. 13-15
 
 > [!tip]- Lupa: as seis fases em uma pergunta cada
-> **A ideia em uma frase:** cada fase do CRISP-DM responde a uma pergunta diferente sobre o projeto, e a banca troca a pergunta de lugar.
-> **O passo a passo:** (1) Qual é o objetivo do negócio? **Business Understanding**. (2) Que dados existem e com que qualidade? **Data Understanding**. (3) Como deixá-los prontos para o modelo? **Data Preparation**. (4) Qual técnica e qual validação? **Modeling**. (5) O desempenho serve ao negócio? **Evaluation**. (6) Como pôr em uso e acompanhar? **Deployment**. Na questão do bizu, "integrar score, monitorar e recalibrar" é Deployment.
-> **O erro clássico:** pôr a seleção de técnicas em Data Preparation (é Modeling), mapear fontes e qualidade em Data Preparation (é Data Understanding) ou inverter Evaluation e Deployment.
+> **A ideia em uma frase:** cada fase do CRISP-DM responde a uma pergunta diferente sobre o projeto, e <mark style="background:#fff88f">a banca troca a pergunta de lugar</mark>.
+>
+> **O passo a passo:**
+>
+> ```text
+> 1. Business Understanding
+>    qual é o objetivo do negócio?
+> 2. Data Understanding
+>    que dados existem e com que qualidade?
+> 3. Data Preparation
+>    como deixá-los prontos para o modelo?
+> 4. Modeling
+>    qual técnica e qual validação?
+> 5. Evaluation
+>    o desempenho serve ao negócio?
+> 6. Deployment
+>    como pôr em uso e acompanhar?
+> ```
+>
+> Na questão do bizu, "integrar score, monitorar e recalibrar" é Deployment.
+>
+> **O erro clássico:**
+> - pôr a seleção de técnicas em Data Preparation (<mark style="background:rgba(255,0,0,0.25)">é Modeling</mark>);
+> - mapear fontes e qualidade em Data Preparation (<mark style="background:rgba(255,0,0,0.25)">é Data Understanding</mark>);
+> - inverter Evaluation e Deployment.
 
 > [!info]- Ponte
 > - [[P2 - Fluência de Dados CD#Data Mining: fases do KDD (Knowledge Discovery in Databases)]] — o KDD também tem seis fases, mas começa na seleção de dados e termina no relatório; o CRISP-DM começa no negócio e termina na implantação.
@@ -814,9 +905,17 @@ Desafios listados: dados ausentes ou incompletos, erros e inconsistências, volu
 *(p. 87)*
 
 > [!tip]- Lupa: stemming × lematização
-> **A ideia:** os dois reduzem variações de uma palavra a uma forma comum; o stemming corta, a lematização consulta a gramática.
-> **Passo a passo:** o stemming aplica regras de corte e pode gerar um radical que não é palavra; a lematização devolve a forma de dicionário, levando em conta a classe gramatical. Exemplo ilustrativo (sem lastro): "estudando", "estudou" e "estudos" viram algo como "estud" no stemming e "estudar" ou "estudo" na lematização.
-> **Erro clássico:** dizer que o stemming considera o contexto linguístico. É a lematização que considera.
+> **A ideia:** os dois reduzem variações de uma palavra a uma forma comum. <mark style="background:#fff88f">O stemming **corta**; a lematização **consulta a gramática**</mark>.
+>
+> | | Stemming | Lematização |
+> | --- | --- | --- |
+> | Como faz | aplica regras de corte | leva em conta a classe gramatical |
+> | O que sai | um radical, que pode não ser palavra | a forma de dicionário |
+> | "estudando", "estudou", "estudos" | algo como "estud" | "estudar" ou "estudo" |
+>
+> A última linha é exemplo ilustrativo (sem lastro).
+>
+> **Erro clássico:** dizer que o stemming considera o contexto linguístico. <mark style="background:rgba(255,0,0,0.25)">É a lematização que considera</mark>.
 
 > [!info]- Ponte
 > - [[P2 - Fluência de Dados CD#Processamento de Linguagem Natural e LLMs]]: o PLN é a base técnica da mineração de texto.
@@ -929,12 +1028,35 @@ Mnemônico do bizu: <mark style="background:#fff88f">TEM RÓTULO → supervision
 - No **por reforço**, o agente aprende uma **política** que maximiza o retorno acumulado, por tentativa e erro, <mark style="background:rgba(255,0,0,0.25)">sem rótulo indicando a ação certa</mark> (p. 149).
 
 > [!tip]- Lupa: o dado decide o tipo
-> **A ideia em uma frase:** o tipo de aprendizado depende de o dado trazer ou não a resposta certa (o rótulo), e o tipo de problema, de o que sai ser classe, número ou grupo.
-> **O passo a passo:** (1) Os exemplos têm rótulo? Sim: **supervisionado**. Se a saída é uma classe (regular, médio risco, alto risco), é **classificação**; se é um número (arrecadação futura), é **regressão**. (2) Não têm rótulo e o objetivo é formar grupos de contribuintes? **Não supervisionado**, na forma de **clusterização**. (3) O agente aprende tentando e recebendo recompensa ou penalidade? **Reforço**.
-> **O erro clássico:** chamar de regressão qualquer previsão (se a saída é uma categoria, é classificação) e dizer que a clusterização usa rótulos prévios.
+> **A ideia em uma frase:** o tipo de aprendizado depende de <mark style="background:#fff88f">o dado trazer ou não a resposta certa (o rótulo)</mark>. O tipo de problema depende de o que sai ser classe, número ou grupo.
+>
+> ```text
+> Os exemplos têm rótulo?
+> ├─ sim → SUPERVISIONADO
+> │    ├─ sai uma classe → classificação
+> │    │    regular, médio risco, alto risco
+> │    └─ sai um número → regressão
+> │         arrecadação futura
+> └─ não, e o objetivo é formar grupos
+>      de contribuintes
+>      └─ NÃO SUPERVISIONADO → clusterização
+>
+> O agente aprende tentando e recebendo
+> recompensa ou penalidade?
+> └─ sim → REFORÇO
+> ```
+>
+> **O erro clássico:**
+> - Chamar de regressão qualquer previsão: <mark style="background:rgba(255,0,0,0.25)">se a saída é uma categoria, é classificação</mark>.
+> - Dizer que a clusterização usa rótulos prévios.
 
 > [!example]- Lupa visual: regressão linear × logística × multinomial × ordinal
-> Exemplo ilustrativo (sem lastro). **Regressão logística, multinomial e ordinal classificam**; só a linear devolve número. "Sem ordenação" no enunciado é multinomial; "ordem natural" é ordinal.
+> Exemplo ilustrativo (sem lastro).
+>
+> - **Regressão logística, multinomial e ordinal classificam**; <mark style="background:#fff88f">só a linear devolve número</mark>.
+> - "Sem ordenação" no enunciado é **multinomial**.
+> - "Ordem natural" é **ordinal**.
+>
 > ![[regressao-logistica.svg]]
 
 > [!example]- Prova anterior: FGV 2023 · RFB Analista (Gerais) · Q57 (gab. E · oficial)
@@ -1009,14 +1131,26 @@ Mnemônicos do bizu: <mark style="background:#fff88f">KNN = VIZINHOS · SVM = HI
 **Kernel:** função que leva os dados a um espaço de dimensão maior, onde é mais provável que um hiperplano os separe. Tipos: linear, polinomial, RBF e sigmoide (p. 74–76).
 
 > [!tip]- Lupa: o K do KNN não é o K do K-Means
-> **A ideia em uma frase:** no KNN, K conta **vizinhos**; no K-Means, K conta **grupos**.
+> **A ideia em uma frase:** no KNN, <mark style="background:#fff88f">K conta **vizinhos**</mark>; no K-Means, K conta **grupos**.
 >
-> **O passo a passo** *(FGV, TCU 2022, K = 3; p. 55–56, distâncias refeitas)*. Classe A: (0,1), (1,0), (1,2), (2,3). Classe B: (0,2), (1,−1), (2,2), (−1,1).
-> 1. **(1,1):** a distância 1 estão (0,1), (1,0) e (1,2), todos A → **A**.
-> 2. **(0,0):** a distância 1 estão (0,1) e (1,0), ambos A. O terceiro é B, mas já há maioria → **A**.
-> 3. **(−1,2):** a distância 1 estão (−1,1) e (0,2), ambos B → **B**. Gabarito: A, A, B (letra D).
+> **O passo a passo** *(FGV, TCU 2022, K = 3; p. 55–56, distâncias refeitas)*:
 >
-> **O erro clássico:** achar que K maior é sempre melhor. K baixo segue o ruído; K alto apaga o padrão. E o KNN é **supervisionado**: os vizinhos já têm classe.
+> ```text
+> Classe A: (0,1)  (1,0)   (1,2)  (2,3)
+> Classe B: (0,2)  (1,−1)  (2,2)  (−1,1)
+>
+> ponto    a distância 1 estão        vira
+> (1,1)    (0,1), (1,0), (1,2)
+>          todos A                  →  A
+> (0,0)    (0,1), (1,0)
+>          ambos A                  →  A
+> (−1,2)   (−1,1), (0,2)
+>          ambos B                  →  B
+> ```
+>
+> No ponto (0,0), o terceiro vizinho é B, mas já há maioria de A. Gabarito: A, A, B (letra D).
+>
+> **O erro clássico:** achar que K maior é sempre melhor. K baixo segue o ruído; K alto apaga o padrão. E o KNN é <mark style="background:rgba(255,0,0,0.25)">**supervisionado**: os vizinhos já têm classe</mark>.
 
 > [!example]- Cobrado em prova (TI Descomplicada · Machine Learning; gabarito impresso no PDF)
 > - **FGV, SEFAZ-AM 2022 → KNN é aprendizado supervisionado (gab. C) (p. 99).**
@@ -1041,22 +1175,46 @@ Mnemônicos do bizu: <mark style="background:#fff88f">KNN = VIZINHOS · SVM = HI
 *(p. 89)*
 
 > [!tip]- Lupa: três jeitos de decidir a classe
-> **A ideia em uma frase:** KNN, SVM e Naive Bayes respondem à mesma pergunta, "a que classe pertence esta observação?", por caminhos diferentes: vizinhança, fronteira e probabilidade.
-> **O passo a passo:** (1) KNN: olha quem está **perto** da nova observação. (2) SVM: traça um **hiperplano** entre as classes, com a maior margem possível. (3) Naive Bayes: **treina** estimando as probabilidades das classes e dos atributos, e **prediz** calculando a probabilidade de cada classe e escolhendo a maior.
-> **O erro clássico:** trocar o nome pela ideia (KNN com hiperplano, SVM com vizinhos) e entender a independência do Naive Bayes como entre as classes: ela é entre os **atributos**, dada a classe.
+> **A ideia em uma frase:** KNN, SVM e Naive Bayes respondem à mesma pergunta por caminhos diferentes.
+>
+> ```text
+> A que classe pertence esta observação?
+> ├─ KNN: vizinhança
+> │    olha quem está perto dela
+> ├─ SVM: fronteira
+> │    traça um hiperplano entre as classes,
+> │    com a maior margem possível
+> └─ Naive Bayes: probabilidade
+>      ├─ treina: estima as probabilidades
+>      │    das classes e dos atributos
+>      └─ prediz: calcula a probabilidade de
+>           cada classe e escolhe a maior
+> ```
+>
+> **O erro clássico:**
+> - Trocar o nome pela ideia (KNN com hiperplano, SVM com vizinhos).
+> - Entender a independência do Naive Bayes como entre as classes: ela é <mark style="background:rgba(255,0,0,0.25)">entre os **atributos**, dada a classe</mark>.
 
 > [!example]- Lupa visual: Naive Bayes × Random Forest
-> Exemplo ilustrativo (sem lastro): números inventados. Random Forest não estava no cofre; entrou pelo comentário do TEC (ver [[Erradas/ERRO P2 - Fluência de Dados CD]]).
+> Exemplo ilustrativo (sem lastro): números inventados.
+>
+> Random Forest não estava no cofre; entrou pelo comentário do TEC (ver [[Erradas/ERRO P2 - Fluência de Dados CD]]).
+>
 > ![[naive-bayes-vs-random-forest.svg]]
 
 > [!example]- Lupa visual: SVM, rede densa × CNN e árvore de decisão
-> **SVM:** escolhe a linha com a **maior margem**. Só os vetores de suporte (contorno preto) seguram a fronteira.
+> **SVM:** escolhe a linha com a <mark style="background:#fff88f">**maior margem**</mark>. Só os vetores de suporte (contorno preto) seguram a fronteira.
 > ![[svm-hiperplano.svg]]
 >
-> **Rede multicamadas:** "conectada a todos da camada anterior" vale só para a MLP densa (*fully connected*). CNN e outras não.
+> **Rede multicamadas:** "conectada a todos da camada anterior" <mark style="background:rgba(255,0,0,0.25)">vale só para a MLP densa</mark> (*fully connected*). CNN e outras não.
 > ![[mlp-vs-cnn.svg]]
 >
-> **Árvore de decisão:** acíclica, com raiz, nós internos (testes) e folhas (decisão). Só os internos dividem. Exemplo ilustrativo (sem lastro): os testes da figura são inventados.
+> **Árvore de decisão:** acíclica, com três peças:
+> - raiz;
+> - nós internos (testes): só eles dividem;
+> - folhas (decisão).
+>
+> Exemplo ilustrativo (sem lastro): os testes da figura são inventados.
 > ![[arvore-decisao.svg]]
 
 > [!example]- Prova anterior: FGV 2023 · RFB (Gerais) · Q71 (gab. B · oficial)
@@ -1065,8 +1223,15 @@ Mnemônicos do bizu: <mark style="background:#fff88f">KNN = VIZINHOS · SVM = HI
 > **Lastro:** PDF p. 17 · [[FGV 2023 - RFB - Auditor-Fiscal (Gerais)#Q71]]
 
 > [!tip]- Lupa de prova: Naive Bayes: passos
-> **O padrão:** a FGV cobrou por conceito (padrão de 1 prova FGV, não confirmado); o heading já tinha caído em 0 prova(s) de outras bancas e tem 5 entrada(s) suas no caderno de erros.
-> **A armadilha:** Prioris por classe, probabilidade de cada atributo dada a classe e escolha da classe mais provável: Naive Bayes. K-Means é agrupamento; as regressões e o Random Forest não calculam essas probabilidades.
+> **O padrão:** a FGV cobrou por conceito (padrão de 1 prova FGV, não confirmado). O heading já tinha caído em 0 prova(s) de outras bancas e tem 5 entrada(s) suas no caderno de erros.
+>
+> **A armadilha:** três sinais juntos apontam <mark style="background:#fff88f">**Naive Bayes**</mark>:
+> - prioris por classe;
+> - probabilidade de cada atributo dada a classe;
+> - escolha da classe mais provável.
+>
+> K-Means é agrupamento; <mark style="background:rgba(255,0,0,0.25)">as regressões e o Random Forest não calculam essas probabilidades</mark>.
+>
 > **Como resolver:** volte ao trecho da nota: "Classificador probabilístico, baseado no Teorema de Bayes".
 
 > [!info]- Ponte
@@ -1094,12 +1259,24 @@ Mnemônicos do bizu: <mark style="background:#fff88f">KNN = VIZINHOS · SVM = HI
 > [!tip]- Lupa: Random Forest × Naive Bayes × árvore
 > **A ideia em uma frase:** a floresta **vota**, o Naive Bayes **calcula probabilidade**, a árvore sozinha **pergunta**.
 >
-> **O passo a passo:**
-> 1. "Prioris por classe", "Teorema de Bayes", "independência entre atributos" → **Naive Bayes**.
-> 2. "Várias árvores", "amostras com reposição", "voto da maioria" → **Random Forest**.
-> 3. "Raiz, nós e folhas", "ganho de informação", "Gini" → **árvore de decisão**.
+> ```text
+> O que o enunciado diz?
+> ├─ "prioris por classe"
+> │  "Teorema de Bayes"
+> │  "independência entre atributos"
+> │    └─ NAIVE BAYES
+> ├─ "várias árvores"
+> │  "amostras com reposição"
+> │  "voto da maioria"
+> │    └─ RANDOM FOREST
+> └─ "raiz, nós e folhas"
+>    "ganho de informação", "Gini"
+>      └─ ÁRVORE DE DECISÃO
+> ```
 >
-> **O erro clássico:** marcar Random Forest quando o enunciado descreve probabilidades por classe (RFB 2023, Q71), ou dizer que a floresta é tão interpretável quanto uma árvore.
+> **O erro clássico:**
+> - Marcar Random Forest quando o enunciado descreve <mark style="background:rgba(255,0,0,0.25)">probabilidades por classe</mark> (RFB 2023, Q71).
+> - Dizer que a floresta é tão interpretável quanto uma árvore.
 
 > [!example]- Cobrado em prova (FGV, TI Descomplicada · Machine Learning; gabarito impresso no PDF)
 > - **FGV, CGE-PB 2024 → modelo simples e interpretável, que serve a base pequena: árvore de decisão (p. 97).**
@@ -1145,14 +1322,43 @@ Mnemônicos do bizu: <mark style="background:#fff88f">K-MEANS → precisa de K �
 **Coeficiente Silhouette:** avalia a **coesão** (quão perto cada ponto está do próprio grupo) e a **separação** (quão longe está dos outros grupos) dos agrupamentos *(questão FGV, Câmara dos Deputados 2023, p. 113; o PDF não tem teoria própria)*.
 
 > [!tip]- Lupa: três jeitos de formar grupos sem rótulo
-> **A ideia em uma frase:** os três formam grupos sem saber a resposta de antemão, e cada um parte de um critério: centros (K-Means), densidade (DBSCAN) ou mapa (SOM).
-> **O passo a passo:** (1) Você já sabe quantos grupos quer? **K-Means**: precisa de K, e outliers o desviam. (2) Há ruído e grupos de forma irregular? **DBSCAN**: agrupa por densidade e já marca o que é ruído. (3) Quer organizar e visualizar preservando a vizinhança? **SOM**.
-> **O erro clássico:** dizer que o K-Means detecta ruído (ele é sensível a outliers), que o DBSCAN exige K, ou que o SOM é supervisionado.
+> **A ideia em uma frase:** os três formam grupos <mark style="background:#fff88f">sem saber a resposta de antemão</mark>, e cada um parte de um critério: centros (K-Means), densidade (DBSCAN) ou mapa (SOM).
+>
+> ```text
+> O que você tem ou quer?
+> ├─ já sabe quantos grupos quer
+> │    └─ K-MEANS
+> │       precisa de K; outliers o desviam
+> ├─ há ruído e grupos de forma irregular
+> │    └─ DBSCAN
+> │       agrupa por densidade e já marca
+> │       o que é ruído
+> └─ organizar e visualizar preservando
+>    a vizinhança
+>      └─ SOM
+> ```
+>
+> **O erro clássico:**
+> - Dizer que o K-Means detecta ruído (<mark style="background:rgba(255,0,0,0.25)">ele é sensível a outliers</mark>).
+> - Dizer que o DBSCAN exige K.
+> - Dizer que o SOM é supervisionado.
 
 > [!tip]- Lupa: k-médias × k-medoides × DBSCAN × hierárquico
 > **A ideia:** cada algoritmo responde de um jeito a duas perguntas: "preciso dizer quantos grupos quero?" e "o que acontece com um ponto muito fora da curva?".
-> **Passo a passo:** k-médias e k-medoides exigem **k**; o hierárquico e o DBSCAN não. Diante de um outlier, a média do k-médias se desloca; o medoide, que é um ponto real, resiste; o DBSCAN marca o ponto como ruído. Se o enunciado fala em dendrograma, é hierárquico; em ε e MinPts, DBSCAN; em probabilidade de pertencer a cada grupo, GMM ou fuzzy.
-> **Erro clássico:** dizer que o k-médias é robusto a outliers ou que o DBSCAN exige definir o número de clusters.
+>
+> | Algoritmo | Exige **k**? | Diante de um outlier |
+> | --- | --- | --- |
+> | k-médias | sim | a média se desloca |
+> | k-medoides | sim | o medoide, que é um ponto real, resiste |
+> | DBSCAN | não | marca o ponto como ruído |
+> | hierárquico | não | – |
+>
+> **Palavra que entrega o algoritmo:**
+> - dendrograma → hierárquico;
+> - ε e MinPts → DBSCAN;
+> - probabilidade de pertencer a cada grupo → GMM ou fuzzy.
+>
+> **Erro clássico:** dizer que o k-médias é <mark style="background:rgba(255,0,0,0.25)">robusto a outliers</mark> ou que o DBSCAN <mark style="background:rgba(255,0,0,0.25)">exige definir o número de clusters</mark>.
 
 > [!example]- Prova anterior: FGV 2023 · RFB Analista (Gerais) · Q57 (gab. E · oficial)
 > **Trecho usado:** "probabilístico: os dados vêm de várias normais (média, covariância, coeficiente); pertencimento probabilístico"
@@ -1160,9 +1366,25 @@ Mnemônicos do bizu: <mark style="background:#fff88f">K-MEANS → precisa de K �
 > **Lastro:** PDF p. 13 · [[FGV 2023 - RFB - Analista-Tributário (Gerais)#Q57]]
 
 > [!tip]- Lupa de prova: Separação supervisionado × não supervisionado (clustering)
-> **O padrão:** ATRFB 2023 Q57, qual algoritmo não é de agrupamento; esta regra só apareceu aqui até agora (padrão de 1 prova, não confirmado). O agrupamento, como tema, tem 4 provas.
-> **A armadilha:** Misturar Regressão Linear (supervisionado, prevê valor contínuo) com K-Means, K-Medoids, DBSCAN e GMM (todos clustering).
-> **Como resolver:** Agrupamento (clustering) = sem rótulo (K-Means, K-Medoids, DBSCAN, GMM); Regressão e Classificação = supervisionados.
+> **O padrão:** ATRFB 2023 Q57, qual algoritmo não é de agrupamento. Esta regra só apareceu aqui até agora (padrão de 1 prova, não confirmado). O agrupamento, como tema, tem 4 provas.
+>
+> **A armadilha:** misturar a Regressão Linear (<mark style="background:rgba(255,0,0,0.25)">supervisionado, prevê valor contínuo</mark>) com os quatro de clustering.
+>
+> **Como resolver:**
+>
+> ```text
+> SEM RÓTULO = agrupamento (clustering)
+> ├─ K-Means
+> ├─ K-Medoids
+> ├─ DBSCAN
+> └─ GMM
+>
+> SUPERVISIONADOS
+> ├─ Regressão
+> └─ Classificação
+> ```
+>
+> Em uma linha: <mark style="background:#fff88f">agrupamento = sem rótulo</mark>.
 
 > [!example]- Prova anterior: FGV 2022 · SEFAZ-AM (Prova II) · Q33 (gab. D · oficial)
 > **Trecho usado:** "## Clusterização: K-Means, DBSCAN e SOM"
@@ -1222,27 +1444,31 @@ Três subtipos, por escopo (podem ser intencionais ou não intencionais):
 
 > [!tip]- Lupa: o que cada técnica quer dizer na prática
 > **Mahalanobis.** Mede "quão longe do normal" um ponto está quando há **várias variáveis juntas** que se relacionam.
-> - *Variância* = quanto cada variável se espalha sozinha. *Covariância* = como as variáveis se movem juntas.
-> - Exemplo ilustrativo (sem lastro): média do grupo 1,70 m e 70 kg, e altura e peso andam juntos.
+> - *Variância* = quanto cada variável se espalha sozinha.
+> - *Covariância* = como as variáveis se movem juntas.
 >
-> | Pessoa | Altura | Peso | Estranho? |
-> | --- | --- | --- | --- |
-> | A | 1,90 m | 90 kg | **Não**: alto e pesado combina. |
-> | B | 1,50 m | 90 kg | **Sim**: baixo e pesado foge do padrão conjunto. |
+> Exemplo ilustrativo (sem lastro): média do grupo 1,70 m e 70 kg, e altura e peso andam juntos.
 >
-> - Distância euclidiana: A e B ficam quase à mesma distância da média, porque olha cada variável separada.
-> - Mahalanobis: A fica perto e B longe, porque desconta a relação entre as variáveis.
-> - **Para a prova:** serve para outliers **multivariados**, que só aparecem olhando as variáveis em conjunto; cada valor isolado pode parecer normal.
+> | Pessoa | Altura e peso | Estranho? |
+> | --- | --- | --- |
+> | A | 1,90 m, 90 kg | **Não**: alto e pesado combina. |
+> | B | 1,50 m, 90 kg | **Sim**: baixo e pesado foge do padrão conjunto. |
+>
+> - **Distância euclidiana:** A e B ficam quase à mesma distância da média, porque olha cada variável separada.
+> - **Mahalanobis:** A fica perto e B longe, porque desconta a relação entre as variáveis.
+> - **Para a prova:** serve para <mark style="background:#fff88f">outliers **multivariados**</mark>, que só aparecem olhando as variáveis em conjunto; cada valor isolado pode parecer normal.
+>
+> ![[mahalanobis.svg]]
 >
 > **Modelos probabilísticos.** Ajusta-se um modelo (ex.: distribuição normal) e marca-se como suspeito o que ele considera muito improvável.
 >
-> **Transformações.** Aplicar uma função (ex.: logaritmo) para reduzir a influência de valores gigantes. Exemplo ilustrativo (sem lastro): rendas de 2 mil, 3 mil e 5 milhões; com o log, os 5 milhões deixam de dominar a escala. O outlier **continua nos dados**. Pegadinha: dizer que transformar é "remover definitivamente" o outlier está errado.
->
-> **Mahalanobis, em figura:**
-> ![[mahalanobis.svg]]
->
 > **GMM (mistura de gaussianas), em figura:** modelo probabilístico que ajusta vários "sinos"; o que cai onde a densidade é quase zero é suspeito. O item da FGV (TCE-PI 2025) que diz "GMM só considera gaussianas" foi dado como verdadeiro pelo TEC, **sem fonte confirmada no cofre**.
+>
 > ![[gmm-outliers.svg]]
+>
+> **Transformações.** Aplicar uma função (ex.: logaritmo) para reduzir a influência de valores gigantes. Exemplo ilustrativo (sem lastro): rendas de 2 mil, 3 mil e 5 milhões; com o log, os 5 milhões deixam de dominar a escala.
+>
+> **Pegadinha:** dizer que transformar é "remover definitivamente" o outlier está errado. <mark style="background:rgba(255,0,0,0.25)">O outlier **continua nos dados**</mark>.
 
 > [!info]- Ponte
 > - [[P2 - Fluência de Dados CD#Detecção de Anomalias: tipos e classificação]] — as anomalias pontuais, contextuais e coletivas; aqui entram as técnicas e a regra de decidir pela causa. O quadro de transformação do Bloco A tem a linha "Remoção de Outliers".
@@ -1275,8 +1501,25 @@ Três subtipos, por escopo (podem ser intencionais ou não intencionais):
 
 > [!tip]- Lupa: calcular suporte e confiança
 > **A ideia:** o suporte mede quão comum é o par; a confiança mede quão forte é a implicação "quem leva X leva Y".
-> **Passo a passo:** exemplo ilustrativo (sem lastro): 100 transações; 20 têm fralda; 10 têm fralda e cerveja. Suporte(fralda → cerveja) = 10/100 = 10%. Confiança(fralda → cerveja) = 10/20 = 50%, porque o denominador é só quem levou fralda. Para a regra inversa (cerveja → fralda), o suporte é o mesmo, mas a confiança muda: o denominador passa a ser quem levou cerveja.
-> **Erro clássico:** usar o total de transações como denominador da confiança, ou achar que o FP-Growth gera candidatos como o Apriori.
+>
+> **Passo a passo:** exemplo ilustrativo (sem lastro), regra fralda → cerveja.
+>
+> ```text
+> 100 transações
+> └─ 20 têm fralda
+>      └─ 10 têm fralda e cerveja
+>
+> SUPORTE     par / total de transações
+>             10/100 = 10%
+> CONFIANÇA   par / quem levou fralda
+>             10/20  = 50%
+> ```
+>
+> Na regra inversa (cerveja → fralda), o suporte é o mesmo, mas a confiança muda: <mark style="background:#fff88f">o denominador passa a ser quem levou cerveja</mark>.
+>
+> **Erro clássico:**
+> - Usar o <mark style="background:rgba(255,0,0,0.25)">total de transações como denominador da confiança</mark>.
+> - Achar que o FP-Growth gera candidatos como o Apriori.
 
 > [!info]- Ponte
 > - [[P2 - Fluência de Dados CD#Data Mining: fases do KDD (Knowledge Discovery in Databases)]]: associação é uma das tarefas da fase de mineração.
@@ -1361,16 +1604,40 @@ Gráfico do material (valores × tempo), três ajustes sobre os mesmos pontos:
 
 > [!tip]- Lupa: os dois eixos do overfitting
 > **A ideia em uma frase:** viés e variância descrevem o **erro do modelo**; treino e teste mostram **onde ele aparece**.
-> **O passo a passo:** (1) Treino ótimo e teste ruim: o modelo decorou, então **baixo viés + alta variância** (overfitting). (2) Ruim nos dois: ele nem aprendeu, então **alto viés + baixa variância** (underfitting). (3) Bom nos dois: viés e variância baixos, o **modelo ideal**. Exemplo ilustrativo (sem lastro): acurácia de 99% no treino e 70% no teste aponta overfitting; 60% no treino e 58% no teste aponta underfitting.
-> **O erro clássico:** marcar "baixa variância" para o overfitting, ou juntar alto viés com alta variância; a banca monta alternativas com um dos pares trocados (errei em 07/10, #3879019).
+>
+> | Treino e teste | Viés e variância | Diagnóstico |
+> | --- | --- | --- |
+> | treino ótimo, teste ruim | <mark style="background:#fff88f">**baixo viés + alta variância**</mark> | **overfitting**: decorou |
+> | ruim nos dois | **alto viés + baixa variância** | **underfitting**: nem aprendeu |
+> | bom nos dois | os dois baixos | **modelo ideal** |
+>
+> Exemplo ilustrativo (sem lastro), em acurácia:
+> - 99% no treino e 70% no teste aponta overfitting;
+> - 60% no treino e 58% no teste aponta underfitting.
+>
+> **O erro clássico:** marcar <mark style="background:rgba(255,0,0,0.25)">"baixa variância" para o overfitting</mark>, ou juntar alto viés com alta variância. A banca monta alternativas com um dos pares trocados (errei em 07/10, #3879019).
 
 > [!tip]- Lupa: a comparação treino × novo
-> **A ideia em uma frase:** um modelo vale pelo que faz com dado que nunca viu, e não pelo que faz com o dado em que treinou.
-> **O passo a passo:** (1) Compare o desempenho no **treino** com o desempenho em **dados novos**. (2) Ótimo no treino e pior fora: **overfitting** (decorou). (3) Ruim já no treino: **underfitting** (não aprendeu). Exemplo do bizu: AUC-ROC perto do acaso no teste, sozinha, não diz overfitting.
-> **O erro clássico:** olhar só o desempenho absoluto e declarar overfitting por um mau resultado no teste, esquecendo de comparar com o treino.
+> **A ideia em uma frase:** um modelo vale <mark style="background:#fff88f">pelo que faz com dado que nunca viu</mark>, e não pelo que faz com o dado em que treinou.
+>
+> ```text
+> Compare o desempenho no TREINO com o
+> desempenho em DADOS NOVOS
+> ├─ ótimo no treino e pior fora
+> │    └─ OVERFITTING (decorou)
+> └─ ruim já no treino
+>      └─ UNDERFITTING (não aprendeu)
+> ```
+>
+> Exemplo do bizu: AUC-ROC perto do acaso no teste, sozinha, não diz overfitting.
+>
+> **O erro clássico:** olhar só o desempenho absoluto e declarar overfitting por um mau resultado no teste, <mark style="background:rgba(255,0,0,0.25)">esquecendo de comparar com o treino</mark>.
 
 > [!example]- Lupa visual: viés × variância nos mesmos pontos
-> Mesmos dados, três modelos. O contexto (prever arrecadação mês a mês) é **exemplo ilustrativo (sem lastro)**.
+> Mesmos dados, três modelos.
+>
+> O contexto (prever arrecadação mês a mês) é **exemplo ilustrativo (sem lastro)**.
+>
 > ![[vies-variancia.svg]]
 
 > [!example]- Prova anterior: FGV 2025 · CAGE-RS (Manhã) · Q61 (gab. C · oficial, definitivo)
@@ -1456,16 +1723,26 @@ Mnemônicos do bizu: <mark style="background:#fff88f">HOLDOUT = uma divisão · 
 - ⚠️ De **uma única** matriz saem acurácia, precisão, recall e F1, **não a AUC**: a curva exige variar o limiar (FGV, TCE-ES 2022, gab. D, p. 40).
 
 > [!tip]- Lupa: ler uma matriz 3 × 3
-> **A ideia em uma frase:** escolha **uma classe** e trate as outras como "não é".
+> **A ideia em uma frase:** escolha <mark style="background:#fff88f">**uma classe**</mark> e trate as outras como "não é".
 >
-> **O passo a passo** (com o real nas linhas):
-> 1. Veja onde está o **real**: linha ou coluna. Não há padrão (p. 7).
-> 2. VP = a célula da **diagonal** da classe.
-> 3. FP = o resto da **coluna** da classe (previu, mas não era).
-> 4. FN = o resto da **linha** da classe (era, mas não previu).
-> 5. FGV, TJDFT 2022, classe "rato": VP 14, FP 4, FN 6. Precisão = 14 ÷ 18 = **0,78**; recall = 14 ÷ 20 = **0,70** (gab. D).
+> **O passo a passo:** primeiro veja onde está o **real**, linha ou coluna. Não há padrão (p. 7). Com o real nas linhas:
 >
-> **O erro clássico:** trocar linha por coluna, o que troca precisão por recall; ou achar que a matriz múltipla não tem VN: por classe, tem.
+> ```text
+> VP = célula da diagonal da classe
+> FP = resto da COLUNA da classe
+>      previu, mas não era
+> FN = resto da LINHA da classe
+>      era, mas não previu
+>
+> FGV, TJDFT 2022, classe "rato" (gab. D)
+> VP 14   FP 4   FN 6
+> Precisão = 14 ÷ 18 = 0,78
+> Recall   = 14 ÷ 20 = 0,70
+> ```
+>
+> **O erro clássico:**
+> - Trocar linha por coluna, o que <mark style="background:rgba(255,0,0,0.25)">troca precisão por recall</mark>.
+> - Achar que a matriz múltipla não tem VN: por classe, tem.
 
 > [!example]- Cobrado em prova (FGV, TI Descomplicada · Avaliação de Modelos; gabarito impresso no PDF, contas refeitas)
 > - FGV, CGU 2022 → precisão ≈ 0,83 e recall ≈ 0,91 (gab. C).
@@ -1483,28 +1760,71 @@ Mnemônicos do bizu: <mark style="background:#fff88f">HOLDOUT = uma divisão · 
 | **R²** | proporção da variância explicada pelo modelo | de 0 a 1; R² = 0,8234 explica 82,34% da variância |
 
 > [!tip]- Lupa: contas de avaliação
-> **A ideia em uma frase:** avaliar é comparar o que o modelo previu com o que aconteceu, em dados que ele não usou para aprender.
-> **O passo a passo:** (1) Separe treino e teste (**holdout**, uma divisão) ou rode **K-Fold** (K rodadas). (2) Classificação: monte a matriz de confusão e some a **diagonal**; acurácia = diagonal ÷ total. Exemplo ilustrativo (sem lastro): uma diagonal de 40 + 30 + 20 = 90 acertos em 100 previsões dá acurácia de 90%. (3) Regressão: eleve cada erro ao quadrado e tire a média. Exemplo ilustrativo (sem lastro): erros de 2, −1 e 3 dão (4 + 1 + 9) ÷ 3 ≈ 4,67, bem acima de 1.
-> **O erro clássico:** achar que acurácia alta basta em dados muito desbalanceados, que o MSE vai de 0 a 1, ou que holdout e K-Fold são a mesma coisa (um tem uma divisão, o outro várias rodadas).
-
-> [!tip]- Lupa: recall ou precisão?
-> **A ideia em uma frase:** escolha a métrica pelo erro que custa mais caro: o recall pune o falso negativo; a precisão pune o falso positivo.
+> **A ideia em uma frase:** avaliar é comparar o que o modelo previu com o que aconteceu, <mark style="background:#fff88f">em dados que ele não usou para aprender</mark>.
 >
 > **O passo a passo:**
-> 1. Monte a matriz: VP, FP, VN e FN.
-> 2. Pergunte qual erro é grave. Deixar passar o caso positivo (câncer não detectado, fraude não pega, auditoria complexa não examinada) é **FN**: maximize o <mark>recall</mark>, VP ÷ (VP + FN).
-> 3. Alarme falso caro (bloquear cliente honesto, examinar à toa) é **FP**: maximize a precisão, VP ÷ (VP + FP).
-> 4. Quer equilibrar os dois: **F1**.
-> 5. Conta de acurácia do PDF (FGV SEFAZ-MT 2023, p. 214): 50 maçãs e 98 laranjas certas em 160 fotos → 148 ÷ 160 = **0,925**.
+> 1. Separe treino e teste (**holdout**, uma divisão) ou rode **K-Fold** (K rodadas).
+> 2. **Classificação:** monte a matriz de confusão e some a **diagonal**; acurácia = diagonal ÷ total.
+> 3. **Regressão:** eleve cada erro ao quadrado e tire a média (MSE).
 >
-> **O erro clássico:** trocar os denominadores (recall divide pelos **reais** positivos; precisão, pelos **previstos** positivos) ou escolher a acurácia num problema desbalanceado.
+> Acurácia, exemplo ilustrativo (sem lastro):
+>
+> ```text
+> diagonal    40 + 30 + 20 = 90 acertos
+> previsões   100
+> acurácia    90 ÷ 100     = 90%
+> ```
+>
+> MSE, exemplo ilustrativo (sem lastro):
+>
+> ```text
+> erros       2, −1 e 3
+> quadrados   4 + 1 + 9
+> média       (4 + 1 + 9) ÷ 3 ≈ 4,67
+>             bem acima de 1
+> ```
+>
+> **O erro clássico:**
+> - Achar que acurácia alta basta em dados muito desbalanceados.
+> - Achar que <mark style="background:rgba(255,0,0,0.25)">o MSE vai de 0 a 1</mark>.
+> - Achar que holdout e K-Fold são a mesma coisa (um tem uma divisão, o outro várias rodadas).
+
+> [!tip]- Lupa: recall ou precisão?
+> **A ideia em uma frase:** escolha a métrica pelo erro que custa mais caro: <mark style="background:#fff88f">o recall pune o falso negativo; a precisão pune o falso positivo</mark>.
+>
+> **O passo a passo:** monte a matriz (VP, FP, VN e FN) e pergunte qual erro é grave.
+>
+> ```text
+> Qual erro é grave?
+> ├─ deixar passar o caso positivo → FN
+> │    câncer não detectado, fraude não pega,
+> │    auditoria complexa não examinada
+> │    └─ maximize o RECALL = VP ÷ (VP + FN)
+> ├─ alarme falso caro → FP
+> │    bloquear cliente honesto,
+> │    examinar à toa
+> │    └─ maximize a PRECISÃO = VP ÷ (VP + FP)
+> └─ quer equilibrar os dois → F1
+> ```
+>
+> **Conta de acurácia do PDF** (FGV SEFAZ-MT 2023, p. 214): 50 maçãs e 98 laranjas certas em 160 fotos → 148 ÷ 160 = <span class="g-num">**0,925**</span>.
+>
+> **O erro clássico:**
+> - Trocar os denominadores: <mark style="background:rgba(255,0,0,0.25)">recall divide pelos **reais** positivos; precisão, pelos **previstos** positivos</mark>.
+> - Escolher a acurácia num problema desbalanceado.
 
 > [!example]- Lupa visual: o que o MSE mede e por que não comparar entre problemas
 > Exemplo ilustrativo (sem lastro), salvo temperatura × preço de carros, que veio do comentário do TEC (FGV Cuiabá 2024, #3195655).
+>
 > ![[mse.svg]]
 
 > [!example]- Lupa visual: resubstituição, holdout, K-Fold, leave-one-out e bootstrap
-> Os mesmos 10 clientes de um banco, testados de cinco jeitos. Azul treina, laranja testa. O contexto (banco, pacientes) é **exemplo ilustrativo (sem lastro)**. Holdout, K-Fold, leave-one-out e bootstrap estão nas tabelas acima; a resubstituição veio só do comentário do TEC (ver [[Erradas/ERRO P2 - Fluência de Dados CD]]).
+> Os mesmos 10 clientes de um banco, testados de cinco jeitos. **Azul treina, laranja testa.**
+>
+> - O contexto (banco, pacientes) é **exemplo ilustrativo (sem lastro)**.
+> - Holdout, K-Fold, leave-one-out e bootstrap estão nas tabelas acima.
+> - A resubstituição veio só do comentário do TEC (ver [[Erradas/ERRO P2 - Fluência de Dados CD]]).
+>
 > ![[validacao-modelos.svg]]
 
 > [!example]- Prova anterior: FGV 2023 · RFB (Gerais) · Q72 (gab. A · oficial)
@@ -1518,9 +1838,17 @@ Mnemônicos do bizu: <mark style="background:#fff88f">HOLDOUT = uma divisão · 
 > **Lastro:** PDF p. 14 · [[FGV 2023 - RFB - Analista-Tributário (Gerais)#Q60]]
 
 > [!tip]- Lupa de prova: F1-Score direto da matriz de confusão
-> **O padrão:** ATRFB 2023 Q60, cálculo do F1 a partir de VP, VN, FP e FN; esta regra só apareceu aqui até agora (padrão de 1 prova, não confirmado). A AFRFB 2023 Q72 cobrou a escolha da métrica (recall).
-> **A armadilha:** Incluir VN na conta ou fazer média aritmética simples entre Precisão e Recall em vez da média harmônica.
-> **Como resolver:** Use a forma direta `F1 = 2·VP / (2·VP + FP + FN)` — evita arredondamento intermediário e ignora VN.
+> **O padrão:** ATRFB 2023 Q60, cálculo do F1 a partir de VP, VN, FP e FN. Esta regra só apareceu aqui até agora (padrão de 1 prova, não confirmado). A AFRFB 2023 Q72 cobrou a escolha da métrica (recall).
+>
+> **A armadilha:**
+> - incluir VN na conta;
+> - fazer média aritmética simples entre Precisão e Recall <mark style="background:rgba(255,0,0,0.25)">em vez da média harmônica</mark>.
+>
+> **Como resolver:** use a forma direta.
+>
+> `F1 = 2·VP / (2·VP + FP + FN)`
+>
+> Ela evita arredondamento intermediário e <mark style="background:#fff88f">ignora VN</mark>.
 
 > [!example]- Cobrado em prova (FGV, questões dos PDFs Flu. 24 e 25)
 > - **FGV, SEFAZ-MT 2023 (Fiscal de Tributos Estaduais)** → matriz de confusão de 160 fotos com 148 acertos: acurácia **0,925** (gab. D) (ML, p. 214).
@@ -1567,15 +1895,26 @@ Mnemônico do bizu: <mark style="background:#fff88f">TRANSFER LEARNING → não 
 O neurônio faz a **soma ponderada mais o viés** e só depois aplica a ativação. O peso é da **ligação**, não do neurônio (p. 8).
 
 > [!tip]- Lupa: passar um vetor pela rede com ReLU
-> **A ideia em uma frase:** em cada camada, primeiro a conta, depois a ativação.
+> **A ideia em uma frase:** em cada camada, <mark style="background:#fff88f">primeiro a conta, depois a ativação</mark>.
 >
 > **O passo a passo** (FGV, TCE-ES 2023, gab. B, p. 19–21; conta refeita):
-> 1. A camada oculta soma e dá [−0,3; 0,4; 0,4].
-> 2. ReLU: o negativo vira zero → [0; 0,4; 0,4].
-> 3. Esse vetor passa pelos pesos da camada de saída → [−0,16; 0,04].
-> 4. ReLU de novo → **[0; 0,04]**.
 >
-> **O erro clássico:** esquecer a ReLU entre as camadas, ou usar sigmoide quando a saída tem mais de duas classes exclusivas (é softmax).
+> ```text
+> camada oculta soma  [−0,3; 0,4; 0,4]
+>         │ ReLU: o negativo vira zero
+>         ▼
+>                     [0; 0,4; 0,4]
+>         │ pesos da camada de saída
+>         ▼
+>                     [−0,16; 0,04]
+>         │ ReLU de novo
+>         ▼
+> resultado           [0; 0,04]
+> ```
+>
+> **O erro clássico:**
+> - <mark style="background:rgba(255,0,0,0.25)">Esquecer a ReLU entre as camadas</mark>.
+> - Usar sigmoide quando a saída tem mais de duas classes exclusivas (é softmax).
 
 > [!info]- Ponte
 > - [[P1 - Estatística]]: a regressão logística usa a mesma sigmoide.
@@ -1591,14 +1930,30 @@ O neurônio faz a **soma ponderada mais o viés** e só depois aplica a ativaç�
 *(Estratégia RFB · IA, p. 138–139; ML, p. 162–163)*
 
 > [!tip]- Lupa: o neurônio com limiar e qual rede escolher
-> **A ideia em uma frase:** o neurônio soma as entradas pesadas e "dispara" (saída 1) se a soma alcança o limiar; o tipo de rede se escolhe pelo formato do dado.
+> **A ideia em uma frase:** o neurônio soma as entradas pesadas e <mark style="background:#fff88f">"dispara" (saída 1) se a soma alcança o limiar</mark>; o tipo de rede se escolhe pelo formato do dado.
 >
-> **O passo a passo:**
-> 1. Neurônio com limiar T: y = 1 se w1·x1 + w2·x2 ≥ T; senão, y = 0.
-> 2. Operação "E" (FGV SMF Cuiabá 2024, ML p. 206): com w1 = w2 = 1, a soma vale 0, 1, 1 e 2 nos quatro casos. Só (1, 1) deve dar 1, então T tem de ficar entre 1 e 2: **T = 1,5** (gab. D, "1, 1 e 1,5").
-> 3. Formato do dado: imagem → **CNN**; sequência ou tempo → **RNN/LSTM**; texto em larga escala, com atenção → **Transformer**; gerar dado novo → **GAN**.
+> **Neurônio com limiar T:** y = 1 se w1·x1 + w2·x2 ≥ T; senão, y = 0.
 >
-> **O erro clássico:** dizer que a rede profunda tem uma só camada oculta, que a CNN é a rede de sequência, ou que uma transformação afim (linear) serve de função de ativação.
+> **Operação "E"** (FGV SMF Cuiabá 2024, ML p. 206), com w1 = w2 = 1:
+>
+> ```text
+> soma nos quatro casos: 0, 1, 1 e 2
+> só (1, 1) deve dar 1
+>   └─ T tem de ficar entre 1 e 2
+>        └─ T = 1,5
+>           gab. D, "1, 1 e 1,5"
+> ```
+>
+> **Qual rede, pelo formato do dado:**
+> - imagem → **CNN**;
+> - sequência ou tempo → **RNN/LSTM**;
+> - texto em larga escala, com atenção → **Transformer**;
+> - gerar dado novo → **GAN**.
+>
+> **O erro clássico:**
+> - Dizer que a rede profunda tem <mark style="background:rgba(255,0,0,0.25)">uma só camada oculta</mark>.
+> - Dizer que a CNN é a rede de sequência.
+> - Dizer que uma transformação afim (linear) serve de função de ativação.
 
 > [!example]- Cobrado em prova (FGV, questões dos PDFs Flu. 24 e 25)
 > - **FGV, SEFAZ-AM 2022 (Analista de TI da Fazenda)** → deep learning é uma família de métodos baseada em redes neurais com **múltiplas camadas**; não se limita a classificação binária nem a poucos parâmetros (gab. C) (ML, p. 69).
@@ -1670,22 +2025,44 @@ Arquitetura de rede neural recorrente (RNN) que retém valores por intervalos ar
 *(p. 125)*
 
 > [!tip]- Lupa: fraca, forte, ANI, AGI, ASI
-> **A ideia em uma frase:** só existe hoje a IA fraca (ANI); a AGI e a ASI são hipóteses.
+> **A ideia em uma frase:** <mark style="background:#fff88f">só existe hoje a IA fraca (ANI)</mark>; a AGI e a ASI são hipóteses.
 >
-> **O passo a passo:**
-> 1. Faz uma tarefa só, por mais impressionante que seja (inclusive o ChatGPT)? **Fraca, ANI**.
-> 2. Faria qualquer tarefa cognitiva humana, com generalização? **Forte, AGI**, ainda não alcançada.
-> 3. Superaria o humano em quase tudo? **ASI**, hipotética.
+> ```text
+> O que ela faz?
+> ├─ uma tarefa só, por mais
+> │  impressionante que seja
+> │  (inclusive o ChatGPT)
+> │    └─ FRACA, ANI
+> ├─ faria qualquer tarefa cognitiva
+> │  humana, com generalização
+> │    └─ FORTE, AGI: ainda não alcançada
+> └─ superaria o humano em quase tudo
+>      └─ ASI: hipotética
+> ```
 >
-> **O erro clássico:** afirmar que a ANI evolui sozinha para AGI (falso, STN 2024), chamar o "Inverno da IA" de fase de investimento maciço, ou dizer que o ML foi abandonado nos anos 1990 e 2000.
+> **O erro clássico:**
+> - Afirmar que <mark style="background:rgba(255,0,0,0.25)">a ANI evolui sozinha para AGI</mark> (falso, STN 2024).
+> - Chamar o "Inverno da IA" de fase de investimento maciço.
+> - Dizer que o ML foi abandonado nos anos 1990 e 2000.
 
 > [!tip]- Lupa: o que NÃO classifica a IA em fraca ou forte
 > **A ideia em uma frase:** só dois critérios valem: o **escopo** (uma tarefa ou qualquer uma) e a **generalização** (leva ou não o que aprendeu para outro domínio).
 >
 > **O passo a passo** *(TI Descomplicada · Inteligência Artificial, p. 22–23, 37 e 92)*:
-> 1. A frase fala de tarefa específica, sem generalizar? **Fraca**: reconhecimento de fala e de imagem, tradução, diagnóstico médico, recomendação.
-> 2. Fala em aprender e resolver em domínios diferentes, como um humano? **Forte**, só teórica.
-> 3. Fala de **fluência, hardware, dono ou fornecedor**? Não classifica nada: descarte.
+>
+> ```text
+> A frase fala de quê?
+> ├─ tarefa específica, sem generalizar
+> │    └─ FRACA
+> │       reconhecimento de fala e de imagem,
+> │       tradução, diagnóstico médico,
+> │       recomendação
+> ├─ aprender e resolver em domínios
+> │  diferentes, como um humano
+> │    └─ FORTE, só teórica
+> └─ fluência, hardware, dono ou fornecedor
+>      └─ não classifica nada: descarte
+> ```
 >
 > **O erro clássico:** "o texto é tão convincente que a IA compreende o mundo, logo é forte". <mark>Fluente não é infalível, plausível não é verdadeiro</mark> e autonomia aparente não é ausência de limites (p. 37).
 
@@ -1770,14 +2147,33 @@ Ferramentas: painéis de explicabilidade (XAI: SHAP, LIME), alertas de confiabil
 O PDF cita ainda o deliberativo (planejamento simbólico), o híbrido (reativo + deliberativo) e o multiagente (p. 142).
 
 > [!tip]- Lupa: "reativo" não basta; procure a memória
-> **A ideia em uma frase:** o que separa o reativo simples do baseado em modelo é **guardar ou não um estado interno**.
+> **A ideia em uma frase:** o que separa o reativo simples do baseado em modelo é <mark style="background:#fff88f">**guardar ou não um estado interno**</mark>.
 >
 > **O passo a passo** *(TI Descomplicada · Inteligência Artificial, p. 63–65)*:
-> 1. Só regra "se–então" sobre o que percebe agora, sem histórico → **reativo simples**.
-> 2. Guarda uma representação interna do que não está vendo → **baseado em modelo**, que pode aparecer como <mark>**"reativo baseado em modelo"**</mark>.
-> 3. Pergunta se a ação aproxima da meta → **objetivo**. Dá nota a cada ação e escolhe a maior → **utilidade**. Muda com a experiência → **aprendizado**.
 >
-> **O erro clássico:** ler "reativo" e marcar "sem memória". Alternativas falsas do TCE-PE 2025: o reativo simples guarda histórico; o de objetivo decide ao acaso; todo agente precisa de consciência; agente só opera em ambiente totalmente observável.
+> ```text
+> O que o agente faz?
+> ├─ só regra "se–então" sobre o que percebe
+> │  agora, sem histórico
+> │    └─ REATIVO SIMPLES
+> ├─ guarda uma representação interna do
+> │  que não está vendo
+> │    └─ BASEADO EM MODELO
+> ├─ pergunta se a ação aproxima da meta
+> │    └─ OBJETIVO
+> ├─ dá nota a cada ação, escolhe a maior
+> │    └─ UTILIDADE
+> └─ muda com a experiência
+>      └─ APRENDIZADO
+> ```
+>
+> O baseado em modelo pode aparecer como <mark>**"reativo baseado em modelo"**</mark>.
+>
+> **O erro clássico:** ler "reativo" e marcar "sem memória". Alternativas falsas do TCE-PE 2025:
+> - o reativo simples guarda histórico;
+> - o de objetivo decide ao acaso;
+> - todo agente precisa de consciência;
+> - agente só opera em ambiente totalmente observável.
 
 **O agente que usa LLM** *(p. 63–68)*: o LLM sozinho **gera texto**; o agente **escolhe e executa ações** (APIs, bancos, arquivos) até a meta, no ciclo perceber → decidir → agir → observar → reavaliar. **ReAct** intercala pensar, agir e observar; **ReWOO** planeja tudo antes e gasta menos tokens. *Tool calling* = uso de ferramentas externas.
 
@@ -1812,9 +2208,20 @@ Aplicações: responder perguntas, redigir textos, traduzir, resumir documentos,
 > [!tip]- Lupa: parâmetro do modelo × parâmetro de geração
 > **A ideia em uma frase:** um foi **aprendido** no treino; o outro é **escolhido** por quem usa.
 >
-> **O passo a passo:** 1) "175 bilhões de parâmetros" → **pesos**, ajustados no treino; 2) "temperatura", "top-p", "máximo de tokens" → **configuração** da resposta, que não altera nenhum peso.
+> ```text
+> [1] "175 bilhões de parâmetros"
+>      └─ PESOS
+>         ajustados no treino
 >
-> **O erro clássico:** dizer que mudar a temperatura retreina o modelo, ou que o usuário configura os pesos.
+> [2] "temperatura", "top-p",
+>     "máximo de tokens"
+>      └─ CONFIGURAÇÃO da resposta
+>         não altera nenhum peso
+> ```
+>
+> **O erro clássico:**
+> - Dizer que <mark style="background:rgba(255,0,0,0.25)">mudar a temperatura retreina o modelo</mark>.
+> - Dizer que o usuário configura os pesos.
 
 > [!example]- Prova anterior: FGV 2023 · RFB (Gerais) · Q75 (gab. A · oficial)
 > **Trecho usado:** o PLN permite que computadores "compreendam, interpretem, analisem e gerem linguagem humana", em **texto e fala**, inclusive em recuperação de informações e assistentes virtuais (I e IV certas; II reduz a tradução; III exclui a voz).
@@ -1859,16 +2266,31 @@ Sumarização (geração de resumos) *(p. 17–18)*:
 | <mark>**Sumarização Abstrativa**</mark> | interpreta o texto e **reescreve** com novas palavras, mantendo coesão e podendo alterar o tom (ex.: linguagem jurídica para coloquial) |
 
 > [!tip]- Lupa: níveis de análise linguística e sumarização
-> **A ideia em uma frase:** cada camada sobe um degrau — do som/forma da palavra (léxica) para a estrutura da frase (sintática), o sentido (semântica) e o contexto externo (pragmática).
+> **A ideia em uma frase:** cada camada sobe um degrau, da palavra até o contexto externo.
 >
-> **O passo a passo:**
-> 1. Quebra em morfemas/radicais ou termos técnicos fora do vocabulário → **Análise Léxica** (decomposição morfológica).
-> 2. Estrutura gramatical da frase (*parsing*) → **Análise Sintática**.
-> 3. Resolver ambiguidade de sentido em prompts ou frases → **Análise Semântica**.
-> 4. Intenção implícita e situação comunicativa → **Análise Pragmática**.
-> 5. Resumo que só recorta frases originais = **extrativa**; resumo que reescreve em outro estilo = **abstrativa**.
+> ```text
+> PRAGMÁTICA    contexto externo
+>     ▲         intenção implícita e
+>     │         situação comunicativa
+> SEMÂNTICA     sentido
+>     ▲         resolver ambiguidade em
+>     │         prompts ou frases
+> SINTÁTICA     estrutura da frase
+>     ▲         estrutura gramatical (parsing)
+>     │
+> LÉXICA        som/forma da palavra
+>               morfemas/radicais ou termos
+>               técnicos fora do vocabulário
+> ```
 >
-> **O erro clássico:** dizer que tradução é "a tarefa principal" do PLN, que PLN não atua em processamento de voz (AFRFB 2023), ou confundir análise sintática com decomposição morfológica (CGU 2022).
+> A quebra em morfemas da análise léxica é a **decomposição morfológica**.
+>
+> **Sumarização:** resumo que só recorta frases originais = <mark style="background:#fff88f">**extrativa**</mark>; resumo que reescreve em outro estilo = **abstrativa**.
+>
+> **O erro clássico:**
+> - Dizer que tradução é "a tarefa principal" do PLN.
+> - Dizer que PLN não atua em processamento de voz (AFRFB 2023).
+> - Confundir <mark style="background:rgba(255,0,0,0.25)">análise sintática com decomposição morfológica</mark> (CGU 2022).
 
 > [!example]- Cobrado em prova (FGV, questões do PDF Flu. 26)
 > - FGV, AFRFB 2023 (Q75) → I e IV certas: PLN envolve compreensão e geração e é aplicado em recuperação de informações e assistentes virtuais; tradução não é "a tarefa principal" e PLN atua em voz (gab. A) (PLN, p. 110–111).
@@ -1909,16 +2331,21 @@ Etapas de rotulação e extração pós-normalização *(Estratégia RFB · PLN,
 | **Extração de Relacionamentos** | identifica vínculos semânticos entre entidades (ex.: *trabalha para*, *localizado em*) |
 
 > [!tip]- Lupa: over/under-stemming e o quinteto de pré-processamento da FGV
-> **A ideia em uma frase:** no stemming, cortar demais mistura sentidos diferentes (over = FP) e cortar de menos separa o que era igual (under = FN); no pipeline, cada etapa tem um verbo-chave fixo.
+> **A ideia em uma frase:** no stemming, cortar demais mistura sentidos diferentes (<mark style="background:#fff88f">over = FP</mark>) e cortar de menos separa o que era igual (under = FN). No pipeline, cada etapa tem um verbo-chave fixo.
 >
-> **O passo a passo:**
-> 1. Divide texto em unidades mínimas (palavras/subpalavras) → **Tokenização / Análise lexical**.
-> 2. Corta sufixos até radical aproximado → **Stemming** (radicalização); deflexiona até forma de dicionário preservando sentido → **Lematização**.
-> 3. Atribui classe gramatical → **POS Tagging** (etiquetagem).
-> 4. Localiza pessoas, locais, organizações, datas → **NER**.
-> 5. Analisa estrutura sintática da frase → **Parsing**.
+> | Verbo-chave | Etapa |
+> | --- | --- |
+> | **divide** o texto em unidades mínimas (palavras/subpalavras) | **Tokenização / Análise lexical** |
+> | **corta** sufixos até radical aproximado | **Stemming** (radicalização) |
+> | **deflexiona** até forma de dicionário, preservando sentido | **Lematização** |
+> | **atribui** classe gramatical | **POS Tagging** (etiquetagem) |
+> | **localiza** pessoas, locais, organizações, datas | **NER** |
+> | **analisa** a estrutura sintática da frase | **Parsing** |
 >
-> **O erro clássico:** trocar **sentenciação** (frases) por **tokenização** (unidades mínimas), marcar **estemização** quando o enunciado fala em *deflexionar retirando inflexões* (TRF-1 2024: **lematização**), ou confundir análise lexical com eliminação de stopwords (Cuiabá 2024).
+> **O erro clássico:**
+> - Trocar **sentenciação** (frases) por **tokenização** (unidades mínimas).
+> - Marcar **estemização** quando o enunciado fala em *deflexionar retirando inflexões* (TRF-1 2024: <mark style="background:rgba(255,0,0,0.25)">**lematização**</mark>).
+> - Confundir análise lexical com eliminação de stopwords (Cuiabá 2024).
 
 > [!example]- Cobrado em prova (FGV, questões do PDF Flu. 26)
 > - FGV, SEDUC-SP 2025 → sequência de lacunas: **Tokenization**, **Stemming**, **POS Tagging**, **NER**, **Parsing** (gab. D) (PLN, p. 99–100).
@@ -1951,14 +2378,26 @@ Etapas de rotulação e extração pós-normalização *(Estratégia RFB · PLN,
   - **Avaliação de modelos de linguagem** *(p. 50–51)*: **extrínseca** (<mark style="background:#fff88f">roda na aplicação real</mark>; cara e demorada) × **intrínseca** (<mark style="background:#fff88f">independente da aplicação</mark>, no conjunto de teste, usando a métrica **perplexidade** — probabilidade inversa normalizada pelo nº de palavras).
 
 > [!tip]- Lupa: cálculo do TF-IDF e pegadinha da ordem de Markov
-> **A ideia em uma frase:** no TF-IDF, termo presente em todos os documentos zera (`log 1 = 0`); nos N-gramas, a ordem de Markov é sempre `N−1` (nunca `N`).
+> **A ideia em uma frase:** no TF-IDF, termo presente em todos os documentos zera (`log 1 = 0`); nos N-gramas, a ordem de Markov é <mark style="background:#fff88f">sempre `N−1`</mark> (nunca `N`).
 >
-> **O passo a passo:**
-> 1. **TF-IDF (padrão TCU 2022):** conte o total de palavras de cada documento (`11`) → calcule `TF = ocorrências / 11` → conte em quantos documentos (`n`) o termo aparece de um total `N = 2` → `IDF = log(N/n)` → multiplique `TF × IDF`. Se o termo aparece nos 2 documentos (`Rosas`), `IDF = log(2/2) = 0`, logo a coluna inteira zera.
-> 2. **Ordem de Markov:** Bigrama (`N=2`) olha `1` palavra anterior → **1ª ordem**; Trigrama (`N=3`) olha `2` palavras anteriores → **2ª ordem**.
-> 3. **Underflow:** troque produto de probabilidades por **soma de logaritmos**.
+> **TF-IDF (padrão TCU 2022):**
+> 1. Conte o total de palavras de cada documento (`11`).
+> 2. Calcule `TF = ocorrências / 11`.
+> 3. Conte em quantos documentos (`n`) o termo aparece, de um total `N = 2`.
+> 4. Calcule `IDF = log(N/n)`.
+> 5. Multiplique `TF × IDF`.
 >
-> **O erro clássico:** marcar que o trigrama é modelo de Markov de **terceira** ordem (TCE-PI 2025, falso — é de **segunda** ordem) ou confundir *n-gramas* com *NER* para representar termos compostos como "Ministério Público" (MPE-SC 2022).
+> Se o termo aparece nos 2 documentos (`Rosas`), `IDF = log(2/2) = 0`, logo a coluna inteira zera.
+>
+> **Ordem de Markov:**
+> - Bigrama (`N=2`) olha `1` palavra anterior → **1ª ordem**.
+> - Trigrama (`N=3`) olha `2` palavras anteriores → **2ª ordem**.
+>
+> **Underflow:** troque produto de probabilidades por **soma de logaritmos**.
+>
+> **O erro clássico:**
+> - Marcar que o trigrama é modelo de Markov de **terceira** ordem (TCE-PI 2025, falso: <mark style="background:rgba(255,0,0,0.25)">é de **segunda** ordem</mark>).
+> - Confundir *n-gramas* com *NER* para representar termos compostos como "Ministério Público" (MPE-SC 2022).
 
 > [!example]- Cobrado em prova (FGV, questões do PDF Flu. 26)
 > - FGV, TCE-PI 2025 → V–F–V: bigrama usa só a palavra anterior (V); trigrama **não** é Markov de 3ª ordem, é de 2ª (F); logaritmos evitam **underflow numérico** (V) (gab. E) (PLN, p. 97–98).
@@ -1993,15 +2432,32 @@ Comparativo dos principais modelos de representação vetorial *(Estratégia RFB
 - **Matrizes esparsas e Redução de Dimensionalidade** *(p. 61–63)*: matrizes de coocorrência/BoW em vocabulários reais (~50.000 palavras) têm quase todas as células zeradas (**esparsas**), gerando a <mark style="background:#fff88f">**Maldição da Dimensionalidade**</mark> (mais difícil achar similaridades e maior custo). Resolve-se com <mark style="background:#fff88f">**embeddings densos de baixa dimensão**</mark> ou técnicas de redução como **PCA** e **t-SNE**.
 
 > [!tip]- Lupa: embeddings estáticos × contextuais × RNN/Transformer (erro 10/11)
-> **A ideia em uma frase:** Word2Vec e GloVe congelam um vetor por palavra (estáticos → vão para cache); RNN e BERT/GPT adaptam o vetor à frase (contextuais → não vão para cache fixo).
+> **A ideia em uma frase:** Word2Vec e GloVe congelam um vetor por palavra (estáticos); RNN e BERT/GPT adaptam o vetor à frase (contextuais).
 >
-> **O passo a passo:**
-> 1. Quer **cachear um vetor por palavra do vocabulário**? Só os **estáticos**: `Word2Vec` e `GloVe` (nunca BERT, GPT-2 ou TF-IDF).
-> 2. Quer diferenciar **Word2Vec × GloVe**? Word2Vec = rede neural **rasa** + janela local (CBOW: contexto→palavra; Skip-Gram: palavra→contexto); GloVe = **coocorrência global** no corpus inteiro.
-> 3. Quer capturar **dependência contextual na frase** sem Transformer na lista? **RNN** (vence BoW, TF-IDF e Word2Vec).
-> 4. Quer reduzir **alucinação** buscando em base externa no momento da consulta? **RAG**.
+> ```text
+> ESTÁTICOS → vão para cache
+> ├─ Word2Vec: rede neural rasa
+> │    + janela local
+> │    ├─ CBOW: contexto → palavra
+> │    └─ Skip-Gram: palavra → contexto
+> └─ GloVe: coocorrência global
+>      no corpus inteiro
 >
-> **O erro clássico:** dizer que Word2Vec usa rede neural **profunda** (TRF-1 2024, falso — é rasa), inverter CBOW com Skip-Gram, achar que BERT/GPT permitem cache de vetor único por palavra (TCU 2022), ou dizer que RAG reduz dados de treinamento ou usa aprendizado por reforço (STN 2024).
+> CONTEXTUAIS → não vão para cache fixo
+> ├─ RNN
+> └─ BERT/GPT
+> ```
+>
+> **O que o enunciado quer:**
+> - **Cachear um vetor por palavra do vocabulário:** <mark style="background:#fff88f">só os **estáticos**</mark>, `Word2Vec` e `GloVe` (nunca BERT, GPT-2 ou TF-IDF).
+> - **Dependência contextual na frase**, sem Transformer na lista: **RNN** (vence BoW, TF-IDF e Word2Vec).
+> - **Reduzir alucinação**, buscando em base externa no momento da consulta: **RAG**.
+>
+> **O erro clássico:**
+> - Dizer que Word2Vec usa rede neural **profunda** (TRF-1 2024, falso: <mark style="background:rgba(255,0,0,0.25)">é rasa</mark>).
+> - Inverter CBOW com Skip-Gram.
+> - Achar que BERT/GPT permitem cache de vetor único por palavra (TCU 2022).
+> - Dizer que RAG reduz dados de treinamento ou usa aprendizado por reforço (STN 2024).
 
 > [!example]- Cobrado em prova (FGV, questões do PDF Flu. 26)
 > - FGV, CAGE-RS 2025 → **word embeddings**: representação vetorial de palavras em espaço de baixa dimensão que preserva relações semânticas (gab. A) (PLN, p. 97).
@@ -2046,15 +2502,32 @@ Comparativo dos modelos de tópicos latentes *(Estratégia RFB · PLN, p. 77–7
 | <mark>**NMF**</mark> (*Non-Negative Matrix Factorization*) | decomposição matricial **estritamente não negativa** (`≥ 0`) | combinação aditiva, representação **esparsa** e de alta **interpretabilidade / inspeção humana** |
 
 > [!tip]- Lupa: classificação × sentimentos × tópicos (LSA × LDA × NMF)
-> **A ideia em uma frase:** classificação exige rótulos (supervisionada); modelagem de tópicos descobre misturas de assuntos sem rótulos (não supervisionada); e entre os modelos de tópicos, LDA é probabilidade dupla e NMF é não negatividade interpretável.
+> **A ideia em uma frase:** classificação exige rótulos (supervisionada); modelagem de tópicos descobre misturas de assuntos <mark style="background:#fff88f">sem rótulos (não supervisionada)</mark>. Entre os modelos de tópicos, LDA é probabilidade dupla e NMF é não negatividade interpretável.
 >
-> **O passo a passo:**
-> 1. Pergunta pede exemplos de **classificação de documentos**? Só tarefas que rotulam o documento inteiro: **SPAM** e **análise de sentimento** (tokenização, stopwords, POS e NER são pré-processamento ou rotulação de token).
-> 2. Pergunta descreve *extrair frases com padrões + indicador de orientação + média*? Isso é **léxico/regras**, não algoritmo **supervisionado** (TCE-PI 2025).
-> 3. Pergunta pede resultado do **LDA**? Distribuição de probabilidade de **documentos sobre tópicos** + distribuição de probabilidade de **tópicos sobre palavras** (TCU 2022).
-> 4. Pergunta pede **interpretabilidade / inspeção** com representação **esparsa e estritamente não negativa**? **NMF** (TJDFT 2022).
+> ```text
+> O que a pergunta pede?
+> ├─ exemplos de classificação de documentos
+> │    └─ SPAM e análise de sentimento
+> │       (rotulam o documento inteiro)
+> ├─ extrair frases com padrões + indicador
+> │  de orientação + média
+> │    └─ léxico/regras
+> ├─ resultado do LDA
+> │    └─ distribuição de probabilidade de
+> │       documentos sobre tópicos
+> │       + de tópicos sobre palavras
+> └─ interpretabilidade / inspeção, esparsa
+>    e estritamente não negativa
+>      └─ NMF
+> ```
 >
-> **O erro clássico:** dizer que no LDA cada documento pertence a **um único tópico** ou cada palavra pertence a **um único tópico**, ou chamar o fluxo lexical de análise de sentimentos de "supervisionado".
+> - Tokenização, stopwords, POS e NER são pré-processamento ou rotulação de token, não classificação de documentos.
+> - Léxico/regras não é algoritmo **supervisionado** (TCE-PI 2025).
+> - LDA: TCU 2022. NMF: TJDFT 2022.
+>
+> **O erro clássico:**
+> - Dizer que no LDA cada documento, ou cada palavra, pertence a <mark style="background:rgba(255,0,0,0.25)">**um único tópico**</mark>.
+> - Chamar o fluxo lexical de análise de sentimentos de "supervisionado".
 
 > [!example]- Cobrado em prova (FGV, questões do PDF Flu. 26)
 > - FGV, TCE-PI 2025 → Análise de sentimentos: I e II corretas (separar objetivo/subjetivo; difícil rotular reviews falsas); III falsa (padrões + indicador + média é abordagem lexical/heurística, não supervisionada) (gab. B) (PLN, p. 98–99).
@@ -2107,11 +2580,23 @@ IA generativa cria **conteúdo novo** (texto, imagem, som, código) a partir de 
 - O pré-treinamento, chamado acima de não supervisionado, aparece nesta fonte como <mark style="background:#fff88f">**autossupervisionado**</mark>: o alvo é o próximo token, tirado do próprio texto.
 
 > [!tip]- Lupa: retreinou?
-> **A ideia em uma frase:** só o ajuste fino mexe no modelo; prompt e RAG mexem no que ele **lê**.
+> **A ideia em uma frase:** <mark style="background:#fff88f">só o ajuste fino mexe no modelo</mark>; prompt e RAG mexem no que ele **lê**.
 >
-> **O passo a passo:** 1) "atualizar com documentos novos, sem treinar" → **RAG**; 2) "reescrever a instrução, dar exemplos" → **prompt**; 3) "treinar com dados do domínio", "ajustar pesos" → **ajuste fino**.
+> ```text
+> Mexe no que o modelo LÊ
+> ├─ [1] "atualizar com documentos novos,
+> │      sem treinar" → RAG
+> └─ [2] "reescrever a instrução,
+>        dar exemplos" → PROMPT
 >
-> **O erro clássico:** dizer que o RAG retreina o modelo, ou que o few-shot é uma forma de ajuste fino.
+> Mexe no MODELO
+> └─ [3] "treinar com dados do domínio",
+>        "ajustar pesos" → AJUSTE FINO
+> ```
+>
+> **O erro clássico:**
+> - Dizer que <mark style="background:rgba(255,0,0,0.25)">o RAG retreina o modelo</mark>.
+> - Dizer que o few-shot é uma forma de ajuste fino.
 
 > [!info]- Ponte
 > - [[P2 - Fluência de Dados CD#Embeddings (Word2Vec, GloVe, BERT), RAG e Dimensionalidade]]: como o RAG acha os trechos.
@@ -2122,14 +2607,19 @@ IA generativa cria **conteúdo novo** (texto, imagem, som, código) a partir de 
 **Alucinação: mitiga-se, não se elimina** *(TI Descomplicada · Inteligência Artificial, p. 71–72)*: o modelo é treinado para o **plausível**, não para o verdadeiro; sem informação suficiente, continua gerando. Exemplo: norma ou referência inventada. Reduzem o risco: RAG, prompt menos ambíguo, fontes adequadas, validação e supervisão humana. ⚠️ <mark>Nenhum mecanismo elimina por completo</mark>: alternativa com "elimina" ou "garante" é suspeita.
 
 > [!tip]- Lupa: generativo × discriminativo
-> **A ideia em uma frase:** o generativo aprende **como o dado é feito** e por isso consegue fabricar outro; o discriminativo só aprende **onde fica a fronteira** entre as classes.
+> **A ideia em uma frase:** o generativo aprende <mark style="background:#fff88f">**como o dado é feito**</mark> e por isso consegue fabricar outro; o discriminativo só aprende **onde fica a fronteira** entre as classes.
 >
-> **O passo a passo:**
-> 1. A tarefa é criar amostra nova (imagem, texto)? Generativo: GAN, VAE, difusão.
-> 2. A tarefa é rotular (spam ou não)? Discriminativo: regressão logística, SVM.
-> 3. Na GAN, gerador e discriminador estão **dentro** de um modelo generativo; o "discriminador" da GAN não faz do modelo um discriminativo.
+> | | Generativo | Discriminativo |
+> | --- | --- | --- |
+> | Tarefa | criar amostra nova (imagem, texto) | rotular (spam ou não) |
+> | Exemplos | GAN, VAE, difusão | regressão logística, SVM |
 >
-> **O erro clássico:** dizer que a IA generativa se baseia principalmente em aprendizado supervisionado, que ela elimina problemas de direito autoral, ou confundir colapso de modo com overfitting.
+> **Cuidado com a GAN:** gerador e discriminador estão **dentro** de um modelo generativo. O "discriminador" da GAN <mark style="background:rgba(255,0,0,0.25)">não faz do modelo um discriminativo</mark>.
+>
+> **O erro clássico:**
+> - Dizer que a IA generativa se baseia principalmente em aprendizado supervisionado.
+> - Dizer que ela elimina problemas de direito autoral.
+> - Confundir colapso de modo com overfitting.
 
 > [!example]- Cobrado em prova (FGV, questões dos PDFs Flu. 24 e 25)
 > - FGV, TCE-PA 2024 → a geradora produz poucos tipos de dado e engana a discriminadora: **colapso de modo** (gab. C) (IA, p. 203).
@@ -2171,15 +2661,25 @@ IA generativa cria **conteúdo novo** (texto, imagem, som, código) a partir de 
 ⚠️ Temperatura baixa reduz a **variação**, não garante a **verdade** (dedução; o PDF não escreve a frase).
 
 > [!tip]- Lupa: quantos exemplos o prompt traz?
-> **A ideia em uma frase:** o número de exemplos separa zero-shot de few-shot; o pedido de raciocínio em passos é o que faz o CoT.
+> **A ideia em uma frase:** <mark style="background:#fff88f">o número de exemplos</mark> separa zero-shot de few-shot; o pedido de raciocínio em passos é o que faz o CoT.
 >
-> **O passo a passo:**
-> 1. Nenhum exemplo → **zero-shot**.
-> 2. Alguns exemplos certos e errados antes do caso novo → **few-shot** (TCE-PE 2025, cláusulas de contrato).
-> 3. "Explique passo a passo" → **CoT**; sem exemplos e com esse pedido → **zero-shot CoT**.
-> 4. Várias respostas e votação → **self-consistency**.
+> ```text
+> O que o prompt traz?
+> ├─ nenhum exemplo → zero-shot
+> ├─ alguns exemplos certos e errados
+> │  antes do caso novo → few-shot
+> ├─ "explique passo a passo" → CoT
+> │    └─ e sem exemplos → zero-shot CoT
+> └─ várias respostas e votação
+>      └─ self-consistency
+> ```
 >
-> **O erro clássico:** dizer que o zero-shot exige "grande conjunto de exemplos" (STN 2024, falso), confundir o *soft prompt* (ajuste de embeddings) com few-shot, ou achar que prompt precisa ser escrito em Python ou SQL.
+> Few-shot caiu no TCE-PE 2025, com cláusulas de contrato.
+>
+> **O erro clássico:**
+> - Dizer que o zero-shot exige <mark style="background:rgba(255,0,0,0.25)">"grande conjunto de exemplos"</mark> (STN 2024, falso).
+> - Confundir o *soft prompt* (ajuste de embeddings) com few-shot.
+> - Achar que prompt precisa ser escrito em Python ou SQL.
 
 > [!example]- Cobrado em prova (FGV, questões dos PDFs Flu. 24 e 25)
 > - FGV, TCE-PE 2025 → exemplos de cláusulas corretas e incorretas antes de analisar as novas: **few-shot prompt** (gab. E) (IA, p. 195).
@@ -2215,22 +2715,40 @@ IA generativa cria **conteúdo novo** (texto, imagem, som, código) a partir de 
 O envenenamento também atinge a **base do RAG**, não só o treino. *Guardrails* **reduzem** o risco, não o eliminam (p. 78).
 
 > [!tip]- Lupa: *jailbreak* × *prompt injection* e os dois "data leakage"
-> **A ideia em uma frase:** no *jailbreak*, quem usa quer **furar a trava**; na *injection*, uma instrução maliciosa **desvia** o modelo das regras.
+> **A ideia em uma frase:** no *jailbreak*, quem usa quer <mark style="background:#fff88f">**furar a trava**</mark>; na *injection*, uma instrução maliciosa **desvia** o modelo das regras.
 >
-> **O passo a passo:** 1) o alvo é o conteúdo bloqueado pelo modelo → ***jailbreak***; 2) a instrução manda ignorar as regras ou vem escondida em página, documento ou e-mail → ***prompt injection***; 3) "*data leakage*" em segurança = **exposição de dado sensível** em prompt, resposta ou log; em ML = **mistura entre treino e teste**. O contexto decide.
+> ```text
+> [1] o alvo é o conteúdo bloqueado
+>     pelo modelo
+>      └─ JAILBREAK
 >
-> **O erro clássico:** tratar os dois sentidos de *data leakage* como um só.
+> [2] a instrução manda ignorar as regras
+>     ou vem escondida em página,
+>     documento ou e-mail
+>      └─ PROMPT INJECTION
+>
+> [3] "data leakage": o contexto decide
+>      ├─ em segurança → exposição de dado
+>      │    sensível em prompt, resposta
+>      │    ou log
+>      └─ em ML → mistura entre treino
+>           e teste
+> ```
+>
+> **O erro clássico:** tratar <mark style="background:rgba(255,0,0,0.25)">os dois sentidos de *data leakage*</mark> como um só.
 
 > [!info]- Ponte
 > - [[P2 - Fluência de Dados CD#Portaria RFB 647/2026: uso, rastreabilidade, capacitação e disposições finais (arts. 15 a 27)]]: os deveres de quem usa IA na Receita, inclusive revisar e validar o resultado.
 
 > [!tip]- Lupa: 3 ameaças clássicas de segurança em IA (OWASP LLM)
-> - **A ideia:** na IA generativa, o risco existe na **entrada** (prompt), na **base** (treinamento/RAG) e na **saída** (vazamento).
-> - **Como não confundir:**
->   1. ***Prompt Injection*** = atacante manipula o **prompt** (direto ou escondido em um arquivo) para sequestrar o comportamento do LLM.
->   2. ***Sensitive Information Disclosure*** = modelo **vaza** dado sigiloso/pessoal (inserido em prompt, memorizado no treino ou puxado sem filtro de um RAG).
->   3. ***Training Data Poisoning*** = atacante contamina a **base de treinamento/fine-tuning** para corromper o modelo desde a raiz.
-> - **O erro clássico:** achar que "usar RAG elimina risco de vazamento" — sem controle de acesso por usuário no índice vetorial, o RAG pode devolver documentos restritos para quem não tem permissão.
+> **A ideia:** na IA generativa, o risco existe na **entrada** (prompt), na **base** (treinamento/RAG) e na **saída** (vazamento).
+>
+> **Como não confundir:**
+> 1. ***Prompt Injection***: o atacante manipula o **prompt** (direto ou escondido em um arquivo) para sequestrar o comportamento do LLM.
+> 2. ***Sensitive Information Disclosure***: o modelo **vaza** dado sigiloso/pessoal (inserido em prompt, memorizado no treino ou puxado sem filtro de um RAG).
+> 3. ***Training Data Poisoning***: o atacante contamina a <mark style="background:#fff88f">**base de treinamento/fine-tuning**</mark> para corromper o modelo desde a raiz.
+>
+> **O erro clássico:** achar que "usar RAG elimina risco de vazamento". <mark style="background:rgba(255,0,0,0.25)">Sem controle de acesso por usuário no índice vetorial</mark>, o RAG pode devolver documentos restritos para quem não tem permissão.
 
 > [!info]- Ponte
 > - [[#Política de IA da Receita Federal (Portaria RFB 647/2026)]]: normas internas da RFB sobre sigilo legal, supervisão humana e uso seguro de IA.
@@ -2260,14 +2778,23 @@ O envenenamento também atinge a **base do RAG**, não só o treino. *Guardrails
 - A **LGPD** exige base legal para o tratamento (o consentimento é só uma das hipóteses do art. 7º), transparência de finalidade e, nas decisões só automatizadas, dá ao titular direito a pedir revisão e informação sobre os critérios (art. 20) (p. 130).
 
 > [!tip]- Lupa: responsável × explicável
-> **A ideia em uma frase:** "responsável" é o guarda-chuva (ética, lei, ciclo de vida); "explicável" é uma das peças embaixo dele.
+> **A ideia em uma frase:** "responsável" é o guarda-chuva; <mark style="background:#fff88f">"explicável" é uma das peças embaixo dele</mark>.
 >
-> **O passo a passo:**
-> 1. Fala de ética, lei, impacto social, ciclo de vida até a desativação? **IA Responsável**.
-> 2. Fala de mostrar entradas, saídas e o peso de cada parte no resultado? **Explicabilidade (XAI)**.
-> 3. "Sinônimos" ou "uma implica a outra"? Falso: um modelo caixa-preta pode cumprir a lei e a ética e continuar inexplicável.
+> ```text
+> IA RESPONSÁVEL
+> │  ética, lei, impacto social, ciclo de
+> │  vida até a desativação
+> │
+> └─ EXPLICABILIDADE (XAI)
+>      mostrar entradas, saídas e o peso
+>      de cada parte no resultado
+> ```
 >
-> **O erro clássico:** marcar como certa a frase que iguala os dois conceitos (foi a incorreta da RFB 2023) ou achar que a autonomia da IA dispensa a supervisão humana.
+> "Sinônimos" ou "uma implica a outra"? Falso: <mark style="background:rgba(255,0,0,0.25)">um modelo caixa-preta pode cumprir a lei e a ética e continuar inexplicável</mark>.
+>
+> **O erro clássico:**
+> - Marcar como certa a frase que iguala os dois conceitos (foi a incorreta da RFB 2023).
+> - Achar que a autonomia da IA dispensa a supervisão humana.
 
 > [!example]- Prova anterior: FGV 2023 · RFB (Gerais) · Q73 (gab. C · definitivo)
 > **Trecho usado:** "IA Responsável não é sinônimo de IA Explicável. [...] Uma IA pode ser responsável e ainda ser opaca."
@@ -2420,11 +2947,19 @@ Também são conceituados ambiente informatizado (I), área de negócio (II), da
 > Art. 6º <span class="g-cond">É vedado</span> o desenvolvimento ou utilização de sistemas de IA cujo uso seja incompatível com direitos fundamentais, valores democráticos ou garantias constitucionais, por envolver práticas que causam prejuízos graves ou irreversíveis às pessoas ou à sociedade, incluindo, entre outros, sistemas voltados à manipulação subliminar de comportamento, à <mark>pontuação social ou à vigilância massiva</mark> e indiscriminada.
 
 > [!tip]- Lupa: o que é da Portaria 647 e o que é conceito geral de IA responsável
-> **A ideia:** a portaria reaproveita os princípios gerais de IA responsável (transparência, explicabilidade, viés, privacidade), mas acrescenta regras próprias da RFB, e são elas que distinguem uma alternativa certa de uma "quase certa".
+> **A ideia:** a portaria reaproveita os princípios gerais de IA responsável (transparência, explicabilidade, viés, privacidade), mas acrescenta regras próprias da RFB. São elas que distinguem uma alternativa certa de uma "quase certa".
 >
-> **O passo a passo:** (1) os princípios do art. 4º valem **cumulativamente**, não um ou outro; (2) explicabilidade e auditabilidade são **proporcionais ao risco**, não absolutas; (3) a IA **não substitui, não condiciona e não vincula** a competência do agente, e a decisão final é **exclusiva** dele (art. 5º); (4) a vedação do art. 6º traz exemplos ("entre outros"), não uma lista fechada; (5) a solução experimental é **temporária** e nunca piloto nem produção (art. 2º, IX).
+> **O passo a passo:**
+> 1. Os princípios do art. 4º valem **cumulativamente**, não um ou outro.
+> 2. Explicabilidade e auditabilidade são **proporcionais ao risco**, não absolutas.
+> 3. A IA **não substitui, não condiciona e não vincula** a competência do agente, e <span class="g-comp">a decisão final é **exclusiva** dele</span> (art. 5º).
+> 4. A vedação do art. 6º traz exemplos ("entre outros"), não uma lista fechada.
+> 5. A solução experimental é **temporária** e <span class="g-cond">nunca piloto nem produção</span> (art. 2º, IX).
 >
-> **O erro clássico:** dizer que a IA pode decidir sozinha em casos de baixo risco, ou que a recomendação da IA vincula o auditor; tratar o curador como qualquer usuário (é **servidor da área de negócio formalmente designado**); dar a vigência como 05/02/2026 (é a data da portaria; ela vigora na **publicação**, em 12/02/2026, art. 27).
+> **O erro clássico:**
+> - Dizer que a IA pode decidir sozinha em casos de baixo risco, ou que a recomendação da IA vincula o auditor.
+> - Tratar o curador como qualquer usuário (é <mark style="background:rgba(255,0,0,0.25)">**servidor da área de negócio formalmente designado**</mark>).
+> - Dar a vigência como 05/02/2026 (é a data da portaria; ela vigora na <span class="g-prazo">**publicação**, em 12/02/2026</span>, art. 27).
 
 > [!info]- Ponte
 > - [[P2 - Fluência de Dados CD#IA responsável e explicável]]: os princípios gerais (transparência, explicabilidade, FAT, *human-in-the-loop*) que a portaria aplica na RFB.
@@ -2535,11 +3070,38 @@ Também são conceituados ambiente informatizado (I), área de negócio (II), da
 > Parágrafo único. A utilização de modelos de IA em ambientes externos ou não soberanos <mark>dependerá de avaliação técnica</mark> quanto aos controles de segurança, proteção de dados, integridade do modelo e prevenção de acessos indevidos, a ser realizada pela <span class="g-comp">Cotec</span>, observadas as instâncias de governança aplicáveis quando envolver aceitação de riscos.
 
 > [!tip]- Lupa: quem decide o quê
-> **A ideia:** três atores, três tipos de decisão. A área de negócio responde pelo **porquê** (valor, risco de negócio, curador); a Cotec, pelo **como** (técnica, segurança, catálogo, canal de incidentes); o CTSI, pelo **se pode** (ética, estratégia, aprovação dos casos de uso).
+> **A ideia:** três atores, três tipos de decisão.
 >
-> **O passo a passo:** (1) "aceitar o risco operacional" ou "designar o curador" → área de negócio (arts. 7º, I, e 11); (2) "catálogo", "análise técnica", "modelo externo" → Cotec (arts. 9º e 14); (3) "aprovar e priorizar caso de uso", "risco moderado", "tratamento do risco alto ou extremo", "dilema ético" → CTSI (arts. 7º, III, e 8º); (4) o caminho é **Cotec antes, CTSI depois** (art. 10).
+> ```text
+> ÁREA DE NEGÓCIO: o porquê
+> │  valor, risco de negócio, curador
+> ├─ "aceitar o risco operacional"
+> └─ "designar o curador"
+>      arts. 7º, I, e 11
 >
-> **O erro clássico:** dizer que o CTSI precisa aprovar a solução experimental (o § 1º do art. 8º dispensa); pôr o curador sob a Cotec (ele é servidor da área de negócio, art. 2º, XVII); dizer que a portaria proíbe modelos externos (ela os admite com avaliação técnica da Cotec) ou que exige código aberto (é **preferência**, e só quando compatível com a segurança).
+> COTEC: o como
+> │  técnica, segurança, catálogo,
+> │  canal de incidentes
+> └─ "catálogo", "análise técnica",
+>    "modelo externo"
+>      arts. 9º e 14
+>
+> CTSI: o se pode
+> │  ética, estratégia, aprovação dos
+> │  casos de uso
+> ├─ "aprovar e priorizar caso de uso"
+> ├─ "risco moderado", "dilema ético"
+> └─ "tratamento do risco alto ou extremo"
+>      arts. 7º, III, e 8º
+> ```
+>
+> O caminho é <mark style="background:#fff88f">**Cotec antes, CTSI depois**</mark> (art. 10).
+>
+> **O erro clássico:**
+> - Dizer que o CTSI precisa aprovar a solução experimental (<span class="g-cond">o § 1º do art. 8º dispensa</span>).
+> - Pôr o curador sob a Cotec (ele é <span class="g-comp">servidor da área de negócio</span>, art. 2º, XVII).
+> - Dizer que a portaria proíbe modelos externos (ela <mark style="background:rgba(255,0,0,0.25)">os admite com avaliação técnica da Cotec</mark>).
+> - Dizer que ela exige código aberto (é **preferência**, e só quando compatível com a segurança).
 
 > [!info]- Ponte
 > - [[P2 - Fluência de Dados CD#Governança × Gestão, papéis, documentos e modelos operacionais]]: a separação entre quem decide (governança) e quem executa (gestão), que a matriz do art. 7º aplica à IA.
@@ -2631,9 +3193,27 @@ Também são conceituados ambiente informatizado (I), área de negócio (II), da
 > [!tip]- Lupa: o que a solução experimental dispensa, e o que não
 > **A ideia:** a portaria dá à solução experimental duas folgas para estimular a inovação, mas a amarra a protótipos e ao ambiente institucional.
 >
-> **O passo a passo:** (1) **dispensa** a aprovação do CTSI (art. 8º, § 1º); (2) **dispensa** a vedação de usar dados pessoais e sigilosos, **desde que** rode em estação de trabalho ou ambiente experimental **institucional**, com as medidas de segurança (art. 16, § 2º); (3) **não dispensa**: continua temporária e proibida como piloto ou em produção (art. 2º, IX), e continua sujeita aos princípios do art. 4º e à vedação do art. 6º.
+> ```text
+> SOLUÇÃO EXPERIMENTAL
+> ├─ DISPENSA
+> │   ├─ a aprovação do CTSI
+> │   │    art. 8º, § 1º
+> │   └─ a vedação de usar dados pessoais
+> │      e sigilosos, desde que rode em
+> │      estação de trabalho ou ambiente
+> │      experimental institucional, com as
+> │      medidas de segurança
+> │        art. 16, § 2º
+> └─ NÃO DISPENSA
+>     ├─ continua temporária e proibida como
+>     │  piloto ou em produção (art. 2º, IX)
+>     └─ continua sujeita aos princípios
+>        do art. 4º e à vedação do art. 6º
+> ```
 >
-> **O erro clássico:** estender a dispensa do § 2º do art. 16 a qualquer computador (tem de ser institucional) ou dizer que a experimental pode virar piloto sem aprovação.
+> **O erro clássico:**
+> - Estender a dispensa do § 2º do art. 16 a qualquer computador (<mark style="background:rgba(255,0,0,0.25)">tem de ser **institucional**</mark>).
+> - Dizer que a experimental pode virar piloto sem aprovação.
 
 > [!tip]- Lupa: as vedações da portaria
 > **A ideia:** quatro "é vedado" concentram as pegadinhas.
@@ -2641,11 +3221,13 @@ Também são conceituados ambiente informatizado (I), área de negócio (II), da
 > | Vedação | Exceção |
 > | --- | --- |
 > | IA de manipulação subliminar, pontuação social, vigilância massiva e indiscriminada (art. 6º) | Nenhuma; a lista é exemplificativa ("entre outros") |
-> | Inserir dado pessoal ou sigiloso em solução de IA (art. 16) | Autorização expressa; solução experimental em ambiente institucional |
-> | Capacitar em solução não homologada (art. 23) | Autorização prévia da Cotec, só para avaliar a solução |
+> | Inserir dado pessoal ou sigiloso em solução de IA (art. 16) | <span class="g-cond">Autorização expressa</span>; solução experimental em ambiente institucional |
+> | Capacitar em solução não homologada (art. 23) | <span class="g-comp">Autorização prévia da Cotec</span>, só para avaliar a solução |
 > | Solução contratada cujos termos permitam treinar modelos com os dados (art. 24, parágrafo único) | Nenhuma |
 >
-> **O erro clássico:** trocar "salvo se expressamente autorizada" por "salvo para fins de fiscalização"; dizer que o descumprimento gera só responsabilidade civil (é infração funcional, apurada em PAD, sem prejuízo da penal e da civil).
+> **O erro clássico:**
+> - Trocar "salvo se expressamente autorizada" por "salvo para fins de fiscalização".
+> - Dizer que o descumprimento gera só responsabilidade civil (<mark style="background:rgba(255,0,0,0.25)">é infração funcional, apurada em PAD</mark>, sem prejuízo da penal e da civil).
 
 > [!info]- Ponte
 > - [[P2 - Fluência de Dados SGE-C#- Lei Geral de Proteção de Dados Pessoais — LGPD]]: o dado pessoal (art. 2º, III) e a proteção de dados do art. 4º, IV.
@@ -2826,9 +3408,23 @@ Mnemônico do bizu: <mark style="background:#fff88f">PRODUTIVIDADE → relação
 Mnemônico do bizu: <mark style="background:#fff88f">SLA → CLIENTE · OLA → INTERNO · CONTRATO DE APOIO → FORNECEDOR EXTERNO</mark> (p. 10).
 
 > [!tip]- Lupa: quem promete o quê a quem
-> **A ideia em uma frase:** os três formalizam compromissos que sustentam um serviço, e o que os distingue é com quem o compromisso é firmado.
-> **O passo a passo:** (1) O compromisso é com o **cliente** do serviço? **SLA**. (2) É entre **áreas da própria organização**? **OLA**. (3) É com um **fornecedor de fora**? **Contrato de apoio**. Exemplo ilustrativo (sem lastro): a equipe de infraestrutura promete à equipe de sistemas um prazo para liberar ambientes: é um OLA.
-> **O erro clássico:** chamar de SLA o acordo entre equipes internas (é OLA) e confundir SLA com catálogo de serviços.
+> **A ideia em uma frase:** os três formalizam compromissos que sustentam um serviço, e o que os distingue é <mark style="background:#fff88f">com quem o compromisso é firmado</mark>.
+>
+> ```text
+> O compromisso é com quem?
+> ├─ o cliente do serviço
+> │    └─ SLA
+> ├─ entre áreas da própria organização
+> │    └─ OLA
+> └─ um fornecedor de fora
+>      └─ CONTRATO DE APOIO
+> ```
+>
+> Exemplo ilustrativo (sem lastro): a equipe de infraestrutura promete à equipe de sistemas um prazo para liberar ambientes. É um OLA.
+>
+> **O erro clássico:**
+> - Chamar de SLA o <mark style="background:rgba(255,0,0,0.25)">acordo entre equipes internas (é OLA)</mark>.
+> - Confundir SLA com catálogo de serviços.
 
 > [!info]- Ponte
 > - [[P2 - Tecnologia da Informação#Conceitos de Governança de TI]] — a governança de TI, tema vizinho dos instrumentos de serviço.
@@ -2930,15 +3526,22 @@ Ferramentas de mercado citadas como exemplo de BI: **<mark style="background:rgb
 ⚠️ Mapa **de árvore** (*treemap*) não é mapa geográfico: foi distrator na SEFAZ-AM 2022 e gabarito no TCE-PA 2024.
 
 > [!tip]- Lupa: os gráficos que a banca troca
-> **A ideia em uma frase:** ache a palavra do enunciado que só um gráfico atende.
+> **A ideia em uma frase:** ache <mark style="background:#fff88f">a palavra do enunciado que só um gráfico atende</mark>.
 >
-> **O passo a passo:**
-> 1. Tem hierarquia? *Treemap*. Só cor numa grade? *Heatmap*.
-> 2. Só quartis? *Box plot*. Quartis e formato da distribuição? Violino.
-> 3. Categorias separadas? Barras. Variável contínua em faixas? Histograma.
-> 4. Evolução simples? Linha. Evolução com volume? Área.
+> | O enunciado fala de | Gráfico |
+> | --- | --- |
+> | hierarquia | *Treemap* |
+> | só cor numa grade | *Heatmap* |
+> | só quartis | *Box plot* |
+> | quartis e formato da distribuição | Violino |
+> | categorias separadas | Barras |
+> | variável contínua em faixas | Histograma |
+> | evolução simples | Linha |
+> | evolução com volume | Área |
 >
-> **O erro clássico:** escolher o *treemap* porque a palavra "mapa" aparece, ou o histograma para comparar categorias.
+> **O erro clássico:**
+> - Escolher o *treemap* porque <mark style="background:rgba(255,0,0,0.25)">a palavra "mapa" aparece</mark>.
+> - Escolher o histograma para comparar categorias.
 
 > [!example]- Cobrado em prova (FGV, TI Descomplicada · Análise Exploratória)
 > - **FGV, SEFAZ-AM 2022 → regiões com sombreamento de claro a escuro: mapa coroplético (gab. D, oficial) (p. 61–62)** · [[FGV 2022 - SEFAZ-AM - AFTE (Prova II)#Q31]]
@@ -2985,9 +3588,32 @@ Experiências integradas no Microsoft Fabric *(Estratégia RFB · PDF 27, p. 6�
 - **Cenários práticos e benefícios:** BI corporativo, análise em tempo real (fraudes em e-commerce/bancos, monitoramento industrial) e ML integrado (ex.: modelo de churn treinado no OneLake e exibido no Power BI); <mark style="background:#fff88f">reduz licenças fragmentadas</mark>, armazenamento duplicado e esforço operacional (p. 12–14).
 
 > [!tip]- Lupa: OneLake e a convivência Lakehouse × Data Warehouse sem duplicação
-> **A ideia em uma frase:** no Microsoft Fabric, todas as ferramentas olham para a mesma pasta central (OneLake em formato Delta Lake), mudando apenas o motor de leitura (Spark, SQL ou Power BI) em vez de copiar dados de um sistema para outro.
-> **O passo a passo:** 1) os pipelines ingerem dados de fontes internas ou externas para o OneLake (via ETL se já tratados, ou ELT se brutos); 2) engenheiros e cientistas manipulam esses arquivos no Lakehouse com notebooks Spark/Python/R; 3) analistas consultam os mesmos dados via SQL no Data Warehouse ou constroem a camada semântica (fatos e dimensões); 4) o Power BI lê direto do OneLake herdando automaticamente as políticas de RBAC e Purview.
-> **O erro clássico:** afirmar que o Fabric substitui/descarta o Synapse e o Data Factory (ele **incorpora** suas capacidades), que o OneLake só armazena dados estruturados (aceita estruturados, semiestruturados e não estruturados) ou que o Power BI exige conectores externos/extrações manuais para ler o OneLake.
+> **A ideia em uma frase:** no Microsoft Fabric, todas as ferramentas olham para <mark style="background:#fff88f">a mesma pasta central</mark> (OneLake em formato Delta Lake). Muda apenas o motor de leitura (Spark, SQL ou Power BI), em vez de copiar dados de um sistema para outro.
+>
+> ```text
+> fontes internas ou externas
+>       │ [1] pipelines ingerem:
+>       │     ETL se já tratados,
+>       │     ELT se brutos
+>       ▼
+>    ONELAKE
+>       ├─ [2] Lakehouse
+>       │      engenheiros e cientistas,
+>       │      notebooks Spark/Python/R
+>       ├─ [3] Data Warehouse
+>       │      analistas, os mesmos dados
+>       │      via SQL
+>       └─ [4] Power BI
+>              lê direto do OneLake
+> ```
+>
+> - Os analistas consultam via SQL ou constroem a camada semântica (fatos e dimensões).
+> - O Power BI lê herdando automaticamente as políticas de RBAC e Purview.
+>
+> **O erro clássico:**
+> - Afirmar que o Fabric substitui/descarta o Synapse e o Data Factory (<mark style="background:rgba(255,0,0,0.25)">ele **incorpora** suas capacidades</mark>).
+> - Afirmar que o OneLake só armazena dados estruturados (aceita estruturados, semiestruturados e não estruturados).
+> - Afirmar que o Power BI exige conectores externos/extrações manuais para ler o OneLake.
 
 > [!warning]- Pendência de lastro e questões
 > - **Questões FGV no PDF 27:** **0 questões FGV** (o PDF traz apenas 20 questões inéditas do Prof. Diego, 2025, p. 14–21; incidência marcada como *baixíssima*).
