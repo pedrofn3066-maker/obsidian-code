@@ -140,8 +140,28 @@ cssclasses:
 
 > [!tip]- Lupa: montar a tabela-verdade
 > **A ideia em uma frase:** a tabela lista todas as combinações de V/F das simples e calcula o valor da composta em cada uma.
-> **Passo a passo:** conte as simples **distintas** (n) → desenhe 2ⁿ linhas → alterne V/F nas colunas das simples (a 1ª alterna 1 a 1, a 2ª de 2 em 2, a 3ª de 4 em 4…) → calcule dos conectivos mais internos para os mais externos.
-> **O erro clássico:** contar proposição repetida como se fosse nova (faz 2³ virar 2⁴) ou esquecer que "~" não muda o nº de linhas.
+>
+> **Passo a passo:**
+> 1. Conte as simples <mark style="background:#fff88f">**distintas**</mark> (n).
+> 2. Desenhe <span class="g-num">2ⁿ linhas</span>.
+> 3. Alterne V/F nas colunas das simples: a 1ª alterna 1 a 1, a 2ª de 2 em 2, a 3ª de 4 em 4…
+> 4. Calcule dos conectivos mais internos para os mais externos.
+>
+> ```text
+> 1ª   2ª   3ª
+> V    V    V
+> F    V    V
+> V    F    V
+> F    F    V
+> V    V    F
+> F    V    F
+> V    F    F
+> F    F    F
+> ```
+>
+> **O erro clássico:**
+> - contar proposição repetida como se fosse nova (faz 2³ virar 2⁴);
+> - esquecer que <mark style="background:rgba(255,0,0,0.25)">"~" não muda o nº de linhas</mark>.
 
 **Ordem de precedência** (E2 p. 3–6)
 
@@ -154,9 +174,18 @@ cssclasses:
 - ⚠️ <mark style="background:#fff88f">**Vírgula = parênteses:**</mark> sem vírgula vale a precedência ("Se p então q e r" → p→(q∧r)); com vírgula força outro agrupamento ("(Se p então q), e r" → (p→q)∧r).
 
 > [!tip]- Lupa: ordem de precedência
-> **A ideia em uma frase:** é a "hierarquia das operações" da lógica — decide qual conectivo se liga primeiro quando não há parênteses.
-> **Passo a passo:** ① resolva a negação do menor pedaço; ② ∧ e ∨ na ordem; ③ ⊻; ④ →; ⑤ ↔. Ex.: "não é verdade que p ou q" = ~(p∨q), porque a negação pega a composta inteira.
-> **O erro clássico:** tratar "Se p então q e r" como (p→q)∧r — sem vírgula, o "e" liga q e r dentro do consequente: p→(q∧r).
+> **A ideia em uma frase:** é a "hierarquia das operações" da lógica: decide qual conectivo se liga primeiro quando não há parênteses.
+>
+> **Passo a passo:**
+> 1. <mark style="background:#fff88f">Resolva a negação</mark> do menor pedaço.
+> 2. ∧ e ∨, na ordem.
+> 3. ⊻
+> 4. →
+> 5. ↔
+>
+> Ex.: "não é verdade que p ou q" = ~(p∨q), porque a negação pega a composta inteira.
+>
+> **O erro clássico:** tratar "Se p então q e r" como (p→q)∧r. Sem vírgula, o "e" liga q e r dentro do consequente: <mark style="background:rgba(255,0,0,0.25)">p→(q∧r)</mark>.
 
 **Parte 3: condicional e bicondicional**
 
@@ -215,9 +244,20 @@ cssclasses:
 - Descompasso língua × lógica: "não vou comer nada" ≡ "vou comer" (dupla negação coloquial).
 
 > [!tip]- Lupa: negação por antônimo é a armadilha
-> **A ideia em uma frase:** negar é inverter o valor lógico, não buscar a palavra "contrária" no dicionário.
-> **Passo a passo:** identifique o verbo principal → anteponha o "não" (ou "não é verdade que") → confira que a negação cobre todos os desfechos que não são o original. Ex.: "venceu" se nega com "não venceu", que inclui "perdeu" **e** "empatou".
-> **O erro clássico:** a banca põe "perdeu" como negação de "venceu" — perdeu é só UM dos casos de "não venceu".
+> **A ideia em uma frase:** negar é <mark style="background:#fff88f">inverter o valor lógico</mark>, não buscar a palavra "contrária" no dicionário.
+>
+> **Passo a passo:**
+> 1. Identifique o verbo principal.
+> 2. Anteponha o "não" (ou "não é verdade que").
+> 3. Confira que a negação cobre todos os desfechos que não são o original.
+>
+> ```text
+> "venceu"  ── negação ──→  "não venceu"
+>                           ├─ "perdeu"
+>                           └─ "empatou"
+> ```
+>
+> **O erro clássico:** a banca põe "perdeu" como negação de "venceu". Perdeu é <mark style="background:rgba(255,0,0,0.25)">só UM dos casos</mark> de "não venceu", que inclui "perdeu" **e** "empatou".
 
 **"não é verdade que" / "é falso que"** (E2 p. 11–12)
 
@@ -240,8 +280,12 @@ cssclasses:
 
 > [!tip]- Lupa: De Morgan só gera "ou" inclusivo
 > **A ideia em uma frase:** negar "e" vira "ou" (inclusivo), nunca "ou…ou…".
-> **Passo a passo:** ~(p∧q) ≡ ~p ∨ ~q — o conectivo resultante é a disjunção **inclusiva**.
-> **O erro clássico:** a banca põe a alternativa com "ou…ou…" (⊻) para pegar quem confunde "ou" com "ou exclusivo". "nem" em "ou nem" é só ênfase (= "ou não"), não "e não".
+>
+> **Passo a passo:** ~(p∧q) ≡ ~p ∨ ~q. O conectivo resultante é a <mark style="background:#fff88f">disjunção **inclusiva**</mark>.
+>
+> **O erro clássico:** a banca põe a alternativa com "ou…ou…" (⊻) para pegar quem confunde "ou" com "ou exclusivo".
+>
+> **Detalhe:** "nem" em "ou nem" é só ênfase (<mark style="background:rgba(255,0,0,0.25)">= "ou não"</mark>), não "e não".
 
 **Parte 6: quantificadores**
 
@@ -321,8 +365,16 @@ Principais regras de inferência (tautologias clássicas):
 
 > [!tip]- Lupa: questões clássicas de conectivos
 > **A ideia em uma frase:** com afirmações V, "ancore" numa proposição simples ou num formato fácil e propague os valores.
-> **Passo a passo:** ① ache a afirmação de formato fácil; ② use-a para fixar valores das simples; ③ regrida pelas condicionais (consequente F ⇒ antecedente F); ④ marque a alternativa que combina os valores.
-> **O erro clássico:** tentar "ler" a resposta sem fechar os valores, ou tratar conjunção/disjunção como se sempre dessem valor às simples (conjunção V dá as duas V; disjunção F dá as duas F — é só aí que decide).
+>
+> **Passo a passo:**
+> 1. Ache a afirmação de formato fácil.
+> 2. Use-a para fixar valores das simples.
+> 3. Regrida pelas condicionais (<mark style="background:#fff88f">consequente F ⇒ antecedente F</mark>).
+> 4. Marque a alternativa que combina os valores.
+>
+> **O erro clássico:**
+> - tentar "ler" a resposta sem fechar os valores;
+> - tratar conjunção/disjunção como se sempre dessem valor às simples. Só decide em dois casos: <mark style="background:rgba(255,0,0,0.25)">conjunção V dá as duas V; disjunção F dá as duas F</mark>.
 
 **Cartão de Wason** (E1 p. 136–189)
 
@@ -368,9 +420,21 @@ Principais regras de inferência (tautologias clássicas):
 > **Lastro:** Q19: PDF p. 10 · Q19 · Q13: PDF p. 3 · Q13
 
 > [!tip]- Lupa de prova: (P ^ ¬Q) v (¬P ^ Q) é o ou exclusivo
-> **O padrão:** dá P e Q com valores diferentes (P verdadeira, Q falsa) e pede o valor de (P ^ ¬Q) v (¬P ^ Q); a composta só vale quando P e Q diferem, ou seja, é a disjunção exclusiva (a coluna p v q em negrito da tabela). (padrão de 1 prova, não confirmado)
-> **A armadilha:** "(B) O valor lógico é falso, pois P e Q possuem valores lógicos diferentes" tem premissa verdadeira (P e Q de fato diferem) e conclusão trocada; "(C) O valor lógico é falso, pois a disjunção exige que as duas conjunções sejam verdadeiras" trata a disjunção como se fosse conjunção.
-> **Como resolver:** monte a linha da tabela com P = V e Q = F: ¬Q = V, então P ^ ¬Q = V; ¬P = F, então ¬P ^ Q = F. Pela tabela, a disjunção p v q é V se ao menos uma das duas for V (a conjunção p ^ q é que exige as duas), logo V v F = V.
+> **O padrão:** dá P e Q com valores diferentes (P verdadeira, Q falsa) e pede o valor de (P ^ ¬Q) v (¬P ^ Q). A composta <mark style="background:#fff88f">só vale quando P e Q diferem</mark>, ou seja, é a disjunção exclusiva (a coluna p v q em negrito da tabela). (padrão de 1 prova, não confirmado)
+>
+> **Como resolver:** monte a linha da tabela com P = V e Q = F.
+>
+> ```text
+> ¬Q = V   →   P ^ ¬Q = V ──┐
+>                           ├─→ V v F = V
+> ¬P = F   →   ¬P ^ Q = F ──┘
+> ```
+>
+> Pela tabela, a disjunção p v q é V <mark style="background:rgba(255,0,0,0.25)">se ao menos uma das duas for V</mark> (a conjunção p ^ q é que exige as duas).
+>
+> **A armadilha:**
+> - "(B) O valor lógico é falso, pois P e Q possuem valores lógicos diferentes": premissa verdadeira (P e Q de fato diferem) e conclusão trocada.
+> - "(C) O valor lógico é falso, pois a disjunção exige que as duas conjunções sejam verdadeiras": trata a disjunção como se fosse conjunção.
 
 > [!example]- Prova anterior: IBAM 2026 · Bragança Paulista · Q11 (gab. D · oficial)
 > **Trecho usado:** "Todo se nega por Algum / Existe um / Pelo menos um (nunca por "nenhum")"
@@ -383,9 +447,21 @@ Principais regras de inferência (tautologias clássicas):
 > **Lastro:** PDF p. 10 · Q20
 
 > [!tip]- Lupa de prova: contrapositiva não é inversa nem recíproca
-> **O padrão:** a prova lista formas de P → Q e pede quais são equivalentes: valem a disjunção (¬P v Q) e a contrapositiva (¬Q → ¬P); a negação (P ^ ¬Q) não é equivalente. (padrão de 1 prova, não confirmado)
+> **O padrão:** a prova lista formas de P → Q e pede quais são equivalentes. (padrão de 1 prova, não confirmado)
+>
+> | Forma | O que faz | Equivale a P → Q? |
+> | --- | --- | --- |
+> | ¬Q → ¬P (contrapositiva) | <mark style="background:#fff88f">nega e inverte os dois lados</mark> | **sim** |
+> | ¬P v Q (disjunção) | | **sim** |
+> | ¬P → ¬Q (inversa) | só nega, mantém a ordem | <mark style="background:rgba(255,0,0,0.25)">**não**</mark> |
+> | Q → P (recíproca) | só inverte a ordem, não nega nada | **não** |
+> | P ^ ¬Q (negação) | | **não** |
+>
 > **A armadilha:** "¬P → ¬Q é equivalente a P → Q" (inversa) e "P → Q é equivalente a Q → P" (recíproca) trocam a contrapositiva por formas que só negam ou só invertem a ordem.
-> **Como resolver:** confira cada afirmação com a lista de 1.6: só valem ~q → ~p (nega e inverte os dois lados) e ~p ∨ q; ¬P → ¬Q mantém a ordem e Q → P não nega nada, então nenhuma das duas aparece ali. A nota ainda não diz em palavras que inversa e recíproca não são equivalentes à condicional (lacuna registrada na prova resolvida).
+>
+> **Como resolver:** confira cada afirmação com a lista de 1.6: <span class="g-cond">só valem</span> ~q → ~p e ~p ∨ q. A inversa e a recíproca não aparecem ali.
+>
+> A nota ainda não diz em palavras que inversa e recíproca não são equivalentes à condicional (lacuna registrada na prova resolvida).
 
 #### Diagramas Lógicos e Lógica de Primeira Ordem
 - [ ] status [dom:: 0] [peso:: 2]
@@ -406,9 +482,21 @@ Principais regras de inferência (tautologias clássicas):
 - ⚠️ <mark style="background:rgba(255,0,0,0.25)">**Ordem de quantificadores aninhados importa:**</mark> $\forall x\,\exists y\,R(x,y)$ ("para cada $x$ existe um $y$, que pode variar com $x$") **não** equivale a $\exists y\,\forall x\,R(x,y)$ ("existe um único $y$ que serve para todos os $x$").
 
 > [!tip]- Lupa: por que $\forall$ usa condicional ($\rightarrow$) e $\exists$ usa conjunção ($\land$)
-> **A ideia em uma frase:** o quantificador universal restringe apenas os elementos que satisfazem $A(x)$ (por isso usa $\rightarrow$), enquanto o existencial afirma a existência de pelo menos um elemento que cumpre as duas propriedades ao mesmo tempo (por isso usa $\land$).
-> **Passo a passo:** ① "Todo $A$ é $B$" diz: *se* $x$ é $A$, *então* $x$ é $B$ $\implies \forall x\,(A(x) \rightarrow B(x))$. ② "Algum $A$ é $B$" diz: *existe* $x$ que é $A$ **e** é $B$ $\implies \exists x\,(A(x) \land B(x))$. ③ Ao negar $\forall x\,(A(x) \rightarrow B(x))$, troca-se $\forall$ por $\exists$ e aplica-se a negação da condicional $\neg(A \rightarrow B) \equiv A \land \neg B$, obtendo $\exists x\,(A(x) \land \neg B(x))$.
-> **O erro clássico:** escrever $\forall x\,(A(x) \land B(x))$ para "Todo $A$ é $B$" (isso diria que *todos os seres do universo* são $A$ e $B$) ou $\exists x\,(A(x) \rightarrow B(x))$ para "Algum $A$ é $B$".
+> **A ideia em uma frase:** o quantificador universal restringe apenas os elementos que satisfazem $A(x)$ (por isso usa $\rightarrow$); o existencial afirma a existência de pelo menos um elemento que cumpre as duas propriedades ao mesmo tempo (por isso usa $\land$).
+>
+> | Frase | Leitura | Símbolos |
+> | --- | --- | --- |
+> | "Todo $A$ é $B$" | *se* $x$ é $A$, *então* $x$ é $B$ | <mark style="background:#fff88f">$\forall x\,(A(x) \rightarrow B(x))$</mark> |
+> | "Algum $A$ é $B$" | *existe* $x$ que é $A$ **e** é $B$ | <mark style="background:rgba(255,0,0,0.25)">$\exists x\,(A(x) \land B(x))$</mark> |
+>
+> **Ao negar $\forall x\,(A(x) \rightarrow B(x))$:**
+> 1. Troca-se $\forall$ por $\exists$.
+> 2. Aplica-se a negação da condicional: $\neg(A \rightarrow B) \equiv A \land \neg B$.
+> 3. Obtém-se $\exists x\,(A(x) \land \neg B(x))$.
+>
+> **O erro clássico:**
+> - escrever $\forall x\,(A(x) \land B(x))$ para "Todo $A$ é $B$" (isso diria que *todos os seres do universo* são $A$ e $B$);
+> - escrever $\exists x\,(A(x) \rightarrow B(x))$ para "Algum $A$ é $B$".
 
 > [!info]- Ponte
 > - [[#- Teoria dos Conjuntos;]]: os diagramas de Venn das 4 categóricas e o teste de validade de argumentos por diagramas (PDF 5) ficam consolidados lá.
@@ -448,9 +536,29 @@ As fórmulas fundamentais (contrapositiva, →∨, ∨→, De Morgan, negação 
 - Termo que já vem negado: aplique a regra e <mark style="background:rgba(255,0,0,0.25)">**elimine a dupla negação**</mark>. Ex. do PDF: p→~a ≡ ~(~a)→~p ≡ a→~p, "Se Antônio for aprovado, então a prova não está difícil" (p. 14).
 
 > [!tip]- Lupa: escolher a regra pelo formato das alternativas
-> **A ideia:** a questão de equivalência é resolvida olhando primeiro **o conectivo das alternativas**, não o enunciado.
-> **Passo a passo:** ① escreva a frase em símbolos, guardando o "não" dentro da letra (c→~l). ② Olhe as alternativas: só condicionais → contrapositiva; "ou" → nega o 1º e mantém o 2º; "e" → só pode ser **negação** (p∧~q), nunca equivalência. ③ Aplique os passos da tabela e elimine a dupla negação. Exemplo do PDF (p. 23–24): "Se Marcos cozinha, então ele não lava a louça" = c→~l; a contrapositiva (l→~c) não estava nas alternativas; a →∨ deu ~c∨~l, "Marcos não cozinha ou não lava a louça".
-> **O erro clássico:** marcar a inversa ~p→~q (a mais "natural" no dia a dia) ou trocar equivalência por negação, respondendo "p e não q" quando o pedido era a equivalente.
+> **A ideia:** a questão de equivalência é resolvida olhando primeiro <mark style="background:#fff88f">**o conectivo das alternativas**</mark>, não o enunciado.
+>
+> **Passo a passo:**
+> 1. Escreva a frase em símbolos, guardando o "não" dentro da letra (c→~l).
+> 2. Olhe as alternativas:
+>
+> ```text
+> Conectivo das alternativas
+> ├─ só condicionais → contrapositiva
+> ├─ "ou" → nega o 1º e mantém o 2º
+> └─ "e"  → só pode ser NEGAÇÃO (p ∧ ~q),
+>           nunca equivalência
+> ```
+>
+> 3. Aplique os passos da tabela e elimine a dupla negação.
+>
+> **Exemplo do PDF (p. 23–24):** "Se Marcos cozinha, então ele não lava a louça" = c→~l.
+> - A contrapositiva (l→~c) não estava nas alternativas.
+> - A →∨ deu ~c∨~l, "Marcos não cozinha ou não lava a louça".
+>
+> **O erro clássico:**
+> - marcar a inversa ~p→~q (a mais "natural" no dia a dia);
+> - trocar equivalência por negação, respondendo <mark style="background:rgba(255,0,0,0.25)">"p e não q"</mark> quando o pedido era a equivalente.
 
 **Negação da conjunção em forma condicional** (aula 4, p. 84–88)
 
@@ -466,8 +574,22 @@ As fórmulas fundamentais (contrapositiva, →∨, ∨→, De Morgan, negação 
 
 > [!tip]- Lupa: conjunção de condicionais
 > **A ideia:** juntar duas regras com a mesma ponta. Se dois caminhos levam ao mesmo lugar, basta um **ou** outro; se um ponto de partida leva a dois lugares, leva a um **e** a outro.
-> **Passo a passo:** ① confira que as duas condicionais estão ligadas por **"e"**. ② Ache o termo comum. ③ Comum à direita (r) → junte os antecedentes com "ou"; comum à esquerda (p) → junte os consequentes com "e". Exemplo do PDF (p. 90): "Se há carência de recursos, o trabalho fica prejudicado" e "Se há carência de recursos, os beneficiários são mal atendidos" ≡ "Se há carência, então o trabalho fica prejudicado **e** os beneficiários são mal atendidos".
-> **O erro clássico:** trocar "ou" por "e" no consequente comum, ou partir de duas condicionais ligadas por "ou" (P→S)∨(Q→S), que não tem a mesma tabela (p. 93).
+>
+> **Passo a passo:** confira que as duas condicionais estão <span class="g-cond">ligadas por **"e"**</span> e ache o termo comum.
+>
+> ```text
+> Onde está o termo comum?
+> ├─ à direita (r)
+> │    → junte os antecedentes com "OU"
+> └─ à esquerda (p)
+>      → junte os consequentes com "E"
+> ```
+>
+> **Exemplo do PDF (p. 90):** "Se há carência de recursos, o trabalho fica prejudicado" e "Se há carência de recursos, os beneficiários são mal atendidos" ≡ "Se há carência, então o trabalho fica prejudicado <mark style="background:#fff88f">**e**</mark> os beneficiários são mal atendidos".
+>
+> **O erro clássico:**
+> - trocar "ou" por "e" no consequente comum;
+> - partir de duas condicionais ligadas por "ou" (P→S)∨(Q→S), que <mark style="background:rgba(255,0,0,0.25)">não tem a mesma tabela</mark> (p. 93).
 
 **Disjunção exclusiva (⊻) e bicondicional (↔): equivalências e negações** (aula 4, p. 84–85, 93–109)
 
@@ -484,8 +606,21 @@ As fórmulas fundamentais (contrapositiva, →∨, ∨→, De Morgan, negação 
 
 > [!tip]- Lupa: negar uma parcela × negar as duas
 > **A ideia:** na ⊻ e na ↔, cada "não" inverte o resultado. Negar **uma** parcela inverte uma vez (dá a negação); negar **as duas** inverte duas vezes (volta à equivalente).
-> **Passo a passo** (atalho de leitura do quadro, sem lastro): conte os "nãos" que você acrescentou e se trocou o conectivo (⊻ ↔ ↔ também inverte). Número **ímpar** de inversões → negação; **par** → equivalência. Ex.: p⊻q → (~p)⊻(~q): dois "nãos" = equivalente. p⊻q → p↔q: troca de conectivo = negação. p⊻q → (~p)↔q: um "não" + troca = equivalente.
-> **O erro clássico:** marcar (~p)⊻(~q) como negação de p⊻q. Foi a alternativa errada da questão do Flávio (servidor público × empresa privada): ela é equivalente, não negação (p. 99–100).
+>
+> **Passo a passo** (atalho de leitura do quadro, sem lastro): conte os "nãos" que você acrescentou e se trocou o conectivo (⊻ por ↔ também inverte). Número <mark style="background:#fff88f">**ímpar** de inversões → negação; **par** → equivalência</mark>.
+>
+> ```text
+> p ⊻ q  →  (~p) ⊻ (~q)
+>    dois "nãos"           = equivalente
+>
+> p ⊻ q  →  p ↔ q
+>    troca de conectivo    = negação
+>
+> p ⊻ q  →  (~p) ↔ q
+>    um "não" + troca      = equivalente
+> ```
+>
+> **O erro clássico:** marcar (~p)⊻(~q) como negação de p⊻q. Foi a alternativa errada da questão do Flávio (servidor público × empresa privada): ela é <mark style="background:rgba(255,0,0,0.25)">equivalente, não negação</mark> (p. 99–100).
 
 > [!example]- Padrão FGV no PDF (aula 4, p. 45–82 e 110–112)
 > O PDF traz 29 questões FGV comentadas (2021–2024: SEFAZ-MG 2023 AFRE, Senado 2022, TRT-16, Câmara dos Deputados 2023, MP-SP 2023, entre outras). Pelos enunciados, o pedido se divide entre **negação** e **equivalente**, quase sempre a partir de uma **condicional** com termo negativo ou composto ("Se a TV não está ligada, então eu estou dormindo ou estou lendo"). A prova da RFB de 2023 não teve questão de lógica proposicional (RLM foi probabilidade, combinatória, porcentagem e geometria).
@@ -528,9 +663,22 @@ As fórmulas fundamentais (contrapositiva, →∨, ∨→, De Morgan, negação 
 - Quando não é PA nem PG: calcular as **diferenças** entre termos; se as diferenças crescem em PA, <mark style="background:#fff88f">a **2ª diferença** é constante</mark>. Ex. FGV TJ-RO: 4,10,18,28 → dif 6,8,10 (+2).
 
 > [!tip]- Lupa: diferenças sucessivas
-> **A ideia em uma frase:** quando a sequência "acelera", olhe a diferença entre termos — e a diferença da diferença.
-> **Passo a passo:** ① subtraia cada termo do seguinte (1ª diferença); ② se a 1ª diferença não for constante, subtraia de novo (2ª diferença); ③ se a 2ª diferença for constante, a sequência é "quadrática" — prossiga somando.
-> **O erro clássico:** forçar PA quando a 1ª diferença já não é constante, sem descer para a 2ª diferença.
+> **A ideia em uma frase:** quando a sequência "acelera", olhe a diferença entre termos, e a <mark style="background:#fff88f">diferença da diferença</mark>.
+>
+> ```text
+> Subtraia cada termo do seguinte
+> (1ª diferença)
+>   │ não é constante
+>   ▼
+> Subtraia de novo
+> (2ª diferença)
+>   │ é constante
+>   ▼
+> Sequência "quadrática":
+> prossiga somando
+> ```
+>
+> **O erro clássico:** forçar PA quando a <mark style="background:rgba(255,0,0,0.25)">1ª diferença já não é constante</mark>, sem descer para a 2ª diferença.
 
 **Sequências intercaladas** (p. 12–13, 27–29)
 
@@ -589,9 +737,14 @@ As fórmulas fundamentais (contrapositiva, →∨, ∨→, De Morgan, negação 
 - **Deslocamentos e pontos cardeais:** decomponha cada trecho em eixo horizontal (Leste $+$ / Oeste $-$) e vertical (Norte $+$ / Sul $-$); <mark style="background:#fff88f">a distância final ao ponto inicial sai por Pitágoras</mark> ($\Delta x^2 + \Delta y^2 = d^2$).
 
 > [!tip]- Lupa: planificação de cubos e dados na FGV
-> **A ideia em uma frase:** duas faces opostas nunca podem aparecer juntas (adjacentes) numa mesma vista 3D do cubo.
-> **Passo a passo:** ① identifique os 3 pares de faces opostas na planificação (pule 1 quadrado em linha reta); ② elimine imediatamente qualquer alternativa que mostre duas faces opostas tocando-se; ③ se restarem duas alternativas, verifique o sentido horário/anti-horário dos símbolos em torno de um vértice comum.
-> **O erro clássico:** tentar "dobrar mentalmente" todas as 6 faces de uma vez em vez de eliminar pelos 3 pares opostos.
+> **A ideia em uma frase:** duas faces opostas <mark style="background:#fff88f">nunca podem aparecer juntas</mark> (adjacentes) numa mesma vista 3D do cubo.
+>
+> **Passo a passo:**
+> 1. Identifique os 3 pares de faces opostas na planificação (<span class="g-num">pule 1 quadrado</span> em linha reta).
+> 2. Elimine imediatamente qualquer alternativa que mostre duas faces opostas tocando-se.
+> 3. Se restarem duas alternativas, verifique o sentido horário/anti-horário dos símbolos em torno de um vértice comum.
+>
+> **O erro clássico:** tentar "dobrar mentalmente" todas as 6 faces de uma vez em vez de <mark style="background:rgba(255,0,0,0.25)">eliminar pelos 3 pares opostos</mark>.
 
 > [!example]- Prova anterior: FGV 2022 · SEFAZ-AM (Prova I) · Q16 (gab. B · oficial)
 > **Trecho usado:** — (a nota não traz o ponto decisivo; ver a prova resolvida)
@@ -618,9 +771,20 @@ As fórmulas fundamentais (contrapositiva, →∨, ∨→, De Morgan, negação 
 - **Meses:** 31 dias (jan, mar, mai, jul, ago, out, dez); 30 dias (abr, jun, set, nov); fev tem 28 (comum) ou 29 (bissexto).
 
 > [!tip]- Lupa: salto de datas entre anos (FGV)
-> **A ideia em uma frase:** cada ano comum soma $+1$ dia da semana e cada 29 de fevereiro atravessado soma mais $+1$.
-> **Passo a passo:** ① conte quantos anos inteiros existem entre as datas; ② conte quantos dias **29/fev** existem estritamente no intervalo; ③ some ambos os valores, tire o resto da divisão por 7 e avance (ou recue, se for para o passado) a partir do dia da semana inicial.
-> **O erro clássico:** contar o ano bissexto mesmo quando a data está **antes** de 29/fev (no ano final) ou **depois** de 29/fev (no ano inicial), somando $+2$ onde só houve $+1$.
+> **A ideia em uma frase:** cada ano comum soma <span class="g-num">$+1$ dia da semana</span> e cada 29 de fevereiro atravessado soma mais $+1$.
+>
+> ```text
+>   anos inteiros entre as datas
+> + dias 29/fev estritamente no intervalo
+> ───────────────────────────────────────
+>   soma ÷ 7 → fique com o resto
+>   │
+>   ▼
+> avance a partir do dia da semana inicial
+> (ou recue, se for para o passado)
+> ```
+>
+> **O erro clássico:** contar o ano bissexto mesmo quando a data está <mark style="background:rgba(255,0,0,0.25)">**antes** de 29/fev</mark> (no ano final) ou **depois** de 29/fev (no ano inicial), somando $+2$ onde só houve $+1$.
 
 > [!question]- Cobrado em prova (FGV, 17 questões — Ficha 04: PDF 9 — Orientação Temporal)
 > - **PDF 9 (seção 9.1) — Orientação Temporal e Calendários (17):** PC RN 2020 (Uma delegacia de polícia atende aos cidadãos todos os dias. O novo escrivão…, gab. B, p. 24) · Pref Salvador/BA 2017 (A cidade de Salvador foi fundada em 29 de março de 1549, uma sexta-feira.…, gab. B, p. 30) · SEFAZ AM 2022 (Ana arruma o seu armário toda segunda sexta-feira de cada mês. Se Ana arrumou…, gab. C, p. 33) · AL TO 2024 (Certo programa de rádio tem 1 hora e 55 minutos de duração. A partir do…, gab. B, p. 34) · CM São Paulo/SP 2024 (Na cidade suíça de Solothurn cada dia é dividido em 22 horas e cada hora é…, gab. E, p. 36) · CM Fortaleza/CE 2024 (Todos os dias, de segunda a sexta, João faz exatamente 20 flexões de braço…, gab. B, p. 37) · AL TO 2024 (Ana trabalha em sistema de home-office, mas precisa comparecer ao escritório…, gab. D, p. 38) · AL TO 2024 (Em certo ano, o dia 1º de agosto cai em um domingo. Logo, o dia 1º de…, gab. C, p. 39) · DNIT 2024 (Priscila deve fazer um tratamento recomendado pelo seu médico que consiste em…, gab. A, p. 40) · Câmara dos Deputados 2023 (Em uma certa galáxia distante, a civilização dos Vascões tem um sistema de…, gab. D, p. 41) · Câmara dos Deputados 2023 (Um relógio digital mostra as horas, de 0 a 23, e os minutos, de 0 a 59. Ele é…, gab. A, p. 43) · Poder Judiciário da União 2022 (Três amigos, A, B e C, trabalham juntos. Certo dia, os três almoçaram no…, gab. A, p. 44) · Senado Federal 2022 (Paulo termina seus estudos na faculdade às 16h. Nessa mesma hora, Dora sai de…, gab. C, p. 46) · SEFAZ AM 2022 (Ângela, Bárbara e Carla marcaram de se encontrar às 18h30min. Ana foi a…, gab. B, p. 46) · CM Taubaté/SP 2022 (Um calendário é uma tabela em que cada dia do ano está associado a um dia da…, gab. B, p. 48) · CM Taubaté/SP 2022 (Regina iniciou um tratamento médico que consiste em tomar 1 comprimido de…, gab. E, p. 49) · Poder Judiciário da União 2022 (No Brasil, o Dia das Mães é comemorado no segundo domingo de maio. Em um…, gab. C, p. 50).
@@ -650,8 +814,14 @@ As fórmulas fundamentais (contrapositiva, →∨, ∨→, De Morgan, negação 
 
 > [!tip]- Lupa: associação lógica pela tabela
 > **A ideia em uma frase:** a tabela cruza pessoa × atributo e elimina o que não pode ser, até sobrar uma combinação por linha/coluna.
-> **Passo a passo:** ① liste os grupos; ② monte a tabela (pessoas × atributos); ③ marque com ✓ o que o enunciado afirma e ✗ o que exclui; ④ complete por eliminação cruzada (um ✓ numa linha elimina a coluna nas demais).
-> **O erro clássico:** marcar combinação "possível" como certa antes de esgotar as eliminações — a resposta é a combinação **forçada**.
+>
+> **Passo a passo:**
+> 1. Liste os grupos.
+> 2. Monte a tabela (pessoas × atributos).
+> 3. Marque com ✓ o que o enunciado afirma e ✗ o que exclui.
+> 4. Complete por eliminação cruzada (<mark style="background:#fff88f">um ✓ numa linha elimina a coluna nas demais</mark>).
+>
+> **O erro clássico:** marcar combinação "possível" como certa antes de esgotar as eliminações. A resposta é a <mark style="background:rgba(255,0,0,0.25)">combinação **forçada**</mark>.
 
 **2. Verdades, mentiras e autorreferência**
 
@@ -727,8 +897,20 @@ As fórmulas fundamentais (contrapositiva, →∨, ∨→, De Morgan, negação 
 
 > [!tip]- Lupa de prova: Problemas diversos de lógica
 > **O padrão:** idades dadas só por relações ("3 anos mais velho", "6 anos mais nova") e um ano de referência (FGV 2024 SMF-Cuiabá Q16).
-> **A armadilha:** ano de nascimento maior é pessoa **mais nova**: em (A) "Oscar é mais velho que Marcela" (Oscar 1994 × Marcela 1989).
-> **Como resolver:** converta cada relação em ano de nascimento e ponha numa linha (fila/ordenação, regra acima); só então compare.
+>
+> **A armadilha:** <mark style="background:rgba(255,0,0,0.25)">ano de nascimento maior é pessoa **mais nova**</mark>. Foi o caso em (A) "Oscar é mais velho que Marcela":
+>
+> ```text
+> ano menor ───────────────→ ano maior
+> mais velho                 mais novo
+>    1989                       1994
+>   Marcela                     Oscar
+> ```
+>
+> **Como resolver:**
+> 1. <mark style="background:#fff88f">Converta cada relação em ano de nascimento</mark>.
+> 2. Ponha numa linha (fila/ordenação, regra acima).
+> 3. Só então compare.
 
 > [!example]- Prova anterior: FGV 2021 · SEFAZ-ES (Gerais) · Q12 (gab. D · oficial)
 > **Trecho usado:** "Personagem-tipo (SEFAZ-RS 2018): auditor sempre diz a verdade, sonegador sempre mente → classificar por contradição."
@@ -860,9 +1042,16 @@ As fórmulas fundamentais (contrapositiva, →∨, ∨→, De Morgan, negação 
   - ⚠️ <mark style="background:rgba(255,0,0,0.25)">**Hora decimal ≠ hora:minuto:**</mark> $1{,}25\text{ h} = 1\text{ h} + 0{,}25 \times 60\text{ min} = 1\text{ h }15\text{ min}$ (nunca $1\text{ h }25\text{ min}$!).
 
 > [!tip]- Lupa: saltos de área/volume e hora decimal
-> **A ideia em uma frase:** o expoente da unidade ($\text{m}^1, \text{m}^2, \text{m}^3$) diz quantas casas decimais a vírgula anda a cada degrau da escada; no tempo, multiplique a parte decimal por 60.
-> **Passo a passo:** ① de $\text{m}^2$ para $\text{cm}^2$ são 2 degraus à direita $\implies 2 \times 2 = 4$ casas ($\times 10^4$). ② Para converter volume em litros, leve tudo para $\text{dm}^3$ (pois $1\text{ dm}^3 = 1\text{ L}$) ou $\text{m}^3$ ($\times 1.000$). ③ Em tempo decimal (ex.: $2{,}4\text{ h}$), separe a parte inteira ($2\text{ h}$) e multiplique a decimal por $60$ ($0{,}4 \times 60 = 24\text{ min}$).
-> **O erro clássico:** andar apenas 1 casa por degrau em $\text{m}^2$ ou $\text{m}^3$, ou ler $2{,}4\text{ h}$ como $2\text{ h }40\text{ min}$.
+> **A ideia em uma frase:** o expoente da unidade ($\text{m}^1, \text{m}^2, \text{m}^3$) diz <mark style="background:#fff88f">quantas casas decimais a vírgula anda a cada degrau</mark> da escada; no tempo, multiplique a parte decimal por 60.
+>
+> **Passo a passo:**
+> 1. **Área:** de $\text{m}^2$ para $\text{cm}^2$ são 2 degraus à direita $\implies 2 \times 2 = 4$ casas ($\times 10^4$).
+> 2. **Volume em litros:** leve tudo para $\text{dm}^3$ (pois <span class="g-num">$1\text{ dm}^3 = 1\text{ L}$</span>) ou $\text{m}^3$ ($\times 1.000$).
+> 3. **Tempo decimal** (ex.: $2{,}4\text{ h}$): separe a parte inteira ($2\text{ h}$) e multiplique a decimal por $60$ ($0{,}4 \times 60 = 24\text{ min}$).
+>
+> **O erro clássico:**
+> - andar apenas 1 casa por degrau em $\text{m}^2$ ou $\text{m}^3$;
+> - ler $2{,}4\text{ h}$ como <mark style="background:rgba(255,0,0,0.25)">$2\text{ h }40\text{ min}$</mark>.
 
 > [!question]- Cobrado em prova (FGV, 47 questões — Ficha 06: PDF 14)
 > - **PDF 14 — Unidades de Medida e Tempo (47):** PM SP 2024 (O prefixo peta aplicado a qualquer unidade significa 2⁵⁰ vezes essa unidade.…, gab. C, p. 26) · PM SP 2024 (Uma caixa tem dimensões internas de 8 cm x 8 cm x 15 cm. A capacidade dessa…, gab. D, p. 27) · ALEP 2024 (João tem uma piscina na forma de um paralelepípedo reto retângulo, com 250cm…, gab. B, p. 28) · PM SP 2022 (No futebol, para a cobrança de uma falta, a barreira deve ficar a 10 jardas…, gab. B, p. 30) · BANESTES 2021 (Em nosso país, as áreas de terrenos são medidas com unidades diversas, como,…, gab. D, p. 31) · IMBEL 2021 (Para utilizar certo desinfetante, a medida de uma tampa da embalagem do…, gab. B, p. 32) · IMBEL 2021 (O volume de água contido em um reservatório é de 23500 cm3. Esse volume…, gab. C, p. 33) · IMBEL 2021 (O calibre de uma arma representa o diâmetro do projetil que ela utiliza. Se…, gab. C, p. 34) · IMBEL 2021 (Um recipiente tem 4500 cm³ de volume. O volume desse recipiente expresso em…, gab. D, p. 35) · IBGE 2019 (Joana construiu um muro em 3 dias. No primeiro dia, ela construiu 7 metros e…, gab. D, p. 36) · Pref Angra dos Reis/RJ 2019 (Em uma escola, uma bebida para o lanche das crianças é feita diluindo-se 2…, gab. D, p. 37) · BANESTES 2018 (1 cm³ de gesso tem 1,4 g de massa. A massa de 1 m³ de gesso é:, gab. D, p. 38) · SMAG Boa Vista/RR 2018 (Uma empresa vende sucos naturais de frutas do Norte em garrafas de 750 ml.…, gab. B, p. 40) · SASDH Niterói 2018 (Uma jarra contém 2 litros de suco de laranja. Após serem servidos 4 copos com…, gab. C, p. 41) · ALE-RO 2018 (O piso de uma sala retangular com 6 metros de comprimento e 4 metros de…, gab. E, p. 41) · IBGE 2017 (Uma corda de 7 metros e 20 centímetros de comprimento foi dividida em três…, gab. A, p. 43) · Pref Salvador/BA 2017 (Uma fábrica de bebidas vai engarrafar todo a cerveja contida em 8 barris.…, gab. E, p. 44) · TJ SC 2014 (Para medir áreas de sítios e fazendas usam-se principalmente duas medidas: o…, gab. B, p. 45) · Prefeitura de Osasco (SP) 2014 (A capacidade de certa panela é de 3,6 litros. Amélia pretende encher a panela…, gab. B, p. 46) · Prefeitura de Osasco (SP) 2014 (Um caminhão carrega 40 toneladas de sal moído em sacos de 25 quilogramas. 3 3…, gab. D, p. 46) · CM Recife/PE 2014 (O corpo humano possui cerca de 50 bilhões de células e a população brasileira…, gab. D, p. 47) · PM SP 2024 (Uma máquina leva 2 minutos e 15 segundos (2min15s) para imprimir e encadernar…, gab. E, p. 54) · ALE SC 2024 (Cecília fez, em sua academia, um treinamento de 25 minutos por dia de…, gab. C, p. 55) · PM RJ 2024 (Certa série de televisão tem 3 temporadas. Cada temporada contém 6 episódios…, gab. B, p. 56) · PC RJ 2021 (Em certa corrida de Fórmula 1, o vencedor percorreu as 75 voltas programadas…, gab. E, p. 56) · PC AM 2021 (Um relógio que atrasa 2 minutos por dia, todos os dias, foi acertado à meia…, gab. A, p. 57) · PM AM 2021 (O soldado Golias mediu o comprimento de sua cama em palmos e encontrou 8…, gab. C, p. 58) · IMBEL 2021 (Neuza trabalha em uma fábrica, mas almoça fora. Certo dia, o relógio de ponto…, gab. E, p. 59) · IMBEL 2021 (Em certo país X o tempo é marcado de forma diferente da nossa. No país X cada…, gab. C, p. 60) · Pref Salvador/BA 2019 (Um caminhão pesado levou uma carga de Salvador a Aracaju, e o tempo de viagem…, gab. A, p. 62) · Pref Angra dos Reis/RJ 2019 (9h 18min 8h 14min −6h 48min 8h 14min 7h 74min 8h 14min −6h 48min = 7h 74min…, gab. C, p. 62) · Pref Angra dos Reis/RJ 2019 (O plantão de Débora é de 5 horas de trabalho e mais 20 minutos para o lanche.…, gab. D, p. 63) · Pref Salvador/BA 2019 (Maria, Carla e Daniela marcaram um encontro às 19h. Maria chegou às 18h48,…, gab. E, p. 64) · IBGE 2019 (O local do trabalho de Anderson não é próximo de sua casa. Durante uma…, gab. A, p. 65) · BANESTES 2018 (No Rio de Janeiro, no dia 24 de dezembro de 2017, o sol se pôs às 19h39min e,…, gab. B, p. 66) · BANESTES 2018 (Para montar certo aparelho um operário demora 25 minutos. Trabalhando…, gab. B, p. 66) · BANESTES 2018 (Fátima começou a fazer sua declaração do Imposto de Renda às 14h35min. Ao…, gab. D, p. 67) · BANESTES 2018 (Os amigos Mário, Daniela e Tomás correram a meia maratona de Vitória. Mário…, gab. A, p. 68) · SMAG Boa Vista/RR 2018 (João mora em Boa Vista e foi, em seu carro, visitar sua mãe que mora em…, gab. A, p. 68) · TJ SC 2018 (Em sua empresa, quando Hugo trabalha além do tempo regulamentar, esse tempo…, gab. C, p. 69) · SASDH Niterói 2018 (Certo dia, por causa de um intenso temporal ocorrido na noite anterior, 7…, gab. E, p. 70) · Poder Judiciário da União 2017 (No mês de julho deste ano, em Florianópolis, o sol se pôs no dia 2 às…, gab. D, p. 71) · Pref Salvador/BA 2017 (O empregado de um edifício de apartamentos deve garantir o abastecimento de…, gab. B, p. 72) · IBGE 2017 (Carlos viajou com seu carro de Recife a Aracaju. Saiu de Recife, dirigiu…, gab. D, p. 73) · MP BA 2017 (Antônio, Bruno e Cícero combinaram de se encontrar, certo dia, na rodoviária…, gab. C, p. 74) · Pref. Salvador 2017 (Um milhão de segundos correspondem a, gab. D, p. 75) · Pref Niterói/RJ 2015 (Uma máquina é capaz de imprimir e encadernar cada exemplar de um determinado…, gab. E, p. 76).
@@ -920,9 +1109,19 @@ As fórmulas fundamentais (contrapositiva, →∨, ∨→, De Morgan, negação 
 - Aplicações: **reencontro periódico** (ônibus/medicamentos) → MMC; **sobras iguais** → x − r é múltiplo comum.
 
 > [!tip]- Lupa: MMC ou MDC?
-> **A ideia em uma frase:** MMC junta os ciclos para achar o próximo encontro; MDC divide em grupos iguais o maior possível.
-> **Passo a passo:** "a cada X dias se repetem" (reencontro) → MMC; "dividir em grupos iguais / maior pacote comum" → MDC; "sobra r em duas divisões" → trabalhe com (x − r).
-> **O erro clássico:** trocar os dois — o problema de reencontro pede MMC (resultado grande), o de dividir pede MDC (resultado pequeno).
+> **A ideia em uma frase:** MMC <mark style="background:#fff88f">junta os ciclos</mark> para achar o próximo encontro; MDC divide em grupos iguais o maior possível.
+>
+> ```text
+> O que o enunciado diz?
+> ├─ "a cada X dias se repetem"
+> │    (reencontro) → MMC
+> ├─ "dividir em grupos iguais" /
+> │  "maior pacote comum" → MDC
+> └─ "sobra r em duas divisões"
+>      → trabalhe com (x − r)
+> ```
+>
+> **O erro clássico:** trocar os dois. O problema de <mark style="background:rgba(255,0,0,0.25)">reencontro pede MMC (resultado grande)</mark>; o de dividir pede MDC (resultado pequeno).
 
 > [!example]- Prova anterior: FGV 2023 · RFB Analista (Gerais) · Q28 (gab. A · oficial)
 > **Trecho usado:** "MDC: só os primos comuns, com os menores expoentes"
@@ -931,8 +1130,25 @@ As fórmulas fundamentais (contrapositiva, →∨, ∨→, De Morgan, negação 
 
 > [!tip]- Lupa de prova: MDC geométrico — menor número de quadrados iguais
 > **O padrão:** ATRFB 2023 Q28, dividir o retângulo no menor número de quadrados iguais; esta regra só apareceu aqui até agora (padrão de 1 prova, não confirmado). A SEFAZ-AM 2022 Q17 cobrou resto na divisão.
-> **A armadilha:** Trabalhar com decimais sem converter para inteiros (81,0 e 70,2 → 810 e 702 mm) ou usar divisor menor que o MDC (gera mais quadrados, não o mínimo).
-> **Como resolver:** Multiplique por 10 para eliminar vírgula, ache o MDC para o lado máximo e multiplique os quocientes `(L1/MDC) × (L2/MDC)`.
+>
+> **Como resolver:**
+>
+> ```text
+> 81,0 e 70,2
+>    │ × 10, para eliminar a vírgula
+>    ▼
+> 810 e 702 mm
+>    │ MDC
+>    ▼
+> lado máximo do quadrado
+>    │ multiplique os quocientes
+>    ▼
+> (L1/MDC) × (L2/MDC)
+> ```
+>
+> **A armadilha:**
+> - trabalhar com decimais <mark style="background:rgba(255,0,0,0.25)">sem converter para inteiros</mark>;
+> - usar divisor menor que o MDC (gera mais quadrados, não o mínimo). O <mark style="background:#fff88f">lado máximo é o MDC</mark>.
 
 > [!example]- Prova anterior: FGV 2024 · SMF-Cuiabá (Manhã) · Q20 (gab. C · oficial, definitivo)
 > **Trecho usado:** — (a nota não traz o ponto decisivo; ver a prova resolvida)
@@ -941,8 +1157,18 @@ As fórmulas fundamentais (contrapositiva, →∨, ∨→, De Morgan, negação 
 
 > [!tip]- Lupa de prova: MMC e MDC
 > **O padrão:** o número deixa o mesmo resto na divisão por dois divisores e está num intervalo (FGV 2024 SMF-Cuiabá Q20).
-> **A armadilha:** parar no MMC: 77 é ímpar e cai em "(A) é ímpar", mas o número é 77 + 1 = 78.
-> **Como resolver:** (inferência; a nota não traz a regra do resto) N − resto é múltiplo comum: N = MMC × k + resto, e escolha o k que cai no intervalo.
+>
+> **Como resolver** (inferência; a nota não traz a regra do resto): <mark style="background:#fff88f">N − resto é múltiplo comum</mark>.
+>
+> ```text
+> N = MMC × k + resto
+>       │
+>       └─ escolha o k que cai no intervalo
+>
+> Na prova:  77 + 1 = 78
+> ```
+>
+> **A armadilha:** parar no MMC. 77 é ímpar e cai em "(A) é ímpar", mas <mark style="background:rgba(255,0,0,0.25)">o número é 77 + 1 = 78</mark>.
 
 > [!example]- Prova anterior: FGV 2022 · SEFAZ-AM (Prova I) · Q17 (gab. D · oficial)
 > **Trecho usado:** — (a nota não traz o ponto decisivo; ver a prova resolvida)
@@ -983,9 +1209,26 @@ Operações entre conjuntos (PDF 11, p. 13–28):
 - **Com universo $U$:** $n(U) = n(A \cup B \cup C) + n(\text{nenhum})$.
 
 > [!tip]- Lupa: Inclusão-Exclusão em 3 conjuntos (preenchimento de dentro para fora)
-> **A ideia em uma frase:** quem pertence a 2 ou 3 conjuntos é contado mais de uma vez quando somamos os totais — preencha o diagrama de Venn **sempre do miolo para as bordas**.
-> **Passo a passo:** ① escreva primeiro a interseção tripla $x = n(A \cap B \cap C)$; ② nas três interseções duplas, subtraia $x$ para achar o "somente dois"; ③ nas bordas ("somente $A$"), subtraia as duas interseções duplas já preenchidas e o miolo $x$; ④ some todas as 7 regiões + "nenhum" e iguale ao total $n(U)$.
-> **O erro clássico:** ler "10 gostam de A e B" como se fosse "10 gostam **somente** de A e B", esquecendo de descontar o miolo $A \cap B \cap C$.
+> **A ideia em uma frase:** quem pertence a 2 ou 3 conjuntos é contado mais de uma vez quando somamos os totais. Preencha o diagrama de Venn <mark style="background:#fff88f">**sempre do miolo para as bordas**</mark>.
+>
+> ```text
+> ① miolo: a interseção tripla x
+>      │
+>      ▼
+> ② "somente dois"
+>    = interseção dupla − x
+>      │
+>      ▼
+> ③ "somente A"
+>    = A − as duas duplas já preenchidas − x
+>      │
+>      ▼
+> ④ 7 regiões + "nenhum" = total n(U)
+> ```
+>
+> O miolo é $x = n(A \cap B \cap C)$, e o passo ② se repete nas três interseções duplas.
+>
+> **O erro clássico:** ler "10 gostam de A e B" como se fosse "10 gostam <mark style="background:rgba(255,0,0,0.25)">**somente** de A e B</mark>", esquecendo de descontar o miolo $A \cap B \cap C$.
 
 **3. Os diagramas das proposições e a validade de argumentos**
 
@@ -1008,9 +1251,23 @@ Operações entre conjuntos (PDF 11, p. 13–28):
 - ⚠️ Marcar alternativa que é apenas **possível** (mas não obrigatória) é o erro clássico.
 
 > [!tip]- Lupa: o diagrama só prova o obrigatório
-> **A ideia em uma frase:** o diagrama mostra o que as premissas **forçam**; tudo que admite mais de um desenho ainda não está provado.
-> **Passo a passo:** ① desenhe as premissas; ② teste se a conclusão é obrigatória em todo desenho; ③ procure um desenho alternativo que mantenha as premissas e quebre a conclusão — achou, o argumento cai.
-> **O erro clássico:** inverter "Todo A é B" em "Todo B é A" (o círculo grande não cabe no pequeno), e negar "todo" por "nenhum".
+> **A ideia em uma frase:** o diagrama mostra o que as premissas <mark style="background:#fff88f">**forçam**</mark>; tudo que admite mais de um desenho ainda não está provado.
+>
+> ```text
+> Desenhe as premissas
+>   │
+>   ▼
+> A conclusão é obrigatória em todo desenho?
+>   │
+>   ▼
+> Procure um desenho alternativo que
+> mantenha as premissas e quebre a conclusão
+>   └─ achou → o argumento cai
+> ```
+>
+> **O erro clássico:**
+> - inverter "Todo A é B" em "Todo B é A" (<mark style="background:rgba(255,0,0,0.25)">o círculo grande não cabe no pequeno</mark>);
+> - negar "todo" por "nenhum".
 
 **4. Os conjuntos numéricos**
 
@@ -1113,8 +1370,20 @@ Senha de 7 caracteres: 2 letras distintas de A a E, 2 símbolos distintos entre 
 
 > [!tip]- Lupa: partições (dividir ou não por $r!$) e Kaplansky
 > **A ideia em uma frase:** divida por $r!$ só quando trocar dois grupos de mesmo tamanho **não** gera uma nova distribuição; em "não podem ficar juntos", encaixe os elementos nos espaços entre os demais (Kaplansky).
-> **Passo a passo:** ① em partições, pergunte: "os grupos têm nome/função diferente (equipe A × equipe B)?" Se sim, **não** divide por $r!$; se são apenas "grupos de 2 pessoas", divide por $r!$. ② Em "sem consecutivos" em fila, aplique direto $\binom{n-p+1}{p}$ (equivalente a colocar $p$ objetos nos $n-p+1$ intervalos).
-> **O erro clássico:** esquecer de dividir por $r!$ em grupos sem rótulo de mesmo tamanho, ou dividir por $r!$ quando os grupos tinham rótulos diferentes (ex.: 3 auditores distintos na Q17 SEFAZ-CE 2026).
+>
+> ```text
+> Partição: os grupos têm nome ou função
+> diferente (equipe A × equipe B)?
+> ├─ sim → NÃO divide por r!
+> └─ não, são apenas "grupos de 2 pessoas"
+>      → divide por r!
+> ```
+>
+> **"Sem consecutivos" em fila:** aplique direto <mark style="background:#fff88f">$\binom{n-p+1}{p}$</mark> (equivalente a colocar $p$ objetos nos $n-p+1$ intervalos).
+>
+> **O erro clássico:**
+> - esquecer de dividir por $r!$ em grupos <span class="g-cond">sem rótulo de mesmo tamanho</span>;
+> - dividir por $r!$ quando os <mark style="background:rgba(255,0,0,0.25)">grupos tinham rótulos diferentes</mark> (ex.: 3 auditores distintos na Q17 SEFAZ-CE 2026).
 
 **Como caiu em prova**
 
@@ -1135,8 +1404,14 @@ Senha de 7 caracteres: 2 letras distintas de A a E, 2 símbolos distintos entre 
 
 > [!tip]- Lupa de prova: Técnica do bloco + permutação com repetição
 > **O padrão:** a técnica do bloco (letras juntas) caiu nas duas provas da RFB de 2023 (AFRFB Q23 e ATRFB Q31); a repetição de letras, só na ATRFB.
-> **A armadilha:** Esquecer de dividir por `2!` em uma das letras repetidas (ex.: A em A,U,A,E ou D em S,D,D → gera o distrator 288 em vez de 144).
-> **Como resolver:** Conte repetições separadamente fora do bloco e dentro do bloco, aplicando `n!/a!` em ambas as etapas.
+>
+> **A armadilha:** esquecer de dividir por `2!` em uma das letras repetidas (ex.: A em A,U,A,E ou D em S,D,D). Isso gera o distrator 288 <mark style="background:rgba(255,0,0,0.25)">em vez de 144</mark>.
+>
+> **Como resolver:** conte repetições separadamente:
+> 1. fora do bloco;
+> 2. dentro do bloco.
+>
+> Aplique `n!/a!` <mark style="background:#fff88f">em ambas as etapas</mark>.
 
 > [!example]- Prova anterior: FGV 2023 · SEFAZ-MG (Gerais) · Q16 (gab. D · oficial)
 > **Trecho usado:** — (a nota não traz o ponto decisivo; ver a prova resolvida)
@@ -1190,9 +1465,15 @@ Senha de 7 caracteres: 2 letras distintas de A a E, 2 símbolos distintos entre 
 - <mark>Direta: razão constante k = M/P</mark> (crescem juntas). <mark>Inversa: produto constante k = P·T</mark> (uma sobe, a outra desce).
 
 > [!tip]- Lupa: direta × inversa
-> **A ideia em uma frase:** direta = o quociente é fixo; inversa = o produto é fixo.
-> **Passo a passo:** dobre uma grandeza — se a outra dobra, direta; se cai pela metade, inversa.
-> **O erro clássico:** aplicar "multiplica cruzado" nas inversas (é o oposto) — daí a importância de classificar antes de equacionar.
+> **A ideia em uma frase:** direta = o <mark style="background:#fff88f">quociente é fixo</mark>; inversa = o <mark style="background:rgba(255,0,0,0.25)">produto é fixo</mark>.
+>
+> ```text
+> Dobre uma grandeza. A outra...
+> ├─ dobra → DIRETA
+> └─ cai pela metade → INVERSA
+> ```
+>
+> **O erro clássico:** aplicar "multiplica cruzado" nas inversas (é o oposto). Daí a importância de classificar antes de equacionar.
 
 **Escala, velocidade e vazão** (p. 186)
 
@@ -1208,9 +1489,23 @@ Senha de 7 caracteres: 2 letras distintas de A a E, 2 símbolos distintos entre 
 - **Torneiras / trabalho conjunto:** somam-se as vazões/produtividades individuais: <mark>$\frac{1}{T} = \frac{1}{t_1} + \frac{1}{t_2} - \frac{1}{t_{\text{ralo}}}$</mark>.
 
 > [!tip]- Lupa: divisão inversamente proporcional sem frações feias
-> **A ideia em uma frase:** dividir inversamente a $(a, b, c)$ é dividir diretamente aos inversos $(1/a, 1/b, 1/c)$.
-> **Passo a passo:** ① escreva as frações $1/a, 1/b, 1/c$; ② multiplique todas pelo $\text{MMC}(a,b,c)$ para virar inteiros; ③ divida o total **diretamente** por esses inteiros via constante $k$. Ex. ilustrativo (sem lastro): inversamente a $(2, 3, 6) \xrightarrow{\times 6}$ diretamente a $(3, 2, 1)$ (soma $= 6$).
-> **O erro clássico:** esquecer de inverter ou somar $2 + 3 + 6$ direto no denominador.
+> **A ideia em uma frase:** dividir inversamente a $(a, b, c)$ é <mark style="background:#fff88f">dividir diretamente aos inversos</mark> $(1/a, 1/b, 1/c)$.
+>
+> **Passo a passo:**
+> 1. Escreva as frações $1/a, 1/b, 1/c$.
+> 2. Multiplique todas pelo $\text{MMC}(a,b,c)$ para virar inteiros.
+> 3. Divida o total **diretamente** por esses inteiros via constante $k$.
+>
+> Ex. ilustrativo (sem lastro):
+>
+> ```text
+> inversamente a   (2, 3, 6)
+>                      │ inversos × 6
+>                      ▼
+> diretamente a    (3, 2, 1)   soma = 6
+> ```
+>
+> **O erro clássico:** esquecer de inverter ou <mark style="background:rgba(255,0,0,0.25)">somar $2 + 3 + 6$ direto</mark> no denominador.
 
 > [!example]- Prova anterior: FGV 2023 · SEFAZ-MG (Gerais) · Q13 (gab. C · oficial)
 > **Trecho usado:** — (a nota não traz o ponto decisivo; ver a prova resolvida)
@@ -1243,9 +1538,20 @@ Senha de 7 caracteres: 2 letras distintas de A a E, 2 símbolos distintos entre 
 - Padrão FCC: funcionários × tempo × fração da obra (ou porcentagem). Trabalho conjunto: somar produtividades (1/4 + 1/6 = 5/12).
 
 > [!tip]- Lupa: regra de três composta
-> **A ideia em uma frase:** compare cada grandeza com a da incógnita e inverta só as que "andam ao contrário".
-> **Passo a passo:** ① coloque a grandeza da incógnita à esquerda; ② para cada outra grandeza, pergunte: se ela sobe, a incógnita sobe (direta) ou desce (inversa)? ③ inverta as frações das inversas; ④ multiplique cruzado.
-> **O erro clássico:** inverter uma grandeza direta, ou esquecer de inverter uma inversa — o resultado sai "espelhado".
+> **A ideia em uma frase:** compare cada grandeza com a da incógnita e <mark style="background:#fff88f">inverta só as que "andam ao contrário"</mark>.
+>
+> **Passo a passo:** coloque a grandeza da incógnita à esquerda e teste cada uma das outras.
+>
+> ```text
+> Se ela sobe, a incógnita...
+> ├─ sobe  → direta
+> └─ desce → inversa → inverta a fração
+>
+> Depois de testar todas:
+> multiplique cruzado
+> ```
+>
+> **O erro clássico:** inverter uma grandeza direta, ou <mark style="background:rgba(255,0,0,0.25)">esquecer de inverter uma inversa</mark>. O resultado sai "espelhado".
 
 
 > [!question]- Cobrado em prova (FGV, 29 questões — Ficha 06: PDF 16)
@@ -1279,14 +1585,29 @@ Senha de 7 caracteres: 2 letras distintas de A a E, 2 símbolos distintos entre 
   - Sobre o preço de **venda ($V$)**: $L = L_v \cdot V \implies C = V(1 - L_v) \implies V = \frac{C}{1 - L_v}$.
 
 > [!tip]- Lupa: porcentagem sobre porcentagem
-> **A ideia em uma frase:** a porcentagem é sempre "de alguma base" — mudou a base, mudou o número.
-> **Passo a passo:** ① identifique a base de cada "%" (do total? do restante? do preço de venda?); ② converta para a forma unitária; ③ multiplique pela base correta, sem misturar bases diferentes.
-> **O erro clássico:** somar porcentagens de bases diferentes, ou calcular "10% dos 60% da manhã" como se fosse 10% do total.
+> **A ideia em uma frase:** a porcentagem é sempre "de alguma base": <mark style="background:#fff88f">mudou a base, mudou o número</mark>.
+>
+> **Passo a passo:**
+> 1. Identifique a base de cada "%" (do total? do restante? do preço de venda?).
+> 2. Converta para a forma unitária.
+> 3. Multiplique pela base correta, sem misturar bases diferentes.
+>
+> **O erro clássico:**
+> - somar porcentagens de bases diferentes;
+> - calcular <mark style="background:rgba(255,0,0,0.25)">"10% dos 60% da manhã"</mark> como se fosse 10% do total.
 
 > [!tip]- Lupa: aumentos/descontos sucessivos e lucro sobre custo × venda
-> **A ideia em uma frase:** cada variação percentual incide sobre o valor **atualizado** (multiplique fatores), e a base do lucro (custo ou venda) define qual variável fica multiplicada pela taxa.
-> **Passo a passo:** ① converta cada taxa em fator ($+15\% \to 1{,}15$; $-10\% \to 0{,}90$); ② multiplique os fatores e compare o resultado com $1{,}00$; ③ em lucro, releia o enunciado: "lucro de $20\%$ sobre a venda" significa $L = 0{,}20V$, logo $C = 0{,}80V$ (equivalente a $25\%$ sobre o custo).
-> **O erro clássico:** somar $+10\% + 10\% = +20\%$ (na verdade é $1{,}1^2 - 1 = 21\%$) ou aplicar taxa sobre a venda diretamente sobre o custo.
+> **A ideia em uma frase:** cada variação percentual incide sobre o valor **atualizado** (<mark style="background:#fff88f">multiplique fatores</mark>), e a base do lucro (custo ou venda) define qual variável fica multiplicada pela taxa.
+>
+> **Variações sucessivas:**
+> 1. Converta cada taxa em fator ($+15\% \to 1{,}15$; $-10\% \to 0{,}90$).
+> 2. Multiplique os fatores e compare o resultado com $1{,}00$.
+>
+> **Lucro:** releia o enunciado. "Lucro de $20\%$ sobre a venda" significa $L = 0{,}20V$, logo $C = 0{,}80V$ (equivalente a <span class="g-num">$25\%$ sobre o custo</span>).
+>
+> **O erro clássico:**
+> - somar $+10\% + 10\% = +20\%$ (na verdade é <mark style="background:rgba(255,0,0,0.25)">$1{,}1^2 - 1 = 21\%$</mark>);
+> - aplicar taxa sobre a venda diretamente sobre o custo.
 
 > [!example]- Prova anterior: FGV 2023 · RFB (Gerais) · Q24 (gab. A · oficial)
 > **Trecho usado:** — (a nota não traz o ponto decisivo; ver a prova resolvida)
@@ -1319,9 +1640,23 @@ Senha de 7 caracteres: 2 letras distintas de A a E, 2 símbolos distintos entre 
   - **Linear:** $M = C(1 + i)^n \cdot \left(1 + i \cdot \frac{p}{q}\right)$ (compostos na parte inteira $n$, simples na fração $p/q$). ⚠️ Para $0 < p/q < 1$, **$M_{\text{linear}} > M_{\text{exponencial}}$**.
 
 > [!tip]- Lupa: taxa nominal × efetiva × equivalente na FGV
-> **A ideia em uma frase:** da nominal para a efetiva do período de capitalização divide-se **linearmente** (por $k$); entre duas taxas efetivas de períodos diferentes, converte-se **exponencialmente** ($(1+i)^k$).
-> **Passo a passo:** ① veja se o enunciado diz "capitalização mensal/semestral/trimestral" diferente da unidade da taxa $\implies$ é **nominal**; ② divida por $k$ para achar a efetiva do período de capitalização; ③ só depois, se precisar de outra unidade (ex.: efetiva anual), aplique $(1 + i_{\text{ef}})^k - 1$.
-> **O erro clássico:** aplicar a taxa nominal diretamente na fórmula $(1+i)^t$ ou converter taxas equivalentes em juros compostos por regra de três simples.
+> **A ideia em uma frase:** da nominal para a efetiva do período de capitalização divide-se <mark style="background:#fff88f">**linearmente**</mark> (por $k$); entre duas taxas efetivas de períodos diferentes, converte-se <mark style="background:rgba(255,0,0,0.25)">**exponencialmente**</mark> ($(1+i)^k$).
+>
+> ```text
+> Taxa NOMINAL
+>    │ ÷ k
+>    ▼
+> EFETIVA do período de capitalização
+>    │ (1 + i)^k − 1, só se precisar
+>    ▼
+> EFETIVA em outra unidade (ex.: anual)
+> ```
+>
+> **Como reconhecer a nominal:** o enunciado diz "capitalização mensal/semestral/trimestral" diferente da unidade da taxa. O último passo usa a efetiva: $(1 + i_{\text{ef}})^k - 1$.
+>
+> **O erro clássico:**
+> - aplicar a taxa nominal diretamente na fórmula $(1+i)^t$;
+> - converter taxas equivalentes em juros compostos por regra de três simples.
 
 > [!question]- Cobrado em prova (FGV, 73 questões — Ficha 07: PDF 18 e PDF 19)
 > - **PDF 18 — Juros Simples (28):** Pref Rio de Janeiro/RJ 2023 (Uma empresa deparou-se com duas opções de produtos financeiros para aplicar…, gab. B, p. 12) · SEFAZ BA 2022 (Considere duas aplicações financeiras X e Z, cujo investimento inicial é de R…, gab. B, p. 14) · Prefeitura de São José dos… 2024 (Daniel comprou um tênis no valor R 400,00 e pagou em duas parcelas, sendo que…, gab. D, p. 22) · CM Fortaleza/CE 2024 (Certo capital C será aplicado à taxa fixa sob regime de juros simples. Se a…, gab. D, p. 24) · SEFAZ ES 2021 (J = C × i × t 5.400 = C × i × 10 ​ C × i = 540 M = C + J M = C + C × i × t…, gab. A, p. 25) · EPE 2022 (Um comerciante contraiu duas dívidas, uma no valor de R 10.000 com vencimento…, gab. C, p. 27) · FUNSAÚDE CE 2021 (Em 01/01/X0, uma pessoa realizou uma aplicação com taxa de R4% ao mês, a…, gab. E, p. 28) · Pref Niterói/RJ 2018 (Uma fatura de cartão de crédito foi paga com dois meses de atraso, e o valor…, gab. E, p. 29) · BANESTES 2018 (Um capital aplicado a juros simples produz o montante de R 7.200,00 em cinco…, gab. E, p. 31) · BANESTES 2018 (Caso certa dívida não seja paga na data do seu vencimento, sobre ela haverá a…, gab. A, p. 32) · COMPESA PE 2018 (José Paulo, estudante de Administração, é convidado para investir em um…, gab. E, p. 34) · Pref Salvador/BA 2017 (O valor dos juros simples, referente a um financiamento de R 1.000,00 por um…, gab. B, p. 35) · SSP AM 2015 (Jorge comprou uma televisão que custava R 4.000,00 à vista, pagando em duas…, gab. E, p. 35) · Pref Paulínia/SP 2016 (Em certa loja, uma torradeira pode ser comprada por R 250,00 à vista ou então…, gab. B, p. 37) · Prefeitura de Cuiabá (MT) 2014 (O número de meses necessários para que um investimento feito na poupança…, gab. D, p. 38) · COMPESA PE 2016 (Assinale a opção que indica o número de meses necessários para que um…, gab. B, p. 40) · Pref Niterói/RJ 2015 (Para pagamento de boleto com atraso em período inferior a um mês, certa…, gab. B, p. 41) · ALE-RO 2018 (Suponha que um investidor tenha o objetivo de quadruplicar o seu capital em…, gab. D, p. 42) · SEFAZ RJ 2011 (Um indivíduo deixa de pagar um título no valor de R 2.000,00, atrasando o…, gab. C, p. 43) · SEFAZ RJ 2011 (O número de anos para que um capital quadruplique de valor, a uma taxa de 5%…, gab. D, p. 44) · SEFAZ RJ 2011 (Dada uma taxa de juros de 1% ao dia e um período de 20 meses (sendo cada mês…, gab. E, p. 45) · SEFAZ RJ 2009 (O valor a ser pago por um empréstimo de R 4.500,00, a uma taxa de juros…, gab. A, p. 46) · SEFAZ RJ 2009 (Um montante inicial foi aplicado a uma taxa de juros simples de 5% ao mês…, gab. E, p. 47) · SEFAZ RJ 2008 (Um capital é aplicado durante 120 dias, a uma taxa de juros simples ordinário…, gab. E, p. 49) · AL TO 2024 (No regime de juros simples, as taxas de juros anuais proporcional e…, gab. B, p. 52) · Pref Vitória/ES 2024 (Juros simples de 18% ao ano equivalem a juros simples trimestrais de, gab. D, p. 56) · CAERN 2010 (Um investidor aplicou a quantia de R 15.000 no mercado financeiro e após 5…, gab. B, p. 57) · SEFAZ RJ 2008 (A taxa de juros simples de 0,05% ao dia equivale à taxa semestral de:, gab. D, p. 58).
@@ -1380,8 +1715,21 @@ Quadriláteros e Polígonos (PDF 20, p. 109–138):
 | **Polígono convexo ($n$ lados)** | Hexágono regular: $A = 6 \cdot \frac{\ell^2\sqrt{3}}{4}$ | $S_i = (n - 2)\cdot 180^\circ$ · $S_e = 360^\circ$ · $d = \frac{n(n-3)}{2}$ |
 
 > [!tip]- Lupa: áreas por proporção de bases com mesma altura (Q26 AFRFB 2023)
-> **A ideia em uma frase:** quando um segmento (ceviana/mediana) divide um triângulo em dois a partir de um vértice comum, os dois subtriângulos compartilham a **mesma altura**, então a razão de suas áreas é exatamente a razão de suas bases.
-> **Passo a passo:** ① identifique o vértice comum e a reta que contém as bases; ② marque a razão dos segmentos na base ($m : n$); ③ divida a área total proporcionalmente a $m$ e $n$ (se for mediana, divide a área ao meio); ④ em figuras compostas, repita o processo de fora para dentro sem precisar calcular a altura $h$.
+> **A ideia em uma frase:** quando um segmento (ceviana/mediana) divide um triângulo em dois a partir de um vértice comum, os dois subtriângulos compartilham a **mesma altura**. Então a <mark style="background:#fff88f">razão de suas áreas é exatamente a razão de suas bases</mark>.
+>
+> ```text
+> vértice comum → mesma altura
+>
+> bases   ├────── m ──────┼─── n ───┤
+> áreas   │   área ∝ m    │ área ∝ n│
+> ```
+>
+> **Passo a passo:**
+> 1. Identifique o vértice comum e a reta que contém as bases.
+> 2. Marque a razão dos segmentos na base ($m : n$).
+> 3. Divida a área total proporcionalmente a $m$ e $n$ (<span class="g-cond">se for mediana</span>, divide a área ao meio).
+> 4. Em figuras compostas, repita o processo de fora para dentro, sem precisar calcular a altura $h$.
+>
 > **O erro clássico:** tentar descobrir ângulos ou comprimentos desnecessários quando a razão das bases já entrega a área diretamente.
 
 > [!example] 📊 Figura: o triângulo da Q26 (AFRFB 2023) em 4 fatias iguais
@@ -1406,9 +1754,23 @@ Sólidos geométricos — áreas e volumes (PDF 21, p. 17–89):
 | **Esfera** | <mark>$A = 4\pi R^2$</mark> | <mark>$V = \frac{4}{3}\pi R^3$</mark> | Seção plana a distância $d$ do centro: $r^2 + d^2 = R^2$ |
 
 > [!tip]- Lupa: fator $1/3$ nos sólidos com ponta e escala $k, k^2, k^3$
-> **A ideia em uma frase:** todo sólido "com ponta" (pirâmide e cone) tem exatamente **$1/3$** do volume do sólido "de teto plano" (prisma e cilindro) de mesma base e altura; e escalar o lado por $k$ multiplica o volume por $k^3$.
-> **Passo a passo:** ① classifique o sólido: teto igual à base $\implies V = A_b \cdot h$; afunila num vértice $\implies V = \frac{1}{3}A_b \cdot h$; ② se a questão cortar um cone/pirâmide na metade da altura ($k = 1/2$), a pontinha tem volume $(1/2)^3 = 1/8$ do total, logo o **tronco** fica com $7/8$.
-> **O erro clássico:** esquecer o fator $1/3$ no cone/pirâmide ou achar que dobrar o raio de uma esfera dobra o volume (na verdade multiplica por $2^3 = 8$).
+> **A ideia em uma frase:** todo sólido "com ponta" (pirâmide e cone) tem exatamente <mark style="background:#fff88f">**$1/3$** do volume</mark> do sólido "de teto plano" (prisma e cilindro) de mesma base e altura; e escalar o lado por $k$ multiplica o volume por $k^3$.
+>
+> **Classifique o sólido:**
+> - teto igual à base $\implies V = A_b \cdot h$;
+> - afunila num vértice $\implies V = \frac{1}{3}A_b \cdot h$.
+>
+> **Cone/pirâmide cortado na metade da altura ($k = 1/2$):**
+>
+> ```text
+>    ▲      pontinha = (1/2)³ = 1/8
+>   ───     corte na metade da altura
+>  ─────    tronco   = 7/8
+> ```
+>
+> **O erro clássico:**
+> - esquecer o fator $1/3$ no cone/pirâmide;
+> - achar que dobrar o raio de uma esfera dobra o volume (na verdade <mark style="background:rgba(255,0,0,0.25)">multiplica por $2^3 = 8$</mark>).
 
 > [!example]- 📊 Curiosidade: o volume do cone por integral tripla (de onde sai o $1/3$)
 > Demonstração didática (sem lastro). Para a prova basta a fórmula $V = \frac{1}{3}\pi R^2 h$.
@@ -1452,9 +1814,23 @@ Sólidos geométricos — áreas e volumes (PDF 21, p. 17–89):
 **A ideia em uma frase:** a matriz é uma tabela em que cada elemento $a_{ij}$ está na linha $i$ e na coluna $j$; a <mark>lei de formação</mark> diz quanto ele vale. A FGV pede a soma dos elementos: monte as primeiras linhas e ache o padrão *(Sprint AFRFB, P1, p. 59)*.
 
 > [!tip]- Lupa: soma de matriz definida por paridade
-> **A ideia em uma frase:** não escreva a matriz inteira; conte quantas casas têm cada valor.
-> **O passo a passo:** exemplo ilustrativo (sem lastro): matriz 11 × 11 em que $a_{ij} = 1$ se $i + j$ é par e $a_{ij} = 0$ se é ímpar. (1) A linha 1 começa em 1 e alterna: 6 uns. (2) A linha 2 começa em 0: 5 uns. (3) São 6 linhas ímpares e 5 pares: $6 \times 6 + 5 \times 5 = 61$.
-> **O erro clássico:** dividir 121 por 2. Com número ímpar de casas, um dos valores aparece uma vez a mais. Também derruba trocar linha por coluna: em $a_{23}$, a linha é 2 e a coluna é 3.
+> **A ideia em uma frase:** não escreva a matriz inteira; <mark style="background:#fff88f">conte quantas casas têm cada valor</mark>.
+>
+> **O passo a passo:** exemplo ilustrativo (sem lastro): matriz 11 × 11 em que $a_{ij} = 1$ se $i + j$ é par e $a_{ij} = 0$ se é ímpar.
+>
+> ```text
+> linha 1:  1 0 1 0 1 0 1 0 1 0 1 → 6 uns
+> linha 2:  0 1 0 1 0 1 0 1 0 1 0 → 5 uns
+>
+> 6 linhas ímpares × 6 uns
+> 5 linhas pares   × 5 uns
+> ```
+>
+> Total: $6 \times 6 + 5 \times 5 = 61$.
+>
+> **O erro clássico:**
+> - dividir 121 por 2. Com número ímpar de casas, <mark style="background:rgba(255,0,0,0.25)">um dos valores aparece uma vez a mais</mark>;
+> - trocar linha por coluna: em $a_{23}$, a linha é 2 e a coluna é 3.
 
 > [!info]- Ponte
 > - [[#- Sequência de Números, Figuras, Letras;]]: a lei de formação e o reconhecimento de padrões.
@@ -1482,9 +1858,20 @@ Sólidos geométricos — áreas e volumes (PDF 21, p. 17–89):
   - **Distância de ponto $P(x_0, y_0)$ à reta $ax + by + c = 0$:** <mark>$d(P, r) = \frac{|ax_0 + by_0 + c|}{\sqrt{a^2 + b^2}}$</mark>.
 
 > [!tip]- Lupa: perpendicularidade e área por determinante na FGV
-> **A ideia em uma frase:** na reta reduzida $y = mx + n$, o $m$ manda na inclinação (paralela repete $m$, perpendicular faz $-1/m$); e para área de triângulo dado por vértices, o determinante $|D|/2$ dispensa achar base e altura.
-> **Passo a passo:** ① isole $y$ para ler $m$ diretamente (em $ax + by + c = 0$, $m = -a/b$); ② para reta perpendicular passando por $P$, troque $m$ por $-1/m$ e jogue em $y - y_0 = m_{\perp}(x - x_0)$; ③ para área de polígono pelos vértices, use o determinante (ou regra do cadarço) e divida por $2$.
-> **O erro clássico:** esquecer de trocar o **sinal** na perpendicular ($m_s = 1/m_r$ em vez de $-1/m_r$) ou esquecer de dividir $|D|$ por $2$ na área do triângulo.
+> **A ideia em uma frase:** na reta reduzida $y = mx + n$, o $m$ manda na inclinação; e, para área de triângulo dado por vértices, o determinante $|D|/2$ dispensa achar base e altura.
+>
+> **Inclinação:**
+> - paralela repete $m$;
+> - perpendicular faz <mark style="background:#fff88f">$-1/m$</mark>.
+>
+> **Passo a passo:**
+> 1. Isole $y$ para ler $m$ diretamente (em $ax + by + c = 0$, $m = -a/b$).
+> 2. Para reta perpendicular passando por $P$, troque $m$ por $-1/m$ e jogue em $y - y_0 = m_{\perp}(x - x_0)$.
+> 3. Para área de polígono pelos vértices, use o determinante (ou regra do cadarço) e divida por $2$.
+>
+> **O erro clássico:**
+> - esquecer de <mark style="background:rgba(255,0,0,0.25)">trocar o **sinal** na perpendicular</mark> ($m_s = 1/m_r$ em vez de $-1/m_r$);
+> - esquecer de dividir $|D|$ por $2$ na área do triângulo.
 
 > [!info]- Ponte
 > - [[P1 - Estatística#Regressão Linear Simples]]: utiliza a mesma equação reduzida da reta ($y = a + bx$) para ajustar a reta de mínimos quadrados.

@@ -6140,11 +6140,32 @@ O art. 25 foi vetado. Os arts. 20, 21, 23, 24 e 27 valem nas esferas **administr
 > Art. 9º, X (Lei nº 8.429/1992) — constitui ato de improbidade administrativa que importa <mark style="background:rgba(240, 200, 0, 0.2)">enriquecimento ilícito</mark>: receber vantagem econômica de qualquer natureza, direta ou indiretamente, para omitir ato de ofício, providência ou declaração a que esteja obrigado.
 
 > [!tip]- Lupa: art. 9º × art. 10, quem ficou com a vantagem?
-> **A ideia em uma frase:** quem define a espécie é o agente público: se ele recebe a vantagem, para si ou para outrem, é enriquecimento ilícito; se não recebe nada e deixa o patrimônio público ir para um terceiro, é lesão ao erário.
+> **A ideia em uma frase:** quem define a espécie é o agente público: se <mark style="background:#fff88f">ele recebe a vantagem, para si ou para outrem</mark>, é enriquecimento ilícito; se não recebe nada e deixa o patrimônio público ir para um terceiro, é lesão ao erário.
 >
-> **O passo a passo:** (1) O agente recebeu algo? "Receber para outrem" continua sendo art. 9º: no exemplo do PDF, a passagem aérea para a esposa é art. 9º, I (p. 40). (2) Não recebeu, mas permitiu, facilitou ou concorreu para que terceiro se enriquecesse: art. 10, XII; e o terceiro responde junto pela lesão ao erário, porque a espécie segue o agente (p. 50). (3) Pares espelhados: compra acima do mercado (art. 9º, II × art. 10, V), venda abaixo do mercado (art. 9º, III × art. 10, IV), bem ou servidor em obra particular (art. 9º, IV, o próprio agente usa × art. 10, XIII, permite que se utilize) (p. 40–41, 49–50). (4) Sem vantagem e sem dano, só violação de dever: procure no rol taxativo do art. 11.
+> **O passo a passo:**
 >
-> **O erro clássico:** classificar como enriquecimento ilícito o caso em que o agente só favoreceu um amigo (é art. 10, XII); ou ver o art. 9º, IV, em qualquer uso de bem público, quando o inciso exige obra ou serviço **particular**.
+> ```text
+> o agente recebeu algo?
+> ├─ sim, para si ou para outrem → art. 9º
+> └─ não
+>    ├─ permitiu, facilitou ou concorreu
+>    │  para terceiro se enriquecer
+>    │    → art. 10, XII
+>    │      (o terceiro responde junto)
+>    └─ sem vantagem e sem dano, só
+>       violação de dever
+>         → rol taxativo do art. 11
+> ```
+>
+> - "Receber para outrem" continua sendo art. 9º: no exemplo do PDF, a passagem aérea para a esposa é art. 9º, I (p. 40).
+> - O terceiro responde pela lesão ao erário porque a espécie segue o agente (p. 50).
+>
+> **Pares espelhados** (p. 40–41, 49–50):
+> - compra acima do mercado: art. 9º, II × art. 10, V;
+> - venda abaixo do mercado: art. 9º, III × art. 10, IV;
+> - bem ou servidor em obra particular: art. 9º, IV (o próprio agente usa) × art. 10, XIII (permite que se utilize).
+>
+> **O erro clássico:** classificar como enriquecimento ilícito o caso em que o <mark style="background:rgba(255,0,0,0.25)">agente só favoreceu um amigo (é art. 10, XII)</mark>; ou ver o art. 9º, IV, em qualquer uso de bem público, quando o inciso exige obra ou serviço <span class="g-cond">**particular**</span>.
 
 > [!info]- Ponte
 > - [[ERRO DIREITO ADMINISTRATIVO#08/10]]: na #3829476 a certa era do art. 11 e as outras três eram de outros grupos; na #3359033 (responsabilidade civil), a alternativa do carro da Prefeitura usado em diligência não era art. 9º, IV, porque o serviço não era particular.
@@ -6285,16 +6306,57 @@ O art. 25 foi vetado. Os arts. 20, 21, 23, 24 e 27 valem nas esferas **administr
 > (art. 20, caput) "a perda da função pública e a suspensão dos direitos políticos <mark style="background:rgba(255,0,0,0.25)">só se efetivam com o trânsito em julgado</mark> da sentença condenatória"
 
 > [!tip]- Lupa: montar o quadro de sanções sem decorar tudo
-> **A ideia em uma frase:** as sanções descem em escada com a gravidade da espécie, e a multa espelha o que aconteceu.
+> **A ideia em uma frase:** as sanções descem em escada com a gravidade da espécie, e <mark style="background:#fff88f">a multa espelha o que aconteceu</mark>.
 >
-> **O passo a passo:** (1) Classifique a espécie (art. 9º, 10 ou 11). (2) Se for art. 11, só existem duas sanções: multa de até 24 vezes a remuneração e proibição de contratar ou receber benefícios por até 4 anos. (3) Se for art. 9º ou 10, as sanções são as mesmas cinco, com três diferenças: perda dos bens só "se concorrer esta circunstância" na lesão ao erário; multa igual ao acréscimo (9º) ou ao dano (10); prazos de até 14 (9º) ou 12 anos (10). (4) O ressarcimento fica fora da escada: aparece sempre que houver dano efetivo, em qualquer espécie (p. 71–73).
+> **O passo a passo:** classifique a espécie e desça a escada.
 >
-> **O erro clássico:** dar perda da função ou suspensão dos direitos políticos a ato do art. 11; trocar 14 por 12; dizer que a multa do art. 11 é "equivalente ao dano"; tratar o ressarcimento como pena exclusiva da lesão ao erário.
+> ```text
+> art. 9º
+> ├─ perda dos bens e da função
+> ├─ suspensão dos direitos políticos e
+> │  proibição de contratar: até 14 anos
+> └─ multa = acréscimo
+> art. 10
+> ├─ perda da função; dos bens, "se
+> │  concorrer esta circunstância"
+> ├─ suspensão dos direitos políticos e
+> │  proibição de contratar: até 12 anos
+> └─ multa = dano
+> art. 11
+> ├─ proibição de contratar: até 4 anos
+> └─ multa: até 24 vezes a remuneração
+> ```
+>
+> - No art. 11 só existem <span class="g-num">duas sanções</span>; a proibição é de contratar ou receber benefícios.
+> - Nos arts. 9º e 10 as sanções são as mesmas cinco; na lesão ao erário, a perda dos bens vem só <span class="g-cond">"se concorrer esta circunstância"</span>.
+> - O ressarcimento fica fora da escada: aparece sempre que houver dano efetivo, em qualquer espécie (p. 71–73).
+>
+> **O erro clássico:**
+> - dar perda da função ou suspensão dos direitos políticos a ato do art. 11;
+> - trocar 14 por 12;
+> - dizer que a multa do art. 11 é "equivalente ao dano";
+> - tratar o ressarcimento como pena exclusiva da lesão ao erário.
 
 > [!tip]- Lupa: até onde vai a perda da função pública
 > **A ideia em uma frase:** o STF inverteu a redação da Lei 14.230: a perda da função, no art. 9º e no art. 10, alcança em regra todos os vínculos que o condenado tiver, e a limitação é a exceção.
 >
-> **O passo a passo:** (1) A condenação é por art. 11? Então não há perda da função. (2) Art. 9º ou 10: a regra é atingir todos os cargos e vínculos, não só o da época da infração. O texto literal dizia o contrário (só o vínculo de mesma qualidade e natureza, com extensão apenas no art. 9º e em caráter excepcional); o PDF mostra o absurdo que o STF quis evitar: o prefeito condenado que já virou deputado perderia só o mandato que não tem mais (p. 74). (3) O juiz pode, motivadamente e em caso excepcional, preservar outro vínculo: o vereador que é bom professor perde o mandato e fica com o cargo efetivo (p. 75). (4) A perda só se efetiva com o trânsito em julgado.
+> **O passo a passo:**
+>
+> ```text
+> condenação por qual artigo?
+> ├─ art. 11 → não há perda da função
+> └─ art. 9º ou 10
+>    ├─ regra: atinge todos os cargos e
+>    │  vínculos, não só o da época
+>    └─ caso excepcional: o juiz pode,
+>       motivadamente, preservar outro
+>       vínculo
+> ```
+>
+> - **O texto literal dizia o contrário:** só o vínculo de mesma qualidade e natureza, com extensão apenas no art. 9º e em caráter excepcional.
+> - **O absurdo que o STF quis evitar** (PDF, p. 74): o prefeito condenado que já virou deputado perderia só o mandato que não tem mais.
+> - **A exceção na prática:** o vereador que é bom professor perde o mandato e fica com o cargo efetivo (p. 75).
+> - A perda só se efetiva com o <span class="g-cond">trânsito em julgado</span>.
 >
 > **O erro clássico:** responder pela literalidade do § 1º ("atinge apenas o vínculo de mesma qualidade e natureza" e "só no enriquecimento ilícito"), ignorando a decisão do STF.
 
@@ -6354,11 +6416,20 @@ O art. 25 foi vetado. Os arts. 20, 21, 23, 24 e 27 valem nas esferas **administr
 > **Lastro:** PDF p. 2 · [[FGV 2023 - RFB - Auditor-Fiscal (Específicos)#Q2]]
 
 > [!tip]- Lupa: quando outra esfera trava a ação de improbidade
-> **A ideia em uma frase:** a LIA corre ao lado das outras esferas; só a decisão que nega o fato, a autoria ou a ilicitude, e já transitada, impede a ação.
+> **A ideia em uma frase:** a LIA corre ao lado das outras esferas; só a decisão que <mark style="background:#fff88f">nega o fato, a autoria ou a ilicitude, e já transitada</mark>, impede a ação.
 >
-> **O passo a passo:** (1) Absolvição penal: veja o fundamento. Art. 386, I ou IV, ou art. 65 do CPP, com trânsito em julgado: trava. Qualquer outro fundamento, ou decisão ainda recorrível: não trava. (2) Sentença civil ou penal que conclui pela inexistência da conduta ou negativa da autoria: produz efeitos (§ 3º). Exemplo do PDF: João prova na ação penal que os recursos foram aplicados na finalidade pública (negativa do fato) ou que quem desviou foi Maria (negativa de autoria) (p. 80). (3) PJ punível pela LIA e pela Lei Anticorrupção: a Lei Anticorrupção prevalece. (4) Valor já devolvido em outra via é deduzido, e as sanções de outras esferas são compensadas.
+> **O passo a passo:**
+> 1. **Absolvição penal: veja o fundamento.** Art. 386, I ou IV, ou art. 65 do CPP, com trânsito em julgado: trava. Qualquer outro fundamento, ou decisão ainda recorrível: não trava.
+> 2. **Sentença civil ou penal** que conclui pela inexistência da conduta ou negativa da autoria: produz efeitos (§ 3º).
+> 3. **PJ punível pela LIA e pela Lei Anticorrupção:** a Lei Anticorrupção prevalece.
+> 4. **Valor já devolvido em outra via** é deduzido, e as sanções de outras esferas são compensadas.
 >
-> **O erro clássico:** "apenas as sentenças penais" (o § 3º diz civis e penais); "a absolvição confirmada por órgão colegiado impede o trâmite" (o STF exige trânsito e fundamento específico); "as sanções de outras esferas não serão compensadas" (o § 5º manda compensar).
+> **Exemplo do PDF** (sentença que nega fato ou autoria): João prova na ação penal que os recursos foram aplicados na finalidade pública (negativa do fato) ou que quem desviou foi Maria (negativa de autoria) (p. 80).
+>
+> **O erro clássico:**
+> - "apenas as sentenças penais": o § 3º diz <mark style="background:rgba(255,0,0,0.25)">civis e penais</mark>;
+> - "a absolvição confirmada por órgão colegiado impede o trâmite": o STF exige <span class="g-cond">trânsito e fundamento específico</span>;
+> - "as sanções de outras esferas não serão compensadas": o § 5º manda compensar.
 
 > [!info]- Ponte
 > - [[ERRO DIREITO ADMINISTRATIVO#08/10]]: a #3182473 errou o art. 21, § 3º ("apenas as sentenças penais") e a compensação do § 5º; o caderno registra o texto literal dos arts. 20 e 21.
@@ -6424,11 +6495,34 @@ O art. 25 foi vetado. Os arts. 20, 21, 23, 24 e 27 valem nas esferas **administr
 - **Tema 1213 (STJ):** <mark style="background:rgba(255,0,0,0.25)">há solidariedade entre os corréus</mark> para a indisponibilidade, sem quota-parte, limitada ao total fixado pelo juiz (Estratégia, Improbidade, p. 105, 119–120). **Tema 1257:** as regras da Lei 14.230 sobre indisponibilidade <mark style="background:#fff88f">aplicam-se aos processos em curso</mark>, e medidas já deferidas podem ser reapreciadas (Estratégia, Improbidade, p. 116).
 
 > [!tip]- Lupa: solidariedade na indisponibilidade × na condenação
-> **A ideia em uma frase:** no bloqueio cautelar os corréus são solidários, mas o total bloqueado não passa do dano; na condenação, cada um responde no limite da sua participação, e só o ressarcimento admite solidariedade.
+> **A ideia em uma frase:** no bloqueio cautelar os corréus são solidários, mas <mark style="background:#fff88f">o total bloqueado não passa do dano</mark>; na condenação, cada um responde no limite da sua participação, e só o ressarcimento admite solidariedade.
 >
-> **O passo a passo:** exemplo do PDF: o MP pede R$ 600 mil de ressarcimento contra João, Ana e Maria (p. 105–106). (1) Pode bloquear tudo de Ana, ou R$ 200 mil de cada, ou R$ 400 mil de um, R$ 200 mil de outro e nada do terceiro. (2) Não pode bloquear R$ 600 mil de cada um, nem somar mais de R$ 600 mil. (3) Na condenação, as sanções (suspensão dos direitos políticos, multa) são individuais, conforme a participação; o ressarcimento pode ser cobrado em solidariedade (STF) e, havendo unidade de desígnios, de todos integralmente (STJ).
+> **O passo a passo:** exemplo do PDF, em que o MP pede R$ 600 mil de ressarcimento contra João, Ana e Maria (p. 105–106).
 >
-> **O erro clássico:** dizer que a LIA veda a solidariedade na indisponibilidade (veda só na condenação); bloquear o valor total de cada réu; exigir divisão em partes iguais.
+> ```text
+> BLOQUEIO (em R$ mil)
+> pode
+> ├─ 600 de Ana
+> ├─ 200 de cada um
+> └─ 400 de um, 200 de outro e nada
+>    do terceiro
+> não pode
+> ├─ 600 de cada um
+> └─ somar mais de 600
+>
+> CONDENAÇÃO
+> ├─ sanções → individuais, conforme a
+> │            participação
+> └─ ressarcimento → cabe solidariedade
+> ```
+>
+> - Sanções individuais: suspensão dos direitos políticos, multa.
+> - O ressarcimento pode ser cobrado em solidariedade (STF) e, <span class="g-cond">havendo unidade de desígnios</span>, de todos integralmente (STJ).
+>
+> **O erro clássico:**
+> - dizer que a LIA veda a solidariedade na indisponibilidade (<mark style="background:rgba(255,0,0,0.25)">veda só na condenação</mark>);
+> - bloquear o valor total de cada réu;
+> - exigir divisão em partes iguais.
 
 > [!quote]- Texto literal: art. 17, § 6º, I e II, § 16 e § 19 (Lei 8.429/1992; Estratégia, Improbidade, p. 90, 93 e 96)
 > I - deverá <mark>individualizar a conduta do réu</mark> e apontar os elementos probatórios mínimos que demonstrem a ocorrência das hipóteses dos arts. 9º, 10 e 11 desta Lei e de sua autoria, <span class="g-cond">salvo impossibilidade devidamente fundamentada</span>;
@@ -6534,11 +6628,35 @@ O art. 25 foi vetado. Os arts. 20, 21, 23, 24 e 27 valem nas esferas **administr
 > Na ação civil pública por ato de improbidade administrativa é possível o prosseguimento da demanda para pleitear o ressarcimento do dano ao erário, <mark style="background:rgba(255,0,0,0.25)">ainda que sejam declaradas prescritas as demais sanções</mark> previstas no art. 12 da Lei nº 8.429/92. (STJ - REsp 1.899.455-AC - Recurso Repetitivo – Tema 1089 - Info 710).
 
 > [!tip]- Lupa: os dois relógios da prescrição
-> **A ideia em uma frase:** a suspensão congela o prazo (e tem limite de 180 dias); a interrupção zera o prazo.
+> **A ideia em uma frase:** a suspensão congela o prazo (e tem limite de 180 dias); <mark style="background:#fff88f">a interrupção zera o prazo</mark>.
 >
-> **O passo a passo:** (1) Conte 8 anos do fato (ou do fim da permanência). (2) Inquérito civil ou processo administrativo instaurado: o relógio para por até 180 dias e depois volta de onde estava; exemplo do PDF: suspenso aos 4 anos, retoma dos 4 (p. 107–108). (3) Ajuizada a ação, o prazo zera e começa a intercorrente; cada decisão desfavorável ao réu na escada (sentença condenatória, TJ/TRF, STJ, STF) zera de novo; a absolvição não zera (p. 109). (4) Tudo vale para todos os coautores e para os atos conexos do mesmo processo (p. 110).
+> **O passo a passo:**
 >
-> **O erro clássico:** trocar os 180 dias da suspensão pelos 365 do inquérito civil; achar que a absolvição interrompe; dizer que "a ação de improbidade é imprescritível" (imprescritível é só o ressarcimento por ato doloso).
+> ```text
+> fato (ou fim da permanência)
+>   │  contam 8 anos
+>   ▼
+> inquérito civil ou processo adm.
+>   │  PARA por até 180 dias e volta
+>   │  de onde estava
+>   ▼
+> ação ajuizada
+>   │  ZERA e começa a intercorrente
+>   ▼
+> sentença condenatória → TJ/TRF
+>   → STJ → STF
+>      cada decisão desfavorável ao réu
+>      ZERA de novo
+> ```
+>
+> - Exemplo do PDF: suspenso aos 4 anos, retoma dos 4 (p. 107–108).
+> - A absolvição não zera (p. 109).
+> - Tudo vale para todos os coautores e para os atos conexos do mesmo processo (p. 110).
+>
+> **O erro clássico:**
+> - trocar os <span class="g-prazo">180 dias da suspensão</span> pelos 365 do inquérito civil;
+> - achar que a absolvição interrompe;
+> - dizer que "a ação de improbidade é imprescritível" (<mark style="background:rgba(255,0,0,0.25)">imprescritível é só o ressarcimento por ato doloso</mark>).
 
 > [!info]- Ponte
 > - [[P1 - Direito Administrativo#- Responsabilidade Civil do Estado.]]: o cofre já registra lá a tese do RE 852.475 como Tema 897 (imprescritibilidade do ressarcimento por ato doloso), ligada ao regresso contra o agente.
@@ -6653,14 +6771,21 @@ O art. 25 foi vetado. Os arts. 20, 21, 23, 24 e 27 valem nas esferas **administr
 - Quanto aos **destinatários**: **uti universi (gerais)** — prestados à coletividade indistintamente, sem usuário determinado, financiados por **imposto** (ex.: iluminação pública — Súmula Vinculante 41: <mark style="background:rgba(255,0,0,0.25)">taxa de iluminação pública é inconstitucional</mark>, daí a Contribuição para Custeio da Iluminação Pública — COSIP, art. 149-A CF) x **uti singuli (individuais/singulares)** — têm usuário determinado, mensurável, <mark style="background:#fff88f">remunerados por **taxa**</mark> (se compulsório, ex.: coleta de lixo domiciliar) ou por <mark style="background:#fff88f">**tarifa/preço público**</mark> (se facultativo e contratual, ex.: energia elétrica, água).
 
 > [!tip]- Lupa: taxa x tarifa no serviço público
-> **A ideia em uma frase:** taxa é tributo (compulsória, regime de direito público, prescrição tributária); tarifa é preço contratual (facultativa em tese, regime contratual, pode ser reajustada por ato administrativo sem lei).
+> **A ideia em uma frase:** taxa é tributo; tarifa é preço contratual.
 >
-> **O passo a passo:**
-> 1. Serviço **compulsório e específico/divisível** prestado diretamente pelo Estado ou por órgão da Administração Direta → **taxa** (regime tributário: legalidade estrita, anterioridade, prescrição quinquenal).
-> 2. Serviço prestado por **concessionária/permissionária**, de utilização **facultativa** (o usuário pode não usar) → **tarifa/preço público** (regime contratual: reajuste por ato administrativo, sem necessidade de lei, prescrição segundo o Código Civil).
-> 3. Pegadinha clássica: água e esgoto, quando prestados por autarquia/órgão público em regime compulsório, a jurisprudência historicamente trata como **taxa**; quando por concessionária, como **tarifa**. A banca explora esse "depende de quem presta".
+> | | Taxa | Tarifa / preço público |
+> | --- | --- | --- |
+> | Uso do serviço | <mark style="background:#fff88f">**compulsório**</mark> e específico/divisível | **facultativo** (em tese: o usuário pode não usar) |
+> | Quem presta | diretamente o Estado ou órgão da Administração Direta | **concessionária/permissionária** |
+> | Regime | tributário, de direito público: legalidade estrita, anterioridade | contratual |
+> | Aumento | por lei (legalidade estrita) | reajuste por ato administrativo, <span class="g-cond">sem necessidade de lei</span> |
+> | Prescrição | tributária, quinquenal | segundo o Código Civil |
 >
-> **O erro clássico:** achar que toda remuneração de serviço público é taxa (só é taxa se compulsória e prestada sob regime tributário); ou que a tarifa pode ser majorada livremente sem previsão contratual (o reequilíbrio segue regras do contrato de concessão).
+> **Pegadinha clássica:** água e esgoto. Quando prestados por autarquia/órgão público em regime compulsório, a jurisprudência historicamente trata como **taxa**; quando por concessionária, como **tarifa**. A banca explora esse "depende de quem presta".
+>
+> **O erro clássico:**
+> - achar que toda remuneração de serviço público é taxa (<mark style="background:rgba(255,0,0,0.25)">só é taxa se compulsória e prestada sob regime tributário</mark>);
+> - achar que a tarifa pode ser majorada livremente sem previsão contratual (o reequilíbrio segue regras do contrato de concessão).
 
 **Formas de prestação**
 1. **Execução direta**: o próprio ente federativo presta, por seus órgãos.
@@ -6674,14 +6799,22 @@ O art. 25 foi vetado. Os arts. 20, 21, 23, 24 e 27 valem nas esferas **administr
 - **Extinção da concessão** (art. 35): (I) advento do termo contratual; (II) **encampação** — retomada do serviço pelo poder concedente <mark style="background:#fff88f">**durante o prazo**</mark>, por motivo de **interesse público**, mediante lei autorizativa específica e <mark style="background:#fff88f">**prévia indenização**</mark>; (III) **caducidade** — extinção por <mark style="background:#fff88f">**inadimplemento do concessionário**</mark>, declarada pelo poder concedente após processo administrativo com contraditório, indenização (se houver) apurada depois; (IV) rescisão — por iniciativa do concessionário, <mark style="background:rgba(255,0,0,0.25)">**só por via judicial**</mark> (não pode simplesmente interromper o serviço, dado o princípio da continuidade); (V) anulação — por ilegalidade na licitação ou no contrato; (VI) falência ou extinção da empresa concessionária.
 
 > [!tip]- Lupa: encampação x caducidade
-> **A ideia em uma frase:** encampação é o poder concedente retomando por conveniência (**culpa é dele**, por isso indeniza antes); caducidade é o poder concedente punindo o inadimplemento do concessionário (**culpa é dele**, por isso a indenização — se houver — vem depois, compensada com eventuais débitos).
+> **A ideia em uma frase:** na encampação o poder concedente retoma por conveniência (**culpa é dele**, por isso indeniza antes); na caducidade ele pune o inadimplemento do concessionário (**culpa é dele**, do concessionário, por isso a indenização, se houver, vem depois).
 >
 > **O passo a passo:**
-> 1. **Encampação**: motivo de **interesse público**; exige **lei autorizativa específica**; **indenização prévia** (o concessionário não fez nada de errado).
-> 2. **Caducidade**: motivo de **inadimplemento contratual** do concessionário; exige **processo administrativo** com contraditório e ampla defesa; indenização (se cabível) é apurada **no curso do processo**, mas paga **depois**, descontadas eventuais multas e danos.
-> 3. Em ambos, o serviço continua sendo prestado (princípio da continuidade) — quem muda é o prestador.
 >
-> **O erro clássico:** trocar as duas hipóteses; achar que a encampação dispensa lei (é a única causa de extinção que **exige lei específica**); achar que a caducidade indeniza antes (é depois, e pode ser compensada com débitos do concessionário).
+> | | Encampação | Caducidade |
+> | --- | --- | --- |
+> | Motivo | **interesse público** (o concessionário não fez nada de errado) | **inadimplemento contratual** do concessionário |
+> | Exige | <mark style="background:#fff88f">**lei autorizativa específica**</mark> | **processo administrativo** com contraditório e ampla defesa |
+> | Indenização | <span class="g-prazo">**prévia**</span> | se cabível, apurada **no curso do processo**, mas paga **depois**, descontadas eventuais multas e danos |
+>
+> Em ambos, o serviço continua sendo prestado (princípio da continuidade): quem muda é o prestador.
+>
+> **O erro clássico:**
+> - trocar as duas hipóteses;
+> - achar que a encampação dispensa lei (é a única causa de extinção que **exige lei específica**);
+> - achar que a caducidade indeniza antes (<mark style="background:rgba(255,0,0,0.25)">é depois, e pode ser compensada com débitos</mark> do concessionário).
 
 **Permissão de serviço público**: ato administrativo unilateral, discricionário e **precário**, mas a Lei 8.987/1995 (art. 40) exige que seja formalizada por **contrato de adesão**, precedida de licitação — por isso a doutrina moderna a trata como **"ato-contrato"**: precária na origem (pode ser revogada sem indenização, em tese), mas com feição contratual na prática. É outorgada, em regra, a **pessoa física ou jurídica** (a concessão só a pessoa jurídica ou consórcio).
 
@@ -6713,9 +6846,13 @@ O art. 25 foi vetado. Os arts. 20, 21, 23, 24 e 27 valem nas esferas **administr
     - Contratos que tenham como objeto único o fornecimento de mão de obra, instalação de equipamentos ou execução de obra pública isolada.
 
 > [!tip]- Lupa: Extinção da Concessão (Encampação vs. Caducidade)
-> - **A ideia em uma frase**: Encampação decorre de conveniência de interesse público e exige lei autorizativa e indenização prévia; Caducidade decorre de culpa/inadimplemento da concessionária e dispensa lei e prévia indenização.
-> - **Passo a passo / exemplo concreto**: O Estado que resolve reestatizar uma rodovia por motivos de interesse público antes do prazo precisa de lei aprovada na Assembleia Legislativa e depositar previamente a indenização dos investimentos não amortizados (encampação). Já se a concessionária abandona a manutenção da pista e descumpre o contrato, o governador instaura processo administrativo e declara a caducidade do contrato.
-> - **O erro clássico**: Dizer que a concessionária pode rescindir unilateralmente o contrato administrativo e paralisar a rodovia quando o Poder Público atrasar os pagamentos. A rescisão pela concessionária exige **ação judicial** prévia e não autoriza paralisação imediata até decisão judicial transitada em julgado.
+> **A ideia em uma frase:** a encampação decorre de conveniência de interesse público e <mark style="background:#fff88f">exige lei autorizativa e indenização prévia</mark>; a caducidade decorre de culpa/inadimplemento da concessionária e dispensa lei e prévia indenização.
+>
+> **Passo a passo / exemplo concreto:**
+> - **Encampação:** o Estado resolve reestatizar a rodovia por motivos de interesse público antes do prazo. Precisa de lei aprovada na Assembleia Legislativa e de depositar previamente a indenização dos investimentos não amortizados.
+> - **Caducidade:** a concessionária abandona a manutenção da pista e descumpre o contrato. O governador instaura processo administrativo e declara a caducidade do contrato.
+>
+> **O erro clássico:** dizer que a concessionária pode rescindir unilateralmente o contrato administrativo e paralisar a rodovia quando o Poder Público atrasar os pagamentos. A rescisão pela concessionária exige <mark style="background:rgba(255,0,0,0.25)">**ação judicial** prévia</mark> e não autoriza paralisação imediata <span class="g-cond">até decisão judicial transitada em julgado</span>.
 
 > [!quote]- Texto literal: Lei 8.987/95, arts. 6º, 35 a 40; Lei 11.079/04, arts. 2º e 4º (PDF Estratégia RFB, Serviços Públicos, p. 15 e 34–49)
 > Art. 6º (Lei 8.987/95). Toda concessão ou permissão pressupõe a prestação de serviço adequado ao pleno atendimento dos usuários, conforme estabelecido nesta Lei, nas normas pertinentes e no respectivo contrato. § 3º Não se caracteriza como descontinuidade do serviço a sua interrupção em situação de emergência ou <mark style="background:rgba(255,0,0,0.25)">após prévio aviso</mark>, quando: I - motivada por razões de ordem técnica ou de segurança das instalações; e, II - por inadimplemento do usuário, <span class="g-cond">considerado o interesse da coletividade</span>.
@@ -6776,9 +6913,33 @@ O art. 25 foi vetado. Os arts. 20, 21, 23, 24 e 27 valem nas esferas **administr
 - **Licitação (arts. 14 a 22):** toda concessão e permissão é licitada, sem as dispensas da Lei 14.133 (p. 29). Antes do edital, o poder concedente publica ato justificando a conveniência da outorga, com objeto, área e prazo (art. 5º). Há sete critérios de julgamento, entre eles menor tarifa, maior oferta pela outorga e as combinações com técnica (art. 15). No empate, prefere-se a **empresa brasileira**. <mark style="background:rgba(255,0,0,0.25)">A outorga **não é exclusiva**</mark>, <span class="g-cond">salvo inviabilidade técnica ou econômica</span> (art. 16). A **inversão de fases** <span class="g-cond">só ocorre se o edital previr</span> (p. 30–31).
 
 > [!tip]- Lupa: qual instrumento de delegação
-> - **A ideia em uma frase:** a remuneração e quem recebe a delegação decidem o instrumento.
-> - **Passo a passo:** (1) serviço autossustentável pela tarifa, para PJ ou consórcio → **concessão comum** (concorrência ou diálogo competitivo, prazo determinado); (2) tarifa não basta e o poder público complementa → **concessão patrocinada**; (3) não dá para cobrar tarifa (*uti universi*) → **concessão administrativa**; (4) delegação precária, cabe pessoa física → **permissão** (contrato de adesão); (5) grupo restrito ou emergência → **autorização** (ato, sem licitação).
-> - **O erro clássico:** trocar concessão por permissão na definição (pessoa física e precariedade são da permissão); chamar a permissão de "ato administrativo" (a lei a formaliza por contrato de adesão); achar que a ata de conveniência é publicada "até a assinatura" (é antes do edital).
+> **A ideia em uma frase:** <mark style="background:#fff88f">a remuneração e quem recebe a delegação</mark> decidem o instrumento.
+>
+> **Passo a passo:**
+>
+> ```text
+> serviço autossustentável pela tarifa,
+> para PJ ou consórcio
+>   → CONCESSÃO COMUM
+> tarifa não basta, poder público
+> complementa
+>   → CONCESSÃO PATROCINADA
+> não dá para cobrar tarifa (uti universi)
+>   → CONCESSÃO ADMINISTRATIVA
+> delegação precária, cabe pessoa física
+>   → PERMISSÃO
+> grupo restrito ou emergência
+>   → AUTORIZAÇÃO
+> ```
+>
+> - Concessão comum: concorrência ou diálogo competitivo, prazo determinado.
+> - Permissão: contrato de adesão.
+> - Autorização: ato, <span class="g-cond">sem licitação</span>.
+>
+> **O erro clássico:**
+> - trocar concessão por permissão na definição (<mark style="background:rgba(255,0,0,0.25)">pessoa física e precariedade são da permissão</mark>);
+> - chamar a permissão de "ato administrativo" (a lei a formaliza por contrato de adesão);
+> - achar que a ata de conveniência é publicada "até a assinatura" (é antes do edital).
 
 > [!example]- Cobrado em prova (FGV, questões do PDF Estratégia, Serviços Públicos)
 > - FGV, ALE-RO 2026 → **F–F–F**: a definição dada à permissão é a da concessão; a concessão (não a permissão) é formalizada por contrato, e a permissão, por contrato de adesão; o ato de conveniência é publicado **previamente ao edital** (gab. D, p. 54–55).
@@ -6898,9 +7059,26 @@ O art. 25 foi vetado. Os arts. 20, 21, 23, 24 e 27 valem nas esferas **administr
 - **Diretrizes (art. 4º, p. 39):** eficiência; respeito aos interesses dos destinatários e dos entes privados; <mark>indelegabilidade das funções de regulação, jurisdicional e do poder de polícia</mark> e de outras atividades exclusivas do Estado; responsabilidade fiscal; transparência; **repartição objetiva de riscos**; sustentabilidade financeira e vantagens socioeconômicas.
 
 > [!tip]- Lupa: é PPP? E de qual tipo?
-> - **A ideia em uma frase:** siga o dinheiro: se sai dinheiro público como contraprestação, é PPP; se o usuário também paga, é patrocinada.
-> - **Passo a passo** (exemplo ilustrativo, sem lastro)**:** (1) rodovia em que o pedágio cobre tudo → concessão **comum**; (2) metrô com passagem mais pagamento mensal do Estado → **patrocinada**; (3) presídio ou hospital público sem cobrança do usuário → **administrativa**; (4) depois, teste as três vedações: valor, prazo e objeto único.
-> - **O erro clássico:** reprovar o contrato só porque ele inclui obra. Construir **e operar** pode; só construir, não.
+> **A ideia em uma frase:** siga o dinheiro: se <mark style="background:#fff88f">sai dinheiro público como contraprestação, é PPP</mark>; se o usuário também paga, é patrocinada.
+>
+> **Passo a passo** (exemplo ilustrativo, sem lastro)**:**
+>
+> ```text
+> sai dinheiro público como contraprestação?
+> ├─ não: o pedágio cobre tudo
+> │    rodovia → concessão COMUM
+> └─ sim → PPP
+>    ├─ o usuário também paga (passagem
+>    │  + pagamento mensal do Estado)
+>    │    metrô → PATROCINADA
+>    └─ sem cobrança do usuário
+>         presídio ou hospital público
+>         → ADMINISTRATIVA
+> ```
+>
+> Depois, teste as três vedações: <span class="g-cond">valor, prazo e objeto único</span>.
+>
+> **O erro clássico:** reprovar o contrato só porque ele inclui obra. <mark style="background:rgba(255,0,0,0.25)">Construir **e operar** pode</mark>; só construir, não.
 
 > [!example]- Cobrado em prova (FGV, questões do Passo Estratégico, PDF 16)
 > - FGV, TRT-24 2025 (Analista, Engenharia) → vedada a PPP com **objeto único de execução de obra pública**; erradas: pisos de R$ 20 ou R$ 50 milhões e de 10 ou 20 anos (gab. C, p. 54–55).
@@ -6922,9 +7100,28 @@ O art. 25 foi vetado. Os arts. 20, 21, 23, 24 e 27 valem nas esferas **administr
   - Na extinção do contrato, o parceiro **não é indenizado** pelos investimentos em bens reversíveis pagos com esse aporte (art. 6º, § 5º) (p. 42).
 
 > [!tip]- Lupa: contraprestação × aporte
-> - **A ideia em uma frase:** contraprestação paga o **serviço** que já funciona; aporte ajuda a **construir** antes de ele funcionar.
-> - **Passo a passo:** (1) o serviço está disponível? → cabe contraprestação, total ou da parcela fruível; (2) ainda é obra? → só aporte, autorizado no edital e na medida do que foi executado; (3) acabou o contrato? → o que o aporte pagou não se indeniza de novo.
-> - **O erro clássico:** dizer que a Administração pode adiantar a contraprestação, ou que ela é **obrigada** a pagar a parcela fruível (é faculdade).
+> **A ideia em uma frase:** contraprestação paga o <mark style="background:#fff88f">**serviço** que já funciona</mark>; aporte ajuda a **construir** antes de ele funcionar.
+>
+> **Passo a passo:**
+>
+> ```text
+> ainda é obra
+> │  → só aporte
+> ▼
+> serviço disponível
+> │  → cabe contraprestação, total ou
+> │    da parcela fruível
+> ▼
+> acabou o contrato
+>    → o que o aporte pagou não se
+>      indeniza de novo
+> ```
+>
+> O aporte tem de estar <span class="g-cond">autorizado no edital</span> e só vai na medida do que foi executado.
+>
+> **O erro clássico:**
+> - dizer que a Administração pode adiantar a contraprestação;
+> - dizer que ela é **obrigada** a pagar a parcela fruível (<mark style="background:rgba(255,0,0,0.25)">é faculdade</mark>).
 
 > [!example]- Prova anterior: FGV 2025 · CAGE-RS (Tarde) · Q34 (gab. B · oficial, definitivo)
 > **Trecho usado:** "compartilhamento com a Administração dos ganhos do parceiro com a redução do risco de crédito dos financiamentos;"
@@ -6943,9 +7140,14 @@ O art. 25 foi vetado. Os arts. 20, 21, 23, 24 e 27 valem nas esferas **administr
 - **Fundo Garantidor, o FGP (arts. 16 a 19):** limite global de **R$ 6 bilhões**; natureza <mark>privada</mark>, com patrimônio separado do dos cotistas, que não respondem pelas obrigações do fundo, salvo pela integralização das cotas; administrado por instituição financeira controlada pela União; não paga rendimentos aos cotistas (p. 46–47).
 
 > [!tip]- Lupa: por que a Administração não pode mandar na SPE
-> - **A ideia em uma frase:** se o Estado controlasse a sociedade, seria contratado e contratante ao mesmo tempo.
-> - **Passo a passo:** (1) a Administração quer a maioria do capital votante? → vedado; (2) quer participação minoritária? → a vedação não alcança; (3) um banco público ficou com as ações porque a SPE não pagou o financiamento? → pode, é a exceção do § 5º.
-> - **O erro clássico:** dizer que a vedação não tem exceção, ou que a SPE se constitui **depois** de assinado o contrato.
+> **A ideia em uma frase:** se o Estado controlasse a sociedade, seria contratado e contratante ao mesmo tempo.
+>
+> **Passo a passo:**
+> 1. A Administração quer a <mark style="background:#fff88f">maioria do capital votante</mark>? <span class="g-cond">Vedado</span>.
+> 2. Quer participação minoritária? A vedação não alcança.
+> 3. Um banco público ficou com as ações porque a SPE não pagou o financiamento? Pode, é a <mark style="background:rgba(255,0,0,0.25)">exceção do § 5º</mark>.
+>
+> **O erro clássico:** dizer que a vedação não tem exceção, ou que a SPE se constitui **depois** de assinado o contrato.
 
 ### PPP: licitação (arts. 10 a 13)
 - [ ] status [dom:: 0] [peso:: 2]
@@ -6991,9 +7193,19 @@ O art. 25 foi vetado. Os arts. 20, 21, 23, 24 e 27 valem nas esferas **administr
     - Dispensa de licitação para contratação do próprio consórcio público por seus entes consorciados (art. 75, XI).
 
 > [!tip]- Lupa: Contrato vs. Convênio vs. Consórcio Público
-> - **A ideia em uma frase**: Contrato tem interesses opostos (lucro); Convênio tem interesses convergentes (cooperação); Consórcio Público cria uma pessoa jurídica federativa autárquica de cooperação regional.
-> - **Passo a passo / exemplo concreto**: O Estado do RS repassa recursos para que a Prefeitura de Pelotas amplie um hospital municipal: celebram **convênio** (ambos têm o mesmo objetivo de saúde pública). Dez municípios vizinhos criam o "Consórcio Intermunicipal de Saúde" para gerenciar o SAMU regional: criam uma **associação pública** autárquica consorciada com limites de dispensa de licitação dobrados.
-> - **O erro clássico**: Dizer que convênio cria pessoa jurídica nova. O convênio é mero ajuste transitório; quem cria nova pessoa jurídica de cooperação interfederativa é o **Consórcio Público** de direito público.
+> **A ideia em uma frase:** contrato opõe interesses, convênio soma, consórcio público cria pessoa jurídica.
+>
+> | Instituto | Marca |
+> | --- | --- |
+> | **Contrato** | interesses opostos (lucro) |
+> | **Convênio** | <mark style="background:#fff88f">interesses convergentes (cooperação)</mark> |
+> | **Consórcio Público** | pessoa jurídica federativa autárquica de cooperação regional |
+>
+> **Passo a passo / exemplo concreto:**
+> - **Convênio:** o Estado do RS repassa recursos para que a Prefeitura de Pelotas amplie um hospital municipal. Ambos têm o mesmo objetivo de saúde pública.
+> - **Consórcio:** dez municípios vizinhos criam o "Consórcio Intermunicipal de Saúde" para gerenciar o SAMU regional. Criam uma **associação pública** autárquica consorciada com <span class="g-num">limites de dispensa de licitação dobrados</span>.
+>
+> **O erro clássico:** dizer que convênio cria pessoa jurídica nova. <mark style="background:rgba(255,0,0,0.25)">O convênio é mero ajuste transitório</mark>; quem cria nova pessoa jurídica de cooperação interfederativa é o **Consórcio Público** de direito público.
 
 > [!quote]- Texto literal: Lei 11.107/2005, arts. 1º e 6º; Lei 14.133/2021, arts. 184 e 184-A (PDF 10 pp. 25–28; PDF 12 pp. 3–15)
 > Art. 1º (Lei 11.107/05). Esta Lei estabelece normas gerais para a União, os Estados, o Distrito Federal e os Municípios contratarem consórcios públicos para a realização de objetivos de interesse comum e dá outras providências. § 2º A União <span class="g-cond">somente participará</span> de consórcios públicos em que também façam parte todos os Estados em cujos territórios estejam situados os Municípios consorciados.
@@ -7037,9 +7249,33 @@ O art. 25 foi vetado. Os arts. 20, 21, 23, 24 e 27 valem nas esferas **administr
 > l) o direito de qualquer dos contratantes, <span class="g-cond">quando adimplente com suas obrigações</span>, de exigir o pleno cumprimento das cláusulas do contrato de consórcio público.
 
 > [!tip]- Lupa: a sequência que cria o consórcio
-> - **A ideia em uma frase:** nenhum consórcio nasce só da assinatura dos chefes do Executivo; o Legislativo de cada ente tem de entrar antes de existir o contrato.
-> - **Passo a passo:** (1) os chefes do Executivo subscrevem o protocolo de intenções, que é publicado; (2) cada ente aprova por **lei** (ou já tinha lei prévia, e aí não há ratificação); (3) o protocolo ratificado vira contrato de consórcio; (4) a personalidade vem com a vigência das leis (direito público) ou com o registro civil (direito privado). Ex. do PDF: União, estado e município do Rio ratificaram o protocolo da APO pela Lei 12.396/2011 (p. 4 e 22).
-> - **O erro clássico:** "ratificado por cada Chefe do Poder Executivo" ou "personalidade a partir da assinatura do protocolo". Também: a União entrando com municípios sem o estado deles, ou um governador como representante de consórcio só de municípios.
+> **A ideia em uma frase:** nenhum consórcio nasce só da assinatura dos chefes do Executivo; <mark style="background:#fff88f">o Legislativo de cada ente tem de entrar</mark> antes de existir o contrato.
+>
+> **Passo a passo:**
+>
+> ```text
+> protocolo de intenções
+>   │  chefes do Executivo subscrevem;
+>   │  é publicado
+>   ▼
+> lei de cada ente (ratificação)
+>   │  já tinha lei prévia? não há
+>   │  ratificação
+>   ▼
+> contrato de consórcio
+>   ▼
+> personalidade jurídica
+> ├─ direito público → vigência das leis
+> └─ direito privado → registro civil
+> ```
+>
+> Ex. do PDF: União, estado e município do Rio ratificaram o protocolo da APO pela Lei 12.396/2011 (p. 4 e 22).
+>
+> **O erro clássico:**
+> - "ratificado por cada Chefe do Poder Executivo" (<mark style="background:rgba(255,0,0,0.25)">cada ente aprova por **lei**</mark>);
+> - "personalidade a partir da assinatura do protocolo";
+> - a União entrando com municípios sem o estado deles;
+> - um governador como representante de consórcio só de municípios.
 
 > [!info]- Ponte
 > - [[P1 - Direito Administrativo#Consórcios públicos (Lei nº 11.107/2005)]]: o resumo de uma tela dentro da organização administrativa.
@@ -7080,9 +7316,18 @@ O art. 25 foi vetado. Os arts. 20, 21, 23, 24 e 27 valem nas esferas **administr
 > **§ 2º** O consórcio público, com personalidade jurídica de direito público ou privado, observará as <mark>normas de direito público</mark> no que concerne à realização de licitação, à celebração de contratos, à prestação de contas e à admissão de pessoal, que será regido pela <mark style="background:rgba(255,0,0,0.25)">Consolidação das Leis do Trabalho (CLT)</mark>, aprovada pelo Decreto-Lei nº 5.452, de 1º de maio de 1943.
 
 > [!tip]- Lupa: o que muda (e o que não muda) com a personalidade
-> - **A ideia em uma frase:** a escolha entre público e privado muda **quando** o consórcio nasce e **se** a lei o põe na indireta, mas não livra nenhum dos dois de licitar, prestar contas e fazer concurso.
-> - **Passo a passo:** diante da afirmativa, pergunte (1) fala de nascimento? Lei de ratificação × registro civil; (2) fala de integrar a indireta? Só o de direito público, por texto expresso; (3) fala de licitação, concurso, contas ou CLT? Vale para os dois.
-> - **O erro clássico:** "por ser de direito privado, não precisa licitar nem fazer concurso" (Niterói 2018). Ou "o consórcio integra a administração **direta**", "constituirá associação pública ou pessoa jurídica de direito **público**", "não pode ser de direito privado quando reúne estado e municípios".
+> **A ideia em uma frase:** a escolha entre público e privado muda **quando** o consórcio nasce e **se** a lei o põe na indireta, mas <mark style="background:#fff88f">não livra nenhum dos dois</mark> de licitar, prestar contas e fazer concurso.
+>
+> **Passo a passo:** diante da afirmativa, pergunte do que ela fala.
+> 1. **Nascimento?** Lei de ratificação (público) × registro civil (privado).
+> 2. **Integrar a indireta?** <span class="g-cond">Só o de direito público</span>, por texto expresso.
+> 3. **Licitação, concurso, contas ou CLT?** <mark style="background:rgba(255,0,0,0.25)">Vale para os dois</mark>.
+>
+> **O erro clássico:**
+> - "por ser de direito privado, não precisa licitar nem fazer concurso" (Niterói 2018);
+> - "o consórcio integra a administração **direta**";
+> - "constituirá associação pública ou pessoa jurídica de direito **público**";
+> - "não pode ser de direito privado quando reúne estado e municípios".
 
 > [!info]- Ponte
 > - [[P1 - Direito Administrativo#Fundações públicas (direito público e direito privado)]]: a mesma dupla personalidade, com o mesmo efeito sobre o regime.
@@ -7124,9 +7369,20 @@ O art. 25 foi vetado. Os arts. 20, 21, 23, 24 e 27 valem nas esferas **administr
 > **Art. 75, XI:** "para celebração de contrato de programa com ente federativo ou com entidade de sua Administração Pública indireta que envolva prestação de serviços públicos de <mark>forma associada</mark> nos termos autorizados em contrato de consórcio público ou em convênio de cooperação".
 
 > [!tip]- Lupa: rateio × programa × convênio
-> - **A ideia em uma frase:** o **rateio** põe dinheiro dos sócios no consórcio; o **programa** fixa quem presta o serviço e com quais obrigações; o **convênio** liga o consórcio já pronto a um terceiro, inclusive à União.
-> - **Passo a passo:** (1) é dinheiro de ente consorciado para o consórcio? Só por contrato de rateio, um por exercício. (2) é obrigação de prestar serviço ou transferir encargo, pessoal ou bens? Contrato de programa, com dispensa de licitação (art. 75, XI). (3) é ajuste com quem não é sócio, ou com a União para um programa? Convênio, com a regularidade do próprio consórcio (Lei 13.821). Ex. do PDF: três municípios criam um hospital consorciado, que firma convênio com a União para um programa de saúde; um município inadimplente não trava o convênio (p. 11).
-> - **O erro clássico:** "repasse por convênios especiais", "transferência de servidores por contrato de rateio" (é **cessão**) ou "consórcio de direito privado não pode firmar convênios".
+> **A ideia em uma frase:** rateio é dinheiro, programa é obrigação, convênio é com quem está de fora.
+>
+> | | O que faz | Detalhe |
+> | --- | --- | --- |
+> | **Rateio** | <mark style="background:#fff88f">põe dinheiro dos sócios no consórcio</mark> | é a única via para isso; <span class="g-prazo">um por exercício</span> |
+> | **Programa** | fixa quem presta o serviço e com quais obrigações: prestar serviço ou transferir encargo, pessoal ou bens | dispensa de licitação (art. 75, XI) |
+> | **Convênio** | liga o consórcio já pronto a um terceiro (quem não é sócio), inclusive à União para um programa | vale a regularidade do próprio consórcio (Lei 13.821) |
+>
+> **Ex. do PDF:** três municípios criam um hospital consorciado, que firma convênio com a União para um programa de saúde; <mark style="background:rgba(255,0,0,0.25)">um município inadimplente não trava o convênio</mark> (p. 11).
+>
+> **O erro clássico:**
+> - "repasse por convênios especiais";
+> - "transferência de servidores por contrato de rateio" (é **cessão**);
+> - "consórcio de direito privado não pode firmar convênios".
 
 > [!info]- Ponte
 > - [[P1 - Direito Administrativo#Contratação direta (arts. 72 a 75)]]: os valores em dobro do art. 75, § 2º, e a dispensa do art. 75, XI.
@@ -7153,9 +7409,22 @@ O art. 25 foi vetado. Os arts. 20, 21, 23, 24 e 27 valem nas esferas **administr
 - **Obrigações remanescentes:** até a decisão que indique os responsáveis, os consorciados <mark style="background:#fff88f">respondem **solidariamente**</mark>, com regresso contra os beneficiados ou causadores (art. 12, § 2º) (p. 15).
 
 > [!tip]- Lupa: quem precisa de lei em cada fase
-> - **A ideia em uma frase:** o consórcio nasce e morre por lei de todos os entes; no meio, para mudar o contrato, basta a maioria.
-> - **Passo a passo:** criar = protocolo + lei de cada ente (ou lei prévia); alterar = assembleia + lei da **maioria**; extinguir = assembleia + lei de **todos**; sair = ato formal na assembleia, na forma da lei, e o Dec. 6.017 chama de ratificação a aprovação por lei do ato de retirada (p. 4 e 14–15).
-> - **O erro clássico:** pedir a unanimidade para alterar, ou dizer que o ente que sai leva de volta os bens que destinou mesmo sem previsão.
+> **A ideia em uma frase:** o consórcio nasce e morre por lei de todos os entes; no meio, para mudar o contrato, <mark style="background:#fff88f">basta a maioria</mark>.
+>
+> **Passo a passo:**
+>
+> ```text
+> CRIAR     protocolo  + lei de cada ente
+>                        (ou lei prévia)
+> ALTERAR   assembleia + lei da MAIORIA
+> EXTINGUIR assembleia + lei de TODOS
+> SAIR      ato formal na assembleia,
+>           na forma da lei
+> ```
+>
+> Na saída, o Dec. 6.017 chama de ratificação a aprovação por lei do ato de retirada (p. 4 e 14–15).
+>
+> **O erro clássico:** pedir a <mark style="background:rgba(255,0,0,0.25)">unanimidade para alterar</mark>, ou dizer que o ente que sai leva de volta os bens que destinou mesmo sem previsão.
 
 
 
@@ -7198,18 +7467,68 @@ O art. 25 foi vetado. Os arts. 20, 21, 23, 24 e 27 valem nas esferas **administr
 - **Art. 4º — ME e EPP:** aplicam-se às licitações e contratos da lei os <mark style="background:#fff88f">arts. 42 a 49 da LC 123/2006</mark>. § 1º: não se aplicam (I) em bens ou serviços em geral, ao <span class="g-cond">item</span> cujo valor estimado for superior à receita bruta máxima admitida para enquadramento como empresa de pequeno porte; (II) em obras e serviços de engenharia, às <span class="g-cond">licitações</span> cujo valor estimado for superior a essa receita bruta máxima. § 2º: os benefícios ficam limitados às microempresas e empresas de pequeno porte que, no ano-calendário da licitação, <span class="g-cond">ainda não tenham celebrado contratos</span> com a Administração cujos valores somados extrapolem a receita bruta máxima da EPP, e o órgão exige declaração de observância desse limite. § 3º: nas contratações com vigência superior a 1 ano, considera-se o <span class="g-num">valor anual</span> do contrato na aplicação dos §§ 1º e 2º. *(PDF p.1)*
 
 > [!tip]- Lupa: o que a lei alcança e o que fica fora (arts. 1º a 3º)
-> **A ideia em uma frase:** a lei vale para a Administração direta, autárquica e fundacional de todos os entes e para sete tipos de objeto, e deixa de fora as estatais, as operações de crédito e o que tiver lei própria.
+> **A ideia em uma frase:** a lei vale para a <mark style="background:#fff88f">Administração direta, autárquica e fundacional</mark> de todos os entes e para sete tipos de objeto, e deixa de fora as estatais, as operações de crédito e o que tiver lei própria.
 >
-> **Passo a passo:** (1) quem: Administrações diretas, autárquicas e fundacionais, os Poderes Legislativo e Judiciário na função administrativa, fundos especiais e entidades controladas (art. 1º, caput, I e II); (2) quem fica fora: empresas públicas, sociedades de economia mista e subsidiárias (Lei 13.303), ressalvado o art. 178 (§ 1º); (3) o quê: alienação e direito real de uso, compra (inclusive por encomenda), locação, concessão e permissão de uso de bens, serviços, obras e serviços de engenharia e TIC (art. 2º); (4) o que fica fora: operações de crédito e gestão da dívida pública (com agente financeiro e garantia) e contratações com legislação própria (art. 3º); (5) regimes especiais: repartições no exterior (§ 2º), empréstimo ou doação de organismo estrangeiro (§ 3º) e reservas internacionais, por ato do Banco Central (§ 5º). Exemplo ilustrativo (sem lastro): a compra de material pela prefeitura segue a lei; a contratação de um agente financeiro para uma operação de crédito do município não.
+> **Passo a passo:**
 >
-> **O erro clássico:** incluir as estatais no regime da lei (o § 1º as exclui, ressalvado o art. 178), dizer que a alienação de bens não é objeto da lei (o art. 2º, I, a inclui), tratar a operação de crédito como contratação comum, ou estender o Legislativo e o Judiciário a toda a atividade (só quando exercem função administrativa).
+> ```text
+> QUEM (art. 1º)
+> ├─ dentro: Administrações diretas,
+> │  autárquicas e fundacionais;
+> │  Legislativo e Judiciário na função
+> │  administrativa; fundos especiais e
+> │  entidades controladas
+> └─ fora: empresas públicas, SEM e
+>    subsidiárias (Lei 13.303),
+>    ressalvado o art. 178
+>
+> O QUÊ
+> ├─ dentro: os objetos do art. 2º
+> └─ fora (art. 3º): operações de crédito
+>    e gestão da dívida pública;
+>    contratações com legislação própria
+> ```
+>
+> - **Quem, nos dispositivos:** dentro, art. 1º, caput, I e II; fora, § 1º.
+> - **Objetos do art. 2º:** alienação e direito real de uso, compra (inclusive por encomenda), locação, concessão e permissão de uso de bens, serviços, obras e serviços de engenharia e TIC.
+> - **Crédito e dívida pública (fora):** com agente financeiro e garantia.
+> - **Regimes especiais:** repartições no exterior (§ 2º), empréstimo ou doação de organismo estrangeiro (§ 3º) e reservas internacionais, por ato do <span class="g-comp">Banco Central</span> (§ 5º).
+>
+> **Exemplo ilustrativo (sem lastro):** a compra de material pela prefeitura segue a lei; a contratação de um agente financeiro para uma operação de crédito do município não.
+>
+> **O erro clássico:**
+> - incluir as estatais no regime da lei (<mark style="background:rgba(255,0,0,0.25)">o § 1º as exclui</mark>, ressalvado o art. 178);
+> - dizer que a alienação de bens não é objeto da lei (o art. 2º, I, a inclui);
+> - tratar a operação de crédito como contratação comum;
+> - estender o Legislativo e o Judiciário a toda a atividade (<span class="g-cond">só quando exercem função administrativa</span>).
 
 > [!tip]- Lupa: ME e EPP: limite do item, da licitação e do ano (art. 4º)
 > **A ideia em uma frase:** o tratamento diferenciado de ME e EPP tem dois limites de valor, que mudam conforme o objeto, e um limite anual por empresa.
 >
-> **Passo a passo:** (1) o caput aplica os arts. 42 a 49 da LC 123 (regularidade fiscal, empate ficto, licitações exclusivas); (2) bens e serviços em geral: o benefício não vale para o **item** acima da receita bruta máxima da EPP (§ 1º, I); (3) obras e serviços de engenharia: não vale para a **licitação** acima desse teto (§ 1º, II); (4) o benefício é só para ME e EPP que, no ano-calendário da licitação, ainda não celebraram contratos com a Administração que somem mais que o teto, com declaração do licitante (§ 2º); (5) em contratos com vigência superior a 1 ano, usa-se o valor anual (§ 3º).
+> **Passo a passo:** o caput aplica os arts. 42 a 49 da LC 123 (regularidade fiscal, empate ficto, licitações exclusivas). O teto é a receita bruta máxima da EPP.
 >
-> **O erro clássico:** aplicar o teto à licitação inteira nas compras (é por item) ou ao item nas obras (é por licitação), esquecer a declaração do licitante, ou usar o valor global em contrato plurianual (o § 3º manda usar o anual).
+> ```text
+> o benefício NÃO vale quando:
+>
+> bens e serviços em geral
+> └─ o ITEM passa do teto (§ 1º, I)
+>
+> obras e serviços de engenharia
+> └─ a LICITAÇÃO passa do teto (§ 1º, II)
+>
+> a própria empresa, no ano-calendário
+> └─ contratos já celebrados com a
+>    Administração somam mais que o
+>    teto (§ 2º)
+> ```
+>
+> - No limite por empresa, conta o ano-calendário da licitação e é preciso <span class="g-cond">declaração do licitante</span> (§ 2º).
+> - Em contratos com vigência superior a 1 ano, usa-se o <span class="g-prazo">valor anual</span> (§ 3º).
+>
+> **O erro clássico:**
+> - aplicar o teto à licitação inteira nas compras (<mark style="background:rgba(255,0,0,0.25)">é por item</mark>) ou ao item nas obras (<mark style="background:rgba(255,0,0,0.25)">é por licitação</mark>);
+> - esquecer a declaração do licitante;
+> - usar o valor global em contrato plurianual (o § 3º manda usar o anual).
 
 > [!info]- Ponte
 > - [[P1 - Direito Administrativo#- Centralização e descentralização da atividade administrativa do Estado. Administração pública direta e indireta.]]: o art. 1º alcança a Administração direta, autárquica e fundacional, e as entidades controladas.
@@ -7279,9 +7598,25 @@ O art. 25 foi vetado. Os arts. 20, 21, 23, 24 e 27 valem nas esferas **administr
 - **STJ:** não participa a empresa que tem no quadro servidor ou dirigente do órgão contratante ou responsável pela licitação, <mark style="background:#fff88f">ainda que o servidor esteja de licença</mark> (Jurisprudência em Teses, ed. 97; REsp 254.115/SP) (p. 146).
 
 > [!tip]- Lupa: a lei local pode isso?
-> - **A ideia em uma frase:** a lei local pode apertar a moralidade (afastar parentes de quem decide), mas não pode criar dispensa, requisito de habilitação ou obrigação de compra que a norma geral não prevê.
-> - **Passo a passo:** (1) a regra cria exceção à licitação ou restringe, em âmbito geral, quem pode disputar? → norma geral, só a União; (2) atende a peculiaridade local ou reforça impessoalidade e moralidade? → norma específica, cabe ao ente; (3) parente de servidor comum, sem comissão nem função, fica fora da vedação.
-> - **O erro clássico:** achar que o Estado precisa de lei complementar federal para legislar sobre licitação (não precisa) ou estender o Tema 1001 ao parente de qualquer servidor.
+> **A ideia em uma frase:** a lei local <mark style="background:#fff88f">pode apertar a moralidade</mark> (afastar parentes de quem decide), mas não pode criar dispensa, requisito de habilitação ou obrigação de compra que a norma geral não prevê.
+>
+> **Passo a passo:**
+>
+> ```text
+> o que a regra faz?
+> ├─ cria exceção à licitação ou restringe,
+> │  em âmbito geral, quem pode disputar
+> │    → norma geral: só a União
+> └─ atende a peculiaridade local ou
+>    reforça impessoalidade e moralidade
+>      → norma específica: cabe ao ente
+> ```
+>
+> Parente de servidor comum, <span class="g-cond">sem comissão nem função</span>, fica fora da vedação.
+>
+> **O erro clássico:**
+> - achar que o Estado precisa de lei complementar federal para legislar sobre licitação (<mark style="background:rgba(255,0,0,0.25)">não precisa</mark>);
+> - estender o Tema 1001 ao parente de qualquer servidor.
 
 > [!info]- Ponte
 > - [[P1 - Direito Administrativo#Objetivos, fases e formalidades (arts. 11 a 17)]]: o art. 14, IV, já veda o vínculo e o parentesco até o 3º grau com quem atua na licitação ou no contrato; o Tema 1001 deixa a lei municipal ir além.
@@ -7304,11 +7639,16 @@ O art. 25 foi vetado. Os arts. 20, 21, 23, 24 e 27 valem nas esferas **administr
 > **Lastro:** Q22
 
 > [!tip]- Lupa: guardar o rol de 22 princípios
-> **A ideia em uma frase:** o art. 5º lista 22 princípios sem hierarquia entre eles; o mais seguro é reconhecer cada um pelo conteúdo, não só pelo nome decorado.
+> **A ideia em uma frase:** o art. 5º lista <span class="g-num">22 princípios</span> sem hierarquia entre eles; o mais seguro é <mark style="background:#fff88f">reconhecer cada um pelo conteúdo</mark>, não só pelo nome decorado.
 >
-> **Passo a passo:** agrupamento próprio, só para memorizar (sem lastro no PDF): (1) os princípios gerais da Administração: legalidade, impessoalidade, moralidade, publicidade, eficiência, interesse público, probidade, igualdade; (2) planejamento e transparência (como a Administração se organiza e se mostra); (3) dois novos do rol: **segregação de funções** (quem pede não é quem fiscaliza) e **motivação** (os fatos e fundamentos de cada decisão); (4) as regras do certame: vinculação ao edital, julgamento objetivo, competitividade, celeridade; (5) os de equilíbrio: segurança jurídica, razoabilidade, proporcionalidade, economicidade, eficácia, desenvolvimento nacional sustentável.
+> **Passo a passo:** agrupamento próprio, só para memorizar (sem lastro no PDF).
+> 1. **Gerais da Administração:** legalidade, impessoalidade, moralidade, publicidade, eficiência, interesse público, probidade, igualdade.
+> 2. **Como a Administração se organiza e se mostra:** planejamento e transparência.
+> 3. **Dois novos do rol:** **segregação de funções** (quem pede não é quem fiscaliza) e **motivação** (os fatos e fundamentos de cada decisão).
+> 4. **Regras do certame:** vinculação ao edital, julgamento objetivo, competitividade, celeridade.
+> 5. **Equilíbrio:** segurança jurídica, razoabilidade, proporcionalidade, economicidade, eficácia, desenvolvimento nacional sustentável.
 >
-> **O erro clássico:** negar que a segregação de funções esteja no rol (ela está, no art. 5º) ou afirmar que a publicidade só existe a partir do edital; o item que traz "sempre", "nunca" ou "somente" sobre um princípio merece desconfiança.
+> **O erro clássico:** negar que a segregação de funções esteja no rol (<mark style="background:rgba(255,0,0,0.25)">ela está, no art. 5º</mark>) ou afirmar que a publicidade só existe a partir do edital. O item que traz "sempre", "nunca" ou "somente" sobre um princípio merece desconfiança.
 
 > [!info]- Ponte
 > - [[P1 - Direito Administrativo#- Lei de Introdução às Normas do Direito Brasileiro (arts. 20 a 30 do Decreto-Lei nº 4.657/1942). Decreto nº 9.830/2019.]]: o art. 5º manda aplicar a LINDB junto com os 22 princípios.
@@ -7390,46 +7730,146 @@ O art. 25 foi vetado. Os arts. 20, 21, 23, 24 e 27 valem nas esferas **administr
 > - **Fonte:** fonte secundária ([Effecti](https://effecti.com.br/decreto-12807-de-2025/)); o decreto no Planalto não abriu. (sem fonte oficial confirmada)
 
 > [!tip]- Lupa: Administração Pública × Administração
-> **A ideia em uma frase:** a lei chama de "Administração Pública" o conjunto (administração direta e indireta de todos os entes) e de "Administração" o órgão ou entidade que age em cada contratação.
+> **A ideia em uma frase:** a lei chama de "Administração Pública" o <mark style="background:#fff88f">conjunto</mark> (administração direta e indireta de todos os entes) e de "Administração" o órgão ou entidade que age em cada contratação.
 >
-> **Passo a passo:** (1) se o texto fala do conjunto, com entidades de direito privado sob controle do poder público e fundações instituídas ou mantidas, é a Administração Pública (III); (2) se fala de quem conduz a licitação, é a Administração (IV), que pode ser um órgão (I, parte da estrutura) ou uma entidade (II, com personalidade jurídica); (3) quem assina o contrato como parte pública é o contratante (VII), pessoa jurídica. Exemplo ilustrativo (sem lastro): uma secretaria municipal que conduz o pregão é a "Administração"; o município com suas autarquias e fundações é a "Administração Pública".
+> **Passo a passo:**
 >
-> **O erro clássico:** atribuir personalidade jurídica ao órgão (é da entidade, II), ou trocar os conceitos III e IV.
+> ```text
+> de que o texto fala?
+> ├─ do conjunto
+> │    → ADMINISTRAÇÃO PÚBLICA (III)
+> ├─ de quem conduz a licitação
+> │    → ADMINISTRAÇÃO (IV)
+> │       ├─ órgão (I): parte da estrutura
+> │       └─ entidade (II): com
+> │          personalidade jurídica
+> └─ de quem assina o contrato como
+>    parte pública
+>      → CONTRATANTE (VII): pessoa jurídica
+> ```
+>
+> O conjunto (III) abrange entidades de direito privado sob controle do poder público e fundações instituídas ou mantidas.
+>
+> **Exemplo ilustrativo (sem lastro):** uma secretaria municipal que conduz o pregão é a "Administração"; o município com suas autarquias e fundações é a "Administração Pública".
+>
+> **O erro clássico:** atribuir <mark style="background:rgba(255,0,0,0.25)">personalidade jurídica</mark> ao órgão (é da entidade, II), ou trocar os conceitos III e IV.
 
 > [!tip]- Lupa: comum × especial
-> **A ideia em uma frase:** o que separa o comum do especial é conseguir descrever o objeto por padrões objetivos de desempenho e qualidade, de mercado.
+> **A ideia em uma frase:** o que separa o comum do especial é conseguir descrever o objeto por <mark style="background:#fff88f">padrões objetivos de desempenho e qualidade</mark>, de mercado.
 >
-> **Passo a passo:** (1) o edital consegue definir desempenho e qualidade por especificações usuais de mercado? Comum (XIII), e o pregão é obrigatório (XLI); (2) não consegue, por alta heterogeneidade ou complexidade? Especial (XIV), com justificativa prévia do contratante; (3) engenharia: obra (XII) inova o espaço físico ou altera substancialmente o bem imóvel; serviço de engenharia (XXI) é o resto privativo de arquiteto, engenheiro ou técnico; o serviço **comum** de engenharia é a manutenção, adequação ou adaptação padronizável que preserva as características originais (XXI, "a"). Exemplo ilustrativo (sem lastro): a manutenção padronizada de um prédio já existente é serviço comum de engenharia; construir um prédio novo é obra.
+> **Passo a passo:**
 >
-> **O erro clássico:** dizer que o pregão não cabe em nenhum serviço de engenharia (a ressalva do art. 29, p. único, remete ao XXI, "a"), ou que o objeto especial dispensa justificativa (o XIV a exige).
+> ```text
+> o edital consegue definir desempenho e
+> qualidade por especificações usuais de
+> mercado?
+> ├─ sim → COMUM (XIII)
+> │    pregão obrigatório (XLI)
+> └─ não, por alta heterogeneidade ou
+>    complexidade → ESPECIAL (XIV)
+>      justificativa prévia do contratante
+> ```
+>
+> Na engenharia:
+> - **obra** (XII): inova o espaço físico ou altera substancialmente o bem imóvel;
+> - **serviço de engenharia** (XXI): o resto privativo de arquiteto, engenheiro ou técnico;
+> - **serviço comum de engenharia** (XXI, "a"): a manutenção, adequação ou adaptação padronizável que <span class="g-cond">preserva as características originais</span>.
+>
+> **Exemplo ilustrativo (sem lastro):** a manutenção padronizada de um prédio já existente é serviço comum de engenharia; construir um prédio novo é obra.
+>
+> **O erro clássico:**
+> - dizer que o pregão não cabe em nenhum serviço de engenharia (<mark style="background:rgba(255,0,0,0.25)">a ressalva do art. 29, p. único, remete ao XXI, "a"</mark>);
+> - dizer que o objeto especial dispensa justificativa (o XIV a exige).
 
 > [!tip]- Lupa: do ETP ao projeto executivo
-> **A ideia em uma frase:** o planejamento anda em degraus, e cada peça se apoia na anterior.
+> **A ideia em uma frase:** o planejamento anda em degraus, e <mark style="background:#fff88f">cada peça se apoia na anterior</mark>.
 >
-> **Passo a passo:** (1) o ETP (XX) abre o planejamento e caracteriza o interesse público e a melhor solução; (2) ele dá base ao anteprojeto (XXIV), ao termo de referência (XXIII) ou ao projeto básico (XXV); (3) o projeto básico é elaborado com base nos ETPs e define e dimensiona a obra ou o serviço; (4) o projeto executivo (XXVI) detalha as soluções do projeto básico para a execução completa. O termo de referência serve a bens e serviços; o projeto básico, a obra ou serviço. Exemplo ilustrativo (sem lastro): para um posto de saúde novo, ETP → anteprojeto → projeto básico → projeto executivo.
+> **Passo a passo:**
 >
-> **O erro clássico:** inverter a ordem (executivo antes do básico), dizer que o projeto básico independe do ETP, ou esquecer que o orçamento detalhado do projeto básico é obrigatório **exclusivamente** para os regimes dos incisos I, II, III, IV e VII do art. 46.
+> ```text
+> ETP (XX)
+> │  abre o planejamento: interesse
+> │  público e melhor solução
+> │
+> ├─ dá base ao anteprojeto (XXIV)
+> ├─ dá base ao termo de referência (XXIII)
+> └─ dá base ao projeto básico (XXV)
+>      │  define e dimensiona a obra
+>      │  ou o serviço
+>      ▼
+>    projeto executivo (XXVI)
+>      detalha as soluções do básico para
+>      a execução completa
+> ```
+>
+> O termo de referência serve a bens e serviços; o projeto básico, a obra ou serviço.
+>
+> **Exemplo ilustrativo (sem lastro):** para um posto de saúde novo, ETP → anteprojeto → projeto básico → projeto executivo.
+>
+> **O erro clássico:**
+> - inverter a ordem (<mark style="background:rgba(255,0,0,0.25)">executivo antes do básico</mark>);
+> - dizer que o projeto básico independe do ETP;
+> - esquecer que o orçamento detalhado do projeto básico é obrigatório <span class="g-cond">**exclusivamente**</span> para os regimes dos incisos I, II, III, IV e VII do art. 46.
 
 > [!tip]- Lupa: regimes de execução
-> **A ideia em uma frase:** o regime diz quem faz o projeto e como o preço ou o escopo se fixa.
+> **A ideia em uma frase:** o regime diz <mark style="background:#fff88f">quem faz o projeto</mark> e como o preço ou o escopo se fixa.
 >
-> **Passo a passo:** (1) preço por unidade → empreitada por preço unitário; preço total → preço global; (2) o empreendimento inteiro, até entrar em operação → empreitada integral; (3) quem elabora o projeto? básico e executivo → integrada; só o executivo → semi-integrada. O art. 14, § 4º, confirma: a licitação pode incluir a elaboração dos projetos básico e executivo como encargo do contratado nas contratações integradas, e do executivo nos demais regimes. Exemplo ilustrativo (sem lastro): uma ponte contratada com o projeto básico já pronto pela Administração, cabendo ao contratado o executivo e a obra, é semi-integrada.
+> **Passo a passo:**
 >
-> **O erro clássico:** trocar integrada por semi-integrada (a diferença é o projeto básico), confundir empreitada por preço global com integral, ou tratar a tarefa como regime de obras grandes (é para pequenos trabalhos de mão de obra).
+> ```text
+> como se fixa o preço?
+> ├─ por unidade
+> │    → empreitada por preço unitário
+> └─ total → preço global
+>
+> qual o escopo?
+> └─ o empreendimento inteiro, até entrar
+>    em operação → empreitada integral
+>
+> o que o contratado projeta?
+> ├─ básico e executivo → integrada
+> └─ só o executivo     → semi-integrada
+> ```
+>
+> O art. 14, § 4º, confirma: a licitação pode incluir a elaboração dos projetos básico e executivo como encargo do contratado nas contratações integradas, e do executivo nos demais regimes.
+>
+> **Exemplo ilustrativo (sem lastro):** uma ponte contratada com o projeto básico já pronto pela Administração, cabendo ao contratado o executivo e a obra, é semi-integrada.
+>
+> **O erro clássico:**
+> - trocar integrada por semi-integrada (<mark style="background:rgba(255,0,0,0.25)">a diferença é o projeto básico</mark>);
+> - confundir empreitada por preço global com integral;
+> - tratar a tarefa como regime de obras grandes (é para <span class="g-cond">pequenos trabalhos de mão de obra</span>).
 
 > [!tip]- Lupa: gerenciador, participante e não participante
-> **A ideia em uma frase:** o registro de preços tem três posições, e só duas estão dentro da ata.
+> **A ideia em uma frase:** o registro de preços tem três posições, e <mark style="background:#fff88f">só duas estão dentro da ata</mark>.
 >
-> **Passo a passo:** (1) o gerenciador conduz o conjunto de procedimentos e gerencia a ata (XLVII); (2) o participante entra nos procedimentos iniciais e **integra** a ata (XLVIII); (3) o não participante fica fora dos procedimentos iniciais e **não integra** a ata (XLIX).
+> **Passo a passo:**
+>
+> | Posição | Procedimentos iniciais | Ata |
+> | --- | --- | --- |
+> | Gerenciador (XLVII) | conduz o conjunto de procedimentos | <span class="g-comp">gerencia</span> |
+> | Participante (XLVIII) | entra | **integra** |
+> | Não participante (XLIX) | fica fora | <mark style="background:rgba(255,0,0,0.25)">**não integra**</mark> |
 >
 > **O erro clássico:** dizer que o não participante integra a ata, ou confundir o gerenciador com o participante.
 
 > [!tip]- Lupa: sobrepreço × superfaturamento, reajustamento × repactuação
 > **A ideia em uma frase:** sobrepreço é sobre **preço**, superfaturamento é **dano** ao patrimônio; reajustamento aplica um **índice**, repactuação analisa **custos**.
 >
-> **Passo a passo:** (1) preço orçado ou contratado muito acima dos referenciais de mercado → sobrepreço (LVI), medido por item (preços unitários) ou pelo valor global (tarefa, preço global, integral, semi-integrada ou integrada); (2) medição a maior, deficiência que reduz qualidade, vida útil ou segurança, alterações que desequilibram o contrato, recebimentos antecipados → superfaturamento (LVII); (3) o contrato prevê um índice de correção monetária → reajustamento em sentido estrito (LVIII); (4) serviço contínuo com dedicação exclusiva ou predominância de mão de obra, analisando a variação dos custos contratuais → repactuação (LIX).
+> **Passo a passo:**
 >
-> **O erro clássico:** tratar sobrepreço como dano já consumado (é preço acima do referencial; o dano é o superfaturamento), ou aplicar repactuação a qualquer contrato (é para serviços contínuos com dedicação exclusiva ou predominância de mão de obra).
+> | Figura | Quando aparece |
+> | --- | --- |
+> | Sobrepreço (LVI) | <mark style="background:#fff88f">preço orçado ou contratado muito acima</mark> dos referenciais de mercado |
+> | Superfaturamento (LVII) | medição a maior; deficiência que reduz qualidade, vida útil ou segurança; alterações que desequilibram o contrato; recebimentos antecipados |
+> | Reajustamento em sentido estrito (LVIII) | o contrato prevê um índice de correção monetária |
+> | Repactuação (LIX) | serviço contínuo com dedicação exclusiva ou predominância de mão de obra, analisando a variação dos custos contratuais |
+>
+> O sobrepreço é medido por item (preços unitários) ou pelo valor global (tarefa, preço global, integral, semi-integrada ou integrada).
+>
+> **O erro clássico:**
+> - tratar sobrepreço como dano já consumado (é preço acima do referencial; <mark style="background:rgba(255,0,0,0.25)">o dano é o superfaturamento</mark>);
+> - aplicar repactuação a qualquer contrato (é para serviços contínuos com <span class="g-cond">dedicação exclusiva ou predominância de mão de obra</span>).
 
 > [!quote]- Texto literal: Art. 6º, I a IX (Lei 14.133/2021, PDF p.1)
 > Art. 6º Para os fins desta Lei, consideram-se:
@@ -7627,21 +8067,60 @@ O art. 25 foi vetado. Os arts. 20, 21, 23, 24 e 27 valem nas esferas **administr
 > [!tip]- Lupa: quem não pode disputar a licitação (art. 14)
 > **A ideia em uma frase:** o art. 14 fecha a porta para quem teria vantagem indevida (autor do projeto), conflito (vínculo com quem decide), sanção ou ligação societária que anula a competição.
 >
-> **Passo a passo:** (1) a pessoa elaborou o projeto ou é dirigente, controladora ou acionista com mais de 5% do capital votante da empresa que o fez? → I ou II; (2) está impedida por sanção, ou atua no lugar de quem está? → III e § 1º; (3) tem vínculo ou parentesco até o 3º grau com dirigente ou agente da licitação, fiscalização ou gestão? → IV, e o edital deve trazer essa proibição; (4) é controladora, controlada ou coligada de outra concorrente? → V (só se concorrerem entre si); (5) foi condenada com trânsito em julgado, nos 5 anos anteriores à divulgação do edital, por trabalho infantil ou escravo? → VI. Exemplo ilustrativo (sem lastro): uma construtora controlada pela empresa que fez o projeto básico não pode disputar a obra; o autor do projeto pode, a serviço exclusivo da Administração e sob supervisão de agentes públicos, apoiar o planejamento (§ 2º).
+> **Passo a passo:** pergunte, sobre quem quer disputar:
+> 1. Elaborou o projeto ou é dirigente, controladora ou acionista com mais de 5% do capital votante da empresa que o fez? → I ou II.
+> 2. Está impedida por sanção, ou atua no lugar de quem está? → III e § 1º.
+> 3. Tem vínculo ou parentesco <mark style="background:#fff88f">até o 3º grau</mark> com dirigente ou agente da licitação, fiscalização ou gestão? → IV, e o edital deve trazer essa proibição.
+> 4. É controladora, controlada ou coligada de outra concorrente? → V (só se concorrerem entre si).
+> 5. Foi condenada com trânsito em julgado, nos <span class="g-prazo">5 anos anteriores à divulgação do edital</span>, por trabalho infantil ou escravo? → VI.
 >
-> **O erro clássico:** trocar "mais de 5%" por "5% ou mais", contar os 5 anos a partir do contrato (e não da divulgação do edital), achar que controladas e coligadas ficam sempre impedidas (só quando **concorrem entre si**), ou esquecer que o autor do projeto pode apoiar a Administração, sob supervisão (§ 2º).
+> **Exemplo ilustrativo (sem lastro):** uma construtora controlada pela empresa que fez o projeto básico não pode disputar a obra; o autor do projeto pode, a serviço exclusivo da Administração e sob supervisão de agentes públicos, apoiar o planejamento (§ 2º).
+>
+> **O erro clássico:**
+> - trocar "mais de 5%" por "5% ou mais";
+> - contar os 5 anos a partir do contrato (e não da divulgação do edital);
+> - achar que controladas e coligadas ficam sempre impedidas (<mark style="background:rgba(255,0,0,0.25)">só quando **concorrem entre si**</mark>);
+> - esquecer que o autor do projeto pode apoiar a Administração, <span class="g-cond">sob supervisão</span> (§ 2º).
 
 > [!tip]- Lupa: consórcio de empresas × consórcio público
-> **A ideia em uma frase:** o consórcio do art. 15 é de **licitantes** que somam suas capacidades para disputar; o consórcio público é de **entes federativos**, com personalidade jurídica, regido pela Lei 11.107/2005.
+> **A ideia em uma frase:** o consórcio do art. 15 é de <mark style="background:#fff88f">**licitantes** que somam suas capacidades</mark> para disputar; o consórcio público é de **entes federativos**, com personalidade jurídica, regido pela Lei 11.107/2005.
 >
-> **Passo a passo (art. 15):** (1) compromisso de constituição subscrito; (2) empresa líder; (3) soma dos quantitativos (técnica) e dos valores (econômico-financeira) das consorciadas; (4) nenhuma consorciada em outro consórcio nem isoladamente na mesma licitação; (5) responsabilidade solidária; (6) acréscimo de 10% a 30% no valor exigido, salvo justificação ou consórcio só de ME e EPP; (7) o vencedor constitui e registra o consórcio antes do contrato.
+> **Passo a passo (art. 15):**
+> 1. Compromisso de constituição subscrito.
+> 2. Empresa líder.
+> 3. Soma dos quantitativos (técnica) e dos valores (econômico-financeira) das consorciadas.
+> 4. Nenhuma consorciada em outro consórcio nem isoladamente na mesma licitação.
+> 5. Responsabilidade <span class="g-comp">solidária</span>.
+> 6. Acréscimo de <span class="g-num">10% a 30%</span> no valor exigido, salvo justificação ou consórcio só de ME e EPP.
+> 7. O vencedor constitui e registra o consórcio <span class="g-prazo">antes do contrato</span>.
 >
-> **O erro clássico:** misturar com o consórcio público (cujos limites do art. 75 são dobrados, § 2º), inverter o acréscimo (10% a 30% é sobre o valor exigido do licitante individual) ou esquecer que a regra de soma vale para a habilitação técnica e a econômico-financeira.
+> **O erro clássico:**
+> - misturar com o consórcio público (cujos limites do art. 75 são dobrados, § 2º);
+> - inverter o acréscimo (10% a 30% é <mark style="background:rgba(255,0,0,0.25)">sobre o valor exigido do licitante individual</mark>);
+> - esquecer que a regra de soma vale para a habilitação técnica e a econômico-financeira.
 
 > [!tip]- Lupa: as fases do art. 17 e a habilitação antecipada
-> **A ideia em uma frase:** a ordem legal tem 7 fases, e a única inversão permitida é a habilitação vir antes das propostas e do julgamento.
+> **A ideia em uma frase:** a ordem legal tem 7 fases, e a única inversão permitida é <mark style="background:#fff88f">a habilitação vir antes das propostas e do julgamento</mark>.
 >
-> **Passo a passo:** (1) preparatória; (2) edital; (3) propostas e lances, quando for o caso; (4) julgamento; (5) habilitação; (6) recursal; (7) homologação. A inversão do § 1º (habilitação antes de III e IV) exige **ato motivado** com os benefícios **e** previsão expressa no edital. Não existe fase de adjudicação no rol. A forma é preferencialmente eletrônica; a presencial é excepcional, motivada, em ata e gravada em áudio e vídeo (§§ 2º e 5º). Exemplo ilustrativo (sem lastro): num leilão não há habilitação (art. 31, § 4º), então a ordem dessa modalidade não segue os 7 passos.
+> **Passo a passo:**
+>
+> ```text
+> (1) preparatória
+> (2) edital
+>  ┌→ lugar da habilitação antecipada
+>  │  (3) propostas e lances,
+>  │      quando for o caso
+>  │  (4) julgamento
+>  └─ (5) habilitação
+> (6) recursal
+> (7) homologação
+> ```
+>
+> - A inversão do § 1º (habilitação antes de III e IV) exige **ato motivado** com os benefícios <span class="g-cond">**e** previsão expressa no edital</span>.
+> - <mark style="background:rgba(255,0,0,0.25)">Não existe fase de adjudicação</mark> no rol.
+> - A forma é preferencialmente eletrônica; a presencial é excepcional, motivada, em ata e gravada em áudio e vídeo (§§ 2º e 5º).
+>
+> **Exemplo ilustrativo (sem lastro):** num leilão não há habilitação (art. 31, § 4º), então a ordem dessa modalidade não segue os 7 passos.
 >
 > **O erro clássico:** incluir a adjudicação como fase, antecipar a habilitação sem previsão no edital ou sem ato motivado, ou tratar a licitação presencial como regra.
 
@@ -7769,9 +8248,15 @@ O art. 25 foi vetado. Os arts. 20, 21, 23, 24 e 27 valem nas esferas **administr
 > **Lastro:** PDF p. 13 · [[FCC 2026 - SEFAZ-CE - Auditor Fiscal 1ª Classe (Gerais)#Q47]]
 
 > [!tip]- Lupa de prova: Agente de contratação — verbo permissivo × vedado
-> **O padrão:** a banca pega os §§ 1º a 4º do art. 8º e inverte o verbo: "pode" vira "é vedada" e "deve" vira "não deve" (padrão de 2 provas, não confirmado).
-> **A armadilha:** (C) "é vedada a substituição do agente de contratação por comissão de contratação"; (D) "é vedada a contratação de serviço de empresa ou de profissional especializado".
-> **Como resolver:** a nota diz que o agente pode ser substituído por comissão de no mínimo 3 membros em bens ou serviços especiais (§2º) e que se pode contratar assessoria especializada (§4º) (DA:1388).
+> **O padrão:** a banca pega os §§ 1º a 4º do art. 8º e <mark style="background:rgba(255,0,0,0.25)">inverte o verbo</mark>: "pode" vira "é vedada" e "deve" vira "não deve" (padrão de 2 provas, não confirmado).
+>
+> **A armadilha:**
+> - (C) "é vedada a substituição do agente de contratação por comissão de contratação";
+> - (D) "é vedada a contratação de serviço de empresa ou de profissional especializado".
+>
+> **Como resolver:** a nota diz (DA:1388):
+> - o agente <mark style="background:#fff88f">pode ser substituído por comissão</mark> de no mínimo 3 membros em bens ou serviços especiais (§2º);
+> - se pode contratar assessoria especializada (§4º).
 - **Art. 9º — vedações:** é vedado ao agente designado para atuar em licitações e contratos, ressalvados os casos previstos em lei: (I) admitir, prever, incluir ou tolerar situações que (a) comprometam, restrinjam ou frustrem o caráter competitivo (inclusive em cooperativas), (b) estabeleçam preferências ou distinções em razão de <mark style="background:#fff88f">naturalidade, sede ou domicílio dos licitantes</mark> ou (c) sejam impertinentes ou irrelevantes para o objeto; (II) dar tratamento diferenciado entre empresas brasileiras e estrangeiras, inclusive quanto a moeda, modalidade e local de pagamento, mesmo com financiamento de agência internacional; (III) opor resistência injustificada ao andamento dos processos, retardar indevidamente ou deixar de praticar ato de ofício, ou praticá-lo contra disposição expressa em lei. § 1º: <span class="g-cond">não pode participar</span>, direta ou indiretamente, da licitação ou da execução do contrato agente público de órgão ou entidade licitante ou contratante, observados os conflitos de interesses no exercício ou após o exercício do cargo ou emprego. § 2º: as vedações se estendem a terceiro que auxilie a contratação como integrante de equipe de apoio, profissional especializado ou funcionário ou representante de empresa de assessoria técnica. *(PDF p.1)*
 - **Art. 10 — defesa do agente:** se autoridades e servidores que participaram da licitação e dos contratos precisarem se defender nas esferas administrativa, controladora ou judicial por ato praticado com <mark style="background:#fff88f">estrita observância de orientação constante de parecer jurídico</mark> (art. 53, § 1º), a advocacia pública promove, <mark style="background:#fff88f"><mark style="background:rgba(255,0,0,0.25)">a critério do agente público</mark></mark>, sua representação judicial ou extrajudicial. § 1º: não se aplica quando houver <span class="g-cond">provas da prática de atos ilícitos dolosos</span> nos autos (o inciso I foi vetado). § 2º: vale também se o agente já não ocupa o cargo, emprego ou função em que praticou o ato. *(PDF p.1)*
 
@@ -7781,18 +8266,53 @@ O art. 25 foi vetado. Os arts. 20, 21, 23, 24 e 27 valem nas esferas **administr
 > **Lastro:** Q22
 
 > [!tip]- Lupa: "preferencialmente" (art. 7º) × "entre servidores efetivos" (art. 8º)
-> **A ideia em uma frase:** o art. 7º trata de quem pode ser designado para as funções essenciais da lei em geral e deixa uma margem ("preferencialmente"); o art. 8º trata do agente de contratação e fecha a escolha entre servidores efetivos ou empregados públicos dos quadros permanentes.
+> **A ideia em uma frase:** o art. 7º deixa uma margem ("preferencialmente"); o art. 8º fecha a escolha.
 >
-> **Passo a passo:** (1) função essencial da lei em geral → art. 7º: servidor efetivo ou empregado público "preferencialmente", com atribuições da área ou certificação de escola de governo, e sem vínculo com licitantes ou contratados habituais; (2) conduzir a licitação → agente de contratação (art. 8º): designado **entre** servidores efetivos ou empregados públicos dos quadros permanentes, sem o "preferencialmente"; (3) se ele falhar, responde individualmente, salvo se induzido a erro pela equipe (art. 8º, § 1º); (4) bens ou serviços especiais → pode haver comissão com no mínimo 3 membros. Exemplo ilustrativo (sem lastro): quem não é servidor efetivo pode, em tese, ser designado para outra função essencial (o art. 7º, I, diz só "preferencialmente"), mas o agente de contratação sai do quadro permanente (art. 8º).
+> **Passo a passo:**
 >
-> **O erro clássico:** dizer que o art. 7º exige apenas servidor efetivo (diz "preferencialmente"), que o agente de contratação pode ser qualquer agente público (o art. 8º o limita aos quadros permanentes) ou trocar a responsabilidade individual do agente pela solidária da comissão.
+> | | Art. 7º | Art. 8º |
+> | --- | --- | --- |
+> | Para quê | funções essenciais da lei em geral | agente de contratação, que conduz a licitação |
+> | Quem | servidor efetivo ou empregado público, <mark style="background:#fff88f">**"preferencialmente"**</mark> | designado <span class="g-cond">**entre**</span> servidores efetivos ou empregados públicos dos quadros permanentes |
+> | Mais | atribuições da área ou certificação de escola de governo, e sem vínculo com licitantes ou contratados habituais | se falhar, responde individualmente, salvo se induzido a erro pela equipe (§ 1º) |
+>
+> Em bens ou serviços especiais, pode haver comissão com no mínimo 3 membros.
+>
+> **Exemplo ilustrativo (sem lastro):** quem não é servidor efetivo pode, em tese, ser designado para outra função essencial (o art. 7º, I, diz só "preferencialmente"), mas o agente de contratação sai do quadro permanente (art. 8º).
+>
+> **O erro clássico:**
+> - dizer que o art. 7º exige apenas servidor efetivo (diz "preferencialmente");
+> - dizer que o agente de contratação pode ser qualquer agente público (<mark style="background:rgba(255,0,0,0.25)">o art. 8º o limita aos quadros permanentes</mark>);
+> - trocar a responsabilidade individual do agente pela solidária da comissão.
 
 > [!tip]- Lupa: responsabilidade do agente × da comissão
-> **A ideia em uma frase:** quem decide sozinho responde sozinho; quem decide em colegiado responde junto, salvo quem divergiu por escrito.
+> **A ideia em uma frase:** quem decide sozinho responde sozinho; quem decide em colegiado responde junto, <span class="g-cond">salvo quem divergiu por escrito</span>.
 >
-> **Passo a passo:** (1) agente de contratação: responde **individualmente** pelos atos que praticar (art. 8º, § 1º), salvo se induzido a erro pela atuação da equipe de apoio; (2) comissão de contratação (bens ou serviços especiais, no mínimo 3 membros): os membros respondem **solidariamente** por todos os atos da comissão (§ 2º); (3) a ressalva da solidariedade: o membro que expressar posição individual divergente, **fundamentada e registrada em ata** lavrada na reunião em que a decisão foi tomada. Exemplo ilustrativo (sem lastro): numa comissão de 3 membros em que um deles registra em ata, na própria reunião, a divergência fundamentada, os outros dois respondem solidariamente e o divergente fica ressalvado.
+> **Passo a passo:**
 >
-> **O erro clássico:** dizer que a comissão responde individualmente, que o divergente também responde, esquecer que a ressalva exige fundamentação e registro em ata na mesma reunião, ou achar que a comissão substitui o agente em qualquer licitação (a lei só admite em bens ou serviços especiais).
+> ```text
+> quem praticou o ato?
+> ├─ agente de contratação (art. 8º, § 1º)
+> │    → responde INDIVIDUALMENTE
+> │       salvo se induzido a erro pela
+> │       equipe de apoio
+> └─ comissão de contratação (§ 2º)
+>      → respondem SOLIDARIAMENTE por
+>        todos os atos da comissão
+>        salvo o membro que divergiu, com
+>        posição fundamentada e em ata
+> ```
+>
+> - A comissão cabe em bens ou serviços especiais e tem no mínimo 3 membros.
+> - A divergência individual tem de ser <mark style="background:#fff88f">**fundamentada e registrada em ata**</mark> lavrada na reunião em que a decisão foi tomada.
+>
+> **Exemplo ilustrativo (sem lastro):** numa comissão de 3 membros em que um deles registra em ata, na própria reunião, a divergência fundamentada, os outros dois respondem solidariamente e o divergente fica ressalvado.
+>
+> **O erro clássico:**
+> - dizer que a comissão responde individualmente;
+> - dizer que o divergente também responde;
+> - esquecer que a ressalva exige fundamentação e registro em ata na mesma reunião;
+> - achar que a comissão substitui o agente em qualquer licitação (<mark style="background:rgba(255,0,0,0.25)">a lei só admite em bens ou serviços especiais</mark>).
 
 > [!info]- Ponte
 > - [[P1 - Direito Administrativo#Princípios (art. 5º)]]: a segregação de funções está no rol do art. 5º, e o art. 7º, § 1º, a desdobra.
@@ -7879,46 +8399,154 @@ O art. 25 foi vetado. Os arts. 20, 21, 23, 24 e 27 valem nas esferas **administr
 > **Lastro:** Q22
 
 > [!tip]- Lupa: ETP: o que é obrigatório e o que se justifica
-> **A ideia em uma frase:** o ETP tem 13 elementos, mas só 5 são obrigatórios; os outros 8 podem faltar, desde que a falta seja justificada.
+> **A ideia em uma frase:** o ETP tem 13 elementos, mas <mark style="background:#fff88f">só 5 são obrigatórios</mark>; os outros 8 podem faltar, desde que a falta seja justificada.
 >
-> **Passo a passo:** (1) o § 1º lista 13 elementos; (2) o § 2º exige ao menos os incisos I (necessidade), IV (estimativas de quantidades), VI (estimativa do valor), VIII (parcelamento ou não) e XIII (posicionamento conclusivo); (3) os demais (II plano anual, III requisitos, V levantamento de mercado, VII descrição da solução, IX economicidade, X providências prévias, XI contratações correlatas, XII impactos ambientais) entram, ou se justifica por que não entraram; (4) § 3º: em obras e serviços **comuns** de engenharia, a especificação pode ficar só no termo de referência ou no projeto básico, dispensados os projetos. Exemplo ilustrativo (sem lastro): um ETP sem o levantamento de mercado (V) só se sustenta se trouxer a justificativa de por que ele não foi feito.
+> **Passo a passo:**
 >
-> **O erro clássico:** dizer que os 13 elementos são todos obrigatórios sem exceção, que qualquer um pode ser omitido sem justificativa, ou estender a dispensa de projetos do § 3º a obras especiais (o § 3º fala em obras e serviços comuns de engenharia).
+> ```text
+> 13 elementos do ETP (§ 1º)
+> ├─ 5 obrigatórios (§ 2º)
+> │    I    necessidade
+> │    IV   estimativas de quantidades
+> │    VI   estimativa do valor
+> │    VIII parcelamento ou não
+> │    XIII posicionamento conclusivo
+> └─ 8 entram, ou se justifica a falta
+>      II   plano anual
+>      III  requisitos
+>      V    levantamento de mercado
+>      VII  descrição da solução
+>      IX   economicidade
+>      X    providências prévias
+>      XI   contratações correlatas
+>      XII  impactos ambientais
+> ```
+>
+> **§ 3º:** em obras e serviços <span class="g-cond">**comuns** de engenharia</span>, a especificação pode ficar só no termo de referência ou no projeto básico, dispensados os projetos.
+>
+> **Exemplo ilustrativo (sem lastro):** um ETP sem o levantamento de mercado (V) só se sustenta se trouxer a justificativa de por que ele não foi feito.
+>
+> **O erro clássico:**
+> - dizer que os 13 elementos são todos obrigatórios sem exceção;
+> - dizer que qualquer um pode ser omitido sem justificativa;
+> - estender a dispensa de projetos do § 3º a obras especiais (<mark style="background:rgba(255,0,0,0.25)">o § 3º fala em obras e serviços comuns de engenharia</mark>).
 
 > [!tip]- Lupa: matriz de riscos: facultativa ou obrigatória
-> **A ideia em uma frase:** a matriz de riscos é uma possibilidade ("poderá"), que vira obrigação em três situações.
+> **A ideia em uma frase:** a matriz de riscos é uma possibilidade ("poderá"), que <mark style="background:#fff88f">vira obrigação em três situações</mark>.
 >
-> **Passo a passo:** (1) regra geral: o edital **pode** trazer a matriz (art. 22, caput), e o valor estimado pode incluir taxa de risco compatível; (2) vira obrigatória em obras e serviços de grande vulto ou nas contratações integradas e semi-integradas (§ 3º); (3) o contrato precisa refletir a matriz quanto a alterações para restabelecer o equilíbrio, à resolução e aos seguros obrigatórios (§ 2º); (4) nas integradas e semi-integradas, os riscos de fatos supervenientes ligados à solução de projeto básico escolhida pelo contratado são dele (§ 4º).
+> **Passo a passo:**
+> 1. **Regra geral:** o edital **pode** trazer a matriz (art. 22, caput), e o valor estimado pode incluir taxa de risco compatível.
+> 2. **Vira obrigatória (§ 3º):** em <span class="g-cond">obras e serviços de grande vulto</span> ou nas contratações <span class="g-cond">integradas e semi-integradas</span>.
+> 3. **O contrato precisa refletir a matriz (§ 2º)** quanto a alterações para restabelecer o equilíbrio, à resolução e aos seguros obrigatórios.
+> 4. **Integradas e semi-integradas (§ 4º):** os riscos de fatos supervenientes ligados à solução de projeto básico escolhida pelo contratado <mark style="background:rgba(255,0,0,0.25)">são dele</mark>.
 >
 > **O erro clássico:** dizer que a matriz é sempre obrigatória (ou sempre facultativa), ou atribuir à Administração o risco da solução de projeto básico que o próprio contratado escolheu.
 
 > [!tip]- Lupa: valor estimado: parâmetros, ordem e prazos
-> **A ideia em uma frase:** o art. 23 dá parâmetros diferentes para bens e serviços em geral (combináveis) e para engenharia (em ordem), e três prazos que a prova troca.
+> **A ideia em uma frase:** o art. 23 dá parâmetros diferentes para <mark style="background:#fff88f">bens e serviços em geral (combináveis) e para engenharia (em ordem)</mark>, e três prazos que a prova troca.
 >
-> **Passo a passo:** (1) bens e serviços em geral (§ 1º): cinco parâmetros, "combinados ou não" (PNCP; contratações similares do último 1 ano; mídia ou tabela oficial; pesquisa direta com ao menos 3 fornecedores, com justificativa da escolha e orçamentos de até 6 meses antes da divulgação do edital; notas fiscais eletrônicas); (2) engenharia (§ 2º): valor mais BDI e encargos, "na seguinte ordem" (Sicro ou Sinapi; mídia ou tabela; contratações similares; notas fiscais); (3) Estados, Municípios e DF sem recursos da União podem usar outros sistemas de custos (§ 3º); (4) contratação direta sem estimativa possível: o contratado comprova os preços por notas fiscais de até 1 ano (§ 4º); (5) integrada ou semi-integrada: § 2º mais remuneração do risco, com orçamento sintético (§§ 5º e 6º).
+> **Passo a passo:**
 >
-> **O erro clássico:** aplicar a ordem do § 2º aos bens e serviços (o § 1º diz "combinados ou não"), trocar os 6 meses (orçamentos da pesquisa direta) pelo 1 ano (contratações similares e notas fiscais) ou esquecer a justificativa da escolha dos fornecedores consultados.
+> ```text
+> BENS E SERVIÇOS EM GERAL (§ 1º)
+> "combinados ou não"
+> - PNCP
+> - contratações similares: último 1 ano
+> - mídia ou tabela oficial
+> - pesquisa direta: ao menos 3
+>   fornecedores, orçamentos de até
+>   6 meses
+> - notas fiscais eletrônicas
+>
+> ENGENHARIA (§ 2º): valor + BDI e
+> encargos, "na seguinte ordem"
+> Sicro ou Sinapi → mídia ou tabela
+> → contratações similares
+> → notas fiscais
+> ```
+>
+> - **Pesquisa direta:** com justificativa da escolha; os <span class="g-prazo">6 meses</span> contam para trás da divulgação do edital.
+> - **Sem recursos da União:** Estados, Municípios e DF podem usar outros sistemas de custos (§ 3º).
+> - **Contratação direta sem estimativa possível:** o contratado comprova os preços por notas fiscais de <span class="g-prazo">até 1 ano</span> (§ 4º).
+> - **Integrada ou semi-integrada:** § 2º mais remuneração do risco, com orçamento sintético (§§ 5º e 6º).
+>
+> **O erro clássico:**
+> - aplicar a ordem do § 2º aos bens e serviços (<mark style="background:rgba(255,0,0,0.25)">o § 1º diz "combinados ou não"</mark>);
+> - trocar os 6 meses (orçamentos da pesquisa direta) pelo 1 ano (contratações similares e notas fiscais);
+> - esquecer a justificativa da escolha dos fornecedores consultados.
 
 > [!tip]- Lupa: sigilo do orçamento estimado
-> **A ideia em uma frase:** o orçamento estimado pode ficar em sigilo, mas o edital, os quantitativos e o controle não.
+> **A ideia em uma frase:** <mark style="background:#fff88f">o orçamento estimado pode ficar em sigilo</mark>, mas o edital, os quantitativos e o controle não.
 >
-> **Passo a passo:** (1) o sigilo exige justificativa (art. 24, caput); (2) o detalhamento dos quantitativos e as demais informações para elaborar as propostas continuam divulgados; (3) o sigilo não vale para os órgãos de controle interno e externo (inciso I); (4) no critério de maior desconto, o preço estimado ou o máximo aceitável consta do edital (parágrafo único); (5) o art. 18, XI, exige motivar o momento da divulgação do orçamento.
+> **Passo a passo:**
 >
-> **O erro clássico:** dizer que toda a fase preparatória é sigilosa ou que a publicidade só começa no edital (o que se mitiga é o orçamento estimado), que o sigilo vale contra o TCU ou o controle interno, ou que ele vale no maior desconto.
+> ```text
+> orçamento estimado em sigilo
+> (exige justificativa: art. 24, caput)
+> ├─ continuam divulgados
+> │    detalhamento dos quantitativos e
+> │    demais informações para elaborar
+> │    as propostas
+> ├─ não vale para
+> │    órgãos de controle interno e
+> │    externo (inciso I)
+> └─ critério de maior desconto
+>      preço estimado ou máximo aceitável
+>      consta do edital (parágrafo único)
+> ```
+>
+> O art. 18, XI, exige <span class="g-cond">motivar o momento da divulgação</span> do orçamento.
+>
+> **O erro clássico:**
+> - dizer que toda a fase preparatória é sigilosa ou que a publicidade só começa no edital (<mark style="background:rgba(255,0,0,0.25)">o que se mitiga é o orçamento estimado</mark>);
+> - dizer que o sigilo vale contra o TCU ou o controle interno;
+> - dizer que ele vale no maior desconto.
 
 > [!tip]- Lupa: reajustamento × repactuação nos serviços contínuos
-> **A ideia em uma frase:** toda licitação prevê reajuste; nos serviços contínuos, o tipo (índice ou análise de custos) depende da mão de obra.
+> **A ideia em uma frase:** toda licitação prevê reajuste; nos serviços contínuos, o tipo (índice ou análise de custos) <mark style="background:#fff88f">depende da mão de obra</mark>.
 >
-> **Passo a passo:** (1) em qualquer contrato, o edital prevê índice de reajustamento, com data-base vinculada ao orçamento estimado, independentemente do prazo (§ 7º); (2) nos serviços contínuos, com interregno mínimo de 1 ano (§ 8º): sem dedicação exclusiva ou predominância de mão de obra → reajustamento em sentido estrito, por índices específicos ou setoriais; com dedicação exclusiva ou predominância → repactuação, por demonstração analítica da variação dos custos; (3) os conceitos estão no art. 6º, LVIII e LIX.
+> **Passo a passo:**
 >
-> **O erro clássico:** aplicar repactuação a qualquer serviço contínuo, dizer que a previsão de reajuste só é obrigatória em contratos longos (o § 7º diz "independentemente do prazo") ou trocar a data-base (vinculada à data do orçamento estimado).
+> ```text
+> qualquer contrato (§ 7º)
+> └─ edital prevê índice de reajustamento
+>
+> serviço contínuo (§ 8º)
+> interregno mínimo de 1 ano
+> dedicação exclusiva ou predominância
+> de mão de obra?
+> ├─ não → REAJUSTAMENTO em sentido
+> │        estrito: índices específicos
+> │        ou setoriais
+> └─ sim → REPACTUAÇÃO: demonstração
+>          analítica da variação dos
+>          custos
+> ```
+>
+> - No § 7º, a data-base é vinculada ao orçamento estimado, <span class="g-prazo">independentemente do prazo</span>.
+> - Os conceitos estão no art. 6º, LVIII e LIX.
+>
+> **O erro clássico:**
+> - aplicar repactuação a qualquer serviço contínuo;
+> - dizer que a previsão de reajuste só é obrigatória em contratos longos (o § 7º diz "independentemente do prazo");
+> - trocar a data-base (<mark style="background:rgba(255,0,0,0.25)">vinculada à data do orçamento estimado</mark>).
 
 > [!tip]- Lupa: margem de preferência: 10%, 20% e quando não vale
-> **A ideia em uma frase:** a margem é uma possibilidade com dois tetos, e deixa de valer se o País não produz o bastante.
+> **A ideia em uma frase:** a margem é uma possibilidade com dois tetos, e <mark style="background:#fff88f">deixa de valer se o País não produz o bastante</mark>.
 >
-> **Passo a passo:** (1) cabe para bens manufaturados e serviços nacionais com normas técnicas brasileiras (definida em decisão fundamentada do Executivo federal) e para reciclados, recicláveis ou biodegradáveis; (2) até 10% sobre o preço dos bens e serviços que não se enquadrem nos incisos I ou II (§ 1º, II); (3) até 20% para bens e serviços nacionais de desenvolvimento e inovação tecnológica (§ 2º); (4) pode alcançar o Mercosul, com reciprocidade em acordo aprovado e ratificado (§ 1º, III); (5) não se aplica se a capacidade de produção nacional for inferior à quantidade a adquirir (§ 5º); (6) o art. 27 manda divulgar anualmente as empresas favorecidas.
+> **Passo a passo:**
+> 1. **Para quê:** bens manufaturados e serviços nacionais com normas técnicas brasileiras (definida em decisão fundamentada do <span class="g-comp">Executivo federal</span>) e reciclados, recicláveis ou biodegradáveis.
+> 2. **<span class="g-num">Até 10%</span>** sobre o preço dos bens e serviços que não se enquadrem nos incisos I ou II (§ 1º, II).
+> 3. **<span class="g-num">Até 20%</span>** para bens e serviços nacionais de desenvolvimento e inovação tecnológica (§ 2º).
+> 4. **Mercosul:** pode alcançar, com reciprocidade em acordo aprovado e ratificado (§ 1º, III).
+> 5. **Não se aplica** se a capacidade de produção nacional for inferior à quantidade a adquirir (§ 5º).
+> 6. **Divulgação:** o art. 27 manda divulgar anualmente as empresas favorecidas.
 >
-> **O erro clássico:** inverter 10% e 20%, aplicar a margem quando a capacidade nacional é menor que a quantidade, estendê-la a qualquer país (o Mercosul exige reciprocidade em acordo) ou esquecer a divulgação anual do art. 27.
+> **O erro clássico:**
+> - inverter 10% e 20%;
+> - aplicar a margem quando a capacidade nacional é menor que a quantidade;
+> - estendê-la a qualquer país (<mark style="background:rgba(255,0,0,0.25)">o Mercosul exige reciprocidade em acordo</mark>);
+> - esquecer a divulgação anual do art. 27.
 
 > [!info]- Ponte
 > - [[P1 - Direito Administrativo#- Licitações e Contratos Administrativos (Lei nº 14.133/2021).]]: o bullet do art. 18 (caput e ETP) fica acima, com o § 2º acrescentado; a jurisprudência de empreitada por preço global tem a matriz de riscos do art. 22.
@@ -8061,8 +8689,15 @@ O art. 25 foi vetado. Os arts. 20, 21, 23, 24 e 27 valem nas esferas **administr
 
 > [!tip]- Lupa de prova: Catálogo eletrônico de padronização — justificativa por escrito
 > **O padrão:** ATRFB 2023 Q20, art. 19, § 2º, da Lei 14.133/2021; esta regra só apareceu aqui até agora (padrão de 1 prova, não confirmado). Bragança 2026 Q22 cobrou princípios da mesma lei.
-> **A armadilha:** Afirmar que não há previsão de modelos/catálogos padronizados ou que Estados/Municípios não podem adotar o catálogo federal.
-> **Como resolver:** O catálogo é previsto no art. 19, II, pode ser adotado por todos os entes e sua não utilização exige justificativa por escrito nos autos (§ 2º).
+>
+> **A armadilha:**
+> - afirmar que não há previsão de modelos/catálogos padronizados;
+> - afirmar que Estados/Municípios não podem adotar o catálogo federal.
+>
+> **Como resolver:**
+> - o catálogo é previsto no art. 19, II;
+> - <mark style="background:rgba(255,0,0,0.25)">pode ser adotado por todos os entes</mark>;
+> - sua não utilização exige <mark style="background:#fff88f">justificativa por escrito nos autos</mark> (§ 2º).
 
 > [!example]- Prova anterior: FGV 2025 · CAGE-RS (Tarde) · Q71 (gab. A · oficial, definitivo)
 > **Trecho usado:** "Art. 18, caput — o que a fase preparatória abrange: é caracterizada pelo planejamento; compatibiliza-se com o plano de contratações anual (art. 12, VII), sempre…"
@@ -8108,18 +8743,68 @@ O art. 25 foi vetado. Os arts. 20, 21, 23, 24 e 27 valem nas esferas **administr
 | Diálogo competitivo | objeto com inovação, necessidade de adaptar soluções de mercado e especificações imprecisas (art. 32, I) | 25 dias úteis para manifestação, 60 dias úteis para propostas, comissão com ao menos 3 servidores (art. 32, § 1º) |
 
 > [!tip]- Lupa: qual modalidade para qual objeto
-> **A ideia em uma frase:** a lei fecha o rol em cinco modalidades (art. 28) e dá a cada uma um critério de uso e uma marca própria; o erro de prova é atribuir a uma modalidade a marca de outra.
+> **A ideia em uma frase:** a lei <mark style="background:#fff88f">fecha o rol em cinco modalidades</mark> (art. 28) e dá a cada uma um critério de uso e uma marca própria; o erro de prova é atribuir a uma modalidade a marca de outra.
 >
-> **Passo a passo:** (1) objeto que o edital consegue especificar por padrões de mercado → pregão (art. 29); (2) trabalho técnico, científico ou artístico escolhido por prêmio ou remuneração → concurso (art. 30); (3) venda de bem → leilão (art. 31 e art. 76); (4) objeto inovador que o órgão ainda não sabe especificar → diálogo competitivo (art. 32); (5) a concorrência segue o mesmo rito comum do pregão (art. 29) e cobre o que o pregão não alcança. Exemplo ilustrativo (sem lastro): compra de material de escritório com especificação de mercado → pregão; plataforma de gestão inédita, que o órgão não consegue descrever → diálogo competitivo.
+> **Passo a passo:**
 >
-> **O erro clássico:** usar o pregão para serviço técnico intelectual ou obra; dar habilitação ao leilão; trocar 25 por 60 dias úteis no diálogo; ou "criar" uma modalidade nova ou combinar duas (art. 28, § 2º, veda as duas).
+> ```text
+> qual é o objeto?
+> ├─ o edital consegue especificar por
+> │  padrões de mercado
+> │    → PREGÃO (art. 29)
+> ├─ trabalho técnico, científico ou
+> │  artístico, por prêmio ou remuneração
+> │    → CONCURSO (art. 30)
+> ├─ venda de bem
+> │    → LEILÃO (arts. 31 e 76)
+> ├─ inovador, que o órgão ainda não sabe
+> │  especificar
+> │    → DIÁLOGO COMPETITIVO (art. 32)
+> └─ o que o pregão não alcança
+>      → CONCORRÊNCIA (art. 29)
+> ```
+>
+> A concorrência segue o mesmo rito comum do pregão (art. 29).
+>
+> **Exemplo ilustrativo (sem lastro):** compra de material de escritório com especificação de mercado → pregão; plataforma de gestão inédita, que o órgão não consegue descrever → diálogo competitivo.
+>
+> **O erro clássico:**
+> - usar o pregão para serviço técnico intelectual ou obra;
+> - dar habilitação ao leilão;
+> - trocar 25 por 60 dias úteis no diálogo;
+> - "criar" uma modalidade nova ou combinar duas (<mark style="background:rgba(255,0,0,0.25)">art. 28, § 2º, veda as duas</mark>).
 
 > [!tip]- Lupa: as fases do diálogo competitivo
-> **A ideia em uma frase:** o diálogo competitivo separa a conversa com os licitantes pré-selecionados, em que a solução é construída, da fase competitiva, em que cada um propõe a solução já definida.
+> **A ideia em uma frase:** o diálogo competitivo <mark style="background:#fff88f">separa a conversa com os licitantes pré-selecionados</mark>, em que a solução é construída, da fase competitiva, em que cada um propõe a solução já definida.
 >
-> **Passo a passo (art. 32, § 1º):** (1) edital com as necessidades e <span class="g-prazo">25 dias úteis</span> para manifestar interesse; (2) pré-seleção por critérios objetivos do edital, com todos os que os preencherem; (3) diálogo, com reuniões gravadas e em ata, até a Administração identificar a solução em decisão fundamentada; (4) ao declarar o diálogo concluído, juntar os registros aos autos e abrir edital da fase competitiva, com prazo <span class="g-prazo">não inferior a 60 dias úteis</span>; (5) esclarecimentos e ajustes às propostas só sem discriminar nem distorcer a concorrência; (6) a proposta vencedora segue os critérios divulgados no início da fase competitiva.
+> **Passo a passo (art. 32, § 1º):**
 >
-> **O erro clássico:** inverter os prazos (25 e 60 dias úteis), admitir dias corridos, permitir que a Administração revele a um licitante a solução de outro, ou compor a comissão com contratados externos em vez de ao menos 3 servidores efetivos ou empregados públicos.
+> ```text
+> edital com as necessidades
+>   │  25 dias úteis para manifestar
+>   ▼  interesse
+> pré-seleção
+>   │  critérios objetivos do edital
+>   ▼
+> diálogo
+>   │  até identificar a solução, em
+>   ▼  decisão fundamentada
+> edital da fase competitiva
+>   │  não inferior a 60 dias úteis
+>   ▼
+> proposta vencedora
+> ```
+>
+> - A pré-seleção alcança todos os que preencherem os critérios.
+> - As reuniões do diálogo são gravadas e em ata; ao declarar o diálogo concluído, a Administração junta os registros aos autos.
+> - Esclarecimentos e ajustes às propostas <span class="g-cond">só sem discriminar nem distorcer a concorrência</span>.
+> - A proposta vencedora segue os critérios divulgados no início da fase competitiva.
+>
+> **O erro clássico:**
+> - inverter os prazos: <span class="g-prazo">25 dias úteis</span> no interesse, <span class="g-prazo">60 dias úteis</span> na fase competitiva;
+> - admitir dias corridos;
+> - permitir que a Administração revele a um licitante a solução de outro;
+> - compor a comissão com contratados externos em vez de <mark style="background:rgba(255,0,0,0.25)">ao menos 3 servidores efetivos ou empregados públicos</mark>.
 
 > [!info]- Ponte
 > - [[P1 - Direito Administrativo#Alienação de bens (arts. 76 e 77)]]: o art. 31 (leilão) é a modalidade exigida para alienar bens no art. 76; o leiloeiro oficial, quando usado, vem de credenciamento (art. 79, não detalhado aqui) ou de pregão.
@@ -8223,25 +8908,76 @@ O art. 25 foi vetado. Os arts. 20, 21, 23, 24 e 27 valem nas esferas **administr
 - **Art. 39 — maior retorno econômico:** usado <mark style="background:#fff88f">exclusivamente para a celebração de contrato de eficiência</mark>; considera a maior economia para a Administração, e a remuneração é um percentual que incide proporcionalmente à economia efetivamente obtida. § 1º: os licitantes apresentam (I) **proposta de trabalho** (obras, serviços ou bens, com os prazos, e a economia estimada, em unidade de medida e em unidade monetária) e (II) **proposta de preço** (percentual sobre a economia estimada em determinado período, em unidade monetária). § 2º: o edital prevê parâmetros objetivos de mensuração da economia, base da remuneração. § 3º: o retorno econômico é a economia estimada pela proposta de trabalho, <mark style="background:#fff88f">deduzida a proposta de preço</mark>. § 4º: se a economia prevista não for gerada, (I) a diferença entre a economia contratada e a obtida é descontada da remuneração e (II) se a diferença superar o limite máximo do contrato, o contratado se sujeita também a outras sanções. *(PDF p.2)*
 
 > [!tip]- Lupa: qual critério para qual modalidade
-> **A ideia em uma frase:** cada critério combina com uma modalidade ou com um tipo de objeto, e a prova troca um pelo outro.
+> **A ideia em uma frase:** <mark style="background:#fff88f">cada critério combina com uma modalidade</mark> ou com um tipo de objeto, e a prova troca um pelo outro.
 >
-> **Passo a passo:** (1) leilão → maior lance (art. 33, V; o leilão é a alienação a quem oferecer o maior lance, art. 6º, XL); (2) concurso → melhor técnica ou conteúdo artístico (art. 35; art. 6º, XXXIX); (3) pregão → menor preço ou maior desconto (art. 6º, XLI); (4) concorrência → qualquer um dos cinco critérios do art. 6º, XXXVIII (menor preço, melhor técnica ou conteúdo artístico, técnica e preço, maior retorno econômico, maior desconto); (5) maior retorno econômico só no contrato de eficiência (art. 39).
+> **Passo a passo:**
 >
-> **O erro clássico:** pregão por técnica e preço, leilão por maior desconto, concurso por menor preço, ou maior retorno econômico fora do contrato de eficiência.
+> ```text
+> LEILÃO       → maior lance
+> CONCURSO     → melhor técnica ou
+>                conteúdo artístico
+> PREGÃO       → menor preço
+>                ou maior desconto
+> CONCORRÊNCIA → qualquer um destes cinco:
+>                menor preço
+>                melhor técnica ou
+>                  conteúdo artístico
+>                técnica e preço
+>                maior retorno econômico
+>                maior desconto
+> ```
+>
+> - **Leilão:** art. 33, V; é a alienação a quem oferecer o maior lance (art. 6º, XL).
+> - **Concurso:** art. 35; art. 6º, XXXIX.
+> - **Pregão:** art. 6º, XLI.
+> - **Concorrência:** art. 6º, XXXVIII.
+> - **Maior retorno econômico:** <span class="g-cond">só no contrato de eficiência</span> (art. 39).
+>
+> **O erro clássico:** <mark style="background:rgba(255,0,0,0.25)">pregão por técnica e preço</mark>, leilão por maior desconto, concurso por menor preço, ou maior retorno econômico fora do contrato de eficiência.
 
 > [!tip]- Lupa: técnica e preço (quando usar e o 70%)
-> **A ideia em uma frase:** técnica e preço é um critério que o ETP precisa justificar, e a técnica nunca pode valer mais que 70% (no art. 36); no art. 37, § 2º, o 70% é a proporção prevista.
+> **A ideia em uma frase:** técnica e preço é um critério que o ETP precisa justificar, e <mark style="background:#fff88f">a técnica nunca pode valer mais que 70%</mark> (no art. 36); no art. 37, § 2º, o 70% é a proporção prevista.
 >
-> **Passo a passo:** (1) o ETP demonstra que a qualidade técnica acima dos mínimos é relevante? Se não, o critério é de preço; (2) se sim, o objeto cabe numa das cinco hipóteses do art. 36, § 1º (nos serviços técnicos intelectuais, "preferencialmente"); (3) as propostas técnicas são avaliadas primeiro, depois as de preço, com no máximo 70% de peso para a técnica (§ 2º); (4) o desempenho pretérito entra na pontuação técnica (§ 3º); (5) no art. 37, § 2º, os serviços das alíneas "a", "d" e "h" do art. 6º, XVIII, acima do valor do parágrafo, são julgados por melhor técnica ou por técnica e preço com 70% de valoração técnica, ressalvada a inexigibilidade.
+> **Passo a passo:**
+> 1. O ETP demonstra que a qualidade técnica acima dos mínimos é relevante? Se não, o critério é de preço.
+> 2. Se sim, o objeto cabe numa das cinco hipóteses do art. 36, § 1º (nos serviços técnicos intelectuais, "preferencialmente").
+> 3. As propostas técnicas são avaliadas primeiro, depois as de preço, com <span class="g-num">no máximo 70%</span> de peso para a técnica (§ 2º).
+> 4. O desempenho pretérito entra na pontuação técnica (§ 3º).
 >
-> **O erro clássico:** dizer que o 70% é o mínimo (o art. 36, § 2º, diz "proporção máxima"), que a técnica e preço é a regra, que nos serviços intelectuais é obrigatória (o § 1º, I, diz "preferencialmente") ou esquecer a ressalva da inexigibilidade no art. 37, § 2º.
+> **No art. 37, § 2º:** os serviços das alíneas "a", "d" e "h" do art. 6º, XVIII, acima do valor do parágrafo, são julgados por melhor técnica ou por técnica e preço com 70% de valoração técnica, <span class="g-cond">ressalvada a inexigibilidade</span>.
+>
+> **O erro clássico:**
+> - dizer que o 70% é o mínimo (<mark style="background:rgba(255,0,0,0.25)">o art. 36, § 2º, diz "proporção máxima"</mark>);
+> - dizer que a técnica e preço é a regra;
+> - dizer que nos serviços intelectuais é obrigatória (o § 1º, I, diz "preferencialmente");
+> - esquecer a ressalva da inexigibilidade no art. 37, § 2º.
 
 > [!tip]- Lupa: o cálculo do maior retorno econômico (art. 39)
-> **A ideia em uma frase:** vence quem promete a maior economia **depois de descontar o que cobra**, e o contratado só recebe proporcionalmente à economia que de fato gerar.
+> **A ideia em uma frase:** vence quem promete a maior economia <mark style="background:#fff88f">**depois de descontar o que cobra**</mark>, e o contratado só recebe proporcionalmente à economia que de fato gerar.
 >
-> **Passo a passo:** (1) cada licitante apresenta a proposta de trabalho (com a economia estimada) e a proposta de preço (um percentual sobre essa economia); (2) o retorno econômico da proposta é a economia estimada menos a proposta de preço (§ 3º); (3) vence o maior retorno econômico; (4) na execução, a remuneração é proporcional à economia efetivamente obtida; se a economia prevista não vier, a diferença é descontada da remuneração, e, se superar o limite máximo do contrato, há outras sanções (§ 4º). Exemplo ilustrativo (sem lastro): economia estimada de R$ 1.000 e preço de 20% dela (R$ 200) dá retorno econômico de R$ 800; se a economia obtida for R$ 900, a diferença de R$ 100 é descontada da remuneração.
+> **Passo a passo:**
+> 1. Cada licitante apresenta a proposta de trabalho (com a economia estimada) e a proposta de preço (um percentual sobre essa economia).
+> 2. O retorno econômico é a economia estimada menos a proposta de preço (§ 3º).
+> 3. Vence o maior retorno econômico.
+> 4. Na execução, a remuneração é <mark style="background:rgba(255,0,0,0.25)">proporcional à economia efetivamente obtida</mark> (§ 4º). Se a economia prevista não vier, a diferença é descontada da remuneração; se superar o limite máximo do contrato, há outras sanções.
 >
-> **O erro clássico:** calcular o retorno sem deduzir a proposta de preço, tratar a remuneração como valor fixo, ou usar o critério em contratos que não sejam de eficiência.
+> **Exemplo ilustrativo (sem lastro):**
+>
+> ```text
+> JULGAMENTO
+> economia estimada        R$ 1.000
+> − preço (20% dela)       R$   200
+> ─────────────────────────────────
+> retorno econômico        R$   800
+>
+> EXECUÇÃO
+> economia estimada        R$ 1.000
+> − economia obtida        R$   900
+> ─────────────────────────────────
+> desconto na remuneração  R$   100
+> ```
+>
+> **O erro clássico:** calcular o retorno sem deduzir a proposta de preço, tratar a remuneração como valor fixo, ou usar o critério em contratos que <span class="g-cond">não sejam de eficiência</span>.
 
 > [!info]- Valor atualizado do art. 37, § 2º (internet)
 > - **Decreto nº 12.807/2025**, com vigência desde 01/01/2026: o valor do art. 37, § 2º (R$ 300.000,00 na lei) passou a **R$ 392.952,63**, que é 3 vezes o limite de R$ 130.984,20 do art. 75, I; a relação confere.
@@ -8339,32 +9075,77 @@ O art. 25 foi vetado. Os arts. 20, 21, 23, 24 e 27 valem nas esferas **administr
 > **Lastro:** PDF p. 3 · [[FGV 2023 - RFB - Auditor-Fiscal (Específicos)#Q5]]
 
 > [!tip]- Lupa: parcelamento: quando adotar e quando não
-> **A ideia em uma frase:** parcelar é o princípio quando for tecnicamente viável e economicamente vantajoso, e a lei lista três casos em que não se parcela.
+> **A ideia em uma frase:** parcelar é o princípio <mark style="background:#fff88f">quando for tecnicamente viável e economicamente vantajoso</mark>, e a lei lista três casos em que não se parcela.
 >
-> **Passo a passo:** (1) o princípio vale para compras (art. 40, V, "b") e para serviços (art. 47, II); (2) em compras, avalia-se a divisão em lotes, o mercado local e o dever de ampliar a competição e evitar a concentração (art. 40, § 2º); em serviços, a responsabilidade técnica, o custo de vários contratos e a competição (art. 47, § 1º); (3) não se parcela quando a economia de escala, a redução de custos de gestão ou a maior vantagem recomendar o mesmo fornecedor, quando o objeto for sistema único e integrado com risco ao conjunto, ou quando a padronização ou a marca levar a fornecedor exclusivo (art. 40, § 3º). Exemplo ilustrativo (sem lastro): componentes de um sistema único, em que a falha de um item compromete o todo, não se parcelam.
+> **Passo a passo:** o princípio vale para compras (art. 40, V, "b") e para serviços (art. 47, II).
 >
-> **O erro clássico:** dizer que o parcelamento é sempre obrigatório (ou sempre vedado), esquecer os três casos do § 3º ou aplicar o inciso II a objetos que não formam sistema único e integrado.
+> O que se avalia:
+> - **em compras** (art. 40, § 2º): a divisão em lotes, o mercado local e o dever de ampliar a competição e evitar a concentração;
+> - **em serviços** (art. 47, § 1º): a responsabilidade técnica, o custo de vários contratos e a competição.
+>
+> <span class="g-cond">Não se parcela</span> (art. 40, § 3º) quando:
+> 1. a economia de escala, a redução de custos de gestão ou a maior vantagem recomendar o mesmo fornecedor;
+> 2. o objeto for sistema único e integrado com risco ao conjunto;
+> 3. a padronização ou a marca levar a fornecedor exclusivo.
+>
+> **Exemplo ilustrativo (sem lastro):** componentes de um sistema único, em que a falha de um item compromete o todo, não se parcelam.
+>
+> **O erro clássico:**
+> - dizer que o parcelamento é <mark style="background:rgba(255,0,0,0.25)">sempre obrigatório (ou sempre vedado)</mark>;
+> - esquecer os três casos do § 3º;
+> - aplicar o inciso II a objetos que não formam sistema único e integrado.
 
 > [!tip]- Lupa: marca, amostra e carta de solidariedade (art. 41)
-> **A ideia em uma frase:** indicar marca é exceção justificada, e a amostra recai só sobre o licitante provisoriamente vencedor.
+> **A ideia em uma frase:** indicar marca é exceção justificada, e a amostra recai <mark style="background:#fff88f">só sobre o licitante provisoriamente vencedor</mark>.
 >
-> **Passo a passo:** (1) o caput diz "excepcionalmente"; (2) indicar marca ou modelo exige justificativa formal e uma de 4 hipóteses (padronização, compatibilidade, únicas capazes ainda que vendidas por mais de um fornecedor, ou só como referência); (3) amostra ou prova de conceito: prevista no edital e justificada, e, no julgamento ou nos lances, só do licitante provisoriamente vencedor; (4) vedar uma marca ou produto exige processo administrativo que comprove o descumprimento anterior; (5) a carta de solidariedade é do fabricante, para licitante revendedor ou distribuidor, e motivada.
+> **Passo a passo:**
+> 1. **Ponto de partida:** o caput diz <span class="g-cond">"excepcionalmente"</span>.
+> 2. **Indicar marca ou modelo:** exige justificativa formal e uma de 4 hipóteses (padronização, compatibilidade, únicas capazes ainda que vendidas por mais de um fornecedor, ou só como referência).
+> 3. **Amostra ou prova de conceito:** prevista no edital e justificada, e, no julgamento ou nos lances, só do licitante provisoriamente vencedor.
+> 4. **Vedar uma marca ou produto:** exige processo administrativo que comprove o descumprimento anterior.
+> 5. **Carta de solidariedade:** é do fabricante, para licitante revendedor ou distribuidor, e motivada.
 >
-> **O erro clássico:** dizer que a marca pode ser indicada livremente, exigir amostra de todos os licitantes na fase de lances, ou pedir a carta de solidariedade ao próprio fabricante que participa (ela serve ao revendedor ou distribuidor).
+> **O erro clássico:**
+> - dizer que a marca pode ser indicada livremente;
+> - exigir amostra de todos os licitantes na fase de lances;
+> - pedir a carta de solidariedade ao próprio fabricante que participa (<mark style="background:rgba(255,0,0,0.25)">ela serve ao revendedor ou distribuidor</mark>).
 
 > [!tip]- Lupa: o projeto em cada regime (art. 46)
-> **A ideia em uma frase:** o regime define quem faz o projeto e quanto a Administração controla, mas em nenhum regime se faz obra sem projeto executivo.
+> **A ideia em uma frase:** <mark style="background:#fff88f">o regime define quem faz o projeto</mark> e quanto a Administração controla, mas em nenhum regime se faz obra sem projeto executivo.
 >
-> **Passo a passo:** (1) regra geral: vedada obra ou serviço de engenharia sem projeto executivo, salvo a ressalva do art. 18, § 3º (engenharia comum com termo de referência ou projeto básico); (2) integrada: a Administração só elabora o anteprojeto; o contratado faz o projeto básico, a Administração o aprova, são vedadas alterações que reduzam a qualidade ou a vida útil e o risco do projeto básico é integralmente dele (§§ 2º e 3º); (3) semi-integrada: o projeto básico pode ser alterado com autorização, se demonstrada a superioridade das inovações, com o risco da alteração do contratado (§ 5º); (4) integrada e semi-integrada: o edital e o contrato tratam da desapropriação (§ 4º); (5) regimes II a VI: preço global, medição por etapas e metas, sem preços unitários (§ 9º).
+> **Passo a passo:**
+> - **Regra geral:** vedada obra ou serviço de engenharia sem projeto executivo, <span class="g-cond">salvo a ressalva do art. 18, § 3º</span> (engenharia comum com termo de referência ou projeto básico).
+> - **Integrada (§§ 2º e 3º):** a Administração só elabora o anteprojeto; o contratado faz o projeto básico e a Administração o aprova. São vedadas alterações que reduzam a qualidade ou a vida útil, e o risco do projeto básico é integralmente do contratado.
+> - **Semi-integrada (§ 5º):** o projeto básico pode ser alterado <span class="g-comp">com autorização</span>, se demonstrada a superioridade das inovações, com o risco da alteração do contratado.
+> - **Integrada e semi-integrada (§ 4º):** o edital e o contrato tratam da desapropriação.
+> - **Regimes II a VI (§ 9º):** preço global, medição por etapas e metas, sem preços unitários.
 >
-> **O erro clássico:** dizer que na integrada a Administração elabora o projeto básico, que a semi-integrada altera o projeto básico sem autorização, ou que a integrada admite remuneração por preços unitários (o § 9º veda).
+> **O erro clássico:**
+> - dizer que na integrada a Administração elabora o projeto básico (<mark style="background:rgba(255,0,0,0.25)">ela só elabora o anteprojeto</mark>);
+> - dizer que a semi-integrada altera o projeto básico sem autorização;
+> - dizer que a integrada admite remuneração por preços unitários (o § 9º veda).
 
 > [!tip]- Lupa: terceirização: o que a Administração não pode fazer (art. 48)
-> **A ideia em uma frase:** a Administração contrata o serviço, não a pessoa nem a gestão interna da prestadora.
+> **A ideia em uma frase:** a Administração <mark style="background:#fff88f">contrata o serviço, não a pessoa</mark> nem a gestão interna da prestadora.
 >
-> **Passo a passo:** (1) o objeto: atividades materiais acessórias, instrumentais ou complementares aos assuntos de competência legal do órgão; (2) a Administração e seus agentes não podem: indicar pessoas nominadas, fixar salário abaixo do legal, subordinar o funcionário da prestadora, pagar só por reembolso dos salários, mandar fazer tarefa fora do objeto ou intervir na gestão interna do contratado; (3) o contratado não pode contratar parentes até o 3º grau de dirigentes ou de agentes da licitação, da fiscalização ou da gestão, e a proibição consta do edital. Exemplo ilustrativo (sem lastro): o fiscal do contrato que pede a um funcionário da prestadora uma tarefa fora do escopo contratado incide no inciso V.
+> **Passo a passo:** o objeto são atividades materiais acessórias, instrumentais ou complementares aos assuntos de competência legal do órgão.
 >
-> **O erro clássico:** dizer que a Administração pode indicar o profissional terceirizado, definir o pagamento por reembolso dos salários, ou confundir a vedação ao contratado (parágrafo único) com as da Administração (incisos I a VI).
+> A Administração e seus agentes <span class="g-cond">não podem</span>:
+> - indicar pessoas nominadas;
+> - fixar salário abaixo do legal;
+> - subordinar o funcionário da prestadora;
+> - pagar só por reembolso dos salários;
+> - mandar fazer tarefa fora do objeto;
+> - intervir na gestão interna do contratado.
+>
+> O contratado não pode contratar parentes <span class="g-num">até o 3º grau</span> de dirigentes ou de agentes da licitação, da fiscalização ou da gestão, e a proibição consta do edital.
+>
+> **Exemplo ilustrativo (sem lastro):** o fiscal do contrato que pede a um funcionário da prestadora uma tarefa fora do escopo contratado incide no inciso V.
+>
+> **O erro clássico:**
+> - dizer que a Administração pode indicar o profissional terceirizado;
+> - definir o pagamento por reembolso dos salários;
+> - confundir a <mark style="background:rgba(255,0,0,0.25)">vedação ao contratado (parágrafo único)</mark> com as da Administração (incisos I a VI).
 
 > [!info]- Ponte
 > - [[P1 - Direito Administrativo#Definições (art. 6º)]]: termo de referência (XXIII), anteprojeto (XXIV), regimes de execução (XXVIII a XXXIV), dedicação exclusiva (XVI), registro de preços (XLV) e licitação internacional (XXXV).
@@ -8616,58 +9397,204 @@ O art. 25 foi vetado. Os arts. 20, 21, 23, 24 e 27 valem nas esferas **administr
 > [!tip]- Lupa: prazos mínimos do art. 55
 > **A ideia em uma frase:** o prazo depende do objeto (bens, serviços, obras), do critério de julgamento e do regime de execução, e cada faixa tem um número que a prova troca.
 >
-> **Passo a passo:** (1) bens: 8 dias úteis em menor preço ou maior desconto, 15 nas demais hipóteses; (2) serviços e obras em menor preço ou maior desconto: 10 para os comuns e 25 para os especiais; (3) 60 na contratação integrada; 35 na semi-integrada ou nas demais hipóteses; (4) maior lance: 15; técnica e preço ou melhor técnica ou conteúdo artístico: 35; (5) todos contados da divulgação do edital; modificação do edital reabre os mesmos prazos, salvo se não comprometer a formulação das propostas (§ 1º); no SUS, até metade (§ 2º).
+> **Passo a passo:**
 >
-> **O erro clássico:** usar dias corridos, trocar 60 (integrada) por 35 (semi-integrada), confundir os 25 dias úteis dos serviços especiais com os 25 do diálogo competitivo (art. 32, § 1º, I, é manifestação de interesse), ou esquecer que o concurso por melhor técnica tem 35.
+> ```text
+> DIAS ÚTEIS, da divulgação do edital
+>
+> bens
+> ├─ menor preço ou maior desconto ...  8
+> └─ demais hipóteses ................ 15
+>
+> serviços e obras
+> ├─ menor preço ou maior desconto
+> │  ├─ comuns ....................... 10
+> │  └─ especiais .................... 25
+> ├─ contratação integrada ........... 60
+> └─ semi-integrada ou demais ........ 35
+>
+> maior lance ........................ 15
+> técnica e preço, melhor técnica ou
+> conteúdo artístico ................. 35
+> ```
+>
+> - Todos são contados <span class="g-prazo">da divulgação do edital</span>.
+> - Modificação do edital <mark style="background:#fff88f">reabre os mesmos prazos</mark>, <span class="g-cond">salvo se não comprometer a formulação das propostas</span> (§ 1º).
+> - No SUS, até metade (§ 2º).
+>
+> **O erro clássico:**
+> - usar dias corridos;
+> - trocar 60 (integrada) por 35 (semi-integrada);
+> - confundir os 25 dias úteis dos serviços especiais com os 25 do diálogo competitivo (art. 32, § 1º, I, <mark style="background:rgba(255,0,0,0.25)">é manifestação de interesse</mark>);
+> - esquecer que o concurso por melhor técnica tem 35.
 
 > [!tip]- Lupa: modo de disputa × critério de julgamento
 > **A ideia em uma frase:** o modo de disputa (aberto ou fechado) combina com alguns critérios e é vedado em outros.
 >
-> **Passo a passo:** (1) aberto: lances públicos e sucessivos; fechado: propostas em sigilo até a divulgação; a lei admite usar um ou os dois (art. 56, caput); (2) menor preço ou maior desconto: o fechado isolado é vedado (§ 1º); (3) técnica e preço: o aberto é vedado (§ 2º); (4) lance intermediário: no maior lance, igual ou inferior ao maior já ofertado; nos demais critérios, igual ou superior ao menor já ofertado (§ 3º); (5) reinício da disputa aberta: possível quando a diferença para o segundo colocado é de pelo menos 5% (§ 4º); (6) engenharia: o vencedor reelabora as planilhas de BDI e encargos (§ 5º).
+> **Passo a passo:** a lei admite usar um ou os dois (art. 56, caput).
 >
-> **O erro clássico:** dizer que o modo aberto vale em técnica e preço, que o fechado isolado vale em menor preço, que o reinício é obrigatório ou que a diferença é "no máximo 5%" (o texto diz "pelo menos").
+> | | Aberto | Fechado |
+> | --- | --- | --- |
+> | Como é | lances públicos e sucessivos | propostas em sigilo até a divulgação |
+> | Onde é vedado | <mark style="background:#fff88f">técnica e preço (§ 2º)</mark> | <span class="g-cond">isolado</span>, em menor preço ou maior desconto (§ 1º) |
+>
+> - **Lance intermediário (§ 3º):** no maior lance, igual ou inferior ao maior já ofertado; nos demais critérios, igual ou superior ao menor já ofertado.
+> - **Reinício da disputa aberta (§ 4º):** possível quando a diferença para o segundo colocado é de <span class="g-num">pelo menos 5%</span>.
+> - **Engenharia (§ 5º):** o vencedor reelabora as planilhas de BDI e encargos.
+>
+> **O erro clássico:**
+> - dizer que o modo aberto vale em técnica e preço;
+> - dizer que o fechado isolado vale em menor preço;
+> - dizer que o reinício é obrigatório;
+> - dizer que a diferença é "no máximo 5%" (<mark style="background:rgba(255,0,0,0.25)">o texto diz "pelo menos"</mark>).
 
 > [!tip]- Lupa: exequibilidade e garantia adicional em obras (75% e 85%)
-> **A ideia em uma frase:** o art. 59 fixa duas faixas sobre o valor orçado: abaixo de 75% a proposta é inexequível, e abaixo de 85% exige garantia adicional.
+> **A ideia em uma frase:** o art. 59 fixa duas faixas sobre o valor orçado: <mark style="background:#fff88f">abaixo de 75% a proposta é inexequível</mark>, e abaixo de 85% exige garantia adicional.
 >
-> **Passo a passo:** (1) proposta de pelo menos 85% do valor orçado: sem garantia adicional; (2) proposta entre 75% e 85%: segue, mas o vencedor apresenta garantia adicional equivalente à diferença entre o valor orçado e a proposta (§ 5º); (3) proposta inferior a 75%: inexequível, desclassificada (§ 4º). As duas regras valem para obras e serviços de engenharia. Exemplo ilustrativo (sem lastro): orçamento de R$ 1.000, proposta de R$ 800 (80%) exige garantia adicional de R$ 200, e uma de R$ 700 (70%) é inexequível.
+> **Passo a passo:**
 >
-> **O erro clássico:** trocar 75% por 85% (ou ao contrário), aplicar as faixas a bens e serviços comuns (os §§ 4º e 5º são de obras e serviços de engenharia) ou achar que a garantia adicional é um percentual fixo (é a diferença entre o orçado e a proposta).
+> ```text
+> proposta em relação ao valor orçado
+>
+> pelo menos 85%
+>   → sem garantia adicional
+> ──────────────────────────── 85%
+> entre 75% e 85%
+>   → segue, com garantia adicional (§ 5º)
+> ──────────────────────────── 75%
+> inferior a 75%
+>   → inexequível, desclassificada (§ 4º)
+> ```
+>
+> - A garantia do vencedor equivale à <span class="g-num">diferença entre o valor orçado e a proposta</span> (§ 5º).
+> - As duas regras valem para <span class="g-cond">obras e serviços de engenharia</span>.
+>
+> **Exemplo ilustrativo (sem lastro):** orçamento de R$ 1.000, proposta de R$ 800 (80%) exige garantia adicional de R$ 200, e uma de R$ 700 (70%) é inexequível.
+>
+> **O erro clássico:**
+> - trocar 75% por 85% (ou ao contrário);
+> - aplicar as faixas a bens e serviços comuns (os §§ 4º e 5º são de obras e serviços de engenharia);
+> - achar que a garantia adicional é um percentual fixo (<mark style="background:rgba(255,0,0,0.25)">é a diferença entre o orçado e a proposta</mark>).
 
 > [!tip]- Lupa: a ordem do desempate (art. 60)
-> **A ideia em uma frase:** o art. 60 tem quatro critérios em ordem fixa e, só depois, as preferências sucessivas do § 1º.
+> **A ideia em uma frase:** o art. 60 tem <mark style="background:#fff88f">quatro critérios em ordem fixa</mark> e, só depois, as preferências sucessivas do § 1º.
 >
-> **Passo a passo:** (1) disputa final; (2) desempenho contratual prévio, preferencialmente por registros cadastrais; (3) ações de equidade entre homens e mulheres; (4) programa de integridade; (5) se ainda houver igualdade, o § 1º dá preferência sucessiva a empresas do Estado ou DF (ou do Estado do Município), brasileiras, que invistam em pesquisa e desenvolvimento no País e que comprovem mitigação de gases (Lei 12.187/2009); (6) a LC 123, art. 44 (empate ficto de ME e EPP), segue aplicável (§ 2º).
+> **Passo a passo:**
 >
-> **O erro clássico:** trocar a posição de um critério (equidade antes do desempenho é o erro de 01/10), tratar as preferências do § 1º como quinto critério (só valem se o empate persistir depois dos quatro) ou dizer que o desempate nunca considera aspectos sociais ou de integridade (o item II da Q22 afirmava isso).
+> ```text
+> (1) disputa final
+>      ▼
+> (2) desempenho contratual prévio
+>      ▼
+> (3) ações de equidade entre homens
+>     e mulheres
+>      ▼
+> (4) programa de integridade
+>      ▼  ainda houve igualdade?
+> § 1º, preferência sucessiva a empresas
+>  ├─ do Estado ou DF (ou do Estado do
+>  │  Município)
+>  ├─ brasileiras
+>  ├─ que invistam em pesquisa e
+>  │  desenvolvimento no País
+>  └─ que comprovem mitigação de gases
+> ```
+>
+> - O desempenho prévio é visto preferencialmente por registros cadastrais.
+> - A mitigação de gases é a da Lei 12.187/2009.
+> - A LC 123, art. 44 (empate ficto de ME e EPP), <span class="g-cond">segue aplicável</span> (§ 2º).
+>
+> **O erro clássico:**
+> - trocar a posição de um critério (equidade antes do desempenho é o erro de 01/10);
+> - tratar as preferências do § 1º como quinto critério (<mark style="background:rgba(255,0,0,0.25)">só valem se o empate persistir depois dos quatro</mark>);
+> - dizer que o desempate nunca considera aspectos sociais ou de integridade (o item II da Q22 afirmava isso).
 
 > [!tip]- Lupa: diligência × substituição de documentos (art. 64)
-> **A ideia em uma frase:** depois de entregues os documentos de habilitação, a regra é não aceitar outros, e a diligência é a exceção estreita.
+> **A ideia em uma frase:** depois de entregues os documentos de habilitação, <mark style="background:#fff88f">a regra é não aceitar outros</mark>, e a diligência é a exceção estreita.
 >
-> **Passo a passo:** (1) regra: sem substituição nem novos documentos; (2) exceção por diligência: complementar informações sobre documentos já apresentados, para apurar fatos existentes à época da abertura, e atualizar documentos cuja validade expirou depois do recebimento das propostas (incisos I e II); (3) saneamento: erros ou falhas que não alterem a substância e a validade jurídica, por despacho fundamentado e acessível a todos (§ 1º); (4) habilitação antecipada já encerrada: sem exclusão por habilitação, salvo fatos supervenientes ou só conhecidos após o julgamento (§ 2º).
+> **Passo a passo:**
+> 1. **Regra:** sem substituição nem novos documentos.
+> 2. **Exceção por diligência (incisos I e II):** complementar informações sobre documentos já apresentados, para apurar <span class="g-prazo">fatos existentes à época da abertura</span>, e atualizar documentos cuja validade expirou depois do recebimento das propostas.
+> 3. **Saneamento (§ 1º):** erros ou falhas que <mark style="background:rgba(255,0,0,0.25)">não alterem a substância e a validade jurídica</mark>, por despacho fundamentado e acessível a todos.
+> 4. **Habilitação antecipada já encerrada (§ 2º):** sem exclusão por habilitação, <span class="g-cond">salvo fatos supervenientes</span> ou só conhecidos após o julgamento.
 >
-> **O erro clássico:** admitir documento que não existia na abertura, dizer que o saneamento pode alterar a substância do documento ou excluir licitante por motivo de habilitação depois de encerrada a fase antecipada, sem fato superveniente.
+> **O erro clássico:**
+> - admitir documento que não existia na abertura;
+> - dizer que o saneamento pode alterar a substância do documento;
+> - excluir licitante por motivo de habilitação depois de encerrada a fase antecipada, sem fato superveniente.
 
 > [!tip]- Lupa: qualificação técnica: 4%, 50%, 25% e 3 anos (art. 67)
-> **A ideia em uma frase:** a lei limita o que se pode exigir de atestado, e cada limite tem um número.
+> **A ideia em uma frase:** a lei limita o que se pode exigir de atestado, e <mark style="background:#fff88f">cada limite tem um número</mark>.
 >
-> **Passo a passo:** (1) atestados só das parcelas de maior relevância ou valor significativo: valor individual igual ou superior a 4% do total estimado (§ 1º); (2) quantidades mínimas de até 50% dessas parcelas, vedadas limitações de tempo e de locais (§ 2º); (3) serviços contínuos: tempo mínimo de execução de no máximo 3 anos (§ 5º); (4) atestado de potencial subcontratado: até 25% do objeto (§ 9º); (5) consórcio sem identificação da atividade de cada um: no homogêneo, proporcional à participação (exceto serviços técnicos intelectuais, em que todas valem para cada consorciada); no heterogêneo, por campo de atuação (§ 10).
+> **Passo a passo:**
+> - **<span class="g-num">4%</span>:** atestados só das parcelas de maior relevância ou valor significativo, com valor individual igual ou superior a 4% do total estimado (§ 1º).
+> - **<span class="g-num">Até 50%</span>:** quantidades mínimas dessas parcelas, vedadas limitações de tempo e de locais (§ 2º).
+> - **<span class="g-prazo">No máximo 3 anos</span>:** tempo mínimo de execução em serviços contínuos (§ 5º).
+> - **Até 25% do objeto:** atestado de potencial subcontratado (§ 9º).
 >
-> **O erro clássico:** trocar 4% por 5%, "até 50%" por "no mínimo 50%", exigir limitação de tempo ou de local no atestado, ou trocar o consórcio homogêneo pelo heterogêneo.
+> **Consórcio sem identificação da atividade de cada um (§ 10):**
+> - homogêneo: proporcional à participação (exceto serviços técnicos intelectuais, em que todas valem para cada consorciada);
+> - heterogêneo: por campo de atuação.
+>
+> **O erro clássico:**
+> - trocar 4% por 5%;
+> - trocar <mark style="background:rgba(255,0,0,0.25)">"até 50%"</mark> por "no mínimo 50%";
+> - exigir limitação de tempo ou de local no atestado;
+> - trocar o consórcio homogêneo pelo heterogêneo.
 
 > [!tip]- Lupa: habilitação econômico-financeira: o que se pode e não se pode exigir (art. 69)
-> **A ideia em uma frase:** a lei permite índices e capital mínimo, mas veda faturamento mínimo e índices de rentabilidade.
+> **A ideia em uma frase:** a lei permite índices e capital mínimo, mas <mark style="background:#fff88f">veda faturamento mínimo e índices de rentabilidade</mark>.
 >
-> **Passo a passo:** (1) documentos: balanço, DRE e demais demonstrações dos 2 últimos exercícios e certidão negativa de falência; (2) comprovação objetiva, por coeficientes e índices do edital, justificados no processo; (3) vedados o faturamento anterior mínimo e os índices de rentabilidade ou lucratividade (§ 2º) e os índices e valores não usuais (§ 5º); (4) capital mínimo ou patrimônio líquido mínimo de até 10% do valor estimado, em compras para entrega futura e em obras e serviços (§ 4º); (5) empresa com menos de 2 anos: só o último exercício (§ 6º).
+> **Passo a passo:**
 >
-> **O erro clássico:** admitir faturamento mínimo, tratar os 10% como "no mínimo", exigir 3 exercícios ou aplicar o capital mínimo a qualquer compra (o § 4º fala em compras para entrega futura e em obras e serviços).
+> ```text
+> PODE EXIGIR
+> ├─ balanço, DRE e demais demonstrações
+> │  dos 2 últimos exercícios
+> ├─ certidão negativa de falência
+> ├─ coeficientes e índices do edital,
+> │  justificados no processo
+> └─ capital mínimo ou patrimônio líquido
+>    mínimo: até 10% do valor estimado
+>    (§ 4º)
+>
+> NÃO PODE EXIGIR
+> ├─ faturamento anterior mínimo (§ 2º)
+> ├─ índices de rentabilidade ou
+> │  lucratividade (§ 2º)
+> └─ índices e valores não usuais (§ 5º)
+> ```
+>
+> - O capital ou patrimônio mínimo cabe em <span class="g-cond">compras para entrega futura e em obras e serviços</span> (§ 4º).
+> - A comprovação é objetiva, pelos índices do edital.
+> - Empresa com menos de 2 anos: <span class="g-prazo">só o último exercício</span> (§ 6º).
+>
+> **O erro clássico:**
+> - admitir faturamento mínimo;
+> - tratar os 10% como "no mínimo" (<mark style="background:rgba(255,0,0,0.25)">é até 10%</mark>);
+> - exigir 3 exercícios;
+> - aplicar o capital mínimo a qualquer compra (o § 4º fala em compras para entrega futura e em obras e serviços).
 
 > [!tip]- Lupa: revogar, anular, adjudicar e homologar (art. 71)
-> **A ideia em uma frase:** a autoridade superior decide o destino da licitação, e cada decisão tem um motivo próprio.
+> **A ideia em uma frase:** a <span class="g-comp">autoridade superior</span> decide o destino da licitação, e cada decisão tem um motivo próprio.
 >
-> **Passo a passo:** (1) retorno dos autos para saneamento de irregularidades; (2) revogação: conveniência e oportunidade, por fato superveniente devidamente comprovado (§ 2º); (3) anulação: ilegalidade insanável, de ofício ou por provocação; indica os atos viciados, torna sem efeito os dependentes e enseja apuração de responsabilidade (§ 1º); (4) adjudicação do objeto e homologação; (5) na anulação e na revogação, prévia manifestação dos interessados (§ 3º); (6) vale também para a contratação direta e os procedimentos auxiliares (§ 4º).
+> **Passo a passo:** ela pode devolver os autos para saneamento de irregularidades, revogar, anular, ou adjudicar o objeto e homologar.
 >
-> **O erro clássico:** revogar por ilegalidade (é anulação), revogar por fato anterior (tem de ser superveniente), dispensar a manifestação prévia, ou tratar a adjudicação como fase do art. 17 (ela aparece aqui, no art. 71, IV, como ato da autoridade superior, não no rol das fases).
+> | | Revogação | Anulação |
+> | --- | --- | --- |
+> | Motivo | <mark style="background:#fff88f">conveniência e oportunidade</mark> | <mark style="background:rgba(255,0,0,0.25)">ilegalidade insanável</mark> |
+> | Como | por fato <span class="g-cond">superveniente</span> devidamente comprovado (§ 2º) | de ofício ou por provocação |
+> | Antes | prévia manifestação dos interessados (§ 3º) | prévia manifestação dos interessados (§ 3º) |
+>
+> A anulação indica os atos viciados, torna sem efeito os dependentes e enseja apuração de responsabilidade (§ 1º).
+>
+> Tudo vale também para a contratação direta e os procedimentos auxiliares (§ 4º).
+>
+> **O erro clássico:**
+> - revogar por ilegalidade (é anulação);
+> - revogar por fato anterior (tem de ser superveniente);
+> - dispensar a manifestação prévia;
+> - tratar a adjudicação como fase do art. 17 (ela aparece aqui, no art. 71, IV, como ato da autoridade superior, não no rol das fases).
 
 > [!quote]- Texto literal: Art. 55 (Lei 14.133/2021, PDF p.2)
 > Art. 55. Os prazos mínimos para apresentação de propostas e lances, contados a partir da data de divulgação do edital de licitação, são de:
@@ -8902,18 +9829,61 @@ O art. 25 foi vetado. Os arts. 20, 21, 23, 24 e 27 valem nas esferas **administr
 - **Advogado por inexigibilidade (RE 656.558):** é <mark>constitucional</mark>, se preenchidos os requisitos da lei e sem impedimento específico para a contratação (Passo Estratégico, PDF 26, p. 28).
 
 > [!tip]- Lupa: inexigibilidade × dispensa
-> **A ideia em uma frase:** na inexigibilidade a competição é **inviável** (art. 74); na dispensa ela é possível, mas a lei **permite** não licitar (art. 75).
+> **A ideia em uma frase:** na inexigibilidade <mark style="background:#fff88f">a competição é **inviável**</mark> (art. 74); na dispensa ela é possível, mas a lei **permite** não licitar (art. 75).
 >
-> **Passo a passo:** (1) a competição é impossível (fornecedor exclusivo, artista consagrado, notória especialização, credenciamento, imóvel único)? → inexigibilidade; o caput do art. 74 diz "em especial", então o rol é exemplificativo. (2) A competição seria possível, mas há valor baixo, licitação deserta ou fracassada, emergência ou uma hipótese temática? → dispensa; o art. 75 não traz "em especial". (3) Nos dois casos, o art. 72 exige a mesma instrução: razão da escolha, justificativa de preço e autorização da autoridade. Exemplo ilustrativo (sem lastro): contratar o único representante comercial de um equipamento → inexigibilidade; comprar material por valor abaixo do limite do inciso II → dispensa.
+> **Passo a passo:**
 >
-> **O erro clássico:** tratar credenciamento ou notória especialização como dispensa (são inexigibilidade, art. 74, III e IV); esquecer que a notória especialização tem vedação para publicidade e divulgação; ou admitir subcontratação na inexigibilidade do inciso III (art. 74, § 4º veda).
+> ```text
+> a competição é impossível?
+> ├─ sim → INEXIGIBILIDADE (art. 74)
+> │    fornecedor exclusivo, artista
+> │    consagrado, notória especialização,
+> │    credenciamento, imóvel único
+> └─ seria possível, mas há valor baixo,
+>    licitação deserta ou fracassada,
+>    emergência ou hipótese temática
+>      → DISPENSA (art. 75)
+>
+> nos dois casos (art. 72): razão da
+> escolha, justificativa de preço e
+> autorização da autoridade
+> ```
+>
+> O caput do art. 74 diz "em especial", então o rol é <span class="g-cond">exemplificativo</span>; o art. 75 não traz "em especial".
+>
+> **Exemplo ilustrativo (sem lastro):** contratar o único representante comercial de um equipamento → inexigibilidade; comprar material por valor abaixo do limite do inciso II → dispensa.
+>
+> **O erro clássico:**
+> - tratar credenciamento ou notória especialização como dispensa (<mark style="background:rgba(255,0,0,0.25)">são inexigibilidade, art. 74, III e IV</mark>);
+> - esquecer que a notória especialização tem vedação para publicidade e divulgação;
+> - admitir subcontratação na inexigibilidade do inciso III (art. 74, § 4º veda).
 
 > [!tip]- Lupa: o limite de valor da dispensa (art. 75, I e II)
-> **A ideia em uma frase:** o limite não é de cada contrato, e sim do que a unidade gestora gasta no exercício com objetos da mesma natureza.
+> **A ideia em uma frase:** o limite não é de cada contrato, e sim do que <mark style="background:#fff88f">a unidade gestora gasta no exercício</mark> com objetos da mesma natureza.
 >
-> **Passo a passo:** (1) classificar o objeto: obra, serviço de engenharia ou manutenção de veículos → inciso I; outro serviço ou compra → inciso II; (2) somar tudo o que a unidade gestora gastou no exercício com objetos de mesma natureza, isto é, no mesmo ramo de atividade (§ 1º); (3) se o contratante é consórcio público ou autarquia ou fundação qualificada como agência executiva, dobrar o limite (§ 2º); (4) aplicar o valor atualizado por decreto; (5) preferir aviso por 3 dias úteis e pagamento por cartão (§§ 3º e 4º). Exemplo ilustrativo (sem lastro): se o limite fosse R$ 100 e a unidade já gastou R$ 70 no ramo, só cabem mais R$ 30 em dispensa de mesmo ramo; num consórcio público, o limite seria R$ 200.
+> **Passo a passo:**
+> 1. **Classificar o objeto:** obra, serviço de engenharia ou manutenção de veículos → inciso I; outro serviço ou compra → inciso II.
+> 2. **Somar** tudo o que a unidade gestora gastou no exercício com objetos de mesma natureza, isto é, <span class="g-cond">no mesmo ramo de atividade</span> (§ 1º).
+> 3. **Dobrar o limite** se o contratante é consórcio público ou autarquia ou fundação qualificada como agência executiva (§ 2º).
+> 4. **Aplicar o valor atualizado** por decreto.
+> 5. **Preferir** aviso por <span class="g-prazo">3 dias úteis</span> e pagamento por cartão (§§ 3º e 4º).
 >
-> **O erro clássico:** comparar o limite com cada contrato isoladamente, esquecer o dobro do consórcio e da agência executiva, ou usar o valor original da lei (R$ 100.000 e R$ 50.000) quando a prova pede o atualizado, ou o inverso.
+> **Exemplo ilustrativo (sem lastro):**
+>
+> ```text
+> limite (se fosse)          R$ 100
+> − já gasto no mesmo ramo   R$  70
+> ─────────────────────────────────
+> ainda cabe em dispensa     R$  30
+>
+> num consórcio público,
+> o limite seria             R$ 200
+> ```
+>
+> **O erro clássico:**
+> - comparar o limite com <mark style="background:rgba(255,0,0,0.25)">cada contrato isoladamente</mark>;
+> - esquecer o dobro do consórcio e da agência executiva;
+> - usar o valor original da lei (R$ 100.000 e R$ 50.000) quando a prova pede o atualizado, ou o inverso.
 
 > [!quote]- Texto literal: Art. 72 (Lei 14.133/2021, PDF p.2)
 > Art. 72. O processo de contratação direta, que compreende os casos de <mark>inexigibilidade e de dispensa de licitação</mark>, deverá ser instruído com os seguintes documentos:
@@ -9027,9 +9997,14 @@ O art. 25 foi vetado. Os arts. 20, 21, 23, 24 e 27 valem nas esferas **administr
 > **Lastro:** PDF p. 6 · [[FGV 2023 - RFB - Analista-Tributário (Específicos)#Q17]]
 
 > [!tip]- Lupa de prova: Locação de imóvel singular mudou de dispensa para inexigibilidade (Lei 14.133)
-> **O padrão:** a locação de imóvel singular (art. 74, V, da Lei 14.133/2021) caiu em 3 provas FGV: SEFAZ-ES 2021 Q32, ATRFB 2023 Q17 e, como alternativa errada (B) de "licitação dispensável", SEFAZ-AM 2022, Prova I, Q44.
-> **A armadilha:** Marcar 'dispensa de licitação' (regra antiga da revogada Lei 8.666/93).
-> **Como resolver:** Na Lei 14.133/2021, compra ou locação de imóvel cujas características de instalações e localização tornam necessária a escolha é **inexigibilidade** (art. 74, V).
+> **O padrão:** a locação de imóvel singular (art. 74, V, da Lei 14.133/2021) caiu em 3 provas FGV:
+> - SEFAZ-ES 2021 Q32;
+> - ATRFB 2023 Q17;
+> - SEFAZ-AM 2022, Prova I, Q44, como alternativa errada (B) de "licitação dispensável".
+>
+> **A armadilha:** marcar 'dispensa de licitação', <mark style="background:rgba(255,0,0,0.25)">regra antiga da revogada Lei 8.666/93</mark>.
+>
+> **Como resolver:** na Lei 14.133/2021, compra ou locação de imóvel cujas características de instalações e localização tornam necessária a escolha é <mark style="background:#fff88f">**inexigibilidade**</mark> (art. 74, V).
 
 > [!example]- Prova anterior: FGV 2022 · SEFAZ-AM (Prova I) · Q44 (gab. E · oficial)
 > **Trecho usado:** "XIII - para contratação de profissionais para compor a comissão de avaliação de critérios de técnica, quando se tratar de profissional técnico de notória especialização;"
@@ -9037,9 +10012,13 @@ O art. 25 foi vetado. Os arts. 20, 21, 23, 24 e 27 valem nas esferas **administr
 > **Lastro:** PDF p. 11 · [[FGV 2022 - SEFAZ-AM - AFTE (Prova I)#Q44]]
 
 > [!tip]- Lupa de prova: Dispensável × inexigível
-> **O padrão:** Quatro alternativas de inexigibilidade (credenciamento, imóvel singular, fornecedor exclusivo, artista consagrado) e uma de dispensa. (padrão de 1 prova FGV estadual, não confirmado)
-> **A armadilha:** As hipóteses do art. 74 parecem dispensa porque também dispensam a disputa.
-> **Como resolver:** Pergunte se a competição é possível: se não for, é inexigibilidade (art. 74); se for, mas a lei libera, é dispensa (art. 75).
+> **O padrão:** quatro alternativas de inexigibilidade (credenciamento, imóvel singular, fornecedor exclusivo, artista consagrado) e uma de dispensa. (padrão de 1 prova FGV estadual, não confirmado)
+>
+> **A armadilha:** as hipóteses do art. 74 parecem dispensa porque também dispensam a disputa.
+>
+> **Como resolver:** <mark style="background:#fff88f">pergunte se a competição é possível</mark>.
+> - Não é possível: inexigibilidade (art. 74).
+> - É possível, <mark style="background:rgba(255,0,0,0.25)">mas a lei libera</mark>: dispensa (art. 75).
 
 > [!example]- Prova anterior: FGV 2021 · SEFAZ-ES (Gerais) · Q32 (gab. B · oficial)
 > **Trecho usado:** "V — Aquisição ou locação de imóvel com características singulares de localização e instalações (na Lei 8.666 era dispensa; na Lei 14.133 tornou-se inexigibilidade)."
@@ -9097,11 +10076,34 @@ O art. 25 foi vetado. Os arts. 20, 21, 23, 24 e 27 valem nas esferas **administr
 | Venda sem licitação | a outro órgão ou entidade; investidura; programas de habitação e regularização | ações e títulos; bens produzidos pela própria Administração; materiais sem utilização previsível |
 
 > [!tip]- Lupa: licitação × autorização legislativa na alienação
-> **A ideia em uma frase:** nos imóveis a lei pede duas coisas diferentes, a **autorização legislativa** e o **leilão**; as dispensas das alíneas do inciso I tiram só a licitação, e os §§ 1º e 4º tiram só a autorização.
+> **A ideia em uma frase:** nos imóveis a lei pede duas coisas diferentes, a **autorização legislativa** e o **leilão**. As dispensas das alíneas do inciso I <mark style="background:#fff88f">tiram só a licitação</mark>; os §§ 1º e 4º tiram só a autorização.
 >
-> **Passo a passo:** (1) bem móvel → avaliação e leilão; (2) bem imóvel → avaliação, autorização legislativa e leilão; (3) olhar se o caso cabe numa alínea do inciso I (dação, doação a órgão público, permuta, investidura, venda a órgão, habitação social): então **não** há licitação, mas a autorização legislativa continua; (4) olhar se o imóvel veio de procedimento judicial ou de dação (§ 1º) ou é área rural do § 3º, II (§ 4º): então **não** há autorização legislativa; (5) na investidura (§ 5º), o preço fica entre a avaliação e 50% do valor máximo para dispensa de bens e serviços. Exemplo ilustrativo (sem lastro): se o limite de dispensa fosse R$ 100, a investidura sairia por no mínimo o valor da avaliação e no máximo R$ 50.
+> ```text
+> Alienação de bem
+> ├─ MÓVEL → avaliação e leilão
+> └─ IMÓVEL → avaliação, autorização
+>      │      legislativa e leilão
+>      │
+>      ├─ cabe numa alínea do inciso I?
+>      │    → NÃO há licitação
+>      │      (a autorização continua)
+>      │
+>      └─ cabe no § 1º ou no § 4º?
+>           → NÃO há autorização
+>             legislativa
+> ```
 >
-> **O erro clássico:** dizer que a alienação de imóvel é por "leilão ou concorrência" (o inciso I diz só leilão); achar que uma dispensa de licitação também dispensa a autorização legislativa; ou trocar a doação de imóvel (só para órgão público) pela de móvel (só para interesse social).
+> **Os casos:**
+> - **Alíneas do inciso I:** dação, doação a órgão público, permuta, investidura, venda a órgão, habitação social.
+> - **§ 1º:** imóvel que veio de procedimento judicial ou de dação. **§ 4º:** área rural do § 3º, II.
+> - **Investidura (§ 5º):** o preço fica entre a avaliação e <span class="g-num">50% do valor máximo</span> para dispensa de bens e serviços.
+>
+> Exemplo ilustrativo (sem lastro): se o limite de dispensa fosse R$ 100, a investidura sairia por no mínimo o valor da avaliação e no máximo R$ 50.
+>
+> **O erro clássico:**
+> - Dizer que a alienação de imóvel é por "leilão ou concorrência" (<mark style="background:rgba(255,0,0,0.25)">o inciso I diz só leilão</mark>).
+> - Achar que uma dispensa de licitação também dispensa a autorização legislativa.
+> - Trocar a doação de imóvel (só para órgão público) pela de móvel (só para interesse social).
 
 > [!info]- Ponte
 > - [[P1 - Direito Administrativo#- Bens Públicos.]]: só os bens dominicais se alienam; esta é a regra que o art. 76 detalha. A nota de Bens Públicos foi corrigida de "leilão ou concorrência" para "leilão" (art. 76, I).
@@ -9213,39 +10215,138 @@ O art. 25 foi vetado. Os arts. 20, 21, 23, 24 e 27 valem nas esferas **administr
   ⚠️ O PDF reproduz o art. 79 (§ 1º), o art. 86 (§ 3º) e o art. 87 em redação antiga e em redação vigente (Leis 15.266/2025 e 14.770/2023). O resumo e o texto literal usam só as vigentes.
 
 > [!tip]- Lupa: credenciamento: as 4 hipóteses e as regras
-> **A ideia em uma frase:** o credenciamento é um cadastro aberto de interessados que a Administração contrata quando convocados, em quatro situações em que licitar não faz sentido.
+> **A ideia em uma frase:** o credenciamento é um <mark style="background:#fff88f">cadastro aberto de interessados</mark> que a Administração contrata quando convocados, em quatro situações em que licitar não faz sentido.
 >
-> **Passo a passo:** (1) paralela e não excludente: vários contratados ao mesmo tempo, em condições padronizadas; (2) seleção a critério de terceiros: quem escolhe é o beneficiário direto da prestação; (3) mercados fluidos: o valor oscila e licitar é inviável; (4) comércio eletrônico no Sicx; (5) regras comuns: edital de chamamento permanente, critérios objetivos de distribuição da demanda se não couberem todos, condições padronizadas, valor definido (hipóteses I e II) ou cotações registradas (hipótese III), sem subcontratação sem autorização e denúncia pelas partes. Exemplo ilustrativo (sem lastro): clínicas credenciadas por um órgão, com o paciente escolhendo onde se tratar, são seleção a critério de terceiros.
+> | Hipótese | O que a marca | Valor |
+> | --- | --- | --- |
+> | I. Paralela e não excludente | vários contratados ao mesmo tempo, em condições padronizadas | definido |
+> | II. Seleção a critério de terceiros | quem escolhe é o beneficiário direto da prestação | definido |
+> | III. Mercados fluidos | o valor oscila e licitar é inviável | cotações registradas |
+> | IV. Comércio eletrônico | no Sicx | – |
 >
-> **O erro clássico:** tratar o credenciamento como dispensa (é hipótese de inexigibilidade, art. 74, IV), achar que o chamamento se encerra com a primeira lista (é permanente) ou trocar a regra do valor (definido nas hipóteses I e II) pela das cotações registradas (hipótese III).
+> **Regras comuns:**
+> - edital de chamamento permanente;
+> - critérios objetivos de distribuição da demanda, se não couberem todos;
+> - condições padronizadas;
+> - <span class="g-cond">sem subcontratação sem autorização</span>;
+> - denúncia pelas partes.
+>
+> Exemplo ilustrativo (sem lastro): clínicas credenciadas por um órgão, com o paciente escolhendo onde se tratar, são seleção a critério de terceiros.
+>
+> **O erro clássico:**
+> - Tratar o credenciamento como dispensa (<mark style="background:rgba(255,0,0,0.25)">é hipótese de inexigibilidade</mark>, art. 74, IV).
+> - Achar que o chamamento se encerra com a primeira lista (é permanente).
+> - Trocar a regra do valor (definido nas hipóteses I e II) pela das cotações registradas (hipótese III).
 
 > [!tip]- Lupa: pré-qualificação: aberta, 10 dias úteis, 1 ano
-> **A ideia em uma frase:** a pré-qualificação seleciona antes da licitação licitantes ou bens, e fica sempre aberta.
+> **A ideia em uma frase:** a pré-qualificação seleciona antes da licitação licitantes ou bens, e <mark style="background:#fff88f">fica sempre aberta</mark>.
 >
-> **Passo a passo:** (1) seleciona licitantes com condições de habilitação ou bens que atendam às exigências técnicas ou de qualidade; (2) permanentemente aberta para inscrição (§ 2º); (3) os documentos são examinados em no máximo 10 dias úteis, com correção ou reapresentação (§ 4º); (4) pode ser parcial ou total, com igualdade de condições (§ 7º); (5) validade de no máximo 1 ano, atualizável, e não superior à validade dos documentos (§ 8º); (6) a licitação seguinte pode ser restrita aos pré-qualificados (§ 10); (7) o julgamento segue o das licitações (art. 78, § 2º).
+> ```text
+> INSCRIÇÃO
+> permanentemente aberta (§ 2º)
+>       │
+>       ▼
+> EXAME DOS DOCUMENTOS
+> no máximo 10 dias úteis, com
+> correção ou reapresentação (§ 4º)
+>       │
+>       ▼
+> VALIDADE
+> no máximo 1 ano, atualizável, e não
+> superior à dos documentos (§ 8º)
+>       │
+>       ▼
+> LICITAÇÃO SEGUINTE
+> pode ser restrita aos
+> pré-qualificados (§ 10)
+> ```
 >
-> **O erro clássico:** dizer que a validade pode chegar a 2 anos, contar o prazo de análise em dias corridos ou tratar a lista como fechada (é permanente).
+> **Os detalhes:**
+> - Seleciona licitantes com condições de habilitação ou bens que atendam às exigências técnicas ou de qualidade.
+> - Pode ser parcial ou total, com igualdade de condições (§ 7º).
+> - O julgamento segue o das licitações (art. 78, § 2º).
+>
+> **O erro clássico:**
+> - Dizer que a validade pode chegar a 2 anos (<span class="g-prazo">é no máximo 1 ano</span>).
+> - Contar o prazo de análise em dias corridos (<mark style="background:rgba(255,0,0,0.25)">são dias úteis</mark>).
+> - Tratar a lista como fechada (é permanente).
 
 > [!tip]- Lupa: manifestação de interesse: o que ela não garante
-> **A ideia em uma frase:** a Administração aproveita estudos e projetos da iniciativa privada sem se obrigar a licitar nem a pagar.
+> **A ideia em uma frase:** a Administração aproveita estudos e projetos da iniciativa privada <mark style="background:#fff88f">sem se obrigar a licitar nem a pagar</mark>.
 >
-> **Passo a passo:** (1) a Administração abre chamamento público e recebe estudos, investigações, levantamentos e projetos; (2) o realizador não tem preferência, não obriga o poder público a licitar e não tem, por si só, direito a ressarcimento; (3) se houver licitação, quem remunera é o vencedor, e é vedada a cobrança do poder público; (4) a aceitação exige parecer fundamentado; (5) o procedimento pode ser restrito a startups (§ 4º).
+> ```text
+> Administração abre chamamento público
+>       │
+>       ▼
+> recebe estudos, investigações,
+> levantamentos e projetos
+>       │
+>       ▼
+> aceitação exige parecer fundamentado
+>       │
+>       ▼
+> se houver licitação
+> └─ quem remunera é o VENCEDOR
+>    (vedado cobrar do poder público)
+> ```
 >
-> **O erro clássico:** dizer que o autor dos estudos tem preferência, que a Administração é obrigada a licitar ou a pagar, ou que o ressarcimento é automático.
+> **O que o realizador não ganha:**
+> - não tem preferência;
+> - não obriga o poder público a licitar;
+> - não tem, <span class="g-cond">por si só</span>, direito a ressarcimento.
+>
+> O procedimento pode ser restrito a startups (§ 4º).
+>
+> **O erro clássico:** dizer que o autor dos estudos tem <mark style="background:rgba(255,0,0,0.25)">preferência</mark>, que a Administração é obrigada a licitar ou a pagar, ou que o ressarcimento é automático.
 
 > [!tip]- Lupa: registro de preços: critério e situações especiais
 > **A ideia em uma frase:** o edital do registro de preços tem critério de julgamento fixo e três regras que a prova troca.
 >
-> **Passo a passo:** (1) critério: menor preço ou maior desconto sobre tabela de preços do mercado (art. 82, V); (2) menor preço por grupo de itens: só se for inviável adjudicar por item e houver vantagem técnica e econômica, com preço unitário máximo (§ 1º); (3) registro sem indicar o total só em 3 situações: primeira licitação do objeto, alimento perecível e serviço integrado ao fornecimento de bens (§ 3º), com valor máximo e sem participação de outro órgão (§ 4º); (4) mais de um fornecedor, se aceitarem cotar ao preço do vencedor (VII); (5) pode servir a obras e serviços de engenharia (art. 85: projeto padronizado e necessidade frequente) e a inexigibilidade e dispensa (§ 6º).
+> **O critério:** <mark style="background:#fff88f">menor preço ou maior desconto</mark> sobre tabela de preços do mercado (art. 82, V).
 >
-> **O erro clássico:** usar técnica e preço no registro de preços, aplicar o registro "sem total" fora das 3 situações ou permitir que outro órgão participe da ata sem total.
+> **As regras que a prova troca:**
+> 1. **Menor preço por grupo de itens:** só se for inviável adjudicar por item <span class="g-cond">e houver vantagem técnica e econômica</span>, com preço unitário máximo (§ 1º).
+> 2. **Registro sem indicar o total:** só em 3 situações (§ 3º): primeira licitação do objeto, alimento perecível e serviço integrado ao fornecimento de bens. Exige valor máximo e não admite participação de outro órgão (§ 4º).
+> 3. **Mais de um fornecedor:** se aceitarem cotar ao preço do vencedor (VII).
+>
+> **Onde mais ele serve:**
+> - obras e serviços de engenharia (art. 85: projeto padronizado e necessidade frequente);
+> - inexigibilidade e dispensa (§ 6º).
+>
+> **O erro clássico:**
+> - Usar <mark style="background:rgba(255,0,0,0.25)">técnica e preço</mark> no registro de preços.
+> - Aplicar o registro "sem total" fora das 3 situações.
+> - Permitir que outro órgão participe da ata sem total.
 
 > [!tip]- Lupa: adesão à ata: 50% por órgão e o dobro no total
 > **A ideia em uma frase:** aderir à ata é exceção, com três condições e dois tetos que a prova troca.
 >
-> **Passo a passo:** (1) o gerenciador abre a intenção de registro de preços por no mínimo 8 dias úteis; (2) quem não participou pode aderir com justificativa da vantagem, preços compatíveis com o mercado (art. 23) e consulta e aceitação do gerenciador e do fornecedor; (3) quem pode aderir está no § 3º; (4) tetos: adicionais de até 50% dos quantitativos registrados, por órgão (§ 4º), e adesões somadas de até o dobro de cada item registrado (§ 5º); (5) fora do dobro: transferências voluntárias de programa federal e medicamentos do Ministério da Saúde (§§ 6º e 7º); (6) órgão federal não adere a ata de gerenciador estadual, distrital ou municipal (§ 8º). Exemplo ilustrativo (sem lastro): ata de 1.000 unidades para o gerenciador e os participantes: cada não participante adere a até 500, e todas as adesões somadas ficam em até 2.000.
+> **Antes da ata:** o gerenciador abre a intenção de registro de preços por no mínimo <span class="g-prazo">8 dias úteis</span>.
 >
-> **O erro clássico:** trocar o 50% (por órgão) pelo dobro (no total), dispensar a aceitação do fornecedor ou permitir que órgão federal adira a ata de outro ente.
+> **As três condições para quem não participou:**
+> 1. justificativa da vantagem;
+> 2. preços compatíveis com o mercado (art. 23);
+> 3. consulta e aceitação do <span class="g-comp">gerenciador e do fornecedor</span>.
+>
+> **Os dois tetos.** Exemplo ilustrativo (sem lastro), ata de 1.000 unidades para o gerenciador e os participantes:
+>
+> ```text
+> quantitativo registrado     1.000
+> ├─ cada não participante
+> │    50% por órgão (§ 4º) → até   500
+> └─ todas as adesões somadas
+>      dobro do item (§ 5º) → até 2.000
+> ```
+>
+> **Quem entra e quem fica fora:**
+> - Quem pode aderir está no § 3º.
+> - Fora do dobro: transferências voluntárias de programa federal e medicamentos do Ministério da Saúde (§§ 6º e 7º).
+> - <mark style="background:rgba(255,0,0,0.25)">Órgão federal não adere</mark> a ata de gerenciador estadual, distrital ou municipal (§ 8º).
+>
+> **O erro clássico:**
+> - Trocar o <mark style="background:#fff88f">50% (por órgão) pelo dobro (no total)</mark>.
+> - Dispensar a aceitação do fornecedor.
+> - Permitir que órgão federal adira a ata de outro ente.
 
 > [!info]- Ponte
 > - [[P1 - Direito Administrativo#Definições (art. 6º)]]: credenciamento (XLIII), pré-qualificação (XLIV), registro de preços (XLV), ata (XLVI), gerenciador, participante e não participante (XLVII a XLIX); o registro cadastral substitui documentos de habilitação.
@@ -9435,32 +10536,115 @@ O art. 25 foi vetado. Os arts. 20, 21, 23, 24 e 27 valem nas esferas **administr
 - **Art. 95 — instrumento de contrato:** é <mark style="background:#fff88f">obrigatório</mark>, salvo em (I) dispensa em razão de valor e (II) <mark style="background:rgba(255,0,0,0.25)">compras com entrega imediata e integral, sem obrigações futuras (inclusive assistência técnica)</mark>, <span class="g-cond">independentemente do valor</span>, hipóteses em que pode ser substituído por carta-contrato, nota de empenho, autorização de compra ou ordem de execução. § 1º: aplica-se, no que couber, o art. 92. § 2º: o contrato verbal é <mark style="background:#fff88f">nulo e de nenhum efeito</mark>, salvo o de <mark style="background:rgba(255,0,0,0.25)">pequenas compras ou prestação de serviços de pronto pagamento</mark> de valor não superior a <span class="g-num">R$ 10.000,00</span> (valor da lei, atualizado por decreto; ver o callout abaixo). *(PDF p.3)*
 
 > [!tip]- Lupa: convocação do vencedor, remanescentes e recusa (art. 90)
-> **A ideia em uma frase:** o vencedor é convocado no prazo do edital, e, se não contratar, a Administração pode ir aos remanescentes, com consequências distintas para cada um.
+> **A ideia em uma frase:** o vencedor é convocado no prazo do edital e, se não contratar, a Administração pode ir aos remanescentes, com consequências distintas para cada um.
 >
-> **Passo a passo:** (1) o vencedor é convocado no prazo e nas condições do edital, sob pena de decair o direito à contratação (sem prejuízo das sanções); (2) o prazo pode ser prorrogado 1 vez, por igual período, a pedido durante o prazo, justificado e aceito (§ 1º); (3) se o vencedor não assinar, é facultado convocar os remanescentes, na ordem, para contratar nas condições do vencedor (§ 2º); (4) se nenhum aceitar, pode-se negociar um preço melhor com eles, mesmo acima do preço do adjudicatário, ou adjudicar nas condições que ofereceram (§ 4º); (5) proposta com validade vencida e sem convocação libera os licitantes (§ 3º); (6) a recusa injustificada do adjudicatário é descumprimento total, com penalidades e perda imediata da garantia de proposta (§ 5º), regra que não vale para os remanescentes convocados para negociar (§ 6º).
+> ```text
+> VENCEDOR convocado no prazo do edital
+> │  prorrogável 1 vez, igual período (§ 1º)
+> └─ não assinou
+>      │
+>      ▼
+> REMANESCENTES, na ordem (§ 2º)
+> │  facultado convocar, nas condições
+> │  do vencedor
+> └─ nenhum aceitou (§ 4º)
+>      ├─ negociar preço melhor, mesmo
+>      │  acima do preço do adjudicatário
+>      └─ ou adjudicar nas condições
+>         que eles ofereceram
+> ```
 >
-> **O erro clássico:** dizer que o prazo pode ser prorrogado várias vezes, que a convocação dos remanescentes é obrigatória (é facultada), que a perda da garantia atinge os remanescentes da negociação, ou que o preço negociado não pode superar o do adjudicatário (pode, § 4º, I).
+> **Os detalhes:**
+> - Quem não atende à convocação decai do direito à contratação, sem prejuízo das sanções.
+> - A prorrogação é pedida durante o prazo, justificada e aceita (§ 1º).
+> - Proposta com validade vencida e sem convocação libera os licitantes (§ 3º).
+> - A recusa injustificada do adjudicatário é descumprimento total, com penalidades e <mark style="background:#fff88f">perda imediata da garantia de proposta</mark> (§ 5º). A regra <span class="g-cond">não vale para os remanescentes</span> convocados para negociar (§ 6º).
+>
+> **O erro clássico:**
+> - Dizer que o prazo pode ser prorrogado várias vezes.
+> - Dizer que a convocação dos remanescentes é obrigatória (<mark style="background:rgba(255,0,0,0.25)">é facultada</mark>).
+> - Dizer que a perda da garantia atinge os remanescentes da negociação.
+> - Dizer que o preço negociado não pode superar o do adjudicatário (pode, § 4º, I).
 
 > [!tip]- Lupa: foro, reajuste e repactuação no contrato (art. 92, §§ 1º a 6º)
-> **A ideia em uma frase:** o contrato fixa o foro da sede da Administração e traz o reajuste por índice ou a repactuação, conforme a mão de obra.
+> **A ideia em uma frase:** o contrato fixa o <mark style="background:#fff88f">foro da sede da Administração</mark> e traz o reajuste por índice ou a repactuação, conforme a mão de obra.
 >
-> **Passo a passo:** (1) foro: o da sede da Administração, até para contratado domiciliado no exterior; exceções: financiamento de organismo internacional ou agência estrangeira, equipamentos fabricados e entregues no exterior com autorização do Chefe do Executivo e unidades administrativas no exterior (§ 1º); (2) cláusula do índice de reajustamento é obrigatória, com data-base na data do orçamento estimado, independentemente do prazo (§ 3º); (3) serviços contínuos, com interregno mínimo de 1 ano: sem dedicação exclusiva ou predominância de mão de obra, reajustamento em sentido estrito; com, repactuação por demonstração analítica (§ 4º); (4) resposta à repactuação, preferencialmente em 1 mês (§ 6º). O art. 25, §§ 7º e 8º, repete essa regra para o edital.
+> **Foro (§ 1º):** o da sede da Administração, até para contratado domiciliado no exterior. Exceções:
+> - financiamento de organismo internacional ou agência estrangeira;
+> - equipamentos fabricados e entregues no exterior com autorização do Chefe do Executivo;
+> - unidades administrativas no exterior.
 >
-> **O erro clássico:** trocar o foro pelo do contratado, inventar exceções ao foro, ancorar a data-base na proposta (é no orçamento estimado), aplicar repactuação a todo serviço contínuo, ou tornar obrigatório o prazo de 1 mês ("preferencialmente").
+> **Índice de reajustamento (§ 3º):** cláusula obrigatória, independentemente do prazo, com data-base na <mark style="background:rgba(255,0,0,0.25)">data do orçamento estimado</mark>.
+>
+> **Serviços contínuos (§ 4º):**
+>
+> ```text
+> interregno mínimo de 1 ano
+> dedicação exclusiva ou predominância
+> de mão de obra?
+> ├─ sem → reajustamento em sentido
+> │        estrito
+> └─ com → repactuação, por
+>          demonstração analítica
+> ```
+>
+> A resposta à repactuação sai <span class="g-prazo">preferencialmente em 1 mês</span> (§ 6º). O art. 25, §§ 7º e 8º, repete essa regra para o edital.
+>
+> **O erro clássico:**
+> - Trocar o foro pelo do contratado ou inventar exceções ao foro.
+> - Ancorar a data-base na proposta (é no orçamento estimado).
+> - Aplicar repactuação a todo serviço contínuo.
+> - Tornar obrigatório o prazo de 1 mês ("preferencialmente").
 
 > [!tip]- Lupa: prazos de divulgação no PNCP e eficácia (art. 94)
-> **A ideia em uma frase:** o contrato só produz efeitos depois de divulgado no PNCP, em prazos que variam conforme a forma de contratar.
+> **A ideia em uma frase:** o contrato <mark style="background:#fff88f">só produz efeitos depois de divulgado</mark> no PNCP, em prazos que variam conforme a forma de contratar.
 >
-> **Passo a passo:** (1) a divulgação do contrato e dos aditamentos é condição de eficácia; (2) prazos contados da assinatura: 20 dias úteis na licitação e 10 dias úteis na contratação direta; (3) na urgência, a eficácia é da assinatura, mas a publicação segue os mesmos prazos, sob pena de nulidade (§ 1º); (4) na inexigibilidade de artista, a divulgação identifica cachê, transporte, hospedagem, infraestrutura, logística e demais despesas (§ 2º); (5) em obras, 25 dias úteis após a assinatura (quantitativos e preços contratados) e 45 dias úteis após a conclusão (quantitativos executados e preços praticados) (§ 3º).
+> A divulgação é condição de eficácia do contrato e dos aditamentos. Os prazos são todos em dias úteis:
 >
-> **O erro clássico:** trocar 20 por 10 (ou ao contrário), dizer que o contrato urgente só vale depois de divulgado (a eficácia é da assinatura), ou trocar os 25 pelos 45 dias úteis das obras.
+> | O que se divulga | Prazo | Contado da |
+> | --- | --- | --- |
+> | Contrato por licitação | **20** | assinatura |
+> | Contratação direta | **10** | assinatura |
+> | Obras: quantitativos e preços contratados (§ 3º) | **25** | assinatura |
+> | Obras: quantitativos executados e preços praticados (§ 3º) | **45** | conclusão |
+>
+> **Dois casos à parte:**
+> - **Urgência (§ 1º):** <mark style="background:rgba(255,0,0,0.25)">a eficácia é da assinatura</mark>, mas a publicação segue os mesmos prazos, <span class="g-cond">sob pena de nulidade</span>.
+> - **Inexigibilidade de artista (§ 2º):** a divulgação identifica cachê, transporte, hospedagem, infraestrutura, logística e demais despesas.
+>
+> **O erro clássico:**
+> - Trocar 20 por 10 (ou ao contrário).
+> - Dizer que o contrato urgente só vale depois de divulgado (a eficácia é da assinatura).
+> - Trocar os 25 pelos 45 dias úteis das obras.
 
 > [!tip]- Lupa: instrumento de contrato e contrato verbal (art. 95)
-> **A ideia em uma frase:** o contrato escrito é a regra, a substituição por outro instrumento é exceção, e o contrato verbal é exceção da exceção.
+> **A ideia em uma frase:** o contrato escrito é a regra, a substituição por outro instrumento é exceção, e o contrato verbal é <mark style="background:#fff88f">exceção da exceção</mark>.
 >
-> **Passo a passo:** (1) o instrumento de contrato é obrigatório; (2) pode ser substituído por carta-contrato, nota de empenho, autorização de compra ou ordem de execução na dispensa em razão de valor e em compras de entrega imediata e integral, sem obrigações futuras, qualquer que seja o valor (incisos I e II); (3) mesmo substituído, o art. 92 se aplica no que couber (§ 1º); (4) contrato verbal é nulo, salvo pequenas compras ou serviços de pronto pagamento até R$ 10.000,00 (valor da lei) (§ 2º).
+> ```text
+> REGRA
+> instrumento de contrato obrigatório
+> │
+> ├─ EXCEÇÃO: outro instrumento
+> │    ├─ dispensa em razão de valor (I)
+> │    └─ compra de entrega imediata e
+> │       integral, sem obrigações
+> │       futuras, de qualquer valor (II)
+> │
+> └─ VERBAL: nulo, salvo (§ 2º)
+>      └─ pequenas compras ou serviços
+>         de pronto pagamento
+>         até R$ 10.000,00
+> ```
 >
-> **O erro clássico:** dizer que o contrato verbal vale até o limite da dispensa (R$ 50.000 ou o valor atualizado), limitar a compra de entrega imediata a um valor (o inciso II diz "independentemente de seu valor") ou achar que a substituição afasta as cláusulas do art. 92.
+> **Os detalhes:**
+> - Os substitutos: carta-contrato, nota de empenho, autorização de compra ou ordem de execução.
+> - Mesmo substituído, <mark style="background:rgba(255,0,0,0.25)">o art. 92 se aplica no que couber</mark> (§ 1º).
+> - Os R$ 10.000,00 são o valor da lei.
+>
+> **O erro clássico:**
+> - Dizer que o contrato verbal vale até o limite da dispensa (R$ 50.000 ou o valor atualizado).
+> - Limitar a compra de entrega imediata a um valor (o inciso II diz "<span class="g-cond">independentemente de seu valor</span>").
+> - Achar que a substituição afasta as cláusulas do art. 92.
 
 > [!info]- Valor atualizado do art. 95, § 2º (internet)
 > - **Decreto nº 12.807/2025**, com vigência desde 01/01/2026: o contrato verbal de pequenas compras ou serviços de pronto pagamento (R$ 10.000,00 na lei) passou a **R$ 13.098,41**.
@@ -9572,9 +10756,32 @@ O art. 25 foi vetado. Os arts. 20, 21, 23, 24 e 27 valem nas esferas **administr
 > [!tip]- Lupa: garantias: 5%, 10%, 30% e a retomada
 > **A ideia em uma frase:** a garantia tem um teto-padrão, um teto majorado e um teto para grande vulto, e o seguro-garantia pode vir com cláusula de retomada.
 >
-> **Passo a passo:** (1) quem escolhe a modalidade (caução, seguro-garantia, fiança, título de capitalização) é o contratado (art. 96, § 1º); (2) até 5% do valor inicial; até 10% se justificado por análise da complexidade técnica e dos riscos (art. 98); (3) grande vulto: seguro-garantia com retomada de até 30% (art. 99); (4) retomada: a seguradora assume e conclui a obra; se concluir, não paga a importância segurada; se não assumir, paga a integralidade (art. 102, p.ú.); (5) seguro-garantia: prazo mínimo de 1 mês após a homologação para o contratado prestá-lo (art. 96, § 3º), vigência igual ou superior à do contrato e continuidade mesmo sem pagamento do prêmio (art. 97); (6) liberação após a fiel execução ou a extinção por culpa exclusiva da Administração (art. 100).
+> ```text
+> TETOS
+> até  5%  valor inicial (padrão)
+> até 10%  se justificado por análise da
+>          complexidade técnica e dos
+>          riscos (art. 98)
+> até 30%  grande vulto: seguro-garantia
+>          com retomada (art. 99)
 >
-> **O erro clássico:** dizer que a Administração escolhe a modalidade, trocar 5%, 10% e 30%, achar que o seguro perde a validade se o prêmio não for pago, ou esquecer que a seguradora que conclui a obra fica isenta de pagar a importância segurada.
+> RETOMADA (art. 102, p.ú.)
+> a seguradora assume e conclui a obra?
+> ├─ conclui → não paga a importância
+> │            segurada
+> └─ não assume → paga a integralidade
+> ```
+>
+> **Os detalhes:**
+> - Quem escolhe a modalidade é <mark style="background:#fff88f">o contratado</mark> (art. 96, § 1º): caução, seguro-garantia, fiança ou título de capitalização.
+> - Seguro-garantia: prazo <span class="g-prazo">mínimo de 1 mês após a homologação</span> para o contratado prestá-lo (art. 96, § 3º). A vigência é igual ou superior à do contrato, e <mark style="background:rgba(255,0,0,0.25)">ele continua mesmo sem pagamento do prêmio</mark> (art. 97).
+> - Liberação: após a fiel execução ou a extinção por culpa exclusiva da Administração (art. 100).
+>
+> **O erro clássico:**
+> - Dizer que a Administração escolhe a modalidade.
+> - Trocar 5%, 10% e 30%.
+> - Achar que o seguro perde a validade se o prêmio não for pago.
+> - Esquecer que a seguradora que conclui a obra fica isenta de pagar a importância segurada.
 
 > [!info]- Ponte
 > - [[P1 - Direito Administrativo#Julgamento, habilitação e encerramento (arts. 55 a 71)]]: o art. 58, § 4º, manda prestar a garantia de proposta nas modalidades do art. 96, § 1º.
@@ -9633,11 +10840,34 @@ O art. 25 foi vetado. Os arts. 20, 21, 23, 24 e 27 valem nas esferas **administr
 - **Art. 104 — prerrogativas da Administração:** (I) <mark style="background:#fff88f">modificar unilateralmente</mark> o contrato, para adequá-lo ao interesse público, respeitados os direitos do contratado; (II) <mark style="background:#fff88f">extingui-lo unilateralmente</mark>, nos casos da lei; (III) fiscalizar a execução; (IV) aplicar sanções motivadas pela inexecução total ou parcial; (V) ocupar provisoriamente bens móveis e imóveis e utilizar pessoal e serviços vinculados ao objeto, em (a) risco à prestação de serviços essenciais e (b) necessidade de acautelar apuração administrativa de faltas contratuais, inclusive após a extinção. § 1º: <span class="g-cond">as cláusulas econômico-financeiras e monetárias não podem ser alteradas sem prévia concordância do contratado</span>. § 2º: na modificação unilateral do inciso I, as cláusulas econômico-financeiras são revistas para manter o equilíbrio. *(PDF p.3)*
 
 > [!tip]- Lupa: o que a matriz de riscos fixa e o que escapa dela
-> **A ideia em uma frase:** a matriz diz quem suporta cada risco e fecha a porta aos pedidos de reequilíbrio sobre os riscos assumidos, com duas exceções.
+> **A ideia em uma frase:** a matriz diz quem suporta cada risco e <mark style="background:#fff88f">fecha a porta aos pedidos de reequilíbrio</mark> sobre os riscos assumidos, com duas exceções.
 >
-> **Passo a passo:** (1) o art. 103 diz que o contrato **pode** prever a matriz (a obrigatoriedade vem do art. 22, § 3º: grande vulto, contratação integrada e semi-integrada); (2) a alocação considera a natureza do risco, o beneficiário e a capacidade de gerenciá-lo (§ 1º); (3) o risco segurado vai preferencialmente ao contratado (§ 2º); (4) a alocação é quantificada no valor estimado (§ 3º); (5) a matriz é o equilíbrio inicial (§ 4º); (6) cumpridas as condições, as partes renunciam a pedidos de restabelecimento sobre os riscos assumidos, **exceto** alteração unilateral da Administração (art. 124, I) e tributos diretos alterados por lei superveniente (§ 5º).
+> ```text
+> Cumpridas as condições (§ 5º)
+> │
+> ├─ REGRA: as partes renunciam a pedir
+> │  restabelecimento sobre os riscos
+> │  assumidos
+> │
+> └─ EXCETO
+>      ├─ alteração unilateral da
+>      │  Administração (art. 124, I)
+>      └─ tributos diretos alterados
+>         por lei superveniente
+> ```
 >
-> **O erro clássico:** dizer que a renúncia alcança a alteração unilateral, esquecer a exceção dos tributos, transferir ao contratado todo risco por "preferência" (a preferência é só para os que têm cobertura de seguradora) ou tratar a matriz como sempre obrigatória (o caput diz "poderá").
+> **Como a matriz funciona:**
+> - O art. 103 diz que o contrato **pode** prever a matriz. A obrigatoriedade vem do art. 22, § 3º: grande vulto, contratação integrada e semi-integrada.
+> - A alocação considera a natureza do risco, o beneficiário e a capacidade de gerenciá-lo (§ 1º).
+> - O risco segurado vai <mark style="background:rgba(255,0,0,0.25)">preferencialmente ao contratado</mark> (§ 2º).
+> - A alocação é quantificada no valor estimado (§ 3º).
+> - A matriz é o equilíbrio inicial (§ 4º).
+>
+> **O erro clássico:**
+> - Dizer que a renúncia alcança a alteração unilateral.
+> - Esquecer a exceção dos tributos.
+> - Transferir ao contratado todo risco por "preferência" (a preferência é <span class="g-cond">só para os que têm cobertura</span> de seguradora).
+> - Tratar a matriz como sempre obrigatória (o caput diz "poderá").
 
 > [!example]- Prova anterior: FGV 2023 · RFB (Específicos) · Q8 (gab. D · oficial)
 > **Trecho usado:** "a matriz diz quem suporta cada risco e fecha a porta aos pedidos de reequilíbrio sobre os riscos assumidos, com duas exceções"
@@ -9646,15 +10876,32 @@ O art. 25 foi vetado. Os arts. 20, 21, 23, 24 e 27 valem nas esferas **administr
 
 > [!tip]- Lupa de prova: Matriz de alocação de riscos (art. 103 da Lei 14.133/21)
 > **O padrão:** a FGV cobrou por literalidade (padrão de 1 prova FGV, não confirmado); o heading já tinha caído em 1 prova(s) de outras bancas.
-> **A armadilha:** **(A)** o § 2º diz que os riscos seguráveis são **preferencialmente** transferidos ao contratado; **(B)** inventa a manifestação prévia da Receita; **(C)** exclui o beneficiário e a capacidade de gerenciar, que o § 1º manda considerar.
-> **Como resolver:** volte ao trecho da nota: "a matriz diz quem suporta cada risco e fecha a porta aos pedidos de reequilíbrio sobre os riscos assumidos, com duas exceções".
+>
+> **A armadilha:**
+> - **(A)** o § 2º diz que os riscos seguráveis são <mark style="background:rgba(255,0,0,0.25)">**preferencialmente**</mark> transferidos ao contratado;
+> - **(B)** inventa a manifestação prévia da Receita;
+> - **(C)** exclui o beneficiário e a capacidade de gerenciar, que o § 1º manda considerar.
+>
+> **Como resolver:** volte ao trecho da nota: "a matriz diz quem suporta cada risco e <mark style="background:#fff88f">fecha a porta aos pedidos de reequilíbrio</mark> sobre os riscos assumidos, com duas exceções".
 
 > [!tip]- Lupa: prerrogativas e seus limites (art. 104)
-> **A ideia em uma frase:** a Administração pode modificar, extinguir, fiscalizar, sancionar e ocupar, mas as cláusulas econômico-financeiras pertencem também ao contratado.
+> **A ideia em uma frase:** a Administração pode modificar, extinguir, fiscalizar, sancionar e ocupar, mas as cláusulas econômico-financeiras <mark style="background:#fff88f">pertencem também ao contratado</mark>.
 >
-> **Passo a passo:** (1) modifica unilateralmente, respeitados os direitos do contratado, e extingue unilateralmente nos casos da lei (I e II); (2) fiscaliza e aplica sanções motivadas (III e IV); (3) ocupa provisoriamente bens, pessoal e serviços em duas hipóteses: risco a serviços essenciais e acautelamento da apuração de faltas, inclusive após a extinção (V); (4) limite: cláusulas econômico-financeiras e monetárias só mudam com a prévia concordância do contratado (§ 1º); (5) se a Administração modifica unilateralmente, revê essas cláusulas para manter o equilíbrio (§ 2º).
+> **As prerrogativas:**
+> 1. **Modificar** unilateralmente, respeitados os direitos do contratado (I).
+> 2. **Extinguir** unilateralmente, nos casos da lei (II).
+> 3. **Fiscalizar** (III).
+> 4. **Aplicar sanções** motivadas (IV).
+> 5. **Ocupar** provisoriamente bens, pessoal e serviços (V) em duas hipóteses: risco a serviços essenciais e acautelamento da apuração de faltas, inclusive após a extinção.
 >
-> **O erro clássico:** dizer que a alteração unilateral pode mexer na equação econômica sem revisão, que a ocupação provisória cabe fora das duas hipóteses do inciso V ou que as sanções dispensam motivação.
+> **Os limites:**
+> - Cláusulas econômico-financeiras e monetárias só mudam <span class="g-cond">com a prévia concordância do contratado</span> (§ 1º).
+> - Se a Administração modifica unilateralmente, <mark style="background:rgba(255,0,0,0.25)">revê essas cláusulas para manter o equilíbrio</mark> (§ 2º).
+>
+> **O erro clássico:**
+> - Dizer que a alteração unilateral pode mexer na equação econômica sem revisão.
+> - Dizer que a ocupação provisória cabe fora das duas hipóteses do inciso V.
+> - Dizer que as sanções dispensam motivação.
 
 > [!info]- Ponte
 > - [[P1 - Direito Administrativo#Instrução do processo licitatório (arts. 18 a 27)]]: o art. 22 (matriz no edital, obrigatória em grande vulto, integrada e semi-integrada) e a matriz do art. 6º, XXVII.
@@ -9728,25 +10975,76 @@ O art. 25 foi vetado. Os arts. 20, 21, 23, 24 e 27 valem nas esferas **administr
 | Sistemas estruturantes de TI | até 15 anos | 114 |
 
 > [!tip]- Lupa: duração dos contratos contínuos: 5 anos, 10 anos e 2 meses
-> **A ideia em uma frase:** o contrato contínuo começa com até 5 anos e a vigência máxima chega a 10 anos, com saída sem ônus da Administração em data certa.
+> **A ideia em uma frase:** o contrato contínuo começa com até 5 anos e <mark style="background:#fff88f">a vigência máxima chega a 10 anos</mark>, com saída sem ônus da Administração em data certa.
 >
-> **Passo a passo:** (1) até 5 anos, com atesto da maior vantagem econômica, de créditos orçamentários no início e a cada exercício e da vantagem da manutenção (art. 106); (2) a Administração pode extinguir sem ônus se faltarem créditos ou vantagem, mas só no próximo aniversário e não em prazo inferior a 2 meses dele (§ 1º); (3) prorrogações sucessivas respeitam a vigência máxima de 10 anos, com previsão em edital e atesto de que condições e preços seguem vantajosos (art. 107); (4) vale para aluguel de equipamentos e programas de informática (§ 2º).
+> ```text
+> início ───── até 5 anos ───── até 10 anos
+>   │              │                 │
+>   │ contrato     │ prorrogações    │ teto
+>   │ (art. 106)   │ sucessivas      │
+>   │              │ (art. 107)      │
+> ```
 >
-> **O erro clássico:** trocar 5 por 10 anos, permitir a extinção sem ônus a qualquer momento, esquecer a previsão em edital e o atesto de vantajosidade na prorrogação, ou confundir os 2 meses com o prazo de 1 mês para a Administração decidir do art. 123.
+> **O que cada fase exige:**
+> 1. **Contratar por até 5 anos (art. 106):** atesto da maior vantagem econômica, de créditos orçamentários no início e a cada exercício e da vantagem da manutenção.
+> 2. **Sair sem ônus (§ 1º):** a Administração pode extinguir se faltarem créditos ou vantagem, mas <mark style="background:rgba(255,0,0,0.25)">só no próximo aniversário</mark> e não em prazo inferior a <span class="g-prazo">2 meses</span> dele.
+> 3. **Prorrogar (art. 107):** <span class="g-cond">previsão em edital</span> e atesto de que condições e preços seguem vantajosos.
+> 4. **Alcance:** vale para aluguel de equipamentos e programas de informática (§ 2º).
+>
+> **O erro clássico:**
+> - Trocar 5 por 10 anos.
+> - Permitir a extinção sem ônus a qualquer momento.
+> - Esquecer a previsão em edital e o atesto de vantajosidade na prorrogação.
+> - Confundir os 2 meses com o prazo de 1 mês para a Administração decidir do art. 123.
 
 > [!tip]- Lupa: fiscal do contrato × terceiro assistente (art. 117)
-> **A ideia em uma frase:** o fiscal decide e responde; o terceiro contratado só o assiste e responde pelas informações que dá.
+> **A ideia em uma frase:** <mark style="background:#fff88f">o fiscal decide e responde</mark>; o terceiro contratado só o assiste e responde pelas informações que dá.
 >
-> **Passo a passo:** (1) o fiscal é designado conforme os requisitos do art. 7º, registra as ocorrências e determina o que for necessário (§ 1º), informa os superiores sobre o que excede sua competência (§ 2º) e conta com o jurídico e o controle interno (§ 3º); (2) o terceiro assistente assume responsabilidade civil objetiva pelas informações, firma confidencialidade e não exerce atribuição própria e exclusiva de fiscal (§ 4º, I); (3) a contratação do terceiro não exime o fiscal, nos limites das informações recebidas (§ 4º, II); (4) a fiscalização não reduz a responsabilidade do contratado (art. 120).
+> | | Fiscal | Terceiro assistente |
+> | --- | --- | --- |
+> | Papel | registra as ocorrências e determina o que for necessário (§ 1º) | assiste; não exerce atribuição própria e exclusiva de fiscal (§ 4º, I) |
+> | Deveres | informa os superiores sobre o que excede sua competência (§ 2º) | firma confidencialidade |
+> | Responsabilidade | a contratação do terceiro **não o exime**, nos limites das informações recebidas (§ 4º, II) | civil **objetiva** pelas informações |
 >
-> **O erro clássico:** atribuir ao terceiro funções próprias do fiscal, dizer que o terceiro contratado exime o fiscal, ou achar que a fiscalização da Administração transfere a ela a responsabilidade do contratado.
+> **Os detalhes:**
+> - O fiscal é designado conforme os requisitos do art. 7º e conta com o jurídico e o controle interno (§ 3º).
+> - A fiscalização <mark style="background:rgba(255,0,0,0.25)">não reduz a responsabilidade do contratado</mark> (art. 120).
+>
+> **O erro clássico:**
+> - Atribuir ao terceiro funções próprias do fiscal.
+> - Dizer que o terceiro contratado exime o fiscal.
+> - Achar que a fiscalização da Administração transfere a ela a responsabilidade do contratado.
 
 > [!tip]- Lupa: responsabilidade pelos encargos: regra e exceção (art. 121)
-> **A ideia em uma frase:** a regra é que só o contratado paga os encargos; a exceção atinge a Administração apenas na dedicação exclusiva de mão de obra, e com falha de fiscalização.
+> **A ideia em uma frase:** a regra é que <mark style="background:#fff88f">só o contratado paga os encargos</mark>. A exceção atinge a Administração apenas na dedicação exclusiva de mão de obra, e com falha de fiscalização.
 >
-> **Passo a passo:** (1) regra: somente o contratado responde pelos encargos trabalhistas, previdenciários, fiscais e comerciais, e a inadimplência não onera o objeto nem a regularização das obras (§ 1º); (2) exceção (§ 2º): só nas contratações de serviços contínuos com dedicação exclusiva de mão de obra, a Administração responde solidariamente pelos encargos previdenciários e subsidiariamente pelos trabalhistas, se comprovada falha na fiscalização; (3) medidas de proteção do § 3º: garantia, pagamento condicionado à quitação, conta vinculada, pagamento direto e valores só no fato gerador; (4) a conta vinculada é absolutamente impenhorável (§ 4º). Exemplo ilustrativo (sem lastro): num contrato de vigilância com dedicação exclusiva, o órgão que ignora a falta de recolhimento das verbas dos vigilantes e não fiscaliza responde pelos encargos previdenciários (solidariamente) e pelos trabalhistas (subsidiariamente).
+> ```text
+> REGRA (§ 1º)
+> somente o contratado: trabalhistas,
+> previdenciários, fiscais e comerciais
 >
-> **O erro clássico:** dizer que a Administração responde sempre, inverter solidária e subsidiária, aplicar o § 2º a contratos sem dedicação exclusiva, esquecer a falha de fiscalização comprovada ou tratar a conta vinculada como penhorável.
+> EXCEÇÃO (§ 2º)
+> serviço contínuo com dedicação
+> exclusiva de mão de obra
+> E falha na fiscalização comprovada
+> └─ a Administração responde
+>      ├─ previdenciários → SOLIDÁRIA
+>      └─ trabalhistas    → SUBSIDIÁRIA
+> ```
+>
+> **Os detalhes:**
+> - A inadimplência do contratado não onera o objeto nem a regularização das obras (§ 1º).
+> - Medidas de proteção (§ 3º): garantia, pagamento condicionado à quitação, conta vinculada, pagamento direto e valores só no fato gerador.
+> - A conta vinculada é <span class="g-cond">absolutamente impenhorável</span> (§ 4º).
+>
+> Exemplo ilustrativo (sem lastro): num contrato de vigilância com dedicação exclusiva, o órgão que ignora a falta de recolhimento das verbas dos vigilantes e não fiscaliza responde pelos encargos previdenciários (solidariamente) e pelos trabalhistas (subsidiariamente).
+>
+> **O erro clássico:**
+> - Dizer que a Administração responde sempre.
+> - <mark style="background:rgba(255,0,0,0.25)">Inverter solidária e subsidiária</mark>.
+> - Aplicar o § 2º a contratos sem dedicação exclusiva.
+> - Esquecer a falha de fiscalização comprovada.
+> - Tratar a conta vinculada como penhorável.
 
 > [!info]- Ponte
 > - [[P1 - Direito Administrativo#- Licitações e Contratos Administrativos (Lei nº 14.133/2021).]]: os bullets de terceirização (art. 121, § 3º, responsabilidade subsidiária e Tema 725) ficam acima, e a regra do art. 121, §§ 2º e 3º, é a mesma.
@@ -9910,25 +11208,87 @@ O art. 25 foi vetado. Os arts. 20, 21, 23, 24 e 27 valem nas esferas **administr
     - (IV) empenho de dotações. *(PDF p.3)*
 
 > [!tip]- Lupa: alteração unilateral × por acordo (art. 124)
-> **A ideia em uma frase:** a Administração altera sozinha só em duas situações; o resto exige acordo, e o reequilíbrio sempre respeita a matriz de riscos.
+> **A ideia em uma frase:** a Administração <mark style="background:#fff88f">altera sozinha só em duas situações</mark>; o resto exige acordo, e o reequilíbrio sempre respeita a matriz de riscos.
 >
-> **Passo a passo:** (1) unilateral: (a) projeto ou especificações, para melhor adequação técnica; (b) valor, por acréscimo ou diminuição quantitativa do objeto, nos limites da lei; (2) por acordo: substituição da garantia; regime de execução ou modo de fornecimento (por verificação técnica); forma de pagamento (sem antecipação sem contraprestação); reequilíbrio por força maior, caso fortuito, fato do príncipe ou fatos imprevisíveis, ou previsíveis de consequências incalculáveis, respeitada a repartição objetiva de risco; (3) falhas de projeto em engenharia geram apuração de responsabilidade do responsável técnico (§ 1º); (4) atraso em desapropriação, desocupação, servidão ou licenciamento, por causa alheia ao contratado, aplica a alínea "d" (§ 2º).
+> ```text
+> UNILATERAL (só a Administração)
+> ├─ (a) projeto ou especificações, para
+> │      melhor adequação técnica
+> └─ (b) valor: acréscimo ou diminuição
+>        quantitativa, nos limites da lei
 >
-> **O erro clássico:** dizer que a mudança do regime de execução ou da forma de pagamento é unilateral, que o reequilíbrio ignora a repartição de risco do contrato, ou esquecer a responsabilização do responsável técnico nas falhas de projeto.
+> POR ACORDO
+> ├─ substituição da garantia
+> ├─ regime de execução ou modo de
+> │  fornecimento (verificação técnica)
+> ├─ forma de pagamento (sem antecipação
+> │  sem contraprestação)
+> └─ reequilíbrio
+> ```
+>
+> **Os detalhes:**
+> - **Quando cabe o reequilíbrio:** força maior, caso fortuito, fato do príncipe ou fatos imprevisíveis, ou previsíveis de consequências incalculáveis, <span class="g-cond">respeitada a repartição objetiva de risco</span>.
+> - **Falhas de projeto em engenharia:** geram apuração de responsabilidade do responsável técnico (§ 1º).
+> - **Atraso em desapropriação, desocupação, servidão ou licenciamento**, por causa alheia ao contratado: aplica a alínea "d" (§ 2º).
+>
+> **O erro clássico:**
+> - Dizer que a mudança do <mark style="background:rgba(255,0,0,0.25)">regime de execução ou da forma de pagamento</mark> é unilateral.
+> - Dizer que o reequilíbrio ignora a repartição de risco do contrato.
+> - Esquecer a responsabilização do responsável técnico nas falhas de projeto.
 
 > [!tip]- Lupa: alteração unilateral: 25%, 50%, objeto e equilíbrio (arts. 125 a 132)
-> **A ideia em uma frase:** a Administração pode alterar até um limite, não pode mudar o objeto, e tem de reequilibrar no mesmo termo aditivo.
+> **A ideia em uma frase:** a Administração pode alterar até um limite, <mark style="background:#fff88f">não pode mudar o objeto</mark>, e tem de reequilibrar no mesmo termo aditivo.
 >
-> **Passo a passo:** (1) o contratado é obrigado a aceitar acréscimos ou supressões de até 25% do valor inicial atualizado (art. 125); (2) na reforma de edifício ou de equipamento, os **acréscimos** vão a 50% (as supressões seguem os 25%); (3) a alteração não pode transfigurar o objeto (art. 126); (4) se aumenta ou diminui os encargos, o equilíbrio é restabelecido no mesmo termo aditivo (art. 130); (5) o pedido de reequilíbrio é feito durante a vigência e antes da prorrogação, e a extinção não o impede (art. 131); (6) o termo aditivo é condição para executar, salvo antecipação justificada, com formalização em até 1 mês (art. 132); (7) na contratação integrada ou semi-integrada, os valores só mudam nas 4 hipóteses do art. 133. Exemplo ilustrativo (sem lastro): num contrato de R$ 1.000 atualizados, o acréscimo unilateral de uma obra nova pode chegar a R$ 250; numa reforma de edifício, a R$ 500.
+> **O limite que o contratado é obrigado a aceitar (art. 125).** Exemplo ilustrativo (sem lastro), contrato de R$ 1.000 atualizados:
 >
-> **O erro clássico:** trocar 25% por 20% ou 30%, estender o 50% às supressões, admitir que a alteração transfigure o objeto, deixar o reequilíbrio para termo aditivo posterior ou dizer que a antecipação dos efeitos é vedada em qualquer hipótese (a lei a admite, com justificativa e 1 mês).
+> ```text
+> base: valor inicial atualizado R$ 1.000
+>
+> obra nova
+> └─ acréscimo até 25%        → R$ 250
+>
+> reforma de edifício (ou equipamento)
+> ├─ ACRÉSCIMO até 50%        → R$ 500
+> └─ supressão segue os 25%
+> ```
+>
+> **O que acompanha a alteração:**
+> 1. Não pode transfigurar o objeto (art. 126).
+> 2. Se aumenta ou diminui os encargos, o equilíbrio é restabelecido <mark style="background:rgba(255,0,0,0.25)">no mesmo termo aditivo</mark> (art. 130).
+> 3. O pedido de reequilíbrio é feito <span class="g-prazo">durante a vigência e antes da prorrogação</span>, e a extinção não o impede (art. 131).
+> 4. O termo aditivo é condição para executar, salvo antecipação justificada, com formalização em até 1 mês (art. 132).
+> 5. Na contratação integrada ou semi-integrada, os valores só mudam nas 4 hipóteses do art. 133.
+>
+> **O erro clássico:**
+> - Trocar 25% por 20% ou 30%.
+> - Estender o 50% às supressões.
+> - Admitir que a alteração transfigure o objeto.
+> - Deixar o reequilíbrio para termo aditivo posterior.
+> - Dizer que a antecipação dos efeitos é vedada em qualquer hipótese (a lei a admite, com justificativa e 1 mês).
 
 > [!tip]- Lupa: apostila × termo aditivo e a repactuação (arts. 135 e 136)
-> **A ideia em uma frase:** o que não altera o contrato vai por apostila, e a repactuação é o reequilíbrio de custos nos serviços com mão de obra.
+> **A ideia em uma frase:** <mark style="background:#fff88f">o que não altera o contrato vai por apostila</mark>, e a repactuação é o reequilíbrio de custos nos serviços com mão de obra.
 >
-> **Passo a passo:** (1) a apostila dispensa o termo aditivo em registros que não alteram o contrato, "como" o reajuste ou a repactuação previstos, as atualizações financeiras das condições de pagamento, a mudança de razão social e o empenho (art. 136; a lista é exemplificativa); (2) a repactuação vale para serviços contínuos com dedicação exclusiva ou predominância de mão de obra, por demonstração analítica dos custos, com data vinculada à proposta (custos de mercado) e ao acordo, convenção ou dissídio (mão de obra) (art. 135); (3) interregno mínimo de 1 ano da proposta ou da última repactuação (§ 3º); (4) precedida de solicitação do contratado, com planilha de custos ou o novo instrumento coletivo (§ 6º); (5) a Administração não se vincula a cláusulas coletivas sobre matéria não trabalhista, participação nos lucros, direitos não previstos em lei ou obrigações exclusivas de contratos públicos (§§ 1º e 2º).
+> **Apostila (art. 136)** dispensa o termo aditivo em registros que não alteram o contrato, "como":
+> - o reajuste ou a repactuação previstos;
+> - as atualizações financeiras das condições de pagamento;
+> - a mudança de razão social;
+> - o empenho.
 >
-> **O erro clássico:** tratar a repactuação como reajuste por índice, exigir termo aditivo para o reajuste previsto no contrato, tratar a lista do art. 136 como fechada ou trocar o interregno de 1 ano por outro prazo.
+> A lista <mark style="background:rgba(255,0,0,0.25)">é exemplificativa</mark>.
+>
+> **Repactuação (art. 135):**
+> 1. **Onde cabe:** serviços contínuos com dedicação exclusiva ou predominância de mão de obra, por demonstração analítica dos custos.
+> 2. **Data vinculada:** à proposta (custos de mercado) e ao acordo, convenção ou dissídio (mão de obra).
+> 3. **Interregno:** <span class="g-prazo">mínimo de 1 ano</span> da proposta ou da última repactuação (§ 3º).
+> 4. **Pedido:** precedida de solicitação do contratado, com planilha de custos ou o novo instrumento coletivo (§ 6º).
+> 5. **O que não vincula a Administração:** cláusulas coletivas sobre matéria não trabalhista, participação nos lucros, direitos não previstos em lei ou obrigações exclusivas de contratos públicos (§§ 1º e 2º).
+>
+> **O erro clássico:**
+> - Tratar a repactuação como reajuste por índice.
+> - Exigir termo aditivo para o reajuste previsto no contrato.
+> - Tratar a lista do art. 136 como fechada.
+> - Trocar o interregno de 1 ano por outro prazo.
 
 > [!info]- Ponte
 > - [[P1 - Direito Administrativo#Alocação de riscos e prerrogativas (arts. 103 e 104)]]: o art. 104, I e § 2º, é a prerrogativa de modificar unilateralmente com revisão das cláusulas econômico-financeiras; o art. 103, § 5º, I, exclui a alteração unilateral da renúncia da matriz.
@@ -10015,9 +11375,13 @@ O art. 25 foi vetado. Os arts. 20, 21, 23, 24 e 27 valem nas esferas **administr
 > **Lastro:** PDF p. 8 · [[FCC 2026 - ISS Manaus - AFTM (Gerais)#Q27]]
 
 > [!tip]- Lupa de prova: matriz de riscos não alcança o tributo superveniente
-> **O padrão:** o enunciado põe lado a lado o art. 134 (preço sobe ou desce com tributo novo) e a renúncia do art. 103, § 5º (padrão de 1 prova, não confirmado)
-> **A armadilha:** (D) "a alocação do risco de aumento da carga tributária ao contratado na matriz de riscos implica renúncia ao pedido de restabelecimento do equilíbrio econômico-financeiro"
-> **Como resolver:** o § 5º considera mantido o equilíbrio e afasta o pedido, **exceto** (I) alteração unilateral e (II) aumento ou redução, por lei superveniente, de tributo pago pelo contratado; nesse caso vale o art. 134, para mais ou para menos
+> **O padrão:** o enunciado põe lado a lado o art. 134 (preço sobe ou desce com tributo novo) e a renúncia do art. 103, § 5º (padrão de 1 prova, não confirmado).
+>
+> **A armadilha:** (D) "a alocação do risco de aumento da carga tributária ao contratado na matriz de riscos implica renúncia ao pedido de restabelecimento do equilíbrio econômico-financeiro".
+>
+> **Como resolver:** o § 5º considera mantido o equilíbrio e afasta o pedido, <span class="g-cond">**exceto**</span>:
+> - (I) alteração unilateral;
+> - (II) aumento ou redução, por lei superveniente, de <mark style="background:rgba(255,0,0,0.25)">tributo pago pelo contratado</mark>; nesse caso <mark style="background:#fff88f">vale o art. 134</mark>, para mais ou para menos.
 
 > [!example]- Cobrado em prova (FGV, questões do PDF Estratégia, Contratos)
 > - FGV, CNU 2025 → ruína de povos originários achada no traçado da obra, com impacto financeiro: **concede-se o reequilíbrio**, por fato imprevisível (teoria da imprevisão, art. 124, II, "d"); o fato não podia estar no orçamento nem é risco assumido (gab. B, p. 183).
@@ -10059,11 +11423,33 @@ O art. 25 foi vetado. Os arts. 20, 21, 23, 24 e 27 valem nas esferas **administr
 | V | não liberação de área, local, objeto ou fontes de materiais naturais | prazos contratuais |
 
 > [!tip]- Lupa: 3 meses, 90 dias úteis e 2 meses (art. 137, § 2º)
-> **A ideia em uma frase:** o contratado pode pedir a extinção em cinco hipóteses, e três delas têm prazos que a prova troca entre si.
+> **A ideia em uma frase:** <mark style="background:#fff88f">o contratado pode pedir a extinção em cinco hipóteses</mark>, e três delas têm prazos que a prova troca entre si.
 >
-> **Passo a passo:** (1) a Administração só extingue com motivação formal nos autos, com contraditório e ampla defesa (caput); (2) o contratado tem direito à extinção: supressão acima do limite do art. 125; suspensão por ordem escrita por mais de 3 meses; repetidas suspensões somando 90 dias úteis; atraso de pagamento superior a 2 meses, contado da emissão da nota fiscal; não liberação de área ou objeto (§ 2º); (3) os incisos II, III e IV não valem em calamidade pública, grave perturbação da ordem ou guerra, nem se o contratado deu causa, e ele pode optar por suspender o cumprimento até a normalização, com reequilíbrio (§ 3º); (4) os emitentes das garantias são notificados do processo de apuração (§ 4º).
+> ```text
+> Direito do contratado à extinção (§ 2º)
+> ├─ supressão acima do limite do
+> │  art. 125
+> ├─ suspensão por ordem escrita
+> │    → mais de 3 meses
+> ├─ repetidas suspensões
+> │    → somando 90 dias úteis
+> ├─ atraso de pagamento
+> │    → superior a 2 meses, contado da
+> │      emissão da nota fiscal
+> └─ não liberação de área ou objeto
+> ```
 >
-> **O erro clássico:** trocar os 3 meses da suspensão pelos 2 meses do atraso de pagamento (ou por 1 mês), usar 60 no lugar de 90 dias úteis, aplicar os incisos II, III e IV em calamidade pública ou dispensar o contraditório.
+> **Os detalhes:**
+> - **Extinção pela Administração:** só com motivação formal nos autos, com <span class="g-cond">contraditório e ampla defesa</span> (caput).
+> - **Quando os incisos II, III e IV não valem (§ 3º):** calamidade pública, grave perturbação da ordem ou guerra, ou se o contratado deu causa.
+> - **Outra saída do contratado (§ 3º):** <mark style="background:rgba(255,0,0,0.25)">optar por suspender o cumprimento</mark> até a normalização, com reequilíbrio.
+> - **Garantias:** os emitentes são notificados do processo de apuração (§ 4º).
+>
+> **O erro clássico:**
+> - Trocar os 3 meses da suspensão pelos 2 meses do atraso de pagamento (ou por 1 mês).
+> - Usar 60 no lugar de <span class="g-prazo">90 dias úteis</span>.
+> - Aplicar os incisos II, III e IV em calamidade pública.
+> - Dispensar o contraditório.
 
 > [!info]- Ponte
 > - [[P1 - Direito Administrativo#Alteração dos contratos e dos preços (arts. 124 a 136)]]: o limite de 25% do art. 125 é o do art. 137, § 2º, I, e o reequilíbrio do art. 124, II, "d", é o da suspensão opcional do § 3º.
@@ -10129,11 +11515,25 @@ O art. 25 foi vetado. Os arts. 20, 21, 23, 24 e 27 valem nas esferas **administr
 - **Art. 140 — recebimento:** (I) em obras e serviços: (a) <mark style="background:#fff88f">provisoriamente</mark>, pelo responsável pelo acompanhamento e fiscalização, mediante termo detalhado, verificado o cumprimento das exigências técnicas; (b) <mark style="background:#fff88f">definitivamente</mark>, por servidor ou comissão designada pela autoridade competente, mediante termo detalhado que comprove o atendimento das exigências contratuais; (II) em compras: (a) provisoriamente, de forma sumária, pelo responsável pela fiscalização, com verificação posterior da conformidade; (b) definitivamente, por servidor ou comissão designada, mediante termo detalhado. § 1º: o objeto pode ser rejeitado, no todo ou em parte, se estiver em desacordo com o contrato. § 2º: o recebimento não exclui a responsabilidade civil pela solidez e segurança da obra ou serviço nem a ético-profissional pela perfeita execução. § 3º: os prazos e métodos de recebimento são definidos em regulamento ou no contrato. § 4º: salvo disposição em contrário, os ensaios, testes e provas exigidos por normas técnicas oficiais correm por conta do contratado. § 5º: no projeto de obra, o recebimento definitivo não exime o projetista ou consultor da responsabilidade objetiva por falha de projeto. § 6º: na obra, o recebimento definitivo não exime o contratado, pelo prazo mínimo de <span class="g-prazo">5 anos</span> (admitido prazo maior no edital e no contrato), da responsabilidade objetiva pela solidez e segurança dos materiais e serviços e pela funcionalidade, com dever de reparar, corrigir, reconstruir ou substituir em caso de vício, defeito ou incorreção. *(PDF p.3)*
 
 > [!tip]- Lupa: recebimento provisório × definitivo e os 5 anos
-> **A ideia em uma frase:** o recebimento tem dois momentos e uma responsabilidade que sobrevive ao recebimento definitivo.
+> **A ideia em uma frase:** o recebimento tem dois momentos e <mark style="background:#fff88f">uma responsabilidade que sobrevive</mark> ao recebimento definitivo.
 >
-> **Passo a passo:** (1) obras e serviços: provisório pelo responsável pela fiscalização, com termo detalhado e exigências técnicas; definitivo por servidor ou comissão designada, com termo detalhado e exigências contratuais; (2) compras: provisório de forma sumária, com verificação posterior; definitivo por servidor ou comissão designada, com termo detalhado; (3) o objeto pode ser rejeitado, no todo ou em parte (§ 1º); (4) o recebimento não exclui a responsabilidade civil pela solidez e segurança nem a ético-profissional (§ 2º); (5) ensaios e testes por conta do contratado, salvo disposição em contrário (§ 4º); (6) projeto de obra: o projetista responde objetivamente por falha de projeto (§ 5º); obra: responsabilidade objetiva do contratado por no mínimo 5 anos pela solidez, segurança e funcionalidade (§ 6º).
+> | | Provisório | Definitivo |
+> | --- | --- | --- |
+> | Obras e serviços | responsável pela **fiscalização**, com termo detalhado e exigências **técnicas** | **servidor ou comissão** designada, com termo detalhado e exigências **contratuais** |
+> | Compras | de forma **sumária**, com verificação posterior | **servidor ou comissão** designada, com termo detalhado |
 >
-> **O erro clássico:** dizer que o recebimento definitivo encerra a responsabilidade, trocar os 5 anos por outro prazo (ou por um teto), confundir o recebimento provisório (fiscal) com o definitivo (servidor ou comissão designada) ou atribuir os ensaios à Administração.
+> **Os detalhes:**
+> - O objeto pode ser rejeitado, no todo ou em parte (§ 1º).
+> - O recebimento <mark style="background:rgba(255,0,0,0.25)">não exclui a responsabilidade civil</mark> pela solidez e segurança nem a ético-profissional (§ 2º).
+> - Ensaios e testes: por conta do contratado, <span class="g-cond">salvo disposição em contrário</span> (§ 4º).
+> - Projeto de obra: o projetista responde objetivamente por falha de projeto (§ 5º).
+> - Obra: responsabilidade objetiva do contratado por <span class="g-prazo">no mínimo 5 anos</span> pela solidez, segurança e funcionalidade (§ 6º).
+>
+> **O erro clássico:**
+> - Dizer que o recebimento definitivo encerra a responsabilidade.
+> - Trocar os 5 anos por outro prazo (ou por um teto).
+> - Confundir o recebimento provisório (fiscal) com o definitivo (servidor ou comissão designada).
+> - Atribuir os ensaios à Administração.
 
 > [!info]- Ponte
 > - [[P1 - Direito Administrativo#Duração e execução dos contratos (arts. 105 a 123)]]: o art. 119 (reparar vícios, defeitos ou incorreções) e o art. 120 (responsabilidade que a fiscalização não reduz) são o contexto do § 6º do art. 140.
@@ -10162,11 +11562,24 @@ O art. 25 foi vetado. Os arts. 20, 21, 23, 24 e 27 valem nas esferas **administr
 - **Arts. 142 a 146:** art. 142: o edital ou o contrato pode prever pagamento em <mark style="background:#fff88f">conta vinculada</mark> ou pela efetiva comprovação do fato gerador. Art. 143: em controvérsia sobre dimensão, qualidade ou quantidade, a <mark style="background:#fff88f">parcela incontroversa</mark> é liberada no prazo de pagamento. Art. 144: nas obras, fornecimentos e serviços, pode haver <mark style="background:#fff88f">remuneração variável</mark> vinculada ao desempenho (metas, padrões de qualidade, sustentabilidade, prazos de entrega); § 1º: pagamento em percentual sobre a economia, quando o objeto visar à racionalização de processo; § 2º: motivada e dentro do limite orçamentário. Art. 145: <span class="g-cond">não é permitido o pagamento antecipado</span>, parcial ou total, de parcelas de bens, obras ou serviços; § 1º: só se propiciar sensível economia de recursos ou for condição indispensável para o bem ou serviço, justificado no processo e previsto no edital ou no instrumento da contratação direta; § 2º: a Administração pode exigir garantia adicional; § 3º: se o objeto não for executado no prazo, o valor antecipado é devolvido. Art. 146: na liquidação da despesa, a contabilidade comunica à administração tributária as características da despesa e os valores pagos (art. 63 da Lei 4.320/1964). *(PDF p.3)*
 
 > [!tip]- Lupa: ordem cronológica e pagamento antecipado (arts. 141 e 145)
-> **A ideia em uma frase:** a ordem cronológica é a regra de pagamento, com cinco exceções, e a antecipação é proibida salvo duas hipóteses justificadas.
+> **A ideia em uma frase:** a ordem cronológica é a regra de pagamento, com cinco exceções, e <mark style="background:#fff88f">a antecipação é proibida</mark> salvo duas hipóteses justificadas.
 >
-> **Passo a passo:** (1) ordem cronológica por fonte de recursos, subdividida em bens, locações, serviços e obras (art. 141); (2) alterar a ordem: justificativa prévia da autoridade e comunicação posterior ao controle interno e ao tribunal de contas, só nas 5 hipóteses do § 1º; (3) inobservância imotivada gera apuração de responsabilidade, e a ordem é divulgada mensalmente (§§ 2º e 3º); (4) pagamento antecipado é vedado (art. 145); (5) exceção: sensível economia de recursos ou condição indispensável, justificada no processo e prevista no edital, com possível garantia adicional e devolução se o objeto não for executado; (6) a parcela incontroversa é paga no prazo (art. 143).
+> **Ordem cronológica (art. 141):**
+> 1. Corre por fonte de recursos, subdividida em bens, locações, serviços e obras.
+> 2. Só se altera nas 5 hipóteses do § 1º, com <mark style="background:rgba(255,0,0,0.25)">justificativa prévia da autoridade e comunicação posterior</mark> ao controle interno e ao tribunal de contas.
+> 3. A inobservância imotivada gera apuração de responsabilidade, e a ordem é divulgada mensalmente (§§ 2º e 3º).
 >
-> **O erro clássico:** dizer que a ordem é única, sem separar por fonte de recursos e por categoria, inverter a justificativa (prévia) e a comunicação ao controle (posterior), tratar o pagamento antecipado como regra ou reter a parcela incontroversa.
+> **Pagamento antecipado (art. 145):**
+> - Regra: vedado.
+> - Exceção: <span class="g-cond">sensível economia de recursos ou condição indispensável</span>, justificada no processo e prevista no edital. Pode haver garantia adicional, e há devolução se o objeto não for executado.
+>
+> **Parcela incontroversa:** é paga no prazo (art. 143).
+>
+> **O erro clássico:**
+> - Dizer que a ordem é única, sem separar por fonte de recursos e por categoria.
+> - Inverter a justificativa (prévia) e a comunicação ao controle (posterior).
+> - Tratar o pagamento antecipado como regra.
+> - Reter a parcela incontroversa.
 
 > [!info]- Ponte
 > - [[P1 - Direito Administrativo#Duração e execução dos contratos (arts. 105 a 123)]]: o art. 121, § 3º, III (conta vinculada) é o instrumento que o art. 142 admite; o art. 121, § 3º, II, condiciona o pagamento à quitação trabalhista.
@@ -10225,11 +11638,35 @@ O art. 25 foi vetado. Os arts. 20, 21, 23, 24 e 27 valem nas esferas **administr
 - **Arts. 148 a 150 — efeitos da nulidade:** art. 148: a declaração de nulidade exige análise prévia do interesse público (art. 147) e <mark style="background:#fff88f">opera retroativamente</mark>, impedindo os efeitos que o contrato deveria produzir e desconstituindo os já produzidos; § 1º: se não for possível o retorno à situação anterior, resolve-se por indenização por perdas e danos, sem prejuízo da responsabilidade; § 2º: para a continuidade da atividade administrativa, a autoridade pode decidir que <mark class="prova" style="background:rgba(0,170,170,0.28)">a nulidade só tenha eficácia em momento futuro</mark>, suficiente para nova contratação, por prazo de até <mark style="background:rgba(255,0,0,0.25)"><span class="g-prazo">6 meses</span>, <span class="g-cond">prorrogável uma única vez</span></mark>. Art. 149: a nulidade <mark style="background:#fff88f">não exonera</mark> a Administração do dever de indenizar o contratado pelo que executou até a data em que for declarada ou tornada eficaz, e por outros prejuízos comprovados, <span class="g-cond">desde que não lhe seja imputável</span>, e será promovida a responsabilização de quem deu causa. Art. 150: nenhuma contratação é feita sem a caracterização adequada do objeto e sem a indicação dos créditos orçamentários para as parcelas vincendas no exercício, sob pena de nulidade do ato e de responsabilização. *(PDF p.3)*
 
 > [!tip]- Lupa: nulidade do contrato: interesse público, indenização e eficácia futura
-> **A ideia em uma frase:** a nulidade é exceção: só se declara se for de interesse público, retroage, e nunca livra a Administração de pagar o que o contratado executou sem culpa.
+> **A ideia em uma frase:** a nulidade é exceção: só se declara se for de interesse público, retroage, e <mark style="background:#fff88f">nunca livra a Administração de pagar</mark> o que o contratado executou sem culpa.
 >
-> **Passo a passo:** (1) irregularidade sem saneamento: suspender ou declarar nula só se for medida de interesse público, avaliados 11 aspectos (art. 147); (2) se não for, o contrato continua e a irregularidade se resolve por indenização por perdas e danos, com responsabilização (art. 147, p.ú.); (3) declarada, a nulidade retroage e, se não der para voltar ao estado anterior, resolve-se por indenização (art. 148, § 1º); (4) a autoridade pode dar eficácia só futura, por até 6 meses, prorrogável uma única vez, para nova contratação (art. 148, § 2º); (5) a nulidade não exonera a Administração de indenizar o executado até a data da declaração e outros prejuízos comprovados, desde que não imputáveis ao contratado (art. 149); (6) sem objeto caracterizado e sem crédito orçamentário do exercício, a contratação é nula (art. 150).
+> ```text
+> Irregularidade sem saneamento
+> suspender ou declarar nula é medida
+> de interesse público?
+> (11 aspectos, art. 147)
+> ├─ não → o contrato continua
+> │    └─ indenização por perdas e danos,
+> │       com responsabilização (p.ú.)
+> └─ sim → suspender ou declarar nula
+>      declarada, a nulidade:
+>      ├─ retroage; se não der para voltar
+>      │  ao estado anterior, indenização
+>      │  (art. 148, § 1º)
+>      └─ ou eficácia só futura, para nova
+>         contratação (art. 148, § 2º)
+> ```
 >
-> **O erro clássico:** dizer que a nulidade exonera a Administração de indenizar (o erro de 01/10), que ela é sempre declarada, que a eficácia futura chega a 12 meses ou pode ser prorrogada várias vezes, ou esquecer o "desde que não lhe seja imputável".
+> **Os detalhes:**
+> - Eficácia futura: por <span class="g-prazo">até 6 meses, prorrogável uma única vez</span>.
+> - Indenização ao contratado (art. 149): o executado até a data da declaração e outros prejuízos comprovados, <span class="g-cond">desde que não imputáveis ao contratado</span>.
+> - Sem objeto caracterizado e sem crédito orçamentário do exercício, a contratação é nula (art. 150).
+>
+> **O erro clássico:**
+> - Dizer que a nulidade <mark style="background:rgba(255,0,0,0.25)">exonera a Administração de indenizar</mark> (o erro de 01/10).
+> - Dizer que ela é sempre declarada.
+> - Dizer que a eficácia futura chega a 12 meses ou pode ser prorrogada várias vezes.
+> - Esquecer o "desde que não lhe seja imputável".
 
 > [!info]- Ponte
 > - [[P1 - Direito Administrativo#Julgamento, habilitação e encerramento (arts. 55 a 71)]]: o art. 71, III (anulação da licitação por ilegalidade insanável) e o § 1º (apuração de responsabilidade) são o paralelo da nulidade do contrato.
@@ -10332,25 +11769,93 @@ O art. 25 foi vetado. Os arts. 20, 21, 23, 24 e 27 valem nas esferas **administr
 | IV Declaração de inidoneidade | VIII, IX, X, XI e XII, e II a VII que justifiquem mais que o impedimento (§ 5º) | 3 a 6 anos | todos os entes; competência exclusiva de ministro ou secretário, com análise jurídica (§ 6º) |
 
 > [!tip]- Lupa: qual sanção para qual infração (art. 156)
-> **A ideia em uma frase:** as quatro sanções formam uma escala: advertência para o menos grave, multa para qualquer infração, impedimento até 3 anos no ente e inidoneidade de 3 a 6 anos em todos os entes.
+> **A ideia em uma frase:** as quatro sanções formam uma escala, da advertência, para o menos grave, à inidoneidade, em todos os entes.
 >
-> **Passo a passo:** (1) advertência: só a inexecução parcial (art. 155, I), quando não couber sanção mais grave; (2) multa: 0,5% a 30% do valor do contrato, por qualquer infração; (3) impedimento: infrações II a VII, no máximo 3 anos, na Administração direta e indireta do ente que aplicou; (4) inidoneidade: infrações VIII a XII (falsidade, fraude, comportamento inidôneo, atos ilícitos, ato lesivo da Lei 12.846), ou II a VII que justifiquem sanção mais grave; 3 a 6 anos, em todos os entes, por autoridade de competência exclusiva e com análise jurídica; (5) advertência, impedimento e inidoneidade podem ser cumulados com multa (§ 7º); (6) a sanção não exclui a reparação integral do dano (§ 9º), e a multa e as indenizações que superarem o pagamento devido saem da garantia ou são cobradas judicialmente (§ 8º). Exemplo ilustrativo (sem lastro): apresentar atestado falso numa licitação é infração VIII, sujeita a inidoneidade; entregar parte do objeto com atraso injustificado é infração VII, sujeita a impedimento ou multa.
+> ```text
+> ADVERTÊNCIA
+>   só inexecução parcial (art. 155, I),
+>   se não couber sanção mais grave
+> MULTA
+>   qualquer infração
+>   0,5% a 30% do valor do contrato
+> IMPEDIMENTO
+>   infrações II a VII
+>   no máximo 3 anos, no ente que aplicou
+>   (Administração direta e indireta)
+> INIDONEIDADE
+>   infrações VIII a XII, ou II a VII que
+>   justifiquem sanção mais grave
+>   3 a 6 anos, em todos os entes
+> ```
 >
-> **O erro clássico:** trocar o teto do impedimento (3 anos) pela faixa da inidoneidade (3 a 6 anos), dizer que o impedimento vale em todos os entes, aplicar advertência a qualquer infração, fixar multa acima de 30% ou abaixo de 0,5%, ou achar que as sanções dispensam a reparação do dano.
+> **Os detalhes:**
+> - Infrações VIII a XII: falsidade, fraude, comportamento inidôneo, atos ilícitos, ato lesivo da Lei 12.846.
+> - A inidoneidade é aplicada por <span class="g-comp">autoridade de competência exclusiva</span> e com análise jurídica.
+> - <mark style="background:#fff88f">Advertência, impedimento e inidoneidade podem ser cumulados com multa</mark> (§ 7º).
+> - A sanção não exclui a reparação integral do dano (§ 9º). A multa e as indenizações que superarem o pagamento devido saem da garantia ou são cobradas judicialmente (§ 8º).
+>
+> Exemplo ilustrativo (sem lastro): apresentar atestado falso numa licitação é infração VIII, sujeita a inidoneidade; entregar parte do objeto com atraso injustificado é infração VII, sujeita a impedimento ou multa.
+>
+> **O erro clássico:**
+> - Trocar o <mark style="background:rgba(255,0,0,0.25)">teto do impedimento (3 anos) pela faixa da inidoneidade (3 a 6 anos)</mark>.
+> - Dizer que o impedimento vale em todos os entes.
+> - Aplicar advertência a qualquer infração.
+> - Fixar multa acima de 30% ou abaixo de 0,5%.
+> - Achar que as sanções dispensam a reparação do dano.
 
 > [!tip]- Lupa: prazos do processo de responsabilização e a prescrição (arts. 157 a 159)
-> **A ideia em uma frase:** a multa tem defesa simples, e o impedimento e a inidoneidade exigem processo com comissão, mas os prazos são os mesmos 15 dias úteis.
+> **A ideia em uma frase:** a multa tem defesa simples, e o impedimento e a inidoneidade exigem processo com comissão, mas <mark style="background:#fff88f">os prazos são os mesmos 15 dias úteis</mark>.
 >
-> **Passo a passo:** (1) multa: defesa em 15 dias úteis da intimação (art. 157); (2) impedimento e inidoneidade: processo de responsabilização, comissão de 2 ou mais servidores estáveis, defesa escrita e provas em 15 dias úteis, alegações finais em 15 dias úteis se houver novas provas (art. 158); (3) são indeferidas, em decisão fundamentada, provas ilícitas, impertinentes, desnecessárias, protelatórias ou intempestivas (§ 3º); (4) prescrição de 5 anos da ciência da infração pela Administração; interrompida pela instauração do processo; suspensa pelo acordo de leniência e por decisão judicial (§ 4º); (5) se o ato é também lesivo da Lei 12.846, apura-se e julga-se em conjunto, nos mesmos autos (art. 159).
+> ```text
+> MULTA (art. 157)
+> └─ defesa: 15 dias úteis da intimação
 >
-> **O erro clássico:** usar 10 dias úteis, comissão de um só servidor, contar a prescrição da prática da infração (é da ciência pela Administração) ou trocar interrupção (instauração) por suspensão.
+> IMPEDIMENTO E INIDONEIDADE (art. 158)
+> processo de responsabilização
+> comissão: 2 ou mais servidores estáveis
+>       │
+>       ▼
+> defesa escrita e provas: 15 dias úteis
+>       │
+>       ▼  se houver novas provas
+> alegações finais: 15 dias úteis
+> ```
+>
+> **Os detalhes:**
+> - Provas ilícitas, impertinentes, desnecessárias, protelatórias ou intempestivas são indeferidas, em decisão fundamentada (§ 3º).
+> - Se o ato é também lesivo da Lei 12.846, apura-se e julga-se em conjunto, nos mesmos autos (art. 159).
+>
+> **Prescrição (§ 4º):** <span class="g-prazo">5 anos da ciência da infração</span> pela Administração.
+> - Interrompida pela instauração do processo.
+> - Suspensa pelo acordo de leniência e por decisão judicial.
+>
+> **O erro clássico:**
+> - Usar 10 dias úteis.
+> - Usar comissão de um só servidor.
+> - Contar a prescrição da prática da infração (<mark style="background:rgba(255,0,0,0.25)">é da ciência pela Administração</mark>).
+> - Trocar interrupção (instauração) por suspensão.
 
 > [!tip]- Lupa: reabilitação (art. 163)
-> **A ideia em uma frase:** reabilitar o sancionado exige cinco requisitos cumulativos, com prazos diferentes para impedimento e inidoneidade.
+> **A ideia em uma frase:** reabilitar o sancionado exige <mark style="background:#fff88f">cinco requisitos cumulativos</mark>, com prazos diferentes para impedimento e inidoneidade.
 >
-> **Passo a passo:** (1) perante a própria autoridade que aplicou a penalidade; (2) reparação integral do dano; (3) pagamento da multa; (4) 1 ano da aplicação, no impedimento, ou 3 anos, na inidoneidade; (5) cumprimento das condições do ato punitivo; (6) análise jurídica prévia, com posicionamento conclusivo; (7) nas infrações dos incisos VIII e XII do art. 155 (declaração falsa e ato lesivo da Lei 12.846), exige-se também programa de integridade. Os dados da sanção vão ao Ceis e ao Cnep em 15 dias úteis (art. 161).
+> **Onde se pede:** perante a <span class="g-comp">própria autoridade que aplicou a penalidade</span>.
 >
-> **O erro clássico:** tratar os requisitos como alternativos, trocar 1 ano por 3 (ou o contrário), dispensar a análise jurídica ou esquecer o programa de integridade nas infrações de declaração falsa e de ato lesivo.
+> **Os cinco requisitos:**
+> 1. reparação integral do dano;
+> 2. pagamento da multa;
+> 3. <span class="g-prazo">1 ano da aplicação, no impedimento, ou 3 anos, na inidoneidade</span>;
+> 4. cumprimento das condições do ato punitivo;
+> 5. análise jurídica prévia, com posicionamento conclusivo.
+>
+> **O extra:** nas infrações dos incisos VIII e XII do art. 155 (declaração falsa e ato lesivo da Lei 12.846), exige-se também <mark style="background:rgba(255,0,0,0.25)">programa de integridade</mark>.
+>
+> Os dados da sanção vão ao Ceis e ao Cnep em 15 dias úteis (art. 161).
+>
+> **O erro clássico:**
+> - Tratar os requisitos como alternativos.
+> - Trocar 1 ano por 3 (ou o contrário).
+> - Dispensar a análise jurídica.
+> - Esquecer o programa de integridade nas infrações de declaração falsa e de ato lesivo.
 
 > [!info]- Ponte
 > - [[P1 - Direito Administrativo#Objetivos, fases e formalidades (arts. 11 a 17)]]: o art. 14, III, impede de disputar quem está impedido por sanção, e o § 1º estende o impedimento a quem atua para burlá-la.
@@ -10462,11 +11967,27 @@ O art. 25 foi vetado. Os arts. 20, 21, 23, 24 e 27 valem nas esferas **administr
 | Inidoneidade | só pedido de reconsideração | 15 dias úteis | — | 20 dias úteis |
 
 > [!tip]- Lupa: recursos: 3, 10, 15 e 20 dias úteis
-> **A ideia em uma frase:** o recurso comum tem prazos curtos (3 e 10 dias úteis), o das sanções tem prazos longos (15, 5 e 20), e a inidoneidade só admite reconsideração.
+> **A ideia em uma frase:** o recurso comum tem prazos curtos (3 e 10 dias úteis), o das sanções tem prazos longos (15, 5 e 20), e <mark style="background:#fff88f">a inidoneidade só admite reconsideração</mark>.
 >
-> **Passo a passo:** (1) impugnar o edital ou pedir esclarecimento: até 3 dias úteis antes da abertura; a resposta sai em até 3 dias úteis, limitada ao último dia útil antes da abertura (art. 164); (2) recurso em 3 dias úteis contra pré-qualificação, registro cadastral, julgamento, habilitação, anulação ou revogação e extinção unilateral; nas alíneas b e c, a intenção de recorrer é imediata, sob pena de preclusão, e a apreciação é em fase única (art. 165, § 1º); (3) a autoridade reconsidera em 3 dias úteis ou remete à superior, que decide em até 10 dias úteis (§ 2º); (4) sanções I, II e III: recurso em 15 dias úteis, reconsideração em 5, decisão em até 20 (art. 166); (5) inidoneidade: só pedido de reconsideração em 15 dias úteis, decidido em até 20 (art. 167); (6) todos têm efeito suspensivo (art. 168).
+> Todos os prazos em dias úteis:
 >
-> **O erro clássico:** usar 5 dias úteis no recurso comum, deixar a intenção de recorrer para depois, admitir recurso hierárquico contra a inidoneidade (só reconsideração) ou dizer que o recurso não suspende o ato.
+> | Contra o quê | Prazo para pedir | Quem decide e quando |
+> | --- | --- | --- |
+> | Atos do art. 165 | **3** | a autoridade reconsidera em **3** ou remete à superior, que decide em até **10** (§ 2º) |
+> | Sanções I, II e III (art. 166) | **15** | reconsideração em **5**, decisão em até **20** |
+> | Inidoneidade (art. 167) | **15**, só reconsideração | decisão em até **20** |
+>
+> **Os detalhes:**
+> - **Atos do art. 165:** pré-qualificação, registro cadastral, julgamento, habilitação, anulação ou revogação e extinção unilateral.
+> - **Alíneas b e c:** a intenção de recorrer é <mark style="background:rgba(255,0,0,0.25)">imediata, sob pena de preclusão</mark>, e a apreciação é em fase única (art. 165, § 1º).
+> - **Efeito suspensivo:** <span class="g-cond">todos têm</span> (art. 168).
+> - **Impugnar o edital ou pedir esclarecimento (art. 164):** até <span class="g-prazo">3 dias úteis antes da abertura</span>. A resposta sai em até 3 dias úteis, limitada ao último dia útil antes da abertura.
+>
+> **O erro clássico:**
+> - Usar 5 dias úteis no recurso comum.
+> - Deixar a intenção de recorrer para depois.
+> - Admitir recurso hierárquico contra a inidoneidade (só reconsideração).
+> - Dizer que o recurso não suspende o ato.
 
 > [!info]- Ponte
 > - [[P1 - Direito Administrativo#Julgamento, habilitação e encerramento (arts. 55 a 71)]]: as hipóteses do recurso (julgamento, habilitação, anulação, revogação) são as do art. 71, e as fases são as do art. 17, § 1º.
@@ -10540,18 +12061,67 @@ O art. 25 foi vetado. Os arts. 20, 21, 23, 24 e 27 valem nas esferas **administr
 | 3ª | órgão central de controle interno da Administração e tribunal de contas | quem controla de fora |
 
 > [!tip]- Lupa: as três linhas de defesa e o que cada uma faz (art. 169)
-> **A ideia em uma frase:** o controle das contratações é em camadas: quem executa, quem assessora por dentro e quem controla de fora.
+> **A ideia em uma frase:** o controle das contratações é em camadas: <mark style="background:#fff88f">quem executa, quem assessora por dentro e quem controla de fora</mark>.
 >
-> **Passo a passo:** (1) 1ª linha: servidores, empregados, agentes de licitação e autoridades da governança do órgão; (2) 2ª linha: assessoria jurídica e controle interno do próprio órgão; (3) 3ª linha: órgão central de controle interno e tribunal de contas; (4) a alta administração implementa as práticas (§ 1º); (5) os órgãos de controle têm acesso irrestrito, inclusive a documentos classificados, e quem recebe informação sigilosa passa a ser corresponsável pelo sigilo (§ 2º); (6) simples impropriedade formal: saneamento e mitigação de riscos; dano à Administração: apuração das infrações e remessa ao Ministério Público (§ 3º). Contratados não integram nenhuma linha.
+> ```text
+> 1ª LINHA
+>   servidores, empregados, agentes de
+>   licitação e autoridades da governança
+>   do órgão
+> 2ª LINHA
+>   assessoria jurídica e controle
+>   interno do próprio órgão
+> 3ª LINHA
+>   órgão central de controle interno
+>   e tribunal de contas
 >
-> **O erro clássico:** trocar as linhas (o seu erro de 01/10 marcou a 1ª no lugar da 3ª), incluir os contratados entre as linhas, dizer que o controle não alcança documentos sigilosos ou tratar simples impropriedade formal como infração a punir.
+> fora das linhas: contratados
+> ```
+>
+> **Os detalhes:**
+> - A alta administração implementa as práticas (§ 1º).
+> - Os órgãos de controle têm <span class="g-cond">acesso irrestrito, inclusive a documentos classificados</span>. Quem recebe informação sigilosa passa a ser corresponsável pelo sigilo (§ 2º).
+> - Simples impropriedade formal: saneamento e mitigação de riscos (§ 3º).
+> - Dano à Administração: apuração das infrações e remessa ao Ministério Público (§ 3º).
+>
+> **O erro clássico:**
+> - Trocar as linhas (o seu erro de 01/10 marcou <mark style="background:rgba(255,0,0,0.25)">a 1ª no lugar da 3ª</mark>).
+> - Incluir os contratados entre as linhas.
+> - Dizer que o controle não alcança documentos sigilosos.
+> - Tratar simples impropriedade formal como infração a punir.
 
 > [!tip]- Lupa: suspensão cautelar pelo tribunal de contas (art. 171)
-> **A ideia em uma frase:** o tribunal de contas pode suspender a licitação cautelarmente, mas precisa decidir o mérito em prazo certo, e o órgão tem prazo para responder.
+> **A ideia em uma frase:** o tribunal de contas pode suspender a licitação cautelarmente, mas <mark style="background:#fff88f">precisa decidir o mérito em prazo certo</mark>, e o órgão tem prazo para responder.
 >
-> **Passo a passo:** (1) suspensão cautelar: o tribunal julga o mérito em 25 dias úteis do recebimento das informações, prorrogáveis uma única vez, e define as causas e como o interesse público será atendido em objetos essenciais ou emergência (§ 1º); (2) o órgão intimado informa as medidas, presta as informações e apura a responsabilidade em 10 dias úteis, admitida prorrogação (§ 2º); (3) a decisão de mérito define as medidas de saneamento ou determina a anulação (§ 3º); (4) o descumprimento do § 2º gera responsabilidade e reparação do erário (§ 4º).
+> ```text
+> Tribunal suspende cautelarmente
+>       │
+>       ▼
+> ÓRGÃO intimado: 10 dias úteis (§ 2º)
+>   informa as medidas, presta as
+>   informações, apura a responsabilidade
+>   (admitida prorrogação)
+>       │
+>       ▼  recebidas as informações
+> TRIBUNAL: 25 dias úteis (§ 1º)
+>   julga o mérito
+>   (prorrogáveis uma única vez)
+>       │
+>       ▼
+> DECISÃO DE MÉRITO (§ 3º)
+>   define o saneamento ou determina
+>   a anulação
+> ```
 >
-> **O erro clássico:** trocar 25 por 10 dias úteis (ou o contrário), admitir prorrogações sucessivas, esquecer que o tribunal define como o interesse público será atendido ou dizer que o órgão pode ignorar a ordem de suspensão.
+> **Os detalhes:**
+> - Ao suspender, o tribunal define as causas e <span class="g-comp">como o interesse público será atendido</span> em objetos essenciais ou emergência (§ 1º).
+> - O descumprimento do § 2º gera responsabilidade e reparação do erário (§ 4º).
+>
+> **O erro clássico:**
+> - Trocar <mark style="background:rgba(255,0,0,0.25)">25 (tribunal) por 10 dias úteis (órgão)</mark>, ou o contrário.
+> - Admitir prorrogações sucessivas.
+> - Esquecer que o tribunal define como o interesse público será atendido.
+> - Dizer que o órgão pode ignorar a ordem de suspensão.
 
 > [!info]- Ponte
 > - [[P1 - Direito Administrativo#- Controle da administração pública no direito brasileiro.]]: o controle externo pelo tribunal de contas (3ª linha) e o seu erro de 24/09 sobre sustar ato ou contrato.
@@ -10634,11 +12204,36 @@ O art. 25 foi vetado. Os arts. 20, 21, 23, 24 e 27 valem nas esferas **administr
 - **Art. 175:** os entes podem instituir sítio eletrônico oficial para divulgação complementar e realização das contratações. § 1º (redação da Lei 15.266/2025): desde que mantida a integração com o PNCP, as contratações podem ser realizadas por sistema eletrônico fornecido por <mark style="background:#fff88f">pessoa jurídica de direito público ou privado</mark>, na forma de regulamento do Poder Executivo federal. § 2º: até 31/12/2023, os Municípios deveriam fazer a divulgação complementar por extrato do edital em jornal diário de grande circulação local (prazo já vencido). *(PDF p.4)*
 
 > [!tip]- Lupa: PNCP: composição do Comitê e conteúdo
-> **A ideia em uma frase:** o PNCP concentra a divulgação obrigatória e é gerido por um comitê com 7 representantes, 3 da União, 2 dos Estados e DF e 2 dos Municípios.
+> **A ideia em uma frase:** o PNCP concentra a divulgação obrigatória e é gerido por um comitê com <span class="g-num">7 representantes</span>.
 >
-> **Passo a passo:** (1) o PNCP serve à divulgação centralizada e obrigatória dos atos e à realização facultativa das contratações (art. 174, caput); (2) o Comitê Gestor da Rede Nacional de Contratações Públicas tem presidente indicado pelo Presidente da República, 3 representantes da União, 2 dos Estados e DF (indicados pelo Conselho Nacional de Secretários de Estado da Administração) e 2 dos Municípios (indicados pela Confederação Nacional de Municípios) (§ 1º); (3) conteúdo: planos de contratação, catálogos, editais, avisos, atas, contratos e aditivos, notas fiscais (§ 2º); (4) funcionalidades: registro cadastral unificado, painel de preços, planejamento, sessões públicas, Ceis e Cnep, gestão compartilhada e Sicx (§ 3º); (5) dados abertos e LAI (§ 4º); (6) o sítio complementar e os sistemas de terceiros devem manter a integração com o PNCP (art. 175).
+> ```text
+> Comitê Gestor da Rede Nacional de
+> Contratações Públicas (§ 1º)
+> │
+> ├─ presidente: indicado pelo
+> │  Presidente da República
+> ├─ 3 da União
+> ├─ 2 dos Estados e DF
+> │    indicados pelo Conselho Nacional
+> │    de Secretários de Estado da
+> │    Administração
+> └─ 2 dos Municípios
+>      indicados pela Confederação
+>      Nacional de Municípios
+> ```
 >
-> **O erro clássico:** inverter a composição do comitê (3 da União, 2 dos Estados e DF, 2 dos Municípios), dizer que a contratação pelo PNCP é obrigatória (a divulgação é que é obrigatória), ou achar que o sistema eletrônico só pode ser de pessoa jurídica de direito público (a redação vigente admite público ou privado).
+> **Para que serve (art. 174, caput):** <mark style="background:#fff88f">divulgação centralizada e obrigatória</mark> dos atos e realização <mark style="background:rgba(255,0,0,0.25)">facultativa</mark> das contratações.
+>
+> **O que há nele:**
+> - **Conteúdo (§ 2º):** planos de contratação, catálogos, editais, avisos, atas, contratos e aditivos, notas fiscais.
+> - **Funcionalidades (§ 3º):** registro cadastral unificado, painel de preços, planejamento, sessões públicas, Ceis e Cnep, gestão compartilhada e Sicx.
+> - **Dados e acesso (§ 4º):** dados abertos e LAI.
+> - **Integração (art. 175):** o sítio complementar e os sistemas de terceiros devem mantê-la com o PNCP.
+>
+> **O erro clássico:**
+> - Inverter a composição do comitê (3 da União, 2 dos Estados e DF, 2 dos Municípios).
+> - Dizer que a contratação pelo PNCP é obrigatória (a divulgação é que é obrigatória).
+> - Achar que o sistema eletrônico só pode ser de pessoa jurídica de direito público (a redação vigente admite público ou privado).
 
 > [!info]- Ponte
 > - [[P1 - Direito Administrativo#Divulgação do edital (arts. 53 e 54)]]: o art. 54 manda divulgar o edital no PNCP, e o art. 94 condiciona a eficácia do contrato à divulgação (20 e 10 dias úteis).
@@ -10725,11 +12320,44 @@ O art. 25 foi vetado. Os arts. 20, 21, 23, 24 e 27 valem nas esferas **administr
 | 337-P | multa dos crimes do capítulo | não inferior a 2% do valor do contrato |
 
 > [!tip]- Lupa: crimes em licitações: reclusão × detenção e os anos
-> **A ideia em uma frase:** os 12 artigos do capítulo têm poucas faixas de pena, e só dois crimes são de detenção.
+> **A ideia em uma frase:** os 12 artigos do capítulo têm poucas faixas de pena, e <mark style="background:#fff88f">só dois crimes são de detenção</mark>.
 >
-> **Passo a passo:** (1) reclusão de 4 a 8 anos: contratação direta ilegal (E), frustração do caráter competitivo (F), modificação ou pagamento irregular (H) e fraude (L); (2) reclusão de 3 a 5 anos: afastamento de licitante (K); (3) contratação inidônea: reclusão de 1 a 3 anos para admitir à licitação (M, caput) e de 3 a 6 anos para celebrar o contrato (M, § 1º); (4) reclusão de 6 meses a 3 anos: patrocínio de contratação indevida (G) e omissão grave do projetista (O, em dobro se visar benefício); reclusão de 6 meses a 2 anos: impedimento indevido (N); (5) **detenção**: perturbação de processo licitatório (I, 6 meses a 3 anos) e violação de sigilo (J, 2 a 3 anos); (6) a multa não é inferior a 2% do valor do contrato (P). Exemplo ilustrativo (sem lastro): o servidor que revela a terceiros o teor de uma proposta antes da abertura pratica a violação de sigilo (J); pagar uma fatura passando na frente de outra na ordem cronológica é pagamento irregular (H, art. 141).
+> ```text
+> RECLUSÃO
+> 4 a 8 anos   E contratação direta ilegal
+>              F frustração do caráter
+>                competitivo
+>              H modificação ou pagamento
+>                irregular
+>              L fraude
+> 3 a 6 anos   M § 1º celebrar contrato
+>                com inidôneo
+> 3 a 5 anos   K afastamento de licitante
+> 1 a 3 anos   M caput admitir inidôneo à
+>                licitação
+> 6 m a 3 anos G patrocínio de contratação
+>                indevida
+>              O omissão grave do
+>                projetista
+> 6 m a 2 anos N impedimento indevido
 >
-> **O erro clássico:** trocar reclusão por detenção (só os arts. 337-I e 337-J são de detenção), colocar a violação de sigilo na faixa de 4 a 8 anos, confundir admitir com celebrar contrato com inidôneo (1 a 3 contra 3 a 6) ou esquecer que pagar fatura fora da ordem cronológica é crime do art. 337-H.
+> DETENÇÃO
+> 2 a 3 anos   J violação de sigilo
+> 6 m a 3 anos I perturbação de processo
+>                licitatório
+> ```
+>
+> **Os detalhes** (6 m = 6 meses; a letra é a do artigo):
+> - Na omissão grave do projetista (O), a pena é em dobro se visar benefício.
+> - A multa não é inferior a <span class="g-num">2% do valor do contrato</span> (P).
+>
+> Exemplo ilustrativo (sem lastro): o servidor que revela a terceiros o teor de uma proposta antes da abertura pratica a violação de sigilo (J); pagar uma fatura passando na frente de outra na ordem cronológica é pagamento irregular (H, art. 141).
+>
+> **O erro clássico:**
+> - Trocar reclusão por detenção (só os arts. 337-I e 337-J são de detenção).
+> - Colocar a violação de sigilo na faixa de 4 a 8 anos.
+> - Confundir <mark style="background:rgba(255,0,0,0.25)">admitir com celebrar contrato</mark> com inidôneo (1 a 3 contra 3 a 6).
+> - Esquecer que pagar fatura fora da ordem cronológica é crime do art. 337-H.
 
 > [!info]- Ponte
 > - [[P1 - Penal#Crimes contra a Administração Pública]]: o Capítulo II-B do Título XI do Código Penal, dos crimes em licitações e contratos, integra os crimes contra a Administração Pública (os arts. 337-E a 337-P não estão na nota de Penal).
@@ -10786,18 +12414,59 @@ O art. 25 foi vetado. Os arts. 20, 21, 23, 24 e 27 valem nas esferas **administr
 - **Arts. 190 a 194 — transição e revogação:** art. 190: o contrato com instrumento assinado antes da vigência continua regido pela <mark style="background:#fff88f">legislação revogada</mark>. Art. 191 (redação vigente): até o decurso do prazo do art. 193, II, a Administração podia licitar ou contratar diretamente pela lei ou pelas leis antigas, com a opção indicada no edital ou no aviso, <span class="g-cond">vedada a aplicação combinada</span>; parágrafo único: se optasse pelas leis antigas, o contrato seguiria por elas em toda a vigência. Art. 192: o contrato de imóvel do patrimônio da União, autarquias e fundações segue a legislação pertinente, com esta lei subsidiariamente. Art. 193: revogam-se (I) os arts. 89 a 108 da Lei 8.666/1993, na data da publicação; (II) em <span class="g-prazo">30 de dezembro de 2023</span> (redação da LC 198/2023), a Lei 8.666/1993, a Lei 10.520/2002 e os arts. 1º a 47-A da Lei 12.462/2011. Art. 194: a lei entra em vigor na data da publicação (1º/04/2021). *(PDF p.4; o PDF reproduz os arts. 191 e 193, II, em três redações, e uso a vigente)*
 
 > [!tip]- Lupa: contagem de prazos (art. 183)
-> **A ideia em uma frase:** a lei fixa como todos os prazos dela são contados: sem o dia do começo, com o do vencimento, e, em dias úteis, só com expediente.
+> **A ideia em uma frase:** a lei fixa como todos os prazos dela são contados: <mark style="background:#fff88f">sem o dia do começo, com o do vencimento</mark>, e, em dias úteis, só com expediente.
 >
-> **Passo a passo:** (1) exclui-se o dia do começo e inclui-se o do vencimento; (2) dias corridos: contínuos; meses e anos: de data a data, e, se o mês do vencimento não tiver o dia equivalente, vale o último dia do mês (§ 3º); (3) dias úteis: só os dias com expediente administrativo no órgão competente; (4) o dia do começo é o primeiro dia útil seguinte à disponibilização na internet ou a data de juntada do aviso de recebimento nos Correios (§ 1º); (5) se o vencimento cair em dia sem expediente, com expediente encerrado antes da hora ou com indisponibilidade da comunicação eletrônica, prorroga-se ao primeiro dia útil seguinte (§ 2º). Exemplo ilustrativo (sem lastro): uma informação disponibilizada na internet numa sexta-feira tem o dia do começo na segunda-feira (primeiro dia útil seguinte); a partir dela se contam, por exemplo, os 3 dias úteis do recurso do art. 165.
+> **Como contar cada tipo:**
+> - **Dias corridos:** contínuos.
+> - **Meses e anos:** <mark style="background:rgba(255,0,0,0.25)">de data a data</mark>; se o mês do vencimento não tiver o dia equivalente, vale o último dia do mês (§ 3º).
+> - **Dias úteis:** só os dias com <span class="g-cond">expediente administrativo no órgão competente</span>.
 >
-> **O erro clássico:** contar o dia do começo, contar dias úteis incluindo sábados e domingos, tratar o prazo em meses como 30 dias (é de data a data) ou esquecer a prorrogação quando o vencimento cai em dia sem expediente.
+> **Qual é o dia do começo (§ 1º):**
+> - internet: o primeiro dia útil seguinte à disponibilização;
+> - Correios: a data de juntada do aviso de recebimento.
+>
+> **Quando o vencimento prorroga (§ 2º):** vai ao <span class="g-prazo">primeiro dia útil seguinte</span> se cair em dia:
+> - sem expediente;
+> - com expediente encerrado antes da hora;
+> - com indisponibilidade da comunicação eletrônica.
+>
+> Exemplo ilustrativo (sem lastro): uma informação disponibilizada na internet numa sexta-feira tem o dia do começo na segunda-feira (primeiro dia útil seguinte); a partir dela se contam, por exemplo, os 3 dias úteis do recurso do art. 165.
+>
+> **O erro clássico:**
+> - Contar o dia do começo.
+> - Contar dias úteis incluindo sábados e domingos.
+> - Tratar o prazo em meses como 30 dias (é de data a data).
+> - Esquecer a prorrogação quando o vencimento cai em dia sem expediente.
 
 > [!tip]- Lupa: o que a lei revogou e quando (arts. 190 a 194)
-> **A ideia em uma frase:** durante a transição, a lei nova e as antigas conviveram, mas sem mistura, e as leis antigas foram revogadas em data certa.
+> **A ideia em uma frase:** durante a transição, a lei nova e as antigas <mark style="background:#fff88f">conviveram, mas sem mistura</mark>, e as leis antigas foram revogadas em data certa.
 >
-> **Passo a passo:** (1) contrato assinado antes da vigência continua regido pela lei antiga (art. 190); (2) até a revogação, a Administração podia licitar ou contratar diretamente pela lei nova ou pelas antigas, indicando a opção no edital ou no aviso, vedada a aplicação combinada; se optasse pelas antigas, o contrato seguia por elas (art. 191); (3) revogações: arts. 89 a 108 da Lei 8.666 na publicação; Lei 8.666, Lei 10.520 (pregão) e arts. 1º a 47-A da Lei 12.462 (RDC) em 30 de dezembro de 2023 (art. 193); (4) vigência desde a publicação, em 1º/04/2021 (art. 194); (5) referências expressas à Lei 8.666, à Lei 10.520 e ao RDC passam a valer para esta lei (art. 189).
+> ```text
+> 1º/04/2021
+> │  publicação e vigência (art. 194)
+> │  revogados os arts. 89 a 108
+> │  da Lei 8.666
+> │
+> │  TRANSIÇÃO (art. 191)
+> │  lei nova OU antigas, com a opção
+> │  indicada no edital ou no aviso
+> │
+> 30 de dezembro de 2023
+>    revogação (art. 193):
+>    Lei 8.666
+>    Lei 10.520 (pregão)
+>    arts. 1º a 47-A da Lei 12.462 (RDC)
+> ```
 >
-> **O erro clássico:** dizer que a opção podia misturar as leis, que as leis antigas foram revogadas dois anos após a publicação (redação original do inciso II) em vez de 30/12/2023, ou que os contratos assinados antes passaram para a lei nova.
+> **Os detalhes:**
+> - Contrato assinado antes da vigência <mark style="background:rgba(255,0,0,0.25)">continua regido pela lei antiga</mark> (art. 190).
+> - Na transição, a escolha valia para licitar ou contratar diretamente, <span class="g-cond">vedada a aplicação combinada</span>. Se optasse pelas antigas, o contrato seguia por elas (art. 191).
+> - Referências expressas à Lei 8.666, à Lei 10.520 e ao RDC passam a valer para esta lei (art. 189).
+>
+> **O erro clássico:**
+> - Dizer que a opção podia misturar as leis.
+> - Dizer que as leis antigas foram revogadas dois anos após a publicação (redação original do inciso II) em vez de <span class="g-prazo">30/12/2023</span>.
+> - Dizer que os contratos assinados antes passaram para a lei nova.
 
 > [!info]- Valor atualizado do art. 184-A (internet)
 > - **Decreto nº 12.807/2025**, com vigência desde 01/01/2026: o limite do regime simplificado de convênios (R$ 1.500.000,00 na lei) passou a **R$ 1.646.430,90** (R$ 1.576.882,20 em 2025). É a atualização anual do art. 182, que a lei manda divulgar no PNCP.
@@ -10912,9 +12581,15 @@ O art. 25 foi vetado. Os arts. 20, 21, 23, 24 e 27 valem nas esferas **administr
   - **Efeitos Jurídicos (STJ — Súmula 619)**: o ocupante irregular de bem público <mark style="background:rgba(255,0,0,0.25)">não tem direito à proteção possessória</mark> (interdito proibitório ou reintegração de posse) contra o Poder Público, <mark style="background:#fff88f">nem tem direito a indenização ou retenção</mark> por benfeitorias necessárias ou úteis realizadas no imóvel.
 
 > [!tip]- Lupa: Ocupação Irregular de Bem Público (Detenção vs. Posse)
-> - **A ideia em uma frase**: Contra bem público não existe posse de particular, mas mera detenção precária; o ocupante clandestino não tem direito a reter nem a receber indenização por benfeitorias.
-> - **Passo a passo / exemplo concreto**: O particular que invade terreno público dominical e constrói casa de alvenaria não adquire posse nem direito a usucapião; quando a Administração ordenar a demolição e desocupação, o invasor não pode reter o imóvel nem pleitear indenização pelo valor construído (Súmula 619 do STJ).
-> - **O erro clássico**: Achar que bem público dominical admite usucapião por não estar afetado a serviço público. A imprescritibilidade atinge **todos** os bens públicos (CF art. 183, § 3º e Súmula 340/STF).
+> **A ideia em uma frase:** contra bem público não existe posse de particular, mas <mark style="background:#fff88f">mera detenção precária</mark>. O ocupante clandestino não tem direito a reter nem a receber indenização por benfeitorias.
+>
+> **Passo a passo / exemplo concreto:**
+> 1. O particular invade terreno público dominical e constrói casa de alvenaria.
+> 2. Ele não adquire posse nem direito a usucapião.
+> 3. A Administração ordena a demolição e desocupação.
+> 4. O invasor <span class="g-cond">não pode reter o imóvel nem pleitear indenização</span> pelo valor construído (Súmula 619 do STJ).
+>
+> **O erro clássico:** achar que bem público dominical admite usucapião por não estar afetado a serviço público. A imprescritibilidade atinge <mark style="background:rgba(255,0,0,0.25)">**todos** os bens públicos</mark> (CF art. 183, § 3º e Súmula 340/STF).
 
 > [!quote]- Texto literal: CC, arts. 99 e 100; STF Súmula 340; STJ Súmula 619 (PDF Estratégia RFB, Bens Públicos, p. 5 e 7–9; o PDF não traz a Súmula 619, mas o mesmo entendimento pelo REsp 1.310.458, p. 9)
 > Art. 99 (CC). São bens públicos: I - <mark>os de uso comum do povo</mark>, tais como os rios, mares, estradas, ruas e praças; II - <mark>os de uso especial</mark>, tais como edifícios ou terrenos destinados a serviço ou estabelecimento da administração federal, estadual, territorial ou municipal, inclusive os de suas autarquias; III - <mark>os dominicais, que constituem o patrimônio</mark> das pessoas jurídicas de direito público, como objeto de direito pessoal, ou real, de cada uma dessas entidades.
@@ -10954,15 +12629,32 @@ O art. 25 foi vetado. Os arts. 20, 21, 23, 24 e 27 valem nas esferas **administr
 - **Concessão de uso especial para fins de moradia** (MP nº 2.220/2001): <mark style="background:#fff88f">direito subjetivo do possuidor</mark> de imóvel público urbano de até <span class="g-num">250 m²</span>, usado para moradia, de forma mansa e pacífica, por 5 anos até **22/12/2016** (redação da Lei 13.465/2017; antes, 30/06/2001), sem ser proprietário de outro imóvel — análoga à usucapião especial urbana, mas incidente sobre bem **público** (por isso <mark style="background:rgba(255,0,0,0.25)">não é usucapião</mark>, que é vedada).
 
 > [!tip]- Lupa: qual instrumento de uso cabe
-> **A ideia em uma frase:** quanto mais o interesse for do particular e mais precário/informal o uso, mais simples o instrumento (autorização); quanto mais estável e formal, mais próximo do contrato (concessão de uso).
+> **A ideia em uma frase:** quanto mais o interesse for do particular e mais precário/informal o uso, mais simples o instrumento (autorização); <mark style="background:#fff88f">quanto mais estável e formal, mais próximo do contrato</mark> (concessão de uso).
 >
 > **O passo a passo:**
-> 1. Uso **eventual**, no interesse do particular → **autorização de uso** (ato, discricionário, precário, sem licitação).
-> 2. Uso com alguma **regularidade**, interesse compartilhado → **permissão de uso** (ato, discricionário, precário, licitação em regra).
-> 3. Uso **estável**, formalizado, prazo definido → **concessão de uso** (contrato).
-> 4. Uso ligado a **moradia** em imóvel público urbano ocupado por 5 anos até 22/12/2016 → **concessão de uso especial para fins de moradia** (MP 2.220/2001) — não é usucapião, é direito próprio contra bem público.
 >
-> **O erro clássico:** chamar a concessão de uso especial para fins de moradia de "usucapião de bem público" (bem público é sempre imprescritível — o instituto é análogo, mas juridicamente distinto); ou achar que toda ocupação de bem público gera direito à permanência (em regra, é possível a retomada, respeitado o devido processo e eventual indenização por benfeitorias, conforme o instrumento usado).
+> ```text
+> Uso EVENTUAL, interesse do particular
+> └─ AUTORIZAÇÃO DE USO
+>    ato discricionário, precário,
+>    sem licitação
+>
+> Uso com alguma REGULARIDADE,
+> interesse compartilhado
+> └─ PERMISSÃO DE USO
+>    ato discricionário, precário,
+>    licitação em regra
+>
+> Uso ESTÁVEL, formalizado, com prazo
+> └─ CONCESSÃO DE USO
+>    contrato, prazo definido
+> ```
+>
+> **O caso da moradia:** imóvel público urbano ocupado por <span class="g-prazo">5 anos até 22/12/2016</span> → **concessão de uso especial para fins de moradia** (MP 2.220/2001). Não é usucapião, é direito próprio contra bem público.
+>
+> **O erro clássico:**
+> - Chamar a concessão de uso especial para fins de moradia de "usucapião de bem público". <mark style="background:rgba(255,0,0,0.25)">Bem público é sempre imprescritível</mark>: o instituto é análogo, mas juridicamente distinto.
+> - Achar que toda ocupação de bem público gera direito à permanência. Em regra, é possível a retomada, respeitado o devido processo e eventual indenização por benfeitorias, conforme o instrumento usado.
 
 > [!info]- Ponte
 > - [[P1 - Direito Administrativo#- Licitações e Contratos Administrativos (Lei nº 14.133/2021).]]: os requisitos de alienação de bens públicos (art. 76 da Lei 14.133/2021) estão detalhados nessa nota.
@@ -10984,9 +12676,26 @@ O art. 25 foi vetado. Os arts. 20, 21, 23, 24 e 27 valem nas esferas **administr
 - **Margens de rios navegáveis (Súmula 479 do STF):** são de **domínio público**, insuscetíveis de expropriação e <mark>excluídas de indenização</mark> (Passo Estratégico, PDF 26, p. 19).
 
 > [!tip]- Lupa: de quem é o bem e o que ele pode sofrer
-> - **A ideia em uma frase:** primeiro pergunte quem é o dono (direito público ou privado); depois, se o bem serve a serviço público.
-> - **Passo a passo:** (1) dono é ente, autarquia ou fundação autárquica → **bem público**, impenhorável e imprescritível em qualquer classe; (2) dono é estatal ou particular e o bem está **afetado a serviço público** → bem privado, mas **impenhorável**; (3) dono é estatal ou particular e o bem não serve a serviço público → bem privado comum: **penhorável, alienável, usucapível**.
-> - **O erro clássico:** dizer que todo bem da Administração indireta é público (empresa pública não tem bem público); ou que bem dominical, por estar desafetado, admite usucapião (nenhum bem público admite).
+> **A ideia em uma frase:** <mark style="background:#fff88f">primeiro pergunte quem é o dono</mark> (direito público ou privado); depois, se o bem serve a serviço público.
+>
+> ```text
+> Quem é o dono?
+> ├─ ente, autarquia ou fundação
+> │  autárquica
+> │    └─ BEM PÚBLICO: impenhorável e
+> │       imprescritível, qualquer classe
+> └─ estatal ou particular
+>      afetado a serviço público?
+>      ├─ sim → bem privado, mas
+>      │        IMPENHORÁVEL
+>      └─ não → bem privado comum:
+>               penhorável, alienável,
+>               usucapível
+> ```
+>
+> **O erro clássico:**
+> - Dizer que todo bem da Administração indireta é público (<mark style="background:rgba(255,0,0,0.25)">empresa pública não tem bem público</mark>).
+> - Dizer que bem dominical, por estar desafetado, admite usucapião (<span class="g-cond">nenhum bem público admite</span>).
 
 > [!example]- Cobrado em prova (FGV, questões do PDF Estratégia, Bens Públicos)
 > - FGV, TJ-AM 2013 Juiz → certa: o uso comum pode ser **gratuito ou retribuído**, conforme a lei da entidade (CC, art. 103); erradas: dominical usucapível, bens da indireta inteira serem públicos (gab. C, p. 16; a mesma questão se repete na p. 21).
@@ -11064,9 +12773,21 @@ O art. 25 foi vetado. Os arts. 20, 21, 23, 24 e 27 valem nas esferas **administr
     - *Retrocessão*: direito do expropriado de <mark style="background:#fff88f">exigir de volta o bem desapropriado</mark> que não foi utilizado para fins públicos, <mark style="background:#fff88f">pelo preço atualizado</mark>, ou pleitear indenização por perdas e danos caso o bem tenha se tornado irreversível.
 
 > [!tip]- Lupa: Quadro Comparativo das Intervenções na Propriedade
-> - **A ideia em uma frase**: Desapropriação tira a propriedade (indenização prévia em dinheiro); Servidão grava o imóvel para obra perpétua; Requisição é para perigo iminente (indenização posterior se houver dano); Limitação é regra geral urbanística gratuita.
-> - **Passo a passo / exemplo concreto**: O Estado que precisa abrir uma avenida desapropria os imóveis do trajeto (transfere o domínio). Para passar fios de luz sobre uma fazenda, institui servidão administrativa (o fazendeiro continua dono do terreno). Na enchente que ameaça a cidade, o prefeito requisita barcos particulares para resgate (devolve após a crise; só indeniza se o barco avariar).
-> - **O erro clássico**: Confundir Tredestinação Lícita com Ilícita. Se o imóvel desapropriado para construir escola municipal for utilizado para construir hospital público regional, houve tredestinação **lícita** (o interesse público foi plenamente preservado; não cabe retrocessão).
+> **A ideia em uma frase:** <mark style="background:#fff88f">desapropriação tira a propriedade</mark>; servidão grava o imóvel; requisição é para perigo iminente; limitação é regra geral gratuita.
+>
+> | Intervenção | O que faz | Indenização |
+> | --- | --- | --- |
+> | Desapropriação | tira a propriedade | **prévia**, em dinheiro |
+> | Servidão | grava o imóvel para obra perpétua | – |
+> | Requisição | é para perigo iminente | **posterior**, se houver dano |
+> | Limitação | é regra geral urbanística | gratuita |
+>
+> **Passo a passo / exemplo concreto:**
+> - **Avenida nova:** o Estado desapropria os imóveis do trajeto (transfere o domínio).
+> - **Fios de luz sobre uma fazenda:** institui servidão administrativa (o fazendeiro continua dono do terreno).
+> - **Enchente que ameaça a cidade:** o prefeito requisita barcos particulares para resgate (devolve após a crise; <span class="g-cond">só indeniza se o barco avariar</span>).
+>
+> **O erro clássico:** confundir tredestinação lícita com ilícita. Se o imóvel desapropriado para construir escola municipal for utilizado para construir hospital público regional, houve tredestinação <mark style="background:rgba(255,0,0,0.25)">**lícita**</mark>: o interesse público foi plenamente preservado; não cabe retrocessão.
 
 > [!quote]- Texto literal: CF, art. 5º, XXIV e XXV; DL 3.365/41, arts. 2º, 3º e 5º (PDF Estratégia RFB, Intervenção na Propriedade, p. 4–7)
 > Art. 5º (CF). XXIV - a lei estabelecerá o procedimento para desapropriação por necessidade ou utilidade pública, ou por interesse social, mediante <mark>justa e prévia indenização em dinheiro</mark>, ressalvados os casos previstos nesta Constituição;
@@ -11084,9 +12805,37 @@ O art. 25 foi vetado. Os arts. 20, 21, 23, 24 e 27 valem nas esferas **administr
 - ⚠️ **Bem de outro ente:** a requisição da Lei do SUS (Lei 8.080/1990) <mark>não recai sobre bens ou serviços públicos de outro ente federativo</mark> (STF, ADI 3.454, 2022). A única exceção é a da **União**, no **estado de defesa** (CF, art. 136, § 1º, II) e no **estado de sítio** (art. 139, VII) (questão da RFB, p. 57–58).
 
 > [!tip]- Lupa: qual intervenção é esta?
-> - **A ideia em uma frase:** seis perguntas resolvem quase toda questão de "qual modalidade" da FGV.
-> - **Passo a passo:** (1) o Estado fica com a propriedade? → **desapropriação**; (2) perigo público iminente, uso transitório, indenização depois e só com dano? → **requisição**; (3) terreno vizinho usado como apoio a obra, devolvido no fim? → **ocupação temporária**; (4) imóvel determinado suportando uso permanente (rede, placa, cabo)? → **servidão**; (5) regra geral para proprietários indeterminados (recuo, gabarito, zona ambiental)? → **limitação**; (6) proteção de valor histórico, artístico ou cultural? → **tombamento**.
-> - **O erro clássico:** pôr indenização **prévia** na requisição; exigir autorização judicial para requisitar; chamar de limitação uma obrigação que recai sobre imóvel determinado (isso é servidão).
+> **A ideia em uma frase:** seis perguntas resolvem quase toda questão de "qual modalidade" da FGV.
+>
+> ```text
+> O Estado fica com a propriedade?
+> └─ sim → DESAPROPRIAÇÃO
+>
+> Perigo público iminente, uso transitório,
+> indenização depois e só com dano?
+> └─ sim → REQUISIÇÃO
+>
+> Terreno vizinho usado como apoio a obra,
+> devolvido no fim?
+> └─ sim → OCUPAÇÃO TEMPORÁRIA
+>
+> Imóvel determinado suportando uso
+> permanente (rede, placa, cabo)?
+> └─ sim → SERVIDÃO
+>
+> Regra geral, proprietários indeterminados
+> (recuo, gabarito, zona ambiental)?
+> └─ sim → LIMITAÇÃO
+>
+> Proteção de valor histórico, artístico
+> ou cultural?
+> └─ sim → TOMBAMENTO
+> ```
+>
+> **O erro clássico:**
+> - Pôr indenização **prévia** na requisição (<mark style="background:#fff88f">é depois e só com dano</mark>).
+> - Exigir autorização judicial para requisitar.
+> - Chamar de limitação uma obrigação que recai sobre <mark style="background:rgba(255,0,0,0.25)">imóvel determinado (isso é servidão)</mark>.
 
 > [!example]- Prova anterior: FGV 2023 · RFB (Específicos) · Q4 (gab. C · oficial)
 > **Como cobrou:** o Estado Beta quer requisitar imóvel da **União** num alagamento, com indenização ulterior se houver dano. Gabarito: **inviável**, porque ofende o princípio federativo; só a União, no estado de defesa e no de sítio, requisita bens de outro ente. A alternativa E também dizia "inviável", mas abria exceção para a requisição de serviço público.
@@ -11223,9 +12972,28 @@ O art. 25 foi vetado. Os arts. 20, 21, 23, 24 e 27 valem nas esferas **administr
 - **Prescrição da desapropriação indireta (Tema 1.019 do STJ):** <mark>10 anos</mark>, quando o Poder Público fez obras no local ou deu ao imóvel utilidade pública ou interesse social (CC, art. 1.238, parágrafo único) (Passo Estratégico, PDF 26, p. 22).
 
 > [!tip]- Lupa: o caso do TJ-PE 2026 (dois terrenos, duas saídas)
-> - **A ideia em uma frase:** terreno afetado a uso público não volta; terreno desviado para fim privado volta pela retrocessão.
-> - **Passo a passo:** (1) terreno desapropriado para escola técnica e cedido a estacionamento privado → **tredestinação ilícita** → cabe **retrocessão**; (2) terreno vizinho ocupado sem processo e já usado pela escola → **desapropriação indireta** → não há reintegração, só **indenização** (art. 35) (p. 34–36).
-> - **O erro clássico:** pedir reintegração de posse do bem já afetado; achar que toda destinação diversa gera retrocessão (a lícita não gera).
+> **A ideia em uma frase:** <mark style="background:#fff88f">terreno afetado a uso público não volta</mark>; terreno desviado para fim privado volta pela retrocessão.
+>
+> ```text
+> TERRENO DESVIADO
+> desapropriado para escola técnica e
+> cedido a estacionamento privado
+> └─ tredestinação ILÍCITA
+>      └─ cabe RETROCESSÃO
+>
+> TERRENO VIZINHO
+> ocupado sem processo e já usado
+> pela escola
+> └─ desapropriação INDIRETA
+>      └─ não há reintegração,
+>         só INDENIZAÇÃO (art. 35)
+> ```
+>
+> O caso está nas p. 34–36.
+>
+> **O erro clássico:**
+> - Pedir reintegração de posse do bem já afetado.
+> - Achar que toda destinação diversa gera retrocessão (<mark style="background:rgba(255,0,0,0.25)">a lícita não gera</mark>).
 
 > [!example]- Cobrado em prova (FGV, questões do PDF Estratégia, Intervenção na Propriedade)
 > - FGV, TJ-PE 2026 Juiz → terreno apossado e já afetado: **insuscetível de reintegração**, só indenização; área cedida a estacionamento privado: **tredestinação ilícita**, cabe retrocessão (gab. D, p. 34–36).
@@ -11272,9 +13040,13 @@ O art. 25 foi vetado. Os arts. 20, 21, 23, 24 e 27 valem nas esferas **administr
 > **Lastro:** PDF p. 5 · [[FGV 2023 - SEFAZ-MG - AFRE Tributação (Gerais)#Q19]]
 
 > [!tip]- Lupa de prova: Classificação de sigilo
-> **O padrão:** A FGV cobra o critério de classificação da informação sigilosa. (padrão de 1 prova FGV estadual, não confirmado)
-> **A armadilha:** Troca de 'menos restritivo possível' por 'mais restritivo' e a exigência de autorização para a informação voltar a ser pública.
-> **Como resolver:** O critério é sempre o menos restritivo; vencido o prazo, o acesso público é automático.
+> **O padrão:** a FGV cobra o critério de classificação da informação sigilosa. (padrão de 1 prova FGV estadual, não confirmado)
+>
+> **A armadilha:**
+> - troca de 'menos restritivo possível' por '<mark style="background:rgba(255,0,0,0.25)">mais restritivo</mark>';
+> - exigência de autorização para a informação voltar a ser pública.
+>
+> **Como resolver:** o critério é <mark style="background:#fff88f">sempre o menos restritivo</mark>; vencido o prazo, o acesso público é automático.
 
 > [!example]- Prova anterior: FCC 2026 · SEFAZ-CE (Gerais) · Q23 (gab. D · preliminar)
 > **Trecho usado:** "devendo o pedido conter a identificação do requerente e a especificação da informação requerida"
@@ -11283,8 +13055,12 @@ O art. 25 foi vetado. Os arts. 20, 21, 23, 24 e 27 valem nas esferas **administr
 
 > [!tip]- Lupa de prova: LAI — sem motivo, mas com identificação
 > **O padrão:** o caso monta um pedido sem identificação e põe lado a lado "não exigir motivo" e "não exigir identificação" (padrão de 1 prova, não confirmado).
-> **A armadilha:** (B) "não sendo lícito, contudo, condicionar seu fornecimento à identificação do requerente": troca a regra, porque o pedido deve conter a identificação.
-> **Como resolver:** a nota diz que o pedido contém a identificação do requerente e a especificação da informação, e que não se exige motivação (DA:391-393).
+>
+> **A armadilha:** (B) "não sendo lícito, contudo, condicionar seu fornecimento à identificação do requerente": troca a regra, porque <mark style="background:rgba(255,0,0,0.25)">o pedido deve conter a identificação</mark>.
+>
+> **Como resolver** (DA:391-393):
+> - o pedido contém a identificação do requerente e a especificação da informação;
+> - <mark style="background:#fff88f">não se exige motivação</mark>.
 
 > [!info]- Ponte
 > Conceitos, abrangência, transparência ativa × passiva, hipóteses e graus de sigilo, informação pessoal e sanções da LAI, pelo lado da gestão, em [[P1 - Administração e Governança Pública#LAI: conceitos, abrangência e diretrizes]], [[P1 - Administração e Governança Pública#Transparência ativa × passiva, SIC e e-SIC]], [[P1 - Administração e Governança Pública#Restrição de acesso: hipóteses, graus e prazos de sigilo]] e [[P1 - Administração e Governança Pública#Informação pessoal e responsabilidades]].
@@ -11366,15 +13142,37 @@ O art. 25 foi vetado. Os arts. 20, 21, 23, 24 e 27 valem nas esferas **administr
 > O PDF 22 parafraseia os arts. 9º a 20 sem transcrever o texto literal integral de todos os incisos e parágrafos. Conferir no texto consolidado do Planalto se precisar da redação exata de algum dispositivo.
 
 > [!tip]- Lupa: fluxo de recursos na LAI × Lei 9.784/99 (Executivo Federal)
-> **A ideia em uma frase:** na LAI o recurso sobe **direto** ao superior (sem passar por reconsideração da prolatora) e, no Executivo federal, se divide em duas trilhas conforme o problema: **descumprimento da LAI → CGU → CMRI**; **negativa de desclassificação → Ministro de Estado → CMRI**.
+> **A ideia em uma frase:** na LAI o recurso <mark style="background:#fff88f">sobe **direto** ao superior</mark> (sem passar por reconsideração da prolatora) e, no Executivo federal, se divide em duas trilhas conforme o problema.
 >
 > **O passo a passo:**
-> 1. Negativa de acesso ou das razões da negativa → **10 dias** para recorrer **direto ao superior** (decide em **5 dias**).
-> 2. Mantida a negativa no Executivo federal (depois de passar por pelo menos 1 autoridade superior):
->    - **Trilha CGU (art. 16, 5 dias):** negativa de informação *não sigilosa*, falta de indicação da autoridade classificadora/superior, vício de procedimento de classificação ou descumprimento de prazo → se a CGU negar, cabe recurso à **CMRI**.
->    - **Trilha Desclassificação (art. 17):** indeferimento de pedido de desclassificação → **Ministro de Estado** da área (ou Comando nas Forças Armadas) → se indeferido e a informação for **secreta ou ultrassecreta**, cabe recurso à **CMRI**.
 >
-> **O erro clássico:** aplicar a regra da Lei 9.784 (dirigir à própria autoridade prolatora para reconsiderar), recorrer direto à CGU sem passar antes por 1 autoridade superior, ou inverter os prazos (10 dias p/ recorrer × 5 dias p/ decidir).
+> ```text
+> Negativa de acesso ou das razões dela
+>       │  10 dias para recorrer
+>       ▼
+> SUPERIOR decide em 5 dias
+>       │
+>       ▼
+> Mantida, no Executivo federal
+> ├─ DESCUMPRIMENTO DA LAI (art. 16)
+> │    → CGU (5 dias)
+> │       └─ se negar → CMRI
+> │
+> └─ NEGATIVA DE DESCLASSIFICAÇÃO (art. 17)
+>      → Ministro de Estado da área
+>         └─ se indeferir e for secreta ou
+>            ultrassecreta → CMRI
+> ```
+>
+> **Os detalhes:**
+> - As trilhas só se abrem depois de passar <span class="g-cond">por pelo menos 1 autoridade superior</span>.
+> - **Trilha CGU:** negativa de informação *não sigilosa*, falta de indicação da autoridade classificadora/superior, vício de procedimento de classificação ou descumprimento de prazo.
+> - **Trilha Desclassificação:** nas Forças Armadas, quem decide é o <span class="g-comp">Comando</span>.
+>
+> **O erro clássico:**
+> - Aplicar a regra da Lei 9.784 (dirigir à própria autoridade prolatora para reconsiderar).
+> - Recorrer direto à CGU sem passar antes por 1 autoridade superior.
+> - Inverter os prazos (<mark style="background:rgba(255,0,0,0.25)">10 dias p/ recorrer × 5 dias p/ decidir</mark>).
 
 > [!info]- Ponte
 > - [[P1 - Direito Administrativo#Recurso administrativo e revisão (arts. 56 a 65)]]: confronto com o recurso da Lei 9.784/99 (aplicação subsidiária, art. 20 da LAI).
@@ -11424,15 +13222,37 @@ Quadro: autoridades competentes para classificar sigilo na Administração Feder
 > **Lei 8.112/1990, art. 126-A (LAI, art. 44):** "<mark>Nenhum servidor poderá ser responsabilizado civil, penal ou administrativamente</mark> por dar ciência à autoridade superior ou, <span class="g-cond">quando houver suspeita de envolvimento desta</span>, a outra autoridade competente para apuração de informação concernente à prática de crimes ou improbidade de que tenha conhecimento, ainda que em decorrência do exercício de cargo, emprego ou função pública."
 
 > [!tip]- Lupa: autoridades do art. 27 + prorrogação única na CMRI
-> **A ideia em uma frase:** quanto maior o sigilo, mais alta a escada de quem classifica — e só a **ultrassecreta** pode ser prorrogada, **uma única vez**, pela CMRI.
+> **A ideia em uma frase:** quanto maior o sigilo, mais alta a escada de quem classifica, e <mark style="background:#fff88f">só a **ultrassecreta** pode ser prorrogada</mark>, **uma única vez**, pela CMRI.
 >
 > **O passo a passo:**
-> 1. **Degrau 1 — Ultrassecreta (25 anos):** só cúpula da Administração Direta + Comandantes das Forças + Embaixadores/Cônsules (estes dois últimos precisam de **ratificação do Ministro**). Titular de autarquia/estatal (inclusive Presidente do Bacen) **não entra**.
-> 2. **Degrau 2 — Secreta (15 anos):** acrescenta titulares de autarquias, fundações, empresas públicas e SEM.
-> 3. **Degrau 3 — Reservada (5 anos):** acrescenta **DAS 101.5 ou superior**.
-> 4. **Delegação:** só ultrassecreta e secreta (vedada subdelegação). **Prorrogação:** só ultrassecreta, **1 única vez**, pela CMRI (ameaça externa à soberania, território ou relações internacionais).
 >
-> **O erro clássico:** colocar titular de autarquia/empresa pública (ou Presidente do Bacen) no ultrassecreto, permitir subdelegação, dizer que a ultrassecreta vira secreta ao fim dos 25 anos (ela vira **pública automaticamente**), ou permitir prorrogações sucessivas.
+> ```text
+> Degrau 1: ULTRASSECRETA        25 anos
+>   cúpula da Administração Direta
+>   + Comandantes das Forças
+>   + Embaixadores/Cônsules
+>       │
+>       ▼
+> Degrau 2: SECRETA              15 anos
+>   acrescenta titulares de autarquias,
+>   fundações, empresas públicas e SEM
+>       │
+>       ▼
+> Degrau 3: RESERVADA             5 anos
+>   acrescenta DAS 101.5 ou superior
+> ```
+>
+> **Os detalhes:**
+> - Comandantes das Forças e Embaixadores/Cônsules precisam de <span class="g-comp">**ratificação do Ministro**</span> na ultrassecreta.
+> - Titular de autarquia/estatal (inclusive Presidente do Bacen) <mark style="background:rgba(255,0,0,0.25)">**não entra**</mark> na ultrassecreta.
+> - **Delegação:** só ultrassecreta e secreta (<span class="g-cond">vedada subdelegação</span>).
+> - **Prorrogação:** só ultrassecreta, **1 única vez**, pela CMRI (ameaça externa à soberania, território ou relações internacionais).
+>
+> **O erro clássico:**
+> - Colocar titular de autarquia/empresa pública (ou Presidente do Bacen) no ultrassecreto.
+> - Permitir subdelegação.
+> - Dizer que a ultrassecreta vira secreta ao fim dos 25 anos (ela vira **pública automaticamente**).
+> - Permitir prorrogações sucessivas.
 
 > [!info]- Ponte
 > - [[P1 - Administração e Governança Pública#Restrição de acesso: hipóteses, graus e prazos de sigilo]]: lupa de contagem do prazo da data de produção e vínculo com SEFAZ-MG 2023 Q19.
@@ -11543,18 +13363,29 @@ Quadro: autoridades competentes para classificar sigilo na Administração Feder
 O quadro da fonte traz o mnemônico <mark style="background:#fff88f">"FANTA e SPRITE são de BOA QUALIDADE"</mark>: **F**inalidade, **A**dequação, **N**ecessidade, **T**ransparência, **A**cesso livre / **S**egurança, **P**revenção, **R**esponsabilização e prestação de contas, **I**ndiscriminação (não discriminação), **T** (sem princípio: o quadro marca "-"), **E**xatidão (qualidade dos dados); **BOA**-fé. A fonte avisa que os princípios são muito explorados e que as bancas gostam de misturar os conceitos: associe cada um às suas palavras-chave. (LGPD, p. 9-10)
 
 > [!tip]- Lupa: os 10 princípios do art. 6º
-> **A ideia em uma frase:** cada princípio responde a uma pergunta diferente sobre o tratamento (para quê, quanto, como informar, como proteger), e a prova troca a definição de um pela de outro.
+> **A ideia em uma frase:** <mark style="background:#fff88f">cada princípio responde a uma pergunta diferente</mark> sobre o tratamento (para quê, quanto, como informar, como proteger), e a prova troca a definição de um pela de outro.
 >
 > **O passo a passo** (palavra-chave de cada um, tirada do texto do art. 6º):
-> 1. **Finalidade** = propósito legítimo, específico, explícito e informado; sem uso posterior incompatível. **Adequação** = tratamento compatível com a finalidade informada, no contexto.
-> 2. **Necessidade** = mínimo necessário; dados pertinentes, proporcionais e não excessivos.
-> 3. **Livre acesso** = consulta **facilitada e gratuita** sobre forma, duração e integralidade dos dados. **Transparência** = informações **claras, precisas e acessíveis** sobre o tratamento e os agentes, com ressalva dos segredos comercial e industrial. **Qualidade** = exatidão, clareza, relevância e atualização.
-> 4. **Segurança** = medidas técnicas e administrativas contra acessos não autorizados e situações acidentais ou ilícitas. **Prevenção** = medidas para prevenir a ocorrência de danos.
-> 5. **Não discriminação** = veda fins discriminatórios ilícitos ou abusivos. **Responsabilização e prestação de contas** = o agente **demonstra** as medidas e a **eficácia** delas.
+>
+> | Princípio | Palavra-chave |
+> | --- | --- |
+> | **Finalidade** | propósito legítimo, específico, explícito e informado; sem uso posterior incompatível |
+> | **Adequação** | tratamento compatível com a finalidade informada, no contexto |
+> | **Necessidade** | mínimo necessário; dados pertinentes, proporcionais e não excessivos |
+> | **Livre acesso** | consulta **facilitada e gratuita** sobre forma, duração e integralidade dos dados |
+> | **Transparência** | informações **claras, precisas e acessíveis** sobre o tratamento e os agentes, com ressalva dos segredos comercial e industrial |
+> | **Qualidade** | exatidão, clareza, relevância e atualização |
+> | **Segurança** | medidas técnicas e administrativas contra acessos não autorizados e situações acidentais ou ilícitas |
+> | **Prevenção** | medidas para prevenir a ocorrência de danos |
+> | **Não discriminação** | veda fins discriminatórios ilícitos ou abusivos |
+> | **Responsabilização e prestação de contas** | o agente **demonstra** as medidas e a **eficácia** delas |
 >
 > _Exemplo ilustrativo (sem lastro):_ um formulário de cadastro para receber boletim pede endereço, renda e estado civil. Pela palavra-chave da necessidade (mínimo, pertinente, não excessivo), é ela que está em jogo, e não a finalidade.
 >
-> **O erro clássico:** trocar **livre acesso** (consulta gratuita) por **transparência** (informação clara sobre tratamento e agentes); trocar **segurança** (proteger de acesso indevido) por **prevenção** (evitar dano); e misturar **fundamentos** (art. 2º, 7 incisos), **princípios** (art. 6º, 10 incisos) e **hipóteses de tratamento** (art. 7º), pegadinha já registrada acima nesta nota.
+> **O erro clássico:**
+> - Trocar <mark style="background:rgba(255,0,0,0.25)">**livre acesso** (consulta gratuita) por **transparência**</mark> (informação clara sobre tratamento e agentes).
+> - Trocar <mark style="background:rgba(255,0,0,0.25)">**segurança** (proteger de acesso indevido) por **prevenção**</mark> (evitar dano).
+> - Misturar **fundamentos** (art. 2º, 7 incisos), **princípios** (art. 6º, 10 incisos) e **hipóteses de tratamento** (art. 7º), pegadinha já registrada acima nesta nota.
 
 > [!example]- Prova anterior: FGV 2021 · SEFAZ-ES (Específicos) · Q45 (gab. C · oficial)
 > **Trecho usado:** "Glossário (art. 5º): dado pessoal — informação relacionada a pessoa natural identificada ou identificável; dado pessoal sensível — origem racial ou étnica, convicção religiosa, opinião…"
@@ -11577,8 +13408,25 @@ O quadro da fonte traz o mnemônico <mark style="background:#fff88f">"FANTA e SP
 
 > [!tip]- Lupa de prova: LGPD: titular, controlador e operador na ordem
 > **O padrão:** questão de lacunas que descreve três papéis do art. 5º e pede a ordem certa; as alternativas embaralham os mesmos termos. (padrão de 1 prova, não confirmado)
-> **A armadilha:** (A) "titular; encarregado; operador", (B) "controlador; titular; operador", (C) "operador; controlador; titular" e (E) "titular; operador; controlador" trocam de lugar os termos que a descrição define.
-> **Como resolver:** titular é a pessoa natural a quem se referem os dados; controlador decide sobre o tratamento; operador trata em nome do controlador; o encarregado é o canal de comunicação, e não é agente de tratamento.
+>
+> **A armadilha:** estas trocam de lugar os termos que a descrição define:
+> - (A) "titular; encarregado; operador"
+> - (B) "controlador; titular; operador"
+> - (C) "operador; controlador; titular"
+> - (E) "titular; operador; controlador"
+>
+> **Como resolver:**
+>
+> ```text
+> TITULAR      pessoa natural a quem se
+>              referem os dados
+> CONTROLADOR  decide sobre o tratamento
+> OPERADOR     trata em nome do
+>              controlador
+> ENCARREGADO  canal de comunicação
+> ```
+>
+> O encarregado <mark style="background:rgba(255,0,0,0.25)">não é agente de tratamento</mark>.
 
 > [!example]- Prova anterior: IBAM 2026 · Guarulhos (Agente de Fiscalização G) · Q54 (gab. E · oficial)
 > **Trecho usado:** "finalidade, adequação, necessidade (limitação ao mínimo necessário), livre acesso, qualidade dos dados"
@@ -11587,8 +13435,20 @@ O quadro da fonte traz o mnemônico <mark style="background:#fff88f">"FANTA e SP
 
 > [!tip]- Lupa de prova: finalidade como regra do tratamento
 > **O padrão:** a certa só diz que o tratamento segue a finalidade e os princípios da lei; as erradas liberam o dado a quem não tem finalidade (parentes, terceiros, empresas) (padrão de 1 prova, não confirmado).
-> **A armadilha:** (A) "envio dos dados pessoais coletados a parentes do administrado, sem comunicação ao titular"; (B) "divulgação dos dados pessoais obtidos a terceiros estranhos ao processo de fiscalização"; (C) "dispensa qualquer finalidade definida"; (D) "comercialização dos dados pessoais coletados".
-> **Como resolver:** a nota traz a finalidade como o primeiro princípio do art. 6º (propósitos legítimos, específicos, explícitos e informados) e a necessidade (mínimo necessário); desconfie de alternativa que dispense a finalidade ou abra o dado a quem não participa do processo. Você já errou finalidade × adequação em [[ERRO DIREITO ADMINISTRATIVO]] (29/09).
+>
+> **A armadilha:**
+> - (A) "envio dos dados pessoais coletados a parentes do administrado, sem comunicação ao titular";
+> - (B) "divulgação dos dados pessoais obtidos a terceiros estranhos ao processo de fiscalização";
+> - (C) "dispensa qualquer finalidade definida";
+> - (D) "comercialização dos dados pessoais coletados".
+>
+> **Como resolver:** a nota traz dois princípios do art. 6º:
+> - a finalidade, o primeiro deles: <mark style="background:#fff88f">propósitos legítimos, específicos, explícitos e informados</mark>;
+> - a necessidade: mínimo necessário.
+>
+> Desconfie de alternativa que <mark style="background:rgba(255,0,0,0.25)">dispense a finalidade ou abra o dado</mark> a quem não participa do processo.
+>
+> Você já errou finalidade × adequação em [[ERRO DIREITO ADMINISTRATIVO]] (29/09).
 
 > [!info]- Ponte
 > - [[P2 - Fluência de Dados CD#4 Governança de Dados: papéis, políticas, accountability, stewardship e alinhamento estratégico.]]: o princípio da **responsabilização e prestação de contas** (X) é o *accountability* que a nota de Fluência de Dados trata na governança.
@@ -11671,8 +13531,12 @@ O quadro da fonte traz o mnemônico <mark style="background:#fff88f">"FANTA e SP
 
 > [!tip]- Lupa de prova: LGPD art. 13 — estudos em saúde pública
 > **O padrão:** ATRFB 2023 Q23, estudos em saúde pública por órgão de pesquisa (art. 13); esta regra só apareceu aqui até agora (padrão de 1 prova, não confirmado). Guarulhos 2026 Q34 cobrou o art. 7º.
-> **A armadilha:** Achar que o órgão pode transferir dados a terceiros em algum caso ou que a divulgação pode expor dados não sensíveis.
-> **Como resolver:** Art. 13, § 1º (divulgação nunca revela dado pessoal) e § 2º (vedada transferência a terceiro em circunstância alguma).
+>
+> **A armadilha:** achar que o órgão pode transferir dados a terceiros em algum caso ou que a divulgação pode expor dados não sensíveis.
+>
+> **Como resolver:** art. 13.
+> - **§ 1º:** a divulgação <mark style="background:#fff88f">nunca revela dado pessoal</mark>.
+> - **§ 2º:** vedada transferência a terceiro <span class="g-cond">em circunstância alguma</span>.
 
 > [!example]- Prova anterior: IBAM 2026 · Guarulhos · Q34 (gab. E · preliminar)
 > **Trecho usado:** "quando necessário para a execução de contrato ou de procedimentos preliminares relacionados a contrato do qual seja parte o titular"
@@ -11681,8 +13545,16 @@ O quadro da fonte traz o mnemônico <mark style="background:#fff88f">"FANTA e SP
 
 > [!tip]- Lupa de prova: LGPD art. 7º: o consentimento é uma base entre as dez
 > **O padrão:** questão sobre as hipóteses do art. 7º e sobre o consentimento, com distratores que mudam o estatuto do consentimento. (padrão de 1 prova, não confirmado)
-> **A armadilha:** (D) "o consentimento prévio do titular a sua base legal primeira, da qual derivam as demais hipóteses"; (B) "o consentimento torna-se irrevogável e passa a autorizar o tratamento dos dados pessoais por prazo indeterminado"; (C) sensíveis "dispensam a observância de bases legais específicas".
-> **Como resolver:** o art. 7º lista dez hipóteses lado a lado (consentimento no inciso I, execução de contrato no V), sem apresentar uma como origem das outras; o consentimento pode ser revogado a qualquer momento (art. 8º, § 5º); os dados sensíveis têm as hipóteses próprias do art. 11.
+>
+> **A armadilha:**
+> - (D) "o consentimento prévio do titular a sua base legal primeira, da qual derivam as demais hipóteses";
+> - (B) "o consentimento torna-se irrevogável e passa a autorizar o tratamento dos dados pessoais por prazo indeterminado";
+> - (C) sensíveis "dispensam a observância de bases legais específicas".
+>
+> **Como resolver:**
+> - **Contra a D:** o art. 7º lista <mark style="background:#fff88f">dez hipóteses lado a lado</mark> (consentimento no inciso I, execução de contrato no V), sem apresentar uma como origem das outras.
+> - **Contra a B:** o consentimento <mark style="background:rgba(255,0,0,0.25)">pode ser revogado a qualquer momento</mark> (art. 8º, § 5º).
+> - **Contra a C:** os dados sensíveis têm as hipóteses próprias do art. 11.
 
 ## LGPD — Direitos do titular (arts. 17 a 22)
 - [ ] status [dom:: 2] [peso:: 2]
@@ -11743,16 +13615,38 @@ O quadro da fonte traz o mnemônico <mark style="background:#fff88f">"FANTA e SP
 **Responsabilidade (arts. 31 e 32)** (LGPD, p. 24): havendo infração por **órgãos públicos**, a ANPD pode enviar **informe com medidas cabíveis** para fazer cessar a violação (art. 31). A ANPD pode solicitar a agentes do Poder Público a **publicação de RIPD** e sugerir padrões e boas práticas (art. 32).
 
 > [!tip]- Lupa: quando o Poder Público pode passar dados a entidade privada
-> **A ideia em uma frase:** a regra é **vedar** a transferência a entidade privada; as exceções são listadas, e a comunicação a privado exige informar a ANPD e, em regra, o consentimento do titular.
+> **A ideia em uma frase:** a regra é <mark style="background:#fff88f">**vedar** a transferência a entidade privada</mark>; as exceções são listadas, e a comunicação a privado exige informar a ANPD e, em regra, o consentimento do titular.
 >
 > **O passo a passo:**
-> 1. Art. 26, § 1º: a transferência é **vedada**, salvo as exceções dos incisos I, III, IV e V (o II foi vetado).
-> 2. Art. 27: a comunicação ou uso compartilhado de PJ de direito público a pessoa de direito privado é **informada à ANPD** e **depende de consentimento**, exceto nos três casos (dispensa de consentimento prevista na Lei; uso compartilhado com publicidade do art. 23, I; exceções do art. 26, § 1º).
-> 3. Art. 26, § 2º: **contratos e convênios** do § 1º são **comunicados à ANPD**.
 >
-> _Exemplo ilustrativo (sem lastro):_ um órgão repassa a lista de beneficiários de um programa à entidade privada que executa a atividade de forma descentralizada. Enquadra-se no § 1º, I, só para esse fim específico e determinado, e o contrato é comunicado à ANPD.
+> ```text
+> TRANSFERÊNCIA a entidade privada
+> (art. 26, § 1º)
+> ├─ regra: VEDADA
+> └─ salvo os incisos I, III, IV e V
+>      └─ contratos e convênios:
+>         comunicados à ANPD (§ 2º)
 >
-> **O erro clássico:** (a) afirmar que o compartilhamento com privado **sempre** depende de consentimento (o art. 27 tem exceções); (b) dizer que a empresa estatal tem **sempre** o regime do Poder Público (o art. 24 dá regime de privado à que atua **em concorrência**); (c) achar que a LGPD **dispensa** as autoridades da LAI (o § 2º do art. 23 diz que **não**); (d) esquecer que os prazos do titular perante o Poder Público seguem a legislação específica (Habeas Data, Lei 9.784, LAI).
+> COMUNICAÇÃO OU USO COMPARTILHADO
+> de PJ de direito público a pessoa
+> de direito privado (art. 27)
+> ├─ informada à ANPD
+> └─ depende de consentimento, exceto
+>      ├─ dispensa prevista na Lei
+>      ├─ uso compartilhado com
+>      │  publicidade do art. 23, I
+>      └─ exceções do art. 26, § 1º
+> ```
+>
+> No art. 26, § 1º, o inciso II foi vetado.
+>
+> _Exemplo ilustrativo (sem lastro):_ um órgão repassa a lista de beneficiários de um programa à entidade privada que executa a atividade de forma descentralizada. Enquadra-se no § 1º, I, <span class="g-cond">só para esse fim específico e determinado</span>, e o contrato é comunicado à ANPD.
+>
+> **O erro clássico:**
+> - (a) Afirmar que o compartilhamento com privado **sempre** depende de consentimento (<mark style="background:rgba(255,0,0,0.25)">o art. 27 tem exceções</mark>).
+> - (b) Dizer que a empresa estatal tem **sempre** o regime do Poder Público (o art. 24 dá regime de privado à que atua **em concorrência**).
+> - (c) Achar que a LGPD **dispensa** as autoridades da LAI (o § 2º do art. 23 diz que **não**).
+> - (d) Esquecer que os prazos do titular perante o Poder Público seguem a legislação específica (Habeas Data, Lei 9.784, LAI).
 
 > [!example]- Prova anterior: FGV 2023 · SEFAZ-MG (Gerais) · Q23 (gab. B · oficial)
 > **Trecho usado:** — (a nota não traz o ponto decisivo; ver a prova resolvida)
@@ -11833,17 +13727,25 @@ O quadro da fonte traz o mnemônico <mark style="background:#fff88f">"FANTA e SP
   ⚠️ Os Informativos 842/2025 e 871/2025 têm soluções diferentes para o dano moral: presumido no vazamento de dado sensível de seguro de vida; **não** presumido na simples disponibilização.
 
 > [!tip]- Lupa: quem responde e quando (arts. 42 e 43)
-> **A ideia em uma frase:** quem trata dados e causa dano em violação da lei repara; o operador só responde solidariamente em dois casos, e os agentes se livram se **provarem** uma das três excludentes.
+> **A ideia em uma frase:** quem trata dados e causa dano em violação da lei repara; o operador só responde solidariamente em dois casos, e os agentes se livram se <mark style="background:#fff88f">**provarem** uma das três excludentes</mark>.
 >
 > **O passo a passo:**
-> 1. Houve **dano** ligado a **tratamento** em **violação** da legislação? Se sim, o art. 42 obriga a reparar (dano patrimonial, moral, individual ou coletivo).
-> 2. **Quem responde solidariamente?** O **operador**, se descumpriu a legislação ou não seguiu as instruções lícitas do controlador; os **controladores diretamente envolvidos** no tratamento.
-> 3. O agente pode se livrar (art. 43) se **provar**: não fez o tratamento, ou fez sem violar a lei, ou o dano veio de culpa **exclusiva** do titular ou de terceiro.
-> 4. Quem repara pode cobrar dos demais (**regresso**), na medida da participação.
+> 1. **Há dever de reparar?** Sim, se houve **dano** (patrimonial, moral, individual ou coletivo) ligado a **tratamento** em **violação** da legislação (art. 42).
+> 2. **Quem responde solidariamente?**
+>    - O **operador**, se <mark style="background:rgba(255,0,0,0.25)">descumpriu a legislação ou não seguiu as instruções lícitas</mark> do controlador.
+>    - Os **controladores diretamente envolvidos** no tratamento.
+> 3. **Como o agente se livra (art. 43)?** Se **provar** que:
+>    - não fez o tratamento;
+>    - ou fez sem violar a lei;
+>    - ou o dano veio de <span class="g-cond">culpa **exclusiva**</span> do titular ou de terceiro.
+> 4. **E depois?** Quem repara pode cobrar dos demais (**regresso**), na medida da participação.
 >
 > _Exemplo ilustrativo (sem lastro):_ o operador vaza dados por seguir uma instrução ilícita do controlador. O operador responde solidariamente (§ 1º, I) e o controlador diretamente envolvido também (§ 1º, II); quem pagar tem regresso contra o outro.
 >
-> **O erro clássico:** a banca diz que o operador **sempre** responde solidariamente (são dois casos); omite que as excludentes precisam ser **provadas** pelo agente; ou trata a inversão do ônus da prova como **automática** (é uma faculdade do juiz, com três hipóteses).
+> **O erro clássico:**
+> - Dizer que o operador **sempre** responde solidariamente (são dois casos).
+> - Omitir que as excludentes precisam ser **provadas** pelo agente.
+> - Tratar a inversão do ônus da prova como **automática** (é uma faculdade do juiz, com três hipóteses).
 
 > [!info]- Ponte
 > - A regra do art. 44, parágrafo único, liga a responsabilidade ao dever de segurança do **art. 46**, tratado no heading "LGPD — Segurança e governança".
@@ -11911,16 +13813,39 @@ Sanções aplicáveis pela **ANPD** aos **agentes de tratamento** (art. 52). Os 
 - **Vigência:** os arts. 52, 53 e 54 entraram em vigor em **1º de agosto de 2021** (art. 65, I-A). (LGPD, p. 47)
 
 > [!tip]- Lupa: a escada das sanções
-> **A ideia em uma frase:** as sanções vão das mais leves às que paralisam a atividade, e as mais pesadas (suspensão e proibição) só vêm depois de uma sanção anterior no mesmo caso.
+> **A ideia em uma frase:** as sanções vão das mais leves às que paralisam a atividade, e as mais pesadas (suspensão e proibição) <mark style="background:#fff88f">só vêm depois de uma sanção anterior</mark> no mesmo caso.
 >
 > **O passo a passo:**
-> 1. Tipos e limites: **advertência**; **multa simples** (até 2% do faturamento, sem tributos, teto de R$ 50 milhões por infração); **multa diária** (dentro desse mesmo limite total); **publicização**; **bloqueio**; **eliminação**.
-> 2. Sanções pesadas: **suspensão do banco de dados** (X), **suspensão da atividade** (XI) e **proibição** (XII). Só depois de aplicada **pelo menos uma** das dos incisos II, III, IV, V ou VI no mesmo caso (§ 6º, I). Suspensões: até 6 meses, prorrogáveis por igual período.
-> 3. Ente público: **não recebe multa** (II e III); recebe as demais (I, IV, V, VI, X, XI, XII), sem prejuízo das Leis 8.112, 8.429 e 12.527.
+>
+> ```text
+> advertência                         (I)
+> multa simples                      (II)
+>   até 2% do faturamento, sem tributos
+>   teto de R$ 50 milhões por infração
+> multa diária                      (III)
+>   dentro desse mesmo limite total
+> publicização                       (IV)
+> bloqueio                            (V)
+> eliminação                         (VI)
+>       │
+>       ▼  só após pelo menos uma de II a VI
+>          no mesmo caso (§ 6º, I)
+> suspensão do banco de dados         (X)
+> suspensão da atividade             (XI)
+> proibição                         (XII)
+> ```
+>
+> **Os detalhes:**
+> - Suspensões: <span class="g-prazo">até 6 meses, prorrogáveis por igual período</span>.
+> - Ente público <mark style="background:rgba(255,0,0,0.25)">**não recebe multa**</mark> (II e III); recebe as demais (I, IV, V, VI, X, XI, XII), sem prejuízo das Leis 8.112, 8.429 e 12.527.
 >
 > _Exemplo ilustrativo (sem lastro):_ órgão público infrator: cabe advertência ou publicização; multa simples, não; suspensão da atividade só depois que uma das sanções dos incisos II a VI já tiver sido imposta ao mesmo caso.
 >
-> **O erro clássico:** a banca diz que a **suspensão** pode ser a primeira sanção (o § 6º exige ao menos uma anterior); que a multa incide sobre o faturamento **bruto** (o texto **exclui os tributos**); que o ente público **não** sofre sanção alguma (só as multas ficam de fora); ou troca o prazo da suspensão (**6 meses, prorrogável por igual período**).
+> **O erro clássico:**
+> - Dizer que a **suspensão** pode ser a primeira sanção (o § 6º exige ao menos uma anterior).
+> - Dizer que a multa incide sobre o faturamento **bruto** (o texto **exclui os tributos**).
+> - Dizer que o ente público **não** sofre sanção alguma (só as multas ficam de fora).
+> - Trocar o prazo da suspensão (**6 meses, prorrogável por igual período**).
 
 > [!info]- Ponte
 > - [[P1 - Direito Administrativo#- Improbidade administrativa (Lei nº 8.429/1992).]]: o § 3º do art. 52 ressalva a **Lei 8.429/1992** na sanção a entes e órgãos públicos.

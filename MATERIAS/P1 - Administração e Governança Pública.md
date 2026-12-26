@@ -78,9 +78,27 @@ cssclasses:
 ⚠️ Afirmar que um modelo **substituiu inteiramente**, **erradicou** ou **superou** outro é, em regra, a assertiva errada (FCC PROCON-MA 2017 adaptada e CESPE PRF 2012, p. 15).
 
 > [!tip]- Lupa: dominação × modelo de administração
-> **A ideia:** dominação é o tipo de legitimidade (por que se obedece); modelo de administração é o jeito de gerir o Estado. Uma sustenta o outro, mas não são a mesma coisa.
-> **Passo a passo:** pergunte "por que obedecem?". Porque sempre foi assim → tradicional → patrimonialismo. Porque o líder é extraordinário → carismática (não gera modelo de administração). Porque a norma manda e o poder está no cargo → racional-legal → burocracia (FGV ALE-RO 2018, p. 26).
-> **Erro clássico:** pôr "patrimonialista" ou "personalista-mecânica" como tipo de dominação. Patrimonialismo é modelo de administração (baseado na dominação tradicional), e "personalista-mecânica" não existe em Weber (comentário da ALE-RO 2018, p. 27).
+> **A ideia:** dominação é o tipo de legitimidade (<mark style="background:#fff88f">por que se obedece</mark>); modelo de administração é o jeito de gerir o Estado. Uma sustenta o outro, mas não são a mesma coisa.
+>
+> **Passo a passo:**
+>
+> ```text
+> Por que obedecem?
+> ├─ porque sempre foi assim
+> │    └─ TRADICIONAL → patrimonialismo
+> ├─ porque o líder é extraordinário
+> │    └─ CARISMÁTICA → não gera modelo
+> │       de administração
+> └─ porque a norma manda e o poder
+>    está no cargo
+>      └─ RACIONAL-LEGAL → burocracia
+> ```
+>
+> Racional-legal → burocracia: FGV ALE-RO 2018, p. 26.
+>
+> **Erro clássico:** pôr "patrimonialista" ou "personalista-mecânica" como tipo de dominação.
+> - <mark style="background:rgba(255,0,0,0.25)">Patrimonialismo é modelo de administração</mark> (baseado na dominação tradicional).
+> - "Personalista-mecânica" não existe em Weber (comentário da ALE-RO 2018, p. 27).
 
 > [!example]- Cobrado em prova (FGV, questões do PDF)
 > - ALE-RO 2018 e TCE-PI 2025: o modelo burocrático deriva da dominação **racional-legal** (p. 26 e 56).
@@ -144,9 +162,30 @@ Surge na **segunda metade do século XIX**, no Estado liberal, para <mark>combat
 - A preocupação de Weber: o **domínio e o isolamento pelos *experts***, que exige **controle democrático** (TCE-RR 2025, p. 47).
 
 > [!tip]- Lupa: característica × disfunção
-> **A ideia:** a disfunção é a característica levada ao **excesso**, uma consequência indesejada, não um traço do modelo nem resto do patrimonialismo.
-> **Passo a passo:** impessoalidade → excesso → despersonalização dos relacionamentos; divisão do trabalho → excesso → perda da visão do todo (miopia); hierarquia e centralização → excesso → categorização (decide o chefe que não conhece o assunto); formalidade → excesso → papelada. Na FGV ALE-SC 2024 (p. 58), a única disfunção entre as alternativas era a **miopia**; impessoalidade, caráter legal das normas, comunicação formal e previsibilidade eram princípios.
-> **Erro clássico:** atribuir a disfunção ao patrimonialismo (seu erro de 06/11) ou chamar de característica. Outro: dizer que o controle burocrático é *a posteriori*; é **a priori** (Câmara dos Deputados 2023).
+> **A ideia:** a disfunção é <mark style="background:#fff88f">a característica levada ao **excesso**</mark>, uma consequência indesejada, não um traço do modelo nem resto do patrimonialismo.
+>
+> **Passo a passo:**
+>
+> ```text
+> CARACTERÍSTICA ── excesso ──→ DISFUNÇÃO
+>
+> impessoalidade
+> └─ despersonalização dos
+>    relacionamentos
+> divisão do trabalho
+> └─ perda da visão do todo (miopia)
+> hierarquia e centralização
+> └─ categorização (decide o chefe que
+>    não conhece o assunto)
+> formalidade
+> └─ papelada
+> ```
+>
+> Na FGV ALE-SC 2024 (p. 58), a única disfunção entre as alternativas era a <mark style="background:rgba(255,0,0,0.25)">**miopia**</mark>; impessoalidade, caráter legal das normas, comunicação formal e previsibilidade eram princípios.
+>
+> **Erro clássico:**
+> - atribuir a disfunção ao patrimonialismo (seu erro de 06/11) ou chamar de característica;
+> - dizer que o controle burocrático é *a posteriori*; é <mark style="background:rgba(255,0,0,0.25)">**a priori**</mark> (Câmara dos Deputados 2023).
 
 > [!example]- Cobrado em prova (FGV, questões do PDF)
 > - CM Aracaju 2021 (2 questões): profissionalização, carreiras, hierarquia e impessoalidade → **burocrático** (p. 24 e 26).
@@ -170,8 +209,18 @@ Surge na **segunda metade do século XIX**, no Estado liberal, para <mark>combat
 
 > [!tip]- Lupa de prova: Comunicação burocrática × pós-burocrática (padrão de 1 prova)
 > **O padrão:** ATRFB 2023 Q52, traço burocrático no meio de características pós-burocráticas; esta regra só apareceu aqui até agora (padrão de 1 prova, não confirmado).
-> **A armadilha:** Não perceber que 'caráter instrumental e formalístico visando à publicidade formal' é a formalidade das comunicações weberiana.
-> **Como resolver:** Separe palavras-chave: formalístico/instrumental/padronizado = burocrático; rede/descentralizado/flexível/participativo = pós-burocrático.
+>
+> **A armadilha:** Não perceber que 'caráter instrumental e formalístico visando à publicidade formal' é <mark style="background:rgba(255,0,0,0.25)">a formalidade das comunicações weberiana</mark>.
+>
+> **Como resolver:** Separe palavras-chave.
+>
+> ```text
+> BUROCRÁTICO        PÓS-BUROCRÁTICO
+> formalístico       rede
+> instrumental       descentralizado
+> padronizado        flexível
+>                    participativo
+> ```
 
 ### Paradigma pós-burocrático e administração gerencial
 - [ ] status [dom:: 0] [peso:: 2] [prova:: 1]
@@ -223,9 +272,23 @@ Exemplo do PDF (p. 34): campanha para recolher 1.000 armas com 100 servidores e 
 | **Public Service Orientation** (PSO) | estágio **ainda vigente**, a versão mais moderna da NPM; agrega **accountability** e **equidade**; descentralização para promover a **participação popular**; transparência como meio | **equidade** (isonomia) | **cidadão**, <mark style="background:rgba(255,0,0,0.25)">com direitos e deveres</mark> |
 
 > [!tip]- Lupa: qual estágio a banca descreveu?
-> **A ideia:** cada estágio amplia a visão do usuário: paga imposto → consome serviço → é titular da coisa pública.
-> **Passo a passo:** ache a palavra-chave. "Redução de cargos", "custos", "contribuinte" → gerencialismo puro (FGV Taubaté 2022). "Qualidade", "cliente", "competitividade", "concorrência" → consumerism (FGV IMBEL 2021). "Equidade", "cidadão", "participação", "accountability" → PSO (FGV DNIT 2024). Descentralização aparece nos dois últimos: no consumerism para satisfazer o cliente; no PSO para facilitar a participação (p. 38).
-> **Erro clássico:** dar ao PSO a competitividade e o cliente (FGV SEFAZ-BA 2022, item III, falso) ou trocar contribuinte por cliente (seus erros de 06/11 e 20/11). Eficácia não é controle de legalidade, e efetividade é impacto, não legalidade (FCC TRT-15 2018, p. 35).
+> **A ideia:** cada estágio amplia a visão do usuário: <mark style="background:#fff88f">paga imposto → consome serviço → é titular da coisa pública</mark>.
+>
+> **Passo a passo:** ache a palavra-chave.
+>
+> | Palavra-chave | Estágio | Prova |
+> | --- | --- | --- |
+> | "Redução de cargos", "custos", "contribuinte" | gerencialismo puro | FGV Taubaté 2022 |
+> | "Qualidade", "cliente", "competitividade", "concorrência" | consumerism | FGV IMBEL 2021 |
+> | "Equidade", "cidadão", "participação", "accountability" | PSO | FGV DNIT 2024 |
+>
+> Descentralização aparece nos dois últimos: no consumerism <mark style="background:rgba(255,0,0,0.25)">para satisfazer o cliente</mark>; no PSO <mark style="background:rgba(255,0,0,0.25)">para facilitar a participação</mark> (p. 38).
+>
+> **Erro clássico:**
+> - dar ao PSO a competitividade e o cliente (FGV SEFAZ-BA 2022, item III, falso);
+> - trocar contribuinte por cliente (seus erros de 06/11 e 20/11).
+>
+> Eficácia não é controle de legalidade, e <mark style="background:rgba(255,0,0,0.25)">efetividade é impacto</mark>, não legalidade (FCC TRT-15 2018, p. 35).
 
 > [!example]- Cobrado em prova (FGV, questões do PDF)
 > - Taubaté 2022: o gerencialismo puro visava → **redução de cargos públicos para promover eficiência** (p. 40).
@@ -276,14 +339,14 @@ Exemplo do PDF (p. 34): campanha para recolher 1.000 armas com 100 servidores e 
 > **Lastro:** [[FGV 2023 - RFB - Auditor-Fiscal (Gerais)#Q50]] · relatório da Comissão do Serviço Público da Nova Zelândia (fonte acima).
 
 > [!tip]- Lupa: os três itens da Q50
-> **A ideia em uma frase:** o NSP é a resposta democrática à NPM; tudo que puser mercado, cliente ou empreendedor no centro é NPM, não NSP.
+> **A ideia em uma frase:** o NSP é a resposta democrática à NPM; tudo que puser <mark style="background:#fff88f">mercado, cliente ou empreendedor no centro</mark> é NPM, não NSP.
 >
 > **O passo a passo:**
 > 1. 1º item: "eficiência não encerra os objetivos" e "liderança compartilhada" = princípios 6 e 7 → **V**.
 > 2. 2º item: "mecanismos de mercado", "empreendedorismo", "práticas do setor privado" = NPM, contra o princípio 3 → **F**.
 > 3. 3º item: "não como mero usuário ou cliente", engajamento e colaboração = princípios 1 e 4 → **V**.
 >
-> **O erro clássico:** confundir NSP com NPM porque os dois são pós-burocráticos. A palavra "cliente" é da NPM; o NSP fala em **cidadão**.
+> **O erro clássico:** confundir NSP com NPM porque os dois são pós-burocráticos. A palavra "cliente" é da NPM; <mark style="background:rgba(255,0,0,0.25)">o NSP fala em **cidadão**</mark>.
 
 > [!warning]- Lastro só em comentário de questão
 > O Estado Neoweberiano não tem seção de teoria nos PDFs; o que está acima vem dos comentários das questões FGV do TCE-RR 2025. O **novo serviço público** (Denhardt), cobrado na RFB 2023 (Q50), também não aparece nos PDFs: o bloco acima vem de fonte externa.
@@ -537,8 +600,13 @@ Algumas informações cobradas com frequências nas provas:
 
 > [!tip]- Lupa de prova: Publicização × privatização
 > **O padrão:** a banca descreve a reforma de 1995 e põe as outras formas de saída do Estado como distratoras (padrão de 1 prova, não confirmado).
-> **A armadilha:** (A) "contratos de concessão com empresas privadas", (B) "reestatização" e (D) "privatização em massa" ocupam o lugar do terceiro setor.
-> **Como resolver:** a nota diz que publicização é a transferência da execução de serviços não exclusivos para o 3º setor (ex.: saúde) (AGP:219).
+>
+> **A armadilha:** ocupam o lugar do terceiro setor:
+> - (A) "contratos de concessão com empresas privadas";
+> - (B) "reestatização";
+> - (D) "privatização em massa".
+>
+> **Como resolver:** a nota diz que publicização é a transferência da <mark style="background:#fff88f">execução de serviços não exclusivos</mark> para o <mark style="background:rgba(255,0,0,0.25)">3º setor</mark> (ex.: saúde) (AGP:219).
 
 ### Reformas de 1808 a 1930: patrimonialismo e coronelismo
 - [ ] status [dom:: 0] [peso:: 2]
@@ -636,9 +704,21 @@ Algumas informações cobradas com frequências nas provas:
 - Anos 70 e 80: **SEMOR** (Secretaria de Modernização Administrativa: planejamento, orçamento e gestão), **Ministério da Desburocratização** e **Programa Nacional de Desburocratização**, para simplificar processos, tornar a **direta** eficiente e <mark>conter a expansão excessiva da indireta</mark> (p. 15–16).
 
 > [!tip]- Lupa: 1930 × 1967 em uma linha
-> **A ideia:** as duas reformas vêm de governos autoritários e mexem no mesmo aparelho em direções opostas: 1930 **centraliza** para implantar a burocracia; 1967 **descentraliza** para fugir dela.
-> **Passo a passo:** se o enunciado fala em DASP, concurso, racionalização de meios e combate ao patrimonialismo → 1930. Se fala em administração indireta, autarquias e estatais, dicotomia direta × indireta, planejamento, coordenação, descentralização, delegação e controle → DL 200/67.
-> **Erro clássico:** dizer que o DL 200 **centralizou** na administração direta (FGV TCE-RR 2025, p. 49) ou que o Programa Nacional de Desburocratização **fomentou** a indireta, quando quis contê-la (mesma questão). Outro: trocar os 5 princípios do DL 200 pelos do art. 37 da CF (LIMPE) ou pôr o RJU no DL 200 (FGV TJ-MS 2024, p. 54).
+> **A ideia:** as duas reformas vêm de governos autoritários e mexem no mesmo aparelho em direções opostas: 1930 <mark style="background:#fff88f">**centraliza**</mark> para implantar a burocracia; 1967 <mark style="background:rgba(255,0,0,0.25)">**descentraliza**</mark> para fugir dela.
+>
+> **Passo a passo:** o que o enunciado cita?
+>
+> | 1930 | DL 200/67 |
+> | --- | --- |
+> | DASP | administração indireta, autarquias e estatais |
+> | concurso | dicotomia direta × indireta |
+> | racionalização de meios | planejamento, coordenação, descentralização, delegação e controle |
+> | combate ao patrimonialismo | |
+>
+> **Erro clássico:**
+> - dizer que o DL 200 **centralizou** na administração direta (FGV TCE-RR 2025, p. 49);
+> - dizer que o Programa Nacional de Desburocratização **fomentou** a indireta, quando <mark style="background:rgba(255,0,0,0.25)">quis contê-la</mark> (mesma questão);
+> - trocar os 5 princípios do DL 200 pelos do art. 37 da CF (LIMPE) ou pôr o RJU no DL 200 (FGV TJ-MS 2024, p. 54).
 
 > [!example]- Cobrado em prova (FGV, questões do PDF)
 > - TJ-MS 2024: o DL 200 fixou os princípios de **planejamento, coordenação, descentralização, delegação de competência e controle** (p. 54).
@@ -730,9 +810,34 @@ Algumas informações cobradas com frequências nas provas:
 **Resultados** (p. 26): atingiu só parte dos objetivos, mas foi positiva e inspirou Estados e Municípios. Institucional: emendas constitucionais e leis aprovadas, Executivo reorganizado. Cultural: consciência de que a administração existe para atender à sociedade. De gestão: <mark>o gerencial predomina, mas coexistem o burocrático e o patrimonialista</mark>.
 
 > [!tip]- Lupa: em que setor está?
-> **A ideia:** o critério é o **poder extroverso** (impor obrigação a terceiros) e se o mercado consegue coordenar a atividade.
-> **Passo a passo:** decide leis e políticas → núcleo estratégico, até o **Judiciário** (FGV TJ-RO 2021). Impõe obrigação (fiscalizar imposto, polícia, passaporte) → exclusivas, propriedade estatal, agência autônoma. Direito fundamental sem poder de Estado (saúde, educação, pesquisa, museu) → não exclusivos, público não estatal, publicização, OS. Atividade lucrativa (energia, infraestrutura) → mercado, privatização (FGV CPRM 2025).
-> **Erro clássico:** trocar publicização por privatização (a OS não tem fim lucrativo) ou dizer que a burocracia foi eliminada em todos os setores; ela fica no núcleo estratégico. Fiscalização de impostos é exclusiva, não núcleo estratégico.
+> **A ideia:** o critério é o <mark style="background:#fff88f">**poder extroverso**</mark> (impor obrigação a terceiros) e se o mercado consegue coordenar a atividade.
+>
+> **Passo a passo:**
+>
+> ```text
+> O que a atividade faz?
+> ├─ decide leis e políticas
+> │    └─ NÚCLEO ESTRATÉGICO
+> ├─ impõe obrigação (fiscalizar
+> │  imposto, polícia, passaporte)
+> │    └─ EXCLUSIVAS: propriedade
+> │       estatal, agência autônoma
+> ├─ direito fundamental sem poder de
+> │  Estado (saúde, educação,
+> │  pesquisa, museu)
+> │    └─ NÃO EXCLUSIVOS: público não
+> │       estatal, publicização, OS
+> └─ lucrativa (energia, infraestrutura)
+>      └─ MERCADO: privatização
+> ```
+>
+> O núcleo estratégico inclui até o **Judiciário** (FGV TJ-RO 2021). Mercado e privatização: FGV CPRM 2025.
+>
+> **Erro clássico:**
+> - trocar publicização por privatização (<mark style="background:rgba(255,0,0,0.25)">a OS não tem fim lucrativo</mark>);
+> - dizer que a burocracia foi eliminada em todos os setores; ela <mark style="background:rgba(255,0,0,0.25)">fica no núcleo estratégico</mark>.
+>
+> <mark style="background:rgba(255,0,0,0.25)">Fiscalização de impostos é exclusiva</mark>, não núcleo estratégico.
 
 > [!example]- Cobrado em prova (FGV, questões do PDF)
 > - TJ-RO 2021: profissional do núcleo estratégico → **Poder Judiciário** (p. 31 e 60).
@@ -804,9 +909,17 @@ Para Matias-Pereira, a governança também significa a inserção do Estado na s
 **No setor público** (p. 12), o **principal** é a **sociedade** e os **agentes** são os governos, políticos e altos gestores. As estruturas de governança são os órgãos que controlam os agentes, como os Tribunais de Contas e o Ministério Público.
 
 > [!tip]- Lupa: quem é o principal
-> **A ideia:** o principal é o **dono** do recurso; o agente é quem o **administra** por delegação.
-> **Passo a passo:** numa empresa, acionista = principal e diretor = agente; no Estado, cidadão = principal e governante = agente. Um auditor-fiscal que administra a arrecadação é agente da sociedade — exemplo ilustrativo (sem lastro).
-> **Erro clássico:** pôr o governo como principal no setor público, ou dizer que é o principal quem detém mais informação.
+> **A ideia:** o principal é o <mark style="background:#fff88f">**dono** do recurso</mark>; o agente é quem o <mark style="background:rgba(255,0,0,0.25)">**administra** por delegação</mark>.
+>
+> ```text
+>           PRINCIPAL ── delega ──→ AGENTE
+> empresa   acionista               diretor
+> Estado    cidadão                 governante
+> ```
+>
+> Um auditor-fiscal que administra a arrecadação é agente da sociedade. Exemplo ilustrativo (sem lastro).
+>
+> **Erro clássico:** pôr <mark style="background:rgba(255,0,0,0.25)">o governo</mark> como principal no setor público, ou dizer que é o principal quem detém mais informação.
 
 > [!example]- Prova anterior: FGV 2025 · CAGE-RS (Tarde) · Q77 (gab. E · oficial, definitivo)
 > **Trecho usado:** "Conflito de agência (teoria principal-agente): a divergência de interesses entre o principal (proprietário, acionista) e o agente (gestor), cada um buscando maximizar o próprio benefício…"
@@ -842,7 +955,12 @@ Para Matias-Pereira, a governança também significa a inserção do Estado na s
 
 > [!tip]- Lupa: de quem é a lista
 > **A ideia:** a banca troca um princípio de uma lista por outro de outra.
-> **Passo a passo:** só o **Decreto 9.203** traz capacidade de resposta, confiabilidade e melhoria regulatória; só o **Banco Mundial** traz legitimidade, eficiência e probidade; **Canotilho** traz coerência e democracia participativa.
+>
+> **Passo a passo:**
+> - só o **Decreto 9.203** traz <mark style="background:#fff88f">capacidade de resposta, confiabilidade e melhoria regulatória</mark>;
+> - só o **Banco Mundial** traz <mark style="background:rgba(255,0,0,0.25)">legitimidade, eficiência e probidade</mark>;
+> - **Canotilho** traz coerência e democracia participativa.
+>
 > **Erro clássico:** pôr "eficiência" ou "legalidade" entre os princípios do Decreto 9.203.
 
 > [!example]- Prova anterior: FGV 2025 · CAGE-RS (Tarde) · Q76 (gab. B · oficial, definitivo)
@@ -871,9 +989,21 @@ Para Matias-Pereira, a governança também significa a inserção do Estado na s
 | Preocupação | qualidade do processo decisório e efetividade: os problemas certos foram resolvidos? | qualidade da implementação, com eficácia e eficiência: há recursos? quais os riscos? |
 
 > [!tip]- Lupa: o verbo diz quem é
-> **A ideia:** avaliar–direcionar–monitorar é governança; planejar–executar–controlar é gestão.
-> **Passo a passo:** "definir as prioridades do órgão a partir das evidências" é governança (direcionar); "acompanhar os indicadores da operação e tratar os riscos de não bater a meta" é gestão (controlar) — exemplo ilustrativo (sem lastro).
-> **Erro clássico:** trocar "monitorar" por "controlar". Monitorar é da governança; controlar é da gestão.
+> **A ideia:** o verbo diz quem é.
+>
+> ```text
+> GOVERNANÇA
+> avaliar → direcionar → monitorar
+>
+> GESTÃO
+> planejar → executar → controlar
+> ```
+>
+> **Passo a passo** (exemplo ilustrativo, sem lastro):
+> - "definir as prioridades do órgão a partir das evidências" é governança (direcionar);
+> - "acompanhar os indicadores da operação e tratar os riscos de não bater a meta" é gestão (controlar).
+>
+> **Erro clássico:** trocar "monitorar" por "controlar". <mark style="background:#fff88f">Monitorar é da governança</mark>; <mark style="background:rgba(255,0,0,0.25)">controlar é da gestão</mark>.
 
 > [!info]- Ponte
 > - [[P1 - Administração Geral#Planejamento × gestão estratégica, missão, visão e demais conceitos]]: o ciclo planejar, executar e controlar da gestão.
@@ -911,9 +1041,21 @@ Para Matias-Pereira, a governança também significa a inserção do Estado na s
 **Outras estruturas** (p. 23): a **alta administração** (avalia, direciona e monitora internamente), a **gestão tática** (coordena áreas: secretários) e a **gestão operacional** (executa: gerentes, supervisores, chefes).
 
 > [!tip]- Lupa: onde cai cada órgão
-> **A ideia:** primeiro pergunte se é de fora ou de dentro da organização; depois, se governa ou só apoia.
-> **Passo a passo:** o TCU é externo e governa (fiscaliza com poder próprio); a auditoria independente é externa de apoio; o conselho de administração é interno; a ouvidoria e a auditoria interna são internas de apoio.
-> **Erro clássico:** pôr a auditoria interna ou o conselho fiscal como instância interna "de governança"; eles são de **apoio**.
+> **A ideia:** primeiro pergunte se é <mark style="background:#fff88f">de fora ou de dentro</mark> da organização; depois, se governa ou só apoia.
+>
+> ```text
+> EXTERNA
+> ├─ governa → TCU (fiscaliza com
+> │            poder próprio)
+> └─ apoia   → auditoria independente
+>
+> INTERNA
+> ├─ governa → conselho de administração
+> └─ apoia   → ouvidoria e
+>              auditoria interna
+> ```
+>
+> **Erro clássico:** pôr a auditoria interna ou o conselho fiscal como instância interna "de governança"; <mark style="background:rgba(255,0,0,0.25)">eles são de **apoio**</mark>.
 
 ### Diretrizes e mecanismos da governança
 - [ ] status [dom:: 0] [peso:: 2]
@@ -962,9 +1104,13 @@ Os dois conceitos são **inter-relacionados** (PDF p. 29–30): sem governabilid
 - **Paludo**: a governança é o <mark style="background:#fff88f">"braço operacional" da governabilidade</mark>.
 
 > [!tip]- Lupa: classificar a situação
-> **A ideia:** problema de apoio ou de legitimidade é governabilidade; problema de execução é governança.
-> **Passo a passo:** um governo eleito com ampla base no Congresso que não consegue tirar programas do papel por falta de quadros técnicos tem governabilidade e falta de governança — exemplo ilustrativo (sem lastro).
-> **Erro clássico:** dizer que governança é "a capacidade política de governar"; isso é governabilidade.
+> **A ideia:**
+> - problema de <mark style="background:#fff88f">apoio ou de legitimidade</mark> é **governabilidade**;
+> - problema de <mark style="background:rgba(255,0,0,0.25)">execução</mark> é **governança**.
+>
+> **Passo a passo:** um governo eleito com ampla base no Congresso que não consegue tirar programas do papel por falta de quadros técnicos tem governabilidade e falta de governança. Exemplo ilustrativo (sem lastro).
+>
+> **Erro clássico:** dizer que governança é "a capacidade política de governar"; <mark style="background:rgba(255,0,0,0.25)">isso é governabilidade</mark>.
 
 ### Governança corporativa: princípios e estrutura
 - [ ] status [dom:: 0] [peso:: 2]
@@ -996,9 +1142,23 @@ Transparência é divulgar o que interessa às partes, **não só o exigido por 
 - **Auditoria interna**: monitora e recomenda melhorias nos controles; reporta-se ao conselho de administração.
 
 > [!tip]- Lupa: comitê de auditoria × conselho fiscal
-> **A ideia:** o comitê é braço do **conselho de administração**; o conselho fiscal é braço dos **sócios**.
-> **Passo a passo** (p. 38): o comitê tem funções **delegadas** pelo conselho de administração; o conselho fiscal é **eleito pelos sócios** e, por lei, **não se subordina** ao conselho de administração. Um não substitui o outro.
-> **Erro clássico:** tratar o conselheiro externo como independente; ele teve vínculo anterior com a organização.
+> **A ideia:** o comitê é braço do <mark style="background:#fff88f">**conselho de administração**</mark>; o conselho fiscal é braço dos <mark style="background:rgba(255,0,0,0.25)">**sócios**</mark>.
+>
+> **Passo a passo** (p. 38):
+>
+> ```text
+> SÓCIOS
+> └─ elegem → CONSELHO FISCAL
+>      por lei, não se subordina ao
+>      conselho de administração
+>
+> CONSELHO DE ADMINISTRAÇÃO
+> └─ delega funções → COMITÊ DE AUDITORIA
+> ```
+>
+> Um não substitui o outro.
+>
+> **Erro clássico:** tratar o conselheiro externo como independente; <mark style="background:rgba(255,0,0,0.25)">ele teve vínculo anterior</mark> com a organização.
 
 > [!warning]- Pendência
 > O quadro comparativo dos princípios corporativos × Banco Mundial (PDF p. 34) e a figura do sistema de governança corporativa do IBGC (p. 35) são imagem; conferir no PDF.
@@ -1107,8 +1267,14 @@ Resposta correta: A **) estratégico**.
 - **Os 4 objetivos da Declaração** (p. 42), <mark style="background:#fff88f">um para cada princípio</mark>: aumentar a disponibilidade de informações sobre as atividades do governo; implementar os mais altos padrões de integridade profissional; apoiar a participação social; ampliar o acesso a novas tecnologias para abertura e prestação de contas.
 
 > [!tip]- Lupa: governo aberto × transparência
-> **A ideia:** transparência é só um dos 4 princípios; governo aberto soma prestação de contas, participação e tecnologia.
-> **Passo a passo:** quando a questão listar "transparência, participação, inovação e integridade", leia integridade como prestação de contas e inovação como tecnologia. A VUNESP (PDF p. 43) deu como certa a frase de que o governo aberto incentiva investimento em tecnologia para participação, consulta a informações e **acesso a serviços**.
+> **A ideia:** transparência é <mark style="background:#fff88f">só um dos 4 princípios</mark>; governo aberto soma prestação de contas, participação e tecnologia.
+>
+> **Passo a passo:** quando a questão listar "transparência, participação, inovação e integridade", leia:
+> - integridade como <mark style="background:rgba(255,0,0,0.25)">prestação de contas</mark>;
+> - inovação como <mark style="background:rgba(255,0,0,0.25)">tecnologia</mark>.
+>
+> A VUNESP (PDF p. 43) deu como certa a frase de que o governo aberto incentiva investimento em tecnologia para participação, consulta a informações e **acesso a serviços**.
+>
 > **Erro clássico:** dizer que o governo aberto se tornou obrigatório com a LAI, ou que trata só de informação e não de serviço.
 
 > [!info]- Ponte
@@ -1167,9 +1333,24 @@ As três previnem o abuso de poder: obrigam a transparência, forçam a justific
 - pressupõe liberdade de expressão.
 
 > [!tip]- Lupa: classificar o exemplo
-> **A ideia:** pergunte quem controla. Estado sobre Estado é horizontal; eleitor sobre eleito é vertical; sociedade organizada ou imprensa é societal.
-> **Passo a passo:** a CGU auditando um ministério é horizontal; o eleitor que não reelege o prefeito é vertical; um jornal que revela superfaturamento é societal (PDF p. 44–45; a banca FGV cobrou o voto como mecanismo vertical, p. 46).
-> **Erro clássico:** dizer que a accountability societal aplica sanções. Ela expõe e cobra; quem pune são as instâncias com mandato.
+> **A ideia:** pergunte <mark style="background:#fff88f">quem controla</mark>.
+>
+> ```text
+> Quem controla?
+> ├─ Estado sobre Estado → HORIZONTAL
+> │    a CGU auditando um ministério
+> ├─ eleitor sobre eleito → VERTICAL
+> │    o eleitor que não reelege
+> │    o prefeito
+> └─ sociedade organizada
+>    ou imprensa → SOCIETAL
+>      um jornal que revela
+>      superfaturamento
+> ```
+>
+> Exemplos do PDF p. 44–45; a banca FGV cobrou o voto como mecanismo <mark style="background:rgba(255,0,0,0.25)">vertical</mark>, p. 46.
+>
+> **Erro clássico:** dizer que a accountability societal aplica sanções. Ela expõe e cobra; <mark style="background:rgba(255,0,0,0.25)">quem pune são as instâncias com mandato</mark>.
 
 > [!info]- Ponte
 > - [[P1 - Direito Constitucional#- Competências para Fiscalização e Tribunal de Contas da União (arts. 70 a 73 da CF/1988)]]: o controle externo como accountability horizontal.
@@ -1236,8 +1417,23 @@ III - que exijam **trabalhos adicionais de análise, interpretação ou consoli
 
 > [!tip]- Lupa: integridade, autenticidade e primariedade
 > **A ideia:** cada qualidade responde a uma pergunta diferente sobre a informação.
-> **Passo a passo:** "quem produziu?" é autenticidade; "foi alterada no caminho?" é integridade; "veio direto da fonte, com todo o detalhe?" é primariedade; "quem pode ver?" é disponibilidade (só os autorizados).
-> **Erro clássico:** trocar integridade por primariedade. Informação íntegra pode ser um resumo; primária precisa vir da fonte, sem modificação.
+>
+> ```text
+> quem produziu?
+> └─ AUTENTICIDADE
+>
+> foi alterada no caminho?
+> └─ INTEGRIDADE
+>
+> veio direto da fonte, com todo
+> o detalhe?
+> └─ PRIMARIEDADE
+>
+> quem pode ver?
+> └─ DISPONIBILIDADE (só os autorizados)
+> ```
+>
+> **Erro clássico:** trocar integridade por primariedade. Informação íntegra <mark style="background:#fff88f">pode ser um resumo</mark>; primária <mark style="background:rgba(255,0,0,0.25)">precisa vir da fonte, sem modificação</mark>.
 
 > [!example]- Prova anterior: FGV 2025 · CAGE-RS (Tarde) · Q72 (gab. C · oficial, definitivo)
 > **Trecho usado:** "Direitos que o acesso compreende (p. 10), entre outros: orientação sobre onde e como obter a informação; informação de registros e documentos, recolhidos ou não…"
@@ -1277,9 +1473,22 @@ III - que exijam **trabalhos adicionais de análise, interpretação ou consoli
 **Outros canais** (p. 11): audiências e consultas públicas aproximam sociedade e setor público. **Custo** (p. 9–10): a busca e o fornecimento são **gratuitos**; cobra-se só o ressarcimento da reprodução de documentos, com isenção para quem não pode pagar sem prejuízo do sustento próprio ou da família.
 
 > [!tip]- Lupa: ativa ou passiva?
-> **A ideia:** a pergunta é "houve pedido?". Sem pedido, ativa; com pedido, passiva.
-> **Passo a passo:** portal com a folha de pagamento é ativa; resposta a um requerimento pelo e-SIC é passiva; ouvidoria que responde a uma reclamação é passiva (PDF p. 27). Questão da FGV citada no PDF (p. 28) pediu o requisito da transparência passiva: a **existência do SIC**.
-> **Erro clássico:** marcar "página eletrônica oficial" como requisito da passiva; o site é o meio obrigatório da ativa.
+> **A ideia:** a pergunta é <mark style="background:#fff88f">"houve pedido?"</mark>.
+>
+> ```text
+> Houve pedido?
+> ├─ não → ATIVA
+> │    portal com a folha de pagamento
+> └─ sim → PASSIVA
+>      ├─ resposta a um requerimento
+>      │  pelo e-SIC
+>      └─ ouvidoria que responde a uma
+>         reclamação
+> ```
+>
+> A ouvidoria está no PDF p. 27. Questão da FGV citada no PDF (p. 28) pediu o requisito da transparência passiva: a <mark style="background:rgba(255,0,0,0.25)">**existência do SIC**</mark>.
+>
+> **Erro clássico:** marcar "página eletrônica oficial" como requisito da passiva; <mark style="background:rgba(255,0,0,0.25)">o site é o meio obrigatório da ativa</mark>.
 
 > [!info]- Ponte
 > - [[P1 - Administração Geral#Ouvidoria e Lei 13.460/2017]]: a ouvidoria como canal de transparência passiva.
@@ -1320,9 +1529,22 @@ III - que exijam **trabalhos adicionais de análise, interpretação ou consoli
 - **Revisão** (p. 17): a revisão de ofício de ultrassecretas e secretas ocorre no máximo a cada **4 anos**, sob pena de desclassificação automática (art. 35, §§ 3º e 4º); os **2 anos** do art. 39 foram regra de transição, contados da vigência da lei; no âmbito federal, a <span class="g-comp">**Comissão Mista de Reavaliação**</span> pode rever o grau a qualquer tempo.
 
 > [!tip]- Lupa: contar o prazo do sigilo
-> **A ideia:** o relógio começa quando a informação nasce, não quando recebe o carimbo.
-> **Passo a passo:** produzida em 2000 e classificada como secreta em 2010, fica sigilosa até 2015, não até 2025 (exemplo do PDF, p. 14).
-> **Erro clássico:** somar o prazo à data da classificação. Outro: dizer que vencido o prazo a informação depende de ato para voltar a ser pública; o critério é o menos restritivo possível, como a FGV cobrou na SEFAZ-MG 2023 Q19 (ver a Ponte).
+> **A ideia:** o relógio começa <mark style="background:#fff88f">quando a informação nasce</mark>, não quando recebe o carimbo.
+>
+> **Passo a passo** (exemplo do PDF, p. 14):
+>
+> ```text
+> 2000 ──────── 2010 ──────── 2015
+> produzida     classificada  fim do
+>               como secreta  sigilo
+>   ▲
+>   └─ o prazo conta daqui
+>      (não vai até 2025)
+> ```
+>
+> **Erro clássico:**
+> - somar o prazo <mark style="background:rgba(255,0,0,0.25)">à data da classificação</mark>;
+> - dizer que vencido o prazo a informação depende de ato para voltar a ser pública; o critério é o menos restritivo possível, como a FGV cobrou na SEFAZ-MG 2023 Q19 (ver a Ponte).
 
 > [!info]- Ponte
 > [[P1 - Direito Administrativo#- Direito de acesso à informação: normas constitucionais, Lei nº 12.527/2011.]]: o callout da FGV 2023 SEFAZ-MG Q19 (critério do menos restritivo) e os recursos contra a classificação.
@@ -1344,8 +1566,16 @@ III - que exijam **trabalhos adicionais de análise, interpretação ou consoli
 **Sanções ao particular com vínculo com o poder público** (p. 16): advertência; multa; rescisão do vínculo; suspensão de licitar e impedimento de contratar por até **2 anos**; declaração de **inidoneidade**, até a reabilitação perante a própria autoridade que a aplicou. A inidoneidade é de competência **exclusiva da autoridade máxima** do órgão; a reabilitação exige ressarcimento do prejuízo e o decurso do prazo da suspensão.
 
 > [!tip]- Lupa: 100 anos não é grau de sigilo
-> **A ideia:** a informação pessoal não é classificada como ultrassecreta, secreta ou reservada; ela é restrita por natureza.
-> **Passo a passo:** sigilo por segurança tem graus de 25, 15 e 5 anos; informação pessoal sobre intimidade, vida privada, honra e imagem fica restrita até 100 anos, sem classificação.
+> **A ideia:** a informação pessoal não é classificada como ultrassecreta, secreta ou reservada; <mark style="background:#fff88f">ela é restrita por natureza</mark>.
+>
+> **Passo a passo:**
+>
+> | | Sigilo por segurança | Informação pessoal |
+> | --- | --- | --- |
+> | Alcança | segurança | intimidade, vida privada, honra e imagem |
+> | Prazo | graus de <span class="g-prazo">25, 15 e 5 anos</span> | <span class="g-prazo">até 100 anos</span> |
+> | Classificação | por grau | <mark style="background:rgba(255,0,0,0.25)">sem classificação</mark> |
+>
 > **Erro clássico:** exigir sempre o consentimento; há 5 dispensas, entre elas ordem judicial e defesa de direitos humanos.
 
 > [!info]- Ponte
@@ -1366,9 +1596,13 @@ Princípios das boas leis de acesso, segundo o *Manual da LAI para Estados e Mun
 | **Moderação dos custos** | o custo não pode impedir o pedido; taxa só razoável e em casos definidos |
 
 > [!tip]- Lupa: obrigação de publicar × máxima divulgação
-> **A ideia:** um fala de **quanto** abrir (máxima divulgação); o outro, de **abrir sem esperar pedido** (obrigação de publicar).
-> **Passo a passo:** "não basta responder aos pedidos" aponta obrigação de publicar, que é a transparência ativa; "alcançar o maior número de informações e pessoas" aponta máxima divulgação.
-> **Erro clássico:** ler "moderação dos custos" como gratuidade absoluta; a taxa razoável é admitida.
+> **A ideia:** um fala de <mark style="background:#fff88f">**quanto** abrir</mark> (máxima divulgação); o outro, de <mark style="background:rgba(255,0,0,0.25)">**abrir sem esperar pedido**</mark> (obrigação de publicar).
+>
+> **Passo a passo:**
+> - "Não basta responder aos pedidos" aponta **obrigação de publicar**, que é a transparência ativa.
+> - "Alcançar o maior número de informações e pessoas" aponta **máxima divulgação**.
+>
+> **Erro clássico:** ler "moderação dos custos" como gratuidade absoluta; <mark style="background:rgba(255,0,0,0.25)">a taxa razoável é admitida</mark>.
 
 ### Portal da Transparência, Portaria 140/2006 e a LRF
 - [ ] status [dom:: 0] [peso:: 2] [prova:: 1]
@@ -1450,8 +1684,23 @@ O estágio conectado tem 5 tipos de conexão (p. 8): **horizontais** (entre agê
 
 > [!tip]- Lupa: pôr os estágios da ONU em ordem
 > **A ideia:** a escada vai de mostrar, para informar, para oferecer, para transacionar, para integrar.
-> **Passo a passo:** site estático (emergente) → links para leis e relatórios (aprimorado) → formulário para baixar (interativo) → pagar e pedir documento on-line (transacional) → rede integrada que responde ao cidadão (conectado). Foi essa a ordem cobrada pela FCC (TCE-CE), citada no PDF (p. 11–12).
-> **Erro clássico:** trocar interativo por transacional; baixar formulário ainda é interativo, concluir a transação on-line é transacional.
+>
+> ```text
+> EMERGENTE      site estático
+>     ▼
+> APRIMORADO     links para leis e
+>     ▼          relatórios
+> INTERATIVO     formulário para baixar
+>     ▼
+> TRANSACIONAL   pagar e pedir documento
+>     ▼          on-line
+> CONECTADO      rede integrada que
+>                responde ao cidadão
+> ```
+>
+> Foi essa a ordem cobrada pela FCC (TCE-CE), citada no PDF (p. 11–12).
+>
+> **Erro clássico:** trocar interativo por transacional; <mark style="background:#fff88f">baixar formulário ainda é interativo</mark>, <mark style="background:rgba(255,0,0,0.25)">concluir a transação on-line é transacional</mark>.
 
 ### Governo eletrônico no Brasil: GTTI, CEGE, 3 frentes e 7 diretrizes
 - [ ] status [dom:: 0] [peso:: 2]
@@ -1471,8 +1720,12 @@ O estágio conectado tem 5 tipos de conexão (p. 8): **horizontais** (entre agê
 
 > [!tip]- Lupa: as diretrizes que a banca inverte
 > **A ideia:** as alternativas erradas costumam rebaixar uma diretriz a acessória.
-> **Passo a passo:** software livre é **estratégico**, não "opção acessória quando as demais são caras" (ISAE, PDF p. 17); inclusão digital é **constituinte**, não complemento (FMP, p. 16–17).
-> **Erro clássico:** tratar o cidadão como cliente; a diretriz 1 abandona essa visão.
+>
+> **Passo a passo:**
+> - Software livre é <mark style="background:#fff88f">**estratégico**</mark>, não "opção acessória quando as demais são caras" (ISAE, PDF p. 17).
+> - Inclusão digital é **constituinte**, não complemento (FMP, p. 16–17).
+>
+> **Erro clássico:** tratar o cidadão <mark style="background:rgba(255,0,0,0.25)">como cliente</mark>; a diretriz 1 abandona essa visão.
 
 ### Relações do governo eletrônico: G2C, G2B, G2G e G2E
 - [ ] status [dom:: 0] [peso:: 2]
@@ -1489,9 +1742,20 @@ O estágio conectado tem 5 tipos de conexão (p. 8): **horizontais** (entre agê
 | **G2E** | governo ↔ servidores | intranet do órgão |
 
 > [!tip]- Lupa: G2G horizontal ou vertical
-> **A ideia:** olhe o ente, não a hierarquia.
-> **Passo a passo:** órgãos do mesmo ente federativo é horizontal, mesmo que um seja subordinado ao outro; entes diferentes é vertical. Tribunal de Contas com cidadão é G2C; com outros órgãos, G2G (FCC, PDF p. 20).
-> **Erro clássico:** chamar de vertical a relação entre ministério e secretaria do mesmo governo.
+> **A ideia:** olhe <mark style="background:#fff88f">o ente, não a hierarquia</mark>.
+>
+> ```text
+> G2G: os órgãos são do mesmo ente
+> federativo?
+> ├─ sim → HORIZONTAL
+> │    (mesmo que um seja subordinado
+> │     ao outro)
+> └─ não → VERTICAL
+> ```
+>
+> Tribunal de Contas com cidadão é G2C; com outros órgãos, G2G (FCC, PDF p. 20).
+>
+> **Erro clássico:** chamar de vertical a relação entre <mark style="background:rgba(255,0,0,0.25)">ministério e secretaria do mesmo governo</mark>.
 
 ### Projetos e sistemas: ePING, eMAG, SIAFI, SIAPE, SIASG e SEI
 - [ ] status [dom:: 0] [peso:: 2]
@@ -1518,9 +1782,16 @@ O estágio conectado tem 5 tipos de conexão (p. 8): **horizontais** (entre agê
 **SEI** (Sistema Eletrônico de Informações, p. 22–24): criado pelo <mark style="background:#fff88f">TRF4</mark>; gestão de documentos e processos eletrônicos, para tirar o papel do suporte. Integra o **PEN** (Processo Eletrônico Nacional). É **cedido gratuitamente** às instituições públicas, o que o fez projeto estratégico (inovação, economia, transparência, compartilhamento do conhecimento, sustentabilidade). Vantagens: 100% web; acesso remoto por vários equipamentos; usuários externos (assinatura remota); controle de nível de acesso; **tramitação simultânea** em várias unidades (rompe a tramitação linear do papel); menos custo de impressão e de armazenamento.
 
 > [!tip]- Lupa: ePING × eMAG × ePWG
-> **A ideia:** cada sigla resolve um problema: **I**nteroperabilidade (ePING), **A**cessibilidade (eMAG), padrões **W**eb (ePWG).
-> **Passo a passo:** "conjunto mínimo de premissas e especificações técnicas para interação entre Poderes e esferas" é ePING (ESAF, PDF p. 25–26); "acessibilidade dos sítios" é eMAG.
-> **Erro clássico:** pôr "baixo custo de aquisição" ou "tramitação física" entre as vantagens do SEI; ele é gratuito e eletrônico (PDF p. 25).
+> **A ideia:** cada sigla resolve um problema.
+> - ePING: **I**nteroperabilidade.
+> - eMAG: **A**cessibilidade.
+> - ePWG: padrões **W**eb.
+>
+> **Passo a passo:**
+> - "Conjunto mínimo de premissas e especificações técnicas para <mark style="background:#fff88f">interação entre Poderes e esferas</mark>" é ePING (ESAF, PDF p. 25–26).
+> - "Acessibilidade dos sítios" é eMAG.
+>
+> **Erro clássico:** pôr "baixo custo de aquisição" ou "tramitação física" entre as vantagens do SEI; <mark style="background:rgba(255,0,0,0.25)">ele é gratuito e eletrônico</mark> (PDF p. 25).
 
 ### Governança eletrônica (UNESCO)
 - [ ] status [dom:: 0] [peso:: 2] [prova:: 1]
@@ -1541,8 +1812,10 @@ O estágio conectado tem 5 tipos de conexão (p. 8): **horizontais** (entre agê
 | **e-democracy** | **participação** ativa do cidadão nas decisões |
 
 > [!tip]- Lupa: governo × governança eletrônica
-> **A ideia:** governo eletrônico é a ferramenta; governança eletrônica é a relação nova que ela cria.
-> **Passo a passo:** pela UNESCO, a governança é o conceito maior e é elemento-chave do governo eletrônico.
+> **A ideia:** governo eletrônico é <mark style="background:#fff88f">a ferramenta</mark>; governança eletrônica é <mark style="background:rgba(255,0,0,0.25)">a relação nova que ela cria</mark>.
+>
+> **Passo a passo:** pela UNESCO, <mark style="background:rgba(255,0,0,0.25)">a governança é o conceito maior</mark> e é elemento-chave do governo eletrônico.
+>
 > **Erro clássico:** dizer que a governança eletrônica é uma parte do governo eletrônico.
 
 > [!example]- Prova anterior: FGV 2024 · SMF-Cuiabá (Tarde) · Q13 (gab. B · oficial, definitivo)
@@ -1615,9 +1888,16 @@ Os órgãos podem elaborar o Plano de Transformação Digital em conjunto, por �
 **IND** (p. 40): conjunto de normas, políticas, arquiteturas, padrões, ferramentas e ativos de informação para o uso estratégico dos dados do Executivo federal (descoberta, interoperabilidade, acesso, privacidade e segurança). Metas na EFGD e execução nos Planos de Transformação Digital; coordenação da Secretaria de Governo Digital. A EFGD é **revista 2 anos** após a publicação.
 
 > [!tip]- Lupa: Nacional × Federal
-> **A ideia:** "Nacional" (Decreto 12.069) é para todos os entes e traz a Rede Gov.br; "Federal" (Decreto 12.198) é só para a administração federal direta, autárquica e fundacional e traz a IND e os planos dos órgãos.
-> **Passo a passo:** questão sobre Municípios, adesão voluntária ou ODS aponta a Nacional; questão sobre Comitê de Governança Digital, PDTIC ou Plano de Dados Abertos aponta a Federal.
-> **Erro clássico:** pôr as empresas estatais no alcance da EFGD; o decreto fala de direta, autárquica e fundacional.
+> **A ideia:** "Nacional" é para todos os entes; "Federal" é só para a administração federal.
+>
+> | | Nacional | Federal |
+> | --- | --- | --- |
+> | Decreto | 12.069 | 12.198 |
+> | Alcance | <mark style="background:#fff88f">todos os entes</mark> | <span class="g-cond">só</span> a administração federal direta, autárquica e fundacional |
+> | Traz | a Rede Gov.br | a IND e os planos dos órgãos |
+> | Pista na questão | Municípios, adesão voluntária ou ODS | Comitê de Governança Digital, PDTIC ou Plano de Dados Abertos |
+>
+> **Erro clássico:** pôr as empresas estatais no alcance da EFGD; o decreto fala de <mark style="background:rgba(255,0,0,0.25)">direta, autárquica e fundacional</mark>.
 
 > [!info]- Ponte
 > [[P2 - Fluência de Dados CD#- 2 Dados Abertos: princípios (abertos por padrão, acessíveis, reutilizáveis), transparência governamental e interoperabilidade.]]: o Plano de Dados Abertos e a interoperabilidade vistos pelo lado dos dados.
@@ -1686,9 +1966,15 @@ Outros que costumam aparecer: plataforma única (II); linguagem clara (VII); int
 > - [[P2 - Fluência de Dados CD#- 2 Dados Abertos: princípios (abertos por padrão, acessíveis, reutilizáveis), transparência governamental e interoperabilidade.]]: os princípios dos dados abertos, que a lei também define no art. 4º.
 
 > [!tip]- Lupa: digital sem abandonar o presencial
-> **A ideia:** a lei empurra para o digital, mas não fecha o balcão.
-> **Passo a passo:** o inciso III garante pedir sem ir pessoalmente; o II e o XVI mantêm o presencial quando indispensável ou conforme o público-alvo.
-> **Erro clássico:** dizer que a Lei 14.129 extinguiu o atendimento presencial, ou que o órgão pode pedir de novo prova de fato já comprovado (veda o XIII).
+> **A ideia:** a lei empurra para o digital, mas <mark style="background:#fff88f">não fecha o balcão</mark>.
+>
+> **Passo a passo:**
+> - o inciso III garante pedir sem ir pessoalmente;
+> - o II e o XVI mantêm o presencial <span class="g-cond">quando indispensável ou conforme o público-alvo</span>.
+>
+> **Erro clássico:**
+> - dizer que a Lei 14.129 extinguiu o atendimento presencial;
+> - dizer que o órgão pode <mark style="background:rgba(255,0,0,0.25)">pedir de novo prova de fato já comprovado</mark> (veda o XIII).
 
 > [!warning]- Pendência
 > O PDF só transcreve o art. 3º; os arts. 2º, III, e 4º, VII, VIII e X entraram em 25/12/2026. O resto da Lei 14.129/2021 (Base Nacional de Serviços Públicos, laboratórios de inovação, plataformas de governo digital, dados abertos) sai da fonte oficial (planalto.gov.br), se a FGV cobrar.
@@ -1765,13 +2051,16 @@ Modelos de tomada de decisão (Quadro 2, Bobbio apud Secchi, p. 39):
 - O incrementalismo é o estilo típico, sobretudo no orçamento (Lindblom; Wildavsky); por isso o processo deve ser ao menos <mark style="background:rgba(255,0,0,0.25)">aberto: motivado, transparente, participativo e accountable</mark> (p. 39–40).
 
 > [!tip]- Lupa: os quatro modelos de decisão
-> **A ideia em uma frase:** cada modelo é uma resposta a quanto o decisor sabe e a quantos interesses disputam a escolha.
+> **A ideia em uma frase:** cada modelo é uma resposta a <mark style="background:#fff88f">quanto o decisor sabe</mark> e a quantos interesses disputam a escolha.
 >
 > **O passo a passo:** leia a pista do enunciado e ache a linha do quadro.
-> 1. "Todas as alternativas e consequências conhecidas", "a melhor": racionalidade **absoluta**, otimização.
-> 2. "Incerteza", "a primeira que atende ao mínimo": racionalidade **limitada** (Simon), satisfação.
-> 3. "Pequenos ajustes na política existente", "negociação entre interesses": **incremental** (Lindblom), acordo.
-> 4. "Solução procurando problema", "janela", "ambiguidade": **fluxos múltiplos** (Kingdon), casual.
+>
+> | Pista | Modelo | Critério |
+> | --- | --- | --- |
+> | "Todas as alternativas e consequências conhecidas", "a melhor" | racionalidade **absoluta** | otimização |
+> | "Incerteza", "a primeira que atende ao mínimo" | racionalidade **limitada** (Simon) | <mark style="background:rgba(255,0,0,0.25)">satisfação</mark> |
+> | "Pequenos ajustes na política existente", "negociação entre interesses" | **incremental** (Lindblom) | <mark style="background:rgba(255,0,0,0.25)">acordo</mark> |
+> | "Solução procurando problema", "janela", "ambiguidade" | **fluxos múltiplos** (Kingdon) | casual |
 >
 > **O erro clássico:** trocar "satisfação" (limitada) por "acordo" (incremental). Racionalidade limitada é limite de informação de quem decide; incrementalismo é negociação entre vários atores.
 
@@ -1796,14 +2085,24 @@ Modelos de tomada de decisão (Quadro 2, Bobbio apud Secchi, p. 39):
 > **Lastro:** [[FGV 2023 - RFB - Auditor-Fiscal (Gerais)#Q52]] · Capella, ENAP, 2018, p. 40 e 43.
 
 > [!tip]- Lupa: a Q52 em três passos
-> **A ideia em uma frase:** um evento chocante põe o problema no centro, e o governo aproveita o momento: é a janela que abre pelo fluxo de problemas.
+> **A ideia em uma frase:** um evento chocante põe o problema no centro, e o governo aproveita o momento: é <mark style="background:#fff88f">a janela que abre pelo fluxo de problemas</mark>.
 >
 > **O passo a passo:**
 > 1. O acidente com grande repercussão é um **evento focal** (fluxo de problemas).
 > 2. O governante "percebeu que era chegado o momento" e a ideia "ganhou espaço na agenda" em pouco tempo: convergência dos fluxos, **janela de oportunidade**.
-> 3. As erradas são de outras partes da matéria: agentes de nível de rua (implementação), avaliação formativa e monitoramento (avaliação), política redistributiva (tipologia de políticas). Nenhuma explica a entrada súbita na agenda.
+> 3. As erradas são de outras partes da matéria. Nenhuma explica a entrada súbita na agenda:
 >
-> **O erro clássico:** achar que a janela depende de haver solução pronta. Quem abre a janela é o problema ou a política; a solução é o que se "amarra" depois, pelo empreendedor.
+> ```text
+> agentes de nível de rua
+> └─ implementação
+> avaliação formativa e monitoramento
+> └─ avaliação
+> política redistributiva
+> └─ tipologia de políticas
+> ```
+>
+> **O erro clássico:** achar que a janela depende de haver solução pronta. <mark style="background:rgba(255,0,0,0.25)">Quem abre a janela é o problema ou a política</mark>; a solução é o que se "amarra" depois, pelo empreendedor.
+>
 > *(Nível de rua e monitoramento têm lastro acima e no `###` de avaliação; "avaliação formativa" (≈ in itinere) é rótulo da resolução, sem lastro no cofre; "política redistributiva" é a tipologia de Lowi, no `###` de papel das instituições.)*
 
 > [!example]- Prova anterior: FGV 2025 · CAGE-RS (Tarde) · Q74 (gab. E · oficial, definitivo)
@@ -1868,15 +2167,27 @@ Modelos de tomada de decisão (Quadro 2, Bobbio apud Secchi, p. 39):
 - **Efetividade e impacto** (p. 99): <mark class="prova" style="background:rgba(0,170,170,0.28)">efetividade = resultados atribuíveis à intervenção</mark> (impactos observados) × objetivos (impactos esperados): a alteração da realidade. Vai além da **eficácia** (metas de produção e atendimento). Exige mostrar <mark style="background:rgba(255,0,0,0.25)">causalidade, comparando com o que aconteceria sem o programa (contrafactual)</mark>; esse é o selo da **avaliação de impacto**.
 
 > [!tip]- Lupa: eficácia, efetividade, impacto e utilidade
-> **A ideia em uma frase:** cada tipo de avaliação olha um elo diferente da cadeia, do produto entregue ao valor para a sociedade.
+> **A ideia em uma frase:** cada tipo de avaliação olha <mark style="background:#fff88f">um elo diferente da cadeia</mark>, do produto entregue ao valor para a sociedade.
 >
 > **O passo a passo** (exemplo ilustrativo, sem lastro): programa de vacinação.
-> 1. **Eficácia:** vacinou as crianças previstas na meta? (produto × meta)
-> 2. **Efetividade:** a doença caiu na população-alvo? (resultado × objetivo)
-> 3. **Impacto:** a queda foi **causada** pelo programa, e não por outro fator? (contrafactual)
-> 4. **Utilidade:** somando tudo, inclusive efeitos não previstos, a política atendeu à necessidade social, valeu a pena?
 >
-> **O erro clássico:** chamar de efetividade o cumprimento de meta de entrega. Meta de produção é **eficácia**; efetividade é mudança na realidade.
+> ```text
+> EFICÁCIA      produto × meta
+>    │  vacinou as crianças previstas
+>    ▼  na meta?
+> EFETIVIDADE   resultado × objetivo
+>    │  a doença caiu na população-alvo?
+>    ▼
+> IMPACTO       contrafactual
+>    │  a queda foi CAUSADA pelo programa,
+>    ▼  e não por outro fator?
+> UTILIDADE     somando tudo, inclusive
+>       efeitos não previstos, a política
+>       atendeu à necessidade social,
+>       valeu a pena?
+> ```
+>
+> **O erro clássico:** chamar de efetividade o cumprimento de meta de entrega. <mark style="background:rgba(255,0,0,0.25)">Meta de produção é **eficácia**</mark>; efetividade é mudança na realidade.
 
 > [!example]- Prova anterior: FGV 2023 · RFB Analista (Gerais) · Q53 (gab. B · oficial)
 > **Trecho usado:** "efetividade = resultados atribuíveis à intervenção… alteração da realidade"
@@ -1927,15 +2238,15 @@ Modelos de tomada de decisão (Quadro 2, Bobbio apud Secchi, p. 39):
 > **Lastro:** [[FGV 2023 - RFB - Auditor-Fiscal (Gerais)#Q47]] · slides da ENAP sobre Castells (fonte acima).
 
 > [!tip]- Lupa: as erradas da Q47 são outros princípios da lista
-> **A ideia em uma frase:** a FGV pegou a lista dos oito princípios e trocou o rótulo; só a (B) descreve a subsidiariedade.
+> **A ideia em uma frase:** a FGV pegou a lista dos oito princípios e trocou o rótulo; <mark style="background:#fff88f">só a (B) descreve a subsidiariedade</mark>.
 >
 > **O passo a passo:**
-> 1. (A) decisões públicas contra a corrupção: é a **transparência administrativa** (5).
-> 2. (C) equipamentos, softwares e capacitação: é a **modernização tecnológica** (6), com um pedaço da transformação dos agentes (7).
-> 3. (E) boa remuneração para atrair os melhores: é a **transformação dos agentes** (7). O "subsidia" está lá para confundir com subsidiariedade.
-> 4. (D) implementação "de cima para baixo": contraria a **flexibilidade** (2) e a **coordenação** em rede (3).
+> - **(A)** decisões públicas contra a corrupção: é a **transparência administrativa** (5).
+> - **(C)** equipamentos, softwares e capacitação: é a **modernização tecnológica** (6), com um pedaço da transformação dos agentes (7).
+> - **(E)** boa remuneração para atrair os melhores: é a **transformação dos agentes** (7). O "subsidia" está lá para confundir com subsidiariedade.
+> - **(D)** implementação "de cima para baixo": contraria a **flexibilidade** (2) e a **coordenação** em rede (3).
 >
-> **O erro clássico:** ligar "subsidiariedade" a "subsídio" (dinheiro, remuneração). Aqui o sentido é o Estado sair do que a sociedade (ou o nível mais próximo) faz bem.
+> **O erro clássico:** ligar "subsidiariedade" a "subsídio" (dinheiro, remuneração). Aqui o sentido é <mark style="background:rgba(255,0,0,0.25)">o Estado sair do que a sociedade (ou o nível mais próximo) faz bem</mark>.
 
 > [!info]- Ponte
 > Participação e controle social: [[#Processos participativos: conceito e níveis de participação]], [[#Conselhos de gestão: conceito e natureza]], [[#Orçamento participativo]], [[#Conferências de políticas públicas]] e [[#Audiências públicas]].
@@ -1983,9 +2294,24 @@ A participação e o controle social podem ocorrer tanto no **planejamento** qua
 **Princípios** (p. 5): cooperação, parceria, controle, inclusão, pluralismo e justiça social. Para Paludo, participação insuficiente debilita a democracia (p. 5–6).
 
 > [!tip]- Lupa: processos participativos × gestão participativa
-> **A ideia:** os nomes parecem iguais, mas os participantes são diferentes.
-> **Passo a passo** (PDF p. 6): os **processos participativos** são parcerias entre **governo e sociedade**. A **gestão participativa** do Programa da Qualidade e Participação (criado em 1995 pelo PDRAE e instituído em 1996) envolvia os **funcionários do nível operacional** na definição dos processos de trabalho, dentro da filosofia do erro zero.
-> **Erro clássico:** dizer que a gestão participativa do Programa da Qualidade era a participação do cidadão na gestão.
+> **A ideia:** os nomes parecem iguais, mas <mark style="background:#fff88f">os participantes são diferentes</mark>.
+>
+> **Passo a passo** (PDF p. 6):
+>
+> ```text
+> PROCESSOS PARTICIPATIVOS
+> └─ parcerias entre governo e sociedade
+>
+> GESTÃO PARTICIPATIVA (Programa da
+> Qualidade e Participação)
+> └─ funcionários do nível operacional
+>    na definição dos processos de
+>    trabalho
+> ```
+>
+> O Programa foi criado em 1995 pelo PDRAE e instituído em 1996, dentro da filosofia do erro zero.
+>
+> **Erro clássico:** dizer que a gestão participativa do Programa da Qualidade era <mark style="background:rgba(255,0,0,0.25)">a participação do cidadão</mark> na gestão.
 
 ### Conselhos de gestão: conceito e natureza
 - [ ] status [dom:: 0] [peso:: 2] [prova:: 1]
@@ -2063,9 +2389,22 @@ Ainda institui premiação para titulares de Poder com resultados meritórios (�
 **Vantagens** (p. 14–15): mais **legitimidade** e mais **rigidez** (fidelidade) na programação dos investimentos escolhidos.
 
 > [!tip]- Lupa: o que o orçamento participativo não faz
-> **A ideia:** a população é **parceira** do Executivo, não substituta de ninguém.
-> **Passo a passo** (PDF p. 14): o Executivo continua elaborando o orçamento e o Legislativo continua aprovando. A população só ajuda a priorizar parte dos investimentos.
-> **Erro clássico:** dizer que o orçamento participativo substitui a aprovação legislativa, que abrange todo o orçamento ou que existe no nível federal.
+> **A ideia:** a população é <mark style="background:#fff88f">**parceira** do Executivo</mark>, não substituta de ninguém.
+>
+> **Passo a passo** (PDF p. 14):
+>
+> ```text
+> Executivo   → continua elaborando
+>               o orçamento
+> Legislativo → continua aprovando
+> População   → só ajuda a priorizar
+>               parte dos investimentos
+> ```
+>
+> **Erro clássico:** dizer que o orçamento participativo:
+> - <mark style="background:rgba(255,0,0,0.25)">substitui</mark> a aprovação legislativa;
+> - abrange <mark style="background:rgba(255,0,0,0.25)">todo</mark> o orçamento;
+> - existe <mark style="background:rgba(255,0,0,0.25)">no nível federal</mark>.
 
 ### Conferências de políticas públicas
 - [ ] status [dom:: 0] [peso:: 2]
@@ -2134,8 +2473,12 @@ A **LRF** também prevê audiências públicas na elaboração e discussão dos 
 | produto, processo, marketing e organizacional | **produto** e **processo de negócios** |
 
 > [!tip]- Lupa: qual edição do Oslo
-> **A ideia:** a 4ª edição enxugou os tipos: marketing e organizacional entraram em "processo de negócios".
-> **Passo a passo:** questão que fala em "inovação de marketing" está usando a 3ª edição; a atual tem só produto e processo de negócios (PDF p. 14).
+> **A ideia:** a 4ª edição enxugou os tipos: <mark style="background:#fff88f">marketing e organizacional entraram em "processo de negócios"</mark>.
+>
+> **Passo a passo:**
+> - Questão que fala em "inovação de marketing" está usando a **3ª edição**.
+> - A atual tem <mark style="background:rgba(255,0,0,0.25)">só produto e processo de negócios</mark> (PDF p. 14).
+>
 > **Erro clássico:** dizer que a edição vigente traz quatro tipos.
 
 ### Lei de Inovação (Lei 10.973/2004)
@@ -2183,9 +2526,15 @@ A **Lei 13.243/2016** (Marco Legal da Inovação) alterou a **Lei 10.973/2004**,
 | Agressividade competitiva | esforço intenso para superar os rivais |
 
 > [!tip]- Lupa: a ordem das fases
-> **A ideia:** primeiro a oportunidade, depois o papel (plano), depois o dinheiro, por fim a gestão.
-> **Passo a passo** (comentário do PDF, p. 19): "a confecção do plano de negócios é a última fase" está errado; ela é a **segunda**, e a última é administrar a empresa.
-> **Erro clássico:** pôr a captação de recursos antes do plano de negócios.
+> **A ideia:** a ordem das fases.
+>
+> ```text
+> oportunidade → plano → dinheiro → gestão
+> ```
+>
+> **Passo a passo** (comentário do PDF, p. 19): "a confecção do plano de negócios é a última fase" está errado; <mark style="background:#fff88f">ela é a **segunda**</mark>, e a última é administrar a empresa.
+>
+> **Erro clássico:** pôr a captação de recursos <mark style="background:rgba(255,0,0,0.25)">antes do plano de negócios</mark>.
 
 ### Plano de negócios, incubadoras e empreendedorismo social
 - [ ] status [dom:: 0] [peso:: 2]
@@ -2228,8 +2577,16 @@ A **Lei 13.243/2016** (Marco Legal da Inovação) alterou a **Lei 10.973/2004**,
 Por isso o setor público fica mais empreendedor sem virar empresa (p. 35).
 
 > [!tip]- Lupa: as armadilhas da banca
-> **A ideia:** o PDF avisa (p. 32) que a banca troca "parceria com a sociedade" por foco em lucro, ação empresarial, criação de estatais ou exploração de atividade econômica.
-> **Passo a passo:** "o governo empreendedor busca ampliar as empresas estatais para gerar receitas" é falso; "estimula a ação e a parceria da sociedade" é verdadeiro.
+> **A ideia:** o PDF avisa (p. 32) que a banca troca <mark style="background:#fff88f">"parceria com a sociedade"</mark> por:
+> - foco em lucro;
+> - ação empresarial;
+> - criação de estatais;
+> - ou exploração de atividade econômica.
+>
+> **Passo a passo:**
+> - "O governo empreendedor busca ampliar as empresas estatais para gerar receitas" é **falso**.
+> - "Estimula <mark style="background:rgba(255,0,0,0.25)">a ação e a parceria da sociedade</mark>" é **verdadeiro**.
+>
 > **Erro clássico:** confundir o princípio "gerar receitas em vez de despesas" com busca de lucro ou criação de empresas.
 
 ### Os 10 princípios de Osborne e Gaebler
@@ -2252,8 +2609,16 @@ Por isso o setor público fica mais empreendedor sem virar empresa (p. 35).
 
 > [!tip]- Lupa: o lema denuncia o princípio
 > **A ideia:** a banca dá o lema e pede o princípio, ou o contrário.
-> **Passo a passo:** "navegar em vez de remar" = catalisador; "financiar resultados" = de resultados; "gerar receitas" = empreendedor; "da hierarquia à participação" = descentralizado; "dar responsabilidade ao cidadão" = pertence à comunidade.
-> **Erro clássico:** pôr "navegar em vez de remar" no governo orientado para o mercado.
+>
+> | O lema | O governo |
+> | --- | --- |
+> | "navegar em vez de remar" | <mark style="background:#fff88f">catalisador</mark> |
+> | "financiar resultados" | de resultados |
+> | "gerar receitas" | empreendedor |
+> | "da hierarquia à participação" | descentralizado |
+> | "dar responsabilidade ao cidadão" | pertence à comunidade |
+>
+> **Erro clássico:** pôr <mark style="background:rgba(255,0,0,0.25)">"navegar em vez de remar"</mark> no governo orientado para o mercado.
 
 ### Obstáculos, participação e novas lideranças
 - [ ] status [dom:: 0] [peso:: 2]
@@ -2313,9 +2678,16 @@ A **gestão para resultados (GPR)** nasce dentro da **administração pública g
 - **motivação do servidor** para alcançar as metas.
 
 > [!tip]- Lupa: introduzida × formalizada
-> **A ideia:** a GPR tem duas datas: entra com o PDRAE (1995) e ganha forma federal com o PPA 2000–2003.
-> **Passo a passo:** "a gestão por resultados foi formalmente introduzida na administração federal pelos programas do PPA Avança Brasil" está certo; trocar por "PPA 1996–1999" ou "Constituição de 1988" está errado.
-> **Erro clássico:** esquecer a motivação do servidor como um dos dois aspectos essenciais.
+> **A ideia:** a GPR tem duas datas.
+>
+> ```text
+> 1995 ────────────── PPA 2000–2003
+> entra com o PDRAE   ganha forma federal
+> ```
+>
+> **Passo a passo:** "a gestão por resultados foi <mark style="background:#fff88f">formalmente introduzida</mark> na administração federal pelos programas do <mark style="background:rgba(255,0,0,0.25)">PPA Avança Brasil</mark>" está certo; trocar por "PPA 1996–1999" ou "Constituição de 1988" está errado.
+>
+> **Erro clássico:** esquecer <mark style="background:rgba(255,0,0,0.25)">a motivação do servidor</mark> como um dos dois aspectos essenciais.
 
 ### Conceito, princípios e elementos da GPR
 - [ ] status [dom:: 0] [peso:: 2]
@@ -2351,8 +2723,10 @@ A **gestão para resultados (GPR)** nasce dentro da **administração pública g
 "Resultado" inclui os **resultados intermediários**, como satisfação do usuário e capacitação, não só o final (p. 15).
 
 > [!tip]- Lupa: objetivo × objeto
-> **A ideia:** a GPR **quer** o resultado (objetivo), mas **mexe** no processo de criação de valor (objeto).
-> **Passo a passo:** "o objeto de atenção da GPR é o resultado final" está errado: o objeto é o processo; o resultado é o objetivo.
+> **A ideia:** a GPR **quer** <mark style="background:#fff88f">o resultado (objetivo)</mark>, mas **mexe** no <mark style="background:rgba(255,0,0,0.25)">processo de criação de valor (objeto)</mark>.
+>
+> **Passo a passo:** "o objeto de atenção da GPR é o resultado final" está errado: <mark style="background:rgba(255,0,0,0.25)">o objeto é o processo</mark>; o resultado é o objetivo.
+>
 > **Erro clássico:** limitar "resultado" ao impacto final, esquecendo os intermediários.
 
 ### Ciclo de Drucker e benefícios da GPR
@@ -2463,9 +2837,13 @@ O paradigma do cliente, apoiado na **PSO**, busca uma cultura que una servidores
 | **3ª** | **auditoria interna** | avaliação objetiva da governança, dos riscos e dos controles, com o **maior nível de independência** na organização, reportando ao órgão de governança e à alta administração |
 
 > [!tip]- Lupa: três linhas não é referencial completo
-> **A ideia:** o modelo só distribui papéis; não é um referencial completo de gestão de riscos, como o COSO ou a ISO 31000.
+> **A ideia:** o modelo <mark style="background:#fff88f">só distribui papéis</mark>; não é um referencial completo de gestão de riscos, como o COSO ou a ISO 31000.
+>
 > **Passo a passo** (FGV, RFB 2023, Q51): "um modelo que, sem ser um referencial completo, estabelece os papéis e responsabilidades de cada gestor" é o das **três linhas de defesa**.
-> **Erro clássico:** pôr a auditoria interna na 2ª linha. A 2ª é de supervisão e monitoramento pela gestão; a avaliação independente é a 3ª.
+>
+> **Erro clássico:** pôr a auditoria interna na 2ª linha.
+> - A **2ª** é de supervisão e monitoramento pela gestão.
+> - A avaliação independente <mark style="background:rgba(255,0,0,0.25)">é a **3ª**</mark>.
 
 > [!warning]- Pendência
 > A figura do modelo (IIA 2013, PDF p. 48) é imagem; conferir no PDF.
@@ -2529,11 +2907,27 @@ O paradigma do cliente, apoiado na **PSO**, busca uma cultura que una servidores
 - <mark style="background:rgba(255,0,0,0.25)">Risco de controle = 1 − nível de confiança</mark>; <mark style="background:rgba(255,0,0,0.25)">nível de risco residual = nível de risco inerente × risco de controle</mark> (p. 31).
 
 > [!tip]- Lupa: a conta do risco residual
-> **A ideia em uma frase:** o controle tira do risco inerente a porcentagem de confiança que merece.
+> **A ideia em uma frase:** o controle tira do risco inerente <mark style="background:#fff88f">a porcentagem de confiança que merece</mark>.
 >
-> **O passo a passo** (com os dados da Q49): probabilidade alta (8) × impacto muito alto (10) = **80**, risco inerente **extremo**. Controles satisfatórios: NC 60%, RC = 1 − 0,6 = 0,4. Residual = 80 × 0,4 = **32**, faixa de 10 a 39,99: **médio**.
+> **O passo a passo** (com os dados da Q49):
 >
-> **O erro clássico:** multiplicar pelo NC em vez do RC (80 × 0,6 = 48, alto) ou achar que o controle forte zera o risco.
+> ```text
+> RISCO INERENTE
+> probabilidade alta (8) ×
+> impacto muito alto (10)
+> └─ 80 → EXTREMO
+>
+> CONTROLES satisfatórios: NC 60%
+> └─ RC = 1 − 0,6 = 0,4
+>
+> RISCO RESIDUAL
+> 80 × 0,4
+> └─ 32 → MÉDIO (faixa de 10 a 39,99)
+> ```
+>
+> **O erro clássico:**
+> - <mark style="background:rgba(255,0,0,0.25)">multiplicar pelo NC em vez do RC</mark> (80 × 0,6 = 48, alto);
+> - achar que o controle forte zera o risco.
 
 > [!example]- Prova anterior: FGV 2023 · RFB (Gerais) · Q49 (gab. C · oficial)
 > **Trecho usado:** a escala de classes, o Quadro 6 e a fórmula do risco residual.
@@ -2550,8 +2944,20 @@ O paradigma do cliente, apoiado na **PSO**, busca uma cultura que una servidores
 
 > [!tip]- Lupa de prova: Etapas da ISO 31000 — tratamento de riscos
 > **O padrão:** ATRFB 2023 Q55, tratamento de riscos × avaliação de riscos; esta regra só apareceu aqui até agora (padrão de 1 prova, não confirmado). A AFRFB 2023 cobrou o tema por outros ângulos: risco inerente × residual (Q49) e modelo das três linhas (Q51).
-> **A armadilha:** Marcar 'avaliação' quando o enunciado descreve uma ação modificadora (descontinuar atividade ou remover fonte de risco).
-> **Como resolver:** Avaliação analisa e prioriza; agir para evitar, remover fonte, reduzir ou compartilhar o risco é sempre **tratamento**.
+>
+> **A armadilha:** Marcar 'avaliação' quando o enunciado descreve <mark style="background:rgba(255,0,0,0.25)">uma ação modificadora</mark> (descontinuar atividade ou remover fonte de risco).
+>
+> **Como resolver:**
+>
+> ```text
+> O que o enunciado descreve?
+> ├─ analisa e prioriza → AVALIAÇÃO
+> └─ age para evitar, remover fonte,
+>    reduzir ou compartilhar o risco
+>      └─ sempre TRATAMENTO
+> ```
+>
+> <mark style="background:#fff88f">Agir sobre o risco é sempre **tratamento**</mark>.
 
 > [!example]- Prova anterior: FGV 2025 · CAGE-RS (Tarde) · Q73 (gab. E · oficial, definitivo)
 > **Trecho usado:** "Escopo, contexto e critérios (6.3) | Define limites do processo, contexto interno/externo e critérios para avaliar a significância do risco. |"

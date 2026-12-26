@@ -112,11 +112,15 @@ O conteúdo de Organização (função, estrutura, departamentalização, tipos 
 
 > [!tip]- Lupa: Katz em proporções
 > O próprio PDF (p. 36–37) usa números **só para ilustrar**, sem base empírica:
-> - estratégico: 60% conceituais, 35% humanas, 5% técnicas;
-> - tático: 50% humanas, 25% conceituais, 25% técnicas;
-> - operacional: 60% técnicas, 35% humanas, 5% conceituais.
 >
-> As humanas nunca somem, e as técnicas e as conceituais andam em sentidos opostos.
+> ```text
+>               conceit.  humanas  técnicas
+> estratégico      60%       35%        5%
+> tático           25%       50%       25%
+> operacional       5%       35%       60%
+> ```
+>
+> <mark style="background:#fff88f">As humanas nunca somem</mark>, e as técnicas e as conceituais <mark style="background:rgba(255,0,0,0.25)">andam em sentidos opostos</mark>.
 
 > [!info]- Ponte
 > - [[#Vantagens, etapas e níveis do planejamento]]: os mesmos três níveis aplicados ao planejamento.
@@ -199,9 +203,15 @@ As funções formam um **ciclo**. Para Chiavenato (p. 20), o processo é mais do
 - Alocar recursos **em estruturas** é organização. Para o CESPE, designar recursos **diretamente a indivíduos** é direção.
 
 > [!tip]- Lupa: como decidir organização × direção
-> - Se o objeto é **trabalho, tarefa, recurso ou estrutura**, é organização.
-> - Se o objeto é **gente** (motivar, liderar, designar alguém), é direção.
-> - Na FGV, a "distribuição de tarefas e recursos entre os membros" fica com a **organização**. Foi o que a Q40 de 2023 cobrou.
+> ```text
+> Qual é o objeto?
+> ├─ trabalho, tarefa, recurso
+> │  ou estrutura → ORGANIZAÇÃO
+> └─ gente (motivar, liderar,
+>    designar alguém) → DIREÇÃO
+> ```
+>
+> Na FGV, a "distribuição de tarefas e recursos entre os membros" <mark style="background:rgba(255,0,0,0.25)">fica com a **organização**</mark>. Foi o que a Q40 de 2023 cobrou.
 
 > [!example]- Prova anterior: FGV 2023 · RFB (Gerais) · Q40 (gab. A · oficial)
 > **Trecho usado:** a tabela "O que cabe a cada função", acima. Dividir o trabalho, alocar recursos e definir responsabilidades é organização; motivar, liderar, comunicar e coordenar esforços é direção; padrões, monitoramento e avaliação são controle; missão, objetivos e programação são planejamento.
@@ -408,11 +418,17 @@ Fayol defende a **estrutura linear**: hierarquia vertical e ordens de cima para 
 
 > [!tip]- Lupa: Taylor × Fayol
 > O PDF (p. 15–17) traz o comparativo em quadro, em imagem. As dicas dele, em texto:
-> - Taylor → **tarefas** → abordagem **analítica**, de baixo para cima;
-> - Fayol → **estrutura** → abordagem **sintética**, de cima para baixo;
-> - administração cien**T**ífica = **T**aylor; teoria c**L**ássica = Fayo**L**.
 >
-> Os dois têm em comum: busca da eficiência, sistema fechado, só a organização formal, homo economicus.
+> | | Taylor | Fayol |
+> | --- | --- | --- |
+> | Foco | **tarefas** | **estrutura** |
+> | Abordagem | **analítica** | **sintética** |
+> | Sentido | <mark style="background:rgba(255,0,0,0.25)">de baixo para cima</mark> | <mark style="background:rgba(255,0,0,0.25)">de cima para baixo</mark> |
+> | Letra | cien**T**ífica = **T**aylor | c**L**ássica = Fayo**L** |
+>
+> A de Taylor é a administração científica; a de Fayol, a teoria clássica.
+>
+> **Os dois têm em comum:** busca da eficiência, sistema fechado, só a organização formal, homo economicus.
 
 **Críticas** (Chiavenato, p. 17–18):
 - abordagem simplificada, só com a organização formal;
@@ -715,8 +731,8 @@ Outras ideias do PDF:
 > | --- | --- |
 > | Científica e Clássica | *homo economicus* |
 > | Relações Humanas | homem social |
-> | Estruturalista | homem organizacional |
-> | Comportamental | homem administrativo |
+> | Estruturalista | <mark style="background:rgba(255,0,0,0.25)">homem organizacional</mark> |
+> | Comportamental | <mark style="background:rgba(255,0,0,0.25)">homem administrativo</mark> |
 > | Sistemas | homem funcional |
 > | Contingência | homem complexo |
 >
@@ -791,11 +807,19 @@ O quadro de vantagens e desvantagens de Sobral e Peci (p. 65) é imagem no PDF e
 - **efetividade**: o **impacto**, a transformação da realidade.
 
 > [!tip]- Lupa: eficiência × eficácia × efetividade
-> exemplo ilustrativo (sem lastro, adaptado do exemplo do PDF):
-> - Meta de 1.000 armas recolhidas com R$ 200 mil.
-> - Recolhe as 1.000 gastando R$ 300 mil: **eficaz e ineficiente**.
-> - Recolhe 500 gastando R$ 40 mil: **eficiente e ineficaz**.
-> - Mortes por arma de fogo caem como previsto: **efetiva**, qualquer que tenha sido o custo.
+> Exemplo ilustrativo (sem lastro, adaptado do exemplo do PDF):
+>
+> ```text
+>              armas      gasto
+> META         1.000   R$ 200 mil
+> ───────────────────────────────
+> recolheu     1.000   R$ 300 mil
+>              └─ eficaz e ineficiente
+> recolheu       500   R$  40 mil
+>              └─ eficiente e ineficaz
+> ```
+>
+> Mortes por arma de fogo caem como previsto: <mark style="background:#fff88f">**efetiva**, qualquer que tenha sido o custo</mark>.
 
 > [!info]- Ponte
 > - [[#- Processo organizacional e função administrativa]]: o planejamento como primeira função do PODC.
@@ -835,9 +859,9 @@ O que a nota já tinha (origem anterior a esta ficha, sem página do PDF):
 - O **plano**, resultado do planejamento, responde: *o quê, quando, como, onde e por quem*.
 
 > [!tip]- Lupa: o que a banca troca entre os níveis
-> - "Só o estratégico considera o ambiente externo." O PDF admite as formas "principalmente" ou "fortemente" voltado ao externo.
-> - A eficiência é do **operacional**; a eficácia é preocupação do estratégico e do tático.
-> - Os planos operacionais vêm com a associação certa: **orçamento = dinheiro** e **programa = tempo**. A banca inverte as duas.
+> - "Só o estratégico considera o ambiente externo." O PDF admite as formas <span class="g-cond">"principalmente" ou "fortemente"</span> voltado ao externo.
+> - A eficiência é do **operacional**; a eficácia é preocupação do <span class="g-comp">estratégico e do tático</span>.
+> - Os planos operacionais vêm com a associação certa: <mark style="background:rgba(255,0,0,0.25)">**orçamento = dinheiro** e **programa = tempo**</mark>. A banca inverte as duas.
 
 > [!info]- Ponte
 > - [[#Planejamento baseado em cenários]]: a 3ª etapa de Chiavenato.
@@ -876,7 +900,11 @@ O que a nota já tinha (origem anterior a esta ficha, sem página do PDF):
 - **reativa**: reage sem consistência; é sinal de **fracasso**.
 
 > [!tip]- Lupa: emergente
-> A estratégia emergente é a que **não foi pretendida** e mesmo assim aconteceu. Se o enunciado descreve um padrão que surgiu sem plano, a resposta é "emergente", não "deliberada" nem "não realizada". É a resposta de várias questões da FGV comentadas no PDF.
+> A estratégia emergente é a que <mark style="background:#fff88f">**não foi pretendida** e mesmo assim aconteceu</mark>.
+>
+> Se o enunciado descreve um padrão que surgiu sem plano, a resposta é <mark style="background:rgba(255,0,0,0.25)">"emergente"</mark>, não "deliberada" nem "não realizada".
+>
+> É a resposta de várias questões da FGV comentadas no PDF.
 
 > [!info]- Ponte
 > - [[#Configurações de Mintzberg]]: o mesmo autor, do lado da estrutura.
@@ -915,9 +943,12 @@ Não decide sobre dados concretos, porque lida com o ambiente externo incerto. D
 
 > [!tip]- Lupa: missão × visão
 > Pense no **tempo**, como sugere o PDF (p. 36).
-> - **Presente** é missão: "por que existimos", e a organização já é isso.
-> - **Futuro** é visão: "o que queremos ser", "ser referência em…".
-> - A missão é permanente; a visão muda quando é alcançada ou revista.
+>
+> | | Missão | Visão |
+> | --- | --- | --- |
+> | Tempo | <mark style="background:#fff88f">**presente**</mark> | <mark style="background:rgba(255,0,0,0.25)">**futuro**</mark> |
+> | Fala de | "por que existimos", e a organização já é isso | "o que queremos ser", "ser referência em…" |
+> | Duração | <mark style="background:rgba(255,0,0,0.25)">permanente</mark> | muda quando é alcançada ou revista |
 
 > [!info]- Ponte
 > - [[#Etapas, mapeamento de competências (gap) e integração com a gestão de pessoas]]: a formulação da estratégia abre o ciclo da gestão por competências.
@@ -1055,10 +1086,25 @@ O quadro de Lida com as diferenças entre os dois (p. 55) é imagem e não foi t
 | Fraquezas + Ameaças | **problemas** | **sobrevivência**: redução de custos, desinvestimento, liquidação |
 
 > [!tip]- Lupa: como montar o cruzamento na hora da prova
-> - Comece perguntando se o fator é **interno** (controlável) ou **externo**. Um quadro de pessoal pequeno é fraqueza, não ameaça, porque a organização pode contratar (p. 12).
-> - Nos cenários, **forças** dão alavancagem e vulnerabilidade; **fraquezas** dão limitações e problemas.
-> - Nas estratégias, **oportunidade** pede desenvolvimento ou crescimento; **ameaça** pede manutenção ou sobrevivência.
-> - Na troca mais comum, limitações (Fraquezas + O) vira vulnerabilidade (Forças + A) e vice-versa.
+> **Primeiro, o fator:** é <mark style="background:#fff88f">**interno** (controlável) ou **externo**</mark>? Um quadro de pessoal pequeno é fraqueza, não ameaça, porque a organização pode contratar (p. 12).
+>
+> **Depois, o cruzamento:**
+>
+> ```text
+> CENÁRIOS
+> ├─ forças    → alavancagem e
+> │              vulnerabilidade
+> └─ fraquezas → limitações e
+>                problemas
+>
+> ESTRATÉGIAS
+> ├─ oportunidade → desenvolvimento
+> │                 ou crescimento
+> └─ ameaça       → manutenção
+>                   ou sobrevivência
+> ```
+>
+> **Na troca mais comum,** <mark style="background:rgba(255,0,0,0.25)">limitações</mark> (Fraquezas + O) vira <mark style="background:rgba(255,0,0,0.25)">vulnerabilidade</mark> (Forças + A) e vice-versa.
 
 > [!info]- Ponte
 > - [[#Etapas do planejamento estratégico (Chiavenato × Djalma Oliveira)]]: a análise interna e externa da fase de diagnóstico.
@@ -1095,10 +1141,21 @@ O quadro de Lida com as diferenças entre os dois (p. 55) é imagem e não foi t
 As tabelas da BCG, da GE e da Ansoff são imagens no PDF. Os quadros acima foram montados a partir do texto.
 
 > [!tip]- Lupa: BCG × GE × Ansoff
-> - **BCG**: 2 variáveis, **crescimento** e **participação**, e 4 bichos ou objetos.
-> - **GE**: **atratividade** e **força competitiva**, 9 quadrantes e semáforo.
-> - **Ansoff**: **produto** e **mercado**, novo × existente, voltada ao **crescimento**. "Tudo novo" é diversificação.
-> - ⚠️ "Desenvolvimento de mercado" (Ansoff) não é a "estratégia de desenvolvimento" da SWOT.
+> ```text
+> BCG      crescimento × participação
+>          └─ 4 bichos ou objetos
+>
+> GE       atratividade × força competitiva
+>          └─ 9 quadrantes e semáforo
+>
+> ANSOFF   produto × mercado
+>          (novo × existente)
+>          └─ voltada ao crescimento
+> ```
+>
+> - A **BCG** tem 2 variáveis.
+> - Na **Ansoff**, "tudo novo" é <mark style="background:#fff88f">diversificação</mark>.
+> - ⚠️ "Desenvolvimento de mercado" (Ansoff) <mark style="background:rgba(255,0,0,0.25)">não é</mark> a "estratégia de desenvolvimento" da SWOT.
 
 > [!info]- Ponte
 > - [[#SWOT: fatores, cenários e estratégias]]: o "desenvolvimento" de mercado e de produto aparece nas duas ferramentas.
@@ -1268,8 +1325,25 @@ Arquiteto **constrói** · Agente de mudanças **faz entrar na rotina** · Comun
 
 > [!tip]- Lupa de prova: BSC na FGV: perspectivas e objetivos públicos
 > **O padrão:** as perspectivas do BSC caíram em 2 provas FGV (SEFAZ-AM 2022, Prova II, Q32; ATRFB 2023 Q50 e Q54). A AFRFB 2023 Q41 cobrou outro ponto: as dificuldades de implementação.
-> **A armadilha:** Trocar longo prazo por curto prazo na Financeira, atribuir clima de inovação a Processos Internos (é Aprendizado e Crescimento) ou confundir redução de litígios (Processos Internos) com resultado final.
-> **Como resolver:** Financeira = longo prazo; Aprendizado = pessoas/clima/inovação; Processos Internos = rotinas críticas (ex.: reduzir litígios); na FGV, Clientes orienta metas de operações/logística/marketing.
+>
+> **A armadilha:**
+> - trocar <mark style="background:rgba(255,0,0,0.25)">longo prazo</mark> por curto prazo na Financeira;
+> - atribuir clima de inovação a Processos Internos (<mark style="background:rgba(255,0,0,0.25)">é Aprendizado e Crescimento</mark>);
+> - confundir redução de litígios (Processos Internos) com resultado final.
+>
+> **Como resolver:**
+>
+> ```text
+> Financeira          → longo prazo
+> Aprendizado         → pessoas, clima,
+>                       inovação
+> Processos Internos  → rotinas críticas
+>                       (ex.: reduzir
+>                       litígios)
+> Clientes (na FGV)   → orienta metas de
+>                       operações, logística
+>                       e marketing
+> ```
 
 > [!example]- Prova anterior: FGV 2025 · CAGE-RS (Tarde) · Q69 (gab. E · oficial, definitivo)
 > **Trecho usado:** "Arquiteto | Desenha e conduz a construção do BSC; traduz a estratégia em objetivos, indicadores, metas, iniciativas e mapas estratégicos. Alto executivo ou alguém com…"
@@ -1307,9 +1381,26 @@ Segundo **Mauriti e Macieira (2010)**, os indicadores são a face mais represent
 | **Meta** | índice orientado por um indicador, em relação a um padrão de comparação, **a ser alcançado em certo período** |
 
 > [!tip]- Lupa: os 5 componentes
-> **A ideia:** a medida diz **o que** se conta; a fórmula, **como**; o índice, **quanto está hoje**; o padrão, **quanto basta**; a meta, **quanto se quer chegar** e até quando.
-> **Passo a passo** (exemplo do PDF, p. 27): medida = quantidade de acertos; índice = 50 (hoje); padrão de comparação = 80 (aprova); meta = 85 (escolhe a lotação). Fórmula só haveria se as questões tivessem pesos diferentes.
-> **Erro clássico:** a questão da p. 27–28 trocou os conceitos par a par (medida × índice, fórmula × medida, índice × fórmula, padrão × fórmula); só a definição de **meta** estava certa.
+> **A ideia:** cada componente responde a uma pergunta.
+>
+> ```text
+> medida  → O QUE se conta
+> fórmula → COMO se conta
+> índice  → QUANTO está hoje
+> padrão  → QUANTO basta
+> meta    → QUANTO se quer chegar
+>           e até quando
+> ```
+>
+> **Passo a passo** (exemplo do PDF, p. 27):
+> - medida = quantidade de acertos;
+> - índice = 50 (hoje);
+> - padrão de comparação = 80 (aprova);
+> - meta = 85 (escolhe a lotação).
+>
+> Fórmula <span class="g-cond">só haveria se as questões tivessem pesos diferentes</span>.
+>
+> **Erro clássico:** a questão da p. 27–28 trocou os conceitos par a par (medida × índice, fórmula × medida, índice × fórmula, padrão × fórmula); <mark style="background:rgba(255,0,0,0.25)">só a definição de **meta** estava certa</mark>.
 
 > [!info]- Ponte
 > - [[#Etapas do processo de controle]]: o padrão de comparação é o que a 1ª etapa do controle fixa.
@@ -1335,9 +1426,20 @@ Segundo **Mauriti e Macieira (2010)**, os indicadores são a face mais represent
 **Qualidades desejáveis segundo o TCU** (p. 33–34): validade/representatividade (foco no **produto**), comparabilidade, estabilidade, **homogeneidade** (só variáveis homogêneas: custo médio por **tipo** de auditoria), praticidade, **independência** (mede o atribuível às ações, sem influência de fatores externos), confiabilidade (avaliadores diferentes chegam ao mesmo resultado), **seletividade** (número equilibrado), simplicidade/compreensão, completude/cobertura, economicidade, acessibilidade, tempestividade, objetividade.
 
 > [!tip]- Lupa: essencial × complementar
-> **A ideia:** as 4 essenciais respondem se o indicador **serve** (utilidade), **mede o certo** (validade), **é crível** (confiabilidade) e **tem dado** (disponibilidade). O resto melhora o indicador, mas depende da situação.
+> **A ideia:** <mark style="background:#fff88f">as 4 essenciais</mark> respondem às perguntas abaixo. O resto melhora o indicador, mas depende da situação.
+>
+> ```text
+> utilidade       → ele serve?
+> validade        → mede o certo?
+> confiabilidade  → é crível?
+> disponibilidade → tem dado?
+> ```
+>
 > **Passo a passo:** decore as essenciais como "**U**ma **V**ez **C**onfiável, **D**isponível" e trate o restante como complementar.
-> **Erro clássico:** a banca põe sensibilidade, simplicidade ou economicidade no rol das essenciais, ou mistura a lista do Manual com a do TCU (homogeneidade, independência e seletividade são do TCU).
+>
+> **Erro clássico:**
+> - a banca põe sensibilidade, simplicidade ou economicidade no rol das essenciais;
+> - ou mistura a lista do Manual com a do TCU (<mark style="background:rgba(255,0,0,0.25)">homogeneidade, independência e seletividade são do TCU</mark>).
 
 ### Construção de indicadores: etapas, variáveis e mitos
 - [ ] status [dom:: 0] [peso:: 2]
@@ -1386,8 +1488,25 @@ O Guia Referencial (p. 42–43) mede o desempenho em **6 dimensões**:
 
 > [!tip]- Lupa: qual E é esse?
 > **A ideia:** os 3 Es de **esforço** olham para dentro (recurso, ação, padrão); os 3 de **resultado** olham para o que sai (relação custo-produto, entrega, impacto).
-> **Passo a passo** (exemplo do PDF, p. 44): campanha de desarmamento para recolher 1.000 armas com 100 servidores e R$ 200 mil, esperando reduzir em 50% as mortes por arma de fogo. Recolheu as 1.000 com 150 servidores e R$ 300 mil → **eficaz e ineficiente**. Recolheu 500 com 20 servidores e R$ 40 mil → **eficiente e ineficaz**. Em qualquer caso, se as mortes caíram 50% → **efetiva**.
-> **Erro clássico:** ligar a eficiência só aos produtos (ela liga insumos **e** produtos), tratar economicidade como sinônimo de eficiência (economicidade olha só o insumo) ou pôr a excelência entre as dimensões de resultado.
+>
+> **Passo a passo** (exemplo do PDF, p. 44): campanha de desarmamento, esperando reduzir em 50% as mortes por arma de fogo.
+>
+> ```text
+>            armas  servidores    gasto
+> previsto   1.000     100     R$ 200 mil
+> ──────────────────────────────────────
+> recolheu   1.000     150     R$ 300 mil
+>            └─ eficaz e ineficiente
+> recolheu     500      20     R$  40 mil
+>            └─ eficiente e ineficaz
+> ```
+>
+> Em qualquer caso, se as mortes caíram 50% → <mark style="background:#fff88f">**efetiva**</mark>.
+>
+> **Erro clássico:**
+> - ligar a eficiência só aos produtos (<mark style="background:rgba(255,0,0,0.25)">ela liga insumos **e** produtos</mark>);
+> - tratar economicidade como sinônimo de eficiência (economicidade <span class="g-cond">olha só o insumo</span>);
+> - pôr a excelência entre as dimensões de resultado.
 
 > [!info]- Ponte
 > - [[#Planejamento, filosofias de Ackoff e princípios]]: eficiência × eficácia × efetividade, já explicadas lá (não repetidas aqui).
@@ -1415,8 +1534,17 @@ O Guia Referencial (p. 42–43) mede o desempenho em **6 dimensões**:
 | Tempo | **lag** (de resultado) × **lead** (de tendência, direcionadores) |
 
 > [!tip]- Lupa: lag × lead
-> **A ideia:** o **lag** mede o que já terminou: mostra o desempenho até ali, e o desvio só se corrige no próximo ciclo. O **lead** mede a atividade que **induz** o resultado futuro: ainda dá tempo de agir.
-> **Passo a passo** (exemplo do PDF, p. 53): meta de 10 carros por mês, que exige 40 atendimentos (1 venda a cada 4). No dia 15, o vendedor atendeu 10 clientes e vendeu 2. O **número de atendimentos** é lead: ainda cabe uma campanha para atrair clientes. As **vendas do mês passado** são lag: nada mais a fazer.
+> **A ideia:**
+>
+> | | Lag | Lead |
+> | --- | --- | --- |
+> | Mede | o que já terminou: o desempenho até ali | a atividade que **induz** o resultado futuro |
+> | Correção | <mark style="background:rgba(255,0,0,0.25)">só no próximo ciclo</mark> | <mark style="background:#fff88f">ainda dá tempo de agir</mark> |
+>
+> **Passo a passo** (exemplo do PDF, p. 53): meta de 10 carros por mês, que exige 40 atendimentos (1 venda a cada 4). No dia 15, o vendedor atendeu 10 clientes e vendeu 2.
+> - O **número de atendimentos** é lead: ainda cabe uma campanha para atrair clientes.
+> - As **vendas do mês passado** são lag: nada mais a fazer.
+>
 > **Erro clássico:** chamar de "indicador de resultado" o lead, ou dizer que o lag permite corrigir o período em curso.
 
 > [!info]- Ponte
@@ -1509,7 +1637,10 @@ Exemplos (p. 69): NPS (satisfação e lealdade), retenção de clientes, ROI, cr
 - **Horizontal**: cria mais **unidades no mesmo nível**, ou seja, é a **departamentalização**.
 
 > [!tip]- Lupa: vertical × horizontal
-> Vertical cresce "para cima" (mais chefes acima de chefes); horizontal cresce "para os lados" (mais departamentos lado a lado). A departamentalização é sempre a especialização horizontal.
+> - **Vertical** cresce "para cima": mais chefes acima de chefes.
+> - **Horizontal** cresce "para os lados": mais departamentos lado a lado.
+>
+> A departamentalização é <mark style="background:rgba(255,0,0,0.25)">sempre a especialização horizontal</mark>.
 
 > [!info]- Ponte
 > - [[#Escola Administração Científica]]: Taylor e a divisão do trabalho como fonte de eficiência.
@@ -1540,13 +1671,15 @@ Exemplos (p. 69): NPS (satisfação e lealdade), retenção de clientes, ROI, cr
 > **Lastro:** [[FGV 2023 - RFB - Auditor-Fiscal (Gerais)#Q42]]
 
 > [!tip]- Lupa: qual tipo é qual, pela palavra-chave
-> - **função, especialista, introversão, estável** → funcional
-> - **produto, inovação, duplicação de custo, divisão** → produto
-> - **cliente, extroversão** → clientela
-> - **fase, fluxo, layout, tecnologia fixa** → processo
-> - **temporário, resultado único, equipe se desfaz** → projetos
-> - **região, preferência local, empresa dispersa** → territorial
-> - **dois chefes, unidade de comando quebrada** → matricial
+> | Palavra-chave | Tipo |
+> | --- | --- |
+> | função, especialista, <mark style="background:rgba(255,0,0,0.25)">introversão</mark>, estável | **funcional** |
+> | produto, inovação, duplicação de custo, divisão | **produto** |
+> | cliente, <mark style="background:rgba(255,0,0,0.25)">extroversão</mark> | **clientela** |
+> | fase, fluxo, layout, tecnologia fixa | **processo** |
+> | temporário, resultado único, equipe se desfaz | **projetos** |
+> | região, preferência local, empresa dispersa | **territorial** |
+> | dois chefes, <mark style="background:#fff88f">unidade de comando quebrada</mark> | **matricial** |
 
 > [!info]- Ponte
 > - [[#- Gestão de Projetos e PMBOK]]: projeto como esforço temporário de resultado único.
@@ -1568,7 +1701,14 @@ Exemplos (p. 69): NPS (satisfação e lealdade), retenção de clientes, ROI, cr
 **Cadeia de comando** (p. 9): a linha contínua de autoridade do topo à base; diz **a quem se reporta**. Anda junto da **unidade de comando** (Fayol): cada um responde a **um só chefe**.
 
 > [!tip]- Lupa: a conta da amplitude
-> exemplo ilustrativo (sem lastro): 200 funcionários com amplitude 10 pedem menos camadas de chefia do que 200 com amplitude 5. Amplitude e número de níveis andam em sentidos opostos.
+> Exemplo ilustrativo (sem lastro), com 200 funcionários:
+>
+> ```text
+> amplitude 10 → menos camadas de chefia
+> amplitude  5 → mais camadas de chefia
+> ```
+>
+> Amplitude e número de níveis andam em <mark style="background:rgba(255,0,0,0.25)">sentidos opostos</mark>.
 
 > [!info]- Ponte
 > - [[#Departamentalização: tipos, vantagens e desvantagens]]: a matricial é o caso clássico de quebra da unidade de comando.
@@ -1594,9 +1734,23 @@ Se a questão reproduzir um dos autores, siga o autor.
 **Desconcentração** (p. 43): separação **física** das atividades em instalações distantes umas das outras. Não é transferência de poder de decidir.
 
 > [!tip]- Lupa: três palavras parecidas
-> - **Descentralização**: o poder de decidir desce na estrutura, de forma estável (é desenho da organização).
-> - **Delegação**: um chefe passa autoridade a um subordinado, para uma tarefa (é ato pessoa a pessoa).
-> - **Desconcentração**: as atividades se espalham fisicamente em lugares diferentes.
+> ```text
+> DESCENTRALIZAÇÃO
+>   o poder de decidir desce na estrutura
+>   └─ estável: desenho da organização
+>
+> DELEGAÇÃO
+>   um chefe passa autoridade a um
+>   subordinado, para uma tarefa
+>   └─ ato pessoa a pessoa
+>
+> DESCONCENTRAÇÃO
+>   as atividades se espalham fisicamente
+>   └─ em lugares diferentes
+> ```
+>
+> Descentralização é da estrutura; <mark style="background:rgba(255,0,0,0.25)">delegação é de pessoa a pessoa</mark>.
+>
 > O quadro comparativo da p. 43 do PDF é imagem; a distinção acima segue as definições citadas na p. 44.
 
 > [!info]- Ponte
@@ -1676,9 +1830,18 @@ O quadro da p. 56 é imagem; os traços acima saem do texto da p. 56 e das quest
 - Para Maximiano, Weber resume a burocracia em <span class="g-num">**3 características**</span>: <mark style="background:#fff88f">formalidade, impessoalidade e profissionalismo</mark> (p. 80). Ele e algumas bancas tratam "organização formal moderna" como sinônimo de burocracia (p. 78–79), com os princípios: divisão do trabalho, especialização, hierarquia, distribuição de autoridade e responsabilidade, amplitude administrativa e racionalismo (p. 81).
 
 > [!tip]- Lupa: linear × funcional × linha-staff
+> ```text
+> LINEAR        FUNCIONAL       LINHA-STAFF
+>
+>  chefe      chefe    chefe    chefe ── staff
+>    │          └───┬────┘        │
+>    ▼              ▼             ▼
+> equipe         equipe        equipe
+> ```
+>
 > - Linear = **um chefe** só, de cima para baixo.
 > - Funcional = **vários chefes**, um por especialidade.
-> - Linha-staff = um chefe só (linha) **com conselheiros** (staff) que opinam mas não mandam.
+> - Linha-staff = um chefe só (linha) **com conselheiros** (staff) que <mark style="background:rgba(255,0,0,0.25)">opinam mas não mandam</mark>.
 
 > [!info]- Ponte
 > - [[P1 - Administração e Governança Pública#Modelos de administração pública: patrimonialista, burocrático, gerencial]]: o modelo burocrático no setor público.
@@ -1703,7 +1866,22 @@ O quadro da p. 56 é imagem; os traços acima saem do texto da p. 56 e das quest
 ⚠️ Mintzberg descreve **5** configurações e só no fim do livro sugere a **6ª** (missionária); Chiavenato fala em 5 (p. 90–91). Aceite 5 ou 6, conforme a banca.
 
 > [!tip]- Lupa: amarrar mecanismo e parte-chave
-> Cada configuração "puxa" para a parte que domina o seu mecanismo: quem padroniza processos é a tecnoestrutura (mecanizada); quem chega já padronizado pela formação é o profissional do núcleo (profissional); quem cobra resultado das divisões é a linha intermediária (divisionalizada); quem se ajusta entre si são os especialistas da assessoria (adhocracia).
+> Cada configuração "puxa" para a parte que domina <mark style="background:#fff88f">o seu mecanismo</mark>:
+>
+> ```text
+> padroniza processos
+> └─ tecnoestrutura → MECANIZADA
+>
+> já chega padronizado pela formação
+> └─ profissional do núcleo → PROFISSIONAL
+>
+> cobra resultado das divisões
+> └─ linha intermediária → DIVISIONALIZADA
+>
+> ajustam-se entre si
+> └─ especialistas da assessoria
+>    → ADHOCRACIA
+> ```
 
 > [!info]- Ponte
 > - [[#Tipos de estrutura organizacional]]: estrutura simples, adhocrática e burocrática aparecem também lá.
@@ -1739,7 +1917,20 @@ O quadro da p. 56 é imagem; os traços acima saem do texto da p. 56 e das quest
 | **Pessoal** | características individuais |
 
 > [!tip]- Lupa: poder do cargo × poder da pessoa
-> Legítimo, coercitivo e de recompensa nascem da **posição** (o chefe tem mesmo sem ser admirado). Competência e referência nascem da **pessoa** (o colega sem cargo pode ter). Banca troca "referência" por "legítimo" quando descreve alguém seguido por admiração.
+> ```text
+> Nasce da POSIÇÃO
+> ├─ legítimo
+> ├─ coercitivo
+> └─ de recompensa
+>    (o chefe tem mesmo sem ser admirado)
+>
+> Nasce da PESSOA
+> ├─ competência
+> └─ referência
+>    (o colega sem cargo pode ter)
+> ```
+>
+> Banca troca <mark style="background:rgba(255,0,0,0.25)">"referência"</mark> por "legítimo" quando descreve alguém seguido por admiração.
 
 > [!info]- Ponte
 > - [[#- Processo organizacional e função administrativa]]: direção é o "D" do PODC.
@@ -1791,7 +1982,14 @@ Conclusão: **não há um melhor estilo**; na prática o líder usa os três con
 ⚠️ <mark style="background:rgba(255,0,0,0.25)">O ideal de Blake e Mouton é o 9.9, não o 5.5.</mark> E o 1º número é a **produção**, o 2º as **pessoas**.
 
 > [!tip]- Lupa: as duas dimensões que se repetem
-> Ohio (iniciação × consideração), Michigan (tarefa × pessoas), Blake e Mouton (produção × pessoas) e, adiante, Hersey e Blanchard, Fiedler e Reddin olham o mesmo par: **tarefa** e **gente**. O que muda é se há um estilo ideal (comportamentais) ou se depende da situação (contingenciais).
+> Todos olham o mesmo par: <mark style="background:#fff88f">**tarefa** e **gente**</mark>.
+>
+> - Ohio: iniciação × consideração.
+> - Michigan: tarefa × pessoas.
+> - Blake e Mouton: produção × pessoas.
+> - Adiante, Hersey e Blanchard, Fiedler e Reddin.
+>
+> **O que muda:** há um estilo ideal (<mark style="background:rgba(255,0,0,0.25)">comportamentais</mark>) ou depende da situação (<mark style="background:rgba(255,0,0,0.25)">contingenciais</mark>).
 
 > [!info]- Ponte
 > - [[#Teorias contingenciais (situacionais)]]: quando o "melhor estilo" passa a depender da situação.
@@ -1831,7 +2029,15 @@ Conclusão: **não há um melhor estilo**; na prática o líder usa os três con
 **Continuum de Tannenbaum e Schmidt** (p. 45–46): o comportamento vai de **centrado no chefe** (usa a autoridade) a **centrado no subordinado** (dá liberdade). A escolha pesa **3 forças**: no **gestor** (valores, confiança nos subordinados), nos **subordinados** (experiência, vontade de assumir responsabilidade) e na **situação** (problema, tempo, cultura da empresa).
 
 > [!tip]- Lupa: Fiedler × Hersey e Blanchard
-> Fiedler: o **líder não muda**; casa-se o líder certo com a situação. Hersey e Blanchard: o **líder muda** de estilo conforme a maturidade de cada liderado. Na maturidade, "M2 motivado mas incapaz" pede persuadir; "M3 capaz mas desmotivado" pede compartilhar.
+> - **Fiedler:** <mark style="background:rgba(255,0,0,0.25)">o **líder não muda**</mark>; casa-se o líder certo com a situação.
+> - **Hersey e Blanchard:** <mark style="background:rgba(255,0,0,0.25)">o **líder muda**</mark> de estilo conforme a maturidade de cada liderado.
+>
+> **Na maturidade:**
+>
+> ```text
+> M2  motivado mas incapaz    → persuadir
+> M3  capaz mas desmotivado   → compartilhar
+> ```
 
 > [!info]- Ponte
 > - [[#Teorias de processo]]: metas, expectativas e recompensas do lado de quem é liderado.
@@ -1857,7 +2063,12 @@ Conclusão: **não há um melhor estilo**; na prática o líder usa os três con
 **Confiança** (Robbins, p. 56–57): expectativa de que o outro não agirá de forma oportunista. Dimensões: **integridade** (a mais crítica), competência, consistência, lealdade e abertura. Tipos: baseada na **intimidação** (medo; frágil), no **conhecimento** (previsibilidade; a mais comum nas organizações) e na **identificação** (conexão emocional; o nível mais alto).
 
 > [!tip]- Lupa: transacional × transformacional
-> Transacional = **"faça a meta e ganhe o bônus"** (troca, controle, exceção). Transformacional = **"vamos mudar isto juntos"** (inspiração, visão, crescimento do liderado). FGV gosta de pôr traço de uma na outra.
+> | Transacional | Transformacional |
+> | --- | --- |
+> | **"faça a meta e ganhe o bônus"** | **"vamos mudar isto juntos"** |
+> | <mark style="background:#fff88f">troca</mark>, controle, <mark style="background:rgba(255,0,0,0.25)">exceção</mark> | <mark style="background:rgba(255,0,0,0.25)">inspiração</mark>, visão, crescimento do liderado |
+>
+> FGV gosta de pôr traço de uma na outra.
 
 > [!info]- Ponte
 > - [[#- Grupos e equipes de trabalho]]: o líder e a equipe.
@@ -1916,9 +2127,27 @@ Conclusão: **não há um melhor estilo**; na prática o líder usa os três con
 | **4. Correção / realimentação / feedback** | corrige os desvios negativos e reforça os positivos |
 
 > [!tip]- Lupa: as 4 etapas
-> **A ideia:** sem padrão não há medida que signifique algo; sem comparação a medida não vira decisão; sem correção o controle é só registro.
-> **Passo a passo** (exemplo do PDF, p. 11): o concurseiro fixa a meta de 80 acertos em 100 (padrão) → faz um simulado (medição) → acerta 50 e confronta com os 80 (comparação) → aumenta as horas de estudo e as revisões (correção).
-> **Erro clássico:** alternativas com etapas inventadas ("ajuste dos instrumentos", "identificação da situação-problema") ou fora de ordem. Na AOCP (MP-BA 2013, p. 11–12), a certa era: parâmetros → medição do desempenho real → comparação → medidas corretivas, "ajustando o desempenho **ou os parâmetros**".
+> **A ideia:** sem padrão não há medida que signifique algo; sem comparação a medida não vira decisão; <mark style="background:#fff88f">sem correção o controle é só registro</mark>.
+>
+> **Passo a passo** (exemplo do PDF, p. 11):
+>
+> ```text
+> PADRÃO      concurseiro fixa a meta:
+>    │        80 acertos em 100
+>    ▼
+> MEDIÇÃO     faz um simulado
+>    │
+>    ▼
+> COMPARAÇÃO  acerta 50 e confronta
+>    │        com os 80
+>    ▼
+> CORREÇÃO    aumenta as horas de estudo
+>             e as revisões
+> ```
+>
+> **Erro clássico:** alternativas com etapas inventadas ("ajuste dos instrumentos", "identificação da situação-problema") ou fora de ordem.
+>
+> Na AOCP (MP-BA 2013, p. 11–12), a certa era: parâmetros → medição do desempenho real → comparação → medidas corretivas, "ajustando o desempenho <mark style="background:rgba(255,0,0,0.25)">**ou os parâmetros**</mark>".
 
 > [!info]- Ponte
 > - [[#- Processo organizacional e função administrativa]]: o resumo do capítulo já lista as 4 etapas sob "Controlar".
@@ -1940,8 +2169,23 @@ Como o planejamento ocorre nos 3 níveis, o controle também (Chiavenato, PDF p.
 ⚠️ **Controle orçamentário** (p. 15): <mark style="background:rgba(255,0,0,0.25)">**Chiavenato** o põe no controle **tático**</mark> (embora diga que orçamento é planejamento operacional); **Sobral e Peci**, no **operacional**. Aceite os dois conforme o contexto. O CESPE (TCE-PA 2016) deu como certo o orçamentário "nos níveis intermediários" como tático.
 
 > [!tip]- Lupa: qual nível é esse?
-> **A ideia:** pergunte **o que está sendo avaliado**. Organização inteira ou missão → estratégico; uma área → tático; uma tarefa ou processo de uma pessoa ou grupo → operacional.
-> **Passo a passo** (FGV, CM Salvador 2017, p. 16–17): "No nível tático, o foco do controle está..." → certa: **desempenho de unidades ou áreas**. As outras alternativas eram os outros níveis: capacidade de inovação, grau de realização da missão e desempenho financeiro global (estratégico); atividades e processos atribuídos a pessoas ou grupos (operacional).
+> **A ideia:** pergunte <mark style="background:#fff88f">**o que está sendo avaliado**</mark>.
+>
+> ```text
+> O que está sendo avaliado?
+> ├─ organização inteira ou missão
+> │    └─ ESTRATÉGICO
+> ├─ uma área
+> │    └─ TÁTICO
+> └─ tarefa ou processo de uma
+>    pessoa ou grupo
+>      └─ OPERACIONAL
+> ```
+>
+> **Passo a passo** (FGV, CM Salvador 2017, p. 16–17): "No nível tático, o foco do controle está..." → certa: <mark style="background:rgba(255,0,0,0.25)">**desempenho de unidades ou áreas**</mark>. As outras alternativas eram os outros níveis:
+> - estratégico: capacidade de inovação, grau de realização da missão e desempenho financeiro global;
+> - operacional: atividades e processos atribuídos a pessoas ou grupos.
+>
 > **Erro clássico:** atribuir ao tático o que é "institucional" ou "a empresa em sua totalidade" (AOCP, FUNPAPA 2018, p. 17–18: assertiva errada).
 
 > [!info]- Ponte
@@ -1962,8 +2206,22 @@ Como o planejamento ocorre nos 3 níveis, o controle também (Chiavenato, PDF p.
 ⚠️ O posterior **não corrige o desempenho atual** (a atividade já acabou): identifica as causas para corrigir as ações **futuras** (AOCP, EBSERH 2015, p. 20).
 
 > [!tip]- Lupa: entrada, processo, saída
-> **A ideia:** cada momento vigia um pedaço do sistema. Antes de começar só há insumo para inspecionar; durante, só o processo; depois, só o resultado.
-> **Passo a passo** (CCV-UFC 2017, p. 19): "O controle simultâneo está relacionado com os processos" → certa. "O feedback antecipa os problemas" → errada (quem antecipa é o preventivo). "O feedback corrige os problemas conforme ocorrem" → errada (é o simultâneo).
+> **A ideia:** cada momento vigia só um pedaço do sistema.
+>
+> ```text
+> ANTES        DURANTE      DEPOIS
+>   │             │            │
+> insumo  ───→ processo ───→ resultado
+>   │             │            │
+> preventivo   simultâneo   posterior
+>                           (feedback)
+> ```
+>
+> **Passo a passo** (CCV-UFC 2017, p. 19):
+> - "O controle simultâneo está relacionado com os processos" → certa.
+> - "O feedback antecipa os problemas" → errada (<mark style="background:rgba(255,0,0,0.25)">quem antecipa é o preventivo</mark>).
+> - "O feedback corrige os problemas conforme ocorrem" → errada (<mark style="background:rgba(255,0,0,0.25)">é o simultâneo</mark>).
+>
 > **Erro clássico:** a banca troca "feedback" (posterior) por "corrige enquanto acontece" (simultâneo), ou liga o preventivo às saídas.
 
 > [!info]- Ponte
@@ -2070,9 +2328,25 @@ Como o planejamento ocorre nos 3 níveis, o controle também (Chiavenato, PDF p.
 **As 8 dimensões de Garvin** (p. 14–15), para medir e comparar a qualidade: **desempenho** (atributos básicos), **características** secundárias (o "algo a mais"), **conformidade**, **durabilidade** (vida útil), **confiabilidade** (probabilidade de não falhar num período), **estética**, **assistência técnica** (atendimento, pós-venda) e **qualidade percebida** (imagem, reputação da marca).
 
 > [!tip]- Lupa: abordagens × dimensões de Garvin
-> **A ideia:** as **abordagens** (5) são modos de **definir** qualidade; as **dimensões** (8) são critérios para **medir** um produto.
-> **Passo a passo:** "quanto mais funções, melhor" é abordagem do produto; "atendeu à especificação" é da produção; "serve para mim" é do usuário; "vale o que custa" é do valor. Já "não quebra no período" é a dimensão confiabilidade, e "dura muitos anos" é durabilidade.
-> **Erro clássico:** aceitar "custo", "produtividade" ou "valor agregado" como dimensão de Garvin, ou trocar confiabilidade (não falhar) por durabilidade (tempo de vida).
+> **A ideia:** as **abordagens** (5) são modos de <mark style="background:#fff88f">**definir** qualidade</mark>; as **dimensões** (8) são critérios para <mark style="background:rgba(255,0,0,0.25)">**medir** um produto</mark>.
+>
+> ```text
+> ABORDAGENS
+> ├─ quanto mais funções, melhor → produto
+> ├─ atendeu à especificação → produção
+> ├─ serve para mim → usuário
+> └─ vale o que custa → valor
+>
+> DIMENSÕES
+> ├─ não quebra no período
+> │    └─ confiabilidade
+> └─ dura muitos anos
+>      └─ durabilidade
+> ```
+>
+> **Erro clássico:**
+> - aceitar "custo", "produtividade" ou "valor agregado" como dimensão de Garvin;
+> - trocar <mark style="background:rgba(255,0,0,0.25)">confiabilidade (não falhar)</mark> por durabilidade (tempo de vida).
 
 > [!info]- Ponte
 > - [[#ISO 9000 e princípios da gestão da qualidade]]: a família ISO 9000 e os 7 princípios estão lá; este PDF repete o mesmo conteúdo (p. 106–108).
@@ -2092,9 +2366,23 @@ Como o planejamento ocorre nos 3 níveis, o controle também (Chiavenato, PDF p.
 **As 3 eras de Maximiano** (p. 19): inspeção; controle estatístico; **qualidade total**, que junta a garantia da qualidade e a qualidade total de Garvin.
 
 > [!tip]- Lupa: em que era estou?
-> **A ideia:** a pergunta-chave é **quem** inspeciona e **quanto** se inspeciona.
-> **Passo a passo:** tudo, no fim da linha → inspeção; amostra, no fim da linha → controle estatístico; prevenir em todas as etapas → garantia; cliente e estratégia, com a cúpula → gestão estratégica.
-> **Erro clássico:** pôr a **amostragem** na era da inspeção, ou a **prevenção** já no controle estatístico (ali ela só começa).
+> **A ideia:** a pergunta-chave é **quem** inspeciona e <mark style="background:#fff88f">**quanto** se inspeciona</mark>.
+>
+> ```text
+> tudo, no fim da linha
+> └─ INSPEÇÃO
+>
+> amostra, no fim da linha
+> └─ CONTROLE ESTATÍSTICO
+>
+> prevenir em todas as etapas
+> └─ GARANTIA
+>
+> cliente e estratégia, com a cúpula
+> └─ GESTÃO ESTRATÉGICA
+> ```
+>
+> **Erro clássico:** pôr a <mark style="background:rgba(255,0,0,0.25)">**amostragem**</mark> na era da inspeção, ou a <mark style="background:rgba(255,0,0,0.25)">**prevenção**</mark> já no controle estatístico (ali ela só começa).
 
 ### Gurus da qualidade
 - [ ] status [dom:: 0] [peso:: 2]
@@ -2122,9 +2410,24 @@ Como o planejamento ocorre nos 3 níveis, o controle também (Chiavenato, PDF p.
 **Crosby: alguns dos 14 pontos** (p. 29): comprometimento da alta gestão; levantar os custos da **não qualidade**; planejar o programa e instaurar o **dia do zero defeito**; reconhecer publicamente, **sem** premiação financeira; círculos de qualidade.
 
 > [!tip]- Lupa: Deming × Juran × Crosby
-> **A ideia:** cada um tem uma "palavra" própria. Deming é **PDCA e 14 pontos**; Juran é **adequação ao uso, trilogia e custos**; Crosby é **zero defeito e conformidade**.
-> **Passo a passo:** "fazer certo da primeira vez" → Crosby; "custos evitáveis × inevitáveis" → Juran; "eliminar slogans como defeito zero" → Deming, que **critica** a ideia de Crosby; "círculos da qualidade" → Ishikawa; "perda mesmo dentro da tolerância" → Taguchi.
-> **Erro clássico:** dar a Deming a criação do PDCA (quem criou foi Shewhart; Deming aprimorou e difundiu) ou dar a Juran o conceito de conformidade (é de Crosby).
+> **A ideia:** cada um tem uma "palavra" própria.
+> - Deming é **PDCA e 14 pontos**.
+> - Juran é **adequação ao uso, trilogia e custos**.
+> - Crosby é **zero defeito e conformidade**.
+>
+> **Passo a passo:**
+>
+> | A frase | O guru |
+> | --- | --- |
+> | "fazer certo da primeira vez" | Crosby |
+> | "custos evitáveis × inevitáveis" | Juran |
+> | "eliminar slogans como defeito zero" | Deming, que **critica** a ideia de Crosby |
+> | "círculos da qualidade" | Ishikawa |
+> | "perda mesmo dentro da tolerância" | Taguchi |
+>
+> **Erro clássico:**
+> - dar a Deming a criação do PDCA (<mark style="background:rgba(255,0,0,0.25)">quem criou foi Shewhart</mark>; Deming aprimorou e difundiu);
+> - dar a Juran o conceito de conformidade (<mark style="background:rgba(255,0,0,0.25)">é de Crosby</mark>).
 
 > [!warning]- Pendência
 > A lista das 7 ferramentas atribuída a Ishikawa na p. 30 (com "diagramas de escada" e "fluxos de controle") não bate com a lista usual nem com as ferramentas das p. 35–41; conferir em fonte primária antes de cobrar a lista exata. O resumo das eras de Carvalho (p. 19–21) e os quadros dos gurus (p. 31–34) são imagem.
@@ -2146,8 +2449,19 @@ Como o planejamento ocorre nos 3 níveis, o controle também (Chiavenato, PDF p.
 
 > [!tip]- Lupa: ferramenta certa para cada pergunta
 > **A ideia:** a FGV descreve o objetivo e pede a ferramenta (RFB 2023, Q43).
-> **Passo a passo:** "limites mínimo e máximo de variabilidade" → gráfico de controle; "mapear o processo e achar gargalos" → fluxograma; "identificar e hierarquizar causas" → Ishikawa; "priorizar os fatores de maior impacto" → Pareto; "como dois fatores se relacionam" → dispersão; "quantas vezes ocorreu" → folha de verificação.
-> **Erro clássico:** trocar **Pareto** (prioriza causas pelo peso) por **Ishikawa** (levanta e organiza as causas), ou **histograma** (distribuição de uma variável) por **dispersão** (relação entre duas).
+>
+> | O objetivo | A ferramenta |
+> | --- | --- |
+> | "limites mínimo e máximo de variabilidade" | gráfico de controle |
+> | "mapear o processo e achar gargalos" | fluxograma |
+> | "identificar e hierarquizar causas" | Ishikawa |
+> | "priorizar os fatores de maior impacto" | Pareto |
+> | "como dois fatores se relacionam" | dispersão |
+> | "quantas vezes ocorreu" | folha de verificação |
+>
+> **Erro clássico:**
+> - trocar **Pareto** (<mark style="background:rgba(255,0,0,0.25)">prioriza causas pelo peso</mark>) por **Ishikawa** (levanta e organiza as causas);
+> - trocar **histograma** (distribuição de uma variável) por **dispersão** (<mark style="background:rgba(255,0,0,0.25)">relação entre duas</mark>).
 
 > [!info]- Ponte
 > - [[#Mapeamento e modelagem; fluxogramas]]: fluxograma (vertical, administrativo, global) e Ishikawa 6M/4M; o PDF repete o fluxograma de Cury nas p. 48–58.
@@ -2196,9 +2510,21 @@ Como o planejamento ocorre nos 3 níveis, o controle também (Chiavenato, PDF p.
 **PDSA** (p. 46): Deming trocou o *Check* por **Study**, porque "verificar" é raso; é preciso **estudar** as consequências do planejamento e da execução para achar as causas dos resultados.
 
 > [!tip]- Lupa: genérico × funcional
-> **A ideia:** os dois olham para fora do ramo; o funcional recorta **uma função**.
-> **Passo a passo:** a montadora que estuda todo o processo produtivo de uma fabricante de aviões faz benchmarking genérico; a que estuda só o atendimento ao cliente de uma fabricante de TVs faz o funcional (exemplos do PDF, p. 43).
-> **Erro clássico:** chamar de competitivo a comparação com empresa de outro ramo; competitivo exige **concorrente**.
+> **A ideia:** os dois olham para fora do ramo; o funcional recorta <mark style="background:#fff88f">**uma função**</mark>.
+>
+> **Passo a passo** (exemplos do PDF, p. 43):
+>
+> ```text
+> A montadora estuda...
+> ├─ todo o processo produtivo de uma
+> │  fabricante de aviões
+> │    └─ GENÉRICO
+> └─ só o atendimento ao cliente de
+>    uma fabricante de TVs
+>      └─ FUNCIONAL
+> ```
+>
+> **Erro clássico:** chamar de competitivo a comparação com empresa de outro ramo; competitivo <mark style="background:rgba(255,0,0,0.25)">exige **concorrente**</mark>.
 
 > [!info]- Ponte
 > - [[#Melhoria contínua: Lean, TQM, PDCA, Seis Sigma e MAMP]]: PDCA e Seis Sigma (DMAIC × DMADV, 3,4 defeitos por milhão), que o PDF repete nas p. 45–47.
@@ -2222,9 +2548,18 @@ Como o planejamento ocorre nos 3 níveis, o controle também (Chiavenato, PDF p.
 Para resolvê-los, 3 etapas (p. 72): identificar e analisar os gaps; planejar as ações para eliminá-los ou reduzi-los; executar, com comunicação, direcionamento e compromisso de todos.
 
 > [!tip]- Lupa: a ordem dos gaps
-> **A ideia:** os gaps seguem o caminho do serviço: ouvir → especificar → entregar → prometer → perceber.
-> **Passo a passo:** a propaganda promete atendimento em 1 hora e a unidade leva 3 horas → gap 4 (serviço × comunicação externa) — exemplo ilustrativo (sem lastro).
-> **Erro clássico:** tratar o gap 5 como mais um gap interno; ele é a soma vista pelo cliente (esperado × percebido).
+> **A ideia:** os gaps seguem o caminho do serviço.
+>
+> ```text
+> ouvir → especificar → entregar
+>                          │
+>                          ▼
+>          perceber ← prometer
+> ```
+>
+> **Passo a passo:** a propaganda promete atendimento em 1 hora e a unidade leva 3 horas → <mark style="background:#fff88f">gap 4 (serviço × comunicação externa)</mark>. Exemplo ilustrativo (sem lastro).
+>
+> **Erro clássico:** tratar o gap 5 como mais um gap interno; ele é <mark style="background:rgba(255,0,0,0.25)">a soma vista pelo cliente</mark> (esperado × percebido).
 
 ### TQC, CWQC e TQM; kaizen e empowerment
 - [ ] status [dom:: 0] [peso:: 2]
@@ -2246,9 +2581,23 @@ Ideias do TQC segundo Maximiano (p. 73): qualidade é satisfação do cliente, n
 **Melhoria contínua × qualidade total** (Chiavenato, p. 76–78): a melhoria contínua se aplica ao nível **operacional**; a qualidade total estende o conceito a **todos os níveis**. Ambas são **incrementais** e seguem 6 etapas: escolher a área → organizar a equipe → identificar **benchmarks** → analisar o método atual → estudo **piloto** → implementar.
 
 > [!tip]- Lupa: TQC → CWQC → TQM
-> **A ideia:** cada sigla amplia o alcance da anterior.
-> **Passo a passo:** TQC integra os grupos internos com foco no cliente; CWQC leva o controle à empresa inteira com o kaizen; TQM gerencia a relação com **todos** os envolvidos, fornecedores inclusive.
-> **Erro clássico:** dizer que o kaizen pede mudança radical (isso é a reengenharia) ou que a qualidade total se restringe ao nível operacional (é a melhoria contínua que se aplica lá).
+> **A ideia:** cada sigla <mark style="background:#fff88f">amplia o alcance da anterior</mark>.
+>
+> ```text
+> TQC    integra os grupos internos,
+>  │     com foco no cliente
+>  ▼
+> CWQC   leva o controle à empresa
+>  │     inteira, com o kaizen
+>  ▼
+> TQM    gerencia a relação com TODOS
+>        os envolvidos, fornecedores
+>        inclusive
+> ```
+>
+> **Erro clássico:**
+> - dizer que o kaizen pede mudança radical (<mark style="background:rgba(255,0,0,0.25)">isso é a reengenharia</mark>);
+> - dizer que a qualidade total se restringe ao nível operacional (<mark style="background:rgba(255,0,0,0.25)">é a melhoria contínua</mark> que se aplica lá).
 
 > [!info]- Ponte
 > - [[#Redesenho, reengenharia e mudança de paradigma]]: melhoria incremental × reengenharia radical.
@@ -2271,9 +2620,15 @@ Dois sistemas conduzidos **ao mesmo tempo** (Toledo, p. 80):
 | **Interfuncional** | resolver os problemas **prioritários** da alta administração, desdobrando as diretrizes entre departamentos; olha o **futuro** | horizontal |
 
 > [!tip]- Lupa: funcional × interfuncional
-> **A ideia:** o funcional é a rotina de cada área; o interfuncional atravessa as áreas para cumprir as diretrizes da cúpula.
-> **Passo a passo:** padronizar e manter o tempo de resposta de um setor é funcional; desdobrar a meta "reduzir o estoque de processos em 30%" entre vários setores é interfuncional — exemplo ilustrativo (sem lastro).
-> **Erro clássico:** dar ao funcional a solução dos problemas prioritários da cúpula, ou ao interfuncional a gestão da rotina.
+> **A ideia:** o funcional é <mark style="background:#fff88f">a rotina de cada área</mark>; o interfuncional atravessa as áreas para cumprir <mark style="background:rgba(255,0,0,0.25)">as diretrizes da cúpula</mark>.
+>
+> **Passo a passo:**
+> - padronizar e manter o tempo de resposta de um setor é **funcional**;
+> - desdobrar a meta "reduzir o estoque de processos em 30%" entre vários setores é **interfuncional**.
+>
+> Exemplo ilustrativo (sem lastro).
+>
+> **Erro clássico:** dar ao funcional a solução dos <mark style="background:rgba(255,0,0,0.25)">problemas prioritários da cúpula</mark>, ou ao interfuncional a gestão da rotina.
 
 > [!info]- Ponte
 > - [[#Planejamento × gestão estratégica, missão, visão e demais conceitos]]: o GPD é um meio de levar o plano estratégico aos níveis tático e operacional.
@@ -2324,9 +2679,13 @@ O PNQ é o modo de **avaliar e reconhecer** quem adota as boas práticas (p. 83)
 | **Geração de valor** | resultados econômicos, sociais e ambientais em nível de excelência |
 
 > [!tip]- Lupa: MEG não é receita
-> **A ideia:** o MEG é referência para **autoavaliação**, não manual de práticas.
-> **Passo a passo:** "o MEG prescreve as práticas que a organização deve adotar" → errado (não prescritivo); "o MEG se inspira no PDCL" → certo (o L é *Learn*, não *Act*).
-> **Erro clássico:** escrever PDCA no lugar de **PDCL**, ou dar ao MEG os 14 fundamentos do MEGP (o MEG tem **8**).
+> **A ideia:** o MEG é referência para <mark style="background:#fff88f">**autoavaliação**</mark>, não manual de práticas.
+>
+> **Passo a passo:**
+> - "O MEG prescreve as práticas que a organização deve adotar" → errado (<mark style="background:rgba(255,0,0,0.25)">não prescritivo</mark>).
+> - "O MEG se inspira no PDCL" → certo (o L é *Learn*, não *Act*).
+>
+> **Erro clássico:** escrever PDCA no lugar de <mark style="background:rgba(255,0,0,0.25)">**PDCL**</mark>, ou dar ao MEG os 14 fundamentos do MEGP (o MEG tem <span class="g-num">**8**</span>).
 
 > [!info]- Ponte
 > - [[#Benchmarking, 5S e PDSA]]: o conceito de benchmarking usado na prova vem da FNQ.
@@ -2388,8 +2747,21 @@ O PNQ é o modo de **avaliar e reconhecer** quem adota as boas práticas (p. 83)
 
 > [!tip]- Lupa: lista do MEGP
 > **A ideia:** a FGV e outras bancas montam listas misturando fundamentos com intrusos.
-> **Passo a passo:** os 6 primeiros (sistêmico, aprendizado, inovação, liderança, processos e informações, valor) formam a alternativa certa da questão comentada no PDF (p. 101–102); intrusos usados nas erradas: **sustentabilidade**, **gestão de riscos**, **governabilidade**.
-> **Erro clássico:** importar para o MEGP o "desenvolvimento sustentável" e a "adaptabilidade" do MEG; no MEGP os vizinhos são **responsabilidade social** e **agilidade**.
+>
+> **Passo a passo:** os 6 primeiros formam <mark style="background:#fff88f">a alternativa certa</mark> da questão comentada no PDF (p. 101–102).
+>
+> ```text
+> OS 6 PRIMEIROS        INTRUSOS
+> sistêmico             sustentabilidade
+> aprendizado           gestão de riscos
+> inovação              governabilidade
+> liderança
+> processos e
+>   informações
+> valor
+> ```
+>
+> **Erro clássico:** importar para o MEGP o "desenvolvimento sustentável" e a "adaptabilidade" do MEG; no MEGP os vizinhos são <mark style="background:rgba(255,0,0,0.25)">**responsabilidade social**</mark> e <mark style="background:rgba(255,0,0,0.25)">**agilidade**</mark>.
 
 > [!info]- Ponte
 > - [[#MEG: características, benefícios e 8 fundamentos]]: o MEG da FNQ, de onde o MEGP deriva.
@@ -2424,9 +2796,18 @@ A pontuação vai de **0 a 250**; **Resultados** é a dimensão de maior peso, c
 | **Informação e conhecimento** | 5 | a **inteligência** da organização |
 
 > [!tip]- Lupa: os blocos fora de ordem
-> **A ideia:** a numeração dos critérios não segue a ordem dos blocos; o critério 5 fica sozinho.
-> **Passo a passo:** 1-2-3-4 planejam; 6-7 executam; 8 controla; o 5 (informação e conhecimento) é a inteligência que alimenta tudo.
-> **Erro clássico:** pôr "Pessoas" no planejamento ou "Informação e conhecimento" na execução.
+> **A ideia:** a numeração dos critérios <mark style="background:#fff88f">não segue a ordem dos blocos</mark>; o critério 5 fica sozinho.
+>
+> ```text
+> 1-2-3-4  → planejam
+>     6-7  → executam
+>       8  → controla
+>       5  → informação e conhecimento:
+>            a inteligência que
+>            alimenta tudo
+> ```
+>
+> **Erro clássico:** pôr <mark style="background:rgba(255,0,0,0.25)">"Pessoas"</mark> no planejamento ou "Informação e conhecimento" na execução.
 
 > [!warning]- Pendência
 > A tabela de pontos por critério (p. 99) e o esquema dos 4 blocos (p. 100) são imagem; conferir no PDF.
@@ -2498,9 +2879,11 @@ O Decreto 9.094/2017, que extinguiu o Gespública, trata também do atendimento 
 As classificações **não se excluem** (p. 10). A qualidade do atendimento ao cliente externo depende de como a organização trata o **interno** (p. 12).
 
 > [!tip]- Lupa: cliente interno
-> **A ideia:** quem atende bem por fora precisa ser bem tratado por dentro.
+> **A ideia:** quem atende bem por fora <mark style="background:#fff88f">precisa ser bem tratado por dentro</mark>.
+>
 > **Passo a passo:** "o problema da qualidade no atendimento é aplicá-la só aos clientes externos" → é exatamente o defeito apontado na questão comentada (p. 12).
-> **Erro clássico:** achar que cliente interno é só o funcionário do atendimento; são todos os funcionários e parceiros.
+>
+> **Erro clássico:** achar que cliente interno é só o funcionário do atendimento; são <mark style="background:rgba(255,0,0,0.25)">todos os funcionários e parceiros</mark>.
 
 ### Canais de atendimento
 - [ ] status [dom:: 0] [peso:: 2]
@@ -2518,9 +2901,19 @@ Regras (p. 14–15): identificar a empresa e o próprio nome e cumprimentar; ate
 **Pessoal** (p. 18): cara a cara; exige conhecimento técnico e da organização. **E-mail** (p. 18–19): documenta e dá credibilidade; usa textos-padrão. **Fale conosco** (p. 19): obriga o cliente a ser breve (limite de caracteres). **Chat** (p. 19): tempo real; pode ter **rodízio** de atendentes.
 
 > [!tip]- Lupa: ativo × passivo
-> **A ideia:** a direção da chamada decide. Quem disca é quem dá o nome.
-> **Passo a passo:** a empresa liga para oferecer um plano → ativo; o cliente liga para reclamar → passivo (receptivo).
-> **Erro clássico:** chamar de "ativo" o atendente que é proativo numa ligação recebida; continua passivo.
+> **A ideia:** a direção da chamada decide. <mark style="background:#fff88f">Quem disca é quem dá o nome.</mark>
+>
+> ```text
+> ATIVO
+> empresa ──── liga ───→ cliente
+>   (para oferecer um plano)
+>
+> PASSIVO (receptivo)
+> cliente ──── liga ───→ empresa
+>   (para reclamar)
+> ```
+>
+> **Erro clássico:** chamar de "ativo" o atendente que é proativo numa ligação recebida; <mark style="background:rgba(255,0,0,0.25)">continua passivo</mark>.
 
 ### Bom atendimento: características, princípios e pecados
 - [ ] status [dom:: 0] [peso:: 2]
@@ -2543,8 +2936,14 @@ Regras (p. 14–15): identificar a empresa e o próprio nome e cumprimentar; ate
 
 > [!tip]- Lupa: os 7 pecados
 > **A ideia:** a banca mistura pecados com virtudes ou com defeitos genéricos.
-> **Passo a passo:** a lista certa tem apatia, má vontade, frieza, desdém, robotismo, apego às normas e jogo de responsabilidade (questão comentada, p. 32); "agressividade", "informalidade" e "otimismo" são intrusos.
-> **Erro clássico:** confundir **desdém** (superioridade) com **frieza** (indiferença), ou **dispensa** (livrar-se) com **jogo de responsabilidade** (passar adiante).
+>
+> **Passo a passo** (questão comentada, p. 32):
+> - **A lista certa tem:** <mark style="background:#fff88f">apatia, má vontade, frieza, desdém, robotismo, apego às normas e jogo de responsabilidade</mark>.
+> - **São intrusos:** "agressividade", "informalidade" e "otimismo".
+>
+> **Erro clássico:**
+> - confundir <mark style="background:rgba(255,0,0,0.25)">**desdém** (superioridade)</mark> com **frieza** (indiferença);
+> - confundir <mark style="background:rgba(255,0,0,0.25)">**dispensa** (livrar-se)</mark> com **jogo de responsabilidade** (passar adiante).
 
 > [!info]- Ponte
 > - [[#Planejamento × gestão estratégica, missão, visão e demais conceitos]]: eficiência × eficácia × efetividade, que o PDF repete nas p. 21–22 com o exemplo da campanha de desarmamento.
@@ -2583,9 +2982,20 @@ As mesmas 5 aparecem como **fatores CESAR** (p. 36): Confiabilidade, Empatia, Se
 | 7 Serviço | o que o cliente espera e o que percebe receber |
 
 > [!tip]- Lupa: garantia × empatia
-> **A ideia:** garantia é **confiança** (saber e ser cortês); empatia é **atenção individual** (acesso, comunicação, compreensão).
-> **Passo a passo:** "competência, cortesia, credibilidade e segurança" → garantia; "atenção individualizada às necessidades específicas" → empatia; "disposição de prestar o serviço prontamente" → responsividade; "serviço prometido com precisão" → confiabilidade (associação da FGV, MPE-AL 2018, p. 39–40).
-> **Erro clássico:** pôr a **cortesia** na empatia (ela está na garantia), ou trocar o gap 5 de Lovelock (entregue × percebido) pelo gap 5 do SERVQUAL (esperado × percebido), que em Lovelock é o gap 7.
+> **A ideia:** garantia é <mark style="background:#fff88f">**confiança**</mark> (saber e ser cortês); empatia é <mark style="background:rgba(255,0,0,0.25)">**atenção individual**</mark> (acesso, comunicação, compreensão).
+>
+> **Passo a passo** (associação da FGV, MPE-AL 2018, p. 39–40):
+>
+> | A frase | A dimensão |
+> | --- | --- |
+> | "competência, cortesia, credibilidade e segurança" | garantia |
+> | "atenção individualizada às necessidades específicas" | empatia |
+> | "disposição de prestar o serviço prontamente" | responsividade |
+> | "serviço prometido com precisão" | confiabilidade |
+>
+> **Erro clássico:**
+> - pôr a **cortesia** na empatia (<mark style="background:rgba(255,0,0,0.25)">ela está na garantia</mark>);
+> - trocar o gap 5 de Lovelock (entregue × percebido) pelo gap 5 do SERVQUAL (esperado × percebido), que em Lovelock é o gap 7.
 
 > [!info]- Ponte
 > - [[#Os 5 gaps da qualidade em serviços]]: a versão de Martins, com as mesmas 5 divergências.
@@ -2635,9 +3045,24 @@ A satisfação é **subjetiva**: o mesmo serviço pode decepcionar um cliente e 
 **As 5 dimensões do valor** (Sheth, p. 54–55): **funcional** (desempenho, utilidade), **emocional** (sentimentos), **social** (autoimagem, grupo), **epistêmico** (novidade, curiosidade) e **condicional** (a situação: protetor solar na praia, guarda-chuva na chuva).
 
 > [!tip]- Lupa: os 4 fatores de expectativa
-> **A ideia:** pergunte **de onde** veio a expectativa.
-> **Passo a passo:** o amigo contou → boca a boca; a própria loja anunciou "entrega em 20 minutos" → comunicação externa; o chef o atendeu pessoalmente da primeira vez → experiência anterior inflacionada; queria wi-fi no restaurante → necessidade pessoal.
-> **Erro clássico:** pôr o relato de terceiros na comunicação externa; esta vem da empresa ou da mídia, aquele é boca a boca.
+> **A ideia:** pergunte <mark style="background:#fff88f">**de onde** veio</mark> a expectativa.
+>
+> ```text
+> o amigo contou
+> └─ boca a boca
+>
+> a loja anunciou "entrega em 20 minutos"
+> └─ comunicação externa
+>
+> o chef o atendeu pessoalmente
+> da primeira vez
+> └─ experiência anterior inflacionada
+>
+> queria wi-fi no restaurante
+> └─ necessidade pessoal
+> ```
+>
+> **Erro clássico:** pôr o relato de terceiros na comunicação externa; <mark style="background:rgba(255,0,0,0.25)">esta vem da empresa ou da mídia</mark>, aquele é boca a boca.
 
 ### Marketing de relacionamento e lealdade
 - [ ] status [dom:: 0] [peso:: 2]
@@ -2656,9 +3081,21 @@ A satisfação é **subjetiva**: o mesmo serviço pode decepcionar um cliente e 
 | **De ação** | recompra por inércia, superando obstáculos | a **menor**; só a falta do produto abre espaço |
 
 > [!tip]- Lupa: conativa × de ação
-> **A ideia:** conativa é **querer** comprar de novo; de ação é **comprar** de fato, mesmo com obstáculo.
-> **Passo a passo:** pela ordem: pensar (cognitiva) → gostar (afetiva) → pretender (conativa) → fazer (ação).
-> **Erro clássico:** dizer que a lealdade cognitiva é a mais sólida; é a mais **vulnerável**.
+> **A ideia:** conativa é <mark style="background:#fff88f">**querer** comprar de novo</mark>; de ação é <mark style="background:rgba(255,0,0,0.25)">**comprar** de fato</mark>, mesmo com obstáculo.
+>
+> **Passo a passo**, pela ordem:
+>
+> ```text
+> pensar    → cognitiva
+>    ▼
+> gostar    → afetiva
+>    ▼
+> pretender → conativa
+>    ▼
+> fazer     → ação
+> ```
+>
+> **Erro clássico:** dizer que a lealdade cognitiva é a mais sólida; é <mark style="background:rgba(255,0,0,0.25)">a mais **vulnerável**</mark>.
 
 ### Ouvidoria e Lei 13.460/2017
 - [ ] status [dom:: 0] [peso:: 2]
@@ -2687,9 +3124,23 @@ A **Lei 13.460/2017** (participação, proteção e defesa dos direitos do usuá
 A organização e o funcionamento das ouvidorias de cada Poder e esfera vêm em atos normativos próprios (p. 71).
 
 > [!tip]- Lupa: 30 × 20
-> **A ideia:** o prazo maior é o do **usuário**; o menor, o **interno**.
-> **Passo a passo:** a ouvidoria tem 30 (+30) dias para dar a decisão final ao cidadão; dentro desse prazo, pede informações ao setor, que responde em 20 (+20).
-> **Erro clássico:** inverter os prazos, admitir mais de uma prorrogação ou esquecer que a prorrogação precisa ser **justificada**.
+> **A ideia:** o prazo maior é o do <mark style="background:#fff88f">**usuário**</mark>; o menor, o **interno**.
+>
+> ```text
+> OUVIDORIA ── decisão final ──→ CIDADÃO
+>     │         30 (+30) dias
+>     │
+>     │  dentro desse prazo,
+>     │  pede informações
+>     ▼
+>   SETOR
+>     responde em 20 (+20)
+> ```
+>
+> **Erro clássico:**
+> - inverter os prazos;
+> - admitir mais de uma prorrogação;
+> - esquecer que a prorrogação <mark style="background:rgba(255,0,0,0.25)">precisa ser **justificada**</mark>.
 
 > [!info]- Ponte
 > - [[#Decreto 9.094/2017: diretrizes e Carta de Serviços]]: a Carta de Serviços e o Simplifique!, que regulamentam a mesma lei.
@@ -2747,9 +3198,26 @@ A organização e o funcionamento das ouvidorias de cada Poder e esfera vêm em 
 > [!tip]- Lupa: KDCA × PDCA
 > **A ideia em uma frase:** o KDCA é o PDCA em que o planejamento começa pela pergunta "que conhecimento eu preciso para melhorar?".
 >
-> **O passo a passo:** D (executar), C (verificar) e A (agir) seguem o PDCA; só a primeira fase muda. Em vez de só definir meta e método (P), a fase K identifica o conhecimento relevante, define indicador e meta e planeja captar, criar e compartilhar esse conhecimento.
+> **O passo a passo:** <mark style="background:#fff88f">só a primeira fase muda</mark>.
 >
-> **O erro clássico:** achar que o K substitui o ciclo inteiro ou que vem depois do A. É a troca da **primeira** letra.
+> ```text
+> PDCA                KDCA
+> P  define meta      K  identifica o
+>    e método            conhecimento
+>                        relevante;
+>                        define indicador
+>                        e meta;
+>                        planeja captar,
+>                        criar e
+>                        compartilhar
+> D  executar         D  executar
+> C  verificar        C  verificar
+> A  agir             A  agir
+> ```
+>
+> O que se planeja captar, criar e compartilhar é esse conhecimento.
+>
+> **O erro clássico:** achar que o K substitui o ciclo inteiro ou que vem depois do A. É a troca da <mark style="background:rgba(255,0,0,0.25)">**primeira** letra</mark>.
 
 > [!info]- Ponte
 > - [[#Melhoria contínua: Lean, TQM, PDCA, Seis Sigma e MAMP]]: o PDCA de que o KDCA deriva.
@@ -2821,9 +3289,23 @@ A organização e o funcionamento das ouvidorias de cada Poder e esfera vêm em 
 **Brasil, Gil** (p. 18–19): 1890–1930 contábil e greves → 1930–1950 Vargas e o chefe de pessoal, que "administrava papéis" → 1950–1964 indústria automobilística e Relações Industriais → 1964–1979 regime militar; o nome **ARH** se consolida → 1979–1990 crise, *downsizing*, reengenharia ("década perdida") → anos 1990 globalização; consolida-se "**Gestão de Pessoas**" → século XXI: baixa escolaridade como desafio.
 
 > [!tip]- Lupa: tantas linhas do tempo
-> **A ideia:** todas contam a mesma história: de **controle legal e de custo** → **técnica de RH** → **estratégia e competências**. Muda o rótulo de cada autor.
-> **Passo a passo:** guarde as âncoras: Fischer começa no **departamento pessoal** e termina nas **competências**; Chiavenato tem **3 eras** e só a da informação vê parceiros; Tose tem **5 fases** e começa na **contábil**; Dutra tem **3 fases** (operacional, gerencial, estratégica).
-> **Erro clássico:** pôr Maslow e Herzberg no modelo estratégico de Fischer. Eles marcam a gestão do **comportamento humano** (anos 1930).
+> **A ideia:** todas contam a mesma história. Muda o rótulo de cada autor.
+>
+> ```text
+> controle legal e de custo
+>           ▼
+>      técnica de RH
+>           ▼
+> estratégia e competências
+> ```
+>
+> **Passo a passo:** guarde as âncoras.
+> - **Fischer** começa no **departamento pessoal** e termina nas **competências**.
+> - **Chiavenato** tem <span class="g-num">**3 eras**</span> e <span class="g-cond">só a da informação</span> vê parceiros.
+> - **Tose** tem <span class="g-num">**5 fases**</span> e começa na **contábil**.
+> - **Dutra** tem **3 fases** (operacional, gerencial, estratégica).
+>
+> **Erro clássico:** pôr Maslow e Herzberg no modelo estratégico de Fischer. Eles marcam <mark style="background:rgba(255,0,0,0.25)">a gestão do **comportamento humano**</mark> (anos 1930).
 
 > [!warning]- Pendência
 > O esquema das 3 eras de Chiavenato (PDF p. 12) e as tabelas-resumo das p. 17 e 26 são imagem; conferir no PDF.
@@ -2868,9 +3350,17 @@ Contribuições do instrumental: análise de cargos, técnicas de recrutamento, 
 - **Marras**: subsistemas mínimos de recrutamento e seleção, T&D, cargos e salários, higiene e segurança, DP, relações trabalhistas, serviços gerais e consultoria interna.
 
 > [!tip]- Lupa: 6 processos × 5 subsistemas
-> **A ideia:** a versão de 6 separa "recompensar"; a de 5 o engole na "manutenção". E a avaliação de desempenho fica em **aplicar** (6) ou **aplicação** (5), nunca em monitorar.
-> **Passo a passo:** salário e plano de saúde → recompensar (6) ou manutenção (5); higiene e segurança → manter (6) ou manutenção (5); auditoria de RH → monitoração (5).
-> **Erro clássico:** pôr a avaliação de desempenho em "monitorar pessoas". Monitorar é **banco de dados e sistema de informação**.
+> **A ideia:** a versão de 6 separa "recompensar"; a de 5 o engole na "manutenção". E a avaliação de desempenho fica em <mark style="background:#fff88f">**aplicar** (6) ou **aplicação** (5)</mark>, nunca em monitorar.
+>
+> **Passo a passo:**
+>
+> | Item | Na de 6 | Na de 5 |
+> | --- | --- | --- |
+> | salário e plano de saúde | <mark style="background:rgba(255,0,0,0.25)">recompensar</mark> | manutenção |
+> | higiene e segurança | manter | manutenção |
+> | auditoria de RH | ─ | monitoração |
+>
+> **Erro clássico:** pôr a avaliação de desempenho em "monitorar pessoas". Monitorar é <mark style="background:rgba(255,0,0,0.25)">**banco de dados e sistema de informação**</mark>.
 
 > [!warning]- Pendência
 > Os quadros das p. 22, 24, 26 e 28–31 são imagem; conferir no PDF.
@@ -2895,9 +3385,20 @@ Contribuições do instrumental: análise de cargos, técnicas de recrutamento, 
 **A tendência é a descentralização** (p. 34–35): antes o gerente de RH decidia quem contratar, demitir ou promover; hoje o gestor de linha decide, e o RH vira **consultoria interna**. Exemplo do PDF: o chefe do marketing pede o funcionário, o RH recruta e faz a triagem, e o chefe escolhe o contratado. A GP ajuda o gestor de linha no seu PODC (p. 35).
 
 > [!tip]- Lupa: quem decide e quem ajuda
-> **A ideia:** a decisão sobre a pessoa é sempre do chefe dela; o RH desenha o método e apoia.
-> **Passo a passo** (exemplo do PDF, p. 34–35): a iniciativa de contratar e a escolha final são do gestor de linha; recrutar e pré-selecionar são do staff.
-> **Erro clássico:** dizer que o órgão de RH tem autoridade **hierárquica** sobre os empregados das outras áreas. O staff só aconselha.
+> **A ideia:** a decisão sobre a pessoa é <mark style="background:#fff88f">sempre do chefe dela</mark>; o RH desenha o método e apoia.
+>
+> **Passo a passo** (exemplo do PDF, p. 34–35):
+>
+> ```text
+> GESTOR DE LINHA        STAFF
+> iniciativa de
+> contratar
+>                        recrutar
+>                        pré-selecionar
+> escolha final
+> ```
+>
+> **Erro clássico:** dizer que o órgão de RH tem autoridade **hierárquica** sobre os empregados das outras áreas. <mark style="background:rgba(255,0,0,0.25)">O staff só aconselha.</mark>
 
 > [!warning]- Pendência
 > O quadro de Chiavenato com as atividades do órgão de RH × gestor de linha (PDF p. 35) é imagem; conferir no PDF.
@@ -2993,9 +3494,25 @@ A tendência é o comprometimento (resultados, gestão participativa, flexibilid
 - **Planejamento operacional integrado**: o mais amplo (produção, tecnologia, mercado e carreiras), mas ainda **quantitativo**.
 
 > [!tip]- Lupa: adaptativo × autônomo × integrado
-> **A ideia:** pergunte quem segura a caneta: a linha (adaptativo), o RH sozinho (autônomo) ou os dois juntos (integrado).
-> **Passo a passo:** a diretoria fecha o plano de expansão e só depois o RH calcula quantos contratar → adaptativo; o RH lança sozinho um programa de *trainees* e o vende às áreas → autônomo; RH e diretores definem juntos as práticas prioritárias → integrado — exemplo ilustrativo (sem lastro).
-> **Erro clássico:** achar que no adaptativo quem decide é o RH. Lá o RH participa **pouco**; decidem os gerentes de linha.
+> **A ideia:** pergunte <mark style="background:#fff88f">quem segura a caneta</mark>.
+>
+> ```text
+> Quem segura a caneta?
+> ├─ a linha → ADAPTATIVO
+> │    a diretoria fecha o plano de
+> │    expansão e só depois o RH calcula
+> │    quantos contratar
+> ├─ o RH sozinho → AUTÔNOMO
+> │    o RH lança sozinho um programa de
+> │    trainees e o vende às áreas
+> └─ os dois juntos → INTEGRADO
+>      RH e diretores definem juntos as
+>      práticas prioritárias
+> ```
+>
+> As situações são exemplo ilustrativo (sem lastro).
+>
+> **Erro clássico:** achar que no adaptativo quem decide é o RH. Lá o RH participa **pouco**; <mark style="background:rgba(255,0,0,0.25)">decidem os gerentes de linha</mark>.
 
 > [!warning]- Pendência
 > Os quadros das estratégias conservadora × prospectiva (PDF p. 49–51), parte do quadro de Albuquerque (p. 52) e o de planejamento (p. 56) são imagem; conferir no PDF.
@@ -3135,9 +3652,12 @@ Organizações com foco em competências (p. 12) têm abordagens flexíveis, foc
 - **soft**: comportamentais e socioemocionais, difíceis de medir (comunicação, empatia, liderança).
 
 > [!tip]- Lupa: essencial × básica × diferencial
-> - **Básica**: sem ela a organização **não funciona**; é visível por dentro.
-> - **Essencial**: sem ela a organização **não se diferencia**; é visível pelo cliente.
-> - Em Gramigna aparece ainda a **diferencial** (vantagem competitiva descrita na missão), e em Mills a **distintiva** (o diferencial que o cliente reconhece). A banca troca "percebida internamente" por "percebida pelo cliente".
+> - **Básica**: sem ela a organização <mark style="background:#fff88f">**não funciona**</mark>; é visível por dentro.
+> - **Essencial**: sem ela a organização **não se diferencia**; é <mark style="background:rgba(255,0,0,0.25)">visível pelo cliente</mark>.
+> - **Diferencial** (aparece ainda em Gramigna): vantagem competitiva descrita na missão.
+> - **Distintiva** (em Mills): o diferencial que o cliente reconhece.
+>
+> A banca troca <mark style="background:rgba(255,0,0,0.25)">"percebida internamente"</mark> por "percebida pelo cliente".
 
 > [!info]- Ponte
 > - [[#- Ferramentas estratégicas]]: a perspectiva de aprendizado e crescimento do BSC, onde entram as competências das pessoas.
@@ -3375,9 +3895,9 @@ A gestão do desempenho mantém e melhora o desempenho e estimula o desenvolvime
 
 > [!tip]- Lupa: como separar os métodos que se parecem
 > - **Escolha forçada × frases descritivas**: blocos e escolha obrigatória × lista solta e escolha livre.
-> - **Distribuição forçada × escolha forçada**: a primeira força as **pessoas** em faixas; a segunda força o **avaliador** a escolher frases.
+> - **Distribuição forçada × escolha forçada**: a primeira força <mark style="background:rgba(255,0,0,0.25)">as **pessoas** em faixas</mark>; a segunda força <mark style="background:rgba(255,0,0,0.25)">o **avaliador** a escolher frases</mark>.
 > - **Comparação aos pares × ordenação simples**: dois a dois × ranking direto.
-> - **APPO × padrões de trabalho**: metas negociadas × metas impostas pela organização.
+> - **APPO × padrões de trabalho**: metas <mark style="background:#fff88f">negociadas</mark> × metas impostas pela organização.
 > - **Escalas ancoradas**: incidentes críticos (achar os comportamentos) + escalas gráficas (dar nota).
 
 > [!info]- Ponte
@@ -3419,11 +3939,25 @@ A gestão do desempenho mantém e melhora o desempenho e estimula o desenvolvime
   - supervalorizar as qualidades **potenciais**.
 
 > [!tip]- Lupa: os pares que a banca troca
-> - **Halo × horn**: traço bom que puxa para cima × traço ruim que puxa para baixo. Sem a divisão, os dois são "efeito halo".
-> - **Tendência central × leniência × severidade**: tudo no meio × tudo alto × tudo baixo.
-> - **Recência × avaliação congelada**: só o fim do período × repete a avaliação passada.
-> - **Similaridade × projeção**: premia quem se parece comigo × vejo no outro o que é meu.
-> - ⚠️ Em Marras o halo é **consciente**, o que contraria a intuição de que todo viés é involuntário.
+> ```text
+> HALO       traço bom puxa para cima
+> HORN       traço ruim puxa para baixo
+>
+> TENDÊNCIA CENTRAL     tudo no meio
+> LENIÊNCIA             tudo alto
+> SEVERIDADE            tudo baixo
+>
+> RECÊNCIA   só o fim do período
+> CONGELADA  repete a avaliação passada
+>
+> SIMILARIDADE  premia quem se parece
+>               comigo
+> PROJEÇÃO      vejo no outro o que é meu
+> ```
+>
+> - Sem a divisão halo × horn, <mark style="background:#fff88f">os dois são "efeito halo"</mark>.
+> - "Congelada" é a avaliação congelada.
+> - ⚠️ Em Marras o halo é <mark style="background:rgba(255,0,0,0.25)">**consciente**</mark>, o que contraria a intuição de que todo viés é involuntário.
 
 > [!info]- Ponte
 > - [[#Avaliação de desempenho: objetivos, critérios e quem avalia]]: a contaminação de critério de Bohlander, vista pelo lado do padrão.
@@ -3476,9 +4010,13 @@ Ressalvas (p. 16): os estágios podem se sobrepor, regredir ou ser pulados, e o 
 **Equilíbrio pontuado** (grupos temporários, p. 17–18): primeira reunião define a direção → **primeira inércia** → **transição exatamente na metade** do prazo, seja ele de 10 dias ou de 1 ano → mudanças importantes → segunda inércia → última reunião, com atividade intensa.
 
 > [!tip]- Lupa: Tuckman × Bass e Ryterband
-> **A ideia:** Tuckman descreve o grupo brigando (tormenta) antes de se acertar; Bass e Ryterband descrevem o grupo se comunicando cada vez mais, sem fase de briga.
+> **A ideia:** Tuckman descreve <mark style="background:#fff88f">o grupo brigando (tormenta)</mark> antes de se acertar; Bass e Ryterband descrevem o grupo se comunicando cada vez mais, <span class="g-cond">sem fase de briga</span>.
+>
 > **Passo a passo** (FCC, CNMP 2014, comentário do PDF p. 20): "os membros trabalham juntos, são flexíveis, fazem autocríticas e correções" é **controle e organização**, a última fase de Bass e Ryterband.
-> **Erro clássico:** pôr a interrupção nos grupos permanentes, ou dizer que a tormenta acaba com a definição das normas. Ela acaba com a **liderança** definida; as normas são da fase seguinte.
+>
+> **Erro clássico:**
+> - pôr a interrupção nos grupos permanentes;
+> - dizer que a tormenta acaba com a definição das normas. Ela acaba com <mark style="background:rgba(255,0,0,0.25)">a **liderança** definida</mark>; as normas são da fase seguinte.
 
 ### Estrutura dos grupos
 - [ ] status [dom:: 0] [peso:: 2]
@@ -3500,8 +4038,16 @@ Ressalvas (p. 16): os estágios podem se sobrepor, regredir ou ser pulados, e o 
 **Elementos básicos** (p. 29–30): para **Hampton**, interação, atividade e sentimento; para **Pichon-Rivière**, vínculo e tarefa.
 
 > [!tip]- Lupa: coesão sozinha não basta
-> **A ideia:** a coesão amplifica o que o grupo combinou. Com normas de desempenho altas, rende muito; com normas baixas, o grupo coeso trava a produção.
-> **Passo a passo:** pelo gabarito comentado no PDF (p. 26), "normas de desempenho baixas e coesão alta → produtividade **baixa**".
+> **A ideia:** a coesão <mark style="background:#fff88f">amplifica o que o grupo combinou</mark>.
+>
+> ```text
+> Grupo coeso + normas de desempenho...
+> ├─ altas  → rende muito
+> └─ baixas → trava a produção
+> ```
+>
+> **Passo a passo:** pelo gabarito comentado no PDF (p. 26), "normas de desempenho baixas e coesão alta → <mark style="background:rgba(255,0,0,0.25)">produtividade **baixa**</mark>".
+>
 > **Erro clássico:** afirmar que todo grupo coeso é produtivo.
 
 > [!warning]- Pendência
@@ -3543,8 +4089,12 @@ Em **precisão, criatividade e aceitação**, o grupo é mais eficaz; em **rapid
 - **Delphi**: especialistas <mark style="background:rgba(255,0,0,0.25)">**não se reúnem**</mark>; questionários em rodadas, respostas compiladas anonimamente, até o consenso; evita a influência dos "referências", mas é **lento**.
 
 > [!tip]- Lupa: grupo nominal × Delphi
-> **A ideia:** os dois protegem a opinião individual; a diferença é a sala.
-> **Passo a passo:** no nominal, as pessoas estão **juntas**, escrevem sozinhas e votam em segredo; no Delphi, ninguém se encontra, e as ideias circulam por questionário (o PDF, p. 39, traz questão cujo gabarito é Delphi).
+> **A ideia:** os dois protegem a opinião individual; <mark style="background:#fff88f">a diferença é a sala</mark>.
+>
+> **Passo a passo:**
+> - **Nominal:** as pessoas estão **juntas**, escrevem sozinhas e votam em segredo.
+> - **Delphi:** <mark style="background:rgba(255,0,0,0.25)">ninguém se encontra</mark>, e as ideias circulam por questionário (o PDF, p. 39, traz questão cujo gabarito é Delphi).
+>
 > **Erro clássico:** dizer que no Delphi os especialistas debatem presencialmente.
 
 > [!info]- Ponte
@@ -3605,9 +4155,13 @@ Robbins acrescenta o **conselheiro/relator**, que não impõe opinião e estimul
 - **Outros**: funcionais, de risco, verdadeiras, por fluxo (células), temporárias, de projetos e de processos.
 
 > [!tip]- Lupa: resolução de problemas × autogerenciada
-> **A ideia:** a primeira **propõe**, a segunda **decide e executa**.
-> **Passo a passo:** um círculo semanal de 8 servidores de um setor que sugere melhorias à chefia é de resolução de problemas; uma equipe que planeja, distribui o trabalho e avalia os próprios membros sem chefe é autogerenciada — exemplo ilustrativo (sem lastro).
-> **Erro clássico:** dar à equipe de resolução de problemas autonomia para implementar.
+> **A ideia:** a de resolução de problemas <mark style="background:#fff88f">**propõe**</mark>; a autogerenciada <mark style="background:rgba(255,0,0,0.25)">**decide e executa**</mark>.
+>
+> **Passo a passo** (exemplo ilustrativo, sem lastro):
+> - **Resolução de problemas:** um círculo semanal de 8 servidores de um setor que sugere melhorias à chefia.
+> - **Autogerenciada:** uma equipe que planeja, distribui o trabalho e avalia os próprios membros sem chefe.
+>
+> **Erro clássico:** dar à equipe de resolução de problemas <mark style="background:rgba(255,0,0,0.25)">autonomia para implementar</mark>.
 
 > [!warning]- Pendência
 > A figura da roda de Margerison e McCann (PDF p. 49) é imagem; conferir no PDF.
@@ -3633,9 +4187,20 @@ Robbins acrescenta o **conselheiro/relator**, que não impõe opinião e estimul
 **Alto desempenho** (Chiavenato, Schermerhorn, p. 62): alta participação e respostas rápidas e inovadoras. Atributos: participação, responsabilidade, clareza, interação, flexibilidade, focalização, criatividade e rapidez.
 
 > [!tip]- Lupa: em qual fator de Robbins cai
-> **A ideia:** contexto é o que vem **de fora** da equipe; composição é **quem** está nela; processo é **como** ela trabalha.
-> **Passo a passo** (comentário do PDF, p. 59): recursos adequados = contexto; diversidade e alocação de papéis = composição; propósito comum e metas específicas = processo.
-> **Erro clássico:** pôr a avaliação de desempenho e as recompensas em "processo"; elas são do **contexto**.
+> **A ideia e o passo a passo** (comentário do PDF, p. 59):
+>
+> ```text
+> CONTEXTO     o que vem DE FORA da equipe
+> └─ recursos adequados
+>
+> COMPOSIÇÃO   QUEM está nela
+> └─ diversidade e alocação de papéis
+>
+> PROCESSO     COMO ela trabalha
+> └─ propósito comum e metas específicas
+> ```
+>
+> **Erro clássico:** pôr a avaliação de desempenho e as recompensas em "processo"; <mark style="background:rgba(255,0,0,0.25)">elas são do **contexto**</mark>.
 
 > [!info]- Ponte
 > - [[#Desenho de cargos e formas de estimular a motivação]]: variedade, identidade e significância da tarefa no projeto do trabalho.
@@ -3696,9 +4261,13 @@ Em suma (p. 7): a tradicional é limitada, a interacionista é incompleta e a de
 - **Interorganizacional**: entre organizações, por exemplo duas disputando o mesmo fornecedor. Não é sinônimo de concorrência.
 
 > [!tip]- Lupa: tarefa × processo
-> **A ideia:** tarefa é **o quê** (meta, conteúdo); processo é **como** (método, divisão do trabalho).
-> **Passo a passo:** divergir sobre qual meta de arrecadação priorizar é conflito de tarefa; divergir sobre quem faz cada parte do relatório e em que ordem é conflito de processo — exemplo ilustrativo (sem lastro).
-> **Erro clássico:** chamar de "tarefa" a briga sobre a forma de executar; o PDF traz questão cujo gabarito é **processo** (p. 11).
+> **A ideia:** tarefa é <mark style="background:#fff88f">**o quê**</mark> (meta, conteúdo); processo é <mark style="background:rgba(255,0,0,0.25)">**como**</mark> (método, divisão do trabalho).
+>
+> **Passo a passo** (exemplo ilustrativo, sem lastro):
+> - divergir sobre qual meta de arrecadação priorizar é conflito de **tarefa**;
+> - divergir sobre quem faz cada parte do relatório e em que ordem é conflito de **processo**.
+>
+> **Erro clássico:** chamar de "tarefa" <mark style="background:rgba(255,0,0,0.25)">a briga sobre a forma de executar</mark>; o PDF traz questão cujo gabarito é **processo** (p. 11).
 
 ### Natureza e causas do conflito
 - [ ] status [dom:: 0] [peso:: 2]
@@ -3752,9 +4321,27 @@ Robbins também descreve um **continuum** de intensidade, da ausência de confli
 | **Mista** | sobre a estrutura e o episódio | **regras** para resolver conflitos; **papéis integradores** (terceiras partes **permanentes**, ao contrário do consultor, que é temporário) |
 
 > [!tip]- Lupa: em qual abordagem cai
-> **A ideia:** a estrutural mexe no **cenário**; a de processo mexe na **briga** em curso; a mista cria uma **regra ou um papel** permanente para as brigas futuras.
-> **Passo a passo:** aumentar o orçamento para acabar a disputa por verba é estrutural; chamar as partes para pôr tudo na mesa é de processo; criar uma comissão permanente de mediação é mista — exemplo ilustrativo (sem lastro).
-> **Erro clássico:** pôr a desativação ou a colaboração na abordagem estrutural; o PDF traz questão em que isso era a assertiva errada (p. 24).
+> **A ideia:** olhe em que a abordagem mexe.
+>
+> ```text
+> ESTRUTURAL   mexe no CENÁRIO
+> └─ aumentar o orçamento para acabar
+>    a disputa por verba
+>
+> DE PROCESSO  mexe na BRIGA em curso
+> └─ chamar as partes para pôr tudo
+>    na mesa
+>
+> MISTA        cria REGRA ou PAPEL
+>              permanente para as
+>              brigas futuras
+> └─ criar uma comissão permanente
+>    de mediação
+> ```
+>
+> Os casos são exemplo ilustrativo (sem lastro).
+>
+> **Erro clássico:** pôr <mark style="background:rgba(255,0,0,0.25)">a desativação ou a colaboração</mark> na abordagem estrutural; o PDF traz questão em que isso era a assertiva errada (p. 24).
 
 ### Estilos e técnicas de administração de conflitos
 - [ ] status [dom:: 0] [peso:: 2]
@@ -3778,9 +4365,25 @@ Robbins também descreve um **continuum** de intensidade, da ausência de confli
 **Eficácia da solução** (p. 31–32): se impediu novos conflitos e, se surgiram, qual o caráter deles.
 
 > [!tip]- Lupa: confrontação não é estilo
-> **A ideia:** os 5 **estilos** são evitação, acomodação, competição, colaboração e compromisso; confrontação é **técnica** de Blake e Mouton (e a "reunião de confrontação" é técnica da abordagem de processo).
+> **A ideia:** uns são estilos, a outra é técnica.
+>
+> ```text
+> 5 ESTILOS
+> ├─ evitação
+> ├─ acomodação
+> ├─ competição
+> ├─ colaboração
+> └─ compromisso
+>
+> TÉCNICA (Blake e Mouton)
+> └─ confrontação
+> ```
+>
+> A "reunião de confrontação" é técnica da abordagem de processo.
+>
 > **Passo a passo:** pelo gabarito comentado (p. 28), a alternativa "estilo de confrontação: erradicar o conflito com advertências e demissões" era a errada.
-> **Erro clássico:** chamar o compromisso de ganha-ganha. Ganha-ganha é a **colaboração**.
+>
+> **Erro clássico:** chamar o compromisso de ganha-ganha. <mark style="background:rgba(255,0,0,0.25)">Ganha-ganha é a **colaboração**.</mark>
 
 > [!warning]- Pendência
 > A matriz assertividade × cooperação (PDF p. 25 e 28) é imagem; conferir no PDF.
@@ -3831,9 +4434,23 @@ Na maioria das vezes, porém, decorre de conflito.
 **Aspectos objetivos × subjetivos** (p. 11): objetivos são a parte lógica (MASA, reserva, alvo, parâmetros de mercado, laudos); subjetivos são as percepções e valores. O ideal é usar critérios **objetivos** junto com os subjetivos, sem negociar só pelo subjetivo.
 
 > [!tip]- Lupa: MASA, reserva e alvo no mesmo exemplo
-> **A ideia:** a MASA diz o que você tem garantido fora da mesa; tudo acima dela já é ganho.
-> **Passo a passo** (exemplo do PDF, p. 8–9): João quer R$ 100 da mãe (**alvo**); se ela negar, o pai dá R$ 50 (**MASA**, logo **reserva** de R$ 50). Recusa R$ 40, contrapropõe R$ 80 e aceita R$ 60, acima da MASA.
-> **Erro clássico:** confundir MASA (alternativa **fora** do acordo) com preço-alvo (o que se quer **no** acordo).
+> **A ideia:** a MASA diz o que você tem <mark style="background:#fff88f">garantido fora da mesa</mark>; tudo acima dela já é ganho.
+>
+> **Passo a passo** (exemplo do PDF, p. 8–9): João quer R$ 100 da mãe; se ela negar, o pai dá R$ 50.
+>
+> ```text
+> R$ 100  ALVO
+>    │
+> R$  80  contrapropõe
+>    │
+> R$  60  aceita (acima da MASA)
+>    │
+> R$  50  MASA, logo RESERVA
+>    │
+> R$  40  recusa
+> ```
+>
+> **Erro clássico:** confundir MASA (alternativa <mark style="background:rgba(255,0,0,0.25)">**fora** do acordo</mark>) com preço-alvo (o que se quer <mark style="background:rgba(255,0,0,0.25)">**no** acordo</mark>).
 
 > [!warning]- Pendência
 > A figura da ZOPA entre comprador e vendedor (PDF p. 10) é imagem; conferir no PDF.
@@ -3851,8 +4468,19 @@ Na maioria das vezes, porém, decorre de conflito.
 Os argumentos podem ser **racionais** (aspectos substantivos) ou **emocionais** (aspectos relacionais). Para haver acordo é preciso disposição real de ouvir e eliminar idiossincrasias e preconceitos (p. 12).
 
 > [!tip]- Lupa: onde está a proposta inicial
-> **A ideia:** a troca das propostas iniciais vem **cedo**, já nas regras básicas; a barganha é depois do esclarecimento.
-> **Passo a passo:** pelo gabarito comentado (p. 12), a etapa em que as partes fazem concessões para o consenso é a **barganha e solução de problemas**.
+> **A ideia:** a troca das propostas iniciais vem <mark style="background:#fff88f">**cedo**, já nas regras básicas</mark>; a barganha é depois do esclarecimento.
+>
+> ```text
+> regras básicas  (propostas iniciais)
+>       ▼
+> esclarecimento
+>       ▼
+> barganha e solução de problemas
+>       (concessões para o consenso)
+> ```
+>
+> **Passo a passo:** pelo gabarito comentado (p. 12), a etapa em que as partes fazem concessões para o consenso é a <mark style="background:rgba(255,0,0,0.25)">**barganha e solução de problemas**</mark>.
+>
 > **Erro clássico:** pôr a troca das propostas iniciais na barganha.
 
 ### Negociação distributiva × integrativa
@@ -3909,9 +4537,20 @@ Carvalhal cruza o interesse na **tarefa** (resultado) com o interesse no **relac
 | **Consultor** | imparcial e habilitado; **não** busca o acordo em si, e sim melhorar a relação para que as partes cheguem a ele; visão de longo prazo |
 
 > [!tip]- Lupa: mediador × árbitro × consultor
-> **A ideia:** pergunte quem decide. O árbitro decide; o mediador e o conciliador conduzem as partes à decisão; o consultor nem mira o acordo, mira a relação.
-> **Passo a passo:** pelo gabarito comentado (p. 21), "terceira parte neutra que facilita uma solução negociada usando a razão e a persuasão" é o **mediador**; as demais alternativas descreviam árbitro, conciliador e consultor.
-> **Erro clássico:** dizer que a mediação sempre termina em solução. Quem sempre resolve é a **arbitragem**.
+> **A ideia:** pergunte <mark style="background:#fff88f">quem decide</mark>.
+>
+> ```text
+> árbitro      → ele decide
+> mediador    ┐
+>             ├→ conduzem as partes
+> conciliador ┘  à decisão
+> consultor    → nem mira o acordo,
+>                mira a relação
+> ```
+>
+> **Passo a passo:** pelo gabarito comentado (p. 21), "terceira parte neutra que facilita uma solução negociada usando a razão e a persuasão" é o <mark style="background:rgba(255,0,0,0.25)">**mediador**</mark>; as demais alternativas descreviam árbitro, conciliador e consultor.
+>
+> **Erro clássico:** dizer que a mediação sempre termina em solução. Quem sempre resolve é <mark style="background:rgba(255,0,0,0.25)">a **arbitragem**</mark>.
 
 # - Bloco D:
 
@@ -3983,10 +4622,10 @@ Diferenças: as necessidades podem ser buscadas **ao mesmo tempo** (sem pré-req
 - ⚠️ As fontes acima **não** chamam impulso algum de "proativo" ou "reativo", e "teoria de conteúdo" é classificação didática (os impulsos dizem *o que* move a pessoa): <mark style="background:rgba(255,0,0,0.25)">**sem lastro** nas fontes</mark>, cuidado se a banca usar esses rótulos.
 
 > [!tip]- Lupa: o 1º item da Q44 (RFB 2023)
-> **A ideia em uma frase:** os impulsos são emocionais, mas a teoria diz que o cérebro **equilibra** os quatro; nada nela diz que as emoções ficam fora do alcance da razão.
+> **A ideia em uma frase:** os impulsos são emocionais, mas a teoria diz que o cérebro <mark style="background:#fff88f">**equilibra** os quatro</mark>; nada nela diz que as emoções ficam fora do alcance da razão.
 >
 > **O passo a passo:**
-> 1. Ache o verbo forte: "definem nossas emoções e **impedem** que elas sejam racionalmente trabalhadas".
+> 1. Ache o verbo forte: "definem nossas emoções e <mark style="background:rgba(255,0,0,0.25)">**impedem**</mark> que elas sejam racionalmente trabalhadas".
 > 2. Compare com a teoria: o comportamento é a tentativa de **equilibrar** os impulsos, e a gestão pode atendê-los pelo cargo, pela recompensa e pela cultura.
 > 3. Se a emoção não pudesse ser trabalhada, a teoria não teria aplicação na gestão: o item é **F**.
 >
@@ -3998,9 +4637,13 @@ Diferenças: as necessidades podem ser buscadas **ao mesmo tempo** (sem pré-req
 > **Lastro:** [[FGV 2023 - RFB - Auditor-Fiscal (Gerais)#Q44]] · a teoria dos quatro impulsos (Lawrence e Nohria) não está no PDF; está no bloco *Lawrence e Nohria* acima, com fonte externa (HBS Working Knowledge, Harvard Magazine, HBR).
 
 > [!tip]- Lupa: Maslow × Alderfer × Herzberg
-> - Maslow: **5** degraus, **um de cada vez**, sobe ao satisfazer.
-> - Alderfer: **3** grupos, **vários ao mesmo tempo**, e **desce** quando frustrado (frustração-regressão).
-> - Herzberg: não é escada, são **dois eixos separados**. Os higiênicos correspondem às necessidades de baixo de Maslow; os motivacionais, às de cima.
+> | Teoria | Quantos | Como funciona |
+> | --- | --- | --- |
+> | Maslow | **5** degraus | <mark style="background:rgba(255,0,0,0.25)">**um de cada vez**</mark>, sobe ao satisfazer |
+> | Alderfer | **3** grupos | <mark style="background:rgba(255,0,0,0.25)">**vários ao mesmo tempo**</mark>, e **desce** quando frustrado (frustração-regressão) |
+> | Herzberg | **dois eixos separados** | não é escada |
+>
+> **Herzberg × Maslow:** os higiênicos correspondem às necessidades de baixo de Maslow; os motivacionais, às de cima.
 
 > [!info]- Ponte
 > - [[#Escola Administração Científica]]: o homem econômico, movido a salário, que a Teoria X lembra.
@@ -4056,13 +4699,15 @@ A aplicação prática clássica é a **APO**.
 **Lewin, teoria de campo** (p. 55–56): o comportamento resulta da interação entre **a pessoa e o ambiente** (o campo psicológico, um jogo de forças); por isso a mesma situação é vivida de modo diferente por cada um. Cai pouco.
 
 > [!tip]- Lupa: a palavra que denuncia a teoria
-> - **comparação, justiça, referência** → Adams (equidade)
-> - **expectativa, instrumentalidade, valência, M = E × I × V** → Vroom
-> - **meta específica e difícil, feedback, APO** → Locke
-> - **"acredito que consigo"** → autoeficácia (Bandura)
-> - **estímulo, consequência, comportamento repetido** → Skinner (reforço)
-> - **recompensa externa que mata o gosto** → avaliação cognitiva
-> - **pessoa × ambiente, campo de forças** → Lewin
+> | A palavra | A teoria |
+> | --- | --- |
+> | comparação, justiça, referência | **Adams** (equidade) |
+> | expectativa, instrumentalidade, valência, M = E × I × V | **Vroom** |
+> | meta <mark style="background:rgba(255,0,0,0.25)">específica e difícil</mark>, feedback, APO | **Locke** |
+> | "acredito que consigo" | **autoeficácia** (Bandura) |
+> | estímulo, consequência, comportamento repetido | **Skinner** (reforço) |
+> | recompensa externa que <mark style="background:rgba(255,0,0,0.25)">mata o gosto</mark> | **avaliação cognitiva** |
+> | pessoa × ambiente, campo de forças | **Lewin** |
 
 > [!info]- Ponte
 > - [[#- Gestão de desempenho.]]: metas e feedback de Locke na avaliação de desempenho.
@@ -4154,9 +4799,27 @@ Regras (p. 15): só os artefatos são totalmente visíveis; quanto mais profundo
 Quanto mais para dentro, menos visível, menos acessível, mais inconsciente e mais difícil de mudar.
 
 > [!tip]- Lupa: em que nível está?
-> **A ideia:** pergunte se dá para **ver** (artefato), se as pessoas **dizem e justificam** (valor, consciente) ou se ninguém sequer questiona (pressuposto, inconsciente).
-> **Passo a passo:** o uniforme e o "grito de guerra" são artefatos; "aqui valorizamos a qualidade" é valor declarado; a certeza nunca discutida de que "o cliente sempre vem primeiro" é pressuposto básico.
-> **Erro clássico:** pôr os valores no nível mais profundo de Schein (o mais profundo é o **pressuposto**) ou confundir com Hofstede, em que os **valores são o núcleo**. Outro: dizer que os artefatos são o nível mais difícil de mudar.
+> **A ideia:** faça a pergunta certa para cada nível.
+>
+> ```text
+> Dá para VER?
+> └─ ARTEFATO
+>      uniforme, "grito de guerra"
+>
+> As pessoas DIZEM E JUSTIFICAM?
+> └─ VALOR (consciente)
+>      "aqui valorizamos a qualidade"
+>
+> Ninguém sequer QUESTIONA?
+> └─ PRESSUPOSTO (inconsciente)
+>      a certeza nunca discutida: "o
+>      cliente sempre vem primeiro"
+> ```
+>
+> **Erro clássico:**
+> - pôr os valores no nível mais profundo de Schein (<mark style="background:#fff88f">o mais profundo é o **pressuposto**</mark>);
+> - confundir com Hofstede, em que <mark style="background:rgba(255,0,0,0.25)">os **valores são o núcleo**</mark>;
+> - dizer que os artefatos são o nível mais difícil de mudar.
 
 ### Componentes e elementos da cultura
 - [ ] status [dom:: 0] [peso:: 2]
@@ -4213,9 +4876,21 @@ Quanto mais para dentro, menos visível, menos acessível, mais inconsciente e m
 | critérios de recrutamento, seleção, promoção e demissão | declarações formais de filosofia, credos e códigos |
 
 > [!tip]- Lupa: primário × secundário
-> **A ideia:** o primário é o que o **líder faz** (onde põe atenção, dinheiro, prêmio, exemplo e gente); o secundário é a **forma** que reforça (estrutura, sistemas, ritos, prédios, histórias, declarações).
-> **Passo a passo** (Marinha 2019, p. 33): entre ritos e rituais, estórias e mitos, sistemas e rotinas, declarações de filosofia e "regras deliberadas de modelagem, ensino e treino", só a última é primária.
-> **Erro clássico:** tomar a declaração formal de valores (escrita, solene) como mecanismo primário. Para Schein ela é só de reforço.
+> **A ideia:**
+>
+> ```text
+> PRIMÁRIO: o que o LÍDER FAZ
+> └─ onde põe atenção, dinheiro,
+>    prêmio, exemplo e gente
+>
+> SECUNDÁRIO: a FORMA que reforça
+> └─ estrutura, sistemas, ritos,
+>    prédios, histórias, declarações
+> ```
+>
+> **Passo a passo** (Marinha 2019, p. 33): entre ritos e rituais, estórias e mitos, sistemas e rotinas, declarações de filosofia e <mark style="background:#fff88f">"regras deliberadas de modelagem, ensino e treino"</mark>, só a última é primária.
+>
+> **Erro clássico:** tomar a declaração formal de valores (escrita, solene) como mecanismo primário. Para Schein ela é <mark style="background:rgba(255,0,0,0.25)">só de reforço</mark>.
 
 ### Tipos e classificações da cultura
 - [ ] status [dom:: 0] [peso:: 2]
@@ -4246,9 +4921,26 @@ Quanto mais para dentro, menos visível, menos acessível, mais inconsciente e m
 **Masculina × feminina** (Hofstede, p. 41): a **masculina** é racional, individualista e objetiva e enfatiza a assertividade; a **feminina** é acolhedora e prioriza qualidade de vida e relações. A classificação é relativa, não ligada ao sexo das pessoas.
 
 > [!tip]- Lupa: os dois eixos de Daft
-> **A ideia:** cruze duas perguntas: para onde a organização olha (cliente/mercado × as próprias pessoas e regras) e o quanto o ambiente muda (exige flexibilidade × permite estabilidade).
-> **Passo a passo:** externo + flexível = iniciativa; externo + estável = missão; interno + flexível = clã; interno + estável = burocrática.
-> **Erro clássico:** pôr a cultura de clã no ambiente estável (ela considera a mudança externa rápida) ou a de missão no flexível (ela dispensa mudança rápida).
+> **A ideia:** cruze duas perguntas: para onde a organização olha e o quanto o ambiente muda.
+>
+> ```text
+>             AMBIENTE
+>             exige          permite
+> OLHA PARA   flexibilidade  estabilidade
+> ───────────────────────────────────────
+> cliente e
+> mercado     iniciativa     missão
+> (externo)
+>
+> as próprias
+> pessoas e   clã            burocrática
+> regras
+> (interno)
+> ```
+>
+> **Erro clássico:**
+> - pôr a cultura de clã no ambiente estável (ela considera a <mark style="background:rgba(255,0,0,0.25)">mudança externa rápida</mark>);
+> - pôr a de missão no flexível (ela <mark style="background:rgba(255,0,0,0.25)">dispensa</mark> mudança rápida).
 
 > [!info]- Ponte
 > - [[#Teoria da Burocracia (Weber)]]: a cultura de papéis de Handy e a burocrática de Daft.
@@ -4283,9 +4975,19 @@ Quanto mais para dentro, menos visível, menos acessível, mais inconsciente e m
 **Cultura × clima** (IADES, ALE-GO 2019, p. 59–60): a cultura é **mais estável e duradoura** e indica os valores mais arraigados; o clima é <mark style="background:#fff88f">**mais volátil**</mark>, reflete o superficial, muda mais depressa e por isso pede **avaliações periódicas**.
 
 > [!tip]- Lupa: cultura × clima
-> **A ideia:** cultura é o que a organização **é** (profundo, lento); clima é como as pessoas **se sentem** nela agora (superficial, rápido).
-> **Passo a passo:** uma reestruturação anunciada derruba o clima na mesma semana; os valores herdados dos fundadores (a cultura) continuam os mesmos — exemplo ilustrativo (sem lastro).
-> **Erro clássico:** dizer que o clima é mais estável ou duradouro que a cultura, ou que a cultura muda mais rápido. Outro: trocar clima organizacional (compartilhado, cognitivo) por clima psicológico (individual, afetivo).
+> **A ideia:**
+>
+> | | Cultura | Clima |
+> | --- | --- | --- |
+> | O que é | o que a organização <mark style="background:#fff88f">**é**</mark> | como as pessoas **se sentem** nela agora |
+> | Nível | profundo | superficial |
+> | Ritmo | <mark style="background:rgba(255,0,0,0.25)">lento</mark> | <mark style="background:rgba(255,0,0,0.25)">rápido</mark> |
+>
+> **Passo a passo:** uma reestruturação anunciada derruba o clima na mesma semana; os valores herdados dos fundadores (a cultura) continuam os mesmos. Exemplo ilustrativo (sem lastro).
+>
+> **Erro clássico:**
+> - dizer que o clima é mais estável ou duradouro que a cultura, ou que a cultura muda mais rápido;
+> - trocar clima organizacional (compartilhado, cognitivo) por clima psicológico (individual, afetivo).
 
 > [!info]- Ponte
 > - [[#Conceito, motivação × desempenho e ciclo motivacional]]: o clima influencia o grau de motivação.
@@ -4372,9 +5074,33 @@ Quanto mais para dentro, menos visível, menos acessível, mais inconsciente e m
 **Versão simplificada** (p. 13–17): alguns autores (inclusive o próprio Chiavenato em outra obra) fundem remetente + transmissor em "**emissor**" e destinatário + receptor em "**receptor**". Sempre aparecem remetente, canal e destinatário; ruído, *feedback* e mensagem às vezes entram, às vezes não.
 
 > [!tip]- Lupa: receptor é aparelho ou pessoa?
-> **A ideia:** no modelo completo há dois pares: quem fala e o aparelho que codifica (fonte + transmissor) e o aparelho que decodifica e quem ouve (receptor + destino). No modelo curto, cada par vira uma palavra só.
-> **Passo a passo** (exemplo do PDF, p. 12): o professor é o remetente; o texto em português é a codificação; o PDF é o transmissor; o site é o canal; o leitor de PDF é o receptor; o aluno é o destinatário; o site em manutenção é ruído; a mensagem do aluno dizendo que entendeu é *feedback*.
-> **Erro clássico:** na questão da p. 18–19, as assertivas sobre receptor e transmissor estavam **erradas**; pelo comentário, o **receptor** (decodificador) é o equipamento entre o canal e o destino, e o **transmissor** (codificador) é o que liga a fonte ao canal. A banca troca os dois aparelhos. Leia o contexto para saber se "receptor" é o aparelho ou o destinatário.
+> **A ideia:** no modelo completo há <mark style="background:#fff88f">dois pares</mark>. No modelo curto, cada par vira uma palavra só.
+>
+> ```text
+> FONTE         quem fala
+> TRANSMISSOR   aparelho que codifica
+>    │
+>  canal
+>    ▼
+> RECEPTOR      aparelho que decodifica
+> DESTINO       quem ouve
+> ```
+>
+> **Passo a passo** (exemplo do PDF, p. 12):
+> - o professor é o remetente;
+> - o texto em português é a codificação;
+> - o PDF é o transmissor;
+> - o site é o canal;
+> - o leitor de PDF é o receptor;
+> - o aluno é o destinatário;
+> - o site em manutenção é ruído;
+> - a mensagem do aluno dizendo que entendeu é *feedback*.
+>
+> **Erro clássico:** na questão da p. 18–19, as assertivas sobre receptor e transmissor estavam **erradas**. Pelo comentário:
+> - o **receptor** (decodificador) é o equipamento <mark style="background:rgba(255,0,0,0.25)">entre o canal e o destino</mark>;
+> - o **transmissor** (codificador) é o que <mark style="background:rgba(255,0,0,0.25)">liga a fonte ao canal</mark>.
+>
+> A banca troca os dois aparelhos. Leia o contexto para saber se "receptor" é o aparelho ou o destinatário.
 
 > [!info]- Ponte
 > - [[#Teoria dos Sistemas]]: retroalimentação como saída devolvida ao sistema.
@@ -4398,8 +5124,23 @@ Para Chiavenato (PDF p. 19–20), a **eficiência** da comunicação liga-se aos
 **Outra visão** (p. 20): eficiência ligada aos **custos** (o mínimo de recursos); eficácia (ou efetividade, para esses autores) ligada à **compreensão** completa pelo destinatário.
 
 > [!tip]- Lupa: eficiente × eficaz
-> **A ideia:** a coluna da eficiência fala do **caminho** (emissor, aparelhos, canal, ausência de ruído); a da eficácia fala do **resultado** no destinatário (entendeu, ficou comum, produziu consequência).
-> **Passo a passo** (IFMS 2018, p. 20): pedia-se o item da comunicação **eficiente**; a resposta era "o canal utilizado não apresenta ruídos". Os demais (mensagem comum às partes, *feedback* de compreensão, mesmo significado, consequência) eram de eficácia.
+> **A ideia:** a eficiência fala do <mark style="background:#fff88f">**caminho**</mark>; a eficácia fala do <mark style="background:rgba(255,0,0,0.25)">**resultado**</mark> no destinatário.
+>
+> ```text
+> EFICIÊNCIA (caminho)
+> ├─ emissor
+> ├─ aparelhos
+> ├─ canal
+> └─ ausência de ruído
+>
+> EFICÁCIA (resultado)
+> ├─ entendeu
+> ├─ ficou comum
+> └─ produziu consequência
+> ```
+>
+> **Passo a passo** (IFMS 2018, p. 20): pedia-se o item da comunicação **eficiente**; a resposta era <mark style="background:rgba(255,0,0,0.25)">"o canal utilizado não apresenta ruídos"</mark>. Os demais (mensagem comum às partes, *feedback* de compreensão, mesmo significado, consequência) eram de eficácia.
+>
 > **Erro clássico:** pôr o *feedback* de compreensão ou "a mensagem produz consequência" do lado da eficiência.
 
 > [!info]- Ponte
@@ -4431,9 +5172,27 @@ Para Chiavenato (PDF p. 19–20), a **eficiência** da comunicação liga-se aos
 **Outras** (p. 24): **sistema cognitivo**, com **consonância** (o significado percebido coincide com o enviado, porque bate com o que a pessoa já sabia: **não** há barreira) × **dissonância** (diverge: há barreira); **omissão** (supressão de elementos importantes); **distorção** (alteração do conteúdo original).
 
 > [!tip]- Lupa: filtragem × percepção seletiva
-> **A ideia:** a filtragem acontece **na saída** (o emissor escolhe o que e como contar); a percepção seletiva acontece **na chegada** (o receptor escolhe o que ouvir e como entender).
-> **Passo a passo:** o gerente que só leva ao diretor as notícias boas está filtrando; o diretor que, desconfiado da área, lê o relatório só buscando falhas está na percepção seletiva — exemplo ilustrativo (sem lastro).
-> **Erro clássico:** atribuir a filtragem ao receptor ou descrever a percepção seletiva como "manipulação da informação pelo emissor". Também: chamar a consonância de barreira (barreira é a dissonância).
+> **A ideia:**
+>
+> ```text
+> EMISSOR ─────── mensagem ──────→ RECEPTOR
+>    │                                │
+> na SAÍDA                       na CHEGADA
+> FILTRAGEM                       PERCEPÇÃO
+>                                  SELETIVA
+> ```
+>
+> - Na **filtragem**, <mark style="background:#fff88f">o emissor escolhe</mark> o que e como contar.
+> - Na **percepção seletiva**, <mark style="background:rgba(255,0,0,0.25)">o receptor escolhe</mark> o que ouvir e como entender.
+>
+> **Passo a passo** (exemplo ilustrativo, sem lastro):
+> - o gerente que só leva ao diretor as notícias boas está filtrando;
+> - o diretor que, desconfiado da área, lê o relatório só buscando falhas está na percepção seletiva.
+>
+> **Erro clássico:**
+> - atribuir a filtragem ao receptor;
+> - descrever a percepção seletiva como "manipulação da informação pelo emissor";
+> - chamar a consonância de barreira (<mark style="background:rgba(255,0,0,0.25)">barreira é a dissonância</mark>).
 
 ### Canais e tipos de comunicação
 - [ ] status [dom:: 0] [peso:: 2]
@@ -4503,8 +5262,22 @@ A comunicação vertical é típica de organizações com mais **formalização*
 | **Y** | percorre os níveis em dois sentidos, sem comunicação horizontal | moderada | moderada | moderado | moderada | centralizada |
 
 > [!tip]- Lupa: lendo o quadro das redes
-> **A ideia:** quanto mais a rede gira em torno de uma pessoa, mais rápida e precisa ela é, e menos satisfeitos ficam os demais; quanto mais todos falam com todos, mais satisfação e menos chance de surgir um líder.
-> **Passo a passo:** a roda junta precisão alta, velocidade alta, líder alto e satisfação baixa; os todos os canais invertem: líder nulo e satisfação alta. O círculo é o "telefone sem fio" (precisão baixa).
+> **A ideia:** o que muda é o quanto a rede gira em torno de uma pessoa.
+> - **Gira em torno de uma pessoa:** quanto mais, <mark style="background:#fff88f">mais rápida e precisa</mark> ela é, e menos satisfeitos ficam os demais.
+> - **Todos falam com todos:** quanto mais, mais satisfação e menos chance de surgir um líder.
+>
+> **Passo a passo:**
+>
+> ```text
+> RODA               TODOS OS CANAIS
+> precisão    alta   (invertem)
+> velocidade  alta
+> líder       alto   líder       nulo
+> satisfação  baixa  satisfação  alta
+> ```
+>
+> O círculo é o "telefone sem fio" (<mark style="background:rgba(255,0,0,0.25)">precisão baixa</mark>).
+>
 > **Erro clássico:** dar satisfação alta à roda, precisão alta ao círculo ou dizer que nas redes descentralizadas surge líder.
 
 > [!info]- Ponte
@@ -4583,9 +5356,25 @@ A comunicação vertical é típica de organizações com mais **formalização*
 **Por que sair da gestão funcional** (p. 8–12): a estrutura por funções (atividades semelhantes no mesmo departamento) gera **foco introvertido**, dificuldade de adaptação, foco em objetivos **funcionais**, conflito entre departamentos, superespecialização e perda da visão **macro**. Cury: não mostra como se agrega valor, põe as funções acima de clientes e fornecedores, e as responsabilidades se perdem **entre** departamentos. A gestão por processos é **horizontal** (sistêmica): mostra o trabalho cortando as fronteiras e os relacionamentos cliente-fornecedor internos. O objetivo **não** é romper totalmente com a estrutura funcional, e sim compatibilizá-la com os processos (p. 11).
 
 > [!tip]- Lupa: funcional × por processos
-> **A ideia:** na gestão funcional cada departamento persegue a própria meta; na gestão por processos cada um enxerga o outro como **cliente interno** e todos olham o cliente final.
-> **Passo a passo** (exemplo do PDF, p. 9–11): na pizzaria por funções, o marketing quer atrair clientes, o comercial quer vender, compras quer baratear, a produção quer produzir muito e ninguém pergunta se há motoboys; a pizza chega fria. Organizada por processos, a produção passa a considerar os motoboys, e o comercial, os pizzaiolos.
-> **Erro clássico:** dizer que a gestão por processos **elimina** a estrutura funcional. Ela a mantém e a integra.
+> **A ideia:** na gestão funcional cada departamento persegue a própria meta; na gestão por processos cada um enxerga o outro como <mark style="background:#fff88f">**cliente interno**</mark> e todos olham o cliente final.
+>
+> **Passo a passo** (exemplo do PDF, p. 9–11), a pizzaria:
+>
+> ```text
+> POR FUNÇÕES
+> ├─ marketing → quer atrair clientes
+> ├─ comercial → quer vender
+> ├─ compras   → quer baratear
+> └─ produção  → quer produzir muito
+>      ninguém pergunta se há motoboys
+>      → a pizza chega fria
+>
+> POR PROCESSOS
+> ├─ produção  → considera os motoboys
+> └─ comercial → considera os pizzaiolos
+> ```
+>
+> **Erro clássico:** dizer que a gestão por processos **elimina** a estrutura funcional. <mark style="background:rgba(255,0,0,0.25)">Ela a mantém e a integra.</mark>
 
 > [!info]- Ponte
 > - [[#Cadeia de valor e os 6Es do desempenho]] e [[#Porter: cinco forças, estratégias genéricas e cadeia de valor]]: a cadeia de valor de Porter, com atividades primárias e de apoio.
@@ -4649,9 +5438,14 @@ Na v3, as áreas 7 e 8 formam a **perspectiva organizacional**; as demais, a **p
 - **Críticos** (processos-chave): os de maior impacto no resultado e no cliente.
 
 > [!tip]- Lupa: primário × suporte
-> **A ideia:** o teste é o impacto **imediato** na experiência do cliente. Só entra no primário o que o cliente sente na hora.
-> **Passo a passo** (exemplos do PDF, p. 27–28): fabricar o smartphone e o atendimento no banco são primários; selecionar pessoal, comprar insumos e a contabilidade são suporte; definir metas e monitorar são gerenciais.
-> **Erro clássico:** inverter os percentuais. O suporte é o maior bloco (70%), não o primário (20%).
+> **A ideia:** o teste é o <mark style="background:#fff88f">impacto **imediato** na experiência do cliente</mark>. <span class="g-cond">Só entra no primário</span> o que o cliente sente na hora.
+>
+> **Passo a passo** (exemplos do PDF, p. 27–28):
+> - **Primários:** fabricar o smartphone e o atendimento no banco.
+> - **Suporte:** selecionar pessoal, comprar insumos e a contabilidade.
+> - **Gerenciais:** definir metas e monitorar.
+>
+> **Erro clássico:** inverter os percentuais. <mark style="background:rgba(255,0,0,0.25)">O suporte é o maior bloco (70%)</mark>, não o primário (20%).
 
 > [!info]- Ponte
 > - [[P1 - Administração e Governança Pública#Gestão de processos e de projetos]]: a mesma distinção no setor público.
@@ -4700,9 +5494,29 @@ O processo é gerido em **ciclo contínuo** (feedback "sem fim") para manter a i
 - No SDPS, a **encenação** é a única etapa que nunca falta: ocorre com ou sem modelagem, simulação e emulação (p. 47).
 
 > [!tip]- Lupa: o ciclo do SDPS
-> **A ideia:** cada etapa traz mais realidade ao modelo: desenho no papel → números estimados → números reais misturados → execução.
-> **Passo a passo** (exemplo do PDF, p. 48): decidir estudar e listar valores, impactos, insumos (PDF, videoaula) e infraestrutura é modelagem; descobrir que aprovados estudam 8 h líquidas e montar cenários é simulação; cruzar isso com as 4 h que você realmente tem é emulação; começar a estudar é encenação.
-> **Erro clássico:** confundir simulação (só dados **estimados**) com emulação (dados **reais** junto dos estimados).
+> **A ideia:** cada etapa traz <mark style="background:#fff88f">mais realidade</mark> ao modelo.
+>
+> **Passo a passo** (exemplo do PDF, p. 48):
+>
+> ```text
+> MODELAGEM   desenho no papel
+>    │  decidir estudar e listar valores,
+>    │  impactos, insumos (PDF, videoaula)
+>    │  e infraestrutura
+>    ▼
+> SIMULAÇÃO   números estimados
+>    │  descobrir que aprovados estudam
+>    │  8 h líquidas e montar cenários
+>    ▼
+> EMULAÇÃO    números reais misturados
+>    │  cruzar isso com as 4 h que você
+>    │  realmente tem
+>    ▼
+> ENCENAÇÃO   execução
+>       começar a estudar
+> ```
+>
+> **Erro clássico:** confundir simulação (só dados **estimados**) com emulação (dados <mark style="background:rgba(255,0,0,0.25)">**reais** junto dos estimados</mark>).
 
 > [!info]- Ponte
 > - [[#Etapas do processo de controle]]: medir, comparar e corrigir reaparece no monitoramento e no refinamento.
@@ -4774,8 +5588,20 @@ As técnicas servem ao setor privado e ao público e são **complementares**, n�
 
 > [!tip]- Lupa: as três linhas do blueprint
 > **A ideia:** cada linha separa quem o cliente vê de quem ele não vê.
-> **Passo a passo** (exemplo ilustrativo, sem lastro): na oficina de computadores, o cliente entrega o notebook ao atendente (cruza a linha de **interação**); o técnico conserta nos fundos (abaixo da linha de **visibilidade**); o sistema de estoque de peças fica abaixo da linha de interação **interna**.
-> **Erro clássico:** trocar a linha de interação (cliente × linha de frente) pela de visibilidade (linha de frente × retaguarda).
+>
+> **Passo a passo** (exemplo ilustrativo, sem lastro), na oficina de computadores:
+>
+> ```text
+> cliente entrega o notebook
+> ── linha de INTERAÇÃO ──────────────
+> atendente
+> ── linha de VISIBILIDADE ───────────
+> técnico conserta nos fundos
+> ── linha de interação INTERNA ──────
+> sistema de estoque de peças
+> ```
+>
+> **Erro clássico:** trocar a linha de interação (<mark style="background:#fff88f">cliente × linha de frente</mark>) pela de visibilidade (<mark style="background:rgba(255,0,0,0.25)">linha de frente × retaguarda</mark>).
 
 > [!warning]- Pendência
 > Os símbolos e exemplos de BPMN (PDF p. 68–71), o exemplo de blueprint (p. 73), a matriz SIPOC (p. 74), o mapofluxograma (p. 76), o Ishikawa e o homem-máquina (p. 77–78) são imagem; conferir no PDF.
@@ -4807,9 +5633,22 @@ As técnicas servem ao setor privado e ao público e são **complementares**, n�
 **Brainstorming** (p. 91): gerar o maior número de ideias sem crítica; serve para diagnosticar a situação atual.
 
 > [!tip]- Lupa: DMAIC × DMADV
-> **A ideia:** as três primeiras letras são iguais (Definir, Medir, Analisar); o fim diz se o processo já existe.
-> **Passo a passo:** reduzir os erros do cadastro que já roda pede **I**mprove + **C**ontrol (DMAIC); montar o atendimento de um serviço novo pede **D**esign + **V**erify (DMADV) — exemplo ilustrativo (sem lastro).
-> **Erro clássico:** usar o DMAIC para processo novo, ou ler o "I" como "implementar" (é *Improve*, melhorar).
+> **A ideia:** as três primeiras letras são iguais (Definir, Medir, Analisar); <mark style="background:#fff88f">o fim diz se o processo já existe</mark>.
+>
+> ```text
+> D-M-A
+> ├─ processo já roda → I + C  (DMAIC)
+> │    Improve + Control
+> │    reduzir os erros do cadastro
+> └─ processo novo    → D + V  (DMADV)
+>      Design + Verify
+>      montar o atendimento de um
+>      serviço novo
+> ```
+>
+> Os dois casos são exemplo ilustrativo (sem lastro).
+>
+> **Erro clássico:** usar o DMAIC para processo novo, ou ler o "I" como "implementar" (<mark style="background:rgba(255,0,0,0.25)">é *Improve*, melhorar</mark>).
 
 > [!warning]- Pendência
 > As etapas do PDCA (PDF p. 85), a matriz de Rummler e Brache (p. 88) e o MAMP × PDCA (p. 89) são imagem; conferir no PDF.
@@ -4834,9 +5673,13 @@ As técnicas servem ao setor privado e ao público e são **complementares**, n�
 | **Mudança de paradigma** | reinventar-se de forma contínua e permanente, não só em crise; busca "**não competir**", ser a única opção, com monopólio temporário | exige ambiente que encoraje interações criativas e mobilize o conhecimento tácito |
 
 > [!tip]- Lupa: redesenho × reengenharia
-> **A ideia:** os dois mexem no processo inteiro; o que muda é se o ponto de partida sobrevive.
-> **Passo a passo** (exemplo ilustrativo, sem lastro): rever o fluxo de restituição do início ao fim, mantendo as mesmas etapas básicas, é redesenho; abolir o pedido e restituir automaticamente com o cruzamento de dados é reengenharia.
-> **Erro clássico:** dizer que o redesenho "parte do zero". Quem parte do zero é a reengenharia; o redesenho conserva os fundamentos.
+> **A ideia:** os dois mexem no processo inteiro; o que muda é <mark style="background:#fff88f">se o ponto de partida sobrevive</mark>.
+>
+> **Passo a passo** (exemplo ilustrativo, sem lastro):
+> - **Redesenho:** rever o fluxo de restituição do início ao fim, mantendo as mesmas etapas básicas.
+> - **Reengenharia:** abolir o pedido e restituir automaticamente com o cruzamento de dados.
+>
+> **Erro clássico:** dizer que o redesenho "parte do zero". <mark style="background:rgba(255,0,0,0.25)">Quem parte do zero é a reengenharia</mark>; o redesenho conserva os fundamentos.
 
 > [!info]- Ponte
 > - [[#- Teoria do Desenvolvimento Organizacional e Mudança Organizacional;]]: mudança incremental × radical.
@@ -4912,14 +5755,25 @@ Desvio-padrão alto indica processo **impreciso**, com resultados longe da médi
 - **Portfólio:** coleção de projetos, programas e outros trabalhos, <mark style="background:rgba(255,0,0,0.25)">relacionados entre si ou não</mark>, agrupados para atender objetivos estratégicos. Projetos e programas são temporários; o portfólio é <mark style="background:rgba(255,0,0,0.25)">contínuo</mark>. Seu gerenciamento identifica, prioriza, autoriza e controla, alinhando à estratégia (p. 20–21).
 
 > [!tip]- Lupa: projeto × programa × portfólio
-> **A ideia em uma frase:** projeto entrega, programa colhe benefício, portfólio escolhe onde investir.
+> **A ideia em uma frase:** <mark style="background:#fff88f">projeto entrega, programa colhe benefício, portfólio escolhe onde investir</mark>.
 >
 > **O passo a passo** (exemplo ilustrativo, sem lastro): um órgão tem o projeto de um novo portal e o de migrar servidores.
-> 1. Cada um, sozinho, é um **projeto**: temporário, com entrega única.
-> 2. Se os dois forem coordenados para um benefício comum (atendimento digital melhor), formam um **programa**.
-> 3. Todos os projetos, programas e demais trabalhos do órgão, mesmo sem relação entre si, priorizados pela estratégia, são o **portfólio**, que não acaba.
 >
-> **O erro clássico:** dizer que o portfólio só reúne projetos relacionados (isso é o programa) ou que ele é temporário.
+> ```text
+> PORTFÓLIO: todos os projetos, programas
+> e demais trabalhos do órgão
+> ├─ PROGRAMA: os dois coordenados para
+> │  um benefício comum (atendimento
+> │  digital melhor)
+> │    ├─ PROJETO: novo portal
+> │    └─ PROJETO: migrar servidores
+> └─ outros, mesmo sem relação entre si
+> ```
+>
+> - Cada **projeto**, sozinho, é temporário, com entrega única.
+> - O **portfólio** é priorizado pela estratégia e <mark style="background:rgba(255,0,0,0.25)">não acaba</mark>.
+>
+> **O erro clássico:** dizer que o portfólio só reúne projetos relacionados (<mark style="background:rgba(255,0,0,0.25)">isso é o programa</mark>) ou que ele é temporário.
 
 *(MGP-SISP v1.0, Ministério do Planejamento, 2011)*
 

@@ -192,14 +192,27 @@ Quadro: os 5 erros clássicos de julgamento de assertivas (PDF 15, p. 58–61).
 | **Tangenciar o tema** | Fala de assunto correlato que o texto não tratou (fuga ao recorte temático) |
 
 > [!tip]- Lupa: pressuposto × subentendido × extrapolação na FGV
-> **A ideia em uma frase:** na FGV, a alternativa certa nunca inventa fato fora do texto — ou parafraseia o que está escrito (recorrência) ou extrai o que uma palavra específica obriga a concluir (pressuposto).
+> **A ideia em uma frase:** na FGV, <mark style="background:#fff88f">a alternativa certa nunca inventa fato fora do texto</mark>. Ou parafraseia o que está escrito (recorrência), ou extrai o que uma palavra específica obriga a concluir (pressuposto).
 >
 > **O passo a passo:**
 > 1. Leia o texto marcando a **tese** (introdução/conclusão) e o **tópico frasal** de cada parágrafo (PDF 15, p. 64).
-> 2. Elimine assertivas que trazem "verdade de jornal" fora do texto (**extrapolação**) ou trocam uma palavra-chave da frase original (**contradição**).
-> 3. Se o enunciado pede inferência, aponte o **gatilho linguístico** (verbo de mudança de estado, advérbio *ainda/já*, restritiva) ou o raciocínio direto da cena (ex.: estrelas × vagalumes no IBGE 2021; bilhetes Shaw × Churchill na SEFAZ-AM 2022 Q1).
+> 2. Passe cada assertiva pelo filtro:
 >
-> **O erro clássico:** marcar uma alternativa verdadeira na vida real mas que o autor não disse (extrapolação) ou cair em opinião de senso comum embutida na paráfrase.
+> ```text
+> O que a assertiva faz?
+> ├─ traz "verdade de jornal" fora do texto
+> │    └─ extrapolação → elimine
+> └─ troca palavra-chave da frase original
+>      └─ contradição → elimine
+> ```
+>
+> 3. Se o enunciado pede inferência, aponte uma destas bases:
+>    - o **gatilho linguístico**: verbo de mudança de estado, advérbio *ainda/já*, restritiva;
+>    - o raciocínio direto da cena (ex.: estrelas × vagalumes no IBGE 2021; bilhetes Shaw × Churchill na SEFAZ-AM 2022 Q1).
+>
+> **O erro clássico:**
+> - marcar uma alternativa verdadeira na vida real, mas <mark style="background:rgba(255,0,0,0.25)">que o autor não disse</mark> (extrapolação);
+> - cair em opinião de senso comum embutida na paráfrase.
 
 > [!example]- Prova anterior: FGV 2023 · RFB Analista (Gerais) · Q1 (gab. C · oficial)
 > **Trecho usado:** "Compreensão (recorrência) × Interpretação (inferência)"
@@ -222,9 +235,17 @@ Quadro: os 5 erros clássicos de julgamento de assertivas (PDF 15, p. 58–61).
 > **Lastro:** PDF p. 6 · [[FGV 2023 - RFB - Analista-Tributário (Gerais)#Q14]]
 
 > [!tip]- Lupa de prova: Compreensão FGV — extrapolação e premissa omitida
-> **O padrão:** Na ATRFB 2023 (4 questões: Q1, Q7, Q13, Q14) e na SEFAZ-ES 2021, a FGV cobra compreensão literal sem extrapolação e identificação de premissa implícita (entimema).
-> **A armadilha:** Distratoras usam termos absolutos ('impossível', 'inexequível', 'absoluta falta de critério') ou inventam causas não ditas no texto.
-> **Como resolver:** Fique estritamente no lastro textual para compreensão; em elos lógicos (Q14), teste qual frase liga diretamente a premissa à conclusão.
+> **O padrão:** na ATRFB 2023 (4 questões: Q1, Q7, Q13, Q14) e na SEFAZ-ES 2021, a FGV cobra duas coisas:
+> - compreensão literal sem extrapolação;
+> - identificação de premissa implícita (entimema).
+>
+> **A armadilha:** as distratoras
+> - usam <mark style="background:rgba(255,0,0,0.25)">termos absolutos</mark> ('impossível', 'inexequível', 'absoluta falta de critério'); ou
+> - inventam causas não ditas no texto.
+>
+> **Como resolver:**
+> - Compreensão: fique <mark style="background:#fff88f">estritamente no lastro textual</mark>.
+> - Elos lógicos (Q14): teste qual frase liga diretamente a premissa à conclusão.
 
 > [!example]- Prova anterior: FGV 2021 · SEFAZ-ES (Gerais) · Q1 (gab. C · oficial)
 > **Trecho usado:** "Deduzir além das pistas é extrapolar"
@@ -326,8 +347,20 @@ Na frase desta alternativa, o pronome "**cujo**" indica uma relação de posse e
 > **Lastro:** PDF p. 5 · [[FGV 2023 - RFB - Auditor-Fiscal (Gerais)#Q10]]
 
 > [!tip]- Lupa de prova: Repetição intencional (quiasmo)
-> **O padrão:** a FGV cobrou por conceito (padrão de 1 prova FGV, não confirmado); o heading já tinha caído em 1 prova(s) de outras bancas e tem 3 entrada(s) suas no caderno de erros.
-> **A armadilha:** A repetição é recurso expressivo (quiasmo): o sentido depende dela. Em (A), (B), (C) e (D), a repetição pode ser trocada por pronome ou elipse.
+> **O padrão:** a FGV cobrou por conceito (padrão de 1 prova FGV, não confirmado). O heading já tinha caído em 1 prova(s) de outras bancas e tem 3 entrada(s) suas no caderno de erros.
+>
+> **A armadilha:**
+>
+> ```text
+> A repetição pode ser trocada por
+> pronome ou elipse?
+> ├─ pode → (A), (B), (C) e (D)
+> └─ não: o sentido depende dela
+>      └─ recurso expressivo (quiasmo)
+> ```
+>
+> No quiasmo, <mark style="background:#fff88f">o sentido depende da repetição</mark>.
+>
 > **Como resolver:** volte ao trecho da nota: "Coesão lexical (repetição, sinonímia, hiperonímia, termos genéricos)".
 
 > [!example]- Prova anterior: FGV 2021 · SEFAZ-ES (Gerais) · Q9 (gab. B · oficial)
@@ -346,9 +379,15 @@ Na frase desta alternativa, o pronome "**cujo**" indica uma relação de posse e
 > **Lastro:** PDF p. 3 · [[FGV 2023 - SEFAZ-MG - AFRE Tributação (Gerais)#Q5]]
 
 > [!tip]- Lupa de prova: Coesão e conectivos
-> **O padrão:** A FGV dá pares de frases e pede o conectivo que substitui o ponto ou a relação lógica entre as partes (causa, explicação, contraste). (padrão de 1 prova FGV estadual, não confirmado)
-> **A armadilha:** Conectivo de valor parecido mas errado: 'conquanto' (concessão) onde cabe explicação, 'quando' onde cabe contraste (M5).
-> **Como resolver:** Nomeie a relação entre as duas frases antes de olhar as alternativas e só então teste o conectivo.
+> **O padrão:** a FGV dá pares de frases e pede o conectivo que substitui o ponto, ou a relação lógica entre as partes (causa, explicação, contraste). (padrão de 1 prova FGV estadual, não confirmado)
+>
+> **A armadilha:** conectivo de valor parecido, mas errado (M5):
+> - 'conquanto' (<mark style="background:rgba(255,0,0,0.25)">concessão</mark>) onde cabe explicação;
+> - 'quando' onde cabe contraste.
+>
+> **Como resolver:**
+> 1. <mark style="background:#fff88f">Nomeie a relação entre as duas frases</mark> antes de olhar as alternativas.
+> 2. Só então teste o conectivo.
 
 > [!example]- Prova anterior: IBAM 2026 · Guarulhos · Q8 (gab. B · preliminar)
 > **Trecho usado:** "esse(s), essa(s), isso: retomam algo que já foi mencionado anteriormente (valor anafórico)."
@@ -364,9 +403,17 @@ Na frase desta alternativa, o pronome "**cujo**" indica uma relação de posse e
 > No trecho "O que faz com que a memória se torne seletiva não é o mundo atual, informatizado... Ela o é por definição", o termo "o" remete ao elemento seletiva. Aqui, temos o "o" como pronome demonstrativo, retomando o adjetivo "seletiva": Ela o é por definição => Ela é seletiva por definição.
 
 > [!tip]- Lupa: O pronome "o" com valor de demonstrativo ou predicativo
-> **A ideia em uma frase:** Quando o pronome "o" não retoma um substantivo concreto, mas sim um adjetivo ou uma oração inteira (substituível por "isso"), ele não é pronome pessoal objeto, e sim pronome demonstrativo anafórico.
-> **O passo a passo:** 1. Localize o pronome "o" antes de verbos de ligação ou cognição (*ser, saber, crer*): *"Ela o é"*, *"Não o creio"*. 2. Tente substituir por "isso" (*"Não creio nisso"*) ou pelo adjetivo da frase anterior (*"Ela é [seletiva]"*). 3. Se mantiver o sentido, classifique como pronome demonstrativo.
-> **O erro clássico:** A banca afirma que o "o" exerce função de objeto direto retomando o substantivo da frase anterior (ex.: dizer que retoma "o mundo atual"), quando na verdade ele funciona como predicativo anafórico do adjetivo.
+> **A ideia em uma frase:** quando o pronome "o" não retoma um substantivo concreto, mas sim um adjetivo ou uma oração inteira (substituível por "isso"), ele não é pronome pessoal objeto, e sim <mark style="background:#fff88f">pronome demonstrativo anafórico</mark>.
+>
+> **O passo a passo:**
+>
+> **Passo 1.** Localize o pronome "o" antes de verbos de ligação ou cognição (*ser, saber, crer*): *"Ela o é"*, *"Não o creio"*.
+>
+> **Passo 2.** Tente substituir por "isso" (*"Não creio nisso"*) ou pelo adjetivo da frase anterior (*"Ela é [seletiva]"*).
+>
+> **Passo 3.** Se mantiver o sentido, classifique como pronome demonstrativo.
+>
+> **O erro clássico:** a banca afirma que o "o" exerce função de objeto direto retomando o substantivo da frase anterior (ex.: dizer que retoma "o mundo atual"), quando na verdade ele funciona como <mark style="background:rgba(255,0,0,0.25)">predicativo anafórico do adjetivo</mark>.
 
 > [!info]- Ponte
 > [[P1 - Língua Portuguesa#Coesão, coerência]] (L88).
@@ -401,9 +448,25 @@ Na frase desta alternativa, o pronome "**cujo**" indica uma relação de posse e
 > **Lastro:** PDF p. 3 · [[FGV 2021 - SEFAZ-ES - AFRE (Gerais)#Q4]]
 
 > [!tip]- Lupa: pegadinhas recorrentes da FGV em Coesão e Coerência
-> 1. **`que` conjunção integrante NÃO é anafórico:** só o *que* **pronome relativo** retoma antecedente; *que* integrante apenas introduz oração substantiva (TJ-AL 2017, ALERJ 2016).
-> 2. **Verbo vicário (*fazer*) + `o/isso`:** substitui toda uma oração anterior (*"Quem critica a injustiça **o faz**..."* — TJ-CE 2019; *"ouvir à porta"* — CAGE-RS 2025).
-> 3. **Incoerência real × paradoxo coerente:** a FGV mistura frases paradoxais **coerentes** (*"Às vezes ganha-se mais fazendo os trabalhos que pagam menos"*, TJ-RJ 2024; *"A cura da monotonia é a curiosidade"*, Taubaté 2022) com contradições reais (*"Não me lembro do que morreu, só que não era nada sério"*, PBH 2024).
+> 1. **`que` conjunção integrante NÃO é anafórico** (TJ-AL 2017, ALERJ 2016):
+>
+> ```text
+> que
+> ├─ pronome relativo
+> │    └─ retoma antecedente
+> └─ conjunção integrante
+>      └─ só introduz oração substantiva
+> ```
+>
+> 2. **Verbo vicário (*fazer*) + `o/isso`:** <mark style="background:#fff88f">substitui toda uma oração anterior</mark> (*"Quem critica a injustiça **o faz**..."*, TJ-CE 2019; *"ouvir à porta"*, CAGE-RS 2025).
+>
+> 3. **Incoerência real × paradoxo coerente:** a FGV mistura os dois.
+>
+> | Frase | Prova | O que é |
+> |---|---|---|
+> | *"Às vezes ganha-se mais fazendo os trabalhos que pagam menos"* | TJ-RJ 2024 | paradoxo **coerente** |
+> | *"A cura da monotonia é a curiosidade"* | Taubaté 2022 | paradoxo **coerente** |
+> | *"Não me lembro do que morreu, só que não era nada sério"* | PBH 2024 | <mark style="background:rgba(255,0,0,0.25)">contradição real</mark> |
 
 > [!example]- Questões FGV — Coesão e Coerência (PDF 13, caps. 13.2, 13.6 e 13.7 — 31 questões FGV distintas)
 > - **Coesão (24 questões):**
@@ -454,9 +517,15 @@ Na frase desta alternativa, o pronome "**cujo**" indica uma relação de posse e
 > **Lastro:** PDF p. 5 · [[FGV 2023 - RFB - Analista-Tributário (Gerais)#Q11]]
 
 > [!tip]- Lupa de prova: Progressão temática e coerência interna (FGV)
-> **O padrão:** Cobrado em 2 provas FGV (SEFAZ-ES 2021 e ATRFB 2023 Q9 e Q11): detectar quebra de eixo temático ou falsa analogia no texto argumentativo.
-> **A armadilha:** Frases gramaticalmente corretas mas com elemento novo desconectado ('fazer fila', Q9) ou conclusão desproporcional ('IR como punição/multa', Q11).
-> **Como resolver:** Verifique se o segmento mantém a cadeia temática imediatamente anterior e se a conclusão decorre logicamente das premissas.
+> **O padrão:** cobrado em 2 provas FGV (SEFAZ-ES 2021 e ATRFB 2023 Q9 e Q11): detectar quebra de eixo temático ou falsa analogia no texto argumentativo.
+>
+> **A armadilha:** frases gramaticalmente corretas, mas com
+> - <mark style="background:rgba(255,0,0,0.25)">elemento novo desconectado</mark> ('fazer fila', Q9); ou
+> - conclusão desproporcional ('IR como punição/multa', Q11).
+>
+> **Como resolver**, verifique duas coisas:
+> 1. O segmento mantém a <mark style="background:#fff88f">cadeia temática imediatamente anterior</mark>?
+> 2. A conclusão decorre logicamente das premissas?
 
 > [!example]- Prova anterior: FGV 2025 · CAGE-RS (Manhã) · Q4 (gab. E · oficial, definitivo)
 > **Trecho usado:** "Coerência interna: ausência de contradição lógica entre as partes do próprio texto (*"urgente... sem pressa"* = incoerente; *"nossas semelhanças são diferentes"* = incoerente — CAGE-RS…"
@@ -470,8 +539,17 @@ Na frase desta alternativa, o pronome "**cujo**" indica uma relação de posse e
 
 > [!tip]- Lupa de prova: Coesão referencial, sequencial e coerência (interna × extern
 > **O padrão:** pronome que retoma termo anterior (FGV 2024 SMF-Cuiabá Q5).
-> **A armadilha:** a FGV sublinha o pronome e dá um referente plausível, mas distante: em (D) "virou-a de costas" a banca pôs *a paz*, e o gabarito oficial diz que o *-a* retoma *tartaruga*.
-> **Como resolver:** procure o termo mais próximo que concorda em gênero e número e cabe no verbo (retomada = anáfora, regra acima); a contradição interna é o outro ângulo cobrado (CAGE-RS 2025 Q4).
+>
+> **A armadilha:** a FGV sublinha o pronome e dá um referente plausível, mas distante. Em (D) "virou-a de costas":
+> - a banca pôs *a paz*;
+> - o gabarito oficial diz que <mark style="background:rgba(255,0,0,0.25)">o *-a* retoma *tartaruga*</mark>.
+>
+> **Como resolver** (retomada = anáfora, regra acima), procure o termo que passa nos três testes:
+> - é o <mark style="background:#fff88f">mais próximo</mark>;
+> - concorda em gênero e número;
+> - cabe no verbo.
+>
+> A contradição interna é o outro ângulo cobrado (CAGE-RS 2025 Q4).
 
 ## Tipologia e gênero textual
 - [ ] status [dom:: 3] [peso:: 2] [prova:: 1]
@@ -563,12 +641,24 @@ Quadro: conversão do Discurso Direto para o Discurso Indireto (PDF 15, p. 11–
 | Presente/futuro subjuntivo ou Imperativo | *faça / fizer / fujam* | **Pretérito imperfeito do subjuntivo** (*fizesse / fugissem*) |
 
 > [!tip]- Lupa: conversão de discurso na FGV
-> **A ideia em uma frase:** passar do discurso direto para o indireto é recuar um degrau no tempo verbal e afastar pronomes e advérbios do "aqui e agora" de quem falou.
+> **A ideia em uma frase:** passar do discurso direto para o indireto é <mark style="background:#fff88f">recuar um degrau no tempo verbal</mark> e afastar pronomes e advérbios do "aqui e agora" de quem falou.
 >
-> **O passo a passo:**
-> 1. Recue o verbo: *estarei* → *estaria* (TCE-PI 2025); *trouxe* → *trouxera* (CGE-PB 2024); *é* → *era* (SEJUSP-MG 2022). Se já está no futuro do pretérito (*poderia*), mantém.
-> 2. Afaste o tempo e o lugar: *amanhã* → *no dia seguinte*; *ontem* → *na véspera*; *daqui* → *de lá*.
-> 3. Ajuste o pronome: *minha* → *sua*; *V. Exª* → *S. Exª*. ⚠️ **Exceção cruel da FGV (CGE-PB 2024):** *consigo* é pronome reflexivo (refere-se ao próprio sujeito da oração) e **não** se troca por *com ele*!
+> **O passo a passo:** recue o verbo, afaste o tempo e o lugar, ajuste o pronome.
+>
+> | O que muda | Direto | Indireto |
+> |---|---|---|
+> | verbo (TCE-PI 2025) | *estarei* | *estaria* |
+> | verbo (CGE-PB 2024) | *trouxe* | *trouxera* |
+> | verbo (SEJUSP-MG 2022) | *é* | *era* |
+> | tempo | *amanhã* | *no dia seguinte* |
+> | tempo | *ontem* | *na véspera* |
+> | lugar | *daqui* | *de lá* |
+> | pronome | *minha* | *sua* |
+> | pronome | *V. Exª* | *S. Exª* |
+>
+> Se o verbo já está no futuro do pretérito (*poderia*), mantém.
+>
+> ⚠️ **Exceção cruel da FGV (CGE-PB 2024):** *consigo* é pronome reflexivo (refere-se ao próprio sujeito da oração) e <mark style="background:rgba(255,0,0,0.25)">**não** se troca por *com ele*</mark>!
 >
 > **O erro clássico:** manter *amanhã*, *ontem* ou *hoje* intactos no discurso indireto, ou errar a tabela de recuo verbal.
 
@@ -645,14 +735,33 @@ Quadro: conversão do Discurso Direto para o Discurso Indireto (PDF 15, p. 11–
 - **Raciocínios e modalizadores:** **dedutivo** (silogismo: <mark style="background:#fff88f">geral → particular</mark>), **indutivo** (particular → generalização, <mark style="background:#fff88f">conclusão não necessária</mark>) e **dialético** (tese → antítese → síntese). **Modalizadores** (advérbios como *infelizmente, ainda, já*, verbos como *devia/poderia*, adjetivos valorativos) <mark style="background:#fff88f">revelam a opinião do autor</mark> — mesmo quando ele tenta disfarçá-la como fato geral (PDF 15, p. 15–16 e 37–38). **Operadores argumentativos** são conjunções, advérbios e palavras denotativas que somam, opõem ou hierarquizam argumentos (p. 33–34).
 
 > [!tip]- Lupa: como a FGV testa a Dissertação (AFRFB 2023 Q2, Q4 e Q7)
-> **A ideia em uma frase:** na FGV, não basta saber se o texto é dissertativo — a banca pergunta **qual estratégia** o autor usou em cada parágrafo e **onde** a opinião se esconde atrás de aparência neutra.
+> **A ideia em uma frase:** na FGV, não basta saber se o texto é dissertativo. A banca pergunta <mark style="background:#fff88f">**qual estratégia** o autor usou</mark> em cada parágrafo e **onde** a opinião se esconde atrás de aparência neutra.
 >
 > **O passo a passo:**
-> 1. **Tem defesa de tese?** Não → expositivo (se traz fato novo: expositivo-informativo, AFRFB 2023 Q7). Sim → argumentativo (se pesa dois lados: polêmico).
-> 2. **Olhe os modalizadores:** expressões como *"pelo que se pode ver"* ou *"creio"* denunciam opinião pessoal travestida de consenso (AFRFB 2023 Q2; CM Taubaté 2022).
-> 3. **Identifique o papel do exemplo/citação/dado:** exemplos **comprovam uma afirmação anterior** (MP-GO 2022); dois-pontos após *"duas forças"* = **divisão de elementos** (CAGE-RS 2025); repetir com mais detalhe = **reformulação explicativa** (MPU 2025).
 >
-> **O erro clássico:** confundir enumeração sequencial com confrontação (AFRFB 2023 Q4) ou achar que qualquer texto com relato de fato vira narrativo (manda a **finalidade predominante**).
+> 1. Classifique o texto:
+>
+> ```text
+> Tem defesa de tese?
+> ├─ não → expositivo
+> │    └─ se traz fato novo:
+> │       expositivo-informativo
+> └─ sim → argumentativo
+>      └─ se pesa dois lados: polêmico
+> ```
+>
+> O expositivo-informativo caiu na AFRFB 2023 Q7.
+>
+> 2. **Olhe os modalizadores:** expressões como *"pelo que se pode ver"* ou *"creio"* denunciam opinião pessoal travestida de consenso (AFRFB 2023 Q2; CM Taubaté 2022).
+>
+> 3. **Identifique o papel do exemplo/citação/dado:**
+>    - exemplos **comprovam uma afirmação anterior** (MP-GO 2022);
+>    - dois-pontos após *"duas forças"* = **divisão de elementos** (CAGE-RS 2025);
+>    - repetir com mais detalhe = **reformulação explicativa** (MPU 2025).
+>
+> **O erro clássico:**
+> - confundir enumeração sequencial com confrontação (AFRFB 2023 Q4);
+> - achar que qualquer texto com relato de fato vira narrativo (<mark style="background:rgba(255,0,0,0.25)">manda a **finalidade predominante**</mark>).
 
 > [!info]- Ponte
 > - [[FGV 2023 - RFB - Auditor-Fiscal (Gerais)#Q2]] e [[FGV 2023 - RFB - Auditor-Fiscal (Gerais)#Q4]]: opinião travestida de consenso e organização de expressões em enumeração × confrontação.
@@ -836,11 +945,14 @@ Quadro: conversão do Discurso Direto para o Discurso Indireto (PDF 15, p. 11–
 | **Tráfego × Tráfico** | trânsito, circulação | comércio ilegal |
 
 > [!tip]- Lupa: pares jurídicos/fiscais campeões na FGV
-> - **Infringe-se** a lei; **inflige-se** a pena (TJ-RS 2020).
-> - **Deferimento** = aprovação; **diferimento** = adiamento (CM Salvador 2017).
-> - **Mandado** = ordem (com **D** de **d**ecisão judicial); **mandato** = tempo de exercício (com **T** de **t**empo).
-> - **Tampouco** = "também não"; **tão pouco** = "muito pouco" (TJ-RN 2023).
-> - **Infarte / infarto** são variantes ortográficas da mesma palavra — não mudam de sentido (DPE-RJ 2018).
+> | Um | Outro | Prova |
+> |---|---|---|
+> | **Infringe-se** a lei | **inflige-se** a pena | TJ-RS 2020 |
+> | **Deferimento** = aprovação | <mark style="background:rgba(255,0,0,0.25)">**diferimento** = adiamento</mark> | CM Salvador 2017 |
+> | **Mandado** = ordem (com **D** de **d**ecisão judicial) | **mandato** = tempo de exercício (com **T** de **t**empo) | |
+> | **Tampouco** = "também não" | **tão pouco** = "muito pouco" | TJ-RN 2023 |
+>
+> **Infarte / infarto** são variantes ortográficas da mesma palavra: <mark style="background:#fff88f">não mudam de sentido</mark> (DPE-RJ 2018).
 
 > [!example]- Questões FGV — Parônimos e Homônimos (PDF 14, 6 questões)
 > - **TJ-RN (2023 · ID 4001366865 · Gab D):** troca indevida entre *tampouco* ("também não") e *tão pouco* ("muito pouco").
@@ -900,10 +1012,20 @@ Quadro: conversão do Discurso Direto para o Discurso Indireto (PDF 15, p. 11–
 > **Lastro:** PDF p. 3 · [[FGV 2021 - SEFAZ-ES - AFRE (Gerais)#Q5]]
 
 > [!tip]- Lupa: os 4 gatilhos de ambiguidade estrutural favoritos da FGV
-> 1. **Termo preposicionado agente × paciente (AA × CN):** *"A nomeação do Ministro"* (TJ-RS 2020) e *"A criação da instituição"* (TJ-RN 2023) — quem pratica ou quem sofre a ação?
-> 2. **Posição de advérbios restritivos (*só, somente*):** *"deve comprar somente carne fresca"* (CM Taubaté 2022) e *"só receba informações de funcionários"* (CM Taubaté 2022) — o escopo da restrição muda conforme o termo atingido.
-> 3. **Adjunto adverbial / adnominal mal posicionado:** *"resgate impossível na Tailândia"* (DPE-RJ 2018), *"grãos triturados com pedras"* (CGE-PB 2024) — instrumento ou ingrediente?
-> 4. **Pronome/sujeito elíptico com dois referentes:** *"O pai disse que podia decidir"* (CGU 2021) — o pai ou o menino?
+> 1. **Termo preposicionado agente × paciente (AA × CN):** <mark style="background:#fff88f">quem pratica ou quem sofre a ação?</mark>
+>    - *"A nomeação do Ministro"* (TJ-RS 2020)
+>    - *"A criação da instituição"* (TJ-RN 2023)
+>
+> 2. **Posição de advérbios restritivos (*só, somente*):** o <mark style="background:rgba(255,0,0,0.25)">escopo da restrição muda</mark> conforme o termo atingido.
+>    - *"deve comprar somente carne fresca"* (CM Taubaté 2022)
+>    - *"só receba informações de funcionários"* (CM Taubaté 2022)
+>
+> 3. **Adjunto adverbial / adnominal mal posicionado:**
+>    - *"resgate impossível na Tailândia"* (DPE-RJ 2018)
+>    - *"grãos triturados com pedras"* (CGE-PB 2024): instrumento ou ingrediente?
+>
+> 4. **Pronome/sujeito elíptico com dois referentes:**
+>    - *"O pai disse que podia decidir"* (CGU 2021): o pai ou o menino?
 
 > [!example]- Questões FGV — Campo semântico, denotação/conotação, hiperonímia, polissemia e ambiguidade (PDF 14, 56 questões)
 > - **Campo semântico, sinonímia e antonímia (28 questões):**
@@ -977,9 +1099,19 @@ Quadro: conversão do Discurso Direto para o Discurso Indireto (PDF 15, p. 11–
 > **Lastro:** PDF p. 4 · [[FGV 2023 - RFB - Analista-Tributário (Gerais)#Q10]]
 
 > [!tip]- Lupa de prova: Linguagem lógica × figurada na FGV
-> **O padrão:** ATRFB 2023 Q10, rótulo "linguagem lógica" para o sentido literal (denotativo); esta regra só apareceu aqui até agora (padrão de 1 prova, não confirmado). A SEFAZ-ES 2021 Q5 cobrou jogo de sentidos.
-> **A armadilha:** Confundir frase de efeito/aforismo literal ('morte e impostos') com metáfora, enquanto as demais têm personificação ('mercado governa') ou metáfora ('derrapagem').
-> **Como resolver:** Procure verbos ou substantivos em sentido próprio vs. figurado; aforismo direto sem metáfora é linguagem lógica.
+> **O padrão:** ATRFB 2023 Q10, rótulo <mark style="background:#fff88f">"linguagem lógica" para o sentido literal</mark> (denotativo). Esta regra só apareceu aqui até agora (padrão de 1 prova, não confirmado). A SEFAZ-ES 2021 Q5 cobrou jogo de sentidos.
+>
+> **A armadilha:** confundir frase de efeito/aforismo literal com metáfora.
+>
+> ```text
+> 'morte e impostos'
+>   └─ aforismo literal
+> as demais
+>   ├─ 'mercado governa' → personificação
+>   └─ 'derrapagem'      → metáfora
+> ```
+>
+> **Como resolver:** procure verbos ou substantivos em sentido próprio vs. figurado; <mark style="background:rgba(255,0,0,0.25)">aforismo direto sem metáfora</mark> é linguagem lógica.
 
 ### Figuras de Linguagem (Palavra, Pensamento, Sintaxe e Som)
 - [ ] status [dom:: 0] [peso:: 2] [prova:: 2]
@@ -1019,10 +1151,19 @@ Quadro: conversão do Discurso Direto para o Discurso Indireto (PDF 15, p. 11–
 > **Lastro:** PDF p. 3 · [[FGV 2021 - SEFAZ-ES - AFRE (Gerais)#Q3]]
 
 > [!tip]- Lupa: 4 pares que mais derrubam em prova
-> 1. **Metáfora × Metonímia × Catacrese:** metáfora = **semelhança**; metonímia = **contiguidade/relação real**; catacrese = metáfora **já cristalizada** por falta de nome próprio.
-> 2. **Antítese × Paradoxo:** antítese aproxima opostos compatíveis (*dia/noite*, *hoje/amanhã*); paradoxo gera **contradição lógica impossível** no mesmo ser (*dor indolor*).
-> 3. **Elipse × Zeugma:** toda zeugma é uma elipse, mas na **zeugma** o termo omitido **já apareceu antes** no período.
-> 4. **Pleonasmo estilístico × vicioso:** com finalidade enfática/literária é figura de sintaxe; sem propósito (pobreza vocabular) é vício de linguagem (ver heading seguinte).
+> | Figura | Marca |
+> |---|---|
+> | Metáfora | **semelhança** |
+> | Metonímia | **contiguidade/relação real** |
+> | Catacrese | metáfora **já cristalizada** por falta de nome próprio |
+> | Antítese | aproxima opostos compatíveis (*dia/noite*, *hoje/amanhã*) |
+> | Paradoxo | <mark style="background:rgba(255,0,0,0.25)">**contradição lógica impossível**</mark> no mesmo ser (*dor indolor*) |
+> | Elipse | termo omitido |
+> | Zeugma | o termo omitido <mark style="background:#fff88f">**já apareceu antes**</mark> no período |
+> | Pleonasmo estilístico | finalidade enfática/literária: figura de sintaxe |
+> | Pleonasmo vicioso | sem propósito (pobreza vocabular): vício de linguagem |
+>
+> Toda zeugma é uma elipse. Sobre o pleonasmo vicioso, ver heading seguinte.
 
 > [!example]- Questões FGV — Figuras de Linguagem (PDF 14, 2 questões; ver também Câmara 2023 sobre sinestesia acima)
 > - **DPE-RJ (2018 · ID 62122645 · Gab B):** única frase **sem** repetição/semelhança fônica (aliteração) é *"Príncipe veste hoje o homem de amanhã"* (**antítese**: hoje × amanhã); demais tinham aliteração em /t/-/v/, /r/, /v/ e /f/.
@@ -1057,9 +1198,13 @@ Quadro: conversão do Discurso Direto para o Discurso Indireto (PDF 15, p. 11–
 | **Especial: Tautologia de obrigação** | *Regra é regra* / *Um acordo é um acordo* / *A lei é a lei* | Contrato implícito ou regra de conduta (singular = obrigação; plural pode ser vazio, ex.: *promessas são promessas*) | **Cumprimento inegociável**, mesmo com consequências desagradáveis (ex.: *"mas a lei é a lei"*) |
 
 > [!tip]- Lupa: Pleonasmo estilístico × Pleonasmo vicioso × Tautologia argumentativa
-> - **Pleonasmo estilístico:** repetição consciente para ênfase estética/retórica (*"Vi claramente visto"*).
-> - **Pleonasmo vicioso:** redundância acidental por desconhecimento do sentido (*"empréstimo temporário"*, *"obra póstuma após a morte"*).
-> - **Tautologia de identidade (`X é X`):** aparentemente redundante na forma, mas **semanticamente produtiva** — o 2º termo funciona **adjetivamente** e carrega força ilocucionária (tolerância, limite, obrigação, valor ou estereótipo).
+> | Tipo | O que é | Exemplo |
+> |---|---|---|
+> | **Pleonasmo estilístico** | repetição consciente para ênfase estética/retórica | *"Vi claramente visto"* |
+> | **Pleonasmo vicioso** | redundância acidental por desconhecimento do sentido | *"empréstimo temporário"*, *"obra póstuma após a morte"* |
+> | **Tautologia de identidade** | aparentemente redundante na forma | `X é X` |
+>
+> A tautologia de identidade é <mark style="background:#fff88f">**semanticamente produtiva**</mark>: o 2º termo funciona <mark style="background:rgba(255,0,0,0.25)">**adjetivamente**</mark> e carrega força ilocucionária (tolerância, limite, obrigação, valor ou estereótipo).
 
 > [!example]- Questões FGV — Redundância, Tautologias e Semântica (PDF 14, cap. 14.22 — 11 questões)
 > - **PGM-RJ (2025 · Gab A):** pleonasmo vicioso em obra *póstuma* + *após a morte* (*póstumo* já significa após a morte).
@@ -1102,9 +1247,33 @@ Quadro: conversão do Discurso Direto para o Discurso Indireto (PDF 15, p. 11–
 > Todas as proparoxítonas são acentuadas. Basta que a palavra tenha a tônica na antepenúltima sílaba que será obrigatório acentuá-la. Essa regra prevalece sobre qualquer outra. Acentuam-se as oxítonas terminadas em A(s), E(s), O(s), Em, Ens e também em ditongos abertos: éu, éi, ói. Acentuam-se os monossílabos tônicos terminados em A, E, O e ditongos abertos éu, éi, ói. Todas as paroxítonas são acentuadas, exceto aquelas terminadas em A(s), E(s), O(s), EM, ENS. Além da regra geral residual, acentuam-se as paroxítonas terminadas em ditongo. Já em consonância com a nova ortografia, as paroxítonas que tragam ditongo aberto não são acentuadas: heroico, assembleia, ideia, boia. Se o ditongo aberto estiver na oxítona, será acentuado. Méier e Destróier são acentuadas, pois terminam em R e caem na regra geral. Hífen é acentuado porque é paroxítono terminado por EN; se estiver no plural, Hifens, sua terminação cai em EM, ENS, e, portanto, não será acentuado.
 
 > [!tip]- Lupa: O espelho entre Oxítonas e Paroxítonas e a armadilha do plural em -ENS
-> **A ideia em uma frase:** A regra das paroxítonas é o negativo exato das oxítonas: a terminação que dá acento à oxítona (*a, e, o, em, ens*) retira o acento da paroxítona.
-> **O passo a passo:** 1. Identifique a sílaba tônica. Se antepenúltima, acento obrigatório sem olhar terminação (*sintático*). 2. Se penúltima (paroxítona), verifique a terminação: terminou em *a, e, o, em, ens*, não leva acento (*mata, copo, homem, homens*); terminou em qualquer outra (*l, r, n, x, i, us, ps, ão*) ou ditongo oral (*água, história*), leva acento. 3. Para *hífen*, a terminação é -N (leva acento); no plural *hifens*, a terminação passa a ser -ENS, caindo na zona proibida (*homens*). 4. Ditongo aberto *ei/oi*: na oxítona mantém acento (*he-rói*); na paroxítona perdeu no Acordo (*i-dei-a, as-sem-blei-a*).
-> **O erro clássico:** A banca formula itens que misturam número de sílabas com regra tônica (ex.: "polissílabo tônico terminado em A/E/O") ou diz que oxítona e paroxítona compartilham a mesma regra (*parabéns* e *lúmen* jamais são acentuadas pelo mesmo motivo).
+> **A ideia em uma frase:** a regra das paroxítonas é o negativo exato das oxítonas: <mark style="background:#fff88f">a terminação que dá acento à oxítona (*a, e, o, em, ens*) retira o acento da paroxítona</mark>.
+>
+> **Passos 1 e 2.** Ache a sílaba tônica e, na penúltima, olhe a terminação:
+>
+> ```text
+> Onde está a sílaba tônica?
+> ├─ antepenúltima
+> │    └─ acento obrigatório, sem olhar
+> │       terminação
+> └─ penúltima (paroxítona)
+>      ├─ a, e, o, em, ens → não leva
+>      ├─ qualquer outra → leva
+>      │  (l, r, n, x, i, us, ps, ão)
+>      └─ ditongo oral → leva
+> ```
+>
+> - Antepenúltima: *sintático*.
+> - Penúltima sem acento: *mata, copo, homem, homens*.
+> - Ditongo oral: *água, história*.
+>
+> **Passo 3.** Em *hífen*, a terminação é -N (leva acento). No plural *hifens*, passa a ser -ENS e cai na <mark style="background:rgba(255,0,0,0.25)">zona proibida</mark> (*homens*).
+>
+> **Passo 4.** Ditongo aberto *ei/oi*: na oxítona mantém acento (*he-rói*); na paroxítona perdeu no Acordo (*i-dei-a, as-sem-blei-a*).
+>
+> **O erro clássico:**
+> - itens que misturam número de sílabas com regra tônica (ex.: "polissílabo tônico terminado em A/E/O");
+> - dizer que oxítona e paroxítona compartilham a mesma regra (*parabéns* e *lúmen* <span class="g-cond">jamais</span> são acentuadas pelo mesmo motivo).
 
 > [!info]- Ponte
 > [[ERRO PORTUGUÊS#08/10]] (Q1 IBAM Mauá #2575731: troca de proparoxítona por "polissílabo tônico") e [[ERRO PORTUGUÊS#03/10]] (Q1 IBAM Guarujá #2833003: paroxítona com ditongo aberto "ei").
@@ -1146,9 +1315,30 @@ Quadro: conversão do Discurso Direto para o Discurso Indireto (PDF 15, p. 11–
 > Devemos acentuar o "i" e o "u" tônicos, em hiato com vogal ou ditongo anterior, formando sílaba sozinhos ou com s: caí, faísca, Paraíba, egoísta, ruído, saúde, saúva, balaústre. Essa é a principal regra fora daquele quadro e NÃO CONSIDERA A CLASSIFICAÇÃO TÔNICA, pois vale para oxítonas (açaí) ou paroxítonas (saúde). Em sentido contrário, os I ou U tônicos nos hiatos não são acentuados quando formam sílaba com letra que não seja s: cair, juiz, ainda, diurno, ruim... Exceção 1: hiato seguido de NH na próxima sílaba não deve ser acentuado: rainha, bainha, moinho. Exceção 2: o "u" ou "i" tônico que venha após um ditongo decrescente numa paroxítona não é acentuado: feiura, baiuca, bocaiuva, sauipe. Se for oxítona (Piauí), haverá acento. Não se acentuam os hiatos eem e oo(s): creem, deem, leem, enjoo, voo.
 
 > [!tip]- Lupa: A autonomia do Hiato frente à posição da sílaba tônica
-> **A ideia em uma frase:** A regra do hiato sobrepõe-se à tonicidade — *açaí* (oxítona) e *saúde* (paroxítona) são acentuadas pela exata mesma regra (segunda vogal do hiato tônica e isolada na sílaba).
-> **O passo a passo:** 1. Separe as sílabas: *sa-ú-de*, *a-ça-í*, *ju-iz*. 2. A vogal tônica é I ou U após outra vogal? 3. Verifique a companhia na mesma sílaba: sozinha ou com S → acentue (*sa-ú-de, fa-ís-ca*); com qualquer outra consoante (Z, M, R, N, L) → não acentue (*ju-iz, ru-im, ca-ir, Ra-ul*). 4. Bloqueie as exceções: NH na sequência (*ra-i-nha*) ou paroxítona pós-ditongo (*fei-u-ra*) cancelam o acento.
-> **O erro clássico:** A banca agrupa *açaí* com *sofá* dizendo que são acentuadas pela mesma regra (ambas são oxítonas, mas *açaí* é regra do hiato e *sofá* é oxítona em -A), ou agrupa *juízes* e *juiz* (*ju-í-zes* tem o I sozinho = acentuado; *ju-iz* tem o I com Z = sem acento).
+> **A ideia em uma frase:** a regra do hiato sobrepõe-se à tonicidade. *Açaí* (oxítona) e *saúde* (paroxítona) são acentuadas pela exata mesma regra: <mark style="background:#fff88f">segunda vogal do hiato tônica e isolada na sílaba</mark>.
+>
+> **Passo 1.** Separe as sílabas: *sa-ú-de*, *a-ça-í*, *ju-iz*.
+>
+> **Passos 2 a 4.** Siga a árvore:
+>
+> ```text
+> 2: a tônica é I ou U após outra vogal?
+> └─ 3: quem está na mesma sílaba?
+>      ├─ sozinha ou com S → acentue
+>      │    └─ 4: cancelam o acento
+>      │         ├─ NH na sequência
+>      │         └─ paroxítona pós-ditongo
+>      └─ outra consoante (Z, M, R, N, L)
+>           └─ não acentue
+> ```
+>
+> - Acentue: *sa-ú-de, fa-ís-ca*.
+> - Não acentue: *ju-iz, ru-im, ca-ir, Ra-ul*.
+> - Exceções: *ra-i-nha* (NH) e *fei-u-ra* (pós-ditongo).
+>
+> **O erro clássico:**
+> - Agrupar *açaí* com *sofá* dizendo que são acentuadas pela mesma regra. Ambas são oxítonas, mas <mark style="background:rgba(255,0,0,0.25)">*açaí* é regra do hiato</mark> e *sofá* é oxítona em -A.
+> - Agrupar *juízes* e *juiz*: *ju-í-zes* tem o I sozinho = acentuado; *ju-iz* tem o I com Z = sem acento.
 
 > [!info]- Ponte
 > [[P1 - Língua Portuguesa#Semântica; sentido próprio e figurado]] (L180).
@@ -1174,9 +1364,31 @@ Quadro: conversão do Discurso Direto para o Discurso Indireto (PDF 15, p. 11–
 > Os diferentes se atraem: vogais e consoantes diferentes se unem diretamente, não podendo ser separadas por hífen: autoestrada, agroindustrial, infraestrutura, semianalfabeto, hipermercado. Os iguais se repelem: o hífen é usado para separar letras iguais na prefixação: micro-ondas, contra-ataque, anti-inflamatório, super-romântico, sub-bibliotecário. Exceção: prefixo "CO" não tem hífen, mesmo que a próxima letra seja igual: cooperativa, coobrigado. Se a consoante após a vogal que termina o prefixo for S ou R, esta deve ser duplicada: minissaia, contrarregra, ultrassom, antissocial, antirracismo, corresponsável.
 
 > [!tip]- Lupa: O funil do Hífen com prefixos em 3 passos
-> **A ideia em uma frase:** Analise apenas a junção entre a última letra do prefixo e a primeira letra do radical seguinte.
-> **O passo a passo:** 1. A palavra seguinte começa com H? Se sim, coloque hífen imediatamente (*super-homem, anti-higiênico*). 2. A palavra seguinte começa com R ou S e o prefixo termina em vogal? Dobre a consoante e junte sem hífen (*anti + social = antissocial; mini + saia = minissaia*). 3. Nos demais casos: letras iguais se repelem (*micro-ondas, anti-inflamatório, super-romântico* = com hífen); letras diferentes se atraem (*autoestrada, infraestrutura, hipermercado* = sem hífen). Lembre da trava: *co-* junta sempre (*cooperar, coordenar*).
-> **O erro clássico:** Grafar com hífen formas duplicadas (*anti-social* ❌) ou usar hífen entre vogais diferentes (*auto-ajuda* ❌, o correto é *autoajuda*).
+> **A ideia em uma frase:** analise apenas a junção entre <mark style="background:#fff88f">a última letra do prefixo e a primeira letra do radical</mark> seguinte.
+>
+> **O passo a passo:**
+>
+> ```text
+> passo 1: a seguinte começa com H?
+> ├─ sim → hífen
+> └─ não
+>    passo 2: começa com R ou S e o prefixo
+>    termina em vogal?
+>    ├─ sim → dobre a consoante, sem hífen
+>    └─ não
+>       passo 3: compare as letras
+>       ├─ iguais → se repelem: com hífen
+>       └─ diferentes → se atraem: sem hífen
+> ```
+>
+> - H: *super-homem, anti-higiênico*.
+> - R ou S: *anti + social = antissocial; mini + saia = minissaia*.
+> - Iguais: *micro-ondas, anti-inflamatório, super-romântico*.
+> - Diferentes: *autoestrada, infraestrutura, hipermercado*.
+>
+> Lembre da trava: <span class="g-cond">*co-* junta sempre</span> (*cooperar, coordenar*).
+>
+> **O erro clássico:** grafar com hífen formas duplicadas (*anti-social* ❌) ou usar hífen entre vogais diferentes (*auto-ajuda* ❌, o correto é <mark style="background:rgba(255,0,0,0.25)">*autoajuda*</mark>).
 
 > [!info]- Ponte
 > [[P1 - Língua Portuguesa#Coesão, coerência]] (L78).
@@ -1223,9 +1435,24 @@ Quadro: conversão do Discurso Direto para o Discurso Indireto (PDF 15, p. 11–
 > Utilizaremos o acento diferencial para diferenciar Pôde (pretérito perfeito do indicativo) de Pode (presente do indicativo). Além disso, a forma verbal pôr mantém o acento circunflexo para se diferenciar da preposição por. Por fim, aspecto muitíssimo cobrado em concordância verbal, temos o acento diferencial de número nos verbos ter e vir e seus derivados: Ele tem / Eles têm; Ela vem / Elas vêm; O governo intervém / Os governos intervêm. Três principais acentos diferenciais que permanecem: Pôde vs Pode; Pôr vs Por; Têm e vêm vs Tem e Vem. Palavras que NÃO trazem mais acentos diferenciais: pela (verbo), polo, pelo (substantivo), pera.
 
 > [!tip]- Lupa: Acento diferencial em verbos derivados de Ter e Vir
-> **A ideia em uma frase:** Verbo simples (*ter/vir*) só leva acento no plural (circunflexo); verbo derivado (*manter, intervir*) leva acento tanto no singular (agudo) quanto no plural (circunflexo).
-> **O passo a passo:** 1. Identifique o sujeito: singular ou plural? 2. Verbo primitivo: *ele tem / eles têm*; *ele vem / eles vêm*. 3. Verbo derivado: *ele mantém / eles mantêm*; *o juiz intervém / os juízes intervêm*. 4. No singular dos derivados, o acento é agudo porque são oxítonas terminadas em -em (*alguém, armazém*); no plural, o acento vira circunflexo para marcar concordância plural.
-> **O erro clássico:** A banca afirma que a forma do singular *intervem* ou *mantem* não leva acento (falso: são oxítonas em -em e exigem agudo) ou atribui acento circunflexo ao sujeito no singular.
+> **A ideia em uma frase:** verbo simples (*ter/vir*) só leva acento no plural (circunflexo); <mark style="background:#fff88f">verbo derivado (*manter, intervir*) leva acento nos dois</mark>: agudo no singular, circunflexo no plural.
+>
+> **Passo 1.** Identifique o sujeito: singular ou plural?
+>
+> **Passos 2 e 3.** Veja se o verbo é primitivo ou derivado:
+>
+> | Verbo | Singular | Plural |
+> |---|---|---|
+> | primitivo | *ele tem* | *eles têm* |
+> | primitivo | *ele vem* | *eles vêm* |
+> | derivado | *ele mantém* | *eles mantêm* |
+> | derivado | *o juiz intervém* | *os juízes intervêm* |
+>
+> **Passo 4.** O porquê: no singular dos derivados, o acento é agudo porque são <mark style="background:rgba(255,0,0,0.25)">oxítonas terminadas em -em</mark> (*alguém, armazém*); no plural, vira circunflexo para marcar concordância plural.
+>
+> **O erro clássico:**
+> - afirmar que a forma do singular *intervem* ou *mantem* não leva acento (falso: são oxítonas em -em e exigem agudo);
+> - atribuir acento circunflexo ao sujeito no singular.
 
 > [!info]- Ponte
 > [[ERRO PORTUGUÊS#08/10]] (Q1 IBAM Mauá #2575731) e [[P1 - Língua Portuguesa#Ortografia e acentuação gráfica]].
@@ -1301,9 +1528,24 @@ Quadro: conversão do Discurso Direto para o Discurso Indireto (PDF 15, p. 11–
 > "Subjetivo: É carregado de visão pessoal, indica <mark>avaliação subjetiva do falante</mark>, insere uma opinião, um julgamento."
 
 > [!tip]- Lupa: estado × qualidade × característica × relação
-> **A ideia em uma frase:** pergunte se o adjetivo muda com o tempo (estado), se é opinião (qualidade), se é traço visível e objetivo (característica) ou se liga o ser a outro (relação).
-> **O passo a passo:** 1. Troque por "está": *a mesa está arranhada* (estado). 2. Alguém poderia discordar? Então é qualidade (*valioso*). 3. Dá para virar "de + substantivo"? Então é relação (*brasileiras = do Brasil*).
-> **O erro clássico:** confundir característica com qualidade; para a FGV, *velho* aplicado ao pão é estado, e *grandes obras* (antes do substantivo) é opinião.
+> **A ideia em uma frase:** pergunte se o adjetivo <mark style="background:#fff88f">muda com o tempo (estado)</mark>, se é opinião (qualidade), se é traço visível e objetivo (característica) ou se liga o ser a outro (relação).
+>
+> **O passo a passo:**
+>
+> ```text
+> teste 1: cabe "está"?
+>   └─ estado
+> teste 2: alguém poderia discordar?
+>   └─ qualidade
+> teste 3: vira "de + substantivo"?
+>   └─ relação
+> ```
+>
+> - Estado: *a mesa está arranhada*.
+> - Qualidade: *valioso*.
+> - Relação: *brasileiras = do Brasil*.
+>
+> **O erro clássico:** confundir característica com qualidade. Para a FGV, <mark style="background:rgba(255,0,0,0.25)">*velho* aplicado ao pão é estado</mark>, e *grandes obras* (antes do substantivo) é opinião.
 
 > [!example]- Questões FGV — Adjetivo (PDF 2, cap. 2.4.1 e 2.11 — 35 questões FGV)
 > - **PC-MG (2025 · ID 4001942702 · Gab C · p. 40):** adjetivo de estado: *mesa arranhada*.
@@ -1361,8 +1603,16 @@ Quadro: conversão do Discurso Direto para o Discurso Indireto (PDF 15, p. 11–
 > "“não sou propriamente um autor defunto, mas <mark>um defunto autor</mark>”."
 
 > [!tip]- Lupa: quando a inversão muda o sentido
-> **A ideia em uma frase:** antes do substantivo, o adjetivo tende a ser subjetivo ou figurado; depois, objetivo e literal.
-> **O passo a passo:** 1. Leia as duas ordens e parafraseie cada uma. 2. Se a paráfrase muda (*coitado × sem dinheiro*), há mudança de sentido. 3. Se a palavra de trás passou a ser o núcleo, mudou a classe, e o sentido muda sempre.
+> **A ideia em uma frase:** <mark style="background:#fff88f">antes do substantivo, o adjetivo tende a ser subjetivo ou figurado</mark>; depois, objetivo e literal.
+>
+> **O passo a passo:**
+>
+> **Passo 1.** Leia as duas ordens e parafraseie cada uma.
+>
+> **Passo 2.** Se a paráfrase muda (*coitado × sem dinheiro*), há mudança de sentido.
+>
+> **Passo 3.** Se a palavra de trás passou a ser o núcleo, mudou a classe, e <mark style="background:rgba(255,0,0,0.25)">o sentido muda sempre</mark>.
+>
 > **O erro clássico:** marcar como "sem mudança" um par de adjetivo de relação, que não se antepõe sem virar outra coisa (*revolucionária ideia* aceita; *carioca revista* não).
 
 > [!example]- Questões FGV — Posição e locuções no grupo nominal (PDF 2, cap. 2.5.1 — 14 questões FGV)
@@ -1395,8 +1645,20 @@ Quadro: conversão do Discurso Direto para o Discurso Indireto (PDF 15, p. 11–
 > "O advérbio é classe invariável que <mark>se refere essencialmente ao verbo</mark>, indicando a circunstância em que uma ação foi praticada, como “tempo, lugar, modo...”"
 
 > [!tip]- Lupa: o valor de "mais", "ainda" e "já"
-> **A ideia em uma frase:** o valor sai da troca: se cabe "não... a partir de agora", é tempo; se cabe "muito", intensidade; se cabe "também", adição; se cabe "por outro lado", contraste.
-> **O passo a passo:** 1. Isole a palavra. 2. Teste as paráfrases acima. 3. Se ela modifica substantivo (*mais coisas*), é pronome, não advérbio.
+> **A ideia em uma frase:** <mark style="background:#fff88f">o valor sai da troca</mark>.
+>
+> **Passos 1 e 2.** Isole a palavra e teste as paráfrases:
+>
+> ```text
+> O que cabe no lugar?
+> ├─ "não... a partir de agora" → tempo
+> ├─ "muito"                    → intensidade
+> ├─ "também"                   → adição
+> └─ "por outro lado"           → contraste
+> ```
+>
+> **Passo 3.** Se ela modifica substantivo (*mais coisas*), <mark style="background:rgba(255,0,0,0.25)">é pronome, não advérbio</mark>.
+>
 > **O erro clássico:** classificar todo -mente como modo e todo *mais* como intensidade.
 
 > [!example]- Questões FGV — Advérbio e palavras especiais (PDF 2, cap. 2.6.1, 2.10.1 e 2.11 — 25 questões FGV)
@@ -1535,8 +1797,23 @@ Quadro: conversão do Discurso Direto para o Discurso Indireto (PDF 15, p. 11–
 | **COMO** | causal (início) / conformativo / comparativo / preposição acidental (= *na função de*) | *"Como Miss América..."* (preposição — SEAD-AP 2022) |
 
 > [!tip]- Lupa: jurisprudência própria da FGV em relações lógicas
-> - **Causação × Motivação (doutrina FGV — MP-SP 2023 e BANESTES 2023):** legitimamente, para a FGV, **causa e efeito** ocorre apenas entre **fatos/fenômenos físicos** (*"Choveu durante a noite e as ruas ficaram alagadas"*). Quando envolve **seres humanos ou animados** agindo diante de um estímulo, a FGV classifica como **motivação / ação** (*"As flores apareceram na terra, e os pássaros começaram a cantar"*).
-> - **Assindética × Sindética (AMAZUL 2026):** assindética = sem conjunção; sindética = com conjunção (*e, pois*).
+> **Causação × Motivação** (doutrina FGV, MP-SP 2023 e BANESTES 2023):
+>
+> ```text
+> Quem está na relação?
+> ├─ fatos/fenômenos físicos
+> │    └─ causa e efeito
+> └─ seres humanos ou animados agindo
+>    diante de um estímulo
+>      └─ motivação / ação
+> ```
+>
+> - **Causa e efeito**, legitimamente, para a FGV, ocorre <mark style="background:#fff88f">apenas entre **fatos/fenômenos físicos**</mark>: *"Choveu durante a noite e as ruas ficaram alagadas"*.
+> - **Motivação / ação:** *"As flores apareceram na terra, e <mark style="background:rgba(255,0,0,0.25)">os pássaros começaram a cantar</mark>"*.
+>
+> **Assindética × Sindética (AMAZUL 2026):**
+> - assindética = sem conjunção;
+> - sindética = com conjunção (*e, pois*).
 
 > [!example]- Questões FGV — Conjunções e Conectivos (PDF 3, cap. 3.5 — 34 questões FGV distintas, incl. 11 de 2026)
 > - **TJ-RS (2026 · Gab B):** oposição entre segmentos marcada pela adversativa *mas* (*"grande nas grandes coisas, mas grandiosa nas pequenas"*).
@@ -1640,10 +1917,16 @@ Quadro: conversão do Discurso Direto para o Discurso Indireto (PDF 15, p. 11–
 | **Interrogativos** | *que, quem, qual, quanto* em perguntas diretas ou **indiretas** (sem `?`, com intenção interrogativa — TJ-RN 2023, PGM Niterói 2023) | Diferenciar perguntas fechadas (sim/não) × abertas (explicação) e conversão direta → indireta |
 
 > [!tip]- Lupa: 5 assinaturas da FGV em Pronomes (incl. bateria 2026)
-> 1. **`o` demonstrativo × `o` pessoal oblíquo (TJ-RJ 2026, SJC 2026, AL-RO 2026):** se puder trocar por *aquele(a)/aquilo*, é **demonstrativo** (*"o que faz..."*); se substituir objeto direto de verbo sem relativo seguinte, é **pessoal oblíquo** (*"os velhacos o empregam"*).
-> 2. **Infinitivo com palavra negativa aceita ênclise (ALERJ 2026):** *"Não pode **chamar-se** realmente de língua..."* está correto (com infinitivo, a ênclise continua facultativa mesmo havendo *não*).
+> 1. **`o` demonstrativo × `o` pessoal oblíquo (TJ-RJ 2026, SJC 2026, AL-RO 2026):**
+>    - dá para trocar por *aquele(a)/aquilo*? É <mark style="background:#fff88f">**demonstrativo**</mark> (*"o que faz..."*);
+>    - substitui objeto direto de verbo sem relativo seguinte? É **pessoal oblíquo** (*"os velhacos o empregam"*).
+>
+> 2. **Infinitivo com palavra negativa aceita ênclise (ALERJ 2026):** *"Não pode **chamar-se** realmente de língua..."* está correto. Com infinitivo, <mark style="background:rgba(255,0,0,0.25)">a ênclise continua facultativa</mark> mesmo havendo *não*.
+>
 > 3. **Pronome possessivo com "valor real de posse" (AL-RO 2026):** procure propriedade jurídica/patrimonial concreta, não posse figurada.
-> 4. **`mais` / `menos` antes de substantivo (MP-SP 2023, BANESTES 2023):** classe diferente de advérbio → são **pronomes indefinidos**.
+>
+> 4. **`mais` / `menos` antes de substantivo (MP-SP 2023, BANESTES 2023):** classe diferente de advérbio. São **pronomes indefinidos**.
+>
 > 5. **Preposição antes do relativo (AL-RO 2026, TJ-RJ 2026):** confira a regência do verbo/nome da oração adjetiva (*entregar-se a* → *a quem*).
 
 > [!example]- Questões FGV — Pronomes (PDF 4, caps. 4.2 e 4.3 — 42 questões FGV distintas, incl. 15 de 2026)
@@ -1878,9 +2161,25 @@ Quadro: conversão do Discurso Direto para o Discurso Indireto (PDF 15, p. 11–
 > "Lembre-se: o complemento nominal completa substantivo, adjetivo ou advérbio e tem valor paciente; <mark style="background:rgba(255,0,0,0.25)">o adjunto adnominal tem valor agente ou de posse</mark> e apenas caracteriza o nome."
 
 > [!tip]- Lupa: agente ou paciente em 10 segundos
-> **A ideia em uma frase:** em *X de Y*, pergunte se Y faz a ação de X ou sofre a ação de X.
-> **O passo a passo:** 1. O nome X é abstrato de ação (*redução, ampliação, cobrança*)? 2. Verbalize: *reduzir a maioridade* (Y sofre) = complemento; *as denúncias impactam* (Y faz) = adjunto. 3. Se X é concreto ou Y vira adjetivo (*de detenção = prisional*), adjunto.
-> **O erro clássico:** marcar complemento só porque há *de* depois de substantivo abstrato; a FGV pede justamente o agente (*impactos das denúncias*) no meio de pacientes.
+> **A ideia em uma frase:** em *X de Y*, pergunte <mark style="background:#fff88f">se Y faz a ação de X ou sofre a ação de X</mark>.
+>
+> **O passo a passo:**
+>
+> ```text
+> passo 1: X é abstrato de ação?
+> ├─ sim → passo 2: verbalize
+> │    ├─ Y sofre → complemento
+> │    └─ Y faz   → adjunto
+> └─ passo 3: X é concreto ou Y vira
+>    adjetivo → adjunto
+> ```
+>
+> - Abstratos de ação: *redução, ampliação, cobrança*.
+> - Y sofre: *reduzir a maioridade*.
+> - Y faz: *as denúncias impactam*.
+> - Y vira adjetivo: *de detenção = prisional*.
+>
+> **O erro clássico:** marcar complemento só porque há *de* depois de substantivo abstrato. A FGV pede justamente <mark style="background:rgba(255,0,0,0.25)">o agente (*impactos das denúncias*)</mark> no meio de pacientes.
 
 > [!example]- Questões FGV — Complemento nominal × adjunto adnominal (PDF 8, cap. 8.2.1 — 12 questões FGV)
 > - **Pref. Salvador (2019 · Agente de Fiscalização · ID 329691465 · Gab D · p. 59):** mesma função: *"de que o planeta precisa urgentemente de nossos cuidados"* e *"do meio ambiente"* (complementos nominais).
@@ -1916,9 +2215,19 @@ Quadro: conversão do Discurso Direto para o Discurso Indireto (PDF 15, p. 11–
 > "Basicamente, desenvolver uma oração reduzida é (1) inserir nela uma conjunção (ou pronome relativo); e (2) <mark>conjugar seu verbo</mark>."
 
 > [!tip]- Lupa: desenvolver sem mudar o sentido
-> **A ideia em uma frase:** a desenvolvida tem de dizer exatamente o mesmo: mesmo sujeito, mesma voz, mesmo tempo, mesma circunstância.
-> **O passo a passo:** 1. Ache o sujeito da reduzida (às vezes indeterminado). 2. Escolha o conectivo pelo valor (*que* integrante, *quando*, *para que*, *se*). 3. Conjugue no tempo pedido pelo verbo da principal (*é natural* → subjuntivo).
-> **O erro clássico:** desenvolver com sujeito novo ou com o verbo no indicativo depois de *é preciso, é natural, é bom* (o certo é subjuntivo).
+> **A ideia em uma frase:** a desenvolvida tem de dizer exatamente o mesmo: <mark style="background:#fff88f">mesmo sujeito, mesma voz, mesmo tempo, mesma circunstância</mark>.
+>
+> **O passo a passo:**
+>
+> **Passo 1.** Ache o sujeito da reduzida (às vezes indeterminado).
+>
+> **Passo 2.** Escolha o conectivo pelo valor (*que* integrante, *quando*, *para que*, *se*).
+>
+> **Passo 3.** Conjugue no tempo pedido pelo verbo da principal (*é natural* → subjuntivo).
+>
+> **O erro clássico:**
+> - desenvolver com sujeito novo;
+> - pôr o verbo no indicativo depois de *é preciso, é natural, é bom* (<mark style="background:rgba(255,0,0,0.25)">o certo é subjuntivo</mark>).
 
 > [!example]- Questões FGV — Período composto (PDF 9, cap. 9.6.1 a 9.12, e PDF 8 — 16 questões FGV)
 > - **TCE-ES (2022 · ID 4001328171 · Gab C · p. 24):** sem oração condicional: *"O mundo não gira em torno de você... Só quando você bebe demais"*.
@@ -1987,9 +2296,24 @@ Quadro: conversão do Discurso Direto para o Discurso Indireto (PDF 15, p. 11–
 > Como a banca gosta de perguntar "qual a função do SE", segue o resumo: pronome apassivador (VTD + SE; <mark>o sujeito é paciente e o verbo concorda com ele</mark>: Vendem-se casas); índice de indeterminação do sujeito (VTI, VI ou VL + SE; <mark style="background:rgba(255,0,0,0.25)">verbo sempre no singular</mark>: Precisa-se de médicos; Vive-se bem); pronome reflexivo (= a si mesmo: Ela se feriu); pronome recíproco (= um ao outro: Eles se abraçaram); parte integrante do verbo (verbos pronominais, <mark>sem função sintática</mark>: Ele se queixou); conjunção (Não sei se ele vem; Se chover, não vou).
 
 > [!tip]- Lupa: O teste do filtro para diferenciar Partícula Apassivadora de Índice de Indeterminação
-> **A ideia em uma frase:** Se o verbo pede objeto direto (sem preposição), o SE apassiva e o verbo vai para o plural; se há preposição (VTI), o SE indetermina e o verbo fica travado no singular.
-> **O passo a passo:** 1. Olhe para o verbo e faça a pergunta sintática: quem vende, vende algo? Sim (VTD) → se o termo seguinte for plural (*casas*), ele é o sujeito e o verbo vai para o plural (*"Vendem-se casas"*). Teste definitivo: consegue falar *"casas são vendidas"*? Consegue → é pronome apassivador. 2. O verbo pede preposição (*precisar de, tratar de, assistir a*)? Sim (VTI) → o termo com preposição é objeto indireto e NÃO pode ser sujeito. O SE é índice de indeterminação e o verbo fica congelado no singular (*"Precisa-se de técnicos"*, jamais *"Precisam-se"*).
-> **O erro clássico:** A banca coloca um substantivo no plural após preposição (*"Trata-se de assuntos urgentes"*) e sugere flexionar o verbo no plural (*"Tratam-se de assuntos..."* ❌); com preposição após o verbo, a flexão no plural é proibida.
+> **A ideia em uma frase:** se o verbo pede objeto direto (sem preposição), o SE apassiva e o verbo vai para o plural; <mark style="background:#fff88f">se há preposição (VTI), o SE indetermina</mark> e o verbo fica travado no singular.
+>
+> **Passos 1 e 2.** Olhe para o verbo e faça a pergunta sintática (quem vende, vende algo?):
+>
+> ```text
+> O verbo pede preposição?
+> ├─ não (VTD) → pronome apassivador
+> │    └─ termo seguinte no plural
+> │       é o sujeito → verbo no plural
+> └─ sim (VTI) → índice de indeterminação
+>      └─ termo com preposição é objeto
+>         indireto → verbo no singular
+> ```
+>
+> - **VTD:** *"Vendem-se casas"*. Teste definitivo: consegue falar *"casas são vendidas"*? Consegue: é pronome apassivador.
+> - **VTI** (*precisar de, tratar de, assistir a*): *"Precisa-se de técnicos"*, <span class="g-cond">jamais</span> *"Precisam-se"*. O objeto indireto NÃO pode ser sujeito.
+>
+> **O erro clássico:** a banca coloca um substantivo no plural após preposição (*"Trata-se de assuntos urgentes"*) e sugere flexionar o verbo (*"Tratam-se de assuntos..."* ❌). Com preposição após o verbo, <mark style="background:rgba(255,0,0,0.25)">a flexão no plural é proibida</mark>.
 
 > [!info]- Ponte
 > [[P1 - Língua Portuguesa#Concordância nominal e verbal]] (L332) e [[P1 - Língua Portuguesa#Colocação pronominal]] (L433).
@@ -2013,9 +2337,16 @@ Quadro: conversão do Discurso Direto para o Discurso Indireto (PDF 15, p. 11–
 > **Lastro:** PDF p. 5 · Q2
 
 > [!tip]- Lupa de prova: Acento diferencial de "vem" e "vêm"
-> **O padrão:** a prova juntou a acentuação de palavras do texto ("pública", "temática", "também") com a forma "vem", e a decisão sobre "vem" cai na regra que a nota já tem: o circunflexo marca o plural. (padrão de 1 prova, não confirmado)
-> **A armadilha:** C: ""vem" recebe acento diferencial quando empregado com sujeito no singular"; D: ""vem" não recebe acento por ser monossílabo tônico terminado em -em"; B: ""vem" fica sem acento por integrar uma locução verbal" (motivo trocado; o certo é a concordância com sujeito singular).
-> **Como resolver:** a nota diz que o acento diferencial que indica plural ocorre com "ter", "vir" e derivados (eles vêm, eles têm), então o singular "vem" fica sem acento. As regras de proparoxítona e oxítona não estão na nota; esta lupa não as cobre.
+> **O padrão:** a prova juntou a acentuação de palavras do texto ("pública", "temática", "também") com a forma "vem". A decisão sobre "vem" cai na regra que a nota já tem: <mark style="background:#fff88f">o circunflexo marca o plural</mark>. (padrão de 1 prova, não confirmado)
+>
+> **A armadilha:**
+> - B: ""vem" fica sem acento por integrar uma locução verbal" (motivo trocado; o certo é <mark style="background:rgba(255,0,0,0.25)">a concordância com sujeito singular</mark>).
+> - C: ""vem" recebe acento diferencial quando empregado com sujeito no singular".
+> - D: ""vem" não recebe acento por ser monossílabo tônico terminado em -em".
+>
+> **Como resolver:** a nota diz que o acento diferencial que indica plural ocorre com "ter", "vir" e derivados (eles vêm, eles têm). Então o singular "vem" fica sem acento.
+>
+> As regras de proparoxítona e oxítona não estão na nota; esta lupa não as cobre.
 
 > [!example]- Questões FGV — Concordância (PDF 12, cap. 12.5 — 2 questões FGV)
 > - **PC-AM (2022 · Gab C · p. 59):** erro gramatical em *"Era meio-dia e meio"*: *meia* (hora) concorda com o substantivo feminino subentendido.
@@ -2034,9 +2365,21 @@ Quadro: conversão do Discurso Direto para o Discurso Indireto (PDF 15, p. 11–
 > A passiva sintética também aparece com locução verbal: o SE se liga ao auxiliar ou ao infinitivo, e é o auxiliar que concorda com o sujeito paciente: Devem-se exibir advertências / Deverão exibir-se advertências (= advertências devem ser exibidas). A mesóclise "dever-se-á exibir advertências" erra a concordância: o sujeito é plural (dever-se-ão). Duas falhas de concordância comuns: o verbo deve concordar com o sujeito paciente, e o particípio, com o substantivo determinado: Agora se deverão exibir advertências / Também fica proibida a peça publicitária.
 
 > [!tip]- Lupa: O sujeito paciente plural que puxa o auxiliar na locução com SE
-> **A ideia em uma frase:** Quando há partícula apassivadora SE em uma locução verbal, o verbo auxiliar não pode ficar congelado no singular se o sujeito paciente for plural.
-> **O passo a passo:** 1. Identifique o verbo transitivo direto na locução (*exibir, analisar, realizar*). 2. Identifique o termo sem preposição que sofre a ação: *"advertências"*, *"relatórios"*. Esse termo é o **sujeito paciente**. 3. Se o sujeito for plural, o verbo auxiliar flexiona no plural: *"Devem-se tomar providências"* (e não *"Deve-se tomar..."*); *"Deverão realizar-se perícias"* (e não *"Deverá realizar-se..."*). 4. A mesóclise segue a mesma regra: *"Realizar-se-ão perícias"* / *"Dever-se-ão tomar providências"*.
-> **O erro clássico:** A banca tenta convencer o candidato de que o SE neutraliza a concordância ou trata a locução como impessoal, mantendo o auxiliar no singular (*"Deve-se analisar os casos"* ❌ em vez de *"Devem-se analisar os casos"* ✅).
+> **A ideia em uma frase:** quando há partícula apassivadora SE em uma locução verbal, <mark style="background:#fff88f">o verbo auxiliar não pode ficar congelado no singular</mark> se o sujeito paciente for plural.
+>
+> **O passo a passo:**
+>
+> **Passo 1.** Identifique o verbo transitivo direto na locução (*exibir, analisar, realizar*).
+>
+> **Passo 2.** Identifique o termo sem preposição que sofre a ação: *"advertências"*, *"relatórios"*. Esse termo é o **sujeito paciente**.
+>
+> **Passo 3.** Se o sujeito for plural, <mark style="background:rgba(255,0,0,0.25)">o verbo auxiliar flexiona no plural</mark>:
+> - *"Devem-se tomar providências"* (e não *"Deve-se tomar..."*);
+> - *"Deverão realizar-se perícias"* (e não *"Deverá realizar-se..."*).
+>
+> **Passo 4.** A mesóclise segue a mesma regra: *"Realizar-se-ão perícias"* / *"Dever-se-ão tomar providências"*.
+>
+> **O erro clássico:** a banca tenta convencer o candidato de que o SE neutraliza a concordância, ou trata a locução como impessoal, mantendo o auxiliar no singular (*"Deve-se analisar os casos"* ❌ em vez de *"Devem-se analisar os casos"* ✅).
 
 > [!info]- Ponte
 > [[P1 - Língua Portuguesa#Colocação pronominal]] (L433) e [[P1 - Língua Portuguesa#Sintaxe]] (L426).
@@ -2069,9 +2412,26 @@ Quadro: conversão do Discurso Direto para o Discurso Indireto (PDF 15, p. 11–
 > **Lastro:** PDF p. 4 · [[FGV 2021 - SEFAZ-ES - AFRE (Gerais)#Q10]]
 
 > [!tip]- Lupa: porcentagem sem susto
-> **A ideia em uma frase:** primeiro veja se há artigo antes do número; depois, se há determinante depois dele.
-> **O passo a passo:** 1. Artigo antes (*os 10%*) → concorda com o artigo. 2. Determinante depois (*30% da imprensa*) → número ou determinante, à escolha. 3. Nada depois (*apenas 1% tem*) → só o número, e abaixo de 2 é singular.
-> **O erro clássico:** a FGV põe *1% têm* ou *1,7% do povo aceitam* como corretas; abaixo de dois não há plural, e sem determinante não há opção.
+> **A ideia em uma frase:** primeiro veja se há <mark style="background:#fff88f">artigo antes do número</mark>; depois, se há determinante depois dele.
+>
+> **O passo a passo:**
+>
+> ```text
+> passo 1: há artigo antes do número?
+> ├─ sim → concorda com o artigo
+> └─ não
+>    passo 2: há determinante depois?
+>    ├─ sim → número ou determinante,
+>    │        à escolha
+>    └─ não → passo 3: só o número
+>         └─ abaixo de 2 é singular
+> ```
+>
+> - Artigo antes: *os 10%*.
+> - Determinante depois: *30% da imprensa*.
+> - Nada depois: *apenas 1% tem*.
+>
+> **O erro clássico:** a FGV põe *1% têm* ou *1,7% do povo aceitam* como corretas. <mark style="background:rgba(255,0,0,0.25)">Abaixo de dois não há plural</mark>, e sem determinante não há opção.
 
 > [!example]- Questões FGV — Sujeito simples (PDF 11, cap. 11.7 e 11.8 — 21 questões FGV)
 > - **TCE-PI (2025 · Certo/Errado · Gab Certo · p. 88):** a banca exigiu *"leva as pessoas a pensarem"*; o professor registra que a flexão do infinitivo é controversa (gabarito controverso).
@@ -2163,9 +2523,19 @@ Quadro: conversão do Discurso Direto para o Discurso Indireto (PDF 15, p. 11–
 > **Lastro:** PDF p. 3 · [[FGV 2023 - SEFAZ-MG - AFRE Tributação (Gerais)#Q7]]
 
 > [!tip]- Lupa de prova: Preposição exigida × preposição com sentido
-> **O padrão:** A FGV pede a preposição que traz sentido próprio, separando-a da exigida por verbo ou nome. (padrão de 1 prova FGV estadual, não confirmado)
-> **A armadilha:** Quatro alternativas com regência ('esquecer-se de', 'necessidade de', 'a seu respeito') e uma só com valor semântico ('um pouco de loucura').
-> **Como resolver:** Apague o termo anterior: se a preposição continua fazendo falta pelo sentido, ela é semântica; se cai junto, era regência.
+> **O padrão:** a FGV pede a preposição que traz sentido próprio, separando-a da exigida por verbo ou nome. (padrão de 1 prova FGV estadual, não confirmado)
+>
+> **A armadilha:** quatro alternativas com regência ('esquecer-se de', 'necessidade de', 'a seu respeito') e <mark style="background:rgba(255,0,0,0.25)">uma só com valor semântico</mark> ('um pouco de loucura').
+>
+> **Como resolver:** <mark style="background:#fff88f">apague o termo anterior</mark>.
+>
+> ```text
+> Sem o termo anterior, a preposição...
+> ├─ continua fazendo falta pelo sentido
+> │    └─ é semântica
+> └─ cai junto
+>      └─ era regência
+> ```
 
 > [!example]- Prova anterior: IBAM 2026 · Guarulhos · Q10 (gab. A · preliminar)
 > **Trecho usado:** "Quadro 6 (imagem): É PROIBIDO o emprego de CRASE antes de verbos no INFINITIVO. Ex.: Começou a trabalhar cedo."
@@ -2174,8 +2544,14 @@ Quadro: conversão do Discurso Direto para o Discurso Indireto (PDF 15, p. 11–
 
 > [!tip]- Lupa de prova: Crase antes de infinitivo e termo regente
 > **O padrão:** a prova cobrou crase em V/F que exige achar o termo regente da preposição; só a parte "antes de infinitivo" está na nota. (padrão de 1 prova, não confirmado)
-> **A armadilha:** I: "o vocábulo "a" recebe acento grave por resultar da fusão entre a preposição regida pelo verbo e o artigo definido" (antes de infinitivo não há crase); IV: "a preposição é imposta pelo substantivo "desenvolvimento", e não pelo adjetivo que o antecede" (termo regente trocado).
-> **Como resolver:** pelo quadro 6 da nota, é proibida a crase antes de verbo no infinitivo, então o item I é falso. Os itens II a IV pedem regência nominal e de sujeitar-se a, que a nota não tem.
+>
+> **A armadilha:**
+> - I: "o vocábulo "a" recebe acento grave por resultar da fusão entre a preposição regida pelo verbo e o artigo definido" (<mark style="background:rgba(255,0,0,0.25)">antes de infinitivo não há crase</mark>).
+> - IV: "a preposição é imposta pelo substantivo "desenvolvimento", e não pelo adjetivo que o antecede" (termo regente trocado).
+>
+> **Como resolver:**
+> - Pelo quadro 6 da nota, <mark style="background:#fff88f">é proibida a crase antes de verbo no infinitivo</mark>, então o item I é falso.
+> - Os itens II a IV pedem regência nominal e de sujeitar-se a, que a nota não tem.
 
 ### Regência verbal: verbos de regência variável e complemento comum
 - [ ] status [dom:: 0] [peso:: 2]
@@ -2206,8 +2582,14 @@ Quadro: conversão do Discurso Direto para o Discurso Indireto (PDF 15, p. 11–
 > "Esses verbos admitem as preposições a/de/sobre. Os complementos devem ser diferentes, um OD e um OI, <span class="g-cond">não pode haver dois do mesmo tipo</span>."
 
 > [!tip]- Lupa: regência em 3 perguntas
-> **A ideia em uma frase:** a preposição vem do verbo, não do complemento; descubra o sentido do verbo na frase antes de julgar a preposição.
-> **O passo a passo:** 1. Qual o sentido do verbo aqui (ver × ajudar; almejar × sugar)? 2. Esse sentido pede preposição, e qual? 3. Se há dois verbos com um complemento só, os dois pedem a mesma coisa? Se não, cada um precisa do seu (*gostei de sua atitude, aprovei-a e com ela concordei*).
+> **A ideia em uma frase:** <mark style="background:#fff88f">a preposição vem do verbo, não do complemento</mark>; descubra o sentido do verbo na frase antes de julgar a preposição.
+>
+> **Pergunta 1.** Qual o sentido do verbo aqui (ver × ajudar; almejar × sugar)?
+>
+> **Pergunta 2.** Esse sentido pede preposição, e qual?
+>
+> **Pergunta 3.** Se há dois verbos com um complemento só, os dois pedem a mesma coisa? Se não, <mark style="background:rgba(255,0,0,0.25)">cada um precisa do seu</mark> (*gostei de sua atitude, aprovei-a e com ela concordei*).
+>
 > **O erro clássico:** a FGV põe a regência da fala na alternativa (*implicar em, ir em, preferir mais do que, esquecer que*) e pede a frase "rigorosamente de acordo com a norma culta".
 
 > [!example]- Questões FGV — Regência verbal (PDF 12, cap. 12.5 — 13 questões FGV)
@@ -2256,9 +2638,27 @@ Quadro: conversão do Discurso Direto para o Discurso Indireto (PDF 15, p. 11–
 > Os pronomes relativos (que, o qual, cujo, quem, onde) introduzem orações subordinadas adjetivas. A preposição exigida pela regência do verbo da oração adjetiva deve vir antes do pronome relativo: "As pessoas a quem perguntaram a localização"; "A casa aonde vou" (verbo ir exige preposição a).
 
 > [!tip]- Lupa: O salto da preposição para a frente do pronome relativo
-> **A ideia em uma frase:** A preposição é governada pelo verbo que está DEPOIS do pronome relativo, mas sua posição na frase é ANTES dele.
-> **O passo a passo:** 1. Identifique a oração adjetiva iniciada pelo relativo (*que, cujo, qual*). 2. Localize o verbo dessa oração e determine sua regência: *gostar DE*, *obedecer A*, *referir-se A*, *confiar EM*. 3. Coloque a preposição imediatamente antes do pronome relativo: *"As normas A que obedecemos"*; *"O autor A CUJO livro aludi"*. 4. Trava do *cujo*: nunca insira artigo após *cujo* (*"cujo livro"*, jamais *"cujo o livro"*).
-> **O erro clássico:** A banca omite a preposição antes do pronome relativo (*"A vaga que concorro"* ❌ em vez de *"A vaga a que concorro"* ✅) ou insere artigo após *cujo* (*"A empresa cuja a sede fica em SP"* ❌).
+> **A ideia em uma frase:** a preposição é governada pelo verbo que está DEPOIS do pronome relativo, mas <mark style="background:#fff88f">sua posição na frase é ANTES dele</mark>.
+>
+> ```text
+> A vaga   a   que   concorro
+>          ▲            │
+>          └────────────┘
+>    o verbo pede; a preposição salta
+>    para antes do relativo
+> ```
+>
+> **Passo 1.** Identifique a oração adjetiva iniciada pelo relativo (*que, cujo, qual*).
+>
+> **Passo 2.** Localize o verbo dessa oração e determine sua regência: *gostar DE*, *obedecer A*, *referir-se A*, *confiar EM*.
+>
+> **Passo 3.** Coloque a preposição imediatamente antes do pronome relativo: *"As normas A que obedecemos"*; *"O autor A CUJO livro aludi"*.
+>
+> **Passo 4.** Trava do *cujo*: <mark style="background:rgba(255,0,0,0.25)">nunca insira artigo após *cujo*</mark> (*"cujo livro"*, jamais *"cujo o livro"*).
+>
+> **O erro clássico:**
+> - omitir a preposição antes do pronome relativo (*"A vaga que concorro"* ❌ em vez de *"A vaga a que concorro"* ✅);
+> - inserir artigo após *cujo* (*"A empresa cuja a sede fica em SP"* ❌).
 
 > [!info]- Ponte
 > [[P1 - Língua Portuguesa#Coesão, coerência]] (L81) e [[P1 - Língua Portuguesa#Regência e crase]] (L256).
@@ -2311,9 +2711,26 @@ Em "de afastar usuários das complexidades", há oração subordinada reduzida d
 > "Em essência, a crase é facultativa quando o <mark>artigo for facultativo</mark>."
 
 > [!tip]- Lupa: crase em dois testes
-> **A ideia em uma frase:** a crase é soma; procure as duas parcelas separadamente.
-> **O passo a passo:** 1. Troque o termo feminino por um masculino: se virar **ao**, há crase (*refiro-me ao livro* → *à apostila*); se virar **o** ou **a**, não. 2. Se o termo não admite artigo (masculino, verbo, *uma*, pronome pessoal, nome genérico), a crase cai antes de qualquer outra análise.
-> **O erro clássico:** a FGV põe crase antes de palavra masculina ou de pronome que não aceita artigo (*à curto prazo, à táxi, à ninguém, à alguns homens*) e pede a frase errada; ou pede a única crase **optativa** (possessivo adjetivo).
+> **A ideia em uma frase:** <mark style="background:#fff88f">a crase é soma</mark>; procure as duas parcelas separadamente.
+>
+> **O passo a passo:**
+>
+> ```text
+> teste 1: troque o feminino por masculino
+> ├─ virou "ao"        → há crase
+> └─ virou "o" ou "a" → não há
+>
+> teste 2: o termo admite artigo?
+> └─ não → a crase cai antes de qualquer
+>          outra análise
+> ```
+>
+> - Teste do masculino: *refiro-me ao livro* → *à apostila*.
+> - Não admitem artigo: masculino, verbo, *uma*, pronome pessoal, nome genérico.
+>
+> **O erro clássico:**
+> - a FGV põe crase antes de <mark style="background:rgba(255,0,0,0.25)">palavra masculina ou de pronome que não aceita artigo</mark> (*à curto prazo, à táxi, à ninguém, à alguns homens*) e pede a frase errada;
+> - ou pede a única crase **optativa** (possessivo adjetivo).
 
 > [!example]- Questões FGV — Crase (PDF 12, cap. 12.5 — 13 questões FGV)
 > - **DNIT (2024 · Gab C · p. 53):** crase equivocada antes de demonstrativo em *"àquele gosto de descobrir papéis... fazia-o risonho"*: *aquele gosto* é sujeito, não há preposição.
@@ -2357,9 +2774,25 @@ Em "de afastar usuários das complexidades", há oração subordinada reduzida d
 > As posições do pronome oblíquo átono têm nomes específicos: próclise antes do verbo, ênclise após o verbo, mesóclise no meio do verbo. Quando os verbos são terminados em /r/, /s/, /z/ + o, os, a, as, teremos: lo, los, la, las. Não pude dissuadir a menina => dissuadi-la. Felicitamos as aprovadas => Felicitamo-las. Fiz isso porque quis fazer isso => Fi-lo porque o quis. Vamos pôr o menino de castigo => pô-lo de castigo. Quando os verbos são terminados em som nasal, como /m/, /ão/, /õe/ + o, os, a, as, teremos simples acréscimo de /n/: no, nos, na, nas. Viram a barata e mataram-na. Lembre-se: após verbos na primeira pessoa do plural seguidos do pronome -nos, corta-se o /s/ final: Alistamo-nos no quartel. Com verbos seguidos de pronomes, analisamos somente o verbo, ignorando o pronome oblíquo átono em ênclise: assassiná-la, prepará-la, comê-la.
 
 > [!tip]- Lupa: A hierarquia da Colocação Pronominal e a pegadinha do "Também"
-> **A ideia em uma frase:** A palavra atrativa anula a mesóclise e proíbe a ênclise; sem atrativo, o futuro exige mesóclise e o início de frase exige ênclise.
-> **O passo a passo:** 1. Olhe à esquerda do verbo: há advérbio sem vírgula (*também, sempre, já*), negação (*não, jamais*), pronome relativo (*que, quem*) ou conjunção subordinativa? Se sim, a **próclise é obrigatória** (*"Também se referiam"*, *"Jamais se imaginaria"*). 2. Se não houver palavra atrativa, verifique o tempo verbal: futuro do presente ou do pretérito exige **mesóclise** (*"Dir-se-ia", "Apresentar-se-á"*). 3. Nunca inicie período com pronome oblíquo átono.
-> **O erro clássico:** Em questões com comando negativo (*"o mesmo NÃO pode ser dito"*), bancas como a IBAM inserem uma mesóclise perfeitamente correta (*"Dir-se-ia"*) para atrair a dúvida, enquanto a alternativa errada traz ênclise após advérbio curto (*"Também referiam-se"* ❌ em vez de *"Também se referiam"* ✅).
+> **A ideia em uma frase:** <mark style="background:#fff88f">a palavra atrativa anula a mesóclise e proíbe a ênclise</mark>; sem atrativo, o futuro exige mesóclise e o início de frase exige ênclise.
+>
+> **Passos 1 e 2.** Olhe à esquerda do verbo e, depois, o tempo verbal:
+>
+> ```text
+> 1: há palavra atrativa à esquerda?
+> ├─ sim → próclise obrigatória
+> └─ não
+>    └─ 2: futuro do presente ou do
+>       pretérito → mesóclise
+> ```
+>
+> - São atrativas: advérbio sem vírgula (*também, sempre, já*), negação (*não, jamais*), pronome relativo (*que, quem*) e conjunção subordinativa.
+> - **Próclise:** *"Também se referiam"*, *"Jamais se imaginaria"*.
+> - **Mesóclise:** *"Dir-se-ia", "Apresentar-se-á"*.
+>
+> **Passo 3.** <span class="g-cond">Nunca inicie período</span> com pronome oblíquo átono.
+>
+> **O erro clássico:** em questões com comando negativo (*"o mesmo NÃO pode ser dito"*), bancas como a IBAM inserem uma <mark style="background:rgba(255,0,0,0.25)">mesóclise perfeitamente correta</mark> (*"Dir-se-ia"*) para atrair a dúvida, enquanto a alternativa errada traz ênclise após advérbio curto (*"Também referiam-se"* ❌ em vez de *"Também se referiam"* ✅).
 
 > [!info]- Ponte
 > [[ERRO PORTUGUÊS#08/10]] (Q2 IBAM Santos #1105149: erro em comando negativo por não notar atração do advérbio "também") e [[P1 - Língua Portuguesa#Ortografia e acentuação gráfica]].
@@ -2391,8 +2824,26 @@ Em resumo: a inserção da vírgula após "modificados" é absolutamente correta
   - **Vocativo × aposto especificativo:** *"A jornalista, Patrícia, perdeu 22 kg"* (vocativo: <mark style="background:#fff88f">falando com Patrícia</mark>) × *"A jornalista Patrícia perdeu 22 kg"* <mark style="background:#fff88f">(aposto especificativo)</mark>.
 
 > [!tip]- Lupa: macete de 2 testes da FGV para questões de vírgula
-> 1. **A banca pediu para RETIRAR uma vírgula?** Verifique se ela abre/fecha um **par** (nunca pode sair sozinha!) e se a retirada apenas reaproxima termos da ordem direta (mantém sentido) ou transforma explicativa em restritiva (altera sentido).
-> 2. **A banca pediu para INSERIR uma vírgula?** Verifique se ela separa `sujeito / verbo / complemento` (erro!) ou se isola termo deslocado/intercalado/elipse (correto).
+> ```text
+> A banca pediu para...
+> ├─ RETIRAR uma vírgula
+> │    ├─ ela abre/fecha um par?
+> │    │    └─ nunca pode sair sozinha
+> │    └─ o que a retirada faz?
+> │         ├─ só reaproxima termos da
+> │         │  ordem direta
+> │         │    └─ mantém sentido
+> │         └─ explicativa vira restritiva
+> │              └─ altera sentido
+> └─ INSERIR uma vírgula
+>      ├─ separa sujeito/verbo/complemento
+>      │    └─ erro
+>      └─ isola termo deslocado,
+>         intercalado ou elipse → correto
+> ```
+>
+> 1. **Para RETIRAR:** veja se ela abre/fecha um **par**. <mark style="background:#fff88f">Vírgula de par nunca sai sozinha.</mark>
+> 2. **Para INSERIR:** separar `sujeito / verbo / complemento` <mark style="background:rgba(255,0,0,0.25)">é erro</mark>.
 
 > [!example]- Questões FGV — Vírgula (PDF 10, cap. 10.11 — 17 questões FGV distintas)
 > - **CM-SP (2024 · ID 4001509850 · Gab E):** em *"Deus fez o campo, e o homem, a cidade"*, a 2ª vírgula marca **elipse do verbo** (*fez*) e a 1ª evita ambiguidade (*sujeitos distintos*).
@@ -2430,8 +2881,27 @@ Em resumo: a inserção da vírgula após "modificados" é absolutamente correta
 | **Ponto final (`.`)** | Encerra período declarativo (ponto simples/continuativo × ponto-parágrafo); pode ser usado estilisticamente antes de coordenada (*A vida não é justa. Mas...*) | **Não** separar oração subordinada com ponto final (vira fragmento); abreviatura no fim da frase **não** dobra o ponto (*etc.*) |
 
 > [!tip]- Lupa: equivalência de sinais e filtro de Aspas na FGV
-> - **Equivalências seguras (mantêm correção e sentido):** `vírgula dupla ↔ travessão duplo ↔ parênteses` (para aposto/intercalada explicativa); `dois-pontos ↔ travessão simples final` (para explicação/síntese no encerramento).
-> - **Filtro de Aspas (3 perguntas):** há verbo de dizer ou fonte? → **citação literal** (ou argumento de autoridade); o autor questiona ou inverte o sentido da palavra (*"preservar"*, *"catequizar"*)? → **ironia / distanciamento**; destaca jogo de palavras ou sentido não literal (*"falada"*)? → **uso especial / crítica**.
+> **Equivalências seguras (mantêm correção e sentido):**
+> - `vírgula dupla ↔ travessão duplo ↔ parênteses`, para <mark style="background:#fff88f">aposto/intercalada explicativa</mark>;
+> - `dois-pontos ↔ travessão simples final`, para explicação/síntese no encerramento.
+>
+> **Filtro de Aspas (3 perguntas):**
+>
+> ```text
+> Entre aspas:
+> ├─ há verbo de dizer ou fonte?
+> │    └─ citação literal
+> │       (ou argumento de autoridade)
+> ├─ o autor questiona ou inverte o
+> │  sentido da palavra?
+> │    └─ ironia / distanciamento
+> └─ destaca jogo de palavras ou sentido
+>    não literal?
+>      └─ uso especial / crítica
+> ```
+>
+> - <mark style="background:rgba(255,0,0,0.25)">**Ironia / distanciamento:**</mark> *"preservar"*, *"catequizar"*.
+> - **Uso especial / crítica:** *"falada"*.
 
 > [!example]- Questões FGV — Dois-Pontos, Travessão e Aspas (PDF 10, caps. 10.12–10.14 — 9 questões FGV distintas)
 > - **Dois-Pontos (`10.12`, 1 questão):**
@@ -2501,8 +2971,16 @@ Em resumo: a inserção da vírgula após "modificados" é absolutamente correta
 
 > [!tip]- Lupa de prova: memorização × preservação × transferência
 > **O padrão:** a FGV cobrou a mesma lista em 2 provas e trocou a resposta: preservação na ATRFB 2023, memorização na ALETO 2024.
+>
 > **A armadilha:** as definições se encostam. Na ATRFB, a alternativa errada de memorização falava em "preservar dados para consultas no momento de pagamento", e a lista trocou a função artística por uma "histórica".
-> **Como resolver:** veja para que o texto foi escrito. Lembrete de quem escreve, para não esquecer (agenda, roteiro) é memorização; arquivo guardado para consulta futura é preservação; comunicação levada a outro lugar ou momento é transferência.
+>
+> **Como resolver:** <mark style="background:#fff88f">veja para que o texto foi escrito</mark>.
+>
+> | Função | Para que foi escrito |
+> |---|---|
+> | memorização | lembrete de quem escreve, <mark style="background:rgba(255,0,0,0.25)">para não esquecer</mark> (agenda, roteiro) |
+> | preservação | arquivo guardado para <mark style="background:rgba(255,0,0,0.25)">consulta futura</mark> |
+> | transferência | comunicação levada a outro lugar ou momento |
 
 > [!example]- Prova anterior: FGV 2023 · RFB Analista (Gerais) · Q3 (gab. B · oficial)
 > **Trecho usado:** "Preservação | armazenamento de informações para utilização em outro momento"
@@ -2521,9 +2999,23 @@ Em resumo: a inserção da vírgula após "modificados" é absolutamente correta
 > "Também chamada de registro informal ou coloquial. Ocorre comumente quando há familiaridade entre os interlocutores da comunicação ou em situações mais descontraídas, cotidianas, em que não se demanda rigor no uso da língua, pois <mark>não se pressupõe julgamento desse uso</mark>."
 
 > [!tip]- Lupa: "integralmente formal" é eliminação
-> **A ideia em uma frase:** a FGV dá quatro frases com uma marca de fala escondida e uma limpa; quem acha a marca nas quatro acha o gabarito.
-> **O passo a passo:** 1. Procure *a gente*, próclise inicial, *ter* = haver, pronome reto como objeto, *mim* sujeito, *aí*. 2. Procure gíria ou expressão figurada popular. 3. Desconfie de *gente*: só é marca quando substitui *nós*.
-> **O erro clássico:** confundir formal com rebuscado: frase curta e simples (*Lidere, siga ou saia do caminho*) pode ser integralmente formal.
+> **A ideia em uma frase:** a FGV dá quatro frases com uma marca de fala escondida e uma limpa; <mark style="background:#fff88f">quem acha a marca nas quatro acha o gabarito</mark>.
+>
+> **O passo a passo:**
+>
+> **Passo 1.** Procure as marcas de fala:
+> - *a gente*;
+> - próclise inicial;
+> - *ter* = haver;
+> - pronome reto como objeto;
+> - *mim* sujeito;
+> - *aí*.
+>
+> **Passo 2.** Procure gíria ou expressão figurada popular.
+>
+> **Passo 3.** Desconfie de *gente*: <span class="g-cond">só é marca quando substitui *nós*</span>.
+>
+> **O erro clássico:** confundir formal com rebuscado. <mark style="background:rgba(255,0,0,0.25)">Frase curta e simples</mark> (*Lidere, siga ou saia do caminho*) pode ser integralmente formal.
 
 > [!example]- Questões FGV — Formal × informal (PDF 16, cap. 16.5.1 e seguintes — 24 questões FGV)
 > - **MPU (2025 · ID 4002106158 · Gab A · p. 18):** *"Me dá aquela caixa"* em relação a *"Dê-me aquela caixa"*: **atenuação do valor de formalidade** (próclise inicial).
@@ -2673,9 +3165,26 @@ Em resumo: a inserção da vírgula após "modificados" é absolutamente correta
 > Para resolver as questões de reescrita, o que importa é a dupla: conjunção + tempo da subordinada -> tempo da principal. Se você estudasse, passaria. Nunca "se estudasse, passará" nem "se estudar, passaria". Caso você estude, passará; com "caso", a prova espera o presente do subjuntivo, não o futuro: "caso você estudar" é a forma que a banca aponta como erro. Pedi que viesse (errado: "pediu que sejam revistos"). Na conversão, o verbo SER assume o tempo e o modo do verbo original, que vai para o particípio: atira -> é atirado; atirou -> foi atirado; atirava -> era atirado; tem atirado -> tem sido atirado. A voz passiva pressupõe um paciente recebendo efeitos; verbos de posse (ter), existência (haver) ou semântica passiva (levar, sofrer) não aceitam transposição: "tive um cachorro" não vira "um cachorro foi tido".
 
 > [!tip]- Lupa: O gabarito mecânico da Correlação e da Voz Passiva na Reescrita
-> **A ideia em uma frase:** Em reescrita com períodos hipotéticos, a desinência *-sse* casa unicamente com *-ria*, e *-r* casa unicamente com *-rá*; na voz passiva, o tempo do verbo primitivo é herdado pelo verbo SER.
-> **O passo a passo:** 1. Período hipotético: viu *-sse* na condicional (*estudasse, pudesse*)? A oração principal OBRIGATORIAMENTE deve ter *-ria* (*passaria, faria*). Viu *-r* (*estudar, puder*)? A principal deve ter *-rá* (*passará, fará*). Viu a conjunção *caso*? Ela nunca aceita futuro (*caso puder* ❌), exige presente do subjuntivo (*caso possa* ✅). 2. Transposição de voz: localize o verbo da ativa (ex.: *avaliou* = pretérito perfeito). O verbo SER na passiva tem de estar no mesmo tempo (*foi*), e o verbo principal vira particípio concordando com o novo sujeito (*"Os relatórios foram avaliados"*). 3. Se o verbo for *ter* (posse), *haver* (existência) ou *gostar de* (VTI), elimine qualquer alternativa que proponha voz passiva.
-> **O erro clássico:** A banca propõe reescrita misturando modos (*"Se as metas fossem cumpridas, os bônus serão distribuídos"* ❌ — misturou *-sse* com futuro do presente) ou insere o imperfeito do indicativo coloquial (*"Se ele viesse, eu falava com ele"* ❌).
+> **A ideia em uma frase:** em reescrita com períodos hipotéticos, a desinência *-sse* casa unicamente com *-ria*, e *-r* casa unicamente com *-rá*; na voz passiva, <mark style="background:#fff88f">o tempo do verbo primitivo é herdado pelo verbo SER</mark>.
+>
+> **Passo 1. Período hipotético:**
+>
+> ```text
+> na condicional          na principal
+> -sse (estudasse)   →    -ria (passaria)
+> -r   (estudar)     →    -rá  (passará)
+> ```
+>
+> - Outros pares: *pudesse* com *faria*; *puder* com *fará*.
+> - *Caso* <span class="g-cond">nunca aceita futuro</span>; exige <mark style="background:rgba(255,0,0,0.25)">presente do subjuntivo</mark>: *caso puder* ❌, *caso possa* ✅.
+>
+> **Passo 2. Transposição de voz:** localize o verbo da ativa (ex.: *avaliou* = pretérito perfeito). O verbo SER na passiva tem de estar no mesmo tempo (*foi*), e o verbo principal vira particípio concordando com o novo sujeito (*"Os relatórios foram avaliados"*).
+>
+> **Passo 3.** Se o verbo for *ter* (posse), *haver* (existência) ou *gostar de* (VTI), <span class="g-cond">elimine qualquer alternativa que proponha voz passiva</span>.
+>
+> **O erro clássico:**
+> - misturar modos: *"Se as metas fossem cumpridas, os bônus serão distribuídos"* ❌ (misturou *-sse* com futuro do presente);
+> - inserir o imperfeito do indicativo coloquial: *"Se ele viesse, eu falava com ele"* ❌.
 
 > [!info]- Ponte
 > [[P1 - Língua Portuguesa#Concordância nominal e verbal]] (L332) e [[P1 - Língua Portuguesa#Sintaxe]] (L426).
@@ -2692,10 +3201,16 @@ Em resumo: a inserção da vírgula após "modificados" é absolutamente correta
   - **Para avaliar CORREÇÃO GRAMATICAL (6 alvos):** (1) ortografia/acentuação; (2) correlação verbal; (3) concordância verbal e nominal; (4) regência verbal e nominal (atenção à <mark style="background:#fff88f">preposição antes de pronome relativo</mark> — CGM-RJ 2023); (5) crase; (6) pontuação.
 
 > [!tip]- Lupa: operações de reescritura favoritas da FGV (inclusive AFRFB 2023 Q6)
-> 1. **Nominalização de oração reduzida:** *"para enriquecer os objetos"* → *"para o enriquecimento dos objetos"* (AFRFB 2023 Q6).
-> 2. **Redução de oração adjetiva para adjetivo/particípio:** *"sentimentos que duram pouco"* → *passageiros* (DPE-RJ 2018); *"que está sobre duas rochas"* → *construído* (TJ-RS 2020).
-> 3. **Negativa → positiva equivalente:** *"não aceitou o convite"* → *declinou do convite* (TJ-RS 2020; *não avançar* ≠ *recuar*).
-> 4. **Verbo universal (`ter/fazer`) → verbo preciso:** *"não teve intenção de fugir"* → *pretendeu* (TJ-RS 2020); verbo vicário *fazer* retomando oração (TJ-CE 2019).
+> | Operação | De | Para |
+> |---|---|---|
+> | **Nominalização de oração reduzida** (AFRFB 2023 Q6) | *"para enriquecer os objetos"* | *"para o enriquecimento dos objetos"* |
+> | **Oração adjetiva → adjetivo/particípio** (DPE-RJ 2018) | *"sentimentos que duram pouco"* | *passageiros* |
+> | **A mesma redução** (TJ-RS 2020) | *"que está sobre duas rochas"* | *construído* |
+> | **Negativa → positiva equivalente** (TJ-RS 2020) | *"não aceitou o convite"* | *declinou do convite* |
+> | **Verbo universal (`ter/fazer`) → verbo preciso** (TJ-RS 2020) | *"não teve intenção de fugir"* | *pretendeu* |
+>
+> - Na troca de negativa por positiva, cuidado: <mark style="background:rgba(255,0,0,0.25)">*não avançar* ≠ *recuar*</mark> (TJ-RS 2020).
+> - O verbo vicário *fazer* aparece <mark style="background:#fff88f">retomando oração</mark> (TJ-CE 2019).
 
 > [!example]- Questões FGV — Reescritura (PDF 13, cap. 13.8 — 13 questões FGV distintas, incl. AFRFB 2023 Q6)
 > - **ALESC (2024 · ID 4001621568 · Gab B):** modificação estrutural inadequada em frase adversativa (*"Há sempre tempo para se dizer alguma coisa, mas não para se ficar em silêncio"*).

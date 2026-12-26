@@ -201,14 +201,22 @@ Vale notar duas outras importantes relações:
   - **Qualitativa / Discreta:** colunas/barras (separadas), setores (pizza — <mark style="background:#fff88f">partes de um todo, soma 100%</mark>), gráfico de bastões/hastes (discreta), diagrama de Pareto (<mark style="background:#fff88f">barras em ordem decrescente</mark> + linha de frequência acumulada).
 
 > [!tip]- Lupa FGV: leitura de histograma com classes desiguais e ogiva
-> **A ideia em uma frase:** no histograma, quem guarda a frequência é a **área** (base × altura), e na ogiva o eixo horizontal usa os **limites das classes** (não o ponto médio).
+> **A ideia em uma frase:** no histograma, quem guarda a frequência é a <mark style="background:#fff88f">**área** (base × altura)</mark>; na ogiva, o eixo horizontal usa os **limites das classes** (não o ponto médio).
+>
+> | Gráfico | O que ler |
+> | --- | --- |
+> | Histograma | a área da barra |
+> | Ogiva | os limites das classes |
+> | Polígono de frequências | o ponto médio |
+> | Setores (CODEBA 2010) | ângulo do setor = $f_{r,i} \times 360^\circ$ |
 >
 > **O passo a passo:**
-> 1. **Verifique se as amplitudes $h_i$ são iguais:** se forem desiguais, converta altura em área: $f_i = d_i \cdot h_i$ (e $\sum d_i h_i = 1$ se for densidade relativa).
-> 2. **Intervalo `a ⊢ b`:** o valor $a$ entra na classe; o valor $b$ só entra na classe seguinte.
-> 3. **Gráfico de setores (CODEBA 2010):** ângulo do setor = $f_{r,i} \times 360^\circ$.
+> 1. **Verifique se as amplitudes $h_i$ são iguais.** Se forem desiguais, converta altura em área: $f_i = d_i \cdot h_i$ (e $\sum d_i h_i = 1$ se for densidade relativa).
+> 2. **Intervalo `a ⊢ b`:** o valor $a$ entra na classe; o valor $b$ <span class="g-cond">só entra na classe seguinte</span>.
 >
-> **O erro clássico:** ler a altura da barra como frequência quando as classes têm larguras diferentes, ou usar o ponto médio na ogiva (ponto médio é no **polígono de frequências**).
+> **O erro clássico:**
+> - ler a altura da barra como frequência quando as <mark style="background:rgba(255,0,0,0.25)">classes têm larguras diferentes</mark>;
+> - usar o ponto médio na ogiva (ponto médio é no **polígono de frequências**).
 
 > [!example]- Prova anterior: FGV 2025 · CAGE-RS (Manhã) · Q33 (gab. E · oficial, definitivo)
 > **Trecho usado:** "Histograma com classes de amplitudes diferentes *(p. 65–76)*: a área do retângulo representa a frequência (absoluta ou relativa) e a altura representa a densidade de…"
@@ -380,12 +388,18 @@ Vale notar duas outras importantes relações:
 **3. Pegadinhas e atalhos**
 
 > [!tip]- Lupa didática: soma quadrática vs. soma absoluta
-> - **Ideia central:** A média aritmética minimiza a soma dos desvios quadráticos ($\sum (x_i - a)^2$), enquanto a **mediana** minimiza a soma dos desvios absolutos ($\sum |x_i - a|$).
-> - **Pegadinha clássica de prova:**
->   - "A soma dos desvios absolutos é mínima na média": **ERRADO** (é mínima na mediana).
->   - "A soma dos desvios em relação à média é mínima": **ERRADO** (não é mínima, é **zero**; o que é mínima é a soma dos *quadrados* dos desvios!).
-> - **Passo a passo com somatórios:**
->   Ao aplicar $\sum (x_i + k)$, não esqueça que a constante é somada $n$ vezes: $\sum_{i=1}^n (x_i + k) = (\sum x_i) + n \cdot k$.
+> **Ideia central:**
+> - A **média** aritmética minimiza a soma dos desvios <mark style="background:#fff88f">**quadráticos**</mark> ($\sum (x_i - a)^2$).
+> - A **mediana** minimiza a soma dos desvios <mark style="background:rgba(255,0,0,0.25)">**absolutos**</mark> ($\sum |x_i - a|$).
+>
+> **Pegadinha clássica de prova:**
+> - "A soma dos desvios absolutos é mínima na média": **ERRADO**. É mínima na mediana.
+> - "A soma dos desvios em relação à média é mínima": **ERRADO**. Ela não é mínima, <mark style="background:rgba(255,0,0,0.25)">é **zero**</mark>; o que é mínima é a soma dos *quadrados* dos desvios.
+>
+> **Passo a passo com somatórios:** ao aplicar $\sum (x_i + k)$, não esqueça que a <span class="g-num">constante é somada $n$ vezes</span>:
+>
+> $\sum_{i=1}^n (x_i + k) = (\sum x_i) + n \cdot k$
+>
 > **Lastro:** Estratégia Concursos LDI Estatística, Aula 2 (Médias), p. 30–37.
 
 **Complementos do curso RFB e recalibração FGV — Médias** *(Estratégia RFB · Estatística, PDF 3 — Médias, p. 3–125)*
@@ -393,14 +407,25 @@ Vale notar duas outras importantes relações:
 - **Padrão FGV em Médias** *(p. 34–108)*: a banca privilegia <mark style="background:#fff88f">**média combinada de subgrupos**</mark> ($\bar{x}_{\text{global}} = \frac{n_1\bar{x}_1 + n_2\bar{x}_2}{n_1+n_2}$), **impacto de entrada/saída de elemento** ($\sum x_i = n\bar{x}$), **dados agrupados em classes** via ponto médio $PM_i$ (AMAZUL 2026; CGE-MA 2013) e <mark style="background:#fff88f">**média geométrica**</mark> para taxas compostas (Câmara 2023; TCE-GO 2024; TCE-TO 2022).
 
 > [!tip]- Lupa FGV: atalho da soma total e armadilha da média das médias
-> **A ideia em uma frase:** sempre converta médias em **somas totais** ($S = n \cdot \bar{x}$) antes de juntar grupos, retirar outliers ou alterar elementos.
+> **A ideia em uma frase:** sempre converta médias em <mark style="background:#fff88f">**somas totais**</mark> ($S = n \cdot \bar{x}$) antes de juntar grupos, retirar outliers ou alterar elementos.
 >
-> **O passo a passo:**
+> ```text
+> média do grupo 1 × n₁ ──┐
+>                         ├─→ soma total
+> média do grupo 2 × n₂ ──┘       │
+>                                 │ ÷ (n₁+n₂)
+>                                 ▼
+>                           média global
+> ```
+>
+> **As fórmulas:**
 > 1. **Grupo 1 + Grupo 2:** $S_{\text{total}} = n_1 \bar{x}_1 + n_2 \bar{x}_2 \implies \bar{x}_{\text{global}} = \frac{S_{\text{total}}}{n_1 + n_2}$.
 > 2. **Novo elemento $x$ altera a média de $\bar{x}$ para $\bar{x}'$:** $x = (n+1)\bar{x}' - n\bar{x}$.
-> 3. **Desigualdade das médias ($x_i > 0$):** $\bar{x} \ge G \ge H$ (igualdade só se todos os valores forem iguais).
+> 3. **Desigualdade das médias ($x_i > 0$):** $\bar{x} \ge G \ge H$ (<span class="g-cond">igualdade só se todos os valores forem iguais</span>).
 >
-> **O erro clássico:** tirar média aritmética simples das médias de dois subgrupos de tamanhos diferentes ($n_1 \ne n_2$), ou usar média aritmética em vez de geométrica para taxas percentuais acumuladas.
+> **O erro clássico:**
+> - tirar média aritmética simples das médias de dois subgrupos de <mark style="background:rgba(255,0,0,0.25)">tamanhos diferentes</mark> ($n_1 \ne n_2$);
+> - usar média aritmética em vez de geométrica para taxas percentuais acumuladas.
 
 > [!example]- Prova anterior: FGV 2023 · RFB Analista (Gerais) · Q32 (gab. C · oficial)
 > **Trecho usado:** "Quociente entre a soma… / Dados não agrupados (sempre ordenar em rol primeiro!)"
@@ -485,10 +510,20 @@ Vale notar duas outras importantes relações:
 > **Lastro:** Estratégia Concursos LDI Estatística, Aula 4 (Moda), p. 196, 208–211 e 259–260.
 
 > [!tip]- Lupa didática: Czuber × King e a armadilha das classes desiguais
-> - **Como não confundir Czuber com King na hora da prova:**
->   - **Czuber** olha os *degraus* ($\Delta_1$ e $\Delta_2$): quanto maior o degrau da esquerda ($\Delta_1$), mais a moda se afasta da esquerda; usa $f_{Mo}$.
->   - **King** ignora $f_{Mo}$ e joga $f_{\text{post}}$ em cima: se a classe posterior for mais pesada ($f_{\text{post}}$ grande), ela "puxa" a moda para a direita ($+ \frac{f_{\text{post}}}{f_{\text{ant}} + f_{\text{post}}} h$).
-> - **Armadilha mortal (amplitudes diferentes):** Se a tabela tiver uma classe com largura $20$ e frequência $80$ ($d = 4$) e outra classe com largura $5$ e frequência $75$ ($d = 15$), a classe modal **não** é a de frequência $80$, mas sim a de maior **densidade** ($d = 15$). Só após achar a classe modal pela densidade aplica-se Czuber ou King com as densidades $d_i$.
+> **Como não confundir Czuber com King na hora da prova:**
+> - **Czuber** olha os *degraus* ($\Delta_1$ e $\Delta_2$) e usa $f_{Mo}$. Quanto maior o degrau da esquerda ($\Delta_1$), mais a moda se afasta da esquerda.
+> - **King** <mark style="background:rgba(255,0,0,0.25)">ignora $f_{Mo}$</mark> e joga $f_{\text{post}}$ em cima. Se a classe posterior for mais pesada ($f_{\text{post}}$ grande), ela "puxa" a moda para a direita ($+ \frac{f_{\text{post}}}{f_{\text{ant}} + f_{\text{post}}} h$).
+>
+> **Armadilha mortal (amplitudes diferentes):** a classe modal **não** é a de frequência $80$, e sim a de <mark style="background:#fff88f">maior **densidade**</mark>.
+>
+> ```text
+> frequência   largura   densidade
+>     80         20        d =  4
+>     75          5        d = 15  → modal
+> ```
+>
+> <span class="g-cond">Só após achar a classe modal pela densidade</span> aplica-se Czuber ou King, com as densidades $d_i$.
+>
 > **Lastro:** Estratégia Concursos LDI Estatística, Aula 4 (Moda), p. 208–211.
 
 **Complementos do curso RFB e recalibração FGV — Moda** *(Estratégia RFB · Estatística, PDF 5 — Moda, p. 3–61)*
@@ -551,21 +586,33 @@ Vale notar duas outras importantes relações:
 > **Lastro:** Estratégia Concursos LDI Estatística, Aula 3 (Medidas Separatrizes), p. 330–333.
 
 > [!warning]- Lupa: 2 armadilhas de prova em Separatrizes e Box Plot
-> 1. **Esquecer de ordenar o rol:** calcular mediana ou quartis diretamente na ordem em que os números vêm no enunciado invalida o resultado.
-> 2. **$DIQ \times D_q$:** a cerca de *outliers* usa $1{,}5 \times \mathbf{DIQ}$ ($Q_3 - Q_1$), e **não** $D_q$ ($\frac{Q_3 - Q_1}{2}$)!
+> 1. **Esquecer de ordenar o rol:** calcular mediana ou quartis diretamente na ordem em que os números vêm no enunciado <mark style="background:#fff88f">invalida o resultado</mark>.
+> 2. **$DIQ \times D_q$:** a cerca de *outliers* usa <mark style="background:rgba(255,0,0,0.25)">$1{,}5 \times \mathbf{DIQ}$</mark> ($Q_3 - Q_1$), e **não** $D_q$ ($\frac{Q_3 - Q_1}{2}$).
 
 **Complementos do curso RFB e recalibração FGV — Mediana, Separatrizes e Box Plot** *(Estratégia RFB · Estatística, PDF 4 — Medidas Separatrizes ou Quantis, p. 3–140)*
 
 - **Padrão FGV em Separatrizes e Box Plot** *(p. 45–138)*: a FGV testa com alta recorrência (i) <mark style="background:#fff88f">**mediana em listas ordenadas e com frequências acumuladas**</mark> (SEFAZ-MG 2023 Q9 — [[FGV 2023 - SEFAZ-MG - AFRE Tributação (Gerais)#Q9]]; TCE-TO 2022; CGE-MA 2013), (ii) **interpolação linear de mediana/quartis em classes** (IBGE 2016; DPE-RJ 2014) e (iii) <mark style="background:#fff88f">**leitura de Box Plot e detecção de *outliers***</mark> via cercas $Q_1 - 1{,}5\cdot DIQ$ e $Q_3 + 1{,}5\cdot DIQ$ (**CGE-SP 2025**, **CVM 2024**, Câmara 2023, TRT-13 PB 2022).
 
 > [!tip]- Lupa FGV: Box Plot, assimetria visual e cercas de outliers
-> **A ideia em uma frase:** no Box Plot, a caixa vai de $Q_1$ a $Q_3$ (largura $= DIQ = Q_3 - Q_1$), a linha interna é a **mediana ($Q_2$)** e os *outliers* ficam fora de $[Q_1 - 1{,}5\,DIQ;\; Q_3 + 1{,}5\,DIQ]$.
+> **A ideia em uma frase:** no Box Plot, a caixa vai de $Q_1$ a $Q_3$ (largura $= DIQ = Q_3 - Q_1$), a linha interna é a <mark style="background:#fff88f">**mediana ($Q_2$)**</mark> e os *outliers* ficam fora de $[Q_1 - 1{,}5\,DIQ;\; Q_3 + 1{,}5\,DIQ]$.
 >
-> **O passo a passo:**
-> 1. **Assimetria no Box Plot:** mediana mais próxima de $Q_1$ (cauda direita mais longa) $\implies$ **assimetria positiva** (à direita); mediana mais próxima de $Q_3$ $\implies$ **assimetria negativa** (à esquerda).
-> 2. **Cerca de *outliers* (CGE-SP 2025, Câmara 2023):** calcule $DIQ = Q_3 - Q_1$; qualquer ponto $< Q_1 - 1{,}5\,DIQ$ ou $> Q_3 + 1{,}5\,DIQ$ é *outlier*.
+> ```text
+> outlier │       ┌────┬────┐       │ outlier
+>         │  ─────┤    │    ├─────  │
+>         │       └────┴────┘       │
+>       cerca     Q1   Q2   Q3    cerca
+>     inferior    └── DIQ ──┘   superior
+> ```
 >
-> **O erro clássico:** achar que a linha no meio da caixa é a **média** (é a **mediana**), ou multiplicar $1{,}5$ pelo desvio quartílico ($DIQ/2$) em vez do $DIQ$ inteiro.
+> **Assimetria no Box Plot:**
+> - mediana mais próxima de $Q_1$ (cauda direita mais longa) $\implies$ <mark style="background:rgba(255,0,0,0.25)">**assimetria positiva**</mark> (à direita);
+> - mediana mais próxima de $Q_3$ $\implies$ **assimetria negativa** (à esquerda).
+>
+> **Cerca de *outliers* (CGE-SP 2025, Câmara 2023):** calcule $DIQ = Q_3 - Q_1$; qualquer ponto $< Q_1 - 1{,}5\,DIQ$ ou $> Q_3 + 1{,}5\,DIQ$ é *outlier*.
+>
+> **O erro clássico:**
+> - achar que a linha no meio da caixa é a **média** (é a **mediana**);
+> - multiplicar $1{,}5$ pelo desvio quartílico ($DIQ/2$) em vez do <mark style="background:rgba(255,0,0,0.25)">$DIQ$ inteiro</mark>.
 
 > [!example]- Prova anterior: FGV 2023 · SEFAZ-MG (Gerais) · Q9 (gab. D · oficial)
 > **Trecho usado:** — (a nota não traz o ponto decisivo; ver a prova resolvida)
@@ -579,8 +626,12 @@ Vale notar duas outras importantes relações:
 
 > [!tip]- Lupa de prova: Mediana exige rol ordenado
 > **O padrão:** a mediana caiu em 2 provas FGV (SEFAZ-MG 2023 Q9 e ATRFB 2023 Q32); na ATRFB, com amostra de 11 valores.
-> **A armadilha:** Pegar o 6º elemento na ordem em que veio no enunciado (2,8 → diferença 0,3, alternativa D) sem ordenar o rol (2,3 → diferença 0,2).
-> **Como resolver:** Sempre ordene os dados em rol crescente antes de localizar o termo central `(n+1)/2`.
+>
+> **A armadilha:** pegar o 6º elemento na ordem em que veio no enunciado.
+> - Sem ordenar o rol: 2,8 → diferença 0,3 (alternativa D).
+> - Com o rol ordenado: <mark style="background:rgba(255,0,0,0.25)">2,3 → diferença 0,2</mark>.
+>
+> **Como resolver:** <mark style="background:#fff88f">sempre ordene os dados em rol crescente</mark> antes de localizar o termo central `(n+1)/2`.
 
 > [!question]- Cobrado em prova (FGV, 30 questões únicas do PDF Est. 04 — Mediana, Separatrizes e Box Plot)
 > - **Mediana (22):** AMAZUL 2026 (gab. D, p. 45) · Tribunal de Contas do Estado do Pará 2024 (gab. C, p. 46) · TJ-AP 2024 (gab. D, p. 48) · Receita Federal do Brasil 2023 (gab. C, p. 48) · **SEFAZ-MG 2023** (gab. D, p. 49) · Tribunal de Contas do Estado do Espírito Santo 2022 (gab. B, p. 51) · CBM-AM 2021 (gab. B, p. 53) · Secretaria de Estado da Fazenda do Espírito Santo 2021 (gab. C, p. 53) · **TCE-TO 2022** (gab. B, p. 54) · TRT-16 MA 2022 (gab. ver PDF, p. 54) · TRT-13 PB 2022 (gab. B, p. 60) · TRT-13 PB 2022 (gab. B, p. 61) · IMBEL 2021 (gab. B, p. 62) · FUNSAÚDE-CE 2021 (gab. C, p. 63) · FUNSAÚDE-CE 2021 (gab. E, p. 64) · ALE-RO 2018 (gab. E, p. 65) · ALE-RO 2018 (gab. A, p. 66) · CODEBA 2015 (gab. B, p. 68) · IBGE 2016 (gab. E, p. 68) · **ALBA 2014** (gab. B, p. 69) · **CGE-MA 2013** (gab. B, p. 70) · Pref. Recife 2014 (gab. B, p. 71).
@@ -656,16 +707,32 @@ $$CV = \frac{\sigma}{\mu} \times 100\% \quad (\text{pop.}) \qquad \text{ou} \qqu
 **4. Exemplo resolvido (população × amostra)**
 
 > [!tip]- Lupa: o mesmo conjunto de dados, respostas diferentes conforme população ou amostra
-> **A ideia em uma frase:** trocar "população" por "amostra" no enunciado muda só o denominador (N vs n−1) — o resto da conta é igual.
+> **A ideia em uma frase:** trocar "população" por "amostra" no enunciado <mark style="background:#fff88f">muda só o denominador</mark> (N vs n−1); o resto da conta é igual.
 >
-> **Passo a passo** (conjunto {1, 2, 3, 5, 9}, exemplo ilustrativo Estratégia Concursos):
-> 1. Média: x̄ = (1+2+3+5+9)/5 = 4.
-> 2. Soma dos desvios ao quadrado: (1−4)² + (2−4)² + (3−4)² + (5−4)² + (9−4)² = 9+4+1+1+25 = 40.
-> 3. Se {1,2,3,5,9} é a **população inteira** (N=5): variância = 40/5 = **8**; desvio padrão = √8 ≈ 2,83.
-> 4. Se {1,2,3,5,9} é uma **amostra** (n=5, denominador n−1=4): variância = 40/4 = **10**; desvio padrão = √10 ≈ 3,16.
-> 5. Coeficiente de variação (usando a versão amostral): CV = (3,16/4) × 100% ≈ 79% — dispersão bem alta para um conjunto tão pequeno e espalhado.
+> **Passo a passo** (conjunto {1,2,3,5,9}, exemplo ilustrativo Estratégia Concursos):
 >
-> **O erro clássico:** usar N no lugar de n−1 (ou o contrário) porque o enunciado não deixou claro se é população ou amostra. A IBAM costuma marcar isso de forma explícita ("foram coletados dados de uma amostra de..." × "todos os servidores do órgão") — leia essa palavra antes de bater a fórmula, e desconfie de tabelas/situações práticas que só fazem sentido lidas com atenção ao enunciado inteiro, não só aos números.
+> ```text
+> média = (1+2+3+5+9)/5 = 4
+>
+> soma dos desvios ao quadrado
+>   (1−4)² + (2−4)² + (3−4)²
+>   + (5−4)² + (9−4)²
+>   = 9 + 4 + 1 + 1 + 25 = 40
+>   │
+>   ├─ população inteira (N = 5)
+>   │    variância = 40/5 = 8
+>   │    desvio padrão = √8 ≈ 2,83
+>   │
+>   └─ amostra (n = 5, n−1 = 4)
+>        variância = 40/4 = 10
+>        desvio padrão = √10 ≈ 3,16
+> ```
+>
+> **Coeficiente de variação** (usando a versão amostral): CV = (3,16/4) × 100% ≈ <span class="g-num">79%</span>, dispersão bem alta para um conjunto tão pequeno e espalhado.
+>
+> **O erro clássico:** usar N no lugar de n−1 (ou o contrário) porque o enunciado não deixou claro se é população ou amostra.
+>
+> A IBAM costuma marcar isso de forma explícita: "foram coletados dados <mark style="background:rgba(255,0,0,0.25)">de uma amostra</mark> de..." × "<mark style="background:rgba(255,0,0,0.25)">todos os servidores</mark> do órgão". Leia essa palavra antes de bater a fórmula. E desconfie de tabelas/situações práticas que só fazem sentido lidas com atenção ao enunciado inteiro, não só aos números.
 
 **5. Somar ou multiplicar por uma constante**
 
@@ -694,15 +761,23 @@ $$CV = \frac{\sigma}{\mu} \times 100\% \quad (\text{pop.}) \qquad \text{ou} \qqu
 - **Comparação de desvio-padrão sem conta (padrão AFRFB 2023 Q27)** *(p. 99)*: o desvio-padrão depende <mark style="background:#fff88f">apenas do **espaçamento entre os termos**</mark> (<mark style="background:rgba(255,0,0,0.25)">nunca da ordem de grandeza</mark> ou do deslocamento por constante). Em amostras de mesmo tamanho, a que tiver passos menores/valores mais concentrados tem menor desvio-padrão, ainda que centrada em números muito maiores (ex.: $\{100, 101, 102, 103\}$ tem menor $\sigma$ que $\{1, 3, 5, 7\}$).
 
 > [!tip]- Lupa FGV: comparação sem conta (Q27), desvios mínimos e denominador `N` × `n − 1`
-> **A ideia em uma frase:** na FGV, antes de abrir conta de desvio-padrão, teste as propriedades (passo/constante); e antes de dividir a variância, leia se o enunciado diz *"variância amostral"* ($n - 1$) ou *"média dos quadrados dos desvios"* ($N$).
+> **A ideia em uma frase:** na FGV, antes de abrir conta de desvio-padrão, teste as propriedades (passo/constante); antes de dividir a variância, leia o que o enunciado diz.
 >
-> **O passo a passo:**
-> 1. **Amostras para comparar $\sigma$ (Q27/RFB 2023, BANESTES, AMAZUL):** subtraia o menor elemento de cada amostra (somar/subtrair constante não altera $\sigma$) e compare só os espaçamentos.
-> 2. **Propriedade de mínimo (SEFAZ-MS):** pediu mínimo dos desvios **quadráticos** $\rightarrow$ **Média**; pediu mínimo dos desvios **absolutos (módulos)** $\rightarrow$ **Mediana**.
-> 3. **Denominador na FGV:** pediu *"variância amostral"* (AMAZUL 2026, CGE-SP 2025, TCE-GO 2024, SEFAZ-MG 2023) $\rightarrow$ divida por **$n - 1$**; escreveu *"variância entendida como a média dos quadrados dos desvios"* (Câmara 2023) $\rightarrow$ divida por **$N$**.
-> 4. **CV com aumento linear (TJ-AP 2024):** somar $+b$ mantém $\sigma$ igual e desloca a média para $\mu + b$; use $CV_{\text{novo}} = \sigma / (\mu + b)$ para achar $\mu$ e depois $CV_{\text{antigo}} = \sigma / \mu$.
+> | O enunciado pede | Use | Provas |
+> | --- | --- | --- |
+> | mínimo dos desvios **quadráticos** | **Média** | SEFAZ-MS |
+> | mínimo dos desvios **absolutos (módulos)** | **Mediana** | SEFAZ-MS |
+> | *"variância amostral"* | divida por <mark style="background:#fff88f">**$n - 1$**</mark> | AMAZUL 2026, CGE-SP 2025, TCE-GO 2024, SEFAZ-MG 2023 |
+> | *"variância entendida como a média dos quadrados dos desvios"* | divida por <mark style="background:rgba(255,0,0,0.25)">**$N$**</mark> | Câmara 2023 |
 >
-> **O erro clássico:** fazer conta braçal na Q27/RFB 2023, trocar soma dos módulos (Mediana) por soma dos quadrados (Média), ou esquecer que multiplicar por $k$ não altera o CV enquanto somar $b$ altera.
+> **Amostras para comparar $\sigma$ (Q27/RFB 2023, BANESTES, AMAZUL):** subtraia o menor elemento de cada amostra (somar/subtrair constante não altera $\sigma$) e compare só os espaçamentos.
+>
+> **CV com aumento linear (TJ-AP 2024):** somar $+b$ mantém $\sigma$ igual e desloca a média para $\mu + b$. Use $CV_{\text{novo}} = \sigma / (\mu + b)$ para achar $\mu$ e depois $CV_{\text{antigo}} = \sigma / \mu$.
+>
+> **O erro clássico:**
+> - fazer conta braçal na Q27/RFB 2023;
+> - trocar soma dos módulos (Mediana) por soma dos quadrados (Média);
+> - esquecer que multiplicar por $k$ não altera o CV, enquanto <mark style="background:rgba(255,0,0,0.25)">somar $b$ altera</mark>.
 
 > [!example]- Prova anterior: FGV 2023 · RFB (Gerais) · Q27 (gab. C · oficial)
 > **Trecho usado:** — (a nota não traz o ponto decisivo; ver a prova resolvida)
@@ -821,11 +896,19 @@ Mede o grau de achatamento ou afilamento de uma distribuição em relação à *
 > **Lastro:** Estratégia Concursos LDI Estatística, Aula 6 (Assimetria e Curtose), p. 107–116.
 
 > [!tip]- Lupa didática: a pegadinha dos sinais inversos na Curtose ($C_P \times \alpha_4$)
-> - **O erro clássico:** achar que quanto maior $C_P$, mais afilada (*leptocúrtica*) é a curva — **é o oposto!**
-> - **Por que são inversos:**
->   - No **Momento ($\alpha_4$)**, desvios grandes elevados à 4ª potência e concentrações nas caudas aumentam $\alpha_4$: **$\alpha_4 > 3 \implies$ Leptocúrtica**.
->   - No **Percentílico ($C_P$)**, quando a curva é afilada, $Q_1$ e $Q_3$ ficam muito próximos do centro, diminuindo o numerador ($Q_3 - Q_1$): **$C_P < 0,263 \implies$ Leptocúrtica** (e $C_P > 0,263 \implies$ Platicúrtica).
-> - **Mnemônica:** no Percentílico (**P**), quem é grande ($> 0,263$) é **P**laticúrtica!
+> **O erro clássico:** achar que quanto maior $C_P$, mais afilada (*leptocúrtica*) é a curva. **É o oposto!**
+>
+> **Por que são inversos:**
+>
+> | Coeficiente | Leptocúrtica | Por quê |
+> | --- | --- | --- |
+> | **Momento ($\alpha_4$)** | <span class="g-num">**$\alpha_4 > 3$**</span> | desvios grandes elevados à 4ª potência e concentrações nas caudas aumentam $\alpha_4$ |
+> | **Percentílico ($C_P$)** | <mark style="background:rgba(255,0,0,0.25)">**$C_P < 0,263$**</mark> | na curva afilada, $Q_1$ e $Q_3$ ficam muito próximos do centro, diminuindo o numerador ($Q_3 - Q_1$) |
+>
+> E $C_P > 0,263 \implies$ Platicúrtica.
+>
+> **Mnemônica:** no Percentílico (**P**), <mark style="background:#fff88f">quem é grande ($> 0,263$) é **P**laticúrtica</mark>.
+>
 > **Lastro:** Estratégia Concursos LDI Estatística, Aula 6 (Assimetria e Curtose), p. 111–116.
 
 > [!example] 📊 Figura: assimetria ($M_o, M_d, \bar{x}$) e curtose (Leptocúrtica × Mesocúrtica × Platicúrtica)
@@ -939,8 +1022,10 @@ Dessas três regras decorrem as propriedades operacionais:
 - Se $A \subseteq B$, então $P(A) \le P(B)$ (monotonicidade)
 
 > [!warning]- Lupa: $P(A) = 0$ não implica $A = \emptyset$!
-> **Ida verdadeira:** $A = \emptyset \implies P(A) = 0$.
-> **Volta FALSA:** $P(A) = 0 \not\implies A = \emptyset$. Em [[#Distribuições Contínuas]], por exemplo, a probabilidade de a variável assumir um valor pontual exato é $0$, embora o ponto pertença ao espaço amostral.
+> - **Ida verdadeira:** $A = \emptyset \implies P(A) = 0$.
+> - **Volta FALSA:** <mark style="background:rgba(255,0,0,0.25)">$P(A) = 0 \not\implies A = \emptyset$</mark>.
+>
+> Em [[#Distribuições Contínuas]], por exemplo, a probabilidade de a variável assumir um valor pontual exato é $0$, embora o ponto pertença ao espaço amostral.
 
 > [!tip]- Ponte com o cofre
 > Os conceitos de espaço amostral, eventos e axiomas sustentam [[#Distribuições Discretas]] e [[#Distribuições Contínuas]].
@@ -984,7 +1069,14 @@ $$P(E \mid H) = \frac{P(E \cap H)}{P(H)}, \quad \text{com } P(H) > 0$$
 $$P(E^c \mid H) = 1 - P(E \mid H)$$
 
 > [!warning]- Lupa: não inverta $P(E \mid H)$ com $P(H \mid E)$!
-> O evento que aparece **depois da barra** ($\mid H$) é o que **já aconteceu** e vai para o **denominador** ($P(H)$).
+> ```text
+> P( E │ H )
+>        └─ depois da barra: já aconteceu
+>           → denominador: P(H)
+> ```
+>
+> O evento **depois da barra** ($\mid H$) é o que **já aconteceu** e <mark style="background:#fff88f">vai para o **denominador**</mark> ($P(H)$).
+>
 > Sempre que precisar inverter a ordem da condição ("sabendo o efeito, qual a probabilidade da causa?"), use o [[#Teorema de Bayes]].
 
 > [!tip]- Ponte com o cofre
@@ -1083,7 +1175,19 @@ $$P(A \cap B) = P(A)P(B), \quad P(A \cap C) = P(A)P(C), \quad P(B \cap C) = P(B)
 > ![[Grafico - independencia como area.png]]
 
 > [!warning]- Lupa: a pegadinha clássica de banca!
-> Se $P(A) > 0$ e $P(B) > 0$, eventos **mutuamente excludentes são fortemente dependentes**: se $A$ ocorre, a chance de $B$ cai a zero ($P(B \mid A) = 0 \ne P(B)$). Só poderiam ser ambos se pelo menos um deles tivesse probabilidade $0$.
+> Se $P(A) > 0$ e $P(B) > 0$, eventos **mutuamente excludentes são <mark style="background:rgba(255,0,0,0.25)">fortemente dependentes</mark>**:
+>
+> ```text
+> A ocorre
+>   │
+>   ▼
+> a chance de B cai a zero
+>   │
+>   ▼
+> B depende de A
+> ```
+>
+> Em símbolos: $P(B \mid A) = 0 \ne P(B)$. Só poderiam ser ambos <span class="g-cond">se pelo menos um deles</span> tivesse probabilidade $0$.
 
 > [!tip]- Ponte com o cofre
 > A independência entre ensaios repetidos é a hipótese central de Bernoulli e Binomial em [[#Distribuições Discretas]].
@@ -1113,9 +1217,15 @@ $$P(A^c \cup B^c) = P((A \cap B)^c) = 1 - P(A \cap B) \quad \text{("não ocorrem
 > ![[Grafico - de morgan venn.svg]]
 
 > [!tip]- Lupa: atalho para "pelo menos um", "nem A nem B" e "não ocorrem ambos"
-> - **"Pelo menos um"** equivale à união ($A \cup B$) ou ao complementar de "nenhum": $P(\text{pelo menos um}) = 1 - P(\text{nenhum})$.
-> - **"Nem A nem B" (nenhum):** $(A \cup B)^c = A^c \cap B^c = 1 - P(A \cup B)$. Para eventos **independentes**, use $P(\text{nenhum}) = (1 - P(A))(1 - P(B))$ — **nunca** $1 - P(A) - P(B)$ (que só vale para excludentes!).
-> - **"Não ocorrem ambos":** $(A \cap B)^c = A^c \cup B^c = 1 - P(A \cap B)$ (inclui só $A$, só $B$ e nenhum; exclui apenas o miolo $A \cap B$).
+> | A frase | O evento | A conta |
+> | --- | --- | --- |
+> | **"Pelo menos um"** | união ($A \cup B$) ou complementar de "nenhum" | $P(\text{pelo menos um}) = 1 - P(\text{nenhum})$ |
+> | **"Nem A nem B"** (nenhum) | $(A \cup B)^c = A^c \cap B^c$ | $1 - P(A \cup B)$ |
+> | **"Não ocorrem ambos"** | $(A \cap B)^c = A^c \cup B^c$ | $1 - P(A \cap B)$ |
+>
+> **"Nem A nem B" com eventos independentes:** use <mark style="background:#fff88f">$P(\text{nenhum}) = (1 - P(A))(1 - P(B))$</mark>. **Nunca** $1 - P(A) - P(B)$, que <span class="g-cond">só vale para excludentes</span>.
+>
+> **"Não ocorrem ambos"** inclui só $A$, só $B$ e nenhum; <mark style="background:rgba(255,0,0,0.25)">exclui apenas o miolo</mark> $A \cap B$.
 
 > [!example]- Prova anterior: FGV 2023 · RFB Analista (Gerais) · Q27 (gab. D · oficial)
 > **Trecho usado:** “$P(A^c \cup B^c) = P((A \cap B)^c) = 1 - P(A \cap B) \quad \text{("não ocorrem ambos")}$”
@@ -1123,9 +1233,19 @@ $$P(A^c \cup B^c) = P((A \cap B)^c) = 1 - P(A \cap B) \quad \text{("não ocorrem
 > **Lastro:** PDF p. 8 · [[FGV 2023 - RFB - Analista-Tributário (Gerais)#Q27]]
 
 > [!tip]- Lupa de prova: Complementar da interseção ('não ocorrem ambos') (padrão de 1 prova)
-> **O padrão:** Na ATRFB 2023 Q27 (padrão de 1 prova, mas com 6 erros recentes no caderno), a banca pede 'pelo menos um dia sem chuva' com eventos independentes (0,3 e 0,4).
-> **A armadilha:** Trocar o par `1 − P(A∩B)` (0,88 = pelo menos um não ocorre) por `(1−P(A))(1−P(B))` (0,42 = nenhum dos dois ocorre).
-> **Como resolver:** Traduza a frase antes da conta: 'pelo menos um sem chuva' = complementar de 'chuva nos dois' = `1 − P(S)·P(D)`.
+> **O padrão:** na ATRFB 2023 Q27 (padrão de 1 prova, mas com 6 erros recentes no caderno), a banca pede 'pelo menos um dia sem chuva' com eventos independentes (0,3 e 0,4).
+>
+> **A armadilha:** trocar um par pelo outro.
+>
+> ```text
+> 1 − P(A∩B)           → 0,88
+>   pelo menos um não ocorre
+>
+> (1 − P(A))(1 − P(B)) → 0,42
+>   nenhum dos dois ocorre
+> ```
+>
+> **Como resolver:** traduza a frase antes da conta. 'Pelo menos um sem chuva' = <mark style="background:#fff88f">complementar de 'chuva nos dois'</mark> = `1 − P(S)·P(D)`.
 
 (https://www.tecconcursos.com.br/aulas/materias/61/assuntos/890?indice=1&materia=882)
 
@@ -1169,9 +1289,20 @@ Exemplo (fábrica): as máquinas X, Y e Z produzem 50%, 30% e 20% das peças, co
 > **Lastro:** PDF p. 8 · [[FGV 2023 - RFB - Analista-Tributário (Gerais)#Q29]]
 
 > [!tip]- Lupa de prova: Probabilidade Total com tabela de complementares
-> **O padrão:** a probabilidade total caiu em 3 provas: SEFAZ-GO 2026 Q15, AFRFB 2023 (Q19 e Q25) e ATRFB 2023 Q29. O padrão é ponderar as probabilidades condicionais pelo peso de cada grupo.
-> **A armadilha:** Fazer média aritmética simples das taxas (0,375 → faixa C) ignorando a participação de cada categoria.
-> **Como resolver:** Calcule primeiro o complementar dentro de cada linha (`1 − p1 − p2`) e multiplique pelo peso da respectiva categoria antes de somar.
+> **O padrão:** a probabilidade total caiu em 3 provas: SEFAZ-GO 2026 Q15, AFRFB 2023 (Q19 e Q25) e ATRFB 2023 Q29. O padrão é <mark style="background:#fff88f">ponderar as probabilidades condicionais</mark> pelo peso de cada grupo.
+>
+> **A armadilha:** fazer <mark style="background:rgba(255,0,0,0.25)">média aritmética simples</mark> das taxas (0,375 → faixa C), ignorando a participação de cada categoria.
+>
+> **Como resolver:**
+>
+> ```text
+> complementar dentro de cada linha
+> 1 − p1 − p2
+>    │
+>    │ × peso da respectiva categoria
+>    ▼
+> some as categorias
+> ```
 
 > [!example]- Prova anterior: FCC 2026 · SEFAZ-GO (Básicos) · Q15 (gab. A · preliminar)
 > **Trecho usado:** "quando ele pode acontecer por caminhos diferentes, cada um com a sua probabilidade."
@@ -1179,9 +1310,23 @@ Exemplo (fábrica): as máquinas X, Y e Z produzem 50%, 30% e 20% das peças, co
 > **Lastro:** PDF p. 5 · [[FCC 2026 - SEFAZ-GO - Auditor-Fiscal da Receita Estadual (Básicos)#Q15]]
 
 > [!tip]- Lupa de prova: Teorema da Probabilidade Total
-> **O padrão:** o enunciado dá probabilidades condicionais em quatro caminhos (chuva e trânsito, chuva sem trânsito, sem chuva com trânsito, sem chuva sem trânsito). (padrão de 1 prova, não confirmado)
-> **A armadilha:** as erradas vêm de somar só dois caminhos ou de esquecer o peso de cada ramo (1/3 e 2/3); a de 7/48 e a de 13/48 são parciais.
-> **Como resolver:** monte uma linha por caminho (probabilidade do ramo × probabilidade condicional) e some; confira que os pesos do ramo somam 1.
+> **O padrão:** o enunciado dá probabilidades condicionais em quatro caminhos. (padrão de 1 prova, não confirmado)
+>
+> ```text
+> quatro caminhos
+> ├─ chuva
+> │    ├─ com trânsito → ramo × condicional
+> │    └─ sem trânsito → ramo × condicional
+> └─ sem chuva
+>      ├─ com trânsito → ramo × condicional
+>      └─ sem trânsito → ramo × condicional
+>
+> resposta = soma dos quatro caminhos
+> ```
+>
+> **A armadilha:** as erradas vêm de <mark style="background:rgba(255,0,0,0.25)">somar só dois caminhos</mark> ou de esquecer o peso de cada ramo (1/3 e 2/3); a de 7/48 e a de 13/48 são parciais.
+>
+> **Como resolver:** monte uma linha por caminho (probabilidade do ramo × probabilidade condicional) e some. Confira que <mark style="background:#fff88f">os pesos do ramo somam 1</mark>.
 
 (https://www.tecconcursos.com.br/aulas/materias/61/assuntos/892?indice=1&materia=882)
 
@@ -1211,13 +1356,15 @@ $$P(A_i \mid B) = \frac{P(B \mid A_i) \cdot P(A_i)}{\sum_{j=1}^{n} P(B \mid A_j)
 - **Independência × Exclusão Mútua** *(p. 145–175)*: dois eventos $A$ e $B$ com $P(A) > 0$ e $P(B) > 0$ são **independentes** se $P(A \cap B) = P(A)\cdot P(B)$ (equivalente a $P(A \mid B) = P(A)$), e **mutuamente excludentes** se $P(A \cap B) = 0$. Logo, dois eventos possíveis <mark style="background:rgba(255,0,0,0.25)">**nunca** podem ser simultaneamente independentes e mutuamente excludentes</mark>.
 
 > [!tip]- Lupa FGV: árvore de Bayes, teste diagnóstico e a pegadinha da independência
-> **A ideia em uma frase:** se o enunciado já restringe o universo ("sabendo que deu positivo...", "dado que foi sorteado..."), o denominador vira a soma apenas dos ramos que satisfazem a condição (Bayes).
+> **A ideia em uma frase:** se o enunciado já restringe o universo ("sabendo que deu positivo...", "dado que foi sorteado..."), o denominador vira a <mark style="background:#fff88f">soma apenas dos ramos que satisfazem a condição</mark> (Bayes).
 >
 > **O passo a passo:**
-> 1. **Monte a tabela $2\times 2$ com base $1000$ (ou $100$):** evita erro de fração composta em problemas de falso positivo/auditoria fiscal (AFRFB 2023, TCE-RR 2025).
-> 2. **Independência em série/paralelo:** para $k$ eventos independentes, $P(\text{pelo menos 1 ocorrer}) = 1 - P(\text{nenhum ocorrer}) = 1 - \prod (1 - p_i)$.
+> 1. **Monte a tabela $2\times 2$ com base $1000$ (ou $100$).** Evita erro de fração composta em problemas de falso positivo/auditoria fiscal (AFRFB 2023, TCE-RR 2025).
+> 2. **Independência em série/paralelo.** Para $k$ eventos independentes, $P(\text{pelo menos 1 ocorrer}) = 1 - P(\text{nenhum ocorrer}) = 1 - \prod (1 - p_i)$.
 >
-> **O erro clássico:** confundir $P(A \mid B)$ com $P(B \mid A)$ (falácia da transposição da condicional) ou afirmar que eventos mutuamente excludentes são independentes.
+> **O erro clássico:**
+> - confundir <mark style="background:rgba(255,0,0,0.25)">$P(A \mid B)$ com $P(B \mid A)$</mark> (falácia da transposição da condicional);
+> - afirmar que eventos mutuamente excludentes são independentes.
 
 > [!question]- Cobrado em prova (FGV, 36 questões únicas do PDF Est. 08 — Condicional, Bayes e Independência)
 > - **Probabilidade Condicional, Total e Bayes (31):** Secretaria de Estado da Fazenda do Espírito Santo 2021 (gab. D, p. 82) · ALE-RO 2018 (gab. C, p. 87) · Pref. Angra dos Reis/RJ 2019 (gab. C, p. 92) · DPE RJ Adaptada 2019 (gab. B, p. 94) · FEMPAR 2021 (gab. C, p. 98) · TJ-AL 2017 (gab. D, p. 101) · ALE-RO 2018 (gab. D, p. 105) · DPE-RJ 2018 (gab. A, p. 108) · PC-MG 2025 (gab. D, p. 114) · **CGM Cuiabá 2025** (gab. C, p. 115) · **TCE-RR 2025** (gab. E, p. 116) · **TCE-RR 2025** (gab. B, p. 118) · **TCE-RR 2025** (gab. A, p. 119) · PC-MG 2025 (gab. B, p. 121) · **TCE-RR 2025** (gab. A, p. 123) · **TCE-RR 2025** (gab. D, p. 124) · Pref. São José dos Campos 2024 (gab. C, p. 125) · Pref. São José dos Campos 2024 (gab. C, p. 126) · Pref. São José dos Campos 2024 (gab. B, p. 127) · TJ-SE 2023 (gab. C, p. 128) · Pref. São Paulo 2022 (gab. A, p. 129) · **ATRFB 2023** (gab. D, p. 130) · BANESTES 2023 (gab. B, p. 130) · BANESTES 2023 (gab. D, p. 132) · BANESTES 2023 (gab. B, p. 133) · **AFRFB 2023** (gab. E, p. 134) · **TCE-ES 2022** (gab. C, p. 134) · BANESTES 2023 (gab. A, p. 137) · Pref. Manaus 2021 (gab. C, p. 138) · **TCE-TO 2022** (gab. A, p. 139) · Pref. Manaus 2021 (gab. E, p. 140).
@@ -1292,7 +1439,15 @@ $$\text{Var}(X + Y) = \text{Var}(X) + \text{Var}(Y) + 2\,\text{Cov}(X, Y), \qqua
 $$P(X_1 = n_1, \dots, X_k = n_k) = \frac{N!}{n_1!\,n_2!\dots n_k!}\,p_1^{n_1} p_2^{n_2}\dots p_k^{n_k}$$
 
 > [!warning]- Lupa: independência $\implies \text{Cov}=0$, mas a recíproca é FALSA!
-> Se $X$ e $Y$ são independentes, $\text{Cov}(X, Y) = 0$. Porém, $\text{Cov}(X, Y) = 0$ indica apenas **ausência de relação linear** — $X$ e $Y$ ainda podem ser dependentes de forma não linear (ex.: $Y = X^2$ com $X$ simétrica em torno de $0$).
+> ```text
+> X e Y independentes ──→ covariância zero
+>
+> covariância zero
+>   ├─ garante: ausência de relação linear
+>   └─ não impede: dependência não linear
+> ```
+>
+> Se $X$ e $Y$ são independentes, $\text{Cov}(X, Y) = 0$. Porém, $\text{Cov}(X, Y) = 0$ indica apenas <mark style="background:#fff88f">**ausência de relação linear**</mark>: $X$ e $Y$ <mark style="background:rgba(255,0,0,0.25)">ainda podem ser dependentes</mark> de forma não linear (ex.: $Y = X^2$ com $X$ simétrica em torno de $0$).
 
 **Jogo honesto / justo:** um jogo é matematicamente honesto quando o <mark style="background:#fff88f">valor esperado (esperança) do ganho líquido é zero</mark>: $E(\text{ganho}) = 0 \implies p_{\text{ganhar}} \cdot V_{\text{ganho}} = p_{\text{perder}} \cdot V_{\text{perda}}$.
 
@@ -1364,15 +1519,27 @@ Variável aleatória **discreta** assume valores **enumeráveis** (contagem: 0, 
 **4. Pegadinhas e lupas**
 
 > [!tip]- Lupa: qual distribuição usar — o teste da "reposição" e do "intervalo"
-> **A ideia em uma frase:** primeiro pergunte "tem número fixo de tentativas ou é uma taxa por intervalo?"; se tem tentativas fixas, pergunte "é com ou sem reposição".
+> **A ideia em uma frase:** primeiro pergunte "tem número fixo de tentativas ou é uma taxa por intervalo?"; se tem tentativas fixas, pergunte "é com ou sem reposição?".
 >
-> **Passo a passo de decisão:**
-> 1. O enunciado fala em **taxa média por intervalo de tempo/espaço** ("em média 3 clientes por hora", "2 defeitos por metro") sem número máximo de ocorrências? → **Poisson**.
-> 2. Tem um número fixo de tentativas (n) e cada uma é sucesso/fracasso? Vá para o passo 3.
-> 3. As tentativas são **independentes** (com reposição, ou população tão grande que reposição não importa)? → **Binomial**. São **sem reposição** de um grupo pequeno e finito? → **Hipergeométrica**.
-> 4. A pergunta é "quantas tentativas até o primeiro sucesso"? → **Geométrica**.
+> ```text
+> O que o enunciado dá?
+> ├─ taxa média por intervalo, sem número
+> │  máximo de ocorrências → Poisson
+> ├─ número fixo de tentativas (n), cada
+> │  uma sucesso/fracasso
+> │    ├─ independentes → Binomial
+> │    └─ sem reposição, de grupo pequeno
+> │       e finito → Hipergeométrica
+> └─ "quantas tentativas até o primeiro
+>    sucesso?" → Geométrica
+> ```
 >
-> **O erro clássico:** aplicar Binomial num sorteio <mark style="background:rgba(255,0,0,0.25)">**sem reposição** de uma amostra pequena</mark> (é Hipergeométrica) — quando N é muito maior que n, a diferença entre repor ou não é desprezível e a banca pode aceitar a aproximação binomial, mas se N e n forem próximos, o erro é grosseiro. Outro erro: esquecer que <mark style="background:rgba(255,0,0,0.25)">**Poisson tem sempre E(X) = V(X) = λ**</mark> — se a questão der médias e variâncias diferentes chamando de Poisson, ou o enunciado está mal formulado ou a resposta é "não é Poisson".
+> - **Taxa por intervalo** é de tempo/espaço: "em média 3 clientes por hora", "2 defeitos por metro".
+> - **Independentes** quer dizer com reposição, ou população tão grande que reposição não importa.
+>
+> **O erro clássico:** aplicar Binomial num sorteio <mark style="background:rgba(255,0,0,0.25)">**sem reposição** de uma amostra pequena</mark> (é Hipergeométrica). Quando N é muito maior que n, a diferença entre repor ou não é desprezível e a banca pode aceitar a aproximação binomial; mas, se N e n forem próximos, o erro é grosseiro.
+>
+> **Outro erro:** esquecer que <mark style="background:rgba(255,0,0,0.25)">**Poisson tem sempre E(X) = V(X) = λ**</mark>. Se a questão der médias e variâncias diferentes chamando de Poisson, ou o enunciado está mal formulado ou a resposta é "não é Poisson".
 
 > [!warning]- 🎯 Meus erros neste heading (12/11/2026) — reconhecer a distribuição
 > **O que eu troquei (P19, P21, P22):** usei o **N do lote** como número de ensaios (n é quantas eu tiro), li **contagem total** como **espera até o 1º sucesso**, chamei de binomial um **sorteio único equiprovável** e dei à Poisson a variância da exponencial (1/λ).
@@ -1384,15 +1551,19 @@ Variável aleatória **discreta** assume valores **enumeráveis** (contagem: 0, 
 > > ![[Grafico - binomial x Poisson.png]]
 
 > [!tip]- Lupa FGV: atalhos de cálculo em Discretas (Q29/RFB 2023 + ERRO 06/12)
-> **A ideia em uma frase:** na FGV, "mais de um sucesso" resolve-se pelo **complementar** ($1 - P(0) - P(1)$), soma/diferença de V.A.s exige checar o sinal de $\pm 2ab\,\text{Cov}(X,Y)$, e Poisson com variância maior que a média é **sobredispersão**.
+> **A ideia em uma frase:** na FGV, "mais de um sucesso" resolve-se pelo <mark style="background:#fff88f">**complementar**</mark> ($1 - P(0) - P(1)$), soma/diferença de V.A.s exige checar o sinal de $\pm 2ab\,\text{Cov}(X,Y)$, e Poisson com variância maior que a média é **sobredispersão**.
 >
 > **O passo a passo:**
 > 1. **Binomial "mais de 1" (AFRFB 2023 Q29):** $n = 4, p = 0{,}5 \implies P(X > 1) = 1 - (1/16) - (4/16) = 11/16 = 0{,}6875$.
 > 2. **Geométrica com condição ("já ocorreram $m$..."):** aplique **falta de memória** e reinicie a contagem do zero (DPE-RJ 2018).
-> 3. **Poisson em intervalo diferente:** faça regra de três no $\lambda$ antes de jogar em $e^{-\lambda}\lambda^k / k!$; se a questão der $s^2$ e pedir adequação à Poisson, calcule $R = s^2 / \bar{x}$ (TCE-ES 2022).
-> 4. **Combinação linear:** $\text{Var}(aX - bY)$ **soma** $a^2\text{Var}(X) + b^2\text{Var}(Y)$ e **subtrai** $2ab\,\text{Cov}(X,Y)$.
+> 3. **Poisson em intervalo diferente:** faça regra de três no $\lambda$ antes de jogar em $e^{-\lambda}\lambda^k / k!$.
+> 4. **Poisson com $s^2$ dado:** se a questão pedir adequação à Poisson, calcule $R = s^2 / \bar{x}$ (TCE-ES 2022).
+> 5. **Combinação linear:** $\text{Var}(aX - bY)$ <mark style="background:rgba(255,0,0,0.25)">**soma** $a^2\text{Var}(X) + b^2\text{Var}(Y)$</mark> e **subtrai** $2ab\,\text{Cov}(X,Y)$.
 >
-> **O erro clássico:** esquecer de elevar $a$ e $b$ ao quadrado em $\text{Var}(aX \pm bY)$, confundir Binomial ($n$ fixo) com Binomial Negativa ($k$ sucessos fixos), ou esquecer o fator $(N-n)/(N-1)$ na variância da Hipergeométrica.
+> **O erro clássico:**
+> - esquecer de elevar $a$ e $b$ ao quadrado em $\text{Var}(aX \pm bY)$;
+> - confundir Binomial ($n$ fixo) com Binomial Negativa ($k$ sucessos fixos);
+> - esquecer o fator $(N-n)/(N-1)$ na variância da Hipergeométrica.
 
 > [!example]- Prova anterior: FGV 2023 · RFB (Gerais) · Q29 (gab. D · oficial)
 > **Trecho usado:** — (a nota não traz o ponto decisivo; ver a prova resolvida)
@@ -1411,8 +1582,14 @@ Variável aleatória **discreta** assume valores **enumeráveis** (contagem: 0, 
 
 > [!tip]- Lupa de prova: Esperança matemática em jogo honesto e desigualdade estrita
 > **O padrão:** ATRFB 2023 Q26, jogo honesto, E(X) = 0; esta regra só apareceu aqui até agora (padrão de 1 prova, não confirmado). A Q33 da mesma prova cobrou a leitura da distribuição com desigualdade estrita. As outras provas do heading trazem outros ângulos (SEFAZ-AM 2022 Q24, esperança; AFRFB 2023 Q29, binomial).
-> **A armadilha:** Incluir o extremo em P(X > 2) (Q33: marcar 30% somando X=2 em vez de 20% só com X=3) ou errar o espaço amostral de '> 3' no dado (Q26).
-> **Como resolver:** Em variável discreta, cheque se o sinal é estrito (`>`) ou inclusivo (`≥`); em jogo honesto, iguale ganho esperado a perda esperada (E(X)=0).
+>
+> **A armadilha:**
+> - **Q33:** incluir o extremo em P(X > 2), marcando 30% (somando X=2) em vez de <span class="g-num">20%, só com X=3</span>;
+> - **Q26:** errar o espaço amostral de '> 3' no dado.
+>
+> **Como resolver:**
+> 1. Em variável discreta, cheque se o sinal é <mark style="background:rgba(255,0,0,0.25)">estrito (`>`) ou inclusivo (`≥`)</mark>.
+> 2. Em jogo honesto, <mark style="background:#fff88f">iguale ganho esperado a perda esperada</mark> (E(X)=0).
 
 > [!example]- Prova anterior: FGV 2024 · SMF-Cuiabá (Manhã) · Q14 (gab. B · oficial, definitivo)
 > **Trecho usado:** "Distribuição Binomial Negativa (ou de Pascal) *(PDF 10, p. 118–124)*: modela o número total de ensaios $X$ até obter o $k$-ésimo sucesso (generaliza a Geométrica,…"
@@ -1505,14 +1682,24 @@ Variável aleatória **contínua** assume qualquer valor dentro de um intervalo 
 > ![[Grafico - normal regra empirica e z.svg]]
 
 > [!tip]- Lupa: padronizar e ler o resultado (exemplo ilustrativo)
-> **A ideia em uma frase:** toda questão de normal se resolve em dois passos — padronizar (achar Z) e depois olhar a tabela (ou usar o Z que a própria questão fornece).
+> **A ideia em uma frase:** toda questão de normal se resolve em dois passos: padronizar (achar Z) e depois olhar a tabela (ou usar o Z que a própria questão fornece).
 >
 > **Passo a passo** (nota média μ=6,5, variância=4; aprovam os 10% com melhor nota):
-> 1. Desvio padrão: σ = √variância = √4 = 2 (⚠️ a banca costuma dar **variância**, não desvio padrão — tirar a raiz antes de usar Z).
-> 2. Os 10% melhores correspondem ao percentil 90; a tabela normal padrão dá z ≈ 1,28 (arredondado a 1,3 em bancas que só tabelam 1 casa).
-> 3. Despadronizar: nota mínima = μ + z·σ = 6,5 + 1,3×2 = **9,1**.
 >
-> **O erro clássico:** usar variância (σ²) no lugar de desvio padrão (σ) direto na fórmula de Z — Z = (X-μ)/σ, nunca /σ². Outro erro: esquecer que a tabela normal padrão geralmente só dá a área de 0 até Z (metade da curva) — para P(X>valor) ou P(a<X<b) é preciso somar/subtrair 0,5 (metade da curva) conforme o caso, olhando o desenho antes de decidir a conta.
+> ```text
+> desvio padrão   σ = √variância = √4 = 2
+> 10% melhores    percentil 90 → z ≈ 1,28
+> nota mínima     μ + z·σ
+>                 = 6,5 + 1,3×2
+>                 = 9,1
+> ```
+>
+> - ⚠️ A banca costuma dar **variância**, não desvio padrão: <mark style="background:#fff88f">tire a raiz antes de usar Z</mark>.
+> - O z ≈ 1,28 vem da tabela normal padrão e é arredondado a 1,3 em bancas que só tabelam 1 casa.
+>
+> **O erro clássico:** usar variância (σ²) no lugar de desvio padrão (σ) direto na fórmula de Z. <mark style="background:rgba(255,0,0,0.25)">Z = (X-μ)/σ, nunca /σ²</mark>.
+>
+> **Outro erro:** esquecer que a tabela normal padrão geralmente só dá a <span class="g-cond">área de 0 até Z</span> (metade da curva). Para P(X>valor) ou P(a<X<b) é preciso somar/subtrair 0,5 (metade da curva) conforme o caso, olhando o desenho antes de decidir a conta.
 
 > [!tip]- Normal: combinações lineares e Aproximação da Binomial
 > - **Soma e diferença de Normais independentes:** se $X_1 \sim N(\mu_1, \sigma_1^2)$ e $X_2 \sim N(\mu_2, \sigma_2^2)$ são independentes:
@@ -1548,15 +1735,22 @@ Variável aleatória **contínua** assume qualquer valor dentro de um intervalo 
   - **Álgebra da $F$ de Snedecor:** se $X \sim \chi^2_n$ e $Y \sim \chi^2_m$ são independentes, então $F = \frac{X/n}{Y/m} = \frac{mX}{nY} \sim F_{n, m}$ (⚠️ <mark style="background:rgba(255,0,0,0.25)">atenção à inversão</mark> de $m$ e $n$ na simplificação — TRT-16 MA 2022).
 
 > [!tip]- Lupa FGV: Fisher-Cochran (Q30), padronização e álgebra de $\chi^2 / t / F$
-> **A ideia em uma frase:** na FGV, população Normal dá três resultados simultâneos (Fisher-Cochran), padronização usa $\sigma$ (não $\sigma^2$) e a razão de duas $\chi^2$ inverte os graus de liberdade na fração ($mX / nY$).
+> **A ideia em uma frase:** na FGV, população Normal dá três resultados simultâneos (Fisher-Cochran), padronização usa <mark style="background:rgba(255,0,0,0.25)">$\sigma$ (não $\sigma^2$)</mark> e a razão de duas $\chi^2$ inverte os graus de liberdade na fração ($mX / nY$).
 >
-> **O passo a passo:**
-> 1. **Amostra Normal ($\bar{X}$ e $Q$ — Q30/RFB 2023):** $\bar{X} \sim N(\mu, \sigma^2/n)$; $Q/\sigma^2 \sim \chi^2_{n-1}$ (nunca $n$ g.l.); e $\bar{X} \perp Q$ (independentes).
-> 2. **Padronização (SEFAZ-PR 2025, Câmara 2023):** $Z = (X - \mu)/\sigma$; se derem **variância** $\sigma^2$, tire $\sqrt{\sigma^2}$ antes.
-> 3. **Combinação de Normais independentes (TJ-AL 2017):** em $3X_5 - 2X_2$ com $X_i \sim N(0,1)$, a variância é $3^2(1) + (-2)^2(1) = 9 + 4 = \mathbf{13}$ (soma sempre!).
-> 4. **Razão de Qui-Quadrados (TRT-16 MA 2022):** $(X/n) \div (Y/m) = (mX)/(nY) \sim F_{n,m}$.
+> **Amostra Normal ($\bar{X}$ e $Q$, Q30/RFB 2023):**
+> - $\bar{X} \sim N(\mu, \sigma^2/n)$;
+> - $Q/\sigma^2 \sim \chi^2_{n-1}$ (<span class="g-cond">nunca $n$ g.l.</span>);
+> - $\bar{X} \perp Q$ (<mark style="background:#fff88f">independentes</mark>).
 >
-> **O erro clássico:** dizer que $\bar{X}$ e $S^2$ são dependentes na Normal (Q30, falso), usar $n$ graus de liberdade em $Q/\sigma^2$ (o certo é $n-1$), ou esquecer de inverter $m/n$ ao simplificar $F$.
+> **As outras três contas:**
+> 1. **Padronização (SEFAZ-PR 2025, Câmara 2023):** $Z = (X - \mu)/\sigma$; se derem **variância** $\sigma^2$, tire $\sqrt{\sigma^2}$ antes.
+> 2. **Combinação de Normais independentes (TJ-AL 2017):** em $3X_5 - 2X_2$ com $X_i \sim N(0,1)$, a variância é $3^2(1) + (-2)^2(1) = 9 + 4 = \mathbf{13}$ (soma sempre).
+> 3. **Razão de Qui-Quadrados (TRT-16 MA 2022):** $(X/n) \div (Y/m) = (mX)/(nY) \sim F_{n,m}$.
+>
+> **O erro clássico:**
+> - dizer que $\bar{X}$ e $S^2$ são dependentes na Normal (Q30, falso);
+> - usar $n$ graus de liberdade em $Q/\sigma^2$ (o certo é <mark style="background:rgba(255,0,0,0.25)">$n-1$</mark>);
+> - esquecer de inverter $m/n$ ao simplificar $F$.
 
 > [!example]- Prova anterior: FGV 2023 · RFB (Gerais) · Q30 (gab. C · oficial)
 > **Trecho usado:** o pivô (n−1)S²/σ² ~ qui-quadrado com n−1 g.l. (item III) e a média amostral normal com variância σ²/n (item I). ⚠️ A independência entre a média amostral e Q na população normal, que derruba o item II, vem do teorema de Fisher-Cochran, neste mesmo heading.
@@ -1565,7 +1759,11 @@ Variável aleatória **contínua** assume qualquer valor dentro de um intervalo 
 
 > [!tip]- Lupa de prova: Distribuição da média e da variância amostral (normal)
 > **O padrão:** a FGV cobrou por conceito (padrão de 1 prova FGV, não confirmado); o heading já tinha caído em 1 prova(s) de outras bancas e tem 6 entrada(s) suas no caderno de erros.
-> **A armadilha:** I e III: X̄ é normal com variância σ²/n e Q/σ² é qui-quadrado com n − 1 g.l. II erra: na população normal, X̄ e Q são independentes.
+>
+> **A armadilha:**
+> - **I e III:** X̄ é normal com variância σ²/n, e Q/σ² é qui-quadrado com <span class="g-num">n − 1 g.l.</span>
+> - **II erra:** na população normal, <mark style="background:rgba(255,0,0,0.25)">X̄ e Q são independentes</mark>.
+>
 > **Como resolver:** volte ao trecho da nota: "Qui-Quadrado".
 
 > [!example]- Cobrado em prova (FGV, 53 questões do PDF Est. 11 — Distribuições Contínuas)
@@ -1657,8 +1855,12 @@ $$f_Y(y) = \frac{f_X(\sqrt{y}) + f_X(-\sqrt{y})}{2\sqrt{y}}, \quad y > 0$$
 | **Múltipla / Multiestágio** | Combina técnicas em etapas sucessivas (ex.: sorteia municípios $\to$ bairros $\to$ domicílios) | Grande escala / dispersão geográfica | Reduz custo mantendo validade probabilística |
 
 > [!warning]- Lupa: Estratificada vs. Conglomerados (não inverta!)
-> - **Estratificada:** grupos **homogêneos** internamente e **diferentes** entre si $\to$ sorteia **alguns de TODOS** os estratos (unidade amostral = indivíduo).
-> - **Conglomerados:** grupos **heterogêneos** internamente e **similares** entre si $\to$ sorteia **ALGUNS grupos** e analisa **todos** os seus elementos (unidade amostral = o conglomerado).
+> | | Estratificada | Conglomerados |
+> | --- | --- | --- |
+> | Dentro do grupo | <mark style="background:#fff88f">**homogêneos**</mark> | <mark style="background:rgba(255,0,0,0.25)">**heterogêneos**</mark> |
+> | Entre os grupos | **diferentes** | **similares** |
+> | Sorteio | **alguns de TODOS** os estratos | **ALGUNS grupos**, e analisa **todos** os seus elementos |
+> | Unidade amostral | indivíduo | o conglomerado |
 
 ### Amostragem Não Probabilística (escolha sem probabilidade conhecida de seleção)
 
@@ -1674,7 +1876,16 @@ $$f_Y(y) = \frac{f_X(\sqrt{y}) + f_X(-\sqrt{y})}{2\sqrt{y}}, \quad y > 0$$
 - **Bola de Neve (*snowball*):** participantes iniciais indicam conhecidos; útil para **populações raras ou de difícil acesso**.
 
 > [!warning]- Lupa: pegadinha clássica de FGV e CESPE — Cotas é NÃO probabilística!
-> Embora a amostragem por **cotas** use proporções conhecidas da população, falta o sorteio aleatório dentro dos subgrupos. Portanto: AAS, Sistemática, Estratificada e Conglomerados = **probabilísticas**; Cotas = **NÃO probabilística**.
+> ```text
+> Há sorteio aleatório?
+> ├─ sim → probabilísticas
+> │    AAS, Sistemática, Estratificada
+> │    e Conglomerados
+> └─ falta dentro dos subgrupos
+>      → Cotas: NÃO probabilística
+> ```
+>
+> A amostragem por **cotas** até usa proporções conhecidas da população, mas <mark style="background:rgba(255,0,0,0.25)">falta o sorteio aleatório</mark> dentro dos subgrupos.
 
 **Complementos do curso RFB e recalibração FGV — Amostragem e Lei dos Grandes Números** *(Estratégia RFB · Estatística, PDF 12 — Amostragem e Lei dos Grandes Números, p. 3–76)*
 
@@ -1716,8 +1927,17 @@ $$EQM(\hat{\theta}) = E\big[(\hat{\theta} - \theta)^2\big] = \text{Var}(\hat{\th
   - **Método dos Mínimos Quadrados (MQO):** minimiza a soma dos quadrados dos desvios; gera $\bar{X}$ para $\mu$ e $\hat{p}$ para $p$.
 
 > [!warning]- Lupa: eficiência e EMV da variância
-> - **Eficiência:** só compare eficiência entre estimadores **com mesmo viés** (em regra, ambos não viesados). Se um estimador tiver viés menor/maior, compara-se pelo **EQM**.
-> - **EMV da variância:** divide por $n$ (não por $n-1$), logo é **viesado**, porém **consistente** (o viés desaparece quando $n \to \infty$).
+> **Eficiência:** <span class="g-cond">só compare eficiência</span> entre estimadores **com mesmo viés**.
+>
+> ```text
+> Os estimadores têm o mesmo viés?
+> ├─ sim (em regra, ambos não viesados)
+> │    → compare a eficiência
+> └─ não, um tem viés menor/maior
+>      → compare pelo EQM
+> ```
+>
+> **EMV da variância:** divide por $n$ (não por $n-1$), logo é <mark style="background:rgba(255,0,0,0.25)">**viesado**, porém **consistente**</mark> (o viés desaparece quando $n \to \infty$).
 
 ## Intervalo de confiança: da amostra para a população
 - [ ] status [dom:: 2] [peso:: 3]
@@ -1758,17 +1978,38 @@ $$EQM(\hat{\theta}) = E\big[(\hat{\theta} - \theta)^2\big] = \text{Var}(\hat{\th
 > - **Relação quadrática no tamanho da amostra ($n \propto 1/e^2$):** para **reduzir a margem de erro pela metade** mantendo o mesmo nível de confiança, a FCC cobra direto que é preciso **quadruplicar ($4\times$)** o tamanho da amostra $n$ (não dobrar!).
 
 > [!tip]- Lupa: mais confiança não é de graça — a troca entre confiança e precisão
-> **A ideia em uma frase:** aumentar n **encolhe** o intervalo (mais preciso); aumentar o nível de confiança (95%→99%) **alarga** o intervalo (menos preciso) — são efeitos opostos, e a banca gosta de misturar os dois numa mesma questão.
+> **A ideia em uma frase:** aumentar n **encolhe** o intervalo; aumentar o nível de confiança **alarga** o intervalo. São <mark style="background:#fff88f">efeitos opostos</mark>, e a banca gosta de misturar os dois numa mesma questão.
 >
-> **O erro clássico:** achar que 95% de confiança significa "95% de chance de o parâmetro estar dentro **deste** intervalo calculado". Tecnicamente errado: o parâmetro populacional é **fixo** (não é aleatório); o que varia é o intervalo, que muda a cada amostra nova. A leitura correta (frequentista): se o processo de amostragem fosse repetido muitas vezes, **95% dos intervalos construídos** conteriam o verdadeiro parâmetro. É sutil, mas é exatamente esse tipo de frase que a banca usa para testar (V/F) se o candidato decorou a fórmula sem entender o conceito.
+> ```text
+> intervalo de partida     ├────────┤
+>
+> n aumenta                  ├────┤
+> (mais preciso)
+>
+> confiança 95% → 99%    ├────────────┤
+> (menos preciso)
+> ```
+>
+> **O erro clássico:** achar que 95% de confiança significa "95% de chance de o parâmetro estar dentro **deste** intervalo calculado". Tecnicamente errado: o parâmetro populacional é **fixo** (não é aleatório); <mark style="background:rgba(255,0,0,0.25)">o que varia é o intervalo</mark>, que muda a cada amostra nova.
+>
+> **A leitura correta (frequentista):** se o processo de amostragem fosse repetido muitas vezes, <span class="g-num">**95% dos intervalos construídos**</span> conteriam o verdadeiro parâmetro.
+>
+> É sutil, mas é exatamente esse tipo de frase que a banca usa para testar (V/F) se o candidato decorou a fórmula sem entender o conceito.
 
 > [!tip]- Lupa FGV: Estratificada × Conglomerados × Cotas e LGN × TCL
-> **A ideia em uma frase:** a FGV ama cobrar o contraste entre **estratificada** (homogênea por dentro, sorteia de todos), **conglomerados** (heterogênea por dentro, sorteia alguns grupos inteiros) e **cotas** (proporções fixadas, mas seleção **não probabilística**).
+> **A ideia em uma frase:** a FGV ama cobrar o contraste entre estes três tipos.
+>
+> | Tipo | Marca | Seleção |
+> | --- | --- | --- |
+> | **Estratificada** | homogênea por dentro | sorteia de todos |
+> | **Conglomerados** | heterogênea por dentro | sorteia alguns grupos inteiros |
+> | **Cotas** | proporções fixadas | <mark style="background:rgba(255,0,0,0.25)">**não probabilística**</mark> |
 >
 > **O passo a passo:**
-> 1. **Cheque se há sorteio aleatório com $p_i > 0$ conhecido:** se não há (conveniência, julgamento, cotas, bola de neve), é **não probabilística** (EPE 2024; TJ-AL 2018; IBGE 2017).
-> 2. **Amostragem sistemática ($R = N/n$):** sorteia-se o 1º elemento em $[1, R]$ e somam-se múltiplos de $R$; cuidado se a lista tiver **periodicidade** (viés sistemático).
-> 3. **LGN × TCL:** LGN garante convergência da média amostral para $\mu$; TCL garante forma Normal para a distribuição de $\bar{X}$ com $n$ grande.
+> 1. **Cheque se há <mark style="background:#fff88f">sorteio aleatório com $p_i > 0$ conhecido</mark>.** Se não há (conveniência, julgamento, cotas, bola de neve), é **não probabilística** (EPE 2024; TJ-AL 2018; IBGE 2017).
+> 2. **Amostragem sistemática ($R = N/n$):** sorteia-se o 1º elemento em $[1, R]$ e somam-se múltiplos de $R$. Cuidado se a lista tiver **periodicidade** (viés sistemático).
+> 3. **LGN:** garante convergência da média amostral para $\mu$.
+> 4. **TCL:** garante forma Normal para a distribuição de $\bar{X}$ com $n$ grande.
 >
 > **O erro clássico:** classificar **cotas** como probabilística ou inverter a homogeneidade interna/externa de estratos e conglomerados.
 
@@ -1779,8 +2020,19 @@ $$EQM(\hat{\theta}) = E\big[(\hat{\theta} - \theta)^2\big] = \text{Var}(\hat{\th
 
 > [!tip]- Lupa de prova: IC para média com variância populacional dada
 > **O padrão:** o intervalo para a média com variância conhecida caiu em 2 provas (ISS Manaus 2026 Q24 e ATRFB 2023 Q34). O heading tem 4 provas; as outras cobraram tamanho de amostra (SEFAZ-GO 2026 Q12) e margem de erro (SEFAZ-MT 2026 Q30).
-> **A armadilha:** Usar a variância `σ² = 100` direto na fórmula em vez de extrair o desvio padrão `σ = 10`.
-> **Como resolver:** Confira sempre se o enunciado deu variância (`σ²`) ou desvio padrão (`σ`) antes de dividir por `√n`.
+>
+> **A armadilha:** usar a variância `σ² = 100` direto na fórmula em vez de <mark style="background:rgba(255,0,0,0.25)">extrair o desvio padrão `σ = 10`</mark>.
+>
+> ```text
+> O enunciado deu...
+> ├─ variância σ² = 100
+> │    → extraia o desvio: σ = 10
+> │         → só então divida por √n
+> └─ desvio padrão σ
+>      → divida por √n
+> ```
+>
+> **Como resolver:** <mark style="background:#fff88f">confira sempre se o enunciado deu variância</mark> (`σ²`) ou desvio padrão (`σ`) antes de dividir por `√n`.
 
 > [!question]- Cobrado em prova (FGV, 31 questões únicas do PDF Est. 12 — Amostragem)
 > - **Amostragem Probabilística (25):** DPE-RJ Adaptada 2019 (gab. B, p. 22) · TJDFT 2022 (gab. C, p. 27) · IBGE 2017 (gab. A, p. 43) · **TCE-RR 2025** (gab. A, p. 44) · TJ-AP 2024 (gab. B, p. 45) · EPE 2024 (gab. A, p. 46) · SES-MT 2024 (gab. C, p. 47) · **CVM 2024** (gab. E, p. 48) · TJ-SE 2023 (gab. E, p. 50) · TJ-SE 2023 (gab. B, p. 50) · TRT-13 PB 2022 (gab. D, p. 51) · TRT-16 MA 2022 (gab. C, p. 52) · MP-SC 2022 (gab. B, p. 54) · FUNSAÚDE-CE 2021 (gab. E, p. 54) · DPE-RJ 2018 (gab. B, p. 55) · ALE-RO 2018 (gab. A, p. 56) · ALE-RO 2018 (gab. D, p. 56) · TJ-AL 2017 (gab. B, p. 57) · TJ-AL 2017 (gab. E, p. 58) · MP-BA 2017 (gab. D, p. 59) · IBGE 2016 (gab. E, p. 60) · TJ-RO 2015 (gab. A, p. 61) · TJ-BA 2014 (gab. D, p. 61) · DPE-RJ 2014 (gab. B, p. 62) · DPE-RJ 2014 (gab. D, p. 63).
@@ -1830,9 +2082,18 @@ $$IC(\mu_1 - \mu_2) = (\bar{X}_1 - \bar{X}_2) \pm z_{\alpha/2} \sqrt{\frac{\sigm
 $$IC(\sigma^2) = \left[\frac{(n - 1)s^2}{\chi^2_{\text{sup}}} \; ; \; \frac{(n - 1)s^2}{\chi^2_{\text{inf}}}\right]$$
 
 > [!warning]- Lupa: atenção à assimetria da Qui-Quadrado no IC de $\sigma^2$
-> A distribuição $\chi^2$ é **assimétrica à direita** e vai no **denominador**:
-> - O valor crítico **maior** ($\chi^2_{\text{sup}}$, cauda direita $\alpha/2$) produz o limite **inferior** do IC.
-> - O valor crítico **menor** ($\chi^2_{\text{inf}}$, cauda esquerda $\alpha/2$) produz o limite **superior** do IC.
+> A distribuição $\chi^2$ é **assimétrica à direita** e <mark style="background:#fff88f">vai no **denominador**</mark>. Por isso os limites se cruzam:
+>
+> ```text
+> χ² MAIOR (cauda direita, α/2)
+>    └─→ limite INFERIOR do IC
+>
+> χ² MENOR (cauda esquerda, α/2)
+>    └─→ limite SUPERIOR do IC
+> ```
+>
+> - O valor crítico **maior** é $\chi^2_{\text{sup}}$ e produz o <mark style="background:rgba(255,0,0,0.25)">limite **inferior**</mark>.
+> - O valor crítico **menor** é $\chi^2_{\text{inf}}$ e produz o limite **superior**.
 
 **3. Máxima verossimilhança e a ligação do intervalo com o teste**
 
@@ -1844,12 +2105,24 @@ $$IC(\sigma^2) = \left[\frac{(n - 1)s^2}{\chi^2_{\text{sup}}} \; ; \; \frac{(n -
 > [!tip]- Lupa FGV: EMV, dimensionamento de $n$ e dualidade IC × Teste (Q31)
 > **A ideia em uma frase:** na FGV, o EMV da variância divide por $n$ (escreve-se $\frac{n-1}{n}s^2$), o dimensionamento de proporção sem $p$ prévio usa $p=0{,}5$ com arredondamento **para cima**, e o IC decide o teste bilateral sem conta.
 >
-> **O passo a passo:**
-> 1. **Q31/AFRFB 2023 (IC 95% = $(0{,}18;\, 0{,}22)$):** $p_0$ dentro do intervalo $\rightarrow$ **não rejeita** $H_0$ a $5\%$; fora $\rightarrow$ **rejeita** $H_0$ a $5\%$.
-> 2. **Dimensionamento de $n$ (SEFAZ-MG 2023, CGU 2021, TJ-SE 2023):** $n = \frac{z^2 \cdot p(1-p)}{e^2}$; sem $p$, use $p(1-p)=0{,}25$ e arredonde **sempre para cima** (ex.: $1536{,}6 \rightarrow 1537$).
-> 3. **Estimador "bom" (TCE-PI 2025):** **não tendencioso** ($E(\hat{\theta}) = \theta$) e **variância pequena** (eficiente).
+> **Q31/AFRFB 2023 (IC 95% = $(0{,}18;\, 0{,}22)$):**
 >
-> **O erro clássico:** arredondar $n$ para baixo, usar $\hat{p}$ no denominador do teste de proporção (no IC é $\hat{p}$, no teste é $p_0$), ou esquecer que o EMV tem **invariância**.
+> ```text
+> Onde está p₀?
+> ├─ dentro do intervalo
+> │    → NÃO rejeita H₀ a 5%
+> └─ fora do intervalo
+>      → rejeita H₀ a 5%
+> ```
+>
+> **Dimensionamento de $n$ (SEFAZ-MG 2023, CGU 2021, TJ-SE 2023):** $n = \frac{z^2 \cdot p(1-p)}{e^2}$. Sem $p$, use $p(1-p)=0{,}25$ e <mark style="background:#fff88f">arredonde **sempre para cima**</mark> (ex.: $1536{,}6 \rightarrow 1537$).
+>
+> **Estimador "bom" (TCE-PI 2025):** **não tendencioso** ($E(\hat{\theta}) = \theta$) e **variância pequena** (eficiente).
+>
+> **O erro clássico:**
+> - arredondar $n$ para baixo;
+> - usar $\hat{p}$ no denominador do teste de proporção (<mark style="background:rgba(255,0,0,0.25)">no IC é $\hat{p}$, no teste é $p_0$</mark>);
+> - esquecer que o EMV tem **invariância**.
 
 > [!example]- Prova anterior: FGV 2022 · SEFAZ-AM (Prova I) · Q26 (gab. E · oficial)
 > **Trecho usado:** — (a nota não traz o ponto decisivo; ver a prova resolvida)
@@ -1916,18 +2189,37 @@ $$IC(\sigma^2) = \left[\frac{(n - 1)s^2}{\chi^2_{\text{sup}}} \; ; \; \frac{(n -
 5. Decidir: estatística dentro da região crítica (ou p-valor < α) → **rejeita H0**. Fora (ou p-valor ≥ α) → **não rejeita H0** — nunca "aceita H0"; é só "não há evidência suficiente para rejeitar".
 
 > [!tip]- Lupa: um teste de hipóteses inteiro, do enunciado à decisão
-> **A ideia em uma frase:** o teste é sempre a mesma sequência de 5 passos — só muda se usa Z ou t, e se a região crítica é de um lado só ou dos dois.
+> **A ideia em uma frase:** o teste é sempre a mesma sequência de 5 passos; só muda se usa Z ou t, e se a região crítica é de um lado só ou dos dois.
 >
-> **Passo a passo** (exemplo ilustrativo): um órgão afirma que o tempo médio de atendimento é de 10 minutos. Um auditor suspeita que na prática é **maior** que isso. Colhe uma amostra de n=36 atendimentos: x̄=10,8 min, desvio padrão amostral s=2,4 min. Usa α=5%.
-> 1. **H0:** μ = 10 · **H1:** μ > 10 → teste **unilateral à direita** (a suspeita é "maior que").
-> 2. n=36 ≥ 30 → pelo TCL, usa **Z** mesmo sem conhecer o σ populacional (usa s no lugar de σ).
-> 3. Z = (10,8 − 10) / (2,4/√36) = 0,8 / (2,4/6) = 0,8 / 0,4 = **2,0**.
-> 4. Valor crítico para α=5%, unilateral à direita: **z_crítico = 1,645** (tabelado — decorar junto com os valores do IC). Z calculado (2,0) > z crítico (1,645) → está dentro da região crítica.
-> 5. **Rejeita H0** — há evidência estatística, a 5% de significância, de que o tempo médio de atendimento é maior que 10 minutos.
+> **O caso** (exemplo ilustrativo): um órgão afirma que o tempo médio de atendimento é de 10 minutos. Um auditor suspeita que na prática é **maior** que isso. Colhe uma amostra de n=36 atendimentos: x̄=10,8 min, desvio padrão amostral s=2,4 min. Usa α=5%.
 >
-> **O erro clássico:** montar teste bilateral quando o enunciado pede unilateral, ou o contrário — quem decide é a palavra em H1 ("diferente de" → bilateral; "maior/menor que" → unilateral). Segundo erro comum: no teste bilateral, usar z_(α) em vez de **z_(α/2)** no valor crítico (o α se divide entre as duas caudas). Terceiro erro: trocar Z por t (ou o contrário) — decida **antes** de calcular, olhando se σ é conhecido e se n≥30.
+> ```text
+> 1. H0: μ = 10    H1: μ > 10
+>    "maior que" → unilateral à direita
 >
-> **Ponte com IC:** o intervalo de confiança (1-α) em torno do parâmetro corresponde à região de **não rejeição** de um teste **bilateral** com o mesmo α — se o valor de H0 cai **fora** do IC, o teste bilateral equivalente rejeitaria H0. É um atalho útil quando a questão já deu o IC pronto e só pergunta se "rejeitaria H0" para um valor específico.
+> 2. n = 36 ≥ 30 → pelo TCL, usa Z
+>
+> 3. Z = (10,8 − 10) / (2,4/√36)
+>      = 0,8 / (2,4/6)
+>      = 0,8 / 0,4
+>      = 2,0
+>
+> 4. z crítico = 1,645
+>    2,0 > 1,645 → dentro da região crítica
+>
+> 5. rejeita H0
+> ```
+>
+> - **O Z:** entra mesmo sem conhecer o σ populacional (usa s no lugar de σ).
+> - **O z crítico:** 1,645 é tabelado para α=5%, unilateral à direita; decorar junto com os valores do IC.
+> - **A conclusão:** há evidência estatística, a 5% de significância, de que o tempo médio de atendimento é maior que 10 minutos.
+>
+> **O erro clássico:**
+> - montar teste bilateral quando o enunciado pede unilateral, ou o contrário. <mark style="background:#fff88f">Quem decide é a palavra em H1</mark>: "diferente de" → bilateral; "maior/menor que" → unilateral;
+> - no teste bilateral, usar z_(α) em vez de <mark style="background:rgba(255,0,0,0.25)">**z_(α/2)**</mark> no valor crítico (o α se divide entre as duas caudas);
+> - trocar Z por t (ou o contrário). Decida **antes** de calcular, olhando se σ é conhecido e se n≥30.
+>
+> **Ponte com IC:** o intervalo de confiança (1-α) em torno do parâmetro corresponde à região de **não rejeição** de um teste **bilateral** com o mesmo α. Se o valor de H0 cai <span class="g-cond">**fora** do IC</span>, o teste bilateral equivalente rejeitaria H0. É um atalho útil quando a questão já deu o IC pronto e só pergunta se "rejeitaria H0" para um valor específico.
 
 **4. Os outros testes**
 
@@ -2002,14 +2294,26 @@ $$IC(\sigma^2) = \left[\frac{(n - 1)s^2}{\chi^2_{\text{sup}}} \; ; \; \frac{(n -
 > > ![[Grafico - alfa beta potencia.png]]
 
 > [!tip]- Lupa FGV: Testes de Hipóteses — $\alpha$ discreto, p-valor e g.l. em $t$ e $\chi^2$ (ERRO 12/11)
-> **A ideia em uma frase:** na FGV, $\alpha = P(\text{cair na região crítica} \mid H_0)$ vale até para Poisson/Binomial; não rejeitar a $5\%$ implica $\text{p-valor} > 5\%$; e os graus de liberdade decidem a alternativa em $t$ ($n-1$ ou $n_1+n_2-2$) e $\chi^2$ ($(L-1)(C-1)$).
+> **A ideia em uma frase:** na FGV, $\alpha = P(\text{cair na região crítica} \mid H_0)$ vale até para Poisson/Binomial; não rejeitar a $5\%$ implica $\text{p-valor} > 5\%$; e os graus de liberdade decidem a alternativa em $t$ e $\chi^2$.
 >
-> **O passo a passo:**
-> 1. **Erro Tipo I em distribuição discreta (Nova Iguaçu AFTM 2024):** se a regra rejeita $H_0: \lambda=20$ quando $X \ge 27$, então $\alpha = P(X \ge 27 \mid \lambda = 20)$.
-> 2. **Decisão pelo p-valor (CGE-SC 2023, TCE-RR 2025):** rejeitou a $5\%$ $\iff$ $\text{p-valor} < 5\%$; **não rejeitou** a $5\%$ $\iff$ $\text{p-valor} > 5\%$.
-> 3. **Graus de liberdade:** em 2 médias independentes com $\sigma$ igual desconhecido, $g.l. = n_1 + n_2 - 2$; em uma só média com $\sigma$ desconhecido, $g.l. = n - 1$ (SEFAZ-AM 2022 Q27: $n = 16$, $15$ g.l.); em tabela de contingência $L \times C$, $g.l. = (L-1)(C-1)$ (SEFAZ-AM 2022 / TJ-SE 2023: $20$ g.l.).
+> **Erro Tipo I em distribuição discreta (Nova Iguaçu AFTM 2024):** se a regra rejeita $H_0: \lambda=20$ quando $X \ge 27$, então $\alpha = P(X \ge 27 \mid \lambda = 20)$.
 >
-> **O erro clássico:** chamar p-valor de "probabilidade de $H_0$ ser verdadeira", confundir $\alpha$ com $\beta$, ou usar $L \times C$ em vez de $(L-1)(C-1)$ no Qui-Quadrado.
+> **Decisão pelo p-valor (CGE-SC 2023, TCE-RR 2025):**
+> - <mark style="background:#fff88f">rejeitou a $5\%$ $\iff$ $\text{p-valor} < 5\%$</mark>;
+> - **não rejeitou** a $5\%$ $\iff$ $\text{p-valor} > 5\%$.
+>
+> **Graus de liberdade:**
+>
+> | Situação | $g.l.$ | Prova |
+> | --- | --- | --- |
+> | $t$, uma só média, $\sigma$ desconhecido | $n - 1$ | SEFAZ-AM 2022 Q27: $n = 16$, $15$ g.l. |
+> | $t$, 2 médias independentes, $\sigma$ igual desconhecido | $n_1 + n_2 - 2$ | |
+> | $\chi^2$, tabela de contingência $L \times C$ | <mark style="background:rgba(255,0,0,0.25)">$(L-1)(C-1)$</mark> | SEFAZ-AM 2022 / TJ-SE 2023: $20$ g.l. |
+>
+> **O erro clássico:**
+> - chamar p-valor de "probabilidade de $H_0$ ser verdadeira";
+> - confundir $\alpha$ com $\beta$;
+> - usar $L \times C$ em vez de $(L-1)(C-1)$ no Qui-Quadrado.
 
 > [!example]- Cobrado em prova (FGV, 46 questões do PDF Est. 14 — Testes de Hipóteses)
 > - **Conceitos Fundamentais (3):** TCE-RR 2025 Adaptada 1 (Errado, p. 13) · TCE-RR 2025 Adaptada 2 (Errado, p. 14) · EPE 2024 ($H_a: \mu < 720$, gab. A, p. 14).
@@ -2072,18 +2376,35 @@ $$IC(\sigma^2) = \left[\frac{(n - 1)s^2}{\chi^2_{\text{sup}}} \; ; \; \frac{(n -
 O menor valor da curva fica no valor de H0 e é igual a <mark>α, também chamado **tamanho do teste**</mark>: ali H0 é verdadeira, e "rejeitar" deixa de ser poder e vira erro tipo I.
 
 > [!tip]- Lupa: como calcular o poder (e o β)
-> **A ideia:** dois gráficos. A região crítica se acha com a distribuição **de H0**; o poder se mede com a distribuição **verdadeira**.
+> **A ideia:** dois gráficos. A região crítica se acha com a distribuição **de H0**; o poder se mede com a <mark style="background:#fff88f">distribuição **verdadeira**</mark>.
+>
+> ```text
+> Gráfico de H0
+> └─ dá o limite crítico L
+>       │
+>       ▼  o mesmo L
+> Gráfico verdadeiro
+> ├─ área da região crítica → PODER
+> └─ área de não rejeição   → β
+> ```
 >
 > **O passo a passo:**
 > 1. Limite crítico com o valor de H0: $L = \mu_0 \pm z_\alpha \cdot \sigma/\sqrt{n}$ (ou a questão já dá o critério).
 > 2. Padronize esse mesmo limite com o valor **verdadeiro**: $z = (L - \mu_{verd}) / (\sigma/\sqrt{n})$.
-> 3. Poder = área da **região crítica** sob a distribuição verdadeira; β = o complemento (área da região de não rejeição).
+> 3. Poder = área da **região crítica** sob a distribuição verdadeira; β = o complemento.
 >
-> **Na prova (FGV, TJ-RR 2024):** $N(\mu, 25)$, $n = 100$, rejeita H0: μ ≤ 10 se $\bar{X} > 10{,}82$; poder quando μ = 11? Erro-padrão $= 5/10 = 0{,}5$; $z = (10{,}82 - 11)/0{,}5 = -0{,}36$; poder $= P(Z > -0{,}36) = P(Z < 0{,}36) \approx$ <mark>0,64</mark> *(PDF 14, p. 30)*.
+> **Na prova (FGV, TJ-RR 2024):** $N(\mu, 25)$, $n = 100$, rejeita H0: μ ≤ 10 se $\bar{X} > 10{,}82$; poder quando μ = 11?
+> - Erro-padrão $= 5/10 = 0{,}5$.
+> - $z = (10{,}82 - 11)/0{,}5 = -0{,}36$.
+> - Poder $= P(Z > -0{,}36) = P(Z < 0{,}36) \approx$ <span class="g-num">0,64</span> *(PDF 14, p. 30)*.
 >
-> **Na prova (FGV, TRT-13 2022):** σ = 50, n = 400 (erro-padrão 2,5), rejeita se $\bar{X} > 105$ com H0: μ = 100: $\alpha = P(Z > 2) \approx 0{,}02$; se μ = 103, $\beta = P(\bar{X} \le 105) = P(Z \le 0{,}8) \approx 0{,}79$ *(PDF 14, pp. 31–32)*.
+> **Na prova (FGV, TRT-13 2022):** σ = 50, n = 400 (erro-padrão 2,5), rejeita se $\bar{X} > 105$ com H0: μ = 100.
+> - $\alpha = P(Z > 2) \approx 0{,}02$.
+> - Se μ = 103, $\beta = P(\bar{X} \le 105) = P(Z \le 0{,}8) \approx 0{,}79$ *(PDF 14, pp. 31–32)*.
 >
-> **O erro clássico:** padronizar o limite com o μ de H0 no passo 2 (isso dá α, não o poder) ou devolver β quando a questão pede o poder.
+> **O erro clássico:**
+> - padronizar o limite com o μ de H0 no passo 2 (<mark style="background:rgba(255,0,0,0.25)">isso dá α, não o poder</mark>);
+> - devolver β quando a questão pede o poder.
 
 > [!info]- Teste mais poderoso, UMP e teste ótimo
 > - **Mais poderoso:** um teste é mais poderoso que outro quando seu poder é maior **para todo** valor verdadeiro do parâmetro. Ex.: no bilateral, a curva de n = 100 fica acima da de n = 25 em todos os pontos, e as duas valem 5% (α) no valor de H0 *(PDF 14, p. 24)*.
@@ -2095,12 +2416,14 @@ O menor valor da curva fica no valor de H0 e é igual a <mark>α, também chamad
 >
 > | Afirmação | Certo/errado | Questão |
 > | --- | --- | --- |
-> | "O poder independe do nível de significância." | **Errado**: mais α, mais poder | PC-AM 2021 (era a "não é possível afirmar") |
+> | "O poder independe do nível de significância." | **Errado**: <mark style="background:#fff88f">mais α, mais poder</mark> | PC-AM 2021 (era a "não é possível afirmar") |
 > | "O poder aumenta quando a probabilidade do erro tipo I diminui." | **Errado**: com n fixo, cai | TJ-SE 2023 |
 > | "Em testes bilaterais com a normal, a função potência é estritamente monótona." | **Errado**: decresce e depois cresce | DPE-RJ 2019 (adaptada) |
-> | "O erro tipo II é 1 − α." | **Errado**: o complemento de α é o nível de confiança; o de β é o poder | HCPA 2018 (no PDF 14, p. 21) |
+> | "O erro tipo II é 1 − α." | **Errado**: o complemento de α é o nível de confiança; <mark style="background:rgba(255,0,0,0.25)">o de β é o poder</mark> | HCPA 2018 (no PDF 14, p. 21) |
 >
-> **O erro clássico:** pensar no poder como "confiança do teste" e ligá-lo a 1 − α. Confiança (1 − α) mora no mundo em que H0 é verdadeira; poder (1 − β), no mundo em que H0 é falsa.
+> **O erro clássico:** pensar no poder como "confiança do teste" e ligá-lo a 1 − α.
+> - **Confiança (1 − α)** mora no mundo em que H0 é verdadeira.
+> - **Poder (1 − β)** mora no mundo em que <span class="g-cond">H0 é falsa</span>.
 
 > [!example]- Cobrado em prova (FGV, poder do teste; PDF 14 do Estratégia RFB)
 > - **Definição:** TJ-SE 2023 (função poder = rejeitar a hipótese nula falsa, gab. A, p. 30) · TJ-SE 2023 (erro tipo II = H0 falsa não rejeitada; "poder aumenta quando α diminui" é errado, gab. B, p. 134).
@@ -2137,8 +2460,8 @@ Partição da variabilidade total: $SQ_{\text{Total}} = SQ_{\text{Trat}} + SQ_{\
 - Em <mark style="background:#fff88f">grupos **balanceados**</mark> ($n$ repetições em cada um dos $k$ grupos), $N = k \cdot n$, logo $GL_{\text{Erro}} = k(n - 1)$ e $GL_{\text{Total}} = kn - 1$.
 
 > [!warning]- Lupa: 2 pegadinhas clássicas da ANOVA
-> 1. **Sempre unilateral à direita:** rejeita-se $H_0$ quando $F_{\text{obs}} > F_{\text{crítico}}(k-1,\, N-k)$, pois diferenças entre médias inflam apenas o numerador ($QM_{\text{Trat}}$).
-> 2. **Rejeitar $H_0$ não diz QUAIS médias diferem:** a ANOVA indica apenas que *pelo menos um grupo* tem média distinta; identificar os pares diferentes exige teste *post-hoc* (ex.: Tukey).
+> 1. **Sempre <mark style="background:#fff88f">unilateral à direita</mark>.** Rejeita-se $H_0$ quando $F_{\text{obs}} > F_{\text{crítico}}(k-1,\, N-k)$, pois diferenças entre médias inflam apenas o numerador ($QM_{\text{Trat}}$).
+> 2. **Rejeitar $H_0$ não diz QUAIS médias diferem.** A ANOVA indica apenas que <mark style="background:rgba(255,0,0,0.25)">*pelo menos um grupo*</mark> tem média distinta. Identificar os pares diferentes exige teste *post-hoc* (ex.: Tukey).
 
 > [!tip]- Ponte com o cofre — ANOVA e Teste $t$ na Regressão
 > Na [[#Regressão Linear Simples]], além da ANOVA global ($F^* = QMM/QMR$), avalia-se a significância individual de cada coeficiente $\hat{\beta}_i$ via **teste $t$**: $t = \frac{\hat{\beta}_i - \beta_0}{s_{\hat{\beta}_i}}$ (sob $H_0: \beta_i = 0$, $t = \frac{\hat{\beta}_i}{s_{\hat{\beta}_i}}$), com $F^* = t^2$ na regressão simples.
@@ -2191,7 +2514,7 @@ $$r_{XY,Z} = \frac{r_{XY} - r_{XZ} \cdot r_{YZ}}{\sqrt{(1 - r_{XZ}^2)(1 - r_{YZ}
 > ![[Grafico - correlacao dispersao.svg]]
 
 > [!warning]- Lupa: correlação alta não prova causalidade (efeito de $Z$)
-> Se $r_{XY}$ muda bastante quando calculamos $r_{XY,Z}$, a relação inicial entre $X$ e $Y$ estava distorcida pela variável $Z$ (relação espúria ou confundida).
+> Se $r_{XY}$ muda bastante quando calculamos $r_{XY,Z}$, a relação inicial entre $X$ e $Y$ estava <mark style="background:#fff88f">distorcida pela variável $Z$</mark> (relação espúria ou confundida).
 
 > [!question]- Cobrado em prova (FGV, 5 questões do PDF Est. 15 — Correlação Linear)
 > - **CGE-SP 2025** ($Y = 2X + 3 \implies r = 1$, gab. D, p. 35) · **STN 2024** ($\rho$ via $E[XY] - E[X]E[Y]$, gab. B, p. 36) · **Câmara dos Deputados 2023** (propriedades do coeficiente de correlação linear, gab. D, p. 37) · **SEFAZ-MG 2023** (tabela de probabilidade conjunta e $\rho$, gab. A, p. 38) · **TRT-13 PB 2022** ($\rho$ via $E[X], E[Y], \text{Var}(X), \text{Var}(Y)$, gab. A, p. 40).
@@ -2259,9 +2582,17 @@ $$b = \frac{\sum X_i Y_i}{\sum X_i^2}$$
 $$\hat{\sigma}^2_{\text{EMV}} = \frac{\sum (Y_i - \hat{Y}_i)^2}{n} = \frac{SQR}{n} \quad (\text{viesado, ao contrário do } \frac{SQR}{n-2} \text{ do MQO})$$
 
 > [!tip]- Lupa: β não é o mesmo r — cuidado ao trocar as fórmulas
-> **A ideia em uma frase:** r (correlação) é **simétrico** entre X e Y e sempre fica entre -1 e 1; β (coeficiente angular da regressão) **não é simétrico** (depende de qual variável é X e qual é Y) e pode assumir qualquer valor.
+> **A ideia em uma frase:** r (correlação) é **simétrico** entre X e Y; β (coeficiente angular da regressão) <mark style="background:#fff88f">**não é simétrico**</mark>.
 >
-> **O erro clássico:** usar a fórmula de β (Cov/Var(X)) achando que é r, ou vice-versa — r divide pelos dois desvios padrão (σ_X e σ_Y), β divide só pela variância de X. Também é comum trocar o sinal: se r é negativo, β também é negativo (mesmo sinal sempre, mas magnitudes diferentes).
+> | | r | β |
+> | --- | --- | --- |
+> | Trocar X por Y | não muda | depende de qual variável é X e qual é Y |
+> | Valores | sempre entre -1 e 1 | qualquer valor |
+> | Divide a Cov por | os dois desvios padrão (σ_X e σ_Y) | <mark style="background:rgba(255,0,0,0.25)">só a variância de X</mark> |
+>
+> **O erro clássico:**
+> - usar a fórmula de β (Cov/Var(X)) achando que é r, ou vice-versa;
+> - trocar o sinal: se r é negativo, β também é negativo (<span class="g-cond">mesmo sinal sempre</span>, mas magnitudes diferentes).
 
 > [!example]- Prova anterior: FGV 2023 · RFB (Gerais) · Q32 (gab. D · oficial)
 > **Trecho usado:** — (a nota não traz o ponto decisivo; ver a prova resolvida)
@@ -2306,7 +2637,15 @@ Partição da variabilidade total: $SQT = SQM + SQR$.
 $$R^2_{\text{aj}} = 1 - \frac{SQR/(n - 2)}{SQT/(n - 1)} = 1 - \frac{QMR}{QMT} = 1 - \frac{n - 1}{n - 2}(1 - R^2)$$
 
 > [!warning]- Lupa: por que usar $R^2_{\text{aj}}$ em regressão múltipla?
-> O $R^2$ comum **nunca diminui** quando se adicionam novas variáveis explicativas ao modelo (mesmo variáveis irrelevantes). O $R^2_{\text{aj}}$ penaliza a inclusão de regressores que não reduzem suficientemente o $QMR$, sendo a métrica correta para comparar modelos com quantidades diferentes de variáveis.
+> ```text
+> Entrou variável nova no modelo
+> ├─ R² comum: nunca diminui
+> │    (mesmo com variável irrelevante)
+> └─ R² ajustado: penaliza a que não
+>      reduz suficientemente o QMR
+> ```
+>
+> O $R^2$ comum **nunca diminui** quando se adicionam variáveis explicativas. Por isso o $R^2_{\text{aj}}$ é a métrica correta para comparar modelos com <mark style="background:#fff88f">quantidades diferentes de variáveis</mark>.
 
 #### Análise de Resíduos e Diagnóstico dos Pressupostos
 
@@ -2340,14 +2679,20 @@ Os resíduos $e_i = y_i - \hat{y}_i$ servem para diagnosticar as 4 suposições 
 - **Consistência entre MQO e EMV** *(p. 60–61)*: sob $\varepsilon_i \stackrel{\text{iid}}{\sim} N(0, \sigma^2)$, os estimadores de $\alpha$ e $\beta$ por EMV coincidem com MQO, mas $\hat{\sigma}^2_{\text{EMV}} = \frac{SQR}{n}$ <mark style="background:rgba(255,0,0,0.25)">é viesado</mark>, enquanto $QMR = \frac{SQR}{n-2}$ <mark style="background:#fff88f">é não viesado</mark> (TJ-MS 2024).
 
 > [!tip]- Lupa FGV: fechando Q32/AFRFB 2023 e pegadinhas clássicas de Regressão Simples
-> **A ideia em uma frase:** na FGV, quase toda questão de regressão simples gira em torno de três identidades: $\hat{\beta} = r \cdot \frac{s_Y}{s_X}$, $\hat{\alpha} = \bar{Y} - \hat{\beta}\bar{X}$ e $R^2 = r^2 = \frac{SQM}{SQT}$.
+> **A ideia em uma frase:** na FGV, quase toda questão de regressão simples gira em torno de três identidades:
+> - $\hat{\beta} = r \cdot \frac{s_Y}{s_X}$
+> - $\hat{\alpha} = \bar{Y} - \hat{\beta}\bar{X}$
+> - $R^2 = r^2 = \frac{SQM}{SQT}$
 >
 > **O passo a passo:**
 > 1. **Achar $\text{Cov}(X, Y)$ a partir de $r$ (CGE-SC 2023, p. 65–66):** $\text{Cov}(X, Y) = r \cdot s_X \cdot s_Y$; depois $\hat{\beta} = \frac{\text{Cov}(X, Y)}{s_X^2}$ e $\hat{\alpha} = \bar{Y} - \hat{\beta}\bar{X}$.
 > 2. **Achar $R^2$ na ANOVA (TJ-AP 2024, AFRFB 2023 Q32):** $SQT = SQM + SQR \implies R^2 = \frac{SQM}{SQT} = 1 - \frac{SQR}{SQT}$.
-> 3. **Checar sinal de $r$:** $r = \pm \sqrt{R^2}$, sempre com o **mesmo sinal de $\hat{\beta}$**.
+> 3. **Checar sinal de $r$:** $r = \pm \sqrt{R^2}$, sempre com o <mark style="background:#fff88f">**mesmo sinal de $\hat{\beta}$**</mark>.
 >
-> **O erro clássico:** confundir o intercepto $\hat{\alpha}$ com inclinação $\hat{\beta}$ (ATRFB 2023), esquecer de elevar $r$ ao quadrado para obter $R^2$, ou dividir $\text{Cov}(X,Y)$ por $s_Y^2$ em vez de $s_X^2$.
+> **O erro clássico:**
+> - confundir o intercepto $\hat{\alpha}$ com inclinação $\hat{\beta}$ (ATRFB 2023);
+> - esquecer de elevar $r$ ao quadrado para obter $R^2$;
+> - dividir $\text{Cov}(X,Y)$ por $s_Y^2$ em vez de <mark style="background:rgba(255,0,0,0.25)">$s_X^2$</mark>.
 
 > [!question]- Cobrado em prova (FGV, 23 questões do PDF Est. 15 — Regressão Linear Simples e ANOVA)
 > - **Regressão Linear Simples (16):** TJ-MS 2024 (EMV na regressão simples, gab. E, p. 61) · TJ-AP 2024 (cilindrada × potência, gab. C, p. 62) · TJ-AP 2024 (propriedades MQO/resíduos, gab. A, p. 64) · BANESTES 2023 (interpretação RLS, gab. E, p. 65) · **CGE-SC 2023** ($a=10, b=1$ via $r, s_X, s_Y$, gab. D, p. 65) · **ATRFB 2023** ($r=0{,}9 \implies R^2=81\%$, intercepto × inclinação, gab. B, p. 66) · **AFRFB 2023 (Q32)** (coeficiente de determinação $R^2 = 0{,}57$, gab. D, p. 68) · **TCE-ES 2022** ($n=30$, RLS, gab. C, p. 68) · EPE 2022 (RLS, gab. B, p. 70) · ALE-RO 2018 (estimativas MQO, gab. D, p. 71) · ALE-RO 2018 (propriedades dos resíduos, gab. E, p. 72) · MP-BA 2017 (projeção linear, gab. C, p. 74) · DPE-RJ 2014 (equação de regressão, gab. B, p. 75) · Senado 2011 (modelo linear 1ª ordem, gab. B, p. 77) · **SEFAZ-RJ 2011** (cálculo reta MQO, gab. C, p. 77) · Senado 2008 (diagrama de dispersão e reta, gab. B, p. 79).
@@ -2360,8 +2705,19 @@ Os resíduos $e_i = y_i - \hat{y}_i$ servem para diagnosticar as 4 suposições 
 
 > [!tip]- Lupa de prova: Notação invertida na reta de regressão (FGV)
 > **O padrão:** a FGV cobrou o coeficiente de determinação nas duas provas da RFB de 2023 (AFRFB Q32 e ATRFB Q35). A notação invertida da reta só apareceu na ATRFB (padrão de 1 prova, não confirmado).
-> **A armadilha:** A banca escreveu `Y = αX + β + e` (invertendo o usual `α + βX`) e chamou `a = 3,4` de 'intercepto' na afirmativa III.
-> **Como resolver:** Olhe sempre qual coeficiente multiplica `X` na equação do enunciado (esse é a inclinação); o termo isolado é o intercepto.
+>
+> ```text
+> Usual:   Y = α + βX
+>
+> Na FGV:  Y = αX + β + e
+>              │    │
+>              │    └─ isolado → intercepto
+>              └─ multiplica X → inclinação
+> ```
+>
+> **A armadilha:** a banca escreveu `Y = αX + β + e` (invertendo o usual `α + βX`) e chamou `a = 3,4` de 'intercepto' na afirmativa III.
+>
+> **Como resolver:** olhe sempre qual coeficiente multiplica `X` na equação do enunciado (<mark style="background:#fff88f">esse é a inclinação</mark>); <mark style="background:rgba(255,0,0,0.25)">o termo isolado é o intercepto</mark>.
 
 ### Regressão Linear Múltipla, Variáveis Dummy e Regressão Logística
 - [ ] status [dom:: 0] [peso:: 2]
@@ -2418,14 +2774,28 @@ $$\text{logit}(p) = \ln\!\left(\frac{p}{1 - p}\right) = \beta_0 + \beta_1 X_1 + 
   - **Estimação:** feita por <mark>**Máxima Verossimilhança (EMV)**</mark> — **não** por MQO (pois os erros são binomiais/heterocedásticos e o modelo linear direto poderia prever $p < 0$ ou $p > 1$).
 
 > [!tip]- Lupa FGV: armadilha das dummies, Box-Cox e Logit/Odds Ratio
-> **A ideia em uma frase:** em RLM e Logística, a FGV testa quatro pontos secos — $m-1$ dummies, efeito da multicolinearidade, $\lambda = 0$ no Box-Cox ($\ln Y$) e a conversão entre probabilidade $p$, chance $c = \frac{p}{1-p}$ e $OR = e^{\beta}$.
+> **A ideia em uma frase:** em RLM e Logística, a FGV testa quatro pontos secos: $m-1$ dummies, efeito da multicolinearidade, $\lambda = 0$ no Box-Cox ($\ln Y$) e a conversão entre probabilidade $p$, chance $c = \frac{p}{1-p}$ e $OR = e^{\beta}$.
 >
-> **O passo a passo:**
-> 1. **Dummies (TJ-MS 2024):** $3$ tratamentos + intercepto $\implies 3 - 1 = 2$ dummies; nunca $3$.
-> 2. **Box-Cox (IBGE 2017):** perguntou $\lambda = 0$? É **$\ln(Y)$**; perguntou para que serve? Corrigir **heterocedasticidade** e **falta de normalidade** (e linearizar).
-> 3. **Logística (TJDFT 2022, CGE-SC 2023, TJ-AP 2024):** $c = \frac{p}{1-p} \implies p = \frac{c}{1+c}$; o coeficiente $\beta_j$ atua linearmente sobre o **logito** $\ln(c)$ e multiplicativamente ($e^{\beta_j}$) sobre a **chance** $c$; estimação por **EMV**.
+> **Dummies (TJ-MS 2024):** $3$ tratamentos + intercepto $\implies 3 - 1 = 2$ dummies; nunca $3$.
 >
-> **O erro clássico:** achar que multicolinearidade torna o MQO **viesado** (não torna — só infla a variância dos estimadores), usar $m$ dummies com intercepto, ou dizer que a regressão logística é estimada por MQO.
+> **Box-Cox (IBGE 2017):**
+> - perguntou $\lambda = 0$? É <mark style="background:#fff88f">**$\ln(Y)$**</mark>;
+> - perguntou para que serve? Corrigir **heterocedasticidade** e **falta de normalidade** (e linearizar).
+>
+> **Logística (TJDFT 2022, CGE-SC 2023, TJ-AP 2024):** $c = \frac{p}{1-p} \implies p = \frac{c}{1+c}$; estimação por **EMV**.
+>
+> ```text
+> O coeficiente β atua sobre...
+> ├─ o logito, ln(c) → linearmente
+> └─ a chance, c     → multiplicando por e^β
+> ```
+>
+> Em símbolos: $\beta_j$ age sobre $\ln(c)$; $e^{\beta_j}$ multiplica $c$.
+>
+> **O erro clássico:**
+> - achar que multicolinearidade torna o MQO **viesado** (não torna: <mark style="background:rgba(255,0,0,0.25)">só infla a variância dos estimadores</mark>);
+> - usar $m$ dummies com intercepto;
+> - dizer que a regressão logística é estimada por MQO.
 
 > [!info]- Ponte
 > Liga-se a [[P2 - Estatística Aplicada#Correlação e regressão]], [[#Estimação Pontual: Propriedades e Métodos]] (EMV e propriedades dos estimadores), [[#Análise de Variância (ANOVA — 1 Fator)]] (teste $F$ global) e [[FGV 2023 - RFB - Auditor-Fiscal (Gerais)#Q32]].
@@ -2475,13 +2845,22 @@ Identificação Box-Jenkins pela FAC e FACP:
 | **$ARMA(p, q)$** | Decai gradualmente (infinita) | Decai gradualmente (infinita) |
 
 > [!tip]- Lupa FGV: quadro FAC × FACP e pegadinha do Passeio Aleatório
-> **A ideia em uma frase:** para identificar $AR(p)$ vs $MA(q)$ na FGV, decore a simetria — **FAC corta no $MA(q)$** e **FACP corta no $AR(p)$** — e lembre que $MA(q)$ é sempre estacionário, enquanto $AR(1)$ exige $|\phi_1| < 1$.
+> **A ideia em uma frase:** para identificar $AR(p)$ vs $MA(q)$ na FGV, decore a simetria e lembre que $MA(q)$ é sempre estacionário, enquanto $AR(1)$ exige $|\phi_1| < 1$.
 >
-> **O passo a passo:**
-> 1. **Olhou o correlograma (CVM 2024, TJDFT 2022, DPE-RJ 2018):** pico significativo só até o lag $q$ na FAC + decaimento na FACP $\implies MA(q)$; pico só até o lag $p$ na FACP + decaimento na FAC $\implies AR(p)$.
-> 2. **Checou estacionariedade de $Z_t = c + \phi Z_{t-1} + \varepsilon_t$ (CGE-SC 2023):** $|\phi| < 1 \implies$ estacionário com média $\mu = \frac{c}{1 - \phi}$ e $\text{Var}(Z_t) = \frac{\sigma^2}{1 - \phi^2}$; $|\phi| = 1 \implies$ passeio aleatório (**não estacionário**, precisa de $d = 1$).
+> **Olhou o correlograma (CVM 2024, TJDFT 2022, DPE-RJ 2018):**
 >
-> **O erro clássico:** inverter FAC e FACP (achar que FAC corta em $AR(p)$), ou achar que passeio aleatório é estacionário só porque tem média constante (sua variância explode com $t$).
+> | Modelo | FAC | FACP |
+> | --- | --- | --- |
+> | $MA(q)$ | <mark style="background:#fff88f">**corta**</mark> (pico só até o lag $q$) | decai |
+> | $AR(p)$ | decai | <mark style="background:rgba(255,0,0,0.25)">**corta**</mark> (pico só até o lag $p$) |
+>
+> **Checou estacionariedade de $Z_t = c + \phi Z_{t-1} + \varepsilon_t$ (CGE-SC 2023):**
+> - $|\phi| < 1 \implies$ estacionário com média $\mu = \frac{c}{1 - \phi}$ e $\text{Var}(Z_t) = \frac{\sigma^2}{1 - \phi^2}$;
+> - $|\phi| = 1 \implies$ passeio aleatório (<span class="g-cond">**não estacionário**</span>, precisa de $d = 1$).
+>
+> **O erro clássico:**
+> - inverter FAC e FACP (achar que FAC corta em $AR(p)$);
+> - achar que passeio aleatório é estacionário só porque tem média constante (sua variância explode com $t$).
 
 > [!info]- Ponte
 > Liga-se a [[P2 - Estatística Aplicada#Números-índice e séries temporais]], [[#Números Índices]] e [[#Coeficiente de Correlação Linear entre Dois Conjuntos de Dados]] (autocorrelação serial nos resíduos).
@@ -2498,5 +2877,14 @@ Identificação Box-Jenkins pela FAC e FACP:
 
 > [!tip]- Lupa de prova: Médias móveis simples de janela k (padrão de 1 prova)
 > **O padrão:** ATRFB 2023 Q58, projeção do próximo período com janela `k = 2`; esta regra só apareceu aqui até agora (padrão de 1 prova, não confirmado).
-> **A armadilha:** Usar toda a série ou deslocar a janela em vez de pegar os `k` termos imediatamente anteriores ao valor previsto.
-> **Como resolver:** Para prever o termo `t` com média móvel de `k` pontos, faça a média aritmética exata dos `k` termos anteriores (`t-1` até `t-k`).
+>
+> ```text
+> Janela k = 2
+>
+> série:   ...  ...  [t−2]  [t−1]  →  t
+>                     └─ média ─┘   previsão
+> ```
+>
+> **A armadilha:** usar toda a série ou deslocar a janela em vez de pegar os <mark style="background:rgba(255,0,0,0.25)">`k` termos imediatamente anteriores</mark> ao valor previsto.
+>
+> **Como resolver:** para prever o termo `t` com média móvel de `k` pontos, faça a <mark style="background:#fff88f">média aritmética exata</mark> dos `k` termos anteriores (`t-1` até `t-k`).

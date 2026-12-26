@@ -158,9 +158,30 @@ d. **Regime de Governo**: _Democracia Participativa_.
 > Art. 2º São Poderes da União, <mark>independentes e harmônicos</mark> entre si, o Legislativo, o Executivo e o Judiciário.
 
 > [!tip]- Lupa: Chefe de Estado (República Federativa do Brasil) vs. Chefe de Governo (União)
-> **A ideia em uma frase:** no Presidencialismo brasileiro (art. 84), o Presidente da República concentra duas chefias na mesma pessoa, mas quando age nas relações internacionais (celebrar tratados, manter relações com Estados estrangeiros, declarar guerra — art. 84, VII, VIII e XIX) atua como **Chefe de Estado** representando a **República Federativa do Brasil** (pessoa jurídica de direito público externo, dotada de **soberania**); quando sanciona leis federais, edita decretos e dirige a Administração federal (art. 84, II, IV e VI), atua como **Chefe de Governo e da Administração** representando a **União** (pessoa jurídica de direito público interno, dotada apenas de **autonomia**).
+> **A ideia em uma frase:** no Presidencialismo brasileiro (art. 84), o Presidente da República concentra duas chefias na mesma pessoa. O que muda é <mark style="background:#fff88f">em nome de quem ele age</mark>.
 >
-> **O erro clássico:** afirmar que a União tem soberania e os Estados têm autonomia (a União é ente federativo interno autônomo tanto quanto os Estados, o DF e os Municípios — art. 18; quem detém soberania é a **República Federativa do Brasil**), ou confundir a **forma de governo** (República — eletividade, temporariedade e responsabilidade) com o **sistema de governo** (Presidencialismo — chefia monocrática do Executivo e independência dos Poderes).
+> ```text
+> PRESIDENTE DA REPÚBLICA (art. 84)
+> ├─ CHEFE DE ESTADO
+> │    age: relações internacionais
+> │    ├─ mantém relações com Estados
+> │    │  estrangeiros (VII)
+> │    ├─ celebra tratados (VIII)
+> │    └─ declara guerra (XIX)
+> │    representa: Rep. Federativa do Brasil
+> └─ CHEFE DE GOVERNO E DA ADMINISTRAÇÃO
+>      ├─ dirige a Adm. federal (II)
+>      ├─ sanciona leis federais (IV)
+>      └─ edita decretos (IV e VI)
+>      representa: União
+> ```
+>
+> - **República Federativa do Brasil:** pessoa jurídica de direito público **externo**, dotada de **soberania**.
+> - **União:** pessoa jurídica de direito público **interno**, dotada apenas de **autonomia**.
+>
+> **O erro clássico:**
+> - Afirmar que a União tem soberania e os Estados têm autonomia. A União é ente federativo interno autônomo tanto quanto os Estados, o DF e os Municípios (art. 18); <mark style="background:rgba(255,0,0,0.25)">quem detém soberania é a **República Federativa do Brasil**</mark>.
+> - Confundir a **forma de governo** (República: eletividade, temporariedade e responsabilidade) com o **sistema de governo** (Presidencialismo: chefia monocrática do Executivo e independência dos Poderes).
 
 > [!info]- Ponte
 > - [[P1 - Direito Constitucional#Da Organização Político-Administrativa (arts. 18 e 19 da CF/1988)]]: detalha a autonomia financeira, administrativa e política dos 4 entes federativos (União, Estados, DF e Municípios).
@@ -182,10 +203,38 @@ d. **Regime de Governo**: _Democracia Participativa_.
 | Neoconstitucionalismo | princípios com força normativa, direitos fundamentais no centro, ponderação |
 
 > [!tip]- Lupa: constitucionalismo é o movimento; neoconstitucionalismo é a "virada" pós-1945
-> **A ideia em uma frase:** **constitucionalismo** é o movimento histórico de limitar o poder do Estado por meio de uma Constituição (existe desde a Antiguidade, em sentido amplo); **neoconstitucionalismo** é a **fase mais recente** desse movimento, a partir do pós-Segunda Guerra, que muda **como** a Constituição é lida e aplicada.
-> - **Fases do constitucionalismo** (didaticamente): **Antigo** (limitações religiosas/costumeiras ao poder, ex.: Israel hebraico); **Medieval** (pactos entre rei e nobreza, ex.: Magna Carta de 1215); **Moderno/Liberal** (séc. XVIII-XIX — Constituições escritas, separação de poderes, direitos individuais de 1ª geração, Estado mínimo); **Contemporâneo/Social** (séc. XX — direitos sociais de 2ª geração, Estado prestacional, ex.: Weimar 1919, México 1917).
-> - **Neoconstitucionalismo (pós-positivismo) — as 5 marcas que a banca cobra:** **(1)** força normativa dos **princípios** (deixam de ser meros vetores interpretativos e passam a ter eficácia direta, ao lado das regras); **(2)** **centralidade dos direitos fundamentais** como filtro de todo o ordenamento; **(3)** **ponderação/proporcionalidade** como técnica de decisão nos casos de colisão entre normas; **(4)** expansão do **controle de constitucionalidade** e do papel do Judiciário (às vezes chamada de "judicialização" ou, em sentido crítico, "ativismo judicial"); **(5)** **constitucionalização do Direito infraconstitucional** — Código Civil, Penal, Tributário etc. passam a ser lidos "filtrados" pela Constituição (filtragem constitucional).
-> ⚠️ **Cuidado com a crítica ao termo:** parte da doutrina (Daniel Sarmento, Luís Roberto Barroso) usa "neoconstitucionalismo" só descritivamente; outra parte (Humberto Ávila, Lenio Streck) critica o rótulo por reunir autores com teses incompatíveis sob um único nome — a banca às vezes cobra essa controvérsia terminológica, não só o conteúdo.
+> **A ideia em uma frase:** **constitucionalismo** é o movimento histórico de <mark style="background:#fff88f">limitar o poder do Estado</mark> por meio de uma Constituição (existe desde a Antiguidade, em sentido amplo). **Neoconstitucionalismo** é a **fase mais recente** desse movimento, a partir do pós-Segunda Guerra, que muda **como** a Constituição é lida e aplicada.
+>
+> **Fases do constitucionalismo** (didaticamente):
+>
+> ```text
+> ANTIGO
+> │  limites religiosos/costumeiros ao poder
+> │  ex.: Israel hebraico
+> ▼
+> MEDIEVAL
+> │  pactos entre rei e nobreza
+> │  ex.: Magna Carta de 1215
+> ▼
+> MODERNO/LIBERAL (séc. XVIII-XIX)
+> │  Constituições escritas, separação de
+> │  poderes, direitos individuais de
+> │  1ª geração, Estado mínimo
+> ▼
+> CONTEMPORÂNEO/SOCIAL (séc. XX)
+>    direitos sociais de 2ª geração,
+>    Estado prestacional
+>    ex.: México 1917, Weimar 1919
+> ```
+>
+> **Neoconstitucionalismo (pós-positivismo), as 5 marcas que a banca cobra:**
+> - **(1)** Força normativa dos **princípios**: deixam de ser meros vetores interpretativos e passam a ter <mark style="background:rgba(255,0,0,0.25)">eficácia direta, ao lado das regras</mark>.
+> - **(2)** **Centralidade dos direitos fundamentais** como filtro de todo o ordenamento.
+> - **(3)** **Ponderação/proporcionalidade** como técnica de decisão nos casos de colisão entre normas.
+> - **(4)** Expansão do **controle de constitucionalidade** e do papel do Judiciário (às vezes chamada de "judicialização" ou, em sentido crítico, "ativismo judicial").
+> - **(5)** **Constitucionalização do Direito infraconstitucional**: Código Civil, Penal, Tributário etc. passam a ser lidos "filtrados" pela Constituição (filtragem constitucional).
+>
+> ⚠️ **Cuidado com a crítica ao termo:** parte da doutrina (Daniel Sarmento, Luís Roberto Barroso) usa "neoconstitucionalismo" só descritivamente; outra parte (Humberto Ávila, Lenio Streck) critica o rótulo por reunir autores com teses incompatíveis sob um único nome. A banca às vezes cobra essa controvérsia terminológica, não só o conteúdo.
 
 > [!example]- Prova anterior: IBAM 2026 · Guarulhos · Q57 (gab. E · preliminar)
 > **Trecho usado:** "ponderação/proporcionalidade como técnica de decisão nos casos de colisão entre normas"
@@ -215,13 +264,22 @@ d. **Regime de Governo**: _Democracia Participativa_.
 > **Súmula Vinculante 45:** "A competência constitucional do Tribunal do Júri prevalece sobre o foro por prerrogativa de função estabelecido <span class="g-cond">exclusivamente pela Constituição Estadual</span>."
 
 > [!tip]- Lupa: Subsunção vs. Ponderação e como diferenciar Dworkin de Alexy na prova
-> **A ideia em uma frase:** se a questão falar em **"tudo ou nada" (*all-or-nothing*)** e **"dimensão de peso" (*dimension of weight*)**, o autor cobrado é **Ronald Dworkin**; se falar em **"mandamentos de otimização" (*Optimierungsgebote*)**, **"possibilidades fáticas e jurídicas"**, **"mandamentos de definição"** e **"máxima da proporcionalidade"** (adequação, necessidade, proporcionalidade em sentido estrito), o autor é **Robert Alexy**.
+> **A ideia em uma frase:** a expressão usada na questão entrega o autor.
+>
+> - **Ronald Dworkin:** **"tudo ou nada" (*all-or-nothing*)** e **"dimensão de peso" (*dimension of weight*)**.
+> - **Robert Alexy:** **"mandamentos de otimização" (*Optimierungsgebote*)**, **"possibilidades fáticas e jurídicas"**, **"mandamentos de definição"** e **"máxima da proporcionalidade"** (adequação, necessidade, proporcionalidade em sentido estrito).
 >
 > **Passo a passo:**
-> 1. *Conflito entre duas regras:* resolve-se no plano da **validade** (critérios hierárquico, cronológico ou especialidade) — uma regra é declarada inválida ou excepcionada.
-> 2. *Colisão entre dois princípios:* resolve-se no plano do **peso concreto** (ponderação/sopesamento) — **nenhum princípio é declarado inválido**; fixa-se apenas qual precede naquele caso específico (*precedência condicionada*).
 >
-> **O erro clássico:** afirmar que, na colisão entre princípios constitucionais, o princípio que cede no caso concreto é revogado ou tem sua invalidade declarada, ou inverter os conceitos atribuindo "mandamentos de otimização" a Dworkin ou "tudo ou nada" aos princípios.
+> | | Conflito entre duas regras | Colisão entre dois princípios |
+> | --- | --- | --- |
+> | **Plano** | **validade** | **peso concreto** |
+> | **Como resolve** | critérios hierárquico, cronológico ou especialidade | ponderação/sopesamento |
+> | **Resultado** | uma regra é declarada inválida ou excepcionada | <mark style="background:#fff88f">**nenhum princípio é declarado inválido**</mark>; fixa-se apenas qual precede naquele caso específico (*precedência condicionada*) |
+>
+> **O erro clássico:**
+> - Afirmar que, na colisão entre princípios constitucionais, o princípio que cede no caso concreto é <mark style="background:rgba(255,0,0,0.25)">revogado ou tem sua invalidade declarada</mark>.
+> - Inverter os conceitos, atribuindo "mandamentos de otimização" a Dworkin ou "tudo ou nada" aos princípios.
 
 > [!info]- Ponte
 > - [[P1 - Direito Constitucional#- Eficácia, Aplicação e Interpretação das normas constitucionais;]]: aprofunda os métodos e princípios de interpretação constitucional (unidade da Constituição, concordância prática/harmonização e proporcionalidade).
@@ -231,19 +289,33 @@ d. **Regime de Governo**: _Democracia Participativa_.
 (https://www.tecconcursos.com.br/aulas/materias/2/assuntos/4204?indice=1&materia=15225)
 
 > [!tip]- Lupa: 7 Constituições — outorgada × promulgada, o eixo que organiza tudo
-> **A ideia em uma frase:** decore o eixo **outorgada (imposta, sem participação popular) × promulgada/democrática (com participação popular)** — ele intercala ao longo da história e é a informação mais cobrada de cada Constituição.
+> **A ideia em uma frase:** decore o eixo **outorgada** (imposta, sem participação popular) × **promulgada/democrática** (com participação popular). Ele intercala ao longo da história e é a informação mais cobrada de cada Constituição.
 >
-> | Ano | Nome usual | Origem | Contexto e traço marcante |
-> | --- | --- | --- | --- |
-> | **1824** | Constituição do Império | **Outorgada** (D. Pedro I) | Monarquia; criou o **Poder Moderador** (um 4º poder, exclusivo do Imperador, para "equilibrar" os demais); voto censitário. |
-> | **1891** | 1ª Constituição republicana | **Promulgada** | Proclamação da República (1889); adota **Federalismo**, **Presidencialismo** e forte inspiração na Constituição americana; separação de poderes clássica (3 poderes, fim do Moderador). |
-> | **1934** | — | **Promulgada** | Pós-Revolução de 1930; inspirada na Constituição de **Weimar** (Alemanha); introduz **direitos sociais e trabalhistas** — 1ª a tratar de ordem econômica e social no Brasil. Vida curta (durou ~3 anos). |
-> | **1937** | "Polaca" | **Outorgada** (Getúlio Vargas, Estado Novo) | Ditatorial, inspirada na Constituição polonesa autoritária; concentração de poder no Executivo; Congresso praticamente não funcionou sob ela. |
-> | **1946** | — | **Promulgada** | Redemocratização pós-Estado Novo e pós-2ª Guerra; retomada do modelo liberal-democrático de 1934, sem o viés autoritário de 1937. |
-> | **1967/69** | Constituição de 1967 (com a Emenda nº 1/1969) | **Outorgada** (regime militar) | Concentra poderes no Executivo federal; a EC 1/1969 foi tão extensa que parte da doutrina a trata como uma **nova Constituição** (controvérsia clássica de prova: "a EC 1/69 foi emenda ou nova Constituição?" — não há consenso doutrinário, mas o STF, à época, tratou-a como emenda). |
-> | **1988** | Constituição Cidadã | **Promulgada** (Assembleia Nacional Constituinte) | Redemocratização definitiva; amplo rol de direitos fundamentais, Estado Democrático de Direito, texto analítico e extenso — a atual. |
+> ```text
+> OUTORGADA              PROMULGADA
+> 1824 Império
+>                        1891 República
+>                        1934 (Weimar)
+> 1937 "Polaca"
+>                        1946
+> 1967/69 reg. militar
+>                        1988 Cidadã
+> ```
 >
-> **O erro clássico:** trocar 1934 (social, promulgada) com 1937 (autoritária, outorgada) — ambas vieram de contextos de crise, mas uma é democrática e a outra é ditatorial; e esquecer que 1946 e 1988 são as duas Constituições **promulgadas por Assembleia Constituinte** genuinamente democrática do rol inteiro (1891 também foi promulgada, mas por Congresso Constituinte de legitimidade mais restrita que as de 1946/1988).
+> **Contexto e traço marcante:**
+> - **1824, Constituição do Império** (D. Pedro I): Monarquia; criou o **Poder Moderador** (um 4º poder, exclusivo do Imperador, para "equilibrar" os demais); voto censitário.
+> - **1891, 1ª Constituição republicana:** Proclamação da República (1889); adota **Federalismo**, **Presidencialismo** e forte inspiração na Constituição americana; separação de poderes clássica (3 poderes, fim do Moderador).
+> - **1934:** pós-Revolução de 1930; inspirada na Constituição de **Weimar** (Alemanha); introduz **direitos sociais e trabalhistas**, 1ª a tratar de ordem econômica e social no Brasil. Vida curta (durou ~3 anos).
+> - **1937, "Polaca"** (Getúlio Vargas, Estado Novo): ditatorial, inspirada na Constituição polonesa autoritária; concentração de poder no Executivo; Congresso praticamente não funcionou sob ela.
+> - **1946:** redemocratização pós-Estado Novo e pós-2ª Guerra; retomada do modelo liberal-democrático de 1934, sem o viés autoritário de 1937.
+> - **1967/69, Constituição de 1967 com a Emenda nº 1/1969** (regime militar): concentra poderes no Executivo federal. A EC 1/1969 foi tão extensa que parte da doutrina a trata como uma **nova Constituição**.
+> - **1988, Constituição Cidadã** (Assembleia Nacional Constituinte): redemocratização definitiva; amplo rol de direitos fundamentais, Estado Democrático de Direito, texto analítico e extenso. É a atual.
+>
+> **Controvérsia clássica de prova:** "a EC 1/69 foi emenda ou nova Constituição?" Não há consenso doutrinário, mas <span class="g-comp">o STF, à época, tratou-a como emenda</span>.
+>
+> **O erro clássico:**
+> - Trocar <mark style="background:rgba(255,0,0,0.25)">1934 (social, promulgada) com 1937 (autoritária, outorgada)</mark>. Ambas vieram de contextos de crise, mas uma é democrática e a outra é ditatorial.
+> - Esquecer que 1946 e 1988 são as duas Constituições **promulgadas por Assembleia Constituinte** genuinamente democrática do rol inteiro (1891 também foi promulgada, mas por Congresso Constituinte de legitimidade mais restrita que as de 1946/1988).
 ## - Constituição - Conceito, Estrutura e Classificação;
 - [ ] status [dom:: 2] [peso:: 2] [prova:: 1]
 
@@ -504,9 +576,25 @@ QUANTO À EXTENSÃO:
 > **STF, ADI 2.076/AC (Rel. Min. Carlos Velloso):** "Preâmbulo da Constituição: não constitui norma central. Invocação da proteção de Deus: <mark>não se trata de norma de reprodução obrigatória</mark> na Constituição estadual, não tendo força normativa."
 
 > [!tip]- Lupa: Como não confundir a classificação ontológica de Karl Loewenstein com Marcelo Neves e Canotilho
-> **A ideia em uma frase:** **Loewenstein** classifica a Constituição pelo critério **ontológico** (correspondência entre o texto e a realidade do poder) usando a metáfora do **vestuário**: **Normativa** (*roupa sob medida* — efetiva), **Nominal/Nominalista** (*roupa folgada guardada no armário* — bem-intencionada/educativa, mas ainda ineficaz por falta de maturidade social) e **Semântica** (*disfarce/fantasia* — fachada para legitimar ditaduras, como as Cartas de 1937 e 1967/69).
+> **A ideia em uma frase:** **Loewenstein** classifica a Constituição pelo critério **ontológico** (<mark style="background:#fff88f">correspondência entre o texto e a realidade do poder</mark>), usando a metáfora do **vestuário**.
 >
-> **O erro clássico:** confundir a **Constituição Semântica** de Loewenstein (instrumento de dominação autoritária) com a **Constituição Nominalista** (que busca sinceramente limitar o poder, mas esbarra no descompasso socioeconômico) ou trocar os autores, atribuindo a **Constituição Dirigente** (Canotilho) ou a **Constituição Dúctil** (Zagrebelsky) a Loewenstein.
+> ```text
+> LOEWENSTEIN: o texto e o poder real
+> ├─ NORMATIVA → roupa sob medida
+> │    efetiva
+> ├─ NOMINAL/NOMINALISTA → roupa folgada
+> │  guardada no armário
+> │    bem-intencionada/educativa, mas ainda
+> │    ineficaz por falta de maturidade
+> │    social
+> └─ SEMÂNTICA → disfarce/fantasia
+>      fachada para legitimar ditaduras
+>      ex.: Cartas de 1937 e 1967/69
+> ```
+>
+> **O erro clássico:**
+> - Confundir a **Constituição Semântica** de Loewenstein (<mark style="background:rgba(255,0,0,0.25)">instrumento de dominação autoritária</mark>) com a **Constituição Nominalista** (que busca sinceramente limitar o poder, mas esbarra no descompasso socioeconômico).
+> - Trocar os autores, atribuindo a **Constituição Dirigente** (Canotilho) ou a **Constituição Dúctil** (Zagrebelsky) a Loewenstein.
 
 > [!example]- Prova anterior: FGV 2023 · RFB Analista (Específicos) · Q13 (gab. D · oficial)
 > **Trecho usado:** "Cesarista / Bonapartista… Semântica (não limita o poder; serve apenas para legitimar e perpetuar…)"
@@ -661,14 +749,26 @@ A pirâmide representa bem como funciona a hierarquia das normas.
 > **Art. 7º, XI (Eficácia Limitada):** "participação nos lucros, ou resultados, <mark>desvinculada da remuneração</mark>, e, <span class="g-cond">excepcionalmente</span>, participação na gestão da empresa, conforme definido em lei;"
 
 > [!tip]- Lupa: Greve no setor privado (art. 9º) vs. Greve do servidor público (art. 37, VII) e Liberdade Profissional (art. 5º, XIII)
-> **A ideia em uma frase:** enquanto não existe lei regulamentadora, na norma de **eficácia contida** o direito **já pode ser exercido amplamente** (a lei futura vem para **restringir**), ao passo que na norma de **eficácia limitada** o direito **não pode ser exercido por si só** (a lei futura vem para **viabilizar/ampliar** o exercício, salvo decisão concretizadora em Mandado de Injunção).
+> **A ideia em uma frase:** a diferença aparece enquanto não existe lei regulamentadora.
 >
-> **Passo a passo nos 3 casos mais cobrados:**
-> 1. *Art. 5º, XIII (profissões):* **eficácia contida** — sem lei exigindo exame ou registro (como para jornalista, segundo o STF no RE 511.961, ou músico), qualquer pessoa exerce livremente a profissão; a lei só entra para **restringir** quando houver potencial lesivo à coletividade (ex.: medicina, advocacia, engenharia).
-> 2. *Art. 9º (greve na iniciativa privada):* **eficácia contida** — é assegurado o direito de greve imediatamente, cabendo à lei apenas definir os serviços essenciais e punir abusos.
-> 3. *Art. 37, VII (greve do servidor público civil):* **eficácia limitada** — para o STF (MIs 670, 708 e 712), o exercício dependia de lei específica (suprida provisoriamente pela aplicação analógica da Lei 7.783/1989).
+> - **Eficácia contida:** o direito <mark style="background:#fff88f">**já pode ser exercido amplamente**</mark>; a lei futura vem para **restringir**.
+> - **Eficácia limitada:** o direito **não pode ser exercido por si só**; a lei futura vem para **viabilizar/ampliar** o exercício, <span class="g-cond">salvo decisão concretizadora em Mandado de Injunção</span>.
 >
-> **O erro clássico:** classificar o art. 37, VII (greve do servidor) como eficácia contida por conter a expressão *"nos limites definidos em lei específica"*, ou esquecer que em **Maria Helena Diniz** as cláusulas pétreas formam uma categoria autônoma chamada **eficácia absoluta (supereficazes)**.
+> **Os 3 casos mais cobrados:**
+>
+> | Dispositivo | Eficácia | Papel da lei |
+> | --- | --- | --- |
+> | **Art. 5º, XIII** (profissões) | **contida** | só **restringe**, quando houver potencial lesivo à coletividade (ex.: medicina, advocacia, engenharia) |
+> | **Art. 9º** (greve na iniciativa privada) | **contida** | apenas define os serviços essenciais e pune abusos |
+> | **Art. 37, VII** (greve do servidor público civil) | **limitada** | o exercício dependia de lei específica |
+>
+> - **Profissões:** sem lei exigindo exame ou registro (como para jornalista, segundo o STF no RE 511.961, ou músico), qualquer pessoa exerce livremente a profissão.
+> - **Greve na iniciativa privada:** o direito é assegurado imediatamente.
+> - **Greve do servidor:** é a posição do STF (MIs 670, 708 e 712); a lei específica foi suprida provisoriamente pela aplicação analógica da Lei 7.783/1989.
+>
+> **O erro clássico:**
+> - Classificar o art. 37, VII (greve do servidor) como eficácia contida por conter a expressão <mark style="background:rgba(255,0,0,0.25)">*"nos limites definidos em lei específica"*</mark>.
+> - Esquecer que em **Maria Helena Diniz** as cláusulas pétreas formam uma categoria autônoma chamada **eficácia absoluta (supereficazes)**.
 
 ### Métodos e princípios de interpretação constitucional
 - [ ] status [dom:: 0] [peso:: 2] [prova:: 2]
@@ -796,13 +896,35 @@ A pirâmide representa bem como funciona a hierarquia das normas.
 > **ADCT, art. 3º:** "A revisão constitucional será realizada após <span class="g-prazo">cinco anos</span>, contados da promulgação da Constituição, pelo voto da <span class="g-num">maioria absoluta</span> dos membros do Congresso Nacional, <mark>em sessão unicameral</mark>."
 
 > [!tip]- Lupa: Recepção do CTN vs. Irrepetibilidade da PEC (art. 60, § 5º) vs. Projeto de Lei (art. 67)
-> **A ideia em uma frase:** na **recepção**, a compatibilidade com a nova Constituição é verificada **exclusivamente sob o prisma material** (se uma lei ordinária anterior regula matéria hoje reservada a lei complementar, ela é recepcionada com **status de lei complementar**); já na **rejeição de PEC** (art. 60, § 5º), a irrepetibilidade na mesma sessão legislativa é **absoluta** (diferente do projeto de lei do art. 67, que admite reapresentação pela maioria absoluta de qualquer das Casas).
+> **A ideia em uma frase:** na **recepção**, a compatibilidade com a nova Constituição é verificada <mark style="background:#fff88f">**exclusivamente sob o prisma material**</mark>; na **rejeição de PEC**, a irrepetibilidade na mesma sessão legislativa é **absoluta**, diferente da do projeto de lei.
 >
 > **Passo a passo:**
-> 1. *A lei é anterior a 05/10/1988 (ex.: CTN de 1966)?* Verifique se era formal e materialmente válida perante a Constituição da época (CF/1946) e se seu **conteúdo (matéria)** é compatível com a CF/1988. Se sim, foi **recepcionada** (com status de LC nas matérias do art. 146); se for incompatível no conteúdo, foi **revogada por não recepção** (cabe **ADPF**, não ADI).
-> 2. *A proposta rejeitada é uma PEC (art. 60, § 5º) ou um PL/PLC (art. 67)?* **PEC rejeitada** → irrepetibilidade **absoluta** na mesma sessão legislativa (nem 100% dos parlamentares podem reapresentá-la no mesmo ano legislativo). **PL/PLC rejeitado** → irrepetibilidade **relativa** (pode ser reapresentado na mesma sessão legislativa mediante requerimento da **maioria absoluta** dos membros de qualquer das Casas).
 >
-> **O erro clássico:** afirmar que existe "inconstitucionalidade formal superveniente" quando a CF/88 passa a exigir lei complementar para matéria antes regulada por lei ordinária ou decreto-lei, ou dizer que o voto obrigatório está protegido pelas cláusulas pétreas do art. 60, § 4º, II.
+> ```text
+> 1. LEI ANTERIOR A 05/10/1988
+> válida (forma e matéria) perante a
+> Constituição da época e com CONTEÚDO
+> compatível com a CF/1988?
+> ├─ sim → recepcionada
+> └─ conteúdo incompatível → revogada por
+>      não recepção (cabe ADPF, não ADI)
+>
+> 2. PROPOSTA REJEITADA, na mesma sessão
+> legislativa
+> ├─ PEC (art. 60, § 5º)
+> │    └─ irrepetibilidade ABSOLUTA
+> └─ PL/PLC (art. 67)
+>      └─ RELATIVA: volta com requerimento
+>         da maioria absoluta dos membros
+>         de qualquer das Casas
+> ```
+>
+> - **CTN de 1966:** a Constituição da época é a CF/1946. Lei ordinária anterior que regula matéria hoje reservada a lei complementar é recepcionada com <mark style="background:rgba(255,0,0,0.25)">**status de lei complementar**</mark> (no CTN, nas matérias do art. 146).
+> - **PEC rejeitada:** nem 100% dos parlamentares podem reapresentá-la no mesmo ano legislativo.
+>
+> **O erro clássico:**
+> - Afirmar que existe "inconstitucionalidade formal superveniente" quando a CF/88 passa a exigir lei complementar para matéria antes regulada por lei ordinária ou decreto-lei.
+> - Dizer que o voto obrigatório está protegido pelas cláusulas pétreas do art. 60, § 4º, II.
 
 > [!info]- Ponte
 > - [[P1 - Direito Constitucional#Reforma Constitucional e Emendas (art. 60)]]: detalha a tramitação legislativa das PECs e o controle judicial preventivo (via MS de parlamentar) sobre o art. 60, § 4º.
@@ -821,11 +943,25 @@ A pirâmide representa bem como funciona a hierarquia das normas.
 
 > [!tip]- Lupa: "todo poder emana do povo" e o "esqueleto" dos 4 artigos
 > **A ideia em uma frase:** os quatro artigos respondem quatro perguntas diferentes sobre o Estado brasileiro, e a banca cobra exatamente a **função** de cada um, não só o conteúdo.
-> - **Art. 1º — o que o Brasil É (fundamentos):** forma de Estado (República Federativa, união **indissolúvel** — nenhum Estado-membro pode se separar, cláusula pétrea implícita) + tipo de Estado (Democrático de Direito) + 5 fundamentos.
-> - **Parágrafo único do art. 1º — a fonte do poder:** soberania popular exercida de duas formas — **indireta** (representantes eleitos, regra geral) e **direta** (plebiscito, referendo, iniciativa popular do art. 14) — o Brasil é uma **democracia semidireta** exatamente por combinar as duas.
-> - **Art. 2º — como o poder se organiza:** três Poderes, **independentes** (nenhum subordinado ao outro) e **harmônicos** (sistema de freios e contrapesos, cada um fiscalizando o outro) — cláusula pétrea (art. 60, § 4º, III).
-> - **Art. 3º — para onde o Estado caminha (objetivos, não fundamentos):** são **metas a atingir**, não características já existentes — por isso o verbo é sempre no infinitivo (construir, garantir, erradicar, promover). ⚠️ Trocar "objetivo" por "fundamento" é a pegadinha mais comum entre os arts. 1º e 3º.
-> - **Art. 4º — como o Brasil se comporta lá fora:** só se aplica às **relações internacionais** — não é princípio de ordem interna. **Inciso II — prevalência dos direitos humanos:** é o fundamento constitucional da abertura do Brasil a tratados internacionais de direitos humanos (base do art. 5º, § 3º, sobre equivalência a emenda constitucional).
+>
+> ```text
+> Art. 1º → o que o Brasil É
+> │    fundamentos
+> │    └─ parágrafo único: a fonte do poder
+> Art. 2º → como o poder se organiza
+> │    três Poderes
+> Art. 3º → para onde o Estado caminha
+> │    objetivos
+> Art. 4º → como se comporta lá fora
+>      relações internacionais
+> ```
+>
+> - **Art. 1º:** forma de Estado (República Federativa, união **indissolúvel**: nenhum Estado-membro pode se separar, cláusula pétrea implícita) + tipo de Estado (Democrático de Direito) + 5 fundamentos.
+> - **Parágrafo único do art. 1º:** soberania popular exercida de forma **indireta** (representantes eleitos, regra geral) e **direta** (plebiscito, referendo, iniciativa popular do art. 14). O Brasil é uma <mark style="background:#fff88f">**democracia semidireta**</mark> exatamente por combinar as duas.
+> - **Art. 2º:** Poderes **independentes** (nenhum subordinado ao outro) e **harmônicos** (sistema de freios e contrapesos, cada um fiscalizando o outro). É cláusula pétrea (art. 60, § 4º, III).
+> - **Art. 3º:** são <mark style="background:rgba(255,0,0,0.25)">**metas a atingir**</mark>, não características já existentes; por isso o verbo é sempre no infinitivo (construir, garantir, erradicar, promover). ⚠️ Trocar "objetivo" por "fundamento" é a pegadinha mais comum entre os arts. 1º e 3º.
+> - **Art. 4º:** <span class="g-cond">só se aplica às **relações internacionais**</span>, não é princípio de ordem interna.
+> - **Art. 4º, II, prevalência dos direitos humanos:** é o fundamento constitucional da abertura do Brasil a tratados internacionais de direitos humanos (base do art. 5º, § 3º, sobre equivalência a emenda constitucional).
 
 > [!example]- Questões FGV — Princípios fundamentais (PDF 2, cap. 2.3 — 23 questões FGV)
 > - **SEFAZ-ES (2021 · Auditor Fiscal · ID 4000823760 · Gab A · p. 25):** lei municipal que obriga supermercado a ter empacotadores: **inconstitucional**, por violar a **livre iniciativa**.
@@ -903,12 +1039,28 @@ A pirâmide representa bem como funciona a hierarquia das normas.
 > **Tema 761 (RE 670.422/RS):** "I – O transgênero tem direito fundamental subjetivo à alteração de seu prenome e de sua classificação de gênero no registro civil, não se exigindo, para tanto, <mark>nada além da manifestação de vontade do indivíduo</mark>, o qual poderá exercer tal faculdade tanto pela via judicial como diretamente pela via administrativa; II – Essa alteração deve ser averbada à margem do assento de nascimento, <span class="g-cond">vedada a inclusão do termo 'transgênero'</span>; III – Nas certidões do registro não constará nenhuma observação sobre a origem do ato, vedada a expedição de certidão de inteiro teor, <span class="g-cond">salvo a requerimento do próprio interessado ou por determinação judicial</span>; IV – Efetuando-se o procedimento pela via judicial, caberá ao magistrado determinar de ofício ou a requerimento do interessado a expedição de mandados específicos para a alteração dos demais registros nos órgãos públicos ou privados pertinentes, os quais deverão preservar o sigilo sobre a origem dos atos."
 
 > [!tip]- Lupa: Como acertar 100% das questões que misturam os incisos dos arts. 1º, 3º e 4º
-> **A ideia em uma frase:** se o item começa com **verbo no infinitivo** (*construir, garantir, erradicar, promover*), é **Objetivo Fundamental (art. 3º — eficácia limitada programática)**; se está no grupo **SO-CI-DI-VA-PLU**, é **Fundamento (art. 1º — eficácia plena)**; se trata de postura diplomática externa (**A-I-N-D-I-S-C-O-P-A**) ou integração da **América Latina**, é **Princípio das Relações Internacionais (art. 4º)**.
+> **A ideia em uma frase:** o jeito como o item está escrito já diz em qual artigo ele mora.
+>
+> ```text
+> Como é o item?
+> ├─ verbo no infinitivo (construir,
+> │  garantir, erradicar, promover)
+> │    └─ OBJETIVO FUNDAMENTAL (art. 3º)
+> │       eficácia limitada programática
+> ├─ está no grupo SO-CI-DI-VA-PLU
+> │    └─ FUNDAMENTO (art. 1º)
+> │       eficácia plena
+> └─ postura diplomática externa
+>    (A-I-N-D-I-S-C-O-P-A) ou integração
+>    da América Latina
+>      └─ PRINCÍPIO DAS RELAÇÕES
+>         INTERNACIONAIS (art. 4º)
+> ```
 >
 > **As 3 pegadinhas mais repetidas pelas bancas:**
-> 1. Trocar **pluralismo político** (fundamento do art. 1º, V) por *"pluripartidarismo"* (que está no art. 17) ou colocá-lo como objetivo do art. 3º.
-> 2. Colocar *"independência nacional"*, *"prevalência dos direitos humanos"* ou *"defesa da paz"* (que são do art. 4º) como fundamentos do art. 1º.
-> 3. No parágrafo único do art. 4º, trocar *"povos da América Latina"* por *"povos da América do Sul"* ou *"Mercosul"*, ou dizer que o Brasil buscará a formação de um *"Estado soberano único latino-americano"* (o texto fala em **comunidade latino-americana de nações**).
+> 1. Trocar <mark style="background:rgba(255,0,0,0.25)">**pluralismo político** (fundamento do art. 1º, V)</mark> por *"pluripartidarismo"* (que está no art. 17) ou colocá-lo como objetivo do art. 3º.
+> 2. Colocar *"independência nacional"*, *"prevalência dos direitos humanos"* ou *"defesa da paz"* (<mark style="background:#fff88f">que são do art. 4º</mark>) como fundamentos do art. 1º.
+> 3. No parágrafo único do art. 4º, trocar *"povos da América Latina"* por *"povos da América do Sul"* ou *"Mercosul"*, ou dizer que o Brasil buscará a formação de um *"Estado soberano único latino-americano"* (o texto fala em <mark style="background:rgba(255,0,0,0.25)">**comunidade latino-americana de nações**</mark>).
 
 ### 2. Princípios Fundamentais
 - [ ] status [dom:: 2] [peso:: 2]
@@ -1015,9 +1167,21 @@ Para que uma Constituição **não seja apenas um símbolo, ela precisa atender
 - **As duas faces da proporcionalidade:** nos mandados constitucionais de criminalização, o legislador fica preso à proibição de **excesso** e à <mark style="background:#fff88f">proibição de **proteção insuficiente**</mark> (Passo Estratégico, PDF 32, p. 80).
 
 > [!tip]- Lupa: Eficácia Horizontal Direta (UBC) vs. Diagonal e os Tratados com Status de Emenda Constitucional
-> **A ideia em uma frase:** no Brasil, os direitos fundamentais aplicam-se **diretamente** às relações entre particulares (**eficácia horizontal imediata** — caso UBC, RE 201.819), e os tratados internacionais de direitos humanos possuem **duplo estatuto**: se aprovados em **2 turnos por 3/5 em cada Casa** (§ 3º), equivalem a **Emenda Constitucional**; se aprovados pelo rito comum (como o Pacto de São José da Costa Rica), têm status **supralegal** (acima das leis, abaixo da CF).
+> **A ideia em uma frase:** no Brasil, os direitos fundamentais aplicam-se <mark style="background:#fff88f">**diretamente** às relações entre particulares</mark> (**eficácia horizontal imediata**, caso UBC, RE 201.819), e os tratados internacionais de direitos humanos possuem **duplo estatuto**.
 >
-> **O erro clássico:** afirmar que o Pacto de São José da Costa Rica tem status de Emenda Constitucional (ele foi aprovado antes da EC 45/2004 pelo rito ordinário, tendo status **supralegal**) ou dizer que a Súmula Vinculante 25 revogou o texto do art. 5º, LXVII, da CF/88 (o texto constitucional continua intacto prevendo o depositário infiel, mas a **legislação infraconstitucional** que regulamentava essa prisão teve sua eficácia **paralisada** pela supralegalidade da CADH).
+> ```text
+> Tratado de direitos humanos: qual rito?
+> ├─ 2 turnos, 3/5 em cada Casa (§ 3º)
+> │    └─ equivale a EMENDA CONSTITUCIONAL
+> └─ rito comum
+>      └─ status SUPRALEGAL
+>         (acima das leis, abaixo da CF)
+>         ex.: Pacto de São José da Costa Rica
+> ```
+>
+> **O erro clássico:**
+> - Afirmar que o Pacto de São José da Costa Rica tem status de Emenda Constitucional. Ele foi aprovado antes da EC 45/2004 pelo rito ordinário, tendo <mark style="background:rgba(255,0,0,0.25)">status **supralegal**</mark>.
+> - Dizer que a Súmula Vinculante 25 revogou o texto do art. 5º, LXVII, da CF/88. O texto constitucional continua intacto prevendo o depositário infiel, mas a **legislação infraconstitucional** que regulamentava essa prisão teve sua eficácia **paralisada** pela supralegalidade da CADH.
 
 > [!quote]- Texto literal: CF/88, art. 5º, *caput* e §§ 1º a 4º, e Súmula Vinculante 25 do STF *(4. Aula 03 - ireitos e garantias fun, pp. 26–44)*
 > Art. 5º Todos são iguais perante a lei, sem distinção de qualquer natureza, garantindo-se <mark>aos brasileiros e aos estrangeiros residentes no País</mark> a inviolabilidade do direito à vida, à liberdade, à igualdade, à segurança e à propriedade, nos termos seguintes: [...]
@@ -1070,11 +1234,16 @@ Para que uma Constituição **não seja apenas um símbolo, ela precisa atender
 
 > [!tip]- Lupa: reserva legal absoluta × relativa × qualificada
 > **Doutrina, sem lastro oficial** (divisão não confirmada em fonte oficial; a atribuição a Alexandre de Moraes veio de busca na internet e não foi conferida na obra).
-> - **Absoluta:** a lei traz sozinha todos os requisitos; não há complemento por ato infralegal.
-> - **Relativa:** a lei fixa só os parâmetros e um ato infralegal (decreto, regulamento) complementa, dentro dos limites da lei.
-> - **Qualificada:** a Constituição exige, além da lei, conteúdo ou finalidade específicos.
-> - Ligação com o Novelino acima: tudo isso é **dentro** da reserva legal, que já é o recorte (lei em sentido estrito); a legalidade continua sendo o gênero.
-> - Exemplo ilustrativo (sem lastro): lei que cria tributo e fixa todos os elementos = reserva absoluta; lei que fixa parâmetros e deixa o detalhe técnico para regulamento = reserva relativa.
+>
+> - **Absoluta:** a lei traz <mark style="background:#fff88f">sozinha todos os requisitos</mark>; não há complemento por ato infralegal.
+> - **Relativa:** a lei fixa só os parâmetros, e <mark style="background:rgba(255,0,0,0.25)">um ato infralegal (decreto, regulamento) complementa</mark>, dentro dos limites da lei.
+> - **Qualificada:** a Constituição exige, além da lei, <span class="g-cond">conteúdo ou finalidade específicos</span>.
+>
+> **Ligação com o Novelino acima:** tudo isso é **dentro** da reserva legal, que já é o recorte (lei em sentido estrito); a legalidade continua sendo o gênero.
+>
+> **Exemplo ilustrativo (sem lastro):**
+> - lei que cria tributo e fixa todos os elementos = reserva absoluta;
+> - lei que fixa parâmetros e deixa o detalhe técnico para regulamento = reserva relativa.
 
 → **Direito à Vida** - art. 5º, caput. Abrange vida intrauterina e extrauterina e o direito a uma vida digna; não é absoluto:
 - STF: possibilidade de aborto de feto anencéfalo.
@@ -1410,8 +1579,13 @@ Para que uma Constituição **não seja apenas um símbolo, ela precisa atender
 
 > [!tip]- Lupa de prova: Tratados de direitos humanos: quórum e hierarquia
 > **O padrão:** a FGV cobrou por conceito (padrão de 1 prova FGV, não confirmado); o heading já tinha caído em 3 prova(s) de outras bancas e tem 1 entrada(s) suas no caderno de erros.
-> **A armadilha:** **(A)** e **(B)** dão força de emenda a todos; **(D)** nega aplicação a todos; **(E)** trata os três como supralegais.
-> **Como resolver:** volte ao trecho da nota: "Tratados e convenções sobre direitos humanos aprovados em cada Casa do Congresso, em dois turnos, por três quintos".
+>
+> **A armadilha:**
+> - **(A)** e **(B)** dão força de emenda a todos;
+> - **(D)** nega aplicação a todos;
+> - **(E)** trata os três como supralegais.
+>
+> **Como resolver:** volte ao trecho da nota: "Tratados e convenções sobre direitos humanos aprovados <mark style="background:#fff88f">em cada Casa do Congresso, em dois turnos, por três quintos</mark>".
 
 > [!example]- Prova anterior: FCC 2026 · ISS Manaus (Gerais) · Q32 (gab. E · preliminar)
 > **Trecho usado:** "A todos, no âmbito judicial e administrativo, são assegurados a razoável duração do processo e os meios que garantam a celeridade de sua tramitação (LXXVIII)."
@@ -1419,9 +1593,13 @@ Para que uma Constituição **não seja apenas um símbolo, ela precisa atender
 > **Lastro:** PDF p. 9 · [[FCC 2026 - ISS Manaus - AFTM (Gerais)#Q32]]
 
 > [!tip]- Lupa de prova: princípio pelo efeito, aplicabilidade imediata
-> **O padrão:** a banca descreve o princípio pelo efeito e pede o dispositivo mais a aplicabilidade (mais de uma prova no heading)
-> **A armadilha:** (C)/(D) "mediata": todo direito fundamental do art. 5º tem aplicação imediata (§ 1º)
-> **Como resolver:** prazo razoável e celeridade = LXXVIII; direitos e garantias fundamentais têm aplicação imediata
+> **O padrão:** a banca descreve o princípio pelo efeito e pede o dispositivo mais a aplicabilidade (mais de uma prova no heading).
+>
+> **A armadilha:** (C)/(D) "mediata": todo direito fundamental do art. 5º tem <mark style="background:rgba(255,0,0,0.25)">aplicação imediata</mark> (§ 1º).
+>
+> **Como resolver:**
+> - prazo razoável e celeridade = LXXVIII;
+> - direitos e garantias fundamentais têm aplicação imediata.
 
 > [!example]- Prova anterior: FCC 2026 · SEFAZ-GO (Básicos) · Q25 (gab. B · preliminar)
 > **Trecho usado:** "Não exige autorização, apenas prévio aviso; fins pacíficos; local aberto ao público, sem atrapalhar reunião avisada antes. Elementos: pluralidade de participantes, tempo (duração limitada), finalidade…"
@@ -1434,9 +1612,18 @@ Para que uma Constituição **não seja apenas um símbolo, ela precisa atender
 > **Lastro:** PDF p. 20 · Q59
 
 > [!tip]- Lupa de prova: art. 5º, XII: a banca mexe no número do inciso e nas condições
-> **O padrão:** a certa copia o art. 5º, XII quase palavra por palavra e os distratores trocam o inciso ou misturam condições de outro inciso (padrão de 1 prova, não confirmado).
-> **A armadilha:** (A) "o sigilo de dados, entre os quais se destacam o sigilo bancário, o sigilo fiscal, o sigilo de dados eleitorais e o sigilo de dados pessoais sensíveis, é direito fundamental previsto no Art. 5º, inciso XIII, [...] e somente pode ser quebrado mediante ordem judicial" (o XIII é trabalho, e a ordem judicial é a exceção só das comunicações telefônicas, "no último caso"); (B) "desastre, flagrante delito, desespero psicossocial e mediante ordem judicial, desde que durante o dia" ("durante o dia" só vale para a determinação judicial, não para desastre ou flagrante); (D) "deixar declarar tal restrição nos atos declaratórios tributários, previstos em lei".
-> **Como resolver:** releia o texto literal do art. 5º, XII (logo acima): dos quatro objetos (correspondência, comunicações telegráficas, dados e comunicações telefônicas), só no último cabe quebra por ordem judicial, para investigação criminal ou instrução processual penal, na forma da lei. Para a alternativa (B), confira o art. 5º, XI: sem consentimento, só por ordem judicial durante o dia; em flagrante, desastre ou socorro, a qualquer hora.
+> **O padrão:** a certa copia o art. 5º, XII quase palavra por palavra, e os distratores trocam o inciso ou misturam condições de outro inciso (padrão de 1 prova, não confirmado).
+>
+> **A armadilha:**
+> - **(A)** "o sigilo de dados, entre os quais se destacam o sigilo bancário, o sigilo fiscal, o sigilo de dados eleitorais e o sigilo de dados pessoais sensíveis, é direito fundamental previsto no Art. 5º, inciso XIII, [...] e somente pode ser quebrado mediante ordem judicial". O XIII é trabalho, e a ordem judicial é a exceção <mark style="background:rgba(255,0,0,0.25)">só das comunicações telefônicas, "no último caso"</mark>.
+> - **(B)** "desastre, flagrante delito, desespero psicossocial e mediante ordem judicial, desde que durante o dia". "Durante o dia" <span class="g-cond">só vale para a determinação judicial</span>, não para desastre ou flagrante.
+> - **(D)** "deixar declarar tal restrição nos atos declaratórios tributários, previstos em lei".
+>
+> **Como resolver:** releia o texto literal do art. 5º, XII (logo acima). São quatro objetos: correspondência, comunicações telegráficas, dados e comunicações telefônicas. Só no último cabe quebra por ordem judicial, para <mark style="background:#fff88f">investigação criminal ou instrução processual penal</mark>, na forma da lei.
+>
+> Para a alternativa (B), confira o art. 5º, XI, sem consentimento:
+> - por ordem judicial, só durante o dia;
+> - em flagrante, desastre ou socorro, a qualquer hora.
 
 > [!info]- Ponte
 > - [[P2 - Direito Tributário#Fiscalização Tributária (arts. 194 a 200 do CTN)]]: sigilo fiscal e intercâmbio de informações, que convivem com a intimidade e o sigilo de dados (X e XII).
@@ -1545,9 +1732,33 @@ Para que uma Constituição **não seja apenas um símbolo, ela precisa atender
   - **Profissão — anuidade de conselho:** <mark style="background:#fff88f">é inconstitucional condicionar inscrição</mark>, segunda via ou renovação da carteira à quitação (meio coercitivo indireto); caso do Conselho Federal de Enfermagem (PDF 32, p. 15–16).
 
 > [!tip]- Lupa: Representação (art. 5º, XXI) vs. Substituição Processual (art. 5º, LXX, e art. 8º, III) e Quebra de Sigilo por CPI vs. Fisco/COAF
-> **A ideia em uma frase:** **Associação em ação ordinária (art. 5º, XXI)** atua por **representação** e **exige autorização expressa dos filiados** (Tema 82); já **Associação em Mandado de Segurança Coletivo (art. 5º, LXX, *b*)** e **Sindicato (art. 8º, III)** atuam por **substituição processual** e **não precisam de autorização** (Súmula 629). Quanto aos sigilos: **interceptação telefônica (escuta)** é **reserva absoluta de jurisdição (só Juiz, e só em matéria criminal)**; já **quebra de dados bancários/fiscais/telefônicos** pode ser feita pelo **Juiz** e por **CPI (federal, estadual ou distrital)**, e a **Receita Federal/Fisco** e o **COAF (UIF)** podem compartilhar relatórios fiscais e financeiros diretamente com o MP sem ordem judicial (Tema 990).
+> **A ideia em uma frase:** na associação e no sindicato, a pergunta é se precisa de autorização dos filiados; no sigilo, é quem pode quebrar.
 >
-> **O erro clássico:** afirmar que CPI pode decretar interceptação telefônica ou busca e apreensão domiciliar (ambas exigem ordem judicial!), ou confundir a **dissolução compulsória** de associação (que exige **decisão judicial transitada em julgado** — inciso XIX) com a **suspensão de atividades** (que exige apenas **decisão judicial**, sem necessidade de trânsito em julgado).
+> ```text
+> QUEM AGE PELOS FILIADOS
+> ├─ associação em ação ordinária
+> │  (art. 5º, XXI)
+> │    └─ REPRESENTAÇÃO: exige autorização
+> │       expressa dos filiados (Tema 82)
+> └─ associação em MS Coletivo (art. 5º,
+>    LXX, b) e sindicato (art. 8º, III)
+>      └─ SUBSTITUIÇÃO PROCESSUAL: não
+>         precisam (Súmula 629)
+>
+> QUEM MEXE NO SIGILO
+> ├─ interceptação telefônica (escuta)
+> │    └─ só Juiz, só em matéria criminal
+> └─ dados bancários/fiscais/telefônicos
+>      └─ Juiz e CPI (federal, estadual
+>         ou distrital)
+> ```
+>
+> - A interceptação telefônica é <mark style="background:#fff88f">**reserva absoluta de jurisdição**</mark>.
+> - A **Receita Federal/Fisco** e o **COAF (UIF)** podem compartilhar relatórios fiscais e financeiros diretamente com o MP <span class="g-cond">sem ordem judicial</span> (Tema 990).
+>
+> **O erro clássico:**
+> - Afirmar que CPI pode decretar interceptação telefônica ou busca e apreensão domiciliar (<mark style="background:rgba(255,0,0,0.25)">ambas exigem ordem judicial</mark>).
+> - Confundir a **dissolução compulsória** de associação (exige **decisão judicial transitada em julgado**, inciso XIX) com a **suspensão de atividades** (exige apenas **decisão judicial**, sem necessidade de trânsito em julgado).
 
 > [!quote]- Texto literal: CF/88, art. 5º, XI, XII, XVI, XIX, XXI, XXIV a XXVI e XXXI, e Súmula 629 do STF *(5. Direitos Individuais e Coletivos, pp. 31–76)*
 > XI – a casa é asilo inviolável do indivíduo, ninguém nela podendo penetrar sem consentimento do morador, <span class="g-cond">salvo em caso de flagrante delito ou desastre</span>, ou para prestar socorro, ou, <mark style="background:rgba(255,0,0,0.25)">durante o dia</mark>, por determinação judicial;
@@ -1731,9 +1942,19 @@ Para que uma Constituição **não seja apenas um símbolo, ela precisa atender
 > **Súmula Vinculante 21:** "<mark>É inconstitucional a exigência de depósito</mark> ou arrolamento prévios de dinheiro ou bens para admissibilidade de recurso administrativo."
 
 > [!tip]- Lupa: Como nunca errar Racismo / Grupos Armados (RA-GA) vs. 3Ts + Hediondos (incisos XLII a XLIV)
-> **A ideia em uma frase:** todos os crimes dos incisos XLII, XLIII e XLIV são **inafiançáveis**, mas **APENAS DOIS são IMPRESCRITÍVEIS** — **RA-GA**: **RA**cismo (XLII, incluindo injúria racial e homofobia/transfobia) e ação de **G**rupos **A**rmados contra a ordem constitucional e o Estado Democrático (XLIV); já os **3Ts + H** (**T**ortura, **T**ráfico, **T**errorismo e **H**ediondos — XLIII) são **PRESCRITÍVEIS** e **insuscetíveis de graça, anistia e indulto**!
+> **A ideia em uma frase:** todos os crimes dos incisos XLII, XLIII e XLIV são **inafiançáveis**, mas <mark style="background:#fff88f">**apenas dois são imprescritíveis**</mark>: **RA-GA**.
 >
-> **O erro clássico:** marcar que tortura, terrorismo, tráfico ou crimes hediondos são imprescritíveis (eles prescrevem!), ou afirmar que o arquivamento do inquérito policial a pedido do MP autoriza a vítima a ajuizar ação penal privada subsidiária da pública (inciso LIX — só cabe em caso de **inércia** do MP).
+> | | **RA-GA** (XLII e XLIV) | **3Ts + H** (XLIII) |
+> | --- | --- | --- |
+> | **Quais** | **RA**cismo (XLII, incluindo injúria racial e homofobia/transfobia) e ação de **G**rupos **A**rmados contra a ordem constitucional e o Estado Democrático (XLIV) | **T**ortura, **T**ráfico, **T**errorismo e **H**ediondos |
+> | **Fiança** | inafiançáveis | inafiançáveis |
+> | **Prescrição** | **IMPRESCRITÍVEIS** | <mark style="background:rgba(255,0,0,0.25)">**PRESCRITÍVEIS**</mark> |
+>
+> Os **3Ts + H** são também **insuscetíveis de graça, anistia e indulto**.
+>
+> **O erro clássico:**
+> - Marcar que tortura, terrorismo, tráfico ou crimes hediondos são imprescritíveis (eles prescrevem).
+> - Afirmar que o arquivamento do inquérito policial a pedido do MP autoriza a vítima a ajuizar ação penal privada subsidiária da pública (inciso LIX: <span class="g-cond">só cabe em caso de **inércia** do MP</span>).
 
 > [!example]- Questões FGV — Garantias processuais e penais e tratados, art. 5º, XXXIV a LXVII e §§ (PDF 4 e 5, cap. 4.3 e 5.3 — 50 questões FGV)
 > - **AL-TO (2024 · Procurador · ID 4001588670 · Gab E · p. 79):** corretas I, II e III: aprovação legislativa prévia como pressuposto (exceto 1824); o Congresso resolve definitivamente sobre tratados gravosos ao patrimônio nacional; assinatura já obriga a não frustrar o objeto do tratado (Convenção de Viena).
@@ -2046,9 +2267,31 @@ resumo tec: (https://www.tecconcursos.com.br/aulas/materias/2/assuntos/378?indic
 > **Súmula 365/STF:** "Pessoa jurídica <mark style="background:rgba(255,0,0,0.25)">não tem legitimidade</mark> para propor ação popular."
 
 > [!tip]- Lupa: Como decidir entre Habeas Data, Mandado de Segurança e Ação Popular em 10 segundos
-> **A ideia em uma frase:** se o pedido é para **conhecer, retificar ou anotar dados sobre a PRÓPRIA pessoa do impetrante** em banco de dados público/governamental (ex.: SINCOR da Receita Federal — Tema 582) após **recusa administrativa**, o remédio é **Habeas Data**; se o pedido é para obter **certidão** (art. 5º, XXXIV, *b*) ou acessar **informações sobre terceiros ou de interesse coletivo/geral** (ex.: gastos de gabinete parlamentar, licitações — art. 5º, XXXIII), o remédio é **Mandado de Segurança**; e se o pedido é feito por um **cidadão (eleitor)** para **anular ato lesivo** ao patrimônio público, moralidade administrativa, meio ambiente ou patrimônio histórico-cultural, é **Ação Popular** (julgada sempre em **1ª instância**).
+> **A ideia em uma frase:** olhe o que o autor pede; o pedido escolhe o remédio.
 >
-> **O erro clássico:** afirmar que todos os remédios constitucionais são gratuitos (só **HC** e **HD** são incondicionalmente gratuitos, e a **Ação Popular** é gratuita salvo comprovada má-fé; **MS** e **MI** têm custas!), ou esquecer que no **MI Coletivo** (Lei 13.300/2016) o **Ministério Público** e a **Defensoria Pública** também são legitimados ativos expressos.
+> ```text
+> O que se pede?
+> ├─ conhecer, retificar ou anotar dados da
+> │  PRÓPRIA pessoa do impetrante, em banco
+> │  público/governamental, após recusa
+> │  administrativa
+> │    └─ HABEAS DATA
+> ├─ certidão (art. 5º, XXXIV, b) ou
+> │  informação sobre terceiros ou de
+> │  interesse coletivo/geral (XXXIII)
+> │    └─ MANDADO DE SEGURANÇA
+> └─ cidadão (eleitor) quer ANULAR ATO
+>    LESIVO
+>      └─ AÇÃO POPULAR
+> ```
+>
+> - **Habeas Data**, exemplo: SINCOR da Receita Federal (Tema 582). Cabe após <span class="g-cond">**recusa administrativa**</span>.
+> - **Mandado de Segurança**, exemplos: gastos de gabinete parlamentar, licitações.
+> - **Ação Popular** protege patrimônio público, moralidade administrativa, meio ambiente ou patrimônio histórico-cultural, e é julgada sempre em **1ª instância**.
+>
+> **O erro clássico:**
+> - Afirmar que todos os remédios constitucionais são gratuitos. <mark style="background:#fff88f">Só **HC** e **HD** são incondicionalmente gratuitos</mark>; a **Ação Popular** é gratuita salvo comprovada má-fé; <mark style="background:rgba(255,0,0,0.25)">**MS** e **MI** têm custas</mark>.
+> - Esquecer que no **MI Coletivo** (Lei 13.300/2016) o **Ministério Público** e a **Defensoria Pública** também são legitimados ativos expressos.
 
 > [!example]- Questões FGV — Ação popular e gratuidade (PDF 5, cap. 5.11 — 12 questões FGV)
 > - **Pref. Caraguatatuba (2024 · Fiscal Municipal · ID 4001739599 · adaptada · Gab Certo · p. 162):** ação popular cabe a qualquer cidadão, nato ou naturalizado, no gozo dos direitos políticos, contra ato lesivo ao patrimônio público, à moralidade, ao meio ambiente e ao patrimônio histórico: certo.
@@ -2136,9 +2379,22 @@ resumo tec: (https://www.tecconcursos.com.br/aulas/materias/2/assuntos/374?indic
 > **Art. 7º** São direitos dos trabalhadores urbanos e rurais, além de outros que visem à melhoria de sua condição social: I – relação de emprego protegida contra despedida arbitrária ou sem justa causa, nos termos de lei complementar, que preverá indenização compensatória, dentre outros direitos; [...] IV – salário mínimo , fixado em lei, nacionalmente unificado [...], sendo vedada sua vinculação para qualquer fim; V – piso salarial proporcional à extensão e à complexidade do trabalho; VI – irredutibilidade do salário, <span class="g-cond">salvo o disposto em convenção ou acordo coletivo</span>; VII – garantia de salário, nunca inferior ao mínimo, para os que percebem remuneração variável; VIII – décimo terceiro salário com base na remuneração integral ou no valor da aposentadoria; [...] XI – participação nos lucros, ou resultados, desvinculada da remuneração, e, excepcionalmente, participação na gestão da empresa, conforme definido em lei; XII – salário-família pago em razão do dependente do trabalhador de baixa renda nos termos da lei; XIII – duração do trabalho normal não superior a 8 (oito) horas diárias e 40 (quarenta) horas semanais, facultada a compensação de horários e a redução da jornada, mediante acordo ou convenção coletiva de trabalho; XIV – jornada de seis horas para o trabalho realizado em turnos ininterruptos de revezamento, <span class="g-cond">salvo negociação coletiva</span>; [...] XVI – remuneração do serviço extraordinário superior, no mínimo, em <span class="g-num">cinqüenta por cento</span> à do normal; XVII – gozo de férias anuais remuneradas com, pelo menos, <span class="g-num">um terço a mais</span> do que o salário normal; XVIII – licença à gestante, sem prejuízo do emprego e do salário, com a duração de <span class="g-prazo">cento e vinte dias</span>; [...] XXV – assistência gratuita aos filhos e dependentes desde o nascimento até 5 (cinco) anos de idade em creches e pré-escolas; [...] XXIX – ação, quanto aos créditos resultantes das relações de trabalho, com <span class="g-prazo">prazo prescricional de cinco anos</span> para os trabalhadores urbanos e rurais, até o limite de <span class="g-prazo">dois anos após a extinção do contrato</span> de trabalho; [...] XXXIII – proibição de trabalho noturno, perigoso ou insalubre a menores de dezoito e de qualquer trabalho a menores de dezesseis anos, <span class="g-cond">salvo na condição de aprendiz</span>, a partir de quatorze anos; XXXIV – igualdade de direitos entre o trabalhador com vínculo empregatício permanente e o trabalhador avulso.
 
 > [!tip]- Lupa: Como memorizar os direitos do art. 7º que NÃO vão para os Servidores Públicos (art. 39, § 3º) nem para os Domésticos (art. 7º, § 1º)
-> **A ideia em uma frase:** o **servidor público ocupante de cargo efetivo (art. 39, § 3º)** **NÃO tem FGTS (III)**, **NÃO tem seguro-desemprego (II)**, **NÃO tem aviso prévio (XXI)**, **NÃO tem piso salarial profissional do inciso V**, **NÃO tem participação nos lucros (XI)** e **NÃO tem adicional de insalubridade/periculosidade constitucional automático (XXIII — depende de lei do ente)**; já o **empregado doméstico (art. 7º, § 1º)** **TEM FGTS, seguro-desemprego, aviso prévio e adicional noturno**, mas **NÃO tem participação nos lucros (XI)**, **piso salarial (V)**, **turnos ininterruptos de 6h (XIV)** nem **adicional de insalubridade/periculosidade/penosidade (XXIII)**.
+> **A ideia em uma frase:** o servidor e o doméstico perdem direitos diferentes do art. 7º; compare linha a linha.
 >
-> **O erro clássico:** esquecer que a assistência gratuita em creches e pré-escolas (art. 7º, XXV, c/c art. 208, IV) vai **até 5 (cinco) anos de idade** (antes da EC 53/2006 era até 6 anos — as bancas adoram colocar "até 6 anos"!), ou trocar as idades do art. 7º, XXXIII (**14 anos** = aprendiz; **16 anos** = trabalho comum; **18 anos** = noturno, perigoso ou insalubre).
+> | Direito (art. 7º) | Servidor de cargo efetivo (art. 39, § 3º) | Doméstico (art. 7º, § 1º) |
+> | --- | --- | --- |
+> | FGTS (III) | <mark style="background:#fff88f">**NÃO**</mark> | **TEM** |
+> | Seguro-desemprego (II) | **NÃO** | **TEM** |
+> | Aviso prévio (XXI) | **NÃO** | **TEM** |
+> | Piso salarial (V) | **NÃO** | **NÃO** |
+> | Participação nos lucros (XI) | **NÃO** | **NÃO** |
+> | Insalubridade/periculosidade (XXIII) | **NÃO** é automático: depende de lei do ente | **NÃO** (nem penosidade) |
+>
+> O doméstico ainda **TEM** adicional noturno e **NÃO tem** turnos ininterruptos de 6h (XIV).
+>
+> **O erro clássico:**
+> - Esquecer que a assistência gratuita em creches e pré-escolas (art. 7º, XXV, c/c art. 208, IV) vai <mark style="background:rgba(255,0,0,0.25)">**até 5 (cinco) anos de idade**</mark>. Antes da EC 53/2006 era até 6 anos, e as bancas adoram colocar "até 6 anos".
+> - Trocar as idades do art. 7º, XXXIII: <span class="g-num">**14 anos** = aprendiz; **16 anos** = trabalho comum; **18 anos** = noturno, perigoso ou insalubre</span>.
 
 - **Atualização EC 141/2026 (publicada em 16/10/2026) e julgados complementares do STF** *(PDF 6, pp. 19, 22–25 e 35)*:
   - **Jornada semanal reduzida de 44h para 40h (art. 7º, XIII — EC 141/2026):** mantidas 8 horas diárias, o limite semanal passa a **40 horas**, com <mark>regra de transição progressiva</mark>: **(I)** a partir de **16/12/2026** (2 meses após 16/10/2026), máximo de **42 horas semanais**; **(II)** a partir de **16/12/2027** (1 ano após 16/12/2026), máximo de **40 horas semanais**. Nesse prazo de 1 ano, convenção ou acordo coletivo podem ampliar a duração diária para distribuir as 42h, respeitado o repouso de 2 dias. Aplica-se aos contratos em vigor **sem redução salarial** (inclusive pisos salariais) e não reduz proporcionalmente jornadas já ≤ 40h.
@@ -2178,14 +2434,29 @@ resumo tec: (https://www.tecconcursos.com.br/aulas/materias/2/assuntos/374?indic
 > II - na data de <mark>sua publicação</mark>, em relação aos demais dispositivos.
 
 > [!tip]- Lupa: Regra de transição da EC 141/2026 (44h → 42h → 40h e 2 dias de repouso)
-> **A ideia em uma frase:** a EC 141/2026 cortou a jornada semanal máxima de 44h para 40h em dois degraus e dobrou o repouso semanal remunerado para 2 dias, sem corte de salário.
+> **A ideia em uma frase:** a EC 141/2026 cortou a jornada semanal máxima de 44h para 40h em <mark style="background:#fff88f">dois degraus</mark> e dobrou o repouso semanal remunerado para 2 dias, sem corte de salário.
 >
-> **O passo a passo (datas de corte a partir da publicação em 16/10/2026):**
-> 1. **16/12/2026 (+2 meses):** entram em vigor a jornada máxima de **42h semanais** e o **repouso semanal remunerado de 2 dias** (um preferencialmente aos domingos).
-> 2. **16/12/2027 (+1 ano sobre 16/12/2026):** cai o teto definitivo para **40h semanais**.
-> 3. **Compensação (§ 2º):** acordo/convenção coletiva pode flexibilizar o repouso desde que haja **pelo menos 1 dia por semana** e **média de 2 dias/semana no mês-calendário**.
+> **O passo a passo (datas de corte a partir da publicação):**
 >
-> **O erro clássico:** achar que as 40h entram imediatamente na publicação da EC 141/2026, que o empregado público com salário ≥ 2,5× teto RGPS perde o controle de jornada (ele fica **fora** da exceção!), ou que o antigo parágrafo único dos domésticos continua sendo "parágrafo único" (virou **§ 1º**).
+> ```text
+> 16/10/2026  publicação
+>     │  +2 meses
+>     ▼
+> 16/12/2026  máximo de 42h semanais
+>     │       + repouso de 2 dias
+>     │  +1 ano
+>     ▼
+> 16/12/2027  teto definitivo:
+>             40h semanais
+> ```
+>
+> - **Repouso semanal remunerado de 2 dias:** um preferencialmente aos domingos.
+> - **Compensação (§ 2º):** acordo/convenção coletiva pode flexibilizar o repouso, desde que haja <span class="g-cond">**pelo menos 1 dia por semana** e **média de 2 dias/semana no mês-calendário**</span>.
+>
+> **O erro clássico:**
+> - Achar que as 40h entram imediatamente na publicação da EC 141/2026 (<mark style="background:rgba(255,0,0,0.25)">só em 16/12/2027</mark>).
+> - Achar que o empregado público com salário ≥ 2,5× teto RGPS perde o controle de jornada (ele fica **fora** da exceção).
+> - Achar que o antigo parágrafo único dos domésticos continua sendo "parágrafo único" (virou **§ 1º**).
 
 > [!info]- Ponte
 > - [[P1 - Direito Constitucional#Dos Servidores Públicos (arts. 39 a 41 da CF/1988)]]: o art. 39, § 3º remete aos incisos do art. 7º aplicáveis aos servidores públicos (e a exceção dos hipersuficientes da EC 141/2026 não alcança empregados públicos).
@@ -2448,9 +2719,16 @@ O quadro antes e depois da EC 131/2023 e o texto literal do art. 12, §§ 4º e 
 - STF, HC 101.269/DF: <mark style="background:rgba(240, 167, 216, 0.55)">não implica disposição de competência legal a delegação, pelo Presidente da República, do ato de expulsão de estrangeiro</mark> ao Ministro de Estado da Justiça — o STF sempre reputou válido o decreto de expulsão firmado por delegação. Cabe ao Judiciário apenas controlar a **legalidade** do ato, não sua oportunidade e conveniência.
 
 > [!tip]- Lupa: O que mudou com a EC 131/2023 na perda da nacionalidade (art. 12, §§ 4º e 5º)
-> **A ideia em uma frase:** desde a **EC 131/2023**, adquirir outra nacionalidade por naturalização voluntária no exterior **NÃO causa mais perda da nacionalidade brasileira**; o brasileiro nato só perde a nacionalidade se fizer **pedido expresso de renúncia** perante autoridade brasileira (e desde que isso **não gere apatridia**), podendo **readquirir sua nacionalidade originária** depois (§ 5º).
+> **A ideia em uma frase:** desde a **EC 131/2023**, adquirir outra nacionalidade por naturalização voluntária no exterior <mark style="background:#fff88f">**NÃO causa mais perda da nacionalidade brasileira**</mark>.
 >
-> **O erro clássico:** cair em alternativa que repete a redação antiga do art. 12, § 4º (falando em *"atividade nociva ao interesse nacional"* ou em *"aquisição de outra nacionalidade, salvo reconhecimento de nacionalidade originária ou imposição para exercício de direitos civis"*), ou esquecer que os cargos de **Ministro do STJ/TST/TSE (advogados)**, **Senador**, **Deputado Federal**, **Governador** e **Prefeito** **NÃO são privativos de brasileiro nato** (só os **Presidentes** da Câmara e do Senado, os Ministros do **STF** e o Ministro de Estado da **Defesa** o são!).
+> **Como o brasileiro nato perde hoje:**
+> 1. Só se fizer **pedido expresso de renúncia** perante autoridade brasileira.
+> 2. E desde que isso <span class="g-cond">**não gere apatridia**</span>.
+> 3. Depois, pode **readquirir sua nacionalidade originária** (§ 5º).
+>
+> **O erro clássico:**
+> - Cair em alternativa que repete a redação antiga do art. 12, § 4º, falando em <mark style="background:rgba(255,0,0,0.25)">*"atividade nociva ao interesse nacional"*</mark> ou em *"aquisição de outra nacionalidade, salvo reconhecimento de nacionalidade originária ou imposição para exercício de direitos civis"*.
+> - Esquecer que os cargos de **Ministro do STJ/TST/TSE (advogados)**, **Senador**, **Deputado Federal**, **Governador** e **Prefeito** **NÃO são privativos de brasileiro nato** (só os **Presidentes** da Câmara e do Senado, os Ministros do **STF** e o Ministro de Estado da **Defesa** o são).
 
 > [!quote]- Texto literal: CF/88, art. 12, §§ 4º e 5º (com a redação da EC 131/2023) *(7. Direitos Sociais e de Nacionalida, pp. 38–42)*
 > § 4º Será declarada a perda da nacionalidade do brasileiro que:
@@ -2473,8 +2751,14 @@ O quadro antes e depois da EC 131/2023 e o texto literal do art. 12, §§ 4º e 
 **A ideia em uma frase:** o idioma oficial é um só (português), os símbolos da República são <mark style="background:#fff88f">quatro</mark> (bandeira, hino, armas e selo nacionais) e os símbolos dos Estados, do DF e dos Municípios são faculdade.
 
 > [!tip]- Lupa: 4 símbolos nacionais fixos, símbolos locais facultativos
-> **A ideia em uma frase:** artigo curto, mas a banca gosta de testar a lista **fechada e literal** do § 1º — são exatamente **4** símbolos da República: **bandeira, hino, armas e selo** nacionais (⚠️ não inclui "brasão" como termo — o texto usa "armas nacionais"). O § 2º é uma **faculdade**, não uma obrigação: Estados/DF/Municípios **podem** ter símbolos próprios (bandeira e hino estaduais/municipais, por exemplo), mas isso não é imposto pela CF.
-> **Um só idioma oficial:** a CF não reconhece línguas indígenas ou de comunidades imigrantes como "co-oficiais" a nível nacional — mas isso não impede que Municípios, por lei própria, oficializem outras línguas em seu território (o que já ocorre em municípios com forte presença indígena ou de colonização alemã/italiana, sem violar o art. 13 — a oficialização municipal soma-se à nacional, não a substitui).
+> **A ideia em uma frase:** artigo curto, mas a banca gosta de testar a lista **fechada e literal** do § 1º.
+>
+> - **§ 1º, os símbolos da República:** são exatamente **4**, <mark style="background:#fff88f">**bandeira, hino, armas e selo** nacionais</mark>. ⚠️ Não inclui "brasão" como termo: o texto usa "armas nacionais".
+> - **§ 2º, os símbolos locais:** é uma **faculdade**, não uma obrigação. Estados/DF/Municípios <mark style="background:rgba(255,0,0,0.25)">**podem** ter símbolos próprios</mark> (bandeira e hino estaduais/municipais, por exemplo), mas isso não é imposto pela CF.
+>
+> **Um só idioma oficial:** a CF não reconhece línguas indígenas ou de comunidades imigrantes como "co-oficiais" a nível nacional.
+>
+> Isso não impede que Municípios, por lei própria, oficializem outras línguas em seu território. Já ocorre em municípios com forte presença indígena ou de colonização alemã/italiana, sem violar o art. 13: a oficialização municipal soma-se à nacional, não a substitui.
 
 > [!quote]- Texto literal: art. 13, caput e §§ 1º e 2º (Planalto)
 > Art. 13. A língua portuguesa é o <mark>idioma oficial</mark> da República Federativa do Brasil.
@@ -2602,16 +2886,41 @@ Em resumo, considerando a substituição ou sucessão para o cargo de titular do
 - **Três situações do § 7º:** impossibilidade de reeleição dos parentes para o cargo do titular; inelegibilidade dos parentes para disputar outros cargos; e <mark style="background:#fff88f">possibilidade de reeleição quando já detentor de mandato</mark>. *(AgR-RESPE 20143, 10/11/2016, citando a CTA 24546)*
 
 > [!tip]- Lupa: quando a inelegibilidade reflexa não pega
-> **A ideia em uma frase:** a regra mira o continuísmo de um grupo familiar no comando do Executivo; por isso ela cede quando o vínculo acaba (morte), quando o mandato nunca foi exercido de fato, ou quando o parente já é titular e quer a reeleição.
+> **A ideia em uma frase:** a regra mira o <mark style="background:#fff88f">continuísmo de um grupo familiar</mark> no comando do Executivo. Por isso ela cede quando o vínculo acaba (morte), quando o mandato nunca foi exercido de fato, ou quando o parente já é titular e quer a reeleição.
 >
 > **O passo a passo** (três perguntas, na ordem):
-> 1. **O vínculo ainda existe e o titular exerceu o mandato?** Morte do titular rompe o vínculo (a SV 18 só vale para divórcio no curso do mandato). Mandato que o prefeito nunca assumiu, nem por um dia, não conta como exercido.
-> 2. **O parente concorre no território do titular a cargo que o § 7º alcança?** Cônjuge e parentes até 2º grau são inelegíveis no território do titular; vale para o cargo dele (sem reeleição) e para outros cargos, e o vice também entra na conta de três mandatos seguidos.
-> 3. **Ele já é titular de mandato e candidato à reeleição?** Então a ressalva final do § 7º o livra, inclusive o suplente que já exercia o mandato havia anos.
+>
+> ```text
+> 1. O vínculo ainda existe e o titular
+>    exerceu o mandato?
+>    ├─ morte do titular → rompe o vínculo
+>    └─ prefeito nunca assumiu, nem por um
+>       dia → não conta como exercido
+>           │
+>           ▼
+> 2. O parente concorre no território do
+>    titular a cargo que o § 7º alcança?
+>    └─ cônjuge e parentes até 2º grau
+>       são inelegíveis ali
+>           │
+>           ▼
+> 3. Ele já é titular de mandato e
+>    candidato à reeleição?
+>    └─ a ressalva final do § 7º o livra
+> ```
+>
+> - **Vínculo:** a SV 18 <span class="g-cond">só vale para divórcio no curso do mandato</span>.
+> - **Alcance:** a inelegibilidade vale para o cargo do titular (sem reeleição) e para outros cargos, e o vice também entra na conta de três mandatos seguidos.
+> - **Reeleição:** a ressalva alcança inclusive o suplente que já exercia o mandato havia anos.
 >
 > *(exemplo ilustrativo, sem lastro: o prefeito de Vila Nova morre no 2º ano do 2º mandato e a filha quer sucedê-lo. A pergunta não é "houve divórcio?", e sim se a morte rompeu o vínculo e o continuísmo, o que os julgados avaliam pela distância até o pleito.)*
 >
-> **O erro clássico:** aplicar a SV 18 também à morte (ela cede justamente aí); tratar mandato nunca exercido como se fosse mandato cumprido; ou esquecer que a ressalva só protege quem já é titular e candidato à reeleição. Os julgados citados da morte trazem sempre o contexto de tempo e ausência de continuísmo.
+> **O erro clássico:**
+> - aplicar a <mark style="background:rgba(255,0,0,0.25)">SV 18 também à morte</mark> (ela cede justamente aí);
+> - tratar mandato nunca exercido como se fosse mandato cumprido;
+> - esquecer que a ressalva só protege quem já é titular e candidato à reeleição.
+>
+> Os julgados citados da morte trazem sempre o contexto de tempo e ausência de continuísmo.
 
 > [!quote]- Texto literal: CF/88, art. 14, §§ 5º a 11, e Súmula Vinculante 18 do STF *(8. Direitos Políticos e Partidos Pol, pp. 18–34)*
 > § 5º O Presidente da República, os Governadores de Estado e do Distrito Federal, os Prefeitos e quem os houver sucedido, ou substituído no curso dos mandatos poderão ser reeleitos <mark style="background:rgba(255,0,0,0.25)">para um único período subseqüente</mark>.
@@ -2760,9 +3069,31 @@ resumo tec: (https://www.tecconcursos.com.br/aulas/materias/2/assuntos/1882?indi
   - **Federações:** a Lei 14.208/2021 é constitucional, com registro no <mark style="background:#fff88f">**mesmo prazo dos partidos**</mark>. As formadas em 2022 podem mudar para as eleições de 2026 <mark style="background:rgba(255,0,0,0.25)">antes dos 4 anos, sem sanção</mark> (PDF 32, p. 110).
 
 > [!tip]- Lupa: Como não cair nas pegadinhas de Perda vs. Suspensão (art. 15) e Fidelidade Partidária / Coligações (art. 17)
-> **A ideia em uma frase:** no **art. 15**, a cassação de direitos políticos é **absolutamente proibida**, e a **improbidade administrativa (V)**, a **condenação criminal transitada em julgado (III)**, a **prisão provisória, durante o recolhimento (III-A, EC 142/2026)** e a **incapacidade civil absoluta (II)** geram apenas **SUSPENSÃO** (só geram **PERDA** o cancelamento judicial definitivo da naturalização e a dupla recusa da escusa de consciência do art. 5º, VIII); já no **art. 17**, **coligações só cabem em eleições MAJORITÁRIAS** (nas proporcionais só cabe **Federação Partidária**, com vínculo mínimo de 4 anos), e a **perda de mandato por infidelidade partidária (§ 6º) só atinge os cargos PROPORCIONAIS** (Deputados e Vereadores — **Senador não perde**!).
+> **A ideia em uma frase:** no **art. 15**, a cassação de direitos políticos é **absolutamente proibida**, e quase tudo ali é suspensão; no **art. 17**, a chave é separar eleição majoritária de proporcional.
 >
-> **O erro clássico:** marcar que a improbidade administrativa causa "perda" dos direitos políticos (causa **suspensão**, enquanto causa **perda** da função pública — art. 37, § 4º!), ou dizer que o partido político adquire personalidade jurídica com o registro no TSE (ele adquire personalidade jurídica de direito privado **no cartório civil** e **depois** registra o estatuto no TSE — art. 17, § 2º).
+> ```text
+> ART. 15: direitos políticos
+> ├─ PERDA
+> │    ├─ cancelamento judicial definitivo
+> │    │  da naturalização
+> │    └─ dupla recusa da escusa de
+> │       consciência (art. 5º, VIII)
+> └─ SUSPENSÃO
+>      ├─ incapacidade civil absoluta (II)
+>      ├─ condenação criminal transitada
+>      │  em julgado (III)
+>      ├─ prisão provisória, durante o
+>      │  recolhimento (III-A, EC 142/2026)
+>      └─ improbidade administrativa (V)
+> ```
+>
+> **Art. 17, partidos:**
+> - **Coligações** <span class="g-cond">só cabem em eleições **MAJORITÁRIAS**</span>; nas proporcionais só cabe **Federação Partidária**, com vínculo mínimo de 4 anos.
+> - A **perda de mandato por infidelidade partidária (§ 6º)** <mark style="background:#fff88f">só atinge os cargos **PROPORCIONAIS**</mark> (Deputados e Vereadores; **Senador não perde**).
+>
+> **O erro clássico:**
+> - Marcar que a improbidade administrativa causa "perda" dos direitos políticos. <mark style="background:rgba(255,0,0,0.25)">Causa **suspensão**</mark>; a **perda** é da função pública (art. 37, § 4º).
+> - Dizer que o partido político adquire personalidade jurídica com o registro no TSE. Ele adquire personalidade jurídica de direito privado **no cartório civil** e **depois** registra o estatuto no TSE (art. 17, § 2º).
 
 > [!quote]- Texto literal: CF/88, art. 17, *caput*, incisos I a IV e §§ 1º a 9º *(8. Direitos Políticos e Partidos Pol, pp. 111–125)*
 > Art. 17. É livre a criação, fusão, incorporação e extinção de partidos políticos, resguardados a soberania nacional, o regime democrático, o pluripartidarismo, os direitos fundamentais da pessoa humana e observados os seguintes preceitos: I – <mark>caráter nacional</mark>; II – <span class="g-cond">proibição de recebimento de recursos financeiros</span> de entidade ou governo estrangeiros ou de subordinação a estes; III – <mark>prestação de contas à Justiça Eleitoral</mark>; IV – <mark>funcionamento parlamentar de acordo com a lei</mark>.
@@ -2842,14 +3173,37 @@ resumo tec: (https://www.tecconcursos.com.br/aulas/materias/2/assuntos/3187?indi
 > III – criar <mark>distinções</mark> entre brasileiros ou preferências entre si.
 
 > [!tip]- Lupa: mexer no território de Estado × de Município
-> **A ideia em uma frase:** a alteração de território sempre passa pela população (plebiscito) e por uma lei. O que muda é **qual lei** e se há **estudo prévio**.
+> **A ideia em uma frase:** a alteração de território sempre passa pela população (plebiscito) e por uma lei. O que muda é <mark style="background:#fff88f">**qual lei** e se há **estudo prévio**</mark>.
 >
 > **Passo a passo:**
-> 1. É **Estado** (§ 3º)? Plebiscito da população diretamente interessada → **Congresso Nacional aprova por lei complementar**. Não há estudo de viabilidade.
-> 2. É **Município** (§ 4º)? Divulgação dos **Estudos de Viabilidade Municipal** → **plebiscito** nas populações dos Municípios envolvidos → **lei estadual**, editada dentro do período que a **lei complementar federal** fixar.
-> 3. *Exemplo ilustrativo (sem lastro):* dois distritos querem se separar do Município A e formar o Município B. A ordem é estudo divulgado → plebiscito → lei estadual, e tudo isso dentro da janela da LC federal. Se a lei estadual sair fora dessa janela, falta um requisito do § 4º.
 >
-> **O erro clássico:** transplantar o "estudo de viabilidade" para o desmembramento de Estado (você errou exatamente isso no CEBRASPE); dizer que a criação de Município é por lei complementar estadual ou por lei federal (é **lei estadual** ordinária, e a LC federal só fixa o **período**); trocar "população diretamente interessada" (§ 3º) por "populações dos Municípios envolvidos" (§ 4º).
+> ```text
+> ESTADO (§ 3º)
+> plebiscito da população
+> diretamente interessada
+>    ▼
+> Congresso Nacional aprova
+> por LEI COMPLEMENTAR
+>
+> MUNICÍPIO (§ 4º)
+> divulgação dos Estudos de
+> Viabilidade Municipal
+>    ▼
+> plebiscito nas populações dos
+> Municípios envolvidos
+>    ▼
+> LEI ESTADUAL, dentro do período que a
+> lei complementar federal fixar
+> ```
+>
+> No caso do Estado, <mark style="background:rgba(255,0,0,0.25)">não há estudo de viabilidade</mark>.
+>
+> *Exemplo ilustrativo (sem lastro):* dois distritos querem se separar do Município A e formar o Município B. A ordem é estudo divulgado → plebiscito → lei estadual, e tudo isso dentro da janela da LC federal. Se a lei estadual sair fora dessa janela, falta um requisito do § 4º.
+>
+> **O erro clássico:**
+> - transplantar o "estudo de viabilidade" para o desmembramento de Estado (você errou exatamente isso no CEBRASPE);
+> - dizer que a criação de Município é por lei complementar estadual ou por lei federal (é **lei estadual** ordinária, e <span class="g-cond">a LC federal só fixa o **período**</span>);
+> - trocar "população diretamente interessada" (§ 3º) por "populações dos Municípios envolvidos" (§ 4º).
 
 > [!info]- Ponte
 > - [[ERRO DIREITO CONSTITUCIONAL]]: seu erro registrado, em que o estudo de viabilidade foi posto como requisito do desmembramento de Estado (§ 3º × § 4º).
@@ -2912,15 +3266,31 @@ Bens da União × bens dos Estados (arts. 20 e 26, p. 24–25 e 28)
 | Licitação com propostas antes da habilitação | <mark style="background:#fff88f">Sim</mark> | competência dos entes para esse procedimento (p. 40) |
 
 > [!tip]- Lupa: de quem é o bem (União × Estado)
-> **A ideia em uma frase:** a União fica com o bem que tem **alcance nacional ou internacional** (fronteira, mais de um Estado, outro país, defesa). O Estado fica com o **resto**, e por isso quase todo inciso do art. 26 é residual ("não pertencentes à União", "não compreendidas entre as da União").
+> **A ideia em uma frase:** a União fica com o bem que tem <mark style="background:#fff88f">**alcance nacional ou internacional**</mark> (fronteira, mais de um Estado, outro país, defesa). O Estado fica com o **resto**, e por isso quase todo inciso do art. 26 é residual ("não pertencentes à União", "não compreendidas entre as da União").
 >
 > **Passo a passo:**
-> 1. O bem aparece no art. 20? Veja se o critério de alcance bate: banha mais de um Estado, faz limite com outro país, fica em zona limítrofe, é indispensável à defesa.
-> 2. Bateu → União. Não bateu → Estado, pelo inciso residual do art. 26.
-> 3. Ilha costeira ou oceânica com **sede de Município** sai da União (ressalvadas as áreas afetadas ao serviço público e à unidade ambiental federal).
-> 4. *Exemplo ilustrativo (sem lastro):* um rio que nasce e morre dentro de um único Estado, fora de terreno da União, não bate nenhum critério do art. 20, III, e fica com o Estado pelo art. 26, I. Se ele cruzar a divisa com outro Estado, passa à União.
 >
-> **O erro clássico:** "as terras devolutas são bens da União" (só as indispensáveis do inciso II; o resto é do Estado); "as águas subterrâneas pertencem à União" (estão no art. 26, I); "toda ilha costeira é da União" (excluem-se as que contêm sede de Município); "a faixa de fronteira tem 150 km" (é **até** 150 km).
+> ```text
+> O bem aparece no art. 20 e o critério
+> de alcance bate?
+>   · banha mais de um Estado
+>   · faz limite com outro país
+>   · fica em zona limítrofe
+>   · é indispensável à defesa
+> ├─ bateu → UNIÃO
+> └─ não bateu → ESTADO, pelo inciso
+>      residual do art. 26
+> ```
+>
+> Ilha costeira ou oceânica com **sede de Município** sai da União (<span class="g-cond">ressalvadas as áreas afetadas ao serviço público e à unidade ambiental federal</span>).
+>
+> *Exemplo ilustrativo (sem lastro):* um rio que nasce e morre dentro de um único Estado, fora de terreno da União, não bate nenhum critério do art. 20, III, e fica com o Estado pelo art. 26, I. Se ele cruzar a divisa com outro Estado, passa à União.
+>
+> **O erro clássico:**
+> - "as terras devolutas são bens da União" (<mark style="background:rgba(255,0,0,0.25)">só as indispensáveis do inciso II</mark>; o resto é do Estado);
+> - "as águas subterrâneas pertencem à União" (estão no art. 26, I);
+> - "toda ilha costeira é da União" (excluem-se as que contêm sede de Município);
+> - "a faixa de fronteira tem 150 km" (é <span class="g-num">**até** 150 km</span>).
 
 **Competência material da União (art. 21)** *(p. 25–26)*
 - É o rol do **fazer**: "Compete à União". Não tem parágrafo de delegação.
@@ -2962,45 +3332,89 @@ Bens da União × bens dos Estados (arts. 20 e 26, p. 24–25 e 28)
 > **Lastro:** PDF p. 8 · [[FGV 2022 - SEFAZ-AM - AFTE (Prova I)#Q35]]
 
 > [!tip]- Lupa de prova: Lei municipal com dois vícios
-> **O padrão:** A FGV dá uma lei municipal e pede quantos e quais vícios ela tem: competência legislativa (matéria privativa da União) e iniciativa (criar órgão e dar atribuições é do Executivo). (padrão de 1 prova FGV estadual, não confirmado)
-> **A armadilha:** Alternativas que veem só um dos vícios ou que dão a lei como válida pelo interesse local.
-> **Como resolver:** Teste a matéria primeiro (art. 22: propaganda comercial é privativa da União) e depois a iniciativa (art. 61, § 1º, II, por simetria).
+> **O padrão:** a FGV dá uma lei municipal e pede quantos e quais vícios ela tem (padrão de 1 prova FGV estadual, não confirmado):
+> - competência legislativa: matéria privativa da União;
+> - iniciativa: criar órgão e dar atribuições é <span class="g-comp">do Executivo</span>.
+>
+> **A armadilha:** alternativas que veem <mark style="background:rgba(255,0,0,0.25)">só um dos vícios</mark> ou que dão a lei como válida pelo interesse local.
+>
+> **Como resolver:**
+> 1. Teste a matéria primeiro (art. 22: propaganda comercial é <mark style="background:#fff88f">privativa da União</mark>).
+> 2. Depois, a iniciativa (art. 61, § 1º, II, por simetria).
 
 > [!tip]- Lupa: arts. 21 × 22 × 23 × 24, qual é qual
-> **A ideia em uma frase:** dois eixos separam os quatro artigos: **fazer × legislar** e **só a União × vários entes**.
+> **A ideia em uma frase:** dois eixos separam os quatro artigos: <mark style="background:#fff88f">**fazer × legislar** e **só a União × vários entes**</mark>.
 >
-> | Art. | Verbo | Quem | Válvula |
-> | --- | --- | --- | --- |
-> | 21 | fazer (material) | só União | nenhuma no texto |
-> | 22 | legislar | só União ("privativamente") | p.ú.: LC autoriza Estados em questões específicas |
-> | 23 | fazer (material) | U + E + DF + **M** | p.ú.: LCs de cooperação |
-> | 24 | legislar | U + E + DF (**sem M**) | §§ 1º–4º: normas gerais × suplementar/plena |
+> ```text
+>               só União     vários entes
+> ─────────────────────────────────────────
+> FAZER         art. 21      art. 23
+> (material)                 U+E+DF+M
 >
-> **Passo a passo:** diante do item, pergunte (1) o verbo é **executar/explorar/manter** ou **legislar sobre**? (2) O tema tem par no outro rol? Os pares mais trocados, todos do texto:
-> - emitir moeda (21, VII) × sistema monetário (22, VI);
-> - manter o serviço postal (21, X) × legislar sobre serviço postal (22, V);
-> - explorar serviços nucleares (21, XXIII) × <mark style="background:rgba(255,0,0,0.25)">atividades nucleares (22, XXVI)</mark>;
-> - organizar e fiscalizar dados pessoais (21, XXVI) × legislar sobre dados pessoais (22, XXX);
-> - direito **processual** (22, I) × **procedimentos** em matéria processual (24, XI);
-> - direito civil, comercial, penal, do trabalho (22, I) × direito **tributário, financeiro, penitenciário, econômico e urbanístico** (24, I);
-> - **seguridade** social (22, XXIII) × **previdência** social (24, XII);
-> - diretrizes e bases da educação (22, XXIV) × educação, cultura, ensino (24, IX);
-> - trânsito e transporte (22, XI) × **educação** para a segurança do trânsito (23, XII);
-> - **proteger** o meio ambiente (23, VI, fazer) × **legislar** sobre proteção do meio ambiente (24, VI);
-> - normas gerais das polícias **militares** (22, XXI) × organização das polícias **civis** (24, XVI).
+> LEGISLAR      art. 22      art. 24
+>               "privativa-  U+E+DF
+>               mente"       (sem M)
+> ```
 >
-> **O erro clássico:** pôr o Município no art. 24 (ele está no 23); chamar de "concorrente" um tema do 22 só porque a redação fala em "normas gerais" (licitação, polícias militares); inverter a válvula de delegação (é o art. 22 que admite LC autorizando os Estados).
+> **A válvula de cada um:**
+> - **21:** nenhuma no texto.
+> - **22:** p.ú., LC autoriza Estados em questões específicas.
+> - **23:** p.ú., LCs de cooperação.
+> - **24:** §§ 1º–4º, normas gerais × suplementar/plena.
+>
+> **Passo a passo:** diante do item, pergunte:
+> 1. O verbo é **executar/explorar/manter** ou **legislar sobre**?
+> 2. O tema tem par no outro rol?
+>
+> **Os pares mais trocados, todos do texto:**
+>
+> | Tema de um lado | × | Tema do outro |
+> | --- | --- | --- |
+> | emitir moeda (21, VII) | × | sistema monetário (22, VI) |
+> | manter o serviço postal (21, X) | × | legislar sobre serviço postal (22, V) |
+> | explorar serviços nucleares (21, XXIII) | × | <mark style="background:rgba(255,0,0,0.25)">atividades nucleares (22, XXVI)</mark> |
+> | organizar e fiscalizar dados pessoais (21, XXVI) | × | legislar sobre dados pessoais (22, XXX) |
+> | direito **processual** (22, I) | × | **procedimentos** em matéria processual (24, XI) |
+> | direito civil, comercial, penal, do trabalho (22, I) | × | direito **tributário, financeiro, penitenciário, econômico e urbanístico** (24, I) |
+> | **seguridade** social (22, XXIII) | × | **previdência** social (24, XII) |
+> | diretrizes e bases da educação (22, XXIV) | × | educação, cultura, ensino (24, IX) |
+> | trânsito e transporte (22, XI) | × | **educação** para a segurança do trânsito (23, XII) |
+> | **proteger** o meio ambiente (23, VI, fazer) | × | **legislar** sobre proteção do meio ambiente (24, VI) |
+> | normas gerais das polícias **militares** (22, XXI) | × | organização das polícias **civis** (24, XVI) |
+>
+> **O erro clássico:**
+> - pôr o Município no art. 24 (<span class="g-comp">ele está no 23</span>);
+> - chamar de "concorrente" um tema do 22 só porque a redação fala em "normas gerais" (licitação, polícias militares);
+> - inverter a válvula de delegação (é o art. 22 que admite LC autorizando os Estados).
 
 > [!tip]- Lupa: a engrenagem do art. 24, §§ 1º a 4º
 > **A ideia em uma frase:** a União dá a moldura (normas gerais) e o Estado preenche. Se a moldura não existe, o Estado faz tudo, até ela chegar.
 >
 > **Passo a passo:**
-> 1. Há lei federal de normas gerais? **Sim** → o Estado só **suplementa** (§§ 1º e 2º).
-> 2. **Não** → o Estado legisla de forma **plena**, para atender a suas peculiaridades (§ 3º).
-> 3. Depois chega a lei federal de normas gerais → a lei estadual **não é revogada**: fica com a **eficácia suspensa** só no que for contrária (§ 4º). O resto continua valendo.
-> 4. *Exemplo ilustrativo (sem lastro):* o Estado edita, em 2020, lei plena sobre juntas comerciais (24, III) por falta de lei federal. Em 2024, sai a lei federal de normas gerais com um prazo diferente. Só o artigo estadual do prazo fica suspenso; os demais seguem eficazes.
 >
-> **O erro clássico:** "a lei federal superveniente **revoga** a lei estadual" (suspende a eficácia); "suspende a lei estadual inteira" (só no que lhe for contrário); "a competência suplementar só existe na falta de lei federal" (o § 2º diz que as normas gerais não a excluem).
+> ```text
+> Há lei federal de normas gerais?
+> ├─ sim → o Estado só SUPLEMENTA
+> │        (§§ 1º e 2º)
+> └─ não → o Estado legisla de forma PLENA,
+>          para atender a suas
+>          peculiaridades (§ 3º)
+>            │
+>            ▼ depois chega a lei federal
+>              de normas gerais
+>          lei estadual com EFICÁCIA
+>          SUSPENSA só no que for
+>          contrária (§ 4º)
+> ```
+>
+> A lei estadual <mark style="background:#fff88f">**não é revogada**</mark>: o resto continua valendo.
+>
+> *Exemplo ilustrativo (sem lastro):* o Estado edita, em 2020, lei plena sobre juntas comerciais (24, III) por falta de lei federal. Em 2024, sai a lei federal de normas gerais com um prazo diferente. Só o artigo estadual do prazo fica suspenso; os demais seguem eficazes.
+>
+> **O erro clássico:**
+> - "a lei federal superveniente **revoga** a lei estadual" (<mark style="background:rgba(255,0,0,0.25)">suspende a eficácia</mark>);
+> - "suspende a lei estadual inteira" (<span class="g-cond">só no que lhe for contrário</span>);
+> - "a competência suplementar só existe na falta de lei federal" (o § 2º diz que as normas gerais não a excluem).
 
 > [!info]- Ponte
 > - [[P2 - Direito Tributário#Espécies de Tributos;]]: a taxa municipal de fiscalização de torres e antenas caiu porque o tema é de competência **privativa** da União (art. 22, IV). É o art. 22 testado na jurisprudência.
@@ -3073,9 +3487,23 @@ Bens da União × bens dos Estados (arts. 20 e 26, p. 24–25 e 28)
 > - **Fiocruz (2010 · Assistente · ID 4001385473 · Gab D · p. 240):** princípio geral da repartição constitucional de competências: **preponderância do interesse**.
 
 > [!tip]- Lupa: quando a lei "de consumidor" vira lei de telecomunicação
-> **A ideia em uma frase:** o Estado protege o cliente, mas não reescreve o serviço que a União regula.
-> **Passo a passo:** (1) veja quem explora o serviço: telefonia e internet são da União; (2) veja o que a lei muda: se altera tarifa, franquia ou obrigação técnica da operadora, invade; (3) se fica só na relação com o cliente e não mexe no contrato de concessão, pode.
-> **O erro clássico:** ler "consumidor" no enunciado e marcar competência concorrente. A multa de fidelidade passou; a franquia de minutos, não.
+> **A ideia em uma frase:** o Estado protege o cliente, mas <mark style="background:#fff88f">não reescreve o serviço que a União regula</mark>.
+>
+> **Passo a passo:**
+> 1. Veja quem explora o serviço: telefonia e internet são da <span class="g-comp">União</span>.
+> 2. Veja o que a lei muda:
+>
+> ```text
+> O que a lei estadual muda?
+> ├─ tarifa, franquia ou obrigação técnica
+> │  da operadora
+> │    └─ invade
+> └─ só a relação com o cliente, sem mexer
+>    no contrato de concessão
+>      └─ pode
+> ```
+>
+> **O erro clássico:** ler "consumidor" no enunciado e marcar <mark style="background:rgba(255,0,0,0.25)">competência concorrente</mark>. A multa de fidelidade passou; a franquia de minutos, não.
 
 > [!example]- Cobrado em prova (FGV, questões do Passo Estratégico, PDF 11)
 > - FGV, TCE-RR 2025 (Auditor) → tema sobre o qual a União legisla: o Estado pode legislar com delegação por **LC** (privativa) ou na **falta de norma geral** (concorrente) (gab. E, p. 41).
@@ -3096,15 +3524,33 @@ Bens da União × bens dos Estados (arts. 20 e 26, p. 24–25 e 28)
 - **§ 1º:** <mark>perde o mandato o Governador que assumir outro cargo ou função na administração pública direta ou indireta</mark>, ressalvada a posse em virtude de **concurso público** e observado o art. 38, I, IV e V. **§ 2º:** subsídios do Governador, do Vice e dos Secretários de Estado fixados por **lei de iniciativa da Assembleia Legislativa**. *(p. 29)*
 
 > [!tip]- Lupa: contar deputados estaduais (art. 27)
-> **A ideia em uma frase:** a regra do triplo vale só até 36 cadeiras. Dali em diante o crescimento é de **um por um**, para Assembleias de Estados grandes não explodirem.
+> **A ideia em uma frase:** a regra do triplo <mark style="background:#fff88f">vale só até 36 cadeiras</mark>. Dali em diante o crescimento é de **um por um**, para Assembleias de Estados grandes não explodirem.
 >
-> **Passo a passo:**
-> 1. Pegue o nº de deputados federais do Estado (F).
-> 2. Se F ≤ 12 → estaduais = **3 × F**. Com F = 12, você chega exatamente a 36.
-> 3. Se F > 12 → estaduais = **36 + (F − 12)**.
-> 4. *Exemplos ilustrativos (sem lastro):* F = 8 → 24. F = 12 → 36. F = 20 → 36 + 8 = 44. F = 39 → 36 + 27 = 63. F = 70 → 36 + 58 = 94.
+> **Passo a passo:** pegue o nº de deputados federais do Estado (F).
 >
-> **O erro clássico:** triplicar tudo (70 × 3 = 210); somar a partir de 36 **todos** os federais (36 + 70); confundir o limite de 75% do subsídio (estadual sobre federal, art. 27, § 2º) com as faixas de 20% a 75% do vereador sobre o estadual (art. 29, VI).
+> ```text
+> F ≤ 12 → estaduais = 3 × F
+> F > 12 → estaduais = 36 + (F − 12)
+> ```
+>
+> Com F = 12, você chega exatamente a 36.
+>
+> *Exemplos ilustrativos (sem lastro):*
+>
+> ```text
+>  F    conta       estaduais
+> ───────────────────────────
+>  8    3 × 8              24
+> 12    3 × 12             36
+> 20    36 +  8            44
+> 39    36 + 27            63
+> 70    36 + 58            94
+> ```
+>
+> **O erro clássico:**
+> - triplicar tudo (<mark style="background:rgba(255,0,0,0.25)">70 × 3 = 210</mark>);
+> - somar a partir de 36 **todos** os federais (36 + 70);
+> - confundir o <span class="g-num">limite de 75% do subsídio</span> (estadual sobre federal, art. 27, § 2º) com as faixas de 20% a 75% do vereador sobre o estadual (art. 29, VI).
 
 > [!quote]- Texto literal: art. 27, caput e § 2º (CF/88 EC 139, p. 28)
 > Art. 27. O número de Deputados à Assembleia Legislativa corresponderá ao <span class="g-num">triplo da representação do Estado na Câmara dos Deputados</span> e, atingido o <span class="g-num">número de trinta e seis</span>, será acrescido de tantos quantos forem os Deputados Federais <span class="g-num">acima de doze</span>.
@@ -3341,11 +3787,37 @@ Teto do subsídio do Vereador (art. 29, VI, p. 30)
 > **A ideia em uma frase:** o 29-A tem dois tetos com dois responsáveis diferentes. Quem **repassa** o dinheiro (Prefeito) responde pelo repasse. Quem **gasta** (Presidente da Câmara) responde pela folha.
 >
 > **Passo a passo:**
-> 1. Teto 1, despesa total do Legislativo: % da receita-base do caput, por faixa de população. Violação no **repasse** (acima do limite, depois do dia 20 ou a menor) → **Prefeito** (§ 2º).
-> 2. Teto 2, folha da Câmara: 70% da **receita da própria Câmara** (§ 1º). Violação → **Presidente da Câmara** (§ 3º).
-> 3. *Exemplo ilustrativo (sem lastro):* Município de 250 mil habitantes, receita-base de R$ 100 mi → teto de 6%, R$ 6 mi para a Câmara. Dentro disso, no máximo 70%, R$ 4,2 mi, com folha. Se o Prefeito repassa R$ 7 mi, o crime é dele; se a Câmara gasta R$ 5 mi com folha, o crime é do Presidente da Câmara.
 >
-> **O erro clássico:** atribuir ao Prefeito o estouro dos 70% (é do Presidente da Câmara); trocar "até o dia vinte" por outro dia; aplicar os 70% sobre a receita do Município (é sobre a receita da Câmara); confundir os 5% do art. 29, VII (remuneração dos Vereadores sobre a receita do Município) com os percentuais do 29-A.
+> ```text
+> TETO 1: despesa total do Legislativo
+> │  % da receita-base do caput, por faixa
+> │  de população
+> └─ violação no REPASSE → PREFEITO (§ 2º)
+>      · acima do limite
+>      · depois do dia 20
+>      · a menor
+>
+> TETO 2: folha da Câmara
+> │  70% da receita da própria Câmara (§ 1º)
+> └─ violação → PRESIDENTE DA CÂMARA (§ 3º)
+> ```
+>
+> *Exemplo ilustrativo (sem lastro):* Município de 250 mil habitantes.
+>
+> ```text
+> receita-base                 R$ 100   mi
+> teto da Câmara (6%)        → R$   6   mi
+> folha (no máximo 70%)      → R$   4,2 mi
+> ```
+>
+> - Se o Prefeito repassa R$ 7 mi, o crime é <span class="g-comp">dele</span>.
+> - Se a Câmara gasta R$ 5 mi com folha, o crime é do <span class="g-comp">Presidente da Câmara</span>.
+>
+> **O erro clássico:**
+> - atribuir ao Prefeito o estouro dos 70% (é do Presidente da Câmara);
+> - trocar "<span class="g-prazo">até o dia vinte</span>" por outro dia;
+> - aplicar os 70% sobre a receita do Município (<mark style="background:rgba(255,0,0,0.25)">é sobre a receita da Câmara</mark>);
+> - confundir os 5% do art. 29, VII (remuneração dos Vereadores sobre a receita do Município) com os percentuais do 29-A.
 
 **Competências dos Municípios (art. 30)** *(p. 31–32)*
 - (I) <mark>legislar sobre assuntos de interesse local</mark>; (II) <mark><mark style="background:rgba(255,0,0,0.25)">suplementar a legislação federal e a estadual no que couber</mark></mark>; (III) instituir e arrecadar seus tributos e aplicar suas rendas, com obrigação de prestar contas e publicar balancetes; (IV) criar, organizar e suprimir **distritos**, observada a legislação estadual; (V) organizar e prestar, diretamente ou sob concessão ou permissão, os serviços públicos de interesse local, incluído o <mark>transporte coletivo, que tem caráter essencial</mark>.
@@ -3380,16 +3852,35 @@ Teto do subsídio do Vereador (art. 29, VI, p. 30)
 - **§ 4º:** <mark>é vedada a criação de Tribunais, Conselhos ou órgãos de Contas Municipais</mark>.
 
 > [!tip]- Lupa: art. 31, quem julga e o que está congelado
-> **A ideia em uma frase:** quem julga as contas do Prefeito é a **Câmara**. O tribunal de contas só **auxilia** com parecer prévio, e o mapa desses órgãos ficou congelado: os que existem ("onde houver") ficam, e novos não podem surgir.
+> **A ideia em uma frase:** quem julga as contas do Prefeito é a <mark style="background:#fff88f">**Câmara**</mark>. O tribunal de contas só **auxilia** com parecer prévio, e o mapa desses órgãos ficou congelado: os que existem ("onde houver") ficam, e novos não podem surgir.
 >
 > **Passo a passo:**
-> 1. O Prefeito presta contas anuais → o órgão de contas competente emite **parecer prévio**.
-> 2. A Câmara julga. O parecer **prevalece**, a menos que **2/3 dos membros** votem contra ele.
-> 3. Paralelamente, as contas ficam **60 dias** abertas a **qualquer contribuinte** (§ 3º).
-> 4. O órgão de contas que auxilia a Câmara é o que já existe (§ 1º, "onde houver"): a CF veda extingui-lo, criá-lo ou instalá-lo (§ 1º) e veda criar novos órgãos municipais de contas (§ 4º).
-> 5. *Exemplo ilustrativo (sem lastro):* Câmara de 15 vereadores. Para derrubar o parecer prévio, são precisos 10 votos. Com 9 votos contra o parecer, ele prevalece.
 >
-> **O erro clássico:** "o Tribunal de Contas julga as contas do Prefeito" (emite parecer; quem julga é a Câmara); "maioria absoluta derruba o parecer" (são 2/3); "o Município pode criar seu Tribunal de Contas" (§ 4º veda); "as contas ficam 30 dias à disposição apenas dos eleitores" (são **60 dias**, para **qualquer contribuinte**).
+> ```text
+> Prefeito presta contas anuais
+>    ▼
+> órgão de contas competente emite
+> PARECER PRÉVIO
+>    ▼
+> CÂMARA julga
+> ├─ 2/3 dos membros contra o parecer
+> │    └─ o parecer cai
+> └─ sem os 2/3
+>      └─ o parecer prevalece
+>
+> Em paralelo (§ 3º): contas abertas por
+> 60 dias a qualquer contribuinte
+> ```
+>
+> **O que está congelado:** o órgão de contas que auxilia a Câmara é o que já existe (§ 1º, "onde houver"). A CF veda extingui-lo, criá-lo ou instalá-lo (§ 1º) e <span class="g-cond">veda criar novos órgãos municipais de contas</span> (§ 4º).
+>
+> *Exemplo ilustrativo (sem lastro):* Câmara de 15 vereadores. Para derrubar o parecer prévio, são precisos 10 votos. Com 9 votos contra o parecer, ele prevalece.
+>
+> **O erro clássico:**
+> - "o Tribunal de Contas julga as contas do Prefeito" (<mark style="background:rgba(255,0,0,0.25)">emite parecer</mark>; quem julga é a Câmara);
+> - "maioria absoluta derruba o parecer" (são <span class="g-num">2/3</span>);
+> - "o Município pode criar seu Tribunal de Contas" (§ 4º veda);
+> - "as contas ficam 30 dias à disposição apenas dos eleitores" (são <span class="g-prazo">**60 dias**</span>, para **qualquer contribuinte**).
 
 > [!quote]- Texto literal: art. 31, caput e § 3º (CF/88 EC 139, p. 32)
 > Art. 31. A fiscalização do Município será exercida pelo Poder Legislativo Municipal, <mark>mediante controle externo</mark>, e pelos sistemas de controle interno do Poder Executivo Municipal, na forma da lei.
@@ -3442,9 +3933,16 @@ Teto do subsídio do Vereador (art. 29, VI, p. 30)
 > **Lastro:** Q22: PDF p. 7 · [[FCC 2026 - SEFAZ-GO - Auditor-Fiscal da Receita Estadual (Básicos)#Q22]] · Q24: PDF p. 15 · Q24
 
 > [!tip]- Lupa de prova: Municípios - Organização e Competências
-> **O padrão:** o caso pede identificar o ente pela expressão "interesse local", que o texto do voto traz sem dizer o nome. (padrão de 1 prova, não confirmado)
-> **A armadilha:** (A) "competência própria do Estado" e (D) "competência suplementar do Estado"; (E) dá ao Município competência para "editar normas gerais".
-> **Como resolver:** interesse local + suplementar a lei federal e estadual é o art. 30, I e II (Município); as normas gerais de licitação são da União (art. 22, XXVII).
+> **O padrão:** o caso pede identificar o ente pela expressão "interesse local", que o texto do voto traz sem dizer o nome (padrão de 1 prova, não confirmado).
+>
+> **A armadilha:**
+> - (A) "competência própria do Estado";
+> - (D) "competência suplementar do Estado";
+> - (E) dá ao Município competência para <mark style="background:rgba(255,0,0,0.25)">"editar normas gerais"</mark>.
+>
+> **Como resolver:**
+> - <mark style="background:#fff88f">interesse local + suplementar a lei federal e estadual</mark> é o art. 30, I e II (Município);
+> - as normas gerais de licitação são da <span class="g-comp">União</span> (art. 22, XXVII).
 
 > [!example]- Prova anterior: IBAM 2026 · Guarulhos (Agente de Fiscalização G) · Q48 (gab. D · oficial)
 > **Trecho usado:** "ordenamento territorial, mediante planejamento e controle do uso, parcelamento e ocupação do solo urbano"
@@ -3465,11 +3963,28 @@ Teto do subsídio do Vereador (art. 29, VI, p. 30)
 (https://www.tecconcursos.com.br/aulas/materias/2/assuntos/357?indice=1&materia=15225)
 
 > [!tip]- Lupa: os três limites à autonomia dos Estados — e o que cada um trava
-> **A ideia em uma frase:** os Estados-membros têm autonomia para se auto-organizar (art. 25), mas essa autonomia não é ilimitada — a doutrina (Pontes de Miranda, difundida por Pedro Lenza) batizou três tipos de princípios constitucionais que a limitam, cada um por uma via diferente.
-> - **Princípios Sensíveis (art. 34, VII, alíneas "a" a "e"):** são os mais graves — seu **descumprimento** pelo Estado autoriza a **intervenção federal** (por isso "sensíveis": tocá-los é como tocar um nervo exposto). São 5: **(a)** forma republicana, sistema representativo e regime democrático; **(b)** direitos da pessoa humana; **(c)** autonomia municipal; **(d)** prestação de contas da administração pública, direta e indireta; **(e)** aplicação do mínimo exigido de receita em saúde e educação. ⚠️ Só existem **5** — decore a lista fechada, a banca gosta de inserir um 6º item falso (ex.: "livre iniciativa" não é princípio sensível).
-> - **Princípios Estabelecidos (ou organizatórios, dispersos por todo o texto):** normas que **organizam a estrutura** dos Estados de forma obrigatória, sem estar reunidas num único artigo — ex.: a exigência de eleição de Governador (art. 28), o teto remuneratório do art. 37, XI, a organização do MP estadual (art. 128). São chamados "estabelecidos" porque **estabelecem** balizas de organização, restringindo a liberdade de auto-organização, mas sem gerar hipótese de intervenção por si só.
-> - **Princípios Extensíveis:** normas organizatórias pensadas originalmente para a **União**, mas que a própria CF **estende** (por simetria) aos Estados e Municípios — ex.: regras do processo legislativo federal (iniciativa de lei, quóruns) aplicadas ao processo legislativo estadual; a estrutura do orçamento (PPA/LDO/LOA) replicada em cada nível federativo.
-> **O erro clássico:** achar que "estabelecidos" e "extensíveis" são a mesma coisa porque ambos não geram intervenção — a diferença é a **origem**: estabelecidos já nascem como regra para os Estados; extensíveis nascem como regra da União e se estendem por decorrência lógica do modelo federativo.
+> **A ideia em uma frase:** os Estados-membros têm autonomia para se auto-organizar (art. 25), mas ela não é ilimitada. A doutrina (Pontes de Miranda, difundida por Pedro Lenza) batizou três tipos de princípios constitucionais que a limitam, cada um por uma via diferente.
+>
+> | Princípio | O que é | Exemplos |
+> | --- | --- | --- |
+> | **Sensíveis** (art. 34, VII, "a" a "e") | os mais graves: o **descumprimento** pelo Estado <mark style="background:#fff88f">autoriza a **intervenção federal**</mark> | a lista fechada abaixo |
+> | **Estabelecidos** (ou organizatórios, dispersos por todo o texto) | **organizam a estrutura** dos Estados de forma obrigatória, sem estar reunidos num único artigo | eleição de Governador (art. 28), teto remuneratório (art. 37, XI), organização do MP estadual (art. 128) |
+> | **Extensíveis** | normas pensadas originalmente para a **União**, que a própria CF **estende** (por simetria) aos Estados e Municípios | processo legislativo federal (iniciativa de lei, quóruns); estrutura do orçamento (PPA/LDO/LOA) em cada nível federativo |
+>
+> **Os 5 sensíveis** (tocá-los é como tocar um nervo exposto):
+> - **(a)** forma republicana, sistema representativo e regime democrático;
+> - **(b)** direitos da pessoa humana;
+> - **(c)** autonomia municipal;
+> - **(d)** prestação de contas da administração pública, direta e indireta;
+> - **(e)** aplicação do mínimo exigido de receita em saúde e educação.
+>
+> ⚠️ <span class="g-cond">Só existem **5**</span>: a banca gosta de inserir um 6º item falso (ex.: "livre iniciativa" não é princípio sensível).
+>
+> **Por que "estabelecidos":** eles **estabelecem** balizas de organização, restringindo a liberdade de auto-organização, mas sem gerar hipótese de intervenção por si só.
+>
+> **O erro clássico:** achar que "estabelecidos" e "extensíveis" são a mesma coisa porque ambos não geram intervenção. A diferença é a <mark style="background:rgba(255,0,0,0.25)">**origem**</mark>:
+> - estabelecidos já nascem como regra para os Estados;
+> - extensíveis nascem como regra da União e se estendem por decorrência lógica do modelo federativo.
 
 ## - Intervenção Federal e Estadual (arts. 34 a 36 da CF/1988);
 - [ ] status [dom:: 2] [peso:: 2]
@@ -3705,26 +4220,54 @@ No caso de **desobediência a ordem ou decisão judiciária** (art. 34, VI), g
 > "A revisão geral anual da remuneração dos servidores públicos depende, <mark style="background:rgba(255,0,0,0.25)">cumulativamente</mark>, de dotação na Lei Orçamentária Anual e de previsão na <mark>Lei de Diretrizes Orçamentárias</mark>."
 
 > [!tip]- Lupa: LIMPE, o teto (XI) e a "escada" salarial que ele cria
-> **A ideia em uma frase:** o caput do art. 37 abre com os **5 princípios expressos** da Administração Pública — mnemônico **LIMPE**: **L**egalidade, **I**mpessoalidade, **M**oralidade, **P**ublicidade, **E**ficiência (este último só desde a EC 19/1998). ⚠️ Eficiência **não estava** no texto original de 1988 — é um acréscimo posterior, ponto clássico de pegadinha histórica.
-> - **Impessoalidade** tem duplo sentido: **(1)** a Administração trata a todos sem favoritismo, e **(2)** os atos são imputados ao **órgão**, não à pessoa do agente (é por isso que o § 1º veda nomes/símbolos de autoridades em publicidade institucional — a publicidade é do órgão, não promoção pessoal).
-> - **Teto remuneratório (XI) — uma "escada" de subtetos:** o teto geral é o **subsídio dos Ministros do STF**. Dentro de cada Estado/DF, porém, há subtetos: no Executivo, o subsídio do **Governador**; no Legislativo, o subsídio dos **Deputados Estaduais/Distritais**; no Judiciário (e, por extensão, MP/Procuradorias/Defensoria), o subsídio dos **Desembargadores do TJ**, limitado a **90,25%** do subsídio dos Ministros do STF. Nos Municípios, o subteto único é o subsídio do **Prefeito**.
-> - **XII — vencimentos do Legislativo/Judiciário não superam o Executivo:** regra de **hierarquia interna** de cada ente, diferente do teto do XI (que é um limite **absoluto**, entre entes).
-> - **XIII — vedação de vinculação/equiparação:** a remuneração de um cargo não pode ser definida "por referência" a outro cargo (ex.: "o servidor X ganha o mesmo que o servidor Y, sempre que o Y tiver reajuste") — cada carreira precisa de lei específica própria (inciso X).
-> - **XXI — licitação:** regra, não exceção — "ressalvados os casos especificados em lei" é a única brecha (dispensa/inexigibilidade, tratadas em lei infraconstitucional, não na própria CF).
-> - **XVIII e XXII — precedência da administração fazendária:** dois dispositivos sobre a mesma ideia em momentos diferentes — o fisco tem prioridade administrativa (XVIII, texto original) e, desde a EC 42/2003, também prioridade de **recursos** e dever de **atuação integrada** entre os fiscos dos diferentes entes (XXII) — é a base constitucional do compartilhamento de cadastros entre Receita Federal, Sefaz estaduais e Secretarias municipais de Fazenda.
+> **A ideia em uma frase:** o caput do art. 37 abre com os **5 princípios expressos** da Administração Pública, mnemônico **LIMPE**: **L**egalidade, **I**mpessoalidade, **M**oralidade, **P**ublicidade, **E**ficiência.
+>
+> ⚠️ Eficiência <mark style="background:rgba(255,0,0,0.25)">**não estava** no texto original de 1988</mark>: só entrou com a EC 19/1998, ponto clássico de pegadinha histórica.
+>
+> **Impessoalidade tem duplo sentido:**
+> - **(1)** a Administração trata a todos sem favoritismo;
+> - **(2)** os atos são imputados ao **órgão**, não à pessoa do agente. É por isso que o § 1º veda nomes/símbolos de autoridades em publicidade institucional: a publicidade é do órgão, não promoção pessoal.
+>
+> **Teto remuneratório (XI), uma "escada" de subtetos:**
+>
+> ```text
+> TETO GERAL: subsídio dos Ministros do STF
+> ├─ ESTADO/DF
+> │    ├─ Executivo → Governador
+> │    ├─ Legislativo → Deputados
+> │    │    Estaduais/Distritais
+> │    └─ Judiciário (e, por extensão, MP/
+> │       Procuradorias/Defensoria)
+> │         └─ Desembargadores do TJ, até
+> │            90,25% dos Ministros do STF
+> └─ MUNICÍPIO
+>      └─ subteto único → Prefeito
+> ```
+>
+> **Os outros incisos:**
+> - **XII:** vencimentos do Legislativo/Judiciário não superam o Executivo. É regra de **hierarquia interna** de cada ente, diferente do teto do XI (<mark style="background:#fff88f">limite **absoluto**, entre entes</mark>).
+> - **XIII, vedação de vinculação/equiparação:** a remuneração de um cargo não pode ser definida "por referência" a outro cargo (ex.: "o servidor X ganha o mesmo que o servidor Y, sempre que o Y tiver reajuste"). Cada carreira precisa de lei específica própria (inciso X).
+> - **XXI, licitação:** regra, não exceção. "Ressalvados os casos especificados em lei" é a <span class="g-cond">única brecha</span> (dispensa/inexigibilidade, tratadas em lei infraconstitucional, não na própria CF).
+>
+> **Precedência da administração fazendária**, a mesma ideia em dois momentos:
+> - **XVIII** (texto original): o fisco tem prioridade administrativa.
+> - **XXII** (desde a EC 42/2003): também prioridade de **recursos** e dever de **atuação integrada** entre os fiscos dos diferentes entes. É a base constitucional do compartilhamento de cadastros entre Receita Federal, Sefaz estaduais e Secretarias municipais de Fazenda.
 
 > [!tip]- Lupa: teto remuneratório (art. 37, XI), os §§ 9º a 12
 > **A ideia em uma frase:** o inciso XI cria o teto, e os §§ 9º a 12 dizem quem mais entra nele, o que fica de fora e como Estados e DF podem trocar os subtetos por um limite único.
 >
 > **Passo a passo:**
-> 1. *Quem entra além dos agentes do inciso XI:* as empresas públicas e sociedades de economia mista, e suas subsidiárias, que receberem recursos dos entes para pagar despesas de pessoal ou de custeio em geral (§ 9º).
-> 2. *Proventos com remuneração:* é vedada a percepção simultânea de proventos de aposentadoria do art. 40 (ou dos arts. 42 e 142) com remuneração de cargo, emprego ou função pública, salvo cargos acumuláveis, eletivos e em comissão de livre nomeação (§ 10).
-> 3. *O que fica fora do teto:* apenas as parcelas de caráter indenizatório expressamente previstas em lei ordinária nacional, aprovada pelo Congresso Nacional e aplicada a todos os Poderes e órgãos autônomos (§ 11).
-> 4. *Subteto único:* Estados e DF podem fixar, por emenda às respectivas Constituições e Lei Orgânica, como limite único, o subsídio dos Desembargadores do TJ, limitado a 90,25% do subsídio dos Ministros do STF; o § 12 não se aplica aos subsídios dos Deputados Estaduais e Distritais nem dos Vereadores.
+> 1. **Quem entra além dos agentes do inciso XI (§ 9º):** as empresas públicas e sociedades de economia mista, e suas subsidiárias, <mark style="background:#fff88f">que receberem recursos dos entes</mark> para pagar despesas de pessoal ou de custeio em geral.
+> 2. **Proventos com remuneração (§ 10):** é vedada a percepção simultânea de proventos de aposentadoria do art. 40 (ou dos arts. 42 e 142) com remuneração de cargo, emprego ou função pública, <span class="g-cond">salvo cargos acumuláveis, eletivos e em comissão de livre nomeação</span>.
+> 3. **O que fica fora do teto (§ 11):** apenas as parcelas de caráter indenizatório expressamente previstas em <mark style="background:rgba(255,0,0,0.25)">lei ordinária nacional</mark>, aprovada pelo Congresso Nacional e aplicada a todos os Poderes e órgãos autônomos.
+> 4. **Subteto único (§ 12):** Estados e DF podem fixar, por emenda às respectivas Constituições e Lei Orgânica, como limite único, o subsídio dos Desembargadores do TJ, limitado a <span class="g-num">90,25%</span> do subsídio dos Ministros do STF. Não se aplica aos subsídios dos Deputados Estaduais e Distritais nem dos Vereadores.
 >
 > *Exemplo ilustrativo (sem lastro):* uma sociedade de economia mista estadual que depende de recursos do Tesouro para pagar a folha não pode pagar a um diretor acima do teto do inciso XI (§ 9º).
 >
-> **O erro clássico:** dizer que a estatal nunca se submete ao teto (o § 9º submete a que recebe recursos para pessoal ou custeio); tratar qualquer verba como fora do teto (só a indenizatória prevista em lei nacional, § 11); estender o limite único do § 12 aos Vereadores e Deputados, ou aos Municípios (nos Municípios o limite do inciso XI é o subsídio do Prefeito).
+> **O erro clássico:**
+> - dizer que a estatal nunca se submete ao teto (o § 9º submete a que recebe recursos para pessoal ou custeio);
+> - tratar qualquer verba como fora do teto (só a indenizatória prevista em lei nacional, § 11);
+> - estender o limite único do § 12 aos Vereadores e Deputados, ou aos Municípios (nos Municípios o limite do inciso XI é o subsídio do Prefeito).
 
 > [!example]- Prova anterior: FGV 2023 · SEFAZ-MG (Gerais) · Q18 (gab. B · oficial)
 > **Trecho usado:** "XIII - é vedada a vinculação ou equiparação de quaisquer espécies remuneratórias para o efeito de remuneração de pessoal do serviço público;"
@@ -3732,9 +4275,11 @@ No caso de **desobediência a ordem ou decisão judiciária** (art. 34, VI), g
 > **Lastro:** PDF p. 5 · [[FGV 2023 - SEFAZ-MG - AFRE Tributação (Gerais)#Q18]]
 
 > [!tip]- Lupa de prova: Vinculação remuneratória
-> **O padrão:** Caso de lei que amarra a remuneração de um agente à de outro, com a pergunta 'constitucional ou não'. (padrão de 1 prova FGV estadual, não confirmado)
-> **A armadilha:** Alternativas que dão a lei como válida pelo teto (art. 37, XI) ou pela irredutibilidade, que não tratam de vinculação.
-> **Como resolver:** Lembre do art. 37, XIII: vincular ou equiparar espécies remuneratórias é vedado.
+> **O padrão:** caso de lei que amarra a remuneração de um agente à de outro, com a pergunta 'constitucional ou não' (padrão de 1 prova FGV estadual, não confirmado).
+>
+> **A armadilha:** alternativas que dão a lei como válida pelo teto (art. 37, XI) ou pela irredutibilidade, que <mark style="background:rgba(255,0,0,0.25)">não tratam de vinculação</mark>.
+>
+> **Como resolver:** lembre do art. 37, XIII: vincular ou equiparar espécies remuneratórias é <mark style="background:#fff88f">vedado</mark>.
 
 > [!example]- Cobrado em prova (FGV, questões do Passo Estratégico, PDF 12)
 > - FGV, TCE-PA 2024 (Auditor) → princípio implícito que limita a autotutela e embasa o fato consumado: **segurança jurídica** (gab. C, p. 47).
@@ -3745,9 +4290,15 @@ No caso de **desobediência a ordem ou decisão judiciária** (art. 34, VI), g
 > **Lastro:** PDF p. 8 · [[FCC 2026 - ISS Manaus - AFTM (Gerais)#Q30]]
 
 > [!tip]- Lupa de prova: art. 37, XVIII: precedência do fisco
-> **O padrão:** o inciso XVIII volta como a alternativa certa entre trocas de outros incisos do art. 37 (mais de uma prova no heading)
-> **A armadilha:** (C) junta funções de confiança e cargos em comissão no mesmo percentual mínimo; (E) diz que a vedação de acumular não alcança cargo político
-> **Como resolver:** XVIII: precedência da administração fazendária; V: funções de confiança só para efetivos, cargos em comissão com percentual mínimo de carreira
+> **O padrão:** o inciso XVIII volta como a alternativa certa entre trocas de outros incisos do art. 37 (mais de uma prova no heading).
+>
+> **A armadilha:**
+> - (C) junta funções de confiança e cargos em comissão no mesmo percentual mínimo;
+> - (E) diz que a vedação de acumular não alcança cargo político.
+>
+> **Como resolver:**
+> - **XVIII:** <mark style="background:#fff88f">precedência da administração fazendária</mark>;
+> - **V:** funções de confiança <mark style="background:rgba(255,0,0,0.25)">só para efetivos</mark>; cargos em comissão com percentual mínimo de carreira.
 
 > [!example]- Prova anterior: IBAM 2026 · Guarulhos (Agente de Fiscalização G) · Q34 (gab. E · oficial)
 > **Trecho usado:** "o caput do art. 37 abre com os 5 princípios expressos da Administração Pública — mnemônico LIMPE"
@@ -3765,9 +4316,18 @@ No caso de **desobediência a ordem ou decisão judiciária** (art. 34, VI), g
 > **Lastro:** PDF p. 28 · Q53
 
 > [!tip]- Lupa de prova: o que cada princípio do caput significa
-> **O padrão:** pergunta o sentido de um princípio do art. 37, caput (aqui, legalidade) e as demais alternativas põem em outros princípios um conteúdo que não é o deles; a São Vicente Q53 também pedia associar afirmações a princípios (padrão de 2 provas, não confirmado).
-> **A armadilha:** (E) "o princípio da eficiência, relacionado à imprescindibilidade de se agir em conformidade com a lei e com normas de conduta e boas práticas, retrata o compliance" (é conteúdo de legalidade posto na eficiência); (D) moralidade "unindo-se ao princípio da boa-fé objetiva e ao princípio da vulnerabilidade"; (C) "o princípio da reserva legal administrativa sobrepõe-se ao princípio da igualdade".
-> **Como resolver:** recite os cinco do caput (LIMPE: Legalidade, Impessoalidade, Moralidade, Publicidade, Eficiência; a eficiência entrou pela EC 19/1998) e desconfie de alternativa que coloque um princípio fora do caput ou o sentido de um princípio em outro. O sentido da legalidade que a certa descreve (particular faz o que a lei não veda; administrador só o que a lei autoriza) não está neste heading da nota; o art. 5º, II tem texto literal na seção de direitos individuais desta nota.
+> **O padrão:** pergunta o sentido de um princípio do art. 37, caput (aqui, legalidade), e as demais alternativas põem em outros princípios um conteúdo que não é o deles. A São Vicente Q53 também pedia associar afirmações a princípios (padrão de 2 provas, não confirmado).
+>
+> **A armadilha:**
+> - (E) "o princípio da eficiência, relacionado à imprescindibilidade de se agir em conformidade com a lei e com normas de conduta e boas práticas, retrata o compliance": é <mark style="background:rgba(255,0,0,0.25)">conteúdo de legalidade posto na eficiência</mark>.
+> - (D) moralidade "unindo-se ao princípio da boa-fé objetiva e ao princípio da vulnerabilidade".
+> - (C) "o princípio da reserva legal administrativa sobrepõe-se ao princípio da igualdade".
+>
+> **Como resolver:**
+> 1. Recite os cinco do caput, LIMPE: Legalidade, Impessoalidade, Moralidade, Publicidade, Eficiência (a eficiência entrou pela EC 19/1998).
+> 2. Desconfie de alternativa que coloque um princípio fora do caput ou o sentido de um princípio em outro.
+>
+> **O sentido da legalidade que a certa descreve:** particular faz o que a lei não veda; <mark style="background:#fff88f">administrador só o que a lei autoriza</mark>. Isso não está neste heading da nota; o art. 5º, II tem texto literal na seção de direitos individuais desta nota.
 
 > [!info]- Ponte
 > - [[P1 - Direito Constitucional#Agentes Públicos e Concurso Público (art. 37)]] e [[P1 - Direito Constitucional#Acumulação Remunerada de Cargos, Empregos e Funções (art. 37, XVI e XVII)]]: concurso, incisos XVI e XVII e perda do cargo, já resumidos, agora com o texto literal dos incisos ao lado.
@@ -3886,17 +4446,38 @@ No caso de **desobediência a ordem ou decisão judiciária** (art. 34, VI), g
 7. Controle jurisdicional: O STF tem exercido controle sobre a criação indiscriminada de cargos em comissão, exigindo que haja justificativa plausível para sua existência e que suas atribuições sejam compatíveis com a natureza do cargo.
 
 > [!tip]- Lupa: art. 41, perder o cargo, reintegração e disponibilidade
-> **A ideia em uma frase:** a estabilidade protege o servidor efetivo contra demissão fora das três hipóteses do § 1º, e o art. 41 prevê o que acontece se a demissão for anulada (§ 2º) ou se o cargo acabar (§ 3º).
+> **A ideia em uma frase:** a estabilidade protege o servidor efetivo contra demissão <mark style="background:#fff88f">fora das três hipóteses do § 1º</mark>, e o art. 41 prevê o que acontece se a demissão for anulada (§ 2º) ou se o cargo acabar (§ 3º).
 >
-> **Passo a passo:**
-> 1. *Adquirir:* cargo de provimento efetivo, concurso público, três anos de efetivo exercício e avaliação especial de desempenho por comissão (caput e § 4º).
-> 2. *Perder:* só por sentença judicial transitada em julgado, por processo administrativo com ampla defesa ou por avaliação periódica de desempenho na forma de lei complementar, com ampla defesa (§ 1º, I a III).
-> 3. *Demissão anulada por sentença:* o servidor é reintegrado; quem ocupava a vaga, se estável, volta ao cargo de origem sem indenização, é aproveitado em outro cargo ou fica em disponibilidade com remuneração proporcional ao tempo de serviço (§ 2º).
-> 4. *Cargo extinto ou declarado desnecessário:* disponibilidade com remuneração proporcional ao tempo de serviço, até o adequado aproveitamento em outro cargo (§ 3º).
+> **Adquirir (caput e § 4º):** cargo de provimento efetivo, concurso público, <span class="g-prazo">três anos de efetivo exercício</span> e avaliação especial de desempenho por comissão.
+>
+> ```text
+> PERDER O CARGO: só por (§ 1º)
+> ├─ sentença judicial transitada em
+> │  julgado (I)
+> ├─ processo administrativo com ampla
+> │  defesa (II)
+> └─ avaliação periódica de desempenho, na
+>    forma de LC, com ampla defesa (III)
+>
+> DEMISSÃO ANULADA POR SENTENÇA (§ 2º)
+> ├─ o servidor é reintegrado
+> └─ quem ocupava a vaga, se estável:
+>      ├─ volta ao cargo de origem, sem
+>      │  indenização, ou
+>      ├─ é aproveitado em outro cargo, ou
+>      └─ fica em disponibilidade
+> ```
+>
+> **Cargo extinto ou declarado desnecessário (§ 3º):** disponibilidade até o adequado aproveitamento em outro cargo.
+>
+> Nos dois casos (§§ 2º e 3º), a disponibilidade tem remuneração <mark style="background:rgba(255,0,0,0.25)">proporcional ao tempo de serviço</mark>.
 >
 > *Exemplo ilustrativo (sem lastro):* um estável é demitido por PAD e a Justiça anula a demissão. Ele volta ao cargo (§ 2º); quem tinha sido nomeado para a vaga, se estável, é reconduzido, aproveitado em outro cargo ou posto em disponibilidade.
 >
-> **O erro clássico:** dizer que o estável só perde o cargo por sentença ou por processo administrativo e esquecer a avaliação periódica de desempenho (§ 1º, III), que foi o item que você errou no CEBRASPE; tratar a disponibilidade como remuneração integral (é proporcional ao tempo de serviço); e trocar os três anos de exercício por outro prazo.
+> **O erro clássico:**
+> - dizer que o estável só perde o cargo por sentença ou por processo administrativo e esquecer a avaliação periódica de desempenho (§ 1º, III), que foi o item que você errou no CEBRASPE;
+> - tratar a disponibilidade como remuneração integral;
+> - trocar os três anos de exercício por outro prazo.
 
 > [!quote]- Texto literal: art. 38, caput e incisos I a V (CF/88 EC 139, p. 37)
 > Art. 38. Ao servidor público da administração direta, autárquica e fundacional, no exercício de mandato eletivo, aplicam-se as seguintes disposições:
@@ -3964,7 +4545,12 @@ No caso de **desobediência a ordem ou decisão judiciária** (art. 34, VI), g
 
 > [!tip]- Lupa de prova: Servidor efetivo eleito para cargo municipal (art. 38 da CF)
 > **O padrão:** a FGV cobrou por literalidade (padrão de 1 prova FGV, não confirmado); o heading já tinha caído em 3 prova(s) de outras bancas e tem 2 entrada(s) suas no caderno de erros.
-> **A armadilha:** **(A)** dispensa o afastamento no Executivo; **(B)** e **(C)** negam a opção; **(D)** diz que o Vereador é **sempre** afastado.
+>
+> **A armadilha:**
+> - **(A)** dispensa o afastamento no Executivo;
+> - **(B)** e **(C)** negam a opção;
+> - **(D)** diz que o Vereador é <mark style="background:rgba(255,0,0,0.25)">**sempre** afastado</mark>.
+>
 > **Como resolver:** volte ao trecho da nota: "Mandato eletivo do servidor (art. 38)".
 
 > [!example]- Prova anterior: FGV 2023 · RFB Analista (Específicos) · Q9 (gab. A · oficial)
@@ -3974,8 +4560,10 @@ No caso de **desobediência a ordem ou decisão judiciária** (art. 34, VI), g
 
 > [!tip]- Lupa de prova: Vedação à incorporação de função/cargo em comissão (art. 39, § 9º)
 > **O padrão:** ATRFB 2023 Q9, literalidade do art. 39, § 9º (EC 103/2019); esta regra só apareceu aqui até agora (padrão de 1 prova, não confirmado). O heading dos servidores tem 5 provas, as outras sobre outros pontos.
-> **A armadilha:** Admitir incorporação mediante lei complementar, lei ordinária ou previsão no regime jurídico da categoria.
-> **Como resolver:** O art. 39, § 9º proíbe expressamente a incorporação de vantagens temporárias ou de função/comissão à remuneração do cargo efetivo — sem exceção legal.
+>
+> **A armadilha:** admitir incorporação mediante <mark style="background:rgba(255,0,0,0.25)">lei complementar, lei ordinária ou previsão no regime jurídico</mark> da categoria.
+>
+> **Como resolver:** o art. 39, § 9º proíbe expressamente a incorporação de vantagens temporárias ou de função/comissão à remuneração do cargo efetivo, <mark style="background:#fff88f">sem exceção legal</mark>.
 
 > [!example]- Questões FGV — Servidores públicos: regime, subsídio, incorporação e estabilidade, arts. 39 e 41 (PDF 11, cap. 11.10 — 15 questões FGV)
 > - **TRF-1 (2024 · Técnico · ID 4001782374 · Gab D · p. 103):** incorporação de função de confiança ou cargo em comissão à remuneração permanente: **vedada** tanto para efetivos quanto para comissionados (art. 39, § 9º, EC 103/2019).
@@ -4008,9 +4596,22 @@ No caso de **desobediência a ordem ou decisão judiciária** (art. 34, VI), g
 > **Lastro:** PDF p. 14 · Q41
 
 > [!tip]- Lupa de prova: mandato eletivo do servidor: só o inciso III pede compatibilidade de horários
-> **O padrão:** pede a exceção sobre o art. 38 e quatro alternativas repetem os incisos V, II, IV e I quase palavra por palavra; a errada mexe só no inciso do Vereador (padrão de 1 prova, não confirmado).
-> **A armadilha:** (D) "Investido no mandato de Vereador, o servidor público perceberá as vantagens de seu cargo, emprego ou função, somada à do cargo eletivo, mas sem direito a férias e 13º (décimo terceiro) salário cumulativamente" — tira a condição "havendo compatibilidade de horários" e põe uma restrição a férias e 13º que o inciso não traz.
-> **Como resolver:** confronte cada alternativa com o texto literal do art. 38 (logo acima): o Vereador só acumula as vantagens do cargo com a remuneração do mandato havendo compatibilidade de horários; sem ela, aplica-se a regra do Prefeito (inciso II: afasta-se do cargo e pode optar pela remuneração).
+> **O padrão:** pede a exceção sobre o art. 38, e quatro alternativas repetem os incisos V, II, IV e I quase palavra por palavra; a errada mexe só no inciso do Vereador (padrão de 1 prova, não confirmado).
+>
+> **A armadilha:** (D) "Investido no mandato de Vereador, o servidor público perceberá as vantagens de seu cargo, emprego ou função, somada à do cargo eletivo, mas sem direito a férias e 13º (décimo terceiro) salário cumulativamente".
+> - Tira a condição <mark style="background:rgba(255,0,0,0.25)">"havendo compatibilidade de horários"</mark>.
+> - Põe uma restrição a férias e 13º que o inciso não traz.
+>
+> **Como resolver:** confronte cada alternativa com o texto literal do art. 38 (logo acima).
+>
+> ```text
+> Vereador: há compatibilidade de horários?
+> ├─ sim → acumula as vantagens do cargo com
+> │        a remuneração do mandato
+> └─ não → regra do Prefeito (inciso II):
+>          afasta-se do cargo e pode optar
+>          pela remuneração
+> ```
 
 > [!example]- Prova anterior: IBAM 2026 · Guarulhos (Agente de Fiscalização G) · Q24 (gab. B · oficial)
 > **Trecho usado:** "O estável só perde o cargo por sentença judicial transitada em julgado, processo administrativo com ampla defesa"
@@ -4232,9 +4833,15 @@ O RPPS dos servidores titulares de cargos efetivos tem caráter <mark>contributi
 > **Lastro:** PDF p. 9 · [[FCC 2026 - ISS Manaus - AFTM (Gerais)#Q31]]
 
 > [!tip]- Lupa de prova: professor + cargo de qualquer natureza
-> **O padrão:** a FCC cobrou a redação nova do art. 37, XVI, "b", e cruzou com o subteto municipal (padrão de 1 prova, não confirmado)
-> **A armadilha:** (C) "lícita, desde que o outro cargo seja de natureza técnico-científica" e (D) "observados… o subsídio dos Ministros do Supremo"
-> **Como resolver:** EC 138/2025: professor + outro de qualquer natureza; teto no Município = subsídio do Prefeito (art. 37, XI)
+> **O padrão:** a FCC cobrou a redação nova do art. 37, XVI, "b", e cruzou com o subteto municipal (padrão de 1 prova, não confirmado).
+>
+> **A armadilha:**
+> - (C) "lícita, desde que o outro cargo seja de natureza técnico-científica";
+> - (D) "observados… o subsídio dos Ministros do Supremo".
+>
+> **Como resolver:**
+> - EC 138/2025: professor + outro <mark style="background:#fff88f">de qualquer natureza</mark>;
+> - teto no Município = <mark style="background:rgba(255,0,0,0.25)">subsídio do Prefeito</mark> (art. 37, XI).
 
 > [!example]- Questões FGV — Acumulação remunerada de cargos, empregos e funções, art. 37, XVI e XVII (PDF 11, cap. 11.10 — 10 questões FGV)
 > - **TRF-1 (2024 · Analista · ID 4001787887 · Gab A · p. 99):** emprego em SEM econômica não dependente + outro cargo técnico: **vedada a acumulação** de dois cargos técnicos (a vedação alcança SEM mesmo não dependente, art. 37, XVII).
@@ -4278,9 +4885,29 @@ O RPPS dos servidores titulares de cargos efetivos tem caráter <mark>contributi
 > **Tema 777 (RE 842.846):** "O Estado <mark>responde, objetivamente</mark>, pelos atos dos tabeliães e registradores oficiais que, no exercício de suas funções, causem dano a terceiros, assentado o dever de regresso contra o responsável, <span class="g-cond">nos casos de dolo ou culpa</span>, sob pena de improbidade administrativa."
 
 > [!tip]- Lupa: A Teoria da Dupla Garantia (Tema 940), Prescrição no Art. 37, § 5º (Tema 897) e Acumulação Lícita de Professor (EC 138/2025)
-> **A ideia em uma frase:** **(1)** na responsabilidade civil do art. 37, § 6º, a vítima **NÃO pode processar diretamente o servidor público** (nem em litisconsórcio com o Estado), devendo processar **apenas o Estado ou a concessionária** (**Teoria da Dupla Garantia — Tema 940**); **(2)** no art. 37, § 5º, **só é imprescritível** o ressarcimento ao erário decorrente de **ato DOLOSO tipificado na Lei de Improbidade Administrativa (Tema 897)** — ilícito civil (Tema 666) e acórdão de Tribunal de Contas (Tema 899) **prescrevem**!; e **(3)** no art. 37, XVI, *b* (**EC 138/2025**), o cargo de professor acumula com **outro de QUALQUER NATUREZA** (não precisa mais ser técnico ou científico!), incidindo o teto remuneratório sobre **cada vínculo isoladamente** (Temas 377 e 384).
+> **A ideia em uma frase:** são três regras do art. 37 num bloco só: quem a vítima processa, o que não prescreve e com o que o professor acumula.
 >
-> **O erro clássico:** afirmar que a vítima pode escolher entre processar o Estado (objetivamente) ou o agente público causador do dano (subjetivamente) — o STF vedou a ação direta contra o agente público no **Tema 940** —, ou dizer que a concessionária de serviço público responde subjetivamente perante terceiros não usuários (ela responde **objetivamente** tanto perante usuários quanto perante não usuários — **Tema 130**).
+> **1. Responsabilidade civil (§ 6º), Teoria da Dupla Garantia (Tema 940):** a vítima <mark style="background:#fff88f">**NÃO pode processar diretamente o servidor público**</mark> (nem em litisconsórcio com o Estado). Deve processar **apenas o Estado ou a concessionária**.
+>
+> **2. Ressarcimento ao erário (§ 5º):**
+>
+> ```text
+> De onde vem o ressarcimento?
+> ├─ ato DOLOSO tipificado na Lei de
+> │  Improbidade Administrativa (Tema 897)
+> │    └─ IMPRESCRITÍVEL (só este)
+> ├─ ilícito civil (Tema 666)
+> │    └─ prescreve
+> └─ acórdão de Tribunal de Contas
+>    (Tema 899)
+>      └─ prescreve
+> ```
+>
+> **3. Acumulação (XVI, *b*, EC 138/2025):** o cargo de professor acumula com **outro de QUALQUER NATUREZA** (<span class="g-cond">não precisa mais ser técnico ou científico</span>). O teto remuneratório incide sobre **cada vínculo isoladamente** (Temas 377 e 384).
+>
+> **O erro clássico:**
+> - Afirmar que a vítima pode escolher entre processar o Estado (objetivamente) ou o agente público causador do dano (subjetivamente). O STF vedou a ação direta contra o agente público no **Tema 940**.
+> - Dizer que a concessionária de serviço público responde subjetivamente perante terceiros não usuários. Ela responde <mark style="background:rgba(255,0,0,0.25)">**objetivamente** tanto perante usuários quanto perante não usuários</mark> (**Tema 130**).
 
 > [!example]- Questões FGV — Responsabilidade civil do Estado, art. 37, § 6º (PDF 11, cap. 11.10 — 10 questões FGV)
 > - **PC-MG (2025 · Delegado · ID 4001946029 · Gab E · p. 88):** vítima baleada em operação policial com **perícia inconclusiva** sobre a origem do disparo (STF, Tema 1.237): **Estado responde objetivamente** (teoria do risco administrativo).
@@ -4321,12 +4948,23 @@ Complementando o comentário do amigo: **Como será externalizada essa competê
 **Deliberação (art. 47):** salvo regra diferente na CF, decide a maioria dos votos, presente a maioria absoluta dos membros.
 
 > [!tip]- Lupa: proporcional × majoritário, e o piso/teto que a banca sempre testa
-> **A ideia em uma frase:** as duas Casas representam coisas diferentes, e é por isso que usam sistemas eleitorais diferentes — a Câmara representa **o povo** (por isso proporcional ao tamanho da população de cada Estado) e o Senado representa **os Estados como entes federados** (por isso todos têm o mesmo número de cadeiras, 3, independentemente do tamanho).
-> - **Câmara — sistema proporcional, com piso e teto por Estado:** mínimo de **8** e máximo de **70** Deputados por Estado/DF, <mark style="background:rgba(255,0,0,0.25)">fixado por **lei complementar**</mark> — o número total não está na CF (é a famosa "cláusula de barreira demográfica", que faz Estados populosos como SP nunca terem representação estritamente proporcional à população, e Estados pequenos nunca ficarem abaixo de 8).
-> - **Território:** elege sempre **4 Deputados fixos**, **nenhum Senador** — Território não é ente federativo, não participa do pacto federativo representado pelo Senado.
-> - **Senado — sistema majoritário, 3 por Estado/DF, mandato de 8 anos** (o dobro do Deputado, que é 4 anos) — renovação **alternada de 1/3 e 2/3** a cada 4 anos (nunca todos de uma vez, o que dá mais estabilidade à Casa). Cada Senador tem **2 suplentes**.
-> - **Legislatura × mandato:** legislatura é o período de **4 anos** do Congresso como um todo (equivale a 1 mandato de Deputado, mas a **metade** de 1 mandato de Senador — daí por que a "legislatura" e o "mandato do Senador" nunca coincidem em duração).
-> - **Quórum do art. 47** é a regra **residual**: presença mínima de **maioria absoluta**, decisão por **maioria simples** dos presentes — só se aplica quando a CF não exigir quórum especial (2/3, 3/5 etc.) para aquela matéria específica.
+> **A ideia em uma frase:** as duas Casas representam coisas diferentes, e é por isso que usam sistemas eleitorais diferentes.
+>
+> | | Câmara | Senado |
+> | --- | --- | --- |
+> | **Representa** | **o povo** | **os Estados como entes federados** |
+> | **Sistema** | proporcional à população de cada Estado | majoritário |
+> | **Cadeiras por Estado/DF** | mínimo de **8**, máximo de **70** | <span class="g-num">**3**</span>, independentemente do tamanho |
+> | **Território** | **4 Deputados fixos** | **nenhum Senador** |
+> | **Mandato** | 4 anos | **8 anos** (o dobro) |
+> | **Renovação** | | **alternada de 1/3 e 2/3** a cada 4 anos |
+> | **Suplentes** | | **2** por Senador |
+>
+> - **Piso e teto da Câmara:** o número é <mark style="background:rgba(255,0,0,0.25)">fixado por **lei complementar**</mark>; o total não está na CF. É a famosa "cláusula de barreira demográfica": Estados populosos como SP nunca têm representação estritamente proporcional à população, e Estados pequenos nunca ficam abaixo de 8.
+> - **Território:** não é ente federativo, não participa do pacto federativo representado pelo Senado.
+> - **Renovação do Senado:** nunca todos de uma vez, o que dá mais estabilidade à Casa.
+> - **Legislatura × mandato:** legislatura é o período de <span class="g-prazo">**4 anos**</span> do Congresso como um todo. Equivale a 1 mandato de Deputado, mas à **metade** de 1 mandato de Senador; daí por que a "legislatura" e o "mandato do Senador" nunca coincidem em duração.
+> - **Quórum do art. 47:** é a regra **residual**. Presença mínima de **maioria absoluta**, decisão por <mark style="background:#fff88f">**maioria simples** dos presentes</mark>. Só se aplica quando a CF não exigir quórum especial (2/3, 3/5 etc.) para aquela matéria específica.
 
 > [!quote]- Texto literal: arts. 44 a 47 (Planalto)
 > Art. 44. O Poder Legislativo é exercido pelo Congresso Nacional, que se compõe da Câmara dos Deputados e do Senado Federal. Parágrafo único. Cada legislatura terá a duração de quatro anos.
@@ -4452,8 +5090,34 @@ Complementando o comentário do amigo: **Como será externalizada essa competê
 | V | eleger membros do Conselho da República |
 
 > [!tip]- Lupa: "autorizar" (Câmara) × "processar e julgar" (Senado) — a dupla que nunca se confunde
-> **A ideia em uma frase:** no rito de crime de responsabilidade do Presidente, a Câmara é o **juízo de admissibilidade** e o Senado é o **juízo de mérito** — a Câmara não julga, só **autoriza** (por 2/3) que o processo seja instaurado; quem efetivamente **processa e julga** é o Senado (art. 52, I), já detalhado no heading acima. ⚠️ Esse 2/3 é da Câmara **toda** (não é maioria absoluta, é quórum qualificado).
-> **Inciso II — tomada de contas por omissão do Executivo:** só existe se o Presidente **não apresentar** suas contas ao Congresso dentro do prazo (60 dias da abertura da sessão legislativa) — na hipótese normal (contas apresentadas em dia), quem aprecia é o **TCU** por parecer prévio (art. 71, I) e quem julga é o Congresso; a Câmara só "toma as contas" (função de cobrança/suprimento) na hipótese excepcional de omissão.
+> **A ideia em uma frase:** no rito de crime de responsabilidade do Presidente, a Câmara é o **juízo de admissibilidade** e o Senado é o **juízo de mérito**.
+>
+> ```text
+> CÂMARA: juízo de admissibilidade
+> │  só AUTORIZA, por 2/3, que o processo
+> │  seja instaurado
+> ▼
+> SENADO: juízo de mérito
+>    PROCESSA E JULGA (art. 52, I)
+> ```
+>
+> A Câmara <mark style="background:#fff88f">não julga, só **autoriza**</mark>; o papel do Senado já está detalhado no heading acima. ⚠️ Esse 2/3 é da Câmara **toda** (<mark style="background:rgba(255,0,0,0.25)">não é maioria absoluta, é quórum qualificado</mark>).
+>
+> **Inciso II, tomada de contas por omissão do Executivo:**
+>
+> ```text
+> O Presidente apresentou as contas ao
+> Congresso no prazo (60 dias da abertura
+> da sessão legislativa)?
+> ├─ sim (hipótese normal)
+> │    ├─ TCU aprecia: parecer prévio
+> │    │  (art. 71, I)
+> │    └─ Congresso julga
+> └─ não (hipótese excepcional de omissão)
+>      └─ Câmara "toma as contas"
+> ```
+>
+> No inciso II, a Câmara <span class="g-cond">só "toma as contas" na omissão</span>: é função de cobrança/suprimento.
 
 > [!quote]- Texto literal: art. 51, caput e incisos I a V (Planalto)
 > Art. 51. <span class="g-comp">Compete privativamente à Câmara dos Deputados</span>: I - autorizar, por <span class="g-num">dois terços de seus membros</span>, a instauração de processo contra o Presidente e o Vice-Presidente da República e os Ministros de Estado; II - proceder à tomada de contas do Presidente da República, quando não apresentadas ao Congresso Nacional dentro de <span class="g-prazo">sessenta dias após a abertura da sessão legislativa</span>; III - elaborar seu regimento interno; IV - dispor sobre sua organização, funcionamento, polícia, criação, transformação ou extinção dos cargos, empregos e funções de seus serviços, e a <mark>iniciativa de lei para fixação da respectiva remuneração</mark>, observados os parâmetros estabelecidos na lei de diretrizes orçamentárias; V - eleger membros do Conselho da República, nos termos do art. 89, VII.
@@ -4526,18 +5190,55 @@ O Senado atua como o "**Conselho de Administração**" das finanças da Federaç
 
 > [!tip]- Lupa: imunidade material × formal, e a "sustação" que a EC 35/2001 criou
 > **A ideia em uma frase:** o art. 53 tem **duas imunidades diferentes**, e a banca adora testar a confusão entre elas.
-> - **Imunidade material (caput):** o parlamentar **nunca responde**, civil ou penalmente, por opinião/palavra/voto — não é isenção temporária, é **exclusão definitiva** da responsabilidade por aquele ato de fala. ⚠️ O STF exige nexo com o **exercício do mandato** — fora desse nexo (ex.: uma ofensa pessoal sem relação com a atuação parlamentar), não há imunidade.
-> - **Imunidade formal — prisão (§ 2º):** desde a diplomação, só pode ser presos em **flagrante de crime inafiançável**; nesse caso, os autos vão em 24h à Casa, que decide por **maioria** se mantém a prisão.
-> - **Imunidade formal — processo (§§ 3º-4º), pós-EC 35/2001:** o modelo mudou — **não existe mais licença prévia da Casa para processar**. O STF recebe a denúncia normalmente e **avisa** a Casa; é a Casa que pode, por iniciativa de **partido político** e voto da **maioria**, **sustar** o andamento (não "impedir de começar", e sim "paralisar o que já começou"), dentro do prazo improrrogável de **45 dias**. Se a Casa não se manifestar nesse prazo, o processo **segue seu curso normal** no STF.
-> - **Foro por prerrogativa de função:** desde a **expedição do diploma** (não da posse) — outro detalhe cobrado por antecipação de data.
-> - **§ 6º — sigilo de fonte parlamentar:** não precisa testemunhar sobre informação recebida/prestada no exercício do mandato, nem revelar quem lhe deu ou recebeu a informação — proteção equivalente ao sigilo profissional.
+>
+> **Imunidade material (caput):** o parlamentar <mark style="background:#fff88f">**nunca responde**, civil ou penalmente, por opinião/palavra/voto</mark>. Não é isenção temporária, é **exclusão definitiva** da responsabilidade por aquele ato de fala. ⚠️ O STF exige nexo com o **exercício do mandato**: fora desse nexo (ex.: uma ofensa pessoal sem relação com a atuação parlamentar), não há imunidade.
+>
+> **Imunidade formal:**
+>
+> ```text
+> PRISÃO (§ 2º), desde a diplomação
+> só em flagrante de crime inafiançável
+>    ▼ autos à Casa em 24h
+> Casa decide por maioria se mantém
+>
+> PROCESSO (§§ 3º-4º), pós-EC 35/2001
+> STF recebe a denúncia e avisa a Casa
+>    ▼ iniciativa de partido político
+> Casa pode SUSTAR, por voto da maioria,
+> no prazo improrrogável de 45 dias
+>    └─ não se manifestou no prazo
+>         └─ o processo segue no STF
+> ```
+>
+> O modelo do processo mudou: <mark style="background:rgba(255,0,0,0.25)">**não existe mais licença prévia da Casa para processar**</mark>. Sustar não é "impedir de começar", e sim "paralisar o que já começou".
+>
+> **Outros detalhes cobrados:**
+> - **Foro por prerrogativa de função:** desde a <span class="g-prazo">**expedição do diploma** (não da posse)</span>, outro detalhe cobrado por antecipação de data.
+> - **§ 6º, sigilo de fonte parlamentar:** não precisa testemunhar sobre informação recebida/prestada no exercício do mandato, nem revelar quem lhe deu ou recebeu a informação. Proteção equivalente ao sigilo profissional.
 
 > [!tip]- Lupa: quem decide a perda do mandato — o critério que separa os dois grupos
-> **A ideia em uma frase:** o art. 55 lista 6 hipóteses de perda de mandato, mas o § 2º e o § 3º dividem em dois procedimentos **totalmente diferentes**, e o critério é: **há juízo de mérito/valoração a fazer, ou é só constatar um fato objetivo?**
-> - **Incisos I, II e VI (quebra de decoro, infração às incompatibilidades, condenação criminal transitada em julgado) — decide o Plenário da Casa**, por **maioria absoluta**, mediante provocação da Mesa ou de partido político, com ampla defesa. Aqui há **juízo político/deliberativo**.
-> - **Incisos III, IV e V (falta a 1/3 das sessões, perda/suspensão de direitos políticos, decretação pela Justiça Eleitoral) — <mark style="background:rgba(255,0,0,0.25)">a Mesa apenas declara</mark>**, de ofício, porque são fatos **já certificados** por outro órgão ou objetivamente verificáveis — não há decisão de mérito a tomar, só reconhecer o que já ocorreu.
-> ⚠️ **Pegadinha:** condenação criminal transitada em julgado (VI) parece "fato objetivo" como os do § 3º, mas a CF a colocou no grupo do **§ 2º** — mesmo com sentença definitiva, ainda passa pelo crivo político do Plenário da Casa (não é automática a perda, precisa de deliberação da Câmara/Senado).
-> **Renúncia sob suspeita (§ 4º):** se o parlamentar renuncia depois de já estar em processo que pode levar à perda do mandato, a renúncia **não produz efeito imediato** — fica suspensa até a Casa concluir o julgamento (evita "renunciar pra escapar" da sanção formal, embora o mandato já se perca de todo jeito).
+> **A ideia em uma frase:** o art. 55 lista 6 hipóteses de perda de mandato, mas o § 2º e o § 3º as dividem em dois procedimentos **totalmente diferentes**. O critério é: **há juízo de mérito/valoração a fazer, ou é só constatar um fato objetivo?**
+>
+> ```text
+> PLENÁRIO DA CASA DECIDE (§ 2º)
+> ├─ infração às incompatibilidades (I)
+> ├─ quebra de decoro (II)
+> └─ condenação criminal transitada em
+>    julgado (VI)
+>
+> MESA APENAS DECLARA, de ofício (§ 3º)
+> ├─ falta a 1/3 das sessões (III)
+> ├─ perda/suspensão de direitos
+> │  políticos (IV)
+> └─ decretação pela Justiça Eleitoral (V)
+> ```
+>
+> - **Plenário:** decide por <span class="g-num">**maioria absoluta**</span>, mediante provocação da Mesa ou de partido político, com ampla defesa. Aqui há **juízo político/deliberativo**.
+> - **Mesa:** <mark style="background:rgba(255,0,0,0.25)">**apenas declara**</mark>, porque são fatos **já certificados** por outro órgão ou objetivamente verificáveis. Não há decisão de mérito a tomar, só reconhecer o que já ocorreu.
+>
+> ⚠️ **Pegadinha:** condenação criminal transitada em julgado (VI) parece "fato objetivo" como os do § 3º, mas a CF a colocou no grupo do **§ 2º**. Mesmo com sentença definitiva, ainda passa pelo crivo político do Plenário da Casa (<mark style="background:#fff88f">não é automática a perda</mark>, precisa de deliberação da Câmara/Senado).
+>
+> **Renúncia sob suspeita (§ 4º):** se o parlamentar renuncia depois de já estar em processo que pode levar à perda do mandato, a renúncia **não produz efeito imediato**: fica suspensa até a Casa concluir o julgamento (evita "renunciar pra escapar" da sanção formal, embora o mandato já se perca de todo jeito).
 
 > [!quote]- Texto literal: art. 53, caput e §§ 1º a 8º (redação da EC nº 35/2001, Planalto)
 > Art. 53. Os Deputados e Senadores são <mark>invioláveis, civil e penalmente</mark>, por quaisquer de suas opiniões, palavras e votos.
@@ -4587,12 +5288,34 @@ O Senado atua como o "**Conselho de Administração**" das finanças da Federaç
 
 > [!tip]- Lupa: sessão legislativa × legislatura × reunião — três palavras, três durações
 > **A ideia em uma frase:** não confundir os três períodos.
-> - **Legislatura:** 4 anos (art. 44, parágrafo único) — o "mandato" da Câmara/Senado como colegiado.
-> - **Sessão legislativa:** 1 ano, dividida em **dois períodos**: **2/fev a 17/jul** e **1º/ago a 22/dez** — dentro de uma legislatura de 4 anos, há 4 sessões legislativas **ordinárias**.
-> - **Recesso:** os intervalos entre os períodos (18/jul a 31/jul, e 23/dez a 1º/fev) — é quando pode haver convocação **extraordinária**.
-> - **A trava do § 2º:** a sessão legislativa **não pode ser interrompida** (ou seja, não entra em recesso) **sem que a LDO tenha sido votada** — trava para forçar o Congresso a não "sair de férias" deixando o orçamento do ano seguinte sem diretrizes.
-> - **Sessão conjunta (§ 3º) — as 4 hipóteses "clássicas" do caput, mais outras espalhadas na CF:** inaugurar a sessão legislativa, regimento comum, posse do PR/VPR, e **deliberar sobre veto**. ⚠️ Uma 5ª hipótese, fora do art. 57, é a **votação do orçamento** (PPA/LDO/LOA, via a Comissão Mista do art. 166) — mas a votação final de cada casa é separada; no **veto** (IV) a sessão também é conjunta, mas a rejeição exige **maioria absoluta dos Deputados e maioria absoluta dos Senadores**, apuradas por Casa.
-> - **Convocação extraordinária — quem pode e o que muda:** pelo Presidente do Senado (só nas 4 hipóteses gravíssimas do inciso I: defesa, intervenção, sítio, posse) ou pelo Presidente da República/Presidentes das Casas/maioria dos membros (inciso II, urgência ou interesse público relevante) — mas essa segunda via **sempre precisa** de aprovação por maioria absoluta de cada Casa. Na extraordinária, só se vota a matéria da convocação — **exceto** MPs em vigor, que entram automaticamente na pauta (§ 8º).
+>
+> ```text
+> LEGISLATURA: 4 anos (art. 44, p. único)
+> └─ 4 sessões legislativas ordinárias
+>
+> SESSÃO LEGISLATIVA: 1 ano
+> ├─ 2/fev a 17/jul    1º período
+> ├─ 18/jul a 31/jul   recesso
+> ├─ 1º/ago a 22/dez   2º período
+> └─ 23/dez a 1º/fev   recesso
+> ```
+>
+> - **Legislatura:** o "mandato" da Câmara/Senado como colegiado.
+> - **Recesso:** é quando pode haver convocação **extraordinária**.
+> - **A trava do § 2º:** a sessão legislativa <mark style="background:#fff88f">**não pode ser interrompida** sem que a LDO tenha sido votada</mark> (ou seja, não entra em recesso). Força o Congresso a não "sair de férias" deixando o orçamento do ano seguinte sem diretrizes.
+>
+> **Sessão conjunta (§ 3º), as 4 hipóteses "clássicas" do caput:**
+> 1. inaugurar a sessão legislativa;
+> 2. regimento comum;
+> 3. posse do PR/VPR;
+> 4. **deliberar sobre veto** (IV): a sessão é conjunta, mas a rejeição exige <mark style="background:rgba(255,0,0,0.25)">**maioria absoluta dos Deputados e maioria absoluta dos Senadores**</mark>, apuradas por Casa.
+>
+> ⚠️ Há outras espalhadas na CF. Uma 5ª hipótese, fora do art. 57, é a **votação do orçamento** (PPA/LDO/LOA, via a Comissão Mista do art. 166), mas a votação final de cada casa é separada.
+>
+> **Convocação extraordinária, quem pode e o que muda:**
+> - **Inciso I:** <span class="g-comp">Presidente do Senado</span>, só nas 4 hipóteses gravíssimas (defesa, intervenção, sítio, posse).
+> - **Inciso II:** Presidente da República/Presidentes das Casas/maioria dos membros, por urgência ou interesse público relevante. Essa segunda via <span class="g-cond">**sempre precisa** de aprovação por maioria absoluta de cada Casa</span>.
+> - **Pauta:** só se vota a matéria da convocação, **exceto** MPs em vigor, que entram automaticamente (§ 8º).
 
 > [!quote]- Texto literal: art. 57, caput e §§ 1º a 8º (redação da EC nº 50/2006, Planalto)
 > Art. 57. O Congresso Nacional reunir-se-á, anualmente, na Capital Federal, de <span class="g-prazo">2 de fevereiro a 17 de julho</span> e de <span class="g-prazo">1º de agosto a 22 de dezembro</span>.
@@ -4629,12 +5352,38 @@ O Senado atua como o "**Conselho de Administração**" das finanças da Federaç
   - <mark>Magistrado não pode ser intimado</mark> para explicar **ato jurisdicional** (separação de poderes).
 
 > [!tip]- Lupa: CPI — os três requisitos que travam toda questão de prova
-> **A ideia em uma frase:** a CPI é o instrumento mais cobrado desse artigo, e a banca testa exatamente os **três requisitos cumulativos** do § 3º: **(1)** requerimento de **1/3** dos membros (da Casa isolada ou do Congresso, se conjunta); **(2)** **fato determinado** (não pode investigar "tudo sobre o governo", precisa de objeto específico); **(3)** **prazo certo** (tem data para acabar, ainda que prorrogável dentro da legislatura).
-> - **"Poderes de investigação próprios das autoridades judiciais":** a CPI pode quebrar sigilo bancário/fiscal/telefônico (dados, não o conteúdo das ligações — interceptação exige autorização judicial), convocar e conduzir coercitivamente testemunhas, requisitar documentos. **Não pode:** determinar prisão (salvo flagrante), busca e apreensão domiciliar, ou qualquer medida que a própria CF reserva **exclusivamente** ao Judiciário (cláusula de reserva jurisdicional).
-> - **Destino das conclusões:** vão ao **Ministério Público**, que decide se promove a responsabilidade civil/criminal — a CPI **não pune**, ela **apura e relata**; quem processa é o MP (ou outro órgão competente, se for o caso).
-> - **§ 1º — proporcionalidade partidária:** vale tanto para as **Mesas** quanto para **cada Comissão** — inclusive a CPI. É por isso que a composição de uma CPI não pode ser manipulada para excluir a oposição, sob pena de violar esse parágrafo (o STF já garantiu, em MS, o direito de bancada minoritária de ter representação proporcional em CPI).
-> - **§ 2º, I — poder terminativo das comissões:** algumas matérias podem ser decididas **só na comissão**, sem ir ao Plenário — mas isso não é absoluto: **1/10** dos membros da Casa pode recorrer e levar a matéria ao Plenário.
-> - **§ 4º — Comissão Representativa do recesso:** garante que o Congresso continue "existindo" institucionalmente durante o recesso (não é uma CPI, é órgão de representação geral, com a mesma lógica de proporcionalidade partidária).
+> **A ideia em uma frase:** a CPI é o instrumento mais cobrado desse artigo, e a banca testa exatamente os <mark style="background:#fff88f">**três requisitos cumulativos** do § 3º</mark>.
+>
+> - **(1)** requerimento de <span class="g-num">**1/3** dos membros</span> (da Casa isolada ou do Congresso, se conjunta);
+> - **(2)** **fato determinado**: não pode investigar "tudo sobre o governo", precisa de objeto específico;
+> - **(3)** **prazo certo**: tem data para acabar, ainda que prorrogável dentro da legislatura.
+>
+> **"Poderes de investigação próprios das autoridades judiciais":**
+>
+> ```text
+> A CPI PODE
+> ├─ quebrar sigilo bancário/fiscal/
+> │  telefônico (dados)
+> ├─ convocar e conduzir coercitivamente
+> │  testemunhas
+> └─ requisitar documentos
+>
+> A CPI NÃO PODE
+> ├─ interceptar ligações (conteúdo)
+> ├─ determinar prisão, salvo flagrante
+> ├─ busca e apreensão domiciliar
+> └─ medida que a CF reserva só ao
+>    Judiciário (reserva jurisdicional)
+> ```
+>
+> A interceptação <mark style="background:rgba(255,0,0,0.25)">exige autorização judicial</mark>.
+>
+> **Destino das conclusões:** vão ao **Ministério Público**, que decide se promove a responsabilidade civil/criminal. A CPI **não pune**, ela **apura e relata**; quem processa é o MP (ou outro órgão competente, se for o caso).
+>
+> **Os outros parágrafos do artigo:**
+> - **§ 1º, proporcionalidade partidária:** vale tanto para as **Mesas** quanto para **cada Comissão**, inclusive a CPI. Por isso a composição de uma CPI não pode ser manipulada para excluir a oposição, sob pena de violar esse parágrafo (o STF já garantiu, em MS, o direito de bancada minoritária de ter representação proporcional em CPI).
+> - **§ 2º, I, poder terminativo das comissões:** algumas matérias podem ser decididas **só na comissão**, sem ir ao Plenário. Não é absoluto: <span class="g-num">**1/10** dos membros da Casa</span> pode recorrer e levar a matéria ao Plenário.
+> - **§ 4º, Comissão Representativa do recesso:** garante que o Congresso continue "existindo" institucionalmente durante o recesso. Não é uma CPI, é órgão de representação geral, com a mesma lógica de proporcionalidade partidária.
 
 > [!quote]- Texto literal: art. 58, caput e §§ 1º a 4º (Planalto)
 > Art. 58. O Congresso Nacional e suas Casas terão comissões <mark>permanentes e temporárias</mark>, constituídas na forma e com as atribuições previstas no respectivo regimento ou no ato de que resultar sua criação.
@@ -4727,14 +5476,29 @@ O Senado atua como o "**Conselho de Administração**" das finanças da Federaç
 > Art. 69. As leis complementares serão aprovadas por <span class="g-num">maioria absoluta</span>.
 
 > [!tip]- Lupa: Vício de iniciativa, emenda parlamentar e veto (onde a FGV mais derruba)
-> **A ideia em uma frase:** se o projeto trata de servidor, cargo ou órgão do Executivo (art. 61, § 1º), só o Chefe do Executivo pode propor — e nem a sanção posterior salva o vício; já criar **tributo ou programa social sem mexer na estrutura de órgãos** é iniciativa comum (parlamentar pode!).
+> **A ideia em uma frase:** se o projeto trata de servidor, cargo ou órgão do Executivo (art. 61, § 1º), <span class="g-comp">só o Chefe do Executivo pode propor</span>, e nem a sanção posterior salva o vício. Já criar **tributo ou programa social sem mexer na estrutura de órgãos** é iniciativa comum (parlamentar pode).
 >
 > **O passo a passo para checar um caso FGV:**
-> 1. **Matéria reservada (servidor/remuneração/estrutura de órgão)?** Parlamentar propôs → **inconstitucional** (mesmo sancionado; não pode contornar via Lei Orgânica/Constituição Estadual).
-> 2. **Emenda parlamentar em projeto do Executivo/MP/Judiciário?** Só vale se tiver **pertinência temática** E **não aumentar despesa** (art. 63, I).
-> 3. **Veto:** 15 dias úteis para vetar → 48h para comunicar motivos → 30 dias em sessão conjunta → derrubada por **maioria absoluta** (voto aberto) → 48h para promulgar.
+> 1. **Matéria reservada (servidor/remuneração/estrutura de órgão)?** Parlamentar propôs → **inconstitucional**, <mark style="background:#fff88f">mesmo sancionado</mark>; não pode contornar via Lei Orgânica/Constituição Estadual.
+> 2. **Emenda parlamentar em projeto do Executivo/MP/Judiciário?** Só vale se tiver <span class="g-cond">**pertinência temática** E **não aumentar despesa**</span> (art. 63, I).
+> 3. **Veto?** Siga os prazos:
 >
-> **O erro clássico:** achar que **matéria tributária** (criar taxa, imposto ou reduzir alíquota) é de iniciativa privativa do Executivo (é **comum**!), ou que o Presidente pode pedir **urgência** em projeto de iniciativa de deputado (só nos de **sua própria iniciativa**, art. 64, § 1º).
+> ```text
+> 15 dias úteis para vetar
+>    ▼
+> 48h para comunicar os motivos
+>    ▼
+> 30 dias, em sessão conjunta
+>    ▼
+> derrubada por MAIORIA ABSOLUTA
+> (voto aberto)
+>    ▼
+> 48h para promulgar
+> ```
+>
+> **O erro clássico:**
+> - Achar que **matéria tributária** (criar taxa, imposto ou reduzir alíquota) é de iniciativa privativa do Executivo (<mark style="background:rgba(255,0,0,0.25)">é **comum**</mark>).
+> - Achar que o Presidente pode pedir **urgência** em projeto de iniciativa de deputado (só nos de **sua própria iniciativa**, art. 64, § 1º).
 
 > [!info]- Ponte
 > - [[P1 - Direito Constitucional#Jurisprudência: Legislativo e processo legislativo]]: consolida os julgados do STF sobre iniciativa reservada, emendas parlamentares e processo legislativo.
@@ -4833,14 +5597,38 @@ O Senado atua como o "**Conselho de Administração**" das finanças da Federaç
 > § 3º Se a resolução determinar a apreciação do projeto pelo Congresso Nacional, este a fará <mark>em votação única</mark>, <span class="g-cond">vedada qualquer emenda</span>.
 
 > [!tip]- Lupa: O que PODE e o que NÃO PODE em Medida Provisória (art. 62) × Lei Delegada (art. 68)
-> **A ideia em uma frase:** tanto a MP quanto a Lei Delegada ficam barradas em **lei complementar**, **orçamento comum**, **Judiciário/MP** e **nacionalidade/cidadania/direitos políticos/eleitoral** — mas a **MP abre crédito extraordinário** (art. 167, § 3º) e **cria/majora tributo**, enquanto a **Lei Delegada nasce de resolução do Congresso** (nunca decreto legislativo!).
+> **A ideia em uma frase:** tanto a MP quanto a Lei Delegada ficam barradas em **lei complementar**, **orçamento comum**, **Judiciário/MP** e **nacionalidade/cidadania/direitos políticos/eleitoral**. Mas a **MP abre crédito extraordinário** (art. 167, § 3º) e **cria/majora tributo**, enquanto a **Lei Delegada nasce de <mark style="background:#fff88f">resolução do Congresso</mark>** (nunca decreto legislativo).
 >
 > **O passo a passo para matar qualquer questão FGV de MP:**
-> 1. **Cheque as 4 vedações do § 1º:** crédito **especial ou suplementar**? PROIBIDO (só **extraordinário** pode!). Matéria de **LC** (ex.: normas gerais tributárias, conflito de competência, Territórios)? PROIBIDO! PL já aprovado aguardando sanção/veto? PROIBIDO! Sequestro de bens? PROIBIDO!
-> 2. **Cheque tributo (§ 2º):** imposto majorado por MP em 2010 só vale em 2011 se **convertida em lei ainda em 2010** (salvo II, IE, IPI, IOF, IEG).
-> 3. **Cheque prazos:** 60 + 60 dias; tranca pauta em **45 dias**; decreto legislativo em **60 dias** se caducar; proibida reedição na **mesma sessão legislativa**.
 >
-> **O erro clássico:** confundir crédito **especial** (proibido por MP — caiu na ALE-MA 2023 e CD 2023!) com crédito **extraordinário** (permitido por MP — caiu na CAGE-RS 2025!), ou dizer que delegação de Lei Delegada se faz por **decreto legislativo** (é por **resolução**, art. 68, § 2º).
+> **1. Cheque as 4 vedações do § 1º:**
+>
+> ```text
+> A MP trata de...
+> ├─ crédito especial ou suplementar?
+> │    └─ PROIBIDO (só extraordinário pode)
+> ├─ matéria de LC? (ex.: normas gerais
+> │  tributárias, conflito de competência,
+> │  Territórios)
+> │    └─ PROIBIDO
+> ├─ PL já aprovado aguardando
+> │  sanção/veto?
+> │    └─ PROIBIDO
+> └─ sequestro de bens?
+>      └─ PROIBIDO
+> ```
+>
+> **2. Cheque tributo (§ 2º):** imposto majorado por MP em 2010 só vale em 2011 se <span class="g-cond">**convertida em lei ainda em 2010**</span> (salvo II, IE, IPI, IOF, IEG).
+>
+> **3. Cheque prazos:**
+> - 60 + 60 dias;
+> - tranca pauta em <span class="g-prazo">**45 dias**</span>;
+> - decreto legislativo em **60 dias** se caducar;
+> - proibida reedição na **mesma sessão legislativa**.
+>
+> **O erro clássico:**
+> - Confundir crédito <mark style="background:rgba(255,0,0,0.25)">**especial** (proibido por MP)</mark>, que caiu na ALE-MA 2023 e CD 2023, com crédito **extraordinário** (permitido por MP), que caiu na CAGE-RS 2025.
+> - Dizer que delegação de Lei Delegada se faz por **decreto legislativo** (é por **resolução**, art. 68, § 2º).
 
 > [!info]- Ponte
 > - [[P1 - Direito Constitucional#Jurisprudência: Legislativo e processo legislativo]]: traz a jurisprudência do STF sobre trancamento de pauta, contrabando legislativo e reedição de MP.
@@ -4897,15 +5685,39 @@ O Senado atua como o "**Conselho de Administração**" das finanças da Federaç
 > § 5º A matéria constante de proposta de emenda rejeitada ou havida por prejudicada <span class="g-cond">não pode ser objeto de nova proposta</span> na mesma sessão legislativa.
 
 > [!tip]- Lupa: O checklist dos 4 limites do art. 60 (e a pegadinha da promulgação)
-> **A ideia em uma frase:** toda questão FGV de PEC testa um de quatro freios — **quem propõe** (1/3 = 171 dep. ou 27 sen.), **quando** (nunca em intervenção/defesa/sítio), **como aprova e promulga** (2 turnos, 3/5, **Mesas da Câmara e do Senado**, sem Presidente) e **o que não pode abolir** (Fo-Vo-Se-Di + implícitas).
+> **A ideia em uma frase:** toda questão FGV de PEC testa um de quatro freios: **quem propõe**, **quando**, **como aprova e promulga** e **o que não pode abolir** (Fo-Vo-Se-Di + implícitas).
 >
 > **O passo a passo para conferir uma PEC na prova:**
-> 1. **Iniciativa:** 171 deputados (1/3 de 513) ou 27 senadores (1/3 de 81) ou Presidente ou ≥ 14 Assembleias. *(Se a banca der 170 deputados ou iniciativa popular → vício de iniciativa!)*
-> 2. **Circunstância:** há intervenção federal, estado de defesa ou estado de sítio decretado? *(Calamidade ou crise sem decretação formal **não** bloqueia PEC!)*
-> 3. **Tramitação:** 2 turnos × 3/5 em cada Casa → promulgação pelas **Mesas** (Presidente **nunca** sanciona, veta ou promulga PEC!).
-> 4. **Conteúdo:** fere cláusula pétrea (inclusive anterioridade tributária — CAGE-RS 2025)? **Inconstitucional.**
 >
-> **O erro clássico:** achar que o Presidente participa da sanção/promulgação da EC (ele só tem **iniciativa** — TJ-BA 2023, CM Salvador 2017!), ou esquecer que a rejeição de PEC na mesma sessão legislativa é **irreversível** (§ 5º — sem a exceção de maioria absoluta do art. 67).
+> ```text
+> 1. INICIATIVA
+>    ├─ 171 deputados (1/3 de 513), ou
+>    ├─ 27 senadores (1/3 de 81), ou
+>    ├─ Presidente, ou
+>    └─ ≥ 14 Assembleias
+>         ▼
+> 2. CIRCUNSTÂNCIA: nunca em
+>    intervenção federal, estado de defesa
+>    ou estado de sítio decretado
+>         ▼
+> 3. TRAMITAÇÃO
+>    2 turnos × 3/5 em cada Casa
+>    → promulgam as Mesas da Câmara e do
+>      Senado
+>         ▼
+> 4. CONTEÚDO
+>    fere cláusula pétrea?
+>    → inconstitucional
+> ```
+>
+> - **Iniciativa:** se a banca der 170 deputados ou iniciativa popular → vício de iniciativa.
+> - **Circunstância:** calamidade ou crise sem decretação formal <span class="g-cond">**não** bloqueia PEC</span>.
+> - **Tramitação:** o Presidente <mark style="background:#fff88f">**nunca** sanciona, veta ou promulga PEC</mark>.
+> - **Conteúdo:** cláusula pétrea inclui a anterioridade tributária (CAGE-RS 2025).
+>
+> **O erro clássico:**
+> - Achar que o Presidente participa da sanção/promulgação da EC (<mark style="background:rgba(255,0,0,0.25)">ele só tem **iniciativa**</mark>; TJ-BA 2023, CM Salvador 2017).
+> - Esquecer que a rejeição de PEC na mesma sessão legislativa é **irreversível** (§ 5º, sem a exceção de maioria absoluta do art. 67).
 
 > [!info]- Ponte
 > - [[P1 - Direito Constitucional#Jurisprudência: Legislativo e processo legislativo]]: precedentes do STF sobre limites ao poder de reforma e emendas de redação.
@@ -4979,11 +5791,30 @@ O Senado atua como o "**Conselho de Administração**" das finanças da Federaç
 - **Convênios e separação de Poderes (STF):** "É inconstitucional, por ofensa ao princípio da independência e harmonia entre os Poderes, norma que <mark style="background:rgba(255,0,0,0.25)">subordina acordos, convênios, contratos e atos de Secretários de Estado à aprovação da Assembleia Legislativa</mark>." (precedente do STF citado no PDF 13 de Direito Constitucional do Estratégia RFB, p. 101; o número do julgado não aparece no PDF). É a situação 1 da Q10. ⚠️ A situação 2 (recurso hierárquico do Executivo para o Legislativo) segue sem fonte no cofre.
 
 > [!tip]- Lupa: as cinco fiscalizações e os dois controles
-> **A ideia em uma frase:** um único caput do art. 70 concentra **cinco aspectos** fiscalizados (contábil, financeira, orçamentária, operacional e patrimonial) e **dois controles** que atuam em paralelo, não em sequência.
-> - **Controle externo:** a cargo do **Congresso Nacional**, exercido **com o auxílio** do TCU — o TCU não é quem fiscaliza "no lugar" do Congresso, é órgão auxiliar técnico; a titularidade do controle externo é do Legislativo.
-> - **Controle interno:** cada Poder (Executivo, Legislativo, Judiciário) mantém o seu próprio sistema — não existe um controle interno único e centralizado para toda a Administração.
-> - **Quem presta contas** não é só o gestor público: **qualquer pessoa física ou jurídica**, pública ou privada, que utilize/arrecade/guarde/gerencie/administre dinheiro ou bem público, ou que assuma obrigação pecuniária em nome da União, cai na regra — inclusive um particular que recebeu convênio ou subvenção.
-> **O erro clássico:** achar que o TCU fiscaliza "por delegação" do Congresso (ele auxilia, não substitui) ou que o controle interno é um órgão único da Administração (é um sistema, um para cada Poder — art. 74).
+> **A ideia em uma frase:** um único caput do art. 70 concentra **cinco aspectos** fiscalizados e **dois controles** que atuam <mark style="background:#fff88f">em paralelo, não em sequência</mark>.
+>
+> ```text
+> CINCO ASPECTOS FISCALIZADOS
+> contábil · financeira · orçamentária
+> operacional · patrimonial
+>
+> DOIS CONTROLES
+> ├─ EXTERNO
+> │    ├─ titular: Congresso Nacional
+> │    └─ auxílio: TCU (órgão técnico)
+> └─ INTERNO: um sistema em cada Poder
+>      ├─ Executivo
+>      ├─ Legislativo
+>      └─ Judiciário
+> ```
+>
+> - **Controle externo:** o TCU não é quem fiscaliza "no lugar" do Congresso, é órgão auxiliar técnico; a titularidade é do <span class="g-comp">Legislativo</span>.
+> - **Controle interno:** não existe um controle interno único e centralizado para toda a Administração.
+> - **Quem presta contas** não é só o gestor público: **qualquer pessoa física ou jurídica**, pública ou privada, que utilize/arrecade/guarde/gerencie/administre dinheiro ou bem público, ou que assuma obrigação pecuniária em nome da União. Cai na regra inclusive um particular que recebeu convênio ou subvenção.
+>
+> **O erro clássico:**
+> - Achar que o TCU fiscaliza "por delegação" do Congresso (<mark style="background:rgba(255,0,0,0.25)">ele auxilia, não substitui</mark>).
+> - Achar que o controle interno é um órgão único da Administração (é um sistema, um para cada Poder, art. 74).
 
 > [!quote]- Texto literal: art. 70, caput e parágrafo único (Planalto)
 > Art. 70. A fiscalização contábil, financeira, orçamentária, operacional e patrimonial da União e das entidades da administração direta e indireta, quanto à <mark>legalidade, legitimidade, economicidade</mark>, aplicação das subvenções e renúncia de receitas, será exercida pelo Congresso Nacional, <mark>mediante controle externo</mark>, e pelo sistema de controle interno de cada Poder.
@@ -4997,8 +5828,25 @@ O Senado atua como o "**Conselho de Administração**" das finanças da Federaç
 
 > [!tip]- Lupa de prova: Controle externo estadual: limites da Assembleia sobre o Executivo
 > **O padrão:** a FGV cobrou por jurisprudência (padrão de 1 prova FGV, não confirmado); o heading já tinha caído em 1 prova(s) de outras bancas e tem 1 entrada(s) suas no caderno de erros.
-> **A armadilha:** Exigir autorização da Assembleia para cada convênio (1) e criar recurso hierárquico do Executivo para o Legislativo (2) violam a separação de Poderes. Já a situação 3 reproduz, por simetria, o art. 49, V, da CF: o Legislativo pode sustar os atos normativos do Executivo que exorbitem do poder regulamentar. As demais alternativas incluem a 3 ou deixam de fora a 1 ou a 2.
-> **Como resolver:** volte ao trecho da nota: "susta os atos normativos do Poder Executivo que exorbitem do poder regulamentar".
+>
+> **A armadilha:**
+>
+> ```text
+> Violam a separação de Poderes
+> ├─ exigir autorização da Assembleia para
+> │  cada convênio (1)
+> └─ criar recurso hierárquico do Executivo
+>    para o Legislativo (2)
+>
+> Reproduz, por simetria, o art. 49, V, CF
+> └─ Legislativo susta atos normativos do
+>    Executivo que exorbitem do poder
+>    regulamentar (3)
+> ```
+>
+> As demais alternativas <mark style="background:rgba(255,0,0,0.25)">incluem a 3 ou deixam de fora a 1 ou a 2</mark>.
+>
+> **Como resolver:** volte ao trecho da nota: "susta os atos normativos do Poder Executivo que <mark style="background:#fff88f">exorbitem do poder regulamentar</mark>".
 
 > [!example]- Prova anterior: IBAM 2026 · Guarulhos (Agente de Fiscalização G) · Q36 (gab. E · oficial)
 > **Trecho usado:** "Controle externo: a cargo do Congresso Nacional, exercido com o auxílio do TCU"
@@ -5032,11 +5880,19 @@ O Senado atua como o "**Conselho de Administração**" das finanças da Federaç
 - **Convênio do Executivo:** é inconstitucional exigir **autorização prévia do Legislativo** (Passo Estratégico, PDF 32, p. 90).
 
 > [!tip]- Lupa: apreciar × julgar — o par que a banca mais confunde
-> **A ideia em uma frase:** o TCU **aprecia** as contas de quem não pode ser julgado por ele (o Presidente da República, porque é o Congresso quem julga — art. 49, IX), e **julga** as contas de todo o resto (administradores e responsáveis por dinheiro público).
-> - Inciso I — **contas do Presidente**: o TCU só emite **parecer prévio** (60 dias); quem **julga**, de fato, é o **Congresso Nacional**.
-> - Inciso II — **contas dos administradores/gestores**: aqui o TCU **julga** diretamente, com força de coisa julgada administrativa — não há homologação posterior pelo Legislativo.
-> - Inciso III — **admissão de pessoal**: o TCU aprecia a **legalidade**, "para fins de registro" — é controle de legalidade formal do ato, não órgão de composição da relação de trabalho. ⚠️ Exceção expressa: **não** alcança nomeação para **cargo em comissão**.
-> **O erro clássico:** dizer que o TCU "julga as contas do Presidente" (na verdade aprecia, mediante parecer prévio) ou que toda concessão de aposentadoria passa pelo TCU antes de produzir efeitos (a jurisprudência do STF — MS 24.268 e outros — distingue o ato inicial de concessão, sujeito a esse registro sem prazo decadencial pleno, das **melhorias posteriores** que não alteram o fundamento legal, essas sim fora do controle de registro).
+> **A ideia em uma frase:** o TCU **aprecia** as contas de quem não pode ser julgado por ele (o Presidente da República, porque é o Congresso quem julga, art. 49, IX), e **julga** as contas de todo o resto (administradores e responsáveis por dinheiro público).
+>
+> | Objeto | O que o TCU faz | Detalhe |
+> | --- | --- | --- |
+> | **Contas do Presidente** (I) | só emite **parecer prévio** (60 dias) | quem **julga**, de fato, é o <span class="g-comp">**Congresso Nacional**</span> |
+> | **Contas dos administradores/gestores** (II) | <mark style="background:#fff88f">**julga** diretamente</mark>, com força de coisa julgada administrativa | não há homologação posterior pelo Legislativo |
+> | **Admissão de pessoal** (III) | aprecia a **legalidade**, "para fins de registro" | controle de legalidade formal do ato, não órgão de composição da relação de trabalho |
+>
+> ⚠️ Exceção expressa no inciso III: <span class="g-cond">**não** alcança nomeação para **cargo em comissão**</span>.
+>
+> **O erro clássico:**
+> - Dizer que o TCU "julga as contas do Presidente" (<mark style="background:rgba(255,0,0,0.25)">na verdade aprecia, mediante parecer prévio</mark>).
+> - Dizer que toda concessão de aposentadoria passa pelo TCU antes de produzir efeitos. A jurisprudência do STF (MS 24.268 e outros) distingue o ato inicial de concessão, sujeito a esse registro sem prazo decadencial pleno, das **melhorias posteriores** que não alteram o fundamento legal, essas sim fora do controle de registro.
 
 > [!quote]- Texto literal: art. 71, caput, incisos I a XI e §§ 1º a 4º (Planalto)
 > Art. 71. O controle externo, a cargo do Congresso Nacional, será exercido com o auxílio do Tribunal de Contas da União, ao qual compete:
@@ -5136,9 +5992,15 @@ O Senado atua como o "**Conselho de Administração**" das finanças da Federaç
 ⚠️ **Quem pode denunciar ao TCU (§ 2º):** cidadão, partido político, associação ou sindicato.
 
 > [!tip]- Lupa: por que "de forma integrada" e a responsabilidade solidária do § 1º
-> **A ideia em uma frase:** cada Poder tem o **seu** sistema de controle interno (não é um órgão único para toda a Administração), mas a CF exige que atuem **"de forma integrada"** porque a finalidade IV é **apoiar** o controle externo — ou seja, o controle interno é a primeira linha, e o TCU/Congresso são a segunda.
-> **O ponto mais cobrado:** o § 1º cria uma armadilha silenciosa — o agente do controle interno que **detecta** irregularidade e **não comunica** ao TCU responde **solidariamente** por ela, ainda que não tenha sido ele quem a cometeu. Omissão de comunicação gera corresponsabilidade.
-> **Legitimidade para denunciar (§ 2º):** qualquer **cidadão**, **partido político**, **associação** ou **sindicato** — rol taxativo e literal, cobrado ao pé da letra; não inclui "qualquer pessoa jurídica" genericamente, nem o Ministério Público (que fiscaliza por vias próprias).
+> **A ideia em uma frase:** cada Poder tem o **seu** sistema de controle interno (não é um órgão único para toda a Administração), mas a CF exige que atuem <mark style="background:#fff88f">**"de forma integrada"**</mark>, porque a finalidade IV é **apoiar** o controle externo.
+>
+> O controle interno é a **primeira linha**, e o TCU/Congresso são a **segunda**.
+>
+> **O ponto mais cobrado:** o § 1º cria uma armadilha silenciosa. O agente do controle interno que **detecta** irregularidade e **não comunica** ao TCU <mark style="background:rgba(255,0,0,0.25)">responde **solidariamente** por ela</mark>, ainda que não tenha sido ele quem a cometeu. Omissão de comunicação gera corresponsabilidade.
+>
+> **Legitimidade para denunciar (§ 2º):** rol taxativo e literal, cobrado ao pé da letra.
+> - Entram: <span class="g-comp">qualquer **cidadão**, **partido político**, **associação** ou **sindicato**</span>.
+> - Não entram: "qualquer pessoa jurídica" genericamente, nem o Ministério Público (que fiscaliza por vias próprias).
 
 > [!quote]- Texto literal: art. 74, caput, incisos I a IV e §§ 1º e 2º (Planalto)
 > Art. 74. Os Poderes Legislativo, Executivo e Judiciário manterão, de forma integrada, sistema de controle interno com a finalidade de:
@@ -5179,10 +6041,27 @@ O Senado atua como o "**Conselho de Administração**" das finanças da Federaç
 **Contas de governo do chefe do Executivo:** o Tribunal de Contas dá parecer prévio e o Legislativo julga. No caso do Prefeito, o parecer só deixa de prevalecer por **2/3 da Câmara Municipal** (art. 31, § 2º).
 
 > [!tip]- Lupa: o que mudou com a EC 139/2026 e a composição dos TCEs
-> **A ideia em uma frase:** a redação antiga do art. 75 só mandava aplicar "no que couber" as regras do TCU aos Tribunais de Contas estaduais/distritais/municipais; a **EC 139/2026** travou o desenho institucional existente, **vedando** criar, extinguir ou instalar novos Tribunais de Contas — uma cláusula de estabilização do arranjo federativo de controle externo.
-> - **Composição dos TCEs** (art. 75, parágrafo único: **7 Conselheiros**; a divisão da escolha segue a simetria com o art. 73): **4 escolhidos pela Assembleia Legislativa** e **3 pelo Governador** — deste terço do Governador, 1 de livre escolha e os outros 2 alternando entre auditores e membros do MP junto ao Tribunal, indicados em lista tríplice (mesma lógica do 1/3 × 2/3 do TCU, adaptada à proporção de 7 membros).
-> - **Tribunais e Conselhos de Contas dos Municípios** (órgãos estaduais que fiscalizam vários municípios, ex.: TCM-GO, TCM-PA, TCM-BA) são diferentes de "Tribunal de Contas do Município" (órgão de um único município — só existem os pré-existentes: São Paulo e Rio de Janeiro, art. 31, § 4º, que veda a criação de novos).
-> **O erro clássico:** achar que a EC 139/2026 criou Tribunais de Contas novos — é o oposto, ela **veda** movimento institucional (extinção, criação ou instalação) nesse desenho.
+> **A ideia em uma frase:** a redação antiga do art. 75 só mandava aplicar "no que couber" as regras do TCU aos Tribunais de Contas estaduais/distritais/municipais. A **EC 139/2026** travou o desenho institucional existente, <mark style="background:#fff88f">**vedando** criar, extinguir ou instalar</mark> novos Tribunais de Contas: uma cláusula de estabilização do arranjo federativo de controle externo.
+>
+> **Composição dos TCEs** (art. 75, parágrafo único: <span class="g-num">**7 Conselheiros**</span>; a divisão da escolha segue a simetria com o art. 73):
+>
+> ```text
+> 7 Conselheiros
+> ├─ 4 → Assembleia Legislativa
+> └─ 3 → Governador
+>      ├─ 1 de livre escolha
+>      └─ 2 alternando entre auditores e
+>         membros do MP junto ao Tribunal
+>         (lista tríplice)
+> ```
+>
+> É a mesma lógica do 1/3 × 2/3 do TCU, adaptada à proporção de 7 membros.
+>
+> **Não confunda os dois órgãos:**
+> - **Tribunais e Conselhos de Contas dos Municípios** (ex.: TCM-GO, TCM-PA, TCM-BA): órgãos **estaduais** que fiscalizam vários municípios.
+> - **"Tribunal de Contas do Município"**: órgão de um único município. Só existem os pré-existentes, São Paulo e Rio de Janeiro (art. 31, § 4º, que veda a criação de novos).
+>
+> **O erro clássico:** achar que a EC 139/2026 criou Tribunais de Contas novos. É o oposto: ela <mark style="background:rgba(255,0,0,0.25)">**veda** movimento institucional</mark> (extinção, criação ou instalação) nesse desenho.
 
 > [!quote]- Texto literal: art. 75, caput e parágrafo único (redação dada pela EC nº 139/2026, Planalto)
 > Art. 75. Os Tribunais de Contas são <mark>instituições permanentes</mark>, essenciais ao exercício do controle externo, e as normas estabelecidas nesta Seção aplicam-se, no que couber, à organização, composição e fiscalização dos Tribunais de Contas dos Estados e do Distrito Federal, bem como dos Tribunais e Conselhos de Contas dos Municípios, <span class="g-cond">**vedada sua extinção, criação ou instalação**</span>.
@@ -5231,11 +6110,30 @@ O Senado atua como o "**Conselho de Administração**" das finanças da Federaç
 > Art. 76. O Poder Executivo é exercido pelo Presidente da República, <mark>auxiliado pelos Ministros de Estado</mark>.
 
 > [!tip]- Lupa: chefe de Estado × chefe de governo no art. 84
-> **A ideia:** a FGV pede para classificar o inciso. Pergunte: *o ato olha para fora do país (ou é símbolo da unidade nacional) ou para dentro, para a máquina e as políticas públicas?*
-> **Passo a passo:**
-> 1. Relações exteriores, tratados, guerra e paz, forças estrangeiras, condecorações, presidir o CDN → **chefe de Estado** (PDF 14, p. 17, 20–21 e 44).
-> 2. Políticas públicas internas e funcionamento das instituições (ex.: enviar o PPA, presidir o Conselho da República) → **chefe de governo** (PDF 14, p. 5, 17 e 44).
-> **Erro clássico:** pôr os dois Conselhos no mesmo lado. Pela doutrina citada no PDF, o **Conselho da República** é ato de chefe de **governo** e o **CDN** é de chefe de **Estado** (PDF 14, p. 17).
+> **A ideia:** a FGV pede para classificar o inciso. Pergunte para onde o ato olha.
+>
+> ```text
+> O ato olha para onde?
+> ├─ para FORA do país (ou é símbolo da
+> │  unidade nacional)
+> │    └─ CHEFE DE ESTADO
+> │       relações exteriores, tratados,
+> │       guerra e paz, forças estrangeiras,
+> │       condecorações, presidir o CDN
+> └─ para DENTRO (a máquina e as políticas
+>    públicas)
+>      └─ CHEFE DE GOVERNO
+>         políticas públicas internas,
+>         funcionamento das instituições
+>         (ex.: enviar o PPA, presidir o
+>         Conselho da República)
+> ```
+>
+> Onde está no PDF:
+> - chefe de Estado: PDF 14, p. 17, 20–21 e 44;
+> - chefe de governo: PDF 14, p. 5, 17 e 44.
+>
+> **Erro clássico:** pôr os dois Conselhos no mesmo lado. Pela doutrina citada no PDF, <mark style="background:rgba(255,0,0,0.25)">o **Conselho da República** é ato de chefe de **governo** e o **CDN** é de chefe de **Estado**</mark> (PDF 14, p. 17).
 
 > [!example]- Cobrado em prova (FGV, questões do PDF)
 > - FGV, ALE-MA 2013 → das alternativas, a função de **chefe de governo** é enviar o **plano plurianual** ao Congresso; celebrar a paz, presidir o CDN, manter relações e celebrar tratados são de chefe de Estado (PDF 14, p. 44).
@@ -5309,13 +6207,25 @@ O Senado atua como o "**Conselho de Administração**" das finanças da Federaç
 > Art. 83. O Presidente e o Vice-Presidente da República não poderão, <span class="g-cond">sem licença do Congresso Nacional</span>, ausentar-se do País por período <span class="g-prazo">superior a quinze dias</span>, sob pena de perda do cargo.
 
 > [!tip]- Lupa: dupla vacância direta × indireta
-> **A ideia:** o relógio é o **mandato**, e o marco é a **última** vaga.
-> **Passo a passo:**
-> 1. Em que metade do mandato abriu a **segunda** vaga? 1ª metade → 90 dias, direta. 2ª metade → 30 dias, indireta, pelo Congresso.
-> 2. Quem assume até a eleição? O Presidente da Câmara, interinamente (depois o do Senado e o do STF).
-> 3. O eleito completa o período; não começa mandato novo.
-> **Erro clássico:** trocar os prazos (30 com direta) ou contar da primeira vaga. *Exemplo ilustrativo (sem lastro):* o Presidente morre no 1º ano e o Vice renuncia no 3º ano → a última vaga caiu na 2ª metade → eleição indireta em 30 dias.
-> **Erro clássico 2:** levar a regra federal para o Estado como obrigatória. O Estado escolhe direta ou indireta, mas não pode dar o cargo definitivamente ao Presidente da Assembleia ou do TJ (ADI 7139) (PDF 14, p. 43).
+> **A ideia:** o relógio é o **mandato**, e o marco é <mark style="background:#fff88f">a **última** vaga</mark>.
+>
+> ```text
+> Quando abriu a SEGUNDA vaga?
+> ├─ 1ª metade do mandato
+> │    └─ 90 dias, eleição DIRETA
+> └─ 2ª metade do mandato
+>      └─ 30 dias, eleição INDIRETA,
+>         pelo Congresso
+> ```
+>
+> - **Quem assume até a eleição:** <span class="g-comp">o Presidente da Câmara</span>, interinamente (depois o do Senado e o do STF).
+> - **O eleito** completa o período; não começa mandato novo.
+>
+> *Exemplo ilustrativo (sem lastro):* o Presidente morre no 1º ano e o Vice renuncia no 3º ano → a última vaga caiu na 2ª metade → eleição indireta em 30 dias.
+>
+> **Erro clássico:** trocar os prazos (30 com direta) ou contar da primeira vaga.
+>
+> **Erro clássico 2:** levar a regra federal para o Estado como obrigatória. O Estado escolhe direta ou indireta, mas <mark style="background:rgba(255,0,0,0.25)">não pode dar o cargo definitivamente</mark> ao Presidente da Assembleia ou do TJ (ADI 7139) (PDF 14, p. 43).
 
 > [!example]- Cobrado em prova (FGV, questões do PDF)
 > - FGV, Câmara dos Deputados 2023 → Constituição estadual sobre dupla vacância no último biênio: <mark>pode prever eleição direta ou indireta (pela Assembleia), vedada outra forma de provimento definitivo</mark> (gab. D; ADI 7139 e ADI 1057) (PDF 14, p. 41–43).
@@ -5390,12 +6300,27 @@ O Senado atua como o "**Conselho de Administração**" das finanças da Federaç
 > A cópia da CF baixada do Planalto em 05/12/2026 traz o inciso **XXIX** ("fixar a Política Nacional de Inteligência"), com a nota "Incluído pela Emenda Constitucional nº 142, de 2026". O PDF 14 não o menciona. Conferir o texto da EC 142 antes de treinar o ponto.
 
 > [!tip]- Lupa: decreto executivo × decreto autônomo
-> **A ideia:** o executivo **segue** uma lei; o autônomo **ocupa o lugar** da lei, mas só em duas matérias estreitas.
-> **Passo a passo:**
-> 1. Há lei por trás e o decreto só a executa? → executivo (IV), secundário, **indelegável**.
-> 2. O decreto organiza a administração **sem** despesa nova e **sem** criar ou extinguir órgão, ou extingue cargo **vago**? → autônomo (VI), primário, **delegável**.
-> 3. Faltou alguma condição (aumenta despesa, cria órgão, cargo ocupado)? → exige **lei**.
-> **Erro clássico:** "o Presidente pode extinguir por decreto cargo público ocupado" ou "pode criar órgão por decreto" (errado). Outro: dizer que o decreto executivo é delegável; o delegável é o autônomo (PDF 14, p. 16).
+> **A ideia:** o executivo **segue** uma lei; o autônomo **ocupa o lugar** da lei, mas <mark style="background:#fff88f">só em duas matérias estreitas</mark>.
+>
+> ```text
+> Há lei por trás e o decreto só a executa?
+> └─ sim → EXECUTIVO (IV)
+>          secundário, INDELEGÁVEL
+>
+> O decreto faz uma destas duas coisas?
+> · organiza a administração SEM despesa
+>   nova e SEM criar ou extinguir órgão
+> · extingue cargo VAGO
+> ├─ sim → AUTÔNOMO (VI)
+> │        primário, DELEGÁVEL
+> └─ faltou alguma condição → exige LEI
+>    (aumenta despesa, cria órgão,
+>    cargo ocupado)
+> ```
+>
+> **Erro clássico** (PDF 14, p. 16):
+> - "o Presidente pode extinguir por decreto cargo público <mark style="background:rgba(255,0,0,0.25)">ocupado</mark>" ou "pode criar órgão por decreto" (errado);
+> - dizer que o decreto executivo é delegável; <mark style="background:rgba(255,0,0,0.25)">o delegável é o autônomo</mark>.
 
 > [!example]- Cobrado em prova (FGV, questões do PDF)
 > - Adaptada (Pref. São Benedito 2026) → o Presidente representa o Brasil lá fora (VII) e dirige a administração federal (II) (certo) (PDF 14, p. 6).
@@ -5429,11 +6354,15 @@ O Senado atua como o "**Conselho de Administração**" das finanças da Federaç
 > Parágrafo único. O Presidente da República poderá delegar as atribuições mencionadas nos incisos VI, XII e <mark>XXV, primeira parte</mark>, aos <span class="g-comp">Ministros de Estado, ao Procurador-Geral da República</span> ou ao Advogado-Geral da União, que observarão os limites traçados nas respectivas delegações.
 
 > [!tip]- Lupa: o que não se delega
-> **A ideia:** a lista é fechada; tudo o que não é VI, XII e XXV (1ª parte) é **indelegável**.
+> **A ideia:** a lista é fechada; tudo o que não é <mark style="background:#fff88f">VI, XII e XXV (1ª parte)</mark> é **indelegável**.
+>
 > **Passo a passo:**
-> 1. O verbo é "dispor por decreto autônomo", "indultar/comutar" ou "prover"? → delegável.
-> 2. Os destinatários são só três: Ministro, PGR, AGU. Governador, Presidente do Banco Central ou Vice não entram.
-> **Erro clássico:** "o Presidente pode delegar a edição de decretos regulamentares" (errado: o decreto executivo do inciso IV é indelegável) ou "pode delegar a extinção de cargos públicos ocupados" (errado) (PDF 14, p. 16 e 23).
+> 1. **O verbo** é "dispor por decreto autônomo", "indultar/comutar" ou "prover"? → delegável.
+> 2. **Os destinatários** são só três: <span class="g-comp">Ministro, PGR, AGU</span>. Governador, Presidente do Banco Central ou Vice não entram.
+>
+> **Erro clássico** (PDF 14, p. 16 e 23):
+> - "o Presidente pode delegar a edição de decretos regulamentares" (errado: <mark style="background:rgba(255,0,0,0.25)">o decreto executivo do inciso IV é indelegável</mark>);
+> - "pode delegar a extinção de cargos públicos ocupados" (errado).
 
 > [!example]- Cobrado em prova (questões do PDF)
 > - Adaptada (SEFA/PA 2026) → prover e extinguir cargos federais é "na forma da **lei**", não de lei complementar (PDF 14, p. 23).
@@ -5499,12 +6428,26 @@ O Senado atua como o "**Conselho de Administração**" das finanças da Federaç
 > § 4º O Presidente da República, na vigência de seu mandato, não pode ser responsabilizado por <span class="g-cond">atos estranhos ao exercício de suas funções</span>.
 
 > [!tip]- Lupa: quando começa a suspensão
-> **A ideia:** a suspensão começa no ato de quem **vai julgar**, nunca na Câmara.
-> **Passo a passo:**
-> 1. Crime comum → quem julga é o STF → suspende quando o **STF recebe** a denúncia ou queixa.
-> 2. Crime de responsabilidade → quem julga é o Senado → suspende quando o **Senado instaura** o processo.
-> 3. Nos dois: 180 dias sem julgamento → volta ao cargo, e o processo segue.
-> **Erro clássico (o PDF diz que as bancas adoram):** "no crime de responsabilidade, o Presidente fica suspenso desde o recebimento da denúncia" (errado) ou "desde a autorização da Câmara" (errado) (PDF 14, p. 29).
+> **A ideia:** a suspensão começa no ato de quem <mark style="background:#fff88f">**vai julgar**</mark>, nunca na Câmara.
+>
+> ```text
+> Que crime é?
+> ├─ comum
+> │    julga: STF
+> │    suspende: STF RECEBE a denúncia
+> │              ou queixa
+> └─ de responsabilidade
+>      julga: Senado
+>      suspende: Senado INSTAURA o processo
+>
+> Nos dois: 180 dias sem julgamento
+> → volta ao cargo, e o processo segue
+> ```
+>
+> **Erro clássico (o PDF diz que as bancas adoram)** (PDF 14, p. 29):
+> - "no crime de responsabilidade, o Presidente fica suspenso desde <mark style="background:rgba(255,0,0,0.25)">o recebimento da denúncia</mark>" (errado);
+> - "desde a autorização da Câmara" (errado).
+>
 > **Erro clássico 2:** estender ao Governador a vedação de prisão cautelar ou a autorização prévia da Assembleia (os dois errados) (PDF 14, p. 25–26).
 
 > [!example]- Cobrado em prova (questões do PDF)
@@ -5535,9 +6478,22 @@ O Senado atua como o "**Conselho de Administração**" das finanças da Federaç
 > Art. 88. <mark style="background:rgba(255,0,0,0.25)">A lei disporá</mark> sobre a criação e extinção de Ministérios e órgãos da administração pública.
 
 > [!tip]- Lupa: foro do Ministro de Estado
-> **A ideia:** o Ministro só "vai junto" com o Presidente ao Senado quando o crime de responsabilidade é **conexo**.
-> **Passo a passo:** crime comum → STF; crime de responsabilidade sozinho → STF; crime de responsabilidade conexo com o do Presidente → Senado (e, aí, precisa da autorização da Câmara).
-> **Erro clássico:** "o Ministro é sempre julgado pelo Senado nos crimes de responsabilidade" (errado) ou trocar a idade mínima (21 anos para Ministro × 35 para Presidente e para os cidadãos do Conselho da República) (PDF 14, p. 7, 32 e 34).
+> **A ideia:** o Ministro só "vai junto" com o Presidente ao Senado quando o crime de responsabilidade é <mark style="background:#fff88f">**conexo**</mark>.
+>
+> ```text
+> Que crime o Ministro cometeu?
+> ├─ comum ───────────────────→ STF
+> └─ de responsabilidade
+>      ├─ sozinho ────────────→ STF
+>      └─ conexo com o do
+>         Presidente ─────────→ Senado
+>           (e, aí, precisa da
+>           autorização da Câmara)
+> ```
+>
+> **Erro clássico** (PDF 14, p. 7, 32 e 34):
+> - "o Ministro é <mark style="background:rgba(255,0,0,0.25)">sempre</mark> julgado pelo Senado nos crimes de responsabilidade" (errado);
+> - trocar a idade mínima: <span class="g-num">21 anos para Ministro</span> × 35 para Presidente e para os cidadãos do Conselho da República.
 
 > [!example]- Cobrado em prova (questões do PDF)
 > - CEBRASPE, MJSP 2021 → a CF prevê expressamente que o Ministro **referenda** os decretos do Presidente (certo) (PDF 14, p. 34).
@@ -5597,9 +6553,25 @@ O Senado atua como o "**Conselho de Administração**" das finanças da Federaç
 > § 2º A lei regulará a organização e o funcionamento do Conselho de Defesa Nacional.
 
 > [!tip]- Lupa: quem está em qual Conselho
-> **A ideia:** o **núcleo comum** são 4 (Vice, Presidente da Câmara, Presidente do Senado, Ministro da Justiça). O Conselho da República acrescenta **políticos e cidadãos**; o CDN acrescenta **ministros e militares**.
-> **Passo a passo:** viu líderes partidários ou os 6 natos? → só Conselho da República. Viu Defesa, Relações Exteriores, Planejamento ou Comandantes? → só CDN.
-> **Erro clássico:** "compete privativamente ao Presidente nomear os integrantes do Conselho da República" (errado: ele nomeia **2** dos 6 cidadãos; Senado e Câmara elegem 2 cada) (PDF 14, p. 38). "Membros natos" do art. 91 é a condição de membro, não de nacionalidade.
+> **A ideia:** o **núcleo comum** são 4. O Conselho da República acrescenta **políticos e cidadãos**; o CDN acrescenta **ministros e militares**.
+>
+> ```text
+> NÚCLEO COMUM (4)
+> Vice · Presidente da Câmara
+> Presidente do Senado · Min. da Justiça
+>       │
+>       ├─ + líderes partidários
+>       │  + 6 natos
+>       │    → só CONSELHO DA REPÚBLICA
+>       │
+>       └─ + Defesa, Relações Exteriores,
+>          Planejamento, Comandantes
+>            → só CDN
+> ```
+>
+> **Erro clássico:** "compete privativamente ao Presidente nomear os integrantes do Conselho da República" (errado: <mark style="background:rgba(255,0,0,0.25)">ele nomeia **2** dos 6 cidadãos</mark>; <span class="g-comp">Senado e Câmara elegem 2 cada</span>) (PDF 14, p. 38).
+>
+> "Membros natos" do art. 91 é a condição de membro, não de nacionalidade.
 
 > [!example]- Cobrado em prova (questões do PDF)
 > - Adaptada (Pref. Três Passos 2026) → os líderes da maioria e da minoria na Câmara participam do Conselho da República (certo) (PDF 14, p. 37–38).
@@ -5701,15 +6673,21 @@ O Senado atua como o "**Conselho de Administração**" das finanças da Federaç
 > VII - elaborar <mark>relatório anual</mark>, propondo as providências que julgar necessárias, sobre a situação do Poder Judiciário no País e as atividades do Conselho, o qual deve integrar mensagem do Presidente do Supremo Tribunal Federal a ser remetida ao Congresso Nacional, por ocasião da abertura da sessão legislativa. (Incluído pela Emenda Constitucional nº 45, de 2004)
 
 > [!tip]- Lupa: Garantias da magistratura, Quinto Constitucional e limites do CNJ
-> **A ideia em uma frase:** o juiz vitalício (2 anos no 1º grau) **só perde o cargo por sentença judicial transitada em julgado**; o **CNJ é controle interno administrativo-financeiro** (15 membros, presidido pelo Presidente do STF) que **não reforma decisão judicial** e **não demite juiz vitalício**.
+> **A ideia em uma frase:** o juiz vitalício (2 anos no 1º grau) **só perde o cargo por sentença judicial transitada em julgado**. O **CNJ é controle interno administrativo-financeiro** (15 membros, presidido pelo Presidente do STF) que <mark style="background:#fff88f">**não reforma decisão judicial** e **não demite juiz vitalício**</mark>.
 >
 > **O passo a passo para não trocar os quóruns do art. 93:**
-> 1. **Recusa do juiz mais antigo na promoção por antiguidade:** **2/3** dos membros do tribunal (voto fundamentado).
-> 2. **Remoção ou disponibilidade por interesse público:** **maioria absoluta** do tribunal ou do **CNJ**.
-> 3. **Promoção obrigatória por merecimento:** **3 vezes consecutivas** ou **5 alternadas** em lista tríplice.
-> 4. **Quarentena do juiz aposentado/exonerado:** **3 anos** sem advogar no juízo/tribunal de onde saiu.
 >
-> **O erro clássico:** chamar o CNJ de órgão de controle *externo* (é **interno** do Judiciário — TRT-12 2017!), dizer que o CNJ pode reformar sentença absurda ou demitir juiz vitalício (só remove ou põe em disponibilidade), ou esquecer que o juiz pode exercer **uma função de magistério** (mas **não** pode se filiar a partido político).
+> | Situação | Número |
+> | --- | --- |
+> | **Recusa do juiz mais antigo** na promoção por antiguidade | <span class="g-num">**2/3** dos membros do tribunal</span> (voto fundamentado) |
+> | **Remoção ou disponibilidade** por interesse público | <span class="g-num">**maioria absoluta**</span> do tribunal ou do **CNJ** |
+> | **Promoção obrigatória** por merecimento | **3 vezes consecutivas** ou **5 alternadas** em lista tríplice |
+> | **Quarentena** do juiz aposentado/exonerado | <span class="g-prazo">**3 anos**</span> sem advogar no juízo/tribunal de onde saiu |
+>
+> **O erro clássico:**
+> - Chamar o CNJ de órgão de controle *externo* (é <mark style="background:rgba(255,0,0,0.25)">**interno** do Judiciário</mark>, TRT-12 2017).
+> - Dizer que o CNJ pode reformar sentença absurda ou demitir juiz vitalício (só remove ou põe em disponibilidade).
+> - Esquecer que o juiz pode exercer **uma função de magistério** (mas **não** pode se filiar a partido político).
 
 > [!info]- Ponte
 > - [[P1 - Direito Constitucional#Jurisprudência: Executivo, Judiciário e Funções Essenciais]]: reúne os julgados do STF sobre CNJ, foro de juízes e vitaliciedade.
@@ -5844,15 +6822,39 @@ O Senado atua como o "**Conselho de Administração**" das finanças da Federaç
 > § 5º Nas hipóteses de grave violação de direitos humanos, o <span class="g-comp">Procurador-Geral da República</span>, com a finalidade de assegurar o cumprimento de obrigações decorrentes de tratados internacionais de direitos humanos dos quais o Brasil seja parte, poderá suscitar, perante o <span class="g-comp">Superior Tribunal de Justiça</span>, em qualquer fase do inquérito ou processo, <mark>incidente de deslocamento de competência</mark> para a Justiça Federal. (Incluído pela Emenda Constitucional nº 45, de 2004)
 
 > [!tip]- Lupa: Como não trocar STF × STJ × Justiça Federal nas pegadinhas clássicas da FGV
-> **A ideia em uma frase:** a FGV repete quatro trocas cirúrgicas — **lei local × ato local** face a lei federal, **Estado estrangeiro × Município**, **MS denegado em TJ/TRF** e **conflito de competência com ou sem Tribunal Superior**.
+> **A ideia em uma frase:** a FGV repete quatro trocas cirúrgicas: **lei local × ato local** face a lei federal, **Estado estrangeiro × Município**, **MS denegado em TJ/TRF** e **conflito de competência com ou sem Tribunal Superior**.
 >
 > **O passo a passo dos 4 pares campeões:**
-> 1. **Contestado em face de lei federal:** julgou válida **LEI** local → **RE ao STF** (art. 102, III, *d*); julgou válido **ATO de governo** local → **REsp ao STJ** (art. 105, III, *b*).
-> 2. **Estado estrangeiro / organismo internacional:** contra União/Estado/DF → **STF originário**; contra **Município ou residente** → **Juiz Federal** (1º grau) com **ROC direto ao STJ** (não passa pelo TRF! — caiu na CGU 2021).
-> 3. **MS decidido em única instância por TJ ou TRF:** se **denegado** → **ROC ao STJ** (caiu 5 vezes no PDF 15!); se **concedido** → REsp/RE.
-> 4. **Conflito de competência:** envolve **Tribunal Superior** (ex.: TST × TRF) → **STF**; entre **TJ × TRF** (sem Tribunal Superior) → **STJ**.
 >
-> **O erro clássico:** mandar ação contra **deliberação negativa do CNJ** (que apenas manteve sanção aplicada pelo TJ) para o STF (vai para a **Justiça Estadual** — PC-AM 2022, TJ-PI 2015!), ou achar que o STF homologa sentença estrangeira (desde a EC 45/2004 é o **STJ**!).
+> ```text
+> Contestado em face de lei federal
+>    julgou válida LEI local    → RE ao STF
+>    julgou válido ATO de
+>    governo local              → REsp ao STJ
+>
+> Estado estrangeiro / org. internacional
+>    × União/Estado/DF   → STF originário
+>    × Município ou
+>      residente         → Juiz Federal
+>                          └─ ROC ao STJ
+>
+> MS em única instância por TJ ou TRF
+>    denegado            → ROC ao STJ
+>    concedido           → REsp/RE
+>
+> Conflito de competência
+>    com Tribunal Superior        → STF
+>    TJ × TRF (sem Trib. Superior)→ STJ
+> ```
+>
+> - **Lei × ato:** <mark style="background:rgba(255,0,0,0.25)">lei local é art. 102, III, *d*; ato local é art. 105, III, *b*</mark>.
+> - **Estado estrangeiro × Município:** começa no 1º grau e o ROC vai <mark style="background:#fff88f">direto ao STJ, não passa pelo TRF</mark> (caiu na CGU 2021).
+> - **MS:** o denegado caiu 5 vezes no PDF 15.
+> - **Conflito:** exemplo com Tribunal Superior: TST × TRF.
+>
+> **O erro clássico:**
+> - Mandar ação contra **deliberação negativa do CNJ** (que apenas manteve sanção aplicada pelo TJ) para o STF: vai para a <span class="g-comp">**Justiça Estadual**</span> (PC-AM 2022, TJ-PI 2015).
+> - Achar que o STF homologa sentença estrangeira: desde a EC 45/2004 é o <span class="g-comp">**STJ**</span>.
 
 > [!info]- Ponte
 > - [[P1 - Direito Constitucional#Jurisprudência: Executivo, Judiciário e Funções Essenciais]]: consolida a jurisprudência do STF sobre foro por prerrogativa, CNJ e competências recursais.
@@ -5956,19 +6958,47 @@ O Senado atua como o "**Conselho de Administração**" das finanças da Federaç
 > § 8º <span class="g-cond">É vedada</span> a expedição de <mark>precatórios complementares ou suplementares</mark> de valor pago, bem como <mark>o fracionamento, repartição ou quebra</mark> do valor da execução para fins de enquadramento de parcela do total ao que dispõe o § 3º deste artigo.
 
 > [!tip]- Lupa: a fila dos precatórios
-> **A ideia em uma frase:** a Fazenda condenada paga numa fila **cronológica e impessoal** (ninguém fura escolhendo nome). A própria CF abre um desvio, a RPV, e duas faixas preferenciais para o crédito alimentar.
+> **A ideia em uma frase:** a Fazenda condenada paga numa fila <mark style="background:#fff88f">**cronológica e impessoal**</mark> (ninguém fura escolhendo nome). A própria CF abre um desvio, a RPV, e duas faixas preferenciais para o crédito alimentar.
 >
 > **Passo a passo:**
-> 1. O valor cabe na **RPV** do ente (fixada em lei, nunca abaixo do maior benefício do RGPS)? → paga **sem precatório** (§§ 3º e 4º).
-> 2. Não cabe → vira precatório. Se foi apresentado até **1º de fevereiro**, entra no orçamento seguinte e deve ser pago até o **fim do exercício seguinte** (§ 5º).
-> 3. Ordem de pagamento:
->    - **1º lugar — superpreferência (§ 2º):** crédito **alimentar** + titular com 60 anos, doença grave ou deficiência, **até 3× a RPV**. Aqui pode fracionar.
->    - **2º lugar — alimentares (§ 1º):** demais créditos alimentares. A sobra do § 2º, pelo texto, "será paga na ordem cronológica de apresentação do precatório".
->    - **3º lugar — comuns:** ordem cronológica pura (caput).
-> 4. Credor preterido, ou valor não alocado no orçamento → pede ao **Presidente do Tribunal** o **sequestro** (§ 6º).
-> 5. *Exemplo ilustrativo (sem lastro):* RPV municipal fixada em R$ 10 mil. Credora de 65 anos com precatório alimentar de R$ 50 mil: R$ 30 mil (3 × 10 mil) saem na superpreferência e os R$ 20 mil restantes seguem a ordem cronológica. Se ela ceder o crédito a um fundo, o cessionário **não** leva a superpreferência nem a RPV (§ 13).
 >
-> **O erro clássico:** dizer que o alimentar "não se submete a precatório" (submete-se, só tem preferência); dar a superpreferência sem limite (é até 3× a RPV); dizer que o cessionário herda a preferência (o § 13 afasta os §§ 2º e 3º); trocar a data de corte de **1º de fevereiro**; dizer que o sequestro cabe por qualquer atraso (é **só** por preterição ou não alocação orçamentária).
+> ```text
+> O valor cabe na RPV do ente?
+> ├─ sim → paga SEM precatório (§§ 3º e 4º)
+> └─ não → vira PRECATÓRIO
+>      │  apresentado até 1º de fevereiro:
+>      │  entra no orçamento seguinte (§ 5º)
+>      ▼
+>    1º lugar: superpreferência (§ 2º)
+>    2º lugar: alimentares (§ 1º)
+>    3º lugar: comuns (caput)
+> ```
+>
+> - **RPV:** fixada em lei, nunca abaixo do maior benefício do RGPS.
+> - **Prazo do precatório:** deve ser pago <span class="g-prazo">até o **fim do exercício seguinte**</span> (§ 5º).
+> - **Superpreferência:** crédito **alimentar** + titular com 60 anos, doença grave ou deficiência, <span class="g-num">**até 3× a RPV**</span>. Aqui pode fracionar.
+> - **Alimentares:** demais créditos alimentares. A sobra do § 2º, pelo texto, "será paga na ordem cronológica de apresentação do precatório".
+> - **Comuns:** ordem cronológica pura.
+> - **Sequestro (§ 6º):** credor preterido, ou valor não alocado no orçamento, pede ao <span class="g-comp">**Presidente do Tribunal**</span>.
+>
+> *Exemplo ilustrativo (sem lastro):* RPV municipal fixada em R$ 10 mil. Credora de 65 anos com precatório alimentar de R$ 50 mil:
+>
+> ```text
+> precatório alimentar       R$ 50 mil
+> − superpreferência
+>   (3 × 10 mil)             R$ 30 mil
+> ────────────────────────────────────
+> ordem cronológica          R$ 20 mil
+> ```
+>
+> Se ela ceder o crédito a um fundo, o cessionário **não** leva a superpreferência nem a RPV (§ 13).
+>
+> **O erro clássico:**
+> - dizer que o alimentar "não se submete a precatório" (submete-se, só tem preferência);
+> - dar a superpreferência sem limite (é até 3× a RPV);
+> - dizer que o cessionário herda a preferência (o § 13 afasta os §§ 2º e 3º);
+> - trocar a data de corte de **1º de fevereiro**;
+> - dizer que o sequestro cabe por qualquer atraso (é <mark style="background:rgba(255,0,0,0.25)">**só** por preterição ou não alocação orçamentária</mark>).
 
 **Compensação, créditos, atualização e cessão (§§ 9º a 14)** *(p. 62–63)*
 - **§ 9º (inconstitucional: ADIs 7.047 e 7.064):** <span class="g-cond">sem interrupção no pagamento</span> e mediante comunicação da Fazenda ao Tribunal, o valor dos débitos **inscritos em dívida ativa** contra o credor é depositado à conta do juízo da ação de cobrança, que decide o destino definitivo. **§ 10:** antes da expedição, o Tribunal pede à Fazenda devedora, para resposta **em até <span class="g-prazo">30 dias</span>**, sob pena de <mark style="background:#fff88f">**perda do direito de abatimento**</mark>, a informação sobre esses débitos.
@@ -6141,14 +7171,37 @@ Teto anual de pagamento de precatórios por Estados, DF e Municípios (administr
 > **A ideia em uma frase:** quem estava em mora em 25/03/2015 paga por depósito mensal na conta do Tribunal de Justiça, com regras próprias enquanto paga e uma cascata de sanções se deixar de liberar.
 >
 > **Passo a passo:**
-> 1. *Quem entra:* os Estados, o DF e os Municípios em mora em 25/03/2015, com prazo até 31/12/2029 (art. 101, caput).
+> 1. *Quem entra:* os Estados, o DF e os Municípios <span class="g-prazo">em mora em 25/03/2015</span>, com prazo até 31/12/2029 (art. 101, caput).
 > 2. *Como paga:* 1/12 mensal de um percentual da receita corrente líquida, nunca menor que o do início do regime, na conta especial do TJ, com fontes adicionais (depósitos judiciais, empréstimos) (art. 101, §§ 2º a 6º).
-> 3. *Enquanto paga:* sem sequestro (art. 103), pelo menos 50% dos recursos em ordem cronológica (art. 102) e preferências de idade, saúde e deficiência até o quíntuplo da RPV (art. 102, § 2º).
-> 4. *Se não libera no prazo:* sequestro pelo Presidente do TJ, responsabilização do chefe do Executivo, retenção de FPE/FPM pela União e dos repasses do art. 158 pelos Estados e pelo CGIBS, e proibição de novos empréstimos e de transferências voluntárias (art. 104).
+> 3. *Daí em diante*, tudo depende de liberar ou não:
+>
+> ```text
+> O ente libera os recursos no prazo?
+> ├─ ENQUANTO PAGA
+> │    ├─ sem sequestro (art. 103)
+> │    ├─ pelo menos 50% dos recursos em
+> │    │  ordem cronológica (art. 102)
+> │    └─ preferências de idade, saúde e
+> │       deficiência: até o quíntuplo da
+> │       RPV (art. 102, § 2º)
+> └─ NÃO LIBERA (art. 104)
+>      ├─ sequestro pelo Presidente do TJ
+>      ├─ responsabilização do chefe do
+>      │  Executivo
+>      ├─ retenção: FPE/FPM pela União;
+>      │  repasses do art. 158 pelos
+>      │  Estados e pelo CGIBS
+>      └─ proibição de novos empréstimos e
+>         de transferências voluntárias
+> ```
 >
 > *Exemplo ilustrativo (sem lastro):* um Município em mora em 2015 deposita todo mês a parcela na conta do TJ. Enquanto o faz, não pode sofrer sequestro (art. 103); se atrasa um repasse, o Presidente do TJ pode sequestrar até o valor não liberado (art. 104, I).
 >
-> **O erro clássico:** aplicar o triplo do art. 100, § 2º, ao regime especial (o art. 102, § 2º, fala em quíntuplo); dizer que o sequestro é sempre possível (o art. 103 o afasta enquanto o ente paga); atribuir ao ente a retenção do FPM (é da União, art. 104, III); e esquecer o marco de 25/03/2015.
+> **O erro clássico:**
+> - aplicar o triplo do art. 100, § 2º, ao regime especial (<mark style="background:rgba(255,0,0,0.25)">o art. 102, § 2º, fala em quíntuplo</mark>);
+> - dizer que o sequestro é sempre possível (<mark style="background:#fff88f">o art. 103 o afasta enquanto o ente paga</mark>);
+> - atribuir ao ente a retenção do FPM (é <span class="g-comp">da União</span>, art. 104, III);
+> - esquecer o marco de 25/03/2015.
 
 > [!quote]- Texto literal: ADCT, art. 101, caput e §§ 1º a 6º (CF/88 EC 139, p. 174–175)
 > Art. 101. Os Estados, o Distrito Federal e os Municípios que, em 25 de março de 2015, se encontravam em mora no pagamento de seus precatórios quitarão, <span class="g-prazo">até 31 de dezembro de 2029</span>, seus débitos vencidos e os que vencerão dentro desse período, atualizados pelo Índice Nacional de Preços ao Consumidor Amplo Especial (IPCA-E), ou por outro índice que venha a substituí-lo, depositando mensalmente em <mark>conta especial do Tribunal de Justiça local</mark>, sob única e exclusiva administração deste, <span class="g-num">1/12 (um doze avos)</span> do valor calculado percentualmente sobre suas receitas correntes líquidas apuradas no segundo mês anterior ao mês de pagamento, em percentual suficiente para a quitação de seus débitos e, ainda que variável, <span class="g-cond">nunca inferior, em cada exercício, ao percentual praticado</span> na data da entrada em vigor do regime especial a que se refere este artigo, em conformidade com plano de pagamento a ser anualmente apresentado ao Tribunal de Justiça local.
@@ -6253,10 +7306,18 @@ Teto anual de pagamento de precatórios por Estados, DF e Municípios (administr
 
 > [!tip]- Lupa: unidade, indivisibilidade e independência funcional — o que cada um impede
 > **A ideia em uma frase:** os três princípios do § 1º não são sinônimos, cada um bloqueia um tipo diferente de problema.
-> - **Unidade:** o MP é **um só** órgão sob a chefia de um só Procurador-Geral, dentro de cada ramo (federal ou de cada Estado) — não existem "vários Ministérios Públicos" competindo dentro da mesma esfera.
-> - **Indivisibilidade:** os membros podem se **substituir uns aos outros** no exercício de suas funções sem que isso afete o processo — quem atua "é a instituição", não a pessoa física do promotor.
-> - **Independência funcional:** cada membro decide **tecnicamente sozinho**, sem receber ordem hierárquica sobre o mérito de sua atuação — o Procurador-Geral não manda um promotor pedir a condenação ou a absolvição; a hierarquia do MP é **administrativa**, nunca funcional.
-> **Autonomia (§ 2º) × independência (§ 1º):** não confundir — autonomia é da **instituição** frente aos outros Poderes (proposta orçamentária própria, iniciativa de lei sobre sua organização); independência funcional é de **cada membro** dentro da própria instituição.
+>
+> | Princípio | O que diz | O que impede |
+> | --- | --- | --- |
+> | **Unidade** | o MP é **um só** órgão sob a chefia de um só Procurador-Geral, dentro de cada ramo (federal ou de cada Estado) | "vários Ministérios Públicos" competindo dentro da mesma esfera |
+> | **Indivisibilidade** | os membros podem se <mark style="background:#fff88f">**substituir uns aos outros**</mark> no exercício de suas funções | que a troca afete o processo: quem atua "é a instituição", não a pessoa física do promotor |
+> | **Independência funcional** | cada membro decide **tecnicamente sozinho** | ordem hierárquica sobre o mérito: o Procurador-Geral não manda um promotor pedir a condenação ou a absolvição |
+>
+> A hierarquia do MP é <mark style="background:rgba(255,0,0,0.25)">**administrativa**, nunca funcional</mark>.
+>
+> **Autonomia (§ 2º) × independência (§ 1º):** não confundir.
+> - **Autonomia** é da <span class="g-comp">**instituição**</span> frente aos outros Poderes (proposta orçamentária própria, iniciativa de lei sobre sua organização).
+> - **Independência funcional** é de <span class="g-comp">**cada membro**</span> dentro da própria instituição.
 
 > [!example]- Cobrado em prova (FGV, questões do Passo Estratégico, PDF 20)
 > - FGV, SEFAZ-AM 2024 (Auditor do Tesouro Estadual) → o MP participa da definição dos limites na LDO; **não** envia a proposta direto ao Legislativo; sem proposta no prazo, valem os valores da LOA vigente, ajustados aos limites da LDO (gab. A, p. 17).
@@ -6280,10 +7341,29 @@ Teto anual de pagamento de precatórios por Estados, DF e Municípios (administr
 
 > [!tip]- Lupa: "privativamente" (I) × "vedada" (IX) — os dois extremos do art. 129
 > **A ideia em uma frase:** o inciso I e o inciso IX são o par que a banca mais explora, porque marcam os limites opostos da atuação do MP.
-> - **Inciso I — ação penal pública é PRIVATIVA do MP:** ninguém mais (nem a vítima, nem a polícia) pode oferecer denúncia em crime de ação pública — só existe ação penal privada **subsidiária da pública** se o MP for **inerte** no prazo legal (essa, sim, cabe à vítima, art. 5º, LIX).
-> - **Inciso IX — é VEDADA a representação judicial e a consultoria jurídica de entidades públicas:** o MP fiscaliza o Poder Público, não o **defende** em juízo nem o **assessora** juridicamente — esse papel é da Advocacia Pública (AGU/PGE/PGM). Um Promotor de Justiça nunca vai representar um Estado numa ação, ainda que "exerça outras funções compatíveis" — essa vedação é explícita e não comporta exceção.
-> - **Inciso III — inquérito civil e ação civil pública:** instrumento do MP pra tutela coletiva (patrimônio público, meio ambiente, interesses difusos/coletivos) — mas o § 1º deixa claro que a legitimação do MP **não impede** a de terceiros nas mesmas hipóteses (ex.: associações também podem propor ACP).
-> - **Inciso VII — controle externo da atividade policial:** não significa que o MP comande operações policiais — é controle de **legalidade** sobre a atuação da polícia (judiciária e investigativa), regulado por lei complementar.
+>
+> ```text
+> INCISO I: PRIVATIVA do MP
+> ação penal pública
+> ├─ ninguém mais oferece denúncia
+> │  (nem a vítima, nem a polícia)
+> └─ MP INERTE no prazo legal
+>      └─ cabe à vítima a privada
+>         subsidiária da pública
+>
+> INCISO IX: VEDADA ao MP
+> representação judicial e consultoria
+> jurídica de entidades públicas
+> └─ papel da Advocacia Pública
+>    (AGU/PGE/PGM)
+> ```
+>
+> - **Inciso I:** a ação penal privada **subsidiária da pública** está no art. 5º, LIX, e <span class="g-cond">só existe se o MP for **inerte**</span>.
+> - **Inciso IX:** o MP fiscaliza o Poder Público, não o **defende** em juízo nem o **assessora** juridicamente. Um Promotor de Justiça nunca vai representar um Estado numa ação, ainda que "exerça outras funções compatíveis": <mark style="background:rgba(255,0,0,0.25)">essa vedação é explícita e não comporta exceção</mark>.
+>
+> **Os outros dois incisos:**
+> - **Inciso III, inquérito civil e ação civil pública:** instrumento do MP para tutela coletiva (patrimônio público, meio ambiente, interesses difusos/coletivos). O § 1º deixa claro que a legitimação do MP **não impede** a de terceiros nas mesmas hipóteses (ex.: associações também podem propor ACP).
+> - **Inciso VII, controle externo da atividade policial:** não significa que o MP comande operações policiais. É controle de <mark style="background:#fff88f">**legalidade**</mark> sobre a atuação da polícia (judiciária e investigativa), regulado por lei complementar.
 
 > [!quote]- Texto literal: art. 129, caput, incisos I a IX (Planalto)
 > Art. 129. São funções institucionais do Ministério Público: I - <mark>promover, privativamente, a ação penal pública</mark>, na forma da lei; II - zelar pelo efetivo respeito dos Poderes Públicos e dos serviços de relevância pública aos direitos assegurados nesta Constituição, promovendo as medidas necessárias a sua garantia; III - <mark>promover o inquérito civil e a ação civil pública</mark>, para a proteção do patrimônio público e social, do meio ambiente e de outros interesses difusos e coletivos; IV - promover a ação de inconstitucionalidade ou representação para fins de intervenção da União e dos Estados, nos casos previstos nesta Constituição; V - defender judicialmente os direitos e interesses das populações indígenas; VI - expedir notificações nos procedimentos administrativos de sua competência, requisitando informações e documentos para instruí-los, na forma da lei complementar respectiva; VII - exercer <mark>o controle externo da atividade policial</mark>, na forma da lei complementar mencionada no artigo anterior; VIII - requisitar diligências investigatórias e a instauração de inquérito policial, indicados os fundamentos jurídicos de suas manifestações processuais; IX - exercer outras funções que lhe forem conferidas, desde que compatíveis com sua finalidade, sendo-lhe <span class="g-cond">vedada a representação judicial e a consultoria jurídica</span> de entidades públicas.
@@ -6315,11 +7395,32 @@ Teto anual de pagamento de precatórios por Estados, DF e Municípios (administr
 | Destituição | iniciativa do Presidente, com autorização da maioria absoluta do Senado | deliberação da maioria absoluta do Poder Legislativo |
 
 > [!tip]- Lupa: o "MPU" tem 4 ramos, e o MPDFT é a pegadinha clássica
-> **A ideia em uma frase:** o Ministério Público brasileiro se divide em dois grandes blocos — o **MPU** (federal, art. 128, I) com **4 ramos**, e os **MPEs** (um por Estado, art. 128, II).
-> - **MPU:** MP **Federal** (atua na Justiça Federal comum), MP do **Trabalho** (Justiça do Trabalho), MP **Militar** (Justiça Militar da União) e MP do **Distrito Federal e Territórios**.
-> - **A pegadinha do MPDFT:** apesar de atuar no Distrito Federal, o **MPDFT é federal** — integra o MPU, seus membros são custeados pela União e nomeados pelo Presidente da República (não é um "MP estadual do DF"). É por isso que o DF, mesmo sem ser Estado, tem seu MP organizado pela União, assim como o Judiciário do DF (TJDFT também é organizado e mantido pela União, art. 21, XIII).
-> - **PGR × PGJ:** o chefe do MPU é o **Procurador-Geral da República** (nomeado pelo Presidente, aprovado por maioria absoluta do Senado, mandato de 2 anos, recondução **sem limite** de vezes); o chefe de cada MP estadual é o **Procurador-Geral de Justiça** (escolhido pelo Governador a partir de **lista tríplice** formada pela própria carreira, mandato de 2 anos, **só uma** recondução).
-> - **Destituição — ambos exigem maioria absoluta do Legislativo,** mas por iniciativas diferentes: a do PGR é por iniciativa do **Presidente**, com autorização do **Senado**; a do PGJ estadual é por deliberação do **Poder Legislativo estadual**, na forma de LC própria.
+> **A ideia em uma frase:** o Ministério Público brasileiro se divide em dois grandes blocos: o **MPU** (federal, art. 128, I), com **4 ramos**, e os **MPEs** (um por Estado, art. 128, II).
+>
+> ```text
+> Ministério Público
+> ├─ MPU (federal) → chefe: PGR
+> │    ├─ MP Federal
+> │    │    Justiça Federal comum
+> │    ├─ MP do Trabalho
+> │    │    Justiça do Trabalho
+> │    ├─ MP Militar
+> │    │    Justiça Militar da União
+> │    └─ MP do Distrito Federal
+> │       e Territórios
+> └─ MPEs (um por Estado) → chefe: PGJ
+> ```
+>
+> **A pegadinha do MPDFT:** apesar de atuar no Distrito Federal, <mark style="background:rgba(255,0,0,0.25)">o **MPDFT é federal**</mark>. Integra o MPU, seus membros são custeados pela União e nomeados pelo Presidente da República (não é um "MP estadual do DF"). É por isso que o DF, mesmo sem ser Estado, tem seu MP organizado pela União, assim como o Judiciário do DF (TJDFT também é organizado e mantido pela União, art. 21, XIII).
+>
+> | | PGR (Procurador-Geral da República) | PGJ (Procurador-Geral de Justiça) |
+> | --- | --- | --- |
+> | Escolha | nomeado pelo Presidente, aprovado por **maioria absoluta** do Senado | escolhido pelo Governador a partir de **lista tríplice** formada pela própria carreira |
+> | Mandato | 2 anos | 2 anos |
+> | Recondução | <span class="g-cond">**sem limite** de vezes</span> | <span class="g-cond">**só uma**</span> |
+> | Destituição | iniciativa do **Presidente**, com autorização do **Senado** | deliberação do **Poder Legislativo estadual**, na forma de LC própria |
+>
+> **Destituição:** ambos exigem <span class="g-num">**maioria absoluta** do Legislativo</span>, mas por iniciativas diferentes.
 
 > [!quote]- Texto literal: art. 128, caput, incisos I e II, e §§ 1º a 4º (Planalto)
 > Art. 128. O Ministério Público abrange: I - o Ministério Público da União, que compreende: a) o Ministério Público Federal; b) o Ministério Público do Trabalho; c) o Ministério Público Militar; d) <mark>o Ministério Público do Distrito Federal e Territórios</mark>; II - os Ministérios Públicos dos Estados.
@@ -6344,11 +7445,17 @@ Teto anual de pagamento de precatórios por Estados, DF e Municípios (administr
 **É vedado ao membro do MP:** receber honorários, percentagens ou custas; advogar; participar de sociedade comercial, na forma da lei; exercer outra função pública, **salvo uma de magistério**; ter atividade político-partidária; receber auxílios ou contribuições, **salvo as exceções da lei**.
 
 > [!tip]- Lupa: as mesmas 3 garantias da magistratura — e por quê
-> **A ideia em uma frase:** as garantias do MP (vitaliciedade, inamovibilidade, irredutibilidade de subsídio) são **as mesmas 3** da Magistratura (art. 95) — não é coincidência: ambas as carreiras precisam de blindagem contra pressão política para exercer funções de controle. A diferença fica nas vedações — o MP tem uma vedação a mais que o juiz não tem: **vedação de exercer advocacia** (o juiz também não pode, mas por razão diferente — incompatibilidade de função).
-> - **Vitaliciedade só após 2 anos** de estágio probatório — antes disso, o membro perde o cargo por processo administrativo; depois, só por **sentença judicial transitada em julgado**.
-> - **Inamovibilidade** cede por **interesse público**, mas só mediante decisão do **órgão colegiado**, por **maioria absoluta**, com ampla defesa — não é ato unilateral do PGR/PGJ.
-> - **Vedação de atividade político-partidária (alínea "e") é absoluta** desde a EC 45/2004 — a redação anterior admitia "exceções previstas em lei"; hoje não há mais essa ressalva no texto.
-> - **Exceção às vedações de função pública:** o membro do MP pode acumular **uma** função de magistério (alínea "d") — mesma lógica do professor-servidor em geral (art. 37, XVI, "b").
+> **A ideia em uma frase:** as garantias do MP são <mark style="background:#fff88f">**as mesmas 3** da Magistratura</mark> (art. 95). Não é coincidência: ambas as carreiras precisam de blindagem contra pressão política para exercer funções de controle.
+>
+> **As três garantias:**
+> - **Vitaliciedade:** só <span class="g-prazo">após **2 anos**</span> de estágio probatório. Antes disso, o membro perde o cargo por processo administrativo; depois, só por **sentença judicial transitada em julgado**.
+> - **Inamovibilidade:** cede por **interesse público**, mas só mediante decisão do <span class="g-comp">**órgão colegiado**</span>, por **maioria absoluta**, com ampla defesa. Não é ato unilateral do PGR/PGJ.
+> - **Irredutibilidade de subsídio.**
+>
+> **A diferença fica nas vedações:**
+> - O MP tem uma vedação a mais que o juiz não tem: **vedação de exercer advocacia** (o juiz também não pode, mas por razão diferente: incompatibilidade de função).
+> - **Atividade político-partidária (alínea "e"):** vedação <mark style="background:rgba(255,0,0,0.25)">**absoluta** desde a EC 45/2004</mark>. A redação anterior admitia "exceções previstas em lei"; hoje não há mais essa ressalva no texto.
+> - **Exceção às vedações de função pública:** o membro do MP pode acumular **uma** função de magistério (alínea "d"), mesma lógica do professor-servidor em geral (art. 37, XVI, "b").
 
 > [!quote]- Texto literal: art. 128, § 5º, incisos I e II (Planalto)
 > § 5º Leis complementares da União e dos Estados, cuja iniciativa é facultada aos respectivos Procuradores-Gerais, estabelecerão a organização, as atribuições e o estatuto de cada Ministério Público, observadas, relativamente a seus membros: I - as seguintes garantias: a) vitaliciedade, <span class="g-prazo">após dois anos de exercício</span>, não podendo perder o cargo senão por sentença judicial transitada em julgado; b) inamovibilidade, <span class="g-cond">salvo por motivo de interesse público</span>, mediante decisão do órgão colegiado competente do Ministério Público, pelo voto da <span class="g-num">maioria absoluta</span> de seus membros, assegurada ampla defesa; c) irredutibilidade de subsídio, fixado na forma do art. 39, § 4º, ressalvado o disposto nos arts. 37, X e XI, 150, II, 153, III, 153, § 2º, I; II - as seguintes vedações: a) receber, a qualquer título ou pretexto, honorários, percentagens ou custas processuais; b) <mark>exercer a advocacia</mark>; c) participar de sociedade comercial, na forma da lei; d) exercer, ainda que em disponibilidade, qualquer outra função pública, <span class="g-cond">salvo uma de magistério</span>; e) <mark>exercer atividade político-partidária</mark>; f) receber, a qualquer título ou pretexto, auxílios ou contribuições de pessoas físicas, entidades públicas ou privadas, ressalvadas as exceções previstas em lei.
@@ -6361,8 +7468,21 @@ Teto anual de pagamento de precatórios por Estados, DF e Municípios (administr
 **A ideia em uma frase:** o Ministério Público de Contas <mark style="background:#fff88f">não faz parte do Ministério Público comum</mark>, mas seus membros seguem as mesmas regras em três pontos: direitos, vedações e forma de investidura.
 
 > [!tip]- Lupa: um MP "dentro" do Tribunal de Contas — e por que ele não é MP comum
-> **A ideia em uma frase:** o TCU (e cada TCE) tem seu próprio corpo de procuradores — o **Ministério Público de Contas** — que atua como fiscal da lei nos processos de contas, mas **não integra** o Ministério Público comum (MPU/MPE) nem se submete à chefia do PGR/PGJ. O art. 130 só manda aplicar a esses membros as **mesmas garantias, vedações e forma de investidura** (concurso público) do MP comum — por simetria, não por pertencimento à mesma carreira.
-> **Ponto mais cobrado:** por não integrar o MP comum, o Ministério Público de Contas **não está sujeito ao CNMP** (que só supervisiona MPU e MPEs) — é fiscalizado internamente pelo próprio Tribunal de Contas a que está vinculado.
+> **A ideia em uma frase:** o TCU (e cada TCE) tem seu próprio corpo de procuradores, o **Ministério Público de Contas**, que atua como fiscal da lei nos processos de contas, mas <mark style="background:#fff88f">**não integra** o Ministério Público comum</mark> (MPU/MPE) nem se submete à chefia do PGR/PGJ.
+>
+> ```text
+> MP de Contas × MP comum (art. 130)
+> ├─ o que é IGUAL
+> │    garantias, vedações e forma de
+> │    investidura (concurso público)
+> └─ o que NÃO existe
+>      ├─ chefia do PGR/PGJ
+>      └─ sujeição ao CNMP
+> ```
+>
+> O art. 130 iguala por simetria, não por pertencimento à mesma carreira.
+>
+> **Ponto mais cobrado:** por não integrar o MP comum, o Ministério Público de Contas **não está sujeito ao CNMP** (que só supervisiona MPU e MPEs). É fiscalizado internamente <span class="g-comp">pelo próprio Tribunal de Contas</span> a que está vinculado.
 
 > [!quote]- Texto literal: art. 130 (Planalto)
 > Art. 130. Aos membros do Ministério Público junto aos Tribunais de Contas aplicam-se as disposições desta seção pertinentes a <mark>direitos, vedações e forma de investidura</mark>.
@@ -6388,8 +7508,26 @@ Teto anual de pagamento de precatórios por Estados, DF e Municípios (administr
 **Escolha e mandato:** nomeação pelo Presidente da República, depois da aprovação pela maioria absoluta do Senado; mandato de 2 anos, admitida uma recondução.
 
 > [!tip]- Lupa: 14 membros — decore pelo "espelho" do CNJ
-> **A ideia em uma frase:** o CNMP é o "CNJ do Ministério Público" — mesma lógica de controle externo/interno híbrido, números quase simétricos: **14 membros** (o CNJ tem 15), presidido pelo **PGR** (equivalente ao Presidente do STF no CNJ), com maioria de membros do **próprio MP** (8 no total: PGR + 4 do MPU + 3 dos MPEs — mais da metade dos 14) e uma minoria **externa**: 2 juízes (STF + STJ), 2 advogados (indicados pela OAB) e 2 cidadãos (1 pela Câmara, 1 pelo Senado).
-> **Competência central (§ 2º):** controle da atuação **administrativa e financeira** e do cumprimento dos **deveres funcionais** — é controle de **legalidade/correição**, não controle sobre o mérito das decisões funcionais de cada membro (isso protege a independência funcional do art. 127, § 1º). Também cabe ao CNMP **rever, de ofício ou por provocação, processos disciplinares julgados há menos de 1 ano** e **escolher um Corregedor Nacional** entre seus próprios membros do MP, vedada recondução do Corregedor.
+> **A ideia em uma frase:** o CNMP é o "CNJ do Ministério Público": mesma lógica de controle externo/interno híbrido, números quase simétricos. São <span class="g-num">**14 membros**</span> (o CNJ tem 15), presididos pelo <span class="g-comp">**PGR**</span> (equivalente ao Presidente do STF no CNJ).
+>
+> ```text
+> CNMP: 14 membros
+> ├─ do próprio MP: 8 (mais da metade)
+> │    ├─ PGR
+> │    ├─ 4 do MPU
+> │    └─ 3 dos MPEs
+> └─ externos (minoria)
+>      ├─ 2 juízes: STF + STJ
+>      ├─ 2 advogados: OAB indica
+>      └─ 2 cidadãos: 1 pela Câmara,
+>         1 pelo Senado
+> ```
+>
+> **Competência central (§ 2º):** controle da atuação **administrativa e financeira** e do cumprimento dos **deveres funcionais**. É controle de **legalidade/correição**, <mark style="background:rgba(255,0,0,0.25)">não controle sobre o mérito das decisões funcionais</mark> de cada membro (isso protege a independência funcional do art. 127, § 1º).
+>
+> **Também cabe ao CNMP:**
+> - **rever, de ofício ou por provocação, processos disciplinares** julgados <span class="g-prazo">há menos de 1 ano</span>;
+> - **escolher um Corregedor Nacional** entre seus próprios membros do MP, vedada recondução do Corregedor.
 
 > [!quote]- Texto literal: art. 130-A, caput, incisos I a VI e § 2º (Planalto — Incluído pela EC nº 45/2004)
 > Art. 130-A. O Conselho Nacional do Ministério Público compõe-se de <span class="g-num">quatorze membros</span> nomeados pelo Presidente da República, depois de aprovada a escolha pela maioria absoluta do Senado Federal, para um mandato de <span class="g-prazo">dois anos</span>, <span class="g-cond">admitida uma recondução</span>, sendo: I - <mark>o Procurador-Geral da República, que o preside</mark>; II - quatro membros do Ministério Público da União, assegurada a representação de cada uma de suas carreiras; III - três membros do Ministério Público dos Estados; IV - dois juízes, indicados um pelo Supremo Tribunal Federal e outro pelo Superior Tribunal de Justiça; V - dois advogados, indicados pelo Conselho Federal da Ordem dos Advogados do Brasil; VI - dois cidadãos de notável saber jurídico e reputação ilibada, indicados um pela Câmara dos Deputados e outro pelo Senado Federal.
@@ -6455,11 +7593,16 @@ Teto anual de pagamento de precatórios por Estados, DF e Municípios (administr
 | **Procuradores dos Estados e do DF** | representação judicial e consultoria jurídica da unidade federada | concurso com participação da OAB em todas as fases; **estabilidade** após 3 anos |
 
 > [!tip]- Lupa: duas funções da AGU, e por que a PGFN é destacada
-> **A ideia em uma frase:** a AGU acumula **duas funções**: representar a União em juízo (contencioso) **e** fazer consultoria/assessoramento jurídico do Poder Executivo (parecer, orientação normativa) — diferente do MP, que é **vedado** de fazer as duas coisas (art. 129, IX).
-> - **Advogado-Geral da União:** cargo de **livre nomeação** pelo Presidente (não precisa ser da carreira, nem aprovação do Senado) — é cargo de confiança política, diferente do PGR (que precisa ser da carreira e ter aprovação do Senado).
-> - **PGFN — por que tem destaque próprio (§ 3º):** é o órgão da AGU especializado em **dívida ativa tributária** — a razão prática é que a cobrança de tributos exige conhecimento técnico específico (execução fiscal, parcelamento, prescrição/decadência tributária), então a CF já reserva essa fatia à PGFN dentro da estrutura da AGU.
-> - **Procuradores estaduais/distritais (art. 132):** mesma lógica da AGU, em escala estadual — representação judicial **e** consultoria jurídica do Estado/DF; estabilidade **diferenciada**: **3 anos** (não os 2 da vitaliciedade do MP/Magistratura), com avaliação de desempenho da corregedoria.
-> ⚠️ **O que falta na CF:** não há um artigo equivalente para **Procuradores Municipais** — a advocacia pública municipal (PGM) não tem section própria na Constituição; organiza-se por lei municipal, com base no regime geral de servidores públicos.
+> **A ideia em uma frase:** a AGU acumula **duas funções**, diferente do MP, que é **vedado** de fazer as duas coisas (art. 129, IX).
+>
+> 1. **Contencioso:** representar a União em juízo.
+> 2. **Consultoria/assessoramento jurídico** do Poder Executivo (parecer, orientação normativa).
+>
+> - **Advogado-Geral da União:** cargo de <mark style="background:#fff88f">**livre nomeação** pelo Presidente</mark> (não precisa ser da carreira, nem aprovação do Senado). É cargo de confiança política, <mark style="background:rgba(255,0,0,0.25)">diferente do PGR</mark> (que precisa ser da carreira e ter aprovação do Senado).
+> - **PGFN, por que tem destaque próprio (§ 3º):** é o órgão da AGU especializado em **dívida ativa tributária**. A razão prática é que a cobrança de tributos exige conhecimento técnico específico (execução fiscal, parcelamento, prescrição/decadência tributária), então a CF já reserva essa fatia à PGFN dentro da estrutura da AGU.
+> - **Procuradores estaduais/distritais (art. 132):** mesma lógica da AGU, em escala estadual: representação judicial **e** consultoria jurídica do Estado/DF. Estabilidade **diferenciada**, <span class="g-prazo">**3 anos**</span> (não os 2 da vitaliciedade do MP/Magistratura), com avaliação de desempenho da corregedoria.
+>
+> ⚠️ **O que falta na CF:** não há um artigo equivalente para **Procuradores Municipais**. A advocacia pública municipal (PGM) não tem seção própria na Constituição; organiza-se por lei municipal, com base no regime geral de servidores públicos.
 
 > [!quote]- Texto literal: art. 131, caput e §§ 1º a 3º, e art. 132, caput e parágrafo único (Planalto)
 > Art. 131. A Advocacia-Geral da União é a instituição que, diretamente ou através de órgão vinculado, <mark>representa a União, judicial e extrajudicialmente</mark>, cabendo-lhe, nos termos da lei complementar que dispuser sobre sua organização e funcionamento, as atividades de <mark>consultoria e assessoramento jurídico do Poder Executivo</mark>.
@@ -6492,11 +7635,22 @@ Teto anual de pagamento de precatórios por Estados, DF e Municípios (administr
 - **Honorários sucumbenciais da Defensoria:** devidos quando vence **qualquer ente público**, <mark style="background:#fff88f">inclusive o que ela integra</mark>. Vão só para o **aparelhamento** da instituição, sem rateio entre os membros (Passo Estratégico, PDF 20, p. 15–16).
 
 > [!tip]- Lupa: por que a Defensoria "ganhou" os mesmos princípios do MP em 2014
-> **A ideia em uma frase:** até a EC 80/2014, a Defensoria Pública não tinha status constitucional tão robusto quanto o MP. A emenda reescreveu o art. 134 pra equipará-la em dignidade institucional: hoje ela também é "**instituição permanente, essencial**" (mesma fórmula do art. 127), e o § 4º importou os **mesmos 3 princípios** do Ministério Público — **unidade, indivisibilidade e independência funcional**. Isso significa que um Defensor Público também tem independência técnica pra decidir sua estratégia de atuação, sem ordem hierárquica sobre o mérito.
-> - **Autonomia (§§ 2º e 3º):** as Defensorias **Estaduais** e também a **da União/DF** (desde a EC 74/2013) têm autonomia funcional/administrativa e iniciativa de proposta orçamentária própria — mesma lógica do MP (art. 127, §§ 2º-3º) e do Judiciário (art. 99).
-> - **Vedação de advocacia fora da instituição (§ 1º):** o Defensor Público, mesmo sendo tecnicamente um "advogado" que atua em juízo, **não pode advogar particularmente** fora de suas atribuições institucionais — dedicação exclusiva à função pública.
-> - **Advogado (art. 133) — inviolabilidade "nos limites da lei":** ⚠️ não é imunidade penal absoluta — o STF já fixou que a inviolabilidade protege as **manifestações no exercício da profissão** (a tese jurídica sustentada, a crítica processual), mas não blinda excesso, calúnia ou ofensa sem relação com a causa. É garantia **funcional**, não pessoal irrestrita.
-> - **Remuneração por subsídio (art. 135):** tanto a Advocacia Pública quanto a Defensoria são remuneradas em **parcela única** (art. 39, § 4º) — sem outras verbas, gratificações ou adicionais, mesmo regime de Magistratura e MP.
+> **A ideia em uma frase:** até a EC 80/2014, a Defensoria Pública não tinha status constitucional tão robusto quanto o MP. A emenda reescreveu o art. 134 para equipará-la em dignidade institucional.
+>
+> **O que a equiparação trouxe:**
+> - "**Instituição permanente, essencial**": mesma fórmula do art. 127.
+> - Os <mark style="background:#fff88f">**mesmos 3 princípios** do Ministério Público</mark> (§ 4º): **unidade, indivisibilidade e independência funcional**. O Defensor Público também tem independência técnica para decidir sua estratégia de atuação, sem ordem hierárquica sobre o mérito.
+>
+> **O que mais cai:**
+> - **Autonomia (§§ 2º e 3º):** as Defensorias **Estaduais** e também a **da União/DF** (desde a EC 74/2013) têm autonomia funcional/administrativa e iniciativa de proposta orçamentária própria. Mesma lógica do MP (art. 127, §§ 2º-3º) e do Judiciário (art. 99).
+> - **Vedação de advocacia fora da instituição (§ 1º):** o Defensor Público, mesmo sendo tecnicamente um "advogado" que atua em juízo, <span class="g-cond">**não pode advogar particularmente**</span> fora de suas atribuições institucionais. É dedicação exclusiva à função pública.
+> - **Remuneração por subsídio (art. 135):** tanto a Advocacia Pública quanto a Defensoria são remuneradas em **parcela única** (art. 39, § 4º), sem outras verbas, gratificações ou adicionais, mesmo regime de Magistratura e MP.
+>
+> **Advogado (art. 133), inviolabilidade "nos limites da lei":** ⚠️ <mark style="background:rgba(255,0,0,0.25)">não é imunidade penal absoluta</mark>. O STF já fixou:
+> - protege as **manifestações no exercício da profissão** (a tese jurídica sustentada, a crítica processual);
+> - não blinda excesso, calúnia ou ofensa sem relação com a causa.
+>
+> É garantia **funcional**, não pessoal irrestrita.
 
 > [!quote]- Texto literal: art. 133, art. 134, caput e §§ 1º a 4º, e art. 135 (Planalto)
 > Art. 133. O advogado é <mark>indispensável à administração da justiça</mark>, sendo inviolável por seus atos e manifestações no exercício da profissão, <span class="g-cond">nos limites da lei</span>.
@@ -6530,7 +7684,11 @@ Teto anual de pagamento de precatórios por Estados, DF e Municípios (administr
 - [x] status [dom:: 2] [peso:: 3] ✅ 2026-09-28
 
 > [!tip]- Lupa: por que existe controle de constitucionalidade
-> **A ideia em uma frase:** só existe controle de constitucionalidade onde há **rigidez constitucional** (procedimento de emenda mais difícil que o de lei ordinária) e **supremacia formal** da Constituição — sem isso, lei e Constituição estariam no mesmo nível hierárquico e não haveria parâmetro de invalidação. O Brasil tem Constituição rígida (art. 60) e supremacia formal — daí a existência de todo esse aparato.
+> **A ideia em uma frase:** só existe controle de constitucionalidade onde há **rigidez constitucional** (procedimento de emenda mais difícil que o de lei ordinária) e **supremacia formal** da Constituição.
+>
+> Sem isso, lei e Constituição estariam <mark style="background:rgba(255,0,0,0.25)">no mesmo nível hierárquico</mark> e não haveria parâmetro de invalidação.
+>
+> O Brasil tem <mark style="background:#fff88f">Constituição rígida (art. 60) e supremacia formal</mark>: daí a existência de todo esse aparato.
 
 ### Supremacia da Constituição
 - [ ] status [dom:: 0] [peso:: 2]
@@ -6563,7 +7721,15 @@ Teto anual de pagamento de precatórios por Estados, DF e Municípios (administr
 | Efeito típico | **Inter partes** e, em regra, **ex tunc** | **Erga omnes** e, em regra, **ex tunc** |
 
 > [!tip]- Lupa: o Brasil é um sistema híbrido — e o que isso muda na prática
-> **A ideia em uma frase:** o Brasil **não escolheu um dos dois modelos — combinou os dois** (sistema misto/combinado): qualquer juiz pode deixar de aplicar uma lei inconstitucional no caso concreto (difuso, herdado dos EUA desde 1891) **e**, paralelamente, existem ações que vão direto ao STF ou ao TJ pedindo a invalidação em abstrato (concentrado, à moda europeia, fortalecido a partir de 1965 e da CF/88). Isso explica por que a mesma lei pode estar sendo discutida **ao mesmo tempo** num processo trabalhista qualquer (via difusa) e numa ADI no STF (via concentrada) — são trilhos paralelos, não excludentes.
+> **A ideia em uma frase:** o Brasil **não escolheu um dos dois modelos, <mark style="background:#fff88f">combinou os dois</mark>** (sistema misto/combinado).
+>
+> | | Difuso | Concentrado |
+> | --- | --- | --- |
+> | Quem | <span class="g-comp">qualquer juiz</span> | <span class="g-comp">STF ou TJ</span> |
+> | O que faz | deixa de aplicar uma lei inconstitucional no caso concreto | invalida em abstrato, por ações que vão direto ao tribunal |
+> | Origem | herdado dos EUA, desde 1891 | à moda europeia, fortalecido a partir de 1965 e da CF/88 |
+>
+> **O que isso muda na prática:** a mesma lei pode estar sendo discutida **ao mesmo tempo** num processo trabalhista qualquer (via difusa) e numa ADI no STF (via concentrada). São <mark style="background:rgba(255,0,0,0.25)">trilhos paralelos, não excludentes</mark>.
 
 ### Parâmetro, espécies de inconstitucionalidade e recepção
 - [ ] status [dom:: 0] [peso:: 2]
@@ -6593,9 +7759,27 @@ Teto anual de pagamento de precatórios por Estados, DF e Municípios (administr
 > Art. 97. Somente pelo voto da <mark style="background:rgba(255,0,0,0.25)">maioria absoluta</mark> de seus membros ou dos membros do respectivo órgão especial poderão os tribunais declarar a inconstitucionalidade de lei ou ato normativo do Poder Público.
 
 > [!tip]- Lupa: a "cláusula de reserva de plenário" — quem ela amarra e o que a burla
-> **A ideia em uma frase:** um **juiz singular** pode, sozinho, declarar a inconstitucionalidade de uma lei no caso concreto (controle difuso de 1º grau) — a reserva de plenário **não se aplica a ele**. Ela só amarra os **tribunais**: uma **turma, câmara ou órgão fracionário** de um tribunal **não pode**, por conta própria, declarar inconstitucionalidade — precisa levar a questão ao **Plenário** (ou ao **órgão especial**, nos tribunais grandes que o tenham) e obter **maioria absoluta**.
-> **Súmula Vinculante 10, STF:** viola a reserva de plenário a decisão de órgão fracionário que, embora **não declare expressamente** a inconstitucionalidade, **afasta a incidência** da norma ao caso concreto — ou seja, não precisa dizer "isto é inconstitucional" para violar o art. 97; basta deixar de aplicar a lei por entendê-la incompatível com a CF.
-> **O que dispensa o Plenário:** decisão que **confirma a constitucionalidade** da lei (não precisa de quórum especial — a presunção de constitucionalidade já milita a favor da norma) e casos em que o próprio **STF ou o Plenário/Órgão Especial daquele tribunal já tem entendimento firmado** sobre a mesma questão (o órgão fracionário só replica a tese, não decide de novo).
+> **A ideia em uma frase:** a reserva de plenário <mark style="background:#fff88f">só amarra os **tribunais**</mark>; o **juiz singular** fica fora dela.
+>
+> ```text
+> Quem quer declarar a
+> inconstitucionalidade no caso concreto?
+> ├─ JUIZ SINGULAR (1º grau)
+> │    └─ pode, sozinho
+> └─ TURMA, CÂMARA ou ÓRGÃO FRACIONÁRIO
+>      └─ não pode por conta própria
+>           └─ leva ao Plenário (ou ao
+>              órgão especial, nos
+>              tribunais grandes que
+>              o tenham)
+>                └─ maioria absoluta
+> ```
+>
+> **Súmula Vinculante 10, STF:** viola a reserva de plenário a decisão de órgão fracionário que, embora **não declare expressamente** a inconstitucionalidade, **afasta a incidência** da norma ao caso concreto. Não precisa dizer "isto é inconstitucional" para violar o art. 97; <mark style="background:rgba(255,0,0,0.25)">basta deixar de aplicar a lei</mark> por entendê-la incompatível com a CF.
+>
+> **O que dispensa o Plenário:**
+> - decisão que <span class="g-cond">**confirma a constitucionalidade** da lei</span>: não precisa de quórum especial, a presunção de constitucionalidade já milita a favor da norma;
+> - casos em que o próprio **STF ou o Plenário/Órgão Especial daquele tribunal já tem entendimento firmado** sobre a mesma questão: o órgão fracionário só replica a tese, não decide de novo.
 
 **Efeitos do controle difuso** — regra: **inter partes** (só vale para as partes daquele processo) e **ex tunc** (retroage à edição da norma, porque ela nunca foi válida). **Papel do Senado (art. 52, X):** depois de decisão **definitiva** do STF em controle difuso, o Senado pode suspender a execução da lei — mas a jurisprudência atual do STF (ADIs 3.406 e 3.470, tese da **"abstrativização/objetivação do controle difuso"**, também chamada de mutação constitucional do art. 52, X) entende que essa suspensão tem hoje efeito apenas de **publicidade**: a decisão do STF em controle difuso, uma vez consolidada, já produz efeitos **gerais** por si mesma, independentemente do ato do Senado.
 
@@ -6613,9 +7797,24 @@ Teto anual de pagamento de precatórios por Estados, DF e Municípios (administr
 > - **OAB (2012 · adaptada · ID 4001382870 · Gab C · p. 116):** em apelação, o órgão colegiado **não** pode declarar a inconstitucionalidade: submete a questão ao Pleno ou ao órgão especial.
 
 > [!tip]- Lupa: a coisa julgada tributária que perde efeito
-> **A ideia em uma frase:** a sentença vale para o cenário em que foi dada; quando o STF muda o cenário para todos, ela para de valer **dali em diante**.
-> **Passo a passo:** (1) o contribuinte ganha na Justiça e não paga um tributo que se renova todo ano; (2) o STF, em ADI ou repercussão geral, diz que o tributo é devido; (3) a cobrança volta sozinha, sem ação rescisória, respeitadas as anterioridades do tributo.
-> **O erro clássico:** achar que a cobrança alcança os anos passados, ou que qualquer decisão do STF, mesmo incidental e antiga, derruba a sentença.
+> **A ideia em uma frase:** a sentença vale para o cenário em que foi dada; quando o STF muda o cenário para todos, ela para de valer <mark style="background:#fff88f">**dali em diante**</mark>.
+>
+> ```text
+> contribuinte ganha na Justiça e não
+> paga tributo que se renova todo ano
+>         │
+>         ▼
+> STF, em ADI ou repercussão geral,
+> diz que o tributo é devido
+>         │
+>         ▼
+> a cobrança volta sozinha,
+> sem ação rescisória
+> ```
+>
+> A volta da cobrança respeita <span class="g-cond">as anterioridades do tributo</span>.
+>
+> **O erro clássico:** achar que a cobrança <mark style="background:rgba(255,0,0,0.25)">alcança os anos passados</mark>, ou que qualquer decisão do STF, mesmo incidental e antiga, derruba a sentença.
 
 
 ### Súmula vinculante e reclamação (art. 103-A)
@@ -6670,13 +7869,33 @@ Teto anual de pagamento de precatórios por Estados, DF e Municípios (administr
 > O PDF 23 de Direito Constitucional do Estratégia RFB (p. 47) diz que a ADI contra medida provisória "precisa ser aditada caso a medida provisória seja convertida em lei", e que fica prejudicada se a MP for rejeitada ou não apreciada. O gabarito oficial da [[FGV 2023 - RFB - Auditor-Fiscal (Específicos)#Q15]] (A) aceitou o julgamento do mérito **sem aditamento** quando a conversão se deu **sem alteração substancial**. O julgado do STF que sustenta essa ressalva não está no cofre. Em prova FGV, siga o gabarito de 2023; confira o precedente antes de usar.
 
 > [!tip]- Lupa: legitimados universais × especiais, e por que a ADC "nasceu" separada
-> **A ideia em uma frase:** os 9 incisos do art. 103 se dividem em dois grupos, e a banca cobra exatamente essa linha:
-> - **Legitimados universais** (não precisam provar relação com o tema): Presidente da República, Mesas do Senado e da Câmara, PGR, Conselho Federal da OAB, partido político com representação no Congresso.
-> - **Legitimados especiais** (precisam de **<mark style="background:rgba(255,0,0,0.25)">pertinência temática</mark>** — a norma questionada tem que se relacionar com seus interesses/finalidade institucional): Mesa de Assembleia Legislativa/Câmara Legislativa do DF, Governador de Estado/DF, confederação sindical ou entidade de classe de âmbito nacional.
+> **A ideia em uma frase:** os 9 incisos do art. 103 se dividem em dois grupos, e a banca cobra exatamente essa linha.
+>
+> ```text
+> Precisa provar pertinência temática?
+> ├─ NÃO → UNIVERSAIS
+> │    ├─ Presidente da República
+> │    ├─ Mesas do Senado e da Câmara
+> │    ├─ PGR
+> │    ├─ Conselho Federal da OAB
+> │    └─ partido político com
+> │       representação no Congresso
+> └─ SIM → ESPECIAIS
+>      ├─ Mesa de Assembleia Legislativa/
+>      │  Câmara Legislativa do DF
+>      ├─ Governador de Estado/DF
+>      └─ confederação sindical ou entidade
+>         de classe de âmbito nacional
+> ```
+>
+> **<mark style="background:rgba(255,0,0,0.25)">Pertinência temática</mark>:** a norma questionada tem que se relacionar com os interesses/finalidade institucional do legitimado.
+>
 > - **Confederação sindical × entidade de classe:** a jurisprudência do STF exige, para a entidade de classe, uma categoria **homogênea** (⚠️ a "entidade de classe" que reúne interesses heterogêneos, tipo a UNE dos estudantes, não passa no filtro) e abrangência **nacional** (federações estaduais isoladas, sem base nacional, também não têm legitimidade).
-> - **Por que a ADC existia separada até 2004:** antes da EC 45/2004, só o rol reduzido do (extinto) § 4º podia propor ADC (Presidente, Mesas do Senado/Câmara, PGR). A EC 45/2004 **unificou** a legitimação: hoje o mesmo rol do *caput* do art. 103 propõe **tanto** ADI **quanto** ADC.
-> - **§ 1º — PGR sempre ouvido:** mesmo quando ele próprio não é o autor da ação (é parte legítima igual às outras, mas também **atua como fiscal da ordem jurídica** em toda ADI/ADC/ADPF).
-> - **§ 3º — AGU como curador da norma:** ele defende o ato impugnado mesmo que o Presidente que ele representa tenha, por outro órgão, proposto a própria ADI contra essa norma — o papel do AGU aqui não é de advogado do governo, é de **defensor da presunção de constitucionalidade**. ⚠️ Evolução jurisprudencial: o STF já dispensou o AGU de defender lei cuja inconstitucionalidade **já esteja pacificada** pelo próprio Tribunal (ADI 1.616 e ADI 3.916 QO — não há dever de defender o indefensável).
+> - **Por que a ADC existia separada até 2004:** antes da EC 45/2004, só o rol reduzido do (extinto) § 4º podia propor ADC (Presidente, Mesas do Senado/Câmara, PGR). A EC 45/2004 **unificou** a legitimação: hoje <mark style="background:#fff88f">o mesmo rol do *caput* do art. 103</mark> propõe **tanto** ADI **quanto** ADC.
+> - **§ 1º, PGR sempre ouvido:** mesmo quando ele próprio não é o autor da ação. É parte legítima igual às outras, mas também **atua como fiscal da ordem jurídica** em toda ADI/ADC/ADPF.
+> - **§ 3º, AGU como curador da norma:** defende o ato impugnado mesmo que o Presidente que ele representa tenha, por outro órgão, proposto a própria ADI contra essa norma. O papel do AGU aqui não é de advogado do governo, é de <span class="g-comp">**defensor da presunção de constitucionalidade**</span>.
+>
+> ⚠️ **Evolução jurisprudencial:** o STF já dispensou o AGU de defender lei cuja inconstitucionalidade **já esteja pacificada** pelo próprio Tribunal (ADI 1.616 e ADI 3.916 QO: não há dever de defender o indefensável).
 
 > [!quote]- Texto literal: art. 102, caput e I, "a" (Planalto)
 > Art. 102. Compete ao Supremo Tribunal Federal, precipuamente, a guarda da Constituição, cabendo-lhe: I - processar e julgar, originariamente: a) a ação direta de inconstitucionalidade de lei ou ato normativo federal ou estadual e a <mark style="background:rgba(255,0,0,0.25)">ação declaratória de constitucionalidade de lei ou ato normativo federal</mark>.
@@ -6694,8 +7913,10 @@ Teto anual de pagamento de precatórios por Estados, DF e Municípios (administr
 
 > [!tip]- Lupa de prova: ADC: o vício está no objeto
 > **O padrão:** caso longo, com autor legitimado, controvérsia e cautelar corretos, e a lei estadual no meio. (padrão de 1 prova, não confirmado)
-> **A armadilha:** as erradas culpam a legitimidade ou a cautelar.
-> **Como resolver:** antes de tudo, veja de quem é a lei: ADC só alcança lei federal.
+>
+> **A armadilha:** as erradas culpam <mark style="background:rgba(255,0,0,0.25)">a legitimidade ou a cautelar</mark>.
+>
+> **Como resolver:** antes de tudo, veja de quem é a lei: <mark style="background:#fff88f">ADC só alcança lei federal</mark>.
 
 > [!example]- Prova anterior: FGV 2023 · RFB Analista (Específicos) · Q14 (gab. D · oficial)
 > **Trecho usado:** "alcança lei municipal e lei anterior à CF/88… Fungibilidade ADI × ADPF"
@@ -6704,8 +7925,12 @@ Teto anual de pagamento de precatórios por Estados, DF e Municípios (administr
 
 > [!tip]- Lupa de prova: Lei municipal pré-constitucional — ADI × ADPF (fungibilidade)
 > **O padrão:** ATRFB 2023 Q14, lei municipal anterior à CF/88, que não cabe em ADI e cabe em ADPF; esta regra só apareceu aqui até agora (padrão de 1 prova, não confirmado). O ISS Manaus 2026 Q33 também deu ADPF contra lei municipal, mas por invasão de competência da União.
-> **A armadilha:** Admitir ADI por 'relevância social' ou inventar remessa do STF para o Tribunal de Justiça.
-> **Como resolver:** Lei municipal e lei anterior à CF/88 não cabem em ADI; cabem em ADPF, e o STF admite fungibilidade quando preenchidos os requisitos.
+>
+> **A armadilha:** Admitir ADI por <mark style="background:rgba(255,0,0,0.25)">'relevância social'</mark> ou inventar remessa do STF para o Tribunal de Justiça.
+>
+> **Como resolver:**
+> - Lei municipal e lei anterior à CF/88 <mark style="background:#fff88f">não cabem em ADI; cabem em ADPF</mark>.
+> - O STF <span class="g-cond">admite fungibilidade quando preenchidos os requisitos</span>.
 
 > [!example]- Prova anterior: FGV 2024 · SMF-Cuiabá (Tarde) · Q70 (gab. C · oficial, definitivo)
 > **Trecho usado:** "ADC: objeto é só lei ou ato normativo federal (não alcança lei estadual); pressupõe controvérsia judicial relevante sobre sua validade (não cabe "no vácuo")."
@@ -6810,8 +8035,22 @@ Teto anual de pagamento de precatórios por Estados, DF e Municípios (administr
 
 > [!tip]- Lupa de prova: Quóruns em ADI — 8 instalação, 6 decisão, 8 (2/3) modulação
 > **O padrão:** ATRFB 2023 Q12, quóruns da Lei 9.868/1999; esta regra só apareceu aqui até agora (padrão de 1 prova, não confirmado). A outra prova do heading cobrou a eficácia *erga omnes* (SEFAZ-MT 2026 Q73).
-> **A armadilha:** Trocar o quórum da regra ex tunc (maioria absoluta = 6 Ministros) pelo de modulação (2/3 = 8 Ministros).
-> **Como resolver:** Instalar = 8; declarar inconstitucional (regra ex tunc) = 6 (maioria absoluta); modular efeitos (ex nunc/futuro) = 8 (2/3).
+>
+> **A armadilha:** Trocar o quórum da regra ex tunc (<mark style="background:rgba(255,0,0,0.25)">maioria absoluta = 6 Ministros</mark>) pelo de modulação (2/3 = 8 Ministros).
+>
+> **Como resolver:**
+>
+> ```text
+> instalar                         8
+>
+> declarar inconstitucional        6
+> (regra ex tunc)     maioria absoluta
+>
+> modular efeitos                  8
+> (ex nunc/futuro)                2/3
+> ```
+>
+> Na sequência, <span class="g-num">8, 6, 8</span>.
 
 ### Controle de Constitucionalidade Estadual (art. 125, § 2º, da CF/1988)
 - [ ] status [dom:: 2] [peso:: 2] [prova:: 1]
@@ -6822,10 +8061,35 @@ Teto anual de pagamento de precatórios por Estados, DF e Municípios (administr
 > § 2º Cabe aos Estados a instituição de representação de inconstitucionalidade de leis ou atos normativos estaduais ou municipais em face da Constituição Estadual, <mark style="background:rgba(255,0,0,0.25)">vedada a atribuição da legitimação para agir a um único órgão</mark>.
 
 > [!tip]- Lupa: o "ADI estadual" e o problema da norma repetida
-> **A ideia em uma frase:** cada Estado tem seu próprio controle concentrado — a **representação de inconstitucionalidade** (o nome popular "ADI estadual" não está na CF), julgada pelo **Tribunal de Justiça**, tendo como **parâmetro a Constituição Estadual** (não a Federal) e como objeto lei/ato normativo **estadual ou municipal**.
-> - **Vedação de legitimação única:** a Constituição Estadual não pode entregar essa ação a um único órgão (ex.: só ao Procurador-Geral de Justiça) — precisa distribuir a legitimação de forma plural, espelhando a lógica do art. 103 federal.
-> - **O problema da "norma de reprodução":** quando a norma da Constituição Estadual usada como parâmetro **apenas repete** uma norma da Constituição Federal (norma de reprodução obrigatória), pode haver **duas ações simultâneas** sobre o mesmo objeto — ADI no STF (parâmetro: CF) e representação no TJ (parâmetro: CE). Jurisprudência do STF: ajuizada ADI federal, a representação estadual deve ficar **sobrestada (suspensa)** até o julgamento da ADI — para evitar decisões contraditórias sobre a mesma norma-espelho. Se a norma estadual-parâmetro for **peculiar** do Estado (sem correspondência na CF), não há esse problema: a representação segue seu curso normal no TJ.
-> - **Recurso:** da decisão do TJ em representação de inconstitucionalidade cabe, em tese, **recurso extraordinário ao STF** apenas se a interpretação dada pelo TJ à norma estadual de reprodução obrigatória contrariar, por reflexo, a Constituição Federal.
+> **A ideia em uma frase:** cada Estado tem seu próprio controle concentrado, a **representação de inconstitucionalidade** (o nome popular "ADI estadual" não está na CF).
+>
+> - **Quem julga:** <span class="g-comp">o **Tribunal de Justiça**</span>.
+> - **Parâmetro:** <mark style="background:#fff88f">**a Constituição Estadual** (não a Federal)</mark>.
+> - **Objeto:** lei/ato normativo **estadual ou municipal**.
+>
+> **Vedação de legitimação única:** a Constituição Estadual não pode entregar essa ação a um único órgão (ex.: só ao Procurador-Geral de Justiça). Precisa distribuir a legitimação de forma plural, espelhando a lógica do art. 103 federal.
+>
+> **O problema da "norma de reprodução":**
+>
+> ```text
+> A norma da CE usada como parâmetro...
+> ├─ apenas REPETE a CF
+> │  (reprodução obrigatória)
+> │    └─ pode haver duas ações sobre o
+> │       mesmo objeto:
+> │       · ADI no STF (parâmetro: CF)
+> │       · representação no TJ
+> │         (parâmetro: CE)
+> │         └─ ajuizada a ADI, a do TJ
+> │            fica SOBRESTADA
+> └─ é PECULIAR do Estado
+>    (sem correspondência na CF)
+>      └─ segue o curso normal no TJ
+> ```
+>
+> Pela jurisprudência do STF, a representação fica <mark style="background:rgba(255,0,0,0.25)">**sobrestada (suspensa)** até o julgamento da ADI</mark>, para evitar decisões contraditórias sobre a mesma norma-espelho.
+>
+> **Recurso:** da decisão do TJ em representação de inconstitucionalidade cabe, em tese, **recurso extraordinário ao STF** <span class="g-cond">apenas se</span> a interpretação dada pelo TJ à norma estadual de reprodução obrigatória contrariar, por reflexo, a Constituição Federal.
 
 > [!info]- Ponte
 > - [[P1 - Direito Constitucional#Municípios - Organização e Competências (arts. 29 a 31 da CF/1988)]]: lei municipal também pode ser objeto da representação de inconstitucionalidade estadual (nunca de ADI federal).
@@ -6874,15 +8138,56 @@ Teto anual de pagamento de precatórios por Estados, DF e Municípios (administr
 > Texto completo e demais dispositivos em [[P2 - Reforma Tributária]].
 
 > [!tip]- Lupa: teoria pentapartite — por que são 5 espécies, não 3
-> **A ideia em uma frase:** o art. 145 **só lista três** tributos (impostos, taxas, contribuição de melhoria), mas o STF (RE 146.733 e ADI 447) adota a **teoria pentapartite**: soma-se a esses três os **empréstimos compulsórios** (art. 148) e as **contribuições especiais** (art. 149), que têm regime jurídico próprio e não se reconduzem a nenhuma das três espécies do 145.
-> - **Imposto:** não vinculado a nenhuma atuação estatal específica (art. 16, CTN) — paga-se pela capacidade contributiva, não por uma contraprestação.
-> - **Taxa:** vinculada a poder de polícia **ou** serviço público específico e divisível; ⚠️ **não pode ter base de cálculo própria de imposto** (§ 2º) — mas a Súmula Vinculante 29 permite que a base de cálculo da taxa tenha **um ou mais elementos** da base de cálculo de imposto, desde que não haja identidade integral.
-> - **Contribuição de melhoria:** vinculada a obra pública **e** à valorização imobiliária dela decorrente — sem valorização, não há fato gerador (não basta a obra existir).
-> - **Empréstimo compulsório e contribuições especiais:** vinculados à **finalidade** (destinação do produto arrecadado), não à atuação estatal em si — é isso que os separa do imposto, embora não exijam contraprestação direta ao contribuinte.
-> **O erro clássico:** classificar o empréstimo compulsório como "imposto restituível" (tem regime próprio, exclusivo da União e por LC) ou esquecer que a taxa pode ter fato gerador vinculado ao **poder de polícia**, não só a serviço público.
+> **A ideia em uma frase:** o art. 145 **só lista três** tributos, mas o STF (RE 146.733 e ADI 447) adota a <mark style="background:#fff88f">**teoria pentapartite**</mark>: soma dois, que têm regime jurídico próprio e não se reconduzem a nenhuma das três espécies do 145.
+>
+> ```text
+> Tributos: a que cada um se vincula?
+> ├─ art. 145
+> │    ├─ IMPOSTO
+> │    │    nenhuma atuação estatal
+> │    │    específica
+> │    ├─ TAXA
+> │    │    poder de polícia OU serviço
+> │    │    público específico e divisível
+> │    └─ CONTRIBUIÇÃO DE MELHORIA
+> │         obra pública E valorização
+> │         imobiliária dela decorrente
+> └─ somados pelo STF: vinculados à
+>    FINALIDADE (destino do arrecadado)
+>      ├─ EMPRÉSTIMO COMPULSÓRIO (148)
+>      └─ CONTRIBUIÇÕES ESPECIAIS (149)
+> ```
+>
+> - **Imposto** (art. 16, CTN): paga-se pela capacidade contributiva, não por uma contraprestação.
+> - **Taxa:** ⚠️ <mark style="background:rgba(255,0,0,0.25)">**não pode ter base de cálculo própria de imposto**</mark> (§ 2º). Mas a Súmula Vinculante 29 permite que ela tenha **um ou mais elementos** da base de cálculo de imposto, <span class="g-cond">desde que não haja identidade integral</span>.
+> - **Contribuição de melhoria:** sem valorização, não há fato gerador (não basta a obra existir).
+> - **Empréstimo compulsório e contribuições especiais:** a vinculação é à finalidade, não à atuação estatal em si. É isso que os separa do imposto, embora não exijam contraprestação direta ao contribuinte.
+>
+> **O erro clássico:**
+> - classificar o empréstimo compulsório como "imposto restituível" (tem regime próprio, exclusivo da União e por LC);
+> - esquecer que a taxa pode ter fato gerador vinculado ao **poder de polícia**, não só a serviço público.
 
 > [!tip]- Lupa: a tríplice função da lei complementar tributária
-> **A ideia em uma frase:** o art. 146 dá à LC **três papéis diferentes**, e a banca gosta de testar se você sabe separá-los: (I) **árbitro** de conflitos de competência entre entes; (II) **regulamentador** das limitações ao poder de tributar (não cria limitação nova, só regula as que a CF já traçou); (III) **uniformizador** de normas gerais (é o papel do CTN, recepcionado como LC). O art. 146-A soma um quarto papel possível: critérios especiais de tributação para **prevenir desequilíbrios da concorrência**.
+> **A ideia em uma frase:** o art. 146 dá à LC **três papéis diferentes**, e a banca gosta de testar se você sabe separá-los.
+>
+> ```text
+> Lei complementar tributária
+> ├─ art. 146
+> │    ├─ I   ÁRBITRO
+> │    │      conflitos de competência
+> │    │      entre entes
+> │    ├─ II  REGULAMENTADOR
+> │    │      limitações ao poder
+> │    │      de tributar
+> │    └─ III UNIFORMIZADOR
+> │           normas gerais
+> └─ art. 146-A: quarto papel possível
+>        critérios especiais de tributação
+> ```
+>
+> - **Papel II:** <mark style="background:rgba(255,0,0,0.25)">não cria limitação nova</mark>, só regula as que a CF já traçou.
+> - **Papel III:** é o papel do <mark style="background:#fff88f">CTN, recepcionado como LC</mark>.
+> - **Art. 146-A:** os critérios servem para **prevenir desequilíbrios da concorrência**.
 
 > [!quote]- Texto literal: art. 145, caput e §§ 1º a 4º (Planalto)
 > Art. 145. A União, os Estados, o Distrito Federal e os Municípios <mark>poderão instituir</mark> os seguintes tributos:
@@ -6974,14 +8279,25 @@ Teto anual de pagamento de precatórios por Estados, DF e Municípios (administr
 - **Execução fiscal de baixo valor:** pode ser extinta por falta de interesse de agir (eficiência). Antes de ajuizar: (a) **conciliação ou solução administrativa** e (b) <mark style="background:#fff88f">**protesto do título**</mark>, <span class="g-cond">salvo se inadequado por eficiência</span> (Passo Estratégico, PDF 32, p. 55).
 
 > [!tip]- Lupa: as alíneas "b" e "c" da anterioridade, e o mapa das exceções
-> **A ideia em uma frase:** a anterioridade não é uma regra só — são **duas regras cumulativas** (salvo exceção expressa): a **anual** (b — só cobra no exercício seguinte) e a **nonagesimal** (c — só cobra 90 dias depois da lei), e cada uma tem seu próprio rol de exceções, que **não coincidem**.
+> **A ideia em uma frase:** a anterioridade não é uma regra só. São <mark style="background:#fff88f">**duas regras cumulativas**</mark> (salvo exceção expressa), e cada uma tem seu próprio rol de exceções, que **não coincidem**.
+> - **Anual** (b): só cobra <span class="g-prazo">no exercício seguinte</span>.
+> - **Nonagesimal** (c): só cobra <span class="g-prazo">90 dias depois da lei</span>.
 >
-> | Foge da anterioridade **anual** (b) | Foge da anterioridade **nonagesimal** (c) |
-> | --- | --- |
-> | II · IE · IPI · IOF · imposto extraordinário de guerra · empréstimo compulsório (só calamidade/guerra) · contribuições da seguridade social (regra especial do art. 195, § 6º — só 90 dias) · ICMS-combustíveis e CIDE-combustíveis (redução/restabelecimento) | II · IE · IOF · imposto extraordinário de guerra · empréstimo compulsório (só calamidade/guerra) · imposto de renda · base de cálculo do IPVA e do IPTU |
+> | Tributo | Anual (b) | Nonagesimal (c) |
+> | --- | --- | --- |
+> | II · IE · IOF | **foge** | **foge** |
+> | Imposto extraordinário de guerra | **foge** | **foge** |
+> | Empréstimo compulsório (só calamidade/guerra) | **foge** | **foge** |
+> | IPI | **foge** | respeita |
+> | Contribuições da seguridade social (regra especial do art. 195, § 6º) | **foge** | respeita (só 90 dias) |
+> | ICMS-combustíveis e CIDE-combustíveis (redução/restabelecimento) | **foge** | respeita |
+> | Imposto de renda | respeita | **foge** |
+> | Base de cálculo do IPVA e do IPTU | respeita | **foge** |
 >
-> **O que sai em ambas:** II, IE, IOF, extraordinário de guerra e empréstimo compulsório de calamidade/guerra — cobram-se **imediatamente**. **O que só sai de uma:** IPI foge só da anual (então respeita os 90 dias); IR foge só da nonagesimal (então respeita o exercício seguinte); IPVA/IPTU só na **base de cálculo**, não na alíquota.
-> **O erro clássico:** achar que toda contribuição social segue a regra geral do art. 150 — a seguridade social tem regra **própria e autônoma** no art. 195, § 6º (só nonagesimal, nem precisa da anual).
+> - **O que sai em ambas** cobra-se **imediatamente**.
+> - **IPVA/IPTU:** a exceção é só na <mark style="background:rgba(255,0,0,0.25)">**base de cálculo**, não na alíquota</mark>.
+>
+> **O erro clássico:** achar que toda contribuição social segue a regra geral do art. 150. A seguridade social tem regra **própria e autônoma** no art. 195, § 6º (só nonagesimal, nem precisa da anual).
 
 > [!quote]- Texto literal: art. 150, caput e incisos I a VI (Planalto)
 > Art. 150. Sem prejuízo de outras garantias asseguradas ao contribuinte, <span class="g-cond">é vedado</span> à União, aos Estados, ao Distrito Federal e aos Municípios:
@@ -7014,8 +8330,14 @@ Teto anual de pagamento de precatórios por Estados, DF e Municípios (administr
 
 > [!tip]- Lupa de prova: Limitações do Poder de Tributar
 > **O padrão:** as cinco alternativas repetem a mesma frase com "imposto" ou "tributo" e atribuem a decisão a STF, STJ ou Senado. (2 provas já absorvidas no mesmo heading)
-> **A armadilha:** (A), (B) e (D) dizem "imposto" e (E) acerta o alcance, mas diz que o STF classifica as penalidades como tributo.
-> **Como resolver:** art. 150, IV, fala em "tributo"; o STF estendeu a vedação às multas, sem tratá-las como tributo (art. 3º, CTN).
+>
+> **A armadilha:**
+> - (A), (B) e (D) dizem <mark style="background:rgba(255,0,0,0.25)">"imposto"</mark>.
+> - (E) acerta o alcance, mas diz que o STF classifica as penalidades como tributo.
+>
+> **Como resolver:**
+> - O art. 150, IV, fala em <mark style="background:#fff88f">"tributo"</mark>.
+> - O STF estendeu a vedação às multas, <span class="g-cond">sem tratá-las como tributo</span> (art. 3º, CTN).
 
 > [!example]- Prova anterior: IBAM 2026 · Guarulhos · Q89 (gab. C · preliminar)
 > **Trecho usado:** "são duas regras cumulativas (salvo exceção expressa): a anual (b — só cobra no exercício seguinte) e a nonagesimal (c — só cobra 90 dias depois da lei)"
@@ -7034,8 +8356,25 @@ Teto anual de pagamento de precatórios por Estados, DF e Municípios (administr
 
 > [!tip]- Lupa de prova: anterioridade: o tributo fora dos dois rols e a contagem dos 90 dias
 > **O padrão:** a prova escolhe um tributo e testa em qual rol de exceção ele está: IPI na São Vicente Q44, ITCMD na Guarulhos Q89 (padrão de 2 provas, não confirmado).
-> **A armadilha:** (D) "o ITCMD figura no rol de exceções constitucionais à anterioridade nonagesimal e à anterioridade de exercício" e (E) "vulnera o princípio da anterioridade anual, embora atenda integralmente ao princípio da anterioridade nonagesimal": cada uma põe o tributo numa exceção que ele não tem. (B) empurra a cobrança para "apenas a partir de 2027".
-> **Como resolver:** procure o tributo nas duas colunas do mapa de exceções da nota; se não está em nenhuma (o ITCMD não está), valem as duas anterioridades cumulativamente. Publicada em 17/11/2025, a lei já cumpre o exercício; falta a noventena: 17/11/2025 + 90 dias = 15/02/2026, então a majoração só pode ser cobrada depois disso (contagem feita na resolução da prova).
+>
+> **A armadilha:**
+> - (D) "o ITCMD figura no rol de exceções constitucionais à anterioridade nonagesimal e à anterioridade de exercício" e (E) "vulnera o princípio da anterioridade anual, embora atenda integralmente ao princípio da anterioridade nonagesimal": cada uma põe o tributo <mark style="background:rgba(255,0,0,0.25)">numa exceção que ele não tem</mark>.
+> - (B) empurra a cobrança para "apenas a partir de 2027".
+>
+> **Como resolver:** procure o tributo nas duas colunas do mapa de exceções da nota. Se não está em nenhuma (o ITCMD não está), <mark style="background:#fff88f">valem as duas anterioridades cumulativamente</mark>.
+>
+> ```text
+> 17/11/2025  publicação da lei
+>     │       o exercício já se cumpre;
+>     │       falta a noventena
+>     │
+>     │  + 90 dias
+>     ▼
+> 15/02/2026  a majoração só pode ser
+>             cobrada depois disso
+> ```
+>
+> A contagem dos <span class="g-prazo">90 dias</span> foi feita na resolução da prova.
 
 > [!example]- Prova anterior: IBAM 2026 · São Vicente · Q30 (gab. C · preliminar)
 > **Trecho usado:** "Art. 152. É vedado aos Estados, ao Distrito Federal e aos Municípios estabelecer diferença tributária entre bens e serviços, de qualquer natureza, em razão de sua procedência ou destino."
@@ -7090,8 +8429,12 @@ Teto anual de pagamento de precatórios por Estados, DF e Municípios (administr
 
 > [!tip]- Lupa de prova: Alteração de alíquota por órgão colegiado (CAMEX)
 > **O padrão:** ATRFB 2023 Q1, art. 153, § 1º, e RE 570.680; esta regra só apareceu aqui até agora (padrão de 1 prova, não confirmado). A outra prova do heading cobrou o imposto residual (São Vicente 2026 Q43).
-> **A armadilha:** Restringir a alteração de alíquota do II/IE/IPI/IOF privativamente ao Presidente da República ou chamá-la de delegação legislativa.
-> **Como resolver:** A faculdade é do Poder Executivo como um todo (pode ser exercida por órgão colegiado como a CAMEX), dentro dos limites da lei.
+>
+> **A armadilha:**
+> - Restringir a alteração de alíquota do II/IE/IPI/IOF <mark style="background:rgba(255,0,0,0.25)">privativamente ao Presidente da República</mark>.
+> - Chamá-la de delegação legislativa.
+>
+> **Como resolver:** A faculdade é do <span class="g-comp">Poder Executivo como um todo</span> (pode ser exercida por órgão colegiado como a CAMEX), <span class="g-cond">dentro dos limites da lei</span>.
 
 > [!example]- Prova anterior: IBAM 2026 · São Vicente · Q43 (gab. D · preliminar)
 > **Trecho usado:** "Competência residual (I): só por LC, não cumulativo"
@@ -7192,8 +8535,25 @@ Teto anual de pagamento de precatórios por Estados, DF e Municípios (administr
 
 > [!tip]- Lupa de prova: IPTU: progressividade e base de cálculo depois da EC 132
 > **O padrão:** o IPTU já foi cobrado em Arraial do Cabo (Q12) e Bragança Paulista (Q28) e volta agora com o termo trocado em quase todas as alternativas (padrão de 3 provas, não confirmado).
-> **A armadilha:** (D) e (E) "Será progressivo exclusivamente em função do valor venal do imóvel"; (C) "Não será progressivo para fatos geradores ocorridos após a edição da Emenda Constitucional 132/23"; (D) "atualizada pelo Poder Executivo a cada cinco anos"; (A) "compete ao Município onde está domiciliado o seu proprietário".
-> **Como resolver:** a nota separa duas progressividades que convivem: a fiscal (em razão do valor do imóvel, art. 156, § 1º) e a extrafiscal (no tempo, art. 182, § 4º, II); por isso "exclusivamente" e "não será progressivo" erram. Desde a EC 132/2023 a base de cálculo pode ser atualizada pelo Poder Executivo, o que a nota liga à lei municipal; prazo de "cinco anos" ela não traz.
+>
+> **A armadilha:**
+> - (D) e (E) "Será progressivo <mark style="background:rgba(255,0,0,0.25)">exclusivamente</mark> em função do valor venal do imóvel";
+> - (C) "Não será progressivo para fatos geradores ocorridos após a edição da Emenda Constitucional 132/23";
+> - (D) "atualizada pelo Poder Executivo a cada cinco anos";
+> - (A) "compete ao Município onde está domiciliado o seu proprietário".
+>
+> **Como resolver:** a nota separa <mark style="background:#fff88f">duas progressividades que convivem</mark>.
+>
+> ```text
+> Progressividade do IPTU
+> ├─ FISCAL: em razão do valor do imóvel
+> │    art. 156, § 1º
+> └─ EXTRAFISCAL: no tempo
+>      art. 182, § 4º, II
+> ```
+>
+> - Por isso "exclusivamente" e "não será progressivo" erram.
+> - Desde a EC 132/2023 a base de cálculo pode ser atualizada <span class="g-comp">pelo Poder Executivo</span>, o que a nota liga à lei municipal; prazo de "cinco anos" ela não traz.
 
 > [!info]- Ponte
 > - [[P2 - Direito Tributário#7. Imposto sobre a Transmissão de Bens Imóveis — ITBI (arts. 35 a 42)]]: texto literal do art. 156, § 2º (ITBI).
@@ -7237,21 +8597,55 @@ III - **a forma e o prazo para ressarcimento de créditos acumulados pelo c
 O mapa completo, com os percentuais, está na lupa a seguir.
 
 > [!tip]- Lupa: mapa da repartição — quem repassa o quê, pra quem
-> **A ideia em uma frase:** a repartição só existe **de cima para baixo** (União → Estados/Municípios; Estados → Municípios) e **nunca** ao contrário, e incide, em regra, sobre **impostos** (nunca taxas, contribuições de melhoria ou empréstimos compulsórios; entre as contribuições, a exceção do mapa é a <mark style="background:#fff88f">CIDE-combustíveis</mark>, art. 159, III — art. 167, IV reforça isso na parte de finanças públicas).
+> **A ideia em uma frase:** a repartição só existe **de cima para baixo** e **nunca** ao contrário.
 >
-> | Quem arrecada | O que repassa | Pra quem | % |
-> | --- | --- | --- | --- |
-> | **União** | IR retido na fonte pago por Estados/Municípios (art. 157, I / 158, I) | Estado ou Município que pagou | 100% (não é bem "repartição", é receita própria de quem retém) |
-> | **União** | ITR (art. 158, II) | Município da situação do imóvel | 50% (ou 100% se o Município fiscalizar e cobrar por opção, art. 153, § 4º, III) |
-> | **União** | IR + IPI + Imposto Seletivo (art. 159, I) | FPE (Fundo de Participação dos Estados/DF) + FPM (Fundo de Participação dos Municípios) + Regiões N/NE/CO | 50% do total: 21,5% FPE · 22,5% FPM · 3% programas regionais · 1% FPM (dezembro) · 1% FPM (julho) · 1% FPM (setembro) |
-> | **União** | IPI + Imposto Seletivo, proporcional às exportações (art. 159, II) | Estados/DF exportadores | 10% — ⚠️ **limite de <mark style="background:rgba(255,0,0,0.25)">20%</mark>** do montante por unidade federada; o excedente é distribuído entre os demais, mantido o critério de partilha (art. 159, § 2º) |
-> | **União** | CIDE-combustíveis (art. 159, III) | Estados/DF | 29% |
-> | **União** | Fundo Nacional de Desenvolvimento Regional — FNDR (art. 159-A, EC 132/2023) | Estados/DF | por coeficiente: 30% população + 70% coeficiente do FPE (calculado pelo **TCU**) |
-> | **Estado** | ICMS (art. 158, IV, "a") | Municípios do Estado | 25% — desses, no mínimo 65% por valor adicionado fiscal (VAF) e até 35% por lei estadual (com piso de 10 p.p. para indicadores de aprendizagem) |
-> | **Estado** | IPVA (art. 158, III) | Município do licenciamento; se aquático ou aéreo, o do **domicílio do proprietário** (EC 132/2023) | 50% |
-> | **Estado** | Repasse do art. 159, II recebido da União | Municípios do Estado | 25% |
+> ```text
+> União ──→ Estados
+>   │          │
+>   │          ▼
+>   └─────→ Municípios
+> ```
 >
-> **O erro clássico:** trocar o percentual do FPE (21,5%) com o do FPM (22,5%) — decore pela ordem alfabética inversa (Estados vem antes de Municípios no texto, e o percentual do Estado é **menor**). Outro erro comum: achar que o IOF-ouro (art. 153, § 5º) segue esse mesmo mapa — na verdade é regra **própria e apartada**: 30% ao Estado/DF de origem, 70% ao Município de origem.
+> **Sobre o que incide:** em regra, **impostos** (nunca taxas, contribuições de melhoria ou empréstimos compulsórios). Entre as contribuições, a exceção do mapa é a <mark style="background:#fff88f">CIDE-combustíveis</mark>, art. 159, III (o art. 167, IV reforça isso na parte de finanças públicas).
+>
+> **A UNIÃO repassa:**
+>
+> | O que | Pra quem | % |
+> | --- | --- | --- |
+> | IR retido na fonte pago por Estados/Municípios (art. 157, I / 158, I) | Estado ou Município que pagou | 100% (não é bem "repartição", é receita própria de quem retém) |
+> | ITR (art. 158, II) | Município da situação do imóvel | 50% (ou 100% se o Município fiscalizar e cobrar por opção, art. 153, § 4º, III) |
+> | IR + IPI + Imposto Seletivo (art. 159, I) | FPE + FPM + Regiões N/NE/CO | 50% do total (detalhe abaixo) |
+> | IPI + Imposto Seletivo, proporcional às exportações (art. 159, II) | Estados/DF exportadores | 10%, com ⚠️ **limite de <mark style="background:rgba(255,0,0,0.25)">20%</mark>** do montante por unidade federada |
+> | CIDE-combustíveis (art. 159, III) | Estados/DF | 29% |
+> | Fundo Nacional de Desenvolvimento Regional, FNDR (art. 159-A, EC 132/2023) | Estados/DF | por coeficiente: 30% população + 70% coeficiente do FPE (calculado pelo **TCU**) |
+>
+> No art. 159, II, o excedente é distribuído entre os demais, mantido o critério de partilha (art. 159, § 2º).
+>
+> Os 50% do art. 159, I:
+>
+> ```text
+> 50% do total
+> ├─ 21,5% → FPE (Fundo de Participação
+> │          dos Estados/DF)
+> ├─ 22,5% → FPM (Fundo de Participação
+> │          dos Municípios)
+> ├─ 3%    → programas regionais
+> ├─ 1%    → FPM (dezembro)
+> ├─ 1%    → FPM (julho)
+> └─ 1%    → FPM (setembro)
+> ```
+>
+> **O ESTADO repassa:**
+>
+> | O que | Pra quem | % |
+> | --- | --- | --- |
+> | ICMS (art. 158, IV, "a") | Municípios do Estado | 25%: desses, no mínimo 65% por valor adicionado fiscal (VAF) e até 35% por lei estadual (com piso de 10 p.p. para indicadores de aprendizagem) |
+> | IPVA (art. 158, III) | Município do licenciamento; se aquático ou aéreo, o do **domicílio do proprietário** (EC 132/2023) | 50% |
+> | Repasse do art. 159, II recebido da União | Municípios do Estado | 25% |
+>
+> **O erro clássico:**
+> - Trocar o percentual do FPE (21,5%) com o do FPM (22,5%). Decore pela ordem alfabética inversa (Estados vem antes de Municípios no texto, e <span class="g-num">o percentual do Estado é **menor**</span>).
+> - Achar que o IOF-ouro (art. 153, § 5º) segue esse mesmo mapa. Na verdade é regra **própria e apartada**: <span class="g-num">30% ao Estado/DF de origem, 70% ao Município de origem</span>.
 
 **Duas parcelas que não aparecem no mapa:**
 - **Imposto residual da União (art. 154, I):** 20% pertencem aos Estados e ao DF (art. 157, II).
@@ -7267,7 +8661,27 @@ O mapa completo, com os percentuais, está na lupa a seguir.
 **Papel do TCU na repartição:** cabe a ele **calcular** os coeficientes dos Fundos de Participação (art. 161, parágrafo único) — mais um ponto de conexão entre esta seção e a de Fiscalização (arts. 70-75); o STF já invalidou norma de TC estadual que tentou usurpar essa competência de cálculo do FPM (matéria tratada com jurisprudência mais extensa em Direito Tributário).
 
 > [!tip]- Lupa: a vedação do art. 160 e sua única exceção
-> **A ideia em uma frase:** a União (e o Estado, no seu nível) **não pode reter** o repasse constitucional como forma de pressionar o ente menor — é uma garantia do pacto federativo. A única brecha (§ 1º) é usar a entrega como **compensação de dívida** (condicionar ao pagamento de créditos que o ente devedor tenha com quem repassa) ou como instrumento de **cumprimento do piso de saúde** (art. 198, § 2º). No regime especial de precatórios há outra: se o ente não liberar os recursos, a União retém FPE e FPM e os deposita na conta especial (ADCT, art. 104, III). Fora dessas hipóteses, reter FPM/FPE/cota de ICMS etc. é inconstitucional — inclusive por mero atraso administrativo ou disputa política.
+> **A ideia em uma frase:** a União (e o Estado, no seu nível) <mark style="background:#fff88f">**não pode reter** o repasse constitucional</mark> como forma de pressionar o ente menor. É uma garantia do pacto federativo.
+>
+> ```text
+> Pode condicionar ou reter o repasse?
+> ├─ § 1º: única brecha
+> │    ├─ compensação de dívida
+> │    │    pagar créditos que o ente
+> │    │    devedor tenha com quem repassa
+> │    └─ cumprimento do piso de saúde
+> │         (art. 198, § 2º)
+> ├─ regime especial de precatórios
+> │    └─ ente não libera os recursos:
+> │       União retém FPE e FPM e
+> │       deposita na conta especial
+> └─ fora dessas hipóteses
+>      └─ INCONSTITUCIONAL
+> ```
+>
+> A regra dos precatórios está no ADCT, art. 104, III.
+>
+> **Fora dessas hipóteses**, reter FPM/FPE/cota de ICMS etc. é inconstitucional, inclusive por <mark style="background:rgba(255,0,0,0.25)">mero atraso administrativo</mark> ou disputa política.
 
 > [!quote]- Texto literal: art. 157, art. 160 e art. 162 (Planalto)
 > Art. 157. Pertencem aos Estados e ao Distrito Federal: I - o produto da arrecadação do imposto da União sobre renda e proventos, <mark>incidente na fonte</mark>, sobre rendimentos pagos por eles, suas autarquias e fundações; II - <span class="g-num">vinte por cento</span> do produto da arrecadação do imposto residual que a União instituir (art. 154, I).
@@ -7307,8 +8721,23 @@ O mapa completo, com os percentuais, está na lupa a seguir.
 **A "LC das finanças públicas" hoje** é a **Lei nº 4.320/1964** (recepcionada como LC no que trata de normas gerais de direito financeiro) somada à **Lei Complementar nº 101/2000 (LRF)**, que deu concretude aos incisos II a VIII (dívida, garantias, sustentabilidade fiscal). O inciso IX é o mais recente (EC 135/2024): a concessão, a ampliação ou a prorrogação de incentivo ou benefício tributário passa a depender de condições e limites fixados em LC, e o texto não se limita à União — reforço do controle sobre renúncia de receita.
 
 > [!tip]- Lupa: o Banco Central não financia o Tesouro — o "artigo antifinanciamento inflacionário"
-> **A ideia em uma frase:** o art. 164, § 1º, é a trava constitucional contra a monetização de dívida — o BC **não pode** emprestar ao Tesouro (nem a nenhum órgão que não seja instituição financeira), sob pena de o governo financiar gasto público simplesmente "imprimindo dinheiro". O que o BC **pode** fazer é comprar/vender títulos **já emitidos** pelo Tesouro em operações de mercado aberto (§ 2º), para controlar juros/moeda — isso não é financiar o governo, é política monetária.
-> **Regra do caixa único (§ 3º):** a caixa da **União** vai para o próprio Banco Central; a de **Estados, DF, Municípios** (e suas empresas controladas) vai para **instituições financeiras oficiais** — não é livre escolha de banco privado, salvo exceção legal.
+> **A ideia em uma frase:** o art. 164, § 1º, é a trava constitucional contra a monetização de dívida, para o governo não financiar gasto público simplesmente "imprimindo dinheiro".
+>
+> ```text
+> Banco Central
+> ├─ NÃO PODE emprestar (§ 1º)
+> │    ao Tesouro nem a órgão que não
+> │    seja instituição financeira
+> └─ PODE comprar/vender títulos (§ 2º)
+>      já emitidos pelo Tesouro, para
+>      controlar juros/moeda
+> ```
+>
+> Comprar e vender títulos <mark style="background:rgba(255,0,0,0.25)">**já emitidos**</mark>, em operações de mercado aberto, não é financiar o governo, é política monetária.
+>
+> **Regra do caixa único (§ 3º):**
+> - caixa da **União** → <span class="g-comp">o próprio Banco Central</span>;
+> - caixa de **Estados, DF, Municípios** (e suas empresas controladas) → <span class="g-comp">**instituições financeiras oficiais**</span>. Não é livre escolha de banco privado, <span class="g-cond">salvo exceção legal</span>.
 
 > [!quote]- Texto literal: art. 163, caput e incisos (Planalto)
 > Art. 163. <mark>Lei complementar disporá sobre</mark>: I - finanças públicas; II - dívida pública externa e interna, incluída a das autarquias, fundações e demais entidades controladas pelo Poder Público; III - concessão de garantias pelas entidades públicas; IV - emissão e resgate de títulos da dívida pública; V - fiscalização financeira da administração pública direta e indireta (redação da EC nº 40/2003); VI - operações de câmbio realizadas por órgãos e entidades da União, dos Estados, do Distrito Federal e dos Municípios; VII - compatibilização das funções das instituições oficiais de crédito da União; VIII - <mark>sustentabilidade da dívida</mark>, especificando indicadores, níveis de compatibilidade dos resultados fiscais com a trajetória da dívida, trajetória de convergência, medidas de ajuste e planejamento de alienação de ativos (Incluído pela EC nº 109/2021); IX - condições e limites para concessão, ampliação ou prorrogação de <mark>incentivo ou benefício de natureza tributária</mark> (Incluído pela EC nº 135/2024).
@@ -7394,9 +8823,28 @@ O mapa completo, com os percentuais, está na lupa a seguir.
 > § 6º Ocorrendo a hipótese de que trata o caput deste artigo, até que todas as medidas nele previstas tenham sido adotadas por todos os Poderes e órgãos nele mencionados, de acordo com declaração do respectivo Tribunal de Contas, é vedada: I – a concessão, por qualquer outro ente da Federação, de garantias ao ente envolvido; II – a tomada de operação de crédito por parte do ente envolvido com outro ente da Federação (...), ressalvados os financiamentos destinados a projetos específicos celebrados na forma de operações típicas das agências financeiras oficiais de fomento.
 
 > [!tip]- Lupa: por que facultativo não quer dizer sem consequência
-> **A ideia em uma frase:** a Constituição não obriga o ajuste, mas fecha a porta do crédito e da garantia para quem não ajusta.
-> **O passo a passo:** exemplo ilustrativo (sem lastro): o Estado arrecada 100 e gasta 96 em despesas correntes. O Executivo adota todas as vedações, mas a Assembleia não. Falta um Poder, então a União não pode garantir um empréstimo desse Estado.
-> **O erro clássico:** trocar "é facultado" por "é obrigatório", ou incluir a União no caput.
+> **A ideia em uma frase:** a Constituição não obriga o ajuste, mas <mark style="background:#fff88f">fecha a porta do crédito e da garantia</mark> para quem não ajusta.
+>
+> **O passo a passo:** exemplo ilustrativo (sem lastro):
+>
+> ```text
+> Estado arrecada 100 e gasta 96 em
+> despesas correntes
+>       │
+>       ├─ Executivo adota todas as vedações
+>       └─ Assembleia não adota
+>             │
+>             ▼
+>       falta um Poder
+>             │
+>             ▼
+>       União não pode garantir um
+>       empréstimo desse Estado
+> ```
+>
+> **O erro clássico:**
+> - trocar <mark style="background:rgba(255,0,0,0.25)">"é facultado"</mark> por "é obrigatório";
+> - incluir a União no caput.
 
 > [!info] Fonte
 > Texto da CF (edição com a EC 139). A [EC 143/2026](https://www.planalto.gov.br/ccivil_03/constituicao/Emendas/Emc/emc143.htm), consultada em 25/12/2026, não alterou o art. 167-A.
@@ -7405,16 +8853,56 @@ O mapa completo, com os percentuais, está na lupa a seguir.
 > - [[#Calamidade pública nacional e regime extraordinário fiscal (arts. 167-B a 167-G)]]: lá o regime é da União; aqui, dos Estados, do DF e dos Municípios.
 
 > [!tip]- Lupa: PPA → LDO → LOA — a cadeia de compatibilidade e o "orçamento tríplice"
-> **A ideia em uma frase:** os três instrumentos formam uma **cadeia hierárquica de planejamento**, todos de iniciativa **privativa do Executivo**: o **PPA** (4 anos, regionalizado, fixa diretrizes/objetivos/metas de médio prazo para despesas de capital e programas de duração continuada) → a **LDO** (metas fiscais anuais, orienta a LOA, dispõe sobre as alterações na legislação tributária, define a política das agências de fomento) → a **LOA** (executa, no ano seguinte, o que a LDO orientou e o PPA planejou). Uma lei orçamentária incompatível com a LDO, ou uma LDO incompatível com o PPA, é formalmente inconstitucional.
-> - **§ 5º — orçamento tríplice:** a LOA **não é uma peça só** — reúne **três orçamentos**: fiscal (Poderes/fundos/órgãos/entidades), de investimento (estatais com maioria de capital votante da União) e da seguridade social (saúde + previdência + assistência).
-> - **§ 8º — princípio da exclusividade:** a LOA só pode tratar de receita e despesa — **"contrabando legislativo"** orçamentário é vedado — com duas exceções expressas: autorização para crédito suplementar e contratação de **operações de crédito**, <mark style="background:#fff88f">ainda que</mark> por antecipação de receita (ARO).
-> **O erro clássico:** achar que a LDO só trata de "diretrizes" genéricas — desde a EC 109/2021 ela tem função fiscal reforçada (metas de resultado em consonância com a **sustentabilidade da dívida**, art. 165, § 2º).
+> **A ideia em uma frase:** os três instrumentos formam uma **cadeia hierárquica de planejamento**, todos de iniciativa <span class="g-comp">**privativa do Executivo**</span>.
+>
+> ```text
+> PPA  4 anos, regionalizado
+>  │   diretrizes/objetivos/metas de médio
+>  │   prazo: despesas de capital e
+>  │   programas de duração continuada
+>  ▼
+> LDO  metas fiscais anuais; orienta a LOA;
+>  │   alterações na legislação tributária;
+>  │   política das agências de fomento
+>  ▼
+> LOA  executa, no ano seguinte, o que a
+>      LDO orientou e o PPA planejou
+> ```
+>
+> Uma lei orçamentária incompatível com a LDO, ou uma LDO incompatível com o PPA, é formalmente inconstitucional.
+>
+> **§ 5º, orçamento tríplice:** a LOA **não é uma peça só**, reúne **três orçamentos**:
+> - **fiscal** (Poderes/fundos/órgãos/entidades);
+> - **de investimento** (estatais com maioria de capital votante da União);
+> - **da seguridade social** (saúde + previdência + assistência).
+>
+> **§ 8º, princípio da exclusividade:** a LOA só pode tratar de receita e despesa (o **"contrabando legislativo"** orçamentário é vedado), com duas exceções expressas:
+> - autorização para crédito suplementar;
+> - contratação de **operações de crédito**, <mark style="background:#fff88f">ainda que</mark> por antecipação de receita (ARO).
+>
+> **O erro clássico:** achar que a LDO só trata de "diretrizes" genéricas. Desde a EC 109/2021 ela tem função fiscal reforçada (metas de resultado em consonância com a <mark style="background:rgba(255,0,0,0.25)">**sustentabilidade da dívida**</mark>, art. 165, § 2º).
 
 > [!tip]- Lupa: a "regra de ouro" (III) e a vedação de vincular imposto (IV)
 > **A ideia em uma frase:** dois dos doze incisos do art. 167 concentram praticamente toda a cobrança de prova.
-> - **Inciso III — regra de ouro:** o Estado não pode se endividar (operação de crédito) para pagar despesa **corrente** — o volume de operações de crédito no ano não pode superar o volume de despesas de **capital** (investimento). É a trava contra "rolar dívida para pagar salário". Exceção: crédito suplementar/especial com finalidade precisa, aprovado por maioria absoluta do Legislativo.
-> - **Inciso IV — vedação de vincular receita de imposto:** imposto é, por definição, não vinculado (art. 16, CTN) — vinculá-lo a um fundo ou despesa específica descaracterizaria essa não afetação. As exceções são **taxativas e memorizáveis**: repartição constitucional (arts. 158 e 159), saúde (art. 198, § 2º), educação (art. 212), administração tributária (art. 37, XXII) e garantia de ARO (art. 165, § 8º). ⚠️ Repare: a vedação é só sobre **imposto** — taxas, contribuições e empréstimos compulsórios já nascem vinculados por natureza, então essa regra não os alcança.
-> **O erro clássico:** achar que "nenhuma receita pode ser vinculada" — a vedação do IV é específica de **imposto**; e achar que a regra de ouro proíbe qualquer endividamento — ela só limita o **montante**, comparando operações de crédito com despesas de capital no mesmo exercício.
+>
+> **Inciso III, regra de ouro:** o Estado não pode se endividar (operação de crédito) para pagar despesa **corrente**. É a trava contra "rolar dívida para pagar salário".
+>
+> O volume de operações de crédito no ano <mark style="background:#fff88f">não pode superar o volume de despesas de **capital**</mark> (investimento).
+>
+> Exceção: crédito suplementar/especial com finalidade precisa, aprovado por <span class="g-num">maioria absoluta do Legislativo</span>.
+>
+> **Inciso IV, vedação de vincular receita de imposto:** imposto é, por definição, não vinculado (art. 16, CTN). Vinculá-lo a um fundo ou despesa específica descaracterizaria essa não afetação. As exceções são <span class="g-cond">**taxativas e memorizáveis**</span>:
+> - repartição constitucional (arts. 158 e 159);
+> - saúde (art. 198, § 2º);
+> - educação (art. 212);
+> - administração tributária (art. 37, XXII);
+> - garantia de ARO (art. 165, § 8º).
+>
+> ⚠️ Repare: a vedação é só sobre **imposto**. Taxas, contribuições e empréstimos compulsórios já nascem vinculados por natureza, então essa regra não os alcança.
+>
+> **O erro clássico:**
+> - Achar que "nenhuma receita pode ser vinculada": a vedação do IV é específica de **imposto**.
+> - Achar que a regra de ouro proíbe qualquer endividamento: ela só <mark style="background:rgba(255,0,0,0.25)">limita o **montante**</mark>, comparando operações de crédito com despesas de capital no mesmo exercício.
 
 > [!quote]- Texto literal: art. 165, caput e §§ 1º, 2º, 5º e 8º (Planalto)
 > Art. 165. Leis de <mark>iniciativa do Poder Executivo</mark> estabelecerão: I - o plano plurianual; II - as diretrizes orçamentárias; III - os orçamentos anuais.
@@ -7566,9 +9054,24 @@ O mapa completo, com os percentuais, está na lupa a seguir.
 > § 7º Rejeitado o decreto, <mark>cessa imediatamente</mark> o estado de defesa.
 
 > [!tip]- Lupa: os números do estado de defesa
-> **A ideia:** o estado de defesa é a medida **menor**: área limitada, prazo curto e Congresso **depois**.
-> **Passo a passo:** 30 dias + **uma** prorrogação de 30 → 24 h para mandar ao Congresso → 10 dias para apreciar → 5 dias para convocar em recesso → 10 dias de prisão sem juiz no máximo.
-> **Erro clássico:** "prorrogável por sucessivas vezes" (é o sítio simples), "45 dias", "prévia autorização do Congresso" (é o sítio) ou "admite a incomunicabilidade do preso" (vedada) (PDF 17, p. 8–9).
+> **A ideia:** o estado de defesa é a medida **menor**: área limitada, prazo curto e Congresso <mark style="background:#fff88f">**depois**</mark>.
+>
+> **Passo a passo:**
+>
+> ```text
+> duração             30 dias + UMA
+>                     prorrogação de 30
+> mandar ao Congresso              24 h
+> Congresso apreciar            10 dias
+> convocar em recesso            5 dias
+> prisão sem juiz     10 dias no máximo
+> ```
+>
+> **Erro clássico** (PDF 17, p. 8–9):
+> - "prorrogável por <mark style="background:rgba(255,0,0,0.25)">sucessivas vezes</mark>" (é o sítio simples);
+> - "45 dias";
+> - "prévia autorização do Congresso" (é o sítio);
+> - "admite a incomunicabilidade do preso" (<span class="g-cond">vedada</span>).
 
 > [!example]- Cobrado em prova (FGV, questões do PDF)
 > - FGV, PC-RJ 2021 → calamidade de grandes proporções na natureza: o estado de defesa <mark>pode ser decretado, ouvidos os dois Conselhos, com apreciação posterior do Congresso</mark> (gab. C) (PDF 17, p. 39).
@@ -7622,11 +9125,28 @@ O mapa completo, com os percentuais, está na lupa a seguir.
 
 > [!tip]- Lupa: aprovar × autorizar
 > **A ideia:** a medida mais grave exige mais formalidade. Por isso o sítio passa pelo Congresso **antes**, e a defesa, **depois** (PDF 17, p. 7).
-> **Passo a passo:**
-> 1. Identifique a hipótese: calamidade natural ou instabilidade localizada → defesa; comoção nacional, defesa que falhou, guerra → sítio.
-> 2. Defesa: Presidente decreta → Congresso **aprova** ou rejeita. Sítio: Congresso **autoriza** → Presidente decreta.
-> 3. Dos dois Conselhos: ouvir é obrigatório, seguir não é. Quem convoca o Congresso em recesso no sítio é o **Presidente do Senado**.
-> **Erro clássico:** pedir autorização ao **Senado** (é ao Congresso) ou ouvir só o CDN (são os dois Conselhos) (CEBRASPE DPE-RS 2021, PDF 17, p. 14); "no sítio por comoção cabe suspender todas as garantias" (errado: isso é tese da doutrina só para o sítio da guerra) (CEBRASPE PRF 2021, PDF 17, p. 14).
+>
+> **Passo a passo:** identifique a hipótese e siga o ramo.
+>
+> ```text
+> ├─ calamidade natural ou
+> │  instabilidade localizada
+> │    └─ DEFESA
+> │       Presidente decreta
+> │         → Congresso APROVA ou rejeita
+> └─ comoção nacional, defesa que
+>    falhou, guerra
+>      └─ SÍTIO
+>         Congresso AUTORIZA
+>           → Presidente decreta
+> ```
+>
+> - **Os dois Conselhos:** <mark style="background:#fff88f">ouvir é obrigatório, seguir não é</mark>.
+> - **Congresso em recesso, no sítio:** quem convoca é o <span class="g-comp">**Presidente do Senado**</span>.
+>
+> **Erro clássico:**
+> - pedir autorização ao **Senado** (<mark style="background:rgba(255,0,0,0.25)">é ao Congresso</mark>) ou ouvir só o CDN (são os dois Conselhos) (CEBRASPE DPE-RS 2021, PDF 17, p. 14);
+> - "no sítio por comoção cabe suspender todas as garantias" (errado: isso é tese da doutrina só para o sítio da guerra) (CEBRASPE PRF 2021, PDF 17, p. 14).
 
 > [!example]- Cobrado em prova (FGV, questões do PDF)
 > - FGV, SEGEP-MA 2012 → no sítio por comoção **não** cabe **desapropriação sem prévia e justa indenização em dinheiro**; cabem intervenção em empresas de serviços públicos, requisição de bens, suspensão da reunião e busca domiciliar (gab. A) (PDF 17, p. 43).
@@ -7675,9 +9195,15 @@ O mapa completo, com os percentuais, está na lupa a seguir.
 > § 2º - As mulheres e os eclesiásticos ficam isentos do serviço militar obrigatório <span class="g-cond">em tempo de paz</span>, <mark style="background:rgba(255,0,0,0.25)">sujeitos, porém, a outros encargos</mark> que a lei lhes atribuir.
 
 > [!tip]- Lupa: perda do posto e da patente
-> **A ideia:** quem tira o posto é sempre um **tribunal militar** (permanente na paz, especial na guerra), num julgamento de indignidade ou incompatibilidade.
-> **Passo a passo:** houve condenação a mais de 2 anos, transitada? → isso só **abre** o julgamento do inciso VI. Houve PAD? → não basta.
-> **Erro clássico:** "perde o posto como efeito automático da condenação superior a dois anos" ou "por processo administrativo disciplinar" (os dois errados) (PDF 17, p. 37).
+> **A ideia:** quem tira o posto é sempre um <mark style="background:#fff88f">**tribunal militar**</mark> (permanente na paz, especial na guerra), num julgamento de indignidade ou incompatibilidade.
+>
+> **Passo a passo:**
+> - Houve condenação a mais de 2 anos, transitada? → isso <span class="g-cond">só **abre** o julgamento</span> do inciso VI.
+> - Houve PAD? → não basta.
+>
+> **Erro clássico** (os dois errados) (PDF 17, p. 37):
+> - "perde o posto <mark style="background:rgba(255,0,0,0.25)">como efeito automático</mark> da condenação superior a dois anos";
+> - "por processo administrativo disciplinar".
 
 > [!example]- Cobrado em prova (FGV, questões do PDF)
 > - FGV, PC-RJ 2021 → oficial do Exército só perde o posto e a patente <mark>se julgado indigno ou incompatível por tribunal militar de caráter permanente</mark> (gab. E) (PDF 17, p. 37).
@@ -7740,8 +9266,16 @@ O mapa completo, com os percentuais, está na lupa a seguir.
 
 > [!tip]- Lupa: PF × PRF
 > **A ideia:** a PF **investiga** (judiciária da União) e cuida de mar, aeroporto e fronteira; a PRF **patrulha** (ostensiva) as vias federais.
-> **Passo a passo:** "investigar", "polícia judiciária", "tráfico", "contrabando", "fronteira" → PF. "Patrulhamento ostensivo de rodovia, ferrovia ou hidrovia federal" → PRF.
-> **Erro clássico:** "a PF exerce polícia rodoviária" (errado, CEBRASPE CD 2026, PDF 17, p. 31); "a PF apura crimes contra sociedade de economia mista" (errado); "existe polícia ferroviária federal" (revogada pela EC 142/2026).
+>
+> | Leu no item | É da |
+> | --- | --- |
+> | "investigar", "polícia judiciária", "tráfico", "contrabando", "fronteira" | <span class="g-comp">**PF**</span> |
+> | "patrulhamento ostensivo de rodovia, ferrovia ou hidrovia federal" | <span class="g-comp">**PRF**</span> |
+>
+> **Erro clássico:**
+> - "a PF exerce <mark style="background:rgba(255,0,0,0.25)">polícia rodoviária</mark>" (errado, CEBRASPE CD 2026, PDF 17, p. 31);
+> - "a PF apura crimes contra sociedade de economia mista" (errado);
+> - "existe polícia ferroviária federal" (revogada pela EC 142/2026).
 
 > [!example]- Cobrado em prova (FGV, questões do PDF)
 > - FGV, PC-RJ 2021 → à PF compete apurar infrações contra a **ordem social** (gab. D); erradas: competência "concorrente" com a polícia civil, rol "exaustivo", economia mista e "toda e qualquer" infração interestadual (PDF 17, p. 35).
@@ -7808,9 +9342,21 @@ O mapa completo, com os percentuais, está na lupa a seguir.
 > § 8º-B. As guardas e as polícias municipais estão sujeitas ao <mark>controle externo pelo Ministério Público</mark>.
 
 > [!tip]- Lupa: guarda municipal × polícia municipal
-> **A ideia:** a **guarda** nasce para proteger o **patrimônio** do Município (§ 8º); a **polícia municipal** é órgão do rol (inciso VII) para o **policiamento ostensivo e comunitário**, com requisitos e acreditação (§ 8º-A). Nenhuma das duas é polícia judiciária.
-> **Passo a passo:** pergunta sobre investigar crime → nenhuma das duas. Sobre requisitos de criação → polícia municipal (§ 8º-A). Sobre "bens, serviços e instalações" → guarda (§ 8º).
-> **Erro clássico:** "a guarda pode investigar crime contra bens do Município" (errado, FGV Salvador 2019) ou "o Município pode manter guarda e polícia municipal com as mesmas atribuições" (vedado pelo § 8º-A, III).
+> **A ideia:** a **guarda** nasce para proteger o **patrimônio** do Município (§ 8º); a **polícia municipal** é órgão do rol (inciso VII) para o **policiamento ostensivo e comunitário**, com requisitos e acreditação (§ 8º-A). <mark style="background:#fff88f">Nenhuma das duas é polícia judiciária.</mark>
+>
+> ```text
+> A pergunta é sobre...
+> ├─ investigar crime
+> │    └─ nenhuma das duas
+> ├─ requisitos de criação
+> │    └─ POLÍCIA MUNICIPAL (§ 8º-A)
+> └─ "bens, serviços e instalações"
+>      └─ GUARDA (§ 8º)
+> ```
+>
+> **Erro clássico:**
+> - "a guarda pode <mark style="background:rgba(255,0,0,0.25)">investigar crime</mark> contra bens do Município" (errado, FGV Salvador 2019);
+> - "o Município pode manter guarda e polícia municipal com as mesmas atribuições" (<span class="g-cond">vedado</span> pelo § 8º-A, III).
 
 > [!example]- Cobrado em prova (FGV, questões do PDF)
 > - FGV, Salvador 2019 → a guarda municipal <mark>não está autorizada a investigar nenhuma espécie de crime</mark>, nem o furto de computadores do Município (gab. B) (PDF 17, p. 41).
@@ -7917,9 +9463,22 @@ O mapa completo, com os percentuais, está na lupa a seguir.
 > Parágrafo único. É assegurado a todos o livre exercício de qualquer atividade econômica, independentemente de autorização de órgãos públicos, <span class="g-cond">salvo nos casos previstos em lei</span>.
 
 > [!tip]- Lupa: o que é e o que não é princípio do art. 170
-> **A ideia:** o art. 170 mistura liberalismo (propriedade privada, livre concorrência) e intervencionismo (função social, consumidor, ambiente, desigualdades, emprego); a banca testa o rol pela **troca de uma palavra**.
-> **Passo a passo:** (1) confira se o termo está entre os 9 incisos; (2) se estiver, confira o qualificador: "pequeno porte" (não médio nem grande), "constituídas sob as leis brasileiras **e** com sede e administração no País" (as duas coisas), "regionais **e** sociais", "propriedade **privada**" (não coletiva), "defesa do **consumidor**" (não do fornecedor); (3) desconfie de palavra estranha ao artigo: supremacia do interesse público, autonomia nacional, regulação da concorrência, privilégio às empresas nacionais, defesa de monopólios.
-> **Erro clássico:** "tratamento favorecido às empresas de pequeno **e médio** porte" (SEFAZ-RJ 2011, errado), "dignidade da pessoa humana" como princípio do art. 170 (é fundamento do art. 1º, III) e "a defesa do meio ambiente segue um padrão conceitual, sem olhar o impacto de produtos e serviços" (CODEMIG 2015, errado) (PDF 20, p. 40–43).
+> **A ideia:** o art. 170 mistura liberalismo (propriedade privada, livre concorrência) e intervencionismo (função social, consumidor, ambiente, desigualdades, emprego). A banca testa o rol pela <mark style="background:#fff88f">**troca de uma palavra**</mark>.
+>
+> **Passo a passo:**
+> 1. Confira se o termo está entre os 9 incisos.
+> 2. Se estiver, confira o qualificador:
+>    - "pequeno porte" (não médio nem grande);
+>    - "constituídas sob as leis brasileiras **e** com sede e administração no País" (<span class="g-cond">as duas coisas</span>);
+>    - "regionais **e** sociais";
+>    - "propriedade **privada**" (não coletiva);
+>    - "defesa do **consumidor**" (não do fornecedor).
+> 3. Desconfie de palavra estranha ao artigo: supremacia do interesse público, autonomia nacional, regulação da concorrência, privilégio às empresas nacionais, defesa de monopólios.
+>
+> **Erro clássico** (PDF 20, p. 40–43):
+> - "tratamento favorecido às empresas de pequeno <mark style="background:rgba(255,0,0,0.25)">**e médio**</mark> porte" (SEFAZ-RJ 2011, errado);
+> - "dignidade da pessoa humana" como princípio do art. 170 (é fundamento do art. 1º, III);
+> - "a defesa do meio ambiente segue um padrão conceitual, sem olhar o impacto de produtos e serviços" (CODEMIG 2015, errado).
 
 > [!example]- Cobrado em prova (FGV, questões do PDF)
 > - FGV, SEFAZ-RJ 2011 (Auditor Fiscal) → "pequeno e médio porte" está errado: o tratamento favorecido <mark>não se estende às empresas de médio porte</mark> (gab. E) (PDF 20, p. 42–43).
@@ -7999,8 +9558,31 @@ O mapa completo, com os percentuais, está na lupa a seguir.
 
 > [!tip]- Lupa: os três filtros do art. 173
 > **A ideia:** a livre iniciativa é do particular; o Estado empresário é exceção, e a CF diz **quem** define a exceção.
-> **Passo a passo:** (1) a hipótese está prevista na própria CF (monopólio do art. 177)? Pode explorar. (2) Se não, é segurança nacional ou relevante interesse coletivo? (3) Quem definiu isso foi **lei** (não decreto, não Constituição Estadual)? Só então a exploração é válida. Depois, para o regime: estatal **exploradora** segue o § 1º (regime privado) e o § 2º (sem privilégio fiscal); **prestadora de serviço público** fica fora dos dois.
-> **Erro clássico:** Constituição Estadual que obriga o Executivo a explorar certas atividades, ou decreto que define o "relevante interesse coletivo" → ambos inconstitucionais (Niterói 2015); "a lei isenta a pessoa jurídica e responsabiliza só os dirigentes" → errado, o § 5º responsabiliza a PJ **sem prejuízo** da dos dirigentes (Senado 2008); dominar o mercado vendendo abaixo do custo até quebrar os concorrentes não é "livre iniciativa", é abuso reprimido pelo § 4º (Salvador 2019) (PDF 20, p. 37–39 e 43–44).
+>
+> ```text
+> Hipótese prevista na própria CF?
+> (monopólio do art. 177)
+> ├─ sim → pode explorar
+> └─ não → é segurança nacional ou
+>          relevante interesse coletivo?
+>            │ sim
+>            ▼
+>          quem definiu isso foi LEI?
+>          (não decreto, não Constituição
+>          Estadual)
+>            │ sim
+>            ▼
+>          só então é válida
+> ```
+>
+> **Depois, o regime da estatal:**
+> - **exploradora** → segue o § 1º (regime privado) e o § 2º (sem privilégio fiscal);
+> - **prestadora de serviço público** → <span class="g-cond">fica fora dos dois</span>.
+>
+> **Erro clássico** (PDF 20, p. 37–39 e 43–44):
+> - Constituição Estadual que obriga o Executivo a explorar certas atividades, ou <mark style="background:rgba(255,0,0,0.25)">decreto</mark> que define o "relevante interesse coletivo" → ambos inconstitucionais (Niterói 2015).
+> - "A lei isenta a pessoa jurídica e responsabiliza só os dirigentes" → errado, o § 5º responsabiliza a PJ <mark style="background:#fff88f">**sem prejuízo** da dos dirigentes</mark> (Senado 2008).
+> - Dominar o mercado vendendo abaixo do custo até quebrar os concorrentes não é "livre iniciativa", é abuso reprimido pelo § 4º (Salvador 2019).
 
 > [!example]- Cobrado em prova (FGV, questões do PDF)
 > - FGV, SMF Niterói 2015 (Fiscal de Tributos) → arts. 100 e 101 da Constituição do Estado YX <mark>são inconstitucionais</mark>: a CE não pode criar a obrigação de explorar, e a relevância para o interesse coletivo deve ser definida em **lei**, não em decreto (gab. C) (PDF 20, p. 38–39).
@@ -8030,8 +9612,16 @@ O mapa completo, com os percentuais, está na lupa a seguir.
 
 > [!tip]- Lupa: determinante × indicativo
 > **A ideia:** o plano do governo **manda** na administração pública e só **orienta** o particular; obrigar o privado a seguir o plano mataria a livre iniciativa.
-> **Passo a passo:** ao ler "planejamento", pergunte para **quem**: setor público → determinante (vincula); setor privado → indicativo (sinaliza). E confira as três funções: **fiscalizar, incentivar e planejar**, nenhuma a menos.
-> **Erro clássico:** inverter ("determinante para o setor privado", MPE-AM 2023; "determinante para ambos, vinculando os investimentos privados", Itajaí 2026) ou tirar uma das funções ("o Estado só fiscaliza, não incentiva nem planeja", Niterói 2018) (PDF 20, p. 17 e 38).
+>
+> **Passo a passo:** ao ler "planejamento", pergunte para **quem**.
+> - Setor público → **determinante** (vincula).
+> - Setor privado → **indicativo** (sinaliza).
+>
+> Confira também as três funções: <mark style="background:#fff88f">**fiscalizar, incentivar e planejar**</mark>, nenhuma a menos.
+>
+> **Erro clássico** (PDF 20, p. 17 e 38):
+> - inverter: "determinante para o <mark style="background:rgba(255,0,0,0.25)">setor privado</mark>" (MPE-AM 2023); "determinante para ambos, vinculando os investimentos privados" (Itajaí 2026);
+> - tirar uma das funções: "o Estado só fiscaliza, não incentiva nem planeja" (Niterói 2018).
 
 > [!example]- Cobrado em prova (FGV, questões do PDF)
 > - FGV, Pref. Niterói 2018 → José (Estado só fiscaliza) e Antônio (fiscaliza, incentiva e planeja; planejamento determinante para o público e indicativo para o privado): <mark>Antônio está totalmente certo e José, só quanto à fiscalização</mark> (gab. E) (PDF 20, p. 38).
@@ -8126,9 +9716,27 @@ O mapa completo, com os percentuais, está na lupa a seguir.
 > O PDF (p. 23) transcreve a redação antiga ("aos Estados, ao Distrito Federal e aos Municípios, bem como a órgãos da administração direta da União"). A CF do Planalto baixada em 05/12/2026 traz "à União, aos Estados, ao Distrito Federal e aos Municípios", que é o texto acima. Treine pela redação do Planalto.
 
 > [!tip]- Lupa: o que a União pode repassar no monopólio
-> **A ideia:** monopólio é **titularidade** exclusiva da União, não execução exclusiva; a CF deixa a União contratar quem execute.
-> **Passo a passo:** inciso I a IV (petróleo e gás) → a União pode **contratar** estatais **ou privadas** (§ 1º); inciso V (nuclear) → **sem** contratação; só os **radioisótopos** escapam, por **permissão**. Para recurso mineral comum (art. 176), não há monopólio: há **autorização ou concessão** a brasileiro ou empresa brasileira.
-> **Erro clássico:** "o monopólio impede contratar empresas privadas para explorar petróleo" (AGU 2023, errado); "a refinação só do petróleo nacional" (é nacional **ou estrangeiro**); "lavra concedida a empresa brasileira **sediada no exterior**" (MPE-PA 2023, errado: precisa de sede e administração no País) (PDF 20, p. 21–24).
+> **A ideia:** monopólio é <mark style="background:#fff88f">**titularidade** exclusiva da União, não execução exclusiva</mark>; a CF deixa a União contratar quem execute.
+>
+> ```text
+> O que está em jogo?
+> ├─ incisos I a IV (petróleo e gás)
+> │    └─ pode CONTRATAR estatais
+> │       OU PRIVADAS (§ 1º)
+> ├─ inciso V (nuclear)
+> │    └─ SEM contratação
+> │         └─ só os radioisótopos
+> │            escapam: PERMISSÃO
+> └─ recurso mineral comum (art. 176)
+>      └─ não há monopólio:
+>         AUTORIZAÇÃO ou CONCESSÃO a
+>         brasileiro ou empresa brasileira
+> ```
+>
+> **Erro clássico** (PDF 20, p. 21–24):
+> - "o monopólio impede contratar empresas privadas para explorar petróleo" (AGU 2023, errado);
+> - "a refinação só do petróleo nacional" (é nacional <mark style="background:rgba(255,0,0,0.25)">**ou estrangeiro**</mark>);
+> - "lavra concedida a empresa brasileira **sediada no exterior**" (MPE-PA 2023, errado: <span class="g-cond">precisa de sede e administração no País</span>).
 
 > [!info]- Ponte
 > - [[P2 - Legislação Aduaneira#CIDE-Combustíveis na importação (CF, art. 177, § 4º; RA, arts. 299 a 304)]]: o § 4º do art. 177 (CIDE-Combustíveis, com a alínea "d" do inciso II incluída pela EC 132/2023) está lá, pelo lado da importação; o PDF não trata do § 4º.
@@ -8189,9 +9797,35 @@ O mapa completo, com os percentuais, está na lupa a seguir.
 > Parágrafo único. Todo e qualquer bem de valor econômico apreendido em decorrência do tráfico ilícito de entorpecentes e drogas afins e da exploração de trabalho escravo <mark>será confiscado e reverterá a fundo especial</mark> com destinação específica, na forma da lei.
 
 > [!tip]- Lupa: a escada do § 4º e os números da usucapião urbana
-> **A ideia:** a cidade cobra a função social do terreno parado em degraus, do mais leve ao mais grave; só o último degrau tira a propriedade, e mesmo assim com indenização (em títulos).
-> **Passo a passo:** lei específica + área no plano diretor → (1) parcelar ou edificar; não cumpriu → (2) IPTU progressivo no tempo; não cumpriu → (3) desapropriação com títulos da dívida pública (Senado aprova, resgate em até 10 anos). Compare com as outras: urbana comum = dinheiro prévio; confiscatória (art. 243) = **nenhuma** indenização. Na usucapião urbana: **250 m², 5 anos, moradia, nenhum outro imóvel, uma vez só, nunca bem público**.
-> **Erro clássico:** pular degrau ("desapropriar de imediato" ou "multa de até 100% do IPTU", OAB XI); "plano diretor obrigatório para mais de **15 mil** habitantes" (MPE-SE 2023, errado: 20 mil); "a política urbana é executada pelas três esferas" (CONDER 2013, errado: Município); "desapropriação urbana com indenização em dinheiro ou não" (CONDER 2013, errado: a regra é dinheiro) (PDF 20, p. 27–28 e 46).
+> **A ideia:** a cidade cobra a função social do terreno parado em degraus, do mais leve ao mais grave. <mark style="background:#fff88f">Só o último degrau tira a propriedade</mark>, e mesmo assim com indenização (em títulos).
+>
+> ```text
+> lei específica + área no plano diretor
+>       │
+>       ▼
+> (1) parcelar ou edificar
+>       │ não cumpriu
+>       ▼
+> (2) IPTU progressivo no tempo
+>       │ não cumpriu
+>       ▼
+> (3) desapropriação com títulos
+>     da dívida pública
+>     (Senado aprova, resgate em
+>     até 10 anos)
+> ```
+>
+> **Compare com as outras desapropriações:**
+> - urbana comum = dinheiro prévio;
+> - confiscatória (art. 243) = **nenhuma** indenização.
+>
+> **Usucapião urbana:** <span class="g-num">**250 m², 5 anos, moradia**</span>, **nenhum outro imóvel, uma vez só, nunca bem público**.
+>
+> **Erro clássico** (PDF 20, p. 27–28 e 46):
+> - pular degrau ("desapropriar de imediato" ou "multa de até 100% do IPTU", OAB XI);
+> - "plano diretor obrigatório para mais de **15 mil** habitantes" (MPE-SE 2023, errado: <mark style="background:rgba(255,0,0,0.25)">20 mil</mark>);
+> - "a política urbana é executada pelas três esferas" (CONDER 2013, errado: <span class="g-comp">Município</span>);
+> - "desapropriação urbana com indenização em dinheiro ou não" (CONDER 2013, errado: a regra é dinheiro).
 
 > [!example]- Cobrado em prova (FGV, questões do PDF)
 > - FGV, CONDER-BA 2013 → só a II está certa: <mark>o plano diretor é o instrumento básico</mark>; a política urbana é do Município e a desapropriação urbana é em dinheiro (gab. B) (PDF 20, p. 46).
@@ -8266,17 +9900,21 @@ O mapa completo, com os percentuais, está na lupa a seguir.
 
 > [!tip]- Lupa: urbano × rural, lado a lado
 > **A ideia:** as duas políticas punem a propriedade que não cumpre a função social e premiam quem dá uso à terra, mas cada uma com ente, moeda e números próprios.
+>
 > **Passo a passo:**
 >
 > | | Urbano | Rural |
 > | --- | --- | --- |
-> | Quem desapropria por função social | **Município** (art. 182, § 4º, III) | **União** (art. 184) |
+> | Quem desapropria por função social | <span class="g-comp">**Município**</span> (art. 182, § 4º, III) | <span class="g-comp">**União**</span> (art. 184) |
 > | Como paga | títulos da dívida **pública**, Senado aprova, até **10 anos** | títulos da dívida **agrária**, até **20 anos a partir do 2º ano**; benfeitorias úteis e necessárias em **dinheiro** |
 > | Usucapião especial | até **250 m²**, 5 anos, moradia | até **50 ha**, 5 anos, moradia **e** produtividade |
 > | Não ter outro imóvel | nem urbano nem rural | nem rural nem urbano |
 > | Bem público | não se usucape | não se usucape |
 >
-> **Erro clássico:** "terras públicas acima de **1.500** ha" (MPE-PA 2023, errado: 2.500); "indenização em dinheiro, incluindo benfeitorias" ou "títulos da dívida agrária, incluindo as benfeitorias" (OAB XI, errados: benfeitorias úteis e necessárias em dinheiro, o resto em TDA); "a pequena propriedade é sempre insuscetível" (só se o dono não tiver outra) (PDF 20, p. 34 e 47).
+> **Erro clássico** (PDF 20, p. 34 e 47):
+> - "terras públicas acima de **1.500** ha" (MPE-PA 2023, errado: <span class="g-num">2.500</span>);
+> - "indenização em dinheiro, incluindo benfeitorias" ou "títulos da dívida agrária, incluindo as benfeitorias" (OAB XI, errados: <mark style="background:rgba(255,0,0,0.25)">benfeitorias úteis e necessárias em dinheiro</mark>, o resto em TDA);
+> - "a pequena propriedade é sempre insuscetível" (só se o dono não tiver outra).
 
 > [!example]- Cobrado em prova (questões do PDF)
 > - OAB XI (FGV) → a desapropriação para reforma agrária se faz <mark>em títulos da dívida agrária, mas as benfeitorias úteis e necessárias são indenizadas em dinheiro</mark> (gab. D) (PDF 20, p. 46–47).
@@ -8375,9 +10013,26 @@ O mapa completo, com os percentuais, está na lupa a seguir.
 > II - autorização e <mark>avaliação de qualidade</mark> pelo Poder Público.
 
 > [!tip]- Lupa: quando a universidade pública pode cobrar
-> **A ideia:** a gratuidade do art. 206, IV, protege o **ensino**; a pesquisa e a extensão podem ter outras fontes (art. 213, § 2º).
-> **Passo a passo:** (1) a cobrança é **taxa de matrícula** da graduação? → proibida (SV 12); (2) o curso é predominantemente **manutenção e desenvolvimento do ensino**? → gratuito; (3) é **pesquisa e extensão**, como a especialização? → pode cobrar mensalidade, sem lei, por regulamento da universidade.
-> **Erro clássico:** "a mensalidade da especialização é taxa e exige lei" (não é tributo) ou "a SV 12 proíbe qualquer cobrança da universidade pública" (só a do ensino) (PDF 21, p. 45–46).
+> **A ideia:** a gratuidade do art. 206, IV, protege o <mark style="background:#fff88f">**ensino**</mark>; a pesquisa e a extensão podem ter outras fontes (art. 213, § 2º).
+>
+> ```text
+> O que a universidade pública cobra?
+> ├─ taxa de matrícula da graduação
+> │    └─ PROIBIDA (SV 12)
+> ├─ curso predominantemente de
+> │  manutenção e desenvolvimento
+> │  do ensino
+> │    └─ GRATUITO
+> └─ pesquisa e extensão, como a
+>    especialização
+>      └─ PODE cobrar mensalidade,
+>         sem lei, por regulamento
+>         da universidade
+> ```
+>
+> **Erro clássico** (PDF 21, p. 45–46):
+> - "a mensalidade da especialização é taxa e exige lei" (<mark style="background:rgba(255,0,0,0.25)">não é tributo</mark>);
+> - "a SV 12 proíbe qualquer cobrança da universidade pública" (só a do ensino).
 
 > [!info]- Ponte
 > - [[P1 - Direito Constitucional#Jurisprudência: direitos e garantias fundamentais]]: o texto da SV 12.
@@ -8426,16 +10081,21 @@ O mapa completo, com os percentuais, está na lupa a seguir.
 
 > [!tip]- Lupa: quadro de idades e de quem atua em cada nível
 > **A ideia:** a FGV monta um caso com idade e nível e pergunta se é obrigatório e quem oferece.
+>
 > **Passo a passo:**
 >
-> | Nível | Idade na CF | Obrigatório e gratuito? | Atuação prioritária |
-> | --- | --- | --- | --- |
-> | Creche | até 3 anos | gratuito, exigível (não obrigatório para a família) | Municípios |
-> | Pré-escola | 4 e 5 anos | sim (básica começa aos 4) | Municípios |
-> | Fundamental | — | sim | Municípios **e** Estados/DF |
-> | Médio | até 17 anos | sim até os 17; "progressiva universalização" do médio gratuito | Estados e DF |
+> | Nível e idade na CF | Obrigatório e gratuito? | Atuação prioritária |
+> | --- | --- | --- |
+> | **Creche:** até 3 anos | gratuito, exigível (<span class="g-cond">não obrigatório para a família</span>) | Municípios |
+> | **Pré-escola:** 4 e 5 anos | sim (básica começa aos 4) | Municípios |
+> | **Fundamental:** — | sim | Municípios **e** Estados/DF |
+> | **Médio:** até 17 anos | sim <span class="g-num">até os 17</span>; "progressiva universalização" do médio gratuito | <span class="g-comp">Estados e DF</span> |
 >
-> **Erro clássico:** "obrigatória até os 16 anos", "creche até 6 anos" (era antes da EC 53/2006), "Município atua prioritariamente no médio" ou "programas suplementares são facultativos" (PDF 21, p. 46–48 e 95–97).
+> **Erro clássico** (PDF 21, p. 46–48 e 95–97):
+> - "obrigatória até os 16 anos";
+> - "creche até <mark style="background:rgba(255,0,0,0.25)">6 anos</mark>" (era antes da EC 53/2006);
+> - "Município atua prioritariamente no médio";
+> - "programas suplementares são facultativos".
 
 > [!example]- Cobrado em prova (FGV, questões do PDF 21)
 > - FGV, PC-RJ 2021 (Oficial) → das 3 informações aos pais, só está certa a da **progressiva universalização do ensino médio gratuito**; erradas: "só infantil e fundamental são obrigatórios" e "programas suplementares são facultativos" (gab. E) (p. 95–96).
@@ -8502,9 +10162,33 @@ O mapa completo, com os percentuais, está na lupa a seguir.
 > VI - estabelecimento de meta de aplicação de recursos públicos em educação <mark>como proporção do produto interno bruto</mark>.
 
 > [!tip]- Lupa: as três vinculações da educação
-> **A ideia:** a educação tem três fontes amarradas pela Constituição: o mínimo de impostos (art. 212), a contribuição do salário-educação (§ 5º) e o Fundeb, que redistribui parte do mínimo dentro de cada Estado (art. 212-A).
-> **Passo a passo:** (1) **mínimo**: 18% (União) / 25% (demais), sobre impostos + transferências recebidas, sem contar o que o ente repassou; (2) **salário-educação**: pago pelas empresas, só para a educação básica pública, repartido por aluno; (3) **Fundeb**: 20% de impostos e transferências de Estados e Municípios num fundo por Estado, mais a complementação da União (≥ 23%). Nenhum desses recursos paga aposentadoria ou pensão.
-> **Erro clássico:** "30% da receita de impostos" (DPE-PI 2022), "o ente que transfere conta o repasse no seu mínimo", "escola confessional nunca recebe verba pública" (recebe, se cumprir os 2 requisitos) (PDF 21, p. 48–52 e 94–95).
+> **A ideia:** a educação tem três fontes amarradas pela Constituição.
+>
+> ```text
+> Educação: três vinculações
+> ├─ (1) MÍNIMO (art. 212)
+> │    18% União / 25% demais
+> │    sobre impostos + transferências
+> │    recebidas
+> ├─ (2) SALÁRIO-EDUCAÇÃO (§ 5º)
+> │    pago pelas empresas
+> │    só educação básica pública
+> │    repartido por aluno
+> └─ (3) FUNDEB (art. 212-A)
+>      20% de impostos e transferências
+>      de Estados e Municípios
+>      num fundo por Estado
+>      + complementação da União (≥ 23%)
+> ```
+>
+> - **Mínimo:** conta <span class="g-cond">sem o que o ente repassou</span>.
+> - **Fundeb:** redistribui parte do mínimo dentro de cada Estado.
+> - <mark style="background:#fff88f">Nenhum desses recursos paga aposentadoria ou pensão.</mark>
+>
+> **Erro clássico** (PDF 21, p. 48–52 e 94–95):
+> - "<mark style="background:rgba(255,0,0,0.25)">30%</mark> da receita de impostos" (DPE-PI 2022);
+> - "o ente que transfere conta o repasse no seu mínimo";
+> - "escola confessional nunca recebe verba pública" (recebe, se cumprir os 2 requisitos).
 
 > [!example]- Cobrado em prova (FGV, questões do PDF 21)
 > - FGV, MP-GO 2022 → Município repassa recursos a escolas **confessionais**: <mark>permitido, se comprovarem finalidade não lucrativa, aplicarem o excedente em educação e destinarem o patrimônio como a CF manda</mark> (art. 213); os distratores inventam paridade entre religiões, projeto aprovado pelo MEC e cotas (gab. D) (p. 94–95).
@@ -8630,8 +10314,18 @@ O mapa completo, com os percentuais, está na lupa a seguir.
 
 > [!tip]- Lupa: o que é obrigatório e o que é facultativo
 > **A ideia:** a FGV troca "promoverá" por "somente em caráter excepcional" e "é facultado" por "deverá".
-> **Passo a passo:** (1) prioridade da pesquisa **básica e tecnológica**: obrigatória; (2) atuação **no exterior** das instituições públicas: o Estado **promove e incentiva**, sem caráter excepcional; (3) vincular receita ao fomento: **facultado** aos Estados e ao DF, e a uma lei da União não cabe impor isso.
-> **Erro clássico:** "Estados e DF devem vincular receita ao fomento" (PC-RJ 2022) ou "a atuação no exterior é excepcional" (PC-RJ 2021) (PDF 21, p. 64–65 e 97–98).
+>
+> **Passo a passo:**
+>
+> | Assunto | Regra |
+> | --- | --- |
+> | Prioridade da pesquisa **básica e tecnológica** | obrigatória |
+> | Atuação **no exterior** das instituições públicas | o Estado **promove e incentiva**, <mark style="background:rgba(255,0,0,0.25)">sem caráter excepcional</mark> |
+> | Vincular receita ao fomento | <mark style="background:#fff88f">**facultado** aos Estados e ao DF</mark>; a uma lei da União não cabe impor isso |
+>
+> **Erro clássico** (PDF 21, p. 64–65 e 97–98):
+> - "Estados e DF <mark style="background:rgba(255,0,0,0.25)">devem</mark> vincular receita ao fomento" (PC-RJ 2022);
+> - "a atuação no exterior é excepcional" (PC-RJ 2021).
 
 > [!example]- Cobrado em prova (FGV, questões do PDF 21)
 > - FGV, PC-RJ 2021 (Oficial) → lei da União com 3 comandos: <mark>só o tratamento prioritário da pesquisa básica e tecnológica é constitucional</mark>; restringir a atuação no exterior e tornar obrigatória a vinculação de receita são inconstitucionais (gab. C) (p. 97–98).
@@ -8714,8 +10408,33 @@ O mapa completo, com os percentuais, está na lupa a seguir.
 
 > [!tip]- Lupa: os números da radiodifusão
 > **A ideia:** a CF blinda a opinião pública contra o controle estrangeiro e contra o Executivo agindo sozinho.
-> **Passo a passo:** (1) **quem é dono**: brasileiro nato, naturalizado **há mais de 10 anos** ou pessoa jurídica brasileira com sede aqui; (2) **capital**: ≥ **70%** total e votante com esses brasileiros, que fazem a **gestão e a programação**; (3) **outorga**: Executivo dá, Congresso delibera, só então vale; (4) **prazo**: **10** anos (rádio) / **15** (TV); (5) **sair**: não renovar = **2/5** do Congresso em votação nominal; cancelar antes = **juiz**.
-> **Erro clássico:** "só brasileiro nato" (UNESP 2022), "a gestão pode ser de estrangeiro se a programação for de brasileiro" (SEFAZ-ES 2021), "a não renovação exige maioria absoluta" ou "o Executivo cancela a concessão" (PDF 21, p. 67–69 e 100).
+>
+> ```text
+> QUEM É DONO
+>   brasileiro nato, naturalizado há mais
+>   de 10 anos ou PJ brasileira com
+>   sede aqui
+> CAPITAL
+>   ≥ 70% total e votante com esses
+>   brasileiros
+> OUTORGA
+>   Executivo dá → Congresso delibera
+>   → só então vale
+> PRAZO
+>   rádio 10 anos / TV 15 anos
+> SAIR
+>   não renovar    → 2/5 do Congresso,
+>                    votação nominal
+>   cancelar antes → juiz
+> ```
+>
+> São esses mesmos brasileiros que fazem <span class="g-comp">a **gestão e a programação**</span>.
+>
+> **Erro clássico** (PDF 21, p. 67–69 e 100):
+> - "<mark style="background:rgba(255,0,0,0.25)">só brasileiro nato</mark>" (UNESP 2022);
+> - "a gestão pode ser de estrangeiro se a programação for de brasileiro" (SEFAZ-ES 2021);
+> - "a não renovação exige maioria absoluta" (é <span class="g-num">2/5 do Congresso</span>);
+> - "o Executivo cancela a concessão" (é <span class="g-comp">o juiz</span>).
 
 > [!example]- Cobrado em prova (FGV, questões do PDF 21)
 > - FGV, SEFAZ-ES 2021 (Consultor do Tesouro) → rádio com 20% do capital votante de estrangeiros: o responsável pela **gestão e pela programação** <mark>deve ser brasileiro nato ou naturalizado há mais de dez anos</mark> (gab. B) (p. 100).
@@ -8770,8 +10489,28 @@ O mapa completo, com os percentuais, está na lupa a seguir.
 
 > [!tip]- Lupa: o que exige lei e a reação do Congresso
 > **A ideia:** o art. 225 tem reservas de lei pontuais, e a FGV troca uma pela outra.
-> **Passo a passo:** (1) espaço protegido: **criar** pode por decreto ou outro ato; **alterar ou suprimir** só por **lei**, e nunca por medida provisória; (2) estudo de impacto: exigido **na forma da lei**, mas a lei não pode dispensá-lo para atividade de significativa degradação; (3) usina nuclear: local em **lei federal**; (4) regime fiscal dos biocombustíveis: **lei complementar**. Na vaquejada, o STF julgou e o Congresso respondeu com emenda: a decisão em controle concentrado **não vincula o Legislativo**, e a EC 96 só cai se ferir cláusula pétrea.
-> **Erro clássico:** "a criação de espaço protegido exige lei" (MPE-TO 2022), "a Mata Atlântica é bem do Estado onde fica" ou "o estudo de impacto pode ser feito depois" (PM-RJ 2021) (PDF 21, p. 71–76 e 102–103).
+>
+> ```text
+> O que o art. 225 exige?
+> ├─ espaço protegido
+> │    ├─ CRIAR: decreto ou outro ato
+> │    └─ ALTERAR ou SUPRIMIR: só LEI
+> │       (nunca medida provisória)
+> ├─ estudo de impacto
+> │    └─ exigido na forma da lei
+> ├─ usina nuclear
+> │    └─ local em LEI FEDERAL
+> └─ regime fiscal dos biocombustíveis
+>      └─ LEI COMPLEMENTAR
+> ```
+>
+> **Estudo de impacto:** a lei <span class="g-cond">não pode dispensá-lo</span> para atividade de significativa degradação.
+>
+> **Vaquejada:** o STF julgou e o Congresso respondeu com emenda. A decisão em controle concentrado <mark style="background:#fff88f">**não vincula o Legislativo**</mark>, e a EC 96 só cai se ferir cláusula pétrea.
+>
+> **Erro clássico** (PDF 21, p. 71–76 e 102–103):
+> - "a <mark style="background:rgba(255,0,0,0.25)">criação</mark> de espaço protegido exige lei" (MPE-TO 2022);
+> - "a Mata Atlântica é bem do Estado onde fica" ou "o estudo de impacto pode ser feito depois" (PM-RJ 2021).
 
 > [!example]- Cobrado em prova (FGV, questões do PDF 21)
 > - FGV, SEFAZ-BA 2022 (Agente de Tributos) → fiscalizar como uma fundação privada **pesquisa e manipula material genético**: <mark>lícito, porque é imposição constitucional</mark> (art. 225, § 1º, II) (gab. C) (p. 101–102).
@@ -8813,8 +10552,25 @@ O mapa completo, com os percentuais, está na lupa a seguir.
 
 > [!tip]- Lupa: união estável × concubinato
 > **A ideia:** a CF protege a família formada por casamento, união estável ou monoparental; a união **paralela** a um casamento não entra.
-> **Passo a passo:** (1) o companheiro era **casado** e convivia com o cônjuge? → a outra união é **concubinato**, sem pensão (RE 883.168); (2) era solteiro, divorciado ou **separado de fato**? → pode haver **união estável**, com direito à pensão como dependente; (3) o tempo de convivência e a "aparência de família" não mudam a conclusão do item 1.
-> **Erro clássico:** "divide-se a pensão entre a esposa e a concubina" ou "a aparência de família supera o casamento" (SEFAZ-BA 2022) (PDF 21, p. 103–104).
+>
+> ```text
+> O companheiro era...
+> ├─ item 1: CASADO e convivia com
+> │  o cônjuge
+> │    └─ a outra união é CONCUBINATO
+> │       sem pensão (RE 883.168)
+> └─ solteiro, divorciado ou
+>    SEPARADO DE FATO
+>      └─ pode haver UNIÃO ESTÁVEL
+>         com direito à pensão como
+>         dependente
+> ```
+>
+> O tempo de convivência e a "aparência de família" <mark style="background:#fff88f">não mudam a conclusão do item 1</mark>.
+>
+> **Erro clássico** (PDF 21, p. 103–104):
+> - "<mark style="background:rgba(255,0,0,0.25)">divide-se a pensão</mark> entre a esposa e a concubina";
+> - "a aparência de família supera o casamento" (SEFAZ-BA 2022).
 
 > [!example]- Cobrado em prova (FGV, questões do PDF 21)
 > - FGV, SEFAZ-BA 2022 (Agente de Tributos) → companheira de quase 10 anos de servidor **casado**, que convivia com a esposa: <mark>sem direito à pensão</mark>, porque o concubinato não se equipara ao casamento (gab. C) (p. 103–104).
@@ -8925,8 +10681,30 @@ O mapa completo, com os percentuais, está na lupa a seguir.
 
 > [!tip]- Lupa: terra indígena × terra quilombola, e as duas remoções
 > **A ideia:** a FGV mistura quem é dono e quem decide.
-> **Passo a passo:** (1) **terra indígena**: propriedade da **União**, posse permanente e usufruto do solo, rios e lagos dos índios; recursos hídricos e minério dependem do **Congresso** (não do Senado nem do Executivo), ouvidas as comunidades; (2) **terra quilombola**: **propriedade** dos remanescentes, com título emitido pelo Estado (ADCT, art. 68); (3) **remoção** de índios: emergência (catástrofe, epidemia) = remove primeiro e o Congresso referenda depois; soberania = o Congresso delibera antes.
-> **Erro clássico:** "autorização do Senado" (IBAMA), "usufruto do subsolo", "terra quilombola é bem da União" ou "a remoção por soberania é *ad referendum*" (PDF 21, p. 83–88).
+>
+> | | Terra indígena | Terra quilombola |
+> | --- | --- | --- |
+> | Propriedade | <span class="g-comp">**União**</span> | <span class="g-comp">**remanescentes**</span> |
+> | Detalhe | posse permanente e usufruto do solo, rios e lagos são dos índios | título emitido pelo Estado (ADCT, art. 68) |
+>
+> **Recursos hídricos e minério** em terra indígena dependem do <mark style="background:rgba(255,0,0,0.25)">**Congresso** (não do Senado nem do Executivo)</mark>, ouvidas as comunidades.
+>
+> **As duas remoções de índios:**
+>
+> ```text
+> emergência (catástrofe, epidemia)
+>   remove primeiro
+>     → Congresso referenda DEPOIS
+>
+> soberania
+>   Congresso delibera ANTES
+> ```
+>
+> **Erro clássico** (PDF 21, p. 83–88):
+> - "autorização do Senado" (IBAMA);
+> - "usufruto do subsolo";
+> - "terra quilombola é bem da União";
+> - "a remoção por soberania é *ad referendum*".
 
 > [!info]- Ponte
 > - [[P1 - Direito Constitucional#União: Bens e Competências Exclusivas, Privativas, Comuns e Concorrentes (arts. 20 a 24 da CF/1988)]]: as terras tradicionalmente ocupadas pelos índios como bens da União (art. 20, XI) e a competência privativa sobre populações indígenas (art. 22, XIV).
@@ -8978,8 +10756,30 @@ O mapa completo, com os percentuais, está na lupa a seguir.
 
 > [!tip]- Lupa: os números do novo Estado
 > **A ideia:** o art. 235 é uma "constituição provisória" do Estado recém-criado, e a banca troca os números.
-> **Passo a passo:** deputados **17 / 24** (corte em 600 mil habitantes, até 1,5 milhão) → secretarias **≤ 10** → TCE **3** → TJ **7** (5 juízes + 2 promotores ou advogados) → pessoal **≤ 50%** da receita. Se o Estado vier de Território Federal, a União passa o custo dos servidores aos poucos: **20%** no 6º ano, mais **30%** no 7º e os **50%** restantes no 8º.
-> **Erro clássico:** "a União assume a dívida do novo Estado" (vedado, art. 234) ou "TCE com 7 membros" (são 3; os 7 do art. 75 valem para o Estado já instalado) (PDF 22, p. 3–4).
+>
+> ```text
+> Novo Estado (art. 235)
+> ├─ deputados     17 / 24
+> │    corte em 600 mil habitantes,
+> │    até 1,5 milhão
+> ├─ secretarias   ≤ 10
+> ├─ TCE           3
+> ├─ TJ            7
+> │    5 juízes + 2 promotores ou
+> │    advogados
+> └─ pessoal       ≤ 50% da receita
+> ```
+>
+> **Se o Estado vier de Território Federal**, a União passa o custo dos servidores aos poucos:
+>
+> ```text
+> 6º ano ─────── 7º ano ─────── 8º ano
+>  20%          mais 30%     os 50% restantes
+> ```
+>
+> **Erro clássico** (PDF 22, p. 3–4):
+> - "a União assume a dívida do novo Estado" (<span class="g-cond">vedado</span>, art. 234);
+> - "TCE com 7 membros" (<mark style="background:rgba(255,0,0,0.25)">são 3</mark>; os 7 do art. 75 valem para o Estado já instalado).
 
 > [!info]- Ponte
 > - [[P1 - Direito Constitucional#Responsabilidade Civil do Estado (art. 37, § 6º)]]: o Tema 777 (responsabilidade do Estado pelos atos dos cartórios) já está lá.
@@ -9086,16 +10886,22 @@ O mapa completo, com os percentuais, está na lupa a seguir.
 > III - o projeto de lei orçamentária da União será encaminhado até <span class="g-prazo">quatro meses antes</span> do encerramento do exercício financeiro e devolvido para sanção <mark>até o encerramento da sessão legislativa</mark>.
 
 > [!tip]- Lupa: os prazos do art. 35, § 2º, do ADCT
-> **A ideia:** o exercício financeiro coincide com o ano civil; contando para trás a partir de 31/12, saem as datas de envio.
+> **A ideia:** o exercício financeiro coincide com o ano civil; <mark style="background:#fff88f">contando para trás a partir de 31/12</mark>, saem as datas de envio.
+>
 > **Passo a passo:**
 >
 > | Projeto | Envio pelo Executivo | Devolução para sanção |
 > | --- | --- | --- |
 > | PPA | até **4 meses** antes do fim do **1º exercício do mandato** (31/8) | até o fim da sessão legislativa (22/12) |
-> | LDO | até **8 meses e meio** antes do fim do exercício (15/4) | até o fim do **1º período** da sessão legislativa (17/7) |
+> | LDO | <span class="g-prazo">até **8 meses e meio**</span> antes do fim do exercício (15/4) | até o fim do <span class="g-prazo">**1º período**</span> da sessão legislativa (17/7) |
 > | LOA | até **4 meses** antes do fim do exercício (31/8) | até o fim da sessão legislativa (22/12) |
 >
-> **Erro clássico:** trocar "8 meses e meio" por "8 meses", dar à LDO a devolução até o fim da sessão legislativa, ou dizer que o PPA vai todo ano. As datas entre parênteses são `exemplo ilustrativo (sem lastro)`: saem da conta com o ano civil e com as datas da sessão legislativa do art. 57; o PDF só traz a regra (PDF 22, p. 15–16).
+> As datas entre parênteses são `exemplo ilustrativo (sem lastro)`: saem da conta com o ano civil e com as datas da sessão legislativa do art. 57; o PDF só traz a regra (PDF 22, p. 15–16).
+>
+> **Erro clássico:**
+> - trocar "8 meses e meio" por <mark style="background:rgba(255,0,0,0.25)">"8 meses"</mark>;
+> - dar à LDO a devolução até o fim da sessão legislativa;
+> - dizer que o PPA vai todo ano.
 
 > [!example]- Cobrado em prova (FGV, questões do PDF 22)
 > - FGV, Câmara dos Deputados 2024 → quilombolas com medo de que as terras sejam afetadas a interesse público: <mark>a propriedade é coletiva, com direito subjetivo aos títulos</mark> (ADCT, art. 68); não é usucapião, não depende do Congresso e não é norma programática (gab. A) (p. 18–19).
@@ -9226,9 +11032,29 @@ Quadro: quem legisla ou decide, por assunto (súmulas acima).
 > [!tip]- Lupa: quem legisla sobre horário e sobre atividades econômicas
 > **A ideia em uma frase:** cada súmula fixa o ente competente para um assunto, e a banca troca o ente de um assunto pelo do assunto vizinho.
 >
-> **Passo a passo:** (1) identifique o assunto do item (horário do comércio, horário bancário, loterias, crimes de responsabilidade, vencimentos de policiais do DF); (2) procure a súmula do assunto e leia o ente competente; (3) confira o limite: o Município regula o horário do comércio local **sem infringir lei estadual ou federal válida** (Súm. STF 419), e não pode impedir a instalação de estabelecimentos do mesmo ramo em uma área (SV 49). Exemplo ilustrativo (sem lastro): um item diz que "compete ao Município fixar o horário de atendimento dos bancos"; o horário bancário é da União (Súm. STJ 19), e o do comércio local é do Município (SV 38).
+> **Passo a passo:**
+> 1. Identifique o assunto do item (horário do comércio, horário bancário, loterias, crimes de responsabilidade, vencimentos de policiais do DF).
+> 2. Procure a súmula do assunto e leia o ente competente.
+> 3. Confira o limite.
 >
-> **O erro clássico:** trocar horário do **comércio** (Município) por horário **bancário** (União), atribuir aos Estados a lei sobre loterias e bingos (SV 2), ou dizer que a competência da União para legislar sobre loterias impede a exploração pelos entes estaduais e municipais (o julgado ADPF 492/RJ diz que não impede a competência material para a exploração nem a regulamentar).
+> ```text
+> Horário de quê?
+> ├─ comércio local → MUNICÍPIO (SV 38)
+> │    limites:
+> │    · sem infringir lei estadual ou
+> │      federal válida (Súm. STF 419)
+> │    · não pode impedir a instalação de
+> │      estabelecimentos do mesmo ramo
+> │      em uma área (SV 49)
+> └─ bancário → UNIÃO (Súm. STJ 19)
+> ```
+>
+> Exemplo ilustrativo (sem lastro): um item diz que "compete ao Município fixar o horário de atendimento dos bancos"; <mark style="background:rgba(255,0,0,0.25)">o horário bancário é da União</mark>, e o do comércio local é do Município.
+>
+> **O erro clássico:**
+> - trocar horário do **comércio** (Município) por horário **bancário** (União);
+> - atribuir aos Estados a lei sobre loterias e bingos (SV 2);
+> - dizer que a competência da União para legislar sobre loterias impede a exploração pelos entes estaduais e municipais (o julgado ADPF 492/RJ diz que <mark style="background:#fff88f">não impede a competência material</mark> para a exploração nem a regulamentar).
 
 **Julgados** (18):
 
@@ -9258,8 +11084,15 @@ Quadro: quem legisla ou decide, por assunto (súmulas acima).
 
 > [!tip]- Lupa de prova: Jurisprudência: federalismo e competências
 > **O padrão:** o enunciado traz duas situações (I e II) e a banca junta alternativas que declaram uma, outra ou as duas incompatíveis. (padrão de 1 prova, não confirmado)
-> **A armadilha:** (A) "extrapolação do poder de emenda parlamentar" e (D) "sancionados [...] sanando eventuais vícios de iniciativa".
-> **Como resolver:** o limite do poder de emenda é a pertinência temática e a não criação de despesa; trocar a espécie sem mudar o teor não viola nenhum dos dois, e a sanção não convalida vício de iniciativa.
+>
+> **A armadilha:**
+> - (A) "extrapolação do poder de emenda parlamentar";
+> - (D) "sancionados [...] <mark style="background:rgba(255,0,0,0.25)">sanando eventuais vícios de iniciativa</mark>".
+>
+> **Como resolver:**
+> - O limite do poder de emenda é <mark style="background:#fff88f">a pertinência temática e a não criação de despesa</mark>.
+> - Trocar a espécie sem mudar o teor não viola nenhum dos dois.
+> - A sanção <span class="g-cond">não convalida</span> vício de iniciativa.
 
 > [!info]- Ponte
 > - [[P1 - Direito Constitucional#União: Bens e Competências Exclusivas, Privativas, Comuns e Concorrentes (arts. 20 a 24 da CF/1988)]] — o tópico em que você errou em 22/09 (75%) e 25/09 (67%); as SV 2, 39 e 46 e os julgados de competência entram aqui.
@@ -9376,8 +11209,12 @@ Origem do bloco: *Resumo Jurisprudência — Direito Constitucional* (VINTEUM Gu
 
 > [!tip]- Lupa de prova: Inviolabilidade de domicílio — Tema 280/STF
 > **O padrão:** ATRFB 2023 Q10, entrada forçada sem mandado por suspeita de tráfico (Tema 280); esta regra só apareceu aqui até agora (padrão de 1 prova, não confirmado). As outras provas do heading cobraram a SV 21.
-> **A armadilha:** Validar a invasão porque foram encontradas drogas lá dentro (descoberta posterior) ou com base em aparência/vestimenta.
-> **Como resolver:** Sem mandado, exige-se fundadas razões prévias (justificáveis a posteriori); o achado posterior não convalida a entrada ilícita.
+>
+> **A armadilha:** validar a invasão
+> - porque foram encontradas drogas lá dentro (<mark style="background:rgba(255,0,0,0.25)">descoberta posterior</mark>); ou
+> - com base em aparência/vestimenta.
+>
+> **Como resolver:** Sem mandado, exige-se <mark style="background:#fff88f">fundadas razões prévias</mark> (justificáveis a posteriori); o achado posterior <span class="g-cond">não convalida</span> a entrada ilícita.
 
 > [!example]- Prova anterior: FGV 2025 · CAGE-RS (Tarde) · Q47 (gab. D · oficial, definitivo)
 > **Trecho usado:** "A entrada forçada em domicílio sem mandado judicial só é lícita, mesmo em período noturno, quando amparada em fundadas razões, devidamente justificadas “a posteriori”, que…"
@@ -9433,11 +11270,30 @@ Quadro: mandado de segurança, o que cabe e o que não cabe (súmulas acima e S�
 | **MS coletivo** por entidade de classe | Independe de autorização dos associados; vale mesmo se interessar só a parte da categoria | Súm. STF 629 e 630 |
 
 > [!tip]- Lupa: as súmulas de "não cabe" do mandado de segurança
-> **A ideia em uma frase:** as súmulas 266, 267 e 268 fecham três portas do MS (lei em tese, ato judicial recorrível e decisão transitada), e as outras corrigem falsas objeções (matéria de direito controvertida, reconsideração administrativa).
+> **A ideia em uma frase:** as súmulas 266, 267 e 268 <mark style="background:#fff88f">fecham três portas do MS</mark>, e as outras corrigem falsas objeções (matéria de direito controvertida, reconsideração administrativa).
 >
-> **Passo a passo:** (1) veja **contra o quê** o MS foi impetrado: lei em tese, ato judicial com recurso cabível, decisão judicial transitada, ou ato administrativo; (2) nos três primeiros casos, a súmula diz que não cabe; (3) se a objeção é "a matéria é controvertida", a Súm. 625 diz que isso não impede; (4) se o item fala em prazo após pedido de reconsideração administrativo, a Súm. 430 diz que o prazo **não** para. Exemplo ilustrativo (sem lastro): o contribuinte impetra MS contra uma decisão judicial que ainda admite recurso; incide a Súm. 267.
+> ```text
+> MS contra o quê?
+> ├─ lei em tese
+> │    └─ não cabe (Súm. 266)
+> ├─ ato judicial com recurso cabível
+> │    └─ não cabe (Súm. 267)
+> ├─ decisão judicial transitada
+> │    └─ não cabe (Súm. 268)
+> └─ ato administrativo
+> ```
 >
-> **O erro clássico:** inverter o resultado (dizer que cabe MS contra lei em tese, ou que a controvérsia de direito impede o MS), ou dizer que o pedido de reconsideração administrativo interrompe o prazo (não interrompe). O PDF não traz o número de dias do prazo; não trate isso como fato desta lupa.
+> **As falsas objeções:**
+> - "A matéria é controvertida": a Súm. 625 diz que <mark style="background:rgba(255,0,0,0.25)">isso não impede</mark>.
+> - Prazo após pedido de reconsideração administrativo: a Súm. 430 diz que <span class="g-prazo">o prazo **não** para</span>.
+>
+> Exemplo ilustrativo (sem lastro): o contribuinte impetra MS contra uma decisão judicial que ainda admite recurso; incide a Súm. 267.
+>
+> **O erro clássico:**
+> - inverter o resultado (dizer que cabe MS contra lei em tese, ou que a controvérsia de direito impede o MS);
+> - dizer que o pedido de reconsideração administrativo interrompe o prazo (não interrompe).
+>
+> O PDF não traz o número de dias do prazo; não trate isso como fato desta lupa.
 
 > [!info]- Ponte
 > - [[P1 - Direito Constitucional#-Mandado de Segurança]] — a Súm. STF 629 já está lá; estas súmulas completam o tópico.
@@ -9473,9 +11329,33 @@ Origem do bloco: *Resumo Jurisprudência — Direito Constitucional* (VINTEUM Gu
 > [!tip]- Lupa: iniciativa reservada, emenda parlamentar e medida provisória
 > **A ideia em uma frase:** os julgados de processo legislativo mostram três limites: o Legislativo pode criar despesa sem invadir a iniciativa do Executivo, a emenda em projeto de iniciativa reservada precisa ter pertinência temática, e a medida provisória não pode ser reeditada na mesma sessão legislativa.
 >
-> **Passo a passo:** (1) **iniciativa parlamentar**: lei que cria despesa, mas não trata da estrutura da Administração, da atribuição dos órgãos nem do regime dos servidores, não usurpa a competência privativa do Chefe do Executivo (ARE 878.911); já lei estadual de iniciativa parlamentar sobre isenção de custas judiciais é inconstitucional (ADI 3629); (2) **emenda parlamentar**: em projeto de iniciativa reservada, a emenda sem estrita pertinência temática gera norma formalmente inconstitucional (ADI 7.230/MG); na conversão de medida provisória, a emenda vale se estiver associada ao tema e à finalidade da MP (ADI 6928/DF); (3) **medida provisória**: é inconstitucional a que reedita, na mesma sessão legislativa, MP rejeitada, de eficácia exaurida por decurso do prazo ou ainda não apreciada no prazo (ADI 5717/DF), e não há espaço para o Judiciário controlar os requisitos de urgência se não houver comprovação da ausência dela (ADI 5599/DF). Exemplo ilustrativo (sem lastro): a Assembleia aprova emenda a um projeto do Governador sobre outro assunto; falta a pertinência temática.
+> **Iniciativa parlamentar**
 >
-> **O erro clássico:** dizer que toda lei parlamentar que cria despesa usurpa a iniciativa do Executivo (o ARE 878.911 diz que não, se não tratar de estrutura, atribuições e servidores), tratar a emenda em projeto de conversão de MP como livre (exige pertinência com o tema e a finalidade), ou confundir a SV 54 (reedição possível só até a EC 32/2001) com a regra atual (ADI 5717).
+> ```text
+> Lei parlamentar que cria despesa trata de
+> estrutura da Administração, atribuição
+> dos órgãos ou regime dos servidores?
+> └─ não → NÃO usurpa a competência
+>          privativa do Chefe do Executivo
+>          (ARE 878.911)
+> ```
+>
+> Já lei estadual de iniciativa parlamentar sobre isenção de custas judiciais é <mark style="background:rgba(255,0,0,0.25)">inconstitucional</mark> (ADI 3629).
+>
+> **Emenda parlamentar**
+> - Em projeto de iniciativa reservada: a emenda <span class="g-cond">sem estrita pertinência temática</span> gera norma formalmente inconstitucional (ADI 7.230/MG).
+> - Na conversão de medida provisória: a emenda vale se estiver associada <mark style="background:#fff88f">ao tema e à finalidade da MP</mark> (ADI 6928/DF).
+>
+> Exemplo ilustrativo (sem lastro): a Assembleia aprova emenda a um projeto do Governador sobre outro assunto; falta a pertinência temática.
+>
+> **Medida provisória**
+> - É inconstitucional a que reedita, <span class="g-prazo">na mesma sessão legislativa</span>, MP rejeitada, de eficácia exaurida por decurso do prazo ou ainda não apreciada no prazo (ADI 5717/DF).
+> - Não há espaço para o Judiciário controlar os requisitos de urgência se não houver comprovação da ausência dela (ADI 5599/DF).
+>
+> **O erro clássico:**
+> - dizer que toda lei parlamentar que cria despesa usurpa a iniciativa do Executivo (o ARE 878.911 diz que não, se não tratar de estrutura, atribuições e servidores);
+> - tratar a emenda em projeto de conversão de MP como livre (exige pertinência com o tema e a finalidade);
+> - confundir a SV 54 (reedição possível só até a EC 32/2001) com a regra atual (ADI 5717).
 
 **Julgados** (25):
 
