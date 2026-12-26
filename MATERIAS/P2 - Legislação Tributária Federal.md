@@ -227,7 +227,7 @@ cssclasses:
 > A questão exige "recursos em caixa" para o FG? Errado: <mark style="background:rgba(255,0,0,0.25)">a financeira não é requisito</mark>.
 >
 > **Exemplo ilustrativo (sem lastro):**
-> - aluguel de dezembro vencido e não pago, com contrato válido → disponibilidade **jurídica**;
+> - aluguel de dezembro vencido e não pago, com contrato válido → disponibilidade **jurídica** (⚠️ na pessoa física, porém, o IRPF só é devido <span class="g-cond">quando o aluguel é recebido</span>: Lei 7.713/1988, art. 2º);
 > - prêmio prometido "se o time for campeão" → nenhuma, enquanto a condição não se cumpre.
 >
 > **O erro clássico:**
@@ -2344,7 +2344,7 @@ Tabelas de redução (Lei 9.250, arts. 3º-A e 11-A; p. 44 e 46):
   - aplicações financeiras de <mark style="background:#fff88f">**renda fixa e variável**</mark>, inclusive *swap*, e **fundos de investimento**; FII não isentos negociados em bolsa ou balcão; **Ficart**; mútuo e compra vinculada à revenda com **ouro** ativo financeiro; operações **conjugadas** com rendimento predeterminado; títulos de investimento coletivo; <mark style="background:#fff88f">mútuo entre **PJ e PF**</mark>;
   - **juros** pagos por PJ sem tributação específica e juros das **cooperativas** sobre o capital;
   - **prêmios** de concursos e sorteios <mark>em dinheiro ou em bens e serviços</mark>, salvo vale-brinde; prêmios a proprietários e criadores de **cavalos de corrida**; títulos de **capitalização**;
-  - **JCP** (juros sobre o capital próprio) a titular, sócio ou acionista (⚠️ não é tributação definitiva, questão da p. 97);
+  - **JCP** (juros sobre o capital próprio) a titular, sócio ou acionista (⚠️ a IN RFB 1.500, art. 19, XIV, põe no regime exclusivo na fonte, gabarito da questão da p. 97; a Lei 9.249, art. 9º, § 3º, II, diz "tributação definitiva");
   - pagamentos a **beneficiário não identificado** ou sem causa comprovada e remuneração indireta a beneficiário não identificado;
   - transportador autônomo **paraguaio** contratado por PJ brasileira de transporte rodoviário internacional de carga;
   - **RRA** de anos anteriores (com a opção pelo ajuste anual);
@@ -2368,7 +2368,7 @@ Tabelas de redução (Lei 9.250, arts. 3º-A e 11-A; p. 44 e 46):
 > - reter na antecipação;
 > - levar o 13º ao ajuste anual;
 > - restringir os prêmios exclusivos na fonte aos pagos em dinheiro;
-> - pôr a PLR ou o JCP no regime anual ou no definitivo.
+> - levar a PLR ou o JCP ao ajuste anual. No JCP, os nomes variam: a IN RFB 1.500, art. 19, XIV, diz "exclusivamente na fonte"; a Lei 9.249, art. 9º, § 3º, II, diz "tributação definitiva".
 
 > [!info]- Ponte
 > - [[P2 - Legislação Tributária Federal#IRPF: regimes de tributação × regimes de retenção e falta de retenção (CTN, arts. 45, p. u., e 128; PN Cosit 1/2002)]]: o 13º sem retenção, que não passa a responsabilidade ao contribuinte.
@@ -2565,7 +2565,7 @@ Exclusões da base da tributação mínima (Lei 9.250, art. 16-A, § 1º; p. 61�
 > - **Retenção mensal:** é a do art. 6º-A. O saldo pode ser negativo.
 >
 > **O erro clássico:**
-> - aplicar sempre 10% acima de R$ 600 mil (<mark style="background:rgba(255,0,0,0.25)">só a partir de R$ 1,2 milhão</mark>, questão das p. 74);
+> - aplicar sempre 10% acima de R$ 600 mil (<mark style="background:rgba(255,0,0,0.25)">só a partir de R$ 1,2 milhão</mark>, questão da p. 74);
 > - deixar os isentos fora da base;
 > - tirar os dividendos novos da base;
 > - achar que a tributação mínima negativa gera restituição própria (o piso é zero; o que pode ficar negativo é o saldo depois da retenção mensal).
@@ -4234,6 +4234,8 @@ Exclusões da base da tributação mínima (Lei 9.250, art. 16-A, § 1º; p. 61�
 > ├─ PF e PJ isenta → IRRF é definitivo
 > └─ fundo de investimento → isento
 > ```
+>
+> **Na pessoa física**, "definitivo" é o termo da Lei 9.249 (art. 9º, § 3º, II); a IN RFB 1.500 (art. 19, XIV) chama de "exclusivamente na fonte". Nos dois, não vai ao ajuste.
 >
 > **O teste do dobro:** vale o <mark style="background:rgba(255,0,0,0.25)">lucro do período **ou**</mark> lucros acumulados e reservas de lucros, de <span class="g-num">pelo menos o dobro</span> dos juros.
 >
@@ -6544,7 +6546,7 @@ Exclusões da base da tributação mínima (Lei 9.250, art. 16-A, § 1º; p. 61�
 > [!tip]- Lupa de prova: Regras comuns IRPJ ↔ CSLL na FGV RFB 2023
 > **O padrão:** as duas provas da RFB de 2023 cobraram a CSLL por ângulos diferentes:
 > - AFRFB Q36: indedutibilidade na base do IRPJ;
-> - ATRFB Q54: regras comuns com trava de base negativa (padrão de 1 prova, não confirmado).
+> - ATRFB Q54: regras comuns com trava de base negativa (essa trava caiu em 1 das duas provas; padrão não confirmado).
 >
 > **A armadilha:**
 > - permitir <mark style="background:rgba(255,0,0,0.25)">regimes distintos</mark> (real para IRPJ e presumido para CSLL);
@@ -7835,7 +7837,9 @@ Exclusões da base da tributação mínima (Lei 9.250, art. 16-A, § 1º; p. 61�
 >      → RENOVAÇÃO
 > ```
 >
-> **Embalagem de transporte:** caixa sem acabamento, mais de 20 kg ou maior que a unidade de varejo, <span class="g-cond">as duas condições juntas</span>.
+> **Embalagem de transporte:** precisa das <span class="g-cond">duas condições juntas</span> (RIPI, art. 6º, § 1º):
+> 1. caixa, saco ou semelhante, sem acabamento nem rótulo promocional; **e**
+> 2. capacidade acima de <span class="g-num">20 kg</span> **ou** maior que a vendida no varejo.
 >
 > **O erro clássico:**
 > - dizer que a montagem exige classificação fiscal **diferente** das partes (<mark style="background:rgba(255,0,0,0.25)">não exige</mark>: vale mesmo com a classificação de uma delas);
@@ -9562,7 +9566,7 @@ Exclusões da base da tributação mínima (Lei 9.250, art. 16-A, § 1º; p. 61�
 > IV – <span class="g-num">20%</span> (vinte por cento), se o sujeito passivo requerer o parcelamento no prazo de 30 (trinta) dias, contado da data em que foi notificado da decisão administrativa de primeira instância. (Incluído pela Lei nº 11.941, de 2009)
 
 > [!tip]- Lupa: a multa qualificada que o RIOF ainda "duplica"
-> **A ideia em uma frase:** o decreto copiou a Lei 9.430 de 2007 e não foi atualizado; <mark style="background:#fff88f">a lei hoje diz 100%, e só a reincidência leva a 150%</mark>.
+> **A ideia em uma frase:** o decreto copiou a Lei 9.430/1996 na redação de 2007 (Lei 11.488) e não foi atualizado; <mark style="background:#fff88f">a lei hoje diz 100%, e só a reincidência leva a 150%</mark>.
 >
 > ```text
 >  75%  falta de pagamento ou declaração

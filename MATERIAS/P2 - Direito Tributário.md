@@ -1905,7 +1905,7 @@ O art. 150, §5º ("a lei determinará medidas para que os consumidores sejam es
 > - cominar penalidades
 > - definir hipóteses de exclusão, suspensão e extinção do crédito, ou de dispensa ou redução de penalidades
 >
-> **Ressalvas** dos incisos II e IV (arts. 21, 26, 39, 57 e 65): são os casos em que <span class="g-comp">o Executivo pode alterar</span> alíquota ou base nas condições da lei.
+> **Ressalvas** dos incisos II e IV (arts. 21, 26, 39, 57 e 65): são os casos em que <span class="g-comp">o Executivo pode alterar</span> alíquota ou base nas condições da lei, segundo o CTN. ⚠️ Pela CF, art. 153, § 1º, hoje é <mark style="background:rgba(255,0,0,0.25)">só a **alíquota**</mark>, não a base (II, IE, IPI e IOF).
 >
 > ```text
 > O que mudou na base de cálculo?
@@ -2054,7 +2054,7 @@ O art. 150, §5º ("a lei determinará medidas para que os consumidores sejam es
 - As decisões do **CARF** <mark>não são</mark> "práticas reiteradamente observadas e aceitas pelas autoridades administrativas" do art. 100, III, do CTN (STJ, 2ª T., AREsp 2.554.882/SP, 21/5/2024, Info 814). — *Resumo Jurisp. Trib., p. 40*
 
 > [!tip]- Lupa: qual lei se aplica: art. 144 × art. 106
-> **A ideia em uma frase:** <mark style="background:#fff88f">o lançamento congela a lei do momento do fato gerador</mark>; só a retroatividade **benigna** do art. 106 afasta essa regra, e apenas para penalidades e para lei interpretativa.
+> **A ideia em uma frase:** <mark style="background:#fff88f">o lançamento congela a lei do momento do fato gerador</mark>; a lei posterior só entra por duas portas: o **art. 144, § 1º** (fiscalização, poderes de investigação e garantias) e o **art. 106** (lei interpretativa e penalidade mais benigna).
 >
 > ```text
 > Que lei se aplica ao fato já ocorrido?
@@ -3889,7 +3889,7 @@ O detalhe de cada causa está logo abaixo, em [[P2 - Direito Tributário#Art. 15
 > │    └─ o tempo da moratória não conta
 > │       para a prescrição
 > └─ nos demais casos
->      ├─ só juros de mora
+>      ├─ crédito + juros, sem penalidade
 >      └─ revoga só antes de prescrito
 >         o direito
 > ```
@@ -5459,7 +5459,7 @@ _Parágrafo único. A obrigação prevista neste artigo não abrange a prestaç�
 >
 > - **§ 3º:** divulgar não é "quebra" de nada.
 > - **§ 4º:** a lista de crimes é <mark style="background:rgba(255,0,0,0.25)">exemplificativa ("especialmente")</mark>.
-> - **Art. 6º (abaixo):** a Lei cria uma **quarta via**, o acesso direto aos documentos bancários, <span class="g-cond">desde que haja</span> processo administrativo ou procedimento fiscal já instaurado e o exame seja indispensável.
+> - **Art. 6º (abaixo):** a Lei cria uma **terceira via**, o acesso direto aos documentos bancários, <span class="g-cond">desde que haja</span> processo administrativo ou procedimento fiscal já instaurado e o exame seja indispensável.
 >
 > *Exemplo ilustrativo (sem lastro):* um auditor fiscal com procedimento fiscal já aberto contra um contribuinte pode requisitar os extratos bancários dele diretamente da instituição financeira, sem pedir isso a um juiz. Isso só é possível pela via específica do art. 6º, não pelo § 4º.
 >
@@ -7039,11 +7039,14 @@ O texto abaixo é o vigente, já com a <mark>LC 227/2026</mark>. Artigo por arti
 > segunda       terça         sábado
 >   │             │             │
 > intimação ──→ dia 1 ─ ... → dia 5
-> não conta                   cai fora do
->                             expediente
+> não conta                   sem expediente
+>                               │
+>                               ▼
+>                        segunda seguinte:
+>                        VENCE
 > ```
 >
-> Como o prazo só vence em dia de expediente normal, o último dia útil de repartição fecha a contagem.
+> Como o prazo só vence em dia de expediente normal, o vencimento <mark style="background:rgba(255,0,0,0.25)">passa para o próximo dia de expediente</mark> (a segunda-feira seguinte), e não volta para a sexta.
 >
 > **O erro clássico:** inverter a regra (incluir o dia do começo e excluir o do vencimento) ou trocar "contínuos" por <mark style="background:rgba(255,0,0,0.25)">dias úteis</mark>. A alternativa C da Q122 (LC 227) tinha essa forma: "dias corridos, incluindo-se o dia da intimação, e excluindo-se o dia do vencimento".
 
@@ -8156,7 +8159,7 @@ Jurisprudência: incidência do ISS sobre leasing financeiro e lease-back, mas n
 
 **Momento do fato gerador (CC, art. 1.245; STF, Tema 1.124 / ARE 1.294.969 com mérito pendente quanto à cessão de direitos):**
 O fato gerador do ITBI <mark style="background:#fff88f">ocorre exclusivamente com o registro da transferência da propriedade imobiliária no Cartório de Registro de Imóveis (RGI)</mark>, nos termos do art. 1.245 do Código Civil (Aula 01 - LC 227/26, pp. 6–7, 14–16).
-⚠️ **Pegadinha clássica:** a promessa de compra e venda, o compromisso particular de cessão ou o contrato de gaveta (mesmo quitados ou registrados em cartório de títulos e documentos) **<mark style="background:rgba(255,0,0,0.25)">não configuram fato gerador do ITBI</mark>**. Há precedentes do STF nesse sentido para a promessa de compra e venda. Para a cessão de direitos, a tese fixada em 2021 no Tema 1.124 foi afastada nos embargos de 08/2022 e o mérito ainda será julgado. ⚠️ O CTN, art. 35, III (LC 227/2026), já traz a cessão onerosa desses direitos como fato gerador.
+⚠️ **Pegadinha clássica:** a promessa de compra e venda (mesmo quitada ou registrada em cartório de títulos e documentos) **<mark style="background:rgba(255,0,0,0.25)">não configura fato gerador do ITBI</mark>**. Há precedentes do STF nesse sentido. Para a cessão de direitos, a tese fixada em 2021 no Tema 1.124 foi afastada nos embargos de 08/2022 e o mérito ainda será julgado. ⚠️ O CTN, art. 35, III (LC 227/2026), já traz a cessão onerosa desses direitos como fato gerador.
 
 **Base de cálculo no CTN (art. 38 alterado pela LC nº 227/2026):**
 O art. 38 do CTN foi reformado pela LC 227/2026 para positivar a jurisprudência e criar balizas técnicas uniformes (Aula 01 - LC 227/26, pp. 21–25):
@@ -8217,22 +8220,24 @@ Art. 39: **revogado (2026)**.
 > **Lastro:** CTN, art. 35, II (texto na tabela acima). A mesma exceção consta do art. 156, II, da CF, não conferido no cofre: conferir antes de citar o número.
 
 > [!tip]- Lupa: Momento do fato gerador do ITBI — promessa de compra e venda × registro no RGI
-> **A ideia em uma frase:** assinar contrato de gaveta ou promessa de compra e venda não transfere imóvel perante a lei; o ITBI só pode ser cobrado quando a escritura for <mark style="background:#fff88f">registrada no Cartório de Registro de Imóveis</mark>.
+> **A ideia em uma frase:** assinar contrato de gaveta ou promessa de compra e venda não transfere imóvel perante a lei; na transmissão da propriedade, o ITBI só pode ser cobrado quando a escritura for <mark style="background:#fff88f">registrada no Cartório de Registro de Imóveis</mark>.
 >
 > ```text
 > promessa ───── escritura ───── registro
-> ou cessão      no tabelionato   no RGI
+>                no tabelionato   no RGI
 >    │               │               │
 > não há fato    ainda não há     NASCE o
 > gerador        fato gerador     fato gerador
 > ```
 >
 > **O passo a passo:**
-> 1. Promessa ou cessão de direitos preliminares: não há fato gerador, <span class="g-cond">mesmo com quitação integral do preço</span>.
+> 1. Promessa de compra e venda: não há fato gerador, <span class="g-cond">mesmo com quitação integral do preço</span>.
 > 2. Escritura pública lavrada no tabelionato de notas: ainda não há.
-> 3. Escritura levada a registro na matrícula do imóvel: **neste momento nasce o fato gerador do ITBI** (CC, art. 1.245; o Tema 1.124 do STF aguarda julgamento de mérito quanto à cessão de direitos).
+> 3. Escritura levada a registro na matrícula do imóvel: **neste momento nasce o fato gerador do ITBI** (CC, art. 1.245).
 >
-> **O erro clássico:** cobrar ITBI <mark style="background:rgba(255,0,0,0.25)">antecipadamente na promessa</mark> de compra e venda ou na lavratura da escritura no cartório de notas. Qualquer lei municipal que antecipe o fato gerador para antes do RGI é inconstitucional.
+> ⚠️ **Cessão de direitos é outra conversa:** o CTN, art. 35, III (redação da LC 227/2026), prevê o ITBI na cessão onerosa de direitos relativos à transmissão, e o STF ainda não julgou o mérito do Tema 1.124 sobre esse ponto. Não a trate como caso certo de não incidência.
+>
+> **O erro clássico:** cobrar ITBI <mark style="background:rgba(255,0,0,0.25)">antecipadamente na promessa</mark> de compra e venda ou na lavratura da escritura no cartório de notas. Lei municipal que antecipe para a promessa o fato gerador da transmissão da propriedade contraria a jurisprudência do STF.
 
 > [!tip]- Lupa: Imunidade na integralização de capital social — o limite do Tema 796 do STF
 > **A ideia em uma frase:** o sócio só tem imunidade de ITBI no <mark style="background:#fff88f">valor exato que vira cota da empresa</mark>; o que ele transferir a mais para formar reserva de capital paga ITBI normalmente.
@@ -8271,7 +8276,7 @@ Art. 39: **revogado (2026)**.
 >
 > **Os detalhes do passo a passo:**
 > - **Por que não o IPTU:** a <mark style="background:rgba(255,0,0,0.25)">forma de apuração é distinta</mark>.
-> - **Critérios técnicos objetivos:** preços de mercado, dados de cartórios/bancos, características do imóvel (art. 38, § 2º da LC 227/26).
+> - **Critérios técnicos objetivos:** preços de mercado, dados de cartórios/bancos, características do imóvel (CTN, art. 38, § 2º, incluído pela LC 227/2026).
 > - **Contestação:** procedimento específico, a <span class="g-cond">avaliação contraditória</span>.
 >
 > **O erro clássico:** arbitramento unilateral automático do ITBI por "pauta de valores" ou "tabela de referência", sem processo administrativo contraditório individualizado.
@@ -10617,7 +10622,7 @@ Recolhimento e DAS *(arts. 40 a 45, p. 51–55)*:
 > 2. **Estrutura:** **um** estabelecimento, sem participar de outra empresa, <span class="g-cond">**nunca startup**</span>.
 > 3. **Empregado:** ganha **1 salário mínimo ou o piso**, e o MEI recolhe **3%** de CPP sobre ele; salário maior tira o MEI.
 > 4. **Atividade:** extrativista pode; a tributada pelos Anexos V ou VI, não.
-> 5. **Quem contrata o MEI** para hidráulica, elétrica, pintura, alvenaria, carpintaria ou conserto de veículo **não fica livre do INSS** por isso; só fica livre se não houver vínculo de emprego disfarçado.
+> 5. **Quem contrata o MEI** para hidráulica, elétrica, pintura, alvenaria, carpintaria ou conserto de veículo **não fica livre do INSS**: recolhe a contribuição <mark style="background:rgba(255,0,0,0.25)">mesmo sem vínculo de emprego</mark> (art. 18-B, caput e § 1º). Se houver vínculo, responde por todas as obrigações trabalhistas, tributárias e previdenciárias (§ 2º).
 >
 > **O erro clássico:**
 > - trocar o limite (R$ 180 mil, das questões CEBRASPE SEFAZ AC 2024);
@@ -12779,7 +12784,7 @@ Quando proposta contra pessoa jurídica, a indisponibilidade recai **<mark style
 > [!tip]- Lupa de prova: Medida cautelar fiscal (Lei 8.397/92)
 > **O padrão:** a FGV cobrou por literalidade (padrão de 1 prova FGV, não confirmado); o heading já tinha caído em 0 prova(s) de outras bancas e tem 1 entrada(s) suas no caderno de erros.
 >
-> **A armadilha** está em três pontos:
+> **A armadilha** é inverter um destes três pontos (aqui, a regra certa):
 > - **Alcance:** a indisponibilidade de PJ recai <mark style="background:#fff88f">somente sobre o ativo permanente</mark>.
 > - **Substituição:** a cautelar pode ser substituída por seguro garantia, <span class="g-cond">ouvida a Fazenda</span>.
 > - **Indeferimento:** <mark style="background:rgba(255,0,0,0.25)">**não** impede a execução</mark> (art. 15), salvo se o juiz reconhecer decadência ou prescrição.

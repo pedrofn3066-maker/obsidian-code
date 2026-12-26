@@ -1004,7 +1004,7 @@ cssclasses:
 >
 > **O erro clássico:**
 > - dizer que a bagagem do diplomata é dispensada de despacho (<mark style="background:rgba(255,0,0,0.25)">é a **mala** que é</mark>);
-> - dizer que o despacho sempre se processa com DI ou DUIMP (há a **DSI**, p. 8);
+> - dizer que o despacho sempre se processa com DI ou DUIMP (no RA há a **DSI**, p. 8; ⚠️ desde 11/12/2026 o Siscomex não aceita novo registro de DI nem de DSI, Notícia Siscomex Importação 113/2026);
 > - dizer que o drawback é despachado para admissão (é para **consumo**).
 >
 > **Exemplo ilustrativo (sem lastro):** contêiner descarregado em Santos em 1º/3 → a DUIMP precisa ser registrada <span class="g-prazo">até 30/5</span>; sem registro, abandono e processo de perdimento.
@@ -1360,7 +1360,7 @@ cssclasses:
 - **Espécies de declaração** (segundo o PDF, p. 24-27):
   - **DSI eletrônica** (IN SRF 611/2006, art. 3º): pessoa física sem destinação comercial ou pessoa jurídica até <mark>US$ 3.000</mark>; doação de governo ou organismo estrangeiro a órgão público ou instituição de assistência social; admissão temporária; retorno de mercadoria exportada (consignação não vendida, defeito, mudança de norma no país importador, guerra ou calamidade); remessa postal e encomenda aérea expressa até US$ 3.000; bagagem desacompanhada; internação da ZFM até US$ 3.000 ou por pessoa física sem fim comercial; **CNPq** e pesquisadores credenciados até <mark>US$ 10.000</mark>; doação para calamidade pública.
   - **DSI formulário** (fora do SISCOMEX, art. 4º da IN 611): amostras sem valor comercial; pessoa física sem fim comercial <span class="g-num">até US$ 500</span>; órgãos e tecidos para transplante; animais domésticos; medicamentos com receita.
-  - **DIR** (Sistema REMESSA, remessa expressa) e **NTS** (remessa postal até US$ 500).
+  - **DIR** (Sistema REMESSA): remessa expressa e postal. ⚠️ A **NTS** (remessa postal até US$ 500) foi revogada em 12/2022 (IN RFB 1.737/2017, art. 82, revogado pela IN RFB 2.124/2022).
 - **Operador Econômico Autorizado (OEA)** (`IN RFB 2.318/2026`, DOU de 27/3/2026, arts. 5º a 12, 14 a 17, 25, 27, 35 a 40 e 51, conferida no site normas da Receita em 23/12/2026; regulamentada pela Portaria Coana 187/2026, não lida):
   - É o interveniente certificado pela RFB. A adesão é <mark>voluntária</mark>.
   - **Quem pode** (art. 6º): importador, exportador, transportador, agente de carga, **agência marítima**, depositário de recinto alfandegado, depositário de Redex, operador portuário e aeroportuário (a Coana pode estender). <mark>Devedor contumaz não entra nem fica</mark> (art. 6º, § 7º).
@@ -1436,13 +1436,13 @@ cssclasses:
 > │  pessoa física, órgão para transplante,
 > │  animal doméstico, remédio com receita
 > │    └─ DSI formulário
-> ├─ remessa expressa
-> │    └─ DIR
-> └─ remessa postal até US$ 500
->      └─ NTS
+> └─ remessa expressa ou postal
+>      └─ DIR
 > ```
 >
 > Para CNPq e pesquisador credenciado, o teto sobe a <span class="g-num">US$ 10.000</span>.
+>
+> ⚠️ A **NTS** (remessa postal até US$ 500) não existe mais: o art. 82 da IN RFB 1.737/2017 foi revogado pela IN RFB 2.124/2022.
 >
 > **Na prova:**
 > - "O despacho de importação sempre se processa com DI ou DUIMP" = **errado** (p. 8).
@@ -2318,13 +2318,16 @@ cssclasses:
 > mais exceções
 >   ▲  II e IE        escapam de tudo, salvo
 >   │                 da irretroatividade
->   │  IPI            só não escapa da
->   │                 noventena
+>   │  IPI            escapa da legalidade
+>   │                 (alíquota) e da
+>   │                 anterioridade anual
 >   │  contribuições  só escapam da
 >   │                 anterioridade anual
 >   │  IBS e IS       não escapam de nada
 > menos exceções
 > ```
+>
+> A **irretroatividade** (CF, art. 150, III, "a") vale para todos, inclusive o IPI e as contribuições.
 >
 > **Passo a passo:**
 > 1. **É II ou IE?** Alíquota por ato da <span class="g-comp">CAMEX</span>, efeito imediato.
@@ -2609,11 +2612,11 @@ cssclasses:
 >
 > A cobrança do transportador está no art. 660, § 1º, I, citado no PDF.
 >
-> **Na prova, Q57** do AFRFB 2023 (FGV): o II era devido na **(D)**, mercadoria em trânsito terrestre para o Paraguai <mark style="background:rgba(255,0,0,0.25)">**extraviada**</mark>. As outras eram não incidência (p. 81-82):
+> **Na prova, Q57** do AFRFB 2023 (FGV): o II era devido na **(D)**, mercadoria em trânsito terrestre para o Paraguai <mark style="background:rgba(255,0,0,0.25)">**extraviada**</mark>. Nas outras o II não era devido (p. 81-82):
 > - (A) retorno por defeito técnico, art. 70, II;
-> - (B) erro de expedição, art. 71, I;
+> - (B) erro de expedição: o bem é exportado que volta, então cabe no art. 70, V, fator alheio ao exportador (leitura nossa; o art. 71, I, trata de mercadoria estrangeira);
 > - (C) guerra ou calamidade, art. 70, IV;
-> - (E) amostra, isenção do art. 136, II, "b".
+> - (E) amostra: aqui é **isenção** (art. 136, II, "b"), não "não incidência".
 >
 > **O erro clássico:** equiparar "extravio" a "destruição acidental", ou achar que todo bem exportado em definitivo volta sem II.
 
@@ -7408,7 +7411,7 @@ Regime Tributário para Incentivo à Modernização e à Ampliação da Estrutur
 > **Passo a passo:**
 > 1. A alternativa cita algo fora da lista (proibição de viajar, suspensão de cadastro, auto de infração)? → errada.
 > 2. "Aplicáveis só isoladamente"? → errado: <mark style="background:rgba(255,0,0,0.25)">**separada ou cumulativamente**</mark>.
-> 3. Quem aplica? Propõe o AFRFB; <span class="g-comp">aplica a autoridade julgadora</span> (no perdimento, o DL 1.455, art. 27, diz que o Auditor-Fiscal aplica).
+> 3. Quem aplica? Em regra, o AFRFB propõe e <span class="g-comp">a autoridade julgadora determina a pena</span> (RA, arts. 676 e 677). Nas infrações dos arts. 23, 24 e 26 do DL 1.455 (perdimento), <span class="g-comp">o próprio Auditor-Fiscal aplica</span>, por auto de infração (DL 1.455, art. 27, redação da Lei 14.651/2023).
 >
 > **Na prova:**
 > - **Analista RFB 2023 (FGV)**: gabarito "perdimento do veículo, da mercadoria e da moeda, multa e sanções administrativas"; as erradas traziam proibição de transacionar com a Fazenda, proibição de viajar e suspensão do cadastro (p. 27).
@@ -8081,15 +8084,21 @@ Regime Tributário para Incentivo à Modernização e à Ampliação da Estrutur
 >
 > ```text
 > Havia LI quando embarcou?
-> ├─ não → 30%
+> ├─ não
+> │    ├─ embarcou antes da LI
+> │    │    → 30%, com teto
+> │    └─ importou sem LI
+> │         → 30%, SEM teto
 > └─ havia, mas vencida
->      ├─ até 20 dias ─────── 10%
->      ├─ de 20 a 40 dias ─── 20%
->      └─ mais de 40 dias ─── 30%
->                        (sem LI)
+>      ├─ até 20 dias
+>      │    → 10%, com teto
+>      ├─ de 20 a 40 dias
+>      │    → 20%, com teto
+>      └─ mais de 40 dias = sem LI
+>           → 30%, SEM teto
 > ```
 >
-> **Como calcular:** sobre o valor aduaneiro, com <span class="g-num">mínimo de R$ 500</span> e, <span class="g-cond">salvo na importação sem LI</span>, teto de R$ 5.000.
+> **Como calcular:** sobre o valor aduaneiro, com <span class="g-num">mínimo de R$ 500</span> e, <span class="g-cond">salvo na importação sem LI</span>, teto de R$ 5.000 (RA, art. 706, § 2º).
 > **Exemplo do PDF (p. 62–63):** dois guindastes do REPORTO (R$ 900 mil) embarcados antes da LI → 30% daria R$ 270 mil, mas a multa fica no <span class="g-num">**teto de R$ 5.000**</span>.
 > **O erro clássico:** somar as multas de LI. Na ocorrência simultânea, <mark style="background:rgba(255,0,0,0.25)">só a mais grave</mark>.
 
@@ -8542,7 +8551,7 @@ Regime Tributário para Incentivo à Modernização e à Ampliação da Estrutur
 > § 3º O disposto neste artigo <span class="g-cond">não se aplica</span> nas hipóteses em que o veículo estiver sujeito à pena de perdimento prevista no inciso V do art. 688, nem prejudica a aplicação de outras penalidades cabíveis (Lei nº 10.833, de 2003, art. 75, § 6º).
 
 > [!tip]- Lupa: do art. 731 ao perdimento do veículo
-> **A ideia em uma frase:** o transportador que <mark style="background:#fff88f">não é o dono da mercadoria ilícita</mark> paga **multa** (R$ 15 mil ou R$ 30 mil); se não pagar, o veículo vira **abandonado** e vai a perdimento.
+> **A ideia em uma frase:** o transportador que <mark style="background:#fff88f">não é o dono da mercadoria ilícita</mark> paga **multa** (R$ 15 mil ou R$ 30 mil); se não pagar, a multa é **convertida em perdimento** do veículo.
 >
 > ```text
 > O veículo é do responsável
@@ -8968,7 +8977,7 @@ Regime Tributário para Incentivo à Modernização e à Ampliação da Estrutur
 > II - a regulamentação da forma de destruição de cigarros e outros derivados do tabaco, apreendidos por infração fiscal sujeita a pena de perdimento, observada a legislação ambiental (Decreto-Lei nº 1.593, de 1977, art. 14, § 2º, com a redação dada pela Lei nº 9.822, de 1999, art. 1º). (Incluído pelo Decreto nº 8.010, de 2013)
 
 > [!tip]- Lupa: pode destinar antes do fim do processo?
-> **A ideia em uma frase:** em regra, <mark style="background:#fff88f">basta a revelia ou a decisão</mark> administrativa de 1ª instância (<span class="g-cond">não espera a 2ª instância</span> nem a Justiça); as exceções são o que não pode esperar: animal, perecível, perigoso, estragado e cigarro.
+> **A ideia em uma frase:** em regra, <mark style="background:#fff88f">basta a revelia ou a decisão</mark> administrativa de 1ª instância (<span class="g-cond">não espera a 2ª instância</span> nem a Justiça); as exceções são o que não pode esperar: animal, perecível, perigoso, estragado e cigarro (DL 1.455, art. 29, § 1º).
 >
 > ```text
 > Há revelia ou decisão administrativa
@@ -8976,9 +8985,11 @@ Regime Tributário para Incentivo à Modernização e à Ampliação da Estrutur
 > ├─ sim → pode destinar, mesmo com
 > │        ação judicial, salvo ordem
 > │        do juiz
-> └─ não → é perecível, perigoso,
->          estragado ou cigarro?
->            └─ sim → destina já
+> └─ não → é animal, perecível,
+>          perigoso, estragado
+>          ou cigarro?
+>            └─ sim → destina já,
+>               após a apreensão
 >
 > A Justiça mandou devolver o que
 > já foi destinado?
@@ -9906,15 +9917,18 @@ Regime Tributário para Incentivo à Modernização e à Ampliação da Estrutur
 > material do país?
 > ├─ sim → é de lá
 > └─ usou material de fora
->      ├─ mudou a posição do SH (4 dígitos)
->      │  ou o material de fora ficou
->      │  em até 50% do FOB
+>      │
+>      ├─ 1º) foi só montagem, embalagem
+>      │  ou diluição em água?
+>      │    → não dá origem, mesmo que
+>      │      mude a posição do SH (§ 3º)
+>      ├─ 2º) mudou a posição do SH
+>      │  (4 dígitos) ou o material de
+>      │  fora ficou em até 50% do FOB?
 >      │    → é de onde houve
->      │      a transformação
->      ├─ só montagem, embalagem,
->      │  mistura em água → não conta
->      └─ nada disso → país do material
->         com maior peso no FOB
+>      │      a transformação (§ 2º)
+>      └─ 3º) nada disso → país do material
+>         com maior peso no FOB (§ 4º)
 > ```
 >
 > **Exemplo ilustrativo (sem lastro):** pneu fabricado no país X, sob antidumping, é só reembalado no país Y e importado como "origem Y". A reembalagem não dá origem (§ 3º): é de X e paga o antidumping. A falta de comprovação da origem declarada rende <span class="g-num">multa de 30% do valor aduaneiro</span> (art. 42).
