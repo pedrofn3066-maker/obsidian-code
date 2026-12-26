@@ -603,3 +603,21 @@ O | (B) I e II, apenas. |
 O | (D) II e III, apenas. |
 O | (E) II, apenas. |
 I | Você marcou E; gabarito C. Causa: não sabia. O item II falha no 'em todo o país': o IPI continua para produtos com industrialização incentivada na Zona Franca de Manaus. O I e o III estão no texto constitucional: o Imposto Seletivo pode repetir fato gerador e base, e os Estados que tinham fundos ligados ao ICMS podem cobrar a contribuição até 31/12/2043. Fonte: CF, art. 153, § 6º, V; ADCT, arts. 126, III, e 136; nota P2 - Reforma Tributária, linhas 756, 1140 e 1182. [[P2 - Direito Tributário#Reforma Tributária: EC 132/2023, LC 214/2025 e LC 227/2026]] |
+
+T | 25/12 23:00 · Acessória decorre da legislação tributária: criação e prazo podem vir de ato infralegal |
+MCQ | Sobre as obrigações tributárias acessórias, é correto afirmar que |
+A | (E) o prazo para cumpri-las pode ser fixado sem lei. |
+O | (A) seguem sempre a sorte da obrigação principal. |
+O | (B) sua dispensa se interpreta extensivamente. |
+O | (C) a isenção do tributo dispensa seu cumprimento. |
+O | (D) sua criação depende de lei em sentido estrito. |
+I | Você marcou D; gabarito E. Causa: desatenção. A reserva de lei vale para a obrigação principal. A acessória decorre da legislação tributária, expressão que inclui decretos e normas complementares; por isso tanto a criação quanto o prazo dispensam lei em sentido estrito. Fonte: CTN, arts. 96, 113, § 2º, e 115; nota P2 - Direito Tributário, heading Obrigação principal e acessória. [[P2 - Direito Tributário#Obrigação principal e acessória: multas, fato gerador e capacidade]] |
+
+T | 25/12 23:45 · Alterar alíquota nos limites da lei cabe ao Executivo e pode ficar com a CAMEX; não é delegação da competência tributária |
+MCQ | Lei federal deu a um órgão colegiado do Poder Executivo competência para alterar a alíquota do Imposto de Exportação, nos limites que ela fixou. Essa lei é |
+A | (D) constitucional, pois a competência é do Poder Executivo, e não há reserva legal no caso. |
+O | (A) inconstitucional, por violar a reserva legal. |
+O | (B) inconstitucional, por ser delegação legislativa vedada. |
+O | (C) inconstitucional, por invadir competência privativa do Presidente da República. |
+O | (E) constitucional, pois o Legislativo pode delegar competência que é só dele. |
+I | Você marcou B; gabarito D. Causa: não sabia. A competência tributária, que é a de instituir o tributo por lei, é mesmo indelegável, e continua com a União. O que a lei entregou foi outra coisa: alterar alíquota dentro dos limites legais, poder que a própria Constituição já dá ao Executivo. Como ela fala em Poder Executivo, e não em Presidente, o STF aceitou que um órgão como a CAMEX o exerça. Fonte: CF, art. 153, § 1º; CTN, art. 7º; STF, RE 570.680; nota P2 - Direito Tributário, heading Impostos da União (jurisprudência). [[P2 - Direito Tributário#Impostos da União: II/IE, IPI, IOF, IR e ITR (jurisprudência)]] |

@@ -50,6 +50,24 @@ tags:
 > * **Matéria:** [[Claude - P2 - Legislação Tributária Federal|P2 - Legislação Tributária Federal]]
 >   * **Assunto:** o IOF-câmbio é devido na liquidação, não na contratação (lote R4 da /revisao).
 >   * **Ação:** Salvo em Claude - P2 - Legislação Tributária Federal (análise enxuta, com quadro).
+>   * **Assunto:** ADA divergente: novo ADA com dados reais vai à RFB (lote P6 da /slot S6).
+>   * **Ação:** Salvo em Claude - P2 - Legislação Tributária Federal (análise enxuta, com quadro).
+>   * **Assunto:** por conta e ordem, exportador é o contratante; vale a data da declaração (lote P6 da /slot S6).
+>   * **Ação:** Salvo em Claude - P2 - Legislação Tributária Federal (análise enxuta, com quadro).
+>   * **Assunto:** econômica OU jurídica: qualquer uma basta (lote P6 da /slot S6).
+>   * **Ação:** Salvo em Claude - P2 - Legislação Tributária Federal (análise enxuta, com quadro).
+>   * **Assunto:** sindicato só na folha; cooperativa com exclusões, receita e folha (lote P6 da /slot S6).
+>   * **Ação:** Salvo em Claude - P2 - Legislação Tributária Federal (análise enxuta, com quadro).
+>   * **Assunto:** fora: curso de servidor pago por ente público e software sem tecnologia (lote P6 da /slot S6).
+>   * **Ação:** Salvo em Claude - P2 - Legislação Tributária Federal (análise enxuta, com quadro).
+>   * **Assunto:** a prazo: efeitos na contratação, sob condição resolutória (lote P6 da /slot S6).
+>   * **Ação:** Salvo em Claude - P2 - Legislação Tributária Federal (análise enxuta, com quadro).
+>   * **Assunto:** varejista vira atacadista acima de 20% no semestre civil (lote P9 da /slot S6).
+>   * **Ação:** Salvo em Claude - P2 - Legislação Tributária Federal (análise enxuta, com quadro).
+>   * **Assunto:** Paget está no rol; AVC não está (lote P9 da /slot S6).
+>   * **Ação:** Salvo em Claude - P2 - Legislação Tributária Federal (análise enxuta, com quadro).
+>   * **Assunto:** os 30 dias correm da contratação, não da declaração (lote P9 da /slot S6).
+>   * **Ação:** Salvo em Claude - P2 - Legislação Tributária Federal (análise enxuta, com quadro).
 > * **Matéria:** [[Claude - P2 - Direito Previdenciário|P2 - Direito Previdenciário]]
 >   * **Assunto:** Motorista de família, 5 dias por semana, subordinado e assalariado: empregado doméstico (lote P1 da /slot S2).
 >   * **Ação:** Salvo em Claude - P2 - Direito Previdenciário (análise enxuta).
@@ -58,6 +76,14 @@ tags:
 >   * **Assunto:** CI contratado por outro CI equiparado a empresa recolhe a própria contribuição, sem desconto (lote P1 da /slot S2).
 >   * **Ação:** Salvo em Claude - P2 - Direito Previdenciário (análise enxuta).
 >   * **Assunto:** Pousada: empregada; babá de segunda a sexta: doméstica; um sábado por conta própria: contribuinte individual (lote P2 da /slot S2).
+>   * **Ação:** Salvo em Claude - P2 - Direito Previdenciário (análise enxuta).
+>   * **Assunto:** Cooperado exposto, aposentadoria aos 25 anos: 5 pontos, pela tomadora, sobre o valor bruto da nota (lote P7 da /slot S5).
+>   * **Ação:** Salvo em Claude - P2 - Direito Previdenciário (análise enxuta).
+>   * **Assunto:** Os quatro segmentos são trabalhadores, empregadores, aposentados e Governo; os entes federativos não são segmento (lote P8 da /slot S5).
+>   * **Ação:** Salvo em Claude - P2 - Direito Previdenciário (análise enxuta).
+>   * **Assunto:** Alíquota pode variar nas três bases; base de cálculo diferenciada só em receita/faturamento e lucro (lote P8 da /slot S5).
+>   * **Ação:** Salvo em Claude - P2 - Direito Previdenciário (análise enxuta).
+>   * **Assunto:** Anexo IV recolhe a CPP fora do DAS: construção, vigilância, limpeza, conservação e advocacia (lote P8 da /slot S5).
 >   * **Ação:** Salvo em Claude - P2 - Direito Previdenciário (análise enxuta).
 > * **Matéria:** [[Claude - P2 - Direito Tributário|P2 - Direito Tributário]]
 >   * **Assunto:** Documento fiscal traz valor aproximado de todos os tributos que influem no preço, dos três níveis (lote P1 da /slot S2).
@@ -75,6 +101,10 @@ tags:
 >   * **Assunto:** ADI 2.405: Estado pode criar por lei própria, ordinária ou complementar, a dação em móveis e imóveis (lote P3 da /slot S3).
 >   * **Ação:** Salvo em Claude - P2 - Direito Tributário (análise enxuta).
 >   * **Assunto:** IS pode repetir fato gerador e base; IPI zero em 2027 tem exceção da Zona Franca (lote P3 da /slot S3).
+>   * **Ação:** Salvo em Claude - P2 - Direito Tributário (análise enxuta).
+>   * **Assunto:** Acessória decorre da legislação tributária: criação e prazo podem vir de ato infralegal (lote P7 da /slot S5).
+>   * **Ação:** Salvo em Claude - P2 - Direito Tributário (análise enxuta).
+>   * **Assunto:** Alterar alíquota nos limites da lei cabe ao Executivo e pode ficar com a CAMEX; não é delegação da competência tributária (lote P8 da /slot S5).
 >   * **Ação:** Salvo em Claude - P2 - Direito Tributário (análise enxuta).
 > * **Matéria:** [[Claude - P1 - Raciocínio Lógico|P1 - Raciocínio Lógico]]
 >   * **Assunto:** A negação de 'todo... ou...' troca todo por há, nega as duas partes e troca ou por e (lote P1 da /slot S2).

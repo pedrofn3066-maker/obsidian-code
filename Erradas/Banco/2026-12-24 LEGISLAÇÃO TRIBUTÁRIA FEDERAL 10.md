@@ -19,8 +19,8 @@ causa: "não sabia"
 nivel: "intermediário"
 lote: "P3"
 situacao: ainda errando
-volta_em: 2026-12-25
-erros_heading: 4
+volta_em: 2026-12-26
+erros_heading: 5
 ---
 # condomínio paga só sobre a folha
 

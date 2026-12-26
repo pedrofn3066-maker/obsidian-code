@@ -18,9 +18,9 @@ conf: "?"
 causa: "chute"
 nivel: "iniciante"
 lote: "2"
-situacao: acertou depois
-volta_em: 2026-12-22
-erros_heading: 12
+situacao: dominado
+volta_em: 2027-01-01
+erros_heading: 13
 ---
 # FAP abaixo de 1 reduz o RAT (até 50%)
 

@@ -19,8 +19,8 @@ causa: "não sabia"
 nivel: "iniciante"
 lote: "P1"
 situacao: ainda errando
-volta_em: 2026-12-12
-erros_heading: 2
+volta_em: 2026-12-26
+erros_heading: 4
 ---
 # gestão quadripartite = trabalhadores, empregadores, aposentados e Governo
 

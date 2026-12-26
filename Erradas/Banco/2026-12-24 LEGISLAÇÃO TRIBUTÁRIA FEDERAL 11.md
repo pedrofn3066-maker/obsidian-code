@@ -18,8 +18,8 @@ conf: ""
 causa: "não sabia"
 nivel: "intermediário"
 lote: "P4"
-situacao: ainda errando
-volta_em: 2026-12-25
+situacao: acertou depois
+volta_em: 2026-12-27
 erros_heading: 10
 ---
 # mínimo de R$ 50 substitui, não soma

@@ -1676,5 +1676,70 @@
    ],
    "fonte": "MATERIAS/P2 - Comércio Internacional.md:1830-1847 e lupa das duas réguas; requisitos da medida no heading Investigação compensatória; Decreto 10.839/2021, arts. 10 a 14; a lógica é leitura didática"
   }
+ },
+ {
+  "nota": "P2 - Legislação Tributária Federal",
+  "heading": "PIS/PASEP sobre folha de salários: fato gerador, 10 entidades contribuintes, base (Lei 8.212), imunidade e prazo (MP 2.158-35/2001, art. 13; IN RFB 2.121/2022, arts. 8º e 300 a 305)",
+  "dia": "2026-12-25",
+  "n": 8,
+  "formato": "logica",
+  "motivo": "o mesmo ponto caiu 2 vezes (sindicatos, Sistema S e condomínios pagam PIS sobre a folha, não sobre a receita)",
+  "endereco": "PIS/PASEP sobre folha de salários: fato gerador, 10 entidades contribuintes, base (Lei 8.212), imunidade e prazo (MP 2.158-35/2001, art. 13; IN RFB 2.121/2022, arts. 8º e 300 a 305)",
+  "min": 6,
+  "conteudo": {
+   "logica": "Na P6 você inverteu os dois: pôs o sindicato na receita e a cooperativa só na folha. Volte um degrau e pense em ==endereço==: onde cada um mora no PIS.\n\n1. **O endereço comum é a receita.** É lá que moram as pessoas jurídicas de direito privado, e a ==cooperativa está entre elas==. Não ter fim lucrativo típico não a tira de lá.\n2. **O sindicato se mudou.** A lei fez uma lista de dez entidades e deu a elas outro endereço: a ==folha de salários==. Quem se muda deixa a casa antiga, por isso o sindicato não paga sobre a receita.\n3. **A cooperativa não se mudou.** Ela não está na lista. Continua na receita todos os meses.\n4. **Ela só abre um segundo endereço em certos meses.** Quando usa as exclusões próprias, diminui a base da receita. Nesse mês, a lei cobra ==também== a folha. No mês sem exclusão, volta a ser só a receita.\n5. **Então há duas perguntas, nesta ordem:** está na lista? Se sim, só folha, e acabou. Se não está, é receita; aí pergunte se é cooperativa que usou exclusão no mês.\n6. **O nome engana:** a OCB e as organizações estaduais, que representam as cooperativas, **estão** na lista. A cooperativa comum, não.",
+   "exemplo": "Acompanhe a Cooperativa Vale Verde, com receita e empregados, por dois meses. Em **maio**, não usou nenhuma exclusão própria: PIS só sobre a receita. Em **junho**, usou: PIS sobre a receita, já reduzida, **e** 1% sobre a folha. Ao lado dela funciona a Federação dos Trabalhadores Rurais, que está na lista: em maio e em junho, só 1% sobre a folha. O que muda de um mês para o outro é a cooperativa, nunca a federação.",
+   "bizu": [
+    "**Sindicato mudou-se** para a folha. Quem muda deixa a casa antiga.",
+    "**Cooperativa mora na receita.** Só folha, para ela, é sempre errado.",
+    "Usou exclusão no mês: a cooperativa **soma** a folha.",
+    "**OCB** está na lista (só folha); **cooperativa** não está.",
+    "Ordem: está na lista? Se não, usou exclusão?"
+   ],
+   "confronto": {
+    "colunas": [
+     "Pergunta",
+     "Sindicato",
+     "Cooperativa"
+    ],
+    "linhas": [
+     [
+      "Está na lista das dez?",
+      "sim",
+      "não"
+     ],
+     [
+      "Mês comum",
+      "só folha",
+      "só receita"
+     ],
+     [
+      "Mês em que usou as exclusões",
+      "não se aplica: só folha",
+      "**receita e folha**"
+     ],
+     [
+      "Alternativa sempre errada",
+      "\"sobre a receita\"",
+      "\"apenas sobre a folha\""
+     ]
+    ]
+   },
+   "perguntas": [
+    {
+     "p": "Uma cooperativa não usou exclusão própria em agosto. Sobre o que paga PIS, e por quê?",
+     "r": "Só sobre a receita: é o endereço dela, e a folha só se soma no mês em que usa as exclusões."
+    },
+    {
+     "p": "A OCB e uma cooperativa de produtores pagam PIS pela mesma base? Explique.",
+     "r": "Não. A OCB está na lista e paga só sobre a folha; a cooperativa paga sobre a receita e, no mês das exclusões, também sobre a folha."
+    },
+    {
+     "p": "Por que \"cooperativa, apenas sobre a folha\" nunca pode ser a certa?",
+     "r": "Porque ela não está na lista: a folha entra a mais, sem tirar a receita."
+    }
+   ],
+   "fonte": "P2 - Legislação Tributária Federal:6060-6062, 5683 e 5788 (MP 2.158-35/2001, art. 13; IN RFB 2.121/2022, arts. 7º, 8º e 301, § 1º)"
+  }
  }
 ]

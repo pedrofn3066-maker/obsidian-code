@@ -13,10 +13,15 @@ assuntos:
   - "Fiscalização e Dívida Ativa (LC 236/2026)"
   - "Os cinco elementos do art. 3º (detalhados)"
   - "Reforma Tributária: EC 132/2023, LC 214/2025 e LC 227/2026"
+  - "Obrigação principal e acessória: multas, fato gerador e capacidade"
+  - "Prazo de recolhimento, MP e empréstimo compulsório"
+  - "Domicílio tributário (art. 127)"
+  - "Impostos da União: II/IE, IPI, IOF, IR e ITR (jurisprudência)"
+  - "Sujeito Passivo"
 slot:
-total: 27
-acertos: 19
-tempo_min: 113
+total: 40
+acertos: 30
+tempo_min: 150
 erro_tipo: desconhecimento
 banca: FGV
 origem: aula
@@ -32,5 +37,7 @@ obs: "Gerado de Questoes/Aula/2026-12-25.md pela /aula. Itens inéditos curtos, 
 - Fiscalização e Dívida Ativa (LC 236/2026) — 1/3
 - Os cinco elementos do art. 3º (detalhados) — 1/2
 - Reforma Tributária: EC 132/2023, LC 214/2025 e LC 227/2026 — 5/6
+- Obrigação principal e acessória: multas, fato gerador e capacidade — 4/5
+- Impostos da União: II/IE, IPI, IOF, IR e ITR (jurisprudência) — 1/2
 
 Log completo: [[2026-12-25]] (`Questoes/Aula/`).

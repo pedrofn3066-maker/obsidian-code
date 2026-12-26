@@ -2,20 +2,6 @@
 
 Gerado por `python3 PY/learnkit-erros.py` em 25/12/2026: erros ainda errando, sem retreino do `Erradas/Banco`. **Não edite à mão**: regerar sobrescreve (as linhas de id do LearnKit são mantidas). As letras (A)–(E) são as da questão original, para a explicação fazer sentido mesmo com as alternativas embaralhadas.
 
-^learnkit-361573935
-T | 08/12 11:12 · cobertura = riscos, atendimento = pessoas; seletividade = escolha, distributividade = entrega |
-MCQ | Avalie as afirmativas sobre os princípios da seguridade social.
-I. A uniformidade refere-se aos eventos cobertos, e a equivalência, ao valor dos benefícios e à qualidade dos serviços, sem exigir igualdade matemática absoluta entre populações urbanas e rurais.
-II. A universalidade da cobertura diz respeito às pessoas alcançadas, e a do atendimento, aos riscos sociais protegidos.
-III. A seletividade atua na entrega das prestações, priorizando quem mais necessita.
-Está correto apenas o que se afirma em |
-A | (D) I. |
-O | (A) II. |
-O | (B) III. |
-O | (C) I e II. |
-O | (E) II e III. |
-I | Você marcou E; gabarito D. Causa: não sabia. Só a I está certa. Na II os objetos estão invertidos: universalidade da cobertura = **riscos** protegidos; universalidade do atendimento = **pessoas** alcançadas. Na III também: seletividade é a **escolha** do legislador diante da escassez; priorizar quem mais necessita na entrega é distributividade. Fonte: MATERIAS/P2 - Direito Previdenciário.md:172-173, 177-181. [[P2 - Direito Previdenciário#Princípios constitucionais da Seguridade Social (I a III): universalidade, uniformidade/equivalência e seletividade/distributividade (CF, art. 194, parágrafo único, I a III)]] |
-
 ^learnkit-390714410
 T | 08/12 11:12 · gestão quadripartite = trabalhadores, empregadores, aposentados e Governo |
 MCQ | A administração da seguridade social tem caráter democrático e descentralizado, mediante gestão quadripartite nos órgãos colegiados. Participam dessa gestão |
@@ -26,15 +12,14 @@ O | (D) os segurados, os dependentes, as empresas e o Governo. |
 O | (E) o Poder Executivo, o Legislativo, o Judiciário e a sociedade. |
 I | Você marcou E; gabarito C. Causa: não sabia. A gestão é quadripartite: quatro **segmentos sociais** nos órgãos colegiados, trabalhadores, empregadores, aposentados e Governo. Não são os Poderes nem os entes federativos. A letra E troca os segmentos pelos três Poderes mais a sociedade; a B é a gestão tripartite (falta o aposentado, incluído pela EC 20/1998). Fonte: MATERIAS/P2 - Direito Previdenciário.md:240-243. [[P2 - Direito Previdenciário#Princípios constitucionais da Seguridade Social (V a VII) e solidariedade: equidade, diversidade da base de financiamento e gestão quadripartite (CF, arts. 194, parágrafo único, V a VII, 195 e 3º, I)]] |
 
-^learnkit-579206796
-T | 08/12 12:05 · benefício assistencial: só valor nominal garantido |
-MCQ | Joana recebe benefício da assistência social (BPC) e pergunta qual garantia constitucional protege o valor desse benefício. Segundo a jurisprudência do STF, é correto afirmar que |
-A | (B) o benefício tem apenas a garantia da irredutibilidade do valor nominal, prevista para a seguridade social. |
-O | (A) o benefício tem garantia de preservação do valor real, como na previdência, independentemente de lei. |
-O | (C) o benefício não tem nenhuma garantia constitucional de valor. |
-O | (D) o benefício tem reajuste automático pela inflação, sem necessidade de lei. |
-O | (E) o benefício tem irredutibilidade apenas do valor real, e não do nominal. |
-I | Você marcou E; gabarito B. Causa: não sabia. A seguridade social garante a irredutibilidade do valor nominal dos benefícios, e a assistência e a saúde só têm isso. O valor real (poder de compra) é garantia da previdência, e mesmo ali conforme critérios definidos em lei. Na E você inverteu: o piso é o nominal, o real é extra e só previdenciário. Fonte: MATERIAS/P2 - Direito Previdenciário.md:202-203, 208-212. [[P2 - Direito Previdenciário#Irredutibilidade do valor dos benefícios × preservação do valor real e deflação (CF, arts. 194, parágrafo único, IV, e 201, § 4º)]] |
+T | 08/12 11:12 · bases diferenciadas só em receita/lucro; contrapartida exige fonte de custeio total |
+MCQ | Tema comum: financiamento da seguridade social. Assinale a afirmativa correta. |
+A | (B) Nenhum benefício ou serviço da seguridade pode ser criado, majorado ou estendido sem a correspondente fonte de custeio total. |
+O | (A) A equidade na forma de participação no custeio impede alíquotas diferenciadas por atividade econômica ou porte da empresa. |
+O | (C) As contribuições sociais da seguridade exigem 90 dias da publicação da lei e, cumulativamente, a anterioridade anual. |
+O | (D) A diversidade da base de financiamento dispensa rubricas contábeis específicas para cada área. |
+O | (E) Admitem-se bases de cálculo diferenciadas para a contribuição patronal incidente sobre a folha de salários. |
+I | Você marcou E; gabarito B. Causa: não sabia. A certa é a B: regra da contrapartida (nenhum benefício sem fonte de custeio total). A E erra porque as bases de cálculo diferenciadas são admitidas apenas para receita/faturamento e lucro, nunca para a folha. A (← equidade) erra: alíquotas diferenciadas por atividade, mão de obra, porte ou mercado são autorizadas. C (← noventena) erra: só 90 dias, sem anterioridade anual. D (← diversidade da base) erra: exige rubricas contábeis específicas por área. Fonte: MATERIAS/P2 - Direito Previdenciário.md:233, 236-238, 286. [[P2 - Direito Previdenciário#Princípios constitucionais da Seguridade Social (V a VII) e solidariedade: equidade, diversidade da base de financiamento e gestão quadripartite (CF, arts. 194, parágrafo único, V a VII, 195 e 3º, I)]] |
 
 T | 18/12 19:39 · advocacia paga a CPP fora do DAS; não há retenção de 11% |
 MCQ | Um escritório de advocacia optante pelo Simples Nacional tem empregados. A contribuição previdenciária patronal do escritório |
@@ -44,16 +29,6 @@ O | (B) é dispensada, por se tratar de serviço intelectual. |
 O | (C) é de 3% sobre o salário de contribuição de cada empregado. |
 O | (D) é substituída pela retenção de 11% sobre as notas emitidas. |
 I | Você marcou D; gabarito E. Causa: não sabia. No Simples, a regra é a contribuição patronal (CPP) ir dentro do documento único. A exceção são as atividades do Anexo IV, entre elas os serviços advocatícios: a CPP é recolhida fora do DAS, sobre a folha. A retenção de 11% é outro assunto: recai sobre cessão de mão de obra ou empreitada, o que a advocacia não é, e não substitui a CPP. Fonte: MATERIAS/P2 - Direito Previdenciário.md:1955 (LC 123/2006, art. 18, § 5º-C, VII). [[P2 - Direito Previdenciário#MEI, Simples Nacional (CPP e Anexo IV), Entidades Beneficentes (EBAS) e Empregador Doméstico (LC 123/2006; LC 150/2015; Lei 8.212/1991, art. 24)]] |
-
-^learnkit-526504755
-T | 19/12 21:09 · facultativo não sumiu com a CF/88; segurado especial não é todo rural |
-MCQ | Sobre os segurados obrigatórios do RGPS, assinale a afirmativa correta. |
-A | (B) O segurado especial é segurado obrigatório e não abrange todo trabalhador rural. |
-O | (A) Todo segurado empregado é trabalhador regido pela CLT. |
-O | (C) O segurado facultativo deixou de existir com a Constituição de 1988. |
-O | (D) O trabalhador avulso existe somente na atividade portuária, com intermediação do OGMO. |
-O | (E) Somente trabalhadores subordinados são segurados obrigatórios. |
-I | Você marcou C; gabarito B. O segurado especial é segurado obrigatório, mas só o rural que preenche os requisitos (área, regime de economia familiar, sem empregados permanentes); o rural com empregados permanentes ou acima de 4 módulos é contribuinte individual. O segurado facultativo continua existindo: a universalidade abriu a previdência a quem não exerce atividade remunerada, justamente por meio dele. Fonte: P2 - Direito Previdenciário.md, Segurado especial (Lei 8.212, art. 12, VII) e Princípios (universalidade, abertura ao facultativo); FGV ATRFB 2023, Q37. [[P2 - Direito Previdenciário#Segurado especial: quem é, regime de economia familiar e os limites de 120 (Lei 8.212/1991, art. 12, VII e §§ 1º, 7º, 8º e 12)]] |
 
 ^learnkit-939772224
 T | 19/12 21:43 · 40% ou 20%, a multa do FGTS nunca integra |
@@ -84,34 +59,6 @@ O | (C) é de 9 pontos percentuais, a cargo da empresa tomadora, sobre o valor b
 O | (D) é de 5%, descontado da remuneração do próprio cooperado. |
 O | (E) não existe, porque cooperado não tem direito a aposentadoria especial. |
 I | Você marcou B; gabarito A. Causa: chute. Na cooperativa de trabalho, quem paga é a empresa tomadora, sobre o valor bruto da nota fiscal ou fatura, com adicional de 9, 7 ou 5 pontos (15, 20 ou 25 anos): aos 25 anos, 5 pontos. A alternativa B descreve a cooperativa de produção: 12, 9 ou 6%, a cargo da própria cooperativa, sobre a remuneração do cooperado. Fonte: P2 - Direito Previdenciário.md:1859-1860 (Lei 10.666/2003, art. 1º, §§ 1º e 2º). [[P2 - Direito Previdenciário#Contribuição patronal das empresas (20% / 22,5%), GILRAT/SAT (1%–3%), FAP (0,5000–2,0000) e adicional aposentadoria especial (12%/9%/6%) (Lei 8.212/1991, art. 22; RPS, art. 202-A)]] |
-
-^learnkit-355931501
-T | 20/12 18:26 · União 15% da RCL; ACS pelo gestor local |
-MCQ | Sobre o Sistema Único de Saúde na Constituição, é correto afirmar que |
-A | (E) a União aplica em saúde, por ano, pelo menos 15% da receita corrente líquida do exercício. |
-O | (A) a União aplica em saúde, por ano, pelo menos 12% da receita de impostos. |
-O | (B) a direção do SUS é nacional e única para todas as esferas de governo. |
-O | (C) os agentes comunitários de saúde são admitidos pela União por concurso público nacional. |
-O | (D) os percentuais mínimos dos Estados e Municípios são fixados por lei ordinária anual. |
-I | Você marcou C; gabarito E. Causa: não sabia. A União aplica no mínimo 15% da receita corrente líquida (CF, art. 198, § 2º, I). Os agentes comunitários são admitidos pelos gestores locais do SUS por processo seletivo público (§ 4º), não pela União nem por concurso nacional. A direção é única em cada esfera, não nacional para todas; os mínimos de Estados e Municípios vêm de lei complementar. Fonte: P2 - Direito Previdenciário.md:200–205 (CF, art. 198, §§ 2º a 4º). [[P2 - Direito Previdenciário#SUS: financiamento mínimo, agentes comunitários, piso da enfermagem e competências (CF, arts. 198, §§ 2º a 15, e 200)]] |
-
-T | 22/12 15:41 · quem admite o agente comunitário é o gestor local |
-MCQ | Em certo exercício, a receita corrente líquida da União foi de R$ 1 trilhão, e a arrecadação de impostos, de R$ 600 bilhões. A aplicação mínima da União em saúde e o responsável por admitir os agentes comunitários são, respectivamente, |
-A | (C) R$ 150 bilhões e o gestor local do SUS. |
-O | (A) R$ 90 bilhões e o gestor local do SUS. |
-O | (B) R$ 150 bilhões e o Ministério da Saúde. |
-O | (D) R$ 120 bilhões e o gestor local do SUS. |
-O | (E) R$ 150 bilhões e o governo do Estado. |
-I | Você marcou B; gabarito C. Causa: não sabia. O valor estava certo: 15% da receita corrente líquida = R$ 150 bilhões. O erro foi em quem admite: é o gestor local do SUS, por processo seletivo público. A União aparece em outro ponto: ela paga o vencimento dos agentes. O Ministério da Saúde não os admite. Fonte: MATERIAS/P2 - Direito Previdenciário.md:222, 225 e 228. [[P2 - Direito Previdenciário#SUS: financiamento mínimo, agentes comunitários, piso da enfermagem e competências (CF, arts. 198, §§ 2º a 15, e 200)]] |
-
-T | 22/12 15:41 · seguridade privativa, previdência concorrente |
-MCQ | Pela Constituição, legislar sobre seguridade social e sobre previdência social é competência, respectivamente, |
-A | (D) privativa da União e concorrente. |
-O | (A) concorrente e privativa da União. |
-O | (B) privativa da União em ambos os casos. |
-O | (C) concorrente em ambos os casos. |
-O | (E) exclusiva da União e comum. |
-I | Você marcou A; gabarito D. Causa: não sabia. O sistema inteiro, a seguridade social, é privativo da União (lei complementar pode autorizar os Estados em questões específicas). A parte, previdência social, é concorrente, porque Estados e DF também legislam sobre previdência. A marcada inverteu os dois. Fonte: MATERIAS/P2 - Direito Previdenciário.md:747 (CF, art. 22, XXIII, e art. 24, XII). [[P2 - Direito Previdenciário#Legislação previdenciária: direito adquirido e mapa de cobrança (14 questões do PDF 2)]] |
 
 T | 24/12 19:22 · piloto particular da família é doméstico |
 MCQ | Antônio pilota o avião particular de uma família, de forma contínua e exclusiva, sem finalidade lucrativa para ela. Ele é segurado |
@@ -188,3 +135,39 @@ O | (B) doméstica, empregada e avulso. |
 O | (C) empregada, doméstica e avulso. |
 O | (D) empregada, empregada e doméstico. |
 I | Você marcou D; gabarito E. Causa: não sabia. Marta serve a uma atividade com lucro: empregada. Bia serve à família, sem lucro, cinco dias por semana: doméstica. Nilo serve à família um dia por semana, por conta própria: contribuinte individual. A pousada só muda a categoria de quem trabalha nela. Fonte: LC 150/2015, art. 1º; RPS, art. 9º, II e § 15, VI; nota P2 - Direito Previdenciário, linhas 1166 a 1171. [[P2 - Direito Previdenciário#Empregado doméstico: requisitos, mais de 2 dias por semana e diarista (LC 150/2015, art. 1º; Lei 8.212/1991, art. 12, II; RPS, art. 9º, II e § 15, VI)]] |
+
+T | 25/12 23:00 · Cooperado exposto, aposentadoria aos 25 anos: 5 pontos, pela tomadora, sobre o valor bruto da nota |
+MCQ | Uma indústria contrata cooperativa de trabalho. Os cooperados ficam expostos a agente nocivo que dá aposentadoria especial aos 25 anos. O adicional devido é de |
+A | (C) 5 pontos percentuais, a cargo da indústria, sobre o valor bruto da nota fiscal. |
+O | (A) 5 pontos percentuais, a cargo da cooperativa, sobre a nota fiscal. |
+O | (B) 9 pontos percentuais, a cargo da indústria, sobre a nota fiscal. |
+O | (D) 6 pontos percentuais, a cargo da indústria, sobre a remuneração dos cooperados. |
+O | (E) 5 pontos percentuais, a cargo da indústria, sobre a remuneração dos cooperados. |
+I | Você marcou D; gabarito C. Causa: desatenção. A marcada acerta quem paga (a tomadora), mas usa o percentual e a base de outro regime: 6 pontos sobre a remuneração valem para o empregado exposto e para a cooperativa de produção. Na cooperativa de trabalho são 9, 7 ou 5 pontos (15, 20 ou 25 anos) sobre o valor bruto da nota fiscal ou fatura. Fonte: Lei 10.666/2003, art. 1º, §§ 1º e 2º; nota P2 - Direito Previdenciário, heading Contribuição patronal das empresas. [[P2 - Direito Previdenciário#Contribuição patronal das empresas (20% / 22,5%), GILRAT/SAT (1%–3%), FAP (0,5000–2,0000) e adicional aposentadoria especial (12%/9%/6%) (Lei 8.212/1991, art. 22; RPS, art. 202-A)]] |
+
+T | 25/12 23:45 · Os quatro segmentos são trabalhadores, empregadores, aposentados e Governo; os entes federativos não são segmento |
+MCQ | A administração da Seguridade Social tem gestão quadripartite nos órgãos colegiados. Não compõem essa gestão |
+A | (B) os Municípios, como segmento próprio. |
+O | (A) os trabalhadores. |
+O | (C) os aposentados. |
+O | (D) os empregadores. |
+O | (E) os representantes do Governo. |
+I | Você marcou E; gabarito B. Causa: desatenção. O Governo é um dos quatro segmentos, ao lado de trabalhadores, empregadores e aposentados. Os Municípios financiam a seguridade (art. 195, caput), mas não formam segmento próprio na gestão. Fonte: CF, art. 194, parágrafo único, VII; nota P2 - Direito Previdenciário, heading Princípios constitucionais (V a VII). [[P2 - Direito Previdenciário#Princípios constitucionais da Seguridade Social (V a VII) e solidariedade: equidade, diversidade da base de financiamento e gestão quadripartite (CF, arts. 194, parágrafo único, V a VII, 195 e 3º, I)]] |
+
+T | 25/12 23:45 · Alíquota pode variar nas três bases; base de cálculo diferenciada só em receita/faturamento e lucro |
+MCQ | Conforme a Constituição, a lei pode adotar bases de cálculo diferenciadas para a contribuição da empresa incidente sobre |
+A | (B) a receita ou o faturamento e o lucro, apenas. |
+O | (A) a folha de salários, apenas. |
+O | (C) a folha de salários e o lucro, apenas. |
+O | (D) a receita ou o faturamento, apenas. |
+O | (E) a folha de salários, a receita ou o faturamento e o lucro. |
+I | Você marcou E; gabarito B. Causa: desatenção. A marcada vale para alíquotas diferenciadas, que alcançam todas as contribuições do inciso I (folha, receita e lucro). Para bases de cálculo diferenciadas, a Constituição diz apenas nas alíneas b e c: receita ou faturamento e lucro. Fonte: CF, art. 195, § 9º (EC 103/2019); nota P2 - Direito Previdenciário, heading Princípios constitucionais (V a VII). [[P2 - Direito Previdenciário#Princípios constitucionais da Seguridade Social (V a VII) e solidariedade: equidade, diversidade da base de financiamento e gestão quadripartite (CF, arts. 194, parágrafo único, V a VII, 195 e 3º, I)]] |
+
+T | 25/12 23:45 · Anexo IV recolhe a CPP fora do DAS: construção, vigilância, limpeza, conservação e advocacia |
+MCQ | Entre as empresas abaixo, todas optantes pelo Simples, recolhe a contribuição patronal fora do DAS, sobre a folha, a que atua com |
+A | (E) vigilância patrimonial. |
+O | (A) comércio varejista de roupas. |
+O | (B) fabricação de móveis. |
+O | (C) escritório de contabilidade. |
+O | (D) agência de viagens. |
+I | Você marcou A; gabarito E. Causa: desatenção. A regra do Simples é a contribuição patronal dentro do DAS, e o comércio segue a regra. A exceção é a lista do Anexo IV: construção e obras de engenharia, vigilância, limpeza ou conservação e advocacia. Fonte: LC 123/2006, art. 18, § 5º-C; nota P2 - Direito Previdenciário, heading MEI, Simples Nacional. [[P2 - Direito Previdenciário#MEI, Simples Nacional (CPP e Anexo IV), Entidades Beneficentes (EBAS) e Empregador Doméstico (LC 123/2006; LC 150/2015; Lei 8.212/1991, art. 24)]] |

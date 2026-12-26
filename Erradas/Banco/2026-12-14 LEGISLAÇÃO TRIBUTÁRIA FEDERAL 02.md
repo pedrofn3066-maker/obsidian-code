@@ -18,8 +18,8 @@ conf: ""
 causa: "não sabia"
 nivel: "iniciante"
 lote: "P1"
-situacao: acertou depois
-volta_em: 2026-12-17
+situacao: ainda errando
+volta_em: 2026-12-26
 erros_heading: 1
 ---
 # renda em bens fora da base fere a universalidade, não a generalidade

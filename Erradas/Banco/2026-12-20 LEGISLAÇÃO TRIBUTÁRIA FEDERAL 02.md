@@ -19,7 +19,7 @@ causa: "não sabia"
 nivel: "intermediário"
 lote: "SM4"
 situacao: acertou depois
-volta_em: 2026-12-24
+volta_em: 2026-12-27
 erros_heading: 2
 ---
 # devolução no não cumulativo vira crédito

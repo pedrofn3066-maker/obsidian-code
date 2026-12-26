@@ -19,8 +19,8 @@ causa: "não sabia"
 nivel: "avançado"
 lote: "P2"
 situacao: ainda errando
-volta_em: 2026-12-15
-erros_heading: 7
+volta_em: 2026-12-26
+erros_heading: 10
 ---
 # por conta e ordem: prazo é de 30 dias, não 180; data = declaração de exportação
 

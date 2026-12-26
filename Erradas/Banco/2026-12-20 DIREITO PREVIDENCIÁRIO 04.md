@@ -20,7 +20,7 @@ nivel: "intermediário"
 lote: "P1"
 situacao: acertou depois
 volta_em: 2026-12-26
-erros_heading: 12
+erros_heading: 13
 ---
 # 22,5% também sobre o contribuinte individual
 

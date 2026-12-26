@@ -18,9 +18,9 @@ conf: "?"
 causa: "chute"
 nivel: "iniciante"
 lote: "4"
-situacao: acertou depois
-volta_em: 2026-12-25
-erros_heading: 12
+situacao: dominado
+volta_em: 2027-01-01
+erros_heading: 13
 ---
 # pôs o contribuinte individual na base do GILRAT
 

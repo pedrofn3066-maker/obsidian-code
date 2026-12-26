@@ -18,8 +18,8 @@ conf: "?"
 causa: "não sabia"
 nivel: "intermediário"
 lote: "P1"
-situacao: acertou depois
-volta_em: 2026-12-20
+situacao: dominado
+volta_em: 2027-01-01
 erros_heading: 1
 ---
 # CAPs foram absorvidas pelos IAPs décadas antes do INSS; Eloy Chaves = ferroviários

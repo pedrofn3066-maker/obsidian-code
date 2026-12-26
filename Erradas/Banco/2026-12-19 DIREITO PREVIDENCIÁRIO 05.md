@@ -18,8 +18,8 @@ conf: "?"
 causa: "chute"
 nivel: "iniciante"
 lote: "P6"
-situacao: acertou depois
-volta_em: 2026-12-22
+situacao: dominado
+volta_em: 2027-01-01
 erros_heading: 2
 ---
 # benefício só para baixa renda = distributividade

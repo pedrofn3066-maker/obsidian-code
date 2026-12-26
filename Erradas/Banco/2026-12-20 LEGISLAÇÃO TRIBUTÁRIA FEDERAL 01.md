@@ -20,7 +20,7 @@ nivel: "avançado"
 lote: "SM2"
 situacao: acertou depois
 volta_em: 2026-12-23
-erros_heading: 2
+erros_heading: 3
 ---
 # CIDE-Remessas sobre patentes e marcas
 

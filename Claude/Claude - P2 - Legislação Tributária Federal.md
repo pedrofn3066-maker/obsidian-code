@@ -26,6 +26,130 @@ tags:
 > > [!info]- 🔗 Na matéria
 > > [[P2 - Legislação Tributária Federal#IOF-câmbio: fato gerador na liquidação, contribuinte, responsável, base e cobrança (RIOF, arts. 11 a 14 e 17)]] — `MATERIAS/P2 - Legislação Tributária Federal.md:7554` e `:7563` (RIOF, art. 11, parágrafo único) · `MATERIAS/P2 - Comércio Internacional.md:3378`
 
+> [!question]- 25/12/2026 · P2 - Legislação Tributária Federal · ADA divergente: novo ADA com dados reais vai à RFB (análise enxuta do lote P6 da /slot S6)
+> **Explicação do Tutor:**
+> ADA é documento do ==Ibama==. Vistoria achou divergência: o Ibama lavra novo ADA de ofício e manda à Receita, que apura o ITR. A reserva legal sai inteira da área tributável, uma vez só, e o possuidor é contribuinte.
+>
+> > [!example]- 📊 Quadro de Confronto
+> > | Órgão | O que faz |
+> > | --- | --- |
+> > | Ibama | recebe o ADA, vistoria e lavra o novo ADA de ofício |
+> > | Receita Federal | recebe o novo ADA e apura o ITR |
+>
+> > [!info]- 🔗 Na matéria
+> > [[P2 - Legislação Tributária Federal#ITR: apuração — VTN, área tributável, VTNt, GU e alíquotas (Lei 9.393/1996, arts. 10, § 1º a § 6º, e 11; Lei 12.651/2012, art. 29, § 5º)]] — `MATERIAS/P2 - Legislação Tributária Federal.md:8132-8133` · [[FGV 2023 - RFB - Analista-Tributário (Específicos)#Q47]]
+
+> [!question]- 25/12/2026 · P2 - Legislação Tributária Federal · por conta e ordem, exportador é o contratante; vale a data da declaração (análise enxuta do lote P6 da /slot S6)
+> **Explicação do Tutor:**
+> Por conta e ordem é contratar um **serviço**: a mercadoria segue sendo do contratante, e ==ele é o exportador==. Prazo de 30 dias da contratação, medido pela data da **declaração de exportação**, não pela partida do navio. Vender a mercadoria à exportadora é outra operação.
+>
+> > [!example]- 📊 Quadro de Confronto
+> > | | Conta e ordem | Venda a PJ exportadora |
+> > | --- | --- | --- |
+> > | O que Alfa faz | contrata um serviço | vende a mercadoria |
+> > | É conta e ordem? | sim | **não** |
+> > | Exportador fiscal | Alfa, se exportar em 30 dias | não se aplica a regra |
+>
+> > [!info]- 🔗 Na matéria
+> > [[P2 - Legislação Tributária Federal#IPI: imunidade na exportação, exportação sem saída e por conta e ordem (RIPI, arts. 18, § 2º, 19 e 19-A)]] — `MATERIAS/P2 - Legislação Tributária Federal.md:6352` · RIPI, art. 19-A, caput e §§ 1º a 3º
+
+> [!question]- 25/12/2026 · P2 - Legislação Tributária Federal · econômica OU jurídica: qualquer uma basta (análise enxuta do lote P6 da /slot S6)
+> **Explicação do Tutor:**
+> O CTN diz econômica ==ou== jurídica: qualquer uma basta. Jurídica é o direito ao crédito por lei ou contrato, sem precisar receber. Se depende de condição suspensiva, ainda não há disponibilidade. Dinheiro em caixa (financeira) não é exigido.
+>
+> > [!example]- 📊 Quadro de Confronto
+> > | Disponibilidade | O que é | Exigida? |
+> > | --- | --- | --- |
+> > | econômica | patrimônio cresceu | basta ela |
+> > | jurídica | direito ao crédito, sem condição suspensiva | basta ela |
+> > | financeira | dinheiro na mão | não |
+>
+> > [!info]- 🔗 Na matéria
+> > [[P2 - Legislação Tributária Federal#IR: disponibilidade econômica × jurídica × financeira (REsp 983.134/RS)]] — `MATERIAS/P2 - Legislação Tributária Federal.md:171-173`
+
+> [!question]- 25/12/2026 · P2 - Legislação Tributária Federal · sindicato só na folha; cooperativa com exclusões, receita e folha (análise enxuta do lote P6 da /slot S6)
+> **Explicação do Tutor:**
+> Sindicato, Sistema S e condomínio pagam PIS ==só sobre a folha==, a 1%. A cooperativa paga sobre a receita e, no mês em que usa as exclusões, soma a folha. Um paga por uma base; a outra, pelas duas.
+>
+> > [!example]- 📊 Quadro de Confronto
+> > | Quem | Receita | Folha |
+> > | --- | --- | --- |
+> > | sindicato, Sistema S, condomínio | não | **sim, 1%** |
+> > | cooperativa que usou as exclusões | **sim** | **sim** |
+>
+> > [!info]- 🔗 Na matéria
+> > [[P2 - Legislação Tributária Federal#PIS/PASEP sobre folha de salários: fato gerador, 10 entidades contribuintes, base (Lei 8.212), imunidade e prazo (MP 2.158-35/2001, art. 13; IN RFB 2.121/2022, arts. 8º e 300 a 305)]] — `MATERIAS/P2 - Legislação Tributária Federal.md:6060-6062`
+
+> [!question]- 25/12/2026 · P2 - Legislação Tributária Federal · fora: curso de servidor pago por ente público e software sem tecnologia (análise enxuta do lote P6 da /slot S6)
+> **Explicação do Tutor:**
+> CIDE-Remessas: duas saídas para lembrar. Software ==sem== transferência de tecnologia não paga, e ente público que paga curso de servidor no exterior também não. Quem administra é a Receita Federal, e a legislação subsidiária é a do IR.
+>
+> > [!example]- 📊 Quadro de Confronto
+> > | Pagamento ao exterior | CIDE-Remessas |
+> > | --- | --- |
+> > | software sem transferência de tecnologia | não incide |
+> > | software com transferência | incide |
+> > | ente público paga curso de servidores | não incide |
+>
+> > [!info]- 🔗 Na matéria
+> > [[P2 - Legislação Tributária Federal#CIDE-Remessas: royalties, tecnologia e serviços técnicos do exterior (Lei 10.168/2000, arts. 2º a 4º)]] — `MATERIAS/P2 - Legislação Tributária Federal.md:8654` e `:8657` · Lei 10.168/2000, art. 2º, §§ 1º-A e 6º
+
+> [!question]- 25/12/2026 · P2 - Legislação Tributária Federal · a prazo: efeitos na contratação, sob condição resolutória (análise enxuta do lote P6 da /slot S6)
+> **Explicação do Tutor:**
+> Exportação sem saída paga a prazo: os efeitos nascem na contratação, sob ==condição resolutória==. O recebimento integral os torna definitivos; faltou pagar, desfazem-se desde a origem.
+>
+> > [!example]- 📊 Quadro de Confronto
+> > | Condição | Efeito no começo | Se falha o pagamento |
+> > | --- | --- | --- |
+> > | resolutória (é esta) | nasce já | desfaz-se |
+> > | suspensiva | fica esperando | não nasce |
+>
+> > [!info]- 🔗 Na matéria
+> > [[P2 - Legislação Tributária Federal#IPI: imunidade na exportação, exportação sem saída e por conta e ordem (RIPI, arts. 18, § 2º, 19 e 19-A)]] — `MATERIAS/P2 - Legislação Tributária Federal.md:6351` · RIPI, art. 19, § 2º
+
+> [!question]- 25/12/2026 · P2 - Legislação Tributária Federal · varejista vira atacadista acima de 20% no semestre civil (análise enxuta do lote P8 da /slot S6)
+> **Explicação do Tutor:**
+> Varejista continua varejista se o atacado ficar em até ==20%== das vendas do **semestre civil**. Passou disso, vira atacadista. Divida o atacado pelo total antes de responder.
+>
+> > [!example]- 📊 Quadro de Confronto
+> > | Atacado no semestre | A loja é |
+> > | --- | --- |
+> > | até 20% do total | varejista |
+> > | acima de 20% | atacadista |
+>
+> > [!info]- 🔗 Na matéria
+> > [[P2 - Legislação Tributária Federal#IPI: atacadista, varejista e bens de produção (RIPI, arts. 14 e 610)]] — `MATERIAS/P2 - Legislação Tributária Federal.md:6748` · RIPI, art. 14, II
+
+> [!question]- 25/12/2026 · P2 - Legislação Tributária Federal · Paget está no rol; AVC não está (análise enxuta do lote P8 da /slot S6)
+> **Explicação do Tutor:**
+> O rol de doenças graves é ==taxativo==. AVC **não** está nele; Paget em estado avançado, tuberculose ativa, esclerose múltipla e fibrose cística estão. A sequela pode isentar se for paralisia irreversível e incapacitante.
+>
+> > [!example]- 📊 Quadro de Confronto
+> > | Doença | No rol? |
+> > | --- | --- |
+> > | Paget, em estados avançados | sim |
+> > | tuberculose ativa | sim |
+> > | esclerose múltipla | sim |
+> > | fibrose cística | sim |
+> > | AVC | **não** |
+>
+> > [!info]- 🔗 Na matéria
+> > [[P2 - Legislação Tributária Federal#IRPF: isenções previdenciárias — maiores de 65 anos e doenças graves (RIR/2018, art. 35, II e §§ 3º e 4º; Súmula STJ 627)]] — `MATERIAS/P2 - Legislação Tributária Federal.md:738` · RIR/2018, art. 35, II, b
+
+> [!question]- 25/12/2026 · P2 - Legislação Tributária Federal · os 30 dias correm da contratação, não da declaração (análise enxuta do lote P8 da /slot S6)
+> **Explicação do Tutor:**
+> Conta e ordem: exportador é o contratante. Os 30 dias vão da ==contratação== até a ==declaração de exportação==. Embarque e saída da mercadoria não contam.
+>
+> > [!example]- 📊 Quadro de Confronto
+> > | Marco | Papel no prazo |
+> > | --- | --- |
+> > | contratação da exportadora | começa a contar |
+> > | declaração de exportação | é a data da exportação |
+> > | embarque | não conta |
+>
+> > [!info]- 🔗 Na matéria
+> > [[P2 - Legislação Tributária Federal#IPI: imunidade na exportação, exportação sem saída e por conta e ordem (RIPI, arts. 18, § 2º, 19 e 19-A)]] — `MATERIAS/P2 - Legislação Tributária Federal.md:6352` · RIPI, art. 19-A, §§ 1º e 2º
+
 ### 24/12
 
 > [!question]- 24/12/2026 · P2 - Legislação Tributária Federal · condomínio paga só sobre a folha (análise enxuta do lote P3 da /slot S2)

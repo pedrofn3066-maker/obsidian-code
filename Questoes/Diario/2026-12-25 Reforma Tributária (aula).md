@@ -6,10 +6,11 @@ bloco: "Direito Tributário"
 assuntos:
   - "BLOCO 4 . LC 214: Operacionalização, Cashback, Cesta Básica Nacional, Importações e Exportações"
   - "Split payment: procedimento simplificado e regras gerais (arts. 33 a 35)"
+  - "Imposto Seletivo (art. 153, VIII e § 6º)"
 slot:
-total: 4
-acertos: 2
-tempo_min: 4
+total: 5
+acertos: 3
+tempo_min: 7
 erro_tipo: desatencao
 banca: FGV
 origem: aula

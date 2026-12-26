@@ -18,8 +18,8 @@ conf: "?"
 causa: "não sabia"
 nivel: "iniciante"
 lote: "R1"
-situacao: acertou depois
-volta_em: 2026-12-23
+situacao: dominado
+volta_em: 2027-01-01
 erros_heading: 3
 ---
 # limite de 4 módulos só na agropecuária; seringueiro sem limite

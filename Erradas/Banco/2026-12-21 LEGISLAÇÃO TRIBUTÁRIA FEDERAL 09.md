@@ -19,7 +19,7 @@ causa: "não sabia"
 nivel: "avançado"
 lote: "P3"
 situacao: ainda errando
-volta_em: 2026-12-22
+volta_em: 2026-12-26
 erros_heading: 3
 ---
 # empresa antecipa e o empregado devolve com correção e juros: mútuo feneratício, incide IOF

@@ -1531,7 +1531,7 @@
         "ch": 0
       }
     },
-    "scroll": 0
+    "scroll": 188.20249243134373
   },
   "RFB/Edital 2026 - Conteúdo programático.md": {
     "scroll": 0
@@ -1637,5 +1637,8 @@
   },
   "Painel/Dia/Leitura 2026-12-25.md": {
     "scroll": 62.107847169988716
+  },
+  "MATERIAS/P1 - Raciocínio Lógico.md": {
+    "scroll": 1468.5710320723683
   }
 }

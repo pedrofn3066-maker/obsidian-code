@@ -2,26 +2,6 @@
 
 Gerado por `python3 PY/learnkit-erros.py` em 25/12/2026: erros ainda errando, sem retreino do `Erradas/Banco`. **Não edite à mão**: regerar sobrescreve (as linhas de id do LearnKit são mantidas). As letras (A)–(E) são as da questão original, para a explicação fazer sentido mesmo com as alternativas embaralhadas.
 
-^learnkit-481244953
-T | 07/12 11:28 · oficina = até 5 operários e até 5 kW; 60% é do inciso V |
-MCQ | Uma confecção que trabalha por encomenda direta do consumidor tem 8 operários e máquinas de 4 kW. Assinale a afirmativa **correta**. |
-A | (B) Há industrialização, porque o estabelecimento, com mais de 5 operários, não é oficina para o RIPI. |
-O | (A) Não há industrialização, porque o trabalho é por encomenda direta. |
-O | (C) Não há industrialização, porque a força motriz não passa de 5 kW. |
-O | (D) Há industrialização apenas se a mão de obra passar de 60% do valor do produto. |
-O | (E) Não há industrialização, porque confecção de vestuário nunca é industrialização. |
-I | Você marcou D; gabarito B. Causa: não sabia. A confecção de vestuário por encomenda direta só fica fora do IPI se feita em oficina: no máximo 5 operários e, com força motriz, até 5 kW, as duas condições juntas. Com 8 operários não é oficina, logo industrializa. **(D)** trouxe os 60% do trabalho profissional preponderante, que é requisito do inciso V (preparo de qualquer produto), não do IV (vestuário). Fonte: `MATERIAS/P2 - Legislação Tributária Federal.md:381` · PDF (2. IPI – Parte 1, p. 24). [[P2 - Legislação Tributária Federal#IPI: exclusões do conceito de industrialização (RIPI, arts. 5º e 7º)]] |
-
-^learnkit-896213432
-T | 07/12 11:55 · qualquer produto por encomenda: além da oficina, mão de obra de pelo menos 60% |
-MCQ | Uma marcenaria faz móveis por encomenda direta do consumidor, com 3 operários e máquinas de 3 kW. A mão de obra corresponde a 40% do valor do produto. Assinale a afirmativa **correta**. |
-A | (D) Há industrialização, porque falta o trabalho profissional preponderante (60% do valor). |
-O | (A) Não há industrialização, porque o estabelecimento é oficina. |
-O | (B) Não há industrialização, porque o trabalho é por encomenda direta. |
-O | (C) Há industrialização, porque marcenaria nunca é oficina para o RIPI. |
-O | (E) Não há industrialização, porque a força motriz não passa de 5 kW. |
-I | Você marcou A; gabarito D. Causa: não sabia. Móvel não é vestuário: cai no inciso do preparo de qualquer produto, que exige oficina **e** trabalho profissional preponderante, mão de obra de pelo menos 60% do valor. Com 40%, industrializa. **(A)** parou na oficina. É o espelho do erro da P1: lá o 60% foi para o vestuário, que não exige; aqui faltou no qualquer produto, que exige. Fonte: `MATERIAS/P2 - Legislação Tributária Federal.md:369` e `:381` · PDF (2. IPI – Parte 1, p. 23–24). [[P2 - Legislação Tributária Federal#IPI: exclusões do conceito de industrialização (RIPI, arts. 5º e 7º)]] |
-
 ^learnkit-861272803
 T | 07/12 11:55 · venda de R$ 30 mil no mês fica abaixo do limite de R$ 35 mil |
 MCQ | José comprou criptomoedas por R$ 5.000,00 e as vendeu por R$ 30.000,00. Foi a única alienação de bens ou direitos dele no mês. Assinale a afirmativa **correta**. |
@@ -31,15 +11,6 @@ O | (B) O ganho se calcula sobre o valor da alienação acrescido de 50%, menos 
 O | (C) A alienação de criptomoedas não é fato gerador do IR, por falta de previsão legal. |
 O | (E) O ganho se calcula sobre o valor da alienação acrescido de 25%, menos o custo. |
 I | Você marcou A; gabarito D. Causa: não sabia. O limite de isenção olha o valor total alienado no mês, não o ganho: até R$ 35.000,00 nos bens e direitos em geral (cripto incluída); R$ 20.000,00 só para ações em balcão. José vendeu R$ 30.000,00 → isento. **(A)** comparou o ganho (R$ 25 mil) com um limite inventado de R$ 15 mil. Fonte: `MATERIAS/P2 - Legislação Tributária Federal.md:1952` · PDF (7. IRPF – Parte 2). [[P2 - Legislação Tributária Federal#IRPF: isenções no mercado financeiro e na alienação de bens e imóveis (RIR/2018, art. 35, IV a VI; Lei 11.033/2004, art. 3º)]] |
-
-T | 07/12 11:55 · entrega atrasada: 1% ao mês sobre o imposto (mín. R$ 50); 0,33% ao dia é do pagamento |
-MCQ | O contribuinte entregou o DIAT espontaneamente, fora do prazo. A multa é de: |
-A | (C) 1% ao mês ou fração sobre o imposto devido, no mínimo R$ 50,00. |
-O | (A) 20% do imposto devido, fixos. |
-O | (B) 0,33% ao dia, limitada a 20%. |
-O | (D) 1% ao mês ou fração sobre o VTN declarado, no mínimo R$ 50,00. |
-O | (E) R$ 50,00 fixos por declaração. |
-I | Você marcou B; gabarito C. Causa: não sabia. São duas multas diferentes. Entregar a declaração atrasada (obrigação acessória): 1% ao mês ou fração sobre o imposto devido, mínimo R$ 50,00. Pagar atrasado: multa de mora de 0,33% ao dia, limitada a 20% (art. 13). **(B)** trouxe a multa do pagamento. A lei diz que uma não exclui a outra. Fonte: `MATERIAS/P2 - Legislação Tributária Federal.md:6245` e `:6356` · Lei 9.393/1996, arts. 7º, 9º e 13 (Planalto). [[P2 - Legislação Tributária Federal#ITR: DIAC, DIAT, CAFIR, dispensa da declaração e multa por atraso (Lei 9.393/1996, arts. 6º a 9º)]] |
 
 ^learnkit-209383158
 T | 07/12 11:55 · CAFIR é da RFB; domicílio é o município da sede, não o da maior área |
@@ -59,6 +30,24 @@ O | (B) a imunidade se comprova com a nota fiscal de saída para a trading. |
 O | (C) Sigma é considerada exportadora, desde que a exportação ocorra em até 90 dias da contratação. |
 O | (D) a data da exportação é a da contratação da trading. |
 I | Você marcou C; gabarito E. Causa: chute. Na exportação por conta e ordem, para efeitos fiscais o exportador é o produtor ou revendedor que contratou a trading, como se o produto saísse imune dele, desde que a exportação ocorra em 30 dias da contratação. A data da exportação é a da declaração de exportação. **(C)** troca o prazo. Fonte: `MATERIAS/P2 - Legislação Tributária Federal.md:209` · RIPI, art. 19-A. [[P2 - Legislação Tributária Federal#IPI: imunidade na exportação, exportação sem saída e por conta e ordem (RIPI, arts. 18, § 2º, 19 e 19-A)]] |
+
+T | 09/12 11:23 · pagamento a prazo: efeitos desde a contratação, sob condição resolutória, aperfeiçoados com o recebimento integral |
+MCQ | Na exportação sem saída do produto do território nacional, com pagamento a prazo, os efeitos fiscais e cambiais |
+A | (D) nascem na contratação, sob condição resolutória, e se aperfeiçoam com o recebimento integral. |
+O | (A) só nascem com o recebimento integral do preço. |
+O | (B) nascem no embarque, sob condição suspensiva. |
+O | (C) nascem na entrega do produto ao comprador, de forma definitiva. |
+O | (E) nascem na contratação, sob condição suspensiva, e se aperfeiçoam com a entrega. |
+I | Você marcou E; gabarito D. Causa: não sabia. Os efeitos já nascem na contratação e caem se o pagamento não vier: é condição resolutória (desfaz o que já valia), não suspensiva (que impediria de valer). Aperfeiçoam-se com o recebimento integral, não com a entrega. **(E)** troca as duas coisas. Fonte: `MATERIAS/P2 - Legislação Tributária Federal.md:208` · RIPI, art. 19, § 2º. [[P2 - Legislação Tributária Federal#IPI: imunidade na exportação, exportação sem saída e por conta e ordem (RIPI, arts. 18, § 2º, 19 e 19-A)]] |
+
+T | 09/12 11:23 · vendas por atacado acima de 20% do total no semestre civil fazem do varejista um atacadista |
+MCQ | A Loja Delta vende diretamente a consumidores. No primeiro semestre civil, as vendas por atacado somaram 25% do total das vendas. Para fins de IPI, Delta é |
+A | (C) atacadista, porque as vendas por atacado no semestre civil ultrapassaram 20% do total. |
+O | (A) varejista, porque o limite das vendas por atacado esporádicas é de 30% do total. |
+O | (B) varejista, porque o percentual é apurado no ano-calendário, e não no semestre. |
+O | (D) varejista, porque vende principalmente a consumidor, qualquer que seja o volume por atacado. |
+O | (E) atacadista, porque qualquer venda por atacado, ainda que esporádica, afasta a condição de varejista. |
+I | Você marcou A; gabarito C. Causa: não sabia. Varejista pode vender por atacado de forma esporádica: até 20% do total de vendas no mesmo semestre civil. Delta vendeu 25%, então passou a atacadista. **(A)** trocou o limite por 30%. Fonte: `MATERIAS/P2 - Legislação Tributária Federal.md:561` · RIPI, art. 14, II. [[P2 - Legislação Tributária Federal#IPI: atacadista, varejista e bens de produção (RIPI, arts. 14 e 610)]] |
 
 ^learnkit-130253026
 T | 09/12 16:54 · só optam o comerciante que vende bens de produção a industriais ou revendedores e a cooperativa de venda em comum de bens de produção |
@@ -120,15 +109,14 @@ O | (C) 1 – S; 2 – N; 3 – S. |
 O | (D) 1 – N; 2 – S; 3 – S. |
 I | Você marcou D; gabarito E. Causa: chute. As 10 entidades da lista da MP 2.158-35 não pagam PIS sobre a receita: pagam sobre a folha (1%). Estão na lista os sindicatos, federações e confederações, os serviços sociais autônomos (Sistema S) e os condomínios de proprietários de imóveis residenciais ou comerciais. **(D)** acertou o Sesc, mas tratou sindicato e condomínio como contribuintes do PIS-faturamento. Fonte: `MATERIAS/P2 - Legislação Tributária Federal.md:8027` · MP 2.158-35/2001, art. 13; IN RFB 2.121/2022, art. 8º. [[P2 - Legislação Tributária Federal#PIS/PASEP sobre folha de salários: fato gerador, 10 entidades contribuintes, base (Lei 8.212), imunidade e prazo (MP 2.158-35/2001, art. 13; IN RFB 2.121/2022, arts. 8º e 300 a 305)]] |
 
-^learnkit-816366594
-T | 14/12 06:20 · compra interna sem imunidade (contribuinte de fato); importação com imunidade |
-MCQ | A Instituição Beta, de assistência social e sem fins lucrativos, compra equipamentos de uma fábrica nacional e importa outros para usar nos seus objetivos. Pela posição atual do STF, é **correto** afirmar que |
-A | (C) não há imunidade na compra interna, em que Beta é só contribuinte de fato, mas há imunidade de IPI na importação. |
-O | (A) há imunidade de IPI nas duas operações. |
-O | (B) há imunidade de IPI só na compra no mercado interno. |
-O | (D) não há imunidade em nenhuma das operações, porque a imunidade alcança só patrimônio, renda e serviços. |
-O | (E) há imunidade na compra interna só se a fábrica também for entidade sem fins lucrativos. |
-I | Você marcou B; gabarito C. Causa: não sabia. A imunidade protege quem é contribuinte de direito. Na **compra interna**, o contribuinte de direito é a fábrica; a entidade só suporta o ônus (contribuinte de fato), então não há imunidade. Na **importação**, a entidade é ao mesmo tempo contribuinte de direito e de fato, e o STF reconhece a imunidade de IPI e II. **(B)** inverteu as duas operações. Fonte: `MATERIAS/P2 - Legislação Tributária Federal.md:273-274` · PDF (IPI – Parte 1, p. 17–18). [[P2 - Legislação Tributária Federal#IPI: imunidades subjetivas e contribuinte de fato]] |
+T | 14/12 06:20 · renda em bens fora da base fere a universalidade, não a generalidade |
+MCQ | Projeto de lei federal exclui da base do IRPF os rendimentos recebidos em bens, tributando só os recebidos em dinheiro. O critério constitucional do IR mais diretamente atingido é a |
+A | (D) universalidade. |
+O | (A) generalidade. |
+O | (B) progressividade. |
+O | (C) pessoalidade. |
+O | (E) vedação ao confisco. |
+I | Você marcou A; gabarito D. Causa: não sabia. Generalidade olha **quem** paga (todas as pessoas); universalidade olha **o que** é tributado (todas as espécies de renda, de qualquer origem, forma ou denominação). Deixar de fora a renda recebida em bens recorta o **tipo de rendimento**, então fere a universalidade. **(A)** seria o caso de uma lei que poupasse uma categoria de pessoas. Fonte: `MATERIAS/P2 - Legislação Tributária Federal.md:1133-1134` · PDF (02 - IR Noções Gerais, p. 7–8). [[P2 - Legislação Tributária Federal#IR: capacidade contributiva, pessoalidade, generalidade, universalidade e progressividade (CF, arts. 145, § 1º, e 153, § 2º, I)]] |
 
 ^learnkit-790722577
 T | 14/12 10:45 · por conta e ordem: prazo é de 30 dias, não 180; data = declaração de exportação |
@@ -159,16 +147,6 @@ O | (B) a exportação só seria admitida se o pagamento fosse em moeda estrange
 O | (C) não há exportação, porque o uso é feito por terceiro sediado no País. |
 O | (D) há exportação, mas, se o pagamento for a prazo, os efeitos só nascem com o recebimento integral, sob condição suspensiva. |
 I | Você marcou A; gabarito E. Causa: não sabia. O RIPI admite a exportação sem saída do território com todos os efeitos fiscais e cambiais quando o pagamento é em **moeda nacional ou estrangeira de livre conversibilidade** e a venda é para um dos destinos do rol; o primeiro é empresa sediada no exterior, para uso exclusivo em pesquisa ou lavra de petróleo e gás, ainda que a utilização se faça por terceiro sediado no País. **(A)** aplica a regra geral (comprovação pela saída, art. 18, § 2º) a um caso que a lei excepciona. Fonte: `MATERIAS/P2 - Legislação Tributária Federal.md:203-204` · PDF (p. 16). [[P2 - Legislação Tributária Federal#IPI: imunidade na exportação, exportação sem saída e por conta e ordem (RIPI, arts. 18, § 2º, 19 e 19-A)]] |
-
-^learnkit-381913450
-T | 14/12 11:10 · exportação sem saída exige comprador no exterior (ou governo estrangeiro/organismo de que o Brasil é membro); empresa sediada no Brasil não serve |
-MCQ | O RIPI admite a exportação sem saída do produto do território nacional, com todos os efeitos fiscais e cambiais, quando o pagamento é feito em moeda nacional ou estrangeira de livre conversibilidade e a venda é feita para |
-A | (B) órgão ou entidade de governo estrangeiro ou organismo internacional de que o Brasil seja membro, para entrega no País à ordem do comprador. |
-O | (A) empresa sediada no Brasil e controlada por grupo estrangeiro, para uso na lavra de petróleo. |
-O | (C) pessoa física estrangeira residente no Brasil, para uso próprio. |
-O | (D) empresa sediada no exterior, para revenda do produto no mercado brasileiro. |
-O | (E) organismo internacional, ainda que o Brasil não seja membro, para entrega no País. |
-I | Você marcou A; gabarito B. Causa: não sabia. Na exportação sem saída, o **comprador** precisa estar lá fora: empresa sediada no exterior (para pesquisa ou lavra de petróleo e gás, ou para incorporar a produto final exportado ao Brasil) ou governo estrangeiro ou organismo internacional de que o Brasil seja membro, para entrega no País à ordem do comprador. **(A)** troca o comprador: empresa **sediada no Brasil**, ainda que controlada por estrangeiro, não serve. O que pode ficar no País é o **usuário** (terceiro que opera o bem na lavra), não o comprador. Fonte: `MATERIAS/P2 - Legislação Tributária Federal.md:203-206` · PDF (p. 16). [[P2 - Legislação Tributária Federal#IPI: imunidade na exportação, exportação sem saída e por conta e ordem (RIPI, arts. 18, § 2º, 19 e 19-A)]] |
 
 ^learnkit-774878018
 T | 16/12 10:51 · a CF não fixa percentual para o confisco |
@@ -229,15 +207,6 @@ O | (C) a disponibilidade econômica e a jurídica precisam estar presentes ao m
 O | (D) o direito sob condição suspensiva já gera disponibilidade jurídica. |
 O | (E) para o STJ, disponibilidade financeira e disponibilidade econômica são a mesma coisa. |
 I | Você marcou D; gabarito B. Causa: desatenção. Disponibilidade jurídica é ter direito ao crédito garantido por lei ou contrato, sem recebê-lo fisicamente. Mas, enquanto o direito depende de condição suspensiva, ele ainda não existe (CC, art. 125), logo não há disponibilidade jurídica. D afirma o contrário. Basta uma das duas (econômica **ou** jurídica), e a financeira não é necessária. Fonte: P2 - Legislação Tributária Federal.md:1271 (CTN, art. 43; PDF p. 16). [[P2 - Legislação Tributária Federal#IR: disponibilidade econômica × jurídica × financeira (REsp 983.134/RS)]] |
-
-T | 21/12 14:16 · na conta e ordem são três fatos geradores até a venda do adquirente |
-MCQ | Um varejista importa produtos por sua conta e ordem, por meio de uma pessoa jurídica importadora, e depois os revende. Até essa venda do varejista, ocorrem os seguintes fatos geradores do IPI: |
-A | (C) três: o desembaraço, a saída da importadora e a saída do varejista. |
-O | (A) um só: o desembaraço aduaneiro. |
-O | (B) dois: o desembaraço e a saída do varejista. |
-O | (D) dois: a saída da importadora e a saída do varejista. |
-O | (E) três: o registro da declaração de importação, o desembaraço e a saída da importadora. |
-I | Você marcou A; gabarito C. Causa: desatenção. São três fatos geradores: o desembaraço (importadora, art. 24, I), a saída da importadora (equiparada, art. 9º, I) e a saída do varejista (equiparado, art. 9º, IX). **(A)** para no desembaraço, como se o varejista não fosse equiparado. Fonte: `MATERIAS/P2 - Legislação Tributária Federal.md:612` · RIPI, art. 9º, I e IX; art. 24, I. [[P2 - Legislação Tributária Federal#IPI: equiparados por lei: importação e encomenda (RIPI, art. 9º, I, II, IV, V e IX)]] |
 
 T | 21/12 14:45 · seguro: contribuinte é o segurado, a seguradora é responsável; factoring: contribuinte é o alienante; crédito externo fica fora do IOF-crédito |
 MCQ | Sobre o IOF, analise: ( ) No IOF sobre seguro, as seguradoras, ao cobrar o prêmio, não são contribuintes, mas só responsáveis pela cobrança e recolhimento. ( ) A operação de crédito externo fica fora do IOF-crédito, sem prejuízo do IOF-câmbio. ( ) Na alienação de direitos creditórios a empresas de factoring, o contribuinte é o adquirente. As afirmativas são, respectivamente: |
@@ -324,15 +293,6 @@ O | (D) saldo credor de caixa. |
 O | (E) receita fictícia. |
 I | Você marcou D; gabarito B. Causa: não sabia. Manter no **passivo** obrigação já paga, ou sem exigibilidade comprovada, caracteriza omissão no registro de receita (**RIR/2018, art. 293, III**), ressalvada a prova em contrário do contribuinte. **(D)** saldo credor de caixa é outra hipótese da mesma presunção (inciso I), não o nome desta. **(C)** o que existe aqui é passivo fictício, não ativo. Fonte: cofre `MATERIAS/P2 - Legislação Tributária Federal.md:3936, 3944, 3947` · internet https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/decreto/D9580.htm (lido em 25/12/2026). [[P2 - Legislação Tributária Federal#IRPJ: omissão de receitas — presunções e tratamento (RIR/2018, arts. 293 a 300)]] |
 
-T | 24/12 15:52 · mínimo de R$ 50 substitui, não soma |
-MCQ | Antônio pagou no prazo os R$ 800,00 de ITR devidos, mas entregou o DIAT, espontaneamente, com atraso de 3 meses e 10 dias. A multa pelo atraso na entrega é de |
-A | (B) R$ 50,00. |
-O | (A) R$ 24,00. |
-O | (C) R$ 32,00. |
-O | (D) R$ 82,00. |
-O | (E) zero, em razão da entrega espontânea. |
-I | Você marcou D; gabarito B. Causa: não sabia. A multa é de 1% ao mês ou fração: 3 meses e 10 dias contam como 4, logo 4% de R$ 800 = R$ 32. Como não pode ser inferior a R$ 50, cobra-se R$ 50. O mínimo substitui o valor calculado; a letra D somou os dois. Fonte: P2 - Legislação Tributária Federal:8093 (Lei 9.393/1996, arts. 7º e 9º). [[P2 - Legislação Tributária Federal#ITR: DIAC, DIAT, CAFIR, dispensa da declaração e multa por atraso (Lei 9.393/1996, arts. 6º a 9º)]] |
-
 T | 24/12 15:52 · condomínio paga só sobre a folha |
 MCQ | O Condomínio Residencial Solar tem oito empregados, arrecada cotas condominiais e aluga o salão de festas. Quanto ao PIS/PASEP, é correto afirmar que o condomínio |
 A | (D) contribui sobre a folha de salários, à alíquota de 1%, e não sobre as receitas. |
@@ -350,15 +310,6 @@ O | (C) A Academia Brasileira de Letras recolhe a contribuição sobre a folha, 
 O | (D) O vale-transporte integra a base de cálculo da contribuição. |
 O | (E) Se o vencimento cair em dia não útil, o pagamento passa para o primeiro dia útil seguinte. |
 I | Você marcou E; gabarito B. Causa: não sabia. A cooperativa que usa as exclusões no mês recolhe sobre a receita e também sobre a folha. O vencimento é o 25º dia do mês subsequente; se não for dia útil, o pagamento é antecipado, não adiado como diz a letra E. Fonte: P2 - Legislação Tributária Federal:6062-6064 (IN RFB 2.121/2022, arts. 301, § 1º, e 305, parágrafo único). [[P2 - Legislação Tributária Federal#PIS/PASEP sobre folha de salários: fato gerador, 10 entidades contribuintes, base (Lei 8.212), imunidade e prazo (MP 2.158-35/2001, art. 13; IN RFB 2.121/2022, arts. 8º e 300 a 305)]] |
-
-T | 24/12 15:52 · 5% só sobre o excedente |
-MCQ | Em 2026, Marta, pessoa física, aportou R$ 400.000,00 em um VGBL da seguradora X e R$ 300.000,00 em outro, da seguradora Y. O IOF devido sobre os aportes do ano é de |
-A | (C) R$ 5.000,00. |
-O | (A) zero, pois nenhum dos planos ultrapassou o limite anual. |
-O | (B) R$ 35.000,00. |
-O | (D) R$ 25.000,00. |
-O | (E) R$ 175.000,00. |
-I | Você marcou B; gabarito C. Causa: não sabia. Somam-se todos os planos: R$ 700.000. O limite é R$ 600.000, e os 5% incidem só sobre o excedente: 5% de R$ 100.000 = R$ 5.000. A letra B aplicou 5% sobre o total. Fonte: P2 - Legislação Tributária Federal:7630 (RIOF, art. 22, § 1º, I, "e", e V). [[P2 - Legislação Tributária Federal#IOF-seguro: fato gerador, contribuinte, responsável, base e VGBL (RIOF, arts. 18 a 22 e 24)]] |
 
 T | 24/12 17:12 · a CIDE integra a receita bruta do vendedor |
 MCQ | Acerca da CIDE-Combustíveis, assinale a afirmativa **correta**. |
@@ -426,3 +377,84 @@ O | (C) É pronta, e tanto a taxa quanto o IOF se definiram na quinta-feira. |
 O | (D) É futura, e tanto a taxa quanto o IOF se definiram na segunda-feira. |
 O | (E) É pronta, e tanto a taxa quanto o IOF se definiram na segunda-feira. |
 I | Você marcou C; gabarito B. Causa: desatenção. O fato gerador do IOF-câmbio é a entrega da moeda, que ocorre na liquidação. A contratação só define a taxa. De quinta a segunda são 2 dias úteis, portanto câmbio pronto. A (C) acerta a classificação e a taxa, mas antecipa o IOF para o dia do contrato. Fonte: `MATERIAS/P2 - Legislação Tributária Federal.md:7554` e `:7563` (RIOF, art. 11, parágrafo único) · `MATERIAS/P2 - Comércio Internacional.md:3378`. [[P2 - Legislação Tributária Federal#IOF-câmbio: fato gerador na liquidação, contribuinte, responsável, base e cobrança (RIOF, arts. 11 a 14 e 17)]] |
+
+T | 25/12 22:45 · ADA divergente: novo ADA com dados reais vai à RFB |
+MCQ | Marta, possuidora com ânimo de proprietária de imóvel rural com área de reserva legal correspondente a 20% do imóvel, deseja receber o devido tratamento tributário de ITR. **Assinale a afirmativa correta.** |
+A | (C) Se a fiscalização ambiental constatar que os dados do ADA não coincidem com a realidade, deve ser lavrado novo ADA com os dados reais, encaminhado à Receita Federal para apurar o ITR efetivamente devido. |
+O | (A) A área tributável é composta pela área total do imóvel, excluída metade da área de reserva legal. |
+O | (B) A área de reserva legal deve ser informada em Ato Declaratório Ambiental (ADA) protocolado por Marta perante a Receita Federal. |
+O | (D) Se a área de reserva legal também se enquadrar como de preservação ambiental, poderá ser excluída em duplicidade da área total. |
+O | (E) Marta, por ser possuidora e não proprietária, não tem legitimidade para discutir perante o Fisco questões sobre o ITR do imóvel. |
+I | Você marcou B; gabarito C. O ADA é documento do Ibama. Se a vistoria mostra dados diferentes da realidade, o Ibama lavra de ofício novo ADA com os dados reais e o encaminha à Receita, que apura o ITR devido. **(B)** erra o órgão: o ADA não se protocola na Receita. Além disso, a Lei 14.932/2024 retirou a obrigatoriedade do ADA para reduzir o ITR. Fonte: `MATERIAS/P2 - Legislação Tributária Federal.md:8132-8133` · [[FGV 2023 - RFB - Analista-Tributário (Específicos)#Q47]]. [[P2 - Legislação Tributária Federal#ITR: apuração — VTN, área tributável, VTNt, GU e alíquotas (Lei 9.393/1996, arts. 10, § 1º a § 6º, e 11; Lei 12.651/2012, art. 29, § 5º)]] |
+
+T | 25/12 22:45 · fora: curso de servidor pago por ente público e software sem tecnologia |
+MCQ | A Lei nº 10.168/2000 criou uma CIDE destinada a financiar o Programa de Estímulo à Interação Universidade-Empresa para o Apoio à Inovação. Acerca dela, **assinale a afirmativa correta.** |
+A | (E) Não incide sobre a remuneração pela licença de uso ou de direitos de comercialização ou distribuição de programa de computador, salvo quando houver transferência da correspondente tecnologia. |
+O | (A) É devida pela pessoa física signatária de contratos que impliquem transferência de tecnologia, firmados com residentes ou domiciliados no exterior. |
+O | (B) Aplica-se quando o contratante for autarquia municipal e o contratado for instituição de ensino situada no exterior, para curso de treinamento de servidores da autarquia. |
+O | (C) Compete à Financiadora de Estudos e Projetos (FINEP) a sua administração e fiscalização. |
+O | (D) Sujeita-se, subsidiariamente, às disposições da legislação da CIDE-Combustíveis. |
+I | Você marcou B; gabarito E. Causa: chute. A CIDE-Remessas alcança pagamento ao exterior por tecnologia. Licença de software não paga, salvo se a tecnologia for transferida. **(B)** descreve justamente uma exceção: ente público (inclusive autarquia) que paga curso de servidores a instituição de ensino no exterior não paga a CIDE. Fonte: `MATERIAS/P2 - Legislação Tributária Federal.md:8654` e `:8657` · Lei 10.168/2000, art. 2º, §§ 1º-A e 6º. [[P2 - Legislação Tributária Federal#CIDE-Remessas: royalties, tecnologia e serviços técnicos do exterior (Lei 10.168/2000, arts. 2º a 4º)]] |
+
+T | 25/12 22:45 · a prazo: efeitos na contratação, sob condição resolutória |
+MCQ | Uma indústria vendeu a empresa sediada no exterior, em três parcelas, produtos que permaneceram no Brasil, em operação que a lei admite como exportação sem saída do território. O comprador não pagou a última parcela. **Os efeitos fiscais da exportação** |
+A | (C) nasceram na contratação, mas se desfazem pela falta do recebimento integral. |
+O | (A) nem chegaram a nascer, pois dependiam do recebimento integral. |
+O | (B) são definitivos desde a contratação, qualquer que seja o pagamento. |
+O | (D) mantêm-se na proporção das parcelas efetivamente recebidas. |
+O | (E) não se produzem, pois a lei só admite essa operação com pagamento à vista. |
+I | Você marcou B; gabarito C. Causa: chute. Na venda a prazo, os efeitos nascem na contratação, mas sob condição resolutória: valem até que algo os desfaça. Só ficam definitivos com o recebimento integral. Faltou uma parcela, desfazem-se desde a origem. **(B)** acerta o começo e erra o fim. Fonte: `MATERIAS/P2 - Legislação Tributária Federal.md:6351` · RIPI, art. 19, § 2º. [[P2 - Legislação Tributária Federal#IPI: imunidade na exportação, exportação sem saída e por conta e ordem (RIPI, arts. 18, § 2º, 19 e 19-A)]] |
+
+T | 25/12 22:45 · por conta e ordem, exportador é o contratante; vale a data da declaração |
+MCQ | Em 3 de março, a indústria Alfa contratou a pessoa jurídica Beta para exportar seus produtos por conta e ordem. Beta apresentou a declaração de exportação em 28 de março, e o navio partiu em 10 de abril. Para efeitos fiscais, a exportação **considera-se feita** |
+A | (A) por Alfa, dentro do prazo, pois vale a data de apresentação da declaração. |
+O | (B) por Alfa, mas fora do prazo, pois vale a data de partida do navio. |
+O | (C) por Alfa, dentro do prazo, que é de 60 dias contados da contratação. |
+O | (D) por Beta, pois foi ela quem apresentou a declaração de exportação. |
+O | (E) por Beta, pois a operação equivale à venda de mercadorias a pessoa jurídica exportadora. |
+I | Você marcou E; gabarito A. Na exportação por conta e ordem, a mercadoria continua sendo de Alfa, que só contrata um serviço. Por isso o exportador é o contratante. O prazo é de 30 dias da contratação, e a data que vale é a da declaração: 25 dias, dentro do prazo. **(E)** confunde o serviço com a venda: se Alfa vendesse a Beta, não seria conta e ordem. Fonte: `MATERIAS/P2 - Legislação Tributária Federal.md:6352` · RIPI, art. 19-A, caput e §§ 1º a 3º. [[P2 - Legislação Tributária Federal#IPI: imunidade na exportação, exportação sem saída e por conta e ordem (RIPI, arts. 18, § 2º, 19 e 19-A)]] |
+
+T | 25/12 22:45 · econômica OU jurídica: qualquer uma basta |
+MCQ | Sobre a disponibilidade da renda, exigida para a ocorrência do fato gerador do imposto de renda, **é correto afirmar que** |
+A | (E) a disponibilidade jurídica surge com o direito ao crédito garantido por lei ou contrato. |
+O | (A) a disponibilidade jurídica exige o recebimento físico do valor. |
+O | (B) a disponibilidade econômica e a jurídica devem ocorrer ao mesmo tempo. |
+O | (C) a disponibilidade financeira é indispensável à ocorrência do fato gerador. |
+O | (D) o direito sujeito a condição suspensiva já configura disponibilidade jurídica. |
+I | Você marcou B; gabarito E. A disponibilidade jurídica é ter direito ao crédito, garantido por lei ou contrato, mesmo sem ter recebido. **(B)** erra porque o CTN diz econômica **ou** jurídica: qualquer uma basta para o fato gerador. Fonte: `MATERIAS/P2 - Legislação Tributária Federal.md:171-173`. [[P2 - Legislação Tributária Federal#IR: disponibilidade econômica × jurídica × financeira (REsp 983.134/RS)]] |
+
+T | 25/12 22:45 · sindicato só na folha; cooperativa com exclusões, receita e folha |
+MCQ | Um sindicato de trabalhadores tem receitas próprias e empregados. Uma cooperativa, no mesmo mês, usou as exclusões da base de cálculo próprias das cooperativas. Quanto ao PIS/Pasep desse mês, **a contribuição é devida** |
+A | (D) pelo sindicato, apenas sobre a folha de salários; pela cooperativa, sobre a receita e a folha. |
+O | (A) pelo sindicato e pela cooperativa, apenas sobre a receita. |
+O | (B) pelo sindicato, sobre a receita; pela cooperativa, apenas sobre a folha de salários. |
+O | (C) pelo sindicato, sobre a receita e a folha; pela cooperativa, apenas sobre a receita. |
+O | (E) pelo sindicato e pela cooperativa, apenas sobre a folha de salários. |
+I | Você marcou B; gabarito D. O sindicato está na lista de entidades que pagam PIS de 1% só sobre a folha, sem PIS sobre a receita. A cooperativa já paga sobre a receita; no mês em que usa as exclusões, paga também sobre a folha. **(B)** inverteu os dois. Fonte: `MATERIAS/P2 - Legislação Tributária Federal.md:6060-6062`. [[P2 - Legislação Tributária Federal#PIS/PASEP sobre folha de salários: fato gerador, 10 entidades contribuintes, base (Lei 8.212), imunidade e prazo (MP 2.158-35/2001, art. 13; IN RFB 2.121/2022, arts. 8º e 300 a 305)]] |
+
+T | 25/12 23:57 · varejista vira atacadista acima de 20% no semestre civil |
+MCQ | Uma loja vendeu R$ 2.000.000,00 no semestre civil, dos quais R$ 500.000,00 em vendas por atacado e o restante diretamente a consumidores. Para a legislação do IPI, **a loja é considerada** |
+A | (B) atacadista, pois as vendas por atacado passaram de 20% do total. |
+O | (A) varejista, pois as vendas por atacado não passaram de 30% do total. |
+O | (C) varejista, pois predominaram as vendas a consumidores. |
+O | (D) atacadista, pois qualquer venda por atacado afasta a condição de varejista. |
+O | (E) varejista, pois a proporção só se verifica ao fim do ano-calendário. |
+I | Você marcou A; gabarito B. Causa: chute. O varejista pode vender por atacado de vez em quando, até 20% das vendas do semestre civil. Aqui foram 500 mil em 2 milhões, ou 25%: passou do limite e virou atacadista. **(A)** troca o limite por 30%. Fonte: `MATERIAS/P2 - Legislação Tributária Federal.md:6748` · RIPI, art. 14, II. [[P2 - Legislação Tributária Federal#IPI: atacadista, varejista e bens de produção (RIPI, arts. 14 e 610)]] |
+
+T | 25/12 23:57 · Paget está no rol; AVC não está |
+MCQ | As opções a seguir apresentam doenças que dão direito à isenção do imposto de renda sobre a aposentadoria, conforme a Lei nº 7.713/1988, **à exceção de uma**. Assinale-a. |
+A | (D) Acidente vascular cerebral. |
+O | (A) Doença de Paget (osteíte deformante). |
+O | (B) Tuberculose ativa. |
+O | (C) Esclerose múltipla. |
+O | (E) Fibrose cística. |
+I | Você marcou A; gabarito D. Causa: chute. O rol de doenças é taxativo: só isenta a que está na lista. O AVC não está. **(A)** a doença de Paget está, em estados avançados. Se o AVC deixar paralisia irreversível e incapacitante, o que isenta é a paralisia, que está no rol. Fonte: `MATERIAS/P2 - Legislação Tributária Federal.md:738` · RIR/2018, art. 35, II, b. [[P2 - Legislação Tributária Federal#IRPF: isenções previdenciárias — maiores de 65 anos e doenças graves (RIR/2018, art. 35, II e §§ 3º e 4º; Súmula STJ 627)]] |
+
+T | 25/12 23:57 · os 30 dias correm da contratação, não da declaração |
+MCQ | Na exportação por conta e ordem, para efeitos fiscais, **considera-se exportador** |
+A | (C) o contratante, se a exportação ocorrer em 30 dias da contratação da exportadora. |
+O | (A) a pessoa jurídica exportadora, se a exportação ocorrer em 30 dias da contratação. |
+O | (B) o contratante, se a exportação ocorrer em 30 dias da saída da mercadoria do seu estabelecimento. |
+O | (D) o contratante, se o embarque ocorrer em 30 dias da declaração de exportação. |
+O | (E) a pessoa jurídica exportadora, salvo se o contratante for o produtor da mercadoria. |
+I | Você marcou D; gabarito C. O exportador é o contratante, e isso você acertou. O prazo de 30 dias começa na contratação da exportadora e termina na declaração de exportação. **(D)** usa a declaração como início e o embarque como fim; o embarque não entra na conta. Fonte: `MATERIAS/P2 - Legislação Tributária Federal.md:6352` · RIPI, art. 19-A, §§ 1º e 2º. [[P2 - Legislação Tributária Federal#IPI: imunidade na exportação, exportação sem saída e por conta e ordem (RIPI, arts. 18, § 2º, 19 e 19-A)]] |

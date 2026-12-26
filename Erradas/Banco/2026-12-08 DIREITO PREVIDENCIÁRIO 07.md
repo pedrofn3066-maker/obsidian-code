@@ -18,8 +18,8 @@ conf: "?"
 causa: "não sabia"
 nivel: "intermediário"
 lote: "7"
-situacao: ainda errando
-volta_em: 2026-12-12
+situacao: acertou depois
+volta_em: 2026-12-27
 erros_heading: 1
 ---
 # benefício assistencial: só valor nominal garantido

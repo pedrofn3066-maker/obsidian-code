@@ -20,7 +20,7 @@ nivel: "intermediário"
 lote: "P1"
 situacao: ainda errando
 volta_em: 2026-12-21
-erros_heading: 7
+erros_heading: 10
 ---
 # data da exportação = declaração da trading
 

@@ -18,8 +18,8 @@ conf: ""
 causa: "não sabia"
 nivel: "intermediário"
 lote: "SM3"
-situacao: acertou depois
-volta_em: 2026-12-24
+situacao: dominado
+volta_em: 2027-01-01
 erros_heading: 1
 ---
 # empregador informa vínculo e remunerações

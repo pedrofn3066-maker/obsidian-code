@@ -18,8 +18,8 @@ conf: "?"
 causa: "chute"
 nivel: "iniciante"
 lote: "P5"
-situacao: acertou depois
-volta_em: 2026-12-24
+situacao: dominado
+volta_em: 2027-01-01
 erros_heading: 2
 ---
 # álcool é fato gerador na venda interna; exportação não incide

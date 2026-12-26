@@ -20,7 +20,7 @@ nivel: ""
 lote: "TEC1"
 situacao: ainda errando
 volta_em: 2026-12-24
-erros_heading: 1
+erros_heading: 2
 ---
 # APP fora do ITR sem ato do Ibama; lei benigna
 

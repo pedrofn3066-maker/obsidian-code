@@ -19,8 +19,8 @@ causa: "não sabia"
 nivel: "iniciante"
 lote: "P5"
 situacao: ainda errando
-volta_em: 2026-12-25
-erros_heading: 12
+volta_em: 2026-12-26
+erros_heading: 13
 ---
 # tomadora paga sobre o valor bruto da nota fiscal
 

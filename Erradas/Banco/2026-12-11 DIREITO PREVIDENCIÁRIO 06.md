@@ -18,8 +18,8 @@ conf: "?"
 causa: "não sabia"
 nivel: "iniciante"
 lote: "1"
-situacao: acertou depois
-volta_em: 2026-12-14
+situacao: dominado
+volta_em: 2027-01-01
 erros_heading: 8
 ---
 # as duas ressalvas: deficiência e exposição efetiva

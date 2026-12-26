@@ -20,7 +20,7 @@ nivel: "intermediário"
 lote: "3"
 situacao: acertou depois
 volta_em: 2026-12-18
-erros_heading: 7
+erros_heading: 10
 ---
 # plataforma só entra se contratada por empresa sediada no exterior; reposição de exportado defeituoso entra
 

@@ -19,7 +19,7 @@ causa: "chute"
 nivel: "iniciante"
 lote: "P6"
 situacao: ainda errando
-volta_em: 2026-12-20
+volta_em: 2026-12-26
 erros_heading: 2
 ---
 # a dobra das férias também não integra

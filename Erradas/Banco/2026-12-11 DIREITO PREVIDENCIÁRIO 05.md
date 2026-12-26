@@ -18,8 +18,8 @@ conf: "?"
 causa: "exceção"
 nivel: "iniciante"
 lote: "P1"
-situacao: acertou depois
-volta_em: 2026-12-14
+situacao: dominado
+volta_em: 2027-01-01
 erros_heading: 8
 ---
 # só deficiência e exposição efetiva a agentes nocivos, por LC

@@ -19,7 +19,7 @@ causa: "não sabia"
 nivel: "iniciante"
 lote: "R2"
 situacao: acertou depois
-volta_em: 2026-12-24
+volta_em: 2026-12-27
 erros_heading: 2
 ---
 # vendas canceladas saem da base; devolução no não cumulativo gera crédito

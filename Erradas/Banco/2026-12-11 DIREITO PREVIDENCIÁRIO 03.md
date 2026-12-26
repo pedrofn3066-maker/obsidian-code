@@ -18,8 +18,8 @@ conf: ""
 causa: "não sabia"
 nivel: "iniciante"
 lote: "P1"
-situacao: acertou depois
-volta_em: 2026-12-16
+situacao: dominado
+volta_em: 2027-01-01
 erros_heading: 1
 ---
 # requisitos diferentes para o viúvo ferem a isonomia

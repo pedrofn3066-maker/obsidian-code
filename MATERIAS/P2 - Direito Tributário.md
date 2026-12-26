@@ -2110,7 +2110,7 @@ Tec resumo : (https://www.tecconcursos.com.br/aulas/materias/18/assuntos/591?ind
 | | Principal | Acessória |
 | --- | --- | --- |
 | **O que se deve** | tributo ou penalidade | prestação não pecuniária |
-| **De onde vem** | fato gerador definido em lei ou MP (art. 114) | pode vir de decreto ou norma complementar (art. 115) |
+| **De onde vem** | fato gerador definido em lei ou MP (art. 114) | <mark style="background:rgba(255,0,0,0.25)">pode vir de decreto ou norma complementar</mark> (art. 115) |
 | **Como se ligam** | a acessória descumprida vira principal quanto à multa (art. 113, § 3º) | existe mesmo sem fato gerador da principal |
 
 O quadro com o texto do art. 113 está em [[P2 - Direito Tributário#Fato Gerador (arts. 114 a 118 do CTN)]].
@@ -6478,7 +6478,7 @@ Base de cálculo: **montante, real, arbitrado ou presumido**, da renda ou dos pr
 
 **A ideia em uma frase:** os julgados e as leis deste tópico dizem, em cada imposto da União, <mark style="background:#fff88f">quando ele é devido e o que fica fora dele</mark>. *(leitura didática)*
 
-**II/IE:** II — FG é a <mark>entrada</mark>, mas o cálculo é pelo <mark>registro da DI</mark> (despacho p/ consumo; REsp 362.910); regimes de admissão/exportação temporária suspendem; a alteração de alíquota pode ser outorgada à <mark>CAMEX</mark> (RE 570.680); IE — FG no <mark>registro da exportação no SISCOMEX</mark> (Decreto 6.759/09, art. 213, p.u.); alíquota <mark>30%</mark>, podendo o Executivo variar até 150% (DL 1.578/77, art. 3º). ⚠️ II, IE, IPI, IOF e ITR são lançados por <mark>homologação</mark>. *(Resumo Impostos da União, p. 4–11)*
+**II/IE:** II — FG é a <mark>entrada</mark>, mas o cálculo é pelo <mark>registro da DI</mark> (despacho p/ consumo; REsp 362.910); regimes de admissão/exportação temporária suspendem; <mark style="background:rgba(255,0,0,0.25)">a alteração de alíquota pode ser outorgada</mark> à <mark>CAMEX</mark> (RE 570.680); IE — FG no <mark>registro da exportação no SISCOMEX</mark> (Decreto 6.759/09, art. 213, p.u.); alíquota <mark>30%</mark>, podendo o Executivo variar até 150% (DL 1.578/77, art. 3º). ⚠️ II, IE, IPI, IOF e ITR são lançados por <mark>homologação</mark>. *(Resumo Impostos da União, p. 4–11)*
 
 **IPI:** <mark>SV 58</mark> — não há crédito de insumo isento/alíq. zero/não tributado; crédito de produto isento/alíq. zero só pós <mark>Lei 9.779/99</mark>; <mark>Súm. 495/STJ</mark> — ativo permanente não credita; RE 723.651 — IPI legítimo na importação de automóvel por PF p/ uso próprio; <mark>Tema 906</mark> — na revenda de importado há <mark>dois fatos geradores</mark> (desembaraço + saída); <mark>Súm. 671/STJ</mark> — não incide IPI se <mark>furto/roubo</mark> após a saída e antes da entrega. *(Resumo Impostos da União, p. 19–24)*
 

@@ -19,8 +19,8 @@ causa: "não sabia"
 nivel: "iniciante"
 lote: "P4"
 situacao: ainda errando
-volta_em: 2026-12-25
-erros_heading: 4
+volta_em: 2026-12-26
+erros_heading: 5
 ---
 # Sistema S paga 1% sobre a folha; não ter lucro não dispensa
 

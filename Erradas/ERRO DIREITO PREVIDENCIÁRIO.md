@@ -22,7 +22,7 @@ tags:
 
 ### 25/12
 
-> [!calendar]- 📅 25/12/2026 (4 dúvidas · clique para expandir)
+> [!calendar]- 📅 25/12/2026 (8 dúvidas · clique para expandir)
 > > [!question]- 25/12 16:08 · Direito Previdenciário · Treino de Motorista particular da família pela /slot S2 (estilo FGV, item ilustrativo, sem lastro de prova) — Motorista de família, 5 dias por semana, subordinado e assalariado: empregado doméstico
 > > Carlos é motorista particular de uma família, cinco dias por semana, com salário e subordinação. Leva os filhos à escola e acompanha a família em viagens. Perante a Previdência, ele é
 > >
@@ -106,6 +106,90 @@ tags:
 > > > [!info] 🔗 Na matéria
 > > > [[P2 - Direito Previdenciário#Empregado doméstico: requisitos, mais de 2 dias por semana e diarista (LC 150/2015, art. 1º; Lei 8.212/1991, art. 12, II; RPS, art. 9º, II e § 15, VI)]]
 > > > **Fonte:** LC 150/2015, art. 1º; RPS, art. 9º, II e § 15, VI; nota P2 - Direito Previdenciário, linhas 1166 a 1171
+>
+> > [!question]- 25/12 23:00 · Direito Previdenciário · Treino de Adicional na cooperativa de trabalho: 25 anos pela /slot S5 (estilo FGV, item ilustrativo, sem lastro de prova) — Cooperado exposto, aposentadoria aos 25 anos: 5 pontos, pela tomadora, sobre o valor bruto da nota
+> > Uma indústria contrata cooperativa de trabalho. Os cooperados ficam expostos a agente nocivo que dá aposentadoria especial aos 25 anos. O adicional devido é de
+> >
+> > (A) 5 pontos percentuais, a cargo da cooperativa, sobre a nota fiscal.
+> > (B) 9 pontos percentuais, a cargo da indústria, sobre a nota fiscal.
+> > (C) <mark style="background:#affad1">5 pontos percentuais, a cargo da indústria, sobre o valor bruto da nota fiscal.</mark>
+> > (D) <mark style="background:rgba(163, 67, 31, 0.2)">6 pontos percentuais, a cargo da indústria, sobre a remuneração dos cooperados.</mark>
+> > (E) 5 pontos percentuais, a cargo da indústria, sobre a remuneração dos cooperados.
+> >
+> > **Marquei:** 🟥 D · **Gabarito:** 🟩 C
+> >
+> > > [!success] ✅ Resposta — C
+> > > A marcada acerta quem paga (a tomadora), mas usa o percentual e a base de outro regime: 6 pontos sobre a remuneração valem para o empregado exposto e para a cooperativa de produção. Na cooperativa de trabalho são 9, 7 ou 5 pontos (15, 20 ou 25 anos) sobre o valor bruto da nota fiscal ou fatura.
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Levar os 6 pontos e a base remuneração para a cooperativa de trabalho.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Direito Previdenciário#Contribuição patronal das empresas (20% / 22,5%), GILRAT/SAT (1%–3%), FAP (0,5000–2,0000) e adicional aposentadoria especial (12%/9%/6%) (Lei 8.212/1991, art. 22; RPS, art. 202-A)]]
+> > > **Fonte:** Lei 10.666/2003, art. 1º, §§ 1º e 2º; nota P2 - Direito Previdenciário, heading Contribuição patronal das empresas
+>
+> > [!question]- 25/12 23:45 · Direito Previdenciário · Treino de Gestão quadripartite: quem não compõe pela /slot S5 (estilo FGV, item ilustrativo, sem lastro de prova) — Os quatro segmentos são trabalhadores, empregadores, aposentados e Governo; os entes federativos não são segmento
+> > A administração da Seguridade Social tem gestão quadripartite nos órgãos colegiados. Não compõem essa gestão
+> >
+> > (A) os trabalhadores.
+> > (B) <mark style="background:#affad1">os Municípios, como segmento próprio.</mark>
+> > (C) os aposentados.
+> > (D) os empregadores.
+> > (E) <mark style="background:rgba(163, 67, 31, 0.2)">os representantes do Governo.</mark>
+> >
+> > **Marquei:** 🟥 E · **Gabarito:** 🟩 B
+> >
+> > > [!success] ✅ Resposta — B
+> > > O Governo é um dos quatro segmentos, ao lado de trabalhadores, empregadores e aposentados. Os Municípios financiam a seguridade (art. 195, caput), mas não formam segmento próprio na gestão.
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Trocar os quatro segmentos da gestão pelos entes que financiam.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Direito Previdenciário#Princípios constitucionais da Seguridade Social (V a VII) e solidariedade: equidade, diversidade da base de financiamento e gestão quadripartite (CF, arts. 194, parágrafo único, V a VII, 195 e 3º, I)]]
+> > > **Fonte:** CF, art. 194, parágrafo único, VII; nota P2 - Direito Previdenciário, heading Princípios constitucionais (V a VII)
+>
+> > [!question]- 25/12 23:45 · Direito Previdenciário · Treino de Bases de cálculo diferenciadas: folha fica fora pela /slot S5 (estilo FGV, item ilustrativo, sem lastro de prova) — Alíquota pode variar nas três bases; base de cálculo diferenciada só em receita/faturamento e lucro
+> > Conforme a Constituição, a lei pode adotar bases de cálculo diferenciadas para a contribuição da empresa incidente sobre
+> >
+> > (A) a folha de salários, apenas.
+> > (B) <mark style="background:#affad1">a receita ou o faturamento e o lucro, apenas.</mark>
+> > (C) a folha de salários e o lucro, apenas.
+> > (D) a receita ou o faturamento, apenas.
+> > (E) <mark style="background:rgba(163, 67, 31, 0.2)">a folha de salários, a receita ou o faturamento e o lucro.</mark>
+> >
+> > **Marquei:** 🟥 E · **Gabarito:** 🟩 B
+> >
+> > > [!success] ✅ Resposta — B
+> > > A marcada vale para alíquotas diferenciadas, que alcançam todas as contribuições do inciso I (folha, receita e lucro). Para bases de cálculo diferenciadas, a Constituição diz apenas nas alíneas b e c: receita ou faturamento e lucro.
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Aplicar à base de cálculo a regra da alíquota.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Direito Previdenciário#Princípios constitucionais da Seguridade Social (V a VII) e solidariedade: equidade, diversidade da base de financiamento e gestão quadripartite (CF, arts. 194, parágrafo único, V a VII, 195 e 3º, I)]]
+> > > **Fonte:** CF, art. 195, § 9º (EC 103/2019); nota P2 - Direito Previdenciário, heading Princípios constitucionais (V a VII)
+>
+> > [!question]- 25/12 23:45 · Direito Previdenciário · Treino de Simples, Anexo IV: vigilância pela /slot S5 (estilo FGV, item ilustrativo, sem lastro de prova) — Anexo IV recolhe a CPP fora do DAS: construção, vigilância, limpeza, conservação e advocacia
+> > Entre as empresas abaixo, todas optantes pelo Simples, recolhe a contribuição patronal fora do DAS, sobre a folha, a que atua com
+> >
+> > (A) <mark style="background:rgba(163, 67, 31, 0.2)">comércio varejista de roupas.</mark>
+> > (B) fabricação de móveis.
+> > (C) escritório de contabilidade.
+> > (D) agência de viagens.
+> > (E) <mark style="background:#affad1">vigilância patrimonial.</mark>
+> >
+> > **Marquei:** 🟥 A · **Gabarito:** 🟩 E
+> >
+> > > [!success] ✅ Resposta — E
+> > > A regra do Simples é a contribuição patronal dentro do DAS, e o comércio segue a regra. A exceção é a lista do Anexo IV: construção e obras de engenharia, vigilância, limpeza ou conservação e advocacia.
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Marcar a atividade mais comum do Simples, que é justamente a regra.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Direito Previdenciário#MEI, Simples Nacional (CPP e Anexo IV), Entidades Beneficentes (EBAS) e Empregador Doméstico (LC 123/2006; LC 150/2015; Lei 8.212/1991, art. 24)]]
+> > > **Fonte:** LC 123/2006, art. 18, § 5º-C; nota P2 - Direito Previdenciário, heading MEI, Simples Nacional
 
 ### 24/12
 

@@ -18,8 +18,8 @@ conf: ""
 causa: ""
 nivel: "iniciante"
 lote: "P5"
-situacao: ainda errando
-volta_em: 2026-12-20
+situacao: acertou depois
+volta_em: 2026-12-27
 erros_heading: 3
 ---
 # facultativo não sumiu com a CF/88; segurado especial não é todo rural

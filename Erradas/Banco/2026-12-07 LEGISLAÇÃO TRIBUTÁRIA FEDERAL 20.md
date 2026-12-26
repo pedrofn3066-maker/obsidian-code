@@ -20,7 +20,7 @@ nivel: "iniciante"
 lote: "P5"
 situacao: ainda errando
 volta_em: 2026-12-15
-erros_heading: 7
+erros_heading: 10
 ---
 # exportação por conta e ordem: prazo de 30 dias da contratação
 

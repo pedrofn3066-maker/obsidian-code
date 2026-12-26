@@ -20,7 +20,7 @@ tags:
 
 ### 25/12
 
-> [!calendar]- 📅 25/12/2026 (1 dúvida · clique para expandir)
+> [!calendar]- 📅 25/12/2026 (10 dúvidas · clique para expandir)
 > > [!question]- 25/12 14:35 · Legislação Tributária Federal · Treino de IOF-câmbio pela /revisao (estilo FGV, item ilustrativo, sem lastro de prova) — o IOF-câmbio é devido na liquidação, não na contratação
 > > A Cia. Safira contratou câmbio em uma quinta-feira, com liquidação na segunda-feira seguinte, sem feriados no período. Assinale a afirmativa correta sobre a operação.
 > >
@@ -47,6 +47,268 @@ tags:
 > > > [!info] 🔗 Na matéria
 > > > [[P2 - Legislação Tributária Federal#IOF-câmbio: fato gerador na liquidação, contribuinte, responsável, base e cobrança (RIOF, arts. 11 a 14 e 17)]]
 > > > **Fonte:** `MATERIAS/P2 - Legislação Tributária Federal.md:7554` e `:7563` (RIOF, art. 11, parágrafo único) · `MATERIAS/P2 - Comércio Internacional.md:3378`
+>
+> > [!question]- 25/12 22:45 · Legislação Tributária Federal · Treino de ITR, apuração pela /slot S6 (estilo FGV, item ilustrativo, sem lastro de prova) — ADA divergente: novo ADA com dados reais vai à RFB
+> > Marta, possuidora com ânimo de proprietária de imóvel rural com área de reserva legal correspondente a 20% do imóvel, deseja receber o devido tratamento tributário de ITR. **Assinale a afirmativa correta.**
+> >
+> > (A) A área tributável é composta pela área total do imóvel, excluída metade da área de reserva legal.
+> > (B) <mark style="background:rgba(163, 67, 31, 0.2)">A área de reserva legal deve ser informada em Ato Declaratório Ambiental (ADA) protocolado por Marta perante a Receita Federal.</mark>
+> > (C) <mark style="background:#affad1">Se a fiscalização ambiental constatar que os dados do ADA não coincidem com a realidade, deve ser lavrado novo ADA com os dados reais, encaminhado à Receita Federal para apurar o ITR efetivamente devido.</mark>
+> > (D) Se a área de reserva legal também se enquadrar como de preservação ambiental, poderá ser excluída em duplicidade da área total.
+> > (E) Marta, por ser possuidora e não proprietária, não tem legitimidade para discutir perante o Fisco questões sobre o ITR do imóvel.
+> >
+> > **Marquei:** 🟥 B · **Gabarito:** 🟩 C
+> >
+> > > [!success] ✅ Resposta — C
+> > > O ADA é documento do ==Ibama==. Se a vistoria mostra dados diferentes da realidade, o Ibama lavra de ofício novo ADA com os dados reais e o encaminha à Receita, que apura o ITR devido. **(B)** erra o órgão: o ADA não se protocola na Receita. Além disso, a Lei 14.932/2024 retirou a obrigatoriedade do ADA para reduzir o ITR.
+> >
+> > > [!example]- 🧩 Quadro
+> > > | Órgão | O que faz |
+> > > | --- | --- |
+> > > | Ibama | recebe o ADA, vistoria e lavra o novo ADA de ofício |
+> > > | Receita Federal | recebe o novo ADA e apura o ITR |
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Trocar o órgão que recebe o ADA: Ibama, não Receita.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Legislação Tributária Federal#ITR: apuração — VTN, área tributável, VTNt, GU e alíquotas (Lei 9.393/1996, arts. 10, § 1º a § 6º, e 11; Lei 12.651/2012, art. 29, § 5º)]]
+> > > **Fonte:** `MATERIAS/P2 - Legislação Tributária Federal.md:8132-8133` · [[FGV 2023 - RFB - Analista-Tributário (Específicos)#Q47]]
+>
+> > [!question]- 25/12 22:45 · Legislação Tributária Federal · Treino de IPI na exportação pela /slot S6 (estilo FGV, item ilustrativo, sem lastro de prova) — por conta e ordem, exportador é o contratante; vale a data da declaração
+> > Em 3 de março, a indústria Alfa contratou a pessoa jurídica Beta para exportar seus produtos por conta e ordem. Beta apresentou a declaração de exportação em 28 de março, e o navio partiu em 10 de abril. Para efeitos fiscais, a exportação **considera-se feita**
+> >
+> > (A) <mark style="background:#affad1">por Alfa, dentro do prazo, pois vale a data de apresentação da declaração.</mark>
+> > (B) por Alfa, mas fora do prazo, pois vale a data de partida do navio.
+> > (C) por Alfa, dentro do prazo, que é de 60 dias contados da contratação.
+> > (D) por Beta, pois foi ela quem apresentou a declaração de exportação.
+> > (E) <mark style="background:rgba(163, 67, 31, 0.2)">por Beta, pois a operação equivale à venda de mercadorias a pessoa jurídica exportadora.</mark>
+> >
+> > **Marquei:** 🟥 E · **Gabarito:** 🟩 A
+> >
+> > > [!success] ✅ Resposta — A
+> > > Na exportação por conta e ordem, a mercadoria continua sendo de Alfa, que só contrata um serviço. Por isso o exportador é o ==contratante==. O prazo é de <span class="g-prazo">30 dias</span> da contratação, e a data que vale é a da declaração: 25 dias, dentro do prazo. **(E)** confunde o serviço com a venda: se Alfa vendesse a Beta, não seria conta e ordem.
+> >
+> > > [!example]- 🧩 Quadro
+> > > | | Conta e ordem | Venda a PJ exportadora |
+> > > | --- | --- | --- |
+> > > | O que Alfa faz | contrata um serviço | vende a mercadoria |
+> > > | É conta e ordem? | sim | **não** |
+> > > | Exportador fiscal | Alfa, se exportar em 30 dias | não se aplica a regra |
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Reincidência: o ponto já caiu errado em 07, 14 e 20/12. A banca troca o exportador e a data.
+> >
+> > > [!tip] 💡 Macete
+> > > Contratou serviço, exportador é quem contratou.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Legislação Tributária Federal#IPI: imunidade na exportação, exportação sem saída e por conta e ordem (RIPI, arts. 18, § 2º, 19 e 19-A)]]
+> > > **Fonte:** `MATERIAS/P2 - Legislação Tributária Federal.md:6352` · RIPI, art. 19-A, caput e §§ 1º a 3º
+>
+> > [!question]- 25/12 22:45 · Legislação Tributária Federal · Treino de disponibilidade da renda pela /slot S6 (estilo FGV, item ilustrativo, sem lastro de prova) — econômica OU jurídica: qualquer uma basta
+> > Sobre a disponibilidade da renda, exigida para a ocorrência do fato gerador do imposto de renda, **é correto afirmar que**
+> >
+> > (A) a disponibilidade jurídica exige o recebimento físico do valor.
+> > (B) <mark style="background:rgba(163, 67, 31, 0.2)">a disponibilidade econômica e a jurídica devem ocorrer ao mesmo tempo.</mark>
+> > (C) a disponibilidade financeira é indispensável à ocorrência do fato gerador.
+> > (D) o direito sujeito a condição suspensiva já configura disponibilidade jurídica.
+> > (E) <mark style="background:#affad1">a disponibilidade jurídica surge com o direito ao crédito garantido por lei ou contrato.</mark>
+> >
+> > **Marquei:** 🟥 B · **Gabarito:** 🟩 E
+> >
+> > > [!success] ✅ Resposta — E
+> > > A disponibilidade jurídica é ==ter direito ao crédito==, garantido por lei ou contrato, mesmo sem ter recebido. **(B)** erra porque o CTN diz econômica **ou** jurídica: qualquer uma basta para o fato gerador.
+> >
+> > > [!example]- 🧩 Quadro
+> > > | Disponibilidade | O que é | Exigida? |
+> > > | --- | --- | --- |
+> > > | econômica | patrimônio cresceu | basta ela |
+> > > | jurídica | direito ao crédito, sem condição suspensiva | basta ela |
+> > > | financeira | dinheiro na mão | não |
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Trocar o "ou" do CTN por "e".
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Legislação Tributária Federal#IR: disponibilidade econômica × jurídica × financeira (REsp 983.134/RS)]]
+> > > **Fonte:** `MATERIAS/P2 - Legislação Tributária Federal.md:171-173`
+>
+> > [!question]- 25/12 22:45 · Legislação Tributária Federal · Treino de PIS/Pasep sobre a folha pela /slot S6 (estilo FGV, item ilustrativo, sem lastro de prova) — sindicato só na folha; cooperativa com exclusões, receita e folha
+> > Um sindicato de trabalhadores tem receitas próprias e empregados. Uma cooperativa, no mesmo mês, usou as exclusões da base de cálculo próprias das cooperativas. Quanto ao PIS/Pasep desse mês, **a contribuição é devida**
+> >
+> > (A) pelo sindicato e pela cooperativa, apenas sobre a receita.
+> > (B) <mark style="background:rgba(163, 67, 31, 0.2)">pelo sindicato, sobre a receita; pela cooperativa, apenas sobre a folha de salários.</mark>
+> > (C) pelo sindicato, sobre a receita e a folha; pela cooperativa, apenas sobre a receita.
+> > (D) <mark style="background:#affad1">pelo sindicato, apenas sobre a folha de salários; pela cooperativa, sobre a receita e a folha.</mark>
+> > (E) pelo sindicato e pela cooperativa, apenas sobre a folha de salários.
+> >
+> > **Marquei:** 🟥 B · **Gabarito:** 🟩 D
+> >
+> > > [!success] ✅ Resposta — D
+> > > O sindicato está na lista de entidades que pagam PIS de <span class="g-num">1%</span> ==só sobre a folha==, sem PIS sobre a receita. A cooperativa já paga sobre a receita; no mês em que usa as exclusões, paga ==também sobre a folha==. **(B)** inverteu os dois.
+> >
+> > > [!example]- 🧩 Quadro
+> > > | Quem | Receita | Folha |
+> > > | --- | --- | --- |
+> > > | sindicato, Sistema S, condomínio | não | **sim, 1%** |
+> > > | cooperativa que usou as exclusões | **sim** | **sim** |
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Reincidência: a base do sindicato já caiu errada em 13/12 e duas vezes em 24/12.
+> >
+> > > [!tip] 💡 Macete
+> > > Sindicato: só folha. Cooperativa que excluiu: as duas.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Legislação Tributária Federal#PIS/PASEP sobre folha de salários: fato gerador, 10 entidades contribuintes, base (Lei 8.212), imunidade e prazo (MP 2.158-35/2001, art. 13; IN RFB 2.121/2022, arts. 8º e 300 a 305)]]
+> > > **Fonte:** `MATERIAS/P2 - Legislação Tributária Federal.md:6060-6062`
+>
+> > [!question]- 25/12 22:45 · Legislação Tributária Federal · Treino de CIDE-Remessas pela /slot S6 (estilo FGV, item ilustrativo, sem lastro de prova) — fora: curso de servidor pago por ente público e software sem tecnologia
+> > A Lei nº 10.168/2000 criou uma CIDE destinada a financiar o Programa de Estímulo à Interação Universidade-Empresa para o Apoio à Inovação. Acerca dela, **assinale a afirmativa correta.**
+> >
+> > (A) É devida pela pessoa física signatária de contratos que impliquem transferência de tecnologia, firmados com residentes ou domiciliados no exterior.
+> > (B) <mark style="background:rgba(163, 67, 31, 0.2)">Aplica-se quando o contratante for autarquia municipal e o contratado for instituição de ensino situada no exterior, para curso de treinamento de servidores da autarquia.</mark>
+> > (C) Compete à Financiadora de Estudos e Projetos (FINEP) a sua administração e fiscalização.
+> > (D) Sujeita-se, subsidiariamente, às disposições da legislação da CIDE-Combustíveis.
+> > (E) <mark style="background:#affad1">Não incide sobre a remuneração pela licença de uso ou de direitos de comercialização ou distribuição de programa de computador, salvo quando houver transferência da correspondente tecnologia.</mark>
+> >
+> > **Marquei:** 🟥 B · **Gabarito:** 🟩 E
+> >
+> > > [!success] ✅ Resposta — E
+> > > A CIDE-Remessas alcança pagamento ao exterior por tecnologia. Licença de software não paga, ==salvo se a tecnologia for transferida==. **(B)** descreve justamente uma exceção: ente público (inclusive autarquia) que paga curso de servidores a instituição de ensino no exterior ==não paga== a CIDE.
+> >
+> > > [!example]- 🧩 Quadro
+> > > | Pagamento ao exterior | CIDE-Remessas |
+> > > | --- | --- |
+> > > | software sem transferência de tecnologia | não incide |
+> > > | software com transferência | incide |
+> > > | ente público paga curso de servidores | não incide |
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > A banca apresenta a exceção do ente público como se fosse hipótese de incidência.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Legislação Tributária Federal#CIDE-Remessas: royalties, tecnologia e serviços técnicos do exterior (Lei 10.168/2000, arts. 2º a 4º)]]
+> > > **Fonte:** `MATERIAS/P2 - Legislação Tributária Federal.md:8654` e `:8657` · Lei 10.168/2000, art. 2º, §§ 1º-A e 6º
+>
+> > [!question]- 25/12 22:45 · Legislação Tributária Federal · Treino de IPI na exportação pela /slot S6 (estilo FGV, item ilustrativo, sem lastro de prova) — a prazo: efeitos na contratação, sob condição resolutória
+> > Uma indústria vendeu a empresa sediada no exterior, em três parcelas, produtos que permaneceram no Brasil, em operação que a lei admite como exportação sem saída do território. O comprador não pagou a última parcela. **Os efeitos fiscais da exportação**
+> >
+> > (A) nem chegaram a nascer, pois dependiam do recebimento integral.
+> > (B) <mark style="background:rgba(163, 67, 31, 0.2)">são definitivos desde a contratação, qualquer que seja o pagamento.</mark>
+> > (C) <mark style="background:#affad1">nasceram na contratação, mas se desfazem pela falta do recebimento integral.</mark>
+> > (D) mantêm-se na proporção das parcelas efetivamente recebidas.
+> > (E) não se produzem, pois a lei só admite essa operação com pagamento à vista.
+> >
+> > **Marquei:** 🟥 B · **Gabarito:** 🟩 C
+> >
+> > > [!success] ✅ Resposta — C
+> > > Na venda a prazo, os efeitos nascem na contratação, mas sob ==condição resolutória==: valem até que algo os desfaça. Só ficam definitivos com o recebimento integral. Faltou uma parcela, desfazem-se desde a origem. **(B)** acerta o começo e erra o fim.
+> >
+> > > [!example]- 🧩 Quadro
+> > > | Condição | Efeito no começo | Se falha o pagamento |
+> > > | --- | --- | --- |
+> > > | resolutória (é esta) | nasce já | desfaz-se |
+> > > | suspensiva | fica esperando | não nasce |
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Parar em "efeitos na contratação" e esquecer o recebimento integral.
+> >
+> > > [!tip] 💡 Macete
+> > > Resolutória: vale já, mas pode se desfazer.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Legislação Tributária Federal#IPI: imunidade na exportação, exportação sem saída e por conta e ordem (RIPI, arts. 18, § 2º, 19 e 19-A)]]
+> > > **Fonte:** `MATERIAS/P2 - Legislação Tributária Federal.md:6351` · RIPI, art. 19, § 2º
+>
+> > [!question]- 25/12 23:57 · Legislação Tributária Federal · Treino de IPI, atacadista e varejista pela /slot S6 (estilo FGV, item ilustrativo, sem lastro de prova) — varejista vira atacadista acima de 20% no semestre civil
+> > Uma loja vendeu R$ 2.000.000,00 no semestre civil, dos quais R$ 500.000,00 em vendas por atacado e o restante diretamente a consumidores. Para a legislação do IPI, **a loja é considerada**
+> >
+> > (A) <mark style="background:rgba(163, 67, 31, 0.2)">varejista, pois as vendas por atacado não passaram de 30% do total.</mark>
+> > (B) <mark style="background:#affad1">atacadista, pois as vendas por atacado passaram de 20% do total.</mark>
+> > (C) varejista, pois predominaram as vendas a consumidores.
+> > (D) atacadista, pois qualquer venda por atacado afasta a condição de varejista.
+> > (E) varejista, pois a proporção só se verifica ao fim do ano-calendário.
+> >
+> > **Marquei:** 🟥 A · **Gabarito:** 🟩 B
+> >
+> > > [!success] ✅ Resposta — B
+> > > O varejista pode vender por atacado de vez em quando, até ==20% das vendas== do <span class="g-prazo">semestre civil</span>. Aqui foram 500 mil em 2 milhões, ou <span class="g-num">25%</span>: passou do limite e virou atacadista. **(A)** troca o limite por 30%.
+> >
+> > > [!example]- 🧩 Quadro
+> > > | Atacado no semestre | A loja é |
+> > > | --- | --- |
+> > > | até 20% do total | varejista |
+> > > | acima de 20% | atacadista |
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > A banca troca o percentual (20%) e o período (semestre civil).
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Legislação Tributária Federal#IPI: atacadista, varejista e bens de produção (RIPI, arts. 14 e 610)]]
+> > > **Fonte:** `MATERIAS/P2 - Legislação Tributária Federal.md:6748` · RIPI, art. 14, II
+>
+> > [!question]- 25/12 23:57 · Legislação Tributária Federal · Treino de IRPF, isenção por doença grave pela /slot S6 (estilo FGV, item ilustrativo, sem lastro de prova) — Paget está no rol; AVC não está
+> > As opções a seguir apresentam doenças que dão direito à isenção do imposto de renda sobre a aposentadoria, conforme a Lei nº 7.713/1988, **à exceção de uma**. Assinale-a.
+> >
+> > (A) <mark style="background:rgba(163, 67, 31, 0.2)">Doença de Paget (osteíte deformante).</mark>
+> > (B) Tuberculose ativa.
+> > (C) Esclerose múltipla.
+> > (D) <mark style="background:#affad1">Acidente vascular cerebral.</mark>
+> > (E) Fibrose cística.
+> >
+> > **Marquei:** 🟥 A · **Gabarito:** 🟩 D
+> >
+> > > [!success] ✅ Resposta — D
+> > > O rol de doenças é ==taxativo==: só isenta a que está na lista. O AVC não está. **(A)** a doença de Paget está, em estados avançados. Se o AVC deixar paralisia irreversível e incapacitante, o que isenta é a paralisia, que está no rol.
+> >
+> > > [!example]- 🧩 Quadro
+> > > | Doença | No rol? |
+> > > | --- | --- |
+> > > | Paget, em estados avançados | sim |
+> > > | tuberculose ativa | sim |
+> > > | esclerose múltipla | sim |
+> > > | fibrose cística | sim |
+> > > | AVC | **não** |
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > O AVC parece grave o bastante para estar na lista, mas não está.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Legislação Tributária Federal#IRPF: isenções previdenciárias — maiores de 65 anos e doenças graves (RIR/2018, art. 35, II e §§ 3º e 4º; Súmula STJ 627)]]
+> > > **Fonte:** `MATERIAS/P2 - Legislação Tributária Federal.md:738` · RIR/2018, art. 35, II, b
+>
+> > [!question]- 25/12 23:57 · Legislação Tributária Federal · Treino de IPI na exportação pela /slot S6 (estilo FGV, item ilustrativo, sem lastro de prova) — os 30 dias correm da contratação, não da declaração
+> > Na exportação por conta e ordem, para efeitos fiscais, **considera-se exportador**
+> >
+> > (A) a pessoa jurídica exportadora, se a exportação ocorrer em 30 dias da contratação.
+> > (B) o contratante, se a exportação ocorrer em 30 dias da saída da mercadoria do seu estabelecimento.
+> > (C) <mark style="background:#affad1">o contratante, se a exportação ocorrer em 30 dias da contratação da exportadora.</mark>
+> > (D) <mark style="background:rgba(163, 67, 31, 0.2)">o contratante, se o embarque ocorrer em 30 dias da declaração de exportação.</mark>
+> > (E) a pessoa jurídica exportadora, salvo se o contratante for o produtor da mercadoria.
+> >
+> > **Marquei:** 🟥 D · **Gabarito:** 🟩 C
+> >
+> > > [!success] ✅ Resposta — C
+> > > O exportador é o contratante, e isso você acertou. O prazo de <span class="g-prazo">30 dias</span> ==começa na contratação== da exportadora e ==termina na declaração de exportação==. **(D)** usa a declaração como início e o embarque como fim; o embarque não entra na conta.
+> >
+> > > [!example]- 🧩 Quadro
+> > > | Marco | Papel no prazo |
+> > > | --- | --- |
+> > > | contratação da exportadora | começa a contar |
+> > > | declaração de exportação | é a data da exportação |
+> > > | embarque | não conta |
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Reincidência: na P6 a troca foi do exportador; aqui, do marco inicial do prazo.
+> >
+> > > [!tip] 💡 Macete
+> > > Contratou, conta 30; declarou, exportou.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Legislação Tributária Federal#IPI: imunidade na exportação, exportação sem saída e por conta e ordem (RIPI, arts. 18, § 2º, 19 e 19-A)]]
+> > > **Fonte:** `MATERIAS/P2 - Legislação Tributária Federal.md:6352` · RIPI, art. 19-A, §§ 1º e 2º
 
 ### 24/12
 

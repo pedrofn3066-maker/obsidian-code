@@ -20,7 +20,7 @@ nivel: "intermediário"
 lote: "3"
 situacao: acertou depois
 volta_em: 2026-12-22
-erros_heading: 12
+erros_heading: 13
 ---
 # esqueceu de somar o GILRAT
 

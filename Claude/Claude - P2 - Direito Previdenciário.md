@@ -38,6 +38,34 @@ tags:
 > > [!info]- 🔗 Na matéria
 > > [[P2 - Direito Previdenciário#Empregado doméstico: requisitos, mais de 2 dias por semana e diarista (LC 150/2015, art. 1º; Lei 8.212/1991, art. 12, II; RPS, art. 9º, II e § 15, VI)]] — LC 150/2015, art. 1º; RPS, art. 9º, II e § 15, VI; nota P2 - Direito Previdenciário, linhas 1166 a 1171
 
+> [!question]- 25/12/2026 · P2 - Direito Previdenciário · Cooperado exposto, aposentadoria aos 25 anos: 5 pontos, pela tomadora, sobre o valor bruto da nota (análise enxuta do lote P7 da /slot S5)
+> **Explicação do Tutor:**
+> A tomadora recebe uma nota, não uma folha: base nota, 9/7/5.
+>
+> > [!info]- 🔗 Na matéria
+> > [[P2 - Direito Previdenciário#Contribuição patronal das empresas (20% / 22,5%), GILRAT/SAT (1%–3%), FAP (0,5000–2,0000) e adicional aposentadoria especial (12%/9%/6%) (Lei 8.212/1991, art. 22; RPS, art. 202-A)]] — Lei 10.666/2003, art. 1º, §§ 1º e 2º; nota P2 - Direito Previdenciário, heading Contribuição patronal das empresas
+
+> [!question]- 25/12/2026 · P2 - Direito Previdenciário · Os quatro segmentos são trabalhadores, empregadores, aposentados e Governo; os entes federativos não são segmento (análise enxuta do lote P8 da /slot S5)
+> **Explicação do Tutor:**
+> TEAG: Trabalhadores, Empregadores, Aposentados e Governo.
+>
+> > [!info]- 🔗 Na matéria
+> > [[P2 - Direito Previdenciário#Princípios constitucionais da Seguridade Social (V a VII) e solidariedade: equidade, diversidade da base de financiamento e gestão quadripartite (CF, arts. 194, parágrafo único, V a VII, 195 e 3º, I)]] — CF, art. 194, parágrafo único, VII; nota P2 - Direito Previdenciário, heading Princípios constitucionais (V a VII)
+
+> [!question]- 25/12/2026 · P2 - Direito Previdenciário · Alíquota pode variar nas três bases; base de cálculo diferenciada só em receita/faturamento e lucro (análise enxuta do lote P8 da /slot S5)
+> **Explicação do Tutor:**
+> Alíquota: as três. Base: só receita e lucro.
+>
+> > [!info]- 🔗 Na matéria
+> > [[P2 - Direito Previdenciário#Princípios constitucionais da Seguridade Social (V a VII) e solidariedade: equidade, diversidade da base de financiamento e gestão quadripartite (CF, arts. 194, parágrafo único, V a VII, 195 e 3º, I)]] — CF, art. 195, § 9º (EC 103/2019); nota P2 - Direito Previdenciário, heading Princípios constitucionais (V a VII)
+
+> [!question]- 25/12/2026 · P2 - Direito Previdenciário · Anexo IV recolhe a CPP fora do DAS: construção, vigilância, limpeza, conservação e advocacia (análise enxuta do lote P8 da /slot S5)
+> **Explicação do Tutor:**
+> Obra, vigia, limpa e advoga: fora do DAS.
+>
+> > [!info]- 🔗 Na matéria
+> > [[P2 - Direito Previdenciário#MEI, Simples Nacional (CPP e Anexo IV), Entidades Beneficentes (EBAS) e Empregador Doméstico (LC 123/2006; LC 150/2015; Lei 8.212/1991, art. 24)]] — LC 123/2006, art. 18, § 5º-C; nota P2 - Direito Previdenciário, heading MEI, Simples Nacional
+
 ### 24/12
 
 > [!question]- 24/12/2026 · P2 - Direito Previdenciário · base do sócio-gerente é a remuneração, limitada ao teto (análise enxuta do lote P5 da /slot S4)

@@ -68,7 +68,7 @@ tags:
 
 ### 25/12
 
-> [!calendar]- 📅 25/12/2026 (8 dúvidas · clique para expandir)
+> [!calendar]- 📅 25/12/2026 (10 dúvidas · clique para expandir)
 > > [!question]- 25/12 16:08 · Direito Tributário · Treino de Lei 12.741/2012: o que a nota fiscal informa pela /slot S2 (estilo FGV, item ilustrativo, sem lastro de prova) — Documento fiscal traz valor aproximado de todos os tributos que influem no preço, dos três níveis
 > > Na venda ao consumidor, o documento fiscal deve informar
 > >
@@ -236,6 +236,48 @@ tags:
 > > > [!info] 🔗 Na matéria
 > > > [[P2 - Direito Tributário#Reforma Tributária: EC 132/2023, LC 214/2025 e LC 227/2026]]
 > > > **Fonte:** CF, art. 153, § 6º, V; ADCT, arts. 126, III, e 136; nota P2 - Reforma Tributária, linhas 756, 1140 e 1182
+>
+> > [!question]- 25/12 23:00 · Direito Tributário · Treino de Obrigação acessória não depende de lei pela /slot S5 (estilo FGV, item ilustrativo, sem lastro de prova) — Acessória decorre da legislação tributária: criação e prazo podem vir de ato infralegal
+> > Sobre as obrigações tributárias acessórias, é correto afirmar que
+> >
+> > (A) seguem sempre a sorte da obrigação principal.
+> > (B) sua dispensa se interpreta extensivamente.
+> > (C) a isenção do tributo dispensa seu cumprimento.
+> > (D) <mark style="background:rgba(163, 67, 31, 0.2)">sua criação depende de lei em sentido estrito.</mark>
+> > (E) <mark style="background:#affad1">o prazo para cumpri-las pode ser fixado sem lei.</mark>
+> >
+> > **Marquei:** 🟥 D · **Gabarito:** 🟩 E
+> >
+> > > [!success] ✅ Resposta — E
+> > > A reserva de lei vale para a obrigação principal. A acessória decorre da legislação tributária, expressão que inclui decretos e normas complementares; por isso tanto a criação quanto o prazo dispensam lei em sentido estrito.
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Estender à acessória a legalidade estrita da principal.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Direito Tributário#Obrigação principal e acessória: multas, fato gerador e capacidade]]
+> > > **Fonte:** CTN, arts. 96, 113, § 2º, e 115; nota P2 - Direito Tributário, heading Obrigação principal e acessória
+>
+> > [!question]- 25/12 23:45 · Direito Tributário · Treino de Alíquota do IE por órgão do Executivo pela /slot S5 (estilo FGV, item ilustrativo, sem lastro de prova) — Alterar alíquota nos limites da lei cabe ao Executivo e pode ficar com a CAMEX; não é delegação da competência tributária
+> > Lei federal deu a um órgão colegiado do Poder Executivo competência para alterar a alíquota do Imposto de Exportação, nos limites que ela fixou. Essa lei é
+> >
+> > (A) inconstitucional, por violar a reserva legal.
+> > (B) <mark style="background:rgba(163, 67, 31, 0.2)">inconstitucional, por ser delegação legislativa vedada.</mark>
+> > (C) inconstitucional, por invadir competência privativa do Presidente da República.
+> > (D) <mark style="background:#affad1">constitucional, pois a competência é do Poder Executivo, e não há reserva legal no caso.</mark>
+> > (E) constitucional, pois o Legislativo pode delegar competência que é só dele.
+> >
+> > **Marquei:** 🟥 B · **Gabarito:** 🟩 D
+> >
+> > > [!success] ✅ Resposta — D
+> > > A competência tributária, que é a de instituir o tributo por lei, é mesmo indelegável, e continua com a União. O que a lei entregou foi outra coisa: alterar alíquota dentro dos limites legais, poder que a própria Constituição já dá ao Executivo. Como ela fala em Poder Executivo, e não em Presidente, o STF aceitou que um órgão como a CAMEX o exerça.
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Tratar a alteração de alíquota como transferência da competência de tributar.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Direito Tributário#Impostos da União: II/IE, IPI, IOF, IR e ITR (jurisprudência)]]
+> > > **Fonte:** CF, art. 153, § 1º; CTN, art. 7º; STF, RE 570.680; nota P2 - Direito Tributário, heading Impostos da União (jurisprudência)
 
 ### 24/12
 

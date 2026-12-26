@@ -20,7 +20,7 @@ nivel: "intermediário"
 lote: "P1"
 situacao: acertou depois
 volta_em: 2026-12-23
-erros_heading: 2
+erros_heading: 3
 ---
 # contribuinte é PJ; software fora salvo transferência
 

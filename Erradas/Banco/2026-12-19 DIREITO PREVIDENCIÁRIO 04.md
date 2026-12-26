@@ -20,7 +20,7 @@ nivel: "intermediário"
 lote: "1"
 situacao: dominado
 volta_em: 2026-12-29
-erros_heading: 12
+erros_heading: 13
 ---
 # 22,5% vale também para a base dos contribuintes individuais
 

@@ -66,6 +66,20 @@ tags:
 > > [!info]- 🔗 Na matéria
 > > [[P2 - Direito Tributário#Reforma Tributária: EC 132/2023, LC 214/2025 e LC 227/2026]] — CF, art. 153, § 6º, V; ADCT, arts. 126, III, e 136; nota P2 - Reforma Tributária, linhas 756, 1140 e 1182
 
+> [!question]- 25/12/2026 · P2 - Direito Tributário · Acessória decorre da legislação tributária: criação e prazo podem vir de ato infralegal (análise enxuta do lote P7 da /slot S5)
+> **Explicação do Tutor:**
+> Principal: lei. Acessória: legislação.
+>
+> > [!info]- 🔗 Na matéria
+> > [[P2 - Direito Tributário#Obrigação principal e acessória: multas, fato gerador e capacidade]] — CTN, arts. 96, 113, § 2º, e 115; nota P2 - Direito Tributário, heading Obrigação principal e acessória
+
+> [!question]- 25/12/2026 · P2 - Direito Tributário · Alterar alíquota nos limites da lei cabe ao Executivo e pode ficar com a CAMEX; não é delegação da competência tributária (análise enxuta do lote P8 da /slot S5)
+> **Explicação do Tutor:**
+> Instituir é da lei; calibrar a alíquota é do Executivo.
+>
+> > [!info]- 🔗 Na matéria
+> > [[P2 - Direito Tributário#Impostos da União: II/IE, IPI, IOF, IR e ITR (jurisprudência)]] — CF, art. 153, § 1º; CTN, art. 7º; STF, RE 570.680; nota P2 - Direito Tributário, heading Impostos da União (jurisprudência)
+
 ### 24/12
 
 > [!question]- 24/12/2026 · P2 - Direito Tributário · pedido de parcelamento indeferido interrompe, não suspende (análise enxuta do lote R3 da /revisao)

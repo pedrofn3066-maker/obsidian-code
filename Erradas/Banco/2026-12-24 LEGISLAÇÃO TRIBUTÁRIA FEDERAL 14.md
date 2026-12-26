@@ -19,8 +19,8 @@ causa: "não sabia"
 nivel: "avançado"
 lote: "P3"
 situacao: ainda errando
-volta_em: 2026-12-25
-erros_heading: 4
+volta_em: 2026-12-26
+erros_heading: 5
 ---
 # vencimento em dia não útil antecipa
 

@@ -18,8 +18,8 @@ conf: "?"
 causa: "chute"
 nivel: "iniciante"
 lote: "P5"
-situacao: acertou depois
-volta_em: 2026-12-23
+situacao: dominado
+volta_em: 2027-01-01
 erros_heading: 3
 ---
 # 4 módulos só para agropecuária; seringueiro sem limite

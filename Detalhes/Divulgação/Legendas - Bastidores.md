@@ -321,3 +321,29 @@ Não troco a mesa por isso. Matéria nova, lei artigo por artigo e discursiva pe
 **Story** (uma linha, se quiser escrever por cima)
 
 Dez minutos também contam.
+
+---
+
+## De onde sai este um terço?
+
+Carrossel de 8 (`exatas-carrossel.py`): `Um terço - 1 Capa` → `2 A questão` → `3 Decorado` → `4 Os discos` → `5 A integral` → `6 A conta` → `7 A beleza` → `8 O método`.
+
+**Feed**
+
+Um cilindro e um cone têm o mesmo volume. O cilindro tem 60 cm de altura, e o raio do cone é o dobro. Qual é a altura do cone?
+
+A questão é da FGV, no TCE-SP de 2023. Quem lembra da fórmula resolve em três linhas: 45 cm. Quem esquece o um terço faz uma conta igualmente limpa e chega a 15 cm, que está lá, na letra A.
+
+Dá para decorar o um terço. Também dá para ver de onde ele vem.
+
+O cone é uma pilha de discos. Perto da ponta eles são mínimos, e crescem até a base. Como o raio cresce junto com a distância ao vértice, a área cresce com o quadrado dela. Somar quadrados, de zero até h, dá h³/3. O um terço nasce aí.
+
+A integral tripla do carrossel diz só isso, em três movimentos: ando do eixo até a parede, dou a volta e empilho os discos.
+
+A prova não pede essa demonstração. Eu a guardo porque uma fórmula entendida é mais difícil de perder. O Claude Code montou o passo a passo e o desenho, e o Obsidian deixa tudo recolhido embaixo da fórmula, na nota de Raciocínio Lógico. Na revisão rápida, leio uma linha. Quando a dúvida volta, abro o resto.
+
+#matematica #raciociniologico #obsidian #claudecode #diariodeestudos
+
+**Story** (uma linha, se quiser escrever por cima)
+
+Decorar o um terço leva um minuto. Entender, três integrais.

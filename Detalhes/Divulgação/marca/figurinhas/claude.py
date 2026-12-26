@@ -125,6 +125,8 @@ F4=[('celular','na mão.',masc(30,200,20,'feliz')+fone(290,40,dentro=linhas(312,
     ('embalo','no embalo.',f'<g transform="rotate(-7 250 230)">{masc(122,150,22,"feliz")}</g>'+MOVE),
     ('bolso','no bolso.',f'<g transform="translate(0 -26)">{masc(78,96,22,"feliz","acena")}{BOLSO}</g>'),
     ('cofrenamao','o cofre inteiro.',fone(120,24,180,350,cristal(210,206,.5)))]
+F5=[('integral','entendi.',masc(60,180,22,'feliz')+selo(330,110,f'<text x="330" y="134" text-anchor="middle" font-family="STIX Two Math,Georgia,serif" font-size="62" fill="{NAV}">∫</text>')),
+    ('umterco','sei o porquê.',cristal(196,214,.98)+selo(318,92,f'<text x="318" y="86" text-anchor="middle" font-family="NY,Georgia,serif" font-weight="700" font-size="34" fill="{NAV}">1</text><path d="M298 94 h40" stroke="{NAV}" stroke-width="5"/><text x="318" y="124" text-anchor="middle" font-family="NY,Georgia,serif" font-weight="700" font-size="34" fill="{NAV}">3</text>'))]
 FILTRO='''<filter id="b" x="-20%" y="-20%" width="140%" height="140%"><feMorphology in="SourceAlpha" operator="dilate" radius="11" result="d"/>
 <feFlood flood-color="#fff"/><feComposite in2="d" operator="in" result="w"/><feGaussianBlur in="d" stdDeviation="6" result="s"/>
 <feFlood flood-color="#101629" flood-opacity=".28"/><feComposite in2="s" operator="in" result="sh"/><feOffset in="sh" dy="5" result="sh2"/>
@@ -136,8 +138,8 @@ def shot(h,png):
     (S/'x.html').write_text(h)
     subprocess.run(['/Applications/Google Chrome.app/Contents/MacOS/Google Chrome','--headless=new','--user-data-dir='+str(S/'cr'),'--hide-scrollbars','--force-device-scale-factor=1','--window-size=512,512','--default-background-color=00000000','--screenshot='+str(d/png),(S/'x.html').as_uri()],stderr=subprocess.DEVNULL,timeout=60)
 import sys
-RODADAS={1:(F,1),2:(F2,9),3:(F3,17),4:(F4,25)}
-for rod in ([int(x) for x in sys.argv[1:]] or [1,2,3,4]):
+RODADAS={1:(F,1),2:(F2,9),3:(F3,17),4:(F4,25),5:(F5,29)}
+for rod in ([int(x) for x in sys.argv[1:]] or [1,2,3,4,5]):
     lista,ini=RODADAS[rod]
     for i,(k,txt,desenho) in enumerate(lista,ini):
         nome=f'Claude - {i} {k}'

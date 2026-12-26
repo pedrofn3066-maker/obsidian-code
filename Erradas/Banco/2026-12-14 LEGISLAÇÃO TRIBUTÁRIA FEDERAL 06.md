@@ -18,8 +18,8 @@ conf: "?"
 causa: "não sabia"
 nivel: "iniciante"
 lote: "P1"
-situacao: ainda errando
-volta_em: 2026-12-16
+situacao: acertou depois
+volta_em: 2026-12-27
 erros_heading: 1
 ---
 # compra interna sem imunidade (contribuinte de fato); importação com imunidade

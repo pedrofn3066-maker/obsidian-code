@@ -18,8 +18,8 @@ conf: "?"
 causa: "desatenção"
 nivel: "intermediário"
 lote: "P2"
-situacao: ainda errando
-volta_em: 2026-12-22
+situacao: acertou depois
+volta_em: 2026-12-27
 erros_heading: 5
 ---
 # na conta e ordem são três fatos geradores até a venda do adquirente

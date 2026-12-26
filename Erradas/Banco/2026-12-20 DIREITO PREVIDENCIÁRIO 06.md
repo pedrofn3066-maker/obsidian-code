@@ -20,7 +20,7 @@ nivel: "intermediário"
 lote: "P2"
 situacao: acertou depois
 volta_em: 2026-12-26
-erros_heading: 3
+erros_heading: 4
 ---
 # patronal 3%; própria 5% do salário mínimo
 

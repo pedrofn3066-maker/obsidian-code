@@ -18,8 +18,8 @@ conf: ""
 causa: "não sabia"
 nivel: "intermediário"
 lote: "P1"
-situacao: ainda errando
-volta_em: 2026-12-09
+situacao: acertou depois
+volta_em: 2026-12-27
 erros_heading: 2
 ---
 # cobertura = riscos, atendimento = pessoas; seletividade = escolha, distributividade = entrega
