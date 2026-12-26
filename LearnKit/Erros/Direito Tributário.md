@@ -1,6 +1,6 @@
 # Erros · Direito Tributário
 
-Gerado por `python3 PY/learnkit-erros.py` em 25/12/2026: erros ainda errando, sem retreino do `Erradas/Banco`. **Não edite à mão**: regerar sobrescreve (as linhas de id do LearnKit são mantidas). As letras (A)–(E) são as da questão original, para a explicação fazer sentido mesmo com as alternativas embaralhadas.
+Gerado por `python3 PY/learnkit-erros.py` em 26/12/2026: erros ainda errando, sem retreino do `Erradas/Banco`. **Não edite à mão**: regerar sobrescreve (as linhas de id do LearnKit são mantidas). As letras (A)–(E) são as da questão original, para a explicação fazer sentido mesmo com as alternativas embaralhadas.
 
 ^learnkit-610781836
 T | 20/09 15:52 · Responsabilidade tributária |
@@ -547,15 +547,6 @@ O | (D) Ambas mencionam tributos. |
 O | (E) A Constituição menciona impostos, e a lei se limita a contribuições. |
 I | Você marcou B; gabarito A. Causa: não sabia. A Constituição manda esclarecer os consumidores sobre os impostos que incidam sobre mercadorias e serviços. A lei ampliou: totalidade dos tributos federais, estaduais e municipais. Fonte: CF, art. 150, § 5º; Lei 12.741/2012, art. 1º; nota P2 - Direito Tributário, linha 1647. [[P2 - Direito Tributário#Transparência (art. 150, §5º) — Lei 12.741/2012]] |
 
-T | 25/12 16:08 · Documento fiscal traz valor aproximado de todos os tributos que influem no preço, dos três níveis |
-MCQ | Na venda ao consumidor, o documento fiscal deve informar |
-A | (E) o valor aproximado da totalidade dos tributos federais, estaduais e municipais que influem no preço. |
-O | (A) o valor exato dos tributos federais, estaduais e municipais. |
-O | (B) o valor aproximado apenas dos tributos federais. |
-O | (C) o valor exato dos tributos devidos ao ente que autorizou o documento. |
-O | (D) o valor aproximado dos tributos federais e estaduais, dispensados os municipais. |
-I | Você marcou C; gabarito E. Causa: não sabia. A lei pede valor aproximado, não exato, e a totalidade dos tributos federais, estaduais e municipais que influem na formação do preço, não só os do ente que autorizou o documento. Fonte: Lei 12.741/2012, art. 1º; nota P2 - Direito Tributário, linhas 1647 a 1650. [[P2 - Direito Tributário#Transparência (art. 150, §5º) — Lei 12.741/2012]] |
-
 T | 25/12 16:32 · Trânsito em julgado com efeito vinculante vincula também a administração tributária |
 MCQ | Transitou em julgado decisão definitiva do STF, com efeito vinculante no âmbito judicial, sobre um tributo federal. Quanto à Receita Federal, essa decisão |
 A | (D) também a vincula. |
@@ -573,15 +564,6 @@ O | (C) 90 dias úteis da exigibilidade. |
 O | (D) 120 dias úteis da exigibilidade. |
 O | (E) 180 dias corridos da exigibilidade. |
 I | Você marcou B; gabarito A. Causa: não sabia. O número estava certo; a contagem, não. Os três prazos são em dias úteis: 90 na regra, até 120 para maior conformidade e 60 para baixo recolhimento espontâneo. Fonte: CTN, art. 201, § 3º (LC 236/2026); nota P2 - Direito Tributário, heading Fiscalização e Dívida Ativa. [[P2 - Direito Tributário#Fiscalização e Dívida Ativa (LC 236/2026)]] |
-
-T | 25/12 16:32 · Terceiro intimado por escrito pelo Fisco deve informar, sem ordem judicial |
-MCQ | A Receita Federal intimou por escrito uma administradora de imóveis a informar os aluguéis de um cliente. Orientada por advogado, ela não respondeu. A conduta da administradora foi |
-A | (D) incorreta, pois ela deve informar o que souber sobre bens e negócios de terceiros. |
-O | (A) correta, pois o pedido da Receita é ilegal. |
-O | (B) correta, pois só ordem judicial a obrigaria. |
-O | (C) correta, pois só o Banco Central poderia pedir os dados. |
-O | (E) incorreta, salvo se o contrato com o cliente vedar a informação. |
-I | Você marcou B; gabarito D. Causa: não sabia. Basta a intimação escrita da autoridade administrativa. As administradoras de bens estão entre os terceiros obrigados a informar. A ressalva é o segredo profissional imposto por lei, não o contrato. Fonte: CTN, art. 197, III e parágrafo único; nota P2 - Direito Tributário, heading Fiscalização Tributária. [[P2 - Direito Tributário#Fiscalização Tributária (arts. 194 a 200 do CTN)]] |
 
 T | 25/12 16:59 · ADI 2.405: Estado pode criar por lei própria, ordinária ou complementar, a dação em móveis e imóveis |
 MCQ | Um Estado quer criar, para seus créditos tributários, nova modalidade de extinção por dação em bens. Segundo a jurisprudência do STF, essa modalidade |

@@ -1,6 +1,6 @@
 # Erros · Direito Previdenciário
 
-Gerado por `python3 PY/learnkit-erros.py` em 25/12/2026: erros ainda errando, sem retreino do `Erradas/Banco`. **Não edite à mão**: regerar sobrescreve (as linhas de id do LearnKit são mantidas). As letras (A)–(E) são as da questão original, para a explicação fazer sentido mesmo com as alternativas embaralhadas.
+Gerado por `python3 PY/learnkit-erros.py` em 26/12/2026: erros ainda errando, sem retreino do `Erradas/Banco`. **Não edite à mão**: regerar sobrescreve (as linhas de id do LearnKit são mantidas). As letras (A)–(E) são as da questão original, para a explicação fazer sentido mesmo com as alternativas embaralhadas.
 
 ^learnkit-390714410
 T | 08/12 11:12 · gestão quadripartite = trabalhadores, empregadores, aposentados e Governo |
@@ -60,15 +60,6 @@ O | (D) é de 5%, descontado da remuneração do próprio cooperado. |
 O | (E) não existe, porque cooperado não tem direito a aposentadoria especial. |
 I | Você marcou B; gabarito A. Causa: chute. Na cooperativa de trabalho, quem paga é a empresa tomadora, sobre o valor bruto da nota fiscal ou fatura, com adicional de 9, 7 ou 5 pontos (15, 20 ou 25 anos): aos 25 anos, 5 pontos. A alternativa B descreve a cooperativa de produção: 12, 9 ou 6%, a cargo da própria cooperativa, sobre a remuneração do cooperado. Fonte: P2 - Direito Previdenciário.md:1859-1860 (Lei 10.666/2003, art. 1º, §§ 1º e 2º). [[P2 - Direito Previdenciário#Contribuição patronal das empresas (20% / 22,5%), GILRAT/SAT (1%–3%), FAP (0,5000–2,0000) e adicional aposentadoria especial (12%/9%/6%) (Lei 8.212/1991, art. 22; RPS, art. 202-A)]] |
 
-T | 24/12 19:22 · piloto particular da família é doméstico |
-MCQ | Antônio pilota o avião particular de uma família, de forma contínua e exclusiva, sem finalidade lucrativa para ela. Ele é segurado |
-A | (E) empregado doméstico, com contribuição sobre o salário de contribuição. |
-O | (A) empregado, com contribuição calculada pela tabela de salário-base. |
-O | (B) contribuinte individual, com contribuição sobre a retribuição mensal. |
-O | (C) trabalhador avulso, com contribuição sobre a remuneração efetiva. |
-O | (D) facultativo, com contribuição sobre o valor que declarar. |
-I | Você marcou B; gabarito E. Causa: não sabia. Quem presta serviço contínuo a uma família, em atividade sem fins lucrativos, é empregado doméstico. A profissão não importa, e o âmbito residencial vale pelo interesse da família, não pelo local: o piloto entra como o motorista. A marcada serviria ao serviço não contínuo, por conta própria, até 2 dias por semana. Fonte: P2 - Direito Previdenciário:1166-1171 e 1180 (LC 150/2015, art. 1º; Lei 8.212/1991, art. 12, II); FGV, PGM Niterói 2023. [[P2 - Direito Previdenciário#Empregado doméstico: requisitos, mais de 2 dias por semana e diarista (LC 150/2015, art. 1º; Lei 8.212/1991, art. 12, II; RPS, art. 9º, II e § 15, VI)]] |
-
 T | 24/12 19:22 · CI equiparado não desconta; cooperativa de trabalho desconta |
 MCQ | Lúcia, engenheira e contribuinte individual, prestou três serviços no mês. Quanto à contribuição devida por ela, analise:
 I. No serviço à Clínica Ômega Ltda., cabe à clínica descontá-la e recolhê-la.
@@ -99,24 +90,6 @@ O | (B) 10 de agosto do mesmo ano. |
 O | (D) 31 de dezembro do mesmo ano. |
 O | (E) 1º de janeiro do ano seguinte. |
 I | Você marcou E; gabarito C. Causa: não sabia. Quem ultrapassa um dos limites de 120 sai da categoria no 1º dia do mês seguinte ao da ocorrência: passou em agosto, sai em 1º de setembro. A marcada usa o ano civil, que serve para contar o limite, não para marcar a saída. Fonte: P2 - Direito Previdenciário:1363 e 1393-1394 (Lei 8.212/1991, art. 12, § 11, II). [[P2 - Direito Previdenciário#Segurado especial: o que não descaracteriza, rendas permitidas, exclusão e comprovação pelo CNIS (Lei 8.212/1991, art. 12, §§ 9º a 11, 13 e 14; Lei 8.213/1991, arts. 38-A e 38-B)]] |
-
-T | 25/12 16:08 · Motorista de família, 5 dias por semana, subordinado e assalariado: empregado doméstico |
-MCQ | Carlos é motorista particular de uma família, cinco dias por semana, com salário e subordinação. Leva os filhos à escola e acompanha a família em viagens. Perante a Previdência, ele é |
-A | (A) empregado doméstico. |
-O | (B) segurado empregado, pois trabalha fora da residência. |
-O | (C) contribuinte individual, pois atende várias pessoas da família. |
-O | (D) trabalhador avulso. |
-O | (E) contribuinte individual, pois a família não tem lucro com o serviço. |
-I | Você marcou E; gabarito A. Causa: não sabia. A ausência de lucro da família é requisito do doméstico, não motivo para ser contribuinte individual. Há continuidade (mais de 2 dias por semana), subordinação, onerosidade e pessoalidade; o âmbito residencial é amplo e alcança o motorista que sai da casa. Fonte: LC 150/2015, art. 1º; RPS, art. 9º, II; nota P2 - Direito Previdenciário, linhas 1166 a 1170. [[P2 - Direito Previdenciário#Empregado doméstico: requisitos, mais de 2 dias por semana e diarista (LC 150/2015, art. 1º; Lei 8.212/1991, art. 12, II; RPS, art. 9º, II e § 15, VI)]] |
-
-T | 25/12 16:08 · Faxineira em 2 dias por semana, por conta própria, é contribuinte individual |
-MCQ | Júlia faz faxina na casa de uma família às terças e sextas-feiras, por conta própria, sem outros dias de trabalho ali. Ela é |
-A | (B) contribuinte individual. |
-O | (A) empregada doméstica, por trabalhar em âmbito residencial. |
-O | (C) segurada empregada da família. |
-O | (D) segurada facultativa. |
-O | (E) trabalhadora avulsa. |
-I | Você marcou E; gabarito B. Causa: não sabia. São 2 dias por semana. O doméstico exige mais de 2; até 2 dias, por conta própria, a diarista é contribuinte individual. O avulso presta serviço a diversas empresas com intermediação obrigatória do sindicato ou do órgão gestor de mão de obra. Fonte: RPS, art. 9º, § 15, VI, e VI do caput (avulso); LC 150/2015, art. 1º; nota P2 - Direito Previdenciário, linha 1171. [[P2 - Direito Previdenciário#Empregado doméstico: requisitos, mais de 2 dias por semana e diarista (LC 150/2015, art. 1º; Lei 8.212/1991, art. 12, II; RPS, art. 9º, II e § 15, VI)]] |
 
 T | 25/12 16:08 · CI contratado por outro CI equiparado a empresa recolhe a própria contribuição, sem desconto |
 MCQ | Caio, dentista e contribuinte individual equiparado a empresa, contratou Ana, também contribuinte individual, para um serviço eventual. A contribuição de Ana deve ser |
@@ -171,3 +144,25 @@ O | (B) fabricação de móveis. |
 O | (C) escritório de contabilidade. |
 O | (D) agência de viagens. |
 I | Você marcou A; gabarito E. Causa: desatenção. A regra do Simples é a contribuição patronal dentro do DAS, e o comércio segue a regra. A exceção é a lista do Anexo IV: construção e obras de engenharia, vigilância, limpeza ou conservação e advocacia. Fonte: LC 123/2006, art. 18, § 5º-C; nota P2 - Direito Previdenciário, heading MEI, Simples Nacional. [[P2 - Direito Previdenciário#MEI, Simples Nacional (CPP e Anexo IV), Entidades Beneficentes (EBAS) e Empregador Doméstico (LC 123/2006; LC 150/2015; Lei 8.212/1991, art. 24)]] |
+
+T | 26/12 07:23 · atividade lucrativa da família tira o doméstico da categoria e o torna empregado |
+MCQ | Joana cozinhava de segunda a sexta-feira para a família Prado, na residência desta, com subordinação e salário mensal. Neste ano, sem mudar de local, de horário ou de patrão, passou a preparar as marmitas que a família vende ao público. Nessa nova situação, Joana é **segurada** |
+A | (A) empregada, pois a atividade em que trabalha passou a gerar lucro para a família. |
+O | (B) empregada doméstica, pois o serviço continua a ser prestado no âmbito residencial. |
+O | (C) contribuinte individual, pois quem a contrata é pessoa física, e não empresa. |
+O | (D) empregada doméstica, pois trabalha mais de dois dias por semana para a mesma família. |
+O | (E) contribuinte individual, pois a venda de marmitas é atividade por conta própria. |
+I | Você marcou C; gabarito A. O doméstico só existe em atividade sem fins lucrativos para quem contrata. Quando a família passa a lucrar com o serviço, ele vira segurado empregado, mesmo na mesma casa e com o mesmo patrão. **(C)** erra porque contratante pessoa física não torna ninguém contribuinte individual: Joana segue subordinada, com salário e trabalho contínuo, e o contribuinte individual trabalha por conta própria. Fonte: `MATERIAS/P2 - Direito Previdenciário.md:1170` e `:1183` · PDF, p. 45. [[P2 - Direito Previdenciário#Empregado doméstico: requisitos, mais de 2 dias por semana e diarista (LC 150/2015, art. 1º; Lei 8.212/1991, art. 12, II; RPS, art. 9º, II e § 15, VI)]] |
+
+T | 26/12 07:38 · sem fins lucrativos é da atividade da família, não do salário |
+MCQ | Sobre o enquadramento de trabalhadores que prestam serviço a famílias, em atividade sem fins lucrativos, analise as afirmativas.
+I. A enfermeira subordinada que cuida de um idoso quatro dias por semana é empregada doméstica, ainda que o acompanhe em consultas fora da residência.
+II. O passador de roupas que atende a família dois dias por semana, por conta própria, é contribuinte individual.
+III. A cozinheira contratada por prazo indeterminado, para cinco dias por semana, deixa de ser doméstica se receber salário, pois a relação passa a ter fim lucrativo.
+Está **correto** o que se afirma em |
+A | (C) I e II, apenas. |
+O | (A) I, apenas. |
+O | (B) III, apenas. |
+O | (D) II e III, apenas. |
+O | (E) I, II e III. |
+I | Você marcou E; gabarito C. "Sem fins lucrativos" fala da atividade para a família, não do bolso de quem trabalha. O doméstico recebe salário: o serviço é oneroso por definição. Ele só deixa a categoria quando o trabalho dele gera lucro a quem o contrata. **(E)** erra ao aceitar a III, que trata o salário da cozinheira como lucro. I e II estão certas. Fonte: `MATERIAS/P2 - Direito Previdenciário.md:1170` e `:1183` · PDF, p. 45. [[P2 - Direito Previdenciário#Empregado doméstico: requisitos, mais de 2 dias por semana e diarista (LC 150/2015, art. 1º; Lei 8.212/1991, art. 12, II; RPS, art. 9º, II e § 15, VI)]] |

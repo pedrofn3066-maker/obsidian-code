@@ -17,7 +17,7 @@ conceito: "rol taxativo de doenças graves: esclerose múltipla sim, AVC não; v
 conf: "?"
 causa: "chute"
 nivel: "intermediário"
-lote: "P8"
+lote: "P9"
 situacao: ainda errando
 volta_em: 2026-12-26
 erros_heading: 4

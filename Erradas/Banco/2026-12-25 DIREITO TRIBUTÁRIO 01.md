@@ -18,8 +18,8 @@ conf: ""
 causa: "não sabia"
 nivel: "iniciante"
 lote: "P1"
-situacao: ainda errando
-volta_em: 2026-12-26
+situacao: acertou depois
+volta_em: 2026-12-28
 erros_heading: 2
 ---
 # Documento fiscal traz valor aproximado de todos os tributos que influem no preço, dos três níveis

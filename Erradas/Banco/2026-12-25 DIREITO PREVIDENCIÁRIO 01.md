@@ -18,9 +18,9 @@ conf: "?"
 causa: "não sabia"
 nivel: "iniciante"
 lote: "P1"
-situacao: ainda errando
-volta_em: 2026-12-26
-erros_heading: 4
+situacao: acertou depois
+volta_em: 2026-12-28
+erros_heading: 6
 ---
 # Motorista de família, 5 dias por semana, subordinado e assalariado: empregado doméstico
 

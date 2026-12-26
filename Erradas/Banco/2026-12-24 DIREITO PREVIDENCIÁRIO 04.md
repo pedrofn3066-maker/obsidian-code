@@ -18,9 +18,9 @@ conf: ""
 causa: "não sabia"
 nivel: "intermediário"
 lote: "P5"
-situacao: ainda errando
-volta_em: 2026-12-26
-erros_heading: 4
+situacao: acertou depois
+volta_em: 2026-12-28
+erros_heading: 6
 ---
 # piloto particular da família é doméstico
 

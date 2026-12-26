@@ -1741,5 +1741,69 @@
    ],
    "fonte": "P2 - Legislação Tributária Federal:6060-6062, 5683 e 5788 (MP 2.158-35/2001, art. 13; IN RFB 2.121/2022, arts. 7º, 8º e 301, § 1º)"
   }
+ },
+ {
+  "nota": "P2 - Direito Previdenciário",
+  "heading": "Empregado doméstico: requisitos, mais de 2 dias por semana e diarista (LC 150/2015, art. 1º; Lei 8.212/1991, art. 12, II; RPS, art. 9º, II e § 15, VI)",
+  "dia": "2026-12-26",
+  "n": 6,
+  "formato": "logica",
+  "motivo": "2 pontos diferentes do mesmo tópico: falta a base que liga um ao outro",
+  "endereco": "Empregado doméstico: requisitos, mais de 2 dias por semana e diarista (LC 150/2015, art. 1º; Lei 8.212/1991, art. 12, II; RPS, art. 9º, II e § 15, VI)",
+  "min": 4,
+  "conteudo": {
+   "logica": "1. Volte um degrau: antes de pensar em doméstico, pergunte **como** a pessoa trabalha. Quem tem patrão, salário e horário está subordinado. Quem trabalha **por conta própria** é contribuinte individual.\n2. Joana tinha patrão e salário. Só isso já derrubava as duas alternativas de contribuinte individual, C e E.\n3. Entre os subordinados, o comum é ser **empregado**. O **doméstico** é o caso especial: o trabalho atende à vida da família, e não a um negócio.\n4. Por isso a lei exige atividade **sem fins lucrativos**. Se o serviço passa a render dinheiro à família, o motivo do caso especial some, e a pessoa volta à regra: **empregada**.\n5. Os **mais de 2 dias por semana** mostram continuidade. É o número que separa o doméstico do diarista, que presta serviço não contínuo, por conta própria, até 2 dias.\n6. O fio dos seus erros é olhar para **quem contrata** ou para **o lugar**. Família pode ter empregado, e doméstico pode trabalhar fora de casa. O que decide é como se trabalha e para que serve o trabalho.",
+   "exemplo": "Dona Célia contrata Rui como jardineiro do sítio de lazer, de segunda a quinta, com salário e ordens dela: doméstico. No ano seguinte, ela passa a vender as flores do sítio, e Rui cuida do cultivo para a venda. Mesmo sítio, mesma patroa, mesmos dias: agora ele é empregado. Já Beto, que vai lá um dia por semana limpar a piscina, por conta própria, é contribuinte individual.",
+   "bizu": [
+    "Tem patrão e salário? Contribuinte individual está fora.",
+    "Deu lucro à família? Empregado.",
+    "Sem lucro e mais de 2 dias por semana? Doméstico.",
+    "Até 2 dias, por conta própria? Contribuinte individual.",
+    "Patrão pessoa física e serviço na rua não decidem nada."
+   ],
+   "confronto": {
+    "colunas": [
+     "",
+     "Empregado",
+     "Doméstico",
+     "Contribuinte individual (diarista)"
+    ],
+    "linhas": [
+     [
+      "como trabalha",
+      "subordinado",
+      "subordinado",
+      "por conta própria"
+     ],
+     [
+      "para que serve o trabalho",
+      "atividade com lucro",
+      "vida da família, sem lucro",
+      "vida da família, sem lucro"
+     ],
+     [
+      "dias por semana",
+      "não é o critério",
+      "mais de 2",
+      "até 2"
+     ]
+    ]
+   },
+   "perguntas": [
+    {
+     "p": "A família contrata, paga salário e dá ordens. Por que isso já afasta o contribuinte individual?",
+     "r": "Porque há subordinação, e o contribuinte individual trabalha por conta própria."
+    },
+    {
+     "p": "O que precisa mudar para o caseiro de um sítio de lazer deixar de ser doméstico e virar empregado?",
+     "r": "A finalidade: o trabalho dele passar a servir a uma atividade com lucro, como a venda da produção."
+    },
+    {
+     "p": "Para que serve o número de dias, e entre quais categorias ele decide?",
+     "r": "Mostra a continuidade: mais de 2 dias por semana, doméstico; até 2, por conta própria, contribuinte individual."
+    }
+   ],
+   "fonte": "MATERIAS/P2 - Direito Previdenciário.md:1166-1172 e 1183-1195 (LC 150/2015, art. 1º; RPS, art. 9º, II e § 15, VI); a lógica é leitura didática"
+  }
  }
 ]

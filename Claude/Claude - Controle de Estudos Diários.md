@@ -17,6 +17,16 @@ tags:
 ### Dezembro 2026
 
 
+> [!calendar]- 📅 26/12/2026 (Clique para expandir)
+> * **Matéria:** [[Claude - P2 - Direito Previdenciário|P2 - Direito Previdenciário]]
+>   * **Assunto:** atividade lucrativa da família tira o doméstico da categoria e o torna empregado (lote R1 da /revisao S1).
+>   * **Ação:** Salvo em Claude - P2 - Direito Previdenciário (análise enxuta, com quadro).
+>   * **Assunto:** sem fins lucrativos é da atividade da família, não do salário (lote R2 da /revisao).
+>   * **Ação:** Salvo em Claude - P2 - Direito Previdenciário (análise enxuta, com quadro).
+> * **Matéria:** [[Claude - P1 - Raciocínio Lógico|P1 - Raciocínio Lógico]]
+>   * **Assunto:** (p e q) → r equivale a p → (~q ou r) (lote R1 da /revisao S1).
+>   * **Ação:** Salvo em Claude - P1 - Raciocínio Lógico (análise enxuta, com quadro).
+
 > [!calendar]- 📅 25/12/2026 (Clique para expandir)
 > * **Matéria:** [[Claude - P2 - Legislação Aduaneira|P2 - Legislação Aduaneira]]
 >   * **Assunto:** perdimento não depende de prejuízo à arrecadação (lote S1 da /revisao S1).

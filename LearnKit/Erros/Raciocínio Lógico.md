@@ -1,6 +1,6 @@
 # Erros · Raciocínio Lógico
 
-Gerado por `python3 PY/learnkit-erros.py` em 25/12/2026: erros ainda errando, sem retreino do `Erradas/Banco`. **Não edite à mão**: regerar sobrescreve (as linhas de id do LearnKit são mantidas). As letras (A)–(E) são as da questão original, para a explicação fazer sentido mesmo com as alternativas embaralhadas.
+Gerado por `python3 PY/learnkit-erros.py` em 26/12/2026: erros ainda errando, sem retreino do `Erradas/Banco`. **Não edite à mão**: regerar sobrescreve (as linhas de id do LearnKit são mantidas). As letras (A)–(E) são as da questão original, para a explicação fazer sentido mesmo com as alternativas embaralhadas.
 
 T | 16/12 · (p e q) → r em outra forma |
 MCQ | Considere a sentença “Se a borracha é vermelha e o lápis é preto, então o caderno é azul”.
@@ -39,3 +39,12 @@ O | (B) Se x − y ≤ 2, então x ≤ 6 e y > 4. |
 O | (C) Se x > 6 ou y ≤ 4, então x − y > 2. |
 O | (E) x > 6 e y ≤ 4 ou x − y ≤ 2. |
 I | Você marcou B; gabarito D. Causa: não sabia. A condicional vira "ou" quando se nega o antecedente e mantém o consequente. O antecedente é "x ≤ 6 **e** y > 4"; negado, o "e" vira "ou": x > 6 **ou** y ≤ 4. Juntando: x > 6 ou y ≤ 4 ou x − y ≤ 2. **(B)** só inverte a ordem (recíproca), sem negar nada, e a recíproca não equivale à condicional. Fonte: `MATERIAS/P1 - Raciocínio Lógico.md:440-441`. [[P1 - Raciocínio Lógico#Equivalências Lógicas]] |
+
+T | 26/12 07:23 · (p e q) → r equivale a p → (~q ou r) |
+MCQ | Considere a sentença: "Se a carga é perecível e o laudo não está pronto, então o fiscal não libera o lote." Uma sentença **logicamente equivalente** a essa é |
+A | (E) Se a carga é perecível, então o laudo está pronto ou o fiscal não libera o lote. |
+O | (A) Se o fiscal não libera o lote, então a carga é perecível e o laudo não está pronto. |
+O | (B) Se a carga não é perecível ou o laudo está pronto, então o fiscal libera o lote. |
+O | (C) Se o fiscal libera o lote, então a carga não é perecível e o laudo está pronto. |
+O | (D) Se a carga é perecível, então o laudo não está pronto e o fiscal não libera o lote. |
+I | Você marcou B; gabarito E. Causa: chute. Uma condição do "e" pode ficar na frente e a outra passar para o fim, negada e ligada por "ou". Com a carga perecível, restam duas saídas: o laudo está pronto, ou o lote não é liberado. **(B)** negou os dois lados sem inverter a ordem: é a inversa (~p → ~q), que não equivale à original. A frase dada nada diz sobre a carga não perecível. Fonte: `MATERIAS/P1 - Raciocínio Lógico.md:434`, `:441` e `:443` · Estratégia RFB, RLM aula 4, p. 9–10, 16 e 25. [[P1 - Raciocínio Lógico#Equivalências Lógicas]] |

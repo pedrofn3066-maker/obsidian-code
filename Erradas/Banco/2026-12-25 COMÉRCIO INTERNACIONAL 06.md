@@ -18,8 +18,8 @@ conf: ""
 causa: "não sabia"
 nivel: "iniciante"
 lote: "P3"
-situacao: ainda errando
-volta_em: 2026-12-26
+situacao: acertou depois
+volta_em: 2026-12-28
 erros_heading: 4
 ---
 # Limitado a empresas de uma região delimitada: específico

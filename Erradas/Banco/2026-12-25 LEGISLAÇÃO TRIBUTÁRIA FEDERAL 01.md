@@ -18,8 +18,8 @@ conf: ""
 causa: "desatenção"
 nivel: "intermediário"
 lote: "R4"
-situacao: ainda errando
-volta_em: 2026-12-26
+situacao: acertou depois
+volta_em: 2026-12-28
 erros_heading: 1
 ---
 # o IOF-câmbio é devido na liquidação, não na contratação

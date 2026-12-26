@@ -18,8 +18,8 @@ conf: ""
 causa: "desatenção"
 nivel: "avançado"
 lote: "R3"
-situacao: ainda errando
-volta_em: 2026-12-26
+situacao: acertou depois
+volta_em: 2026-12-28
 erros_heading: 7
 ---
 # liquidação em D+3 já é câmbio futuro

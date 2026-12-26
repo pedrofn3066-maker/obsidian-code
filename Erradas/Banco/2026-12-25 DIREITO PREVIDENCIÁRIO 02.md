@@ -18,9 +18,9 @@ conf: ""
 causa: "não sabia"
 nivel: "iniciante"
 lote: "P1"
-situacao: ainda errando
-volta_em: 2026-12-26
-erros_heading: 4
+situacao: acertou depois
+volta_em: 2026-12-28
+erros_heading: 6
 ---
 # Faxineira em 2 dias por semana, por conta própria, é contribuinte individual
 

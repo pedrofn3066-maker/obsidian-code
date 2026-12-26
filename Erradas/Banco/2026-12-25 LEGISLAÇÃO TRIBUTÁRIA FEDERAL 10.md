@@ -17,7 +17,7 @@ conceito: "exportação por conta e ordem: exportador é o contratante se export
 conf: ""
 causa: ""
 nivel: "iniciante"
-lote: "P8"
+lote: "P9"
 situacao: ainda errando
 volta_em: 2026-12-26
 erros_heading: 10

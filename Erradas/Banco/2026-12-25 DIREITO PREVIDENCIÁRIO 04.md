@@ -20,7 +20,7 @@ nivel: "intermediário"
 lote: "P2"
 situacao: ainda errando
 volta_em: 2026-12-26
-erros_heading: 4
+erros_heading: 6
 ---
 # Pousada: empregada; babá de segunda a sexta: doméstica; um sábado por conta própria: contribuinte individual
 

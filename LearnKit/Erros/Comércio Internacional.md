@@ -1,6 +1,6 @@
 # Erros · Comércio Internacional
 
-Gerado por `python3 PY/learnkit-erros.py` em 25/12/2026: erros ainda errando, sem retreino do `Erradas/Banco`. **Não edite à mão**: regerar sobrescreve (as linhas de id do LearnKit são mantidas). As letras (A)–(E) são as da questão original, para a explicação fazer sentido mesmo com as alternativas embaralhadas.
+Gerado por `python3 PY/learnkit-erros.py` em 26/12/2026: erros ainda errando, sem retreino do `Erradas/Banco`. **Não edite à mão**: regerar sobrescreve (as linhas de id do LearnKit são mantidas). As letras (A)–(E) são as da questão original, para a explicação fazer sentido mesmo com as alternativas embaralhadas.
 
 ^learnkit-910903002
 T | 11/12 17:49 · Smith não explica o país melhor em tudo |
@@ -201,15 +201,6 @@ O | (D) exige prova da intenção do exportador de dominar o mercado. |
 O | (E) é proibido em si, como prática desleal, independentemente dos efeitos. |
 I | Você marcou E; gabarito C. Causa: não sabia. Dumping é exportar a preço inferior ao valor normal, inclusive sob drawback (Decreto 8.058/2013, art. 7º). **(E)** erra porque ele não é proibido em si: só é condenável com dano e nexo causal. Fonte: `MATERIAS/P2 - Comércio Internacional.md:1241` e `:1245` · Decreto 8.058/2013, art. 7º. [[P2 - Comércio Internacional#Dumping: conceito, produto similar e espécies doutrinárias (Decreto 8.058/2013, arts. 7º a 9º)]] |
 
-T | 21/12 22:49 · acima de 2 dias úteis é câmbio futuro; taxa na contratação, IOF na liquidação |
-MCQ | Uma empresa contrata hoje a compra de dólares para pagar uma importação, com liquidação em cinco dias úteis. Nessa operação: |
-A | (E) o câmbio é futuro, a taxa é definida na contratação e o IOF é devido na liquidação. |
-O | (A) o câmbio é pronto, e a taxa é definida na contratação. |
-O | (B) o câmbio é pronto, e o IOF é devido na contratação. |
-O | (C) o câmbio é futuro, e a taxa só é definida na liquidação. |
-O | (D) o câmbio é futuro, e o IOF é devido na contratação. |
-I | Você marcou B; gabarito E. Causa: não sabia. Cinco dias úteis passam de 2 dias úteis: câmbio futuro. A taxa é travada na **contratação**; o IOF é devido na liquidação (RIOF, art. 11, parágrafo único). **(B)** erra os dois pontos. Fonte: `MATERIAS/P2 - Comércio Internacional.md:2211` e `:2219` · Decreto 6.306/2007, art. 11, parágrafo único. [[P2 - Comércio Internacional#Mercado de câmbio e taxas cambiais: agentes, cotação do certo × incerto, regimes, classificações e prazos]] |
-
 T | 21/12 22:49 · critério objetivo e automático tira a especificidade; meta de exportação torna o subsídio proibido e específico |
 MCQ | Segundo o Decreto 10.839/2021, **não** é específico o subsídio concedido: |
 A | (C) a toda empresa com até cem empregados, de forma automática e por critério objetivo previsto em lei. |
@@ -365,24 +356,6 @@ O | (D) na cobertura, o exportador vende moeda estrangeira a um banco autorizado
 O | (E) no repasse, dois bancos negociam moeda estrangeira entre si, sem o BACEN. |
 I | Você marcou B; gabarito C. Causa: desatenção. Olhe sempre do lado do BACEN. No repasse, os bancos têm moeda estrangeira sobrando e o BACEN compra. Na cobertura, falta moeda estrangeira aos bancos e o BACEN vende, cobrindo a falta. A B erra ao trocar o verbo da cobertura: ali o BACEN vende, não compra. Fonte: MATERIAS/P2 - Comércio Internacional.md:3376 e :3385 · PDF, p. 6–8. [[P2 - Comércio Internacional#Mercado de câmbio e taxas cambiais: agentes, cotação do certo × incerto, regimes, classificações e prazos]] |
 
-T | 24/12 10:00 · taxa na contratação e autonomia da carta de crédito |
-MCQ | A importadora Vega fechou contrato de câmbio para pagar um fornecedor estrangeiro, com liquidação prevista para 5 dias úteis depois. Em outra compra, usou carta de crédito confirmada, sujeita à UCP 600, e passou a discutir em juízo a qualidade da mercadoria. Assinale a afirmativa correta. |
-A | (E) A discussão judicial sobre a mercadoria não afasta o pagamento contra documentos conformes. |
-O | (A) A operação de câmbio classifica-se como pronta, por ser liquidada em menos de 30 dias. |
-O | (B) A taxa de câmbio da operação só será definida na data da liquidação. |
-O | (C) O IOF-câmbio torna-se devido na data da contratação, quando a taxa é travada. |
-O | (D) O banco confirmador só responde pelo pagamento se o banco emitente ficar inadimplente. |
-I | Você marcou B; gabarito E. Causa: não sabia. No câmbio, a taxa é definida na contratação, tanto na operação pronta quanto na futura. Na liquidação ocorrem a entrega das moedas e o IOF. A B erra ao levar a taxa para a liquidação. A certa é a E: a carta de crédito é autônoma em relação à compra e venda. O banco examina documentos, não mercadoria; a briga sobre a qualidade corre à parte. Fonte: MATERIAS/P2 - Comércio Internacional.md:3378, :3386, :3608 e :3609 · MATERIAS/P2 - Legislação Tributária Federal.md:7554. [[P2 - Comércio Internacional#Mercado de câmbio e taxas cambiais: agentes, cotação do certo × incerto, regimes, classificações e prazos]] |
-
-T | 25/12 14:25 · liquidação em D+3 já é câmbio futuro |
-MCQ | A importadora Lírio contratou câmbio em uma segunda-feira para pagar um fornecedor estrangeiro. A liquidação ocorreu na quinta-feira da mesma semana, sem feriados no período. Quanto à classificação da operação, à definição da taxa e ao IOF-câmbio, assinale a afirmativa correta. |
-A | (A) A operação é futura, a taxa foi definida na segunda-feira e o IOF tornou-se devido na quinta-feira. |
-O | (B) A operação é pronta, a taxa foi definida na segunda-feira e o IOF tornou-se devido na quinta-feira. |
-O | (C) A operação é futura, e tanto a taxa quanto o IOF se definiram na quinta-feira. |
-O | (D) A operação é futura, e tanto a taxa quanto o IOF se definiram na segunda-feira. |
-O | (E) A operação é pronta, a taxa foi definida na quinta-feira e o IOF tornou-se devido na segunda-feira. |
-I | Você marcou B; gabarito A. Causa: desatenção. O câmbio é pronto quando se liquida em até 2 dias úteis da contratação; acima disso é futuro. De segunda a quinta são 3 dias úteis (D+3), portanto futuro. A (B) acerta a taxa na contratação e o IOF na liquidação, e erra só a classificação. Fonte: `MATERIAS/P2 - Comércio Internacional.md:3378` e `:3386` · IOF: `MATERIAS/P2 - Legislação Tributária Federal.md:7554`. [[P2 - Comércio Internacional#Mercado de câmbio e taxas cambiais: agentes, cotação do certo × incerto, regimes, classificações e prazos]] |
-
 T | 25/12 16:59 · OMC dispensa o dano no subsídio proibido; a medida compensatória brasileira exige dano e nexo |
 MCQ | Quanto à prova de dano em caso de subsídio proibido, |
 A | (A) a OMC a dispensa, mas a medida compensatória brasileira a exige. |
@@ -400,15 +373,6 @@ O | (C) é admitido, em instância única, limitado a questões de direito. |
 O | (D) é admitido, desde que o Grupo Mercado Comum já tenha atuado. |
 O | (E) é admitido, com recurso posterior ao Tribunal Arbitral Ad Hoc. |
 I | Você marcou D; gabarito B. Causa: desatenção. Só duas coisas são exigidas: negociações diretas encerradas e acordo expresso. O Grupo Mercado Comum é etapa facultativa. Como não houve julgamento anterior, o tribunal examina fatos e direito. Fonte: Protocolo de Olivos (Decreto 4.982/2004); nota P2 - Comércio Internacional, heading Mercosul: solução de controvérsias. [[P2 - Comércio Internacional#Mercosul: solução de controvérsias — evolução, escolha de foro e fases do Protocolo de Olivos (negociações diretas, GMC, TAH e TPR)]] |
-
-T | 25/12 16:59 · Limitado a empresas de uma região delimitada: específico |
-MCQ | Um governo subsidia apenas as indústrias instaladas em certo vale do seu território. Quanto à especificidade, esse subsídio |
-A | (C) é específico, pela limitação a uma região delimitada. |
-O | (A) não é específico, pois alcança vários setores. |
-O | (B) só será específico se exigir exportação. |
-O | (D) não é específico, por equivaler a uma alíquota tributária geral. |
-O | (E) só será específico se exigir uso de insumo nacional. |
-I | Você marcou A; gabarito C. Causa: não sabia. Alcançar vários setores não basta. Quem está fora do vale não tem acesso, e a limitação a uma região delimitada já torna o subsídio específico. Fonte: Decreto 10.839/2021, art. 11; nota P2 - Comércio Internacional, heading Especificidade e as classificações. [[P2 - Comércio Internacional#Especificidade e as classificações: proibido, recorrível, irrecorrível, acionável (Decreto 10.839/2021, arts. 10 a 14)]] |
 
 T | 25/12 16:59 · Critério objetivo, automático e horizontal: não específico, logo não acionável |
 MCQ | Lei de um país concede benefício automático a toda empresa com até 50 empregados, de qualquer setor. O critério é verificável e rigorosamente cumprido. No Brasil, à luz das regras de defesa comercial, esse subsídio |

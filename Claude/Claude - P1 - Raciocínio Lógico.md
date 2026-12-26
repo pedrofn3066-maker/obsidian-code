@@ -8,6 +8,23 @@ tags:
 
 ## 💭 Dúvidas respondidas
 
+### 26/12
+
+> [!question]- 26/12/2026 · P1 - Raciocínio Lógico · (p e q) → r equivale a p → (~q ou r) (análise enxuta do lote R1 da /revisao S1)
+> **Explicação do Tutor:**
+> Negar os dois lados sem inverter é a ==inversa==, e ela nunca equivale. Se nenhuma alternativa trouxer a contrapositiva, procure a que deixa uma condição na frente: ==p → (~q ou r)==. A parte que muda de lado muda de sinal, e o consequente original fica igual.
+>
+> > [!example]- 📊 Quadro de Confronto
+> > | Passo | Fórmula |
+> > | --- | --- |
+> > | original | (p ∧ q) → r |
+> > | nega o 1º, põe "ou", mantém o 2º | ~(p ∧ q) ∨ r |
+> > | De Morgan | ~p ∨ ~q ∨ r |
+> > | volta à condicional só com p | p → (~q ∨ r) |
+>
+> > [!info]- 🔗 Na matéria
+> > [[P1 - Raciocínio Lógico#Equivalências Lógicas]] — `MATERIAS/P1 - Raciocínio Lógico.md:434`, `:441` e `:443` · Estratégia RFB, RLM aula 4, p. 9–10, 16 e 25
+
 ### 25/12
 
 > [!question]- 25/12/2026 · P1 - Raciocínio Lógico · A negação de 'todo... ou...' troca todo por há, nega as duas partes e troca ou por e (análise enxuta do lote P1 da /slot S2)

@@ -20,6 +20,38 @@ tags:
 
 *(Dúvidas tiradas com `/tirar-duvida`, com a questão e o apontamento. Uma por callout, agrupadas por dia: o dia mais novo fica no topo e cada dia é um bloco recolhível.)*
 
+### 26/12
+
+> [!calendar]- 📅 26/12/2026 (1 dúvida · clique para expandir)
+> > [!question]- 26/12 07:23 · Raciocínio Lógico · Treino de equivalências lógicas pela /revisao S1 (estilo FGV, item ilustrativo, sem lastro de prova) — (p e q) → r equivale a p → (~q ou r)
+> > Considere a sentença: "Se a carga é perecível e o laudo não está pronto, então o fiscal não libera o lote." Uma sentença **logicamente equivalente** a essa é
+> >
+> > (A) Se o fiscal não libera o lote, então a carga é perecível e o laudo não está pronto.
+> > (B) <mark style="background:rgba(163, 67, 31, 0.2)">Se a carga não é perecível ou o laudo está pronto, então o fiscal libera o lote.</mark>
+> > (C) Se o fiscal libera o lote, então a carga não é perecível e o laudo está pronto.
+> > (D) Se a carga é perecível, então o laudo não está pronto e o fiscal não libera o lote.
+> > (E) <mark style="background:#affad1">Se a carga é perecível, então o laudo está pronto ou o fiscal não libera o lote.</mark>
+> >
+> > **Marquei:** 🟥 B · **Gabarito:** 🟩 E
+> >
+> > > [!success] ✅ Resposta — E
+> > > Uma condição do "e" pode ==ficar na frente== e a outra passar para o fim, ==negada e ligada por "ou"==. Com a carga perecível, restam duas saídas: o laudo está pronto, ou o lote não é liberado. **(B)** negou os dois lados sem inverter a ordem: é a ==inversa== (~p → ~q), que não equivale à original. A frase dada nada diz sobre a carga não perecível.
+> >
+> > > [!example]- 🧩 Quadro
+> > > | Passo | Fórmula |
+> > > | --- | --- |
+> > > | original | (p ∧ q) → r |
+> > > | nega o 1º, põe "ou", mantém o 2º | ~(p ∧ q) ∨ r |
+> > > | De Morgan | ~p ∨ ~q ∨ r |
+> > > | volta à condicional só com p | p → (~q ∨ r) |
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Reincidência: o mesmo ponto caiu em 25/12. Negar os dois lados só vale se também inverter a ordem.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P1 - Raciocínio Lógico#Equivalências Lógicas]]
+> > > **Fonte:** `MATERIAS/P1 - Raciocínio Lógico.md:434`, `:441` e `:443` · Estratégia RFB, RLM aula 4, p. 9–10, 16 e 25
+
 ### 25/12
 
 > [!calendar]- 📅 25/12/2026 (2 dúvidas · clique para expandir)

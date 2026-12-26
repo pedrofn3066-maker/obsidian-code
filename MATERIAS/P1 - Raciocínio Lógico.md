@@ -438,7 +438,7 @@ As fórmulas fundamentais (contrapositiva, →∨, ∨→, De Morgan, negação 
 | Transformação | Passos |
 | --- | --- |
 | Contrapositiva p→q ≡ ~q→~p | inverte as posições **e** <mark style="background:rgba(255,0,0,0.25)">nega os dois termos</mark> |
-| p→q ≡ ~p∨q | nega o 1º, troca → por ∨, mantém o 2º |
+| p→q ≡ ~p∨q | nega o 1º, troca → por ∨, <mark style="background:rgba(255,0,0,0.25)">mantém o 2º</mark> |
 | p∨q ≡ ~p→q | nega o 1º, troca ∨ por →, mantém o 2º |
 | ~(p∧q) ≡ ~p∨~q | <mark style="background:rgba(255,0,0,0.25)">nega as duas, troca "e" por "ou"</mark> |
 | ~(p∨q) ≡ ~p∧~q | nega as duas, troca "ou" por "e" |

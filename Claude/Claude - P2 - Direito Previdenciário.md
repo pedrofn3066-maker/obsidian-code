@@ -8,6 +8,35 @@ tags:
 
 ## 💭 Dúvidas respondidas
 
+### 26/12
+
+> [!question]- 26/12/2026 · P2 - Direito Previdenciário · atividade lucrativa da família tira o doméstico da categoria e o torna empregado (análise enxuta do lote R1 da /revisao S1)
+> **Explicação do Tutor:**
+> Pergunte primeiro se a atividade dá ==lucro== a quem contrata. Deu lucro e há subordinação: ==empregado==, ainda que o patrão seja uma família. Sem lucro, conte os dias: mais de 2 por semana é ==doméstico==; até 2, por conta própria, é ==contribuinte individual==.
+>
+> > [!example]- 📊 Quadro de Confronto
+> > | Situação | Categoria |
+> > | --- | --- |
+> > | família, sem lucro, mais de 2 dias por semana | doméstico |
+> > | família, sem lucro, até 2 dias, por conta própria | contribuinte individual |
+> > | atividade que gera lucro, com subordinação | empregado |
+>
+> > [!info]- 🔗 Na matéria
+> > [[P2 - Direito Previdenciário#Empregado doméstico: requisitos, mais de 2 dias por semana e diarista (LC 150/2015, art. 1º; Lei 8.212/1991, art. 12, II; RPS, art. 9º, II e § 15, VI)]] — `MATERIAS/P2 - Direito Previdenciário.md:1170` e `:1183` · PDF, p. 45
+
+> [!question]- 26/12/2026 · P2 - Direito Previdenciário · sem fins lucrativos é da atividade da família, não do salário (análise enxuta do lote R2 da /revisao)
+> **Explicação do Tutor:**
+> Leu "lucro", pergunte: ==lucro de quem?== Do trabalhador é salário, e o doméstico é ==oneroso== por definição. Só o lucro da ==família== com o serviço tira a pessoa da categoria e a torna empregada.
+>
+> > [!example]- 📊 Quadro de Confronto
+> > | Quem ganha | Efeito |
+> > | --- | --- |
+> > | o trabalhador recebe salário | continua doméstico: a lei exige trabalho oneroso |
+> > | a família lucra com o serviço | vira empregado |
+>
+> > [!info]- 🔗 Na matéria
+> > [[P2 - Direito Previdenciário#Empregado doméstico: requisitos, mais de 2 dias por semana e diarista (LC 150/2015, art. 1º; Lei 8.212/1991, art. 12, II; RPS, art. 9º, II e § 15, VI)]] — `MATERIAS/P2 - Direito Previdenciário.md:1170` e `:1183` · PDF, p. 45
+
 ### 25/12
 
 > [!question]- 25/12/2026 · P2 - Direito Previdenciário · Motorista de família, 5 dias por semana, subordinado e assalariado: empregado doméstico (análise enxuta do lote P1 da /slot S2)

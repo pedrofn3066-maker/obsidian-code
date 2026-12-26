@@ -17,7 +17,7 @@ conceito: "varejista vira atacadista se as vendas por atacado passam de 20% do t
 conf: "?"
 causa: "chute"
 nivel: "intermediário"
-lote: "P8"
+lote: "P9"
 situacao: ainda errando
 volta_em: 2026-12-26
 erros_heading: 2

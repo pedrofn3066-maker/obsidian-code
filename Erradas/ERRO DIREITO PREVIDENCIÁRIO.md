@@ -20,6 +20,76 @@ tags:
 
 *(Dúvidas tiradas com `/tirar-duvida`, com a questão e o apontamento. Uma por callout, agrupadas por dia: o dia mais novo fica no topo e cada dia é um bloco recolhível.)*
 
+### 26/12
+
+> [!calendar]- 📅 26/12/2026 (2 dúvidas · clique para expandir)
+> > [!question]- 26/12 07:23 · Direito Previdenciário · Treino de empregado doméstico pela /revisao S1 (estilo FGV, item ilustrativo, sem lastro de prova) — atividade lucrativa da família tira o doméstico da categoria e o torna empregado
+> > Joana cozinhava de segunda a sexta-feira para a família Prado, na residência desta, com subordinação e salário mensal. Neste ano, sem mudar de local, de horário ou de patrão, passou a preparar as marmitas que a família vende ao público. Nessa nova situação, Joana é **segurada**
+> >
+> > (A) <mark style="background:#affad1">empregada, pois a atividade em que trabalha passou a gerar lucro para a família.</mark>
+> > (B) empregada doméstica, pois o serviço continua a ser prestado no âmbito residencial.
+> > (C) <mark style="background:rgba(163, 67, 31, 0.2)">contribuinte individual, pois quem a contrata é pessoa física, e não empresa.</mark>
+> > (D) empregada doméstica, pois trabalha mais de dois dias por semana para a mesma família.
+> > (E) contribuinte individual, pois a venda de marmitas é atividade por conta própria.
+> >
+> > **Marquei:** 🟥 C · **Gabarito:** 🟩 A
+> >
+> > > [!success] ✅ Resposta — A
+> > > O doméstico só existe em <span class="g-cond">atividade sem fins lucrativos</span> para quem contrata. Quando a família passa a lucrar com o serviço, ele vira ==segurado empregado==, mesmo na mesma casa e com o mesmo patrão. **(C)** erra porque contratante pessoa física não torna ninguém contribuinte individual: Joana segue subordinada, com salário e trabalho contínuo, e o contribuinte individual trabalha ==por conta própria==.
+> >
+> > > [!example]- 🧩 Quadro
+> > > | Situação | Categoria |
+> > > | --- | --- |
+> > > | família, sem lucro, mais de 2 dias por semana | doméstico |
+> > > | família, sem lucro, até 2 dias, por conta própria | contribuinte individual |
+> > > | atividade que gera lucro, com subordinação | empregado |
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > O enunciado mantém casa, horário e patrão; só a finalidade da atividade mudou, e é ela que decide.
+> >
+> > > [!quote]- 📜 Texto literal — art. 9º, II, do RPS
+> > > II - como empregado doméstico - aquele que presta serviço de forma contínua, subordinada, onerosa e pessoal a pessoa ou família, no âmbito residencial desta, em atividade sem fins lucrativos, por mais de dois dias por semana;
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Direito Previdenciário#Empregado doméstico: requisitos, mais de 2 dias por semana e diarista (LC 150/2015, art. 1º; Lei 8.212/1991, art. 12, II; RPS, art. 9º, II e § 15, VI)]]
+> > > **Fonte:** `MATERIAS/P2 - Direito Previdenciário.md:1170` e `:1183` · PDF, p. 45
+>
+> > [!question]- 26/12 07:38 · Direito Previdenciário · Treino de empregado doméstico pela /revisao (estilo FGV, item ilustrativo, sem lastro de prova) — sem fins lucrativos é da atividade da família, não do salário
+> > Sobre o enquadramento de trabalhadores que prestam serviço a famílias, em atividade sem fins lucrativos, analise as afirmativas.
+> >
+> > I. A enfermeira subordinada que cuida de um idoso quatro dias por semana é empregada doméstica, ainda que o acompanhe em consultas fora da residência.
+> > II. O passador de roupas que atende a família dois dias por semana, por conta própria, é contribuinte individual.
+> > III. A cozinheira contratada por prazo indeterminado, para cinco dias por semana, deixa de ser doméstica se receber salário, pois a relação passa a ter fim lucrativo.
+> >
+> > Está **correto** o que se afirma em
+> >
+> > (A) I, apenas.
+> > (B) III, apenas.
+> > (C) <mark style="background:#affad1">I e II, apenas.</mark>
+> > (D) II e III, apenas.
+> > (E) <mark style="background:rgba(163, 67, 31, 0.2)">I, II e III.</mark>
+> >
+> > **Marquei:** 🟥 E · **Gabarito:** 🟩 C
+> >
+> > > [!success] ✅ Resposta — C
+> > > "Sem fins lucrativos" fala da ==atividade para a família==, não do bolso de quem trabalha. O doméstico recebe salário: o serviço é <span class="g-cond">oneroso</span> por definição. Ele só deixa a categoria quando o trabalho dele ==gera lucro a quem o contrata==. **(E)** erra ao aceitar a III, que trata o salário da cozinheira como lucro. I e II estão certas.
+> >
+> > > [!example]- 🧩 Quadro
+> > > | Quem ganha | Efeito |
+> > > | --- | --- |
+> > > | o trabalhador recebe salário | continua doméstico: a lei exige trabalho oneroso |
+> > > | a família lucra com o serviço | vira empregado |
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > A banca põe o "lucro" no salário do trabalhador; a lei o põe na atividade de quem contrata.
+> >
+> > > [!quote]- 📜 Texto literal — art. 9º, II, do RPS
+> > > II - como empregado doméstico - aquele que presta serviço de forma contínua, subordinada, onerosa e pessoal a pessoa ou família, no âmbito residencial desta, em atividade sem fins lucrativos, por mais de dois dias por semana;
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Direito Previdenciário#Empregado doméstico: requisitos, mais de 2 dias por semana e diarista (LC 150/2015, art. 1º; Lei 8.212/1991, art. 12, II; RPS, art. 9º, II e § 15, VI)]]
+> > > **Fonte:** `MATERIAS/P2 - Direito Previdenciário.md:1170` e `:1183` · PDF, p. 45
+
 ### 25/12
 
 > [!calendar]- 📅 25/12/2026 (8 dúvidas · clique para expandir)
